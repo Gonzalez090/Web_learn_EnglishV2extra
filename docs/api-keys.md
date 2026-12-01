@@ -24,7 +24,7 @@
 | ตัวแปร | ใช้ connection แบบไหน | ใช้ทำอะไร | ใส่ใน Vercel ไหม |
 |---|---|---|---|
 | `DATABASE_URL` | **Transaction pooler** (port **6543**) ต่อท้าย `?pgbouncer=true` | ตัวเว็บตอนทำงาน | ใส่ |
-| `DIRECT_URL` | **Session pooler** (port **5432**) | `npm run db:migrate` (สร้าง/แก้ตาราง) | ไม่ต้อง |
+| `DIRECT_URL` | **Session pooler** (port **5432**) | `npm run db:diff` / `db:deploy` (สร้าง/แก้ตาราง) | ไม่ต้อง |
 
 3. แทน `[YOUR-PASSWORD]` ด้วยรหัสจริง — **ลบ `[ ]` ออกด้วย** (ถ้ารหัสมี `@ # / ? %` ต้องแปลงเป็นแบบ URL เช่น `@` → `%40`)
 4. ลืมรหัส/รหัสหลุด: Supabase → **Database → Settings → Reset database password** แล้วแก้ทั้ง 2 บรรทัด
