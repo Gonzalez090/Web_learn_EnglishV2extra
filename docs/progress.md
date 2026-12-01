@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.5)
+2026-12-01 (ขั้น 1.6)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -15,7 +15,7 @@
   - [x] 1.4.1 README: content/, scripts/, docs/, media/images/, media/audio/ (+ .gitignore ให้ README ใน media ขึ้น Git)
   - [x] 1.4.2 README: src/features/ (ภาพรวม) + 14 ฟีเจอร์
 - [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
-- [ ] 1.6 layout (navbar, sidebar, footer)
+- [x] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
 ## เสร็จแล้ว
@@ -38,14 +38,22 @@
   src/components/layout/theme-provider.tsx, theme-toggle.tsx · src/app/page.tsx = หน้าตัวอย่าง design system ชั่วคราว
   แก้ตามแชททดสอบ: contrast ปุ่ม/สีความหมาย ≥ 4.5:1 ทั้ง light/dark (primary L 0.52, destructive 0.53, success 0.52,
   เพิ่ม destructive-foreground) · ขยายปุ่ม default 40px / lg 48px / icon 40px สำหรับมือถือ (แก้ใน components/ui/button.tsx)
+  (commit 19186f9 — แชททดสอบผ่าน)
+- 1.6: src/components/layout/: site-navbar (sticky, skip link, ปุ่มธีม), mobile-nav-sheet (ลิ้นชักเมนูมือถือ),
+  app-sidebar (จอ md+), nav-links (ไฮไลต์หน้าปัจจุบัน, เมนูที่ยังไม่ทำ = "เร็วๆ นี้"), site-footer,
+  navigation.constants.ts (ข้อความชั่วคราว) · ui/sheet.tsx (shadcn + prop closeLabel, ปุ่มปิด 40px) ·
+  layout.tsx ประกอบ shell + lang="th" + title · page.tsx = หน้าต้อนรับชั่วคราว · ลบ svg ตัวอย่างใน public/
+  แก้ตามแชททดสอบ: <main tabIndex={-1}> ให้ skip link ย้าย focus ได้จริง · focus ring ทึบ ring-2 + offset-2
+  (contrast ≥ 3:1 ตาม WCAG 1.4.11) ที่ลิงก์เมนู, ชื่อเว็บ และ buttonVariants (ui/button.tsx) + outline พื้นฐานใน globals.css
 
 ## กำลังทำค้าง
 - ไม่มี
 
 ## ขั้นต่อไป
-1. 1.6 layout (navbar, sidebar, footer) + ย้าย ThemeToggle ไป navbar + ลบไฟล์ตัวอย่างใน public/ + แทนหน้าตัวอย่าง
-2. 1.7 i18n TH/EN (next-intl, โครง src/app/[locale]/) + ปุ่มสลับภาษา + ย้ายข้อความ/metadata/lang ไป i18n
-3. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
+1. 1.7 i18n TH/EN (next-intl, โครง src/app/[locale]/) + ปุ่มสลับภาษาใน navbar + ย้ายข้อความใน
+   navigation.constants.ts / page.tsx / metadata / lang ไป src/i18n/messages/{th,en}.json (แล้วลบข้อความออกจาก constants)
+   — ขั้นนี้ใหญ่ อาจแตกเป็น 1.7.1 ตั้ง next-intl + ย้าย route / 1.7.2 ย้ายข้อความ + ปุ่มสลับภาษา
+2. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
 
 ## ปัญหาที่ยังไม่แก้
 - ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
@@ -68,7 +76,10 @@
   และ serverEnv ต้องไม่พังตาม clientEnv (spec เขียนไว้แค่ lib/env.ts)
 - shadcn สร้าง src/lib/utils.ts (re-export `cn` จาก package `cn` ของ shadcn) — ชื่อกว้างแต่เป็น convention ของ shadcn
   (components.json อ้าง alias นี้) จึงคงไว้ · package `shadcn` อยู่ใน dependencies เพราะ globals.css import shadcn/tailwind.css
-- ข้อความใน src/app/page.tsx (หน้าตัวอย่าง) และ metadata/lang ยัง hardcode ชั่วคราว จนถึงขั้น 1.6/1.7
+- ข้อความ UI ยัง hardcode ชั่วคราวใน src/components/layout/navigation.constants.ts และ src/app/page.tsx จนถึงขั้น 1.7
+- layout ตอนนี้ใส่ navbar + sidebar + footer ใน root layout ทุกหน้า — ตอนทำ route group (marketing)/(learn) ใน 1.7
+  ให้ sidebar อยู่เฉพาะ (learn) ตาม spec
+- เมนูแผนที่เมือง/ทบทวน/ตั้งค่า แสดง "เร็วๆ นี้" (ไม่ลิงก์) จนกว่าจะสร้างหน้า
 - media/ ไม่ขึ้น Git ตาม spec แต่ยกเว้น README.md เพื่อให้เห็นโครงโฟลเดอร์ทุกเครื่อง → upload-media/check-assets ต้องข้าม README.md
   (บน Windows core.ignorecase=true ทำให้ readme.md ตัวเล็กก็หลุดขึ้น Git ได้ — ยอมรับ ผลกระทบต่ำ, check-assets จะเตือน)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
@@ -88,7 +99,7 @@
 - [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
 - [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (1.4.1 ✓, 1.4.2 ✓)
 - [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
-- [ ] 1.6 layout (navbar, sidebar, footer)
+- [x] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
 ### เฟส 2 — Login และฐานข้อมูล
@@ -173,4 +184,9 @@
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
-- (ยังไม่มี)
+- 2026-12-01 (ผู้ใช้สั่ง): UI ใช้ไอคอน (lucide-react) แทนอิโมจิ — เพิ่มกฎในหัวข้อ UI/UX ("ห้ามใช้อิโมจิใน UI ทั้งหมด
+  รวมข้อความ i18n, ไอคอนประกอบข้อความ aria-hidden, ปุ่มไอคอนต้องมี aria-label") และเปลี่ยนจุดที่เคยระบุอิโมจิเป็นไอคอน:
+  ปุ่มฟังปกติ/ช้า (ลำโพง/เต่า), สถานะไมค์ preparing/ready, สถานะสถานที่ locked/listen/speak (กุญแจ/หู/พูด),
+  ตัวจับเวลา "หยุดนับชั่วคราว", ข้อความแจ้งเตือนพัก 4 ข้อ (ตัดอิโมจิออกจากข้อความ ไอคอนแสดงในป๊อปอัปแทน),
+  placeholder ภาพ (ไอคอนรูปภาพ + ชื่อคำ), หัวข้อ UI/UX แผนที่เมือง/หน้าบทเรียน
+  — ไม่แตะ ✅/❌ ใน predeploy-check (แสดงใน terminal ไม่ใช่ UI) · แก้ตามแล้ว: src/app/page.tsx (👋 → HandIcon), src/features/vocab/README.md
