@@ -1,26 +1,27 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.7.2 — ขั้นสุดท้ายของเฟส 1)
+2026-12-01 (ขั้น 2.1.1)
 
 ## เฟสปัจจุบัน
-เฟส 1 — ตั้งโปรเจกต์ (ทุกขั้นเสร็จ รอ commit 1.7.2 + ผู้ใช้ push จบเฟส) → ถัดไป: เฟส 2 — Login และฐานข้อมูล
+เฟส 2 — Login และฐานข้อมูล (เฟส 1 จบแล้ว push แล้ว · tag before-prisma-schema = 21ea797)
 
-## ขั้นของเฟสนี้ (เฟส 1)
-- [x] 1.0 สร้างโปรเจกต์ Next.js 16.4.6 (App Router, TS strict, ESLint, Tailwind v4 พื้นฐาน, src/) + script typecheck
-- [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md (+ .graphifyignore)
-- [x] 1.2 gitleaks + husky pre-commit hook
-- [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
-- [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (แตกเป็น 2 ขั้น เพราะ README 20 ไฟล์)
-  - [x] 1.4.1 README: content/, scripts/, docs/, media/images/, media/audio/ (+ .gitignore ให้ README ใน media ขึ้น Git)
-  - [x] 1.4.2 README: src/features/ (ภาพรวม) + 14 ฟีเจอร์
-- [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
-- [x] 1.6 layout (navbar, sidebar, footer)
-- [x] 1.7 i18n TH/EN + ปุ่มสลับภาษา (แตกเป็น 2 ขั้น)
-  - [x] 1.7.1 next-intl + routing /[locale] + proxy + metadata/lang ตามภาษา
-  - [x] 1.7.2 ย้ายข้อความ UI ทั้งหมดไป messages/{th,en}.json + ปุ่มสลับภาษาใน navbar
+## ขั้นของเฟสนี้ (เฟส 2)
+- [~] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง — tag before-prisma-schema แล้ว)
+  - [x] 2.1.1 ติดตั้ง Prisma 7.10.1 + prisma.config.ts + prisma/schema.prisma (17 ตาราง) + DIRECT_URL — validate/generate เท่านั้น ไม่แตะ DB
+  - [ ] 2.1.2 ผู้ใช้อนุมัติ schema → `prisma migrate dev --create-only` → เพิ่ม SQL: เปิด RLS ทุกตาราง (รวม _prisma_migrations)
+        + CHECK settings.daily_goal_minutes IN (5,10,15,20) + CHECK daily_quests.slot BETWEEN 0 AND 2
+        + CHECK progress.stage / review_items.stage BETWEEN 1 AND 8, daily_quests.goal > 0 AND progress >= 0,
+          xp_events.amount <> 0, game_scores.score BETWEEN 0 AND max_score, study_time.active_seconds BETWEEN 0 AND 86400
+        → migrate จริงบน Supabase (ถ้า migrate dev ขอ reset DB เพราะ drift → หยุดถามผู้ใช้ก่อน)
+  - [ ] 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg, DATABASE_URL pooler, singleton ตอน dev) + ทดสอบ query
+- [ ] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
+- [ ] 2.3 API บันทึกความคืบหน้า + sync
+- [ ] 2.4 merge localStorage เข้า DB ตอน login
+- [ ] 2.5 security headers
 
 ## เสร็จแล้ว
+- เฟส 1 — ตั้งโปรเจกต์: ครบ 1.0–1.7 (commit ล่าสุด 21ea797, push แล้ว) · รายละเอียดด้านล่าง
 - เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md (commit d0523ba)
 - 0.1: graphify สร้างกราฟอัตโนมัติผ่าน commit hook — ตรวจแล้ว graphify ใช้ .gitignore เป็นค่าเริ่มต้น (กราฟมีแค่ไฟล์ที่ track) + เพิ่ม .graphifyignore กันซ้ำ
 - 1.0: package.json, tsconfig.json, next.config.ts, eslint.config.mjs, AGENTS.md, src/app/*, public/* (commit 7c8f065)
@@ -60,16 +61,30 @@
   src/components/layout/language-switcher.tsx (TH/EN, อยู่หน้าเดิม, lang/hrefLang, ไม่ใช้อิโมจิธง)
   แก้ตามแชททดสอบ: ปุ่มภาษาใช้ <a href> โหลดหน้าใหม่ (เดิมใช้ Link แล้วธีมกลับเป็นค่าเก่า + error script ของ next-themes
   เพราะ <html> อยู่ใน [locale]/layout และ cacheComponents เก็บ tree ภาษาเดิมไว้) · ชื่อปุ่ม "TH ภาษาไทย" (WCAG 2.5.3) ·
-  ปุ่มภาษาสูง 40px · sidebar w-64 + ชื่อเมนู truncate + ป้าย "Coming soon" ไม่ตัดบรรทัด
+  ปุ่มภาษาสูง 40px · sidebar w-64 + ชื่อเมนู truncate + ป้าย "Soon" (en) ไม่ตัดบรรทัด (commit 21ea797 — แชททดสอบผ่าน)
+- 2.1.1: Prisma 7.10.1 (ตรึงเวอร์ชัน — tag latest ของ CLI ชี้ 8.0.0-rc ไม่ใช้) + @prisma/client + @prisma/adapter-pg ·
+  prisma.config.ts (โหลด .env.local ด้วย @next/env, datasource = DIRECT_URL เฉพาะเมื่อมีค่า → generate บน Vercel ได้) ·
+  prisma/schema.prisma: Auth.js (User, Account, Session, VerificationToken) + Settings, Streak, Progress, WordMastery,
+  GameScore, XpEvent, StudyTime, DailyQuest, AnswerLog, ResidentRelationship, PlaceVisit (ตาราง snake_case, cascade ตาม user) ·
+  Prisma Client generate ไป prisma/generated/client (ไม่ขึ้น Git) · scripts: postinstall=prisma generate, db:migrate/deploy/status/studio ·
+  .env.example + docs/api-keys.md ข้อ 1 (Supabase 2 URL)
+  แก้ตามรีวิวแชททดสอบ: Progress unique รวม stage · ตารางใหม่ ReviewItem (สถิติผิดบ่อยทุกชนิดรายการ, ถูก 3 วันต่างกัน = mastered)
+  และ WordMastery เหลือแค่ SRS · DailyQuest.slot 0–2 + unique(userId,date,slot) (ไม่เกิน 3 อัน/วัน) ·
+  XpEvent.idempotencyKey + unique(userId,idempotencyKey) (กัน XP ซ้ำ — key ซ้ำ = error P2002 ให้ถือว่าให้ไปแล้ว) ·
+  Settings.timeZone (server คำนวณวันเอง, ตรวจด้วย zod + Intl) · AnswerLog @@index([createdAt]) (ลบตามอายุ)
+  หน้าที่ของ lastSeenAt: WordMastery = ตารางเวลาทบทวนแบบ SRS · ReviewItem = รายการผิดบ่อย/ไม่ได้เจอนาน
+  → ตอนบันทึกคำตอบของคำ อัปเดต AnswerLog + ReviewItem + WordMastery ใน transaction เดียวกัน
 
 ## กำลังทำค้าง
-- ไม่มี
+- 2.1 เหลือ 2.1.2 (migrate จริง — รอผู้ใช้อนุมัติ schema) และ 2.1.3 (db.server.ts)
 
 ## ขั้นต่อไป
-1. (ผู้ใช้) commit 1.7.2 → push จบเฟส 1 (build ผ่านแล้ว) · ถ้าจะต่อ Vercel ทำตอนนี้ได้ (ดู docs/api-keys.md หัวข้อ Vercel)
-2. (ผู้ใช้) เลือก Supabase หรือ Neon + ทำ docs/api-keys.md ข้อ 1–3 (DATABASE_URL, AUTH_SECRET, Google OAuth) ใส่ใน .env.local
-3. เฟส 2 เริ่มที่ 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: ผู้ใช้ commit + git tag before-prisma-schema ก่อน)
-4. เขียน checklist ขั้นย่อยของเฟส 2 ลง progress.md ก่อนเริ่ม
+1. 2.1.2 (หลังผู้ใช้อนุมัติ schema): `npx prisma migrate dev --name init --create-only` → เปิดไฟล์ SQL ที่ได้
+   เพิ่มท้ายไฟล์ `ALTER TABLE "<ตาราง>" ENABLE ROW LEVEL SECURITY;` ทั้ง 16 ตาราง → `npm run db:migrate` → ตรวจใน Supabase ว่า
+   ตารางครบ + RLS เปิด (Data API อ่านไม่ได้)
+2. 2.1.3 src/lib/db.server.ts + query ทดสอบ (นับ users)
+3. (ผู้ใช้) docs/api-keys.md ข้อ 3: AUTH_GOOGLE_ID/SECRET ก่อนขั้น 2.2
+4. 2.2 Auth.js v5 (next-auth@beta) + @auth/prisma-adapter + Google provider
 
 ## ปัญหาที่ยังไม่แก้
 - npm (11.19) ไม่รัน install script ของ @parcel/watcher และ @swc/core (มากับ extractor ของ next-intl ที่เราไม่ใช้)
@@ -84,9 +99,21 @@
 - ยังไม่มี test framework (spec ต้องการ `test` ใน predeploy) — ขั้น 1.3 ทดสอบด้วย script ชั่วคราว 11 กรณี; ควรเพิ่ม vitest ก่อนเฟส 12
 - next.config.ts เปิด cacheComponents + partialPrefetching (ค่าเริ่มต้นของ Next 16.4) — ต้องคำนึงถึงตอนทำหน้าที่ใช้ session/DB
 - รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
-- รอตัดสินใจ: เลือก Supabase หรือ Neon สำหรับ PostgreSQL (ต้องรู้ก่อนเฟส 2)
+- ตัดสินใจแล้ว: ใช้ Supabase (project web-learn-english, Singapore, Free) · Data API ของ Supabase เปิดอยู่ แต่จะเปิด RLS
+  ทุกตาราง (ไม่มี policy) ใน 2.1.2 ทำให้อ่าน/เขียนผ่าน Data API ไม่ได้ — Prisma ต่อด้วย role postgres (เจ้าของตาราง) จึงไม่ติด RLS
+- รหัส DB หลุดในแชท 2026-12-01 (สคริปต์ตรวจของ Claude พิมพ์ URL ตอน error) → ผู้ใช้รีเซ็ตรหัสแล้ว และทดสอบต่อได้ทั้ง 2 URL ·
+  สคริปต์ที่อ่าน env ต้อง redact ทุก output รวมถึง error เสมอ
+- ต้องทำในขั้นถัดไป (จากรีวิว schema): 2.2 ครอบ adapter.linkAccount ตัด access_token/refresh_token/id_token ทิ้งก่อนบันทึก
+  (ใช้ Google แค่ยืนยันตัวตน) · ทุก API ห้ามส่ง id ที่เป็น BigInt (XpEvent, AnswerLog) ไป client · server คำนวณ "วันนี้" จาก
+  Settings.timeZone ไม่เชื่อ date จาก client (ยอมห่างจากเวลา server ไม่เกิน ±1 วัน) · กำหนดอายุ AnswerLog (เช่น 180 วัน)
+  ตอนทำเฟส 10 แล้วพึ่ง ReviewItem · พิจารณาปิด Data API ของ Supabase ถ้าไม่ใช้เลย
+- npm ไม่รัน install script ของ prisma (preinstall) และ @prisma/engines (postinstall) — ไม่จำเป็น: CLI โหลด schema engine เองตอนใช้ครั้งแรก
 
 ## ส่วนที่ต่างจาก spec
+- เพิ่มตัวแปร DIRECT_URL (ไม่มีในรายการ env ของ spec) — Supabase ต้องใช้ connection แยกสำหรับ migrate
+- prisma.config.ts อยู่ที่ root (Prisma 7 กำหนด) · Prisma Client ถูก generate ไป prisma/generated/ (โฟลเดอร์ย่อยใน prisma/ ไม่ขึ้น Git)
+- ตาราง "XP" ใน spec ทำเป็น XpEvent (บัญชีรายการ XP แต่ละครั้ง ยอดรวม = sum) เพื่อให้ตรวจย้อนหลังได้ · เพิ่มตาราง Auth.js 4 ตาราง
+  (Account, Session, VerificationToken + field ของ User) ที่ @auth/prisma-adapter ต้องใช้
 - เพิ่มขั้น 1.0 (สร้างโปรเจกต์ Next.js) ซึ่ง spec ไม่ได้เขียนแยกไว้ แต่จำเป็นก่อน 1.3 เป็นต้นไป
 - ไฟล์นอกโครงสร้าง spec ที่มากับเครื่องมือ: AGENTS.md (Next.js สร้างเอง), .gitattributes + .claude/settings.json + .claude/CLAUDE.md (graphify install), .graphifyignore (เพิ่มเพื่อกันไฟล์ลับ), .husky/ (husky ต้องใช้ — spec กำหนดให้ใช้ husky)
 - .gitignore ใช้ pattern `*service-account*.json`, `*credentials*.json`, `gcloud-*.json` แทน "ไฟล์ service account ทุกชื่อ" (ignore *.json ทั้งหมดไม่ได้) — ถ้าดาวน์โหลด key ของ Google มา ให้ตั้งชื่อตาม pattern นี้
@@ -127,7 +154,7 @@
 - [x] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
 ### เฟส 2 — Login และฐานข้อมูล
-- [ ] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน)
+- [~] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน) — 2.1.1 ✓, 2.1.2–2.1.3 ค้าง
 - [ ] 2.2 Auth.js + Google login
 - [ ] 2.3 API บันทึกความคืบหน้า + sync
 - [ ] 2.4 merge localStorage เข้า DB ตอน login

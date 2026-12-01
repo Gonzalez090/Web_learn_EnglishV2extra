@@ -56,6 +56,7 @@ Thumbs.db
 gcloud-*.json
 
 # ===== Database files / dumps =====
+/prisma/generated/
 prisma/*.db
 prisma/*.db-journal
 *.sql

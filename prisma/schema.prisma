@@ -1,0 +1,369 @@
+// Prisma schema — ตารางทั้งหมดของเว็บ (spec หัวข้อ "การบันทึกความคืบหน้า")
+// ชื่อตารางใน Postgres เป็น snake_case ผ่าน @@map · ทุกตารางมี userId และลบตามเมื่อ user ถูกลบ (onDelete: Cascade)
+// RLS เปิดทุกตารางใน migration (กันการอ่านผ่าน Data API ของ Supabase) — Prisma ต่อด้วย role เจ้าของตารางจึงไม่ติด RLS
+
+generator client {
+  provider = "prisma-client"
+  output   = "./generated/client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================================================
+// Auth.js (NextAuth v5) — ชื่อ field ต้องตรงกับ @auth/prisma-adapter
+// ============================================================
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  emailVerified DateTime? @map("email_verified")
+  image         String?
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  accounts              Account[]
+  sessions              Session[]
+  settings              Settings?
+  streak                Streak?
+  progress              Progress[]
+  wordMastery           WordMastery[]
+  gameScores            GameScore[]
+  xpEvents              XpEvent[]
+  studyTime             StudyTime[]
+  dailyQuests           DailyQuest[]
+  answerLogs            AnswerLog[]
+  reviewItems           ReviewItem[]
+  residentRelationships ResidentRelationship[]
+  placeVisits           PlaceVisit[]
+
+  @@map("users")
+}
+
+model Account {
+  userId            String  @map("user_id")
+  type              String
+  provider          String
+  providerAccountId String  @map("provider_account_id")
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([provider, providerAccountId])
+  @@index([userId])
+  @@map("accounts")
+}
+
+model Session {
+  sessionToken String   @unique @map("session_token")
+  userId       String   @map("user_id")
+  expires      DateTime
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@id([identifier, token])
+  @@map("verification_tokens")
+}
+
+// ============================================================
+// ค่าตั้งค่าและสถิติของผู้ใช้ (1 แถวต่อ user)
+// ============================================================
+
+enum UiLocale {
+  th
+  en
+}
+
+enum AudioSpeed {
+  NORMAL
+  SLOW
+}
+
+/// ค่าตั้งค่า — dailyGoalMinutes ต้องเป็น 5/10/15/20 (zod ฝั่ง server + CHECK ใน migration)
+/// timeZone (IANA เช่น "Asia/Bangkok") ให้ server คำนวณ "วันนี้" ของผู้ใช้เอง ไม่เชื่อ date จาก client
+model Settings {
+  userId                String     @id @map("user_id")
+  timeZone              String     @default("Asia/Bangkok") @map("time_zone")
+  uiLocale              UiLocale   @default(th) @map("ui_locale")
+  audioSpeed            AudioSpeed @default(NORMAL) @map("audio_speed")
+  dailyGoalMinutes      Int        @default(10) @map("daily_goal_minutes")
+  onboardingCompletedAt DateTime?  @map("onboarding_completed_at")
+  updatedAt             DateTime   @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("settings")
+}
+
+/// streak = จำนวนวันติดกันที่เรียนถึงเป้า (วันที่ตามเวลาเครื่องผู้ใช้)
+model Streak {
+  userId         String    @id @map("user_id")
+  currentDays    Int       @default(0) @map("current_days")
+  longestDays    Int       @default(0) @map("longest_days")
+  lastActiveDate DateTime? @map("last_active_date") @db.Date
+  updatedAt      DateTime  @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("streaks")
+}
+
+// ============================================================
+// ความคืบหน้าการเรียน
+// ============================================================
+
+enum Skill {
+  LISTEN
+  SPEAK
+  READ
+  WRITE
+}
+
+/// ความคืบหน้าต่อบทต่อทักษะ (stage = 1–8, lessonSlug ตาม content/lessons/<stage-slug>/)
+/// unique รวม stage ด้วย เพราะเลขบทใน slug อาจนับใหม่ทุก stage
+model Progress {
+  id          String    @id @default(cuid())
+  userId      String    @map("user_id")
+  stage       Int
+  lessonSlug  String    @map("lesson_slug")
+  skill       Skill
+  attempts    Int       @default(0)
+  bestScore   Int?      @map("best_score")
+  completedAt DateTime? @map("completed_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, stage, lessonSlug, skill])
+  @@map("progress")
+}
+
+/// spaced repetition ต่อคำ (ตารางเวลาทบทวน) — สถิติ "ผิดบ่อย" อยู่ใน ReviewItem
+model WordMastery {
+  userId       String    @map("user_id")
+  wordId       String    @map("word_id")
+  easeFactor   Float     @default(2.5) @map("ease_factor")
+  intervalDays Int       @default(0) @map("interval_days")
+  repetitions  Int       @default(0)
+  dueAt        DateTime  @default(now()) @map("due_at")
+  lastSeenAt   DateTime? @map("last_seen_at")
+  updatedAt    DateTime  @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, wordId])
+  @@index([userId, dueAt])
+  @@map("word_mastery")
+}
+
+/// คะแนนเกมแต่ละครั้ง (gameId ตาม features/games/registry.ts) — server ตรวจ score ≤ maxScore
+model GameScore {
+  id              String   @id @default(cuid())
+  userId          String   @map("user_id")
+  gameId          String   @map("game_id")
+  lessonSlug      String?  @map("lesson_slug")
+  placeSlug       String?  @map("place_slug")
+  score           Int
+  maxScore        Int      @map("max_score")
+  durationSeconds Int?     @map("duration_seconds")
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, gameId])
+  @@index([userId, createdAt])
+  @@map("game_scores")
+}
+
+enum XpSource {
+  LESSON
+  GAME
+  DIALOGUE
+  REVIEW
+  PLACE_CONVERSATION
+  QUEST
+  QUEST_BONUS
+}
+
+/// XP แบบบัญชีรายการ (ยอดรวม = sum(amount)) — ตรวจย้อนหลังได้ว่าได้มาจากไหน, server เป็นคนให้ XP เท่านั้น
+/// idempotencyKey กันได้ XP ซ้ำเมื่อ request ซ้ำ/พร้อมกัน เช่น "quest:<questId>", "quest-bonus:2026-12-01"
+/// (ห้ามส่ง id ที่เป็น BigInt ไป client — JSON แปลง BigInt ไม่ได้)
+model XpEvent {
+  id             BigInt   @id @default(autoincrement())
+  userId         String   @map("user_id")
+  amount         Int
+  source         XpSource
+  sourceRef      String?  @map("source_ref")
+  idempotencyKey String?  @map("idempotency_key")
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, idempotencyKey])
+  @@index([userId, createdAt])
+  @@map("xp_events")
+}
+
+// ============================================================
+// เวลาเรียน ภารกิจ ทบทวน
+// ============================================================
+
+/// เวลาเรียนรวมต่อวัน (date = วันตามเวลาเครื่องผู้ใช้) · notifiedMilestones = นาทีที่แจ้งเตือนไปแล้ว เช่น {10,20,30}
+/// lastSyncAt ใช้ตรวจว่า activeSeconds ที่เพิ่มไม่เกินเวลาที่ผ่านไปจริง
+model StudyTime {
+  userId             String    @map("user_id")
+  date               DateTime  @db.Date
+  activeSeconds      Int       @default(0) @map("active_seconds")
+  notifiedMilestones Int[]     @default([]) @map("notified_milestones")
+  lastSyncAt         DateTime? @map("last_sync_at")
+  updatedAt          DateTime  @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, date])
+  @@map("study_time")
+}
+
+enum QuestType {
+  LEARN_NEW_WORDS
+  GAME_SCORE
+  FINISH_DIALOGUE
+  PRONOUNCE_WORDS
+  REVIEW_MISTAKES
+  PLACE_CONVERSATION
+}
+
+/// ภารกิจประจำวัน 3 อัน — ห้ามชนิดซ้ำในวันเดียว (unique userId+date+type)
+/// slot 0–2 + unique(userId,date,slot) → DB รับประกันว่าไม่เกิน 3 อันแม้ 2 เครื่องสร้างพร้อมกัน
+/// targetRef = จุดที่ deep link ไป (เช่น lesson slug, game id, place slug)
+model DailyQuest {
+  id          String    @id @default(cuid())
+  userId      String    @map("user_id")
+  date        DateTime  @db.Date
+  slot        Int
+  type        QuestType
+  targetRef   String    @map("target_ref")
+  goal        Int
+  progress    Int       @default(0)
+  completed   Boolean   @default(false)
+  completedAt DateTime? @map("completed_at")
+  xpAwarded   Int       @default(0) @map("xp_awarded")
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, date, type])
+  @@unique([userId, date, slot])
+  @@map("daily_quests")
+}
+
+enum AnswerItemType {
+  WORD
+  PRONUNCIATION
+  SENTENCE
+  DIALOGUE_LINE
+}
+
+/// บันทึกทุกครั้งที่ตอบถูก/ผิด → ใช้คำนวณ errorRate, lastWrongAt (ไม่เก็บเสียงพูดของผู้ใช้)
+model AnswerLog {
+  id        BigInt         @id @default(autoincrement())
+  userId    String         @map("user_id")
+  itemType  AnswerItemType @map("item_type")
+  itemId    String         @map("item_id")
+  correct   Boolean
+  stage     Int?
+  createdAt DateTime       @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, itemType, itemId])
+  @@index([userId, createdAt])
+  @@index([createdAt]) // ลบ log เก่าตามอายุ (ทุก user) ในเฟส 10
+  @@map("answer_logs")
+}
+
+/// สรุปผลตอบต่อรายการ (คำ/การออกเสียง/ประโยค/บทสนทนา) สำหรับ "ทบทวนประจำวัน" — อัปเดตพร้อมกับเขียน AnswerLog
+/// errorRate = wrongCount / attempts · ถูกติดกัน 3 วันต่างกัน (correctStreakDays ≥ 3) → masteredAt = เอาออกจากรายการผิดบ่อย
+/// ทำให้ไม่ต้องคำนวณย้อนจาก AnswerLog ทุกครั้ง และลบ AnswerLog เก่าได้ในอนาคต
+model ReviewItem {
+  userId            String         @map("user_id")
+  itemType          AnswerItemType @map("item_type")
+  itemId            String         @map("item_id")
+  stage             Int?
+  attempts          Int            @default(0)
+  wrongCount        Int            @default(0) @map("wrong_count")
+  lastWrongAt       DateTime?      @map("last_wrong_at")
+  lastSeenAt        DateTime?      @map("last_seen_at")
+  correctStreakDays Int            @default(0) @map("correct_streak_days")
+  lastCorrectDate   DateTime?      @map("last_correct_date") @db.Date
+  masteredAt        DateTime?      @map("mastered_at")
+  updatedAt         DateTime       @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, itemType, itemId])
+  @@index([userId, masteredAt, lastWrongAt])
+  @@map("review_items")
+}
+
+// ============================================================
+// แผนที่เมือง
+// ============================================================
+
+/// ระดับความสนิท: เพิ่งรู้จัก → คนคุ้นหน้า → เพื่อน → เพื่อนสนิท
+enum RelationshipLevel {
+  STRANGER
+  ACQUAINTANCE
+  FRIEND
+  CLOSE_FRIEND
+}
+
+/// ความสนิทกับคนประจำที่ (residentId ตาม content/characters.json)
+model ResidentRelationship {
+  userId                 String            @map("user_id")
+  residentId             String            @map("resident_id")
+  level                  RelationshipLevel @default(STRANGER)
+  conversationsCompleted Int               @default(0) @map("conversations_completed")
+  updatedAt              DateTime          @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, residentId])
+  @@map("resident_relationships")
+}
+
+/// การเข้าสถานที่ครั้งแรก + เวลาที่แจ้ง toast "พูดได้แล้ว" (placeId ตาม content/places.json)
+model PlaceVisit {
+  userId                  String    @map("user_id")
+  placeId                 String    @map("place_id")
+  firstVisitedAt          DateTime  @default(now()) @map("first_visited_at")
+  speakUnlockedNotifiedAt DateTime? @map("speak_unlocked_notified_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, placeId])
+  @@map("place_visits")
+}

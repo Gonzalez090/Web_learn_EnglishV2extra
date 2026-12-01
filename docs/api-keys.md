@@ -6,7 +6,8 @@
 
 | ตัวแปร | ใช้ทำอะไร | ต้องมีตั้งแต่เฟส |
 |---|---|---|
-| DATABASE_URL | ฐานข้อมูล PostgreSQL | 2 |
+| DATABASE_URL | ฐานข้อมูล PostgreSQL (ตัวเว็บใช้) | 2 |
+| DIRECT_URL | ฐานข้อมูล (Prisma migrate ใช้ — เฉพาะในเครื่อง) | 2 |
 | AUTH_SECRET, AUTH_GOOGLE_ID, AUTH_GOOGLE_SECRET | Login ด้วย Google | 2 |
 | PIXABAY_API_KEY | หาภาพในหน้า /dev/image-picker | 4 |
 | TTS_PROVIDER, GOOGLE_TTS_API_KEY, KOKORO_URL, TTS_MONTHLY_CHAR_LIMIT | สร้างไฟล์เสียง | 5 |
@@ -15,21 +16,20 @@
 
 ---
 
-## 1. DATABASE_URL (Supabase หรือ Neon — เลือกอย่างใดอย่างหนึ่ง)
+## 1. DATABASE_URL + DIRECT_URL (Supabase — โปรเจกต์นี้ใช้ Supabase)
 
-**Neon**
-1. เข้า https://neon.tech → Sign up (ใช้ Google ได้)
-2. Create project → ตั้งชื่อ, เลือก region ใกล้ไทย (เช่น AWS Asia Pacific – Singapore)
-3. หน้า Dashboard → ปุ่ม **Connect** → เลือก Prisma → คัดลอก connection string
-   (รูปแบบ `postgresql://<user>:<password>@<host>/<db>?sslmode=require`)
-4. วางใน `DATABASE_URL=`
+1. เข้า https://supabase.com → New project → ตั้งรหัสผ่านฐานข้อมูล (กด Generate แล้ว Copy เก็บไว้) → region **Southeast Asia (Singapore)**
+2. ปุ่ม **Connect** ด้านบน → แท็บ **ORMs → Prisma** (หรือ Connection string) แล้วคัดลอก 2 แบบ:
 
-**Supabase**
-1. เข้า https://supabase.com → New project → ตั้งรหัสผ่านฐานข้อมูล (จดเก็บไว้) → region Singapore
-2. ปุ่ม **Connect** ด้านบน → แท็บ ORMs → Prisma → คัดลอก connection string แล้วแทน `[YOUR-PASSWORD]` ด้วยรหัสที่ตั้งไว้
-3. วางใน `DATABASE_URL=`
+| ตัวแปร | ใช้ connection แบบไหน | ใช้ทำอะไร | ใส่ใน Vercel ไหม |
+|---|---|---|---|
+| `DATABASE_URL` | **Transaction pooler** (port **6543**) ต่อท้าย `?pgbouncer=true` | ตัวเว็บตอนทำงาน | ใส่ |
+| `DIRECT_URL` | **Session pooler** (port **5432**) | `npm run db:migrate` (สร้าง/แก้ตาราง) | ไม่ต้อง |
 
-> ใช้ฐานข้อมูลคนละตัว (หรือคนละ branch ใน Neon) ระหว่าง dev กับ production จะปลอดภัยกว่า
+3. แทน `[YOUR-PASSWORD]` ด้วยรหัสจริง — **ลบ `[ ]` ออกด้วย** (ถ้ารหัสมี `@ # / ? %` ต้องแปลงเป็นแบบ URL เช่น `@` → `%40`)
+4. ลืมรหัส/รหัสหลุด: Supabase → **Database → Settings → Reset database password** แล้วแก้ทั้ง 2 บรรทัด
+
+> ใช้ฐานข้อมูลคนละ project ระหว่าง dev กับ production จะปลอดภัยกว่า (ตอนนี้ใช้ project เดียว)
 
 ## 2. AUTH_SECRET
 
