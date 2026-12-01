@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.2)
+2026-12-01 (ขั้น 1.3)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -10,7 +10,7 @@
 - [x] 1.0 สร้างโปรเจกต์ Next.js 16.4.6 (App Router, TS strict, ESLint, Tailwind v4 พื้นฐาน, src/) + script typecheck
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md (+ .graphifyignore)
 - [x] 1.2 gitleaks + husky pre-commit hook
-- [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
+- [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
 - [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
@@ -22,21 +22,27 @@
 - 1.0: package.json, tsconfig.json, next.config.ts, eslint.config.mjs, AGENTS.md, src/app/*, public/* (commit 7c8f065)
 - 1.1: .gitignore (ครบตาม spec), .graphifyignore, .env.example, .env.local (ไม่ขึ้น Git), docs/api-keys.md (commit 7577212)
 - 1.2: husky 9 (`prepare: husky`), .husky/pre-commit (gitleaks git --pre-commit --staged --redact — block ถ้าเจอ secret หรือไม่มี gitleaks),
-  .husky/post-commit + post-checkout (ส่งต่อไป hook ของ graphify ใน .git/hooks เพราะ husky เปลี่ยน core.hooksPath)
+  .husky/post-commit + post-checkout (ส่งต่อไป hook ของ graphify ใน .git/hooks เพราะ husky เปลี่ยน core.hooksPath) (commit 0dc9891 — แชททดสอบผ่าน 11/11)
+- 1.3: zod 4 + server-only · src/lib/env-validation.ts (parseEnvGroup + EnvError, ไม่มี side effect) ·
+  src/lib/env.ts (clientEnv) · src/lib/env.server.ts (serverEnv.database/auth/pixabay/tts/r2 — ตรวจแบบ lazy ต่อฟีเจอร์,
+  error บอกชื่อ key โดยไม่แสดงค่า) · แก้ตามแชททดสอบ: KOKORO_URL ต้องเป็น http(s), ข้อความ custom ชนะ "ยังไม่ได้ใส่ค่า",
+  serverEnv ไม่พังตาม clientEnv
 
 ## กำลังทำค้าง
 - ไม่มี
 
 ## ขั้นต่อไป
-1. 1.3 ติดตั้ง zod + server-only → src/lib/env.ts: serverEnv (lazy, แจ้งชื่อ key ที่ขาดเมื่อฟีเจอร์ถูกเรียก) / clientEnv (เฉพาะ NEXT_PUBLIC_*)
-2. 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
-3. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
-4. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
+1. 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (features/*, content, scripts, docs; media/images, media/audio อยู่นอก Git)
+2. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
+3. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
+4. 1.7 i18n TH/EN (next-intl) + ปุ่มสลับภาษา
 
 ## ปัญหาที่ยังไม่แก้
 - ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
   และหลัง clone ต้องรัน `npm install` (prepare → husky ตั้ง core.hooksPath ให้) + `graphify hook install` ถ้าต้องการกราฟอัตโนมัติ
-- ยังไม่ได้ทดสอบ `git commit` จริงที่ถูก block ผ่าน husky ใน repo นี้ (ทดสอบ hook script ตรงๆ แล้วผ่าน) → ให้แชททดสอบลอง
+- ยังไม่ได้ทดสอบ `git commit` จริงที่ถูก block ผ่าน husky ใน repo นี้ (ทดสอบ hook script ตรงๆ แล้วผ่าน) → ผู้ใช้ต้องลองเอง
+- script นอก Next.js (เฟส 5, 11) ที่ใช้ serverEnv ต้องรันด้วย `tsx --conditions=react-server` (ไม่งั้น server-only จะ throw)
+- ยังไม่มี test framework (spec ต้องการ `test` ใน predeploy) — ขั้น 1.3 ทดสอบด้วย script ชั่วคราว 11 กรณี; ควรเพิ่ม vitest ก่อนเฟส 12
 - public/ ยังมีไอคอนตัวอย่างของ Next.js (file/globe/next/vercel/window.svg) และหน้าแรกยังเป็นหน้า template → ลบ/แทนที่ในขั้น 1.6
 - next.config.ts เปิด cacheComponents + partialPrefetching (ค่าเริ่มต้นของ Next 16.4) — ต้องคำนึงถึงตอนทำหน้าที่ใช้ session/DB
 - รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
@@ -47,6 +53,9 @@
 - ไฟล์นอกโครงสร้าง spec ที่มากับเครื่องมือ: AGENTS.md (Next.js สร้างเอง), .gitattributes + .claude/settings.json + .claude/CLAUDE.md (graphify install), .graphifyignore (เพิ่มเพื่อกันไฟล์ลับ), .husky/ (husky ต้องใช้ — spec กำหนดให้ใช้ husky)
 - .gitignore ใช้ pattern `*service-account*.json`, `*credentials*.json`, `gcloud-*.json` แทน "ไฟล์ service account ทุกชื่อ" (ignore *.json ทั้งหมดไม่ได้) — ถ้าดาวน์โหลด key ของ Google มา ให้ตั้งชื่อตาม pattern นี้
 - Tailwind v4 ติดตั้งพื้นฐานมาตั้งแต่ 1.0 (theme/ฟอนต์/shadcn ทำใน 1.5)
+- env แยกเป็น 3 ไฟล์: src/lib/env.ts (clientEnv — import จาก client ได้) + src/lib/env.server.ts (serverEnv — server-only)
+  + src/lib/env-validation.ts (ตัวช่วยร่วม) เพราะถ้ารวมไฟล์เดียวที่มี server-only ฝั่ง client จะใช้ clientEnv ไม่ได้
+  และ serverEnv ต้องไม่พังตาม clientEnv (spec เขียนไว้แค่ lib/env.ts)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
 
 ## Checklist ทุกเฟส
@@ -61,7 +70,7 @@
 - [x] 1.0 สร้างโปรเจกต์ Next.js + TypeScript strict + scripts (dev/build/lint/typecheck)
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
 - [x] 1.2 gitleaks + husky pre-commit hook
-- [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
+- [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
 - [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
