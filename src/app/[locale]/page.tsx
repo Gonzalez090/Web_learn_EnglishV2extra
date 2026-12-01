@@ -1,9 +1,13 @@
 import { HandIcon } from "lucide-react";
+import { setRequestLocale } from "next-intl/server";
 
-// หน้าแรกชั่วคราว (ขั้น 1.6) — หน้าหลักจริง (แผนที่ stage, ภารกิจ, เวลาเรียน) มาในเฟสถัดไป
-// TODO(1.7): ย้ายข้อความไป i18n
+// หน้าแรกชั่วคราว — หน้าหลักจริง (แผนที่ stage, ภารกิจ, เวลาเรียน) มาในเฟสถัดไป
+// TODO(1.7.2): ย้ายข้อความไป i18n
 
-export default function HomePlaceholderPage() {
+export default async function HomePlaceholderPage({ params }: PageProps<"/[locale]">) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-4 p-4 md:p-8">
       <section className="flex flex-col gap-2 rounded-2xl border bg-card p-6 text-card-foreground">

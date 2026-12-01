@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 
 import { MobileNavSheet } from "./mobile-nav-sheet";
 import { APP_NAME, LAYOUT_TEXT } from "./navigation.constants";

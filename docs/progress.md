@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.6)
+2026-12-01 (ขั้น 1.7.1)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -16,7 +16,9 @@
   - [x] 1.4.2 README: src/features/ (ภาพรวม) + 14 ฟีเจอร์
 - [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [x] 1.6 layout (navbar, sidebar, footer)
-- [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
+- [~] 1.7 i18n TH/EN + ปุ่มสลับภาษา (แตกเป็น 2 ขั้น)
+  - [x] 1.7.1 next-intl + routing /[locale] + proxy + metadata/lang ตามภาษา
+  - [ ] 1.7.2 ย้ายข้อความ UI ทั้งหมดไป messages/{th,en}.json + ปุ่มสลับภาษาใน navbar
 
 ## เสร็จแล้ว
 - เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md (commit d0523ba)
@@ -45,17 +47,28 @@
   layout.tsx ประกอบ shell + lang="th" + title · page.tsx = หน้าต้อนรับชั่วคราว · ลบ svg ตัวอย่างใน public/
   แก้ตามแชททดสอบ: <main tabIndex={-1}> ให้ skip link ย้าย focus ได้จริง · focus ring ทึบ ring-2 + offset-2
   (contrast ≥ 3:1 ตาม WCAG 1.4.11) ที่ลิงก์เมนู, ชื่อเว็บ และ buttonVariants (ui/button.tsx) + outline พื้นฐานใน globals.css
+  (commit cddf162 — รวมการแก้ spec เรื่องไอคอน · แชททดสอบผ่าน)
+- 1.7.1: next-intl 4.16 · src/i18n/routing.ts (th ค่าเริ่มต้น, en, localePrefix always, localeDetection ปิด) ·
+  src/i18n/request.ts · src/i18n/navigation.ts (Link/usePathname ที่รู้ locale) · src/i18n/messages/{th,en}.json (metadata) ·
+  src/proxy.ts (Next 16 proxy = middleware เดิม) · next.config.ts (plugin) · ย้าย layout/page → src/app/[locale]/
+  (generateStaticParams + setRequestLocale, lang/title ตามภาษา) · nav-links/site-navbar ใช้ Link จาก @/i18n/navigation
+  แก้ตามแชททดสอบ: localeCookie: false (ไม่มี Set-Cookie บนหน้า static) · poweredByHeader: false (ไม่ส่ง X-Powered-By)
 
 ## กำลังทำค้าง
-- ไม่มี
+- 1.7 เหลือ 1.7.2
 
 ## ขั้นต่อไป
-1. 1.7 i18n TH/EN (next-intl, โครง src/app/[locale]/) + ปุ่มสลับภาษาใน navbar + ย้ายข้อความใน
-   navigation.constants.ts / page.tsx / metadata / lang ไป src/i18n/messages/{th,en}.json (แล้วลบข้อความออกจาก constants)
-   — ขั้นนี้ใหญ่ อาจแตกเป็น 1.7.1 ตั้ง next-intl + ย้าย route / 1.7.2 ย้ายข้อความ + ปุ่มสลับภาษา
+1. 1.7.2 ย้ายข้อความใน navigation.constants.ts (APP_NAME, LAYOUT_TEXT, label ของ NAV_ITEMS → labelKey) และ
+   src/app/[locale]/page.tsx ไป messages/{th,en}.json ทั้ง th/en ให้ key ตรงกัน · ปุ่มสลับภาษา TH/EN ใน navbar
+   (src/components/layout/language-switcher.tsx, คงหน้าเดิมเมื่อสลับ, aria-label, ไม่ใช้อิโมจิธง)
 2. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
 
 ## ปัญหาที่ยังไม่แก้
+- npm (11.19) ไม่รัน install script ของ @parcel/watcher และ @swc/core (มากับ extractor ของ next-intl ที่เราไม่ใช้)
+  — ตั้งใจไม่ approve (ทั้งสองมี binary สำเร็จรูปผ่าน optional deps) · ถ้าภายหลังมี error เกี่ยวกับ 2 ตัวนี้ค่อยพิจารณา
+- ถ้า typecheck/build error ใน .next/dev/types หลังย้ายไฟล์ route → ลบ .next/dev (cache ของ dev server เก่า) แล้วรันใหม่
+- หน้า 404 (/th/อะไรก็ได้) ยังเป็นหน้ามาตรฐานของ Next — ทำหน้า not-found ตามภาษาพร้อม route group ในเฟสถัดไป
+- route group (marketing)/(learn) ยังไม่ได้สร้าง (sidebar ยังขึ้นทุกหน้า) — ทำตอนสร้างหน้า login/หน้าหลักในเฟส 2–3
 - ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
   และหลัง clone ต้องรัน `npm install` (prepare → husky ตั้ง core.hooksPath ให้) + `graphify hook install` ถ้าต้องการกราฟอัตโนมัติ
 - ยังไม่ได้ทดสอบ `git commit` จริงที่ถูก block ผ่าน husky ใน repo นี้ (ทดสอบ hook script ตรงๆ แล้วผ่าน) → ผู้ใช้ต้องลองเอง
@@ -77,8 +90,11 @@
 - shadcn สร้าง src/lib/utils.ts (re-export `cn` จาก package `cn` ของ shadcn) — ชื่อกว้างแต่เป็น convention ของ shadcn
   (components.json อ้าง alias นี้) จึงคงไว้ · package `shadcn` อยู่ใน dependencies เพราะ globals.css import shadcn/tailwind.css
 - ข้อความ UI ยัง hardcode ชั่วคราวใน src/components/layout/navigation.constants.ts และ src/app/page.tsx จนถึงขั้น 1.7
-- layout ตอนนี้ใส่ navbar + sidebar + footer ใน root layout ทุกหน้า — ตอนทำ route group (marketing)/(learn) ใน 1.7
-  ให้ sidebar อยู่เฉพาะ (learn) ตาม spec
+- layout ตอนนี้ใส่ navbar + sidebar + footer ใน src/app/[locale]/layout.tsx ทุกหน้า — ตอนทำ route group
+  (marketing)/(learn) ให้ sidebar อยู่เฉพาะ (learn) ตาม spec
+- i18n: ไม่เดาภาษาจากเบราว์เซอร์ (localeDetection ปิด) เข้า / จะไป /th เสมอ · URL มี /th หรือ /en นำหน้าทุกหน้า
+- ไฟล์ src/i18n/routing.ts, request.ts, navigation.ts และ src/proxy.ts ไม่อยู่ในรายการโครงสร้างของ spec แต่เป็นไฟล์ที่ next-intl/Next 16 กำหนด
+- ลิงก์ภายในทุกที่ต้องใช้ Link/usePathname/useRouter จาก @/i18n/navigation (ไม่ใช่ next/link, next/navigation)
 - เมนูแผนที่เมือง/ทบทวน/ตั้งค่า แสดง "เร็วๆ นี้" (ไม่ลิงก์) จนกว่าจะสร้างหน้า
 - media/ ไม่ขึ้น Git ตาม spec แต่ยกเว้น README.md เพื่อให้เห็นโครงโฟลเดอร์ทุกเครื่อง → upload-media/check-assets ต้องข้าม README.md
   (บน Windows core.ignorecase=true ทำให้ readme.md ตัวเล็กก็หลุดขึ้น Git ได้ — ยอมรับ ผลกระทบต่ำ, check-assets จะเตือน)
