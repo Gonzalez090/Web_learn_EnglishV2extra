@@ -1,0 +1,5 @@
+# ส่งต่อไปยัง hook ของ graphify (rebuild กราฟเมื่อสลับ branch) ถ้ามีในเครื่องนี้
+GRAPHIFY_HOOK="$(git rev-parse --git-common-dir)/hooks/post-checkout"
+if [ -f "$GRAPHIFY_HOOK" ]; then
+  sh "$GRAPHIFY_HOOK" "$@" || true
+fi

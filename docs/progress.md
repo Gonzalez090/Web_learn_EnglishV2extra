@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.1)
+2026-12-01 (ขั้น 1.2)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -9,7 +9,7 @@
 ## ขั้นของเฟสนี้ (เฟส 1)
 - [x] 1.0 สร้างโปรเจกต์ Next.js 16.4.6 (App Router, TS strict, ESLint, Tailwind v4 พื้นฐาน, src/) + script typecheck
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md (+ .graphifyignore)
-- [ ] 1.2 gitleaks + husky pre-commit hook
+- [x] 1.2 gitleaks + husky pre-commit hook
 - [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
 - [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
@@ -20,27 +20,31 @@
 - เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md (commit d0523ba)
 - 0.1: graphify สร้างกราฟอัตโนมัติผ่าน commit hook — ตรวจแล้ว graphify ใช้ .gitignore เป็นค่าเริ่มต้น (กราฟมีแค่ไฟล์ที่ track) + เพิ่ม .graphifyignore กันซ้ำ
 - 1.0: package.json, tsconfig.json, next.config.ts, eslint.config.mjs, AGENTS.md, src/app/*, public/* (commit 7c8f065)
-- 1.1: .gitignore (ครบตาม spec), .graphifyignore, .env.example, .env.local (ไม่ขึ้น Git), docs/api-keys.md
+- 1.1: .gitignore (ครบตาม spec), .graphifyignore, .env.example, .env.local (ไม่ขึ้น Git), docs/api-keys.md (commit 7577212)
+- 1.2: husky 9 (`prepare: husky`), .husky/pre-commit (gitleaks git --pre-commit --staged --redact — block ถ้าเจอ secret หรือไม่มี gitleaks),
+  .husky/post-commit + post-checkout (ส่งต่อไป hook ของ graphify ใน .git/hooks เพราะ husky เปลี่ยน core.hooksPath)
 
 ## กำลังทำค้าง
 - ไม่มี
 
 ## ขั้นต่อไป
-1. 1.2 ติดตั้ง husky + ตั้ง pre-commit รัน gitleaks (ตรวจว่ามี gitleaks ในเครื่องก่อน ถ้าไม่มีให้ผู้ใช้ติดตั้งเอง)
-2. 1.3 src/lib/env.ts ด้วย zod (serverEnv/clientEnv) + server-only
-3. 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
-4. 1.5 design system
+1. 1.3 ติดตั้ง zod + server-only → src/lib/env.ts: serverEnv (lazy, แจ้งชื่อ key ที่ขาดเมื่อฟีเจอร์ถูกเรียก) / clientEnv (เฉพาะ NEXT_PUBLIC_*)
+2. 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
+3. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
+4. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
 
 ## ปัญหาที่ยังไม่แก้
+- ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
+  และหลัง clone ต้องรัน `npm install` (prepare → husky ตั้ง core.hooksPath ให้) + `graphify hook install` ถ้าต้องการกราฟอัตโนมัติ
+- ยังไม่ได้ทดสอบ `git commit` จริงที่ถูก block ผ่าน husky ใน repo นี้ (ทดสอบ hook script ตรงๆ แล้วผ่าน) → ให้แชททดสอบลอง
 - public/ ยังมีไอคอนตัวอย่างของ Next.js (file/globe/next/vercel/window.svg) และหน้าแรกยังเป็นหน้า template → ลบ/แทนที่ในขั้น 1.6
 - next.config.ts เปิด cacheComponents + partialPrefetching (ค่าเริ่มต้นของ Next 16.4) — ต้องคำนึงถึงตอนทำหน้าที่ใช้ session/DB
-- gitleaks ยังไม่ได้ติดตั้งในเครื่อง (ต้องใช้ในขั้น 1.2) — ยังไม่ได้ตรวจ
 - รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
 - รอตัดสินใจ: เลือก Supabase หรือ Neon สำหรับ PostgreSQL (ต้องรู้ก่อนเฟส 2)
 
 ## ส่วนที่ต่างจาก spec
 - เพิ่มขั้น 1.0 (สร้างโปรเจกต์ Next.js) ซึ่ง spec ไม่ได้เขียนแยกไว้ แต่จำเป็นก่อน 1.3 เป็นต้นไป
-- ไฟล์นอกโครงสร้าง spec ที่มากับเครื่องมือ: AGENTS.md (Next.js สร้างเอง), .gitattributes + .claude/settings.json + .claude/CLAUDE.md (graphify install), .graphifyignore (เพิ่มเพื่อกันไฟล์ลับ)
+- ไฟล์นอกโครงสร้าง spec ที่มากับเครื่องมือ: AGENTS.md (Next.js สร้างเอง), .gitattributes + .claude/settings.json + .claude/CLAUDE.md (graphify install), .graphifyignore (เพิ่มเพื่อกันไฟล์ลับ), .husky/ (husky ต้องใช้ — spec กำหนดให้ใช้ husky)
 - .gitignore ใช้ pattern `*service-account*.json`, `*credentials*.json`, `gcloud-*.json` แทน "ไฟล์ service account ทุกชื่อ" (ignore *.json ทั้งหมดไม่ได้) — ถ้าดาวน์โหลด key ของ Google มา ให้ตั้งชื่อตาม pattern นี้
 - Tailwind v4 ติดตั้งพื้นฐานมาตั้งแต่ 1.0 (theme/ฟอนต์/shadcn ทำใน 1.5)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
@@ -56,7 +60,7 @@
 ### เฟส 1 — ตั้งโปรเจกต์
 - [x] 1.0 สร้างโปรเจกต์ Next.js + TypeScript strict + scripts (dev/build/lint/typecheck)
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
-- [ ] 1.2 gitleaks + husky pre-commit hook
+- [x] 1.2 gitleaks + husky pre-commit hook
 - [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
 - [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)

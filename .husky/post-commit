@@ -1,0 +1,6 @@
+# husky ตั้ง core.hooksPath เป็น .husky/_ ทำให้ hook ใน .git/hooks ไม่ถูกเรียก
+# ส่งต่อไปยัง hook ของ graphify (ติดตั้งด้วย graphify hook install) ถ้ามีในเครื่องนี้
+GRAPHIFY_HOOK="$(git rev-parse --git-common-dir)/hooks/post-commit"
+if [ -f "$GRAPHIFY_HOOK" ]; then
+  sh "$GRAPHIFY_HOOK" "$@" || true
+fi

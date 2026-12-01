@@ -1,0 +1,12 @@
+# สแกนไฟล์ที่ staged หา key/secret ก่อน commit — ถ้าเจอจะ block commit ทันที
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "❌ ไม่พบ gitleaks — ติดตั้งก่อน commit: winget install Gitleaks.Gitleaks (แล้วเปิด terminal ใหม่)"
+  exit 1
+fi
+
+if ! gitleaks git --pre-commit --staged --redact --no-banner --verbose; then
+  echo ""
+  echo "❌ gitleaks เจอสิ่งที่อาจเป็น key/secret ในไฟล์ที่ staged — commit ถูก block"
+  echo "   เอาค่าลับออกจากไฟล์ (ย้ายไปไว้ใน .env.local) แล้ว git add ใหม่"
+  exit 1
+fi
