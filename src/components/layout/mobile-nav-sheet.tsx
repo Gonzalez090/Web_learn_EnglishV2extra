@@ -1,28 +1,29 @@
 "use client";
 
 import { MenuIcon } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 
 import { NavLinks } from "./nav-links";
-import { APP_NAME, LAYOUT_TEXT } from "./navigation.constants";
 
 /** ปุ่มเมนู + ลิ้นชักเมนูจากด้านซ้าย — แสดงเฉพาะมือถือ (ต่ำกว่า md) */
 export function MobileNavSheet() {
   const [open, setOpen] = useState(false);
+  const t = useTranslations("layout");
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger
-        render={<Button variant="ghost" size="icon" className="md:hidden" aria-label={LAYOUT_TEXT.openMenu} />}
+        render={<Button variant="ghost" size="icon" className="md:hidden" aria-label={t("openMenu")} />}
       >
         <MenuIcon />
       </SheetTrigger>
-      <SheetContent side="left" closeLabel={LAYOUT_TEXT.closeMenu}>
+      <SheetContent side="left" closeLabel={t("closeMenu")}>
         <SheetHeader>
-          <SheetTitle>{APP_NAME}</SheetTitle>
+          <SheetTitle>{t("appName")}</SheetTitle>
         </SheetHeader>
         <div className="px-3">
           <NavLinks onNavigate={() => setOpen(false)} />

@@ -2,5 +2,31 @@
   "metadata": {
     "title": "Learn English Like a Native",
     "description": "English for Thai learners — listen, speak, read and write in the order native children learn."
+  },
+  "layout": {
+    "appName": "Learn English Like a Native",
+    "mainNav": "Main menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Toggle light/dark mode",
+    "skipToContent": "Skip to content",
+    "comingSoon": "Soon",
+    "footerNote": "English for Thai learners: listen → speak → read → write"
+  },
+  "nav": {
+    "home": "Home",
+    "city": "City map",
+    "review": "Daily review",
+    "settings": "Settings"
+  },
+  "languageSwitcher": {
+    "label": "Choose site language",
+    "th": "ภาษาไทย",
+    "en": "English"
+  },
+  "homePlaceholder": {
+    "title": "Welcome",
+    "intro": "Learn English in the order native children do — listening, speaking, reading, then writing.",
+    "comingSoon": "The home page (stage map, daily quests, study time) is under construction."
   }
 }

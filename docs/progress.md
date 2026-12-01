@@ -1,10 +1,10 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.7.1)
+2026-12-01 (ขั้น 1.7.2 — ขั้นสุดท้ายของเฟส 1)
 
 ## เฟสปัจจุบัน
-เฟส 1 — ตั้งโปรเจกต์
+เฟส 1 — ตั้งโปรเจกต์ (ทุกขั้นเสร็จ รอ commit 1.7.2 + ผู้ใช้ push จบเฟส) → ถัดไป: เฟส 2 — Login และฐานข้อมูล
 
 ## ขั้นของเฟสนี้ (เฟส 1)
 - [x] 1.0 สร้างโปรเจกต์ Next.js 16.4.6 (App Router, TS strict, ESLint, Tailwind v4 พื้นฐาน, src/) + script typecheck
@@ -16,9 +16,9 @@
   - [x] 1.4.2 README: src/features/ (ภาพรวม) + 14 ฟีเจอร์
 - [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [x] 1.6 layout (navbar, sidebar, footer)
-- [~] 1.7 i18n TH/EN + ปุ่มสลับภาษา (แตกเป็น 2 ขั้น)
+- [x] 1.7 i18n TH/EN + ปุ่มสลับภาษา (แตกเป็น 2 ขั้น)
   - [x] 1.7.1 next-intl + routing /[locale] + proxy + metadata/lang ตามภาษา
-  - [ ] 1.7.2 ย้ายข้อความ UI ทั้งหมดไป messages/{th,en}.json + ปุ่มสลับภาษาใน navbar
+  - [x] 1.7.2 ย้ายข้อความ UI ทั้งหมดไป messages/{th,en}.json + ปุ่มสลับภาษาใน navbar
 
 ## เสร็จแล้ว
 - เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md (commit d0523ba)
@@ -53,15 +53,23 @@
   src/proxy.ts (Next 16 proxy = middleware เดิม) · next.config.ts (plugin) · ย้าย layout/page → src/app/[locale]/
   (generateStaticParams + setRequestLocale, lang/title ตามภาษา) · nav-links/site-navbar ใช้ Link จาก @/i18n/navigation
   แก้ตามแชททดสอบ: localeCookie: false (ไม่มี Set-Cookie บนหน้า static) · poweredByHeader: false (ไม่ส่ง X-Powered-By)
+  (commit dd01a1a — แชททดสอบผ่าน 7/7)
+- 1.7.2: messages/{th,en}.json (metadata, layout, nav, languageSwitcher, homePlaceholder) ·
+  src/i18n/i18n.types.ts (key ของข้อความเป็น type + บังคับ th/en มี key ตรงกัน — ขาดฝั่งไหน typecheck error บอกชื่อ key) ·
+  navigation.constants.ts เหลือแค่ NAV_ITEMS (labelKey) · nav-links, mobile-nav-sheet, site-navbar, site-footer, page.tsx ใช้ข้อความจาก i18n ·
+  src/components/layout/language-switcher.tsx (TH/EN, อยู่หน้าเดิม, lang/hrefLang, ไม่ใช้อิโมจิธง)
+  แก้ตามแชททดสอบ: ปุ่มภาษาใช้ <a href> โหลดหน้าใหม่ (เดิมใช้ Link แล้วธีมกลับเป็นค่าเก่า + error script ของ next-themes
+  เพราะ <html> อยู่ใน [locale]/layout และ cacheComponents เก็บ tree ภาษาเดิมไว้) · ชื่อปุ่ม "TH ภาษาไทย" (WCAG 2.5.3) ·
+  ปุ่มภาษาสูง 40px · sidebar w-64 + ชื่อเมนู truncate + ป้าย "Coming soon" ไม่ตัดบรรทัด
 
 ## กำลังทำค้าง
-- 1.7 เหลือ 1.7.2
+- ไม่มี
 
 ## ขั้นต่อไป
-1. 1.7.2 ย้ายข้อความใน navigation.constants.ts (APP_NAME, LAYOUT_TEXT, label ของ NAV_ITEMS → labelKey) และ
-   src/app/[locale]/page.tsx ไป messages/{th,en}.json ทั้ง th/en ให้ key ตรงกัน · ปุ่มสลับภาษา TH/EN ใน navbar
-   (src/components/layout/language-switcher.tsx, คงหน้าเดิมเมื่อสลับ, aria-label, ไม่ใช้อิโมจิธง)
-2. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
+1. (ผู้ใช้) commit 1.7.2 → push จบเฟส 1 (build ผ่านแล้ว) · ถ้าจะต่อ Vercel ทำตอนนี้ได้ (ดู docs/api-keys.md หัวข้อ Vercel)
+2. (ผู้ใช้) เลือก Supabase หรือ Neon + ทำ docs/api-keys.md ข้อ 1–3 (DATABASE_URL, AUTH_SECRET, Google OAuth) ใส่ใน .env.local
+3. เฟส 2 เริ่มที่ 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: ผู้ใช้ commit + git tag before-prisma-schema ก่อน)
+4. เขียน checklist ขั้นย่อยของเฟส 2 ลง progress.md ก่อนเริ่ม
 
 ## ปัญหาที่ยังไม่แก้
 - npm (11.19) ไม่รัน install script ของ @parcel/watcher และ @swc/core (มากับ extractor ของ next-intl ที่เราไม่ใช้)
@@ -74,7 +82,6 @@
 - ยังไม่ได้ทดสอบ `git commit` จริงที่ถูก block ผ่าน husky ใน repo นี้ (ทดสอบ hook script ตรงๆ แล้วผ่าน) → ผู้ใช้ต้องลองเอง
 - script นอก Next.js (เฟส 5, 11) ที่ใช้ serverEnv ต้องรันด้วย `tsx --conditions=react-server` (ไม่งั้น server-only จะ throw)
 - ยังไม่มี test framework (spec ต้องการ `test` ใน predeploy) — ขั้น 1.3 ทดสอบด้วย script ชั่วคราว 11 กรณี; ควรเพิ่ม vitest ก่อนเฟส 12
-- public/ ยังมีไอคอนตัวอย่างของ Next.js (file/globe/next/vercel/window.svg) และหน้าแรกยังเป็นหน้า template → ลบ/แทนที่ในขั้น 1.6
 - next.config.ts เปิด cacheComponents + partialPrefetching (ค่าเริ่มต้นของ Next 16.4) — ต้องคำนึงถึงตอนทำหน้าที่ใช้ session/DB
 - รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
 - รอตัดสินใจ: เลือก Supabase หรือ Neon สำหรับ PostgreSQL (ต้องรู้ก่อนเฟส 2)
@@ -89,12 +96,13 @@
   และ serverEnv ต้องไม่พังตาม clientEnv (spec เขียนไว้แค่ lib/env.ts)
 - shadcn สร้าง src/lib/utils.ts (re-export `cn` จาก package `cn` ของ shadcn) — ชื่อกว้างแต่เป็น convention ของ shadcn
   (components.json อ้าง alias นี้) จึงคงไว้ · package `shadcn` อยู่ใน dependencies เพราะ globals.css import shadcn/tailwind.css
-- ข้อความ UI ยัง hardcode ชั่วคราวใน src/components/layout/navigation.constants.ts และ src/app/page.tsx จนถึงขั้น 1.7
+- src/i18n/i18n.types.ts — ไฟล์ type เพิ่มเติม (ไม่อยู่ในรายการโครงสร้าง spec) ใช้ตรวจ key ของข้อความตอน typecheck
 - layout ตอนนี้ใส่ navbar + sidebar + footer ใน src/app/[locale]/layout.tsx ทุกหน้า — ตอนทำ route group
   (marketing)/(learn) ให้ sidebar อยู่เฉพาะ (learn) ตาม spec
 - i18n: ไม่เดาภาษาจากเบราว์เซอร์ (localeDetection ปิด) เข้า / จะไป /th เสมอ · URL มี /th หรือ /en นำหน้าทุกหน้า
 - ไฟล์ src/i18n/routing.ts, request.ts, navigation.ts และ src/proxy.ts ไม่อยู่ในรายการโครงสร้างของ spec แต่เป็นไฟล์ที่ next-intl/Next 16 กำหนด
 - ลิงก์ภายในทุกที่ต้องใช้ Link/usePathname/useRouter จาก @/i18n/navigation (ไม่ใช่ next/link, next/navigation)
+  ยกเว้นปุ่มสลับภาษา: ใช้ <a href={getPathname(...)}> โหลดหน้าใหม่โดยตั้งใจ (ห้ามเปลี่ยนเป็น Link — ธีมจะเพี้ยน)
 - เมนูแผนที่เมือง/ทบทวน/ตั้งค่า แสดง "เร็วๆ นี้" (ไม่ลิงก์) จนกว่าจะสร้างหน้า
 - media/ ไม่ขึ้น Git ตาม spec แต่ยกเว้น README.md เพื่อให้เห็นโครงโฟลเดอร์ทุกเครื่อง → upload-media/check-assets ต้องข้าม README.md
   (บน Windows core.ignorecase=true ทำให้ readme.md ตัวเล็กก็หลุดขึ้น Git ได้ — ยอมรับ ผลกระทบต่ำ, check-assets จะเตือน)
@@ -116,7 +124,7 @@
 - [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (1.4.1 ✓, 1.4.2 ✓)
 - [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [x] 1.6 layout (navbar, sidebar, footer)
-- [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
+- [x] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
 ### เฟส 2 — Login และฐานข้อมูล
 - [ ] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน)

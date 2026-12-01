@@ -1,12 +1,17 @@
 import { HandIcon } from "lucide-react";
-import { setRequestLocale } from "next-intl/server";
+import { notFound } from "next/navigation";
+import { hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+
+import { routing } from "@/i18n/routing";
 
 // หน้าแรกชั่วคราว — หน้าหลักจริง (แผนที่ stage, ภารกิจ, เวลาเรียน) มาในเฟสถัดไป
-// TODO(1.7.2): ย้ายข้อความไป i18n
 
 export default async function HomePlaceholderPage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
+  const t = await getTranslations("homePlaceholder");
 
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-4 p-4 md:p-8">
@@ -14,11 +19,9 @@ export default async function HomePlaceholderPage({ params }: PageProps<"/[local
         <span className="flex size-12 items-center justify-center rounded-2xl bg-secondary text-secondary-foreground">
           <HandIcon className="size-6" aria-hidden />
         </span>
-        <h1 className="font-heading text-2xl font-bold">ยินดีต้อนรับ</h1>
-        <p className="text-muted-foreground">
-          เรียนภาษาอังกฤษตามลำดับที่เด็กเจ้าของภาษาเรียนรู้ ตั้งแต่ฟัง พูด อ่าน จนถึงเขียน
-        </p>
-        <p className="text-sm text-muted-foreground">หน้าหลัก (แผนที่ stage, ภารกิจประจำวัน, เวลาเรียน) กำลังสร้าง</p>
+        <h1 className="font-heading text-2xl font-bold">{t("title")}</h1>
+        <p className="text-muted-foreground">{t("intro")}</p>
+        <p className="text-sm text-muted-foreground">{t("comingSoon")}</p>
       </section>
     </div>
   );
