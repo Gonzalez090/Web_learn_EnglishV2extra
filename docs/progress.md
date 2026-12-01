@@ -1,41 +1,49 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 12:20
+2026-12-01 (ขั้น 1.0)
 
 ## เฟสปัจจุบัน
-เฟส 0 — เก็บสถานะงาน (เสร็จ รอ commit) → ถัดไป: เฟส 1 — ตั้งโปรเจกต์
+เฟส 1 — ตั้งโปรเจกต์
 
-## ขั้นของเฟสนี้ (เฟส 0)
-- [~] 0.1 สร้างกราฟด้วย /graphify . — ข้ามไว้ก่อน: โฟลเดอร์ยังไม่มีโค้ด และยังไม่ได้รัน `graphify install --project` / `graphify hook install` (ต้องมี git repo ก่อน)
-- [x] 0.2 สำรวจโปรเจกต์ — โฟลเดอร์ว่าง ผู้ใช้สั่งเริ่มใหม่ ไม่ต้องดูโปรเจกต์เก่า
-- [x] 0.3 สร้าง docs/spec.md
-- [x] 0.4 สร้าง docs/progress.md
-- [x] 0.5 สร้าง CLAUDE.md
+## ขั้นของเฟสนี้ (เฟส 1)
+- [x] 1.0 สร้างโปรเจกต์ Next.js 16.4.6 (App Router, TS strict, ESLint, Tailwind v4 พื้นฐาน, src/) + script typecheck
+- [ ] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
+- [ ] 1.2 gitleaks + husky pre-commit hook
+- [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
+- [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
+- [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
+- [ ] 1.6 layout (navbar, sidebar, footer)
+- [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
 ## เสร็จแล้ว
-- เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md
+- เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md (commit d0523ba)
+- 1.0: package.json, tsconfig.json, next.config.ts, eslint.config.mjs, AGENTS.md, .gitignore (ค่าเริ่มต้น), src/app/*, public/*
 
 ## กำลังทำค้าง
 - ไม่มี
 
 ## ขั้นต่อไป
-1. (ผู้ใช้) `git init -b main` แล้ว commit เฟส 0
-2. (ผู้ใช้) รัน `graphify install --project` และ `graphify hook install` หลัง git init
-3. 1.0 สร้างโปรเจกต์ Next.js (App Router, TypeScript strict, ESLint, src/) + script `typecheck` ใน package.json
-4. 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
-5. 1.2 gitleaks + husky pre-commit hook
+1. 1.1 ขยาย .gitignore ให้ครบตาม spec (media/, .cache/, graphify-out/, *.key, *.sql ฯลฯ และยกเว้น .env.example)
+   + สร้าง .env.example, .env.local (ค่าว่าง + comment) + docs/api-keys.md
+2. 0.1 สร้างกราฟ graphify ครั้งแรก (หลัง .gitignore ครบ — ตรวจว่า graphify ข้ามไฟล์ตาม .gitignore)
+3. 1.2 ติดตั้ง husky + ตั้ง pre-commit รัน gitleaks (ตรวจว่ามี gitleaks ในเครื่องก่อน)
+4. 1.3 src/lib/env.ts ด้วย zod (serverEnv/clientEnv) + server-only
 
 ## ปัญหาที่ยังไม่แก้
-- ยังไม่เป็น git repo — ผู้ใช้ต้อง `git init -b main` เอง
-- graphify: ติดตั้ง CLI ในเครื่องแล้ว แต่ยังไม่ได้ติดตั้งสกิลระดับโปรเจกต์และ hook → สร้างกราฟครั้งแรกหลังมีโค้ด (จบขั้น 1.0)
+- graphify: ติดตั้งสกิลระดับโปรเจกต์ + hook แล้ว (.claude/) แต่ยังไม่ได้สร้างกราฟ → ทำหลังขั้น 1.1
   ก่อนสร้างกราฟต้องตรวจว่า graphify ข้ามไฟล์ตาม .gitignore
+- .gitignore ตอนนี้เป็นค่าเริ่มต้นของ create-next-app: ignore `.env*` ทั้งหมด (รวม .env.example) และยังไม่มี media/, .cache/, graphify-out/ → แก้ในขั้น 1.1
+- public/ ยังมีไอคอนตัวอย่างของ Next.js (file/globe/next/vercel/window.svg) และหน้าแรกยังเป็นหน้า template → ลบ/แทนที่ในขั้น 1.6
+- next.config.ts เปิด cacheComponents + partialPrefetching (ค่าเริ่มต้นของ Next 16.4) — ต้องคำนึงถึงตอนทำหน้าที่ใช้ session/DB
 - gitleaks ยังไม่ได้ติดตั้งในเครื่อง (ต้องใช้ในขั้น 1.2) — ยังไม่ได้ตรวจ
 - รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
 - รอตัดสินใจ: เลือก Supabase หรือ Neon สำหรับ PostgreSQL (ต้องรู้ก่อนเฟส 2)
 
 ## ส่วนที่ต่างจาก spec
 - เพิ่มขั้น 1.0 (สร้างโปรเจกต์ Next.js) ซึ่ง spec ไม่ได้เขียนแยกไว้ แต่จำเป็นก่อน 1.3 เป็นต้นไป
+- ไฟล์นอกโครงสร้าง spec ที่มากับเครื่องมือ: AGENTS.md (Next.js สร้างเอง), .gitattributes + .claude/settings.json + .claude/CLAUDE.md (graphify install)
+- Tailwind v4 ติดตั้งพื้นฐานมาตั้งแต่ 1.0 (theme/ฟอนต์/shadcn ทำใน 1.5)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
 
 ## Checklist ทุกเฟส
@@ -47,7 +55,7 @@
 - [x] 0.5 CLAUDE.md
 
 ### เฟส 1 — ตั้งโปรเจกต์
-- [ ] 1.0 สร้างโปรเจกต์ Next.js + TypeScript strict + scripts (dev/build/lint/typecheck)
+- [x] 1.0 สร้างโปรเจกต์ Next.js + TypeScript strict + scripts (dev/build/lint/typecheck)
 - [ ] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
 - [ ] 1.2 gitleaks + husky pre-commit hook
 - [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)

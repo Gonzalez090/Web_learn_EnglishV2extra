@@ -30,9 +30,11 @@ Spec หลัก: docs/spec.md · สมุดงาน: docs/progress.md (ห�
 - ไฟล์ภาพ/เสียงเนื้อหาอยู่ใน media/ (ไม่ขึ้น Git) ไม่ใช่ public/
 - ข้อความ UI ทุกตัวอยู่ในไฟล์ i18n (src/i18n/messages/th.json, en.json)
 - graphify: local เท่านั้น ห้าม --strict ห้ามอ่าน .env*, media/, .cache/, node_modules/, .next/
+  ใช้ `graphify query "<คำถาม>"` / `graphify path "<A>" "<B>"` / `graphify explain "<x>"` ก่อนอ่าน GRAPH_REPORT.md
+- Next.js 16 มี API เปลี่ยนจากเดิม: อ่าน node_modules/next/dist/docs/ ก่อนเขียนโค้ด (ดู AGENTS.md)
 
 ## คำสั่งที่ใช้บ่อย
-- ยังไม่มี package.json (สร้างในขั้น 1.0) — จะมี: npm run dev / build / lint / typecheck / predeploy
-- graphify update .
+- npm run dev / build / start / lint / typecheck (predeploy จะเพิ่มในเฟส 12)
+- graphify update . (หลังแก้โค้ด)
 
 ตอบผมเป็นภาษาไทย สั้น กระชับ
