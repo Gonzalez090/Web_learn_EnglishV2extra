@@ -21,8 +21,10 @@ next-env.d.ts
 .env.*
 !.env.example
 
-# ===== Media ต้นฉบับ (เก็บบน Cloudflare R2) =====
-/media/
+# ===== Media ต้นฉบับ (เก็บบน Cloudflare R2) — ขึ้น Git เฉพาะ README.md ที่อธิบายโครงโฟลเดอร์ =====
+/media/**
+!/media/**/
+!/media/**/README.md
 
 # ===== Cache (รวม cache Pixabay) / graphify =====
 /.cache/

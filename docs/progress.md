@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.3)
+2026-12-01 (ขั้น 1.4.1)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -11,7 +11,9 @@
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md (+ .graphifyignore)
 - [x] 1.2 gitleaks + husky pre-commit hook
 - [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
-- [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
+- [~] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (แตกเป็น 2 ขั้น เพราะ README 20 ไฟล์)
+  - [x] 1.4.1 README: content/, scripts/, docs/, media/images/, media/audio/ (+ .gitignore ให้ README ใน media ขึ้น Git)
+  - [ ] 1.4.2 README: src/features/* ทั้ง 15 ฟีเจอร์
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
@@ -26,13 +28,17 @@
 - 1.3: zod 4 + server-only · src/lib/env-validation.ts (parseEnvGroup + EnvError, ไม่มี side effect) ·
   src/lib/env.ts (clientEnv) · src/lib/env.server.ts (serverEnv.database/auth/pixabay/tts/r2 — ตรวจแบบ lazy ต่อฟีเจอร์,
   error บอกชื่อ key โดยไม่แสดงค่า) · แก้ตามแชททดสอบ: KOKORO_URL ต้องเป็น http(s), ข้อความ custom ชนะ "ยังไม่ได้ใส่ค่า",
-  serverEnv ไม่พังตาม clientEnv
+  serverEnv ไม่พังตาม clientEnv (commit a305a2b — แชททดสอบผ่าน)
+- 1.4.1: content/README.md, scripts/README.md, docs/README.md, media/images/README.md, media/audio/README.md
+  + .gitignore: `/media/**` แต่ยกเว้น `!/media/**/README.md`
 
 ## กำลังทำค้าง
-- ไม่มี
+- 1.4 ยังเหลือ 1.4.2 (README ของ src/features/*)
 
 ## ขั้นต่อไป
-1. 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (features/*, content, scripts, docs; media/images, media/audio อยู่นอก Git)
+1. 1.4.2 README ของ src/features/: auth, curriculum, vocab, dialogue, city-map, games, speech, audio, media,
+   daily-quests, daily-review, study-timer, progress, image-picker (+ features/README.md ภาพรวม)
+   — โฟลเดอร์ย่อยของเกมแต่ละตัวสร้างตอนเฟส 7
 2. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
 3. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
 4. 1.7 i18n TH/EN (next-intl) + ปุ่มสลับภาษา
@@ -56,6 +62,8 @@
 - env แยกเป็น 3 ไฟล์: src/lib/env.ts (clientEnv — import จาก client ได้) + src/lib/env.server.ts (serverEnv — server-only)
   + src/lib/env-validation.ts (ตัวช่วยร่วม) เพราะถ้ารวมไฟล์เดียวที่มี server-only ฝั่ง client จะใช้ clientEnv ไม่ได้
   และ serverEnv ต้องไม่พังตาม clientEnv (spec เขียนไว้แค่ lib/env.ts)
+- media/ ไม่ขึ้น Git ตาม spec แต่ยกเว้น README.md เพื่อให้เห็นโครงโฟลเดอร์ทุกเครื่อง → upload-media/check-assets ต้องข้าม README.md
+  (บน Windows core.ignorecase=true ทำให้ readme.md ตัวเล็กก็หลุดขึ้น Git ได้ — ยอมรับ ผลกระทบต่ำ, check-assets จะเตือน)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
 
 ## Checklist ทุกเฟส
@@ -71,7 +79,7 @@
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
 - [x] 1.2 gitleaks + husky pre-commit hook
 - [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
-- [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
+- [~] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (1.4.1 ✓, 1.4.2 ค้าง)
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
