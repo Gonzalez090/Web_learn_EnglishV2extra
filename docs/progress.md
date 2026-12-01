@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.4.2)
+2026-12-01 (ขั้น 1.5)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -14,7 +14,7 @@
 - [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (แตกเป็น 2 ขั้น เพราะ README 20 ไฟล์)
   - [x] 1.4.1 README: content/, scripts/, docs/, media/images/, media/audio/ (+ .gitignore ให้ README ใน media ขึ้น Git)
   - [x] 1.4.2 README: src/features/ (ภาพรวม) + 14 ฟีเจอร์
-- [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
+- [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
@@ -32,16 +32,20 @@
 - 1.4.1: content/README.md, scripts/README.md, docs/README.md, media/images/README.md, media/audio/README.md
   + .gitignore: `/media/**` แต่ยกเว้น `!/media/**/README.md` (commit ac5f6fe — แชททดสอบผ่าน)
 - 1.4.2: src/features/README.md + README ของ auth, curriculum, vocab, dialogue, city-map, games, speech, audio,
-  media, daily-quests, daily-review, study-timer, progress, image-picker (โฟลเดอร์ย่อยของเกมสร้างตอนเฟส 7)
+  media, daily-quests, daily-review, study-timer, progress, image-picker (โฟลเดอร์ย่อยของเกมสร้างตอนเฟส 7) (commit 2f13eac)
+- 1.5: shadcn/ui (preset base-nova, Base UI, components.json) + button · next-themes (dark mode ตามระบบ/เลือกเอง) ·
+  src/app/globals.css (ธีมฟ้าสดใส, success/warning, radius 0.875rem, light/dark) · src/app/layout.tsx (Inter + Noto Sans Thai) ·
+  src/components/layout/theme-provider.tsx, theme-toggle.tsx · src/app/page.tsx = หน้าตัวอย่าง design system ชั่วคราว
+  แก้ตามแชททดสอบ: contrast ปุ่ม/สีความหมาย ≥ 4.5:1 ทั้ง light/dark (primary L 0.52, destructive 0.53, success 0.52,
+  เพิ่ม destructive-foreground) · ขยายปุ่ม default 40px / lg 48px / icon 40px สำหรับมือถือ (แก้ใน components/ui/button.tsx)
 
 ## กำลังทำค้าง
 - ไม่มี
 
 ## ขั้นต่อไป
-1. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
-2. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
-3. 1.7 i18n TH/EN (next-intl) + ปุ่มสลับภาษา
-4. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
+1. 1.6 layout (navbar, sidebar, footer) + ย้าย ThemeToggle ไป navbar + ลบไฟล์ตัวอย่างใน public/ + แทนหน้าตัวอย่าง
+2. 1.7 i18n TH/EN (next-intl, โครง src/app/[locale]/) + ปุ่มสลับภาษา + ย้ายข้อความ/metadata/lang ไป i18n
+3. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
 
 ## ปัญหาที่ยังไม่แก้
 - ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
@@ -62,6 +66,9 @@
 - env แยกเป็น 3 ไฟล์: src/lib/env.ts (clientEnv — import จาก client ได้) + src/lib/env.server.ts (serverEnv — server-only)
   + src/lib/env-validation.ts (ตัวช่วยร่วม) เพราะถ้ารวมไฟล์เดียวที่มี server-only ฝั่ง client จะใช้ clientEnv ไม่ได้
   และ serverEnv ต้องไม่พังตาม clientEnv (spec เขียนไว้แค่ lib/env.ts)
+- shadcn สร้าง src/lib/utils.ts (re-export `cn` จาก package `cn` ของ shadcn) — ชื่อกว้างแต่เป็น convention ของ shadcn
+  (components.json อ้าง alias นี้) จึงคงไว้ · package `shadcn` อยู่ใน dependencies เพราะ globals.css import shadcn/tailwind.css
+- ข้อความใน src/app/page.tsx (หน้าตัวอย่าง) และ metadata/lang ยัง hardcode ชั่วคราว จนถึงขั้น 1.6/1.7
 - media/ ไม่ขึ้น Git ตาม spec แต่ยกเว้น README.md เพื่อให้เห็นโครงโฟลเดอร์ทุกเครื่อง → upload-media/check-assets ต้องข้าม README.md
   (บน Windows core.ignorecase=true ทำให้ readme.md ตัวเล็กก็หลุดขึ้น Git ได้ — ยอมรับ ผลกระทบต่ำ, check-assets จะเตือน)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
@@ -80,7 +87,7 @@
 - [x] 1.2 gitleaks + husky pre-commit hook
 - [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
 - [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (1.4.1 ✓, 1.4.2 ✓)
-- [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
+- [x] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
