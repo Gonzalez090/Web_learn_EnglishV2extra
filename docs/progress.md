@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 1.4.1)
+2026-12-01 (ขั้น 1.4.2)
 
 ## เฟสปัจจุบัน
 เฟส 1 — ตั้งโปรเจกต์
@@ -11,9 +11,9 @@
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md (+ .graphifyignore)
 - [x] 1.2 gitleaks + husky pre-commit hook
 - [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
-- [~] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (แตกเป็น 2 ขั้น เพราะ README 20 ไฟล์)
+- [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (แตกเป็น 2 ขั้น เพราะ README 20 ไฟล์)
   - [x] 1.4.1 README: content/, scripts/, docs/, media/images/, media/audio/ (+ .gitignore ให้ README ใน media ขึ้น Git)
-  - [ ] 1.4.2 README: src/features/* ทั้ง 15 ฟีเจอร์
+  - [x] 1.4.2 README: src/features/ (ภาพรวม) + 14 ฟีเจอร์
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
@@ -30,18 +30,18 @@
   error บอกชื่อ key โดยไม่แสดงค่า) · แก้ตามแชททดสอบ: KOKORO_URL ต้องเป็น http(s), ข้อความ custom ชนะ "ยังไม่ได้ใส่ค่า",
   serverEnv ไม่พังตาม clientEnv (commit a305a2b — แชททดสอบผ่าน)
 - 1.4.1: content/README.md, scripts/README.md, docs/README.md, media/images/README.md, media/audio/README.md
-  + .gitignore: `/media/**` แต่ยกเว้น `!/media/**/README.md`
+  + .gitignore: `/media/**` แต่ยกเว้น `!/media/**/README.md` (commit ac5f6fe — แชททดสอบผ่าน)
+- 1.4.2: src/features/README.md + README ของ auth, curriculum, vocab, dialogue, city-map, games, speech, audio,
+  media, daily-quests, daily-review, study-timer, progress, image-picker (โฟลเดอร์ย่อยของเกมสร้างตอนเฟส 7)
 
 ## กำลังทำค้าง
-- 1.4 ยังเหลือ 1.4.2 (README ของ src/features/*)
+- ไม่มี
 
 ## ขั้นต่อไป
-1. 1.4.2 README ของ src/features/: auth, curriculum, vocab, dialogue, city-map, games, speech, audio, media,
-   daily-quests, daily-review, study-timer, progress, image-picker (+ features/README.md ภาพรวม)
-   — โฟลเดอร์ย่อยของเกมแต่ละตัวสร้างตอนเฟส 7
-2. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
-3. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
-4. 1.7 i18n TH/EN (next-intl) + ปุ่มสลับภาษา
+1. 1.5 design system (Tailwind theme, Noto Sans Thai + Inter, shadcn/ui, dark mode)
+2. 1.6 layout (navbar, sidebar, footer) + ลบไฟล์ตัวอย่างใน public/
+3. 1.7 i18n TH/EN (next-intl) + ปุ่มสลับภาษา
+4. จบเฟส 1: npm run build → สรุป → ผู้ใช้ push
 
 ## ปัญหาที่ยังไม่แก้
 - ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
@@ -79,7 +79,7 @@
 - [x] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
 - [x] 1.2 gitleaks + husky pre-commit hook
 - [x] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
-- [~] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (1.4.1 ✓, 1.4.2 ค้าง)
+- [x] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก (1.4.1 ✓, 1.4.2 ✓)
 - [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
 - [ ] 1.6 layout (navbar, sidebar, footer)
 - [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
