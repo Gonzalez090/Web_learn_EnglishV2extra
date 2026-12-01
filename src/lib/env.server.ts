@@ -22,7 +22,11 @@ const serverEnvSchemas = {
       emptyToUndefined,
       z
         .string({ error: "ยังไม่ได้ใส่ค่า" })
-        .regex(/^postgres(ql)?:\/\//, "ต้องขึ้นต้นด้วย postgresql://"),
+        .regex(/^postgres(ql)?:\/\//, "ต้องขึ้นต้นด้วย postgresql://")
+        // ตรวจรูปแบบ URL ตรงนี้ — ถ้าไปพังที่ new URL() ทีหลัง error จะพก URL เต็ม (รวมรหัสผ่าน) ไปด้วย
+        .refine((value) => URL.canParse(value), {
+          message: "รูปแบบ URL ไม่ถูกต้อง (ถ้ารหัสผ่านมี @ # / ? % ต้องแปลงแบบ URL เช่น @ → %40)",
+        }),
     ),
   }),
 

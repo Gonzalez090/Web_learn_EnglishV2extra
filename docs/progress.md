@@ -1,20 +1,20 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 2.1.2)
+2026-12-01 (ขั้น 2.1.3)
 
 ## เฟสปัจจุบัน
 เฟส 2 — Login และฐานข้อมูล (เฟส 1 จบแล้ว push แล้ว · tag before-prisma-schema = 21ea797)
 
 ## ขั้นของเฟสนี้ (เฟส 2)
-- [~] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง — tag before-prisma-schema แล้ว)
+- [x] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง — tag before-prisma-schema แล้ว)
   - [x] 2.1.1 ติดตั้ง Prisma 7.10.1 + prisma.config.ts + prisma/schema.prisma (16 ตาราง) + DIRECT_URL — validate/generate เท่านั้น ไม่แตะ DB
   - [x] 2.1.2 ผู้ใช้อนุมัติ schema → `prisma migrate dev --create-only` → เพิ่ม SQL: เปิด RLS ทุกตาราง (รวม _prisma_migrations)
         + CHECK settings.daily_goal_minutes IN (5,10,15,20) + CHECK daily_quests.slot BETWEEN 0 AND 2
         + CHECK progress.stage / review_items.stage BETWEEN 1 AND 8, daily_quests.goal > 0 AND progress >= 0,
           xp_events.amount <> 0, game_scores.score BETWEEN 0 AND max_score, study_time.active_seconds BETWEEN 0 AND 86400
         → migrate จริงบน Supabase (ถ้า migrate dev ขอ reset DB เพราะ drift → หยุดถามผู้ใช้ก่อน)
-  - [ ] 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg, DATABASE_URL pooler, singleton ตอน dev) + ทดสอบ query
+  - [x] 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg, DATABASE_URL pooler, singleton ตอน dev) + ทดสอบ query
 - [ ] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
 - [ ] 2.3 API บันทึกความคืบหน้า + sync
 - [ ] 2.4 merge localStorage เข้า DB ตอน login
@@ -81,10 +81,17 @@
   package.json: db:migrate → db:diff (migrate dev ต้องใช้ shadow DB ซึ่งใช้ผ่าน pooler ของ Supabase ไม่ได้)
   แก้ตามแชททดสอบ (ผ่าน 5/6, CHECK 24 กรณีถูกต้อง): migration ที่ 2 `20261201125717_revoke_data_api_grants` — REVOKE ALL
   table/sequence/function ใน public จาก anon, authenticated + ALTER DEFAULT PRIVILEGES (ตารางใหม่ไม่ได้สิทธิ์อัตโนมัติ)
-  เพราะ TRUNCATE ไม่ผ่าน RLS · ตรวจแล้ว: grant เหลือ NONE, anon select → 42501, postgres ยังใช้ได้, diff ว่าง
+  เพราะ TRUNCATE ไม่ผ่าน RLS · ตรวจแล้ว: grant เหลือ NONE, anon select → 42501, postgres ยังใช้ได้, diff ว่าง (commit 65bcc5a)
+- 2.1.3: src/lib/db.server.ts — `db()` คืน PrismaClient (lazy + เก็บใน globalThis) ผ่าน @prisma/adapter-pg ใช้ DATABASE_URL
+  (transaction pooler 6543, ตัด ?pgbouncer / sslmode ออก, pool max 5) · SSL ตรวจ certificate เต็มด้วย
+  src/lib/supabase-ca.constants.ts (Supabase Root 2021 CA, sha256 80:70:25:AD…, หมดอายุ 2031-04-26 — ดาวน์โหลดจาก dashboard
+  ด้วยความยินยอมผู้ใช้) · ทดสอบ: ระบบ CA ปกติของ Node ต่อไม่ได้ (SELF_SIGNED_CERT_IN_CHAIN) / ไม่ตั้ง ssl = ไม่เข้ารหัส →
+  จึงต้องใช้ CA · ทดสอบ db() จริง: user.count, $queryRaw, interactive $transaction ผ่าน pooler ได้ · log แค่ warn/error
+  แก้ตามแชททดสอบ (5/6, พิสูจน์แล้วว่า CA ผิดต่อไม่ได้): DATABASE_URL รูปแบบผิด → error เดิมพก URL+รหัสใน property input
+  → env.server.ts เพิ่ม URL.canParse + db.server.ts ครอบ new URL() ด้วย EnvError (ไม่ส่ง error เดิม) · ทดสอบแล้วไม่มีรหัสหลุด
 
 ## กำลังทำค้าง
-- 2.1 เหลือ 2.1.3 (db.server.ts)
+- ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
 
 ## วิธีแก้ตารางครั้งต่อไป (Supabase ใช้ migrate dev ไม่ได้ เพราะต้องมี shadow DB)
 1. แก้ prisma/schema.prisma → `npm run db:diff -- -o prisma/migrations/<YYYYMMDDHHMMSS>_<ชื่อ>/migration.sql`
@@ -94,10 +101,11 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg ใช้ DATABASE_URL transaction pooler, singleton ตอน dev,
-   import "server-only") + ทดสอบ query (นับ users) ผ่าน pooler 6543
-3. (ผู้ใช้) docs/api-keys.md ข้อ 3: AUTH_GOOGLE_ID/SECRET ก่อนขั้น 2.2
-4. 2.2 Auth.js v5 (next-auth@beta) + @auth/prisma-adapter + Google provider
+1. (ผู้ใช้) docs/api-keys.md ข้อ 3: สร้าง Google OAuth client → AUTH_GOOGLE_ID/SECRET ใน .env.local
+   (redirect URI: http://localhost:3000/api/auth/callback/google + โดเมนจริงภายหลัง)
+2. 2.2 Auth.js v5 (next-auth@beta) + @auth/prisma-adapter + Google provider · src/lib/auth.server.ts ·
+   ครอบ adapter.linkAccount ตัด access/refresh/id_token ทิ้ง · ปุ่ม login/logout ใน navbar (ข้อความใน i18n)
+3. 2.3 API บันทึกความคืบหน้า (zod + userId จาก session เท่านั้น + Prisma select)
 
 ## ปัญหาที่ยังไม่แก้
 - npm (11.19) ไม่รัน install script ของ @parcel/watcher และ @swc/core (มากับ extractor ของ next-intl ที่เราไม่ใช้)
@@ -116,6 +124,11 @@
   ทุกตาราง (ไม่มี policy) ใน 2.1.2 ทำให้อ่าน/เขียนผ่าน Data API ไม่ได้ — Prisma ต่อด้วย role postgres (เจ้าของตาราง) จึงไม่ติด RLS
 - รหัส DB หลุดในแชท 2026-12-01 (สคริปต์ตรวจของ Claude พิมพ์ URL ตอน error) → ผู้ใช้รีเซ็ตรหัสแล้ว และทดสอบต่อได้ทั้ง 2 URL ·
   สคริปต์ที่อ่าน env ต้อง redact ทุก output รวมถึง error เสมอ
+- ตอน deploy ครั้งแรกบน Vercel (Fluid compute): สร้าง pg.Pool เอง (ssl CA, max 5) → new PrismaPg(pool) +
+  attachDatabasePool(pool) จาก @vercel/functions เพื่อปิด connection idle ก่อน instance ถูกพัก
+- Prisma error codes (Prisma 7 + driver adapter): unique ซ้ำ = P2002 · CHECK constraint = P2039 (ไม่ใช่ P2004) · auth ผิด = P1000
+  — ชั้น API ต้อง map เป็นข้อความทั่วไปก่อนส่ง client · log: ["error"] ของ Prisma พิมพ์ "Invalid invocation" ซ้ำ —
+  ถ้าจะจัดการ log เองใน API ให้เปลี่ยนเป็น log: [{ emit: "event", level: "error" }] แล้วกรอง
 - (12.3) เว็บต่อ DB ด้วย role postgres (bypassrls) — ถ้ามี SQL injection เข้าถึงได้ทุกอย่าง · ทางเลือก: role เฉพาะแอป
   (DML เฉพาะตารางของแอป ไม่มี DDL) ใช้กับ DATABASE_URL ส่วน DIRECT_URL (migrate) ยังใช้ postgres
 - รอผู้ใช้: ให้แชททดสอบดู Supabase dashboard (Table Editor/Security Advisor) ในแท็บที่ผู้ใช้เปิดอยู่ไหม (ข้อ 4 ของ 2.1.2)
@@ -172,7 +185,7 @@
 - [x] 1.7 i18n TH/EN + ปุ่มสลับภาษา
 
 ### เฟส 2 — Login และฐานข้อมูล
-- [~] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน) — 2.1.1 ✓, 2.1.2 ✓, 2.1.3 ค้าง
+- [x] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน) — 2.1.1 ✓, 2.1.2 ✓, 2.1.3 ✓
 - [ ] 2.2 Auth.js + Google login
 - [ ] 2.3 API บันทึกความคืบหน้า + sync
 - [ ] 2.4 merge localStorage เข้า DB ตอน login
