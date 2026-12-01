@@ -1,6 +1,4 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
+# ===== Dependencies =====
 /node_modules
 /.pnp
 .pnp.*
@@ -10,32 +8,53 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
-
-# next.js
+# ===== Build / test output =====
 /.next/
 /out/
+/build/
+/coverage/
+*.tsbuildinfo
+next-env.d.ts
 
-# production
-/build
+# ===== Env files (ห้ามขึ้น Git ยกเว้น .env.example) =====
+.env
+.env.*
+!.env.example
 
-# misc
-.DS_Store
-*.pem
+# ===== Media ต้นฉบับ (เก็บบน Cloudflare R2) =====
+/media/
 
-# debug
+# ===== Cache (รวม cache Pixabay) / graphify =====
+/.cache/
+/graphify-out/
+
+# ===== Logs =====
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
-
-# vercel
+# ===== Vercel =====
 .vercel
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ===== Keys / credentials =====
+*.pem
+*.key
+*.p12
+*service-account*.json
+*credentials*.json
+gcloud-*.json
+
+# ===== Database files / dumps =====
+prisma/*.db
+prisma/*.db-journal
+*.sql
+*.dump
