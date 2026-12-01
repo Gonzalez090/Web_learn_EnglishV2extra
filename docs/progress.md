@@ -1,0 +1,141 @@
+# Progress — สมุดบันทึกงาน
+
+## อัปเดตล่าสุด
+2026-12-01 12:20
+
+## เฟสปัจจุบัน
+เฟส 0 — เก็บสถานะงาน (เสร็จ รอ commit) → ถัดไป: เฟส 1 — ตั้งโปรเจกต์
+
+## ขั้นของเฟสนี้ (เฟส 0)
+- [~] 0.1 สร้างกราฟด้วย /graphify . — ข้ามไว้ก่อน: โฟลเดอร์ยังไม่มีโค้ด และยังไม่ได้รัน `graphify install --project` / `graphify hook install` (ต้องมี git repo ก่อน)
+- [x] 0.2 สำรวจโปรเจกต์ — โฟลเดอร์ว่าง ผู้ใช้สั่งเริ่มใหม่ ไม่ต้องดูโปรเจกต์เก่า
+- [x] 0.3 สร้าง docs/spec.md
+- [x] 0.4 สร้าง docs/progress.md
+- [x] 0.5 สร้าง CLAUDE.md
+
+## เสร็จแล้ว
+- เฟส 0: docs/spec.md, docs/progress.md, CLAUDE.md
+
+## กำลังทำค้าง
+- ไม่มี
+
+## ขั้นต่อไป
+1. (ผู้ใช้) `git init -b main` แล้ว commit เฟส 0
+2. (ผู้ใช้) รัน `graphify install --project` และ `graphify hook install` หลัง git init
+3. 1.0 สร้างโปรเจกต์ Next.js (App Router, TypeScript strict, ESLint, src/) + script `typecheck` ใน package.json
+4. 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
+5. 1.2 gitleaks + husky pre-commit hook
+
+## ปัญหาที่ยังไม่แก้
+- ยังไม่เป็น git repo — ผู้ใช้ต้อง `git init -b main` เอง
+- graphify: ติดตั้ง CLI ในเครื่องแล้ว แต่ยังไม่ได้ติดตั้งสกิลระดับโปรเจกต์และ hook → สร้างกราฟครั้งแรกหลังมีโค้ด (จบขั้น 1.0)
+  ก่อนสร้างกราฟต้องตรวจว่า graphify ข้ามไฟล์ตาม .gitignore
+- gitleaks ยังไม่ได้ติดตั้งในเครื่อง (ต้องใช้ในขั้น 1.2) — ยังไม่ได้ตรวจ
+- รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
+- รอตัดสินใจ: เลือก Supabase หรือ Neon สำหรับ PostgreSQL (ต้องรู้ก่อนเฟส 2)
+
+## ส่วนที่ต่างจาก spec
+- เพิ่มขั้น 1.0 (สร้างโปรเจกต์ Next.js) ซึ่ง spec ไม่ได้เขียนแยกไว้ แต่จำเป็นก่อน 1.3 เป็นต้นไป
+- หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
+
+## Checklist ทุกเฟส
+### เฟส 0 — เก็บสถานะงาน
+- [~] 0.1 graphify
+- [x] 0.2 สำรวจโปรเจกต์
+- [x] 0.3 docs/spec.md
+- [x] 0.4 docs/progress.md
+- [x] 0.5 CLAUDE.md
+
+### เฟส 1 — ตั้งโปรเจกต์
+- [ ] 1.0 สร้างโปรเจกต์ Next.js + TypeScript strict + scripts (dev/build/lint/typecheck)
+- [ ] 1.1 .gitignore + .env.example + .env.local (ค่าว่าง) + docs/api-keys.md
+- [ ] 1.2 gitleaks + husky pre-commit hook
+- [ ] 1.3 lib/env.ts (zod, serverEnv/clientEnv)
+- [ ] 1.4 โครงโฟลเดอร์ตาม spec + README ในโฟลเดอร์หลัก
+- [ ] 1.5 design system (Tailwind theme, ฟอนต์, shadcn/ui)
+- [ ] 1.6 layout (navbar, sidebar, footer)
+- [ ] 1.7 i18n TH/EN + ปุ่มสลับภาษา
+
+### เฟส 2 — Login และฐานข้อมูล
+- [ ] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน)
+- [ ] 2.2 Auth.js + Google login
+- [ ] 2.3 API บันทึกความคืบหน้า + sync
+- [ ] 2.4 merge localStorage เข้า DB ตอน login
+- [ ] 2.5 security headers
+
+### เฟส 3 — Content
+- [ ] 3.1 zod schema ของ content ทุกชนิด
+- [ ] 3.2 stages.ts (8 stage ใหม่)
+- [ ] 3.3 voices.json + characters.json + places.json
+- [ ] 3.4 script migrate-stages + --dry-run (ดู "ปัญหาที่ยังไม่แก้")
+- [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
+- [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท
+
+### เฟส 4 — ระบบหาภาพ
+- [ ] 4.1 Pixabay client ฝั่ง server + cache + rate limit
+- [ ] 4.2 หน้า /dev/image-picker
+- [ ] 4.3 ดาวน์โหลด + sharp + image-manifest
+- [ ] 4.4 หน้า /credits
+
+### เฟส 5 — เสียง
+- [ ] 5.1 TTS provider abstraction
+- [ ] 5.2 Google TTS provider
+- [ ] 5.3 Kokoro provider
+- [ ] 5.4 script generate-audio
+- [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
+
+### เฟส 6 — หน้าบทเรียน
+- [ ] 6.1 audio player
+- [ ] 6.2 การ์ดคำศัพท์
+- [ ] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
+- [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
+- [ ] 6.5 flow หน้าบทเรียน
+
+### เฟส 7 — เกม
+- [ ] 7.1 game-shell + game-result + registry
+- [ ] 7.2 เกม Stage 1–2
+- [ ] 7.3 เกม Stage 3–4
+- [ ] 7.4 เกม Stage 5–6
+- [ ] 7.5 เกม Stage 7–8 + speed-order
+
+### เฟส 8 — บทสนทนา
+- [ ] 8.1 dialogue player
+- [ ] 8.2 ตรวจคำตอบ + feedback
+
+### เฟส 9 — แผนที่เมือง
+- [ ] 9.1 logic สถานะ + ตรวจสิทธิ์ฝั่ง server
+- [ ] 9.2 หน้าแผนที่เมือง + แบนเนอร์
+- [ ] 9.3 หน้าสถานที่
+- [ ] 9.4 คนประจำที่ + ระดับความสนิท
+- [ ] 9.5 toast ปลดล็อก
+
+### เฟส 10 — ภารกิจ ทบทวน เวลาเรียน
+- [ ] 10.1 AnswerLog + algorithm หารายการผิดบ่อย
+- [ ] 10.2 หน้าทบทวนประจำวัน
+- [ ] 10.3 ภารกิจประจำวัน
+- [ ] 10.4 นับเวลาเรียน
+- [ ] 10.5 แจ้งเตือนพัก + streak
+
+### เฟส 11 — ไฟล์สื่อบน R2
+- [ ] 11.1 R2 client
+- [ ] 11.2 script upload-media
+- [ ] 11.3 script check-assets
+- [ ] 11.4 เปลี่ยนเป็น media-url จาก R2
+
+### เฟส 12 — ความปลอดภัย
+- [ ] 12.1 rate limit API สำคัญ
+- [ ] 12.2 script predeploy-check
+- [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ (แตกเป็นข้อย่อยตอนเริ่มเฟส)
+
+### เฟส 13 — เติมเนื้อหา Stage 2–8
+แต่ละ stage: .1 คำศัพท์ / .2 บทเรียนครั้งละ 10 บท / .3 บทสนทนา / .4 ภาพ / .5 เสียง + R2
+- [ ] 13.2 Stage 2
+- [ ] 13.3 Stage 3
+- [ ] 13.4 Stage 4
+- [ ] 13.5 Stage 5
+- [ ] 13.6 Stage 6
+- [ ] 13.7 Stage 7
+- [ ] 13.8 Stage 8
+
+## บันทึกการแก้ spec
+- (ยังไม่มี)
