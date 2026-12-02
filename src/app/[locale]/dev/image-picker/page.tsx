@@ -109,7 +109,14 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
       {items && <ItemList items={items} baseQuery={baseQuery} selectedId={selected?.id} />}
       {items && !selected && <p className="text-sm text-muted-foreground">{t("chooseItem")}</p>}
       {selected && (
-        <ImageSearchPanel key={selected.id} label={selected.label} hint={selected.hint} defaultQuery={selected.query} />
+        <ImageSearchPanel
+          key={selected.id}
+          label={selected.label}
+          hint={selected.hint}
+          defaultQuery={selected.query}
+          itemId={selected.id}
+          target={place ? { kind: "place", place } : { kind: "vocab", stage: stage ?? "", lesson: lesson ?? "" }}
+        />
       )}
     </div>
   );

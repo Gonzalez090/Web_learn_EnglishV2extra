@@ -65,17 +65,22 @@ export async function requireUser(): Promise<GuardResult> {
  * 3) ต้องมี session
  */
 export async function requireUserForMutation(request: Request): Promise<GuardResult> {
+  const rejected = rejectCrossSiteJson(request);
+  if (rejected) return { ok: false, response: rejected };
+  return requireUser();
+}
+
+/**
+ * ข้อ 1–2 ของ requireUserForMutation (ไม่ตรวจ session) — ใช้กับ route ที่แก้ข้อมูลแต่ไม่มีผู้ใช้ เช่น /api/dev/*
+ * ผ่าน = null · ไม่ผ่าน = Response ที่ส่งกลับได้ทันที
+ */
+export function rejectCrossSiteJson(request: Request): Response | null {
   const contentType = request.headers.get("content-type") ?? "";
-  if (!contentType.toLowerCase().startsWith("application/json")) {
-    return { ok: false, response: jsonError("unsupported_media_type") };
-  }
+  if (!contentType.toLowerCase().startsWith("application/json")) return jsonError("unsupported_media_type");
 
   const origin = request.headers.get("origin");
-  if (origin !== null && origin !== new URL(request.url).origin) {
-    return { ok: false, response: jsonError("forbidden") };
-  }
-
-  return requireUser();
+  if (origin !== null && origin !== new URL(request.url).origin) return jsonError("forbidden");
+  return null;
 }
 
 /** อ่าน JSON body แบบปลอดภัย (body เสีย/ใหญ่เกิน → null) — เช็ก Content-Length ก่อนอ่าน และนับเป็น byte */

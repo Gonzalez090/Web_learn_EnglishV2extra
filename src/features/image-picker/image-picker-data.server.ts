@@ -29,7 +29,14 @@ export type PickerItem = {
   query: string;
   /** id ภาพที่มีแล้ว (ยังไม่มี = undefined) */
   imageId?: string;
+  /** โฟลเดอร์ใน media/images/ ที่จะบันทึกภาพ เช่น vocab/animals, places/home */
+  folder: string;
+  /** ความกว้างภาพที่บันทึก (spec: 600px · ภาพปกสถานที่ 1000px) */
+  maxWidth: number;
 };
+
+const VOCAB_WIDTH = 600;
+const PLACE_COVER_WIDTH = 1000;
 
 export type PickerIndex = {
   stages: { number: number; slug: string; lessons: Pick<Lesson, "slug" | "number" | "kind" | "title">[] }[];
@@ -114,6 +121,9 @@ export async function loadLessonItems(stageSlug: string, lessonSlug: string): Pr
       hint: word.thaiMeaning,
       query: word.searchQuery ?? word.word,
       imageId: word.imageId ?? manifest.words[word.id],
+      // หมวดภาพ = tag แรกของคำ (family, body, animals …) — spec: media/images/vocab/<category>/
+      folder: `vocab/${word.tags[0] ?? "uncategorized"}`,
+      maxWidth: VOCAB_WIDTH,
     }];
   });
 }
@@ -125,10 +135,11 @@ export async function loadPlaceItems(placeSlug: string): Promise<PickerItem[] | 
 
   const manifest = await loadManifest();
   const existing = new Set(manifest.images.map((image) => image.id));
-  const item = (id: string, label: string, hint: string): PickerItem => ({
+  const item = (id: string, label: string, hint: string, maxWidth = VOCAB_WIDTH): PickerItem => ({
     id, kind: "place", label, hint, query: label, imageId: existing.has(id) ? id : undefined,
+    folder: `places/${place.slug}`, maxWidth,
   });
-  const cover = item(placeImageId(place.slug), place.name.en, place.name.th);
+  const cover = item(placeImageId(place.slug), place.name.en, place.name.th, PLACE_COVER_WIDTH);
   if (place.imageId) cover.imageId = place.imageId;
   return [cover, ...place.topics.map((topic) => item(placeImageId(place.slug, topic.slug), topic.title.en, topic.title.th))];
 }

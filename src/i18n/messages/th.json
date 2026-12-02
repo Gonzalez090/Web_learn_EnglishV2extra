@@ -113,6 +113,20 @@
     "openOnPixabay": "เปิดใน Pixabay",
     "prevPage": "หน้าก่อน",
     "nextPage": "ภาพเพิ่ม",
+    "selectImage": "เลือกภาพนี้",
+    "saving": "กำลังบันทึก...",
+    "saved": "บันทึกแล้ว → {path} ({width}×{height}, {kb} KB)",
+    "savedReplaced": "บันทึกเป็นภาพใหม่แทนภาพเดิม → {path} ({width}×{height}, {kb} KB)",
+    "saveErrors": {
+      "image_not_found": "ไม่พบภาพนี้ในผลค้นแล้ว — กดค้นหาใหม่แล้วเลือกอีกครั้ง",
+      "download_failed": "ดาวน์โหลดภาพจาก Pixabay ไม่สำเร็จ ลองใหม่อีกครั้ง",
+      "invalid_image": "ไฟล์ภาพเสียหรือแปลงไม่ได้ — เลือกภาพอื่น",
+      "too_large": "ไฟล์ภาพใหญ่เกินไป — เลือกภาพอื่น",
+      "bad_request": "ข้อมูลไม่ถูกต้อง — รีเฟรชหน้าแล้วลองใหม่",
+      "server_error": "บันทึกไม่ได้ — ดูรายละเอียดใน terminal",
+      "bad_gateway": "Pixabay ตอบผิดปกติ ลองใหม่อีกครั้ง",
+      "network": "เชื่อมต่อ server ไม่ได้ — ตรวจว่า dev server ยังเปิดอยู่"
+    },
     "errors": {
       "too_many_requests": "เรียก Pixabay ถี่เกินไป ลองใหม่ในอีก {seconds} วินาที",
       "bad_request": "คำค้นไม่ถูกต้อง (ต้องมี 1–100 ตัวอักษร)",

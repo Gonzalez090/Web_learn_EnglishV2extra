@@ -49,12 +49,14 @@ export type PixabayClientDeps = {
 };
 
 export type PixabayClient = {
-  search(query: PixabaySearchQuery): Promise<PixabaySearchResult & { cached: boolean }>;
+  /** fresh = ข้าม cache แล้วเรียกใหม่ (ใช้เมื่อลิงก์ภาพใน cache หมดอายุ — Pixabay ให้ลิงก์ใช้ได้ ~24 ชม.) */
+  search(query: PixabaySearchQuery, options?: { fresh?: boolean }): Promise<PixabaySearchResult & { cached: boolean }>;
 };
 
 export function createPixabayClient(deps: PixabayClientDeps = {}): PixabayClient {
   const fetchImpl = deps.fetchImpl ?? fetch;
-  const cacheDir = deps.cacheDir ?? path.join(process.cwd(), ".cache", "pixabay");
+  // turbopackIgnore: ไม่ให้ build รวมไฟล์ใน .cache/ เข้า output ของ server
+  const cacheDir = deps.cacheDir ?? path.join(/*turbopackIgnore: true*/ process.cwd(), ".cache", "pixabay");
   const now = deps.now ?? Date.now;
   const limiter = deps.limiter ?? createRateLimiter({ limit: 100, windowMs: 60_000 });
   const apiKey = deps.apiKey ?? (() => serverEnv.pixabay.PIXABAY_API_KEY);
@@ -100,11 +102,11 @@ export function createPixabayClient(deps: PixabayClientDeps = {}): PixabayClient
   }
 
   return {
-    async search(query) {
+    async search(query, options) {
       const params = searchParams(query);
       const file = cachePath(params);
 
-      const cached = await readCache(file);
+      const cached = options?.fresh ? null : await readCache(file);
       if (cached) return { ...cached, cached: true };
 
       const slot = limiter.tryAcquire(LIMITER_KEY, now());

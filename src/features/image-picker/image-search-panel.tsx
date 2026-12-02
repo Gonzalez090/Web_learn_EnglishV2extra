@@ -1,17 +1,19 @@
 "use client";
 
-import { ExternalLinkIcon, SearchIcon } from "lucide-react";
+import { CheckIcon, DownloadIcon, ExternalLinkIcon, SearchIcon } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { useRouter } from "@/i18n/navigation";
 
-import { PIXABAY_PER_PAGE, type PixabaySearchResult } from "./pixabay.schema";
+import { PIXABAY_PER_PAGE, type PixabayImage, type PixabaySearchResult } from "./pixabay.schema";
+import { SAVE_IMAGE_ERRORS, type SaveImageErrorCode, type SaveImageResponse, type SaveImageTarget } from "./save-image.schema";
 
 /**
  * แผงค้นภาพจาก Pixabay ของ 1 คำ/เรื่อง (หน้า /dev/image-picker) — เรียก /api/dev/pixabay (key อยู่ฝั่ง server)
- * ค้นอัตโนมัติด้วยคำค้นเริ่มต้นเมื่อเปิด · แก้คำค้น/ชนิดภาพได้ · ปุ่มเลือกภาพมาในขั้น 4.3
+ * ค้นอัตโนมัติด้วยคำค้นเริ่มต้นเมื่อเปิด · แก้คำค้น/ชนิดภาพได้ · กด "เลือกภาพนี้" → POST /api/dev/images บันทึกภาพ + เครดิต
  */
 
 type ImageType = "photo" | "illustration";
@@ -24,8 +26,21 @@ type SearchState =
   | { status: "success"; result: PixabaySearchResult & { cached: boolean } }
   | { status: "error"; error: SearchError };
 
+type SaveState =
+  | { status: "idle" }
+  | { status: "saving"; pixabayId: number }
+  | { status: "saved"; pixabayId: number; result: SaveImageResponse }
+  | { status: "error"; pixabayId: number; code: SaveImageErrorCode | SearchError["code"]; retryAfter?: number };
+
 /** Pixabay ให้ดูผลได้ไม่เกินหน้า 20 (ตรงกับ pixabaySearchQuerySchema) */
 const MAX_PAGE = 20;
+/** ภาพแถวแรกโหลดทันที (LCP) ที่เหลือโหลดเมื่อเลื่อนถึง */
+const EAGER_IMAGES = 3;
+
+/** alt สั้นๆ: tags 3 คำแรกที่ไม่ซ้ำ (tags ของ Pixabay ยาวและซ้ำ) */
+function shortAlt(image: PixabayImage): string {
+  return [...new Set(image.tags.map((tag) => tag.toLowerCase()))].slice(0, 3).join(", ");
+}
 
 function errorFromStatus(status: number, retryAfter: string | null): SearchError {
   if (status === 429) return { code: "too_many_requests", retryAfter: Number(retryAfter) || 60 };
@@ -34,8 +49,22 @@ function errorFromStatus(status: number, retryAfter: string | null): SearchError
   return { code: "server_error" };
 }
 
-export function ImageSearchPanel({ label, hint, defaultQuery }: { label: string; hint: string; defaultQuery: string }) {
+export function ImageSearchPanel({
+  label,
+  hint,
+  defaultQuery,
+  itemId,
+  target,
+}: {
+  label: string;
+  hint: string;
+  defaultQuery: string;
+  itemId: string;
+  target: SaveImageTarget;
+}) {
   const t = useTranslations("devImagePicker");
+  const router = useRouter();
+  const [save, setSave] = useState<SaveState>({ status: "idle" });
   const [query, setQuery] = useState(defaultQuery);
   const [imageType, setImageType] = useState<ImageType>("photo");
   /** คำค้นที่ค้นไปล่าสุด — ปุ่มเปลี่ยนหน้าใช้ค่านี้ ไม่ใช่ข้อความที่พิมพ์ค้างในช่อง */
@@ -70,6 +99,34 @@ export function ImageSearchPanel({ label, hint, defaultQuery }: { label: string;
     void search({ q: defaultQuery, imageType: "photo", page: 1 });
     return () => abortRef.current?.abort();
   }, [defaultQuery, search]);
+
+  async function selectImage(image: PixabayImage) {
+    setSave({ status: "saving", pixabayId: image.pixabayId });
+    try {
+      const response = await fetch("/api/dev/images", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ target, itemId, pixabayId: image.pixabayId, search: active }),
+      });
+      if (response.ok) {
+        setSave({ status: "saved", pixabayId: image.pixabayId, result: await response.json() });
+        router.refresh(); // อัปเดตสถานะ "มีภาพแล้ว" ในรายการคำ
+        return;
+      }
+      const body = (await response.json().catch(() => ({}))) as { error?: string };
+      const code = SAVE_IMAGE_ERRORS.find((known) => known === body.error);
+      const fallback = errorFromStatus(response.status, response.headers.get("retry-after"));
+      setSave({
+        status: "error",
+        pixabayId: image.pixabayId,
+        code: code ?? fallback.code,
+        retryAfter: fallback.code === "too_many_requests" ? fallback.retryAfter : undefined,
+      });
+    } catch (error) {
+      setSave({ status: "error", pixabayId: image.pixabayId, code: "network" });
+      console.error("[image-picker] save failed", error instanceof Error ? error.name : "unknown");
+    }
+  }
 
   const trimmed = query.trim();
   const canSearch = trimmed.length > 0 && trimmed.length <= 100 && state.status !== "loading";
@@ -140,14 +197,15 @@ export function ImageSearchPanel({ label, hint, defaultQuery }: { label: string;
       {state.status === "success" && state.result.images.length > 0 && (
         <>
           <ul className="grid grid-cols-2 gap-3 md:grid-cols-3">
-            {state.result.images.map((image) => (
+            {state.result.images.map((image, index) => (
               <li key={image.pixabayId} className="flex flex-col overflow-hidden rounded-xl border bg-background">
                 {/* dev-only: แสดงภาพจาก Pixabay ตรงๆ (CSP อนุญาตเฉพาะ dev) — เว็บจริงใช้ไฟล์ที่ดาวน์โหลดแล้วเท่านั้น */}
                 <Image
                   src={image.webformatUrl}
-                  alt={image.tags.join(", ")}
+                  alt={shortAlt(image)}
                   width={image.webformatWidth}
                   height={image.webformatHeight}
+                  loading={index < EAGER_IMAGES ? "eager" : "lazy"}
                   unoptimized
                   className="aspect-square w-full bg-muted object-contain"
                 />
@@ -163,6 +221,29 @@ export function ImageSearchPanel({ label, hint, defaultQuery }: { label: string;
                     {t("openOnPixabay")}
                     <ExternalLinkIcon className="size-3" aria-hidden />
                   </a>
+                  <Button
+                    size="sm"
+                    className="mt-1"
+                    disabled={save.status === "saving"}
+                    onClick={() => void selectImage(image)}
+                  >
+                    {save.status === "saved" && save.pixabayId === image.pixabayId ? <CheckIcon aria-hidden /> : <DownloadIcon aria-hidden />}
+                    {save.status === "saving" && save.pixabayId === image.pixabayId ? t("saving") : t("selectImage")}
+                  </Button>
+                  {save.status !== "idle" && save.status !== "saving" && save.pixabayId === image.pixabayId && (
+                    <p role={save.status === "error" ? "alert" : "status"} className={save.status === "error" ? "text-destructive" : "text-primary"}>
+                      {save.status === "saved"
+                        ? t(save.result.replaced ? "savedReplaced" : "saved", {
+                            path: save.result.path,
+                            width: save.result.width,
+                            height: save.result.height,
+                            kb: Math.round(save.result.bytes / 1024),
+                          })
+                        : save.code === "too_many_requests"
+                          ? t("errors.too_many_requests", { seconds: save.retryAfter ?? 60 })
+                          : t(`saveErrors.${save.code}`)}
+                    </p>
+                  )}
                 </div>
               </li>
             ))}

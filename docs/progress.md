@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 4.2)
+2026-12-02 (ขั้น 4.3.1)
 
 ## เฟสปัจจุบัน
 เฟส 4 — ระบบหาภาพ (เฟส 3 จบ push แล้ว: ac7fb54)
@@ -9,7 +9,9 @@
 ## ขั้นของเฟสนี้ (เฟส 4)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
 - [x] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
-- [ ] 4.3 ดาวน์โหลด largeImageURL + แปลงด้วย sharp + บันทึก media/images + image-manifest (reuse ภาพ, ทำเครื่องหมาย AI, เพศคนในภาพ → voice)
+- [ ] 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest (แบ่ง 2 ขั้นย่อย)
+  - [x] 4.3.1 ปุ่ม "เลือกภาพนี้" → POST /api/dev/images → ดาวน์โหลด largeImageURL → sharp webp → media/images + image-manifest
+  - [ ] 4.3.2 ใช้ภาพที่มีอยู่ร่วมกัน (reuse) + ทำเครื่องหมาย "ต้องใช้ภาพ AI" + เพศคนในภาพ → อัปเดต voice ของคำ
 - [ ] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
 
 ## ขั้นของเฟส 3 (จบแล้ว)
@@ -253,6 +255,24 @@
   แชททดสอบผ่าน 8/9 — ข้อ 5 ภาพไม่แสดงเพราะ dev server port 3000 ยังใช้ CSP เก่า (ต้องรีสตาร์ต) → ดูด้วยตาใน 4.3
   · ทำใน 4.3: alt ใช้ 3–5 tags แรกไม่ซ้ำ (ตอนนี้ยาว), ภาพแรก loading="eager" (LCP warning),
     webformat/largeImageURL ของ Pixabay หมดอายุ ~24 ชม. = เท่ากับ cache → ตอนดาวน์โหลดถ้าลิงก์หมดอายุให้ค้นใหม่แบบข้าม cache
+  ทดสอบซ้ำข้อ 5 หลังรีสตาร์ต dev: ภาพขึ้น 9/9 ไม่มี CSP error → ผ่านครบ 9/9 (commit b14a639)
+- 4.3.1: sharp 0.35.6 เป็น dependency ตรง (เดิมมากับ next — เวอร์ชันเดียวกัน) · save-image.schema.ts (body: target vocab/place,
+  itemId, pixabayId, search — ไม่รับ URL ภาพจาก client กัน SSRF) · save-image.server.ts (หาภาพจาก pixabayId ในผลค้น/cache →
+  ดาวน์โหลดเฉพาะ https *.pixabay.com (เช็ก redirect ด้วย) ≤ 20MB, timeout 20 วิ · ลิงก์หมดอายุ 403/404/410 → ค้นใหม่แบบ fresh
+  แล้วโหลดอีกครั้ง · sharp: หมุนตาม EXIF, กว้าง 600 (ปกสถานที่ 1000) สูง ≤ 2000 ไม่ขยายภาพเล็ก, webp q75 → ลดทีละขั้นถึง 50
+  ถ้า > 60KB · ไฟล์ media/images/<folder>/<id>.webp — มีแล้ว → .v2/.v3 (เขียนแบบ wx ห้ามทับ) · manifest: ตรวจ schema ก่อนเขียน,
+  เขียนผ่าน tmp + rename, 1 บรรทัดต่อภาพ เรียงตาม id, คำ → words map (สถานที่ไม่ใส่ words), manifest เขียนไม่ได้ → ลบไฟล์ภาพทิ้ง
+  · ทำทีละคำขอ (คิวในหน่วยความจำ) กันกดพร้อมกันแล้วทับกัน) · folder ของคำ = vocab/<tag แรก>, สถานที่ = places/<place>
+  · route POST /api/dev/images (dev-only 404 · rejectCrossSiteJson: ต้องเป็น JSON + Origin เดียวกัน กันเว็บอื่นยิงมาเขียนไฟล์ ·
+  หาคำ/สถานที่จาก content จริง · 409 image_not_found, 413 too_large, 422 invalid_image, 502 download_failed, 429)
+  · api-guard: แยก rejectCrossSiteJson ออกจาก requireUserForMutation (ใช้ร่วมกัน) · pixabay client: search(q, { fresh })
+  · panel: ปุ่ม "เลือกภาพนี้" + ข้อความผล/ข้อผิดพลาด + router.refresh() ให้รายการคำขึ้น "มีภาพแล้ว" · alt = 3 tags แรกไม่ซ้ำ ·
+  3 ภาพแรก loading="eager" · i18n saveErrors · turbopackIgnore ทุก path ไฟล์แบบ dynamic (ไม่งั้น build จะรวมทั้งโปรเจกต์
+  รวม media/ เข้า output ของ server — ตรวจ .nft.json แล้วไม่มี media/.cache/.env)
+  · ตรวจ: fake fetch + ภาพที่สร้างเอง 32 เคสผ่าน · บันทึกจริงผ่าน dev 1 ครั้ง (mom → 600×400, 15KB) แล้วลบไฟล์ทดสอบทิ้ง
+  แชททดสอบผ่าน 7/7 (70 เคส + route 15 เคส + กดจริงใน Chrome 3 ครั้ง → ลบไฟล์ทดสอบแล้ว)
+  · ทำใน 4.3.2: รับเฉพาะ image/jpeg|png|webp (ตอนนี้รับ svg ด้วย) · fetch แบบ redirect "manual" ตรวจ Location ก่อนตาม ·
+    อ่าน body แบบ stream ตัดที่ 20MB · ภาพที่บีบยากอาจเกิน 60KB ที่ q50 (ปก 1000px ทดสอบ noise ได้ 118KB) → เตือนใน UI
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -265,7 +285,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest
+1. 4.3.2 reuse ภาพ + ทำเครื่องหมายภาพ AI + เพศคนในภาพ → voice
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้

@@ -113,6 +113,20 @@
     "openOnPixabay": "Open on Pixabay",
     "prevPage": "Previous",
     "nextPage": "More images",
+    "selectImage": "Use this image",
+    "saving": "Saving...",
+    "saved": "Saved → {path} ({width}×{height}, {kb} KB)",
+    "savedReplaced": "Saved as a new version replacing the old image → {path} ({width}×{height}, {kb} KB)",
+    "saveErrors": {
+      "image_not_found": "This image is no longer in the results — search again and pick it again.",
+      "download_failed": "Couldn't download the image from Pixabay — try again.",
+      "invalid_image": "The image file is broken or can't be converted — pick another image.",
+      "too_large": "The image file is too large — pick another image.",
+      "bad_request": "Invalid request — refresh the page and try again.",
+      "server_error": "Couldn't save — see the terminal for details.",
+      "bad_gateway": "Pixabay returned an unexpected response — try again.",
+      "network": "Can't reach the server — check that the dev server is running."
+    },
     "errors": {
       "too_many_requests": "Too many Pixabay requests — try again in {seconds} seconds.",
       "bad_request": "Invalid search term (1–100 characters).",
