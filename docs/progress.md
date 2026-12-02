@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 2.2)
+2026-12-02 (ขั้น 2.5)
 
 ## เฟสปัจจุบัน
 เฟส 2 — Login และฐานข้อมูล (เฟส 1 จบแล้ว push แล้ว · tag before-prisma-schema = 21ea797)
@@ -18,7 +18,7 @@
 - [x] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
 - [x] 2.3 API บันทึกความคืบหน้า + sync
 - [x] 2.4 merge localStorage เข้า DB ตอน login
-- [ ] 2.5 security headers
+- [x] 2.5 security headers
 
 ## เสร็จแล้ว
 - เฟส 1 — ตั้งโปรเจกต์: ครบ 1.0–1.7 (commit ล่าสุด 21ea797, push แล้ว) · รายละเอียดด้านล่าง
@@ -126,6 +126,16 @@
   ทดสอบซ้ำผ่าน 6/6 (2,400 รายการ 324 KB → 200) · เคสขอบ: โครงถูกแต่ทุกรายการเสีย → key ค้าง → แก้: กรองแล้วเขียนกลับเฉพาะ
   ที่ใช้ได้ ไม่เหลือเลยล้าง key
   หมายเหตุ dev: หลังแก้ route/feature หลายไฟล์ dev server อาจค้าง module เก่าจาก HMR (500 ปลอม) → restart dev
+  (commit 95c27e7 — แชททดสอบผ่าน 6/6 + เคสขอบ 4/4, ลบข้อมูลทดสอบแล้ว)
+- 2.5: src/lib/security-headers.ts + next.config.ts headers() ทุก path: CSP (default/script/style/img/media/font/connect
+  'self', img/media เพิ่ม origin ของ NEXT_PUBLIC_MEDIA_BASE_URL ถ้าตั้ง, object-src 'none', base-uri 'self',
+  form-action 'self' + accounts.google.com, frame-ancestors 'none') · X-Content-Type-Options nosniff ·
+  Referrer-Policy strict-origin-when-cross-origin · Permissions-Policy microphone=(self) ปิด camera/geolocation/payment/usb/
+  browsing-topics · X-Frame-Options DENY · Cross-Origin-Opener-Policy same-origin · ตรวจ next start: header ครบทั้งหน้าและ API
+  เพิ่มทีหลัง: หน้า /dev/image-picker (เฟส 5) ต้องเพิ่ม img-src ของ Pixabay เฉพาะ dev
+  แชททดสอบผ่าน 6/6 (dev + production, ไม่มี CSP violation, login Google ได้, ฝัง iframe ถูกบล็อก)
+  กฎ: CSP มี 'unsafe-inline' จึงกัน inline XSS ไม่ได้ → ห้ามใช้ dangerouslySetInnerHTML กับข้อมูลจากผู้ใช้/DB (ตรวจซ้ำใน 12.3)
+  ตอน deploy: ตรวจว่า Vercel ส่ง Strict-Transport-Security ให้โดเมนจริง
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -138,10 +148,8 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. (ผู้ใช้) ทดสอบ login จริงที่ http://localhost:3000 (npm run dev) → แชททดสอบตรวจแถวใน users/accounts/sessions
-   (accounts ต้องไม่มี token, users.image ต้องเป็น null)
-2. 2.3 API บันทึกความคืบหน้า (zod + userId จาก session เท่านั้น + Prisma select + rate limit ภายหลังใน 12.1)
-3. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
+1. จบเฟส 2 → ผู้ใช้ push · ขึ้นเฟส 3 ต้องรอผู้ใช้ยืนยัน
+2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
 - npm (11.19) ไม่รัน install script ของ @parcel/watcher และ @swc/core (มากับ extractor ของ next-intl ที่เราไม่ใช้)
@@ -204,6 +212,9 @@
 - เมนูแผนที่เมือง/ทบทวน/ตั้งค่า แสดง "เร็วๆ นี้" (ไม่ลิงก์) จนกว่าจะสร้างหน้า
 - media/ ไม่ขึ้น Git ตาม spec แต่ยกเว้น README.md เพื่อให้เห็นโครงโฟลเดอร์ทุกเครื่อง → upload-media/check-assets ต้องข้าม README.md
   (บน Windows core.ignorecase=true ทำให้ readme.md ตัวเล็กก็หลุดขึ้น Git ได้ — ยอมรับ ผลกระทบต่ำ, check-assets จะเตือน)
+- CSP ไม่ใช้ nonce (ใส่ใน next.config ตาม spec): nonce ใช้กับ cacheComponents/Partial Prerender ไม่ได้และบังคับทุกหน้า dynamic
+  จึงใช้ script-src 'unsafe-inline' (dev เพิ่ม 'unsafe-eval') · ไม่ใส่ upgrade-insecure-requests (ทดสอบ production ที่ http://localhost
+  ไม่ได้ และ Vercel บังคับ https อยู่แล้ว) · เพิ่ม Cross-Origin-Opener-Policy (spec ไม่ได้ระบุ)
 - หัวข้อ "ย้ายจากโครงสร้างเดิมของเว็บ" ยังไม่มีผล เพราะเริ่มโปรเจกต์ใหม่ (ไม่มีโปรเจกต์เดิม)
 
 ## Checklist ทุกเฟส
@@ -229,7 +240,7 @@
 - [ ] 2.2 Auth.js + Google login
 - [x] 2.3 API บันทึกความคืบหน้า + sync
 - [x] 2.4 merge localStorage เข้า DB ตอน login
-- [ ] 2.5 security headers
+- [x] 2.5 security headers
 
 ### เฟส 3 — Content
 - [ ] 3.1 zod schema ของ content ทุกชนิด
