@@ -35,5 +35,56 @@
     "title": "ยินดีต้อนรับ",
     "intro": "เรียนภาษาอังกฤษตามลำดับที่เด็กเจ้าของภาษาเรียนรู้ ตั้งแต่ฟัง พูด อ่าน จนถึงเขียน",
     "comingSoon": "หน้าหลัก (แผนที่ stage, ภารกิจประจำวัน, เวลาเรียน) กำลังสร้าง"
+  },
+  "stages": {
+    "title": "Stage {number} · {name} – {focus}",
+    "ageRange": "{from}–{to} ปี",
+    "agePlus": "{from}+ ปี",
+    "lessonCount": "{count, number} บท",
+    "wordCount": "~{count, number} คำ",
+    "levels": {
+      "communicate": "พูดสื่อสารได้",
+      "fluent": "พูดคล่อง"
+    },
+    "01-baby": {
+      "name": "Baby",
+      "focus": "ช่วงฟัง",
+      "description": "ฟังอย่างเดียว: เสียง ครอบครัว ร่างกาย ของใกล้ตัว"
+    },
+    "02-toddler": {
+      "name": "Toddler",
+      "focus": "คำแรกและสองคำ",
+      "description": "ดูภาพแล้วพูดคำเดียว จากนั้นพูดวลีสองคำ เช่น more milk, my ball"
+    },
+    "03-preschool": {
+      "name": "Preschool",
+      "focus": "ประโยคสั้น",
+      "description": "ถาม-ตอบด้วยประโยคสั้น กิจวัตร ความรู้สึก สถานการณ์ในบ้านและนอกบ้าน"
+    },
+    "04-kindergarten": {
+      "name": "Kindergarten",
+      "focus": "เริ่มอ่าน",
+      "description": "phonics ผสมเสียง sight words พูดเป็นประโยคต่อเนื่อง และเริ่มเขียนคำใน 20 บทท้าย"
+    },
+    "05-early-grade": {
+      "name": "Early Grade",
+      "focus": "อ่านและเขียนประโยค",
+      "description": "อ่านนิทานสั้น เขียนประโยค และมีบทสนทนาทุกบท"
+    },
+    "06-grade-school": {
+      "name": "Grade School",
+      "focus": "สนทนาชีวิตจริง",
+      "description": "ร้านอาหาร ถามทาง ซื้อของ หาหมอ เดินทาง พร้อมอ่านและเขียนข้อความในสถานการณ์นั้น"
+    },
+    "07-middle-school": {
+      "name": "Middle School",
+      "focus": "เล่าเรื่องและแสดงความเห็น",
+      "description": "เล่าประสบการณ์ แสดงความเห็น งานอดิเรก เทคโนโลยี ข่าวง่ายๆ"
+    },
+    "08-teen-real-life": {
+      "name": "Teen & Real Life",
+      "focus": "พูดคล่อง",
+      "description": "ทำงาน เดินทาง phrasal verbs สำนวนที่ใช้จริง และฟังบทยาว"
+    }
   }
 }

@@ -1,3 +1,5 @@
+import type { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
+
 import type en from "./messages/en.json";
 import type th from "./messages/th.json";
 import type { routing } from "./routing";
@@ -24,3 +26,6 @@ type MissingIn<A, B> = Exclude<DeepKeys<A>, DeepKeys<B>>;
 type AssertNever<T extends never> = T;
 export type MissingInEnglish = AssertNever<MissingIn<typeof th, typeof en>>;
 export type MissingInThai = AssertNever<MissingIn<typeof en, typeof th>>;
+
+/** ทุก stage ต้องมีชื่อใน stages.<slug> (เพิ่ม stage แล้วลืมใส่ชื่อ → typecheck error) */
+export type MissingStageNames = AssertNever<Exclude<(typeof STAGE_SLUGS)[number], keyof typeof th.stages>>;

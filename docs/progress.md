@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 3.1.2)
+2026-12-02 (ขั้น 3.2)
 
 ## เฟสปัจจุบัน
 เฟส 3 — Content (เฟส 2 จบแล้ว push แล้ว: 785c76a)
@@ -10,7 +10,7 @@
 - [x] 3.1 zod schema ของ content ทุกชนิด (แบ่ง 2 ขั้นย่อย — เกิน ~10 ไฟล์/300 บรรทัด)
   - [x] 3.1.1 ชิ้นส่วนร่วม + stage + lesson + vocab (+ progress ใช้ skill/lesson slug/stage จากที่เดียวกัน)
   - [x] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
-- [ ] 3.2 stages.ts (8 stage ใหม่)
+- [x] 3.2 stages.ts (8 stage ใหม่)
 - [ ] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run
 - [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
@@ -167,6 +167,13 @@
   (ภาพ: ชื่อไฟล์ = id, กว้าง ≤ 1000, ที่มา pixabay ต้องมี pageUrl ของ pixabay.com + author / ai / own / other ·
   words map ชี้ภาพที่มีจริง · เสียง: path ไม่ซ้ำ, slow อยู่ในโฟลเดอร์ slow ของคำ/ประโยคเท่านั้น)
   แชททดสอบผ่าน 8/8 (79 เคส) → เพิ่มข้อความ error ไทยของ pageUrl
+- 3.2: content/stages.ts (8 stage ตาม spec: อายุ, จำนวนบท 600, คำ 6,000, skills · parse ด้วย stagesSchema ตอน import
+  · findStageByNumber/findStageBySlug) · stage.schema เพิ่ม skillRules (ทักษะที่ไม่ได้ใช้ทุกบท: fromLesson / lessonCount
+  — Stage 4 เขียนตั้งแต่บท 61, Stage 7–8 พูด 60 บท เขียน 50 บท; skill ต้องอยู่ใน skills, ไม่เกินจำนวนบท)
+  · i18n stages.* (title, ageRange/agePlus, lessonCount, wordCount, levels, name/focus/description ทั้ง 8 stage)
+  · i18n.types.ts: MissingStageNames (slug ไหนไม่มีชื่อใน th.json → typecheck error)
+  Stage 2 ตัวหนังสือเป็นตัวเลือกเสริม → skills = LISTEN, SPEAK (ไม่นับ READ) · ทดสอบ script ชั่วคราว 35 เคสผ่าน
+  แชททดสอบผ่าน 7/7 (106 เคส) → แก้ตามข้อสังเกต: lessonCount/wordCount ใช้ {count, number} ให้มีคอมมา (~1,500 คำ)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -179,7 +186,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 3.2 stages.ts (8 stage + ชื่อ stage ใน i18n)
+1. 3.3 voices.json + characters.json + places.json
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
@@ -275,7 +282,7 @@
 
 ### เฟส 3 — Content
 - [x] 3.1 zod schema ของ content ทุกชนิด
-- [ ] 3.2 stages.ts (8 stage ใหม่)
+- [x] 3.2 stages.ts (8 stage ใหม่)
 - [ ] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run (ดู "ปัญหาที่ยังไม่แก้")
 - [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)

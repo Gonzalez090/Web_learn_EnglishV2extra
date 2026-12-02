@@ -35,5 +35,56 @@
     "title": "Welcome",
     "intro": "Learn English in the order native children do — listening, speaking, reading, then writing.",
     "comingSoon": "The home page (stage map, daily quests, study time) is under construction."
+  },
+  "stages": {
+    "title": "Stage {number} · {name} – {focus}",
+    "ageRange": "Ages {from}–{to}",
+    "agePlus": "Ages {from}+",
+    "lessonCount": "{count, plural, one {# lesson} other {# lessons}}",
+    "wordCount": "~{count, number} words",
+    "levels": {
+      "communicate": "Everyday communication",
+      "fluent": "Fluent speaking"
+    },
+    "01-baby": {
+      "name": "Baby",
+      "focus": "Listening",
+      "description": "Listening only: sounds, family, body and things around you."
+    },
+    "02-toddler": {
+      "name": "Toddler",
+      "focus": "First words and two-word phrases",
+      "description": "Look at a picture and say one word, then two-word phrases like more milk or my ball."
+    },
+    "03-preschool": {
+      "name": "Preschool",
+      "focus": "Short sentences",
+      "description": "Ask and answer in short sentences about routines, feelings and life at home and outside."
+    },
+    "04-kindergarten": {
+      "name": "Kindergarten",
+      "focus": "Starting to read",
+      "description": "Phonics, blending sounds, sight words, connected speech, and writing words in the last 20 lessons."
+    },
+    "05-early-grade": {
+      "name": "Early Grade",
+      "focus": "Reading and writing sentences",
+      "description": "Read short stories, write sentences, and practise a dialogue in every lesson."
+    },
+    "06-grade-school": {
+      "name": "Grade School",
+      "focus": "Real-life conversations",
+      "description": "Restaurants, directions, shopping, the doctor and travel — plus reading and writing in those situations."
+    },
+    "07-middle-school": {
+      "name": "Middle School",
+      "focus": "Telling stories and giving opinions",
+      "description": "Share experiences and opinions about hobbies, technology and simple news."
+    },
+    "08-teen-real-life": {
+      "name": "Teen & Real Life",
+      "focus": "Speaking fluently",
+      "description": "Work, travel, phrasal verbs, real-life expressions and longer listening."
+    }
   }
 }
