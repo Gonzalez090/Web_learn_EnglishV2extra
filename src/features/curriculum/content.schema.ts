@@ -31,6 +31,10 @@ export const lessonSlugSchema = z
   .max(80)
   .regex(/^\d{3}-[a-z0-9]+(?:-[a-z0-9]+)*$/, { error: 'lesson slug ต้องเป็นแบบ "001-topic-name"' });
 
+/** เพศและวัยของตัวละคร/เสียง (เสียงต้องตรงกับคนในภาพ) */
+export const genderSchema = z.enum(["male", "female"]);
+export const ageGroupSchema = z.enum(["child", "teen", "adult", "elder"]);
+
 /** ข้อความในเนื้อหา (ตัดช่องว่างหัวท้าย ห้ามว่าง) */
 export function contentText(max: number) {
   return z.string().trim().min(1).max(max);

@@ -1,15 +1,15 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 3.1.1)
+2026-12-02 (ขั้น 3.1.2)
 
 ## เฟสปัจจุบัน
 เฟส 3 — Content (เฟส 2 จบแล้ว push แล้ว: 785c76a)
 
 ## ขั้นของเฟสนี้ (เฟส 3)
-- [ ] 3.1 zod schema ของ content ทุกชนิด (แบ่ง 2 ขั้นย่อย — เกิน ~10 ไฟล์/300 บรรทัด)
+- [x] 3.1 zod schema ของ content ทุกชนิด (แบ่ง 2 ขั้นย่อย — เกิน ~10 ไฟล์/300 บรรทัด)
   - [x] 3.1.1 ชิ้นส่วนร่วม + stage + lesson + vocab (+ progress ใช้ skill/lesson slug/stage จากที่เดียวกัน)
-  - [ ] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
+  - [x] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
 - [ ] 3.2 stages.ts (8 stage ใหม่)
 - [ ] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run
@@ -157,6 +157,16 @@
   แชททดสอบผ่าน 5/5 (69 เคส) → เพิ่มตามข้อเสนอ: level ตรงเลข stage (1–6 communicate, 7–8 fluent) · reviewOf ต้องเป็น
   บทก่อนหน้าในช่วงเดียวกัน (บท 10 → 6–9) · audioWord/…Slow/audioSentence/…Slow ต้องอยู่ในโฟลเดอร์ของช่องนั้น (audioInFolder)
   ทดสอบซ้ำผ่าน (65 เคส) → audioInFolder ห้ามโฟลเดอร์ย่อยซ้อน (audio/words/normal/x/dog.mp3 ไม่ผ่าน)
+  (commit 25501e5)
+- 3.1.2: content.schema เพิ่ม gender/ageGroup · src/features/audio/voice.schema.ts (voices.json: ชื่อเสียง Google + Kokoro ทุกตัว,
+  ต้องมี female-main/male-main ให้คำศัพท์) · dialogue/character.schema.ts (characters.json) · dialogue/dialogue.schema.ts
+  (เทิร์น character/learner, ตัวละครพูดก่อน, ต้องมีเทิร์นผู้เรียน ห้ามติดกัน, characterId อยู่ใน characters, คำตอบไม่ซ้ำ,
+  เสียง = audio/dialogues/<stage-slug>/<lesson>/<turn-id>.mp3) · city-map/city-map.constants.ts (11 สถานที่, ระดับความสนิทตาม Prisma)
+  · city-map/place.schema.ts (places.json ครบ 11 แห่งไม่ซ้ำ, speakStage ≥ unlockStage, minStage ของ topic/phrase ≥ unlockStage,
+  place-dialogues: characters ต้องมี residentId, เสียง audio/places/<place>/<topic>/) · media/media-manifest.schema.ts
+  (ภาพ: ชื่อไฟล์ = id, กว้าง ≤ 1000, ที่มา pixabay ต้องมี pageUrl ของ pixabay.com + author / ai / own / other ·
+  words map ชี้ภาพที่มีจริง · เสียง: path ไม่ซ้ำ, slow อยู่ในโฟลเดอร์ slow ของคำ/ประโยคเท่านั้น)
+  แชททดสอบผ่าน 8/8 (79 เคส) → เพิ่มข้อความ error ไทยของ pageUrl
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -169,7 +179,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 3.1.2 schema ที่เหลือ → 3.2 stages.ts
+1. 3.2 stages.ts (8 stage + ชื่อ stage ใน i18n)
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
@@ -264,7 +274,7 @@
 - [x] 2.5 security headers
 
 ### เฟส 3 — Content
-- [ ] 3.1 zod schema ของ content ทุกชนิด (3.1.1 เสร็จ)
+- [x] 3.1 zod schema ของ content ทุกชนิด
 - [ ] 3.2 stages.ts (8 stage ใหม่)
 - [ ] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run (ดู "ปัญหาที่ยังไม่แก้")

@@ -2,6 +2,7 @@
 
 ตัวเล่นเสียงกลางของทั้งเว็บ (normal/slow) — เล่นแค่ไฟล์ที่สร้างไว้แล้ว ไม่เรียก TTS ตอนผู้ใช้กดฟัง
 
+- มีแล้ว: `voice.schema.ts` (zod ของ content/voices.json — ต้องมี female-main/male-main สำหรับคำศัพท์)
 - ตัวอย่างชื่อไฟล์: `audio-player.ts`, `use-audio-player.ts`
 - กฎ: ก่อนเล่นเสียงใหม่ต้องหยุดเสียงเดิมเสมอ (ห้ามซ้อน) · มีคำสั่งหยุดทุกเสียง (ให้ speech เรียกก่อนเปิดไมค์) ·
   คำ/ประโยคใช้ไฟล์ slow แยก · บทสนทนาใช้ playbackRate 0.85 + preservesPitch
