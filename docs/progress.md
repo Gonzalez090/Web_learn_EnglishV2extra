@@ -1,12 +1,18 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 3.6.3)
+2026-12-02 (ขั้น 4.1)
 
 ## เฟสปัจจุบัน
-เฟส 3 — Content จบแล้ว (รอ push + ยืนยันขึ้นเฟส 4) · เฟส 2 push แล้ว: 785c76a
+เฟส 4 — ระบบหาภาพ (เฟส 3 จบ push แล้ว: ac7fb54)
 
-## ขั้นของเฟสนี้ (เฟส 3)
+## ขั้นของเฟสนี้ (เฟส 4)
+- [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
+- [ ] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
+- [ ] 4.3 ดาวน์โหลด largeImageURL + แปลงด้วย sharp + บันทึก media/images + image-manifest (reuse ภาพ, ทำเครื่องหมาย AI, เพศคนในภาพ → voice)
+- [ ] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
+
+## ขั้นของเฟส 3 (จบแล้ว)
 - [x] 3.1 zod schema ของ content ทุกชนิด (แบ่ง 2 ขั้นย่อย — เกิน ~10 ไฟล์/300 บรรทัด)
   - [x] 3.1.1 ชิ้นส่วนร่วม + stage + lesson + vocab (+ progress ใช้ skill/lesson slug/stage จากที่เดียวกัน)
   - [x] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
@@ -221,9 +227,20 @@
 - กฎ commit ใหม่ (2026-12-02): Claude commit ในเครื่องเองหลังแชททดสอบผ่าน (1 ขั้น = 1 commit, gitleaks ยังทำงาน)
   ผู้ใช้ push ตอนจบเฟส + สร้าง tag ก่อนขั้นเสี่ยง — รายละเอียดใน CLAUDE.md และ spec "วิธีทำงานเป็นขั้นและ commit"
 - 3.6.3: content/lessons/01-baby/011–020 (10 ไฟล์) แบบเดียวกับ 3.6.2 — บททบทวน 015 (11–14), 020 (16–19)
-  · ตรวจครบ 20 บท 191 เคสผ่าน (ทุกคำ 160 คำถูกสอนในบทของตัวเอง, situation ไม่ซ้ำทั้ง stage) → จบเฟส 3
+  · ตรวจครบ 20 บท 191 เคสผ่าน (ทุกคำ 160 คำถูกสอนในบทของตัวเอง, situation ไม่ซ้ำทั้ง stage) → จบเฟส 3 (commit ac7fb54, push แล้ว)
   แชททดสอบผ่าน 8/8 (612 + 328 เคส) → แก้ถ้อยคำ: 017 แม่ชี้ให้ดู (ไม่ให้ทารกจับของร้อน), 018 th มี please,
   012 en "hears", 015 title en "going outside"
+- 4.1: src/lib/rate-limit.server.ts (sliding window ในหน่วยความจำ ต่อ key + blockUntil — 12.1 ใช้ต่อได้ แต่หลาย instance นับแยก)
+  · image-picker/pixabay.schema.ts (คำค้น q 1–100 ตัว, imageType photo|illustration, page 1–20 · ผลจาก Pixabay ตรวจด้วย zod
+  แบบไม่ strict, URL ต้อง https) · pixabay-client.server.ts (createPixabayClient รับ fetch/cacheDir/now/limiter ได้เพื่อทดสอบ ·
+  per_page 9, safesearch, lang en · cache .cache/pixabay/<sha256 ของพารามิเตอร์ไม่รวม key>.json {savedAt, result} 24 ชม.
+  เขียนผ่านไฟล์ tmp + rename · ≤100/นาที · 429 หรือ remaining 0 → block ตาม X-RateLimit-Reset · error ไม่มี URL/key/cause
+  · client ตัวเดียวเก็บใน globalThis ตอน dev) · app/api/dev/pixabay/route.ts GET (production → 404 — build ทำเป็นไฟล์ static 404,
+  400 คำค้นผิด, 429 + Retry-After, 502 Pixabay พัง, 500 + log ชื่อ key ถ้ายังไม่ใส่) · api-guard เพิ่ม not_found / too_many_requests /
+  bad_gateway + Retry-After · ตรวจด้วย fetch ปลอม 36 เคสผ่าน · bundle ฝั่ง client ไม่มีโค้ด/ชื่อ key ของ Pixabay
+  ยังไม่ได้ทดสอบกับ Pixabay จริง: .env.local มี PIXABAY_API_KEY= แต่ยังว่าง (ผู้ใช้ต้องใส่ — docs/api-keys.md ข้อ 4)
+  แชททดสอบผ่าน 6/7 (138 เคส + dev 400/500 + production 404) — ข้อ 6 เรียก Pixabay จริงรอ key → ทดสอบพร้อม 4.2
+  · 4.2 ต้องทำ: CSP img-src ยังไม่มีโดเมน Pixabay → ภาพ preview ใน /dev/image-picker จะถูกบล็อก (เพิ่มเฉพาะ dev ตามบันทึก 2.5)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -236,7 +253,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. จบเฟส 3 → ผู้ใช้ push แล้วยืนยันก่อนขึ้นเฟส 4 (ระบบหาภาพ: 4.1 Pixabay client ฝั่ง server + cache + rate limit)
+1. 4.2 หน้า /dev/image-picker
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
