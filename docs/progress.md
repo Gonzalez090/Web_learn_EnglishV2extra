@@ -16,7 +16,7 @@
         → migrate จริงบน Supabase (ถ้า migrate dev ขอ reset DB เพราะ drift → หยุดถามผู้ใช้ก่อน)
   - [x] 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg, DATABASE_URL pooler, singleton ตอน dev) + ทดสอบ query
 - [x] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
-- [ ] 2.3 API บันทึกความคืบหน้า + sync
+- [x] 2.3 API บันทึกความคืบหน้า + sync
 - [ ] 2.4 merge localStorage เข้า DB ตอน login
 - [ ] 2.5 security headers
 
@@ -104,6 +104,16 @@
   session callback คืน object ใหม่ { expires, user: { id, name, email } } (เดิมส่ง emailVerified/createdAt/updatedAt เกิน) +
   auth.types.ts ตัด image · จอ < 380px (รวม Android 360px) ย้ายปุ่มธีมไปไว้ในลิ้นชักเมนู + ชื่อเว็บ text-sm
   (แชททดสอบตรวจ: session มีแค่ expires + user{id,name,email} ✔ · 320px ✔ · เดิมตั้ง 360px แล้ว /en 360–371px ยังถูกตัด → ย้ายเป็น 380px)
+  (commit ad69ff2 — แชททดสอบผ่าน 14/14 ขนาดจอ)
+- 2.3: src/lib/api-guard.server.ts (requireUser / requireUserForMutation: connection() + auth(), บังคับ Content-Type JSON,
+  ตรวจ Origin เว็บเดียวกัน, jsonOk/jsonError ข้อความทั่วไป + Cache-Control: private, no-store, readJsonBody จำกัด 10 KB) ·
+  src/features/progress/: progress.schema.ts (zod strict: stage 1–8, lessonSlug "001-xxx", skill, score 0–100),
+  progress.constants.ts (ผ่านที่ 60 คะแนน, 10 XP ครั้งแรกที่ผ่านต่อบทต่อทักษะ), progress.server.ts (summary + record ใน transaction,
+  XP ผ่าน idempotencyKey + skipDuplicates) · src/app/api/progress/route.ts (GET/POST) · ตรวจแล้ว (ไม่ login): GET/POST 401,
+  form/text 415, Origin อื่น 403, cookie ปลอม 401, ทุก response no-store, log สะอาด
+  แก้ตามแชททดสอบ (5/6, validation 30+ กรณี, XP ครั้งเดียวแม้ส่งพร้อมกัน ✔): bestScore ผิดเมื่อส่งพร้อมกัน (lost update:
+  ได้ 65 แทน 99) → recordLessonResult ใช้ SQL คำสั่งเดียว INSERT … ON CONFLICT DO UPDATE (GREATEST best_score,
+  COALESCE completed_at, attempts+1) ผ่าน $queryRaw แบบ parameter · readJsonBody เช็ก Content-Length + นับเป็น byte
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -205,7 +215,7 @@
 ### เฟส 2 — Login และฐานข้อมูล
 - [x] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน) — 2.1.1 ✓, 2.1.2 ✓, 2.1.3 ✓
 - [ ] 2.2 Auth.js + Google login
-- [ ] 2.3 API บันทึกความคืบหน้า + sync
+- [x] 2.3 API บันทึกความคืบหน้า + sync
 - [ ] 2.4 merge localStorage เข้า DB ตอน login
 - [ ] 2.5 security headers
 

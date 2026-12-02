@@ -1,0 +1,92 @@
+import "server-only";
+
+import { db } from "@/lib/db.server";
+
+import { LESSON_PASS_SCORE, LESSON_SKILL_XP } from "./progress.constants";
+import type { ProgressEntry, ProgressSummary, RecordLessonResultInput } from "./progress.schema";
+
+const entrySelect = {
+  stage: true,
+  lessonSlug: true,
+  skill: true,
+  attempts: true,
+  bestScore: true,
+  completedAt: true,
+} as const;
+
+function toEntry(row: {
+  stage: number;
+  lessonSlug: string;
+  skill: ProgressEntry["skill"];
+  attempts: number;
+  bestScore: number | null;
+  completedAt: Date | null;
+}): ProgressEntry {
+  return { ...row, completedAt: row.completedAt?.toISOString() ?? null };
+}
+
+/** ความคืบหน้าทั้งหมด + XP รวม ของผู้ใช้คนนี้เท่านั้น */
+export async function getProgressSummary(userId: string): Promise<ProgressSummary> {
+  const [rows, xp] = await Promise.all([
+    db().progress.findMany({
+      where: { userId },
+      select: entrySelect,
+      orderBy: [{ stage: "asc" }, { lessonSlug: "asc" }, { skill: "asc" }],
+    }),
+    db().xpEvent.aggregate({ where: { userId }, _sum: { amount: true } }),
+  ]);
+  return { entries: rows.map(toEntry), xpTotal: xp._sum.amount ?? 0 };
+}
+
+type ProgressRow = Parameters<typeof toEntry>[0];
+
+/**
+ * บันทึกผล 1 ครั้ง: attempts +1, bestScore = ค่ามากสุด, completedAt = ครั้งแรกที่ผ่าน (ไม่เปลี่ยนภายหลัง)
+ * ทำใน SQL คำสั่งเดียว (INSERT … ON CONFLICT DO UPDATE) ให้ฐานข้อมูลคำนวณ GREATEST/COALESCE เอง
+ * → ส่งพร้อมกันหลายครั้งก็ไม่เขียนทับกัน (เดิมอ่านค่าเก่าแล้วเขียนทีหลัง ทำให้ bestScore ผิดเมื่อส่งพร้อมกัน)
+ * XP ให้ครั้งเดียวต่อบทต่อทักษะ — idempotencyKey + skipDuplicates (ON CONFLICT DO NOTHING) กันการให้ซ้ำแม้ส่งพร้อมกัน
+ * server คำนวณ XP เอง ไม่เชื่อค่าจาก client · ทุกค่าใน SQL เป็น parameter (กัน SQL injection)
+ */
+export async function recordLessonResult(
+  userId: string,
+  input: RecordLessonResultInput,
+): Promise<{ entry: ProgressEntry; xpAwarded: number }> {
+  const passed = input.score >= LESSON_PASS_SCORE;
+  const completedAt = passed ? new Date() : null;
+
+  return db().$transaction(async (tx) => {
+    const rows = await tx.$queryRaw<ProgressRow[]>`
+      INSERT INTO "progress"
+        ("id", "user_id", "stage", "lesson_slug", "skill", "attempts", "best_score", "completed_at", "updated_at")
+      VALUES
+        (${crypto.randomUUID()}, ${userId}, ${input.stage}, ${input.lessonSlug}, ${input.skill}::"Skill",
+         1, ${input.score}, ${completedAt}::timestamp(3), now())
+      ON CONFLICT ("user_id", "stage", "lesson_slug", "skill") DO UPDATE SET
+        "attempts" = "progress"."attempts" + 1,
+        "best_score" = GREATEST("progress"."best_score", EXCLUDED."best_score"),
+        "completed_at" = COALESCE("progress"."completed_at", EXCLUDED."completed_at"),
+        "updated_at" = now()
+      RETURNING "stage", "lesson_slug" AS "lessonSlug", "skill"::text AS "skill", "attempts",
+                "best_score" AS "bestScore", "completed_at" AS "completedAt"`;
+    const row = rows[0];
+
+    let xpAwarded = 0;
+    if (passed) {
+      const created = await tx.xpEvent.createMany({
+        data: [
+          {
+            userId,
+            amount: LESSON_SKILL_XP,
+            source: "LESSON",
+            sourceRef: `${input.stage}:${input.lessonSlug}:${input.skill}`,
+            idempotencyKey: `lesson:${input.stage}:${input.lessonSlug}:${input.skill}`,
+          },
+        ],
+        skipDuplicates: true,
+      });
+      xpAwarded = created.count > 0 ? LESSON_SKILL_XP : 0;
+    }
+
+    return { entry: toEntry(row), xpAwarded };
+  });
+}

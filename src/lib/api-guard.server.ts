@@ -1,0 +1,78 @@
+import "server-only";
+
+import { connection } from "next/server";
+
+import { auth } from "./auth.server";
+
+/**
+ * ตัวช่วยร่วมของ API route ทุกตัวที่ใช้ข้อมูลผู้ใช้
+ * - userId มาจาก session เท่านั้น (ห้ามรับจาก body/query)
+ * - error ที่ส่งกลับเป็นข้อความทั่วไป ไม่มี stack/SQL/path
+ * - ทุก response ตั้ง Cache-Control: no-store (ข้อมูลส่วนตัว ห้าม CDN/browser เก็บ)
+ */
+
+export type ApiErrorCode = "unauthorized" | "forbidden" | "bad_request" | "unsupported_media_type" | "server_error";
+
+const STATUS: Record<ApiErrorCode, number> = {
+  unauthorized: 401,
+  forbidden: 403,
+  bad_request: 400,
+  unsupported_media_type: 415,
+  server_error: 500,
+};
+
+const NO_STORE = { "Cache-Control": "private, no-store" } as const;
+
+export function jsonOk<T>(data: T, init?: { status?: number }): Response {
+  return Response.json(data, { status: init?.status ?? 200, headers: NO_STORE });
+}
+
+export function jsonError(code: ApiErrorCode): Response {
+  return Response.json({ error: code }, { status: STATUS[code], headers: NO_STORE });
+}
+
+/** ผลของการตรวจ: ผ่าน = ได้ userId · ไม่ผ่าน = Response ที่ส่งกลับได้ทันที */
+export type GuardResult = { ok: true; userId: string } | { ok: false; response: Response };
+
+/** ตรวจว่ามี session — ใช้กับ GET */
+export async function requireUser(): Promise<GuardResult> {
+  // auth() ใช้ crypto ก่อนอ่าน cookie → บอก Next ว่า route นี้ทำงานตอนมี request เท่านั้น (cacheComponents)
+  await connection();
+  const session = await auth();
+  const userId = session?.user?.id;
+  if (!userId) return { ok: false, response: jsonError("unauthorized") };
+  return { ok: true, userId };
+}
+
+/**
+ * ตรวจ request ที่แก้ข้อมูล (POST/PUT/PATCH/DELETE):
+ * 1) Content-Type ต้องเป็น application/json — form ข้ามเว็บส่ง JSON ไม่ได้ถ้าไม่ผ่าน CORS preflight
+ * 2) Origin (ถ้ามี) ต้องเป็นเว็บเดียวกัน — กัน CSRF อีกชั้น (cookie session เป็น SameSite=Lax อยู่แล้ว)
+ * 3) ต้องมี session
+ */
+export async function requireUserForMutation(request: Request): Promise<GuardResult> {
+  const contentType = request.headers.get("content-type") ?? "";
+  if (!contentType.toLowerCase().startsWith("application/json")) {
+    return { ok: false, response: jsonError("unsupported_media_type") };
+  }
+
+  const origin = request.headers.get("origin");
+  if (origin !== null && origin !== new URL(request.url).origin) {
+    return { ok: false, response: jsonError("forbidden") };
+  }
+
+  return requireUser();
+}
+
+/** อ่าน JSON body แบบปลอดภัย (body เสีย/ใหญ่เกิน → null) — เช็ก Content-Length ก่อนอ่าน และนับเป็น byte */
+export async function readJsonBody(request: Request, maxBytes = 10_000): Promise<unknown> {
+  const declared = Number(request.headers.get("content-length") ?? "0");
+  if (Number.isFinite(declared) && declared > maxBytes) return null;
+  const text = await request.text();
+  if (new TextEncoder().encode(text).byteLength > maxBytes) return null;
+  try {
+    return JSON.parse(text) as unknown;
+  } catch {
+    return null;
+  }
+}
