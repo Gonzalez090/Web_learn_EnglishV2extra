@@ -1,5 +1,7 @@
 import { useTranslations } from "next-intl";
+import { Suspense } from "react";
 
+import { UserMenu, UserMenuFallback } from "@/features/auth/user-menu";
 import { Link } from "@/i18n/navigation";
 
 import { LanguageSwitcher } from "./language-switcher";
@@ -22,13 +24,23 @@ export function SiteNavbar() {
         <MobileNavSheet />
         <Link
           href="/"
-          className="truncate rounded-lg px-1 font-heading text-base font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background md:text-lg"
+          className="truncate rounded-lg px-1 font-heading text-sm font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background min-[380px]:text-base md:text-lg"
         >
-          {t("appName")}
+          {/* จอเล็กใช้ชื่อสั้น (ปุ่มด้านขวามี 3 ตัว) · screen reader อ่านชื่อเต็มเสมอ */}
+          <span className="sm:hidden" aria-hidden>
+            {t("appNameShort")}
+          </span>
+          <span className="sr-only sm:not-sr-only">{t("appName")}</span>
         </Link>
         <div className="ml-auto flex shrink-0 items-center gap-1.5">
           <LanguageSwitcher />
-          <ThemeToggle label={t("toggleTheme")} />
+          {/* จอแคบกว่า 380px (รวม Android 360px ที่พบบ่อย) ย้ายปุ่มธีมไปไว้ในลิ้นชักเมนู เพื่อให้ชื่อเว็บไม่ถูกตัด */}
+          <div className="hidden min-[380px]:block">
+            <ThemeToggle label={t("toggleTheme")} />
+          </div>
+          <Suspense fallback={<UserMenuFallback />}>
+            <UserMenu />
+          </Suspense>
         </div>
       </div>
     </header>

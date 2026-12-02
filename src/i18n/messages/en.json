@@ -5,6 +5,7 @@
   },
   "layout": {
     "appName": "Learn English Like a Native",
+    "appNameShort": "Learn English",
     "mainNav": "Main menu",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -18,6 +19,12 @@
     "city": "City map",
     "review": "Daily review",
     "settings": "Settings"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signInWithGoogle": "Sign in with Google",
+    "signOut": "Sign out",
+    "signedInAs": "Hi, {name}"
   },
   "languageSwitcher": {
     "label": "Choose site language",

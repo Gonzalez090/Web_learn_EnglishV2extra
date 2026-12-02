@@ -5,6 +5,7 @@
   },
   "layout": {
     "appName": "เรียนอังกฤษแบบเจ้าของภาษา",
+    "appNameShort": "เรียนอังกฤษ",
     "mainNav": "เมนูหลัก",
     "openMenu": "เปิดเมนู",
     "closeMenu": "ปิดเมนู",
@@ -18,6 +19,12 @@
     "city": "แผนที่เมือง",
     "review": "ทบทวนประจำวัน",
     "settings": "ตั้งค่า"
+  },
+  "auth": {
+    "signIn": "เข้าสู่ระบบ",
+    "signInWithGoogle": "เข้าสู่ระบบด้วย Google",
+    "signOut": "ออกจากระบบ",
+    "signedInAs": "สวัสดี {name}"
   },
   "languageSwitcher": {
     "label": "เลือกภาษาของเว็บ",

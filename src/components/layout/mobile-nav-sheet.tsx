@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 
 import { NavLinks } from "./nav-links";
+import { ThemeToggle } from "./theme-toggle";
 
 /** ปุ่มเมนู + ลิ้นชักเมนูจากด้านซ้าย — แสดงเฉพาะมือถือ (ต่ำกว่า md) */
 export function MobileNavSheet() {
@@ -27,6 +28,13 @@ export function MobileNavSheet() {
         </SheetHeader>
         <div className="px-3">
           <NavLinks onNavigate={() => setOpen(false)} />
+        </div>
+        {/* จอแคบกว่า 380px ปุ่มธีมถูกย้ายจาก navbar มาไว้ที่นี่ */}
+        <div className="flex items-center justify-between gap-3 border-t px-4 pt-3 min-[380px]:hidden">
+          <span className="text-sm text-muted-foreground" aria-hidden>
+            {t("toggleTheme")}
+          </span>
+          <ThemeToggle label={t("toggleTheme")} />
         </div>
       </SheetContent>
     </Sheet>

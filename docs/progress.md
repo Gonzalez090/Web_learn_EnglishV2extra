@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-01 (ขั้น 2.1.3)
+2026-12-01 (ขั้น 2.2)
 
 ## เฟสปัจจุบัน
 เฟส 2 — Login และฐานข้อมูล (เฟส 1 จบแล้ว push แล้ว · tag before-prisma-schema = 21ea797)
@@ -15,7 +15,7 @@
           xp_events.amount <> 0, game_scores.score BETWEEN 0 AND max_score, study_time.active_seconds BETWEEN 0 AND 86400
         → migrate จริงบน Supabase (ถ้า migrate dev ขอ reset DB เพราะ drift → หยุดถามผู้ใช้ก่อน)
   - [x] 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg, DATABASE_URL pooler, singleton ตอน dev) + ทดสอบ query
-- [ ] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
+- [x] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
 - [ ] 2.3 API บันทึกความคืบหน้า + sync
 - [ ] 2.4 merge localStorage เข้า DB ตอน login
 - [ ] 2.5 security headers
@@ -89,6 +89,21 @@
   จึงต้องใช้ CA · ทดสอบ db() จริง: user.count, $queryRaw, interactive $transaction ผ่าน pooler ได้ · log แค่ warn/error
   แก้ตามแชททดสอบ (5/6, พิสูจน์แล้วว่า CA ผิดต่อไม่ได้): DATABASE_URL รูปแบบผิด → error เดิมพก URL+รหัสใน property input
   → env.server.ts เพิ่ม URL.canParse + db.server.ts ครอบ new URL() ด้วย EnvError (ไม่ส่ง error เดิม) · ทดสอบแล้วไม่มีรหัสหลุด
+  (commit 5f0c9e2)
+- 2.2: next-auth 5.0.0-beta.32 + @auth/prisma-adapter 2.11.3 (ตรึงเวอร์ชัน) · src/lib/auth.server.ts (NextAuth lazy config,
+  Google provider, session strategy database, adapter ครอบ linkAccount ตัด token ทิ้ง, profile() ไม่เก็บรูป, session.user.id) ·
+  src/app/api/auth/[...nextauth]/route.ts · src/features/auth/: auth.actions.ts (server action signIn/signOut + zod กัน open redirect),
+  user-menu.tsx (ปุ่ม login/logout ใน navbar ใต้ Suspense — มือถือเป็นไอคอน), auth.types.ts · i18n "auth" th/en ·
+  ตรวจแล้ว: /api/auth/providers callback ถูก, session=null ตอนยังไม่ login, POST signin → 302 accounts.google.com
+  พร้อม PKCE S256 + scope openid profile email + redirect_uri localhost:3000, cookie HttpOnly + SameSite=Lax
+  (login จริงต้องให้ผู้ใช้กดยอมรับบน Google เอง — Google OAuth client "Web Learn English (dev)" ใน project english-town)
+  แก้ตามแชททดสอบ (ข้อ 1,3,4 ผ่าน, regex กัน redirect 22 กรณี): error "crypto.getRandomValues() while prerendering" ทุก request
+  → user-menu.tsx `await connection()` ก่อน auth() (cacheComponents) · ตรวจ production log สะอาด · ชื่อเว็บจอ < sm ใช้
+  layout.appNameShort ("เรียนอังกฤษ"/"Learn English") ส่วน screen reader อ่านชื่อเต็ม
+  แก้รอบ 2 (ผู้ใช้ login จริงแล้ว: accounts ไม่มี token ทั้ง 7 ช่อง, users.image NULL, logout ลบ session ✔):
+  session callback คืน object ใหม่ { expires, user: { id, name, email } } (เดิมส่ง emailVerified/createdAt/updatedAt เกิน) +
+  auth.types.ts ตัด image · จอ < 380px (รวม Android 360px) ย้ายปุ่มธีมไปไว้ในลิ้นชักเมนู + ชื่อเว็บ text-sm
+  (แชททดสอบตรวจ: session มีแค่ expires + user{id,name,email} ✔ · 320px ✔ · เดิมตั้ง 360px แล้ว /en 360–371px ยังถูกตัด → ย้ายเป็น 380px)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -101,16 +116,19 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. (ผู้ใช้) docs/api-keys.md ข้อ 3: สร้าง Google OAuth client → AUTH_GOOGLE_ID/SECRET ใน .env.local
-   (redirect URI: http://localhost:3000/api/auth/callback/google + โดเมนจริงภายหลัง)
-2. 2.2 Auth.js v5 (next-auth@beta) + @auth/prisma-adapter + Google provider · src/lib/auth.server.ts ·
-   ครอบ adapter.linkAccount ตัด access/refresh/id_token ทิ้ง · ปุ่ม login/logout ใน navbar (ข้อความใน i18n)
-3. 2.3 API บันทึกความคืบหน้า (zod + userId จาก session เท่านั้น + Prisma select)
+1. (ผู้ใช้) ทดสอบ login จริงที่ http://localhost:3000 (npm run dev) → แชททดสอบตรวจแถวใน users/accounts/sessions
+   (accounts ต้องไม่มี token, users.image ต้องเป็น null)
+2. 2.3 API บันทึกความคืบหน้า (zod + userId จาก session เท่านั้น + Prisma select + rate limit ภายหลังใน 12.1)
+3. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
 - npm (11.19) ไม่รัน install script ของ @parcel/watcher และ @swc/core (มากับ extractor ของ next-intl ที่เราไม่ใช้)
   — ตั้งใจไม่ approve (ทั้งสองมี binary สำเร็จรูปผ่าน optional deps) · ถ้าภายหลังมี error เกี่ยวกับ 2 ตัวนี้ค่อยพิจารณา
 - ถ้า typecheck/build error ใน .next/dev/types หลังย้ายไฟล์ route → ลบ .next/dev (cache ของ dev server เก่า) แล้วรันใหม่
+- ถ้าเพิ่ม key ใน messages/*.json แล้ว typecheck ยังฟ้องว่าไม่มี key → ลบ tsconfig.tsbuildinfo (cache ของ tsc) แล้วรันใหม่
+- หน้า error/signin มาตรฐานของ Auth.js (/api/auth/error, /api/auth/signin) เป็นภาษาอังกฤษ ไม่มี i18n — เราข้ามหน้า signin
+  ด้วยการเรียก signIn("google") ตรง · หน้า error (เช่นยกเลิก consent/ไม่อยู่ใน Test users) ทำเป็นหน้าในเว็บภายหลัง
+- `next start` ในเครื่องต้องตั้ง AUTH_TRUST_HOST=true ไม่งั้น Auth.js ไม่ยอมรับ host (dev และ Vercel ไม่ต้อง)
 - หน้า 404 (/th/อะไรก็ได้) ยังเป็นหน้ามาตรฐานของ Next — ทำหน้า not-found ตามภาษาพร้อม route group ในเฟสถัดไป
 - route group (marketing)/(learn) ยังไม่ได้สร้าง (sidebar ยังขึ้นทุกหน้า) — ทำตอนสร้างหน้า login/หน้าหลักในเฟส 2–3
 - ทุกเครื่องที่จะ commit ต้องติดตั้ง gitleaks เอง (`winget install Gitleaks.Gitleaks`) ไม่งั้น pre-commit จะ block
