@@ -17,7 +17,7 @@
   - [x] 2.1.3 src/lib/db.server.ts (PrismaClient + @prisma/adapter-pg, DATABASE_URL pooler, singleton ตอน dev) + ทดสอบ query
 - [x] 2.2 Auth.js + Google login (ต้องมี AUTH_GOOGLE_ID/SECRET)
 - [x] 2.3 API บันทึกความคืบหน้า + sync
-- [ ] 2.4 merge localStorage เข้า DB ตอน login
+- [x] 2.4 merge localStorage เข้า DB ตอน login
 - [ ] 2.5 security headers
 
 ## เสร็จแล้ว
@@ -114,6 +114,18 @@
   แก้ตามแชททดสอบ (5/6, validation 30+ กรณี, XP ครั้งเดียวแม้ส่งพร้อมกัน ✔): bestScore ผิดเมื่อส่งพร้อมกัน (lost update:
   ได้ 65 แทน 99) → recordLessonResult ใช้ SQL คำสั่งเดียว INSERT … ON CONFLICT DO UPDATE (GREATEST best_score,
   COALESCE completed_at, attempts+1) ผ่าน $queryRaw แบบ parameter · readJsonBody เช็ก Content-Length + นับเป็น byte
+  (commit 247c73c — แชททดสอบผ่าน, ลบข้อมูลทดสอบแล้ว)
+- 2.4: src/features/progress/local-progress-store.ts (localStorage "wle.progress.v1" = { version 1, entries[] } เก็บคะแนนสูงสุด
+  ต่อบท/ทักษะ, อ่านผ่าน zod ทิ้งข้อมูลเสีย, กัน storage error) · merge-local-progress.tsx (client, ไม่มี UI, ใส่ใน UserMenu ตอน
+  login แล้ว → POST ครั้งเดียว → สำเร็จค่อยล้าง) · progress.schema.ts mergeLocalProgressSchema (≤ 2400, strict) ·
+  progress.server.ts mergeLessonResults (dedupe คะแนนสูงสุด → SQL เดียว unnest + ON CONFLICT, completed_at = เวลา server,
+  XP idempotencyKey เดียวกับ 2.3) · src/app/api/progress/merge/route.ts · ยังไม่มีหน้าที่เรียก recordLocalResult (เฟส 6)
+  แก้ตามแชททดสอบ (7/7): readLocalProgress ตรวจทีละรายการ (รายการเสียไม่ทำให้รายการดีหาย) + โครงเสียล้าง key ·
+  MergeLocalProgress "จอง" ก่อนส่ง (ย้ายออกจาก localStorage → กัน 2 แท็บ merge ซ้ำ) · 400 ไม่คืน (กันส่งซ้ำไม่จบ) ·
+  error อื่นคืนกลับรวมกับผลใหม่ · body สูงสุด 400 KB (≥ ขนาดสูงสุดที่ schema อนุญาต ~330 KB)
+  ทดสอบซ้ำผ่าน 6/6 (2,400 รายการ 324 KB → 200) · เคสขอบ: โครงถูกแต่ทุกรายการเสีย → key ค้าง → แก้: กรองแล้วเขียนกลับเฉพาะ
+  ที่ใช้ได้ ไม่เหลือเลยล้าง key
+  หมายเหตุ dev: หลังแก้ route/feature หลายไฟล์ dev server อาจค้าง module เก่าจาก HMR (500 ปลอม) → restart dev
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -216,7 +228,7 @@
 - [x] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง: commit + tag ก่อน) — 2.1.1 ✓, 2.1.2 ✓, 2.1.3 ✓
 - [ ] 2.2 Auth.js + Google login
 - [x] 2.3 API บันทึกความคืบหน้า + sync
-- [ ] 2.4 merge localStorage เข้า DB ตอน login
+- [x] 2.4 merge localStorage เข้า DB ตอน login
 - [ ] 2.5 security headers
 
 ### เฟส 3 — Content

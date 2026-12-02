@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getLocale, getTranslations } from "next-intl/server";
 
 import { Button } from "@/components/ui/button";
+import { MergeLocalProgress } from "@/features/progress/merge-local-progress";
 import { auth } from "@/lib/auth.server";
 
 import { signInWithGoogle, signOutUser } from "./auth.actions";
@@ -34,6 +35,8 @@ export async function UserMenu() {
 
   return (
     <form action={signOutUser} className="flex items-center gap-2">
+      {/* login แล้ว → รวมความคืบหน้าที่เก็บในเครื่องตอนยังไม่ login เข้า DB (ไม่มี UI) */}
+      <MergeLocalProgress />
       <span className="hidden max-w-40 truncate text-sm text-muted-foreground lg:inline" title={name}>
         {t("signedInAs", { name })}
       </span>

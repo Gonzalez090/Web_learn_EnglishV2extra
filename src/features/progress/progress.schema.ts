@@ -26,6 +26,21 @@ export const recordLessonResultSchema = z
 
 export type RecordLessonResultInput = z.infer<typeof recordLessonResultSchema>;
 
+/** จำนวนสูงสุดต่อการ merge = 600 บท × 4 ทักษะ */
+export const MERGE_MAX_ENTRIES = 2400;
+
+/**
+ * body ของ POST /api/progress/merge — ผลที่เก็บใน localStorage ตอนยังไม่ login
+ * รับแค่คะแนนดีสุดต่อบท/ทักษะ — เวลาผ่านและ XP server คำนวณเอง (ไม่เชื่อค่าจากเครื่องผู้ใช้)
+ */
+export const mergeLocalProgressSchema = z
+  .object({
+    entries: z.array(recordLessonResultSchema).min(1).max(MERGE_MAX_ENTRIES),
+  })
+  .strict();
+
+export type MergeLocalProgressInput = z.infer<typeof mergeLocalProgressSchema>;
+
 /** ข้อมูลความคืบหน้าที่ส่งให้ client (เฉพาะ field ที่หน้าเว็บใช้ — ไม่มี id ภายใน/userId) */
 export type ProgressEntry = {
   stage: number;
