@@ -217,6 +217,9 @@
   แชททดสอบผ่าน 8/8 (322 เคส) → แก้ถ้อยคำ situation บท 001 (มี bye), 008 (เล่นกับลูกน้อย), 009 (แสงจันทร์ผ่านหน้าต่าง)
   · ค้าง (check script 11.3): ตรวจข้ามไฟล์ของบทเรียน — skills ของบท ⊆ skills ของ stage (+ skillRules), vocab id มีจริง
     ใน vocab/<stage>.json, game id มีใน registry และ minStage/skills ของเกมตรงกับ stage
+  เช็กรอบสุดท้ายผ่าน (commit a2d37b5)
+- กฎ commit ใหม่ (2026-12-02): Claude commit ในเครื่องเองหลังแชททดสอบผ่าน (1 ขั้น = 1 commit, gitleaks ยังทำงาน)
+  ผู้ใช้ push ตอนจบเฟส + สร้าง tag ก่อนขั้นเสี่ยง — รายละเอียดใน CLAUDE.md และ spec "วิธีทำงานเป็นขั้นและ commit"
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
