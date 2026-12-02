@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 3.3)
+2026-12-02 (ขั้น 3.6.1)
 
 ## เฟสปัจจุบัน
 เฟส 3 — Content (เฟส 2 จบแล้ว push แล้ว: 785c76a)
@@ -12,9 +12,12 @@
   - [x] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
 - [x] 3.2 stages.ts (8 stage ใหม่)
 - [x] 3.3 voices.json + characters.json + places.json
-- [ ] 3.4 script migrate-stages + --dry-run
-- [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
-- [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท
+- [-] 3.4 script migrate-stages — ข้าม (ไม่มีเนื้อหา/ผู้ใช้จากโครง stage เดิมให้ย้าย · ผู้ใช้ให้ตัดสินใจเอง 2026-12-02)
+- [-] 3.5 รัน migration จริง — ข้าม (เหตุผลเดียวกัน)
+- [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท (แบ่งตามแบบ 13.X)
+  - [x] 3.6.1 คำศัพท์ Stage 1 (content/vocab/01-baby.json 160 คำ)
+  - [ ] 3.6.2 บทเรียน 001–010
+  - [ ] 3.6.3 บทเรียน 011–020
 
 ## ขั้นของเฟส 2 (จบแล้ว)
 - [x] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง — tag before-prisma-schema แล้ว)
@@ -185,7 +188,28 @@
   แชททดสอบผ่าน 8/8 (264 เคส) → เพิ่มตามข้อสังเกต: voicesFileSchema ห้ามชื่อเสียง google/kokoro ซ้ำ + Kokoro af_/bf_ = หญิง
   am_/bm_ = ชาย ต้องตรง gender · findSharedVoiceIssues (ตัวละครในบทสนทนาเดียวกันห้ามใช้ voiceId เดียวกัน — เช่น Max/Leo/Noah
   ใช้ child-male ร่วมกัน ห้ามอยู่บทเดียวกัน) → ต้องเรียกใน loader/check script ตอนมีบทสนทนา (13.X.3 / 11.3)
-  ทดสอบซ้ำผ่าน (291 เคส)
+  ทดสอบซ้ำผ่าน (291 เคส) (commit adf8372)
+- 3.4/3.5: ข้าม — ไม่มีเนื้อหาหรือผู้ใช้จากโครง stage เดิม (โปรเจกต์เริ่มใหม่) · ถ้าภายหลังจะนำเนื้อหาเก่าเข้ามา
+  ให้ทำ scripts/migrate-stages.ts (+ --dry-run) ตอนนั้น ตาม spec "ย้ายจากโครงสร้างเดิมของเว็บ"
+- 3.6.1: content/vocab/01-baby.json — 160 คำ (16 บทสอน × 10 คำ, ~150 ตาม spec) usage active ทั้งหมด, ยังไม่มี imageId/เสียง,
+  voice: คำเพศชัด (mom/grandma/sister = female, dad/grandpa/brother = male) คำกลางๆ สลับหญิง/ชายในบท,
+  searchQuery ใส่ให้คำที่ภาพต้องเป็นฉาก/คน · สร้างด้วย generator ใน scratchpad (array อยู่บรรทัดเดียว) · ตรวจ 58 เคสผ่าน
+  แผน 20 บท (slug ที่คำศัพท์อ้างถึง — 3.6.2/3.6.3 ต้องใช้ชื่อนี้):
+  001-meet-the-family · 002-my-face · 003-my-body · 004-animal-sounds · 005 ทบทวน 1–4 ·
+  006-bath-time · 007-meal-time · 008-toy-time · 009-sleepy-time · 010 ทบทวน 6–9 ·
+  011-getting-dressed · 012-sounds-at-home · 013-going-outside · 014-feelings · 015 ทบทวน 11–14 ·
+  016-moving-my-body · 017-big-and-small · 018-little-words · 019-baby-things · 020 ทบทวน 16–19
+  เกม Stage 1: listen-and-pick-picture, sound-memory, tap-the-picture (ฟังล้วน ห้ามตัวหนังสือ) · skills ["LISTEN"]
+  แชททดสอบ: ข้อ 1–5, 8 ผ่าน (1,659 เคส) · แก้ตามรีวิวเนื้อหา: searchQuery come/hard/dry/hello/big/small ไม่ให้ภาพชนคำอื่น,
+  fast/full/button/tired ประโยคตัวอย่าง, teeth ลบ substitutes, uh-oh IPA /ˈʌʔoʊ/ · คำอ่านไทยยึด US (mom มาม, body บา-ดี้,
+  doll ดาล, block บลาก, socks ซากส์, hot ฮาท, clock คลาก, frog ฟราก, bottle บา-เดิ้ล, water วอ-เด้อร์) — กฎอยู่ใน content/README.md
+  · tag look-alike-* (smiling, crying, affection, singing, waving, bed) ให้เกมเลี่ยงตัวเลือกภาพคล้าย → ทำใน 7.1
+  · บท 019 เปลี่ยนเป็น 019-baby-things (pacifier, bib, crib, high chair, rattle, nap, lullaby, swing, playpen, burp)
+    ตรงหัวข้อ Stage 1 กว่า — ตัวเลข one/two/three และสี red/blue/yellow/green/white/black/pink ย้ายไปใส่ Stage 2 (13.2.1)
+  · ค้าง (check script 11.3): ตรวจคำซ้ำข้าม stage แบบ word family (teeth↔tooth, shoes↔shoe) — schema ตอนนี้เทียบตัวสะกดตรงเท่านั้น
+    อาจเพิ่ม field headword ภายหลัง
+  ทดสอบซ้ำผ่าน (1,711 เคส) → แก้เล็ก: playpen เข้า look-alike-bed, nap searchQuery "baby napping on sofa",
+  คำแปล rattle, pacifier substitutes ["binky"] (US)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -198,7 +222,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 3.4 script migrate-stages + --dry-run (ดูข้อ "รอตัดสินใจ" ใน ปัญหาที่ยังไม่แก้)
+1. 3.6.2 บทเรียน Stage 1 บท 001–010 (content/lessons/01-baby/)
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
@@ -217,7 +241,6 @@
 - script นอก Next.js (เฟส 5, 11) ที่ใช้ serverEnv ต้องรันด้วย `tsx --conditions=react-server` (ไม่งั้น server-only จะ throw)
 - ยังไม่มี test framework (spec ต้องการ `test` ใน predeploy) — ขั้น 1.3 ทดสอบด้วย script ชั่วคราว 11 กรณี; ควรเพิ่ม vitest ก่อนเฟส 12
 - next.config.ts เปิด cacheComponents + partialPrefetching (ค่าเริ่มต้นของ Next 16.4) — ต้องคำนึงถึงตอนทำหน้าที่ใช้ session/DB
-- รอตัดสินใจ: ขั้น 3.4/3.5 (migrate-stages) — ไม่มีเนื้อหา/ผู้ใช้เดิมในโปรเจกต์นี้ เสนอให้ทำ 3.4 เป็น script ที่รองรับ --dry-run (ไม่มีอะไรให้ย้าย) และข้าม 3.5
 - ตัดสินใจแล้ว: ใช้ Supabase (project web-learn-english, Singapore, Free) · Data API ของ Supabase เปิดอยู่ แต่จะเปิด RLS
   ทุกตาราง (ไม่มี policy) ใน 2.1.2 ทำให้อ่าน/เขียนผ่าน Data API ไม่ได้ — Prisma ต่อด้วย role postgres (เจ้าของตาราง) จึงไม่ติด RLS
 - รหัส DB หลุดในแชท 2026-12-01 (สคริปต์ตรวจของ Claude พิมพ์ URL ตอน error) → ผู้ใช้รีเซ็ตรหัสแล้ว และทดสอบต่อได้ทั้ง 2 URL ·
@@ -296,8 +319,8 @@
 - [x] 3.1 zod schema ของ content ทุกชนิด
 - [x] 3.2 stages.ts (8 stage ใหม่)
 - [x] 3.3 voices.json + characters.json + places.json
-- [ ] 3.4 script migrate-stages + --dry-run (ดู "ปัญหาที่ยังไม่แก้")
-- [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
+- [-] 3.4 script migrate-stages — ข้าม (ดู 3.4/3.5 ใน "เสร็จแล้ว")
+- [-] 3.5 รัน migration จริง — ข้าม
 - [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท
 
 ### เฟส 4 — ระบบหาภาพ
