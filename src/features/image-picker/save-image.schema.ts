@@ -4,15 +4,18 @@ import { contentIdSchema } from "@/features/curriculum/content.schema";
 
 import { pixabaySearchQuerySchema } from "./pixabay.schema";
 
+/** คำ (stage + บท) หรือสถานที่ — server หา item จาก content จริงอีกครั้งเสมอ */
+export const imageTargetSchema = z.discriminatedUnion("kind", [
+  z.strictObject({ kind: z.literal("vocab"), stage: z.string().max(40), lesson: z.string().max(80) }),
+  z.strictObject({ kind: z.literal("place"), place: z.string().max(40) }),
+]);
+
 /**
  * POST /api/dev/images — กดเลือกภาพ 1 ภาพจากผลค้น (dev-only)
  * ไม่รับ URL ภาพจาก client: server หาภาพจาก pixabayId ในผลค้น (cache) เอง กัน SSRF/โหลดไฟล์จากที่อื่น
  */
 export const saveImageRequestSchema = z.strictObject({
-  target: z.discriminatedUnion("kind", [
-    z.strictObject({ kind: z.literal("vocab"), stage: z.string().max(40), lesson: z.string().max(80) }),
-    z.strictObject({ kind: z.literal("place"), place: z.string().max(40) }),
-  ]),
+  target: imageTargetSchema,
   /** id คำ หรือ id ภาพสถานที่ (<place>-cover / <place>-<topic>) */
   itemId: contentIdSchema,
   pixabayId: z.number().int().positive(),
@@ -37,3 +40,18 @@ export type SaveImageResponse = {
 /** error เฉพาะของการบันทึกภาพ (นอกเหนือจาก error ทั่วไปของ API) */
 export const SAVE_IMAGE_ERRORS = ["image_not_found", "download_failed", "invalid_image", "too_large"] as const;
 export type SaveImageErrorCode = (typeof SAVE_IMAGE_ERRORS)[number];
+
+/**
+ * POST /api/dev/images/actions — จัดการภาพของคำโดยไม่ดาวน์โหลดใหม่
+ * reuse = ให้คำนี้ใช้ภาพที่มีอยู่แล้ว (เฉพาะคำศัพท์) · needs-ai = ทำเครื่องหมาย/ยกเลิก "ต้องใช้ภาพ AI"
+ */
+export const imageActionRequestSchema = z.discriminatedUnion("action", [
+  z.strictObject({ action: z.literal("reuse"), target: imageTargetSchema, itemId: contentIdSchema, imageId: contentIdSchema }),
+  z.strictObject({ action: z.literal("needs-ai"), target: imageTargetSchema, itemId: contentIdSchema, needsAi: z.boolean() }),
+]);
+
+export type ImageActionRequest = z.input<typeof imageActionRequestSchema>;
+export type ImageActionResponse = { imageId?: string; needsAi: boolean };
+
+export const IMAGE_ACTION_ERRORS = ["image_not_found", "not_vocab"] as const;
+export type ImageActionErrorCode = (typeof IMAGE_ACTION_ERRORS)[number];

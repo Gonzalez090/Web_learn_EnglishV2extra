@@ -1,4 +1,4 @@
-import { CheckIcon, ImageOffIcon } from "lucide-react";
+import { CheckIcon, ImageOffIcon, SparklesIcon } from "lucide-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Suspense } from "react";
 
 import {
+  loadExistingImages,
   loadLessonItems,
   loadPickerIndex,
   loadPlaceItems,
@@ -59,7 +60,7 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
   const place = single(sp.place);
   const itemId = single(sp.item);
 
-  const index = await loadPickerIndex();
+  const [index, existingImages] = await Promise.all([loadPickerIndex(), loadExistingImages()]);
   const items = place ? await loadPlaceItems(place) : stage && lesson ? await loadLessonItems(stage, lesson) : null;
   const baseQuery: Record<string, string> = place ? { place } : stage && lesson ? { stage, lesson } : {};
   const selected = items?.find((item) => item.id === itemId);
@@ -116,6 +117,9 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
           defaultQuery={selected.query}
           itemId={selected.id}
           target={place ? { kind: "place", place } : { kind: "vocab", stage: stage ?? "", lesson: lesson ?? "" }}
+          needsAi={selected.needsAi}
+          currentImageId={selected.imageId}
+          existingImages={existingImages}
         />
       )}
     </div>
@@ -147,6 +151,8 @@ async function ItemList({
             <Chip href={{ pathname: PATH, query: { ...baseQuery, item: item.id } }} active={item.id === selectedId}>
               {item.imageId ? (
                 <CheckIcon className="size-3.5" role="img" aria-label={t("hasImage")} />
+              ) : item.needsAi ? (
+                <SparklesIcon className="size-3.5" role="img" aria-label={t("needsAiBadge")} />
               ) : (
                 <ImageOffIcon className="size-3.5" role="img" aria-label={t("noImage")} />
               )}

@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 4.3.1)
+2026-12-02 (ขั้น 4.3.2)
 
 ## เฟสปัจจุบัน
 เฟส 4 — ระบบหาภาพ (เฟส 3 จบ push แล้ว: ac7fb54)
@@ -11,7 +11,8 @@
 - [x] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
 - [ ] 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest (แบ่ง 2 ขั้นย่อย)
   - [x] 4.3.1 ปุ่ม "เลือกภาพนี้" → POST /api/dev/images → ดาวน์โหลด largeImageURL → sharp webp → media/images + image-manifest
-  - [ ] 4.3.2 ใช้ภาพที่มีอยู่ร่วมกัน (reuse) + ทำเครื่องหมาย "ต้องใช้ภาพ AI" + เพศคนในภาพ → อัปเดต voice ของคำ
+  - [x] 4.3.2 ใช้ภาพที่มีอยู่ร่วมกัน (reuse) + ทำเครื่องหมาย "ต้องใช้ภาพ AI" + ข้อเสนอจาก 4.3.1 (ชนิดไฟล์/redirect/stream/เตือน 60KB)
+  - [ ] 4.3.3 เพศคนในภาพ → อัปเดต voice ของคำใน content/vocab (เขียนไฟล์คำศัพท์ — แยกขั้น)
 - [ ] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
 
 ## ขั้นของเฟส 3 (จบแล้ว)
@@ -273,6 +274,22 @@
   แชททดสอบผ่าน 7/7 (70 เคส + route 15 เคส + กดจริงใน Chrome 3 ครั้ง → ลบไฟล์ทดสอบแล้ว)
   · ทำใน 4.3.2: รับเฉพาะ image/jpeg|png|webp (ตอนนี้รับ svg ด้วย) · fetch แบบ redirect "manual" ตรวจ Location ก่อนตาม ·
     อ่าน body แบบ stream ตัดที่ 20MB · ภาพที่บีบยากอาจเกิน 60KB ที่ q50 (ปก 1000px ทดสอบ noise ได้ 118KB) → เตือนใน UI
+  (commit 00aab9e)
+- 4.3.2: media-manifest.schema เพิ่ม needsAi?: id[] (ห้ามซ้ำ, ไม่บังคับ — manifest เดิมยังผ่าน) · image-manifest-store.server.ts
+  (ย้ายการอ่าน/เขียน manifest มาที่เดียว: update() = คิวต่อไฟล์ (Map ตาม path) → ตรวจ schema → tmp(uuid) + rename,
+  rollback ได้ · formatManifest 1 บรรทัดต่อรายการ เรียงตาม id, needsAi เขียนเมื่อมีรายการ) · image-actions.server.ts
+  (reuse: เฉพาะคำศัพท์ → words[คำ] = ภาพที่มีอยู่ + เอาออกจาก needsAi · setNeedsAi: เพิ่ม/ลบ ทำซ้ำได้ผลเดิม)
+  · route POST /api/dev/images/actions (dev-only 404, rejectCrossSiteJson, หา item จาก content จริง · 409 image_not_found,
+  422 not_vocab) · save-image: ใช้ store กลาง, บันทึกภาพแล้วเอาคำออกจาก needsAi, รับเฉพาะ image/jpeg|png|webp,
+  redirect: "manual" ตรวจ Location ก่อนตามทีละขั้น (≤ 3), อ่าน body แบบ stream ตัดที่ 20MB
+  · data loader อ่าน manifest ผ่าน store + needsAi ต่อรายการ + loadExistingImages() · panel: เลือกภาพที่มีอยู่ให้ใช้ร่วม
+  (เฉพาะคำศัพท์ และไม่แสดงภาพปัจจุบันของคำ), ปุ่มทำเครื่องหมาย/ยกเลิกภาพ AI (aria-pressed), เตือนเมื่อไฟล์ > 60KB
+  · รายการคำ: ไอคอน "รอภาพ AI" · i18n · ทดสอบ temp dir 30 เคส (+ ชุดเดิม 32/36 ยังผ่าน) — เจอบั๊กคิวแยกกันเมื่อมี store หลายตัว
+  ชี้ไฟล์เดียวกัน → แก้แล้ว · ลองจริงผ่าน dev + Chrome แล้วลบไฟล์ทดสอบ
+  · ข้อควรรู้: แก้ schema หลายไฟล์ระหว่าง dev แล้ว route ได้ module เก่า (500 "safeParse of undefined") → รีสตาร์ต npm run dev
+  แชททดสอบผ่าน 7/7 (63 เคส + route 14 เคส + Chrome) → ลบไฟล์ทดสอบแล้ว
+  · ทำใน 4.3.3: ช่อง reuse ให้เลือกเฉพาะภาพคำศัพท์ (images/vocab/ — ตอนนี้มีภาพปกสถานที่ด้วย และ API ก็รับ)
+  · ภายหลัง: thumbnail ในช่อง reuse ต้องมีทางเสิร์ฟไฟล์ใน media/ ตอน dev (ยังไม่มี)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -285,7 +302,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 4.3.2 reuse ภาพ + ทำเครื่องหมายภาพ AI + เพศคนในภาพ → voice
+1. 4.3.3 เพศคนในภาพ → voice ของคำ
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้

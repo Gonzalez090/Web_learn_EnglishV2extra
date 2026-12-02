@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckIcon, DownloadIcon, ExternalLinkIcon, SearchIcon } from "lucide-react";
+import { CheckIcon, DownloadIcon, ExternalLinkIcon, LinkIcon, SearchIcon, SparklesIcon } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -9,7 +9,14 @@ import { Button } from "@/components/ui/button";
 import { useRouter } from "@/i18n/navigation";
 
 import { PIXABAY_PER_PAGE, type PixabayImage, type PixabaySearchResult } from "./pixabay.schema";
-import { SAVE_IMAGE_ERRORS, type SaveImageErrorCode, type SaveImageResponse, type SaveImageTarget } from "./save-image.schema";
+import {
+  IMAGE_ACTION_ERRORS,
+  type ImageActionErrorCode,
+  SAVE_IMAGE_ERRORS,
+  type SaveImageErrorCode,
+  type SaveImageResponse,
+  type SaveImageTarget,
+} from "./save-image.schema";
 
 /**
  * แผงค้นภาพจาก Pixabay ของ 1 คำ/เรื่อง (หน้า /dev/image-picker) — เรียก /api/dev/pixabay (key อยู่ฝั่ง server)
@@ -31,6 +38,15 @@ type SaveState =
   | { status: "saving"; pixabayId: number }
   | { status: "saved"; pixabayId: number; result: SaveImageResponse }
   | { status: "error"; pixabayId: number; code: SaveImageErrorCode | SearchError["code"]; retryAfter?: number };
+
+type ActionState =
+  | { status: "idle" }
+  | { status: "working" }
+  | { status: "done"; message: "reused" | "markedAi" | "unmarkedAi"; imageId?: string }
+  | { status: "error"; code: ImageActionErrorCode | "bad_request" | "server_error" | "network" };
+
+/** spec: ภาพ ≤ 60KB — เกินนี้ยังบันทึก แต่เตือนให้พิจารณาเลือกภาพที่เรียบกว่า */
+const TARGET_KB = 60;
 
 /** Pixabay ให้ดูผลได้ไม่เกินหน้า 20 (ตรงกับ pixabaySearchQuerySchema) */
 const MAX_PAGE = 20;
@@ -55,16 +71,28 @@ export function ImageSearchPanel({
   defaultQuery,
   itemId,
   target,
+  needsAi,
+  currentImageId,
+  existingImages,
 }: {
   label: string;
   hint: string;
   defaultQuery: string;
   itemId: string;
   target: SaveImageTarget;
+  needsAi: boolean;
+  currentImageId?: string;
+  /** ภาพที่มีใน manifest แล้ว — ให้คำนี้ใช้ร่วมได้ (เฉพาะคำศัพท์) */
+  existingImages: { id: string; path: string }[];
 }) {
   const t = useTranslations("devImagePicker");
   const router = useRouter();
   const [save, setSave] = useState<SaveState>({ status: "idle" });
+  const [action, setAction] = useState<ActionState>({ status: "idle" });
+  const reusable = existingImages.filter((image) => image.id !== currentImageId);
+  const [reuseChoice, setReuseChoice] = useState("");
+  // หลัง refresh รายการอาจเปลี่ยน (เช่น ภาพที่เลือกกลายเป็นภาพปัจจุบัน) → ใช้ตัวแรกแทน
+  const reuseId = reusable.some((image) => image.id === reuseChoice) ? reuseChoice : (reusable[0]?.id ?? "");
   const [query, setQuery] = useState(defaultQuery);
   const [imageType, setImageType] = useState<ImageType>("photo");
   /** คำค้นที่ค้นไปล่าสุด — ปุ่มเปลี่ยนหน้าใช้ค่านี้ ไม่ใช่ข้อความที่พิมพ์ค้างในช่อง */
@@ -128,6 +156,32 @@ export function ImageSearchPanel({
     }
   }
 
+  async function runAction(body: { action: "reuse"; imageId: string } | { action: "needs-ai"; needsAi: boolean }) {
+    setAction({ status: "working" });
+    try {
+      const response = await fetch("/api/dev/images/actions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...body, target, itemId }),
+      });
+      if (response.ok) {
+        setAction({
+          status: "done",
+          message: body.action === "reuse" ? "reused" : body.needsAi ? "markedAi" : "unmarkedAi",
+          imageId: body.action === "reuse" ? body.imageId : undefined,
+        });
+        router.refresh(); // อัปเดตสถานะในรายการคำ + ปุ่มนี้
+        return;
+      }
+      const error = ((await response.json().catch(() => ({}))) as { error?: string }).error;
+      const code = IMAGE_ACTION_ERRORS.find((known) => known === error);
+      setAction({ status: "error", code: code ?? (response.status === 400 ? "bad_request" : "server_error") });
+    } catch (error) {
+      setAction({ status: "error", code: "network" });
+      console.error("[image-picker] action failed", error instanceof Error ? error.name : "unknown");
+    }
+  }
+
   const trimmed = query.trim();
   const canSearch = trimmed.length > 0 && trimmed.length <= 100 && state.status !== "loading";
   const totalPages =
@@ -140,6 +194,52 @@ export function ImageSearchPanel({
           {label}
         </h2>
         <p className="text-sm text-muted-foreground">{hint}</p>
+      </div>
+
+      <div className="flex flex-wrap items-end gap-2 rounded-xl border border-dashed p-3">
+        {target.kind === "vocab" && reusable.length > 0 && (
+          <form
+            className="flex flex-wrap items-end gap-2"
+            onSubmit={(event) => {
+              event.preventDefault();
+              if (reuseId) void runAction({ action: "reuse", imageId: reuseId });
+            }}
+          >
+            <label className="flex flex-col gap-1 text-sm">
+              {t("reuseLabel")}
+              <select className="h-10 rounded-lg border bg-background px-3" value={reuseId} onChange={(event) => setReuseChoice(event.target.value)}>
+                {reusable.map((image) => (
+                  <option key={image.id} value={image.id}>
+                    {image.id} ({image.path})
+                  </option>
+                ))}
+              </select>
+            </label>
+            <Button type="submit" variant="outline" disabled={action.status === "working"}>
+              <LinkIcon aria-hidden />
+              {t("reuseButton")}
+            </Button>
+          </form>
+        )}
+        <Button
+          variant="outline"
+          aria-pressed={needsAi}
+          disabled={action.status === "working"}
+          onClick={() => void runAction({ action: "needs-ai", needsAi: !needsAi })}
+        >
+          <SparklesIcon aria-hidden />
+          {needsAi ? t("unmarkAi") : t("markAi")}
+        </Button>
+        {action.status === "done" && (
+          <p role="status" className="text-sm text-primary">
+            {t(action.message, { imageId: action.imageId ?? "" })}
+          </p>
+        )}
+        {action.status === "error" && (
+          <p role="alert" className="text-sm text-destructive">
+            {t(`actionErrors.${action.code}`)}
+          </p>
+        )}
       </div>
 
       <form
@@ -238,7 +338,7 @@ export function ImageSearchPanel({
                             width: save.result.width,
                             height: save.result.height,
                             kb: Math.round(save.result.bytes / 1024),
-                          })
+                          }) + (save.result.bytes > TARGET_KB * 1024 ? ` · ${t("overTarget", { target: TARGET_KB })}` : "")
                         : save.code === "too_many_requests"
                           ? t("errors.too_many_requests", { seconds: save.retryAfter ?? 60 })
                           : t(`saveErrors.${save.code}`)}

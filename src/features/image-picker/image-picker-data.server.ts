@@ -5,10 +5,10 @@ import path from "node:path";
 
 import { placesFileSchema } from "@/features/city-map/place.schema";
 import { lessonSchema, type Lesson } from "@/features/curriculum/lesson.schema";
-import { imageManifestSchema } from "@/features/media/media-manifest.schema";
 import { vocabFileSchema, type VocabEntry } from "@/features/vocab/vocab.schema";
 
 import { stages } from "../../../content/stages";
+import { manifestStore } from "./image-manifest-store.server";
 
 /**
  * ข้อมูลของหน้า /dev/image-picker (dev-only): รายการ stage/บท/สถานที่ และคำหรือเรื่องที่ต้องหาภาพ
@@ -33,6 +33,8 @@ export type PickerItem = {
   folder: string;
   /** ความกว้างภาพที่บันทึก (spec: 600px · ภาพปกสถานที่ 1000px) */
   maxWidth: number;
+  /** ทำเครื่องหมายไว้ว่าต้องใช้ภาพ AI (manifest.needsAi) */
+  needsAi: boolean;
 };
 
 const VOCAB_WIDTH = 600;
@@ -55,11 +57,6 @@ async function readJson(file: string): Promise<unknown | null> {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
     throw error;
   }
-}
-
-async function loadManifest() {
-  const raw = await readJson(path.join(CONTENT_DIR, "image-manifest.json"));
-  return raw === null ? { images: [], words: {} } : imageManifestSchema.parse(raw);
 }
 
 async function loadPlaces() {
@@ -109,7 +106,8 @@ export async function loadLessonItems(stageSlug: string, lessonSlug: string): Pr
   const lesson = (await loadLessons(stage.slug)).find((l) => l.slug === lessonSlug);
   if (!lesson) return null;
 
-  const [vocab, manifest] = await Promise.all([loadVocab(stage.slug), loadManifest()]);
+  const [vocab, manifest] = await Promise.all([loadVocab(stage.slug), manifestStore.read()]);
+  const needsAi = new Set(manifest.needsAi ?? []);
   const byId = new Map(vocab.map((word) => [word.id, word]));
   return lesson.vocab.flatMap((id) => {
     const word = byId.get(id);
@@ -124,6 +122,7 @@ export async function loadLessonItems(stageSlug: string, lessonSlug: string): Pr
       // หมวดภาพ = tag แรกของคำ (family, body, animals …) — spec: media/images/vocab/<category>/
       folder: `vocab/${word.tags[0] ?? "uncategorized"}`,
       maxWidth: VOCAB_WIDTH,
+      needsAi: needsAi.has(word.id),
     }];
   });
 }
@@ -133,13 +132,20 @@ export async function loadPlaceItems(placeSlug: string): Promise<PickerItem[] | 
   const place = (await loadPlaces()).find((p) => p.slug === placeSlug);
   if (!place) return null;
 
-  const manifest = await loadManifest();
+  const manifest = await manifestStore.read();
   const existing = new Set(manifest.images.map((image) => image.id));
+  const needsAi = new Set(manifest.needsAi ?? []);
   const item = (id: string, label: string, hint: string, maxWidth = VOCAB_WIDTH): PickerItem => ({
     id, kind: "place", label, hint, query: label, imageId: existing.has(id) ? id : undefined,
-    folder: `places/${place.slug}`, maxWidth,
+    folder: `places/${place.slug}`, maxWidth, needsAi: needsAi.has(id),
   });
   const cover = item(placeImageId(place.slug), place.name.en, place.name.th, PLACE_COVER_WIDTH);
   if (place.imageId) cover.imageId = place.imageId;
   return [cover, ...place.topics.map((topic) => item(placeImageId(place.slug, topic.slug), topic.title.en, topic.title.th))];
+}
+
+/** ภาพทั้งหมดใน manifest (ให้เลือกใช้ร่วมกันได้) เรียงตาม id */
+export async function loadExistingImages(): Promise<{ id: string; path: string }[]> {
+  const manifest = await manifestStore.read();
+  return manifest.images.map(({ id, path: imagePath }) => ({ id, path: imagePath })).sort((a, b) => a.id.localeCompare(b.id));
 }

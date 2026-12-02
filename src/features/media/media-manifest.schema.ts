@@ -49,6 +49,8 @@ export const imageManifestSchema = z
     images: z.array(imageEntrySchema).max(10_000),
     /** id คำ → id ภาพ */
     words: z.record(contentIdSchema, contentIdSchema),
+    /** id คำ/ภาพสถานที่ที่หาภาพตรงความหมายไม่ได้ — รอสร้างภาพ AI ภายหลัง (spec: ปุ่ม "ทำเครื่องหมายว่าต้องใช้ภาพ AI") */
+    needsAi: z.array(contentIdSchema).max(10_000).optional(),
   })
   .superRefine((manifest, ctx) => {
     for (const [field, values] of [
@@ -57,6 +59,10 @@ export const imageManifestSchema = z
     ] as const) {
       const duplicates = findDuplicates(values);
       if (duplicates.length > 0) ctx.addIssue({ code: "custom", path: ["images"], message: `${field} ซ้ำ: ${duplicates.join(", ")}` });
+    }
+    const needsAiDuplicates = findDuplicates(manifest.needsAi ?? []);
+    if (needsAiDuplicates.length > 0) {
+      ctx.addIssue({ code: "custom", path: ["needsAi"], message: `ซ้ำ: ${needsAiDuplicates.join(", ")}` });
     }
     const imageIds = new Set(manifest.images.map((i) => i.id));
     for (const [wordId, imageId] of Object.entries(manifest.words)) {

@@ -127,6 +127,22 @@
       "bad_gateway": "Pixabay returned an unexpected response — try again.",
       "network": "Can't reach the server — check that the dev server is running."
     },
+    "reuseLabel": "Use an existing image",
+    "reuseButton": "Share this image",
+    "reused": "Now sharing image {imageId}",
+    "markAi": "Mark as needing an AI image",
+    "unmarkAi": "Remove AI image mark",
+    "markedAi": "Marked — added to the AI image to-do list",
+    "unmarkedAi": "AI image mark removed",
+    "needsAiBadge": "Needs AI image",
+    "overTarget": "File is larger than the {target} KB target — consider a simpler image",
+    "actionErrors": {
+      "image_not_found": "This image is no longer in the manifest — refresh and try again.",
+      "not_vocab": "Place images can't be shared with other words.",
+      "bad_request": "Invalid request — refresh the page and try again.",
+      "server_error": "Couldn't save — see the terminal for details.",
+      "network": "Can't reach the server — check that the dev server is running."
+    },
     "errors": {
       "too_many_requests": "Too many Pixabay requests — try again in {seconds} seconds.",
       "bad_request": "Invalid search term (1–100 characters).",
