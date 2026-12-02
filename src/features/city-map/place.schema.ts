@@ -9,6 +9,7 @@ import {
   localizedTextSchema,
   stageNumberSchema,
 } from "@/features/curriculum/content.schema";
+import type { Character } from "@/features/dialogue/character.schema";
 import { dialogueBody, dialogueIssues } from "@/features/dialogue/dialogue.schema";
 
 import { PLACE_SLUGS, RELATIONSHIP_LEVELS } from "./city-map.constants";
@@ -106,6 +107,25 @@ export const placesFileSchema = z
       if (duplicates.length > 0) ctx.addIssue({ code: "custom", path: ["places"], message: `${field} ซ้ำ: ${duplicates.join(", ")}` });
     }
   });
+
+/**
+ * ตรวจข้ามไฟล์ places.json ↔ characters.json: residents มีจริง และแต่ละคนอยู่ได้สถานที่เดียว
+ * (ความสนิทเก็บต่อ residentId ใน ResidentRelationship — ถ้าอยู่ 2 ที่ ความสนิทจะปนกัน)
+ */
+export function findPlaceResidentIssues(places: readonly Place[], characters: readonly Character[]): string[] {
+  const characterIds = new Set(characters.map((character) => character.id));
+  const placeOfResident = new Map<string, string>();
+  const issues: string[] = [];
+  for (const place of places) {
+    for (const residentId of place.residents) {
+      if (!characterIds.has(residentId)) issues.push(`${place.slug}: ไม่มีตัวละคร ${residentId} ใน characters.json`);
+      const otherPlace = placeOfResident.get(residentId);
+      if (otherPlace) issues.push(`${residentId}: เป็นคนประจำที่ทั้ง ${otherPlace} และ ${place.slug}`);
+      else placeOfResident.set(residentId, place.slug);
+    }
+  }
+  return issues;
+}
 
 /** บทสนทนาของ topic ในสถานที่ — คุยกับคนประจำที่ */
 export const placeDialogueSchema = z

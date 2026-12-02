@@ -1,0 +1,180 @@
+{
+  "places": [
+    {
+      "id": "home",
+      "slug": "home",
+      "name": { "th": "บ้าน", "en": "Home" },
+      "description": { "th": "คุยกับคนในครอบครัวเรื่องในบ้านทุกวัน", "en": "Everyday talk with your family at home." },
+      "unlockStage": 2,
+      "speakStage": 3,
+      "residents": ["mom-emma", "dad-tom", "sister-lily", "brother-max", "grandma-rose", "grandpa-joe"],
+      "topics": [
+        { "slug": "family-greetings", "title": { "th": "ทักทายคนในบ้าน", "en": "Greeting your family" } },
+        { "slug": "meal-time", "title": { "th": "เวลากินข้าว", "en": "Meal time" } },
+        { "slug": "bedtime", "title": { "th": "ก่อนนอน", "en": "Bedtime" }, "minStage": 3 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "park",
+      "slug": "park",
+      "name": { "th": "สวนสาธารณะ", "en": "Park" },
+      "description": { "th": "เล่น เดินเล่น และคุยกับเพื่อนในสวน", "en": "Play, walk and chat with friends in the park." },
+      "unlockStage": 3,
+      "speakStage": 3,
+      "residents": ["friend-leo", "jogger-olivia"],
+      "topics": [
+        { "slug": "playground", "title": { "th": "เครื่องเล่นในสวน", "en": "At the playground" } },
+        { "slug": "animals-in-the-park", "title": { "th": "สัตว์ในสวน", "en": "Animals in the park" } },
+        { "slug": "weekend-plans", "title": { "th": "แผนวันหยุด", "en": "Weekend plans" }, "minStage": 5, "minRelationship": "FRIEND" }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "store",
+      "slug": "store",
+      "name": { "th": "ร้านสะดวกซื้อ", "en": "Convenience store" },
+      "description": { "th": "หาของ จ่ายเงิน และสั่งของที่เคาน์เตอร์", "en": "Find things, pay and order at the counter." },
+      "unlockStage": 3,
+      "speakStage": 4,
+      "residents": ["clerk-jake"],
+      "topics": [
+        { "slug": "find-items", "title": { "th": "หาของในร้าน", "en": "Finding items" } },
+        { "slug": "pay-at-the-counter", "title": { "th": "จ่ายเงินที่เคาน์เตอร์", "en": "Paying at the counter" } },
+        { "slug": "heat-up-food", "title": { "th": "ขอให้อุ่นอาหาร", "en": "Heating up food" }, "minStage": 4 }
+      ],
+      "phrases": [],
+      "games": ["speed-order"]
+    },
+    {
+      "id": "cafe",
+      "slug": "cafe",
+      "name": { "th": "ร้านกาแฟ", "en": "Café" },
+      "description": { "th": "สั่งเครื่องดื่มและคุยกับบาริสต้า", "en": "Order drinks and chat with the barista." },
+      "unlockStage": 3,
+      "speakStage": 5,
+      "residents": ["barista-chloe"],
+      "topics": [
+        { "slug": "order-a-drink", "title": { "th": "สั่งเครื่องดื่ม", "en": "Ordering a drink" } },
+        { "slug": "size-and-sugar", "title": { "th": "ขนาดแก้วและความหวาน", "en": "Size and sugar" }, "minStage": 4 },
+        { "slug": "the-usual", "title": { "th": "เมนูประจำ", "en": "The usual" }, "minRelationship": "ACQUAINTANCE" }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "school",
+      "slug": "school",
+      "name": { "th": "โรงเรียน", "en": "School" },
+      "description": { "th": "คุยกับครูและเพื่อนร่วมชั้น", "en": "Talk with your teacher and classmates." },
+      "unlockStage": 4,
+      "speakStage": 5,
+      "residents": ["teacher-anna", "classmate-noah"],
+      "topics": [
+        { "slug": "classroom-greetings", "title": { "th": "ทักทายในห้องเรียน", "en": "Classroom greetings" } },
+        { "slug": "ask-the-teacher", "title": { "th": "ถามครู", "en": "Asking the teacher" } },
+        { "slug": "school-project", "title": { "th": "งานกลุ่ม", "en": "A school project" }, "minStage": 6 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "restaurant",
+      "slug": "restaurant",
+      "name": { "th": "ร้านอาหาร", "en": "Restaurant" },
+      "description": { "th": "หาที่นั่ง สั่งอาหาร และเช็กบิล", "en": "Get a table, order food and ask for the bill." },
+      "unlockStage": 4,
+      "speakStage": 6,
+      "residents": ["waiter-carlos"],
+      "topics": [
+        { "slug": "get-a-table", "title": { "th": "ขอที่นั่ง", "en": "Getting a table" } },
+        { "slug": "order-food", "title": { "th": "สั่งอาหาร", "en": "Ordering food" } },
+        { "slug": "ask-for-the-bill", "title": { "th": "เช็กบิล", "en": "Asking for the bill" }, "minStage": 5 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "station",
+      "slug": "station",
+      "name": { "th": "สถานีรถไฟ/รถเมล์", "en": "Train & bus station" },
+      "description": { "th": "ซื้อตั๋ว ถามชานชาลา และเดินทาง", "en": "Buy tickets, find your platform and travel." },
+      "unlockStage": 5,
+      "speakStage": 6,
+      "residents": ["staff-ken"],
+      "topics": [
+        { "slug": "buy-a-ticket", "title": { "th": "ซื้อตั๋ว", "en": "Buying a ticket" } },
+        { "slug": "find-the-platform", "title": { "th": "ถามชานชาลา", "en": "Finding the platform" } },
+        { "slug": "delays", "title": { "th": "รถล่าช้า", "en": "Delays" }, "minStage": 7 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "hospital",
+      "slug": "hospital",
+      "name": { "th": "โรงพยาบาล/ร้านขายยา", "en": "Hospital & pharmacy" },
+      "description": { "th": "บอกอาการ ซื้อยา และนัดหมอ", "en": "Describe symptoms, buy medicine and book a visit." },
+      "unlockStage": 5,
+      "speakStage": 6,
+      "residents": ["doctor-lee", "pharmacist-dan"],
+      "topics": [
+        { "slug": "describe-symptoms", "title": { "th": "บอกอาการ", "en": "Describing symptoms" } },
+        { "slug": "buy-medicine", "title": { "th": "ซื้อยา", "en": "Buying medicine" } },
+        { "slug": "make-an-appointment", "title": { "th": "นัดหมอ", "en": "Making an appointment" }, "minStage": 7 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "airport-hotel",
+      "slug": "airport-hotel",
+      "name": { "th": "สนามบินและโรงแรม", "en": "Airport & hotel" },
+      "description": { "th": "เช็กอินเที่ยวบิน เข้าพักโรงแรม และแก้ปัญหาระหว่างเดินทาง", "en": "Check in for flights, stay at a hotel and solve travel problems." },
+      "unlockStage": 6,
+      "speakStage": 7,
+      "residents": ["receptionist-sophie"],
+      "topics": [
+        { "slug": "flight-check-in", "title": { "th": "เช็กอินเที่ยวบิน", "en": "Flight check-in" } },
+        { "slug": "hotel-check-in", "title": { "th": "เช็กอินโรงแรม", "en": "Hotel check-in" } },
+        { "slug": "lost-luggage", "title": { "th": "กระเป๋าหาย", "en": "Lost luggage" }, "minStage": 7 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "bank-post",
+      "slug": "bank-post",
+      "name": { "th": "ธนาคาร/ไปรษณีย์", "en": "Bank & post office" },
+      "description": { "th": "ส่งพัสดุ แลกเงิน และทำธุระที่ธนาคาร", "en": "Send parcels, exchange money and do your banking." },
+      "unlockStage": 6,
+      "speakStage": 7,
+      "residents": ["clerk-walter"],
+      "topics": [
+        { "slug": "send-a-parcel", "title": { "th": "ส่งพัสดุ", "en": "Sending a parcel" } },
+        { "slug": "exchange-money", "title": { "th": "แลกเงิน", "en": "Exchanging money" } },
+        { "slug": "open-an-account", "title": { "th": "เปิดบัญชี", "en": "Opening an account" }, "minStage": 8 }
+      ],
+      "phrases": [],
+      "games": []
+    },
+    {
+      "id": "office",
+      "slug": "office",
+      "name": { "th": "ออฟฟิศ", "en": "Office" },
+      "description": { "th": "แนะนำตัว ประชุม และคุยกับเพื่อนร่วมงาน", "en": "Introduce yourself, join meetings and chat with coworkers." },
+      "unlockStage": 6,
+      "speakStage": 8,
+      "residents": ["boss-linda", "coworker-ryan"],
+      "topics": [
+        { "slug": "introduce-yourself", "title": { "th": "แนะนำตัว", "en": "Introducing yourself" } },
+        { "slug": "meetings", "title": { "th": "ประชุม", "en": "Meetings" }, "minStage": 8 },
+        { "slug": "small-talk", "title": { "th": "คุยเล่นกับเพื่อนร่วมงาน", "en": "Small talk with coworkers" }, "minRelationship": "FRIEND" }
+      ],
+      "phrases": [],
+      "games": []
+    }
+  ]
+}

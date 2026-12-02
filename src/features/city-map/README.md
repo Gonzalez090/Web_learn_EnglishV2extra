@@ -2,7 +2,8 @@
 
 แผนที่เมือง สถานที่ คนประจำที่ และระดับความสนิท
 
-- มีแล้ว: `city-map.constants.ts` (slug สถานที่ 11 แห่ง, ระดับความสนิท), `place.schema.ts` (places.json + place-dialogues)
+- มีแล้ว: `city-map.constants.ts` (slug สถานที่ 11 แห่ง, ระดับความสนิท), `place.schema.ts` (places.json + place-dialogues
+  + `findPlaceResidentIssues` ตรวจ residents มีจริงและอยู่ได้สถานที่เดียว เพราะความสนิทเก็บต่อ residentId)
 - ไฟล์หลักต่อไป: `place-card.tsx`, `place-status.ts` (locked/listen/speak), `place-banner.tsx`,
   `resident-card.tsx`, `relationship-level.ts`, `use-place-access.ts`
 - กฎ: สถานะคำนวณจาก stage ปัจจุบันเทียบ unlockStage/speakStage ใน `content/places.json` ·

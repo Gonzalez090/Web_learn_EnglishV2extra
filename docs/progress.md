@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 3.2)
+2026-12-02 (ขั้น 3.3)
 
 ## เฟสปัจจุบัน
 เฟส 3 — Content (เฟส 2 จบแล้ว push แล้ว: 785c76a)
@@ -11,7 +11,7 @@
   - [x] 3.1.1 ชิ้นส่วนร่วม + stage + lesson + vocab (+ progress ใช้ skill/lesson slug/stage จากที่เดียวกัน)
   - [x] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
 - [x] 3.2 stages.ts (8 stage ใหม่)
-- [ ] 3.3 voices.json + characters.json + places.json
+- [x] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run
 - [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
 - [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท
@@ -174,6 +174,18 @@
   · i18n.types.ts: MissingStageNames (slug ไหนไม่มีชื่อใน th.json → typecheck error)
   Stage 2 ตัวหนังสือเป็นตัวเลือกเสริม → skills = LISTEN, SPEAK (ไม่นับ READ) · ทดสอบ script ชั่วคราว 35 เคสผ่าน
   แชททดสอบผ่าน 7/7 (106 เคส) → แก้ตามข้อสังเกต: lessonCount/wordCount ใช้ {count, number} ให้มีคอมมา (~1,500 คำ)
+  ทดสอบซ้ำผ่าน (113 เคส) (commit 30a4f6d)
+- 3.3: content/voices.json (10 เสียง: female/male-main, female/male-2, child/teen/elder ชาย-หญิง · Google Neural2 US
+  + elder-male ใช้ en-US-Wavenet-B เพราะ Neural2 US มีเสียงชายแค่ 4 ตัว · Kokoro af_/am_) · content/characters.json
+  (20 ตัว: ครอบครัว 6 + คนประจำที่ 14, ยังไม่มี imageId) · content/places.json (11 แห่ง unlock/speakStage ตาม spec,
+  topics 3 เรื่อง/แห่ง บางเรื่องมี minStage/minRelationship, phrases ว่างไว้ก่อน → เติมพร้อมบทสนทนาสถานที่ใน 13.X.3,
+  store มีเกม speed-order) · ฟังก์ชันตรวจข้ามไฟล์ findCharacterVoiceIssues / findPlaceResidentIssues
+  (คนประจำที่อยู่ได้สถานที่เดียว) · ทดสอบ script ชั่วคราว 38 เคสผ่าน
+  ข้อควรรู้: Google/Kokoro ไม่มีเสียงเด็กจริง — child-* ใช้เสียงผู้ใหญ่ที่เสียงสูง/เบา ต้องฟังจริงและอาจปรับ pitch ในเฟส 5.5
+  แชททดสอบผ่าน 8/8 (264 เคส) → เพิ่มตามข้อสังเกต: voicesFileSchema ห้ามชื่อเสียง google/kokoro ซ้ำ + Kokoro af_/bf_ = หญิง
+  am_/bm_ = ชาย ต้องตรง gender · findSharedVoiceIssues (ตัวละครในบทสนทนาเดียวกันห้ามใช้ voiceId เดียวกัน — เช่น Max/Leo/Noah
+  ใช้ child-male ร่วมกัน ห้ามอยู่บทเดียวกัน) → ต้องเรียกใน loader/check script ตอนมีบทสนทนา (13.X.3 / 11.3)
+  ทดสอบซ้ำผ่าน (291 เคส)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -186,7 +198,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 3.3 voices.json + characters.json + places.json
+1. 3.4 script migrate-stages + --dry-run (ดูข้อ "รอตัดสินใจ" ใน ปัญหาที่ยังไม่แก้)
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
@@ -283,7 +295,7 @@
 ### เฟส 3 — Content
 - [x] 3.1 zod schema ของ content ทุกชนิด
 - [x] 3.2 stages.ts (8 stage ใหม่)
-- [ ] 3.3 voices.json + characters.json + places.json
+- [x] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run (ดู "ปัญหาที่ยังไม่แก้")
 - [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
 - [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท

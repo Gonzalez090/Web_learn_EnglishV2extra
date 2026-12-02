@@ -1,0 +1,24 @@
+{
+  "characters": [
+    { "id": "mom-emma", "name": "Emma", "gender": "female", "age": "adult", "voiceId": "female-main" },
+    { "id": "dad-tom", "name": "Tom", "gender": "male", "age": "adult", "voiceId": "male-main" },
+    { "id": "sister-lily", "name": "Lily", "gender": "female", "age": "child", "voiceId": "child-female" },
+    { "id": "brother-max", "name": "Max", "gender": "male", "age": "child", "voiceId": "child-male" },
+    { "id": "grandma-rose", "name": "Rose", "gender": "female", "age": "elder", "voiceId": "elder-female" },
+    { "id": "grandpa-joe", "name": "Joe", "gender": "male", "age": "elder", "voiceId": "elder-male" },
+    { "id": "friend-leo", "name": "Leo", "gender": "male", "age": "child", "voiceId": "child-male" },
+    { "id": "jogger-olivia", "name": "Olivia", "gender": "female", "age": "adult", "voiceId": "female-2" },
+    { "id": "clerk-jake", "name": "Jake", "gender": "male", "age": "teen", "voiceId": "teen-male" },
+    { "id": "barista-chloe", "name": "Chloe", "gender": "female", "age": "teen", "voiceId": "teen-female" },
+    { "id": "teacher-anna", "name": "Ms. Anna", "gender": "female", "age": "adult", "voiceId": "female-2" },
+    { "id": "classmate-noah", "name": "Noah", "gender": "male", "age": "child", "voiceId": "child-male" },
+    { "id": "waiter-carlos", "name": "Carlos", "gender": "male", "age": "adult", "voiceId": "male-2" },
+    { "id": "staff-ken", "name": "Ken", "gender": "male", "age": "adult", "voiceId": "male-main" },
+    { "id": "doctor-lee", "name": "Dr. Lee", "gender": "female", "age": "adult", "voiceId": "female-2" },
+    { "id": "pharmacist-dan", "name": "Dan", "gender": "male", "age": "adult", "voiceId": "male-2" },
+    { "id": "receptionist-sophie", "name": "Sophie", "gender": "female", "age": "adult", "voiceId": "female-main" },
+    { "id": "clerk-walter", "name": "Walter", "gender": "male", "age": "elder", "voiceId": "elder-male" },
+    { "id": "boss-linda", "name": "Linda", "gender": "female", "age": "adult", "voiceId": "female-2" },
+    { "id": "coworker-ryan", "name": "Ryan", "gender": "male", "age": "adult", "voiceId": "male-main" }
+  ]
+}

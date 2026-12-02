@@ -32,6 +32,28 @@ export const voicesFileSchema = z
     const ids = findDuplicates(file.voices.map((v) => v.id));
     if (ids.length > 0) ctx.addIssue({ code: "custom", path: ["voices"], message: `id ซ้ำ: ${ids.join(", ")}` });
 
+    // ชื่อเสียงของ provider ห้ามซ้ำ (ไม่งั้น 2 id จะออกเสียงเหมือนกัน)
+    for (const [provider, names] of [
+      ["google", file.voices.map((v) => v.google.name)],
+      ["kokoro", file.voices.map((v) => v.kokoro.voice)],
+    ] as const) {
+      const duplicates = findDuplicates(names);
+      if (duplicates.length > 0) {
+        ctx.addIssue({ code: "custom", path: ["voices"], message: `ชื่อเสียง ${provider} ซ้ำ: ${duplicates.join(", ")}` });
+      }
+    }
+    // Kokoro: ตัวที่ 2 ของชื่อบอกเพศ (af_/bf_ = หญิง, am_/bm_ = ชาย)
+    file.voices.forEach((voice, index) => {
+      const kokoroGender = voice.kokoro.voice[1] === "f" ? "female" : voice.kokoro.voice[1] === "m" ? "male" : null;
+      if (kokoroGender !== voice.gender) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["voices", index, "kokoro", "voice"],
+          message: `เสียง Kokoro ${voice.kokoro.voice} ไม่ตรงกับเพศ ${voice.gender}`,
+        });
+      }
+    });
+
     for (const [gender, id] of Object.entries(VOCAB_VOICE_IDS)) {
       const voice = file.voices.find((v) => v.id === id);
       if (!voice || voice.gender !== gender) {
