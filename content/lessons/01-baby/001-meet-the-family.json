@@ -1,0 +1,12 @@
+{
+  "slug": "001-meet-the-family",
+  "stage": 1,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "ครอบครัวของหนู", "en": "Meet the family"},
+  "situation": {"th": "ทุกคนในบ้านมาทักทายลูกน้อยตอนเช้า แล้วพ่อโบกมือบ๊ายบายไปทำงาน", "en": "The family says hello to the baby in the morning, then Dad waves bye on his way to work."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["mom", "dad", "baby", "grandma", "grandpa", "sister", "brother", "family", "hello", "bye"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

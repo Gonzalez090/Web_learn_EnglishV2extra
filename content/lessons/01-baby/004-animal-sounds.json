@@ -1,0 +1,12 @@
+{
+  "slug": "004-animal-sounds",
+  "stage": 1,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "เสียงสัตว์", "en": "Animal sounds"},
+  "situation": {"th": "ยายเปิดหนังสือภาพสัตว์แล้วทำเสียงสัตว์ให้ฟัง", "en": "Grandma opens an animal book and makes animal sounds."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["dog", "cat", "cow", "duck", "pig", "bird", "sheep", "horse", "chicken", "frog"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-family-and-body",
+  "stage": 1,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ครอบครัว ใบหน้า ร่างกาย สัตว์", "en": "Review: family, face, body and animals"},
+  "situation": {"th": "ฟังทบทวนคำจากบท 1–4 ในวันเที่ยวฟาร์มกับครอบครัว", "en": "Review words from lessons 1–4 on a family trip to a farm."},
+  "minutes": 8,
+  "skills": ["LISTEN"],
+  "vocab": ["mom", "dad", "baby", "grandma", "grandpa", "sister", "brother", "family", "hello", "bye", "face", "eye", "nose", "mouth", "ear", "hair", "head", "cheek", "teeth", "tongue", "hand", "foot", "arm", "leg", "finger", "toe", "tummy", "back", "knee", "body", "dog", "cat", "cow", "duck", "pig", "bird", "sheep", "horse", "chicken", "frog"],
+  "reviewOf": ["001-meet-the-family", "002-my-face", "003-my-body", "004-animal-sounds"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 3.6.1)
+2026-12-02 (ขั้น 3.6.2)
 
 ## เฟสปัจจุบัน
 เฟส 3 — Content (เฟส 2 จบแล้ว push แล้ว: 785c76a)
@@ -16,7 +16,7 @@
 - [-] 3.5 รัน migration จริง — ข้าม (เหตุผลเดียวกัน)
 - [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท (แบ่งตามแบบ 13.X)
   - [x] 3.6.1 คำศัพท์ Stage 1 (content/vocab/01-baby.json 160 คำ)
-  - [ ] 3.6.2 บทเรียน 001–010
+  - [x] 3.6.2 บทเรียน 001–010
   - [ ] 3.6.3 บทเรียน 011–020
 
 ## ขั้นของเฟส 2 (จบแล้ว)
@@ -209,7 +209,14 @@
   · ค้าง (check script 11.3): ตรวจคำซ้ำข้าม stage แบบ word family (teeth↔tooth, shoes↔shoe) — schema ตอนนี้เทียบตัวสะกดตรงเท่านั้น
     อาจเพิ่ม field headword ภายหลัง
   ทดสอบซ้ำผ่าน (1,711 เคส) → แก้เล็ก: playpen เข้า look-alike-bed, nap searchQuery "baby napping on sofa",
-  คำแปล rattle, pacifier substitutes ["binky"] (US)
+  คำแปล rattle, pacifier substitutes ["binky"] (US) · เช็กรอบสุดท้ายผ่าน (1,712 เคส) (commit c1cfde3)
+- 3.6.2: content/lessons/01-baby/001–010 (10 ไฟล์) — บทสอน 6 นาที vocab = คำที่สอนในบทนั้นตาม vocab file (10 คำ),
+  บททบทวน 005/010 8 นาที reviewOf 4 บทก่อนหน้า + vocab ทุกคำของ 4 บทนั้น (40 คำ = เพดาน schema) · skills ["LISTEN"]
+  · games 3 เกมฟัง (id ยังไม่มีใน registry — ตรวจใน 7.1) · situation ไม่ซ้ำกัน · สร้างด้วย generator อ่าน id จาก vocab
+  (กันพิมพ์ผิด) · ตรวจ 97 เคสผ่าน
+  แชททดสอบผ่าน 8/8 (322 เคส) → แก้ถ้อยคำ situation บท 001 (มี bye), 008 (เล่นกับลูกน้อย), 009 (แสงจันทร์ผ่านหน้าต่าง)
+  · ค้าง (check script 11.3): ตรวจข้ามไฟล์ของบทเรียน — skills ของบท ⊆ skills ของ stage (+ skillRules), vocab id มีจริง
+    ใน vocab/<stage>.json, game id มีใน registry และ minStage/skills ของเกมตรงกับ stage
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -222,7 +229,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 3.6.2 บทเรียน Stage 1 บท 001–010 (content/lessons/01-baby/)
+1. 3.6.3 บทเรียน Stage 1 บท 011–020 → จบเฟส 3 (รอผู้ใช้ยืนยันก่อนขึ้นเฟส 4)
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้

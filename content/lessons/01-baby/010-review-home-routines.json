@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-home-routines",
+  "stage": 1,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: กิจวัตรในบ้าน", "en": "Review: home routines"},
+  "situation": {"th": "ฟังทบทวนคำจากบท 6–9 ตลอดหนึ่งวันของลูกน้อย", "en": "Review words from lessons 6–9 through one day at home."},
+  "minutes": 8,
+  "skills": ["LISTEN"],
+  "vocab": ["bath", "water", "soap", "towel", "bubble", "wash", "wet", "dry", "toothbrush", "splash", "milk", "eat", "drink", "spoon", "bowl", "cup", "bottle", "apple", "banana", "yummy", "ball", "toy", "teddy-bear", "block", "car", "doll", "book", "drum", "balloon", "play", "bed", "sleep", "pillow", "blanket", "moon", "star", "night", "good-night", "light", "dark"],
+  "reviewOf": ["006-bath-time", "007-meal-time", "008-toy-time", "009-sleepy-time"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

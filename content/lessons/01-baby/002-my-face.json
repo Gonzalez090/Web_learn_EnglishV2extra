@@ -1,0 +1,12 @@
+{
+  "slug": "002-my-face",
+  "stage": 1,
+  "number": 2,
+  "kind": "lesson",
+  "title": {"th": "ใบหน้าของหนู", "en": "My face"},
+  "situation": {"th": "แม่ชี้ ตา จมูก ปาก ให้ลูกดูหน้ากระจก", "en": "Mom points to eyes, nose and mouth in the mirror."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["face", "eye", "nose", "mouth", "ear", "hair", "head", "cheek", "teeth", "tongue"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

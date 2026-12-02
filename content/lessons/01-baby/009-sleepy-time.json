@@ -1,0 +1,12 @@
+{
+  "slug": "009-sleepy-time",
+  "stage": 1,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "เวลานอน", "en": "Sleepy time"},
+  "situation": {"th": "แม่พาลูกเข้านอน แสงจันทร์ส่องผ่านหน้าต่าง", "en": "Mom puts the baby to bed as the moon shines through the window."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["bed", "sleep", "pillow", "blanket", "moon", "star", "night", "good-night", "light", "dark"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

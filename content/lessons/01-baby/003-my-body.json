@@ -1,0 +1,12 @@
+{
+  "slug": "003-my-body",
+  "stage": 1,
+  "number": 3,
+  "kind": "lesson",
+  "title": {"th": "ร่างกายของหนู", "en": "My body"},
+  "situation": {"th": "พ่อเล่นจั๊กจี้มือ เท้า และพุงของลูกบนเตียง", "en": "Dad tickles the baby's hands, feet and tummy on the bed."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["hand", "foot", "arm", "leg", "finger", "toe", "tummy", "back", "knee", "body"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

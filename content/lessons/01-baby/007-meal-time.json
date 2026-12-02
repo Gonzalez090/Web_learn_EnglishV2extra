@@ -1,0 +1,12 @@
+{
+  "slug": "007-meal-time",
+  "stage": 1,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "เวลากินข้าว", "en": "Meal time"},
+  "situation": {"th": "แม่ป้อนข้าวและนมให้ลูกที่โต๊ะอาหาร", "en": "Mom feeds the baby food and milk at the table."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["milk", "eat", "drink", "spoon", "bowl", "cup", "bottle", "apple", "banana", "yummy"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

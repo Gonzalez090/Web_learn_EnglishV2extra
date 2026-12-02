@@ -1,0 +1,12 @@
+{
+  "slug": "006-bath-time",
+  "stage": 1,
+  "number": 6,
+  "kind": "lesson",
+  "title": {"th": "เวลาอาบน้ำ", "en": "Bath time"},
+  "situation": {"th": "พ่ออาบน้ำให้ลูกในอ่างที่มีฟองสบู่", "en": "Dad gives the baby a bubble bath."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["bath", "water", "soap", "towel", "bubble", "wash", "wet", "dry", "toothbrush", "splash"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

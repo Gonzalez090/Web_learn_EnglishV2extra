@@ -1,0 +1,12 @@
+{
+  "slug": "008-toy-time",
+  "stage": 1,
+  "number": 8,
+  "kind": "lesson",
+  "title": {"th": "เวลาเล่นของเล่น", "en": "Toy time"},
+  "situation": {"th": "พี่ชายกับพี่สาวเล่นของเล่นกับลูกน้อยบนพรม", "en": "Big brother and sister play with the baby and the toys on the rug."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["ball", "toy", "teddy-bear", "block", "car", "doll", "book", "drum", "balloon", "play"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}
