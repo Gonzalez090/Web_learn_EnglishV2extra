@@ -25,7 +25,8 @@ const contentSecurityPolicy = [
   // dev: React ใช้ eval สร้าง stack trace ฝั่ง server — production ไม่ต้องใช้
   `script-src ${sources("'self'", "'unsafe-inline'", isDev && "'unsafe-eval'")}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src ${sources("'self'", "data:", "blob:", mediaOrigin)}`,
+  // dev: หน้า /dev/image-picker แสดงภาพตัวอย่างจาก Pixabay — production ห้าม hotlink Pixabay (ใช้ไฟล์ที่ดาวน์โหลดแล้วเท่านั้น)
+  `img-src ${sources("'self'", "data:", "blob:", mediaOrigin, isDev && "https://cdn.pixabay.com https://pixabay.com")}`,
   `media-src ${sources("'self'", "blob:", mediaOrigin)}`,
   "font-src 'self'", // next/font โหลดฟอนต์จากโดเมนเราเอง
   "connect-src 'self'",

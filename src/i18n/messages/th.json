@@ -86,5 +86,39 @@
       "focus": "พูดคล่อง",
       "description": "ทำงาน เดินทาง phrasal verbs สำนวนที่ใช้จริง และฟังบทยาว"
     }
+  },
+  "devImagePicker": {
+    "title": "เลือกภาพจาก Pixabay",
+    "devOnly": "เครื่องมือสำหรับ dev เท่านั้น (เว็บจริงเปิดหน้านี้ไม่ได้) — เลือก stage/บท หรือสถานที่ แล้วกดคำที่ต้องการหาภาพ",
+    "loading": "กำลังโหลดรายการ...",
+    "chooseSource": "เลือกบทเรียนหรือสถานที่",
+    "stageLessons": "Stage {number} · บทเรียน",
+    "places": "สถานที่",
+    "choosePrompt": "เลือกบทเรียนหรือสถานที่ด้านบนก่อน",
+    "notFound": "ไม่พบบทเรียนหรือสถานที่นี้ — เลือกใหม่จากด้านบน",
+    "itemsTitle": "คำ/เรื่องที่ต้องมีภาพ · มีภาพแล้ว {done}/{total}",
+    "hasImage": "มีภาพแล้ว",
+    "noImage": "ยังไม่มีภาพ",
+    "chooseItem": "กดคำหรือเรื่องด้านบนเพื่อค้นภาพ",
+    "queryLabel": "คำค้น (ภาษาอังกฤษ)",
+    "imageTypeLabel": "ชนิดภาพ",
+    "photo": "ภาพถ่าย",
+    "illustration": "ภาพวาด",
+    "search": "ค้นหา",
+    "searching": "กำลังค้นภาพ...",
+    "resultSummary": "ผลของ \"{query}\" · หน้า {page}/{totalPages} · พบทั้งหมด {totalHits, number} ภาพ",
+    "noResults": "ไม่พบภาพของ \"{query}\" — ลองเปลี่ยนคำค้นหรือชนิดภาพ",
+    "fromCache": "จาก cache (ไม่เสียโควตา)",
+    "byAuthor": "โดย {author} · {width}×{height}",
+    "openOnPixabay": "เปิดใน Pixabay",
+    "prevPage": "หน้าก่อน",
+    "nextPage": "ภาพเพิ่ม",
+    "errors": {
+      "too_many_requests": "เรียก Pixabay ถี่เกินไป ลองใหม่ในอีก {seconds} วินาที",
+      "bad_request": "คำค้นไม่ถูกต้อง (ต้องมี 1–100 ตัวอักษร)",
+      "server_error": "ค้นไม่ได้ — ตรวจว่าใส่ PIXABAY_API_KEY ใน .env.local แล้วเปิด dev server ใหม่ (ดูรายละเอียดใน terminal)",
+      "bad_gateway": "Pixabay ตอบผิดปกติ ลองใหม่อีกครั้ง",
+      "network": "เชื่อมต่อ server ไม่ได้ — ตรวจว่า dev server ยังเปิดอยู่"
+    }
   }
 }

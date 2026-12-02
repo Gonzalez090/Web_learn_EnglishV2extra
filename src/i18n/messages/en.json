@@ -86,5 +86,39 @@
       "focus": "Speaking fluently",
       "description": "Work, travel, phrasal verbs, real-life expressions and longer listening."
     }
+  },
+  "devImagePicker": {
+    "title": "Pick images from Pixabay",
+    "devOnly": "Dev-only tool (not available on the live site) — choose a stage/lesson or a place, then a word to find images for.",
+    "loading": "Loading list...",
+    "chooseSource": "Choose a lesson or place",
+    "stageLessons": "Stage {number} · Lessons",
+    "places": "Places",
+    "choosePrompt": "Choose a lesson or place above first.",
+    "notFound": "Lesson or place not found — choose again above.",
+    "itemsTitle": "Words/topics that need images · {done}/{total} done",
+    "hasImage": "Has image",
+    "noImage": "No image yet",
+    "chooseItem": "Choose a word or topic above to search for images.",
+    "queryLabel": "Search term (English)",
+    "imageTypeLabel": "Image type",
+    "photo": "Photo",
+    "illustration": "Illustration",
+    "search": "Search",
+    "searching": "Searching images...",
+    "resultSummary": "Results for \"{query}\" · page {page}/{totalPages} · {totalHits, number} images found",
+    "noResults": "No images for \"{query}\" — try another term or image type.",
+    "fromCache": "from cache (no quota used)",
+    "byAuthor": "by {author} · {width}×{height}",
+    "openOnPixabay": "Open on Pixabay",
+    "prevPage": "Previous",
+    "nextPage": "More images",
+    "errors": {
+      "too_many_requests": "Too many Pixabay requests — try again in {seconds} seconds.",
+      "bad_request": "Invalid search term (1–100 characters).",
+      "server_error": "Search failed — check PIXABAY_API_KEY in .env.local and restart the dev server (see terminal for details).",
+      "bad_gateway": "Pixabay returned an unexpected response — try again.",
+      "network": "Can't reach the server — check that the dev server is running."
+    }
   }
 }

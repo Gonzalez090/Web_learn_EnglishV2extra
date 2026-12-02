@@ -1,14 +1,14 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 4.1)
+2026-12-02 (ขั้น 4.2)
 
 ## เฟสปัจจุบัน
 เฟส 4 — ระบบหาภาพ (เฟส 3 จบ push แล้ว: ac7fb54)
 
 ## ขั้นของเฟสนี้ (เฟส 4)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
-- [ ] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
+- [x] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
 - [ ] 4.3 ดาวน์โหลด largeImageURL + แปลงด้วย sharp + บันทึก media/images + image-manifest (reuse ภาพ, ทำเครื่องหมาย AI, เพศคนในภาพ → voice)
 - [ ] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
 
@@ -241,6 +241,18 @@
   ยังไม่ได้ทดสอบกับ Pixabay จริง: .env.local มี PIXABAY_API_KEY= แต่ยังว่าง (ผู้ใช้ต้องใส่ — docs/api-keys.md ข้อ 4)
   แชททดสอบผ่าน 6/7 (138 เคส + dev 400/500 + production 404) — ข้อ 6 เรียก Pixabay จริงรอ key → ทดสอบพร้อม 4.2
   · 4.2 ต้องทำ: CSP img-src ยังไม่มีโดเมน Pixabay → ภาพ preview ใน /dev/image-picker จะถูกบล็อก (เพิ่มเฉพาะ dev ตามบันทึก 2.5)
+  (commit a3ed000) · ผู้ใช้ใส่ PIXABAY_API_KEY แล้ว → ค้นจริงได้ 9 ภาพ, ครั้งที่ 2 มาจาก cache
+- 4.2: app/[locale]/dev/image-picker/page.tsx (production → 404 แบบ static · อ่าน searchParams ใน Suspense ตาม cacheComponents ·
+  noindex) · image-picker/image-picker-data.server.ts (อ่าน content ตอน request: stage ที่มีบท, บท, สถานที่ · คำของบท
+  (บททบทวน = คำของบทที่ทบทวน) · ภาพสถานที่ id <place>-cover / <place>-<topic> · มีภาพแล้ว = imageId ของคำ หรือใน
+  image-manifest.json (ยังไม่มีไฟล์ = ว่าง) · slug จาก URL ต้องตรงกับที่มีจริงก่อนใช้เป็น path) · image-search-panel.tsx
+  (client: ค้นอัตโนมัติด้วย searchQuery/word, แก้คำค้น, ภาพถ่าย/ภาพวาด, 9 ภาพต่อหน้า, หน้าก่อน/ภาพเพิ่ม ≤ หน้า 20,
+  ยกเลิกคำค้นเก่าที่มาช้า, ข้อความ error 429/400/500/502/เน็ต, ป้าย "จาก cache") · CSP img-src เพิ่ม cdn.pixabay.com +
+  pixabay.com เฉพาะ dev (header อ่านตอนเปิด server — ต้องรีสตาร์ต npm run dev) · i18n devImagePicker (th/en)
+  · ยังไม่มีปุ่มเลือกภาพ (4.3) · ยังไม่รองรับภาพฉาก (scenes) และตัวละคร (characters) — ทำเพิ่มเมื่อมีเนื้อหาที่ต้องใช้
+  แชททดสอบผ่าน 8/9 — ข้อ 5 ภาพไม่แสดงเพราะ dev server port 3000 ยังใช้ CSP เก่า (ต้องรีสตาร์ต) → ดูด้วยตาใน 4.3
+  · ทำใน 4.3: alt ใช้ 3–5 tags แรกไม่ซ้ำ (ตอนนี้ยาว), ภาพแรก loading="eager" (LCP warning),
+    webformat/largeImageURL ของ Pixabay หมดอายุ ~24 ชม. = เท่ากับ cache → ตอนดาวน์โหลดถ้าลิงก์หมดอายุให้ค้นใหม่แบบข้าม cache
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -253,7 +265,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. 4.2 หน้า /dev/image-picker
+1. 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
@@ -355,8 +367,8 @@
 - [x] 3.6 เนื้อหา Stage 1 ครบ 20 บท
 
 ### เฟส 4 — ระบบหาภาพ
-- [ ] 4.1 Pixabay client ฝั่ง server + cache + rate limit
-- [ ] 4.2 หน้า /dev/image-picker
+- [x] 4.1 Pixabay client ฝั่ง server + cache + rate limit
+- [x] 4.2 หน้า /dev/image-picker
 - [ ] 4.3 ดาวน์โหลด + sharp + image-manifest
 - [ ] 4.4 หน้า /credits
 
