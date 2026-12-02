@@ -1,0 +1,13 @@
+{
+  "slug": "020-review-moves-and-words",
+  "stage": 1,
+  "number": 20,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ท่าทาง ขนาด คำสั้นๆ ของใช้เด็ก", "en": "Review: moves, sizes, little words and baby things"},
+  "situation": {"th": "ฟังทบทวนคำจากบท 16–19 ในวันเกิดของลูกน้อย", "en": "Review words from lessons 16–19 at the baby's birthday party."},
+  "minutes": 8,
+  "skills": ["LISTEN"],
+  "vocab": ["up", "down", "sit", "stand", "jump", "run", "clap", "crawl", "wave", "come", "big", "small", "hot", "cold", "soft", "hard", "full", "empty", "fast", "slow", "yes", "no", "please", "thank-you", "more", "all-done", "uh-oh", "oops", "peekaboo", "look", "pacifier", "bib", "crib", "high-chair", "rattle", "nap", "lullaby", "swing", "playpen", "burp"],
+  "reviewOf": ["016-moving-my-body", "017-big-and-small", "018-little-words", "019-baby-things"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

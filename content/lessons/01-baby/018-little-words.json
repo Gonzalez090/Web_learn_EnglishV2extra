@@ -1,0 +1,12 @@
+{
+  "slug": "018-little-words",
+  "stage": 1,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "คำสั้นๆ ที่ใช้ทุกวัน", "en": "Little words"},
+  "situation": {"th": "แม่เล่นจ๊ะเอ๋ และพูดคำว่า please กับ thank you ให้ลูกฟัง", "en": "Mom plays peekaboo and says please and thank you."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["yes", "no", "please", "thank-you", "more", "all-done", "uh-oh", "oops", "peekaboo", "look"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

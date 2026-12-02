@@ -1,0 +1,12 @@
+{
+  "slug": "016-moving-my-body",
+  "stage": 1,
+  "number": 16,
+  "kind": "lesson",
+  "title": {"th": "ขยับร่างกาย", "en": "Moving my body"},
+  "situation": {"th": "ลูกคลาน ยืน และปรบมือตามเพลงกับพ่อ", "en": "The baby crawls, stands and claps along with Dad."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["up", "down", "sit", "stand", "jump", "run", "clap", "crawl", "wave", "come"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

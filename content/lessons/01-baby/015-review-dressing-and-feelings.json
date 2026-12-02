@@ -1,0 +1,13 @@
+{
+  "slug": "015-review-dressing-and-feelings",
+  "stage": 1,
+  "number": 15,
+  "kind": "review",
+  "title": {"th": "ทบทวน: แต่งตัว เสียง นอกบ้าน ความรู้สึก", "en": "Review: clothes, sounds, going outside and feelings"},
+  "situation": {"th": "ฟังทบทวนคำจากบท 11–14 ตั้งแต่แต่งตัวในบ้านจนออกไปปิกนิกในสวน", "en": "Review words from lessons 11–14, from getting ready at home to a picnic in the park."},
+  "minutes": 8,
+  "skills": ["LISTEN"],
+  "vocab": ["shirt", "pants", "shoes", "socks", "hat", "diaper", "dress", "jacket", "pajamas", "button", "door", "window", "phone", "clock", "bell", "music", "song", "quiet", "loud", "sing", "sun", "rain", "tree", "flower", "grass", "sky", "wind", "outside", "walk", "stroller", "happy", "sad", "cry", "laugh", "smile", "hug", "kiss", "love", "angry", "tired"],
+  "reviewOf": ["011-getting-dressed", "012-sounds-at-home", "013-going-outside", "014-feelings"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

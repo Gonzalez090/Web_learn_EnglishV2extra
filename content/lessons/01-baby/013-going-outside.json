@@ -1,0 +1,12 @@
+{
+  "slug": "013-going-outside",
+  "stage": 1,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "ออกไปข้างนอก", "en": "Going outside"},
+  "situation": {"th": "แม่เข็นรถเข็นพาลูกเดินเล่นนอกบ้าน", "en": "Mom takes the baby for a walk in the stroller."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["sun", "rain", "tree", "flower", "grass", "sky", "wind", "outside", "walk", "stroller"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

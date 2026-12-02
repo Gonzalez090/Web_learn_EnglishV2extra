@@ -1,0 +1,12 @@
+{
+  "slug": "012-sounds-at-home",
+  "stage": 1,
+  "number": 12,
+  "kind": "lesson",
+  "title": {"th": "เสียงในบ้าน", "en": "Sounds at home"},
+  "situation": {"th": "ลูกฟังเสียงประตู โทรศัพท์ และนาฬิกาในบ้าน", "en": "The baby hears the door, the phone and the clock at home."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["door", "window", "phone", "clock", "bell", "music", "song", "quiet", "loud", "sing"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

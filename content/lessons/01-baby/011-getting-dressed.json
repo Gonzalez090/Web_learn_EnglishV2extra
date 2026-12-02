@@ -1,0 +1,12 @@
+{
+  "slug": "011-getting-dressed",
+  "stage": 1,
+  "number": 11,
+  "kind": "lesson",
+  "title": {"th": "แต่งตัว", "en": "Getting dressed"},
+  "situation": {"th": "พ่อช่วยลูกแต่งตัวก่อนออกจากบ้าน", "en": "Dad helps the baby get dressed before going out."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["shirt", "pants", "shoes", "socks", "hat", "diaper", "dress", "jacket", "pajamas", "button"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

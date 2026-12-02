@@ -1,0 +1,12 @@
+{
+  "slug": "019-baby-things",
+  "stage": 1,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "ของใช้เด็กอ่อน", "en": "Baby things"},
+  "situation": {"th": "ยายจัดของใช้ของลูกน้อยในห้องเด็ก", "en": "Grandma tidies the baby's things in the nursery."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["pacifier", "bib", "crib", "high-chair", "rattle", "nap", "lullaby", "swing", "playpen", "burp"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "017-big-and-small",
+  "stage": 1,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "ใหญ่และเล็ก", "en": "Big and small"},
+  "situation": {"th": "แม่ชี้ให้ลูกดูของใหญ่ เล็ก ร้อน เย็น ในครัว", "en": "Mom shows the baby big, small, hot and cold things in the kitchen."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["big", "small", "hot", "cold", "soft", "hard", "full", "empty", "fast", "slow"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

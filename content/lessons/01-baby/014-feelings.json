@@ -1,0 +1,12 @@
+{
+  "slug": "014-feelings",
+  "stage": 1,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "ความรู้สึก", "en": "Feelings"},
+  "situation": {"th": "ลูกหัวเราะ ร้องไห้ และได้กอดจากคนในครอบครัว", "en": "The baby laughs, cries and gets hugs from the family."},
+  "minutes": 6,
+  "skills": ["LISTEN"],
+  "vocab": ["happy", "sad", "cry", "laugh", "smile", "hug", "kiss", "love", "angry", "tired"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}
