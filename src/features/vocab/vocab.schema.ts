@@ -1,0 +1,90 @@
+import { z } from "zod";
+
+import {
+  audioInFolder,
+  contentIdSchema,
+  contentText,
+  findDuplicates,
+  lessonSlugSchema,
+  stageNumberSchema,
+} from "@/features/curriculum/content.schema";
+
+/**
+ * คำศัพท์: content/vocab/<stage-slug>.json (docs/spec.md "ข้อมูลคำศัพท์")
+ * ตรวจข้ามไฟล์ (loader/check script): ห้ามคำซ้ำข้าม stage, lesson มีจริง, imageId มีใน image-manifest
+ */
+
+export const partOfSpeechSchema = z.enum([
+  "noun",
+  "verb",
+  "adjective",
+  "adverb",
+  "pronoun",
+  "preposition",
+  "conjunction",
+  "determiner",
+  "interjection",
+  "number",
+  "phrase",
+  "phrasal-verb",
+]);
+
+/** คำ/วลีภาษาอังกฤษ: ตัวอักษร ตัวเลข ช่องว่าง ' - . , ! ? (เช่น "ice cream", "o'clock", "more milk") */
+const englishWordSchema = contentText(60).regex(/^[A-Za-z0-9][A-Za-z0-9' .,!?-]*$/, {
+  error: "word ต้องเป็นภาษาอังกฤษ",
+});
+
+export const vocabEntrySchema = z.strictObject({
+  id: contentIdSchema,
+  word: englishWordSchema,
+  partOfSpeech: partOfSpeechSchema,
+  thaiMeaning: contentText(120),
+  /** คำอ่านภาษาไทย */
+  thaiPhonetic: contentText(120),
+  ipa: contentText(120),
+  /** ประโยคยาวที่มีบริบท + คำแปล */
+  exampleSentence: z.strictObject({ en: contentText(300), th: contentText(300) }),
+  /** คำที่ใช้แทนได้ในบริบทนั้น */
+  substitutes: z.array(contentText(60)).max(10),
+  /** passive = ฝึกด้วยเกมฟัง/อ่าน ไม่บังคับพูด */
+  usage: z.enum(["active", "passive"]),
+  /** เสียงที่ตรงกับความหมายของคำหรือภาพ */
+  voice: z.enum(["male", "female"]),
+  /** ยังไม่มีภาพ = ไม่ใส่ (หน้าเว็บแสดง placeholder) */
+  imageId: contentIdSchema.optional(),
+  /** คำค้นภาพ ถ้าต่างจาก word */
+  searchQuery: contentText(100).optional(),
+  /** path ไฟล์เสียงใน media/ — ใส่หลังสร้างด้วย scripts/generate-audio.ts */
+  audioWord: audioInFolder("audio/words/normal").optional(),
+  audioWordSlow: audioInFolder("audio/words/slow").optional(),
+  audioSentence: audioInFolder("audio/sentences/normal").optional(),
+  audioSentenceSlow: audioInFolder("audio/sentences/slow").optional(),
+  stage: stageNumberSchema,
+  /** บทที่สอนคำนี้ครั้งแรก */
+  lesson: lessonSlugSchema,
+  tags: z.array(contentIdSchema).max(10),
+});
+
+export type VocabEntry = z.infer<typeof vocabEntrySchema>;
+
+/** ไฟล์คำศัพท์ทั้ง stage */
+export const vocabFileSchema = z
+  .strictObject({
+    stage: stageNumberSchema,
+    words: z.array(vocabEntrySchema).max(2000),
+  })
+  .superRefine((file, ctx) => {
+    const ids = findDuplicates(file.words.map((w) => w.id));
+    if (ids.length > 0) ctx.addIssue({ code: "custom", path: ["words"], message: `id ซ้ำ: ${ids.join(", ")}` });
+
+    const words = findDuplicates(file.words.map((w) => `${w.word.toLowerCase()} (${w.partOfSpeech})`));
+    if (words.length > 0) ctx.addIssue({ code: "custom", path: ["words"], message: `คำซ้ำ: ${words.join(", ")}` });
+
+    file.words.forEach((word, index) => {
+      if (word.stage !== file.stage) {
+        ctx.addIssue({ code: "custom", path: ["words", index, "stage"], message: `stage ต้องเป็น ${file.stage} ตามไฟล์` });
+      }
+    });
+  });
+
+export type VocabFile = z.infer<typeof vocabFileSchema>;

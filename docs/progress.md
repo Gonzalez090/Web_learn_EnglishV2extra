@@ -1,12 +1,22 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 2.5)
+2026-12-02 (ขั้น 3.1.1)
 
 ## เฟสปัจจุบัน
-เฟส 2 — Login และฐานข้อมูล (เฟส 1 จบแล้ว push แล้ว · tag before-prisma-schema = 21ea797)
+เฟส 3 — Content (เฟส 2 จบแล้ว push แล้ว: 785c76a)
 
-## ขั้นของเฟสนี้ (เฟส 2)
+## ขั้นของเฟสนี้ (เฟส 3)
+- [ ] 3.1 zod schema ของ content ทุกชนิด (แบ่ง 2 ขั้นย่อย — เกิน ~10 ไฟล์/300 บรรทัด)
+  - [x] 3.1.1 ชิ้นส่วนร่วม + stage + lesson + vocab (+ progress ใช้ skill/lesson slug/stage จากที่เดียวกัน)
+  - [ ] 3.1.2 dialogue + characters + voices + places + place-dialogues + image/audio manifest
+- [ ] 3.2 stages.ts (8 stage ใหม่)
+- [ ] 3.3 voices.json + characters.json + places.json
+- [ ] 3.4 script migrate-stages + --dry-run
+- [ ] 3.5 รัน migration จริง (ขั้นเสี่ยง: tag before-migrate-stages)
+- [ ] 3.6 เนื้อหา Stage 1 ครบ 20 บท
+
+## ขั้นของเฟส 2 (จบแล้ว)
 - [x] 2.1 Prisma schema ทุกตาราง + migration (ขั้นเสี่ยง — tag before-prisma-schema แล้ว)
   - [x] 2.1.1 ติดตั้ง Prisma 7.10.1 + prisma.config.ts + prisma/schema.prisma (16 ตาราง) + DIRECT_URL — validate/generate เท่านั้น ไม่แตะ DB
   - [x] 2.1.2 ผู้ใช้อนุมัติ schema → `prisma migrate dev --create-only` → เพิ่ม SQL: เปิด RLS ทุกตาราง (รวม _prisma_migrations)
@@ -136,6 +146,17 @@
   แชททดสอบผ่าน 6/6 (dev + production, ไม่มี CSP violation, login Google ได้, ฝัง iframe ถูกบล็อก)
   กฎ: CSP มี 'unsafe-inline' จึงกัน inline XSS ไม่ได้ → ห้ามใช้ dangerouslySetInnerHTML กับข้อมูลจากผู้ใช้/DB (ตรวจซ้ำใน 12.3)
   ตอน deploy: ตรวจว่า Vercel ส่ง Strict-Transport-Security ให้โดเมนจริง
+  (commit 785c76a — จบเฟส 2, push แล้ว)
+- 3.1.1: src/features/curriculum/curriculum.constants.ts (STAGE_MIN/MAX, STAGE_SLUGS, บททบทวนทุก 5 บท, 5–8 นาที, ≥ 3 เกม)
+  · content.schema.ts (contentId kebab-case, skill, stage, lesson slug, ข้อความ 2 ภาษา, path ภาพ images/…/*.webp และเสียง
+  audio/…/*.mp3 ใส่ .v2 ได้, findDuplicates) · stage.schema.ts (stage + ทั้ง 8 stage เรียงลำดับ, slug ตรงเลข, ชื่อ stage อยู่ใน i18n)
+  · lesson.schema.ts (เลขบทตรง slug, บทที่หาร 5 ลงตัว = review ต้องมี reviewOf, ห้ามซ้ำ) · src/features/vocab/vocab.schema.ts
+  (field ตาม spec, imageId/เสียงไม่ใส่ได้จนกว่าจะสร้าง, ไฟล์ต่อ stage ห้าม id/คำซ้ำ, stage ของคำตรงไฟล์)
+  · progress.schema ใช้ skill/lesson slug/stage จาก curriculum (ลบ STAGE_MIN/MAX จาก progress.constants)
+  ตรวจข้ามไฟล์ (คำซ้ำข้าม stage, คำ/เกม/ภาพมีจริง) ทำใน loader/check script ภายหลัง
+  แชททดสอบผ่าน 5/5 (69 เคส) → เพิ่มตามข้อเสนอ: level ตรงเลข stage (1–6 communicate, 7–8 fluent) · reviewOf ต้องเป็น
+  บทก่อนหน้าในช่วงเดียวกัน (บท 10 → 6–9) · audioWord/…Slow/audioSentence/…Slow ต้องอยู่ในโฟลเดอร์ของช่องนั้น (audioInFolder)
+  ทดสอบซ้ำผ่าน (65 เคส) → audioInFolder ห้ามโฟลเดอร์ย่อยซ้อน (audio/words/normal/x/dog.mp3 ไม่ผ่าน)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -148,7 +169,7 @@
    แต่ default ของ role supabase_admin ยังให้สิทธิ์ anon — แก้จาก postgres ไม่ได้ จึงต้องพึ่ง RLS เป็นชั้นที่สอง)
 
 ## ขั้นต่อไป
-1. จบเฟส 2 → ผู้ใช้ push · ขึ้นเฟส 3 ต้องรอผู้ใช้ยืนยัน
+1. 3.1.2 schema ที่เหลือ → 3.2 stages.ts
 2. ตอน deploy: เพิ่ม redirect URI โดเมนจริงใน Google client + ตั้ง AUTH_SECRET (ค่าใหม่) / AUTH_GOOGLE_* ใน Vercel
 
 ## ปัญหาที่ยังไม่แก้
@@ -243,7 +264,7 @@
 - [x] 2.5 security headers
 
 ### เฟส 3 — Content
-- [ ] 3.1 zod schema ของ content ทุกชนิด
+- [ ] 3.1 zod schema ของ content ทุกชนิด (3.1.1 เสร็จ)
 - [ ] 3.2 stages.ts (8 stage ใหม่)
 - [ ] 3.3 voices.json + characters.json + places.json
 - [ ] 3.4 script migrate-stages + --dry-run (ดู "ปัญหาที่ยังไม่แก้")
