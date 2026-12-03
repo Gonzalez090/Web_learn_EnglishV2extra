@@ -1,12 +1,19 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 4.4)
+2026-12-03 (ขั้น 5.1)
 
 ## เฟสปัจจุบัน
-เฟส 4 — ระบบหาภาพ: ครบทุกขั้น รอผู้ใช้ push + ยืนยันขึ้นเฟส 5 (เฟส 3 จบ push แล้ว: ac7fb54)
+เฟส 5 — เสียง (เฟส 4 จบ push แล้ว: e0a4e31)
 
-## ขั้นของเฟสนี้ (เฟส 4)
+## ขั้นของเฟสนี้ (เฟส 5)
+- [x] 5.1 TTS provider abstraction (src/lib/tts/tts-provider.ts)
+- [ ] 5.2 Google TTS provider
+- [ ] 5.3 Kokoro provider
+- [ ] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา)
+- [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
+
+## ขั้นของเฟส 4 (จบแล้ว)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
 - [x] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
 - [x] 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest (แบ่ง 3 ขั้นย่อย)
@@ -309,6 +316,16 @@
   · ข้อควรรู้: เพิ่ม/เปลี่ยนภาพแล้ว production ต้อง build ใหม่หน้า /credits ถึงจะอัปเดต (dev เห็นทันที)
   แชททดสอบผ่าน 8/8 (ลิงก์ footer + คีย์บอร์ด, ว่าง/5 ภาพทุกที่มา, en, มือถือ 375px + dark, contrast AA, manifest เสีย → 500, build)
   · ค้างตรวจภายหลัง (ของเดิม ไม่ใช่ 4.4): dev overlay เตือน "Encountered a script tag while rendering React component" จาก theme-provider.tsx
+- 5.1: src/lib/tts/tts-provider.ts — สัญญากลาง TtsProvider { id, synthesize(request, {signal}) → { data: Uint8Array, mimeType: "audio/mpeg" } }
+  · TtsRequest { text (อังกฤษล้วน ไม่ใช่ SSML), voice (จาก voices.json — provider เลือกชื่อเสียงของตัวเอง), speakingRate }
+  · ค่าคงที่ NORMAL 1 / SLOW 0.8 / MIN 0.75, MAX_TTS_TEXT_LENGTH 500 (= audio-manifest) · parseTtsRequest (trim, ว่าง/ยาวเกิน/ตัวควบคุม/
+  rate นอก 0.75–1 → TtsError invalid_request) · TtsError code: invalid_request/auth/quota_exceeded/rate_limited/unavailable/
+  bad_response (retryable เฉพาะ rate_limited/unavailable + retryAfterMs) · billableCharacters (นับ code point หลัง trim)
+  · synthesizeWithRetry (ตรวจก่อนส่ง, backoff เท่าตัว + retryAfterMs, เพดาน 30 วิ, abort, onRetry, sleep ฉีดได้ตอนทดสอบ)
+  · env.server ใช้ TTS_PROVIDERS จากที่เดียวกัน · ไม่มี server-only/secret และ import alias แบบ type เท่านั้น
+  → ทดสอบด้วย node (type stripping) ตรงได้ · ห้ามใช้ parameter property ในไฟล์นี้ (node ตัด type ไม่ได้)
+  · ทดสอบเอง 19 เคส (scratchpad)
+  · ตัดสินใจใน 5.2: spec "Tech stack" ระบุเสียง Google Chirp 3 HD แต่ voices.json ใช้ Neural2/WaveNet — ถามผู้ใช้ก่อนเริ่ม 5.2
   · ข้อควรรู้: เปลี่ยน voice หลังสร้างเสียงแล้ว (เฟส 5) ต้องสร้างเสียงคำนั้นใหม่ — ให้ generate-audio ตรวจ voice เทียบกับ audio-manifest
 
 ## กำลังทำค้าง
@@ -430,7 +447,7 @@
 - [x] 4.4 หน้า /credits
 
 ### เฟส 5 — เสียง
-- [ ] 5.1 TTS provider abstraction
+- [x] 5.1 TTS provider abstraction
 - [ ] 5.2 Google TTS provider
 - [ ] 5.3 Kokoro provider
 - [ ] 5.4 script generate-audio

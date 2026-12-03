@@ -3,6 +3,7 @@ import "server-only";
 import { z } from "zod";
 
 import { emptyToUndefined, parseEnvGroup } from "./env-validation";
+import { TTS_PROVIDERS } from "./tts/tts-provider";
 
 /**
  * ค่า env ฝั่ง server (ค่าลับ) — แบ่งตามฟีเจอร์ และตรวจแบบ lazy:
@@ -47,7 +48,7 @@ const serverEnvSchemas = {
     .object({
       TTS_PROVIDER: z.preprocess(
         emptyToUndefined,
-        z.enum(["google", "kokoro"], { error: "ต้องเป็น google หรือ kokoro" }).default("google"),
+        z.enum(TTS_PROVIDERS, { error: "ต้องเป็น google หรือ kokoro" }).default("google"),
       ),
       GOOGLE_TTS_API_KEY: z.preprocess(emptyToUndefined, z.string().optional()),
       KOKORO_URL: z.preprocess(
