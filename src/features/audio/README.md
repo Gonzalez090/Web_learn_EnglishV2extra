@@ -7,6 +7,6 @@
   path → field ของคำ, จัดรูปแบบ manifest 1 บรรทัดต่อไฟล์)
   · `audio-player.ts` (ตัวเล่นตัวเดียวทั้งหน้า: play หยุดเสียงเดิมก่อนเสมอ, stop/stopAllAudio, สถานะ idle/loading/playing/error)
   · `use-audio-player.ts` (hook ผ่าน useSyncExternalStore) · `audio-button.tsx` (ปุ่มลำโพง/เต่า 48px, aria-label + tooltip,
-  ข้อความ error ภาษาไทย) · ลองได้ที่หน้า `/dev/audio-check` (dev-only)
+  ข้อความ error ภาษาไทย) · ลองได้ที่หน้า `/dev/ui-preview` (dev-only)
 - กฎ: ก่อนเล่นเสียงใหม่ต้องหยุดเสียงเดิมเสมอ (ห้ามซ้อน) · มีคำสั่งหยุดทุกเสียง (ให้ speech เรียกก่อนเปิดไมค์) ·
   คำ/ประโยคใช้ไฟล์ slow แยก · บทสนทนาใช้ playbackRate 0.85 + preservesPitch

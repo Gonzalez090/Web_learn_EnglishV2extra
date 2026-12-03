@@ -127,8 +127,12 @@
       "unknown": "Couldn't play the audio. Please try again."
     }
   },
-  "devAudioCheck": {
-    "title": "Audio button check",
+  "devUiPreview": {
+    "cardsTitle": "Vocabulary cards (6.2)",
+    "cardReveal": "Stage 1–3: text hidden, tap \"Show word\"",
+    "cardAlways": "Stage 4 and up: text shown",
+    "audioTitle": "Audio buttons (6.1)",
+    "title": "Lesson UI preview",
     "devOnly": "Dev-only tool (not available on the live site). Audio comes from the local media/ folder.",
     "stopAll": "Stop all audio",
     "status": "Player status: {status}",
@@ -141,6 +145,16 @@
     "dialogueRate": "Dialogue style: one file played at 0.85 (normal / slow)",
     "missingFile": "Missing file (should show an error)",
     "noPath": "No audio file (button disabled)"
+  },
+  "vocab": {
+    "cardLabel": "Vocabulary card",
+    "noImage": "No picture yet",
+    "listenWord": "Listen to the word",
+    "hiddenWord": "this word",
+    "hiddenImageAlt": "Vocabulary picture",
+    "showText": "Show word",
+    "hideText": "Hide word",
+    "exampleSentence": "Example sentence"
   },
   "devImagePicker": {
     "title": "Pick images from Pixabay",

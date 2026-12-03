@@ -422,7 +422,7 @@ src/
         review/               ← ทบทวนประจำวัน
         settings/
       dev/image-picker/       ← dev-only
-      dev/audio-check/        ← dev-only (ลองปุ่มฟังเสียง — เพิ่ม 6.1 ผู้ใช้อนุญาต)
+      dev/ui-preview/         ← dev-only (ลองปุ่มฟัง/การ์ดคำศัพท์/ปุ่มไมค์ก่อนมีหน้าบทเรียน — 6.1 ชื่อเดิม audio-check, ผู้ใช้อนุญาต)
     api/
       auth/[...nextauth]/
       progress/  answers/  quests/  study-time/  relationships/

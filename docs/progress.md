@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 6.1)
+2026-12-03 (ขั้น 6.2)
 
 ## เฟสปัจจุบัน
 เฟส 6 — หน้าบทเรียน (เฟส 5 จบแล้ว: 834de0a — รอผู้ใช้ push)
@@ -9,7 +9,7 @@
 ## ขั้นของเฟสนี้ (เฟส 6)
 - [x] 6.0 เพิ่ม "หลักการใช้งาน" ใน spec (UI/UX) — ผู้ใช้สั่ง 2026-12-03: ใส่ตามพรอมต์ ยกเว้น "โหมดไม่จับเวลาในเกม" (เกมจับเวลาตามปกติ)
 - [x] 6.1 audio player (normal/slow, หยุดเสียงซ้อน) + mediaUrl + /api/dev/media + หน้า /dev/audio-check
-- [ ] 6.2 การ์ดคำศัพท์
+- [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
 - [ ] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
 - [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
@@ -446,6 +446,20 @@
   สายเข้า) → idle — ไม่นับ pause ตอนเล่นจบ (el.ended) และตอนเปลี่ยนเสียง (paused = false แล้ว) (c) not_found บอก "กดอีกครั้งเพื่อลองใหม่"
   · (d) CSP media-src/img-src ใส่โดเมนจาก NEXT_PUBLIC_MEDIA_BASE_URL ให้อยู่แล้ว (security-headers.ts) — เฟส 11 แค่ตั้ง env
   · หลังแก้: unit ของผม 17/17 + ของแชททดสอบ 29/29
+- 6.2: ผู้ใช้เลือก (1) Stage 1–3 การ์ดซ่อนตัวหนังสือ กด "ดูคำ" ได้ · Stage 4+ (มี READ) แสดงเลย (2) ใช้หน้า dev เดิม → ย้าย
+  src/app/[locale]/dev/audio-check → dev/ui-preview (git mv · i18n devAudioCheck → devUiPreview · spec โครงสร้างแก้แล้ว)
+  · vocab-card-data.ts: VocabCardData (id, word, thaiMeaning, thaiPhonetic, exampleSentence, audio 4 path, image path/ขนาด) — ไม่ส่ง
+  field ที่ไม่แสดง (ipa, tags …) · ภาพจาก word.imageId หรือ manifest.words[id] · vocabTextMode(stage)
+  · vocab-cards.server.ts loadVocabCards(stage, ids?) (readFileSync, เรียงตาม ids, id ไม่มีจริงข้าม, path.basename กันออกนอก content/vocab)
+  · vocab-card.tsx: ภาพ 4:3 (next/image unoptimized จาก mediaUrl) / placeholder ไอคอน + "ยังไม่มีภาพ" (+ คำ เฉพาะตอนแสดงตัวหนังสือ —
+    spec ให้ placeholder มีคำ แต่โหมดซ่อนต้องไม่เฉลย) · ปุ่มฟังคำ ลำโพง/เต่า · ปุ่ม "ดูคำ/ซ่อนคำ" (lg 48px, aria-expanded/controls)
+    · คำ text-4xl lang=en · ประโยคตัวอย่าง + ปุ่มฟัง · ช่อง actions (ไมค์ 6.3) · key={card.id} รีเซ็ต "ดูคำ" เมื่อเปลี่ยนคำ
+  · หน้า /dev/ui-preview: การ์ด mom (โหมดซ่อน) + dad (โหมดแสดง) + ส่วนปุ่มฟังเดิม · i18n vocab.* + devUiPreview.*
+  · ข้อควรรู้: เพิ่ม namespace ใน messages แล้ว dev server เก่าค้างข้อความเก่า (MISSING_MESSAGE) → ปิด process เก่าแล้วเปิดใหม่
+  · ทดสอบเอง: unit data/loader + หน้า th/en (ข้อความครบ, ซ่อน/แสดงถูก) · build ผ่าน
+  แชททดสอบรอบแรก "ไม่ผ่าน": โหมดซ่อนยังเฉลยคำ/ประโยคผ่าน tooltip (title/aria-label) ของปุ่มฟัง → แก้: ตอนซ่อนใช้ป้ายกลาง
+  "ฟัง: คำนี้" / "ฟัง: ประโยคตัวอย่าง" · alt ภาพตอนซ่อน "ภาพคำศัพท์" · คำใน placeholder lang=en · loadVocabCards ตัด id ซ้ำ
+  → ทดสอบซ้ำผ่าน (DOM ของการ์ดนอกส่วน hidden ไม่มีคำ/ประโยค) · ยังไม่ได้ลองบนมือถือจริง (จำลองกว้าง 375/320 ไม่ล้น)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -575,7 +589,7 @@
 ### เฟส 6 — หน้าบทเรียน
 - [x] 6.0 เพิ่ม "หลักการใช้งาน" ใน spec (UI/UX) — ทุกหน้าเฟส 6 ขึ้นไปต้องผ่าน · แชททดสอบใช้เป็นเกณฑ์ตรวจ
 - [ ] 6.1 audio player
-- [ ] 6.2 การ์ดคำศัพท์
+- [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
 - [ ] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
 - [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)

@@ -8,12 +8,15 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AudioButton } from "@/features/audio/audio-button";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
+import { VocabCard } from "@/features/vocab/vocab-card";
+import { vocabTextMode } from "@/features/vocab/vocab-card-data";
+import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
 
 import { StopAllButton } from "./stop-all-button";
 
 /**
- * /dev/audio-check — ลองปุ่มฟังเสียง (ปกติ/ช้า) ก่อนมีหน้าบทเรียน (dev-only: production ตอบ 404)
+ * /dev/ui-preview — ลองชิ้นส่วนหน้าบทเรียน (ปุ่มฟัง 6.1, การ์ดคำศัพท์ 6.2, ปุ่มไมค์ 6.3–6.4) ก่อนมีหน้าบทเรียนจริง (dev-only: production ตอบ 404)
  * ไฟล์เสียงมาจาก media/ ผ่าน /api/dev/media · คำตัวอย่างจาก content/vocab/01-baby.json (คำที่มีไฟล์เสียงแล้ว)
  */
 
@@ -32,14 +35,16 @@ function loadSampleWords() {
   return [...female, ...male];
 }
 
-export default async function AudioCheckPage({ params }: PageProps<"/[locale]/dev/audio-check">) {
+export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev/ui-preview">) {
   if (process.env.NODE_ENV !== "development") notFound();
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
-  const t = await getTranslations("devAudioCheck");
+  const t = await getTranslations("devUiPreview");
   const words = loadSampleWords();
   const dialogue = words[0];
+  // การ์ดตัวอย่าง: mom (Stage 1 = ซ่อนตัวหนังสือ) + dad (แสดงแบบ Stage 4+)
+  const [revealCard, alwaysCard] = loadVocabCards("01-baby", ["mom", "dad"]);
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4 md:p-8">
@@ -49,6 +54,28 @@ export default async function AudioCheckPage({ params }: PageProps<"/[locale]/de
       </header>
 
       <StopAllButton />
+
+      <section className="flex flex-col gap-4" aria-labelledby="preview-cards">
+        <h2 id="preview-cards" className="font-heading text-xl font-bold">
+          {t("cardsTitle")}
+        </h2>
+        <div className="grid gap-6 lg:grid-cols-2">
+          {revealCard && (
+            <div className="flex flex-col gap-2">
+              <p className="text-sm font-semibold">{t("cardReveal")}</p>
+              <VocabCard key={revealCard.id} card={revealCard} textMode={vocabTextMode(1)} />
+            </div>
+          )}
+          {alwaysCard && (
+            <div className="flex flex-col gap-2">
+              <p className="text-sm font-semibold">{t("cardAlways")}</p>
+              <VocabCard key={alwaysCard.id} card={alwaysCard} textMode={vocabTextMode(4)} />
+            </div>
+          )}
+        </div>
+      </section>
+
+      <h2 className="font-heading text-xl font-bold">{t("audioTitle")}</h2>
 
       {words.length === 0 && <p className="text-base">{t("noAudio")}</p>}
 
@@ -76,8 +103,8 @@ export default async function AudioCheckPage({ params }: PageProps<"/[locale]/de
         ))}
       </ul>
 
-      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="audio-check-extra">
-        <h2 id="audio-check-extra" className="font-heading text-xl font-bold">
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-audio-extra">
+        <h2 id="preview-audio-extra" className="font-heading text-xl font-bold">
           {t("extraTitle")}
         </h2>
         {dialogue && (

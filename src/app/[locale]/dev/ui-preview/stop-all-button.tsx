@@ -9,7 +9,7 @@ import { useAudioPlayer } from "@/features/audio/use-audio-player";
 
 /** ปุ่มหยุดทุกเสียง (จำลองสิ่งที่ปุ่มไมค์จะเรียกก่อนเปิดไมค์ใน 6.3) + แสดงสถานะตัวเล่น */
 export function StopAllButton() {
-  const t = useTranslations("devAudioCheck");
+  const t = useTranslations("devUiPreview");
   const { state } = useAudioPlayer();
   return (
     <div className="flex flex-wrap items-center gap-3">
