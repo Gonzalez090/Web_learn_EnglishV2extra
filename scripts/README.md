@@ -10,6 +10,11 @@
 | `check-assets.ts` | หาภาพ/เสียงที่ขาด, ชื่อไม่ตรง id, ขนาดเกิน, ยังไม่อัปโหลด | 11 |
 | `predeploy-check.ts` | เช็กลิสต์ความปลอดภัยก่อน push (`npm run predeploy`) | 12 |
 
+## วิธีรัน
+- `npm run audio:generate -- --dry-run [--stage 1]` — นับไฟล์เสียงที่ต้องสร้าง + ตัวอักษร + ยอดใช้ TTS เดือนนี้ (ไม่เรียก TTS)
+  (สร้างจริงมาในขั้น 5.4.2 · ยอดใช้สะสมเก็บที่ `.cache/tts-usage.json` นับเฉพาะเครื่องนี้)
+- สคริปต์รันด้วย tsx (devDependency) — package.json ไม่ใช่ ESM: ไฟล์ .ts ใช้ top-level await ไม่ได้ (ใช้ `main().catch()`)
+
 ## กติกา
 - ชื่อไฟล์ kebab-case ขึ้นต้นด้วยคำกริยาที่บอกหน้าที่ (`generate-`, `upload-`, `check-`, `migrate-`)
 - สคริปต์ที่ใช้ `serverEnv` (src/lib/env.server.ts) ต้องรันด้วย `tsx --conditions=react-server`

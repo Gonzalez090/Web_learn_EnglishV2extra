@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 5.3)
+2026-12-03 (ขั้น 5.4.1)
 
 ## เฟสปัจจุบัน
 เฟส 5 — เสียง (เฟส 4 จบ push แล้ว: e0a4e31)
@@ -10,8 +10,11 @@
 - [x] 5.1 TTS provider abstraction (src/lib/tts/tts-provider.ts)
 - [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
 - [x] 5.3 Kokoro provider + createTtsProvider (ยังไม่ได้ลองกับ Kokoro จริง — ไม่มี Docker)
-- [ ] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา)
-- [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
+- [ ] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา) — แบ่ง 2 ขั้นย่อย (เกินขนาดขั้น)
+  - [x] 5.4.1 tsx + แผนไฟล์เสียง (audio-plan) + ยอดใช้รายเดือน (.cache/tts-usage.json) + `npm run audio:generate -- --dry-run`
+  - [ ] 5.4.2 สร้างจริง: เรียก provider (หน่วง + retry) → media/audio + audio-manifest + ใส่ audioWord/... ในไฟล์คำศัพท์
+        + บวกยอดทีละไฟล์ + หยุดก่อนเกินโควตา + Ctrl+C หยุดได้ · ตัดสินใจ: มาตรฐาน mono 48kbps/ตัดเงียบ/normalize ต้องใช้ ffmpeg?
+- [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง (+ สรุปยอดใช้จริงเทียบโควตาฟรีให้ผู้ใช้ — ผู้ใช้สั่งไว้)
 
 ## ขั้นของเฟส 4 (จบแล้ว)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
@@ -358,6 +361,23 @@
   · ยังไม่ได้ลองกับ Kokoro จริง (เครื่องนี้ไม่มี Docker) — ถ้าจะใช้ Kokoro ต้องติดตั้ง Docker Desktop ก่อน
   แชททดสอบผ่าน (มีข้อเสนอ 1 ข้อ → ทำแล้ว: อ่านไฟล์เสียงทีละ chunk หยุดทันทีเมื่อเกิน 5MB + cancel body ก่อนโยน error ·
   body ขาดกลางทาง → unavailable) → สคริปต์ของแชททดสอบ 5.3 ผ่าน 34/34, 5.2 42/42, 5.1 52/52 + เคส stream ใหม่ 4 เคส
+- 5.4.1: ผู้ใช้อนุมัติเพิ่ม tsx (devDependency ^4.23.15 — lock +519 บรรทัดเพราะ esbuild ทุกแพลตฟอร์ม) · npm script
+  `audio:generate` = tsx --conditions=react-server --env-file-if-exists=.env.local scripts/generate-audio.ts
+  · src/features/audio/audio-plan.ts (pure): planVocabAudio (คำละ 4 ไฟล์ audio/{words,sentences}/{normal,slow}/<word-id>.mp3,
+  voiceId ตาม field voice → female-main/male-main) · diffAudioPlan เทียบ audio-manifest: ไม่มี → new, ตรงแต่ไฟล์หาย → missing
+  (path เดิม), ข้อความ/เสียง/speed เปลี่ยน → changed เป็น version ใหม่ (.v2, .v3 — ไม่เขียนทับ ตาม spec R2 immutable), ที่ไม่อยู่ในแผน
+  → orphans (รายงานเฉย ไม่ลบ) · checkMonthlyQuota (เท่ากับ limit พอดีผ่าน)
+  · src/lib/tts/tts-usage.server.ts: ยอดสะสม .cache/tts-usage.json { "YYYY-MM": { google, kokoro } } เดือนตามเวลาแปซิฟิก
+  (Google นับรอบเดือนแบบนั้น) · นับเฉพาะเครื่องนี้ → ยอดจริงดูที่ Google Cloud Billing
+  · env.server: แยก ttsSettingsSchema (ไม่บังคับ key) ให้ --dry-run ทำงานได้แม้ยังไม่มี key (แสดงเหตุผลที่ยังสร้างจริงไม่ได้)
+  · ย้าย atomic-write.server.ts → src/lib/ (ใช้ร่วม image-picker + ยอดใช้ TTS)
+  · scripts/generate-audio.ts: --dry-run [--stage 1|01-baby] แสดงจำนวนไฟล์ตามสถานะ, ตัวอักษร, ยอดเดือนนี้/limit, หลังรันเหลือ/เกิน
+  · exit 0 ปกติ, 2 = จะเกินโควตา, 1 = error/ไม่ใส่ --dry-run (สร้างจริงมาใน 5.4.2) · Kokoro ไม่นับโควตา
+  · ผล dry-run ตอนนี้: Stage 1 = 640 ไฟล์ 12,876 ตัวอักษร · 0/900,000 → เหลือ 887,124
+  · ข้อควรรู้: package.json ไม่ใช่ ESM → tsx แปลง .ts เป็น CJS, top-level await ใช้ไม่ได้ (ทดสอบใช้ .mts)
+  · ทดสอบเอง: unit 10 เคส + สคริปต์ 9 สถานการณ์ (manifest/usage ชั่วคราวแล้วลบ) · build ผ่าน
+  แชททดสอบผ่าน (มีข้อเสนอ → ทำแล้ว: tts-usage add() มีคิวต่อไฟล์ — เดิมเรียกพร้อมกัน 10 ครั้งยอดเหลือ 1 · ตอนนี้ 20 ครั้งจาก 2 store
+  = 20) → unit ของแชททดสอบ 39/39 · หมายเหตุ: ไม่ใส่ --dry-run ตอนยังไม่มี key จะเห็น EnvError ก่อนข้อความ "มาใน 5.4.2" (exit 1 เหมือนกัน)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)

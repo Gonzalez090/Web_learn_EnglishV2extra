@@ -1,0 +1,109 @@
+import type { z } from "zod";
+
+import type { audioFileEntrySchema } from "@/features/media/media-manifest.schema";
+import type { VocabEntry } from "@/features/vocab/vocab.schema";
+import { billableCharacters } from "@/lib/tts/tts-provider";
+
+import { VOCAB_VOICE_IDS } from "./voice.schema";
+
+/**
+ * วางแผนไฟล์เสียงที่ต้องสร้าง (pure — ไม่แตะไฟล์/เน็ต) ใช้ใน scripts/generate-audio.ts
+ * คำศัพท์ 1 คำ = 4 ไฟล์: คำ (ปกติ/ช้า) + ประโยคตัวอย่าง (ปกติ/ช้า) · เสียงตาม field voice ของคำ (spec "เสียง (TTS)")
+ * เทียบกับ content/audio-manifest.json: ไม่มี → สร้างใหม่ · ตรงแต่ไฟล์หาย → สร้างที่ path เดิม
+ * ข้อความ/เสียงเปลี่ยน → สร้างเป็น version ใหม่ (dog.v2.mp3) ไม่เขียนทับ (spec: ไฟล์บน R2 ตั้ง immutable)
+ */
+
+export type AudioFileEntry = z.infer<typeof audioFileEntrySchema>;
+
+export type AudioJobStatus = "new" | "missing" | "changed";
+
+export type AudioJob = {
+  status: AudioJobStatus;
+  /** entry ที่จะเขียนลง manifest (path = path ที่จะสร้างจริง รวม version) */
+  entry: AudioFileEntry;
+  /** path เดิมใน manifest (status changed) */
+  previousPath?: string;
+  /** ตัวอักษรที่นับเทียบโควตา */
+  chars: number;
+};
+
+export type AudioPlanDiff = {
+  jobs: AudioJob[];
+  /** มีครบและตรงแล้ว ไม่ต้องสร้าง */
+  upToDate: number;
+  /** อยู่ใน manifest แต่ไม่อยู่ในแผนแล้ว (เช่น ลบคำออก) — แค่รายงาน ไม่ลบ */
+  orphans: string[];
+};
+
+/** path ไฟล์เสียงของคำ (ยังไม่มี version) — ประโยคตัวอย่างใช้ id ของคำ (1 คำ 1 ประโยค) */
+export function vocabAudioPaths(wordId: string) {
+  return {
+    wordNormal: `audio/words/normal/${wordId}.mp3`,
+    wordSlow: `audio/words/slow/${wordId}.mp3`,
+    sentenceNormal: `audio/sentences/normal/${wordId}.mp3`,
+    sentenceSlow: `audio/sentences/slow/${wordId}.mp3`,
+  };
+}
+
+export function planVocabAudio(words: readonly VocabEntry[]): AudioFileEntry[] {
+  return words.flatMap((word) => {
+    const voiceId = VOCAB_VOICE_IDS[word.voice];
+    const paths = vocabAudioPaths(word.id);
+    const sentence = word.exampleSentence.en;
+    return [
+      { path: paths.wordNormal, text: word.word, voiceId, speed: "normal" as const },
+      { path: paths.wordSlow, text: word.word, voiceId, speed: "slow" as const },
+      { path: paths.sentenceNormal, text: sentence, voiceId, speed: "normal" as const },
+      { path: paths.sentenceSlow, text: sentence, voiceId, speed: "slow" as const },
+    ];
+  });
+}
+
+const VERSION = /(?:\.v(\d+))?\.mp3$/;
+
+/** audio/words/normal/dog.v2.mp3 → audio/words/normal/dog.mp3 */
+export function baseAudioPath(path: string): string {
+  return path.replace(VERSION, ".mp3");
+}
+
+/** dog.mp3 → dog.v2.mp3 · dog.v2.mp3 → dog.v3.mp3 */
+export function nextVersionPath(path: string): string {
+  const version = Number(VERSION.exec(path)?.[1] ?? "1");
+  return path.replace(VERSION, `.v${version + 1}.mp3`);
+}
+
+export function diffAudioPlan(
+  planned: readonly AudioFileEntry[],
+  manifest: readonly AudioFileEntry[],
+  fileExists: (path: string) => boolean,
+): AudioPlanDiff {
+  const current = new Map(manifest.map((entry) => [baseAudioPath(entry.path), entry]));
+  const plannedBases = new Set<string>();
+  const jobs: AudioJob[] = [];
+  let upToDate = 0;
+
+  for (const entry of planned) {
+    const base = baseAudioPath(entry.path);
+    plannedBases.add(base);
+    const existing = current.get(base);
+    const chars = billableCharacters(entry.text);
+    if (!existing) {
+      jobs.push({ status: "new", entry: { ...entry, path: base }, chars });
+    } else if (existing.text !== entry.text || existing.voiceId !== entry.voiceId || existing.speed !== entry.speed) {
+      jobs.push({ status: "changed", entry: { ...entry, path: nextVersionPath(existing.path) }, previousPath: existing.path, chars });
+    } else if (!fileExists(existing.path)) {
+      jobs.push({ status: "missing", entry: { ...entry, path: existing.path }, chars });
+    } else {
+      upToDate++;
+    }
+  }
+
+  const orphans = manifest.filter((entry) => !plannedBases.has(baseAudioPath(entry.path))).map((entry) => entry.path);
+  return { jobs, upToDate, orphans };
+}
+
+/** ตรวจโควตารายเดือน — used = ใช้ไปแล้วเดือนนี้, planned = ที่จะใช้รอบนี้ */
+export function checkMonthlyQuota({ used, planned, limit }: { used: number; planned: number; limit: number }) {
+  const after = used + planned;
+  return { ok: after <= limit, after, remaining: Math.max(0, limit - after), over: Math.max(0, after - limit) };
+}

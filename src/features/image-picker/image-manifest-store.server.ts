@@ -7,7 +7,7 @@ import type { z } from "zod";
 
 import { imageManifestSchema } from "@/features/media/media-manifest.schema";
 
-import { writeFileAtomic } from "./atomic-write.server";
+import { writeFileAtomic } from "@/lib/atomic-write.server";
 
 /**
  * อ่าน/เขียน content/image-manifest.json จากหน้า /dev/image-picker (dev-only)

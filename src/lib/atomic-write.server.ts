@@ -4,7 +4,7 @@ import { randomUUID } from "node:crypto";
 import { rename, rm, writeFile } from "node:fs/promises";
 
 /**
- * เขียนไฟล์ content แบบไม่ขาดครึ่ง: เขียน tmp → rename ทับ (dev-only — image-manifest, vocab)
+ * เขียนไฟล์แบบไม่ขาดครึ่ง: เขียน tmp → rename ทับ (dev/script เท่านั้น — image-manifest, vocab, audio-manifest, ยอดใช้ TTS)
  * Windows: rename ทับไฟล์ที่ request อื่นกำลังเปิดอ่านอยู่จะได้ EPERM/EACCES/EBUSY ชั่วคราว → ลองใหม่สั้นๆ
  * พังจริง → ลบ tmp ทิ้งเสมอ (ไม่ให้มีไฟล์ค้างใน content/)
  */

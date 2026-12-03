@@ -5,7 +5,7 @@ import path from "node:path";
 
 import { vocabFileSchema, type VocabEntry } from "@/features/vocab/vocab.schema";
 
-import { writeFileAtomic } from "./atomic-write.server";
+import { writeFileAtomic } from "@/lib/atomic-write.server";
 
 /**
  * ตั้ง field voice ของคำใน content/vocab/<stage-slug>.json ตามเพศคนในภาพ (dev-only — spec "ระบบหาภาพ")

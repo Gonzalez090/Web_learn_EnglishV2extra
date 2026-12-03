@@ -17,6 +17,33 @@ import { TTS_PROVIDERS } from "./tts/tts-provider";
 const requiredString = () =>
   z.preprocess(emptyToUndefined, z.string({ error: "ยังไม่ได้ใส่ค่า" }).trim().min(1));
 
+/**
+ * ค่าตั้ง TTS ที่ไม่ใช่ความลับ (provider, KOKORO_URL, โควตา) — scripts/generate-audio.ts --dry-run ใช้ตัวนี้ได้แม้ยังไม่มี key
+ * ใช้: parseEnvGroup("tts", ttsSettingsSchema, process.env)
+ */
+export const ttsSettingsSchema = z.object({
+  TTS_PROVIDER: z.preprocess(
+    emptyToUndefined,
+    z.enum(TTS_PROVIDERS, { error: "ต้องเป็น google หรือ kokoro" }).default("google"),
+  ),
+  GOOGLE_TTS_API_KEY: z.preprocess(emptyToUndefined, z.string().optional()),
+  KOKORO_URL: z.preprocess(
+    emptyToUndefined,
+    z
+      .url({ protocol: /^https?$/, error: "ต้องเป็น URL ที่ขึ้นต้นด้วย http:// เช่น http://localhost:8880" })
+      .default("http://localhost:8880")
+      .transform((url) => url.replace(/\/+$/, "")),
+  ),
+  TTS_MONTHLY_CHAR_LIMIT: z.preprocess(
+    emptyToUndefined,
+    z.coerce
+      .number({ error: "ต้องเป็นตัวเลข" })
+      .int("ต้องเป็นจำนวนเต็ม")
+      .positive("ต้องมากกว่า 0")
+      .default(900_000),
+  ),
+});
+
 const serverEnvSchemas = {
   database: z.object({
     DATABASE_URL: z.preprocess(
@@ -44,29 +71,7 @@ const serverEnvSchemas = {
     PIXABAY_API_KEY: requiredString(),
   }),
 
-  tts: z
-    .object({
-      TTS_PROVIDER: z.preprocess(
-        emptyToUndefined,
-        z.enum(TTS_PROVIDERS, { error: "ต้องเป็น google หรือ kokoro" }).default("google"),
-      ),
-      GOOGLE_TTS_API_KEY: z.preprocess(emptyToUndefined, z.string().optional()),
-      KOKORO_URL: z.preprocess(
-        emptyToUndefined,
-        z
-          .url({ protocol: /^https?$/, error: "ต้องเป็น URL ที่ขึ้นต้นด้วย http:// เช่น http://localhost:8880" })
-          .default("http://localhost:8880")
-          .transform((url) => url.replace(/\/+$/, "")),
-      ),
-      TTS_MONTHLY_CHAR_LIMIT: z.preprocess(
-        emptyToUndefined,
-        z.coerce
-          .number({ error: "ต้องเป็นตัวเลข" })
-          .int("ต้องเป็นจำนวนเต็ม")
-          .positive("ต้องมากกว่า 0")
-          .default(900_000),
-      ),
-    })
+  tts: ttsSettingsSchema
     // ข้อความใน ctx.addIssue จะแสดงตรงๆ ใน error — ห้ามใส่ค่าของ env ลงไป
     .superRefine((env, ctx) => {
       if (env.TTS_PROVIDER === "google" && !env.GOOGLE_TTS_API_KEY) {
