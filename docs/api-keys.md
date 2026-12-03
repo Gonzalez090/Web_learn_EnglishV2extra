@@ -72,6 +72,8 @@
 4. วางใน `GOOGLE_TTS_API_KEY=`
 5. ตั้ง `TTS_MONTHLY_CHAR_LIMIT` ให้ต่ำกว่าโควตาฟรีของเสียงที่ใช้ (Chirp 3 HD)
    — ตรวจตัวเลขล่าสุดที่ https://cloud.google.com/text-to-speech/pricing
+   (ธ.ค. 2026: Chirp 3 HD ฟรีเดือนละ 1 ล้านตัวอักษร เกินแล้ว ~30 USD ต่อ 1 ล้าน · ค่าเริ่มต้น 900,000 ต่ำกว่าโควตาฟรีแล้ว)
+   · ทั้งคอร์ส (6,000 คำ × ปกติ/ช้า + ประโยคตัวอย่าง) ประมาณ 0.5 ล้านตัวอักษร + บทสนทนา · Stage 1 ใช้ ~13,000 ตัวอักษร
 
 ### ตั้ง budget alert กันโดนเก็บเงินเกิน
 1. Google Cloud Console → **Billing → Budgets & alerts → Create budget**

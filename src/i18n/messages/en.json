@@ -111,7 +111,7 @@
     "audioTitle": "Audio",
     "audioNote": "English audio on this site is synthesized speech (TTS) from these systems.",
     "tts": {
-      "google": "US English voices (Neural2 and WaveNet)",
+      "google": "US English voices (Chirp 3: HD)",
       "kokoro": "Open-source voice model · Apache 2.0 license"
     }
   },

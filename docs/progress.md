@@ -1,14 +1,14 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 5.1)
+2026-12-03 (ขั้น 5.2)
 
 ## เฟสปัจจุบัน
 เฟส 5 — เสียง (เฟส 4 จบ push แล้ว: e0a4e31)
 
 ## ขั้นของเฟสนี้ (เฟส 5)
 - [x] 5.1 TTS provider abstraction (src/lib/tts/tts-provider.ts)
-- [ ] 5.2 Google TTS provider
+- [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
 - [ ] 5.3 Kokoro provider
 - [ ] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา)
 - [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
@@ -329,8 +329,24 @@
   กันตัวควบคุม Unicode, zero-width และตัวขึ้นบรรทัด U+2028/U+2029 ด้วย) → สคริปต์ของแชททดสอบผ่าน 52/52 ·
   ข้อความ Stage 1 (คำ + ประโยคตัวอย่าง 320 ข้อความ) ผ่านการตรวจทั้งหมด
   · ข้อควรรู้: เครื่องมือแก้ไฟล์แปลง backslash-u ในข้อความเป็นตัวอักษรจริง — regex ที่มี escape แบบนี้ให้เขียนผ่านสคริปต์แล้วตรวจ byte
-  · ตัดสินใจใน 5.2: spec "Tech stack" ระบุเสียง Google Chirp 3 HD แต่ voices.json ใช้ Neural2/WaveNet — ถามผู้ใช้ก่อนเริ่ม 5.2
+  · ตัดสินใจใน 5.2: spec "Tech stack" ระบุเสียง Google Chirp 3 HD แต่ voices.json ใช้ Neural2/WaveNet — ผู้ใช้เลือก "เอาที่ฟรี" (ดู 5.2)
   · ข้อควรรู้: เปลี่ยน voice หลังสร้างเสียงแล้ว (เฟส 5) ต้องสร้างเสียงคำนั้นใหม่ — ให้ generate-audio ตรวจ voice เทียบกับ audio-manifest
+- 5.2: ผู้ใช้สั่ง "เอาที่ฟรี + ตรวจตอนเสร็จว่าใช้ไม่เกินโควตาฟรี" → ใช้ Chirp 3 HD (ตรงกับ spec/api-keys.md · แหล่งข้อมูลราคาตรงกันว่าฟรี
+  1 ล้านตัวอักษร/เดือน เกินแล้ว ~30 USD/ล้าน · WaveNet/Neural2 ตัวเลขฟรีแต่ละแหล่งไม่ตรงกัน และ WaveNet เป็นรุ่นเก่า)
+  · ประมาณการ: Stage 1 = 12,876 ตัวอักษร (160 คำ + ประโยค × ปกติ/ช้า) · ทั้งคอร์ส 6,000 คำ ≈ 0.48 ล้าน + บทสนทนา
+  → TTS_MONTHLY_CHAR_LIMIT 900,000 ต่ำกว่าโควตาฟรี · 5.4 ต้องนับยอดสะสมต่อเดือน (รวมทุกครั้งที่รัน) ไม่ใช่แค่ต่อครั้ง
+  · voices.json: เปลี่ยนชื่อเสียง Google ทั้ง 10 เป็น en-US-Chirp3-HD-* เพศเดิม (Aoede/Charon/Kore/Puck/Leda/Fenrir/Zephyr/
+  Umbriel/Gacrux/Sadaltager) — Chirp 3 HD ไม่มีเสียงเด็กจริง ชื่อเด็ก/วัยรุ่น/ผู้สูงอายุเลือกจากลักษณะเสียง → ให้ผู้ใช้ฟังตัดสินใน 5.5
+  · src/lib/tts/google-tts.server.ts: POST v1/text:synthesize (key ใน header X-Goog-Api-Key ไม่อยู่ใน URL, languageCode จากชื่อเสียง,
+  MP3 + speakingRate, timeout 30 วิ) · แปลง error: API_KEY_INVALID/401/403 → auth, 429 → rate_limited (+Retry-After),
+  5xx/network/timeout → unavailable, 400 อื่น → invalid_request, ไม่มี audioContent/ไม่ใช่ MP3/ใหญ่ผิดปกติ → bad_response ·
+  ผู้ใช้สั่งหยุด (signal) → AbortError ไม่ใช่ TtsError · ข้อความ error ไม่มี key · fetch ฉีดได้ (ทดสอบไม่ต้องมี key)
+  · เครดิตเสียงในหน้า /credits เปลี่ยนเป็น "Chirp 3: HD" · docs/api-keys.md เพิ่มตัวเลขโควตา + ประมาณการ
+  · ทดสอบเอง 17 เคส (fetch จำลอง ผ่าน jiti ที่มีใน node_modules: alias "@" + "server-only" → ไฟล์ว่าง)
+  · ยังไม่ได้ลองเรียก Google จริง (GOOGLE_TTS_API_KEY ยังว่าง) → ลองจริงตอน 5.5 หลังผู้ใช้ใส่ key
+  · ข้อมูลจากเว็บ (ธ.ค. 2026) บอกว่า Chirp 3 HD รองรับ speakingRate แล้ว แต่บางหน้าของ Google ยังเขียนว่าไม่รองรับ → ยืนยันตอนลองจริง
+  แชททดสอบผ่าน (มีข้อเสนอ 2 ข้อ → ทำแล้ว: ปิด key เป็น *** ถ้า Google ส่ง key กลับมาในข้อความ error · ผู้ใช้สั่งหยุดระหว่างอ่าน
+  body → AbortError ไม่ใช่ bad_response/TtsError) → สคริปต์ของแชททดสอบผ่าน 42/42 + เคสใหม่ 3 เคส
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -452,7 +468,7 @@
 
 ### เฟส 5 — เสียง
 - [x] 5.1 TTS provider abstraction
-- [ ] 5.2 Google TTS provider
+- [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
 - [ ] 5.3 Kokoro provider
 - [ ] 5.4 script generate-audio
 - [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง

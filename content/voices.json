@@ -1,14 +1,14 @@
 {
   "voices": [
-    { "id": "female-main", "gender": "female", "age": "adult", "google": { "name": "en-US-Neural2-F" }, "kokoro": { "voice": "af_heart" } },
-    { "id": "male-main", "gender": "male", "age": "adult", "google": { "name": "en-US-Neural2-D" }, "kokoro": { "voice": "am_michael" } },
-    { "id": "female-2", "gender": "female", "age": "adult", "google": { "name": "en-US-Neural2-C" }, "kokoro": { "voice": "af_bella" } },
-    { "id": "male-2", "gender": "male", "age": "adult", "google": { "name": "en-US-Neural2-J" }, "kokoro": { "voice": "am_eric" } },
-    { "id": "child-female", "gender": "female", "age": "child", "google": { "name": "en-US-Neural2-G" }, "kokoro": { "voice": "af_sky" } },
-    { "id": "child-male", "gender": "male", "age": "child", "google": { "name": "en-US-Neural2-I" }, "kokoro": { "voice": "am_puck" } },
-    { "id": "teen-female", "gender": "female", "age": "teen", "google": { "name": "en-US-Neural2-H" }, "kokoro": { "voice": "af_nova" } },
-    { "id": "teen-male", "gender": "male", "age": "teen", "google": { "name": "en-US-Neural2-A" }, "kokoro": { "voice": "am_liam" } },
-    { "id": "elder-female", "gender": "female", "age": "elder", "google": { "name": "en-US-Neural2-E" }, "kokoro": { "voice": "af_sarah" } },
-    { "id": "elder-male", "gender": "male", "age": "elder", "google": { "name": "en-US-Wavenet-B" }, "kokoro": { "voice": "am_onyx" } }
+    { "id": "female-main", "gender": "female", "age": "adult", "google": { "name": "en-US-Chirp3-HD-Aoede" }, "kokoro": { "voice": "af_heart" } },
+    { "id": "male-main", "gender": "male", "age": "adult", "google": { "name": "en-US-Chirp3-HD-Charon" }, "kokoro": { "voice": "am_michael" } },
+    { "id": "female-2", "gender": "female", "age": "adult", "google": { "name": "en-US-Chirp3-HD-Kore" }, "kokoro": { "voice": "af_bella" } },
+    { "id": "male-2", "gender": "male", "age": "adult", "google": { "name": "en-US-Chirp3-HD-Puck" }, "kokoro": { "voice": "am_eric" } },
+    { "id": "child-female", "gender": "female", "age": "child", "google": { "name": "en-US-Chirp3-HD-Leda" }, "kokoro": { "voice": "af_sky" } },
+    { "id": "child-male", "gender": "male", "age": "child", "google": { "name": "en-US-Chirp3-HD-Fenrir" }, "kokoro": { "voice": "am_puck" } },
+    { "id": "teen-female", "gender": "female", "age": "teen", "google": { "name": "en-US-Chirp3-HD-Zephyr" }, "kokoro": { "voice": "af_nova" } },
+    { "id": "teen-male", "gender": "male", "age": "teen", "google": { "name": "en-US-Chirp3-HD-Umbriel" }, "kokoro": { "voice": "am_liam" } },
+    { "id": "elder-female", "gender": "female", "age": "elder", "google": { "name": "en-US-Chirp3-HD-Gacrux" }, "kokoro": { "voice": "af_sarah" } },
+    { "id": "elder-male", "gender": "male", "age": "elder", "google": { "name": "en-US-Chirp3-HD-Sadaltager" }, "kokoro": { "voice": "am_onyx" } }
   ]
 }
