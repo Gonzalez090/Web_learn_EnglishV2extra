@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 6.3)
+2026-12-03 (ขั้น 6.4)
 
 ## เฟสปัจจุบัน
 เฟส 6 — หน้าบทเรียน (เฟส 5 จบแล้ว: 834de0a — รอผู้ใช้ push)
@@ -11,7 +11,7 @@
 - [x] 6.1 audio player (normal/slow, หยุดเสียงซ้อน) + mediaUrl + /api/dev/media + หน้า /dev/audio-check
 - [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
 - [x] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
-- [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
+- [x] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
 - [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
 - [ ] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ของเดิมทั้งเว็บ: ปุ่ม ≥ 44px / ตัวอักษรปุ่ม ≥ 16px / ข้อความรอง ≥ 14px
       (ตอนนี้ button default/icon 40px, sm 32px, xs 24px, ตัวอักษรปุ่ม text-sm · text-xs ใน navbar/nav-links/footer/ปุ่มภาษา/หน้าแรก/credits)
@@ -476,6 +476,29 @@
   · ข้อเสนอทำแล้ว: audio-player onBeforeAudioPlay → กดฟังเสียงระหว่างไมค์เปิด = ยกเลิกไมค์ก่อน · แถบระดับเสียงตั้งแต่ "พูดได้เลย" ·
   NotReadableError → mic_busy ("ไมค์ถูกโปรแกรมอื่นใช้อยู่") · ค้างไป 6.4: Activity เก็บผลเก่าไว้เมื่อกลับมาหน้าเดิม → RESET ตอนซ่อน
   → ทดสอบซ้ำผ่าน · ยังรอผู้ใช้ลองพูดจริง/กด Block/ดูไอคอนไมค์บนแท็บ
+- 6.4: fuzzy-match.ts — normalize (ตัวเล็ก, ตัด ' และเครื่องหมาย, เลข 0–20 → คำ) · คะแนน = max ของ: ความเหมือนตัวอักษร
+  (Levenshtein, เทียบแบบตัดช่องว่างด้วย: peekaboo = peek-a-boo), Soundex ทุกคำตรง → 85 (mom/mum/mam), มีคำเป้าหมายในสิ่งที่พูด → 90
+  · ใช้ทุก alternatives (3) × คำตอบที่ยอมรับ · เกณฑ์ผ่าน 80% (SPEECH_PASS_THRESHOLD) — ผู้ใช้ยืนยัน 2026-12-03
+  · speech-check-state.ts (pure): attempts, last, outcome passed/failed/unavailable, skipped · กติกาตาม spec ข้อ 4
+  · speech-check.tsx: feedback ถูก (เขียว ✓ "ถูกต้อง! ได้ x%") / ผิด (แดง ✕ "ยังไม่ตรง" + ระบบได้ยิน vs คำที่ถูก + ปุ่มฟังที่ถูก ปกติ/ช้า)
+    · "พูดแล้ว n/3 ครั้ง" · ปุ่ม "ข้ามข้อนี้" · ครบ 3 ครั้ง/ข้าม → "จะไปอยู่ในทบทวนพรุ่งนี้" · ไม่มีไมค์ → ข้าม = unavailable (6.5 ไปโหมดกดเลือก)
+    · "ไปต่อ" → onDone({ outcome, attempts, score }) ไม่ข้ามเอง · repeat: ไมค์สีฟ้า ไม่ตรวจ → "ไปต่อ" (practiced)
+  · MicButton: mode (check primary / repeat sky), onError, onStart · use-speech-recognition RESET ตอน unmount/ซ่อน (Activity)
+  · การบันทึกข้อที่ไม่ผ่านเข้าทบทวนพรุ่งนี้: ผู้เรียกทำจาก onDone (6.5 เก็บผล · AnswerLog/ทบทวน เฟส 10)
+  · หน้า /dev/ui-preview: การ์ด mom มีข้อพูดคำ "mom" · ส่วน "ข้อพูด (6.4)" = ประโยค dad แบบตรวจ + แบบพูดตาม + log onDone
+  · ทดสอบเอง: fuzzy 17 คู่ + กติกา 12 เคส + ชุดเดิม (mic 19, แชททดสอบ 35) · หน้า th/en
+  แชททดสอบรอบแรก "ไม่ผ่าน" 2 จุด → แก้: (1) fuzzy หลวมเกิน (man/money/date/coat ผ่านด้วย Soundex 85 · "mom dad baby" ผ่านด้วย contains ·
+  เปลี่ยนคำหลักในประโยคยังได้ 92) → เขียนใหม่: เสียงพ้องเฉพาะยาวเท่ากัน + ตัวแรกตรง + ต่าง 1 ตัว + Soundex ตรง · contains ได้คำเกิน ≤ 1 ·
+  ประโยค = weighted word edit distance (คำเนื้อหาผิด/หาย 1.5, คำเล็ก 0.3, คำต่างกัน < 60% หักเต็ม, คำเกิน 0.5) · ยังยอม did/dad, cut/cat
+  (ต่างแค่สระ) (2) สีโหมดพูดตามฟ้าเหมือนโหมดตรวจ → ม่วง (violet-700) + ไอคอน MicVocal
+  · ข้อเสนอทำแล้ว: (a) การ์ดโหมดซ่อนไม่เฉลย "คำที่ถูก" ในกล่อง feedback (revealAnswer = showText, ป้ายปุ่มฟัง "คำตอบที่ถูก") —
+  VocabCard มี prop speak แสดงข้อพูดเอง (ผู้ใช้ยืนยัน 2026-12-03) (b) โหมดตรวจ idle
+  "กดไมค์แล้วพูด" (c) จบข้อ → focus ไป "ไปต่อ" (d) โหมดตรวจไม่แสดง "ได้ยินว่า" ซ้ำ (showResult=false) (e) ครั้งที่ 3 ผิดไม่มี
+  "ลองอีกครั้ง" (f) onDone ส่งคะแนนสูงสุดก่อนตัดสินผล (bestScore) ไม่ใช่ครั้งที่ฝึกต่อ · ยืนยัน: ผิดแล้วไมค์ถูกบล็อกแล้วข้าม = failed
+  → ทดสอบซ้ำผ่าน (มีข้อเสนอ) → ทำแล้ว: ป้าย preview "สีม่วง" · เสียงพ้องในประโยคหัก 0.15 × น้ำหนัก (think you → thank you = 93)
+  · รอผู้ใช้ตัดสิน: คำเดี่ยวที่ต่างแค่สระ/th→t (did/dad, cut/cat, three/tree, yummy/tummy, bandana/banana) ตอนนี้ผ่าน — เข้มหรือยืดหยุ่น?
+    และจะยอมรับ substitutes ของคำ (เช่น mom ← mommy) ไหม
+  · 6.5 ต้องทำ: หลังกด "ไปต่อ" ย้าย focus ไปข้อถัดไป (ตอนนี้ไป body)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -607,7 +630,7 @@
 - [ ] 6.1 audio player
 - [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
 - [x] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
-- [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
+- [x] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
 - [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
 - [ ] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ปุ่มทั้งเว็บ ≥ 44px
 

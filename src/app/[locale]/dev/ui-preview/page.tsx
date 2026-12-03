@@ -10,7 +10,6 @@ import { AudioButton } from "@/features/audio/audio-button";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import { vocabTextMode } from "@/features/vocab/vocab-card-data";
-import { MicButton } from "@/features/speech/mic-button";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
 
@@ -65,7 +64,7 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
           {revealCard && (
             <div className="flex flex-col gap-2">
               <p className="text-sm font-semibold">{t("cardReveal")}</p>
-              <VocabCard key={revealCard.id} card={revealCard} textMode={vocabTextMode(1)} actions={<MicButton />} />
+              <VocabCard key={revealCard.id} card={revealCard} textMode={vocabTextMode(1)} speak />
             </div>
           )}
           {alwaysCard && (
@@ -79,9 +78,15 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
 
       <section className="flex flex-col gap-4" aria-labelledby="preview-mic">
         <h2 id="preview-mic" className="font-heading text-xl font-bold">
-          {t("micTitle")}
+          {t("checkTitle")}
         </h2>
-        <MicPreview />
+        {alwaysCard && (
+          <MicPreview
+            sentence={alwaysCard.exampleSentence.en}
+            audioPath={alwaysCard.audio.sentence}
+            audioSlowPath={alwaysCard.audio.sentenceSlow}
+          />
+        )}
       </section>
 
       <h2 className="font-heading text-xl font-bold">{t("audioTitle")}</h2>

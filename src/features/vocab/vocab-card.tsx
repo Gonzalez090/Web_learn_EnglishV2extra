@@ -8,6 +8,7 @@ import { useId, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { AudioButton } from "@/features/audio/audio-button";
 import { mediaUrl } from "@/features/media/media-url";
+import { SpeechCheck } from "@/features/speech/speech-check";
 import { cn } from "@/lib/utils";
 
 import type { VocabCardData, VocabTextMode } from "./vocab-card-data";
@@ -21,11 +22,16 @@ import type { VocabCardData, VocabTextMode } from "./vocab-card-data";
 export function VocabCard({
   card,
   textMode,
+  speak = false,
+  onSpeakDone,
   actions,
   className,
 }: {
   card: VocabCardData;
   textMode: VocabTextMode;
+  /** มีข้อพูดคำนี้ (โหมดตรวจ) — โหมดซ่อนจะไม่เฉลยคำในกล่อง feedback จนกว่าจะกด "ดูคำ" */
+  speak?: boolean;
+  onSpeakDone?: React.ComponentProps<typeof SpeechCheck>["onDone"];
   /** ปุ่มไมค์พูดตาม (6.3) หรือปุ่มอื่นของบทเรียน */
   actions?: React.ReactNode;
   className?: string;
@@ -114,6 +120,15 @@ export function VocabCard({
         )}
       </section>
 
+      {speak && (
+        <SpeechCheck
+          expected={card.word}
+          audioPath={card.audio.word}
+          audioSlowPath={card.audio.wordSlow}
+          revealAnswer={showText}
+          onDone={onSpeakDone}
+        />
+      )}
       {actions && <div className="flex flex-wrap items-center justify-center gap-3">{actions}</div>}
     </article>
   );

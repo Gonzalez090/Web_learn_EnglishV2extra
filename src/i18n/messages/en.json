@@ -128,6 +128,10 @@
     }
   },
   "devUiPreview": {
+    "checkTitle": "Speaking item (6.4)",
+    "checkHint": "Check mode: say dad's example sentence. 80% or more passes. Skip appears after one try. 3 misses = not passed.",
+    "repeatHint": "Repeat mode (purple): not checked, no score",
+    "doneLog": "Reported result: {result}",
     "micTitle": "Mic button (6.3)",
     "micHint": "Tap the mic and say \"mom\" (allow the microphone · 6.3 only shows what was heard, no checking yet)",
     "lastResult": "Last reported result: {transcript}",
@@ -162,11 +166,13 @@
   "speech": {
     "level": "Microphone level",
     "startLabel": "Tap and speak",
+    "repeatLabel": "Tap and repeat (not checked)",
     "stopLabel": "Stop listening",
     "hearing": "Hearing:",
     "heard": "We heard:",
     "status": {
-      "idle": "Tap the mic and repeat",
+      "idle": "Tap the mic and speak",
+      "idleRepeat": "Repeat after it. No checking, no score.",
       "requesting": "Asking for microphone access...",
       "preparing": "Just a moment...",
       "ready": "Speak now",
@@ -183,6 +189,21 @@
       "unknown": "Couldn't listen. Tap the mic to try again.",
       "unsupported": "This browser can't listen to speech yet. Please use Chrome or Edge."
     }
+  },
+  "speechCheck": {
+    "attempts": "Tries: {count}/{max}",
+    "correct": "Correct! {score}%",
+    "notYet": "Not quite ({score}%). Try again.",
+    "notYetFinal": "Not quite ({score}%).",
+    "hiddenAnswer": "the correct answer",
+    "heard": "We heard:",
+    "expected": "Correct answer:",
+    "listenCorrect": "Listen to the correct answer",
+    "skip": "Skip this one",
+    "continue": "Continue",
+    "failedReview": "You've tried {max} times. This one will be in tomorrow's review (you can keep practicing).",
+    "skippedReview": "Skipped. This one will be in tomorrow's review.",
+    "unavailable": "The mic isn't available. Skip this speaking item and answer by tapping instead."
   },
   "devImagePicker": {
     "title": "Pick images from Pixabay",

@@ -175,8 +175,15 @@ export function useSpeechRecognition({ createRecognizer = () => createWebSpeechR
     dispatch({ type: "RESET" });
   }, []);
 
-  // ออกจากหน้า/unmount → ปิดไมค์ทุกอย่าง
-  useEffect(() => () => sessionRef.current?.abort(), []);
+  // ออกจากหน้า/unmount/หน้าถูกซ่อนด้วย <Activity> (Next 16 เก็บหน้าเดิมไว้) → ปิดไมค์ + ล้างผลเก่า
+  // (กลับมาหน้าเดิมต้องไม่เห็น "ได้ยินว่า …" ของรอบก่อน — แชททดสอบ 6.3)
+  useEffect(
+    () => () => {
+      sessionRef.current?.abort();
+      dispatch({ type: "RESET" });
+    },
+    [],
+  );
 
   return { state, stream, supported, start, stop, reset };
 }

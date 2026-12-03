@@ -1,0 +1,169 @@
+"use client";
+
+import { ArrowRightIcon, CircleCheckIcon, CircleXIcon, SkipForwardIcon } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { useEffect, useReducer, useRef, useState } from "react";
+
+import { Button } from "@/components/ui/button";
+import { AudioButton } from "@/features/audio/audio-button";
+
+import { matchSpeech } from "./fuzzy-match";
+import { MicButton } from "./mic-button";
+import {
+  canSkip,
+  MAX_SPEECH_ATTEMPTS,
+  SPEECH_CHECK_INITIAL,
+  speechCheckReducer,
+  type SpeechOutcome,
+} from "./speech-check-state";
+
+/**
+ * ข้อพูด 1 ข้อ: ปุ่มไมค์ + ตรวจคำตอบ + feedback + กติกาข้าม/3 ครั้ง (ดู speech-check-state.ts)
+ * check: ผิด → แสดงสิ่งที่ได้ยินเทียบคำที่ถูก + ปุ่มฟังเสียงที่ถูก (spec "การพูด") · repeat: พูดตาม ไม่ตรวจ ไม่นับคะแนน
+ * ไม่ไปข้อถัดไปเอง — ผู้ใช้กด "ไปต่อ" (หลักการใช้งาน ข้อ 3) → onDone
+ * ข้อที่ไม่ผ่านต้องเข้าทบทวนพรุ่งนี้: ผู้เรียก (บทเรียน 6.5 / AnswerLog เฟส 10) บันทึกจาก onDone
+ */
+export function SpeechCheck({
+  expected,
+  accepted = [],
+  audioPath,
+  audioSlowPath,
+  mode = "check",
+  revealAnswer = true,
+  onDone,
+}: {
+  /** คำ/ประโยคที่ต้องพูด */
+  expected: string;
+  /** คำตอบอื่นที่ยอมรับ */
+  accepted?: string[];
+  /** ไฟล์เสียงที่ถูก (path ใน media/) — ปุ่ม "ฟังเสียงที่ถูก" */
+  audioPath?: string;
+  /** ไฟล์เสียงช้า (คำ/ประโยค) · ไม่มี = เล่นไฟล์ปกติที่ 0.85 */
+  audioSlowPath?: string;
+  mode?: "check" | "repeat";
+  /** false = ไม่เฉลยคำที่ถูกเป็นตัวหนังสือ (การ์ด Stage 1–3 ที่ยังไม่กด "ดูคำ") — เหลือแค่ปุ่มฟังเสียงที่ถูก */
+  revealAnswer?: boolean;
+  onDone?: (result: { outcome: SpeechOutcome | "practiced"; attempts: number; score: number | null }) => void;
+}) {
+  const t = useTranslations("speechCheck");
+  const [state, dispatch] = useReducer(speechCheckReducer, SPEECH_CHECK_INITIAL);
+  const [heard, setHeard] = useState<string | null>(null);
+  const [showFeedback, setShowFeedback] = useState(false);
+  const continueRef = useRef<HTMLButtonElement>(null);
+  // จบข้อ (ผ่าน/ครบ 3 ครั้ง/ข้าม) → ย้าย focus ไป "ไปต่อ" (ปุ่มข้ามหายไป focus จะได้ไม่หลุด)
+  useEffect(() => {
+    if (state.outcome !== null) continueRef.current?.focus();
+  }, [state.outcome]);
+
+  // หน้าถูกซ่อน (<Activity>) / unmount → เริ่มใหม่เมื่อกลับมา
+  useEffect(
+    () => () => {
+      dispatch({ type: "RESET" });
+      setHeard(null);
+      setShowFeedback(false);
+    },
+    [],
+  );
+
+  if (mode === "repeat") {
+    return (
+      <div className="flex flex-col items-center gap-3">
+        <MicButton mode="repeat" onStart={() => setHeard(null)} onResult={(result) => setHeard(result.transcript)} />
+        {heard !== null && (
+          <Button size="lg" onClick={() => onDone?.({ outcome: "practiced", attempts: 0, score: null })}>
+            {t("continue")}
+            <ArrowRightIcon aria-hidden />
+          </Button>
+        )}
+      </div>
+    );
+  }
+
+  const last = state.last;
+  const done = state.outcome !== null;
+  const answerLabel = revealAnswer ? expected : t("hiddenAnswer");
+  return (
+    <div className="flex w-full flex-col items-center gap-4">
+      <MicButton
+        mode="check"
+        showResult={false}
+        onStart={() => setShowFeedback(false)}
+        onResult={(result) => {
+          dispatch({ type: "ATTEMPT", match: matchSpeech([result.transcript, ...result.alternatives], [expected, ...accepted]) });
+          setShowFeedback(true);
+        }}
+        onError={(error) => dispatch({ type: "MIC_ERROR", error })}
+      />
+
+      <p className="text-sm text-muted-foreground">{t("attempts", { count: Math.min(state.attempts, MAX_SPEECH_ATTEMPTS), max: MAX_SPEECH_ATTEMPTS })}</p>
+
+      {showFeedback && last && (
+        <div
+          role={last.passed ? "status" : "alert"}
+          className={
+            last.passed
+              ? "flex w-full flex-col items-center gap-1 rounded-2xl border-2 border-emerald-700 bg-emerald-50 p-4 text-center text-emerald-900 dark:bg-emerald-950 dark:text-emerald-100"
+              : "flex w-full flex-col items-center gap-2 rounded-2xl border-2 border-destructive bg-destructive/5 p-4 text-center"
+          }
+        >
+          <p className="flex items-center gap-2 text-lg font-bold">
+            {last.passed ? <CircleCheckIcon className="size-6" aria-hidden /> : <CircleXIcon className="size-6 text-destructive" aria-hidden />}
+            {last.passed ? t("correct", { score: last.score }) : t(done ? "notYetFinal" : "notYet", { score: last.score })}
+          </p>
+          {!last.passed && (
+            <>
+              <p className="text-base">
+                {t("heard")} <span lang="en" className="font-semibold">{last.heard || "—"}</span>
+              </p>
+              {revealAnswer && (
+                <p className="text-base">
+                  {t("expected")} <span lang="en" className="font-semibold">{expected}</span>
+                </p>
+              )}
+              <div className="flex items-center gap-2">
+                <span className="text-sm">{t("listenCorrect")}</span>
+                <AudioButton path={audioPath} speed="normal" label={answerLabel} />
+                {audioSlowPath ? (
+                  <AudioButton path={audioSlowPath} speed="slow" label={answerLabel} />
+                ) : (
+                  <AudioButton path={audioPath} speed="slow" rate={0.85} label={answerLabel} />
+                )}
+              </div>
+            </>
+          )}
+        </div>
+      )}
+
+      {state.outcome === "failed" && (
+        <p role="status" className="text-center text-base font-semibold">
+          {state.skipped ? t("skippedReview") : t("failedReview", { max: MAX_SPEECH_ATTEMPTS })}
+        </p>
+      )}
+      {state.outcome === "unavailable" && (
+        <p role="status" className="text-center text-base font-semibold">
+          {t("unavailable")}
+        </p>
+      )}
+
+      <div className="flex flex-wrap justify-center gap-3">
+        {canSkip(state) && (
+          <Button size="lg" variant="outline" onClick={() => dispatch({ type: "SKIP" })}>
+            <SkipForwardIcon aria-hidden />
+            {t("skip")}
+          </Button>
+        )}
+        {done && (
+          <Button
+            ref={continueRef}
+            size="lg"
+            // คะแนนตอนตัดสินผล (สูงสุดก่อนจบ) ไม่ใช่ครั้งที่ฝึกต่อหลังจบ
+            onClick={() => onDone?.({ outcome: state.outcome as SpeechOutcome, attempts: state.attempts, score: state.bestScore })}
+          >
+            {t("continue")}
+            <ArrowRightIcon aria-hidden />
+          </Button>
+        )}
+      </div>
+    </div>
+  );
+}
