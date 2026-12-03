@@ -102,6 +102,51 @@ export function diffAudioPlan(
   return { jobs, upToDate, orphans };
 }
 
+const VOCAB_FIELD_BY_FOLDER = {
+  "audio/words/normal": "audioWord",
+  "audio/words/slow": "audioWordSlow",
+  "audio/sentences/normal": "audioSentence",
+  "audio/sentences/slow": "audioSentenceSlow",
+} as const;
+type VocabAudioField = (typeof VOCAB_FIELD_BY_FOLDER)[keyof typeof VOCAB_FIELD_BY_FOLDER];
+
+/** audio/words/slow/dog.v2.mp3 → { wordId: "dog", field: "audioWordSlow" } · ไม่ใช่ไฟล์เสียงคำศัพท์ = null */
+export function vocabFieldForPath(path: string): { wordId: string; field: VocabAudioField } | null {
+  const slash = path.lastIndexOf("/");
+  const folder = path.slice(0, slash) as keyof typeof VOCAB_FIELD_BY_FOLDER;
+  const field = VOCAB_FIELD_BY_FOLDER[folder];
+  if (!field) return null;
+  return { wordId: baseAudioPath(path).slice(slash + 1, -".mp3".length), field };
+}
+
+/** path ไฟล์เสียงปัจจุบัน (รวม version) ของแต่ละคำ จาก manifest — เฉพาะไฟล์ที่มีอยู่จริง */
+export function currentVocabAudio(
+  manifest: readonly AudioFileEntry[],
+  wordIds: ReadonlySet<string>,
+  fileExists: (path: string) => boolean,
+): Map<string, Partial<Record<VocabAudioField, string>>> {
+  const result = new Map<string, Partial<Record<VocabAudioField, string>>>();
+  for (const entry of manifest) {
+    const target = vocabFieldForPath(entry.path);
+    if (!target || !wordIds.has(target.wordId) || !fileExists(entry.path)) continue;
+    result.set(target.wordId, { ...result.get(target.wordId), [target.field]: entry.path });
+  }
+  return result;
+}
+
+/** content/audio-manifest.json: 1 บรรทัดต่อไฟล์ เรียงตาม path (diff อ่านง่าย) */
+export function formatAudioManifest(files: readonly AudioFileEntry[]): string {
+  const sorted = [...files].sort((a, b) => a.path.localeCompare(b.path));
+  if (sorted.length === 0) return `{\n  "files": []\n}\n`;
+  return `{\n  "files": [\n${sorted.map((file) => `    ${JSON.stringify(file)}`).join(",\n")}\n  ]\n}\n`;
+}
+
+/** ใส่/แทน entry ใน manifest ตาม path ฐาน (version ใหม่แทน version เก่า) */
+export function upsertAudioEntry(files: readonly AudioFileEntry[], entry: AudioFileEntry): AudioFileEntry[] {
+  const base = baseAudioPath(entry.path);
+  return [...files.filter((file) => baseAudioPath(file.path) !== base), entry];
+}
+
 /** ตรวจโควตารายเดือน — used = ใช้ไปแล้วเดือนนี้, planned = ที่จะใช้รอบนี้ */
 export function checkMonthlyQuota({ used, planned, limit }: { used: number; planned: number; limit: number }) {
   const after = used + planned;

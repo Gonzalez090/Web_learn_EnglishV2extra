@@ -12,7 +12,12 @@
 
 ## วิธีรัน
 - `npm run audio:generate -- --dry-run [--stage 1]` — นับไฟล์เสียงที่ต้องสร้าง + ตัวอักษร + ยอดใช้ TTS เดือนนี้ (ไม่เรียก TTS)
-  (สร้างจริงมาในขั้น 5.4.2 · ยอดใช้สะสมเก็บที่ `.cache/tts-usage.json` นับเฉพาะเครื่องนี้)
+- `npm run audio:generate -- [--stage 1] [--limit 20] [--delay 250]` — สร้างจริง: TTS → ffmpeg (mono 48kbps, ตัดเงียบ,
+  normalize -16 LUFS) → `media/audio/` → `content/audio-manifest.json` → ใส่ path เสียงลง `content/vocab/<stage>.json`
+  · ข้ามไฟล์ที่มีแล้ว · ข้อความ/เสียงเปลี่ยน → ไฟล์ `.v2` (ไม่เขียนทับ) · Ctrl+C = หยุดหลังไฟล์ปัจจุบันแล้วบันทึก
+  · ยอดใช้สะสมรายเดือน `.cache/tts-usage.json` (นับเฉพาะเครื่องนี้) หยุดก่อนเกิน `TTS_MONTHLY_CHAR_LIMIT` (Google เท่านั้น)
+  · exit 0 ครบ · 1 error/มีไฟล์ไม่สำเร็จ · 2 จะเกินโควตา · 130 กด Ctrl+C
+- ffmpeg มาจาก `ffmpeg-static` (devDependency, GPL — ใช้แปลงไฟล์ในเครื่องเท่านั้น ไม่ติดไปกับเว็บ)
 - สคริปต์รันด้วย tsx (devDependency) — package.json ไม่ใช่ ESM: ไฟล์ .ts ใช้ top-level await ไม่ได้ (ใช้ `main().catch()`)
 
 ## กติกา

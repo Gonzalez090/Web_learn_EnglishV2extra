@@ -12,10 +12,10 @@ import { rename, rm, writeFile } from "node:fs/promises";
 const RETRY_CODES = new Set(["EPERM", "EACCES", "EBUSY"]);
 const RETRY_DELAYS_MS = [20, 50, 100, 200, 400];
 
-export async function writeFileAtomic(file: string, text: string): Promise<void> {
+export async function writeFileAtomic(file: string, data: string | Uint8Array): Promise<void> {
   const tmp = `${file}.${process.pid}.${randomUUID()}.tmp`;
   try {
-    await writeFile(/*turbopackIgnore: true*/ tmp, text);
+    await writeFile(/*turbopackIgnore: true*/ tmp, data);
     for (let attempt = 0; ; attempt++) {
       try {
         await rename(/*turbopackIgnore: true*/ tmp, file);

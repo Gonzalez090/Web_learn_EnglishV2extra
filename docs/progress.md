@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 5.4.1)
+2026-12-03 (ขั้น 5.4.2)
 
 ## เฟสปัจจุบัน
 เฟส 5 — เสียง (เฟส 4 จบ push แล้ว: e0a4e31)
@@ -10,10 +10,10 @@
 - [x] 5.1 TTS provider abstraction (src/lib/tts/tts-provider.ts)
 - [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
 - [x] 5.3 Kokoro provider + createTtsProvider (ยังไม่ได้ลองกับ Kokoro จริง — ไม่มี Docker)
-- [ ] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา) — แบ่ง 2 ขั้นย่อย (เกินขนาดขั้น)
+- [x] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา) — แบ่ง 2 ขั้นย่อย (เกินขนาดขั้น)
   - [x] 5.4.1 tsx + แผนไฟล์เสียง (audio-plan) + ยอดใช้รายเดือน (.cache/tts-usage.json) + `npm run audio:generate -- --dry-run`
-  - [ ] 5.4.2 สร้างจริง: เรียก provider (หน่วง + retry) → media/audio + audio-manifest + ใส่ audioWord/... ในไฟล์คำศัพท์
-        + บวกยอดทีละไฟล์ + หยุดก่อนเกินโควตา + Ctrl+C หยุดได้ · ตัดสินใจ: มาตรฐาน mono 48kbps/ตัดเงียบ/normalize ต้องใช้ ffmpeg?
+  - [x] 5.4.2 สร้างจริง: provider (หน่วง + retry) → ffmpeg-static (mono 48kbps/ตัดเงียบ/normalize) → media/audio + audio-manifest
+        + ใส่ audioWord/... ในไฟล์คำศัพท์ + บวกยอดทีละไฟล์ + หยุดก่อนเกินโควตา + Ctrl+C หยุดได้
 - [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง (+ สรุปยอดใช้จริงเทียบโควตาฟรีให้ผู้ใช้ — ผู้ใช้สั่งไว้)
 
 ## ขั้นของเฟส 4 (จบแล้ว)
@@ -378,6 +378,25 @@
   · ทดสอบเอง: unit 10 เคส + สคริปต์ 9 สถานการณ์ (manifest/usage ชั่วคราวแล้วลบ) · build ผ่าน
   แชททดสอบผ่าน (มีข้อเสนอ → ทำแล้ว: tts-usage add() มีคิวต่อไฟล์ — เดิมเรียกพร้อมกัน 10 ครั้งยอดเหลือ 1 · ตอนนี้ 20 ครั้งจาก 2 store
   = 20) → unit ของแชททดสอบ 39/39 · หมายเหตุ: ไม่ใส่ --dry-run ตอนยังไม่มี key จะเห็น EnvError ก่อนข้อความ "มาใน 5.4.2" (exit 1 เหมือนกัน)
+- 5.4.2: ผู้ใช้เลือก ffmpeg-static (devDependency 5.3.0, ffmpeg 6.1.1, GPL — ใช้ในเครื่อง dev เท่านั้น · binary ~80MB ใน node_modules)
+  · src/lib/tts/audio-postprocess.server.ts normalizeMp3: ffmpeg ผ่าน stdin/stdout · silenceremove หัว + areverse + silenceremove
+  (= ตัดท้าย) เหลือ 50ms · loudnorm I=-16 TP=-1.5 LRA=11 · mono 24kHz 48kbps · ลบ metadata/ID3 · timeout 30 วิ · abort ได้ ·
+  ผลไม่ใช่ MP3 → AudioProcessError · ลองแล้ว: 1.83s (เงียบ 0.5 + เสียง 0.6 + เงียบ 0.7) → 0.74s, -16.5 LUFS
+  · src/features/vocab/vocab-audio-fields.ts applyVocabAudioFields: แทนค่า/แทรกบรรทัด audio* ก่อน "stage" ของคำนั้น (ย่อหน้าเดิม)
+  + ตรวจ parse/schema/ข้อมูลอื่นเหมือนเดิม (เทียบแบบเรียง key)
+  · audio-plan: vocabFieldForPath, currentVocabAudio (เฉพาะไฟล์ที่มีจริง), formatAudioManifest (1 บรรทัด/ไฟล์ เรียง path), upsertAudioEntry
+  · atomic-write รับ Uint8Array ได้ · scripts/generate-audio.ts สร้างจริง: เช็กโควตาก่อนเริ่ม + ก่อนทุกไฟล์ → synthesizeWithRetry →
+  บวกยอดทันที (provider คิดเงินแล้ว) → ffmpeg → เขียน media/audio + manifest ทีละไฟล์ → จบรอบ/หยุด: ใส่ path ลงไฟล์คำศัพท์
+  · ข้อผิดพลาด: auth/quota_exceeded/ลองใหม่ครบแล้วยังล่ม → หยุดทั้งรอบ · invalid_request/ffmpeg พัง → ข้ามไฟล์นั้น รายงานท้ายรอบ
+  · --limit N (ลองฟังก่อน) · --delay ms (ค่าเริ่มต้น 250) · Ctrl+C หยุดหลังไฟล์ปัจจุบัน (กดซ้ำออกทันที) · exit 0/1/2/130
+  · ทดสอบเองด้วย server ปลอมแบบ Kokoro (TTS_PROVIDER=kokoro): --limit 8 (503 ครั้งเดียว → ลองใหม่สำเร็จ) · เต็ม 632 ไฟล์ (422 ที่
+  ประโยค grandma → ข้าม 2 ไฟล์ exit 1) · รันซ้ำเหลือ 2 · แก้ข้อความใน manifest → mom.v2.mp3 + ไฟล์คำศัพท์ชี้ .v2 · ลบไฟล์ → สร้างที่ path เดิม
+  · ไฟล์คำศัพท์ +638 บรรทัด (audio* เท่านั้น) ผ่าน schema · google ไม่มี key → EnvError ไม่เรียกเน็ต · คืนไฟล์ทดสอบทั้งหมดแล้ว
+  · ยังไม่ได้ทดสอบ Ctrl+C อัตโนมัติ (Windows ส่ง SIGINT จากสคริปต์ไม่ได้) → ลองด้วยมือตอน 5.5
+  แชททดสอบผ่าน 10/10 (server ปลอมของเขาเอง · Ctrl+C จำลองด้วย process.emit("SIGINT") → หยุด 8/161 exit 130 · ยังไม่ได้ลองกดซ้ำ)
+  มีข้อเสนอ 2 ข้อ → a ทำแล้ว: ไฟล์คำศัพท์ลบ field เสียงที่ชี้ไฟล์ที่ไม่มีจริง (หาย/สร้างไม่สำเร็จ/หยุดกลางคัน) — applyVocabAudioFields
+  รับ null = ลบบรรทัด · ลองแล้ว: ลบ 2 ไฟล์ + server ล่ม → 2 บรรทัดหาย ไฟล์ยังผ่าน schema → server กลับมา → บรรทัดกลับมา
+  · b ไม่ทำ: เงียบหัวท้ายรวม ~0.14s (เหลือ 50ms ตั้งใจกันพยัญชนะขาด + encoder delay ของ mp3) ฟังแล้วไม่ต่าง
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
