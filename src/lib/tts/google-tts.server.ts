@@ -2,7 +2,14 @@ import "server-only";
 
 import { z } from "zod";
 
-import { TtsError, type TtsErrorCode, type TtsProvider } from "./tts-provider";
+import {
+  looksLikeMp3,
+  MAX_TTS_AUDIO_BYTES,
+  retryAfterMsFrom,
+  TtsError,
+  type TtsErrorCode,
+  type TtsProvider,
+} from "./tts-provider";
 
 /**
  * Google Cloud Text-to-Speech (REST v1 text:synthesize) — ใช้ตอนสร้างไฟล์เสียงล่วงหน้าเท่านั้น (scripts/generate-audio.ts)
@@ -12,8 +19,6 @@ import { TtsError, type TtsErrorCode, type TtsProvider } from "./tts-provider";
 
 export const GOOGLE_TTS_ENDPOINT = "https://texttospeech.googleapis.com/v1/text:synthesize";
 const TIMEOUT_MS = 30_000;
-/** MP3 ของ 1 ประโยค (≤ 500 ตัวอักษร) ไม่ควรเกินนี้ — ใหญ่กว่าแปลว่าคำตอบผิดปกติ */
-const MAX_AUDIO_BYTES = 5 * 1024 * 1024;
 
 const successSchema = z.object({ audioContent: z.string().min(1) });
 const errorSchema = z.object({
@@ -31,18 +36,6 @@ function languageCodeOf(voiceName: string): string {
   return voiceName.split("-").slice(0, 2).join("-");
 }
 
-/** MP3 ขึ้นต้นด้วย ID3 tag หรือ frame sync (11 บิตแรกเป็น 1) */
-function looksLikeMp3(data: Uint8Array): boolean {
-  if (data.length < 4) return false;
-  if (data[0] === 0x49 && data[1] === 0x44 && data[2] === 0x33) return true;
-  return data[0] === 0xff && (data[1] & 0xe0) === 0xe0;
-}
-
-function retryAfterMs(response: Response): number | undefined {
-  const seconds = Number(response.headers.get("retry-after"));
-  return Number.isFinite(seconds) && seconds > 0 ? seconds * 1000 : undefined;
-}
-
 /** แปลง HTTP error ของ Google เป็น TtsError (ข้อความสั้น · ปิด key ถ้า Google ส่งกลับมาในข้อความ) */
 async function errorFromResponse(response: Response, apiKey: string): Promise<TtsError> {
   const parsed = errorSchema.safeParse(await response.json().catch(() => null));
@@ -56,7 +49,7 @@ async function errorFromResponse(response: Response, apiKey: string): Promise<Tt
   else if (response.status === 429) code = "rate_limited";
   else if (response.status >= 500) code = "unavailable";
   else code = "invalid_request";
-  return new TtsError(code, { message, retryAfterMs: retryAfterMs(response) });
+  return new TtsError(code, { message, retryAfterMs: retryAfterMsFrom(response.headers) });
 }
 
 export function createGoogleTtsProvider({ apiKey, fetch: fetchImpl = fetch }: { apiKey: string; fetch?: FetchLike }): TtsProvider {
@@ -97,7 +90,7 @@ export function createGoogleTtsProvider({ apiKey, fetch: fetchImpl = fetch }: { 
       signal?.throwIfAborted();
       const body = successSchema.safeParse(json);
       if (!body.success) throw new TtsError("bad_response", { message: "google tts: คำตอบไม่มี audioContent" });
-      if (body.data.audioContent.length > (MAX_AUDIO_BYTES * 4) / 3 + 4) {
+      if (body.data.audioContent.length > (MAX_TTS_AUDIO_BYTES * 4) / 3 + 4) {
         throw new TtsError("bad_response", { message: "google tts: ไฟล์เสียงใหญ่ผิดปกติ" });
       }
       const data = new Uint8Array(Buffer.from(body.data.audioContent, "base64"));

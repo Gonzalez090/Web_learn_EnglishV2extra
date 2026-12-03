@@ -35,6 +35,22 @@ export type TtsAudio = {
   mimeType: "audio/mpeg";
 };
 
+/** MP3 ของ 1 ประโยค (≤ 500 ตัวอักษร) ไม่ควรเกินนี้ — ใหญ่กว่าแปลว่าคำตอบผิดปกติ */
+export const MAX_TTS_AUDIO_BYTES = 5 * 1024 * 1024;
+
+/** MP3 ขึ้นต้นด้วย ID3 tag หรือ frame sync (11 บิตแรกเป็น 1) — กันได้ HTML/JSON/WAV มาแทนเสียง */
+export function looksLikeMp3(data: Uint8Array): boolean {
+  if (data.length < 4) return false;
+  if (data[0] === 0x49 && data[1] === 0x44 && data[2] === 0x33) return true;
+  return data[0] === 0xff && (data[1] & 0xe0) === 0xe0;
+}
+
+/** header Retry-After (วินาที) → มิลลิวินาที · ไม่มี/อ่านไม่ได้ = undefined */
+export function retryAfterMsFrom(headers: Headers): number | undefined {
+  const seconds = Number(headers.get("retry-after"));
+  return Number.isFinite(seconds) && seconds > 0 ? seconds * 1000 : undefined;
+}
+
 export interface TtsProvider {
   readonly id: TtsProviderId;
   /** ส่ง request ที่ผ่าน parseTtsRequest() แล้ว · พังแล้ว throw TtsError เสมอ */

@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 5.2)
+2026-12-03 (ขั้น 5.3)
 
 ## เฟสปัจจุบัน
 เฟส 5 — เสียง (เฟส 4 จบ push แล้ว: e0a4e31)
@@ -9,7 +9,7 @@
 ## ขั้นของเฟสนี้ (เฟส 5)
 - [x] 5.1 TTS provider abstraction (src/lib/tts/tts-provider.ts)
 - [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
-- [ ] 5.3 Kokoro provider
+- [x] 5.3 Kokoro provider + createTtsProvider (ยังไม่ได้ลองกับ Kokoro จริง — ไม่มี Docker)
 - [ ] 5.4 script generate-audio (normal/slow, เลือกเสียงตามบริบท, จำกัดโควตา)
 - [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
 
@@ -347,6 +347,17 @@
   · ข้อมูลจากเว็บ (ธ.ค. 2026) บอกว่า Chirp 3 HD รองรับ speakingRate แล้ว แต่บางหน้าของ Google ยังเขียนว่าไม่รองรับ → ยืนยันตอนลองจริง
   แชททดสอบผ่าน (มีข้อเสนอ 2 ข้อ → ทำแล้ว: ปิด key เป็น *** ถ้า Google ส่ง key กลับมาในข้อความ error · ผู้ใช้สั่งหยุดระหว่างอ่าน
   body → AbortError ไม่ใช่ bad_response/TtsError) → สคริปต์ของแชททดสอบผ่าน 42/42 + เคสใหม่ 3 เคส
+- 5.3: src/lib/tts/kokoro-tts.server.ts — Kokoro-FastAPI POST {KOKORO_URL}/v1/audio/speech body { model: "kokoro", input, voice
+  (voice.kokoro.voice), response_format: "mp3", speed, stream: false } (ค่าเริ่มต้นของ stream คือ true → ต้องส่ง false)
+  → ตัวไฟล์ MP3 ตรงๆ · timeout 90 วิ (CPU ช้า) · error: 401/403 → auth, 429 → rate_limited, 5xx/ต่อไม่ติด/หมดเวลา → unavailable
+  (ข้อความบอกให้เปิด Docker), 400/404/422 → invalid_request (ดึง detail ของ FastAPI มาแสดง), ไม่ใช่ MP3/ว่าง/ใหญ่เกิน 5MB → bad_response
+  · ย้าย looksLikeMp3, retryAfterMsFrom, MAX_TTS_AUDIO_BYTES ไป tts-provider.ts ให้ Google/Kokoro ใช้ร่วม
+  · src/lib/tts/tts.server.ts createTtsProvider(env = serverEnv.tts) เลือกตาม TTS_PROVIDER
+  · ข้อมูล API อ่านจาก README + schemas.py ของ Kokoro-FastAPI (ธ.ค. 2026) · โมเดล Kokoro-82M ใช้ Apache 2.0
+  · ทดสอบเอง 16 เคส (fetch จำลอง) + HTTP server จำลองจริง + พอร์ตที่ปิด · ชุดทดสอบ 5.1/5.2 เดิมยังผ่าน
+  · ยังไม่ได้ลองกับ Kokoro จริง (เครื่องนี้ไม่มี Docker) — ถ้าจะใช้ Kokoro ต้องติดตั้ง Docker Desktop ก่อน
+  แชททดสอบผ่าน (มีข้อเสนอ 1 ข้อ → ทำแล้ว: อ่านไฟล์เสียงทีละ chunk หยุดทันทีเมื่อเกิน 5MB + cancel body ก่อนโยน error ·
+  body ขาดกลางทาง → unavailable) → สคริปต์ของแชททดสอบ 5.3 ผ่าน 34/34, 5.2 42/42, 5.1 52/52 + เคส stream ใหม่ 4 เคส
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -469,7 +480,7 @@
 ### เฟส 5 — เสียง
 - [x] 5.1 TTS provider abstraction
 - [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
-- [ ] 5.3 Kokoro provider
+- [x] 5.3 Kokoro provider + createTtsProvider (ยังไม่ได้ลองกับ Kokoro จริง — ไม่มี Docker)
 - [ ] 5.4 script generate-audio
 - [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
 
