@@ -17,15 +17,24 @@ const MAX_OUTPUT_BYTES = 5 * 1024 * 1024;
 
 /** เงียบที่ต่ำกว่า -50dB หัว/ท้ายถูกตัด แต่เหลือไว้ 50ms กันพยัญชนะต้น/ท้ายขาด */
 const TRIM = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05";
-/** EBU R128: ทุกไฟล์ดังเท่ากัน (-16 LUFS เหมาะกับเสียงพูดบนเว็บ/มือถือ) */
-const LOUDNORM = "loudnorm=I=-16:TP=-1.5:LRA=11";
+/**
+ * บีบช่วงความดังก่อน (เสียง TTS บางไฟล์มี peak สูงเทียบกับความดังเฉลี่ย → loudnorm ยกขึ้นไม่ถึงเป้าเพราะชนเพดาน TP)
+ * ผลวัด Stage 1 (Kokoro, 640 ไฟล์ — 5.5): ไม่มี compressor -23.8 ถึง -15.9 LUFS (±1 LU 267 ไฟล์)
+ * → มี compressor -21.5 ถึง -15.6 เฉลี่ย -16.8 (±1 LU 486 ไฟล์) · ไม่มี clipping · บีบแรงกว่านี้เสียงพูดจะแบน
+ */
+const COMPRESS = "acompressor=threshold=-24dB:ratio=4:attack=5:release=80:makeup=2";
+/**
+ * EBU R128: ทุกไฟล์ดังเท่ากัน (-16 LUFS เหมาะกับเสียงพูดบนเว็บ/มือถือ)
+ * TP -2: mp3 encoder ทำ peak เพิ่มราว 0.5–0.8 dB (TP -1.5 เคยได้ peak -0.7 dBTP) → ให้ไฟล์จริงไม่เกิน -1
+ */
+const LOUDNORM = "loudnorm=I=-16:TP=-2:LRA=11";
 
 export const FFMPEG_ARGS = [
   "-hide_banner",
   "-loglevel", "error",
   "-i", "pipe:0",
-  // ตัดหัว → กลับด้าน → ตัดหัว (คือท้ายเดิม) → กลับคืน → ปรับความดัง
-  "-af", `${TRIM},areverse,${TRIM},areverse,${LOUDNORM}`,
+  // ตัดหัว → กลับด้าน → ตัดหัว (คือท้ายเดิม) → กลับคืน → บีบช่วงความดัง → ปรับความดัง
+  "-af", `${TRIM},areverse,${TRIM},areverse,${COMPRESS},${LOUDNORM}`,
   "-ac", "1",
   "-ar", "24000",
   "-b:a", "48k",

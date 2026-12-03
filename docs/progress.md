@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 5.4.2)
+2026-12-03 (ขั้น 5.5)
 
 ## เฟสปัจจุบัน
 เฟส 5 — เสียง (เฟส 4 จบ push แล้ว: e0a4e31)
@@ -14,7 +14,7 @@
   - [x] 5.4.1 tsx + แผนไฟล์เสียง (audio-plan) + ยอดใช้รายเดือน (.cache/tts-usage.json) + `npm run audio:generate -- --dry-run`
   - [x] 5.4.2 สร้างจริง: provider (หน่วง + retry) → ffmpeg-static (mono 48kbps/ตัดเงียบ/normalize) → media/audio + audio-manifest
         + ใส่ audioWord/... ในไฟล์คำศัพท์ + บวกยอดทีละไฟล์ + หยุดก่อนเกินโควตา + Ctrl+C หยุดได้
-- [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง (+ สรุปยอดใช้จริงเทียบโควตาฟรีให้ผู้ใช้ — ผู้ใช้สั่งไว้)
+- [x] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง — ใช้ Kokoro (ผู้ใช้ไม่มีบัตร สมัคร Google Billing ไม่ได้) · 640 ไฟล์ · ไม่เสียเงิน
 
 ## ขั้นของเฟส 4 (จบแล้ว)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
@@ -397,6 +397,24 @@
   มีข้อเสนอ 2 ข้อ → a ทำแล้ว: ไฟล์คำศัพท์ลบ field เสียงที่ชี้ไฟล์ที่ไม่มีจริง (หาย/สร้างไม่สำเร็จ/หยุดกลางคัน) — applyVocabAudioFields
   รับ null = ลบบรรทัด · ลองแล้ว: ลบ 2 ไฟล์ + server ล่ม → 2 บรรทัดหาย ไฟล์ยังผ่าน schema → server กลับมา → บรรทัดกลับมา
   · b ไม่ทำ: เงียบหัวท้ายรวม ~0.14s (เหลือ 50ms ตั้งใจกันพยัญชนะขาด + encoder delay ของ mp3) ฟังแล้วไม่ต่าง
+- 5.5: Google TTS ใช้ไม่ได้ — Free Trial บังคับใส่บัตร (ผู้ใช้ไม่มีบัตรเครดิต/เดบิต) → ผู้ใช้เลือก Kokoro (เทียบ ElevenLabs แล้ว:
+  ฟรี 10k credit/เดือน ห้ามเชิงพาณิชย์ ไม่พอแม้ Stage 1) · โค้ด Google ยังอยู่ — มีบัตรเมื่อไรสลับ TTS_PROVIDER=google แล้วสร้างใหม่ได้
+  · ติดตั้ง Docker Desktop 4.101.0 แบบ All-users (Per-user ล้มเพราะไม่มี Virtual Machine Platform) + WSL 3.0.5 (ผู้ใช้ติดตั้งเอง)
+  · Kokoro: docker run -d --name kokoro -p 127.0.0.1:8880:8880 --restart unless-stopped ghcr.io/remsky/kokoro-fastapi-cpu:latest
+  (ผูก 127.0.0.1 เท่านั้น · เปิดเองเมื่อเปิด Docker Desktop) · มีเสียง 72 ตัว ครบ 10 ตัวที่ voices.json ใช้
+  · .env.local: TTS_PROVIDER=kokoro (แก้บรรทัดเดียว)
+  · ผู้ใช้ฟัง mom 4 ไฟล์แล้ว "โอเค" → สร้างเต็ม Stage 1: 640/640 ไฟล์ ไม่มี retry/ไม่สำเร็จ · ~4 ไฟล์ใน 8 วิ · รวม 6.8 MB
+  · content/audio-manifest.json (ใหม่ 640 บรรทัด) · content/vocab/01-baby.json +640 บรรทัด (audio* ทุกคำ) · dry-run ซ้ำ = ต้องสร้าง 0
+  · ยอดใช้: Kokoro 12,876 ตัวอักษร (ฟรี ไม่มีโควตา) · Google 0 → ไม่มีค่าใช้จ่าย (ตอบคำสั่งผู้ใช้ "ตรวจว่าไม่เกินที่ฟรี")
+  · เว็บจริง (Vercel) ไม่ต้องใช้ Docker/Kokoro — เล่นไฟล์ mp3 จาก R2 (เฟส 11) · ต้องเปิด Docker เฉพาะตอนสร้างเสียงใหม่
+  · หน้าฟังตรวจ 160 คำ: ไฟล์ HTML ชั่วคราวใน scratchpad (ไม่อยู่ในโปรเจกต์)
+  แชททดสอบผ่าน 9/9 (ตรวจครบ 640 ไฟล์) + ข้อเสนอความดังไม่เท่ากัน (-23.8 ถึง -15.9 LUFS, ±1 LU แค่ 267 ไฟล์ เพราะ peak ของ Kokoro สูง
+  → loudnorm ชนเพดาน TP) → ทำแล้ว: ใส่ acompressor (threshold -24dB ratio 4 makeup 2) ก่อน loudnorm + เพิ่ม --force
+  (สร้างใหม่ทับ path เดิม เฉพาะก่อนอัปโหลด R2) → สร้างใหม่ 640 ไฟล์: -21.5 ถึง -15.6 เฉลี่ย -16.8, ±1 LU 486, เบากว่า -20 เหลือ 3
+  (ประโยค tummy/peekaboo/wet) · ทดสอบซ้ำผ่าน · ลอง compressor แรงกว่า (-30dB ratio 6) ดีขึ้นแค่ ~1.5 dB แต่เสียงแบน → ไม่ใช้
+  · ข้อเสนอรอบ 2 ทำแล้ว: comment ตรงผลจริง · loudnorm TP -1.5 → -2 (mp3 ทำ peak เพิ่ม ~0.7 dB · ตอนนี้ไม่มี clipping จึงไม่สร้างใหม่ —
+  มีผลกับไฟล์ที่สร้างรอบถัดไป) · ยอดใช้ Kokoro เดือนนี้ 25,752 ตัวอักษร (2 รอบ) · Google 0
+  · ค้าง: ถ้าผู้ใช้ฟังแล้ว tummy/peekaboo/wet เบาชัดเจน ค่อยแก้เฉพาะ 3 ไฟล์ (หน้าเทียบก่อน/หลังใน scratchpad)
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -521,7 +539,7 @@
 - [x] 5.2 Google TTS provider (Chirp 3 HD — ลองเรียกจริงตอน 5.5)
 - [x] 5.3 Kokoro provider + createTtsProvider (ยังไม่ได้ลองกับ Kokoro จริง — ไม่มี Docker)
 - [ ] 5.4 script generate-audio
-- [ ] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง
+- [x] 5.5 สร้างเสียง Stage 1 และทดสอบฟัง (Kokoro)
 
 ### เฟส 6 — หน้าบทเรียน
 - [ ] 6.1 audio player

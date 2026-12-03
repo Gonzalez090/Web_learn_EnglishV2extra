@@ -17,6 +17,8 @@
   · ข้ามไฟล์ที่มีแล้ว · ข้อความ/เสียงเปลี่ยน → ไฟล์ `.v2` (ไม่เขียนทับ) · Ctrl+C = หยุดหลังไฟล์ปัจจุบันแล้วบันทึก
   · ยอดใช้สะสมรายเดือน `.cache/tts-usage.json` (นับเฉพาะเครื่องนี้) หยุดก่อนเกิน `TTS_MONTHLY_CHAR_LIMIT` (Google เท่านั้น)
   · exit 0 ครบ · 1 error/มีไฟล์ไม่สำเร็จ · 2 จะเกินโควตา · 130 กด Ctrl+C
+  · `--force` สร้างใหม่ทับไฟล์เดิมทั้งหมด (เช่น เปลี่ยนวิธีแปลงเสียง) — **ใช้เฉพาะก่อนอัปโหลดขึ้น R2** (ไฟล์บน R2 immutable)
+- Kokoro (ฟรี ในเครื่อง): Docker Desktop + container `kokoro` ที่ 127.0.0.1:8880 (`TTS_PROVIDER=kokoro`) — วิธีติดตั้งดู docs/progress.md 5.5
 - ffmpeg มาจาก `ffmpeg-static` (devDependency, GPL — ใช้แปลงไฟล์ในเครื่องเท่านั้น ไม่ติดไปกับเว็บ)
 - สคริปต์รันด้วย tsx (devDependency) — package.json ไม่ใช่ ESM: ไฟล์ .ts ใช้ top-level await ไม่ได้ (ใช้ `main().catch()`)
 

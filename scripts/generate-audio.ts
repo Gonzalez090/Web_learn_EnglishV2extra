@@ -5,6 +5,8 @@
  *   --dry-run  นับไฟล์/ตัวอักษร + เทียบโควตาเดือนนี้ โดยไม่เรียก TTS และไม่เขียนไฟล์
  *   --limit    สร้างไม่เกิน N ไฟล์ในรอบนี้ (ลองฟังก่อนสร้างทั้งหมด)
  *   --delay    หน่วงระหว่างไฟล์ (มิลลิวินาที, ค่าเริ่มต้น 250)
+ *   --force    สร้างใหม่ทับไฟล์เดิมทุกไฟล์ (เช่น เปลี่ยนวิธีแปลงเสียง) — ใช้ได้เฉพาะก่อนอัปโหลดขึ้น R2
+ *              เพราะไฟล์บน R2 ตั้ง immutable (แก้ข้อความ/เสียงของคำ ไม่ต้องใช้ — สคริปต์สร้าง .v2 ให้เอง)
  * ขั้นตอนต่อไฟล์: TTS (ลองใหม่เมื่อล่ม/ถี่เกิน) → บวกยอดใช้ → ffmpeg (mono 48kbps, ตัดเงียบ, normalize) → media/audio/
  *   → content/audio-manifest.json · จบรอบ (หรือกด Ctrl+C) → ใส่ path เสียงลง content/vocab/<stage>.json
  * โควตา Google: หยุดก่อนเริ่มถ้าจะเกิน TTS_MONTHLY_CHAR_LIMIT และเช็กซ้ำก่อนทุกไฟล์ (ยอดสะสม .cache/tts-usage.json)
@@ -133,6 +135,7 @@ async function main(): Promise<number> {
       "dry-run": { type: "boolean", default: false },
       stage: { type: "string" },
       limit: { type: "string" },
+      force: { type: "boolean", default: false },
       delay: { type: "string" },
     },
   });
@@ -151,7 +154,8 @@ async function main(): Promise<number> {
 
   const groups = await loadVocab(stage);
   if (groups.length === 0) throw new Error(stage ? `ยังไม่มีคำศัพท์ของ ${stage.slug}` : "ยังไม่มีไฟล์คำศัพท์ใน content/vocab/");
-  const diff = diffAudioPlan(planVocabAudio(groups.flatMap((group) => group.words)), manifest, fileExists);
+  // --force: ทำเหมือนไม่มีไฟล์ → ทุกไฟล์ใน manifest ถูกสร้างใหม่ที่ path เดิม
+  const diff = diffAudioPlan(planVocabAudio(groups.flatMap((group) => group.words)), manifest, values.force ? () => false : fileExists);
   const jobs = limit === undefined ? diff.jobs : diff.jobs.slice(0, limit);
 
   const chars = jobs.reduce((sum, job) => sum + job.chars, 0);
@@ -164,6 +168,7 @@ async function main(): Promise<number> {
   const counts = (status: AudioJobStatus) => diff.jobs.filter((job) => job.status === status).length;
   console.log(`สร้างไฟล์เสียงคำศัพท์${dryRun ? " — โหมดทดลอง (ไม่เรียก TTS · ไม่เขียนไฟล์)" : ""}`);
   console.log(`ระบบเสียง: ${providerId}${keyProblem ? ` (ยังสร้างจริงไม่ได้: ${keyProblem})` : ""}`);
+  if (values.force) console.log("--force: สร้างใหม่ทับไฟล์เดิมทั้งหมด (นับเป็น \"ไฟล์หาย\") — ใช้เฉพาะก่อนอัปโหลดขึ้น R2");
   for (const group of groups) console.log(`- ${group.slug}: ${fmt(group.words.length)} คำ → ${fmt(group.words.length * 4)} ไฟล์`);
   console.log(
     `ต้องสร้าง ${fmt(diff.jobs.length)} ไฟล์ (${(["new", "missing", "changed"] as const).map((s) => `${STATUS_LABEL[s]} ${fmt(counts(s))}`).join(" · ")}) · มีครบแล้ว ${fmt(diff.upToDate)} ไฟล์`,
