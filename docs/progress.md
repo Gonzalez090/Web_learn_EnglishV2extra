@@ -1,14 +1,14 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 6.0)
+2026-12-03 (ขั้น 6.1)
 
 ## เฟสปัจจุบัน
 เฟส 6 — หน้าบทเรียน (เฟส 5 จบแล้ว: 834de0a — รอผู้ใช้ push)
 
 ## ขั้นของเฟสนี้ (เฟส 6)
 - [x] 6.0 เพิ่ม "หลักการใช้งาน" ใน spec (UI/UX) — ผู้ใช้สั่ง 2026-12-03: ใส่ตามพรอมต์ ยกเว้น "โหมดไม่จับเวลาในเกม" (เกมจับเวลาตามปกติ)
-- [ ] 6.1 audio player (normal/slow, หยุดเสียงซ้อน)
+- [x] 6.1 audio player (normal/slow, หยุดเสียงซ้อน) + mediaUrl + /api/dev/media + หน้า /dev/audio-check
 - [ ] 6.2 การ์ดคำศัพท์
 - [ ] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
@@ -430,6 +430,22 @@
   · ข้อเสนอรอบ 2 ทำแล้ว: comment ตรงผลจริง · loudnorm TP -1.5 → -2 (mp3 ทำ peak เพิ่ม ~0.7 dB · ตอนนี้ไม่มี clipping จึงไม่สร้างใหม่ —
   มีผลกับไฟล์ที่สร้างรอบถัดไป) · ยอดใช้ Kokoro เดือนนี้ 25,752 ตัวอักษร (2 รอบ) · Google 0
   · ค้าง: ถ้าผู้ใช้ฟังแล้ว tummy/peekaboo/wet เบาชัดเจน ค่อยแก้เฉพาะ 3 ไฟล์ (หน้าเทียบก่อน/หลังใน scratchpad)
+- 6.1: ผู้ใช้อนุญาตสร้างโฟลเดอร์นอกโครงสร้าง 2 ที่ (dev-only — บันทึกใน spec แล้ว): src/app/api/dev/media/[...path]/ และ src/app/[locale]/dev/audio-check/
+  · features/media/media-url.ts mediaUrl(path) (base R2 → /api/dev/media ตอน dev → null ใน production ที่ยังไม่ตั้ง) + isMediaPath
+  · route GET /api/dev/media/<path>: production 404 · รับเฉพาะ images|audio/…/<id>.webp|mp3 + ตรวจอยู่ใต้ media/ · Range (206/416)
+    · Cache-Control no-store
+  · features/audio/audio-player.ts: <audio> ตัวเดียวทั้งหน้า · play() หยุดเสียงเดิม (pause + ลบ src + load) แล้วเล่นตั้งแต่ต้น ·
+    generation + activeSrc กัน event/AbortError ของเสียงเก่า · error: not_allowed/not_found/network/unknown · stop()/stopAllAudio()
+    (ให้ปุ่มไมค์ 6.3 เรียก) · rate + preservesPitch (บทสนทนา 0.85) · use-audio-player.ts (useSyncExternalStore)
+  · audio-button.tsx: ลำโพง/เต่า 48px รูปวงกลม, aria-label "ฟัง: <คำ>"/"ฟังช้า: <คำ>" + title, spinner ตอนโหลด
+    (motion-reduce หยุดหมุน), ปุ่มสีเข้มตอนเล่น, error = ไอคอน + ข้อความไทย role=alert, ไม่มีไฟล์ → disabled
+  · หน้า /dev/audio-check: 8 คำ (หญิง 4 ชาย 4) คำละ 4 ปุ่ม + แบบบทสนทนา 0.85 + ไฟล์ที่ไม่มี + ไม่มี path + ปุ่มหยุดทั้งหมด/สถานะ
+  · i18n audio.* + devAudioCheck.* · ทดสอบเอง: unit ตัวเล่น 14 เคส (ตัวปลอม) + route 10 เคส + หน้า th/en · build ผ่าน
+  แชททดสอบผ่าน 11/11 (route + Range/traversal หลายแบบ, คลิกจริงใน Chrome, ไม่ซ้อน, คีย์บอร์ด, contrast AA, unit 29 เคส)
+  ข้อเสนอ → ทำแล้ว: (a) ปุ่มไม่มีไฟล์ aria-label = "ยังไม่มีไฟล์เสียง: <คำ>" (b) ฟัง event pause จากนอกโค้ด (หูฟังหลุด/ปุ่ม media/
+  สายเข้า) → idle — ไม่นับ pause ตอนเล่นจบ (el.ended) และตอนเปลี่ยนเสียง (paused = false แล้ว) (c) not_found บอก "กดอีกครั้งเพื่อลองใหม่"
+  · (d) CSP media-src/img-src ใส่โดเมนจาก NEXT_PUBLIC_MEDIA_BASE_URL ให้อยู่แล้ว (security-headers.ts) — เฟส 11 แค่ตั้ง env
+  · หลังแก้: unit ของผม 17/17 + ของแชททดสอบ 29/29
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)

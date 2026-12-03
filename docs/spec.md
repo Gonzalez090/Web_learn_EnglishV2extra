@@ -422,10 +422,13 @@ src/
         review/               ← ทบทวนประจำวัน
         settings/
       dev/image-picker/       ← dev-only
+      dev/audio-check/        ← dev-only (ลองปุ่มฟังเสียง — เพิ่ม 6.1 ผู้ใช้อนุญาต)
     api/
       auth/[...nextauth]/
       progress/  answers/  quests/  study-time/  relationships/
       dev/pixabay/            ← dev-only
+      dev/images/             ← dev-only (บันทึกภาพ/ใช้ภาพร่วม — 4.3)
+      dev/media/[...path]/    ← dev-only (เสิร์ฟไฟล์จาก media/ ก่อนมี R2 — เพิ่ม 6.1 ผู้ใช้อนุญาต)
   features/                   ← โค้ดแยกตามฟีเจอร์
     auth/
     curriculum/               ← stage, lesson, ลำดับการปลดล็อก

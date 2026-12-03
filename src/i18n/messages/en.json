@@ -115,6 +115,33 @@
       "kokoro": "Open-source voice model · Apache 2.0 license"
     }
   },
+  "audio": {
+    "play": "Listen: {label}",
+    "playSlow": "Listen slowly: {label}",
+    "unavailable": "No audio yet",
+    "unavailableLabel": "No audio yet: {label}",
+    "errors": {
+      "not_allowed": "The browser blocked playback. Tap the button again.",
+      "not_found": "Audio file not found. Tap again to retry.",
+      "network": "Couldn't load the audio. Check your connection and try again.",
+      "unknown": "Couldn't play the audio. Please try again."
+    }
+  },
+  "devAudioCheck": {
+    "title": "Audio button check",
+    "devOnly": "Dev-only tool (not available on the live site). Audio comes from the local media/ folder.",
+    "stopAll": "Stop all audio",
+    "status": "Player status: {status}",
+    "noAudio": "No words with audio yet. Run npm run audio:generate first.",
+    "voiceMale": "Male voice",
+    "voiceFemale": "Female voice",
+    "word": "Word (normal / slow)",
+    "sentence": "Sentence (normal / slow)",
+    "extraTitle": "Special cases",
+    "dialogueRate": "Dialogue style: one file played at 0.85 (normal / slow)",
+    "missingFile": "Missing file (should show an error)",
+    "noPath": "No audio file (button disabled)"
+  },
   "devImagePicker": {
     "title": "Pick images from Pixabay",
     "devOnly": "Dev-only tool (not available on the live site) — choose a stage/lesson or a place, then a word to find images for.",

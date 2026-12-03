@@ -1,0 +1,107 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+
+import { AudioButton } from "@/features/audio/audio-button";
+import { vocabFileSchema } from "@/features/vocab/vocab.schema";
+import { routing } from "@/i18n/routing";
+
+import { StopAllButton } from "./stop-all-button";
+
+/**
+ * /dev/audio-check — ลองปุ่มฟังเสียง (ปกติ/ช้า) ก่อนมีหน้าบทเรียน (dev-only: production ตอบ 404)
+ * ไฟล์เสียงมาจาก media/ ผ่าน /api/dev/media · คำตัวอย่างจาก content/vocab/01-baby.json (คำที่มีไฟล์เสียงแล้ว)
+ */
+
+export const metadata: Metadata = { robots: { index: false, follow: false } };
+
+const SAMPLE_SIZE = 8;
+
+function loadSampleWords() {
+  // readFileSync: Cache Components prerender ได้ (เหมือน /credits)
+  const file = path.join(/*turbopackIgnore: true*/ process.cwd(), "content", "vocab", "01-baby.json");
+  const words = vocabFileSchema.parse(JSON.parse(readFileSync(/*turbopackIgnore: true*/ file, "utf-8"))).words;
+  const withAudio = words.filter((word) => word.audioWord);
+  // ผสมเสียงหญิง/ชาย ให้ลองฟังทั้งสองแบบ
+  const female = withAudio.filter((word) => word.voice === "female").slice(0, SAMPLE_SIZE / 2);
+  const male = withAudio.filter((word) => word.voice === "male").slice(0, SAMPLE_SIZE / 2);
+  return [...female, ...male];
+}
+
+export default async function AudioCheckPage({ params }: PageProps<"/[locale]/dev/audio-check">) {
+  if (process.env.NODE_ENV !== "development") notFound();
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+  const t = await getTranslations("devAudioCheck");
+  const words = loadSampleWords();
+  const dialogue = words[0];
+
+  return (
+    <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4 md:p-8">
+      <header className="flex flex-col gap-2">
+        <h1 className="font-heading text-2xl font-bold">{t("title")}</h1>
+        <p className="text-base text-muted-foreground">{t("devOnly")}</p>
+      </header>
+
+      <StopAllButton />
+
+      {words.length === 0 && <p className="text-base">{t("noAudio")}</p>}
+
+      <ul className="flex flex-col gap-3">
+        {words.map((word) => (
+          <li key={word.id} className="flex flex-col gap-3 rounded-2xl border bg-card p-4 text-card-foreground">
+            <div>
+              <p className="font-heading text-2xl font-bold">
+                {word.word} <span className="text-base font-normal text-muted-foreground">· {word.thaiMeaning}</span>
+              </p>
+              <p className="text-base text-muted-foreground">{word.exampleSentence.en}</p>
+              <p className="text-sm text-muted-foreground">{t(word.voice === "male" ? "voiceMale" : "voiceFemale")}</p>
+            </div>
+            <div className="flex flex-wrap items-start gap-x-6 gap-y-3">
+              <Group label={t("word")}>
+                <AudioButton path={word.audioWord} speed="normal" label={word.word} />
+                <AudioButton path={word.audioWordSlow} speed="slow" label={word.word} />
+              </Group>
+              <Group label={t("sentence")}>
+                <AudioButton path={word.audioSentence} speed="normal" label={word.exampleSentence.en} />
+                <AudioButton path={word.audioSentenceSlow} speed="slow" label={word.exampleSentence.en} />
+              </Group>
+            </div>
+          </li>
+        ))}
+      </ul>
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="audio-check-extra">
+        <h2 id="audio-check-extra" className="font-heading text-xl font-bold">
+          {t("extraTitle")}
+        </h2>
+        {dialogue && (
+          <Group label={t("dialogueRate")}>
+            <AudioButton path={dialogue.audioSentence} speed="normal" label={dialogue.exampleSentence.en} />
+            <AudioButton path={dialogue.audioSentence} speed="slow" rate={0.85} label={dialogue.exampleSentence.en} />
+          </Group>
+        )}
+        <Group label={t("missingFile")}>
+          <AudioButton path="audio/words/normal/no-such-word.mp3" speed="normal" label="no-such-word" />
+        </Group>
+        <Group label={t("noPath")}>
+          <AudioButton path={undefined} speed="normal" label="—" />
+        </Group>
+      </section>
+    </div>
+  );
+}
+
+function Group({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="flex flex-col gap-2">
+      <p className="text-sm font-semibold">{label}</p>
+      <div className="flex items-start gap-3">{children}</div>
+    </div>
+  );
+}
