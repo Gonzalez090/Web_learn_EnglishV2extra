@@ -12,6 +12,7 @@
     "toggleTheme": "Toggle light/dark mode",
     "skipToContent": "Skip to content",
     "comingSoon": "Soon",
+    "footerCredits": "Image and audio credits",
     "footerNote": "English for Thai learners: listen → speak → read → write"
   },
   "nav": {
@@ -85,6 +86,33 @@
       "name": "Teen & Real Life",
       "focus": "Speaking fluently",
       "description": "Work, travel, phrasal verbs, real-life expressions and longer listening."
+    }
+  },
+  "credits": {
+    "metaTitle": "Credits",
+    "title": "Image and audio credits",
+    "intro": "Thank you to the image creators and voice systems that make this site possible.",
+    "imagesTitle": "Images ({count, number})",
+    "pixabayNote": "Most images come from <pixabay>Pixabay</pixabay> and are used under the <license>Pixabay Content License</license>.",
+    "noImages": "No images yet.",
+    "groups": {
+      "vocab": "Vocabulary images",
+      "scenes": "Scene images",
+      "places": "Place images",
+      "characters": "Character images",
+      "other": "Other images"
+    },
+    "source": {
+      "pixabay": "Image by <link>{author}</link> from Pixabay",
+      "ai": "AI-generated image ({tool})",
+      "own": "Image by {author}",
+      "other": "Image by <link>{author}</link> · {license}"
+    },
+    "audioTitle": "Audio",
+    "audioNote": "English audio on this site is synthesized speech (TTS) from these systems.",
+    "tts": {
+      "google": "US English voices (Neural2 and WaveNet)",
+      "kokoro": "Open-source voice model · Apache 2.0 license"
     }
   },
   "devImagePicker": {

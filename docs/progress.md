@@ -1,10 +1,10 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 4.3.3)
+2026-12-03 (ขั้น 4.4)
 
 ## เฟสปัจจุบัน
-เฟส 4 — ระบบหาภาพ (เฟส 3 จบ push แล้ว: ac7fb54)
+เฟส 4 — ระบบหาภาพ: ครบทุกขั้น รอผู้ใช้ push + ยืนยันขึ้นเฟส 5 (เฟส 3 จบ push แล้ว: ac7fb54)
 
 ## ขั้นของเฟสนี้ (เฟส 4)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
@@ -13,7 +13,7 @@
   - [x] 4.3.1 ปุ่ม "เลือกภาพนี้" → POST /api/dev/images → ดาวน์โหลด largeImageURL → sharp webp → media/images + image-manifest
   - [x] 4.3.2 ใช้ภาพที่มีอยู่ร่วมกัน (reuse) + ทำเครื่องหมาย "ต้องใช้ภาพ AI" + ข้อเสนอจาก 4.3.1 (ชนิดไฟล์/redirect/stream/เตือน 60KB)
   - [x] 4.3.3 เพศคนในภาพ → อัปเดต voice ของคำใน content/vocab + reuse เฉพาะภาพคำศัพท์
-- [ ] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
+- [x] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
 
 ## ขั้นของเฟส 3 (จบแล้ว)
 - [x] 3.1 zod schema ของ content ทุกชนิด (แบ่ง 2 ขั้นย่อย — เกิน ~10 ไฟล์/300 บรรทัด)
@@ -299,6 +299,16 @@
   แสดงเมื่อคำมีภาพแล้ว · i18n · ทดสอบ API 8 เคส + ยิงพร้อมกัน 24 ครั้ง (ก่อนแก้เจอ 500 + tmp ค้าง → แก้แล้ว) + manifest ชั่วคราว
   → คืนไฟล์ทดสอบแล้ว
   แชททดสอบผ่าน 9/9 (UI + API 7 เคส + ยิงพร้อมกัน 20 ครั้ง) → ลบภาพ/manifest ทดสอบแล้ว
+- 4.4: หน้า src/app/[locale]/(marketing)/credits/page.tsx (ไม่ต้อง login, prerender ตอน build) · features/media/image-credits.server.ts
+  (อ่าน image-manifest ด้วย readFileSync — Cache Components: readFile แบบ async ทำ build พัง "uncached data during prerendering"
+  · ไม่มีไฟล์ = ยังไม่มีภาพ · จัดหมวดตามโฟลเดอร์ vocab/scenes/places/characters/อื่นๆ เรียงตาม id)
+  · แสดงตามที่มา: pixabay (ผู้สร้าง + ลิงก์หน้าภาพ), ai (เครื่องมือ), own, other (ผู้สร้าง + ลิงก์ + license) + หมายเหตุ Pixabay license
+  · เครดิตเสียง: Google Cloud TTS + Kokoro-82M (Apache 2.0) — ตอนนี้แสดงทั้ง 2 ระบบที่รองรับ
+  · ลิงก์ "เครดิตภาพและเสียง" ใน footer · i18n · build ผ่าน
+  · ทำใน 5.4: generate-audio บันทึก provider ที่ใช้จริงลง audio-manifest แล้วให้ /credits แสดงเฉพาะระบบที่ใช้จริง
+  · ข้อควรรู้: เพิ่ม/เปลี่ยนภาพแล้ว production ต้อง build ใหม่หน้า /credits ถึงจะอัปเดต (dev เห็นทันที)
+  แชททดสอบผ่าน 8/8 (ลิงก์ footer + คีย์บอร์ด, ว่าง/5 ภาพทุกที่มา, en, มือถือ 375px + dark, contrast AA, manifest เสีย → 500, build)
+  · ค้างตรวจภายหลัง (ของเดิม ไม่ใช่ 4.4): dev overlay เตือน "Encountered a script tag while rendering React component" จาก theme-provider.tsx
   · ข้อควรรู้: เปลี่ยน voice หลังสร้างเสียงแล้ว (เฟส 5) ต้องสร้างเสียงคำนั้นใหม่ — ให้ generate-audio ตรวจ voice เทียบกับ audio-manifest
 
 ## กำลังทำค้าง
@@ -417,7 +427,7 @@
 - [x] 4.1 Pixabay client ฝั่ง server + cache + rate limit
 - [x] 4.2 หน้า /dev/image-picker
 - [x] 4.3 ดาวน์โหลด + sharp + image-manifest
-- [ ] 4.4 หน้า /credits
+- [x] 4.4 หน้า /credits
 
 ### เฟส 5 — เสียง
 - [ ] 5.1 TTS provider abstraction

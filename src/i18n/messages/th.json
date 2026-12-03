@@ -12,6 +12,7 @@
     "toggleTheme": "สลับโหมดสว่าง/มืด",
     "skipToContent": "ข้ามไปที่เนื้อหา",
     "comingSoon": "เร็วๆ นี้",
+    "footerCredits": "เครดิตภาพและเสียง",
     "footerNote": "เว็บเรียนภาษาอังกฤษสำหรับคนไทย ฟัง → พูด → อ่าน → เขียน"
   },
   "nav": {
@@ -85,6 +86,33 @@
       "name": "Teen & Real Life",
       "focus": "พูดคล่อง",
       "description": "ทำงาน เดินทาง phrasal verbs สำนวนที่ใช้จริง และฟังบทยาว"
+    }
+  },
+  "credits": {
+    "metaTitle": "เครดิต",
+    "title": "เครดิตภาพและเสียง",
+    "intro": "ขอบคุณเจ้าของภาพและระบบเสียงที่ทำให้เว็บนี้เกิดขึ้นได้",
+    "imagesTitle": "ภาพ ({count, number} ภาพ)",
+    "pixabayNote": "ภาพส่วนใหญ่มาจาก <pixabay>Pixabay</pixabay> ใช้ตาม<license>สัญญาอนุญาตของ Pixabay</license>",
+    "noImages": "ยังไม่มีภาพ",
+    "groups": {
+      "vocab": "ภาพคำศัพท์",
+      "scenes": "ภาพฉาก",
+      "places": "ภาพสถานที่",
+      "characters": "ภาพตัวละคร",
+      "other": "ภาพอื่นๆ"
+    },
+    "source": {
+      "pixabay": "ภาพโดย <link>{author}</link> จาก Pixabay",
+      "ai": "ภาพที่สร้างด้วย AI ({tool})",
+      "own": "ภาพโดย {author}",
+      "other": "ภาพโดย <link>{author}</link> · {license}"
+    },
+    "audioTitle": "เสียง",
+    "audioNote": "เสียงภาษาอังกฤษในเว็บเป็นเสียงสังเคราะห์ (TTS) จากระบบเหล่านี้",
+    "tts": {
+      "google": "เสียงภาษาอังกฤษสำเนียงอเมริกัน (Neural2 และ WaveNet)",
+      "kokoro": "โมเดลเสียงแบบ open source · สัญญาอนุญาต Apache 2.0"
     }
   },
   "devImagePicker": {
