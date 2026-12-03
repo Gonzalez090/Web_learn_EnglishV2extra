@@ -1,0 +1,236 @@
+"use client";
+
+import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, EarIcon, LogOutIcon, PlayIcon, TimerIcon, WholeWordIcon } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { useEffect, useRef, useState } from "react";
+
+import { Button, buttonVariants } from "@/components/ui/button";
+import { stopAllAudio } from "@/features/audio/audio-player";
+import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
+import { VocabCard } from "@/features/vocab/vocab-card";
+import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
+import { Link } from "@/i18n/navigation";
+import { cn } from "@/lib/utils";
+
+import type { Skill } from "./content.schema";
+import { formatDuration, LessonFinish } from "./lesson-finish";
+import { buildLessonSteps, lessonSectionsOf, LISTEN_SECTION_SCORE } from "./lesson-steps";
+
+/**
+ * หน้าบทเรียน (spec "UI/UX" + "หลักการใช้งาน"): หน้าแนะนำบท → ทีละข้อ (progress bar + ตัวจับเวลา) → จบบท
+ * ไม่ไปข้อถัดไปเองจนกว่าผู้ใช้กด "ต่อไป" · ย้อนกลับได้ · เปลี่ยนข้อ = หยุดเสียงที่ค้าง + ย้าย focus ไปหัวข้อของข้อใหม่
+ * จบบท → บันทึกผลต่อทักษะ (บัญชี หรือในเครื่องถ้ายังไม่ login) → หน้าจบบทมีปุ่ม "เล่นเกม"
+ */
+
+type Phase = "intro" | "steps" | "finished";
+
+export type LessonPlayerProps = {
+  stage: number;
+  lessonSlug: string;
+  stageLabel: string;
+  title: string;
+  situation: string;
+  isReview: boolean;
+  minutes: number;
+  skills: Skill[];
+  cards: VocabCardData[];
+  textMode: VocabTextMode;
+  nextLessonHref: string | null;
+};
+
+const SKILL_ICON = { LISTEN: EarIcon } as const;
+
+/** ความสูงแถบปุ่มติดล่าง (ปุ่ม 48px + py-3 + เส้นขอบ ≈ 73px) + ระยะเผื่อ */
+const STICKY_BAR_SCROLL_PADDING = "6rem";
+
+export function LessonPlayer(props: LessonPlayerProps) {
+  const { stage, lessonSlug, cards, textMode } = props;
+  const t = useTranslations("lesson");
+  const [phase, setPhase] = useState<Phase>("intro");
+  const [index, setIndex] = useState(0);
+  const [saveStatus, setSaveStatus] = useState<SaveLessonResultOutcome | "saving" | null>(null);
+  const [elapsed, setElapsed] = useElapsedSeconds(phase === "steps");
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const focusPending = useRef(false);
+
+  const cardsById = new Map(cards.map((card) => [card.id, card]));
+  const steps = buildLessonSteps(props.skills, cards.map((card) => card.id));
+  const step = steps[index];
+  const card = step ? cardsById.get(step.cardId) : undefined;
+
+  // ข้อ/หน้าเปลี่ยนจากการกดปุ่ม → focus หัวข้อใหม่ (ปุ่มที่กดอาจหายไป focus จะได้ไม่หลุดไป body)
+  useEffect(() => {
+    if (!focusPending.current) return;
+    focusPending.current = false;
+    headingRef.current?.focus();
+  }, [phase, index]);
+
+  // ระหว่างเรียนมีแถบปุ่มติดล่างจอ → กันที่ให้ตอนเลื่อนหา element ที่ได้ focus (Tab) ไม่ให้ถูกแถบบัง (WCAG 2.4.11)
+  useEffect(() => {
+    if (phase !== "steps") return;
+    const root = document.documentElement;
+    root.style.scrollPaddingBottom = STICKY_BAR_SCROLL_PADDING;
+    return () => {
+      root.style.scrollPaddingBottom = "";
+    };
+  }, [phase]);
+
+  function goTo(nextPhase: Phase, nextIndex: number) {
+    stopAllAudio();
+    focusPending.current = true;
+    setPhase(nextPhase);
+    setIndex(nextIndex);
+  }
+
+  function start() {
+    setElapsed(0);
+    setSaveStatus(null);
+    goTo("steps", 0);
+  }
+
+  function finish() {
+    goTo("finished", index);
+    setSaveStatus("saving");
+    const sections = lessonSectionsOf(steps);
+    void Promise.all(
+      sections.map((skill) => saveLessonResult({ stage, lessonSlug, skill, score: LISTEN_SECTION_SCORE })),
+    ).then((outcomes) => setSaveStatus(outcomes.every((outcome) => outcome === "account") ? "account" : "device"));
+  }
+
+  const exitLink = (
+    <Link href="/" className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "self-start" }))}>
+      <LogOutIcon aria-hidden />
+      {t("exit")}
+    </Link>
+  );
+
+  if (phase === "finished") {
+    return (
+      <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+        <LessonFinish
+          headingRef={headingRef}
+          wordCount={cards.length}
+          elapsedSeconds={elapsed}
+          saveStatus={saveStatus}
+          nextLessonHref={props.nextLessonHref}
+          onRestart={start}
+        />
+      </div>
+    );
+  }
+
+  if (phase === "intro" || !step || !card) {
+    return (
+      <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+        {exitLink}
+        <section className="flex flex-col gap-4 rounded-3xl border bg-card p-6 text-card-foreground shadow-sm">
+          <p className="flex flex-wrap items-center gap-2 text-base font-semibold text-muted-foreground">
+            {props.stageLabel}
+            {props.isReview && <span className="rounded-full bg-secondary px-2.5 py-0.5 text-sm text-secondary-foreground">{t("reviewBadge")}</span>}
+          </p>
+          <h1 ref={headingRef} tabIndex={-1} className="font-heading text-3xl font-bold rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+            {props.title}
+          </h1>
+          <p className="text-lg">{props.situation}</p>
+          <ul className="flex flex-wrap gap-2 text-base">
+            <InfoChip icon={<ClockIcon aria-hidden />}>{t("minutes", { count: props.minutes })}</InfoChip>
+            <InfoChip icon={<WholeWordIcon aria-hidden />}>{t("words", { count: cards.length })}</InfoChip>
+            {lessonSectionsOf(steps).map((skill) => {
+              const Icon = SKILL_ICON[skill];
+              return (
+                <InfoChip key={skill} icon={<Icon aria-hidden />}>
+                  {t(`skills.${skill}`)}
+                </InfoChip>
+              );
+            })}
+          </ul>
+          {steps.length > 0 ? (
+            <Button size="lg" className="mt-2 w-full" onClick={start}>
+              <PlayIcon aria-hidden />
+              {t("start")}
+            </Button>
+          ) : (
+            <p role="status" className="text-base font-semibold">
+              {t("notReady")}
+            </p>
+          )}
+        </section>
+      </div>
+    );
+  }
+
+  const isLast = index === steps.length - 1;
+  const position = t("stepOf", { current: index + 1, total: steps.length });
+  return (
+    <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+      <div className="flex items-center justify-between gap-3">
+        {exitLink}
+        <p className="flex items-center gap-1.5 text-base tabular-nums text-muted-foreground">
+          <TimerIcon className="size-5" aria-hidden />
+          <span className="sr-only">{t("timeLabel")}</span>
+          {formatDuration(elapsed)}
+        </p>
+      </div>
+
+      <div className="flex flex-col gap-2">
+        <div
+          role="progressbar"
+          aria-label={t("progressLabel")}
+          aria-valuemin={0}
+          aria-valuemax={steps.length}
+          aria-valuenow={index + 1}
+          aria-valuetext={position}
+          className="h-3 w-full overflow-hidden rounded-full bg-muted"
+        >
+          <div
+            className="h-full rounded-full bg-primary transition-[width] duration-300 motion-reduce:transition-none"
+            style={{ width: `${((index + 1) / steps.length) * 100}%` }}
+          />
+        </div>
+        <h1 ref={headingRef} tabIndex={-1} className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+          <span className="font-heading text-xl font-bold">{t(`sections.${step.section}`)}</span>
+          <span className="text-base font-normal text-muted-foreground">{position}</span>
+        </h1>
+        <p className="text-base text-muted-foreground">{t(`sectionHints.${step.section}`)}</p>
+      </div>
+
+      <VocabCard key={`${step.section}-${card.id}`} card={card} textMode={textMode} />
+
+      {/* ติดขอบล่างจอ: มือถือไม่ต้องเลื่อนลงหาปุ่ม "ต่อไป" ทุกคำ */}
+      <div className="sticky bottom-0 z-10 -mx-4 flex gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:rounded-2xl md:border">
+        {index > 0 && (
+          <Button size="lg" variant="outline" className="flex-1" onClick={() => goTo("steps", index - 1)}>
+            <ArrowLeftIcon aria-hidden />
+            {t("back")}
+          </Button>
+        )}
+        <Button size="lg" className="flex-2" onClick={isLast ? finish : () => goTo("steps", index + 1)}>
+          {isLast ? t("finish") : t("next")}
+          {isLast ? <CheckIcon aria-hidden /> : <ArrowRightIcon aria-hidden />}
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+function InfoChip({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <li className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1.5 [&_svg]:size-5">
+      {icon}
+      {children}
+    </li>
+  );
+}
+
+/** นับวินาทีขึ้นระหว่างเรียน — หยุดนับตอนสลับไปแท็บอื่น/พับจอ */
+function useElapsedSeconds(running: boolean) {
+  const [seconds, setSeconds] = useState(0);
+  useEffect(() => {
+    if (!running) return;
+    const id = window.setInterval(() => {
+      if (document.visibilityState === "visible") setSeconds((value) => value + 1);
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [running]);
+  return [seconds, setSeconds] as const;
+}

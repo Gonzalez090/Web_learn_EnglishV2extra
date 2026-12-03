@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 6.4)
+2026-12-03 (ขั้น 6.5.1)
 
 ## เฟสปัจจุบัน
 เฟส 6 — หน้าบทเรียน (เฟส 5 จบแล้ว: 834de0a — รอผู้ใช้ push)
@@ -12,7 +12,9 @@
 - [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
 - [x] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [x] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
-- [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
+- [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท) — แบ่ง 2 ขั้นย่อย (เกินขนาดขั้น)
+  - [x] 6.5.1 route หน้าบทเรียน + หน้าแนะนำบท + ส่วนฟัง (progress bar, ตัวจับเวลา, ต่อไป/ย้อนกลับ) + จบบท + บันทึกผล
+  - [ ] 6.5.2 ส่วนพูด (SpeechCheck ต่อข้อ + โหมดกดเลือกเมื่อไมค์ใช้ไม่ได้) + confetti + ลองใน /dev/ui-preview
 - [ ] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ของเดิมทั้งเว็บ: ปุ่ม ≥ 44px / ตัวอักษรปุ่ม ≥ 16px / ข้อความรอง ≥ 14px
       (ตอนนี้ button default/icon 40px, sm 32px, xs 24px, ตัวอักษรปุ่ม text-sm · text-xs ใน navbar/nav-links/footer/ปุ่มภาษา/หน้าแรก/credits)
   · 6.0 แชททดสอบผ่าน (มีข้อเสนอ 6 ข้อ → ทำแล้ว: ช่วงตรวจ (ของใหม่ผ่านตั้งแต่ 6.1, ของเดิมตรวจ 6.6) · เกม Stage 1 ไม่มีตัวหนังสือ
@@ -507,6 +509,34 @@
   · ok = okay · maxAlternatives 3 → 5 · ค้างไว้: (a) ต่อ -d/-ed เฉพาะกริยา, -s เฉพาะนาม/กริยา (ต้องส่ง partOfSpeech — hated→hat, bed→be ยังผ่าน
   ตอนนี้ Stage 1 ไม่มีคู่ชนกัน) · รูปผิดปกติ (ran/sat) ใส่ substitutes · mum ใน substitutes ของ mom? (ผู้ใช้ยังไม่ตัดสิน) · เฟส 10 ดูอัตราผ่านต่อคำ
   จาก AnswerLog ถ้าคำไหนตกผิดปกติ (ปัญหา ASR) เพิ่ม accepted
+- 6.5.1: route src/app/[locale]/(learn)/stage/[stageSlug]/lesson/[lessonSlug]/page.tsx (ตามโครงใน spec · static ทุกบท 20×2 ภาษา ·
+  slug ไม่มีจริง → 404 เพราะ Cache Components ใช้ dynamicParams ไม่ได้ · ยังไม่บังคับ login — คนไม่ login เก็บผลใน localStorage)
+  · curriculum/lessons.server.ts: listLessonSlugs/listLessonRoutes/loadLesson (+ nextLessonSlug · slug ตรวจกับชื่อไฟล์จริงก่อนเปิด ·
+    stage/slug ในไฟล์ไม่ตรงตำแหน่ง = throw) · lesson-steps.ts (pure: ลำดับส่วน LISTEN → (SPEAK 6.5.2) → READ/WRITE เมื่อมีเนื้อหา Stage 4+)
+  · lesson-player.tsx: หน้าแนะนำบท (Stage/บทที่, ป้ายบททบทวน, สถานการณ์, นาที/จำนวนคำ/ทักษะ, ปุ่ม "เริ่มเรียน") → ทีละคำ
+    (VocabCard + progress bar role=progressbar + "คำที่ x จาก y" + ตัวจับเวลานับขึ้น หยุดตอนสลับแท็บ + ย้อนกลับ/ต่อไป/จบบท) ·
+    เปลี่ยนข้อ = stopAllAudio + focus หัวข้อใหม่ (ข้อค้างจาก 6.4) · ไม่ข้ามเอง · ลิงก์ "ออกจากบทเรียน" → หน้าแรก
+  · lesson-finish.tsx: ถ้วยรางวัล + "ฟังครบ n คำ · ใช้เวลา m:ss" + สถานะบันทึก (role=status) + "เล่นเกม" (aria-disabled + ป้าย "เร็วๆ นี้"
+    จนถึง 7.1) + บทถัดไป / เรียนบทนี้อีกครั้ง / กลับหน้าหลัก
+  · progress/save-lesson-result.ts: POST /api/progress → ไม่ login/ล้มเหลว → recordLocalResult (score ส่วนฟัง = 100)
+  · หน้าแรกชั่วคราว: ปุ่ม "เริ่มบทแรก" · i18n lesson.* + homePlaceholder.startFirstLesson
+  · ทดสอบเอง: typecheck/lint/build ผ่าน · curl th/en 200, slug ผิด/stage ผิด 404 · Chrome: กดครบ 10 คำ, ย้อนกลับ, focus ไปหัวข้อ,
+    จบบท → localStorage มี { stage 1, 004-animal-sounds, LISTEN, 100 } (ล้างแล้ว) · ยังไม่มีเล่นเสียงอัตโนมัติตอนเปิดการ์ด (ผู้ใช้กดลำโพงเอง)
+  แชททดสอบรอบแรก "ไม่ผ่าน" ข้อ 13: ลิงก์ที่หน้าตาเป็นปุ่ม (ออกจากบทเรียน/บทถัดไป/กลับหน้าหลัก) ตัวอักษร 14px — buttonVariants() ไม่ผ่าน
+  tailwind-merge (text-sm ฐานชนะ text-base ของ lg) → ห่อ cn(buttonVariants(...)) ทุกที่ที่ใช้กับ Link (ข้อควรรู้: ใช้ buttonVariants ตรงๆ ต้องห่อ cn เสมอ)
+  · ข้อเสนอทำแล้ว: (a) page อ่าน params ใน <Suspense> (dev Insight instant-shell-url-data หายแล้ว) (d) เวลาในหน้าจบ "ใช้เวลา 0:16" ไม่มีคำว่านาที /
+    EN "Time spent" (e) ระหว่างเกมยังไม่มา "บทถัดไป" = ปุ่มเด่น, "เล่นเกม" = outline จาง (7.1 สลับกลับ) (f) แถบย้อนกลับ/ต่อไปติดขอบล่างจอ (sticky)
+    (g) หัวข้อที่รับ focus มี ring ตอน focus-visible · ค้างไว้: (b) หน้า 404 ตามภาษา (เดิมอยู่ใน "ปัญหาที่ยังไม่แก้") (c) ไม่ login ยังยิง POST แล้วได้ 401
+    ก่อนเก็บในเครื่อง (ฝั่ง client ไม่รู้ session บนหน้า static — ยอมรับได้) · ฝั่ง login ผู้ใช้ต้องลองเอง
+  แชททดสอบรอบสอง "ไม่ผ่าน": (B) slug ผิดได้ HTTP 200 (soft 404) — <Suspense> ทำให้ส่ง shell ก่อน notFound() · ลองแล้ว: production (next start)
+  ได้ 200 แม้ไม่มี Suspense (Cache Components ส่ง shell ก่อนเสมอ — docs loading.md "Status codes" ให้เช็คใน Proxy) → แก้: ถอด Suspense +
+  export const instant = false (ปิด Insight) + src/proxy.ts เช็คบทก่อน next-intl: stage ไม่อยู่ใน STAGE_SLUGS / slug ผิดรูปแบบ / ไม่มีไฟล์
+  content/lessons/<stage>/<slug>.json → rewrite ไป /<locale>/stage/_not-found (ไม่มี route → 404) · ไม่เห็นโฟลเดอร์ content (เช่นตอน deploy)
+  → ไม่เช็ค (soft 404 + noindex) · ผล: dev และ next start ได้ 404 ทั้งบทผิด/stage ผิด, บทจริง 200 · ข้อจำกัด: URL ที่มีจุด (..%2F) ไม่ผ่าน proxy
+  (matcher ข้ามไฟล์ที่มีนามสกุล) → production ได้ 200 + noindex (loader กัน path traversal อยู่แล้ว) · ตอน deploy Vercel ต้องเช็คว่า proxy เห็น content/
+  (A) ปุ่มที่ได้ focus จาก Tab ถูกแถบติดล่างบัง (WCAG 2.4.11) → ระหว่างเรียนตั้ง scroll-padding-bottom 6rem ที่ <html> (ลบเมื่อออกจากส่วนเรียน)
+  → แชททดสอบรอบสามผ่านทุกข้อ (dev + next start: 40 URL บทจริง 200, บท/stage ผิด 404, Tab ที่ 375×640 ปุ่มอยู่เหนือแถบ, scrollPadding คืนค่า)
+  · ข้อสังเกต: ออกกลางบทแล้วกด back ของเบราว์เซอร์ กลับมาที่คำ/เวลาเดิม (Next เก็บ state ไว้ — ใช้ได้) · ฝั่ง login ผู้ใช้ยังต้องลองเอง
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -639,7 +669,7 @@
 - [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
 - [x] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [x] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
-- [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
+- [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท) — 6.5.1 ฟัง/จบบท · 6.5.2 พูด
 - [ ] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ปุ่มทั้งเว็บ ≥ 44px
 
 ### เฟส 7 — เกม

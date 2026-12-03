@@ -35,7 +35,8 @@
   "homePlaceholder": {
     "title": "Welcome",
     "intro": "Learn English in the order native children do — listening, speaking, reading, then writing.",
-    "comingSoon": "The home page (stage map, daily quests, study time) is under construction."
+    "comingSoon": "The home page (stage map, daily quests, study time) is under construction.",
+    "startFirstLesson": "Start the first lesson"
   },
   "stages": {
     "title": "Stage {number} · {name} – {focus}",
@@ -204,6 +205,46 @@
     "failedReview": "You've tried {max} times. This one will be in tomorrow's review (you can keep practicing).",
     "skippedReview": "Skipped. This one will be in tomorrow's review.",
     "unavailable": "The mic isn't available. Skip this speaking item and answer by tapping instead."
+  },
+  "lesson": {
+    "metaTitle": "{title} · Lesson {number}",
+    "exit": "Leave lesson",
+    "stageLesson": "Stage {stage} · Lesson {number}",
+    "reviewBadge": "Review",
+    "minutes": "{count} min",
+    "words": "{count, plural, one {# word} other {# words}}",
+    "skills": {
+      "LISTEN": "Listen"
+    },
+    "start": "Start lesson",
+    "notReady": "This lesson isn't ready yet. We're preparing the content.",
+    "timeLabel": "Time spent",
+    "progressLabel": "Lesson progress",
+    "stepOf": "Word {current} of {total}",
+    "sections": {
+      "LISTEN": "Listen to the words"
+    },
+    "sectionHints": {
+      "LISTEN": "Tap the speaker to listen, the turtle to listen slowly, then tap \"Next\"."
+    },
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish",
+    "finished": {
+      "title": "Lesson complete. Great job!",
+      "summary": "You listened to {count, plural, one {# word} other {# words}} · Time spent {time}",
+      "save": {
+        "saving": "Saving your progress...",
+        "account": "Progress saved to your account.",
+        "device": "Progress saved on this device. Sign in to keep it in your account."
+      },
+      "playGames": "Play games",
+      "gamesSoon": "Soon",
+      "gamesSoonNote": "Games for this lesson are coming soon.",
+      "nextLesson": "Next lesson",
+      "restart": "Do this lesson again",
+      "home": "Back to home"
+    }
   },
   "devImagePicker": {
     "title": "Pick images from Pixabay",
