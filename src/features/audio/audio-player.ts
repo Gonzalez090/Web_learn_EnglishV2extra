@@ -48,6 +48,14 @@ export type AudioElementLike = Pick<
 
 const IDLE: AudioState = { status: "idle", id: null };
 
+/** เรียกก่อนเล่นเสียงทุกครั้ง — ปุ่มไมค์ใช้ยกเลิกการฟัง (กันไมค์ได้ยินเสียงจากลำโพง) */
+const beforePlayListeners = new Set<() => void>();
+
+export function onBeforeAudioPlay(listener: () => void): () => void {
+  beforePlayListeners.add(listener);
+  return () => beforePlayListeners.delete(listener);
+}
+
 export function createAudioPlayer(createElement: () => AudioElementLike = () => new Audio()) {
   let element: AudioElementLike | null = null;
   let state: AudioState = IDLE;
@@ -114,6 +122,7 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
 
     /** หยุดเสียงเดิม (ถ้ามี) แล้วเล่นไฟล์นี้ตั้งแต่ต้น — กดปุ่มเดิมซ้ำ = เล่นใหม่ตั้งแต่ต้น */
     async play(src: string, { id = src, rate = 1, preservesPitch = true }: PlayOptions = {}): Promise<void> {
+      for (const listener of [...beforePlayListeners]) listener();
       const el = getElement();
       const current = ++generation;
       halt(el);

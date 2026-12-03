@@ -128,6 +128,9 @@
     }
   },
   "devUiPreview": {
+    "micTitle": "Mic button (6.3)",
+    "micHint": "Tap the mic and say \"mom\" (allow the microphone · 6.3 only shows what was heard, no checking yet)",
+    "lastResult": "Last reported result: {transcript}",
     "cardsTitle": "Vocabulary cards (6.2)",
     "cardReveal": "Stage 1–3: text hidden, tap \"Show word\"",
     "cardAlways": "Stage 4 and up: text shown",
@@ -155,6 +158,31 @@
     "showText": "Show word",
     "hideText": "Hide word",
     "exampleSentence": "Example sentence"
+  },
+  "speech": {
+    "level": "Microphone level",
+    "startLabel": "Tap and speak",
+    "stopLabel": "Stop listening",
+    "hearing": "Hearing:",
+    "heard": "We heard:",
+    "status": {
+      "idle": "Tap the mic and repeat",
+      "requesting": "Asking for microphone access...",
+      "preparing": "Just a moment...",
+      "ready": "Speak now",
+      "listening": "Listening... (tap the mic to stop)",
+      "processing": "Checking...",
+      "result": "Tap again to try once more"
+    },
+    "errors": {
+      "no_speech": "We didn't hear anything. Tap the mic and try again.",
+      "not_allowed": "Microphone access is blocked. Click the lock icon next to the address bar, allow the microphone, then tap the mic again.",
+      "no_mic": "No microphone found. Connect a mic or headset, then try again.",
+      "mic_busy": "Your microphone is being used by another app (like Zoom). Close it, then tap the mic again.",
+      "network": "Your internet connection dropped. Check it and try again.",
+      "unknown": "Couldn't listen. Tap the mic to try again.",
+      "unsupported": "This browser can't listen to speech yet. Please use Chrome or Edge."
+    }
   },
   "devImagePicker": {
     "title": "Pick images from Pixabay",

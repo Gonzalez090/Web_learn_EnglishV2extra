@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-03 (ขั้น 6.2)
+2026-12-03 (ขั้น 6.3)
 
 ## เฟสปัจจุบัน
 เฟส 6 — หน้าบทเรียน (เฟส 5 จบแล้ว: 834de0a — รอผู้ใช้ push)
@@ -10,7 +10,7 @@
 - [x] 6.0 เพิ่ม "หลักการใช้งาน" ใน spec (UI/UX) — ผู้ใช้สั่ง 2026-12-03: ใส่ตามพรอมต์ ยกเว้น "โหมดไม่จับเวลาในเกม" (เกมจับเวลาตามปกติ)
 - [x] 6.1 audio player (normal/slow, หยุดเสียงซ้อน) + mediaUrl + /api/dev/media + หน้า /dev/audio-check
 - [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
-- [ ] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
+- [x] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
 - [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
 - [ ] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ของเดิมทั้งเว็บ: ปุ่ม ≥ 44px / ตัวอักษรปุ่ม ≥ 16px / ข้อความรอง ≥ 14px
@@ -460,6 +460,22 @@
   แชททดสอบรอบแรก "ไม่ผ่าน": โหมดซ่อนยังเฉลยคำ/ประโยคผ่าน tooltip (title/aria-label) ของปุ่มฟัง → แก้: ตอนซ่อนใช้ป้ายกลาง
   "ฟัง: คำนี้" / "ฟัง: ประโยคตัวอย่าง" · alt ภาพตอนซ่อน "ภาพคำศัพท์" · คำใน placeholder lang=en · loadVocabCards ตัด id ซ้ำ
   → ทดสอบซ้ำผ่าน (DOM ของการ์ดนอกส่วน hidden ไม่มีคำ/ประโยค) · ยังไม่ได้ลองบนมือถือจริง (จำลองกว้าง 375/320 ไม่ล้น)
+- 6.3: features/speech — speech-recognizer.ts (abstraction เผื่อ Azure · Web Speech: en-US, interimResults, continuous false,
+  maxAlternatives 3 · error no-speech/not-allowed/audio-capture/network → no_speech/not_allowed/no_mic/network · aborted ไม่รายงาน ·
+  onEnd ครั้งเดียว · start ใหม่ abort อันเก่า) · mic-state.ts (reducer: idle → requesting-permission → preparing → ready → listening →
+  processing → result | error · event ผิดจังหวะถูกทิ้ง · END ไม่มีข้อความ = no_speech) · use-speech-recognition.ts (stopAllAudio ก่อน
+  · getUserMedia (สิทธิ์ + แถบระดับเสียง) · onaudiostart → +300ms → บี๊บ (Web Audio) → ready · เงียบ 1.5 วิหลังข้อความล่าสุด → stop ·
+  ready แล้วไม่พูด 8 วิ → no_speech · ทีละ instance ทั้งหน้า (module-level abort) · unmount → abort + ปิด track) ·
+  mic-level-meter.tsx (AnalyserNode RMS, 7 แท่ง, role=meter) · mic-button.tsx (72px: idle ไมค์ขอบ primary · ขอสิทธิ์/ตรวจ = หมุน ·
+  เตรียม = นาฬิกาทราย · พูดได้เลย = เขียว · กำลังฟัง = primary + pulse (motion-safe) + แถบระดับ + ข้อความ interim · ผล "ได้ยินว่า …"
+  · error ไทย + ไอคอน · กดระหว่างฟัง = หยุดแล้วตรวจ · onResult ส่ง transcript + alternatives ให้ 6.4)
+  · หน้า /dev/ui-preview: ไมค์ในการ์ด mom + ส่วน "ปุ่มไมค์ (6.3)" แสดงผลที่ส่งออกมา · i18n speech.*
+  · ทดสอบเอง: unit 19 เคส (reducer + recognizer ตัวปลอม) · หน้า th/en · พูดจริงต้องใช้ไมค์ → ผู้ใช้/แชททดสอบลองเอง
+  แชททดสอบรอบแรก "ไม่ผ่าน" (ใช้ getUserMedia/SpeechRecognition ปลอมในหน้า): ปุ่ม disabled ตอน busy ทำ focus หลุดไป body
+  → กดหยุดด้วยคีย์บอร์ดไม่ได้ → แก้: aria-disabled + onClick return ตอน busy (ห้ามใช้ disabled กับปุ่มที่สถานะเปลี่ยนระหว่างใช้งาน)
+  · ข้อเสนอทำแล้ว: audio-player onBeforeAudioPlay → กดฟังเสียงระหว่างไมค์เปิด = ยกเลิกไมค์ก่อน · แถบระดับเสียงตั้งแต่ "พูดได้เลย" ·
+  NotReadableError → mic_busy ("ไมค์ถูกโปรแกรมอื่นใช้อยู่") · ค้างไป 6.4: Activity เก็บผลเก่าไว้เมื่อกลับมาหน้าเดิม → RESET ตอนซ่อน
+  → ทดสอบซ้ำผ่าน · ยังรอผู้ใช้ลองพูดจริง/กด Block/ดูไอคอนไมค์บนแท็บ
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -590,7 +606,7 @@
 - [x] 6.0 เพิ่ม "หลักการใช้งาน" ใน spec (UI/UX) — ทุกหน้าเฟส 6 ขึ้นไปต้องผ่าน · แชททดสอบใช้เป็นเกณฑ์ตรวจ
 - [ ] 6.1 audio player
 - [x] 6.2 การ์ดคำศัพท์ (+ ย้ายหน้า dev/audio-check → dev/ui-preview)
-- [ ] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
+- [x] 6.3 ปุ่มไมค์: state machine + แถบระดับเสียง
 - [ ] 6.4 ปุ่มไมค์: check/repeat + fuzzy match + error
 - [ ] 6.5 flow หน้าบทเรียน (+ ปุ่ม "เล่นเกม" ตอนจบบท)
 - [ ] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ปุ่มทั้งเว็บ ≥ 44px
