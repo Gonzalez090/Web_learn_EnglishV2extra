@@ -1,16 +1,17 @@
 import "server-only";
 
-import { randomUUID } from "node:crypto";
-import { readFile, rename, writeFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 import type { z } from "zod";
 
 import { imageManifestSchema } from "@/features/media/media-manifest.schema";
 
+import { writeFileAtomic } from "./atomic-write.server";
+
 /**
  * อ่าน/เขียน content/image-manifest.json จากหน้า /dev/image-picker (dev-only)
- * ทุกการแก้ผ่าน update() ซึ่งทำทีละคำขอ (คิว) → ตรวจ schema → เขียนผ่านไฟล์ tmp + rename
+ * ทุกการแก้ผ่าน update() ซึ่งทำทีละคำขอ (คิว) → ตรวจ schema → เขียนผ่านไฟล์ tmp + rename (writeFileAtomic)
  * path ทุกจุดใส่ turbopackIgnore ไม่ให้ build รวมไฟล์เข้า output ของ server
  */
 
@@ -56,9 +57,7 @@ export function createManifestStore(manifestFile: string) {
   }
 
   async function write(manifest: ImageManifest): Promise<void> {
-    const tmp = `${manifestFile}.${process.pid}.${randomUUID()}.tmp`;
-    await writeFile(/*turbopackIgnore: true*/ tmp, formatManifest(manifest));
-    await rename(/*turbopackIgnore: true*/ tmp, manifestFile);
+    await writeFileAtomic(manifestFile, formatManifest(manifest));
   }
 
   return {

@@ -44,14 +44,17 @@ export type SaveImageErrorCode = (typeof SAVE_IMAGE_ERRORS)[number];
 /**
  * POST /api/dev/images/actions — จัดการภาพของคำโดยไม่ดาวน์โหลดใหม่
  * reuse = ให้คำนี้ใช้ภาพที่มีอยู่แล้ว (เฉพาะคำศัพท์) · needs-ai = ทำเครื่องหมาย/ยกเลิก "ต้องใช้ภาพ AI"
+ * voice = ตั้งเสียงของคำตามเพศคนในภาพ (เฉพาะคำศัพท์)
  */
 export const imageActionRequestSchema = z.discriminatedUnion("action", [
   z.strictObject({ action: z.literal("reuse"), target: imageTargetSchema, itemId: contentIdSchema, imageId: contentIdSchema }),
   z.strictObject({ action: z.literal("needs-ai"), target: imageTargetSchema, itemId: contentIdSchema, needsAi: z.boolean() }),
+  /** เพศคนในภาพ → field voice ของคำใน content/vocab (เฉพาะคำศัพท์) */
+  z.strictObject({ action: z.literal("voice"), target: imageTargetSchema, itemId: contentIdSchema, voice: z.enum(["male", "female"]) }),
 ]);
 
 export type ImageActionRequest = z.input<typeof imageActionRequestSchema>;
-export type ImageActionResponse = { imageId?: string; needsAi: boolean };
+export type ImageActionResponse = { imageId?: string; needsAi: boolean } | { voice: "male" | "female"; changed: boolean };
 
-export const IMAGE_ACTION_ERRORS = ["image_not_found", "not_vocab"] as const;
+export const IMAGE_ACTION_ERRORS = ["image_not_found", "not_vocab", "not_vocab_image"] as const;
 export type ImageActionErrorCode = (typeof IMAGE_ACTION_ERRORS)[number];

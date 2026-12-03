@@ -135,10 +135,17 @@
     "markedAi": "Marked — added to the AI image to-do list",
     "unmarkedAi": "AI image mark removed",
     "needsAiBadge": "Needs AI image",
+    "voiceLabel": "Person in the image is (word voice follows this):",
+    "voiceMale": "Male",
+    "voiceFemale": "Female",
+    "voiceHint": "Choose only when the image shows a person whose gender is clear — skip for non-person images (dark button = current voice)",
+    "voiceSet": "Word voice set to {voice}",
+    "voiceUnchanged": "This word already uses the {voice} voice",
     "overTarget": "File is larger than the {target} KB target — consider a simpler image",
     "actionErrors": {
       "image_not_found": "This image is no longer in the manifest — refresh and try again.",
       "not_vocab": "Place images can't be shared with other words.",
+      "not_vocab_image": "Only vocabulary images can be shared (not place images). Pick another image.",
       "bad_request": "Invalid request — refresh the page and try again.",
       "server_error": "Couldn't save — see the terminal for details.",
       "network": "Can't reach the server — check that the dev server is running."

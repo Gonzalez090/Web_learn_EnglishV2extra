@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckIcon, DownloadIcon, ExternalLinkIcon, LinkIcon, SearchIcon, SparklesIcon } from "lucide-react";
+import { CheckIcon, DownloadIcon, ExternalLinkIcon, LinkIcon, MarsIcon, SearchIcon, SparklesIcon, VenusIcon } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -24,6 +24,8 @@ import {
  */
 
 type ImageType = "photo" | "illustration";
+type Voice = "male" | "female";
+type ActionBody = { action: "reuse"; imageId: string } | { action: "needs-ai"; needsAi: boolean } | { action: "voice"; voice: Voice };
 type ActiveSearch = { q: string; imageType: ImageType; page: number };
 type SearchError =
   | { code: "too_many_requests"; retryAfter: number }
@@ -42,7 +44,7 @@ type SaveState =
 type ActionState =
   | { status: "idle" }
   | { status: "working" }
-  | { status: "done"; message: "reused" | "markedAi" | "unmarkedAi"; imageId?: string }
+  | { status: "done"; message: "reused" | "markedAi" | "unmarkedAi" | "voiceSet" | "voiceUnchanged"; imageId?: string; voice?: Voice }
   | { status: "error"; code: ImageActionErrorCode | "bad_request" | "server_error" | "network" };
 
 /** spec: ภาพ ≤ 60KB — เกินนี้ยังบันทึก แต่เตือนให้พิจารณาเลือกภาพที่เรียบกว่า */
@@ -73,6 +75,7 @@ export function ImageSearchPanel({
   target,
   needsAi,
   currentImageId,
+  voice,
   existingImages,
 }: {
   label: string;
@@ -82,6 +85,8 @@ export function ImageSearchPanel({
   target: SaveImageTarget;
   needsAi: boolean;
   currentImageId?: string;
+  /** เสียงของคำตอนนี้ (เฉพาะคำศัพท์) — ตั้งตามเพศคนในภาพ */
+  voice?: Voice;
   /** ภาพที่มีใน manifest แล้ว — ให้คำนี้ใช้ร่วมได้ (เฉพาะคำศัพท์) */
   existingImages: { id: string; path: string }[];
 }) {
@@ -156,7 +161,13 @@ export function ImageSearchPanel({
     }
   }
 
-  async function runAction(body: { action: "reuse"; imageId: string } | { action: "needs-ai"; needsAi: boolean }) {
+  function doneMessage(body: ActionBody, changed: boolean): Extract<ActionState, { status: "done" }> {
+    if (body.action === "reuse") return { status: "done", message: "reused", imageId: body.imageId };
+    if (body.action === "needs-ai") return { status: "done", message: body.needsAi ? "markedAi" : "unmarkedAi" };
+    return { status: "done", message: changed ? "voiceSet" : "voiceUnchanged", voice: body.voice };
+  }
+
+  async function runAction(body: ActionBody) {
     setAction({ status: "working" });
     try {
       const response = await fetch("/api/dev/images/actions", {
@@ -165,11 +176,8 @@ export function ImageSearchPanel({
         body: JSON.stringify({ ...body, target, itemId }),
       });
       if (response.ok) {
-        setAction({
-          status: "done",
-          message: body.action === "reuse" ? "reused" : body.needsAi ? "markedAi" : "unmarkedAi",
-          imageId: body.action === "reuse" ? body.imageId : undefined,
-        });
+        const data = (await response.json().catch(() => ({}))) as { changed?: boolean };
+        setAction(doneMessage(body, data.changed !== false));
         router.refresh(); // อัปเดตสถานะในรายการคำ + ปุ่มนี้
         return;
       }
@@ -230,9 +238,32 @@ export function ImageSearchPanel({
           <SparklesIcon aria-hidden />
           {needsAi ? t("unmarkAi") : t("markAi")}
         </Button>
+        {target.kind === "vocab" && currentImageId && voice && (
+          <div role="group" aria-labelledby="voice-group-label" className="flex w-full flex-wrap items-center gap-2">
+            <span id="voice-group-label" className="text-sm">
+              {t("voiceLabel")}
+            </span>
+            {(["male", "female"] as const).map((option) => (
+              <Button
+                key={option}
+                variant={voice === option ? "default" : "outline"}
+                aria-pressed={voice === option}
+                disabled={action.status === "working"}
+                onClick={() => void runAction({ action: "voice", voice: option })}
+              >
+                {option === "male" ? <MarsIcon aria-hidden /> : <VenusIcon aria-hidden />}
+                {t(option === "male" ? "voiceMale" : "voiceFemale")}
+              </Button>
+            ))}
+            <p className="w-full text-xs text-muted-foreground">{t("voiceHint")}</p>
+          </div>
+        )}
         {action.status === "done" && (
           <p role="status" className="text-sm text-primary">
-            {t(action.message, { imageId: action.imageId ?? "" })}
+            {t(action.message, {
+              imageId: action.imageId ?? "",
+              voice: action.voice ? t(action.voice === "male" ? "voiceMale" : "voiceFemale") : "",
+            })}
           </p>
         )}
         {action.status === "error" && (

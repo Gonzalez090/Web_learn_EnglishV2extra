@@ -6,10 +6,10 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Suspense } from "react";
 
 import {
-  loadExistingImages,
   loadLessonItems,
   loadPickerIndex,
   loadPlaceItems,
+  loadVocabImages,
   type PickerItem,
 } from "@/features/image-picker/image-picker-data.server";
 import { ImageSearchPanel } from "@/features/image-picker/image-search-panel";
@@ -60,7 +60,7 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
   const place = single(sp.place);
   const itemId = single(sp.item);
 
-  const [index, existingImages] = await Promise.all([loadPickerIndex(), loadExistingImages()]);
+  const [index, existingImages] = await Promise.all([loadPickerIndex(), loadVocabImages()]);
   const items = place ? await loadPlaceItems(place) : stage && lesson ? await loadLessonItems(stage, lesson) : null;
   const baseQuery: Record<string, string> = place ? { place } : stage && lesson ? { stage, lesson } : {};
   const selected = items?.find((item) => item.id === itemId);
@@ -119,6 +119,7 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
           target={place ? { kind: "place", place } : { kind: "vocab", stage: stage ?? "", lesson: lesson ?? "" }}
           needsAi={selected.needsAi}
           currentImageId={selected.imageId}
+          voice={selected.voice}
           existingImages={existingImages}
         />
       )}

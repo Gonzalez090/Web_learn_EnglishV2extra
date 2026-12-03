@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-02 (ขั้น 4.3.2)
+2026-12-03 (ขั้น 4.3.3)
 
 ## เฟสปัจจุบัน
 เฟส 4 — ระบบหาภาพ (เฟส 3 จบ push แล้ว: ac7fb54)
@@ -9,10 +9,10 @@
 ## ขั้นของเฟสนี้ (เฟส 4)
 - [x] 4.1 Pixabay client ฝั่ง server + cache 24 ชม. + rate limit + route /api/dev/pixabay (dev-only)
 - [x] 4.2 หน้า /dev/image-picker (เลือก stage/บท/สถานที่ → รายการคำที่ยังไม่มีภาพ → ค้น → แสดง 6–9 ภาพ → แก้คำค้นได้)
-- [ ] 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest (แบ่ง 2 ขั้นย่อย)
+- [x] 4.3 ดาวน์โหลด + sharp + บันทึกภาพ + image-manifest (แบ่ง 3 ขั้นย่อย)
   - [x] 4.3.1 ปุ่ม "เลือกภาพนี้" → POST /api/dev/images → ดาวน์โหลด largeImageURL → sharp webp → media/images + image-manifest
   - [x] 4.3.2 ใช้ภาพที่มีอยู่ร่วมกัน (reuse) + ทำเครื่องหมาย "ต้องใช้ภาพ AI" + ข้อเสนอจาก 4.3.1 (ชนิดไฟล์/redirect/stream/เตือน 60KB)
-  - [ ] 4.3.3 เพศคนในภาพ → อัปเดต voice ของคำใน content/vocab (เขียนไฟล์คำศัพท์ — แยกขั้น)
+  - [x] 4.3.3 เพศคนในภาพ → อัปเดต voice ของคำใน content/vocab + reuse เฉพาะภาพคำศัพท์
 - [ ] 4.4 หน้า /credits (เครดิตภาพจาก manifest + เครดิตเสียง TTS)
 
 ## ขั้นของเฟส 3 (จบแล้ว)
@@ -290,6 +290,16 @@
   แชททดสอบผ่าน 7/7 (63 เคส + route 14 เคส + Chrome) → ลบไฟล์ทดสอบแล้ว
   · ทำใน 4.3.3: ช่อง reuse ให้เลือกเฉพาะภาพคำศัพท์ (images/vocab/ — ตอนนี้มีภาพปกสถานที่ด้วย และ API ก็รับ)
   · ภายหลัง: thumbnail ในช่อง reuse ต้องมีทางเสิร์ฟไฟล์ใน media/ ตอน dev (ยังไม่มี)
+- 4.3.3: vocab-voice.server.ts (setVoice: คิวต่อไฟล์ → แทนค่าเฉพาะ "voice" ของคำนั้นในข้อความไฟล์ (รูปแบบเดิมคงอยู่ diff 1 บรรทัด)
+  → parse + vocabFileSchema + เทียบว่าข้อมูลอื่นเหมือนเดิมทุกอย่าง → เขียน · ค่าเดิมอยู่แล้ว = ไม่เขียน changed:false)
+  · atomic-write.server.ts (tmp + rename, ลองใหม่เมื่อ EPERM/EACCES/EBUSY — Windows rename ทับไฟล์ที่ request อื่นเปิดอ่าน
+  อยู่แล้วพัง, ลบ tmp เมื่อพัง) ใช้ทั้ง vocab และ image-manifest · action "voice" ใน POST /api/dev/images/actions
+  (เฉพาะคำศัพท์ — สถานที่ 422 not_vocab · stage ใช้ได้เพราะหา item จากบทจริงก่อน) · reuse รับเฉพาะภาพ images/vocab/
+  (422 not_vocab_image) + รายการ reuse ไม่แสดงภาพสถานที่ (loadVocabImages) · panel: ปุ่ม ชาย/หญิง (aria-pressed = เสียงปัจจุบัน)
+  แสดงเมื่อคำมีภาพแล้ว · i18n · ทดสอบ API 8 เคส + ยิงพร้อมกัน 24 ครั้ง (ก่อนแก้เจอ 500 + tmp ค้าง → แก้แล้ว) + manifest ชั่วคราว
+  → คืนไฟล์ทดสอบแล้ว
+  แชททดสอบผ่าน 9/9 (UI + API 7 เคส + ยิงพร้อมกัน 20 ครั้ง) → ลบภาพ/manifest ทดสอบแล้ว
+  · ข้อควรรู้: เปลี่ยน voice หลังสร้างเสียงแล้ว (เฟส 5) ต้องสร้างเสียงคำนั้นใหม่ — ให้ generate-audio ตรวจ voice เทียบกับ audio-manifest
 
 ## กำลังทำค้าง
 - ไม่มี (2.1 ครบเมื่อ commit 2.1.3)
@@ -406,7 +416,7 @@
 ### เฟส 4 — ระบบหาภาพ
 - [x] 4.1 Pixabay client ฝั่ง server + cache + rate limit
 - [x] 4.2 หน้า /dev/image-picker
-- [ ] 4.3 ดาวน์โหลด + sharp + image-manifest
+- [x] 4.3 ดาวน์โหลด + sharp + image-manifest
 - [ ] 4.4 หน้า /credits
 
 ### เฟส 5 — เสียง

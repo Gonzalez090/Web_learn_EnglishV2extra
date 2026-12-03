@@ -8,6 +8,7 @@ import { lessonSchema, type Lesson } from "@/features/curriculum/lesson.schema";
 import { vocabFileSchema, type VocabEntry } from "@/features/vocab/vocab.schema";
 
 import { stages } from "../../../content/stages";
+import { VOCAB_IMAGE_PREFIX } from "./image-actions.server";
 import { manifestStore } from "./image-manifest-store.server";
 
 /**
@@ -35,6 +36,8 @@ export type PickerItem = {
   maxWidth: number;
   /** ทำเครื่องหมายไว้ว่าต้องใช้ภาพ AI (manifest.needsAi) */
   needsAi: boolean;
+  /** เสียงของคำ (เฉพาะคำศัพท์) — ตั้งตามเพศคนในภาพได้ */
+  voice?: VocabEntry["voice"];
 };
 
 const VOCAB_WIDTH = 600;
@@ -123,6 +126,7 @@ export async function loadLessonItems(stageSlug: string, lessonSlug: string): Pr
       folder: `vocab/${word.tags[0] ?? "uncategorized"}`,
       maxWidth: VOCAB_WIDTH,
       needsAi: needsAi.has(word.id),
+      voice: word.voice,
     }];
   });
 }
@@ -144,8 +148,11 @@ export async function loadPlaceItems(placeSlug: string): Promise<PickerItem[] | 
   return [cover, ...place.topics.map((topic) => item(placeImageId(place.slug, topic.slug), topic.title.en, topic.title.th))];
 }
 
-/** ภาพทั้งหมดใน manifest (ให้เลือกใช้ร่วมกันได้) เรียงตาม id */
-export async function loadExistingImages(): Promise<{ id: string; path: string }[]> {
+/** ภาพคำศัพท์ใน manifest (ให้คำอื่นเลือกใช้ร่วมกันได้ — ไม่รวมภาพสถานที่) เรียงตาม id */
+export async function loadVocabImages(): Promise<{ id: string; path: string }[]> {
   const manifest = await manifestStore.read();
-  return manifest.images.map(({ id, path: imagePath }) => ({ id, path: imagePath })).sort((a, b) => a.id.localeCompare(b.id));
+  return manifest.images
+    .filter((image) => image.path.startsWith(VOCAB_IMAGE_PREFIX))
+    .map(({ id, path: imagePath }) => ({ id, path: imagePath }))
+    .sort((a, b) => a.id.localeCompare(b.id));
 }

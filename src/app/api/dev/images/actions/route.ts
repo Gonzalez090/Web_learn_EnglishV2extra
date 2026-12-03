@@ -7,10 +7,12 @@ import { jsonError, jsonOk, readJsonBody, rejectCrossSiteJson } from "@/lib/api-
  * POST /api/dev/images/actions (dev-only — production ตอบ 404)
  * { action: "reuse", target, itemId, imageId } → ให้คำใช้ภาพที่มีอยู่แล้ว
  * { action: "needs-ai", target, itemId, needsAi } → ทำเครื่องหมาย/ยกเลิก "ต้องใช้ภาพ AI"
- * error: 400 body ผิด/ไม่มีคำนี้ · 409 image_not_found · 422 not_vocab (ภาพสถานที่ reuse ไม่ได้)
+ * { action: "voice", target, itemId, voice } → ตั้งเสียงของคำตามเพศคนในภาพ (แก้ content/vocab/<stage>.json)
+ * error: 400 body ผิด/ไม่มีคำนี้ · 409 image_not_found · 422 not_vocab (ภาพสถานที่ reuse/ตั้งเสียงไม่ได้)
+ *        · 422 not_vocab_image (reuse ได้เฉพาะภาพใน images/vocab/)
  */
 
-const ACTION_ERROR_STATUS = { image_not_found: 409, not_vocab: 422 } as const;
+const ACTION_ERROR_STATUS = { image_not_found: 409, not_vocab: 422, not_vocab_image: 422 } as const;
 
 export async function POST(request: Request): Promise<Response> {
   if (process.env.NODE_ENV !== "development") return jsonError("not_found");
@@ -31,9 +33,11 @@ export async function POST(request: Request): Promise<Response> {
     const item = items?.find((candidate) => candidate.id === body.itemId);
     if (!item) return jsonError("bad_request");
 
-    return jsonOk(
-      body.action === "reuse" ? await imageActions.reuse(item, body.imageId) : await imageActions.setNeedsAi(item, body.needsAi),
-    );
+    if (body.action === "reuse") return jsonOk(await imageActions.reuse(item, body.imageId));
+    if (body.action === "needs-ai") return jsonOk(await imageActions.setNeedsAi(item, body.needsAi));
+    // item มาจาก loadLessonItems ของ stage นี้แล้ว → body.target.stage เป็น slug ที่มีจริง (ไม่ใช่ path จากผู้ใช้ตรงๆ)
+    if (body.target.kind !== "vocab") throw new ImageActionError("not_vocab");
+    return jsonOk(await imageActions.setVoice(item, body.target.stage, body.voice));
   } catch (error) {
     if (error instanceof ImageActionError) {
       return Response.json(
