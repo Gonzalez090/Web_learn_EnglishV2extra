@@ -18,6 +18,8 @@ export type VocabCardData = {
   thaiMeaning: string;
   thaiPhonetic: string;
   exampleSentence: { en: string; th: string };
+  /** คำแทนที่เจ้าของภาษาใช้ในบริบทนี้ (mom ← mommy, mother) — ข้อพูดยอมรับเป็นคำตอบ */
+  substitutes: string[];
   audio: { word?: string; wordSlow?: string; sentence?: string; sentenceSlow?: string };
   image?: { path: string; width: number; height: number };
 };
@@ -42,6 +44,7 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): Voca
     thaiMeaning: word.thaiMeaning,
     thaiPhonetic: word.thaiPhonetic,
     exampleSentence: word.exampleSentence,
+    substitutes: word.substitutes,
     audio: {
       word: word.audioWord,
       wordSlow: word.audioWordSlow,

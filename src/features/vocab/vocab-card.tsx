@@ -123,6 +123,7 @@ export function VocabCard({
       {speak && (
         <SpeechCheck
           expected={card.word}
+          accepted={card.substitutes}
           audioPath={card.audio.word}
           audioSlowPath={card.audio.wordSlow}
           revealAnswer={showText}

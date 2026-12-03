@@ -2,16 +2,20 @@
  * ตรวจคำตอบจากการพูดแบบ fuzzy match (spec "การพูด": ไม่สนตัวพิมพ์/เครื่องหมาย ยอมรับคำใกล้เคียง)
  * คะแนน 0–100 = ค่าสูงสุดจากทุกคู่ (สิ่งที่ระบบได้ยิน 3 ตัวเลือก × คำตอบที่ยอมรับ)
  * - ตรงกันเมื่อตัดช่องว่าง (ice cream = icecream, peek-a-boo = peekaboo) → 100
- * - คำเดียว: ความเหมือนของตัวอักษร · เสียงพ้องแคบๆ (Soundex ตรง + ต่างแค่ 1 ตัวอักษร + ตัวแรกตรง เช่น mom/mum) → 85
- *   · พูดคำเป้าหมายพร้อมคำเกินไม่เกิน 1 คำ ("my mom") → 90
- * - ประโยค: เทียบทีละคำ (weighted word edit distance) — คำเนื้อหาผิด/หายหักหนัก (1.5), คำเล็ก (the, a, is …) หักน้อย (0.3),
- *   คำใกล้เคียง (smile/smiles) หักตามความต่าง · แก้ 6.4: แบบตัวอักษรล้วนให้ "Mom lifts …" ผ่านเป็น "Dad lifts …" ได้
+ * ตรวจแบบเจ้าของภาษา (ผู้ใช้เลือก 2026-12-03): เสียงต้องเป็นคำนั้นจริง — ออกเสียงเป็นคำอื่นไม่ผ่าน
+ *   (did ≠ dad, cut ≠ cat, tree ≠ three, mum ≠ mom) · ยอมรับรูปคำที่เจ้าของภาษาใช้ (s/es/ed/ing/'s) และคำแทนใน accepted
+ * - คำเดียว: ตรงกัน / รูปคำ (smiles ← smile) → 90 / คำเป้าหมาย + คำเกินไม่เกิน 1 คำ ("my mom") → 90
+ *   · อย่างอื่นได้คะแนนตามความเหมือนของตัวอักษร แต่ไม่เกิน 70 (ไม่ผ่าน — คะแนนไว้บอกว่าใกล้แค่ไหน)
+ * - ประโยค: เทียบทีละคำ (weighted word edit distance) — คำเนื้อหาผิด/หาย หัก 1.5, คำเล็ก (the, a, is …) 0.3,
+ *   รูปคำ (lift/lifts) หัก 0.15 × น้ำหนัก · คำเกิน 0.5 (คำเล็ก 0.3)
  * ผ่านเมื่อคะแนน ≥ SPEECH_PASS_THRESHOLD (ผู้ใช้กำหนดให้มีเกณฑ์เป็นเปอร์เซ็นต์ — 6.4 ใช้ 80)
  */
 
 export const SPEECH_PASS_THRESHOLD = 80;
-const PHONETIC_SCORE = 85;
 const CONTAINS_SCORE = 90;
+const INFLECTION_SCORE = 90;
+/** คำเดี่ยวที่ไม่ใช่คำนั้น (แม้ตัวอักษรคล้าย) ได้ไม่เกินนี้ = ไม่ผ่าน */
+const NOT_SAME_WORD_MAX = 70;
 /** พูดคำเดียวพร้อมคำเกินได้ไม่เกินเท่านี้ ("my mom" ได้ · "hello mom how are you" ไม่ได้) */
 const MAX_EXTRA_WORDS = 1;
 
@@ -38,6 +42,7 @@ export function normalizeSpeech(text: string): string {
     .replace(/[’'`]/g, "")
     .replace(/[^a-z0-9\s]/g, " ")
     .replace(/\b\d+\b/g, (digits) => NUMBER_WORDS[Number(digits)] ?? digits)
+    .replace(/\bok\b/g, "okay")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -79,27 +84,36 @@ export function soundex(word: string): string {
 
 const similarity = (a: string, b: string) => (a || b ? 1 - levenshtein(a, b) / Math.max(a.length, b.length) : 1);
 
-/**
- * เสียงพ้องแบบแคบ: ยาวเท่ากัน + ตัวแรกตรง + ต่างกันแค่ 1 ตัวอักษร + Soundex ตรง
- * (mom/mum/mam, tummy/tommy ได้ · man/moon/money/dead/coat ไม่ได้ · did/dad, cut/cat ยังได้ — ต่างแค่สระ)
- */
-function closeHomophone(a: string, b: string): boolean {
-  return a.length === b.length && a[0] === b[0] && levenshtein(a, b) <= 1 && soundex(a) === soundex(b);
+/** รูปคำเดียวกันที่เจ้าของภาษาใช้: เติม s/es/ed/d/ing/'s (หลัง normalize ' ถูกตัด → "moms") */
+const INFLECTIONS = ["s", "es", "ed", "d", "ing"];
+function isInflection(a: string, b: string): boolean {
+  if (a === b) return false;
+  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+  const last = short.at(-1) ?? "";
+  return INFLECTIONS.some(
+    (ending) =>
+      long === short + ending ||
+      // dance → danced/dancing
+      (last === "e" && long === short.slice(0, -1) + ending) ||
+      // run → running, hug → hugged (พยัญชนะซ้ำ)
+      (/[bcdfgklmnprstvz]/.test(last) && long === short + last + ending) ||
+      // cry → cries/cried, baby → babies
+      (last === "y" && (long === short.slice(0, -1) + "ies" || long === short.slice(0, -1) + "ied")),
+  );
 }
-
-/** คำเนื้อหาที่เหมือนกันน้อยกว่านี้ = คนละคำ หักเต็ม (cat ≠ baby) · มากกว่า = คำใกล้เคียง หักตามความต่าง (smile/smiles) */
-const NEAR_WORD_SIMILARITY = 0.6;
-/** คำพ้องเสียงในประโยคหัก 0.15 × น้ำหนักคำ */
-const HOMOPHONE_COST = 0.15;
+/** รูปคำในประโยคหัก 0.15 × น้ำหนักคำ */
+const INFLECTION_COST = 0.15;
 
 function singleWordScore(heard: string, target: string): number {
   const heardWords = heard.split(" ");
-  let score = similarity(heard, target) * 100;
-  if (heardWords.length === 1 && closeHomophone(heard, target)) score = Math.max(score, PHONETIC_SCORE);
-  if (heardWords.length > 1 && heardWords.length <= 1 + MAX_EXTRA_WORDS && heardWords.includes(target)) {
-    score = Math.max(score, CONTAINS_SCORE);
+  if (heardWords.length === 1 && isInflection(heard, target)) return INFLECTION_SCORE;
+  // คำเกินต้องเป็นคำเล็ก ("my mom" ได้ · "mom dad" = พูดเดาหลายคำ ไม่ได้)
+  const extra = heardWords.filter((word) => word !== target);
+  if (heardWords.length > 1 && extra.length <= MAX_EXTRA_WORDS && heardWords.includes(target) && extra.every((word) => FUNCTION_WORDS.has(word))) {
+    return CONTAINS_SCORE;
   }
-  return score;
+  // คนละคำ (แม้สะกดคล้าย เช่น tree/three, bandana/banana) — บอกความใกล้ได้ แต่ไม่ผ่าน
+  return Math.min(NOT_SAME_WORD_MAX, similarity(heard, target) * 100);
 }
 
 const weightOf = (word: string) => (FUNCTION_WORDS.has(word) ? FUNCTION_WEIGHT : CONTENT_WEIGHT);
@@ -107,11 +121,9 @@ const weightOf = (word: string) => (FUNCTION_WORDS.has(word) ? FUNCTION_WEIGHT :
 function substituteCost(heardWord: string, targetWord: string): number {
   if (heardWord === targetWord) return 0;
   const weight = weightOf(targetWord);
-  // เสียงพ้องผ่านได้ แต่หักเล็กน้อย — ไม่ขึ้น "ถูกต้อง 100%" ทั้งที่พูดอีกคำ (think you → thank you)
-  if (closeHomophone(heardWord, targetWord)) return weight * HOMOPHONE_COST;
-  const factor = weight === CONTENT_WEIGHT ? CONTENT_MISS_FACTOR : 1;
-  const sim = similarity(heardWord, targetWord);
-  return weight * factor * (sim >= NEAR_WORD_SIMILARITY ? 1 - sim : 1);
+  if (isInflection(heardWord, targetWord)) return weight * INFLECTION_COST;
+  // คนละคำ = ผิดทั้งคำ (คำเนื้อหาหักหนัก)
+  return weight * (weight === CONTENT_WEIGHT ? CONTENT_MISS_FACTOR : 1);
 }
 
 /** ประโยค: weighted edit distance ระดับคำ → 1 − ค่าเสียหาย / น้ำหนักรวมของคำตอบ */

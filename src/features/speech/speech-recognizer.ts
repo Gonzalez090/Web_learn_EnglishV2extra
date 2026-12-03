@@ -105,7 +105,8 @@ export function createWebSpeechRecognizer({
       recognition.lang = lang;
       recognition.interimResults = true;
       recognition.continuous = false;
-      recognition.maxAlternatives = 3;
+      // 5 ตัวเลือก: ASR ฟังคำสั้นไม่มีบริบทเพี้ยนบ่อย → เพิ่มโอกาสเจอคำที่พูดจริง (แชททดสอบ 6.4)
+      recognition.maxAlternatives = 5;
       let ended = false;
       recognition.onaudiostart = () => handlers.onAudioStart();
       recognition.onspeechstart = () => handlers.onSpeechStart();
