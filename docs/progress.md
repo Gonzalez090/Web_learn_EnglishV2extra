@@ -325,6 +325,10 @@
   · env.server ใช้ TTS_PROVIDERS จากที่เดียวกัน · ไม่มี server-only/secret และ import alias แบบ type เท่านั้น
   → ทดสอบด้วย node (type stripping) ตรงได้ · ห้ามใช้ parameter property ในไฟล์นี้ (node ตัด type ไม่ได้)
   · ทดสอบเอง 19 เคส (scratchpad)
+  แชททดสอบผ่าน (มีข้อเสนอ 3 ข้อ → ทำแล้ว: speakingRate ที่ไม่ใช่ตัวเลขบอกเหตุผลเป็นไทย · retryAfterMs ที่เป็น NaN ไม่ทำให้รอ NaN ·
+  กันตัวควบคุม Unicode, zero-width และตัวขึ้นบรรทัด U+2028/U+2029 ด้วย) → สคริปต์ของแชททดสอบผ่าน 52/52 ·
+  ข้อความ Stage 1 (คำ + ประโยคตัวอย่าง 320 ข้อความ) ผ่านการตรวจทั้งหมด
+  · ข้อควรรู้: เครื่องมือแก้ไฟล์แปลง backslash-u ในข้อความเป็นตัวอักษรจริง — regex ที่มี escape แบบนี้ให้เขียนผ่านสคริปต์แล้วตรวจ byte
   · ตัดสินใจใน 5.2: spec "Tech stack" ระบุเสียง Google Chirp 3 HD แต่ voices.json ใช้ Neural2/WaveNet — ถามผู้ใช้ก่อนเริ่ม 5.2
   · ข้อควรรู้: เปลี่ยน voice หลังสร้างเสียงแล้ว (เฟส 5) ต้องสร้างเสียงคำนั้นใหม่ — ให้ generate-audio ตรวจ voice เทียบกับ audio-manifest
 
