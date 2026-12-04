@@ -166,6 +166,13 @@
   html {
     @apply font-sans;
   }
+  /* ขนาดตัวอักษรที่ผู้ใช้เลือก (components/layout/font-size.ts) — ทุกอย่างที่เป็น rem ขยายตาม · เล็ก = 16px ค่าเริ่มต้น */
+  html[data-font-size="medium"] {
+    font-size: 112.5%;
+  }
+  html[data-font-size="large"] {
+    font-size: 125%;
+  }
 }
 
 /* confetti ตอนจบบท (features/curriculum/lesson-confetti.tsx ใช้ class animate-confetti-fall) — prefers-reduced-motion ไม่แสดงเลย
@@ -182,5 +189,13 @@
       transform: translate3d(var(--confetti-drift, 0), 105vh, 0) rotate(720deg);
       opacity: 0.9;
     }
+  }
+}
+
+/* ขนาดตัวอักษรใหญ่ + จอแคบมาก (< 360px): ชื่อเว็บใน navbar เหลือไม่กี่ตัวอักษร (อ่านไม่ออก) → ซ่อน (ไปหน้าแรกได้จากเมนู)
+   อยู่นอก @layer: ต้องชนะ class "flex" ของลิงก์ (utilities layer ชนะ base layer เสมอไม่ว่า specificity เท่าไร) */
+@media (max-width: 359px) {
+  html[data-font-size="large"] [data-site-title] {
+    display: none;
   }
 }

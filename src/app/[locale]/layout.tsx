@@ -5,6 +5,7 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AppSidebar } from "@/components/layout/app-sidebar";
+import { FONT_SIZE_INIT_SCRIPT } from "@/components/layout/font-size";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteNavbar } from "@/components/layout/site-navbar";
 import { ThemeProvider } from "@/components/layout/theme-provider";
@@ -48,6 +49,10 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       className={`${inter.variable} ${notoSansThai.variable} h-full antialiased`}
       suppressHydrationWarning
     >
+      <head>
+        {/* ขนาดตัวอักษรที่ผู้ใช้เลือก (data-font-size) ก่อนวาดหน้า — ไม่กระพริบ · suppressHydrationWarning ที่ <html> ครอบ attribute นี้ด้วย */}
+        <script dangerouslySetInnerHTML={{ __html: FONT_SIZE_INIT_SCRIPT }} />
+      </head>
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider>
           <ThemeProvider>

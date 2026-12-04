@@ -25,7 +25,10 @@
     "signIn": "Sign in",
     "signInWithGoogle": "Sign in with Google",
     "signOut": "Sign out",
-    "signedInAs": "Hi, {name}"
+    "signedInAs": "Hi, {name}",
+    "signOutConfirmTitle": "Sign out?",
+    "signOutConfirmBody": "Your progress stays saved in your account. Sign in again anytime to pick up where you left off.",
+    "cancel": "Cancel"
   },
   "languageSwitcher": {
     "label": "Choose site language",
@@ -267,6 +270,32 @@
       "wrong": "Not quite. The answer is \"{answer}\".",
       "review": "This one will be in tomorrow's review.",
       "continue": "Continue"
+    }
+  },
+  "settings": {
+    "metaTitle": "Settings",
+    "title": "Settings",
+    "intro": "Changes apply right away and are saved on this device.",
+    "fontSize": {
+      "title": "Text size",
+      "description": "Makes text and buttons bigger across the site.",
+      "sample": "ก Aa",
+      "options": {
+        "small": "Small (default)",
+        "medium": "Medium",
+        "large": "Large"
+      }
+    },
+    "dailyGoal": {
+      "title": "Daily study goal",
+      "description": "When you reach your goal we'll suggest a break, and the day counts toward your streak.",
+      "minutes": "{count} min",
+      "hints": {
+        "5": "Easy",
+        "10": "Recommended",
+        "15": "Serious",
+        "20": "Intense"
+      }
     }
   },
   "devImagePicker": {

@@ -24,6 +24,7 @@ export function SiteNavbar() {
         <MobileNavSheet />
         <Link
           href="/"
+          data-site-title
           className="flex min-h-11 min-w-0 items-center rounded-lg px-1 font-heading text-base font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background md:text-lg"
         >
           {/* จอเล็กใช้ชื่อสั้น (ปุ่มด้านขวามี 3 ตัว) · screen reader อ่านชื่อเต็มเสมอ */}

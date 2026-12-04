@@ -54,8 +54,8 @@ export type LessonPlayerProps = {
 
 const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
 
-/** ความสูงแถบปุ่มติดล่าง (ปุ่ม 48px + py-3 + เส้นขอบ ≈ 73px) + ระยะเผื่อ */
-const STICKY_BAR_SCROLL_PADDING = "6rem";
+/** ระยะเผื่อเหนือแถบปุ่มติดล่าง (px) ตอนเลื่อนหา element ที่ได้ focus */
+const STICKY_BAR_SCROLL_GAP = 16;
 
 export function LessonPlayer(props: LessonPlayerProps) {
   const { stage, lessonSlug, cards, textMode } = props;
@@ -70,6 +70,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** เพิ่มเมื่ออยากย้าย focus ไปหัวข้อโดยที่ข้อไม่เปลี่ยน (ข้อพูด → โหมดกดเลือก) */
   const [focusTick, setFocusTick] = useState(0);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
   const focusPending = useRef(false);
 
   const cardsById = new Map(cards.map((card) => [card.id, card]));
@@ -85,11 +86,19 @@ export function LessonPlayer(props: LessonPlayerProps) {
   }, [phase, index, focusTick]);
 
   // ระหว่างเรียนมีแถบปุ่มติดล่างจอ → กันที่ให้ตอนเลื่อนหา element ที่ได้ focus (Tab) ไม่ให้ถูกแถบบัง (WCAG 2.4.11)
+  // ความสูงแถบวัดจริง (1–2 แถวตามขนาดตัวอักษร/ความกว้างจอ)
   useEffect(() => {
     if (phase !== "steps") return;
     const root = document.documentElement;
-    root.style.scrollPaddingBottom = STICKY_BAR_SCROLL_PADDING;
+    const bar = barRef.current;
+    const update = () => {
+      root.style.scrollPaddingBottom = `${(bar?.offsetHeight ?? 0) + STICKY_BAR_SCROLL_GAP}px`;
+    };
+    update();
+    const observer = bar ? new ResizeObserver(update) : null;
+    if (bar) observer?.observe(bar);
     return () => {
+      observer?.disconnect();
       root.style.scrollPaddingBottom = "";
     };
   }, [phase]);
@@ -204,7 +213,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const position = t("stepOf", positionInSection(steps, index));
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
-      <div className="flex items-center justify-between gap-3">
+      {/* ตัวอักษรขนาดใหญ่บนจอแคบ: ตัวจับเวลาขึ้นบรรทัดใหม่ได้ (ไม่ล้นแนวนอน) */}
+      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
         {exitLink}
         <p className="flex items-center gap-1.5 text-base tabular-nums text-muted-foreground">
           <TimerIcon className="size-5" aria-hidden />
@@ -262,22 +272,23 @@ export function LessonPlayer(props: LessonPlayerProps) {
         />
       )}
 
-      {/* ติดขอบล่างจอ: มือถือไม่ต้องเลื่อนลงหาปุ่ม "ต่อไป" ทุกคำ */}
+      {/* ติดขอบล่างจอ: มือถือไม่ต้องเลื่อนลงหาปุ่ม "ต่อไป" ทุกคำ · ตัวอักษรใหญ่บนจอแคบ "ต่อไป" ขึ้นแถวใหม่เต็มความกว้าง (ไม่ล้น) */}
       <div
+        ref={barRef}
         className={cn(
-          "sticky bottom-0 z-10 -mx-4 flex gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:rounded-2xl md:border",
+          "sticky bottom-0 z-10 -mx-4 flex flex-wrap gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:rounded-2xl md:border",
           isSpeak && index === 0 && "hidden",
         )}
       >
         {index > 0 && (
-          <Button size="lg" variant="outline" className="flex-1" onClick={() => goTo("steps", index - 1)}>
+          <Button size="lg" variant="outline" className="shrink-0 px-3" onClick={() => goTo("steps", index - 1)}>
             <ArrowLeftIcon aria-hidden />
             {t("back")}
           </Button>
         )}
         {/* ข้อพูด: ไปต่อด้วยปุ่ม "ไปต่อ" ของข้อพูดเมื่อจบข้อ (ไม่ข้ามเอง — ข้ามได้ตามกติกา 3 ครั้ง) */}
         {!isSpeak && (
-          <Button size="lg" className="flex-2" onClick={() => next()}>
+          <Button size="lg" className="flex-1" onClick={() => next()}>
             {isLast ? t("finish") : t("next")}
             {isLast ? <CheckIcon aria-hidden /> : <ArrowRightIcon aria-hidden />}
           </Button>

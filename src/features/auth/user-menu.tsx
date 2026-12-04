@@ -1,4 +1,4 @@
-import { LogInIcon, LogOutIcon } from "lucide-react";
+import { LogInIcon } from "lucide-react";
 import { connection } from "next/server";
 import { getLocale, getTranslations } from "next-intl/server";
 
@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/button";
 import { MergeLocalProgress } from "@/features/progress/merge-local-progress";
 import { auth } from "@/lib/auth.server";
 
-import { signInWithGoogle, signOutUser } from "./auth.actions";
+import { signInWithGoogle } from "./auth.actions";
+import { SignOutButton } from "./sign-out-button";
 
 /**
  * ปุ่ม login/logout ใน navbar (อ่าน session ฝั่ง server — ต้องอยู่ใน <Suspense> เพราะอ่าน cookie)
@@ -34,17 +35,15 @@ export async function UserMenu() {
   const name = session.user.name ?? session.user.email ?? "";
 
   return (
-    <form action={signOutUser} className="flex items-center gap-2">
+    <div className="flex items-center gap-2">
       {/* login แล้ว → รวมความคืบหน้าที่เก็บในเครื่องตอนยังไม่ login เข้า DB (ไม่มี UI) */}
       <MergeLocalProgress />
       <span className="hidden max-w-40 truncate text-sm text-muted-foreground lg:inline" title={name}>
         {t("signedInAs", { name })}
       </span>
-      <input type="hidden" name="redirectTo" value={homePath} />
-      <Button type="submit" variant="ghost" size="icon" aria-label={t("signOut")} title={t("signOut")}>
-        <LogOutIcon />
-      </Button>
-    </form>
+      {/* ออกจากระบบต้องยืนยันก่อน (หลักการใช้งาน ข้อ 5) */}
+      <SignOutButton redirectTo={homePath} />
+    </div>
   );
 }
 

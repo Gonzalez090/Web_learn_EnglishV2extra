@@ -13,5 +13,5 @@ export const NAV_ITEMS: readonly NavItem[] = [
   { href: "/", labelKey: "home", icon: HomeIcon },
   { href: "/city", labelKey: "city", icon: MapIcon, comingSoon: true },
   { href: "/review", labelKey: "review", icon: RotateCcwIcon, comingSoon: true },
-  { href: "/settings", labelKey: "settings", icon: SettingsIcon, comingSoon: true },
+  { href: "/settings", labelKey: "settings", icon: SettingsIcon },
 ];
