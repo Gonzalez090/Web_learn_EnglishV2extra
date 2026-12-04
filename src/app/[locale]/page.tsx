@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
+import { OnboardingGuide } from "@/components/layout/onboarding-guide";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -34,6 +35,8 @@ export default async function HomePlaceholderPage({ params }: PageProps<"/[local
           {t("startFirstLesson")}
         </Link>
       </section>
+      {/* เปิดครั้งแรก: แนะนำการใช้งาน (เปิดเองถ้ายังไม่เคยดูจบ/ข้าม) */}
+      <OnboardingGuide mode="auto" />
     </div>
   );
 }

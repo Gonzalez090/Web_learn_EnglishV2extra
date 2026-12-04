@@ -296,6 +296,42 @@
         "15": "Serious",
         "20": "Intense"
       }
+    },
+    "guide": {
+      "title": "Getting started",
+      "description": "See the welcome guide again (daily goal and the listen/slow/speak buttons)."
+    }
+  },
+  "onboarding": {
+    "reopen": "Show the guide again",
+    "stepOf": "Step {current} of {total}",
+    "skip": "Skip",
+    "back": "Back",
+    "next": "Next",
+    "goal": {
+      "title": "Welcome! How many minutes a day?",
+      "body": "Pick a time you can keep up every day. You can change it later in Settings."
+    },
+    "buttons": {
+      "title": "Buttons you'll use a lot",
+      "body": "Learn like a native child: listen first, then speak.",
+      "listen": {
+        "name": "Speaker",
+        "what": "Hear the word or sentence"
+      },
+      "slow": {
+        "name": "Turtle",
+        "what": "Hear it slowly so every sound is clear"
+      },
+      "mic": {
+        "name": "Mic",
+        "what": "Tap and say it — we'll tell you if you got it right"
+      }
+    },
+    "start": {
+      "title": "You're ready!",
+      "body": "Start with the first lesson: family words, the way babies hear them. It takes about 6 minutes.",
+      "cta": "Start the first lesson"
     }
   },
   "devImagePicker": {

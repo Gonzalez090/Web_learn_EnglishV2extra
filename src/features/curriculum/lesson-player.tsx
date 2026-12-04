@@ -281,9 +281,16 @@ export function LessonPlayer(props: LessonPlayerProps) {
         )}
       >
         {index > 0 && (
-          <Button size="lg" variant="outline" className="shrink-0 px-3" onClick={() => goTo("steps", index - 1)}>
+          // ไอคอนลูกศรอย่างเดียว (ผู้ใช้เลือก 2026-12-04 — แถบล่างเหลือแถวเดียวแม้ตัวอักษรใหญ่) + กรอบสีหลักให้เห็นชัดว่าเป็นปุ่ม
+          <Button
+            size="icon-lg"
+            variant="outline"
+            className="shrink-0 border-2 border-primary text-primary hover:bg-primary/10 hover:text-primary"
+            aria-label={t("back")}
+            title={t("back")}
+            onClick={() => goTo("steps", index - 1)}
+          >
             <ArrowLeftIcon aria-hidden />
-            {t("back")}
           </Button>
         )}
         {/* ข้อพูด: ไปต่อด้วยปุ่ม "ไปต่อ" ของข้อพูดเมื่อจบข้อ (ไม่ข้ามเอง — ข้ามได้ตามกติกา 3 ครั้ง) */}
