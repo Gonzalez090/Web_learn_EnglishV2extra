@@ -197,7 +197,7 @@
   "speechCheck": {
     "attempts": "พูดแล้ว {count}/{max} ครั้ง",
     "correct": "ถูกต้อง! ได้ {score}%",
-    "correctPractice": "พูดถูกแล้ว ({score}%) — ฝึกเพิ่มได้ดี แต่ข้อนี้ยังไปอยู่ในทบทวนพรุ่งนี้",
+    "correctPractice": "พูดถูกแล้ว ({score}%) — ฝึกเพิ่มได้ดี",
     "notYet": "ยังไม่ตรง ({score}%) — ลองอีกครั้ง",
     "notYetFinal": "ยังไม่ตรง ({score}%)",
     "hiddenAnswer": "คำตอบที่ถูก",

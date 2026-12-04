@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { type ImageCredit, loadImageCredits } from "@/features/media/image-credits.server";
 import { routing } from "@/i18n/routing";
+import { cn } from "@/lib/utils";
 
 /**
  * /credits — เครดิตภาพทั้งหมดจาก content/image-manifest.json + เครดิตเสียง TTS (spec "ระบบหาภาพจาก Pixabay API")
@@ -83,7 +84,9 @@ export default async function CreditsPage({ params }: PageProps<"/[locale]/credi
         <ul className="flex flex-col divide-y">
           {TTS_CREDITS.map((tts) => (
             <li key={tts.key} className="flex flex-col gap-1 py-2">
-              <ExternalLink href={tts.url}>{tts.name}</ExternalLink>
+              <ExternalLink href={tts.url} standalone>
+                {tts.name}
+              </ExternalLink>
               <span className="text-muted-foreground">{t(`tts.${tts.key}`)}</span>
             </li>
           ))}
@@ -114,13 +117,20 @@ async function ImageSource({ source }: { source: ImageCredit["source"] }) {
   }
 }
 
-function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+/**
+ * ลิงก์ออกนอกเว็บ · standalone = อยู่บรรทัดของตัวเอง → พื้นที่กดสูง ≥ 44px (หลักการใช้งาน ข้อ 4)
+ * ลิงก์ในประโยค (inline) ไม่ต้อง 44px — ข้อยกเว้นเดียวกับ WCAG 2.5.8 (ผู้ใช้ไม่ต้องตัดสิน: บันทึกใน spec 2026-12-04)
+ */
+function ExternalLink({ href, standalone = false, children }: { href: string; standalone?: boolean; children: React.ReactNode }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-1 font-medium text-primary underline underline-offset-4 hover:no-underline"
+      className={cn(
+        "inline-flex items-center gap-1 font-medium text-primary underline underline-offset-4 hover:no-underline",
+        standalone && "min-h-11 self-start",
+      )}
     >
       {children}
       <ExternalLinkIcon className="size-3.5" aria-hidden />

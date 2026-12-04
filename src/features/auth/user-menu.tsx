@@ -23,7 +23,7 @@ export async function UserMenu() {
     return (
       <form action={signInWithGoogle}>
         <input type="hidden" name="redirectTo" value={homePath} />
-        <Button type="submit" size="sm" className="h-10 md:px-3" aria-label={t("signInWithGoogle")}>
+        <Button type="submit" size="sm" className="min-w-11 md:px-3" aria-label={t("signInWithGoogle")}>
           <LogInIcon aria-hidden />
           <span className="hidden md:inline">{t("signIn")}</span>
         </Button>
@@ -50,5 +50,5 @@ export async function UserMenu() {
 
 /** ที่ว่างขนาดเท่าปุ่ม ระหว่างรอ session (กัน layout กระโดด) */
 export function UserMenuFallback() {
-  return <div className="size-10" aria-hidden />;
+  return <div className="size-11" aria-hidden />;
 }

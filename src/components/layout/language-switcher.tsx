@@ -32,7 +32,7 @@ export function LanguageSwitcher() {
             hrefLang={locale}
             aria-current={isCurrent ? "true" : undefined}
             className={cn(
-              "flex h-10 min-w-10 items-center justify-center rounded-[10px] px-2 text-xs font-semibold transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+              "flex h-11 min-w-11 items-center justify-center rounded-[10px] px-2 text-base font-semibold transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
               isCurrent
                 ? "bg-primary text-primary-foreground"
                 : "text-muted-foreground hover:bg-background hover:text-foreground",

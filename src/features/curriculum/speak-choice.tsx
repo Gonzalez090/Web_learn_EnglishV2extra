@@ -41,11 +41,8 @@ export function SpeakChoice({
   }, [picked]);
 
   return (
-    <section aria-labelledby={`choice-${card.id}`} className="flex w-full flex-col gap-4 rounded-3xl border bg-card p-4 text-card-foreground shadow-sm md:p-6">
+    <section aria-label={t("prompt")} className="flex w-full flex-col gap-4 rounded-3xl border bg-card p-4 text-card-foreground shadow-sm md:p-6">
       <p className="rounded-2xl bg-muted p-3 text-base">{t(reason === "unsupported" ? "browserUnsupported" : "micUnavailable")}</p>
-      <h2 id={`choice-${card.id}`} className="text-lg font-semibold">
-        {t("prompt")}
-      </h2>
       <div className="flex justify-center gap-4">
         <AudioButton path={card.audio.word} speed="normal" label={t("thisWord")} />
         <AudioButton path={card.audio.wordSlow} speed="slow" label={t("thisWord")} />

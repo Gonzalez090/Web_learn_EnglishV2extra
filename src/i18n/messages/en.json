@@ -197,7 +197,7 @@
   "speechCheck": {
     "attempts": "Tries: {count}/{max}",
     "correct": "Correct! {score}%",
-    "correctPractice": "Said it right ({score}%). Nice practice, but this one still goes to tomorrow's review.",
+    "correctPractice": "Said it right ({score}%). Nice practice!",
     "notYet": "Not quite ({score}%). Try again.",
     "notYetFinal": "Not quite ({score}%).",
     "hiddenAnswer": "the correct answer",
