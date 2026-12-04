@@ -9,6 +9,7 @@ import { AudioButton } from "@/features/audio/audio-button";
 
 import { matchSpeech } from "./fuzzy-match";
 import { MicButton } from "./mic-button";
+import { isSpeechRecognitionSupported } from "./speech-recognizer";
 import {
   canSkip,
   MAX_SPEECH_ATTEMPTS,
@@ -54,6 +55,11 @@ export function SpeechCheck({
   useEffect(() => {
     if (state.outcome !== null) continueRef.current?.focus();
   }, [state.outcome]);
+
+  // เบราว์เซอร์ไม่รองรับ (Safari/Firefox) รู้ตั้งแต่แรก → แสดง "ข้ามข้อนี้" ทันที ไม่ต้องกดไมค์ก่อน
+  useEffect(() => {
+    if (!isSpeechRecognitionSupported()) dispatch({ type: "MIC_ERROR", error: "unsupported" });
+  }, []);
 
   // หน้าถูกซ่อน (<Activity>) / unmount → เริ่มใหม่เมื่อกลับมา
   useEffect(
@@ -108,7 +114,9 @@ export function SpeechCheck({
         >
           <p className="flex items-center gap-2 text-lg font-bold">
             {last.passed ? <CircleCheckIcon className="size-6" aria-hidden /> : <CircleXIcon className="size-6 text-destructive" aria-hidden />}
-            {last.passed ? t("correct", { score: last.score }) : t(done ? "notYetFinal" : "notYet", { score: last.score })}
+            {last.passed
+              ? t(state.outcome === "failed" ? "correctPractice" : "correct", { score: last.score })
+              : t(done ? "notYetFinal" : "notYet", { score: last.score })}
           </p>
           {!last.passed && (
             <>
@@ -147,7 +155,15 @@ export function SpeechCheck({
 
       <div className="flex flex-wrap justify-center gap-3">
         {canSkip(state) && (
-          <Button size="lg" variant="outline" onClick={() => dispatch({ type: "SKIP" })}>
+          <Button
+            size="lg"
+            variant="outline"
+            onClick={() => {
+              // ไมค์ใช้ไม่ได้และยังไม่ได้พูด → จบข้อทันที (ผู้เรียกเปลี่ยนเป็นโหมดกดเลือก) ไม่ต้องกด "ไปต่อ" ซ้ำ
+              if (state.attempts === 0) onDone?.({ outcome: "unavailable", attempts: 0, score: null });
+              dispatch({ type: "SKIP" });
+            }}
+          >
             <SkipForwardIcon aria-hidden />
             {t("skip")}
           </Button>

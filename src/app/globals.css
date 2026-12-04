@@ -167,3 +167,20 @@
     @apply font-sans;
   }
 }
+
+/* confetti ตอนจบบท (features/curriculum/lesson-confetti.tsx ใช้ class animate-confetti-fall) — prefers-reduced-motion ไม่แสดงเลย
+   ต้องอยู่ใน @theme: Tailwind v4 ส่งออก keyframes เฉพาะที่ถูกอ้างผ่าน --animate-* (อ้างใน inline style อย่างเดียวถูกตัดทิ้ง) */
+@theme {
+  --animate-confetti-fall: confetti-fall 2.4s ease-in both;
+
+  @keyframes confetti-fall {
+    0% {
+      transform: translate3d(0, -10vh, 0) rotate(0deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translate3d(var(--confetti-drift, 0), 105vh, 0) rotate(720deg);
+      opacity: 0.9;
+    }
+  }
+}

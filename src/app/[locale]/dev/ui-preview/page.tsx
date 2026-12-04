@@ -7,6 +7,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AudioButton } from "@/features/audio/audio-button";
+import { LessonPlayer } from "@/features/curriculum/lesson-player";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import { vocabTextMode } from "@/features/vocab/vocab-card-data";
@@ -17,7 +18,8 @@ import { MicPreview } from "./mic-preview";
 import { StopAllButton } from "./stop-all-button";
 
 /**
- * /dev/ui-preview — ลองชิ้นส่วนหน้าบทเรียน (ปุ่มฟัง 6.1, การ์ดคำศัพท์ 6.2, ปุ่มไมค์ 6.3–6.4) ก่อนมีหน้าบทเรียนจริง (dev-only: production ตอบ 404)
+ * /dev/ui-preview — ลองชิ้นส่วนหน้าบทเรียน (ปุ่มฟัง 6.1, การ์ดคำศัพท์ 6.2, ปุ่มไมค์ 6.3–6.4, บทจำลองฟัง+พูด 6.5.2) (dev-only: production ตอบ 404)
+ * บทจำลอง: Stage 1 มีแต่ทักษะฟัง จึงใช้คำของ Stage 1 ลองส่วนพูด + โหมดกดเลือก (ไม่บันทึกผล)
  * ไฟล์เสียงมาจาก media/ ผ่าน /api/dev/media · คำตัวอย่างจาก content/vocab/01-baby.json (คำที่มีไฟล์เสียงแล้ว)
  */
 
@@ -46,6 +48,7 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
   const dialogue = words[0];
   // การ์ดตัวอย่าง: mom (Stage 1 = ซ่อนตัวหนังสือ) + dad (แสดงแบบ Stage 4+)
   const [revealCard, alwaysCard] = loadVocabCards("01-baby", ["mom", "dad"]);
+  const mockLessonCards = loadVocabCards("01-baby", ["mom", "dad", "baby"]);
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4 md:p-8">
@@ -55,6 +58,27 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       </header>
 
       <StopAllButton />
+
+      <section className="flex flex-col gap-2 rounded-2xl border border-dashed" aria-labelledby="preview-lesson">
+        <h2 id="preview-lesson" className="px-4 pt-4 font-heading text-xl font-bold">
+          {t("lessonTitle")}
+        </h2>
+        <p className="px-4 text-base text-muted-foreground">{t("lessonNote")}</p>
+        <LessonPlayer
+          stage={2}
+          lessonSlug="001-preview"
+          stageLabel={t("lessonLabel")}
+          title={t("lessonTitle")}
+          situation={t("lessonNote")}
+          isReview={false}
+          minutes={5}
+          skills={["LISTEN", "SPEAK"]}
+          cards={mockLessonCards}
+          textMode={vocabTextMode(2)}
+          nextLessonHref={null}
+          saveResults={false}
+        />
+      </section>
 
       <section className="flex flex-col gap-4" aria-labelledby="preview-cards">
         <h2 id="preview-cards" className="font-heading text-xl font-bold">

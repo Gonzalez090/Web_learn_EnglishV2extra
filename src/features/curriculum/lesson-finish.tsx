@@ -7,10 +7,13 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
+import { LessonConfetti } from "./lesson-confetti";
+import type { SpeakSummary } from "./lesson-steps";
+
 /**
  * หน้าจบบท (หลักการใช้งาน ข้อ 6): ปุ่มเด่น "เล่นเกม" + ทางข้าม (บทถัดไป / เรียนซ้ำ / หน้าหลัก)
  * เกมจริงต่อใน 7.1 — ตอนนี้ปุ่ม "เล่นเกม" กดไม่ได้ + ป้าย "เร็วๆ นี้" (aria-disabled ให้ยัง focus/อ่านได้) และ "บทถัดไป" เป็นปุ่มเด่นแทน
- * confetti มาใน 6.5.2
+ * มีส่วนพูด → สรุปพูดผ่าน x จาก y + คำที่ไปทบทวนพรุ่งนี้ + ตอบแบบกดเลือก (ไมค์ใช้ไม่ได้) · confetti ตอนเปิดหน้านี้
  */
 
 export function formatDuration(totalSeconds: number): string {
@@ -23,6 +26,7 @@ export function LessonFinish({
   headingRef,
   wordCount,
   elapsedSeconds,
+  speak,
   saveStatus,
   nextLessonHref,
   onRestart,
@@ -30,6 +34,8 @@ export function LessonFinish({
   headingRef: React.Ref<HTMLHeadingElement>;
   wordCount: number;
   elapsedSeconds: number;
+  /** null = บทนี้ไม่มีส่วนพูด */
+  speak: SpeakSummary | null;
   saveStatus: "saving" | "account" | "device" | null;
   nextLessonHref: string | null;
   onRestart: () => void;
@@ -38,6 +44,7 @@ export function LessonFinish({
 
   return (
     <section className="flex flex-col items-center gap-5 rounded-3xl border bg-card p-6 text-center text-card-foreground shadow-sm">
+      <LessonConfetti />
       <span className="flex size-20 items-center justify-center rounded-full bg-success/15 text-success">
         <TrophyIcon className="size-10" aria-hidden />
       </span>
@@ -45,6 +52,13 @@ export function LessonFinish({
         {t("title")}
       </h1>
       <p className="text-lg">{t("summary", { count: wordCount, time: formatDuration(elapsedSeconds) })}</p>
+      {speak && (
+        <ul className="flex flex-col gap-1 text-base">
+          {speak.spoken > 0 && <li>{t("speakPassed", { passed: speak.passed, total: speak.spoken })}</li>}
+          {speak.review > 0 && <li>{t("speakReview", { count: speak.review })}</li>}
+          {speak.choice > 0 && <li className="text-muted-foreground">{t("speakChoice", { count: speak.choice })}</li>}
+        </ul>
+      )}
       {saveStatus && (
         <p role="status" className="text-base text-muted-foreground">
           {t(`save.${saveStatus}`)}

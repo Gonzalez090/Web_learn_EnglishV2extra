@@ -152,7 +152,10 @@
     "extraTitle": "Special cases",
     "dialogueRate": "Dialogue style: one file played at 0.85 (normal / slow)",
     "missingFile": "Missing file (should show an error)",
-    "noPath": "No audio file (button disabled)"
+    "noPath": "No audio file (button disabled)",
+    "lessonTitle": "Mock lesson: listen + speak (6.5.2)",
+    "lessonLabel": "Mock lesson · results not saved",
+    "lessonNote": "Words mom, dad, baby: 3 listening items, then 3 speaking items (if the mic is unavailable, tap \"Skip\" to switch to tap-to-answer)."
   },
   "vocab": {
     "cardLabel": "Vocabulary card",
@@ -194,6 +197,7 @@
   "speechCheck": {
     "attempts": "Tries: {count}/{max}",
     "correct": "Correct! {score}%",
+    "correctPractice": "Said it right ({score}%). Nice practice, but this one still goes to tomorrow's review.",
     "notYet": "Not quite ({score}%). Try again.",
     "notYetFinal": "Not quite ({score}%).",
     "hiddenAnswer": "the correct answer",
@@ -214,7 +218,8 @@
     "minutes": "{count} min",
     "words": "{count, plural, one {# word} other {# words}}",
     "skills": {
-      "LISTEN": "Listen"
+      "LISTEN": "Listen",
+      "SPEAK": "Speak"
     },
     "start": "Start lesson",
     "notReady": "This lesson isn't ready yet. We're preparing the content.",
@@ -222,10 +227,14 @@
     "progressLabel": "Lesson progress",
     "stepOf": "Word {current} of {total}",
     "sections": {
-      "LISTEN": "Listen to the words"
+      "LISTEN": "Listen to the words",
+      "SPEAK": "Say the words",
+      "SPEAK_CHOICE": "Choose the meaning"
     },
     "sectionHints": {
-      "LISTEN": "Tap the speaker to listen, the turtle to listen slowly, then tap \"Next\"."
+      "LISTEN": "Tap the speaker to listen, the turtle to listen slowly, then tap \"Next\".",
+      "SPEAK": "Listen to the word, then tap the mic and say it.",
+      "SPEAK_CHOICE": "Listen to the word, then tap the right meaning."
     },
     "back": "Back",
     "next": "Next",
@@ -233,6 +242,9 @@
     "finished": {
       "title": "Lesson complete. Great job!",
       "summary": "You listened to {count, plural, one {# word} other {# words}} · Time spent {time}",
+      "speakPassed": "Spoke {passed} of {total} {total, plural, one {word} other {words}} correctly",
+      "speakReview": "{count, plural, one {# word goes} other {# words go}} to tomorrow's review",
+      "speakChoice": "Answered {count, plural, one {# word} other {# words}} by tapping (mic unavailable)",
       "save": {
         "saving": "Saving your progress...",
         "account": "Progress saved to your account.",
@@ -244,6 +256,17 @@
       "nextLesson": "Next lesson",
       "restart": "Do this lesson again",
       "home": "Back to home"
+    },
+    "progressText": "Item {current} of {total} in this lesson",
+    "choice": {
+      "micUnavailable": "The mic isn't available, so speaking items are now tap-to-answer.",
+      "browserUnsupported": "This browser can't listen to speech yet (we recommend Chrome or Edge), so speaking items are now tap-to-answer.",
+      "prompt": "Listen to the word, then choose its meaning.",
+      "thisWord": "this word",
+      "correct": "Correct!",
+      "wrong": "Not quite. The answer is \"{answer}\".",
+      "review": "This one will be in tomorrow's review.",
+      "continue": "Continue"
     }
   },
   "devImagePicker": {

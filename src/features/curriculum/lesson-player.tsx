@@ -1,12 +1,13 @@
 "use client";
 
-import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, EarIcon, LogOutIcon, PlayIcon, TimerIcon, WholeWordIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, EarIcon, LogOutIcon, MicIcon, PlayIcon, TimerIcon, WholeWordIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 import { Button, buttonVariants } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
 import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
+import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
@@ -14,12 +15,23 @@ import { cn } from "@/lib/utils";
 
 import type { Skill } from "./content.schema";
 import { formatDuration, LessonFinish } from "./lesson-finish";
-import { buildLessonSteps, lessonSectionsOf, LISTEN_SECTION_SCORE } from "./lesson-steps";
+import {
+  buildLessonSteps,
+  lessonSectionsOf,
+  LISTEN_SECTION_SCORE,
+  positionInSection,
+  type SpeakResult,
+  speakSectionScore,
+  summarizeSpeak,
+} from "./lesson-steps";
+import { SpeakChoice } from "./speak-choice";
 
 /**
  * หน้าบทเรียน (spec "UI/UX" + "หลักการใช้งาน"): หน้าแนะนำบท → ทีละข้อ (progress bar + ตัวจับเวลา) → จบบท
  * ไม่ไปข้อถัดไปเองจนกว่าผู้ใช้กด "ต่อไป" · ย้อนกลับได้ · เปลี่ยนข้อ = หยุดเสียงที่ค้าง + ย้าย focus ไปหัวข้อของข้อใหม่
  * จบบท → บันทึกผลต่อทักษะ (บัญชี หรือในเครื่องถ้ายังไม่ login) → หน้าจบบทมีปุ่ม "เล่นเกม"
+ * ส่วนพูด: การ์ด + ข้อพูด (SpeechCheck) — "ไปต่อ" ของข้อพูดพาไปข้อถัดไป (แถบล่างไม่มี "ต่อไป" ในส่วนนี้)
+ *   ไมค์ใช้ไม่ได้ (ข้ามด้วยเหตุ unavailable) → ข้อนี้และข้อพูดที่เหลือของบทเปลี่ยนเป็นโหมดกดเลือก (SpeakChoice)
  */
 
 type Phase = "intro" | "steps" | "finished";
@@ -36,9 +48,11 @@ export type LessonPlayerProps = {
   cards: VocabCardData[];
   textMode: VocabTextMode;
   nextLessonHref: string | null;
+  /** false = ไม่บันทึกผล (หน้า /dev/ui-preview) */
+  saveResults?: boolean;
 };
 
-const SKILL_ICON = { LISTEN: EarIcon } as const;
+const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
 
 /** ความสูงแถบปุ่มติดล่าง (ปุ่ม 48px + py-3 + เส้นขอบ ≈ 73px) + ระยะเผื่อ */
 const STICKY_BAR_SCROLL_PADDING = "6rem";
@@ -50,6 +64,11 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const [index, setIndex] = useState(0);
   const [saveStatus, setSaveStatus] = useState<SaveLessonResultOutcome | "saving" | null>(null);
   const [elapsed, setElapsed] = useElapsedSeconds(phase === "steps");
+  const [speakResults, setSpeakResults] = useState<Record<string, SpeakResult>>({});
+  /** null = ใช้ไมค์ได้ · unsupported = เบราว์เซอร์ไม่รองรับ (รู้ตั้งแต่เริ่ม) · mic = ไมค์ใช้ไม่ได้ (ไม่อนุญาต/ไม่มี/ถูกใช้อยู่) */
+  const [micUnavailable, setMicUnavailable] = useState<"unsupported" | "mic" | null>(null);
+  /** เพิ่มเมื่ออยากย้าย focus ไปหัวข้อโดยที่ข้อไม่เปลี่ยน (ข้อพูด → โหมดกดเลือก) */
+  const [focusTick, setFocusTick] = useState(0);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const focusPending = useRef(false);
 
@@ -63,7 +82,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
     if (!focusPending.current) return;
     focusPending.current = false;
     headingRef.current?.focus();
-  }, [phase, index]);
+  }, [phase, index, focusTick]);
 
   // ระหว่างเรียนมีแถบปุ่มติดล่างจอ → กันที่ให้ตอนเลื่อนหา element ที่ได้ focus (Tab) ไม่ให้ถูกแถบบัง (WCAG 2.4.11)
   useEffect(() => {
@@ -85,16 +104,34 @@ export function LessonPlayer(props: LessonPlayerProps) {
   function start() {
     setElapsed(0);
     setSaveStatus(null);
+    setSpeakResults({});
+    setMicUnavailable(isSpeechRecognitionSupported() ? null : "unsupported");
     goTo("steps", 0);
   }
 
-  function finish() {
+  function finish(results: Record<string, SpeakResult>) {
     goTo("finished", index);
+    if (props.saveResults === false) return;
+    const scores = lessonSectionsOf(steps).flatMap((skill) => {
+      const score = skill === "LISTEN" ? LISTEN_SECTION_SCORE : speakSectionScore(summarizeSpeak(results));
+      return score === null ? [] : [{ skill, score }];
+    });
+    if (scores.length === 0) return;
     setSaveStatus("saving");
-    const sections = lessonSectionsOf(steps);
-    void Promise.all(
-      sections.map((skill) => saveLessonResult({ stage, lessonSlug, skill, score: LISTEN_SECTION_SCORE })),
-    ).then((outcomes) => setSaveStatus(outcomes.every((outcome) => outcome === "account") ? "account" : "device"));
+    void Promise.all(scores.map(({ skill, score }) => saveLessonResult({ stage, lessonSlug, skill, score }))).then((outcomes) =>
+      setSaveStatus(outcomes.every((outcome) => outcome === "account") ? "account" : "device"),
+    );
+  }
+
+  function next(results = speakResults) {
+    if (index === steps.length - 1) finish(results);
+    else goTo("steps", index + 1);
+  }
+
+  function recordSpeak(cardId: string, result: SpeakResult) {
+    const results = { ...speakResults, [cardId]: result };
+    setSpeakResults(results);
+    next(results);
   }
 
   const exitLink = (
@@ -111,6 +148,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
           headingRef={headingRef}
           wordCount={cards.length}
           elapsedSeconds={elapsed}
+          speak={lessonSectionsOf(steps).includes("SPEAK") ? summarizeSpeak(speakResults) : null}
           saveStatus={saveStatus}
           nextLessonHref={props.nextLessonHref}
           onRestart={start}
@@ -160,7 +198,10 @@ export function LessonPlayer(props: LessonPlayerProps) {
   }
 
   const isLast = index === steps.length - 1;
-  const position = t("stepOf", { current: index + 1, total: steps.length });
+  const isSpeak = step.section === "SPEAK";
+  const isChoice = isSpeak && micUnavailable !== null;
+  const sectionKey = isChoice ? "SPEAK_CHOICE" : step.section;
+  const position = t("stepOf", positionInSection(steps, index));
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
       <div className="flex items-center justify-between gap-3">
@@ -179,7 +220,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
           aria-valuemin={0}
           aria-valuemax={steps.length}
           aria-valuenow={index + 1}
-          aria-valuetext={position}
+          aria-valuetext={t("progressText", { current: index + 1, total: steps.length })}
           className="h-3 w-full overflow-hidden rounded-full bg-muted"
         >
           <div
@@ -188,26 +229,59 @@ export function LessonPlayer(props: LessonPlayerProps) {
           />
         </div>
         <h1 ref={headingRef} tabIndex={-1} className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
-          <span className="font-heading text-xl font-bold">{t(`sections.${step.section}`)}</span>
+          <span className="font-heading text-xl font-bold">{t(`sections.${sectionKey}`)}</span>
           <span className="text-base font-normal text-muted-foreground">{position}</span>
         </h1>
-        <p className="text-base text-muted-foreground">{t(`sectionHints.${step.section}`)}</p>
+        <p className="text-base text-muted-foreground">{t(`sectionHints.${sectionKey}`)}</p>
       </div>
 
-      <VocabCard key={`${step.section}-${card.id}`} card={card} textMode={textMode} />
+      {isChoice ? (
+        <SpeakChoice
+          key={`choice-${card.id}`}
+          card={card}
+          lessonCards={cards}
+          reason={micUnavailable}
+          onDone={(correct) => recordSpeak(card.id, correct ? "choice-correct" : "choice-wrong")}
+        />
+      ) : (
+        <VocabCard
+          key={`${step.section}-${card.id}`}
+          card={card}
+          textMode={textMode}
+          speak={isSpeak}
+          onSpeakDone={({ outcome }) => {
+            if (outcome === "passed" || outcome === "failed") recordSpeak(card.id, outcome);
+            else if (outcome === "unavailable") {
+              // ไมค์ใช้ไม่ได้ → ข้อนี้ (และข้อพูดที่เหลือ) เป็นโหมดกดเลือก · focus กลับหัวข้อ
+              stopAllAudio();
+              focusPending.current = true;
+              setMicUnavailable("mic");
+              setFocusTick((tick) => tick + 1);
+            }
+          }}
+        />
+      )}
 
       {/* ติดขอบล่างจอ: มือถือไม่ต้องเลื่อนลงหาปุ่ม "ต่อไป" ทุกคำ */}
-      <div className="sticky bottom-0 z-10 -mx-4 flex gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:rounded-2xl md:border">
+      <div
+        className={cn(
+          "sticky bottom-0 z-10 -mx-4 flex gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:rounded-2xl md:border",
+          isSpeak && index === 0 && "hidden",
+        )}
+      >
         {index > 0 && (
           <Button size="lg" variant="outline" className="flex-1" onClick={() => goTo("steps", index - 1)}>
             <ArrowLeftIcon aria-hidden />
             {t("back")}
           </Button>
         )}
-        <Button size="lg" className="flex-2" onClick={isLast ? finish : () => goTo("steps", index + 1)}>
-          {isLast ? t("finish") : t("next")}
-          {isLast ? <CheckIcon aria-hidden /> : <ArrowRightIcon aria-hidden />}
-        </Button>
+        {/* ข้อพูด: ไปต่อด้วยปุ่ม "ไปต่อ" ของข้อพูดเมื่อจบข้อ (ไม่ข้ามเอง — ข้ามได้ตามกติกา 3 ครั้ง) */}
+        {!isSpeak && (
+          <Button size="lg" className="flex-2" onClick={() => next()}>
+            {isLast ? t("finish") : t("next")}
+            {isLast ? <CheckIcon aria-hidden /> : <ArrowRightIcon aria-hidden />}
+          </Button>
+        )}
       </div>
     </div>
   );
