@@ -38,8 +38,17 @@
   "homePlaceholder": {
     "title": "ยินดีต้อนรับ",
     "intro": "เรียนภาษาอังกฤษตามลำดับที่เด็กเจ้าของภาษาเรียนรู้ ตั้งแต่ฟัง พูด อ่าน จนถึงเขียน",
-    "comingSoon": "หน้าหลัก (แผนที่ stage, ภารกิจประจำวัน, เวลาเรียน) กำลังสร้าง",
-    "startFirstLesson": "เริ่มบทแรก"
+    "comingSoon": "เร็วๆ นี้: แผนที่ stage ภารกิจประจำวัน 3 อัน เวลาเรียนเทียบเป้า และทบทวนประจำวัน"
+  },
+  "nextLesson": {
+    "loading": "กำลังโหลดบทถัดไป",
+    "firstLabel": "บทแรก",
+    "nextLabel": "บทถัดไป",
+    "stageLesson": "Stage {stage} · บทที่ {number}",
+    "startFirst": "เริ่มบทแรก",
+    "startNext": "เรียนบทถัดไป",
+    "allDoneTitle": "เรียนครบทุกบทที่เปิดแล้ว!",
+    "allDoneBody": "บทใหม่กำลังมา ระหว่างนี้ทบทวนบทเก่าได้เลย"
   },
   "stages": {
     "title": "Stage {number} · {name} – {focus}",

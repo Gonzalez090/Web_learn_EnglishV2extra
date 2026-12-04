@@ -3,6 +3,8 @@ import "server-only";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
+import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
+
 import { STAGE_SLUGS } from "./curriculum.constants";
 import { type Lesson, lessonSchema } from "./lesson.schema";
 
@@ -38,6 +40,27 @@ export function listLessonRoutes(): { stageSlug: string; lessonSlug: string }[] 
 }
 
 export type LessonWithNext = { lesson: Lesson; nextLessonSlug: string | null };
+
+/** ข้อมูลย่อของบท (การ์ดบทถัดไปในหน้าหลัก) — รูปบท = ภาพของคำแรกในบทที่มีภาพ (spec 6.7 · ไม่มีช่องรูปใน content) */
+export type LessonSummary = {
+  stage: number;
+  stageSlug: string;
+  slug: string;
+  number: number;
+  title: string;
+  image?: { path: string; width: number; height: number };
+};
+
+/** ทุกบทเรียงตามลำดับเรียน (stage → เลขบท) */
+export function listLessonSummaries(locale: "th" | "en"): LessonSummary[] {
+  return listLessonRoutes().flatMap(({ stageSlug, lessonSlug }) => {
+    const loaded = loadLesson(stageSlug, lessonSlug);
+    if (!loaded) return [];
+    const { lesson } = loaded;
+    const image = loadVocabCards(stageSlug, lesson.vocab).find((card) => card.image)?.image;
+    return [{ stage: lesson.stage, stageSlug, slug: lesson.slug, number: lesson.number, title: lesson.title[locale], ...(image ? { image } : {}) }];
+  });
+}
 
 export function loadLesson(stageSlug: string, lessonSlug: string): LessonWithNext | null {
   const slugs = listLessonSlugs(stageSlug);

@@ -1,0 +1,36 @@
+import { readLocalProgress } from "./local-progress-store";
+import { LESSON_PASS_SCORE } from "./progress.constants";
+
+/**
+ * บทที่เรียนผ่านแล้ว (ฝั่ง browser) = รวมจากบัญชี (GET /api/progress — 401 ถ้าไม่ login) + ในเครื่อง (localStorage)
+ * ผ่าน = คะแนนทักษะใดทักษะหนึ่งของบท ≥ LESSON_PASS_SCORE · key = "<stage>/<lessonSlug>"
+ * TODO(เฟส 7): จบบท = เล่นเกมของบทครบ (spec หลักการใช้งาน ข้อ 6) — เปลี่ยนเงื่อนไขที่นี่ที่เดียว
+ */
+
+export function lessonKey(stage: number, lessonSlug: string): string {
+  return `${stage}/${lessonSlug}`;
+}
+
+type AccountEntry = { stage: number; lessonSlug: string; bestScore: number | null; completedAt: string | null };
+
+async function loadAccountEntries(): Promise<AccountEntry[]> {
+  try {
+    const response = await fetch("/api/progress", { cache: "no-store" });
+    if (!response.ok) return []; // 401 = ยังไม่ login · อื่นๆ = ใช้ข้อมูลในเครื่องไปก่อน
+    const body = (await response.json()) as { entries?: AccountEntry[] };
+    return Array.isArray(body.entries) ? body.entries : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function loadCompletedLessons(): Promise<Set<string>> {
+  const done = new Set<string>();
+  for (const entry of readLocalProgress()) {
+    if (entry.score >= LESSON_PASS_SCORE) done.add(lessonKey(entry.stage, entry.lessonSlug));
+  }
+  for (const entry of await loadAccountEntries()) {
+    if (entry.completedAt || (entry.bestScore ?? 0) >= LESSON_PASS_SCORE) done.add(lessonKey(entry.stage, entry.lessonSlug));
+  }
+  return done;
+}

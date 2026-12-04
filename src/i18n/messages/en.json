@@ -38,8 +38,17 @@
   "homePlaceholder": {
     "title": "Welcome",
     "intro": "Learn English in the order native children do — listening, speaking, reading, then writing.",
-    "comingSoon": "The home page (stage map, daily quests, study time) is under construction.",
-    "startFirstLesson": "Start the first lesson"
+    "comingSoon": "Coming soon: stage map, 3 daily quests, study time vs. your goal, and daily review."
+  },
+  "nextLesson": {
+    "loading": "Loading your next lesson",
+    "firstLabel": "First lesson",
+    "nextLabel": "Next lesson",
+    "stageLesson": "Stage {stage} · Lesson {number}",
+    "startFirst": "Start the first lesson",
+    "startNext": "Start next lesson",
+    "allDoneTitle": "You've finished every lesson so far!",
+    "allDoneBody": "New lessons are on the way. Review earlier lessons in the meantime."
   },
   "stages": {
     "title": "Stage {number} · {name} – {focus}",
