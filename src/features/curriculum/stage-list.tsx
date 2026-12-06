@@ -16,7 +16,7 @@ import type { StageCardImage } from "./stage-list.server";
  * รายการ Stage (6.8.4.2 — spec UI/UX "เมนู Stage 2 ชั้น" ชั้นที่ 1): ภาพตามช่วงวัย + ชื่อ ทักษะ ช่วงอายุ จำนวนบท + สถานะ
  * Stage ที่กำลังเรียน = stage ของบทถัดไป → การ์ดเด่น (คอม xl: แถบเต็มกว้าง) · Stage อื่น = แถว (มือถือ) / การ์ดภาพปก 4 คอลัมน์ (คอม)
  * ปลดล็อก: Stage 1 เสมอ · Stage ถัดไปเมื่อจบครบทุกบทของ Stage ก่อนหน้า · อ่านความคืบหน้าฝั่ง browser (หน้า static)
- * ปุ่มของการ์ดเด่นพาไปบทถัดไป — "ดูเส้นทางบท" (แผนที่เกาะ) มาใน 6.8.5
+ * ปุ่มของการ์ดเด่น "ดูเส้นทางบท" → แผนที่เกาะ /stage/<slug> (6.8.5)
  */
 
 export type StageCard = {
@@ -72,7 +72,7 @@ export function StageList({ stages, lessons }: { stages: StageCard[]; lessons: L
 
   return (
     <div className="flex flex-col gap-5">
-      <CurrentStageCard stage={current} done={doneIn(current.number)} nextHref={next ? `/stage/${next.stageSlug}/lesson/${next.slug}` : null} />
+      <CurrentStageCard stage={current} done={doneIn(current.number)} mapHref={lessons.some((l) => l.stage === current.number) ? `/stage/${current.slug}` : null} />
       <section aria-labelledby="stage-list-others" className="flex flex-col gap-3">
         <h2 id="stage-list-others" className="font-heading text-lg font-bold">
           {t("othersTitle")}
@@ -114,7 +114,7 @@ function StageImage({ image, className }: { image?: StageCardImage; className: s
   );
 }
 
-function CurrentStageCard({ stage, done, nextHref }: { stage: StageCard; done: number; nextHref: string | null }) {
+function CurrentStageCard({ stage, done, mapHref }: { stage: StageCard; done: number; mapHref: string | null }) {
   const t = useTranslations("stageList");
   const percent = Math.min(100, Math.round((done / stage.lessonCount) * 100));
   return (
@@ -148,12 +148,12 @@ function CurrentStageCard({ stage, done, nextHref }: { stage: StageCard; done: n
           </div>
         </div>
       </div>
-      {nextHref && (
+      {mapHref && (
         <Link
-          href={nextHref}
+          href={mapHref}
           className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-base font-semibold text-primary-foreground shadow-[0_3px_0_var(--primary-edge)] outline-none hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background active:translate-y-0.5 active:shadow-[0_1px_0_var(--primary-edge)] xl:shrink-0"
         >
-          {t("nextLesson")}
+          {t("viewMap")}
           <ArrowRightIcon className="size-5" aria-hidden />
         </Link>
       )}

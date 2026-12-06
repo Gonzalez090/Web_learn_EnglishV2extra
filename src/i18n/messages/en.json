@@ -64,6 +64,23 @@
     "allDoneTitle": "You've finished every lesson so far!",
     "allDoneBody": "New lessons are on the way. Review earlier lessons in the meantime."
   },
+  "stageMap": {
+    "metaTitle": "Stage {number} · {name}",
+    "title": "Stage {number} · {name}",
+    "back": "All stages",
+    "loading": "Loading the lesson map",
+    "listLabel": "Lessons in this stage",
+    "progressLabel": "Stage progress",
+    "progress": "{done} of {total} lessons done",
+    "lessonTag": "Lesson {number}",
+    "reviewTag": "Lesson {number} · Review",
+    "nextTag": "Next · {tag}",
+    "start": "Start",
+    "doneLabel": "{tag} {title} — completed, play again",
+    "currentLabel": "{tag} {title} — next lesson, start",
+    "lockedLabel": "{tag} {title} — locked",
+    "moreLessons": "{count} more lessons in this stage"
+  },
   "stageList": {
     "metaTitle": "Stages",
     "title": "Stages",
@@ -79,6 +96,7 @@
     "progress": "{done}/{total} lessons",
     "lessons": "{count, plural, one {# lesson} other {# lessons}}",
     "nextLesson": "Start next lesson",
+    "viewMap": "View lesson map",
     "othersTitle": "Other stages"
   },
   "stages": {

@@ -64,6 +64,23 @@
     "allDoneTitle": "เรียนครบทุกบทที่เปิดแล้ว!",
     "allDoneBody": "บทใหม่กำลังมา ระหว่างนี้ทบทวนบทเก่าได้เลย"
   },
+  "stageMap": {
+    "metaTitle": "Stage {number} · {name}",
+    "title": "Stage {number} · {name}",
+    "back": "ทุก Stage",
+    "loading": "กำลังโหลดแผนที่บทเรียน",
+    "listLabel": "บทเรียนใน Stage นี้",
+    "progressLabel": "ความคืบหน้าของ Stage",
+    "progress": "เรียนแล้ว {done} จาก {total} บท",
+    "lessonTag": "บทที่ {number}",
+    "reviewTag": "บทที่ {number} · ทบทวน",
+    "nextTag": "บทถัดไป · {tag}",
+    "start": "เริ่มเรียน",
+    "doneLabel": "{tag} {title} — เรียนจบแล้ว เรียนซ้ำได้",
+    "currentLabel": "{tag} {title} — บทถัดไป เริ่มเรียน",
+    "lockedLabel": "{tag} {title} — ยังล็อก",
+    "moreLessons": "อีก {count} บทใน Stage นี้"
+  },
   "stageList": {
     "metaTitle": "Stage",
     "title": "Stage",
@@ -79,6 +96,7 @@
     "progress": "{done}/{total} บท",
     "lessons": "{count} บท",
     "nextLesson": "เรียนบทถัดไป",
+    "viewMap": "ดูเส้นทางบท",
     "othersTitle": "Stage อื่นๆ"
   },
   "stages": {

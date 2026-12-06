@@ -48,6 +48,8 @@ export type LessonSummary = {
   stageSlug: string;
   slug: string;
   number: number;
+  /** review = บททบทวน (แผนที่เกาะแสดงเป็นเพชรสีม่วง) */
+  kind: Lesson["kind"];
   title: string;
   /** เวลาเรียนโดยประมาณ (นาที) และจำนวนคำของบท — แสดงในการ์ดบทถัดไป (6.8.3) */
   minutes: number;
@@ -68,6 +70,7 @@ export function listLessonSummaries(locale: "th" | "en"): LessonSummary[] {
         stageSlug,
         slug: lesson.slug,
         number: lesson.number,
+        kind: lesson.kind,
         title: lesson.title[locale],
         minutes: lesson.minutes,
         wordCount: lesson.vocab.length,

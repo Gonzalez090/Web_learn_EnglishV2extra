@@ -220,6 +220,28 @@
    ต้องอยู่ใน @theme: Tailwind v4 ส่งออก keyframes เฉพาะที่ถูกอ้างผ่าน --animate-* (อ้างใน inline style อย่างเดียวถูกตัดทิ้ง) */
 @theme {
   --animate-confetti-fall: confetti-fall 2.4s ease-in both;
+  /* แผนที่เกาะ (6.8.5): บทถัดไปลอยขึ้นลงเบาๆ · คลื่น/เมฆ/เรือขยับช้าๆ — ใช้คู่กับ motion-reduce:animate-none เสมอ */
+  --animate-map-bob: map-bob 2.4s ease-in-out infinite;
+  --animate-map-drift: map-drift 8s ease-in-out infinite;
+
+  @keyframes map-bob {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-5px);
+    }
+  }
+  @keyframes map-drift {
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(6px);
+    }
+  }
 
   @keyframes confetti-fall {
     0% {
