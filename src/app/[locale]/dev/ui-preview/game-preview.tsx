@@ -91,6 +91,7 @@ export function GamePreview({ cards, textMode }: { cards: VocabCardData[]; textM
         {t("gameTimed")}
       </label>
       <GameShell
+        exitHref="/"
         title={tGame("names.listen-and-pick-picture")}
         instruction={t("gameInstruction")}
         instructionIcon={<EarIcon aria-hidden />}

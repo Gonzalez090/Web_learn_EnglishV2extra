@@ -354,6 +354,7 @@
     }
   },
   "game": {
+    "exit": "Leave game",
     "progressLabel": "Game progress",
     "roundOf": "Question {current} of {total}",
     "gameOf": "Game {current} of {total}",
@@ -380,7 +381,7 @@
     "result": {
       "title": "Game finished!",
       "starsLabel": "{stars} of {max} stars",
-      "xp": "+{xp} XP",
+      "statXp": "XP earned",
       "correct": "{correct} of {total} right on the first try",
       "allCorrect": "Everything right on the first try. Great job!",
       "wrongTitle": "Words to practice ({count})",

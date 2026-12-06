@@ -1,10 +1,22 @@
 "use client";
 
-import { ArrowRightIcon, HouseIcon, ImageIcon, PartyPopperIcon, RotateCcwIcon, SparklesIcon, StarIcon } from "lucide-react";
+import {
+  ArrowRightIcon,
+  CloudCheckIcon,
+  HouseIcon,
+  ImageIcon,
+  LoaderCircleIcon,
+  PartyPopperIcon,
+  RotateCcwIcon,
+  SmartphoneIcon,
+  StarIcon,
+  ZapIcon,
+} from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 
 import { Button, buttonVariants } from "@/components/ui/button";
+import { ResultHero, RingStatTile, StatTile } from "@/components/ui/result-hero";
 import { AudioButton } from "@/features/audio/audio-button";
 import { LessonConfetti } from "@/features/curriculum/lesson-confetti";
 import { mediaUrl } from "@/features/media/media-url";
@@ -15,10 +27,13 @@ import { cn } from "@/lib/utils";
 import { type GameSummary, MAX_STARS } from "./game-scoring";
 
 /**
- * หน้าผลเกม (หลักการใช้งาน ข้อ 6): ดาว + XP + ถูกครั้งแรก x จาก y + คำที่ผิด + ปุ่ม "บทถัดไป" (เด่น) / "เล่นอีกครั้ง"
+ * หน้าผลเกม (หลักการใช้งาน ข้อ 6 · แนวหน้าตา 6.8.8): ResultHero (ดาว 3 ดวง + หัวข้อ + "ได้ x จาก 3 ดาว") + กล่องสถิติ
+ * (วงเขียว % ถูกตั้งแต่ครั้งแรก / +XP) + "ถูกทุกข้อ" หรือ คำที่ผิด + ปุ่ม "บทถัดไป" (เด่น) / "เล่นอีกครั้ง" / "กลับหน้าหลัก"
  * คำที่ผิด = รูป + ปุ่มฟังปกติ/ช้า · Stage 1–3 (textMode reveal) ไม่แสดงตัวหนังสืออังกฤษ (alt/ชื่อปุ่มใช้คำแปลไทย)
  * ไม่มีบทถัดไป (บทสุดท้าย/มินิเกม) → "กลับหน้าหลัก" เป็นปุ่มเด่นแทน · confetti ตอนเปิด (ปิดเมื่อ reduced motion)
  */
+
+const SAVE_ICON = { saving: LoaderCircleIcon, account: CloudCheckIcon, device: SmartphoneIcon } as const;
 
 export function GameResult({
   headingRef,
@@ -39,47 +54,38 @@ export function GameResult({
   saveStatus?: "saving" | "account" | "device" | null;
 }) {
   const t = useTranslations("game.result");
+  const percent = summary.total > 0 ? Math.round((summary.correct / summary.total) * 100) : 0;
+  const SaveIcon = saveStatus ? SAVE_ICON[saveStatus] : null;
 
   return (
-    <section className="flex flex-col items-center gap-5 rounded-3xl border bg-card p-6 text-center text-card-foreground shadow-sm">
+    <div className="flex flex-col gap-5">
       <LessonConfetti />
-      <span className="flex size-20 items-center justify-center rounded-full bg-success/15 text-success">
-        <PartyPopperIcon className="size-10" aria-hidden />
-      </span>
-      <h1
-        ref={headingRef}
-        tabIndex={-1}
-        className="rounded-md font-heading text-3xl font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-      >
-        {t("title")}
-      </h1>
 
-      {/* ดาวเต็ม = เติมสีเหลือง + ขอบเข้ม (ตัดกับพื้น ≥ 3:1) · ดาวว่าง = ขอบเทา · มีข้อความบอกจำนวนดาวด้วย (ไม่พึ่งสีอย่างเดียว) */}
-      <div className="flex flex-col items-center gap-1">
-        <span className="flex gap-2" aria-hidden>
-          {Array.from({ length: MAX_STARS }, (_, i) => (
-            <StarIcon
-              key={i}
-              className={cn("size-12", i < summary.stars ? "fill-warning text-warning-foreground dark:text-warning" : "fill-none text-muted-foreground")}
-            />
-          ))}
-        </span>
-        <p className="text-base font-semibold">{t("starsLabel", { stars: summary.stars, max: MAX_STARS })}</p>
-      </div>
-
-      <ul className="flex flex-wrap justify-center gap-2 text-base">
-        <li className="flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1.5 font-semibold text-primary">
-          <SparklesIcon className="size-5" aria-hidden />
-          {t("xp", { xp: summary.xp })}
-        </li>
-        <li className="rounded-full bg-muted px-3 py-1.5">{t("correct", { correct: summary.correct, total: summary.total })}</li>
-      </ul>
+      <ResultHero
+        exitLabel={t("home")}
+        headingRef={headingRef}
+        title={t("title")}
+        subtitle={t("starsLabel", { stars: summary.stars, max: MAX_STARS })}
+        visual={<Stars stars={summary.stars} />}
+        statCount={2}
+        stats={
+          <>
+            <RingStatTile percent={percent} label={t("correct", { correct: summary.correct, total: summary.total })} />
+            <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={`+${summary.xp}`} label={t("statXp")} />
+          </>
+        }
+      />
 
       {summary.total > 0 && wrongCards.length === 0 ? (
-        <p className="text-lg font-semibold text-success">{t("allCorrect")}</p>
+        <p className="flex items-center gap-3 rounded-2xl bg-success-soft px-4 py-3 text-base font-semibold">
+          <PartyPopperIcon className="size-5 shrink-0 text-success" aria-hidden />
+          {t("allCorrect")}
+        </p>
       ) : wrongCards.length === 0 ? null : (
-        <div className="flex w-full flex-col gap-3 text-left">
-          <h2 className="font-heading text-lg font-bold">{t("wrongTitle", { count: wrongCards.length })}</h2>
+        <section aria-labelledby="game-wrong-title" className="surface flex flex-col gap-3 p-4">
+          <h2 id="game-wrong-title" className="font-heading text-lg font-bold">
+            {t("wrongTitle", { count: wrongCards.length })}
+          </h2>
           <p className="text-base text-muted-foreground">{t("wrongNote")}</p>
           {/* ความกว้างขั้นต่ำเป็น rem → ตัวอักษรใหญ่/จอแคบ ลดจำนวนคอลัมน์เอง (ปุ่มฟัง 2 ปุ่มไม่ยื่นออกนอกการ์ดจนทับกัน) */}
           <ul className="grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-3">
@@ -87,16 +93,17 @@ export function GameResult({
               <WrongWord key={card.id} card={card} textMode={textMode} />
             ))}
           </ul>
-        </div>
+        </section>
       )}
 
-      {saveStatus && (
-        <p role="status" className="text-base text-muted-foreground">
+      {SaveIcon && saveStatus && (
+        <p role="status" className="flex items-center gap-2 px-1 text-sm text-muted-foreground">
+          <SaveIcon className={cn("size-4 shrink-0", saveStatus === "saving" && "motion-safe:animate-spin")} aria-hidden />
           {t(`save.${saveStatus}`)}
         </p>
       )}
 
-      <div className="flex w-full flex-col gap-3">
+      <div className="flex flex-col gap-3">
         {nextLessonHref ? (
           <Link href={nextLessonHref} className={cn(buttonVariants({ size: "lg", className: "w-full" }))}>
             {t("nextLesson")}
@@ -108,18 +115,41 @@ export function GameResult({
             {t("home")}
           </Link>
         )}
-        <Button size="lg" variant="outline" className="w-full" onClick={onPlayAgain}>
-          <RotateCcwIcon aria-hidden />
-          {t("playAgain")}
-        </Button>
-        {nextLessonHref && (
-          <Link href="/" className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "w-full" }))}>
-            <HouseIcon aria-hidden />
-            {t("home")}
-          </Link>
-        )}
+        <div className={cn("grid gap-3", nextLessonHref && "sm:grid-cols-2")}>
+          <Button size="lg" variant="outline" className="h-auto min-h-12 w-full py-2 whitespace-normal" onClick={onPlayAgain}>
+            <RotateCcwIcon aria-hidden />
+            {t("playAgain")}
+          </Button>
+          {nextLessonHref && (
+            <Link
+              href="/"
+              className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "h-auto min-h-12 w-full py-2 whitespace-normal" }))}
+            >
+              <HouseIcon aria-hidden />
+              {t("home")}
+            </Link>
+          )}
+        </div>
       </div>
-    </section>
+    </div>
+  );
+}
+
+/** ดาว 3 ดวง (ดวงกลางใหญ่ยกขึ้น) — ตกแต่ง: จำนวนดาวบอกเป็นข้อความใน subtitle แล้ว · ดาวว่าง = ขาวจาง + ขอบขาว */
+function Stars({ stars }: { stars: number }) {
+  return (
+    <span aria-hidden className="flex items-end gap-1">
+      {Array.from({ length: MAX_STARS }, (_, i) => (
+        <StarIcon
+          key={i}
+          strokeWidth={1.5}
+          className={cn(
+            i === 1 ? "mb-2 size-14" : "size-10",
+            i < stars ? "fill-[#ffc531] text-[#ffe7a0]" : "fill-white/20 text-white/60",
+          )}
+        />
+      ))}
+    </span>
   );
 }
 
@@ -129,7 +159,7 @@ function WrongWord({ card, textMode }: { card: VocabCardData; textMode: VocabTex
   // ชื่อที่ screen reader/ปุ่มฟังใช้: Stage 1–3 = คำแปลไทย (ไม่มีตัวหนังสืออังกฤษบนจอ) · Stage 4+ = คำอังกฤษ
   const label = showText ? card.word : card.thaiMeaning;
   return (
-    <li className="flex flex-col items-center gap-2 rounded-2xl border bg-background p-2">
+    <li className="flex flex-col items-center gap-2 rounded-2xl border bg-background p-2 shadow-sm">
       {src && card.image ? (
         <Image
           src={src}

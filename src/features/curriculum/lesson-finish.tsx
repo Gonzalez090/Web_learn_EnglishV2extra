@@ -13,11 +13,11 @@ import {
   SmartphoneIcon,
   TrophyIcon,
   WholeWordIcon,
-  XIcon,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { Button, buttonVariants } from "@/components/ui/button";
+import { ResultHero, RingStatTile, StatTile } from "@/components/ui/result-hero";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -25,7 +25,7 @@ import { LessonConfetti } from "./lesson-confetti";
 import type { SpeakSummary } from "./lesson-steps";
 
 /**
- * หน้าจบบท (หลักการใช้งาน ข้อ 6 · แนวหน้าตา 6.8.7): การ์ดหัวฟ้าไล่เฉด (ถ้วย + หัวข้อ + ชื่อบท) + กล่องสถิติลอยทับขอบล่าง
+ * หน้าจบบท (หลักการใช้งาน ข้อ 6 · แนวหน้าตา 6.8.7): ResultHero (ถ้วย + หัวข้อ + ชื่อบท) + กล่องสถิติลอยทับขอบล่าง
  * (คำที่ฟัง / เวลา / พูดผ่าน %) + หมายเหตุ (ทบทวนพรุ่งนี้ / ตอบแบบกดเลือก / สถานะบันทึก) + ปุ่ม
  * โหมดเต็มจอ: ปุ่มกากบาทมุมซ้ายบน = กลับหน้าหลัก · ปุ่มเด่น "บทถัดไป" · "เล่นเกม" ยังกดไม่ได้ + ป้าย "เร็วๆ นี้" (ต่อเกมจริงใน 7.2)
  * ตัวอักษรขาวบนฟ้า #1d64d8–#2563eb ≥ 4.5:1 · ของตกแต่งอยู่ข้างถ้วยเท่านั้น (ไม่ทับข้อความ) · confetti ตอนเปิดหน้านี้
@@ -72,69 +72,26 @@ export function LessonFinish({
     <div className="flex flex-col gap-5">
       <LessonConfetti />
 
-      <div>
-        <section className="relative overflow-hidden rounded-3xl bg-[linear-gradient(135deg,#1d64d8,#2563eb)] px-4 pt-3 pb-16 text-white shadow-[0_14px_30px_rgb(29_100_216/0.28)] md:px-6 dark:bg-[linear-gradient(135deg,#1a4fb3,#1f5cd0)]">
-          {/* ของตกแต่ง: ข้างถ้วย (แถวที่ไม่มีข้อความ) + วงจางมุมล่าง (ใต้กล่องสถิติ) */}
-          <span aria-hidden className="pointer-events-none absolute top-20 left-[12%] size-2.5 rotate-12 rounded-[3px] bg-[#ffc531]" />
-          <span aria-hidden className="pointer-events-none absolute top-28 left-[22%] size-2 rounded-full bg-white/60" />
-          <span aria-hidden className="pointer-events-none absolute top-[4.5rem] right-[16%] size-2 rounded-full bg-[#8fe3b4]" />
-          <span aria-hidden className="pointer-events-none absolute top-28 right-[10%] h-1.5 w-3 -rotate-[30deg] rounded-[3px] bg-[#ff9c6e]" />
-          <span aria-hidden className="pointer-events-none absolute -right-12 -bottom-16 size-48 rounded-full bg-white/5" />
-
-          <div className="relative flex items-center justify-between gap-3">
-            <Link
-              href="/"
-              aria-label={t("home")}
-              title={t("home")}
-              className="-ml-1 inline-flex size-11 shrink-0 items-center justify-center rounded-xl outline-none hover:bg-white/15 focus-visible:ring-2 focus-visible:ring-white [&_svg]:size-6"
-            >
-              <XIcon aria-hidden />
-            </Link>
-            {/* พื้นน้ำเงินเข้มทึบ: ขาวบน #14449a ≈ 8.6:1 (เดิม white/15 บนไล่สี 3.97–4.11 ไม่ผ่าน — แชททดสอบ 6.8.7) · ขึ้น 2 บรรทัดได้ (en + ตัวใหญ่ + 320) */}
-            <span className="min-w-0 rounded-2xl bg-[#14449a] px-3 py-1 text-center text-sm font-semibold">{stageLabel}</span>
-          </div>
-
-          <div className="relative mt-2 flex flex-col items-center gap-2 text-center">
-            <span aria-hidden className="flex size-20 items-center justify-center rounded-full bg-white/15 ring-4 ring-white/20">
-              <TrophyIcon className="size-10 fill-[#ffc531] text-[#ffe7a0]" />
-            </span>
-            <h1
-              ref={headingRef}
-              tabIndex={-1}
-              className="rounded-md font-heading text-2xl font-bold outline-none focus-visible:ring-2 focus-visible:ring-white md:text-3xl"
-            >
-              {t("title")}
-            </h1>
-            <p className="text-base font-medium">{lessonTitle}</p>
-          </div>
-        </section>
-
-        {/* สถิติ: ตัวเลขก่อนแล้วคำอธิบาย (screen reader อ่านต่อกันเป็นประโยค เช่น "8 คำที่ฟังครบ") */}
-        <ul className={cn("surface relative mx-3 -mt-12 grid gap-2 p-4 md:mx-6", spoke ? "grid-cols-3" : "grid-cols-2")}>
-          <StatTile icon={<WholeWordIcon aria-hidden />} tone="bg-primary-soft text-primary" value={String(wordCount)} label={t("statWords")} />
-          <StatTile
-            icon={<ClockIcon aria-hidden />}
-            tone="bg-warning-soft text-warning-text"
-            value={formatDuration(elapsedSeconds)}
-            label={t("statTime")}
-          />
-          {spoke && (
-            <li className="flex min-w-0 flex-col items-center gap-1.5 text-center">
-              <span
-                aria-hidden
-                className="flex size-12 items-center justify-center rounded-full"
-                style={{ background: `conic-gradient(var(--success) 0 ${speakPercent}%, var(--border) ${speakPercent}% 100%)` }}
-              >
-                <span className="size-9 rounded-full bg-card" />
-              </span>
-              <span className="font-heading text-lg leading-tight font-bold text-success">{speakPercent}%</span>
-              <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">
-                {t("speakPassed", { passed: speak.passed, total: speak.spoken })}
-              </span>
-            </li>
-          )}
-        </ul>
-      </div>
+      <ResultHero
+        exitLabel={t("home")}
+        badge={stageLabel}
+        headingRef={headingRef}
+        title={t("title")}
+        subtitle={lessonTitle}
+        visual={
+          <span aria-hidden className="flex size-20 items-center justify-center rounded-full bg-white/15 ring-4 ring-white/20">
+            <TrophyIcon className="size-10 fill-[#ffc531] text-[#ffe7a0]" />
+          </span>
+        }
+        statCount={spoke ? 3 : 2}
+        stats={
+          <>
+            <StatTile icon={<WholeWordIcon />} tone="bg-primary-soft text-primary" value={String(wordCount)} label={t("statWords")} />
+            <StatTile icon={<ClockIcon />} tone="bg-warning-soft text-warning-text" value={formatDuration(elapsedSeconds)} label={t("statTime")} />
+            {spoke && <RingStatTile percent={speakPercent} label={t("speakPassed", { passed: speak.passed, total: speak.spoken })} />}
+          </>
+        }
+      />
 
       {hasNotes && (
         <ul className="flex flex-col gap-2">
@@ -199,16 +156,6 @@ export function LessonFinish({
         </div>
       </div>
     </div>
-  );
-}
-
-function StatTile({ icon, tone, value, label }: { icon: React.ReactNode; tone: string; value: string; label: string }) {
-  return (
-    <li className="flex min-w-0 flex-col items-center gap-1.5 text-center">
-      <span className={cn("flex size-12 items-center justify-center rounded-2xl [&_svg]:size-6", tone)}>{icon}</span>
-      <span className="font-heading text-lg leading-tight font-bold">{value}</span>
-      <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{label}</span>
-    </li>
   );
 }
 

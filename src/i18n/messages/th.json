@@ -354,6 +354,7 @@
     }
   },
   "game": {
+    "exit": "ออกจากเกม",
     "progressLabel": "ความคืบหน้าของเกม",
     "roundOf": "ข้อ {current} จาก {total}",
     "gameOf": "เกม {current} จาก {total}",
@@ -380,7 +381,7 @@
     "result": {
       "title": "เล่นเกมจบแล้ว!",
       "starsLabel": "ได้ {stars} จาก {max} ดาว",
-      "xp": "+{xp} XP",
+      "statXp": "XP ที่ได้รับ",
       "correct": "ถูกตั้งแต่ครั้งแรก {correct} จาก {total} ข้อ",
       "allCorrect": "ถูกทุกข้อตั้งแต่ครั้งแรก เก่งมาก!",
       "wrongTitle": "คำที่ต้องฝึกอีก ({count} คำ)",
