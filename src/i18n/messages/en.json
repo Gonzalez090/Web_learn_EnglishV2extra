@@ -141,6 +141,16 @@
     }
   },
   "devUiPreview": {
+    "tokensTitle": "New colors, buttons and cards (6.8.1)",
+    "tokensNote": "Role colors of the new look — switch light/dark and check that text on every color is easy to read",
+    "tokensSample": "Sample text",
+    "tokensPrimary": "Primary button",
+    "tokensSoft": "Soft button",
+    "tokensOutline": "Outline button",
+    "tokensGhost": "Ghost button",
+    "tokensDisabled": "Disabled",
+    "tokensCardTitle": "Basic card (surface)",
+    "tokensCardNote": "Thin border, rounded corners, soft shadow",
     "gameTitle": "Game frame + result screen (7.1.2)",
     "gameNote": "Mock board with mom, dad, baby pictures — tap a picture to see the right/wrong bar · buttons below try time-out/finish (not a real game yet — real games come in 7.2)",
     "gameInstruction": "Mock: tap the picture of mom (real spoken instructions come in 7.2)",

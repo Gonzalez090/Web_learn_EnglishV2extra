@@ -37,6 +37,25 @@
   --color-warning: var(--warning);
   --color-warning-foreground: var(--warning-foreground);
 
+  /* 6.8 แนวหน้าตาใหม่ (spec UI/UX "แนวหน้าตา"): สีตามหน้าที่ + พื้นอ่อน + ขอบล่างของปุ่มกดยุบ
+     primary = ปุ่มหลัก/ฟัง · speak = พูด · review = บททบทวน/ทบทวน · warning = XP/ดาว · success = ถูก/จบแล้ว */
+  --color-primary-edge: var(--primary-edge);
+  --color-primary-soft: var(--primary-soft);
+  --color-success-soft: var(--success-soft);
+  --color-warning-soft: var(--warning-soft);
+  /* ตัวอักษรเหลืองเข้ม (XP) บนพื้นการ์ด/พื้น warning-soft */
+  --color-warning-text: var(--warning-text);
+  --color-speak: var(--speak);
+  --color-speak-foreground: var(--speak-foreground);
+  --color-speak-soft: var(--speak-soft);
+  --color-speak-edge: var(--speak-edge);
+  --color-review: var(--review);
+  --color-review-soft: var(--review-soft);
+
+  /* เงาการ์ดนุ่มๆ (shadow-card) และการ์ดลอย/แถบเมนูลอย (shadow-float) */
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.05), 0 6px 16px rgb(16 24 40 / 0.06);
+  --shadow-float: 0 12px 30px rgb(16 24 40 / 0.14);
+
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -61,95 +80,117 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* ===== Light: สดใสแต่ไม่ฉูดฉาด — ฟ้าเป็นสีหลัก, เขียว/เหลืองอำพันเป็นสีความหมาย ===== */
+/* ===== Light: แนวสนุก สดใส ทันสมัย (6.8) — พื้นเทาอมฟ้าอ่อน การ์ดขาว ฟ้าเป็นสีหลัก ===== */
 :root {
   --radius: 0.875rem;
 
-  --background: oklch(0.99 0.004 250);
-  --foreground: oklch(0.22 0.03 260);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.03 260);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.03 260);
+  /* ตัวอักษรบนพื้นสี/พื้นการ์ด contrast ≥ 4.5:1 (WCAG AA) — ค่าจากภาพตัวอย่างที่ผู้ใช้ OK (2026-12-06) */
+  --background: #f6f7fb;
+  --foreground: #101828;
+  --card: #ffffff;
+  --card-foreground: #101828;
+  --popover: #ffffff;
+  --popover-foreground: #101828;
 
-  /* contrast ตัวอักษรบนพื้นสี ≥ 4.5:1 (WCAG AA) */
-  --primary: oklch(0.52 0.16 252);
-  --primary-foreground: oklch(0.99 0.004 250);
-  --secondary: oklch(0.95 0.025 252);
-  --secondary-foreground: oklch(0.32 0.08 256);
-  --muted: oklch(0.96 0.01 255);
-  --muted-foreground: oklch(0.5 0.03 258);
-  --accent: oklch(0.95 0.03 252);
-  --accent-foreground: oklch(0.32 0.08 256);
-  --destructive: oklch(0.53 0.2 25);
-  --destructive-foreground: oklch(0.99 0.01 25);
-  --border: oklch(0.91 0.015 255);
-  --input: oklch(0.91 0.015 255);
-  --ring: oklch(0.52 0.16 252);
+  --primary: #1d64d8;
+  --primary-foreground: #ffffff;
+  --primary-edge: #1449a3;
+  --primary-soft: #e6f0ff;
+  --secondary: #e6f0ff;
+  --secondary-foreground: #1450b0;
+  --muted: #f2f4f7;
+  --muted-foreground: #5a6680;
+  --accent: #eef4ff;
+  --accent-foreground: #1450b0;
+  --destructive: #c8262c;
+  --destructive-foreground: #ffffff;
+  --border: #e4e8f0;
+  --input: #d0d7e2;
+  --ring: #1d64d8;
 
-  --success: oklch(0.52 0.13 155);
-  --success-foreground: oklch(0.99 0.01 155);
-  --warning: oklch(0.8 0.14 78);
-  --warning-foreground: oklch(0.3 0.06 60);
+  --success: #137a43;
+  --success-foreground: #ffffff;
+  --success-soft: #e7f7ee;
+  --warning: #ffc531;
+  --warning-foreground: #5c3d00;
+  --warning-soft: #fff6d6;
+  --warning-text: #845100;
+  --speak: #f2662e;
+  --speak-foreground: #b33a0c;
+  --speak-soft: #ffede5;
+  --speak-edge: #b9441a;
+  --review: #6b3fd1;
+  --review-soft: #f1eaff;
 
-  --chart-1: oklch(0.52 0.16 252);
-  --chart-2: oklch(0.52 0.13 155);
-  --chart-3: oklch(0.8 0.14 78);
-  --chart-4: oklch(0.6 0.18 330);
-  --chart-5: oklch(0.53 0.2 25);
+  --chart-1: #1d64d8;
+  --chart-2: #1fa45b;
+  --chart-3: #ffc531;
+  --chart-4: #d6409f;
+  --chart-5: #f2662e;
 
-  --sidebar: oklch(0.98 0.006 250);
-  --sidebar-foreground: oklch(0.22 0.03 260);
-  --sidebar-primary: oklch(0.52 0.16 252);
-  --sidebar-primary-foreground: oklch(0.99 0.004 250);
-  --sidebar-accent: oklch(0.95 0.03 252);
-  --sidebar-accent-foreground: oklch(0.32 0.08 256);
-  --sidebar-border: oklch(0.91 0.015 255);
-  --sidebar-ring: oklch(0.52 0.16 252);
+  --sidebar: #ffffff;
+  --sidebar-foreground: #101828;
+  --sidebar-primary: #1d64d8;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6f0ff;
+  --sidebar-accent-foreground: #1450b0;
+  --sidebar-border: #e4e8f0;
+  --sidebar-ring: #1d64d8;
 }
 
-/* ===== Dark: พื้นน้ำเงินเข้ม อ่านสบายตา ===== */
+/* ===== Dark: พื้นน้ำเงินเข้ม อ่านสบายตา (6.8) ===== */
 .dark {
-  --background: oklch(0.18 0.025 262);
-  --foreground: oklch(0.95 0.01 255);
-  --card: oklch(0.22 0.03 262);
-  --card-foreground: oklch(0.95 0.01 255);
-  --popover: oklch(0.22 0.03 262);
-  --popover-foreground: oklch(0.95 0.01 255);
+  --background: #0e1525;
+  --foreground: #eef2fa;
+  --card: #161f35;
+  --card-foreground: #eef2fa;
+  --popover: #161f35;
+  --popover-foreground: #eef2fa;
 
-  --primary: oklch(0.72 0.14 250);
-  --primary-foreground: oklch(0.18 0.025 262);
-  --secondary: oklch(0.28 0.04 260);
-  --secondary-foreground: oklch(0.92 0.02 255);
-  --muted: oklch(0.27 0.03 262);
-  --muted-foreground: oklch(0.72 0.03 258);
-  --accent: oklch(0.3 0.05 258);
-  --accent-foreground: oklch(0.95 0.01 255);
-  --destructive: oklch(0.7 0.18 22);
-  --destructive-foreground: oklch(0.18 0.025 262);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 16%);
-  --ring: oklch(0.72 0.14 250);
+  --primary: #6ea2ff;
+  --primary-foreground: #0e1525;
+  --primary-edge: #3b6bd0;
+  --primary-soft: rgb(110 162 255 / 0.16);
+  --secondary: #1e2a47;
+  --secondary-foreground: #cfe0ff;
+  --muted: #1c2640;
+  --muted-foreground: #a3aec6;
+  --accent: #22305a;
+  --accent-foreground: #eef2fa;
+  --destructive: #ff7a7f;
+  --destructive-foreground: #0e1525;
+  --border: rgb(255 255 255 / 0.1);
+  --input: rgb(255 255 255 / 0.16);
+  --ring: #6ea2ff;
 
-  --success: oklch(0.72 0.15 155);
-  --success-foreground: oklch(0.18 0.03 160);
-  --warning: oklch(0.82 0.13 80);
-  --warning-foreground: oklch(0.22 0.04 60);
+  --success: #4cd08a;
+  --success-foreground: #0e1525;
+  --success-soft: rgb(76 208 138 / 0.14);
+  --warning: #ffc531;
+  --warning-foreground: #2a1d00;
+  --warning-soft: rgb(255 197 49 / 0.14);
+  --warning-text: #ffd873;
+  --speak: #ff8a5c;
+  --speak-foreground: #ffb08f;
+  --speak-soft: rgb(255 138 92 / 0.16);
+  --speak-edge: #c4562b;
+  --review: #b79bff;
+  --review-soft: rgb(183 155 255 / 0.16);
 
-  --chart-1: oklch(0.72 0.14 250);
-  --chart-2: oklch(0.72 0.15 155);
-  --chart-3: oklch(0.82 0.13 80);
-  --chart-4: oklch(0.72 0.16 330);
-  --chart-5: oklch(0.7 0.18 22);
+  --chart-1: #6ea2ff;
+  --chart-2: #4cd08a;
+  --chart-3: #ffc531;
+  --chart-4: #f17cc4;
+  --chart-5: #ff8a5c;
 
-  --sidebar: oklch(0.2 0.028 262);
-  --sidebar-foreground: oklch(0.95 0.01 255);
-  --sidebar-primary: oklch(0.72 0.14 250);
-  --sidebar-primary-foreground: oklch(0.18 0.025 262);
-  --sidebar-accent: oklch(0.3 0.05 258);
-  --sidebar-accent-foreground: oklch(0.95 0.01 255);
-  --sidebar-border: oklch(1 0 0 / 12%);
-  --sidebar-ring: oklch(0.72 0.14 250);
+  --sidebar: #121a2e;
+  --sidebar-foreground: #eef2fa;
+  --sidebar-primary: #6ea2ff;
+  --sidebar-primary-foreground: #0e1525;
+  --sidebar-accent: rgb(110 162 255 / 0.16);
+  --sidebar-accent-foreground: #eef2fa;
+  --sidebar-border: rgb(255 255 255 / 0.1);
+  --sidebar-ring: #6ea2ff;
 }
 
 @layer base {
@@ -198,4 +239,13 @@
   html[data-font-size="large"] [data-site-title] {
     display: none;
   }
+}
+
+/* การ์ดพื้นฐานของแนวหน้าตาใหม่ (6.8): พื้นการ์ด + ขอบบาง + มุมโค้ง + เงานุ่ม — ใช้ class "surface" แทนการเขียนซ้ำทุกหน้า */
+@utility surface {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) * 1.6);
+  box-shadow: var(--shadow-card);
 }

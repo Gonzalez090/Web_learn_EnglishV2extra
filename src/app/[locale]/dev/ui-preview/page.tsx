@@ -17,6 +17,7 @@ import { routing } from "@/i18n/routing";
 import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
 import { StopAllButton } from "./stop-all-button";
+import { TokensPreview } from "./tokens-preview";
 
 /**
  * /dev/ui-preview — ลองชิ้นส่วนหน้าบทเรียน (ปุ่มฟัง 6.1, การ์ดคำศัพท์ 6.2, ปุ่มไมค์ 6.3–6.4, บทจำลองฟัง+พูด 6.5.2) (dev-only: production ตอบ 404)
@@ -59,6 +60,8 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       </header>
 
       <StopAllButton />
+
+      <TokensPreview />
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-game">
         <h2 id="preview-game" className="font-heading text-xl font-bold">

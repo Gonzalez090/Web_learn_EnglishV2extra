@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-06 (วางแผน 6.8 ปรับหน้าตาใหม่)
+2026-12-06 (ขั้น 6.8.1)
 
 ## เฟสปัจจุบัน
 เฟส 7 — เกม (ผู้ใช้ยืนยัน 2026-12-06) · พักไว้หลัง 7.1 เพื่อทำ 6.8 ปรับหน้าตาใหม่ทั้งเว็บก่อน (ผู้ใช้สั่ง 2026-12-06) แล้วกลับมา 7.2
@@ -630,6 +630,15 @@
     (c) รูปบทจริงในการ์ดยังไม่ได้ทดสอบ (เครื่องทดสอบไม่มีไฟล์ภาพ)
 
 ## กำลังทำค้าง
+- 6.8.1: globals.css — ชุดสีใหม่ (hex จากภาพตัวอย่าง) light/dark · token ใหม่: primary-edge (ขอบล่างปุ่ม), primary-soft, success-soft,
+  warning-soft, warning-text (ตัวอักษร XP บนการ์ด/พื้นเหลืองอ่อน), speak / speak-foreground / speak-soft / speak-edge (พูด),
+  review / review-soft (ทบทวน) · shadow-card, shadow-float · @utility surface (การ์ดพื้นฐาน: พื้นการ์ด + ขอบ 1px + มุม ~22px + เงานุ่ม)
+  · button.tsx: ตัวอักษร semibold · default มีขอบล่าง 3px สี primary-edge (กดแล้วยุบ) · variant ใหม่ soft · มุม 14px เท่าเดิม
+  · /dev/ui-preview: กล่อง "ชุดสี ปุ่ม และการ์ด แบบใหม่ (6.8.1)" (tokens-preview.tsx) · หน้าเดิมทั้งเว็บเปลี่ยนสีตามอัตโนมัติ (ยังไม่จัด layout ใหม่)
+  · ระหว่างทำ: dev server ที่รันค้างจากเช้าไม่โหลด globals.css ใหม่ → รีสตาร์ท (npm run dev)
+  · ข้อเสนอจากแชททดสอบ (ค้างทำ): (ก) ปุ่มหลักตอนกด: translate-y-px ของคลาสฐานชนะ active:translate-y-0.5 → เลื่อน 1px แต่ขอบล่างหาย 2px
+    → ทำใน 6.8.2 (เอา translate ของฐานออกจาก variant default) · (ข) ขอบการ์ดตัวเลือกที่ไม่ได้เลือก (ตั้งค่า/แนะนำครั้งแรก) 1.23:1
+    → ใช้ border-input ใน 6.8.7
 - 7.1.1 (เสร็จ แชททดสอบผ่าน): src/features/games/registry.ts — GAMES (Stage 1: listen-and-pick-picture, sound-memory, tap-the-picture ·
   Stage 2: say-it, two-word-talk) ต่อเกม: skills, minStage, needsImages, timed, allowsPassiveWords · findGame · gameProblemForLesson
   (ไม่มีใน registry / stage < minStage / ทักษะที่บทยังไม่มี) · lessons.server.ts loadLesson() throw ถ้าเกมของบทใช้ไม่ได้ → build ล้ม
@@ -802,7 +811,7 @@
 - [x] 6.6 flow ครั้งแรก + ตั้งขนาดตัวอักษร + ปุ่มทั้งเว็บ ≥ 44px
 - [x] 6.7 หน้าหลักแบบแรก: การ์ดบทถัดไป + รูปบท
 - [ ] 6.8 ปรับหน้าตาใหม่ทั้งเว็บ (ผู้ใช้สั่ง 2026-12-06 · ภาพตัวอย่าง https://claude.ai/artifact/Dy5EGcHcyzGVeKqcw2uxxm · ทำก่อน 7.2)
-  - [ ] 6.8.1 ชุดสี ตัวอักษร มุมโค้ง เงา + ปุ่ม/การ์ดพื้นฐาน
+  - [x] 6.8.1 ชุดสี ตัวอักษร มุมโค้ง เงา + ปุ่ม/การ์ดพื้นฐาน — แชททดสอบผ่าน (มีข้อเสนอ)
   - [ ] 6.8.2 เมนู: sidebar คอม + แถบลอยล่างมือถือ + โหมดเต็มจอในบท/เกม
   - [ ] 6.8.3 หน้าหลักแบบใหม่
   - [ ] 6.8.4 ภาพ Stage 8 ภาพ + หน้ารายการ Stage (/stage)
