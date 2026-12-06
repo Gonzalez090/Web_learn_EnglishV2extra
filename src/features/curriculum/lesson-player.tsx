@@ -155,6 +155,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
       <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
         <LessonFinish
           headingRef={headingRef}
+          stageLabel={props.stageLabel}
+          lessonTitle={props.title}
           wordCount={cards.length}
           elapsedSeconds={elapsed}
           speak={lessonSectionsOf(steps).includes("SPEAK") ? summarizeSpeak(speakResults) : null}

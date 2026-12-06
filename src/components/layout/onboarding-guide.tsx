@@ -1,11 +1,24 @@
 "use client";
 
 import { Dialog } from "@base-ui/react/dialog";
-import { ArrowLeftIcon, ArrowRightIcon, CompassIcon, MicIcon, PlayIcon, TurtleIcon, Volume2Icon, XIcon } from "lucide-react";
+import {
+  ArrowLeftIcon,
+  ArrowRightIcon,
+  CompassIcon,
+  MicIcon,
+  PlayIcon,
+  RocketIcon,
+  SparklesIcon,
+  TargetIcon,
+  TurtleIcon,
+  Volume2Icon,
+  XIcon,
+} from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 import { Button, buttonVariants } from "@/components/ui/button";
+import { IconTile } from "@/components/ui/icon-tile";
 import { DailyGoalPicker } from "@/features/study-timer/daily-goal-picker";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -14,12 +27,25 @@ import { cn } from "@/lib/utils";
  * แนะนำการใช้งานครั้งแรก (spec หลักการใช้งาน ข้อ 1): เป้าเวลาต่อวัน → ปุ่มลำโพง/เต่า/ไมค์ → เข้าบทแรก · กดข้ามได้ทุกขั้น
  * mode "auto" (หน้าแรก): เปิดเองถ้ายังไม่เคยดูจบ/ข้าม · mode "button" (หน้าตั้งค่า): ปุ่ม "ดูแนะนำการใช้งานอีกครั้ง"
  * สถานะเก็บใน localStorage (wle.onboarding.v1 = "done") — DB (Settings.onboardingCompletedAt) sync ในเฟส 10.4
+ * 6.8.7: แถบขั้น 3 ช่อง + ไอคอนประจำขั้น · ปุ่มตัวอย่างสีเดียวกับในบทเรียน (ฟัง = ฟ้าเต็ม, ฟังช้า = กรอบฟ้า, ไมค์ = สีพูด)
  */
 
 const STORAGE_KEY = "wle.onboarding.v1";
 const CHANGE_EVENT = "wle:onboarding-change";
 const FIRST_LESSON_HREF = "/stage/01-baby/lesson/001-meet-the-family";
 const STEPS = ["goal", "buttons", "start"] as const;
+/** ไอคอนประจำขั้น (ตกแต่ง) — สีตามหน้าที่: เป้าเวลา = เหลือง, ปุ่ม = ฟ้า, เริ่ม = เขียว */
+const STEP_ICON = {
+  goal: { Icon: TargetIcon, tone: "bg-warning-soft text-warning-text" },
+  buttons: { Icon: SparklesIcon, tone: "bg-primary-soft text-primary" },
+  start: { Icon: RocketIcon, tone: "bg-success-soft text-success" },
+} as const;
+/** ปุ่มตัวอย่างในขั้น "ปุ่มที่จะเจอบ่อย" — หน้าตาเดียวกับปุ่มจริงในบทเรียน */
+const BUTTON_SAMPLES = [
+  { key: "listen", Icon: Volume2Icon, look: "bg-primary text-primary-foreground shadow-[0_3px_0_var(--primary-edge)]" },
+  { key: "slow", Icon: TurtleIcon, look: "border-2 border-primary bg-card text-primary" },
+  { key: "mic", Icon: MicIcon, look: "border-2 border-speak-foreground bg-speak-soft text-speak-foreground" },
+] as const;
 
 function readDone(): boolean {
   try {
@@ -71,6 +97,7 @@ export function OnboardingGuide({ mode }: { mode: "auto" | "button" }) {
   }
 
   const current = STEPS[step];
+  const { Icon: StepIcon, tone: stepTone } = STEP_ICON[current];
   return (
     <Dialog.Root
       open={open}
@@ -94,15 +121,27 @@ export function OnboardingGuide({ mode }: { mode: "auto" | "button" }) {
           initialFocus={headingRef}
           // หน้าแรกไม่มีปุ่มเปิด → ปิดแล้ว focus ไปที่เนื้อหาหลัก (Base UI เลือกตัวแรกที่กดได้ใน main = ปุ่ม "เริ่มบทแรก") · หน้าตั้งค่า = กลับปุ่มที่กดเปิด
           finalFocus={mode === "auto" ? () => document.getElementById("main-content") : true}
-          className="fixed top-1/2 left-1/2 z-50 flex max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 flex-col gap-5 overflow-y-auto rounded-3xl border bg-popover p-5 text-popover-foreground shadow-lg outline-none md:p-6"
+          className="fixed top-1/2 left-1/2 z-50 flex max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 flex-col gap-4 overflow-y-auto rounded-[1.75rem] border bg-popover p-5 text-popover-foreground shadow-[0_24px_60px_rgb(16_24_40/0.25)] outline-none md:p-6"
         >
           <div className="flex items-center justify-between gap-3">
-            <p className="text-sm text-muted-foreground">{t("stepOf", { current: step + 1, total: STEPS.length })}</p>
-            <Dialog.Close render={<Button variant="ghost" className="px-3" />}>
+            <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+              {/* แถบขั้น (ตกแต่ง — ข้อความ "ขั้นที่ x จาก 3" ด้านล่างบอกแล้ว) */}
+              <div aria-hidden className="flex max-w-40 gap-1.5">
+                {STEPS.map((key, i) => (
+                  <span key={key} className={cn("h-2 flex-1 rounded-full", i <= step ? "bg-primary" : "bg-muted")} />
+                ))}
+              </div>
+              <p className="text-sm text-muted-foreground">{t("stepOf", { current: step + 1, total: STEPS.length })}</p>
+            </div>
+            <Dialog.Close render={<Button variant="ghost" className="shrink-0 px-3" />}>
               <XIcon aria-hidden />
               {t("skip")}
             </Dialog.Close>
           </div>
+
+          <IconTile tone={cn("size-14 rounded-2xl [&_svg]:size-7", stepTone)}>
+            <StepIcon />
+          </IconTile>
 
           <Dialog.Title
             ref={headingRef}
@@ -113,18 +152,12 @@ export function OnboardingGuide({ mode }: { mode: "auto" | "button" }) {
           </Dialog.Title>
           <Dialog.Description className="text-base text-muted-foreground">{t(`${current}.body`)}</Dialog.Description>
 
-          {current === "goal" && <DailyGoalPicker />}
+          {current === "goal" && <DailyGoalPicker showIcon={false} />}
           {current === "buttons" && (
             <ul className="flex flex-col gap-3">
-              {(
-                [
-                  ["listen", Volume2Icon],
-                  ["slow", TurtleIcon],
-                  ["mic", MicIcon],
-                ] as const
-              ).map(([key, Icon]) => (
-                <li key={key} className="flex items-center gap-4 rounded-2xl bg-muted/60 p-3">
-                  <span className="flex size-12 shrink-0 items-center justify-center rounded-full border-2 border-primary text-primary">
+              {BUTTON_SAMPLES.map(({ key, Icon, look }) => (
+                <li key={key} className="flex items-center gap-4 rounded-2xl border bg-muted/60 p-3">
+                  <span className={cn("flex size-12 shrink-0 items-center justify-center rounded-full", look)}>
                     <Icon className="size-6" aria-hidden />
                   </span>
                   <span className="flex flex-col">
