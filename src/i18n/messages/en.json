@@ -141,6 +141,14 @@
     }
   },
   "devUiPreview": {
+    "gameTitle": "Game frame + result screen (7.1.2)",
+    "gameNote": "Mock board with mom, dad, baby pictures — tap a picture to see the right/wrong bar · buttons below try time-out/finish (not a real game yet — real games come in 7.2)",
+    "gameInstruction": "Mock: tap the picture of mom (real spoken instructions come in 7.2)",
+    "gameTimed": "Turn on countdown (8 seconds)",
+    "gameNextRound": "Next question",
+    "gameFinish": "Finish game → result",
+    "gameBack": "Back to the board",
+    "gameResultAll": "Result with everything right",
     "checkTitle": "Speaking item (6.4)",
     "checkHint": "Check mode: say dad's example sentence. 80% or more passes. Skip appears after one try. 3 misses = not passed.",
     "repeatHint": "Repeat mode (purple): not checked, no score",
@@ -279,6 +287,48 @@
       "wrong": "Not quite. The answer is \"{answer}\".",
       "review": "This one will be in tomorrow's review.",
       "continue": "Continue"
+    }
+  },
+  "game": {
+    "progressLabel": "Game progress",
+    "roundOf": "Question {current} of {total}",
+    "gameOf": "Game {current} of {total}",
+    "timeLeft": "{seconds} seconds left",
+    "feedback": {
+      "correct": "Correct, well done!",
+      "wrong": "Not quite — try another one",
+      "timeout": "Time's up — on to the next one"
+    },
+    "names": {
+      "listen-and-pick-picture": "Listen & Pick Picture",
+      "sound-memory": "Sound Memory",
+      "tap-the-picture": "Tap the Picture",
+      "say-it": "Say It!",
+      "two-word-talk": "Two-Word Talk"
+    },
+    "instructions": {
+      "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
+      "sound-memory": "Open the cards to hear them, then match every sound to its picture",
+      "tap-the-picture": "Listen, then tap the right picture before time runs out",
+      "say-it": "Look at the picture, then tap the mic and say the word",
+      "two-word-talk": "Look at the picture, then tap the mic and say the two-word phrase"
+    },
+    "result": {
+      "title": "Game finished!",
+      "starsLabel": "{stars} of {max} stars",
+      "xp": "+{xp} XP",
+      "correct": "{correct} of {total} right on the first try",
+      "allCorrect": "Everything right on the first try. Great job!",
+      "wrongTitle": "Words to practice ({count})",
+      "wrongNote": "Tap to listen again — these words come back for review tomorrow",
+      "save": {
+        "saving": "Saving your result…",
+        "account": "Result saved to your account",
+        "device": "Result saved on this device — sign in to keep it in your account"
+      },
+      "nextLesson": "Next lesson",
+      "playAgain": "Play again",
+      "home": "Back to home"
     }
   },
   "settings": {

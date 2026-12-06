@@ -14,6 +14,7 @@ import { vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
 
+import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
 import { StopAllButton } from "./stop-all-button";
 
@@ -58,6 +59,14 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       </header>
 
       <StopAllButton />
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-game">
+        <h2 id="preview-game" className="font-heading text-xl font-bold">
+          {t("gameTitle")}
+        </h2>
+        <p className="text-base text-muted-foreground">{t("gameNote")}</p>
+        <GamePreview cards={mockLessonCards} textMode={vocabTextMode(1)} />
+      </section>
 
       <section className="flex flex-col gap-2 rounded-2xl border border-dashed" aria-labelledby="preview-lesson">
         <h2 id="preview-lesson" className="px-4 pt-4 font-heading text-xl font-bold">
