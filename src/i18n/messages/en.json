@@ -64,6 +64,23 @@
     "allDoneTitle": "You've finished every lesson so far!",
     "allDoneBody": "New lessons are on the way. Review earlier lessons in the meantime."
   },
+  "stageList": {
+    "metaTitle": "Stages",
+    "title": "Stages",
+    "intro": "Learn one stage at a time, the way a child grows up step by step · finish a stage to unlock the next",
+    "loading": "Loading stages",
+    "current": "In progress",
+    "done": "Completed",
+    "locked": "Locked",
+    "unlockHint": "Finish Stage {number} to unlock",
+    "stageAge": "Stage {number} · {age}",
+    "nameFocus": "{name} · {focus}",
+    "progressLabel": "Stage progress",
+    "progress": "{done}/{total} lessons",
+    "lessons": "{count, plural, one {# lesson} other {# lessons}}",
+    "nextLesson": "Start next lesson",
+    "othersTitle": "Other stages"
+  },
   "stages": {
     "title": "Stage {number} · {name} – {focus}",
     "ageRange": "Ages {from}–{to}",

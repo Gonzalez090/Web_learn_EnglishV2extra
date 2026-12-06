@@ -64,6 +64,23 @@
     "allDoneTitle": "เรียนครบทุกบทที่เปิดแล้ว!",
     "allDoneBody": "บทใหม่กำลังมา ระหว่างนี้ทบทวนบทเก่าได้เลย"
   },
+  "stageList": {
+    "metaTitle": "Stage",
+    "title": "Stage",
+    "intro": "เรียนทีละ Stage เหมือนเด็กโตขึ้นทีละขั้น · จบ Stage เพื่อปลดล็อกขั้นต่อไป",
+    "loading": "กำลังโหลดรายการ Stage",
+    "current": "กำลังเรียน",
+    "done": "เรียนจบแล้ว",
+    "locked": "ยังล็อก",
+    "unlockHint": "เรียนจบ Stage {number} เพื่อปลดล็อก",
+    "stageAge": "Stage {number} · {age}",
+    "nameFocus": "{name} · {focus}",
+    "progressLabel": "ความคืบหน้าของ Stage",
+    "progress": "{done}/{total} บท",
+    "lessons": "{count} บท",
+    "nextLesson": "เรียนบทถัดไป",
+    "othersTitle": "Stage อื่นๆ"
+  },
   "stages": {
     "title": "Stage {number} · {name} – {focus}",
     "ageRange": "{from}–{to} ปี",
