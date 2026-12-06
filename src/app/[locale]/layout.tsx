@@ -6,6 +6,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AppSidebar } from "@/components/layout/app-sidebar";
 import { FONT_SIZE_INIT_SCRIPT } from "@/components/layout/font-size";
+import { DockSpacer, HideInFocus } from "@/components/layout/hide-in-focus";
+import { MobileDock } from "@/components/layout/mobile-dock";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteNavbar } from "@/components/layout/site-navbar";
 import { ThemeProvider } from "@/components/layout/theme-provider";
@@ -42,6 +44,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
+  const tLayout = await getTranslations("layout");
 
   return (
     <html
@@ -56,17 +59,34 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider>
           <ThemeProvider>
-            <SiteNavbar />
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:inline-flex focus:min-h-11 focus:items-center focus:rounded-lg focus:bg-primary focus:px-3 focus:text-primary-foreground"
+            >
+              {tLayout("skipToContent")}
+            </a>
+            {/* 6.8.2: คอม = sidebar · มือถือ = แถบบน + แถบเมนูลอยล่าง · หน้าบทเรียน = โหมดเต็มจอ (HideInFocus ซ่อนเมนูทั้งหมด) */}
+            <HideInFocus>
+              <SiteNavbar />
+            </HideInFocus>
             <div className="flex flex-1">
-              <AppSidebar />
+              <HideInFocus>
+                <AppSidebar />
+              </HideInFocus>
               <div className="flex min-w-0 flex-1 flex-col">
                 {/* tabIndex -1: ให้ skip link ย้าย focus มาที่เนื้อหาได้จริง (screen reader ประกาศ) */}
                 <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
                   {children}
                 </main>
-                <SiteFooter />
+                <HideInFocus>
+                  <SiteFooter />
+                </HideInFocus>
+                <DockSpacer />
               </div>
             </div>
+            <HideInFocus>
+              <MobileDock />
+            </HideInFocus>
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

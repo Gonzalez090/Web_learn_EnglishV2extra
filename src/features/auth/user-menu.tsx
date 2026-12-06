@@ -35,7 +35,7 @@ export async function UserMenu() {
   const name = session.user.name ?? session.user.email ?? "";
 
   return (
-    <div className="flex items-center gap-2">
+    <div className="flex min-w-0 flex-wrap items-center gap-2">
       {/* login แล้ว → รวมความคืบหน้าที่เก็บในเครื่องตอนยังไม่ login เข้า DB (ไม่มี UI) */}
       <MergeLocalProgress />
       <span className="hidden max-w-40 truncate text-sm text-muted-foreground lg:inline" title={name}>

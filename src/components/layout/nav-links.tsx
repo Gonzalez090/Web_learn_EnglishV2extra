@@ -5,12 +5,12 @@ import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
-import { NAV_ITEMS } from "./navigation.constants";
+import { isActiveNav, NAV_ITEMS } from "./navigation.constants";
 
-const itemBase = "flex min-h-11 items-center gap-3 rounded-xl px-3 text-base font-medium";
+const itemBase = "flex min-h-12 items-center gap-3 rounded-xl px-3 text-base font-medium";
 
-/** รายการเมนูหลัก ใช้ทั้งใน sidebar (จอกว้าง) และลิ้นชักเมนู (มือถือ) */
-export function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
+/** รายการเมนูใน sidebar คอม (6.8.2) — เมนูที่อยู่ = พื้นฟ้าอ่อน ตัวอักษรฟ้าเข้ม (spec UI/UX "เมนู") */
+export function NavLinks() {
   const pathname = usePathname();
   const tNav = useTranslations("nav");
   const tLayout = useTranslations("layout");
@@ -36,19 +36,18 @@ export function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
             );
           }
 
-          const isActive = pathname === item.href;
+          const isActive = isActiveNav(pathname, item.href);
           return (
             <li key={item.href}>
               <Link
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
-                onClick={onNavigate}
                 className={cn(
                   itemBase,
                   "transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
                   isActive
-                    ? "bg-primary text-primary-foreground"
-                    : "text-foreground hover:bg-accent hover:text-accent-foreground",
+                    ? "bg-primary-soft font-semibold text-secondary-foreground"
+                    : "text-foreground hover:bg-muted",
                 )}
               >
                 <Icon className="size-5 shrink-0" aria-hidden />
