@@ -8,6 +8,8 @@ import { pixabaySearchQuerySchema } from "./pixabay.schema";
 export const imageTargetSchema = z.discriminatedUnion("kind", [
   z.strictObject({ kind: z.literal("vocab"), stage: z.string().max(40), lesson: z.string().max(80) }),
   z.strictObject({ kind: z.literal("place"), place: z.string().max(40) }),
+  /** ภาพประจำ Stage (การ์ดหน้ารายการ Stage — spec UI/UX "เมนู Stage 2 ชั้น", 6.8.4) */
+  z.strictObject({ kind: z.literal("stage") }),
 ]);
 
 /**

@@ -14,7 +14,7 @@ import { type ImageEntry, imageManifestSchema } from "./media-manifest.schema";
 const MANIFEST_FILE = path.join(process.cwd(), "content", "image-manifest.json");
 
 /** ลำดับหมวดตามโฟลเดอร์ใน media/images/ (spec "ไฟล์สื่อ") */
-export const IMAGE_GROUPS = ["vocab", "scenes", "places", "characters"] as const;
+export const IMAGE_GROUPS = ["stages", "vocab", "scenes", "places", "characters"] as const;
 export type ImageGroup = (typeof IMAGE_GROUPS)[number] | "other";
 
 export type ImageCredit = Pick<ImageEntry, "id" | "source">;

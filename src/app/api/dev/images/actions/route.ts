@@ -1,5 +1,5 @@
 import { ImageActionError, imageActions } from "@/features/image-picker/image-actions.server";
-import { loadLessonItems, loadPlaceItems } from "@/features/image-picker/image-picker-data.server";
+import { loadTargetItems } from "@/features/image-picker/image-picker-data.server";
 import { imageActionRequestSchema } from "@/features/image-picker/save-image.schema";
 import { jsonError, jsonOk, readJsonBody, rejectCrossSiteJson } from "@/lib/api-guard.server";
 
@@ -27,9 +27,7 @@ export async function POST(request: Request): Promise<Response> {
 
   try {
     const items =
-      body.target.kind === "vocab"
-        ? await loadLessonItems(body.target.stage, body.target.lesson)
-        : await loadPlaceItems(body.target.place);
+      await loadTargetItems(body.target);
     const item = items?.find((candidate) => candidate.id === body.itemId);
     if (!item) return jsonError("bad_request");
 

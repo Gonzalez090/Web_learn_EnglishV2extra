@@ -10,6 +10,7 @@ import { vocabFileSchema, type VocabEntry } from "@/features/vocab/vocab.schema"
 import { stages } from "../../../content/stages";
 import { VOCAB_IMAGE_PREFIX } from "./image-actions.server";
 import { manifestStore } from "./image-manifest-store.server";
+import type { SaveImageTarget } from "./save-image.schema";
 
 /**
  * ข้อมูลของหน้า /dev/image-picker (dev-only): รายการ stage/บท/สถานที่ และคำหรือเรื่องที่ต้องหาภาพ
@@ -19,9 +20,9 @@ import { manifestStore } from "./image-manifest-store.server";
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
 export type PickerItem = {
-  /** id คำ (vocab) หรือ id ภาพของสถานที่ (place) */
+  /** id คำ (vocab) · id ภาพของสถานที่ (place) · stage-<slug> (stage) */
   id: string;
-  kind: "vocab" | "place";
+  kind: "vocab" | "place" | "stage";
   /** คำ/ชื่อภาษาอังกฤษ */
   label: string;
   /** ความหมายไทย */
@@ -146,6 +147,58 @@ export async function loadPlaceItems(placeSlug: string): Promise<PickerItem[] | 
   const cover = item(placeImageId(place.slug), place.name.en, place.name.th, PLACE_COVER_WIDTH);
   if (place.imageId) cover.imageId = place.imageId;
   return [cover, ...place.topics.map((topic) => item(placeImageId(place.slug, topic.slug), topic.title.en, topic.title.th))];
+}
+
+/**
+ * ภาพประจำ Stage (6.8.4 — spec UI/UX "เมนู Stage 2 ชั้น"): ภาพถ่ายตามช่วงวัย 1 ภาพต่อ Stage → images/stages/stage-<slug>.webp
+ * คำค้นเริ่มต้น = แนวภาพที่ผู้ใช้ OK ในภาพตัวอย่าง (2026-12-06)
+ */
+const STAGE_IMAGE_QUERIES: Record<string, { query: string; hint: string }> = {
+  "01-baby": { query: "baby face smiling", hint: "ทารกยิ้ม" },
+  "02-toddler": { query: "toddler first steps", hint: "เด็กเตาะแตะหัดเดิน" },
+  "03-preschool": { query: "children playing blocks", hint: "เด็กเล่นตัวต่อ" },
+  "04-kindergarten": { query: "child reading book", hint: "เด็กอ่านหนังสือ (เริ่มอ่าน)" },
+  "05-early-grade": { query: "child writing pencil", hint: "เด็กเขียนดินสอ (เริ่มเขียน)" },
+  "06-grade-school": { query: "school children classroom", hint: "เด็กนักเรียน" },
+  "07-middle-school": { query: "students discussion", hint: "นักเรียนคุยกัน (เล่าเรื่อง แสดงความเห็น)" },
+  "08-teen-real-life": { query: "young traveler airport", hint: "เดินทาง/ใช้ชีวิตจริง" },
+};
+
+export function stageImageId(stageSlug: string): string {
+  return `stage-${stageSlug}`;
+}
+
+export async function loadStageItems(): Promise<PickerItem[]> {
+  const manifest = await manifestStore.read();
+  const existing = new Set(manifest.images.map((image) => image.id));
+  const needsAi = new Set(manifest.needsAi ?? []);
+  return stages.map((stage) => {
+    const id = stageImageId(stage.slug);
+    const preset = STAGE_IMAGE_QUERIES[stage.slug] ?? { query: stage.slug, hint: stage.slug };
+    return {
+      id,
+      kind: "stage" as const,
+      label: `Stage ${stage.number} · ${stage.slug}`,
+      hint: preset.hint,
+      query: preset.query,
+      imageId: existing.has(id) ? id : undefined,
+      folder: "stages",
+      maxWidth: VOCAB_WIDTH,
+      needsAi: needsAi.has(id),
+    };
+  });
+}
+
+/** รายการของเป้าหมายที่ client ส่งมา (คำของบท / ภาพสถานที่ / ภาพ Stage) — server หา item จาก content จริงเสมอ · ไม่มีจริง = null */
+export async function loadTargetItems(target: SaveImageTarget): Promise<PickerItem[] | null> {
+  switch (target.kind) {
+    case "vocab":
+      return loadLessonItems(target.stage, target.lesson);
+    case "place":
+      return loadPlaceItems(target.place);
+    case "stage":
+      return loadStageItems();
+  }
 }
 
 /** ภาพคำศัพท์ใน manifest (ให้คำอื่นเลือกใช้ร่วมกันได้ — ไม่รวมภาพสถานที่) เรียงตาม id */

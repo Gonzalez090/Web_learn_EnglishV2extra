@@ -123,6 +123,7 @@
     "pixabayNote": "Most images come from <pixabay>Pixabay</pixabay> and are used under the <license>Pixabay Content License</license>.",
     "noImages": "No images yet.",
     "groups": {
+      "stages": "Stage pictures",
       "vocab": "Vocabulary images",
       "scenes": "Scene images",
       "places": "Place images",
@@ -418,6 +419,8 @@
     }
   },
   "devImagePicker": {
+    "stageCovers": "Stage pictures (6.8.4)",
+    "stageCoversAll": "All 8 stage pictures",
     "title": "Pick images from Pixabay",
     "devOnly": "Dev-only tool (not available on the live site) — choose a stage/lesson or a place, then a word to find images for.",
     "loading": "Loading list...",

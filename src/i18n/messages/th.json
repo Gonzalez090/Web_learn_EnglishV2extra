@@ -123,6 +123,7 @@
     "pixabayNote": "ภาพส่วนใหญ่มาจาก <pixabay>Pixabay</pixabay> ใช้ตาม<license>สัญญาอนุญาตของ Pixabay</license>",
     "noImages": "ยังไม่มีภาพ",
     "groups": {
+      "stages": "ภาพประจำ Stage",
       "vocab": "ภาพคำศัพท์",
       "scenes": "ภาพฉาก",
       "places": "ภาพสถานที่",
@@ -418,6 +419,8 @@
     }
   },
   "devImagePicker": {
+    "stageCovers": "ภาพประจำ Stage (6.8.4)",
+    "stageCoversAll": "ภาพทั้ง 8 Stage",
     "title": "เลือกภาพจาก Pixabay",
     "devOnly": "เครื่องมือสำหรับ dev เท่านั้น (เว็บจริงเปิดหน้านี้ไม่ได้) — เลือก stage/บท หรือสถานที่ แล้วกดคำที่ต้องการหาภาพ",
     "loading": "กำลังโหลดรายการ...",

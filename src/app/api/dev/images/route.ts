@@ -1,4 +1,4 @@
-import { loadLessonItems, loadPlaceItems } from "@/features/image-picker/image-picker-data.server";
+import { loadTargetItems } from "@/features/image-picker/image-picker-data.server";
 import { PixabayError } from "@/features/image-picker/pixabay-client.server";
 import { imageSaver, SaveImageError } from "@/features/image-picker/save-image.server";
 import { type SaveImageErrorCode, saveImageRequestSchema } from "@/features/image-picker/save-image.schema";
@@ -31,7 +31,7 @@ export async function POST(request: Request): Promise<Response> {
   try {
     // หาคำ/สถานที่จาก content จริง (slug ผิด/ไม่มีจริง = 400) — โฟลเดอร์ปลายทางมาจาก content ไม่ใช่จาก client
     const items =
-      target.kind === "vocab" ? await loadLessonItems(target.stage, target.lesson) : await loadPlaceItems(target.place);
+      await loadTargetItems(target);
     const item = items?.find((candidate) => candidate.id === itemId);
     if (!item) return jsonError("bad_request");
 

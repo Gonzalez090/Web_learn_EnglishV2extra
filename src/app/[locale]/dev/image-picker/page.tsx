@@ -8,6 +8,7 @@ import { Suspense } from "react";
 import {
   loadLessonItems,
   loadPickerIndex,
+  loadStageItems,
   loadPlaceItems,
   loadVocabImages,
   type PickerItem,
@@ -58,13 +59,21 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
   const stage = single(sp.stage);
   const lesson = single(sp.lesson);
   const place = single(sp.place);
+  // ?covers=stages = ภาพประจำ Stage ทั้ง 8 (6.8.4)
+  const stageCovers = single(sp.covers) === "stages";
   const itemId = single(sp.item);
 
   const [index, existingImages] = await Promise.all([loadPickerIndex(), loadVocabImages()]);
-  const items = place ? await loadPlaceItems(place) : stage && lesson ? await loadLessonItems(stage, lesson) : null;
-  const baseQuery: Record<string, string> = place ? { place } : stage && lesson ? { stage, lesson } : {};
+  const items = stageCovers
+    ? await loadStageItems()
+    : place
+      ? await loadPlaceItems(place)
+      : stage && lesson
+        ? await loadLessonItems(stage, lesson)
+        : null;
+  const baseQuery: Record<string, string> = stageCovers ? { covers: "stages" } : place ? { place } : stage && lesson ? { stage, lesson } : {};
   const selected = items?.find((item) => item.id === itemId);
-  const hasSelection = Boolean(stage || lesson || place);
+  const hasSelection = Boolean(stage || lesson || place || stageCovers);
 
   return (
     <div className="flex flex-col gap-4">
@@ -86,6 +95,16 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
             </ul>
           </div>
         ))}
+        <div className="flex flex-col gap-2">
+          <h2 className="text-sm font-semibold">{t("stageCovers")}</h2>
+          <ul className="flex flex-wrap gap-1">
+            <li>
+              <Chip href={{ pathname: PATH, query: { covers: "stages" } }} active={stageCovers}>
+                {t("stageCoversAll")}
+              </Chip>
+            </li>
+          </ul>
+        </div>
         <div className="flex flex-col gap-2">
           <h2 className="text-sm font-semibold">{t("places")}</h2>
           <ul className="flex flex-wrap gap-1">
@@ -116,7 +135,7 @@ async function PickerContent({ searchParams, locale }: { searchParams: Promise<S
           hint={selected.hint}
           defaultQuery={selected.query}
           itemId={selected.id}
-          target={place ? { kind: "place", place } : { kind: "vocab", stage: stage ?? "", lesson: lesson ?? "" }}
+          target={stageCovers ? { kind: "stage" } : place ? { kind: "place", place } : { kind: "vocab", stage: stage ?? "", lesson: lesson ?? "" }}
           needsAi={selected.needsAi}
           currentImageId={selected.imageId}
           voice={selected.voice}
