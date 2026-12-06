@@ -46,8 +46,9 @@ export function VocabCard({
   const sentenceLabel = showText ? card.exampleSentence.en : t("exampleSentence");
 
   return (
-    <article aria-label={t("cardLabel")} className={cn("flex w-full max-w-xl flex-col gap-5 rounded-3xl border bg-card p-4 text-card-foreground shadow-sm md:p-6", className)}>
-      <figure className="overflow-hidden rounded-2xl bg-muted">
+    <article aria-label={t("cardLabel")} className={cn("flex w-full max-w-xl flex-col gap-4", className)}>
+      {/* 6.8.6: ภาพใหญ่เต็มการ์ด + แถบ "ดูคำ" ลอยบนภาพ (โหมดซ่อน) — spec UI/UX "แนวหน้าตา" */}
+      <figure className="relative overflow-hidden rounded-3xl bg-muted shadow-[0_16px_34px_rgb(16_24_40/0.14)]">
         {card.image && imageSrc ? (
           <Image
             src={imageSrc}
@@ -56,7 +57,7 @@ export function VocabCard({
             height={card.image.height}
             unoptimized
             priority
-            className="aspect-[4/3] w-full object-contain"
+            className={cn("aspect-[4/3] w-full", card.image.height > card.image.width ? "object-contain" : "object-cover")}
           />
         ) : (
           <div className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 text-muted-foreground">
@@ -70,31 +71,31 @@ export function VocabCard({
             <span className="text-sm">{t("noImage")}</span>
           </div>
         )}
+        {textMode === "reveal" && (
+          // จอแคบ (< sm): แถบอยู่ใต้ภาพ ไม่ลอยทับ (แชททดสอบ 6.8.6: บังภาพ 44–57%) · sm ขึ้นไปลอยบนขอบล่างของภาพ
+          <figcaption className="flex flex-wrap items-center justify-between gap-2 bg-card py-2 pr-2 pl-4 text-card-foreground sm:absolute sm:inset-x-3 sm:bottom-3 sm:rounded-2xl sm:bg-card/90 sm:shadow-card sm:backdrop-blur">
+            <span className="text-base">{t("guessHint")}</span>
+            <Button
+              size="lg"
+              className="bg-foreground text-background shadow-none hover:bg-foreground/90"
+              aria-expanded={revealed}
+              aria-controls={textId}
+              onClick={() => setRevealed((value) => !value)}
+            >
+              {revealed ? <EyeOffIcon aria-hidden /> : <EyeIcon aria-hidden />}
+              {revealed ? t("hideText") : t("showText")}
+            </Button>
+          </figcaption>
+        )}
       </figure>
 
-      <div className="flex flex-col items-center gap-2">
-        <p className="text-base font-semibold">{t("listenWord")}</p>
-        <div className="flex gap-4">
-          <AudioButton path={card.audio.word} speed="normal" label={wordLabel} />
-          <AudioButton path={card.audio.wordSlow} speed="slow" label={wordLabel} />
-        </div>
+      {/* ปุ่มฟังคำ: ปุ่มใหญ่มีคำกำกับ — ฟัง (เด่น) + ฟังช้า */}
+      <div role="group" aria-label={t("listenWord")} className="grid grid-cols-[1.4fr_1fr] gap-3">
+        <AudioButton path={card.audio.word} speed="normal" label={wordLabel} variant="labeled" />
+        <AudioButton path={card.audio.wordSlow} speed="slow" label={wordLabel} variant="labeled" />
       </div>
 
-      {textMode === "reveal" && (
-        <Button
-          size="lg"
-          variant="outline"
-          className="self-center"
-          aria-expanded={revealed}
-          aria-controls={textId}
-          onClick={() => setRevealed((value) => !value)}
-        >
-          {revealed ? <EyeOffIcon aria-hidden /> : <EyeIcon aria-hidden />}
-          {revealed ? t("hideText") : t("showText")}
-        </Button>
-      )}
-
-      <div id={textId} hidden={!showText} className="flex flex-col items-center gap-1 text-center">
+      <div id={textId} hidden={!showText} className="surface flex flex-col items-center gap-1 p-4 text-center">
         <p lang="en" className="font-heading text-4xl font-bold">
           {card.word}
         </p>
@@ -102,7 +103,7 @@ export function VocabCard({
         <p className="text-xl">{card.thaiMeaning}</p>
       </div>
 
-      <section aria-labelledby={`${textId}-sentence`} className="flex flex-col gap-3 rounded-2xl bg-muted/50 p-4">
+      <section aria-labelledby={`${textId}-sentence`} className="surface flex flex-col gap-3 p-4">
         <h3 id={`${textId}-sentence`} className="text-base font-semibold">
           {t("exampleSentence")}
         </h3>

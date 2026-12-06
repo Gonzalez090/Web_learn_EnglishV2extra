@@ -179,6 +179,8 @@
     }
   },
   "audio": {
+    "listen": "Listen",
+    "listenSlow": "Listen slowly",
     "play": "Listen: {label}",
     "playSlow": "Listen slowly: {label}",
     "unavailable": "No audio yet",
@@ -238,6 +240,7 @@
     "lessonNote": "Words mom, dad, baby: 3 listening items, then 3 speaking items (if the mic is unavailable, tap \"Skip\" to switch to tap-to-answer)."
   },
   "vocab": {
+    "guessHint": "Listen and guess the meaning",
     "cardLabel": "Vocabulary card",
     "noImage": "No picture yet",
     "listenWord": "Listen to the word",

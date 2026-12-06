@@ -78,14 +78,14 @@ export function MicButton({
           "aria-disabled:cursor-wait",
           state.status === "ready" && "border-emerald-700 bg-emerald-600 text-white",
           state.status === "listening" &&
-            (repeat ? "border-violet-800 bg-violet-700 text-white" : "border-primary bg-primary text-primary-foreground") +
+            (repeat ? "border-violet-800 bg-violet-700 text-white" : "border-speak-foreground bg-speak-foreground text-white dark:text-background") +
               " motion-safe:animate-pulse",
           busy && "border-muted-foreground/40 bg-muted text-muted-foreground",
           state.status === "error" && "border-destructive bg-background text-destructive",
           (state.status === "idle" || state.status === "result") &&
             (repeat
               ? "border-violet-700 bg-background text-violet-800 hover:bg-violet-50 dark:border-violet-400 dark:text-violet-300 dark:hover:bg-violet-950"
-              : "border-primary bg-background text-primary hover:bg-primary/10"),
+              : "border-speak-foreground bg-background text-speak-foreground hover:bg-speak-soft"),
         )}
       >
         <StateIcon state={state} repeat={repeat} />

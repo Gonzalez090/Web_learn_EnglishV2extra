@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, EarIcon, LogOutIcon, MicIcon, PlayIcon, TimerIcon, WholeWordIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, EarIcon, LogOutIcon, MicIcon, PlayIcon, TimerIcon, WholeWordIcon, XIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
@@ -170,7 +170,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
     return (
       <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
         {exitLink}
-        <section className="flex flex-col gap-4 rounded-3xl border bg-card p-6 text-card-foreground shadow-sm">
+        <section className="surface flex flex-col gap-4 p-6">
           <p className="flex flex-wrap items-center gap-2 text-base font-semibold text-muted-foreground">
             {props.stageLabel}
             {props.isReview && <span className="rounded-full bg-secondary px-2.5 py-0.5 text-sm text-secondary-foreground">{t("reviewBadge")}</span>}
@@ -206,6 +206,18 @@ export function LessonPlayer(props: LessonPlayerProps) {
     );
   }
 
+  // ระหว่างเรียน (6.8.6): ปุ่มออกเป็นไอคอนกากบาท (spec อนุญาตปุ่ม "ปิด" ไอคอนอย่างเดียว + aria-label + tooltip)
+  const exitIcon = (
+    <Link
+      href="/"
+      aria-label={t("exit")}
+      title={t("exit")}
+      className={cn(buttonVariants({ variant: "outline", size: "icon", className: "shrink-0 bg-card" }))}
+    >
+      <XIcon aria-hidden />
+    </Link>
+  );
+
   const isLast = index === steps.length - 1;
   const isSpeak = step.section === "SPEAK";
   const isChoice = isSpeak && micUnavailable !== null;
@@ -214,16 +226,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
       {/* ตัวอักษรขนาดใหญ่บนจอแคบ: ตัวจับเวลาขึ้นบรรทัดใหม่ได้ (ไม่ล้นแนวนอน) */}
-      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-        {exitLink}
-        <p className="flex items-center gap-1.5 text-base tabular-nums text-muted-foreground">
-          <TimerIcon className="size-5" aria-hidden />
-          <span className="sr-only">{t("timeLabel")}</span>
-          {formatDuration(elapsed)}
-        </p>
-      </div>
-
-      <div className="flex flex-col gap-2">
+      {/* 6.8.6: แถวบน = ปุ่มกากบาท + แถบความคืบหน้า (เขียว) + เวลา */}
+      <div className="flex items-center gap-3">
+        {exitIcon}
         <div
           role="progressbar"
           aria-label={t("progressLabel")}
@@ -231,15 +236,25 @@ export function LessonPlayer(props: LessonPlayerProps) {
           aria-valuemax={steps.length}
           aria-valuenow={index + 1}
           aria-valuetext={t("progressText", { current: index + 1, total: steps.length })}
-          className="h-3 w-full overflow-hidden rounded-full bg-muted"
+          className="h-3 min-w-0 flex-1 overflow-hidden rounded-full bg-muted"
         >
           <div
-            className="h-full rounded-full bg-primary transition-[width] duration-300 motion-reduce:transition-none"
+            className="h-full rounded-full bg-success transition-[width] duration-300 motion-reduce:transition-none"
             style={{ width: `${((index + 1) / steps.length) * 100}%` }}
           />
         </div>
+        <p className="flex shrink-0 items-center gap-1.5 text-base tabular-nums text-muted-foreground">
+          <TimerIcon className="size-5" aria-hidden />
+          <span className="sr-only">{t("timeLabel")}</span>
+          {formatDuration(elapsed)}
+        </p>
+      </div>
+
+      <div className="flex flex-col gap-2">
         <h1 ref={headingRef} tabIndex={-1} className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
-          <span className="font-heading text-xl font-bold">{t(`sections.${sectionKey}`)}</span>
+          <span className={cn("rounded-full px-3 py-1 font-heading text-base font-bold", isSpeak ? "bg-speak-soft text-speak-foreground" : "bg-primary-soft text-secondary-foreground")}>
+            {t(`sections.${sectionKey}`)}
+          </span>
           <span className="text-base font-normal text-muted-foreground">{position}</span>
         </h1>
         <p className="text-base text-muted-foreground">{t(`sectionHints.${sectionKey}`)}</p>
@@ -276,7 +291,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
       <div
         ref={barRef}
         className={cn(
-          "sticky bottom-0 z-10 -mx-4 flex flex-wrap gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:rounded-2xl md:border",
+          "sticky bottom-0 z-10 -mx-4 flex flex-wrap gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 md:mx-0 md:mb-2 md:rounded-2xl md:border md:shadow-float",
           isSpeak && index === 0 && "hidden",
         )}
       >
@@ -295,7 +310,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
         )}
         {/* ข้อพูด: ไปต่อด้วยปุ่ม "ไปต่อ" ของข้อพูดเมื่อจบข้อ (ไม่ข้ามเอง — ข้ามได้ตามกติกา 3 ครั้ง) */}
         {!isSpeak && (
-          <Button size="lg" className="flex-1" onClick={() => next()}>
+          <Button size="lg" className="flex-1 bg-foreground text-background shadow-none hover:bg-foreground/90" onClick={() => next()}>
             {isLast ? t("finish") : t("next")}
             {isLast ? <CheckIcon aria-hidden /> : <ArrowRightIcon aria-hidden />}
           </Button>
