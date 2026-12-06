@@ -49,6 +49,9 @@ export type LessonSummary = {
   slug: string;
   number: number;
   title: string;
+  /** เวลาเรียนโดยประมาณ (นาที) และจำนวนคำของบท — แสดงในการ์ดบทถัดไป (6.8.3) */
+  minutes: number;
+  wordCount: number;
   image?: { path: string; width: number; height: number };
 };
 
@@ -59,7 +62,18 @@ export function listLessonSummaries(locale: "th" | "en"): LessonSummary[] {
     if (!loaded) return [];
     const { lesson } = loaded;
     const image = loadVocabCards(stageSlug, lesson.vocab).find((card) => card.image)?.image;
-    return [{ stage: lesson.stage, stageSlug, slug: lesson.slug, number: lesson.number, title: lesson.title[locale], ...(image ? { image } : {}) }];
+    return [
+      {
+        stage: lesson.stage,
+        stageSlug,
+        slug: lesson.slug,
+        number: lesson.number,
+        title: lesson.title[locale],
+        minutes: lesson.minutes,
+        wordCount: lesson.vocab.length,
+        ...(image ? { image } : {}),
+      },
+    ];
   });
 }
 

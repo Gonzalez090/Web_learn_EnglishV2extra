@@ -37,10 +37,21 @@
     "th": "ภาษาไทย",
     "en": "English"
   },
-  "homePlaceholder": {
-    "title": "Welcome",
-    "intro": "Learn English in the order native children do — listening, speaking, reading, then writing.",
-    "comingSoon": "Coming soon: stage map, 3 daily quests, study time vs. your goal, and daily review."
+  "home": {
+    "greeting": "Hello",
+    "title": "Let's learn a little more today",
+    "stageTileLabel": "Current stage",
+    "stageName": "Stage {number} · {name}",
+    "stageProgress": "{done} of {total} lessons done",
+    "stagePercent": "{percent}% of this stage done",
+    "goalTitle": "Daily goal",
+    "goalValue": "{minutes} min",
+    "goalNote": "Tracking your study time against the goal is coming soon",
+    "goalChange": "Change goal",
+    "upcomingTitle": "Coming soon",
+    "upcomingQuests": "Daily quests",
+    "upcomingStreak": "Streak and XP",
+    "upcomingReview": "Daily review"
   },
   "nextLesson": {
     "loading": "Loading your next lesson",
@@ -48,6 +59,7 @@
     "nextLabel": "Next lesson",
     "stageLesson": "Stage {stage} · Lesson {number}",
     "startFirst": "Start the first lesson",
+    "meta": "{minutes} min · {words} words",
     "startNext": "Start next lesson",
     "allDoneTitle": "You've finished every lesson so far!",
     "allDoneBody": "New lessons are on the way. Review earlier lessons in the meantime."

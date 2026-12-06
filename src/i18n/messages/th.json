@@ -37,10 +37,21 @@
     "th": "ภาษาไทย",
     "en": "English"
   },
-  "homePlaceholder": {
-    "title": "ยินดีต้อนรับ",
-    "intro": "เรียนภาษาอังกฤษตามลำดับที่เด็กเจ้าของภาษาเรียนรู้ ตั้งแต่ฟัง พูด อ่าน จนถึงเขียน",
-    "comingSoon": "เร็วๆ นี้: แผนที่ stage ภารกิจประจำวัน 3 อัน เวลาเรียนเทียบเป้า และทบทวนประจำวัน"
+  "home": {
+    "greeting": "สวัสดี",
+    "title": "วันนี้เรียนต่ออีกนิดนะ",
+    "stageTileLabel": "Stage ที่กำลังเรียน",
+    "stageName": "Stage {number} · {name}",
+    "stageProgress": "เรียนแล้ว {done} จาก {total} บท",
+    "stagePercent": "เรียนแล้ว {percent}% ของ Stage นี้",
+    "goalTitle": "เป้าเวลาต่อวัน",
+    "goalValue": "{minutes} นาที",
+    "goalNote": "การนับเวลาเรียนเทียบเป้าจะมาเร็วๆ นี้",
+    "goalChange": "เปลี่ยนเป้า",
+    "upcomingTitle": "กำลังจะมา",
+    "upcomingQuests": "ภารกิจประจำวัน",
+    "upcomingStreak": "เรียนต่อเนื่องและ XP",
+    "upcomingReview": "ทบทวนประจำวัน"
   },
   "nextLesson": {
     "loading": "กำลังโหลดบทถัดไป",
@@ -48,6 +59,7 @@
     "nextLabel": "บทถัดไป",
     "stageLesson": "Stage {stage} · บทที่ {number}",
     "startFirst": "เริ่มบทแรก",
+    "meta": "{minutes} นาที · {words} คำ",
     "startNext": "เรียนบทถัดไป",
     "allDoneTitle": "เรียนครบทุกบทที่เปิดแล้ว!",
     "allDoneBody": "บทใหม่กำลังมา ระหว่างนี้ทบทวนบทเก่าได้เลย"
