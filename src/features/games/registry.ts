@@ -1,0 +1,50 @@
+import type { Skill } from "@/features/curriculum/content.schema";
+
+/**
+ * รายการเกมทั้งหมด (docs/spec.md "เกม") — บทเรียนอ้างเกมด้วย id ใน content/lessons/<stage>/<lesson>.json → games
+ * เกมเลือกได้เมื่อ stage ≥ minStage และทักษะที่เกมใช้ทุกตัวอยู่ใน skills ของบทนั้น (บทมีทักษะตามที่ stage ปลดล็อก)
+ * เพิ่มเกมของ stage อื่นในขั้นที่ทำเกมนั้น (7.3–7.5) · ไม่ใส่ component ที่นี่ (ไฟล์นี้ใช้ทั้งฝั่ง server และ client)
+ */
+
+export type GameDefinition = {
+  /** kebab-case ตรงกับชื่อโฟลเดอร์ใน features/games/ */
+  id: string;
+  /** ทักษะที่เกมใช้ — ทุกตัวต้องปลดล็อกแล้วในบท */
+  skills: readonly Skill[];
+  /** stage แรกที่เล่นเกมนี้ได้ */
+  minStage: number;
+  /** true = ต้องมีภาพครบทุกคำที่เล่น (เกมรูป) */
+  needsImages: boolean;
+  /** true = มีนับถอยหลังต่อข้อ หมดเวลาแล้วไปข้อถัดไปเอง (หยุดรอที่หน้าผลเกม — หลักการใช้งาน ข้อ 3) */
+  timed: boolean;
+  /** false = ใช้ได้เฉพาะคำ active (คำ passive ใช้เฉพาะเกมฟัง/อ่าน — spec "เกม") */
+  allowsPassiveWords: boolean;
+};
+
+export const GAMES = [
+  // Stage 1 — ฟังล้วน ห้ามมีตัวหนังสือในเกม
+  { id: "listen-and-pick-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, allowsPassiveWords: true },
+  { id: "sound-memory", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: false, allowsPassiveWords: true },
+  { id: "tap-the-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, allowsPassiveWords: true },
+  // Stage 2 — พูดคำเดียว / สองคำ
+  { id: "say-it", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
+  { id: "two-word-talk", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
+] as const satisfies readonly GameDefinition[];
+
+export type GameId = (typeof GAMES)[number]["id"];
+
+const GAMES_BY_ID: ReadonlyMap<string, GameDefinition> = new Map(GAMES.map((game) => [game.id, game]));
+
+export function findGame(id: string): GameDefinition | undefined {
+  return GAMES_BY_ID.get(id);
+}
+
+/** เหตุที่เกมใช้ในบทไม่ได้ (null = ใช้ได้) — ข้อความไว้ใน error ของ content (ไม่แสดงผู้ใช้) */
+export function gameProblemForLesson(gameId: string, lesson: { stage: number; skills: readonly Skill[] }): string | null {
+  const game = findGame(gameId);
+  if (!game) return `ไม่มีเกม "${gameId}" ใน features/games/registry.ts`;
+  if (lesson.stage < game.minStage) return `เกม "${gameId}" เล่นได้ตั้งแต่ Stage ${game.minStage}`;
+  const locked = game.skills.filter((skill) => !lesson.skills.includes(skill));
+  if (locked.length > 0) return `เกม "${gameId}" ใช้ทักษะ ${locked.join(", ")} ที่บทนี้ยังไม่มี`;
+  return null;
+}

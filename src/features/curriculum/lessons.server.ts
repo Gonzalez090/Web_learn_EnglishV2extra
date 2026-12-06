@@ -3,6 +3,7 @@ import "server-only";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
+import { gameProblemForLesson } from "@/features/games/registry";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 
 import { STAGE_SLUGS } from "./curriculum.constants";
@@ -70,6 +71,11 @@ export function loadLesson(stageSlug: string, lessonSlug: string): LessonWithNex
   const lesson = lessonSchema.parse(JSON.parse(readFileSync(/*turbopackIgnore: true*/ file, "utf-8")));
   if (STAGE_SLUGS[lesson.stage - 1] !== stageSlug || lesson.slug !== lessonSlug) {
     throw new Error(`content/lessons/${stageSlug}/${lessonSlug}.json: stage/slug ในไฟล์ไม่ตรงกับตำแหน่งไฟล์`);
+  }
+  // เกมต้องมีใน registry และเล่นได้ใน stage/ทักษะของบท — ผิด = build ล้ม (ทุกบท prerender) ไม่ไปพังที่หน้าผู้ใช้
+  const gameProblems = lesson.games.flatMap((gameId) => gameProblemForLesson(gameId, lesson) ?? []);
+  if (gameProblems.length > 0) {
+    throw new Error(`content/lessons/${stageSlug}/${lessonSlug}.json: ${gameProblems.join(" · ")}`);
   }
   return { lesson, nextLessonSlug: slugs[index + 1] ?? null };
 }

@@ -15,7 +15,7 @@ export const contentIdSchema = z
   .max(64)
   .regex(KEBAB_CASE, { error: "id ต้องเป็น kebab-case (a-z, 0-9, -)" });
 
-/** id ของเกม — ตรวจว่ามีจริงกับ features/games/registry.ts (เฟส 7) */
+/** id ของเกม — loader ของบท (lessons.server.ts) ตรวจกับ features/games/registry.ts ว่ามีจริงและเล่นได้ใน stage นั้น */
 export const gameIdSchema = contentIdSchema;
 
 /** ทักษะตาม enum Skill ใน prisma/schema.prisma */
