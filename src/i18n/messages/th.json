@@ -398,7 +398,8 @@
       "tap-the-picture": "แตะรูปให้ทัน",
       "say-it": "ดูรูปแล้วพูด",
       "two-word-talk": "พูดสองคำ",
-      "listen-and-pick-scene": "ฟังประโยคแล้วเลือกรูป"
+      "listen-and-pick-scene": "ฟังประโยคแล้วเลือกรูป",
+      "say-the-sentence": "พูดประโยค"
     },
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
@@ -407,6 +408,7 @@
       "say-it": "ดูรูป แล้วกดไมค์พูดคำนั้น",
       "two-word-talk": "ดูรูป แล้วกดไมค์พูดวลีสองคำ",
       "listen-and-pick-scene": "ฟังประโยค แล้วแตะรูปที่ประโยคพูดถึง",
+      "say-the-sentence": "ฟังประโยค แล้วกดไมค์พูดตาม",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {

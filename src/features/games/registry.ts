@@ -33,6 +33,8 @@ export const GAMES = [
   { id: "two-word-talk", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
   // Stage 3 — ประโยคสั้น (ยังไม่มีตัวหนังสือ) · Listen & Pick Scene: ฟังประโยคตัวอย่างของคำ → เลือกรูปของคำนั้น (7.3.1)
   { id: "listen-and-pick-scene", skills: ["LISTEN"], minStage: 3, needsImages: true, timed: true, roundSeconds: 25, allowsPassiveWords: true },
+  // Say the Sentence: ฟังประโยคตัวอย่างแล้วพูดตาม (7.3.2)
+  { id: "say-the-sentence", skills: ["SPEAK"], minStage: 3, needsImages: true, timed: false, allowsPassiveWords: false },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -48,6 +50,7 @@ export const PLAYABLE_GAME_IDS = [
   "say-it",
   "two-word-talk",
   "listen-and-pick-scene",
+  "say-the-sentence",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 

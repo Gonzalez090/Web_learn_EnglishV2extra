@@ -398,7 +398,8 @@
       "tap-the-picture": "Tap the Picture",
       "say-it": "Say It!",
       "two-word-talk": "Two-Word Talk",
-      "listen-and-pick-scene": "Listen & Pick Scene"
+      "listen-and-pick-scene": "Listen & Pick Scene",
+      "say-the-sentence": "Say the Sentence"
     },
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
@@ -407,6 +408,7 @@
       "say-it": "Look at the picture, then tap the mic and say the word",
       "two-word-talk": "Look at the picture, then tap the mic and say the two-word phrase",
       "listen-and-pick-scene": "Listen to the sentence, then tap the picture it talks about",
+      "say-the-sentence": "Listen to the sentence, then tap the mic and say it",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {
