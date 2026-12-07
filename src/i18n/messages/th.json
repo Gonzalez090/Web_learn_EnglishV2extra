@@ -373,6 +373,9 @@
     "pictureWrongSentence": "รูป: {meaning} — ไม่ใช่สิ่งที่ประโยคพูดถึง",
     "pictureAnswer": "รูป: {meaning} — คำตอบที่ถูก",
     "picturesLabel": "รูปให้เลือก",
+    "typeWordLabel": "พิมพ์คำของรูปนี้ (ข้อ {current} จาก {total})",
+    "typeWordCheck": "ตรวจ",
+    "typeWordWrong": "ยังไม่ใช่ — คำนี้มี {count} ตัวอักษร ลองแก้ดู",
     "wordBuilderSlots": "ช่องสะกดคำ",
     "wordBuilderSlotEmpty": "ช่องที่ {n} ว่าง",
     "wordBuilderSlotFilled": "ช่องที่ {n}: {letter} — แตะเพื่อเอาออก",
@@ -419,7 +422,8 @@
       "say-the-sentence": "พูดประโยค",
       "read-and-pick-picture": "อ่านคำแล้วเลือกรูป",
       "memory-cards": "จับคู่คำกับรูป",
-      "word-builder": "เรียงตัวอักษร"
+      "word-builder": "เรียงตัวอักษร",
+      "type-the-word": "พิมพ์คำ"
     },
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
@@ -432,6 +436,7 @@
       "read-and-pick-picture": "อ่านคำ แล้วแตะรูปที่ตรงกัน",
       "memory-cards": "เปิดการ์ดคำ อ่านแล้วหารูปที่ตรงกันให้ครบ",
       "word-builder": "ดูรูป แล้วแตะตัวอักษรเรียงเป็นคำ",
+      "type-the-word": "ดูรูป แล้วพิมพ์คำภาษาอังกฤษ",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {

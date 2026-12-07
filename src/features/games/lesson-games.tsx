@@ -16,6 +16,7 @@ import { type GameAnswer, planGameWords } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
 import { TwoWordTalk } from "./two-word-talk/two-word-talk";
+import { TypeTheWord } from "./type-the-word/type-the-word";
 import { WordBuilder } from "./word-builder/word-builder";
 
 /**
@@ -48,6 +49,7 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   ),
   "memory-cards": ({ words, game, exitHref, onFinish }) => <MemoryCards words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "word-builder": ({ words, game, exitHref, onFinish }) => <WordBuilder words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
+  "type-the-word": ({ words, game, exitHref, onFinish }) => <TypeTheWord words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "listen-and-pick-scene": ({ words, pool, game, exitHref, onFinish }) => (
     <ListenAndPickScene words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),

@@ -373,6 +373,9 @@
     "pictureWrongSentence": "Picture: {meaning} — not what the sentence is about",
     "pictureAnswer": "Picture: {meaning} — the right answer",
     "picturesLabel": "Pictures to choose from",
+    "typeWordLabel": "Type the word for this picture (question {current} of {total})",
+    "typeWordCheck": "Check",
+    "typeWordWrong": "Not quite — this word has {count, plural, one {# letter} other {# letters}}. Try again",
     "wordBuilderSlots": "Spelling slots",
     "wordBuilderSlotEmpty": "Slot {n} empty",
     "wordBuilderSlotFilled": "Slot {n}: {letter} — tap to remove",
@@ -419,7 +422,8 @@
       "say-the-sentence": "Say the Sentence",
       "read-and-pick-picture": "Read & Pick Picture",
       "memory-cards": "Memory Cards",
-      "word-builder": "Word Builder"
+      "word-builder": "Word Builder",
+      "type-the-word": "Type the Word"
     },
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
@@ -432,6 +436,7 @@
       "read-and-pick-picture": "Read the word, then tap the matching picture",
       "memory-cards": "Open a word card, read it, then find its picture",
       "word-builder": "Look at the picture, then tap the letters to build the word",
+      "type-the-word": "Look at the picture, then type the English word",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {

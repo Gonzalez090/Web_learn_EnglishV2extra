@@ -1,5 +1,7 @@
 import type { Skill } from "@/features/curriculum/content.schema";
 
+import { stages } from "../../../content/stages";
+
 /**
  * รายการเกมทั้งหมด (docs/spec.md "เกม") — บทเรียนอ้างเกมด้วย id ใน content/lessons/<stage>/<lesson>.json → games
  * เกมเลือกได้เมื่อ stage ≥ minStage และทักษะที่เกมใช้ทุกตัวอยู่ใน skills ของบทนั้น (บทมีทักษะตามที่ stage ปลดล็อก)
@@ -21,6 +23,8 @@ export type GameDefinition = {
   roundSeconds?: number;
   /** false = ใช้ได้เฉพาะคำ active (คำ passive ใช้เฉพาะเกมฟัง/อ่าน — spec "เกม") */
   allowsPassiveWords: boolean;
+  /** ใช้ได้เฉพาะ n บทท้ายของ stage (Type the Word: 20 บทท้ายของ Stage 4 — spec "เกม") */
+  lastLessonsOfStage?: number;
 };
 
 export const GAMES = [
@@ -40,6 +44,8 @@ export const GAMES = [
   { id: "memory-cards", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
   // Word Builder: เรียงตัวอักษรเป็นคำตามรูป (สะกด = เขียน) · ไม่จับเวลา (7.3.4)
   { id: "word-builder", skills: ["READ", "WRITE"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
+  // Type the Word: ดูรูปแล้วพิมพ์คำ — เฉพาะ 20 บทท้ายของ stage (7.3.5)
+  { id: "type-the-word", skills: ["READ", "WRITE"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true, lastLessonsOfStage: 20 },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -59,6 +65,7 @@ export const PLAYABLE_GAME_IDS = [
   "read-and-pick-picture",
   "memory-cards",
   "word-builder",
+  "type-the-word",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 
@@ -73,11 +80,16 @@ export function findGame(id: string): GameDefinition | undefined {
 }
 
 /** เหตุที่เกมใช้ในบทไม่ได้ (null = ใช้ได้) — ข้อความไว้ใน error ของ content (ไม่แสดงผู้ใช้) */
-export function gameProblemForLesson(gameId: string, lesson: { stage: number; skills: readonly Skill[] }): string | null {
+export function gameProblemForLesson(gameId: string, lesson: { stage: number; number: number; skills: readonly Skill[] }): string | null {
   const game = findGame(gameId);
   if (!game) return `ไม่มีเกม "${gameId}" ใน features/games/registry.ts`;
   if (lesson.stage < game.minStage) return `เกม "${gameId}" เล่นได้ตั้งแต่ Stage ${game.minStage}`;
   const locked = game.skills.filter((skill) => !lesson.skills.includes(skill));
   if (locked.length > 0) return `เกม "${gameId}" ใช้ทักษะ ${locked.join(", ")} ที่บทนี้ยังไม่มี`;
+  if (game.lastLessonsOfStage !== undefined) {
+    const lessonCount = stages.find((stage) => stage.number === lesson.stage)?.lessonCount ?? 0;
+    const firstAllowed = lessonCount - game.lastLessonsOfStage + 1;
+    if (lesson.number < firstAllowed) return `เกม "${gameId}" ใช้ได้เฉพาะ ${game.lastLessonsOfStage} บทท้ายของ Stage ${lesson.stage} (บท ${firstAllowed} ขึ้นไป)`;
+  }
   return null;
 }
