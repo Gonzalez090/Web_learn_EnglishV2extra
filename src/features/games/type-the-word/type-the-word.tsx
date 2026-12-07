@@ -131,12 +131,14 @@ export function TypeTheWord({
   }
 
   const src = card.image ? mediaUrl(card.image.path) : null;
-  const feedback: GameFeedback = status === "correct" ? "correct" : status === "revealed" ? "timeout" : lastWrong ? "wrong" : null;
+  // ผิด: ไม่มีแถบผล — ตัวช่วยเหนือช่องพิมพ์ (role=status) ทำหน้าที่แทน (เดิมอ่าน "ยังไม่ใช่" ซ้ำ 2 ที่ — แชททดสอบ 7.3.5)
+  const feedback: GameFeedback = status === "correct" ? "correct" : status === "revealed" ? "timeout" : null;
   const feedbackText =
     status === "revealed"
       ? t("wordBuilderRevealed", { word: card.word })
       : lastWrong
-        ? t(wordCount > 1 ? "typeWordWrongPhrase" : "typeWordWrong", { meaning: card.thaiMeaning, words: wordCount, count: letterCount })
+        ? // บอกครั้งที่ผิด → ข้อความเปลี่ยนทุกครั้งที่ตรวจ (screen reader อ่านใหม่แม้พิมพ์คำผิดเดิมซ้ำ)
+          t(wordCount > 1 ? "typeWordWrongPhrase" : "typeWordWrong", { meaning: card.thaiMeaning, words: wordCount, count: letterCount, tries: wrongTries, max: MAX_TRIES })
         : undefined;
 
   return (
@@ -150,7 +152,7 @@ export function TypeTheWord({
       game={game}
       feedback={feedback}
       // ผิด: แถบผลสั้น (ข้อความมาตรฐาน) — ตัวช่วยเต็มอยู่ใต้ช่องพิมพ์ · แถบไม่ลอย (คีย์บอร์ดมือถือบัง)
-      feedbackText={status === "revealed" ? feedbackText : lastWrong ? t("wordBuilderWrong") : undefined}
+      feedbackText={status === "revealed" ? feedbackText : undefined}
       stickyFeedback={false}
       advance={done ? { ms: status === "correct" ? AUTO_ADVANCE_MS.correct : AUTO_ADVANCE_MS.timeout, last } : null}
     >
