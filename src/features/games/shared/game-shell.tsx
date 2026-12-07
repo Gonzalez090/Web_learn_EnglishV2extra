@@ -129,7 +129,8 @@ export function GameShell({
       {/* กระดาน + แถบผล + ปุ่ม กว้างเท่ากันและอยู่กลาง (ดู BOARD_WIDTH) */}
       <div className={cn("mx-auto flex w-full flex-col gap-4", BOARD_WIDTH)}>
         {children}
-        <FeedbackBar feedback={feedback} advance={advance ?? null} />
+        {/* ข้อสุดท้ายของเกมที่ยังไม่ใช่เกมสุดท้ายของบท → "กำลังไปเกมถัดไป…" (ไม่ใช่ "ไปดูผล" — แชททดสอบ 7.2.4.1) */}
+        <FeedbackBar feedback={feedback} advance={advance ?? null} nextGame={game !== undefined && game.current < game.total} />
         {footer}
       </div>
     </section>
@@ -154,7 +155,7 @@ const FEEDBACK_STYLE = {
   timeout: { Icon: HourglassIcon, className: "bg-warning text-warning-foreground shadow-[0_12px_28px_rgb(255_197_49/0.3)]" },
 } as const;
 
-function FeedbackBar({ feedback, advance }: { feedback: GameFeedback; advance: GameAdvance | null }) {
+function FeedbackBar({ feedback, advance, nextGame }: { feedback: GameFeedback; advance: GameAdvance | null; nextGame: boolean }) {
   const t = useTranslations("game.feedback");
   const tGame = useTranslations("game");
   const style = feedback ? FEEDBACK_STYLE[feedback] : null;
@@ -178,7 +179,7 @@ function FeedbackBar({ feedback, advance }: { feedback: GameFeedback; advance: G
             {t(feedback)}
             {advance && (
               <>
-                <span className="text-sm font-medium">{tGame(advance.last ? "advancingLast" : "advancing")}</span>
+                <span className="text-sm font-medium">{tGame(!advance.last ? "advancing" : nextGame ? "advancingNextGame" : "advancingLast")}</span>
                 <AdvanceLine key={`${feedback}-${advance.ms}`} ms={advance.ms} />
               </>
             )}

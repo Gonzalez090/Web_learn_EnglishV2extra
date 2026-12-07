@@ -4,7 +4,7 @@ import { LESSON_PASS_SCORE } from "./progress.constants";
 /**
  * บทที่เรียนผ่านแล้ว (ฝั่ง browser) = รวมจากบัญชี (GET /api/progress — 401 ถ้าไม่ login) + ในเครื่อง (localStorage)
  * ผ่าน = คะแนนทักษะใดทักษะหนึ่งของบท ≥ LESSON_PASS_SCORE · key = "<stage>/<lessonSlug>"
- * TODO(เฟส 7): จบบท = เล่นเกมของบทครบ (spec หลักการใช้งาน ข้อ 6) — เปลี่ยนเงื่อนไขที่นี่ที่เดียว
+ * จบบท = เล่นเกมของบทครบ (spec หลักการใช้งาน ข้อ 6 · 7.2.4): หน้าบทบันทึกผลทักษะหลังเล่นเกมครบเท่านั้น → เงื่อนไขที่นี่ใช้ได้เหมือนเดิม
  */
 
 export function lessonKey(stage: number, lessonSlug: string): string {

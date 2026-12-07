@@ -1,11 +1,28 @@
 "use client";
 
-import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, EarIcon, LogOutIcon, MicIcon, PlayIcon, TimerIcon, WholeWordIcon, XIcon } from "lucide-react";
+import {
+  ArrowLeftIcon,
+  ArrowRightIcon,
+  CheckIcon,
+  ClockIcon,
+  EarIcon,
+  Gamepad2Icon,
+  LogOutIcon,
+  MicIcon,
+  PlayIcon,
+  TimerIcon,
+  WholeWordIcon,
+  XIcon,
+} from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 import { Button, buttonVariants } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
+import { LessonGames, planLessonGames } from "@/features/games/lesson-games";
+import { GameResult } from "@/features/games/shared/game-result";
+import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
+import { lessonKey, loadCompletedLessons } from "@/features/progress/load-progress";
 import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
 import { VocabCard } from "@/features/vocab/vocab-card";
@@ -29,12 +46,14 @@ import { SpeakChoice } from "./speak-choice";
 /**
  * หน้าบทเรียน (spec "UI/UX" + "หลักการใช้งาน"): หน้าแนะนำบท → ทีละข้อ (progress bar + ตัวจับเวลา) → จบบท
  * ไม่ไปข้อถัดไปเองจนกว่าผู้ใช้กด "ต่อไป" · ย้อนกลับได้ · เปลี่ยนข้อ = หยุดเสียงที่ค้าง + ย้าย focus ไปหัวข้อของข้อใหม่
- * จบบท → บันทึกผลต่อทักษะ (บัญชี หรือในเครื่องถ้ายังไม่ login) → หน้าจบบทมีปุ่ม "เล่นเกม"
+ * เรียนครบ → หน้า "เรียนครบแล้ว" → ปุ่มเด่น "เล่นเกม" → เกมของบท (7.2.4 · หลักการใช้งาน ข้อ 6) → หน้าผลเกม
+ *   บทนับว่าจบ (บันทึกผลต่อทักษะ: บัญชี หรือในเครื่องถ้ายังไม่ login) เมื่อเล่นเกมครบเท่านั้น · บทไม่มีเกมที่เล่นได้ → บันทึกตอนเรียนครบ (แบบเดิม)
+ *   บทที่จบแล้ว: หน้าแนะนำบทมีปุ่ม "เล่นเกมของบทนี้" (เล่นเกมอย่างเดียว ไม่บันทึกผลบทซ้ำ)
  * ส่วนพูด: การ์ด + ข้อพูด (SpeechCheck) — "ไปต่อ" ของข้อพูดพาไปข้อถัดไป (แถบล่างไม่มี "ต่อไป" ในส่วนนี้)
  *   ไมค์ใช้ไม่ได้ (ข้ามด้วยเหตุ unavailable) → ข้อนี้และข้อพูดที่เหลือของบทเปลี่ยนเป็นโหมดกดเลือก (SpeakChoice)
  */
 
-type Phase = "intro" | "steps" | "finished";
+type Phase = "intro" | "steps" | "finished" | "games" | "result";
 
 export type LessonPlayerProps = {
   stage: number;
@@ -50,6 +69,10 @@ export type LessonPlayerProps = {
   nextLessonHref: string | null;
   /** false = ไม่บันทึกผล (หน้า /dev/ui-preview) */
   saveResults?: boolean;
+  /** id เกมของบท (lesson.games) — ไม่ใส่ = ไม่มีเกม */
+  games?: readonly string[];
+  /** คำของบทนี้และบทก่อนหน้า (ตัวหลอกของเกมรูป) */
+  gamePool?: VocabCardData[];
 };
 
 const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
@@ -72,6 +95,26 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
   const focusPending = useRef(false);
+  /** เปลี่ยนค่า = เล่นเกมชุดใหม่ (mount ใหม่ สุ่มใหม่) */
+  const [gameRun, setGameRun] = useState(0);
+  const [gameAnswers, setGameAnswers] = useState<GameAnswer[]>([]);
+  /** true = รอบเกมนี้ต่อจากการเรียน → จบเกมแล้วบันทึกผลบท · false = เล่นเกมอย่างเดียว (บทที่จบแล้ว / เล่นอีกครั้ง) */
+  const [gamesAfterLearning, setGamesAfterLearning] = useState(false);
+  const [lessonDone, setLessonDone] = useState(false);
+  const gamePlan = planLessonGames(props.games ?? [], cards);
+  const gamePool = props.gamePool ?? cards;
+
+  // บทนี้จบแล้วหรือยัง (บัญชี + ในเครื่อง) → หน้าแนะนำบทแสดงปุ่ม "เล่นเกมของบทนี้"
+  useEffect(() => {
+    if (props.saveResults === false) return;
+    let cancelled = false;
+    void loadCompletedLessons().then((done) => {
+      if (!cancelled) setLessonDone(done.has(lessonKey(stage, lessonSlug)));
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [stage, lessonSlug, props.saveResults]);
 
   const cardsById = new Map(cards.map((card) => [card.id, card]));
   const steps = buildLessonSteps(props.skills, cards.map((card) => card.id));
@@ -120,6 +163,28 @@ export function LessonPlayer(props: LessonPlayerProps) {
 
   function finish(results: Record<string, SpeakResult>) {
     goTo("finished", index);
+    // มีเกม → บันทึกหลังเล่นเกมครบ (onGamesDone)
+    if (gamePlan.length === 0) saveLessonResults(results);
+  }
+
+  function startGames(afterLearning: boolean) {
+    stopAllAudio();
+    setGamesAfterLearning(afterLearning);
+    setGameAnswers([]);
+    setGameRun((value) => value + 1);
+    setPhase("games");
+  }
+
+  function onGamesDone(answers: GameAnswer[]) {
+    setGameAnswers(answers);
+    goTo("result", index);
+    if (gamesAfterLearning) {
+      saveLessonResults(speakResults);
+      setLessonDone(true);
+    }
+  }
+
+  function saveLessonResults(results: Record<string, SpeakResult>) {
     if (props.saveResults === false) return;
     const scores = lessonSectionsOf(steps).flatMap((skill) => {
       const score = skill === "LISTEN" ? LISTEN_SECTION_SCORE : speakSectionScore(summarizeSpeak(results));
@@ -150,6 +215,32 @@ export function LessonPlayer(props: LessonPlayerProps) {
     </Link>
   );
 
+  if (phase === "games") {
+    return (
+      <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+        <LessonGames key={gameRun} plan={gamePlan} pool={gamePool} exitHref="/" onFinish={onGamesDone} />
+      </div>
+    );
+  }
+
+  if (phase === "result") {
+    const summary = summarizeAnswers(gameAnswers);
+    const byId = new Map([...gamePool, ...cards].map((item) => [item.id, item]));
+    return (
+      <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+        <GameResult
+          headingRef={headingRef}
+          summary={summary}
+          wrongCards={summary.wrongItemIds.flatMap((id) => byId.get(id) ?? [])}
+          textMode={textMode}
+          nextLessonHref={props.nextLessonHref}
+          onPlayAgain={() => startGames(false)}
+          saveStatus={gamesAfterLearning ? saveStatus : null}
+        />
+      </div>
+    );
+  }
+
   if (phase === "finished") {
     return (
       <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
@@ -162,6 +253,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
           speak={lessonSectionsOf(steps).includes("SPEAK") ? summarizeSpeak(speakResults) : null}
           saveStatus={saveStatus}
           nextLessonHref={props.nextLessonHref}
+          gameCount={gamePlan.length}
+          lessonDone={lessonDone}
+          onPlayGames={() => startGames(true)}
           onRestart={start}
         />
       </div>
@@ -194,10 +288,19 @@ export function LessonPlayer(props: LessonPlayerProps) {
             })}
           </ul>
           {steps.length > 0 ? (
-            <Button size="lg" className="mt-2 w-full" onClick={start}>
-              <PlayIcon aria-hidden />
-              {t("start")}
-            </Button>
+            <div className="mt-2 flex flex-col gap-3">
+              <Button size="lg" className="w-full" onClick={start}>
+                <PlayIcon aria-hidden />
+                {t("start")}
+              </Button>
+              {/* บทที่จบแล้ว: กลับมาเล่นเกมของบทได้ทุกเมื่อ (หลักการใช้งาน ข้อ 6) — ปุ่มรอง */}
+              {lessonDone && gamePlan.length > 0 && (
+                <Button size="lg" variant="outline" className="h-auto min-h-12 w-full py-2 whitespace-normal" onClick={() => startGames(false)}>
+                  <Gamepad2Icon aria-hidden />
+                  {t("playGamesAgain")}
+                </Button>
+              )}
+            </div>
           ) : (
             <p role="status" className="text-base font-semibold">
               {t("notReady")}

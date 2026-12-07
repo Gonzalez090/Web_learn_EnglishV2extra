@@ -302,6 +302,7 @@
   "lesson": {
     "metaTitle": "{title} · Lesson {number}",
     "exit": "Leave lesson",
+    "playGamesAgain": "Play this lesson's games",
     "stageLesson": "Stage {stage} · Lesson {number}",
     "reviewBadge": "Review",
     "minutes": "{count} min",
@@ -330,6 +331,7 @@
     "finish": "Finish",
     "finished": {
       "title": "Lesson complete. Great job!",
+      "titleLearned": "You learned every word. Great job!",
       "statWords": "Words heard",
       "statTime": "Time spent",
       "speakPassed": "Spoke {passed} of {total} {total, plural, one {word} other {words}} correctly",
@@ -341,8 +343,8 @@
         "device": "Progress saved on this device. Sign in to keep it in your account."
       },
       "playGames": "Play games",
-      "gamesSoon": "Soon",
-      "gamesSoonNote": "Games for this lesson are coming soon.",
+      "gamesNote": "Play {count, plural, one {# game} other {# games}} to finish this lesson and unlock the next one",
+      "gamesNoteDone": "You already finished this lesson — play {count, plural, one {# game} other {# games}} to review it",
       "nextLesson": "Next lesson",
       "restart": "Do this lesson again",
       "home": "Back to home"
@@ -363,6 +365,7 @@
     "exit": "Leave game",
     "advancing": "Next question coming up…",
     "advancingLast": "Last one — showing your results…",
+    "advancingNextGame": "This game is done — next game coming up…",
     "thisWord": "this word",
     "pictureOf": "Picture: {meaning}",
     "pictureWrong": "Picture: {meaning} — not this word",

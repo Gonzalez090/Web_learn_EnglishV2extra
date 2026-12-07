@@ -302,6 +302,7 @@
   "lesson": {
     "metaTitle": "{title} · บทที่ {number}",
     "exit": "ออกจากบทเรียน",
+    "playGamesAgain": "เล่นเกมของบทนี้",
     "stageLesson": "Stage {stage} · บทที่ {number}",
     "reviewBadge": "บททบทวน",
     "minutes": "{count} นาที",
@@ -330,6 +331,7 @@
     "finish": "จบบท",
     "finished": {
       "title": "เรียนจบบทแล้ว เก่งมาก!",
+      "titleLearned": "เรียนครบทุกคำแล้ว เก่งมาก!",
       "statWords": "คำที่ฟังครบ",
       "statTime": "เวลาเรียน",
       "speakPassed": "พูดผ่าน {passed} จาก {total} คำ",
@@ -341,8 +343,8 @@
         "device": "บันทึกความคืบหน้าไว้ในเครื่องนี้แล้ว — เข้าสู่ระบบเพื่อเก็บไว้ในบัญชี"
       },
       "playGames": "เล่นเกม",
-      "gamesSoon": "เร็วๆ นี้",
-      "gamesSoonNote": "เกมของบทนี้จะเปิดให้เล่นเร็วๆ นี้",
+      "gamesNote": "เล่นเกมอีก {count} เกม เพื่อจบบทนี้และปลดล็อกบทถัดไป",
+      "gamesNoteDone": "บทนี้จบแล้ว — เล่นเกมอีก {count} เกมเพื่อทบทวนได้",
       "nextLesson": "บทถัดไป",
       "restart": "เรียนบทนี้อีกครั้ง",
       "home": "กลับหน้าหลัก"
@@ -363,6 +365,7 @@
     "exit": "ออกจากเกม",
     "advancing": "กำลังไปข้อถัดไป…",
     "advancingLast": "ข้อสุดท้ายแล้ว — กำลังไปดูผล…",
+    "advancingNextGame": "เกมนี้จบแล้ว — กำลังไปเกมถัดไป…",
     "thisWord": "คำนี้",
     "pictureOf": "รูป: {meaning}",
     "pictureWrong": "รูป: {meaning} — ไม่ใช่คำนี้",

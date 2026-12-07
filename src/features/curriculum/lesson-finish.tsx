@@ -27,7 +27,9 @@ import type { SpeakSummary } from "./lesson-steps";
 /**
  * หน้าจบบท (หลักการใช้งาน ข้อ 6 · แนวหน้าตา 6.8.7): ResultHero (ถ้วย + หัวข้อ + ชื่อบท) + กล่องสถิติลอยทับขอบล่าง
  * (คำที่ฟัง / เวลา / พูดผ่าน %) + หมายเหตุ (ทบทวนพรุ่งนี้ / ตอบแบบกดเลือก / สถานะบันทึก) + ปุ่ม
- * โหมดเต็มจอ: ปุ่มกากบาทมุมซ้ายบน = กลับหน้าหลัก · ปุ่มเด่น "บทถัดไป" · "เล่นเกม" ยังกดไม่ได้ + ป้าย "เร็วๆ นี้" (ต่อเกมจริงใน 7.2)
+ * โหมดเต็มจอ: ปุ่มกากบาทมุมซ้ายบน = กลับหน้าหลัก
+ * 7.2.4: บทมีเกม (gameCount > 0) → หน้านี้ = "เรียนครบแล้ว" + ปุ่มเด่น "เล่นเกม" (บทจบเมื่อเล่นเกมครบ — ยังไม่บันทึก/ไม่มี "บทถัดไป")
+ *        บทไม่มีเกมที่เล่นได้ → แบบเดิม: บันทึกผลตอนนี้ + ปุ่มเด่น "บทถัดไป"
  * ตัวอักษรขาวบนฟ้า #1d64d8–#2563eb ≥ 4.5:1 · ของตกแต่งอยู่ข้างถ้วยเท่านั้น (ไม่ทับข้อความ) · confetti ตอนเปิดหน้านี้
  */
 
@@ -48,6 +50,9 @@ export function LessonFinish({
   speak,
   saveStatus,
   nextLessonHref,
+  gameCount,
+  lessonDone,
+  onPlayGames,
   onRestart,
 }: {
   headingRef: React.Ref<HTMLHeadingElement>;
@@ -60,6 +65,11 @@ export function LessonFinish({
   speak: SpeakSummary | null;
   saveStatus: "saving" | "account" | "device" | null;
   nextLessonHref: string | null;
+  /** จำนวนเกมของบทที่ต้องเล่นต่อ (0 = ไม่มี → จบบทที่หน้านี้) */
+  gameCount: number;
+  /** บทนี้จบไปแล้ว (เรียนซ้ำ) → ไม่บอกว่า "เล่นเพื่อจบบท/ปลดล็อก" + มีปุ่ม "บทถัดไป" รอง (แชททดสอบ 7.2.4.1) */
+  lessonDone: boolean;
+  onPlayGames: () => void;
   onRestart: () => void;
 }) {
   const t = useTranslations("lesson.finished");
@@ -76,7 +86,7 @@ export function LessonFinish({
         exitLabel={t("home")}
         badge={stageLabel}
         headingRef={headingRef}
-        title={t("title")}
+        title={gameCount > 0 ? t("titleLearned") : t("title")}
         subtitle={lessonTitle}
         visual={
           <span aria-hidden className="flex size-20 items-center justify-center rounded-full bg-white/15 ring-4 ring-white/20">
@@ -115,31 +125,31 @@ export function LessonFinish({
       )}
 
       <div className="flex flex-col gap-3">
-        {/* ระหว่างที่เกมยังไม่มา (ถึง 7.2): "บทถัดไป" เป็นปุ่มเด่น · 7.2 สลับให้ "เล่นเกม" เป็นปุ่มเด่นตาม spec */}
-        {nextLessonHref && (
-          <Link href={nextLessonHref} className={cn(buttonVariants({ size: "lg", className: "w-full" }))}>
-            {t("nextLesson")}
-            <ArrowRightIcon aria-hidden />
-          </Link>
+        {gameCount > 0 ? (
+          // บทจบเมื่อเล่นเกมครบ (หลักการใช้งาน ข้อ 6) → "เล่นเกม" เป็นปุ่มเด่นปุ่มเดียว
+          <div className="flex flex-col gap-1.5">
+            <Button size="lg" className="w-full" aria-describedby="lesson-games-note" onClick={onPlayGames}>
+              <Gamepad2Icon aria-hidden />
+              {t("playGames")}
+            </Button>
+            <p id="lesson-games-note" className="text-center text-sm text-muted-foreground">
+              {lessonDone ? t("gamesNoteDone", { count: gameCount }) : t("gamesNote", { count: gameCount })}
+            </p>
+            {lessonDone && nextLessonHref && (
+              <Link href={nextLessonHref} className={cn(buttonVariants({ variant: "outline", size: "lg", className: "mt-1.5 h-auto min-h-12 w-full py-2 whitespace-normal" }))}>
+                {t("nextLesson")}
+                <ArrowRightIcon aria-hidden />
+              </Link>
+            )}
+          </div>
+        ) : (
+          nextLessonHref && (
+            <Link href={nextLessonHref} className={cn(buttonVariants({ size: "lg", className: "w-full" }))}>
+              {t("nextLesson")}
+              <ArrowRightIcon aria-hidden />
+            </Link>
+          )
         )}
-
-        <div className="flex flex-col gap-1.5">
-          <Button
-            size="lg"
-            variant="outline"
-            className="w-full cursor-not-allowed text-muted-foreground"
-            aria-disabled="true"
-            aria-describedby="lesson-games-soon"
-            onClick={(event) => event.preventDefault()}
-          >
-            <Gamepad2Icon aria-hidden />
-            {t("playGames")}
-            <span className="rounded-full bg-muted px-2 py-0.5 text-sm">{t("gamesSoon")}</span>
-          </Button>
-          <p id="lesson-games-soon" className="text-center text-sm text-muted-foreground">
-            {t("gamesSoonNote")}
-          </p>
-        </div>
 
         <div className="grid gap-3 sm:grid-cols-2">
           <Button size="lg" variant="outline" className="h-auto min-h-12 w-full py-2 whitespace-normal" onClick={onRestart}>

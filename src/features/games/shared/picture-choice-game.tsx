@@ -202,7 +202,7 @@ export function PictureChoiceGame({
                     aria-hidden
                     className={cn(
                       "absolute flex items-center justify-center rounded-full bg-destructive text-destructive-foreground motion-safe:animate-in motion-safe:zoom-in-50 motion-safe:duration-200",
-                      six ? "top-1 right-1 size-[26%] max-h-8 max-w-8 [&_svg]:size-[60%]" : "top-1.5 right-1.5 size-8 [&_svg]:size-4",
+                      six ? "top-1 right-1 size-[26%] min-h-5 min-w-5 max-h-8 max-w-8 [&_svg]:size-[60%]" : "top-1.5 right-1.5 size-8 [&_svg]:size-4",
                     )}
                   >
                     <XIcon strokeWidth={3.4} />

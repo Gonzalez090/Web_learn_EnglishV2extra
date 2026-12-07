@@ -96,3 +96,15 @@ export function loadLesson(stageSlug: string, lessonSlug: string): LessonWithNex
   }
   return { lesson, nextLessonSlug: slugs[index + 1] ?? null };
 }
+
+/**
+ * คำของบทนี้และบทก่อนหน้าใน stage เดียวกัน (ไม่ซ้ำ เรียงตามบท) — ตัวหลอกของเกมรูป (หลักการใช้งาน ข้อ 6: "เกมใช้เฉพาะคำของบทนั้นและบทก่อนหน้า")
+ * บทที่ไม่มีจริง = []
+ */
+export function listVocabUpToLesson(stageSlug: string, lessonSlug: string): string[] {
+  const slugs = listLessonSlugs(stageSlug);
+  const index = slugs.indexOf(lessonSlug);
+  if (index === -1) return [];
+  const ids = slugs.slice(0, index + 1).flatMap((slug) => loadLesson(stageSlug, slug)?.lesson.vocab ?? []);
+  return [...new Set(ids)];
+}

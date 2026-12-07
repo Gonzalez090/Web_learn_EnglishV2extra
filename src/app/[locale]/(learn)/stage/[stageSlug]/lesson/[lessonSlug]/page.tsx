@@ -4,7 +4,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
-import { listLessonRoutes, loadLesson } from "@/features/curriculum/lessons.server";
+import { listLessonRoutes, listVocabUpToLesson, loadLesson } from "@/features/curriculum/lessons.server";
 import { vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
@@ -13,6 +13,7 @@ import { routing } from "@/i18n/routing";
  * /stage/<stage-slug>/lesson/<lesson-slug> — หน้าบทเรียน (spec เฟส 6.5)
  * static ทุกบท (อ่าน content ตอน build) · slug ที่ไม่มีจริง → 404 (Cache Components ใช้ dynamicParams ไม่ได้ จึงเช็คเอง)
  * ยังไม่บังคับ login: ผลของคนที่ยังไม่ login เก็บใน localStorage แล้วรวมเข้าบัญชีตอน login (features/progress)
+ * 7.2.4: เกมของบท (lesson.games) + คำของบทนี้และบทก่อนหน้า (ตัวหลอกของเกมรูป)
  */
 
 type Props = PageProps<"/[locale]/stage/[stageSlug]/lesson/[lessonSlug]">;
@@ -58,6 +59,8 @@ export default async function LessonPage({ params }: Props) {
       cards={loadVocabCards(stageSlug, lesson.vocab)}
       textMode={vocabTextMode(lesson.stage)}
       nextLessonHref={nextLessonSlug ? `/stage/${stageSlug}/lesson/${nextLessonSlug}` : null}
+      games={lesson.games}
+      gamePool={loadVocabCards(stageSlug, listVocabUpToLesson(stageSlug, lessonSlug))}
     />
   );
 }
