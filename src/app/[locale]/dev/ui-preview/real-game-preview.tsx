@@ -6,9 +6,11 @@ import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/listen-and-pick-picture";
+import { SayIt } from "@/features/games/say-it/say-it";
 import { GameResult } from "@/features/games/shared/game-result";
 import { SoundMemory } from "@/features/games/sound-memory/sound-memory";
 import { TapThePicture } from "@/features/games/tap-the-picture/tap-the-picture";
+import { TwoWordTalk } from "@/features/games/two-word-talk/two-word-talk";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
@@ -20,7 +22,8 @@ import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-d
 export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 
 /** เกมที่ทำแล้ว (เพิ่มทีละขั้น 7.2.x) */
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture"] as const;
+// เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -40,6 +43,7 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
   const toCards = (ids: readonly string[]) => ids.flatMap((id) => byId.get(id) ?? []);
   const words = toCards(lessons[lessonIndex]?.vocab ?? []);
   const pool = toCards([...new Set(lessons.slice(0, lessonIndex + 1).flatMap((lesson) => lesson.vocab))]);
+  const phrases = cards.filter((card) => card.word.includes(" "));
 
   function finish(result: GameAnswer[]) {
     setAnswers(result);
@@ -124,6 +128,10 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
       {view === "playing" &&
         (gameId === "sound-memory" ? (
           <SoundMemory key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
+        ) : gameId === "say-it" ? (
+          <SayIt key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} textMode="reveal" onFinish={finish} />
+        ) : gameId === "two-word-talk" ? (
+          <TwoWordTalk key={`${gameId}-${run}`} words={phrases} pool={phrases} textMode="reveal" onFinish={finish} />
         ) : gameId === "tap-the-picture" ? (
           <TapThePicture key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
         ) : (

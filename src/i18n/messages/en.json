@@ -371,6 +371,7 @@
     "pictureWrong": "Picture: {meaning} — not this word",
     "pictureAnswer": "Picture: {meaning} — the right answer",
     "picturesLabel": "Pictures to choose from",
+    "speakPicture": "Picture to say: {meaning}",
     "boardOf": "Set {current} of {total}",
     "boardDone": "Set complete. Great job!",
     "soundsLabel": "Sound cards",
@@ -401,7 +402,8 @@
       "sound-memory": "Open the cards to hear them, then match every sound to its picture",
       "tap-the-picture": "Listen, then tap the right picture before time runs out",
       "say-it": "Look at the picture, then tap the mic and say the word",
-      "two-word-talk": "Look at the picture, then tap the mic and say the two-word phrase"
+      "two-word-talk": "Look at the picture, then tap the mic and say the two-word phrase",
+      "speakChoice": "Listen, then pick the right picture"
     },
     "result": {
       "title": "Game finished!",

@@ -234,7 +234,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   if (phase === "games") {
     return (
       <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
-        <LessonGames key={gameRun} plan={gamePlan} pool={gamePool} exitHref="/" onFinish={onGamesDone} />
+        <LessonGames key={gameRun} plan={gamePlan} pool={gamePool} textMode={textMode} exitHref="/" onFinish={onGamesDone} />
       </div>
     );
   }

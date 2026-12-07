@@ -3,13 +3,15 @@
 import { useState } from "react";
 
 import type { LessonGameResult } from "@/features/progress/save-game-results";
-import type { VocabCardData } from "@/features/vocab/vocab-card-data";
+import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
 import { ListenAndPickPicture } from "./listen-and-pick-picture/listen-and-pick-picture";
+import { SayIt } from "./say-it/say-it";
 import type { PlayableGameId } from "./registry";
 import { type GameAnswer, planGameWords } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
+import { TwoWordTalk } from "./two-word-talk/two-word-talk";
 
 /**
  * เกมของบท (หลักการใช้งาน ข้อ 6): เล่นต่อจากส่วนเรียนในหน้าบทเดิม ทีละเกมตามลำดับใน content (lesson.games)
@@ -21,6 +23,7 @@ import { TapThePicture } from "./tap-the-picture/tap-the-picture";
 type GameProps = {
   words: readonly VocabCardData[];
   pool: readonly VocabCardData[];
+  textMode: VocabTextMode;
   game: { current: number; total: number };
   exitHref: string;
   onFinish: (answers: GameAnswer[]) => void;
@@ -28,9 +31,13 @@ type GameProps = {
 
 // ครบทุกเกมใน PLAYABLE_GAME_IDS (type บังคับ) — เพิ่มเกมใหม่ที่ registry แล้วใส่ component ที่นี่
 const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactNode> = {
-  "listen-and-pick-picture": (props) => <ListenAndPickPicture {...props} />,
+  "listen-and-pick-picture": ({ words, pool, game, exitHref, onFinish }) => (
+    <ListenAndPickPicture words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
+  ),
   "sound-memory": ({ words, game, exitHref, onFinish }) => <SoundMemory words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
-  "tap-the-picture": (props) => <TapThePicture {...props} />,
+  "tap-the-picture": ({ words, pool, game, exitHref, onFinish }) => <TapThePicture words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />,
+  "say-it": (props) => <SayIt {...props} />,
+  "two-word-talk": (props) => <TwoWordTalk {...props} />,
 };
 
 export type LessonGamePlan = { gameId: PlayableGameId; words: VocabCardData[] }[];
@@ -43,11 +50,13 @@ export function planLessonGames(games: readonly string[], words: readonly VocabC
 export function LessonGames({
   plan,
   pool,
+  textMode,
   exitHref,
   onFinish,
 }: {
   plan: LessonGamePlan;
   pool: readonly VocabCardData[];
+  textMode: VocabTextMode;
   exitHref: string;
   onFinish: (results: LessonGameResult[]) => void;
 }) {
@@ -63,6 +72,7 @@ export function LessonGames({
       {renderGame({
         words: item.words,
         pool,
+        textMode,
         game: { current: current + 1, total: plan.length },
         exitHref,
         onFinish: (answers) => {

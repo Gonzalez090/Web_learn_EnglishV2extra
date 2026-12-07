@@ -39,7 +39,7 @@ export type GameId = (typeof GAMES)[number]["id"];
  * เกมที่มี component แล้ว (เล่นในบทได้จริง) — เพิ่มเมื่อทำเกมเสร็จ (7.2.5 เกมพูด ฯลฯ)
  * ใช้ทั้ง client (features/games/lesson-games.tsx — ต้องมี component ครบทุกตัวในนี้) และ server (ตรวจชุดคำของเกมตอนบันทึกคะแนน)
  */
-export const PLAYABLE_GAME_IDS = ["listen-and-pick-picture", "sound-memory", "tap-the-picture"] as const satisfies readonly GameId[];
+export const PLAYABLE_GAME_IDS = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk"] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 
 export function isPlayableGame(id: string): id is PlayableGameId {
