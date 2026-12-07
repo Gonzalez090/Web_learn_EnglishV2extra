@@ -373,6 +373,12 @@
     "pictureWrongSentence": "รูป: {meaning} — ไม่ใช่สิ่งที่ประโยคพูดถึง",
     "pictureAnswer": "รูป: {meaning} — คำตอบที่ถูก",
     "picturesLabel": "รูปให้เลือก",
+    "wordsLabel": "การ์ดคำ",
+    "wordCard": "การ์ดคำที่ {n}",
+    "wordCardActive": "การ์ดคำที่ {n}: {word} — เลือกอยู่ หารูปที่ตรงกัน",
+    "wordCardMatched": "การ์ดคำที่ {n} — จับคู่แล้ว: {word}",
+    "pickWordFirst": "แตะการ์ดคำก่อน แล้วเปิดการ์ดรูปหาคู่",
+    "findPicture": "อ่านคำบนการ์ด แล้วเปิดการ์ดรูปหาคู่",
     "speakPicture": "รูปให้พูด: {meaning}",
     "boardOf": "ชุดที่ {current} จาก {total}",
     "boardDone": "ครบชุดแล้ว เก่งมาก!",
@@ -399,7 +405,9 @@
       "say-it": "ดูรูปแล้วพูด",
       "two-word-talk": "พูดสองคำ",
       "listen-and-pick-scene": "ฟังประโยคแล้วเลือกรูป",
-      "say-the-sentence": "พูดประโยค"
+      "say-the-sentence": "พูดประโยค",
+      "read-and-pick-picture": "อ่านคำแล้วเลือกรูป",
+      "memory-cards": "จับคู่คำกับรูป"
     },
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
@@ -409,6 +417,8 @@
       "two-word-talk": "ดูรูป แล้วกดไมค์พูดวลีสองคำ",
       "listen-and-pick-scene": "ฟังประโยค แล้วแตะรูปที่ประโยคพูดถึง",
       "say-the-sentence": "ฟังประโยค แล้วกดไมค์พูดตาม",
+      "read-and-pick-picture": "อ่านคำ แล้วแตะรูปที่ตรงกัน",
+      "memory-cards": "เปิดการ์ดคำ อ่านแล้วหารูปที่ตรงกันให้ครบ",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {

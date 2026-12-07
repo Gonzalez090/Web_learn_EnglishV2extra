@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-07 (ขั้น 7.3.2)
+2026-12-07 (ขั้น 7.3.3)
 
 ## เฟสปัจจุบัน
 เฟส 7 — เกม (ผู้ใช้ยืนยัน 2026-12-06) · พักไว้หลัง 7.1 เพื่อทำ 6.8 ปรับหน้าตาใหม่ทั้งเว็บก่อน (ผู้ใช้สั่ง 2026-12-06) แล้วกลับมา 7.2
@@ -630,6 +630,15 @@
     (c) รูปบทจริงในการ์ดยังไม่ได้ทดสอบ (เครื่องทดสอบไม่มีไฟล์ภาพ)
 
 ## กำลังทำค้าง
+- 7.3.3: picture-choice-game prompt "text" — คำอังกฤษตัวใหญ่ใน surface (lang=en · ตัดบรรทัดได้) แทนปุ่มฟัง · ไม่เล่นเสียง · registry timed false
+  → ไม่มีนับถอยหลัง · games/read-and-pick-picture (4 รูป · ไอคอนหนังสือ) · sound-memory prop face "sound" | "word" — word: การ์ดคำคว่ำ (ไอคอน Aa)
+  2 คอลัมน์ สูง ≥ 64px · แตะ = เปิดแสดงคำ (ไม่มีเสียง) · จับคู่แล้วแสดงคำ + เครื่องหมายถูก · กติกา/คะแนน/แบ่งชุดเดิม · games/memory-cards (ตัวห่อ)
+  · registry: read-and-pick-picture, memory-cards (READ, minStage 4, needsImages, ไม่จับเวลา) + PLAYABLE · lesson-games · /dev เกมจริง ·
+    i18n names/instructions + game.wordsLabel/wordCard*/pickWordFirst/findPicture · ทดสอบเอง: typecheck/lint ผ่าน · curl 200
+  · แชททดสอบรอบแรก: ผ่าน 8/10 · ข้อ 3, 8 ไม่ล้นแต่ตัดกลางคำบนจอแคบ (overflow-wrap:anywhere — "grand|ma", "tooth|brush") → แก้: กล่องคำเกมอ่าน
+    text-2xl บนจอ < sm (sm 3xl · md 4xl) · การ์ดคำ 1 คอลัมน์เมื่อจอ < 360px หรือ ตัวใหญ่ + จอ < 480px · ทั้งสองใช้ break-normal + overflow-wrap:break-word
+    (ตัดกลางคำเฉพาะคำที่ยาวเกินกล่อง) · ไอคอนการ์ดคำคว่ำ/คำสั่งเป็น CaseSensitive ("Aa" — เดิม T)
+  → แชททดสอบรอบสองผ่านทุกข้อ (ทั้ง 160 คำ ที่ 320/375/คอม × 3 ขนาดตัวอักษร ไม่มีคำถูกตัด)
 - 7.3.2: speak-picture-game prop prompt "word" | "sentence" — sentence: เล่นเสียงประโยคเองตอนเริ่มข้อ (โหมดไมค์) + ปุ่มฟัง/ฟังช้า "ประโยคนี้"
   เหนือรูป · SpeechCheck ตรวจกับ exampleSentence.en ทั้งประโยค (ไม่ใช้ substitutes · เกณฑ์ 80% เดิม) · ปุ่มฟังเสียงที่ถูก = ไฟล์ประโยค ·
   ไมค์ใช้ไม่ได้ → กดเลือกรูปของคำ (SpeakChoice เดิม) · games/say-the-sentence/say-the-sentence.tsx (ไอคอนพูด) · registry say-the-sentence
@@ -1047,7 +1056,7 @@
 - [ ] 7.3 เกม Stage 3–4 — แบ่ง 7 ขั้นย่อย (8 เกม · เนื้อหา Stage 3–4 มาเฟส 13 → ลองด้วยคำของ Stage 1 ใน /dev)
   - [x] 7.3.1 ฟังประโยคแล้วเลือกรูป (listen-and-pick-scene) — แชททดสอบผ่าน (รอบ 3)
   - [x] 7.3.2 พูดประโยค (say-the-sentence) — แชททดสอบผ่าน (รอบแรก มีข้อเสนอ · จำลองไมค์)
-  - [ ] 7.3.3 อ่านคำแล้วเลือกรูป (read-and-pick-picture) + จับคู่คำ–รูป (memory-cards)
+  - [x] 7.3.3 อ่านคำแล้วเลือกรูป (read-and-pick-picture) + จับคู่คำ–รูป (memory-cards) — แชททดสอบผ่าน (รอบ 2)
   - [ ] 7.3.4 เรียงตัวอักษร (word-builder — แตะ/คีย์บอร์ด ไม่บังคับลาก)
   - [ ] 7.3.5 พิมพ์คำ (type-the-word — เฉพาะ 20 บทท้ายของ Stage 4)
   - [ ] 7.3.6 เสียงตัวอักษร (phonics-sound) — ต้องสร้างไฟล์เสียงตัวอักษรก่อน (Kokoro/Docker ฝั่งผู้ใช้)

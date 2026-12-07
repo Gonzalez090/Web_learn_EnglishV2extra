@@ -373,6 +373,12 @@
     "pictureWrongSentence": "Picture: {meaning} — not what the sentence is about",
     "pictureAnswer": "Picture: {meaning} — the right answer",
     "picturesLabel": "Pictures to choose from",
+    "wordsLabel": "Word cards",
+    "wordCard": "Word card {n}",
+    "wordCardActive": "Word card {n}: {word} — selected, find its picture",
+    "wordCardMatched": "Word card {n} — matched: {word}",
+    "pickWordFirst": "Tap a word card first, then turn over picture cards to find its pair",
+    "findPicture": "Read the word on the card, then turn over picture cards to find its pair",
     "speakPicture": "Picture to say: {meaning}",
     "boardOf": "Set {current} of {total}",
     "boardDone": "Set complete. Great job!",
@@ -399,7 +405,9 @@
       "say-it": "Say It!",
       "two-word-talk": "Two-Word Talk",
       "listen-and-pick-scene": "Listen & Pick Scene",
-      "say-the-sentence": "Say the Sentence"
+      "say-the-sentence": "Say the Sentence",
+      "read-and-pick-picture": "Read & Pick Picture",
+      "memory-cards": "Memory Cards"
     },
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
@@ -409,6 +417,8 @@
       "two-word-talk": "Look at the picture, then tap the mic and say the two-word phrase",
       "listen-and-pick-scene": "Listen to the sentence, then tap the picture it talks about",
       "say-the-sentence": "Listen to the sentence, then tap the mic and say it",
+      "read-and-pick-picture": "Read the word, then tap the matching picture",
+      "memory-cards": "Open a word card, read it, then find its picture",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {

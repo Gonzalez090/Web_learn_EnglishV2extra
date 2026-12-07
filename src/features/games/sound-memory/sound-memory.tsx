@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckIcon, CircleHelpIcon, EarIcon, Volume2Icon } from "lucide-react";
+import { CaseSensitiveIcon, CheckIcon, CircleHelpIcon, EarIcon, Volume2Icon } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
@@ -24,7 +24,8 @@ import { groupWithoutClashes, picturesClash, shuffle } from "../shared/picture-r
  * สุ่มตอน mount (useState) → mount ฝั่ง browser หลังผู้ใช้กดเริ่มเท่านั้น
  */
 
-const GAME_ID = "sound-memory";
+/** sound = การ์ดเสียง (Sound Memory · Stage 1) · word = การ์ดคำภาษาอังกฤษ (Memory Cards คำ–รูป · Stage 4 · 7.3.3 — ไม่มีเสียง ฝึกอ่าน) */
+export type MemoryCardFace = "sound" | "word";
 const MAX_PAIRS_PER_BOARD = 4;
 const MISMATCH_FLIP_BACK_MS = 1200;
 const PROMPT_AUDIO_ID = "game-prompt";
@@ -40,11 +41,13 @@ function buildBoards(words: readonly VocabCardData[]): Board[] {
 }
 
 export function SoundMemory({
+  face = "sound",
   words,
   game,
   exitHref,
   onFinish,
 }: {
+  face?: MemoryCardFace;
   /** คำที่เล่นในเกมนี้ (ช่วงคำของบทจาก splitWordsForGames) */
   words: readonly VocabCardData[];
   game?: { current: number; total: number };
@@ -52,6 +55,8 @@ export function SoundMemory({
   onFinish: (answers: GameAnswer[]) => void;
 }) {
   const t = useTranslations("game");
+  const wordFace = face === "word";
+  const gameId = wordFace ? "memory-cards" : "sound-memory";
   const [boards] = useState(() => buildBoards(words));
   const [boardIndex, setBoardIndex] = useState(0);
   /** id คำที่จับคู่แล้ว (ทุกชุด) */
@@ -121,7 +126,7 @@ export function SoundMemory({
     setActiveSound(word.id);
     setWrongPicture(null);
     setLastResult(null);
-    playWord(word);
+    if (face === "sound") playWord(word);
   }
 
   function tapPicture(word: VocabCardData) {
@@ -147,9 +152,9 @@ export function SoundMemory({
     <GameShell
       headingRef={headingRef}
       exitHref={exitHref}
-      title={t(`names.${GAME_ID}`)}
-      instruction={t(`instructions.${GAME_ID}`)}
-      instructionIcon={<EarIcon aria-hidden />}
+      title={t(`names.${gameId}`)}
+      instruction={t(`instructions.${gameId}`)}
+      instructionIcon={face === "word" ? <CaseSensitiveIcon aria-hidden /> : <EarIcon aria-hidden />}
       round={{ current: Math.min(matchedCount + 1, totalPairs), total: totalPairs }}
       game={game}
       feedback={feedback}
@@ -158,16 +163,32 @@ export function SoundMemory({
       {boards.length > 1 && <p className="text-center text-base text-muted-foreground">{t("boardOf", { current: boardIndex + 1, total: boards.length })}</p>}
 
       {/* การ์ดเสียง: คว่ำ (ลำโพง) · เลือกอยู่ = พื้นฟ้า · จับคู่แล้ว = เขียว + รูปเล็ก */}
-      <ul aria-label={t("soundsLabel")} className="grid grid-cols-4 gap-2">
+      {/* การ์ดคำ: 2 คอลัมน์สี่เหลี่ยมผืนผ้า · จอ < 360px หรือ ตัวใหญ่ + จอ < 480px → 1 คอลัมน์ (คำยาวไม่ถูกตัดกลางคำ — แชททดสอบ 7.3.3)
+          การ์ดเสียง: 4 ช่องสี่เหลี่ยมจัตุรัส */}
+      <ul
+        aria-label={t(wordFace ? "wordsLabel" : "soundsLabel")}
+        className={cn(
+          "grid gap-2",
+          wordFace ? "grid-cols-2 max-[360px]:grid-cols-1 [html[data-font-size=large]_&]:max-[480px]:grid-cols-1" : "grid-cols-4",
+        )}
+      >
         {board.sounds.map((word, i) => {
           const isMatched = matched.includes(word.id);
           const isActive = activeSound === word.id;
-          const label = isMatched
-            ? t("soundCardMatched", { n: i + 1, meaning: word.thaiMeaning })
-            : isActive
-              ? t("soundCardActive", { n: i + 1 })
-              : t("soundCard", { n: i + 1 });
-          const src = isMatched && word.image ? mediaUrl(word.image.path) : null;
+          const label = wordFace
+            ? isMatched
+              ? t("wordCardMatched", { n: i + 1, word: word.word })
+              : isActive
+                ? t("wordCardActive", { n: i + 1, word: word.word })
+                : t("wordCard", { n: i + 1 })
+            : isMatched
+              ? t("soundCardMatched", { n: i + 1, meaning: word.thaiMeaning })
+              : isActive
+                ? t("soundCardActive", { n: i + 1 })
+                : t("soundCard", { n: i + 1 });
+          const src = !wordFace && isMatched && word.image ? mediaUrl(word.image.path) : null;
+          // การ์ดคำเปิด (เลือกอยู่/จับคู่แล้ว) = แสดงคำ · คว่ำ = ไอคอน Aa
+          const showWord = wordFace && (isMatched || isActive);
           return (
             <li key={word.id}>
               <button
@@ -177,7 +198,8 @@ export function SoundMemory({
                 aria-disabled={isMatched || boardDone ? true : undefined}
                 onClick={() => tapSound(word)}
                 className={cn(
-                  "relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-2xl border-2 outline-none transition-colors duration-200 motion-reduce:transition-none [&_svg]:size-7",
+                  "relative flex w-full items-center justify-center overflow-hidden rounded-2xl border-2 outline-none transition-colors duration-200 motion-reduce:transition-none [&_svg]:size-7",
+                  wordFace ? "min-h-16 px-2 py-2" : "aspect-square",
                   "focus-visible:ring-3 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
                   isMatched
                     ? "cursor-default border-success bg-success-soft text-success"
@@ -186,8 +208,14 @@ export function SoundMemory({
                       : "border-primary/40 bg-primary-soft text-primary hover:border-primary",
                 )}
               >
-                {src && word.image ? (
+                {showWord ? (
+                  <span lang="en" className="font-heading text-lg leading-tight font-bold break-normal [overflow-wrap:break-word]">
+                    {word.word}
+                  </span>
+                ) : src && word.image ? (
                   <Image src={src} alt="" width={word.image.width} height={word.image.height} unoptimized className="size-full object-cover opacity-90" />
+                ) : wordFace ? (
+                  <CaseSensitiveIcon aria-hidden />
                 ) : (
                   <Volume2Icon aria-hidden />
                 )}
@@ -203,14 +231,17 @@ export function SoundMemory({
       </ul>
 
       {/* ฟังซ้ำ/ฟังช้า ของการ์ดเสียงที่เลือกอยู่ · ยังไม่เลือก = คำแนะนำ */}
-      {active ? (
+      {active && wordFace ? (
+        // การ์ดคำ: ไม่มีเสียง — คำที่เลือกแสดงบนการ์ดแล้ว · บอกให้หารูป
+        <p className="flex min-h-16 items-center justify-center rounded-2xl bg-muted px-4 text-center text-base text-muted-foreground">{t("findPicture")}</p>
+      ) : active ? (
         <div className="grid grid-cols-2 gap-3">
           <AudioButton variant="labeled" path={active.audio.word} speed="normal" label={t("thisWord")} />
           <AudioButton variant="labeled" path={active.audio.wordSlow} speed="slow" label={t("thisWord")} />
         </div>
       ) : (
         <p className="flex min-h-16 items-center justify-center rounded-2xl bg-muted px-4 text-center text-base text-muted-foreground">
-          {boardDone ? t("boardDone") : t("pickSoundFirst")}
+          {boardDone ? t("boardDone") : t(wordFace ? "pickWordFirst" : "pickSoundFirst")}
         </p>
       )}
 

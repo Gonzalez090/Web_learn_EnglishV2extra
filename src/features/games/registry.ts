@@ -35,6 +35,9 @@ export const GAMES = [
   { id: "listen-and-pick-scene", skills: ["LISTEN"], minStage: 3, needsImages: true, timed: true, roundSeconds: 25, allowsPassiveWords: true },
   // Say the Sentence: ฟังประโยคตัวอย่างแล้วพูดตาม (7.3.2)
   { id: "say-the-sentence", skills: ["SPEAK"], minStage: 3, needsImages: true, timed: false, allowsPassiveWords: false },
+  // Stage 4 — เริ่มอ่าน (7.3.3): อ่านคำแล้วเลือกรูป · จับคู่คำกับรูป (ไม่มีเสียง · ไม่จับเวลา)
+  { id: "read-and-pick-picture", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
+  { id: "memory-cards", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -51,6 +54,8 @@ export const PLAYABLE_GAME_IDS = [
   "two-word-talk",
   "listen-and-pick-scene",
   "say-the-sentence",
+  "read-and-pick-picture",
+  "memory-cards",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 

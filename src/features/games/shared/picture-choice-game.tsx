@@ -30,10 +30,11 @@ const DEFAULT_ROUND_SECONDS = 20;
 
 type Status = "playing" | "correct" | "timeout";
 
-export type PictureChoiceGameId = "listen-and-pick-picture" | "tap-the-picture" | "listen-and-pick-scene";
+export type PictureChoiceGameId = "listen-and-pick-picture" | "tap-the-picture" | "listen-and-pick-scene" | "read-and-pick-picture";
 
 /** เสียงที่ให้ฟัง: word = คำ (Stage 1) · sentence = ประโยคตัวอย่างของคำ (ฟังประโยคแล้วเลือกรูป — Stage 3 · 7.3.1) */
-export type PictureChoicePrompt = "word" | "sentence";
+export type PictureChoicePrompt = "word" | "sentence" | "text";
+// text = อ่านคำภาษาอังกฤษบนจอ ไม่มีเสียง (Read & Pick Picture — Stage 4 · 7.3.3)
 
 /** four = 4 รูป 2×2 (4:3) · six = 6 รูป 3×2 (สี่เหลี่ยมจัตุรัส) เด้งขึ้นทีละรูปตอนเริ่มข้อ */
 export type PictureChoiceLayout = "four" | "six";
@@ -62,7 +63,9 @@ export function PictureChoiceGame({
   onFinish: (answers: GameAnswer[]) => void;
 }) {
   const t = useTranslations("game");
-  const roundSeconds = findGame(gameId)?.roundSeconds ?? DEFAULT_ROUND_SECONDS;
+  const definition = findGame(gameId);
+  const roundSeconds = definition?.roundSeconds ?? DEFAULT_ROUND_SECONDS;
+  // registry timed: false (อ่านคำแล้วเลือกรูป) → ไม่มีนับถอยหลัง
   const six = layout === "six";
   // ฟังประโยค: ตัดตัวหลอกที่ประโยคของคำตอบเอ่ยถึง (เช่น "Dad lifts the baby…" ห้ามมีรูป baby — แชททดสอบ 7.3.1)
   const [rounds] = useState(() =>
@@ -81,7 +84,8 @@ export function PictureChoiceGame({
   const round = rounds[index];
   const last = index === rounds.length - 1;
   const audio = round ? (prompt === "sentence" ? { normal: round.target.audio.sentence, slow: round.target.audio.sentenceSlow } : { normal: round.target.audio.word, slow: round.target.audio.wordSlow }) : null;
-  const promptSrc = mediaUrl(audio?.normal);
+  // อ่านคำ: ไม่เล่นเสียงเอง
+  const promptSrc = prompt === "text" ? null : mediaUrl(audio?.normal);
 
   // เริ่มข้อ: focus หัวข้อ (ข้อเปลี่ยนเอง ปุ่มที่กดหายไป) + เล่นเสียงคำ (เบราว์เซอร์ไม่ให้เล่น → ผู้ใช้กดปุ่มฟังเอง)
   useEffect(() => {
@@ -133,22 +137,34 @@ export function PictureChoiceGame({
       instructionIcon={instructionIcon}
       round={{ current: index + 1, total: rounds.length }}
       game={game}
-      timer={{
-        totalSeconds: roundSeconds,
-        running: !done,
-        resetKey: index,
-        onTimeout: () => {
-          setAnswers((list) => [...list, { itemId: target.id, outcome: "missed" }]);
-          setStatus("timeout");
-        },
-      }}
+      timer={
+        definition?.timed === false
+          ? undefined
+          : {
+              totalSeconds: roundSeconds,
+              running: !done,
+              resetKey: index,
+              onTimeout: () => {
+                setAnswers((list) => [...list, { itemId: target.id, outcome: "missed" }]);
+                setStatus("timeout");
+              },
+            }
+      }
       feedback={feedback}
       advance={done ? { ms: AUTO_ADVANCE_MS[status], last } : null}
     >
-      <div className="grid grid-cols-2 gap-3">
-        <AudioButton variant="labeled" path={audio?.normal} speed="normal" label={t(prompt === "sentence" ? "thisSentence" : "thisWord")} />
-        <AudioButton variant="labeled" path={audio?.slow} speed="slow" label={t(prompt === "sentence" ? "thisSentence" : "thisWord")} />
-      </div>
+      {prompt === "text" ? (
+        // คำที่ต้องอ่าน (ไม่มีเสียง — ฝึกอ่าน) · จอแคบตัวเล็กลงให้คำยาว (toothbrush) อยู่บรรทัดเดียว · วลีขึ้นบรรทัดใหม่ตรงช่องว่าง
+        // ตัดกลางคำเฉพาะเมื่อคำเดียวยาวเกินกล่อง (break-word) — แชททดสอบ 7.3.3: เดิม anywhere ตัด "tooth|brush" ที่ 320 + ตัวใหญ่
+        <p lang="en" className="surface px-3 py-5 text-center font-heading text-2xl font-bold break-normal [overflow-wrap:break-word] sm:px-4 sm:text-3xl md:text-4xl">
+          {target.word}
+        </p>
+      ) : (
+        <div className="grid grid-cols-2 gap-3">
+          <AudioButton variant="labeled" path={audio?.normal} speed="normal" label={t(prompt === "sentence" ? "thisSentence" : "thisWord")} />
+          <AudioButton variant="labeled" path={audio?.slow} speed="slow" label={t(prompt === "sentence" ? "thisSentence" : "thisWord")} />
+        </div>
+      )}
 
       <ul aria-label={t("picturesLabel")} className={cn("grid", six ? "grid-cols-3 gap-2" : "grid-cols-2 gap-3")}>
         {round.options.map((option, i) => {
