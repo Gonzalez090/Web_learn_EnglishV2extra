@@ -373,6 +373,14 @@
     "pictureWrongSentence": "Picture: {meaning} — not what the sentence is about",
     "pictureAnswer": "Picture: {meaning} — the right answer",
     "picturesLabel": "Pictures to choose from",
+    "sentenceOrderMeaning": "Meaning: {th}",
+    "sentenceOrderAnswer": "Your sentence",
+    "sentenceOrderPlaced": "{word} — tap to remove",
+    "sentenceOrderTiles": "Words to choose from",
+    "sentenceOrderTile": "Word {word}",
+    "sentenceOrderBackspace": "Remove last word",
+    "sentenceOrderWrong": "Not quite — listen and try swapping words (try {tries} of {max})",
+    "sentenceOrderRevealed": "Here is the right sentence — on to the next one",
     "blank": "blank",
     "blankPicture": "Picture of the missing word",
     "blankHint": "Hint: {th}",
@@ -430,7 +438,8 @@
       "memory-cards": "Memory Cards",
       "word-builder": "Word Builder",
       "type-the-word": "Type the Word",
-      "fill-in-the-blank": "Fill in the Blank"
+      "fill-in-the-blank": "Fill in the Blank",
+      "sentence-order": "Sentence Order"
     },
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
@@ -445,6 +454,7 @@
       "word-builder": "Look at the picture, then tap the letters to build the word",
       "type-the-word": "Look at the picture, then type the English word",
       "fill-in-the-blank": "Read the sentence, then tap the word that fills the blank",
+      "sentence-order": "Tap the words in order to build the sentence",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {

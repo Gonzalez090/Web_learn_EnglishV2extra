@@ -373,6 +373,14 @@
     "pictureWrongSentence": "รูป: {meaning} — ไม่ใช่สิ่งที่ประโยคพูดถึง",
     "pictureAnswer": "รูป: {meaning} — คำตอบที่ถูก",
     "picturesLabel": "รูปให้เลือก",
+    "sentenceOrderMeaning": "ความหมาย: {th}",
+    "sentenceOrderAnswer": "ประโยคที่เรียง",
+    "sentenceOrderPlaced": "{word} — แตะเพื่อเอาออก",
+    "sentenceOrderTiles": "คำให้เลือก",
+    "sentenceOrderTile": "คำ {word}",
+    "sentenceOrderBackspace": "ลบคำสุดท้าย",
+    "sentenceOrderWrong": "ยังไม่ใช่ — ฟังประโยคแล้วลองสลับคำดู (ผิดครั้งที่ {tries} จาก {max})",
+    "sentenceOrderRevealed": "นี่คือประโยคที่ถูก — ไปข้อถัดไปกัน",
     "blank": "ช่องว่าง",
     "blankPicture": "รูปของคำที่หายไป",
     "blankHint": "ตัวช่วย: {th}",
@@ -430,7 +438,8 @@
       "memory-cards": "จับคู่คำกับรูป",
       "word-builder": "เรียงตัวอักษร",
       "type-the-word": "พิมพ์คำ",
-      "fill-in-the-blank": "เติมคำในช่องว่าง"
+      "fill-in-the-blank": "เติมคำในช่องว่าง",
+      "sentence-order": "เรียงประโยค"
     },
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
@@ -445,6 +454,7 @@
       "word-builder": "ดูรูป แล้วแตะตัวอักษรเรียงเป็นคำ",
       "type-the-word": "ดูรูป แล้วพิมพ์คำภาษาอังกฤษ",
       "fill-in-the-blank": "อ่านประโยค แล้วแตะคำที่เติมในช่องว่างได้ถูก",
+      "sentence-order": "แตะคำเรียงให้เป็นประโยคตามความหมาย",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {

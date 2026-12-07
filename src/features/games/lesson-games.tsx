@@ -12,6 +12,7 @@ import { MemoryCards } from "./memory-cards/memory-cards";
 import { ReadAndPickPicture } from "./read-and-pick-picture/read-and-pick-picture";
 import { SayIt } from "./say-it/say-it";
 import { SayTheSentence } from "./say-the-sentence/say-the-sentence";
+import { SentenceOrder } from "./sentence-order/sentence-order";
 import type { PlayableGameId } from "./registry";
 import { type GameAnswer, planGameWords } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
@@ -51,6 +52,7 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   "memory-cards": ({ words, game, exitHref, onFinish }) => <MemoryCards words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "word-builder": ({ words, game, exitHref, onFinish }) => <WordBuilder words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "type-the-word": ({ words, game, exitHref, onFinish }) => <TypeTheWord words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
+  "sentence-order": ({ words, game, exitHref, onFinish }) => <SentenceOrder words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "fill-in-the-blank": ({ words, pool, game, exitHref, onFinish }) => (
     <FillInTheBlank words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),
