@@ -173,6 +173,11 @@ export function TypeTheWord({
         <label htmlFor={inputId} className="text-base font-semibold">
           {t("typeWordLabel", { current: index + 1, total: rounds.length })}
         </label>
+        {/* ตัวช่วยหลังผิด: อยู่ "เหนือ" ช่องพิมพ์ (คีย์บอร์ดมือถือเลื่อนช่องไปชิดคีย์บอร์ด — ของที่อยู่ใต้ช่องจะถูกบัง · แชททดสอบ 7.3.5)
+            role=status อยู่ในหน้าตลอด (ว่างได้) → screen reader อ่านความหมายไทยเองเมื่อผิด แม้ focus อยู่ในช่อง · ผูก aria-describedby ด้วย */}
+        <p id={hintId} role="status" className={cn(lastWrong && feedbackText ? "rounded-xl border-2 border-destructive bg-card px-3 py-2 text-base font-semibold" : "sr-only")}>
+          {lastWrong ? feedbackText : ""}
+        </p>
         <div className="flex flex-wrap gap-3">
           <input
             ref={inputRef}
@@ -216,12 +221,6 @@ export function TypeTheWord({
             {t("typeWordCheck")}
           </Button>
         </div>
-        {/* ตัวช่วยหลังผิด: อยู่ติดช่องพิมพ์ (เห็นแม้คีย์บอร์ดมือถือเปิด) · screen reader อ่านผ่าน aria-describedby ของช่อง */}
-        {lastWrong && feedbackText && (
-          <p id={hintId} className="rounded-xl border-2 border-destructive bg-card px-3 py-2 text-base font-semibold">
-            {feedbackText}
-          </p>
-        )}
       </form>
     </GameShell>
   );
