@@ -15,6 +15,7 @@ import { GameResult } from "@/features/games/shared/game-result";
 import { SoundMemory } from "@/features/games/sound-memory/sound-memory";
 import { TapThePicture } from "@/features/games/tap-the-picture/tap-the-picture";
 import { TwoWordTalk } from "@/features/games/two-word-talk/two-word-talk";
+import { WordBuilder } from "@/features/games/word-builder/word-builder";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
@@ -27,7 +28,7 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 
 /** เกมที่ทำแล้ว (เพิ่มทีละขั้น 7.2.x) */
 // เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "read-and-pick-picture", "memory-cards"] as const;
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -136,6 +137,8 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
           <ListenAndPickScene key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
         ) : gameId === "read-and-pick-picture" ? (
           <ReadAndPickPicture key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
+        ) : gameId === "word-builder" ? (
+          <WordBuilder key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
         ) : gameId === "memory-cards" ? (
           <MemoryCards key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
         ) : gameId === "say-the-sentence" ? (

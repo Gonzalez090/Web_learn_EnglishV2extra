@@ -16,6 +16,7 @@ import { type GameAnswer, planGameWords } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
 import { TwoWordTalk } from "./two-word-talk/two-word-talk";
+import { WordBuilder } from "./word-builder/word-builder";
 
 /**
  * เกมของบท (หลักการใช้งาน ข้อ 6): เล่นต่อจากส่วนเรียนในหน้าบทเดิม ทีละเกมตามลำดับใน content (lesson.games)
@@ -46,6 +47,7 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
     <ReadAndPickPicture words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),
   "memory-cards": ({ words, game, exitHref, onFinish }) => <MemoryCards words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
+  "word-builder": ({ words, game, exitHref, onFinish }) => <WordBuilder words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "listen-and-pick-scene": ({ words, pool, game, exitHref, onFinish }) => (
     <ListenAndPickScene words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),

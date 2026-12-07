@@ -373,6 +373,17 @@
     "pictureWrongSentence": "Picture: {meaning} — not what the sentence is about",
     "pictureAnswer": "Picture: {meaning} — the right answer",
     "picturesLabel": "Pictures to choose from",
+    "wordBuilderSlots": "Spelling slots",
+    "wordBuilderSlotEmpty": "Slot {n} empty",
+    "wordBuilderSlotFilled": "Slot {n}: {letter} — tap to remove",
+    "wordBuilderSlotDone": "Slot {n}: {letter}",
+    "wordBuilderSpace": "space",
+    "wordBuilderHyphen": "hyphen",
+    "wordBuilderWrong": "Not quite — try fixing the letters",
+    "wordBuilderTiles": "Letters to choose from",
+    "wordBuilderTile": "Letter {letter}",
+    "wordBuilderBackspace": "Remove last letter",
+    "wordBuilderRevealed": "The word is {word} — on to the next one",
     "wordsLabel": "Word cards",
     "wordCard": "Word card {n}",
     "wordCardActive": "Word card {n}: {word} — selected, find its picture",
@@ -407,7 +418,8 @@
       "listen-and-pick-scene": "Listen & Pick Scene",
       "say-the-sentence": "Say the Sentence",
       "read-and-pick-picture": "Read & Pick Picture",
-      "memory-cards": "Memory Cards"
+      "memory-cards": "Memory Cards",
+      "word-builder": "Word Builder"
     },
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
@@ -419,6 +431,7 @@
       "say-the-sentence": "Listen to the sentence, then tap the mic and say it",
       "read-and-pick-picture": "Read the word, then tap the matching picture",
       "memory-cards": "Open a word card, read it, then find its picture",
+      "word-builder": "Look at the picture, then tap the letters to build the word",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {

@@ -44,6 +44,7 @@ export function GameShell({
   game,
   timer,
   feedback,
+  feedbackText,
   advance,
   children,
   footer,
@@ -60,6 +61,8 @@ export function GameShell({
   game?: { current: number; total: number };
   timer?: GameTimer;
   feedback: GameFeedback;
+  /** ข้อความแทนข้อความมาตรฐานของผล (เช่น เฉลยคำในเกมเรียงตัวอักษร) — สี/ไอคอนยังตาม feedback */
+  feedbackText?: string;
   /** ไม่ใส่/null = ไม่ได้กำลังไปข้อถัดไปเอง */
   advance?: GameAdvance | null;
   children: React.ReactNode;
@@ -130,7 +133,7 @@ export function GameShell({
       <div className={cn("mx-auto flex w-full flex-col gap-4", BOARD_WIDTH)}>
         {children}
         {/* ข้อสุดท้ายของเกมที่ยังไม่ใช่เกมสุดท้ายของบท → "กำลังไปเกมถัดไป…" (ไม่ใช่ "ไปดูผล" — แชททดสอบ 7.2.4.1) */}
-        <FeedbackBar feedback={feedback} advance={advance ?? null} nextGame={game !== undefined && game.current < game.total} />
+        <FeedbackBar feedback={feedback} text={feedbackText} advance={advance ?? null} nextGame={game !== undefined && game.current < game.total} />
         {footer}
       </div>
     </section>
@@ -155,7 +158,7 @@ const FEEDBACK_STYLE = {
   timeout: { Icon: HourglassIcon, className: "bg-warning text-warning-foreground shadow-[0_12px_28px_rgb(255_197_49/0.3)]" },
 } as const;
 
-function FeedbackBar({ feedback, advance, nextGame }: { feedback: GameFeedback; advance: GameAdvance | null; nextGame: boolean }) {
+function FeedbackBar({ feedback, text, advance, nextGame }: { feedback: GameFeedback; text?: string; advance: GameAdvance | null; nextGame: boolean }) {
   const t = useTranslations("game.feedback");
   const tGame = useTranslations("game");
   const style = feedback ? FEEDBACK_STYLE[feedback] : null;
@@ -176,7 +179,7 @@ function FeedbackBar({ feedback, advance, nextGame }: { feedback: GameFeedback; 
             <style.Icon className="size-5" strokeWidth={3} aria-hidden />
           </span>
           <span className="flex min-w-0 flex-1 flex-col gap-1.5">
-            {t(feedback)}
+            {text ?? t(feedback)}
             {advance && (
               <>
                 <span className="text-sm font-medium">{tGame(!advance.last ? "advancing" : nextGame ? "advancingNextGame" : "advancingLast")}</span>

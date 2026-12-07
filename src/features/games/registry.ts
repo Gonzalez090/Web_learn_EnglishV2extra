@@ -38,6 +38,8 @@ export const GAMES = [
   // Stage 4 — เริ่มอ่าน (7.3.3): อ่านคำแล้วเลือกรูป · จับคู่คำกับรูป (ไม่มีเสียง · ไม่จับเวลา)
   { id: "read-and-pick-picture", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
   { id: "memory-cards", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
+  // Word Builder: เรียงตัวอักษรเป็นคำตามรูป (สะกด = เขียน) · ไม่จับเวลา (7.3.4)
+  { id: "word-builder", skills: ["READ", "WRITE"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -56,6 +58,7 @@ export const PLAYABLE_GAME_IDS = [
   "say-the-sentence",
   "read-and-pick-picture",
   "memory-cards",
+  "word-builder",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 

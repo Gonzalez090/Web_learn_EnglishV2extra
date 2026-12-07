@@ -373,6 +373,17 @@
     "pictureWrongSentence": "รูป: {meaning} — ไม่ใช่สิ่งที่ประโยคพูดถึง",
     "pictureAnswer": "รูป: {meaning} — คำตอบที่ถูก",
     "picturesLabel": "รูปให้เลือก",
+    "wordBuilderSlots": "ช่องสะกดคำ",
+    "wordBuilderSlotEmpty": "ช่องที่ {n} ว่าง",
+    "wordBuilderSlotFilled": "ช่องที่ {n}: {letter} — แตะเพื่อเอาออก",
+    "wordBuilderSlotDone": "ช่องที่ {n}: {letter}",
+    "wordBuilderSpace": "เว้นวรรค",
+    "wordBuilderHyphen": "ขีด",
+    "wordBuilderWrong": "ยังไม่ใช่ — ลองแก้ตัวอักษรดู",
+    "wordBuilderTiles": "ตัวอักษรให้เลือก",
+    "wordBuilderTile": "ตัวอักษร {letter}",
+    "wordBuilderBackspace": "ลบตัวสุดท้าย",
+    "wordBuilderRevealed": "คำที่ถูกคือ {word} — ไปข้อถัดไปกัน",
     "wordsLabel": "การ์ดคำ",
     "wordCard": "การ์ดคำที่ {n}",
     "wordCardActive": "การ์ดคำที่ {n}: {word} — เลือกอยู่ หารูปที่ตรงกัน",
@@ -407,7 +418,8 @@
       "listen-and-pick-scene": "ฟังประโยคแล้วเลือกรูป",
       "say-the-sentence": "พูดประโยค",
       "read-and-pick-picture": "อ่านคำแล้วเลือกรูป",
-      "memory-cards": "จับคู่คำกับรูป"
+      "memory-cards": "จับคู่คำกับรูป",
+      "word-builder": "เรียงตัวอักษร"
     },
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
@@ -419,6 +431,7 @@
       "say-the-sentence": "ฟังประโยค แล้วกดไมค์พูดตาม",
       "read-and-pick-picture": "อ่านคำ แล้วแตะรูปที่ตรงกัน",
       "memory-cards": "เปิดการ์ดคำ อ่านแล้วหารูปที่ตรงกันให้ครบ",
+      "word-builder": "ดูรูป แล้วแตะตัวอักษรเรียงเป็นคำ",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {
