@@ -190,7 +190,8 @@ export function PictureChoiceGame({
                     aria-hidden
                     className={cn(
                       "absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-success text-success-foreground motion-safe:animate-in motion-safe:zoom-in-50 motion-safe:duration-200",
-                      six ? "size-11 [&_svg]:size-6" : "size-14 [&_svg]:size-7",
+                      // six: ป้ายย่อตามรูป (% ของรูป ไม่ใช่ rem) — 320 + ตัวใหญ่ รูป 68px ป้ายเดิม 44–55px บังรูป (แชททดสอบ 7.2.3)
+                      six ? "size-[36%] max-h-14 max-w-14 [&_svg]:size-[60%]" : "size-14 [&_svg]:size-7",
                     )}
                   >
                     <CheckIcon strokeWidth={3} />
@@ -199,9 +200,12 @@ export function PictureChoiceGame({
                 {isWrong && (
                   <span
                     aria-hidden
-                    className="absolute top-1.5 right-1.5 flex size-8 items-center justify-center rounded-full bg-destructive text-destructive-foreground motion-safe:animate-in motion-safe:zoom-in-50 motion-safe:duration-200"
+                    className={cn(
+                      "absolute flex items-center justify-center rounded-full bg-destructive text-destructive-foreground motion-safe:animate-in motion-safe:zoom-in-50 motion-safe:duration-200",
+                      six ? "top-1 right-1 size-[26%] max-h-8 max-w-8 [&_svg]:size-[60%]" : "top-1.5 right-1.5 size-8 [&_svg]:size-4",
+                    )}
                   >
-                    <XIcon className="size-4" strokeWidth={3.4} />
+                    <XIcon strokeWidth={3.4} />
                   </span>
                 )}
               </button>
