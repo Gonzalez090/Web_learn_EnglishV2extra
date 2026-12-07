@@ -1,0 +1,53 @@
+import "server-only";
+
+import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
+import { loadLesson } from "@/features/curriculum/lessons.server";
+import { planGameWords, summarizeAnswers } from "@/features/games/shared/game-scoring";
+import { db } from "@/lib/db.server";
+
+import { lessonKey } from "./load-progress";
+import type { RecordGameResultInput } from "./progress.schema";
+
+/**
+ * บันทึกผลเกม 1 เกมของบท (7.2.4.2 · spec "ตรวจความสมเหตุสมผลฝั่ง server")
+ * ตรวจกับ content: บทมีจริง · เกมอยู่ในแผนเกมของบท · itemId = ชุดคำของเกมนั้นครบพอดี ไม่ซ้ำ (planGameWords เดียวกับหน้าบท)
+ *   → ไม่ผ่าน = null (route ตอบ 400) · แชททดสอบ 7.2.4.2: เดิมรับคำของบทคำเดียวแล้วได้ XP เกมไปก่อน
+ * คะแนน/XP คำนวณเองด้วย summarizeAnswers (กติกาเดียวกับหน้าผลเกม) · game_scores: score = ถูกครั้งแรก, max_score = จำนวนข้อ,
+ *   lesson_slug = "<stage>/<lesson-slug>" (slug ซ้ำกันข้าม stage ได้ — ตารางไม่มีคอลัมน์ stage)
+ * XP: ได้ครั้งแรกต่อบทต่อเกม (idempotencyKey · ON CONFLICT DO NOTHING) — เล่นซ้ำบันทึกคะแนนแต่ไม่ได้ XP เพิ่ม (กันปั๊ม XP)
+ * ข้อที่ผิดเข้าทบทวนประจำวัน (AnswerLog/ReviewItem) — เฟส 10.1
+ */
+export async function recordGameResult(userId: string, input: RecordGameResultInput): Promise<{ xpAwarded: number } | null> {
+  const stageSlug = STAGE_SLUGS[input.stage - 1];
+  const lesson = stageSlug ? loadLesson(stageSlug, input.lessonSlug)?.lesson : undefined;
+  if (!lesson) return null;
+  const expected = planGameWords(lesson.games, lesson.vocab).find((game) => game.gameId === input.gameId)?.words;
+  if (!expected) return null;
+
+  const itemIds = input.answers.map((answer) => answer.itemId);
+  const unique = new Set(itemIds);
+  if (unique.size !== itemIds.length || unique.size !== expected.length || !expected.every((id) => unique.has(id))) return null;
+
+  const summary = summarizeAnswers(input.answers);
+  const key = lessonKey(input.stage, input.lessonSlug);
+
+  return db().$transaction(async (tx) => {
+    await tx.gameScore.create({
+      data: { userId, gameId: input.gameId, lessonSlug: key, score: summary.correct, maxScore: summary.total },
+    });
+    if (summary.xp <= 0) return { xpAwarded: 0 };
+    const created = await tx.xpEvent.createMany({
+      data: [
+        {
+          userId,
+          amount: summary.xp,
+          source: "GAME",
+          sourceRef: `${key}:${input.gameId}`,
+          idempotencyKey: `game:${key}:${input.gameId}`,
+        },
+      ],
+      skipDuplicates: true,
+    });
+    return { xpAwarded: created.count > 0 ? summary.xp : 0 };
+  });
+}

@@ -23,6 +23,7 @@ import { LessonGames, planLessonGames } from "@/features/games/lesson-games";
 import { GameResult } from "@/features/games/shared/game-result";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import { lessonKey, loadCompletedLessons } from "@/features/progress/load-progress";
+import { type LessonGameResult, saveGameResults } from "@/features/progress/save-game-results";
 import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
 import { VocabCard } from "@/features/vocab/vocab-card";
@@ -98,6 +99,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** เปลี่ยนค่า = เล่นเกมชุดใหม่ (mount ใหม่ สุ่มใหม่) */
   const [gameRun, setGameRun] = useState(0);
   const [gameAnswers, setGameAnswers] = useState<GameAnswer[]>([]);
+  /** XP ที่บัญชีได้จริงจากเกมรอบนี้ (null = ยังไม่รู้/ไม่ได้ login → หน้าผลแสดง XP ตามกติกา) */
+  const [gameXp, setGameXp] = useState<number | "pending" | null>(null);
+  const [gameSaveStatus, setGameSaveStatus] = useState<"saving" | "account" | null>(null);
   /** true = รอบเกมนี้ต่อจากการเรียน → จบเกมแล้วบันทึกผลบท · false = เล่นเกมอย่างเดียว (บทที่จบแล้ว / เล่นอีกครั้ง) */
   const [gamesAfterLearning, setGamesAfterLearning] = useState(false);
   const [lessonDone, setLessonDone] = useState(false);
@@ -175,13 +179,25 @@ export function LessonPlayer(props: LessonPlayerProps) {
     setPhase("games");
   }
 
-  function onGamesDone(answers: GameAnswer[]) {
-    setGameAnswers(answers);
+  function onGamesDone(results: LessonGameResult[]) {
+    setGameAnswers(results.flatMap((result) => result.answers));
+    setGameXp(null);
+    setGameSaveStatus(null);
     goTo("result", index);
+    if (props.saveResults === false) return;
+    // ระหว่างบันทึก XP แสดง "…" → ได้ค่าจริงจากบัญชี / ไม่ login หรือพลาด = XP ตามกติกา (แชททดสอบ 7.2.4.2: +100 → +0 กระโดด)
+    setGameXp("pending");
     if (gamesAfterLearning) {
       saveLessonResults(speakResults);
       setLessonDone(true);
+    } else {
+      setGameSaveStatus("saving");
     }
+    // คะแนนเกม/XP เก็บเฉพาะในบัญชี (ยังไม่ login = ไม่บันทึก) · เล่นซ้ำ → XP 0 (server กันให้ซ้ำ)
+    void saveGameResults(stage, lessonSlug, results).then(({ account, xpAwarded }) => {
+      setGameXp(account ? xpAwarded : null);
+      setGameSaveStatus(account ? "account" : null);
+    });
   }
 
   function saveLessonResults(results: Record<string, SpeakResult>) {
@@ -235,7 +251,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
           textMode={textMode}
           nextLessonHref={props.nextLessonHref}
           onPlayAgain={() => startGames(false)}
-          saveStatus={gamesAfterLearning ? saveStatus : null}
+          // ต่อจากการเรียน = สถานะบันทึกผลบท (บัญชี/ในเครื่อง) · เล่นเกมอย่างเดียว = สถานะบันทึกคะแนนเกม (เฉพาะบัญชี)
+          saveStatus={gamesAfterLearning ? saveStatus : gameSaveStatus}
+          xpAwarded={gameXp}
         />
       </div>
     );

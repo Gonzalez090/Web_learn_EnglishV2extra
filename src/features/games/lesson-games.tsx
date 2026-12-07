@@ -2,17 +2,19 @@
 
 import { useState } from "react";
 
+import type { LessonGameResult } from "@/features/progress/save-game-results";
 import type { VocabCardData } from "@/features/vocab/vocab-card-data";
 
 import { ListenAndPickPicture } from "./listen-and-pick-picture/listen-and-pick-picture";
-import { type GameAnswer, splitWordsForGames } from "./shared/game-scoring";
+import type { PlayableGameId } from "./registry";
+import { type GameAnswer, planGameWords } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
 
 /**
  * เกมของบท (หลักการใช้งาน ข้อ 6): เล่นต่อจากส่วนเรียนในหน้าบทเดิม ทีละเกมตามลำดับใน content (lesson.games)
  * คำของบทแบ่งให้เกมตามลำดับ (splitWordsForGames — ทุกคำ 1 ครั้ง · 10 คำ = 4/3/3) · ช่วงว่าง/เกมที่ยังไม่ทำ (เกมพูด 7.2.5) ถูกข้าม
- * ตัวหลอกของเกมรูป = คำของบทนี้และบทก่อนหน้าใน stage (pool) · ครบทุกเกม → onFinish(คำตอบทุกเกมรวมกัน)
+ * ตัวหลอกของเกมรูป = คำของบทนี้และบทก่อนหน้าใน stage (pool) · ครบทุกเกม → onFinish(ผลแยกต่อเกม — บันทึกทีละเกม 7.2.4.2)
  * mount ฝั่ง browser หลังผู้ใช้กดเล่นเท่านั้น (เกมสุ่มข้อตอน mount) · เล่นใหม่ = ผู้เรียกเปลี่ยน key
  */
 
@@ -24,19 +26,18 @@ type GameProps = {
   onFinish: (answers: GameAnswer[]) => void;
 };
 
-const GAME_COMPONENTS: Record<string, (props: GameProps) => React.ReactNode> = {
+// ครบทุกเกมใน PLAYABLE_GAME_IDS (type บังคับ) — เพิ่มเกมใหม่ที่ registry แล้วใส่ component ที่นี่
+const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactNode> = {
   "listen-and-pick-picture": (props) => <ListenAndPickPicture {...props} />,
   "sound-memory": ({ words, game, exitHref, onFinish }) => <SoundMemory words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "tap-the-picture": (props) => <TapThePicture {...props} />,
 };
 
-export type LessonGamePlan = { gameId: string; words: VocabCardData[] }[];
+export type LessonGamePlan = { gameId: PlayableGameId; words: VocabCardData[] }[];
 
 /** เกมที่เล่นได้จริงในบทนี้ (มี component แล้ว + ได้คำอย่างน้อย 1 คำ) — ไม่มีเลย = บทนี้จบได้โดยไม่ต้องเล่นเกม */
 export function planLessonGames(games: readonly string[], words: readonly VocabCardData[]): LessonGamePlan {
-  const playable = games.filter((gameId) => gameId in GAME_COMPONENTS);
-  if (playable.length === 0) return [];
-  return splitWordsForGames(words, playable.length).flatMap((chunk, i) => (chunk.length > 0 ? [{ gameId: playable[i], words: chunk }] : []));
+  return planGameWords(games, words);
 }
 
 export function LessonGames({
@@ -48,10 +49,10 @@ export function LessonGames({
   plan: LessonGamePlan;
   pool: readonly VocabCardData[];
   exitHref: string;
-  onFinish: (answers: GameAnswer[]) => void;
+  onFinish: (results: LessonGameResult[]) => void;
 }) {
   const [current, setCurrent] = useState(0);
-  const [answers, setAnswers] = useState<GameAnswer[]>([]);
+  const [results, setResults] = useState<LessonGameResult[]>([]);
   const item = plan[current];
   if (!item) return null;
   const renderGame = GAME_COMPONENTS[item.gameId];
@@ -64,13 +65,13 @@ export function LessonGames({
         pool,
         game: { current: current + 1, total: plan.length },
         exitHref,
-        onFinish: (result) => {
-          const all = [...answers, ...result];
+        onFinish: (answers) => {
+          const all = [...results, { gameId: item.gameId, answers }];
           if (current === plan.length - 1) {
             onFinish(all);
             return;
           }
-          setAnswers(all);
+          setResults(all);
           setCurrent((value) => value + 1);
         },
       })}

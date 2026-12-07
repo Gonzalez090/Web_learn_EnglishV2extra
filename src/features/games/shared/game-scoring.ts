@@ -1,3 +1,5 @@
+import { isPlayableGame, type PlayableGameId } from "../registry";
+
 /**
  * กติกากลางของเกมในบท (docs/spec.md "หลักการใช้งาน" ข้อ 6) — ฟังก์ชันล้วน ใช้ได้ทั้ง client และ server
  * (server ใช้คำนวณ XP/คะแนนซ้ำเองตอนบันทึก — ห้ามเชื่อค่าจาก client ตรงๆ)
@@ -63,4 +65,14 @@ export function splitWordsForGames<T>(items: readonly T[], gameCount: number): T
     start += size;
   }
   return chunks;
+}
+
+/**
+ * แผนเกมของบท: เกมที่เล่นได้จริง (PLAYABLE_GAME_IDS) ตามลำดับใน lesson.games + ช่วงคำของแต่ละเกม (splitWordsForGames · ช่วงว่างข้าม)
+ * ใช้ทั้งหน้าบท (สร้างเกม) และ server (ตรวจว่าคำตอบที่ส่งมา = ชุดคำของเกมนั้นครบพอดี — แชททดสอบ 7.2.4.2) → ต้องได้ผลเดียวกันเสมอ
+ */
+export function planGameWords<T>(games: readonly string[], words: readonly T[]): { gameId: PlayableGameId; words: T[] }[] {
+  const playable = games.filter(isPlayableGame);
+  if (playable.length === 0) return [];
+  return splitWordsForGames(words, playable.length).flatMap((chunk, i) => (chunk.length > 0 ? [{ gameId: playable[i], words: chunk }] : []));
 }

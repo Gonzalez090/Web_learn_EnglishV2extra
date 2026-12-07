@@ -43,6 +43,7 @@ export function GameResult({
   nextLessonHref,
   onPlayAgain,
   saveStatus,
+  xpAwarded,
 }: {
   headingRef?: React.Ref<HTMLHeadingElement>;
   summary: GameSummary;
@@ -52,6 +53,8 @@ export function GameResult({
   nextLessonHref: string | null;
   onPlayAgain: () => void;
   saveStatus?: "saving" | "account" | "device" | null;
+  /** XP ที่บัญชีได้จริงจาก server (เล่นซ้ำ = 0) · "pending" = กำลังบันทึก (แสดง "…" ไม่ให้ตัวเลขกระโดด) · ไม่ใส่/null = XP ตามกติกา (ยังไม่ login / หน้า dev) */
+  xpAwarded?: number | "pending" | null;
 }) {
   const t = useTranslations("game.result");
   const percent = summary.total > 0 ? Math.round((summary.correct / summary.total) * 100) : 0;
@@ -71,7 +74,7 @@ export function GameResult({
         stats={
           <>
             <RingStatTile percent={percent} label={t("correct", { correct: summary.correct, total: summary.total })} />
-            <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={`+${summary.xp}`} label={t("statXp")} />
+            <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={xpAwarded === "pending" ? "…" : `+${xpAwarded ?? summary.xp}`} label={t("statXp")} />
           </>
         }
       />

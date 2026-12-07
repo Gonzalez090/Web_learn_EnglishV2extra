@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { lessonSlugSchema, type Skill, skillSchema, stageNumberSchema } from "@/features/curriculum/content.schema";
+import { contentIdSchema, gameIdSchema, lessonSlugSchema, type Skill, skillSchema, stageNumberSchema } from "@/features/curriculum/content.schema";
 
 /**
  * body ของ POST /api/progress — ผลการเรียน 1 ครั้งของ 1 ทักษะในบท (userId มาจาก session เท่านั้น)
@@ -46,3 +46,24 @@ export type ProgressSummary = {
   entries: ProgressEntry[];
   xpTotal: number;
 };
+
+/** คำตอบต่อข้อในเกมได้สูงสุดเท่านี้ต่อครั้ง (บทใหญ่สุด 40 คำ — เผื่อ) */
+export const GAME_ANSWERS_MAX = 60;
+
+/**
+ * body ของ POST /api/progress/games — ผลเกม 1 เกมของบท (userId มาจาก session เท่านั้น)
+ * ส่งแค่ผลต่อข้อ — คะแนน/ดาว/XP server คำนวณเองจาก answers (ไม่เชื่อค่าจาก client) และตรวจว่าเกม/คำอยู่ในบทจริง
+ */
+export const recordGameResultSchema = z
+  .object({
+    stage: stageNumberSchema,
+    lessonSlug: lessonSlugSchema,
+    gameId: gameIdSchema,
+    answers: z
+      .array(z.object({ itemId: contentIdSchema, outcome: z.enum(["correct", "retried", "missed"]) }).strict())
+      .min(1)
+      .max(GAME_ANSWERS_MAX),
+  })
+  .strict();
+
+export type RecordGameResultInput = z.infer<typeof recordGameResultSchema>;
