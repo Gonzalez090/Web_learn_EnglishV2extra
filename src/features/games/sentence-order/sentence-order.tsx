@@ -162,11 +162,12 @@ export function SentenceOrder({
       feedbackText={status === "revealed" ? t("sentenceOrderRevealed") : undefined}
       advance={done ? { ms: status === "correct" ? ADVANCE_CORRECT_MS : AUTO_ADVANCE_MS.timeout, last } : null}
     >
-      <div className="flex items-center gap-3">
+      {/* จอ < 360px หรือ ตัวใหญ่ + < 480px: รูปอยู่เหนือความหมาย (เดิมความหมายข้างรูปเหลือ 108px — ข้อเสนอแชททดสอบ 7.4.2) */}
+      <div className="flex items-center gap-3 max-[360px]:flex-col [html[data-font-size=large]_&]:max-[480px]:flex-col">
         {src && card.image && (
           <Image
             src={src}
-            alt={t("speakPicture", { meaning: card.thaiMeaning })}
+            alt="" // ตกแต่ง — ความหมายไทยอยู่ข้างๆ แล้ว (เดิมใช้ข้อความเกมพูด "รูปให้พูด")
             width={card.image.width}
             height={card.image.height}
             unoptimized
