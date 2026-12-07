@@ -8,6 +8,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AudioButton } from "@/features/audio/audio-button";
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
+import { listLessonSlugs, loadLesson } from "@/features/curriculum/lessons.server";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import { vocabTextMode } from "@/features/vocab/vocab-card-data";
@@ -16,6 +17,7 @@ import { routing } from "@/i18n/routing";
 
 import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
+import { type PreviewLesson, RealGamePreview } from "./real-game-preview";
 import { StopAllButton } from "./stop-all-button";
 import { TokensPreview } from "./tokens-preview";
 
@@ -51,6 +53,12 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
   // การ์ดตัวอย่าง: mom (Stage 1 = ซ่อนตัวหนังสือ) + dad (แสดงแบบ Stage 4+)
   const [revealCard, alwaysCard] = loadVocabCards("01-baby", ["mom", "dad"]);
   const mockLessonCards = loadVocabCards("01-baby", ["mom", "dad", "baby"]);
+  // เกมจริง (7.2): ทุกบทของ Stage 1 + การ์ดทุกคำของ Stage 1 (ตัวหลอกมาจากบทก่อนหน้าได้)
+  const stageOneLessons: PreviewLesson[] = listLessonSlugs("01-baby").flatMap((slug) => {
+    const lesson = loadLesson("01-baby", slug)?.lesson;
+    return lesson ? [{ slug, title: `${lesson.number}. ${lesson.title[locale]}`, vocab: lesson.vocab }] : [];
+  });
+  const stageOneCards = loadVocabCards("01-baby");
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4 md:p-8">
@@ -62,6 +70,14 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       <StopAllButton />
 
       <TokensPreview />
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-real-game">
+        <h2 id="preview-real-game" className="font-heading text-xl font-bold">
+          {t("realGameTitle")}
+        </h2>
+        <p className="text-base text-muted-foreground">{t("realGameNote")}</p>
+        <RealGamePreview lessons={stageOneLessons} cards={stageOneCards} textMode={vocabTextMode(1)} />
+      </section>
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-game">
         <h2 id="preview-game" className="font-heading text-xl font-bold">

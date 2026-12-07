@@ -17,15 +17,17 @@ export type GameDefinition = {
   needsImages: boolean;
   /** true = มีนับถอยหลังต่อข้อ หมดเวลาแล้วไปข้อถัดไปเอง (หยุดรอที่หน้าผลเกม — หลักการใช้งาน ข้อ 3) */
   timed: boolean;
+  /** วินาทีต่อข้อ (เฉพาะ timed) — Stage 1–2 ให้เผื่อมาก (หลักการใช้งาน ข้อ 4 "ทันเวลาแบบไม่กดดัน") */
+  roundSeconds?: number;
   /** false = ใช้ได้เฉพาะคำ active (คำ passive ใช้เฉพาะเกมฟัง/อ่าน — spec "เกม") */
   allowsPassiveWords: boolean;
 };
 
 export const GAMES = [
   // Stage 1 — ฟังล้วน ห้ามมีตัวหนังสือในเกม
-  { id: "listen-and-pick-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, allowsPassiveWords: true },
+  { id: "listen-and-pick-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, roundSeconds: 20, allowsPassiveWords: true },
   { id: "sound-memory", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: false, allowsPassiveWords: true },
-  { id: "tap-the-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, allowsPassiveWords: true },
+  { id: "tap-the-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, roundSeconds: 12, allowsPassiveWords: true },
   // Stage 2 — พูดคำเดียว / สองคำ
   { id: "say-it", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
   { id: "two-word-talk", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },

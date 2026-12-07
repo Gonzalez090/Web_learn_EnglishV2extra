@@ -13,11 +13,17 @@ import { cn } from "@/lib/utils";
  * ชื่อเกม + คำสั่ง (ไอคอน + ข้อความไทย — Stage 1 ห้ามตัวหนังสืออังกฤษ แต่ข้อความไทยของ UI ได้) · progress "ข้อ x จาก y" (+ "เกม x จาก 3")
  * · นับถอยหลังต่อข้อ (เกมจับเวลา — หยุดนับตอนสลับแท็บ/พับจอ · หมดเวลาเรียก onTimeout ครั้งเดียว)
  * · แถบผล ถูก/ผิด/หมดเวลา = สี + ไอคอน + ข้อความ (role=status ให้ screen reader อ่าน) · children = กระดานของเกม · footer = ปุ่มของเกม
- * 6.8.8 แนวหน้าตาใหม่: แถวบน = กากบาทออก (exitHref) + แถบข้อแบบช่อง (เขียว = ถึงแล้ว · > 12 ข้อ = แถบยาวเส้นเดียว) ·
+ * 6.8.8 แนวหน้าตาใหม่: แถวบน = กากบาทออก (exitHref) + แถบข้อแบบช่อง (เขียว = ถึงแล้ว · ยังไม่ถึง = muted-foreground/50 ≈ 2:1 · > 12 ข้อ = เส้นเดียว) ·
  * การ์ดคำสั่ง (ไอคอนในกรอบฟ้าอ่อน + ข้อความ + นับถอยหลัง) · แถบผลพื้นทึบ (เขียว/แดง/เหลือง) ตัวอักษรตัดกัน ≥ 4.5:1 + เด้งขึ้นเบาๆ
  */
 
 export type GameFeedback = "correct" | "wrong" | "timeout" | null;
+
+/** หลักการใช้งาน ข้อ 3 (ผู้ใช้กำหนด 2026-12-06): ตอบถูก → "ถูกต้อง" + เส้นนับถอยหลังสั้นๆ แล้วไปข้อถัดไปเอง · หมดเวลา → รอนานขึ้นให้เห็นเฉลย */
+export const AUTO_ADVANCE_MS = { correct: 1500, timeout: 2500 } as const;
+
+/** แถบผลแสดง "กำลังไปข้อถัดไป…" + เส้นหดลงตามเวลา (เกมเป็นคนนับเวลาและเปลี่ยนข้อเอง) · last = ข้อสุดท้าย (ไปหน้าผล) */
+export type GameAdvance = { ms: number; last: boolean };
 
 export type GameTimer = {
   totalSeconds: number;
@@ -38,6 +44,7 @@ export function GameShell({
   game,
   timer,
   feedback,
+  advance,
   children,
   footer,
 }: {
@@ -53,6 +60,8 @@ export function GameShell({
   game?: { current: number; total: number };
   timer?: GameTimer;
   feedback: GameFeedback;
+  /** ไม่ใส่/null = ไม่ได้กำลังไปข้อถัดไปเอง */
+  advance?: GameAdvance | null;
   children: React.ReactNode;
   footer?: React.ReactNode;
 }) {
@@ -79,13 +88,13 @@ export function GameShell({
           aria-valuemax={round.total}
           aria-valuenow={round.current}
           aria-valuetext={t("roundOf", round)}
-          className={cn("min-w-0 flex-1", segmented ? "flex gap-1" : "h-2.5 overflow-hidden rounded-full bg-input")}
+          className={cn("min-w-0 flex-1", segmented ? "flex gap-1" : "h-2.5 overflow-hidden rounded-full bg-muted-foreground/50")}
         >
           {segmented ? (
             Array.from({ length: round.total }, (_, i) => (
               <span
                 key={i}
-                className={cn("h-2.5 flex-1 rounded-full transition-colors duration-300 motion-reduce:transition-none", i < round.current ? "bg-success" : "bg-input")}
+                className={cn("h-2.5 flex-1 rounded-full transition-colors duration-300 motion-reduce:transition-none", i < round.current ? "bg-success" : "bg-muted-foreground/50")}
               />
             ))
           ) : (
@@ -117,16 +126,26 @@ export function GameShell({
         {timer && <Countdown key={timer.resetKey} {...timer} />}
       </div>
 
-      {children}
-
-      <FeedbackBar feedback={feedback} />
-      {footer}
+      {/* กระดาน + แถบผล + ปุ่ม กว้างเท่ากันและอยู่กลาง (ดู BOARD_WIDTH) */}
+      <div className={cn("mx-auto flex w-full flex-col gap-4", BOARD_WIDTH)}>
+        {children}
+        <FeedbackBar feedback={feedback} advance={advance ?? null} />
+        {footer}
+      </div>
     </section>
   );
 }
 
 /** แถบข้อแบบช่องเมื่อข้อไม่เกินนี้ (มากกว่านี้ช่องจะแคบเกินไป → แถบยาวเส้นเดียว) */
 const MAX_SEGMENTS = 12;
+
+/**
+ * ความกว้างกระดานบนจอ md ขึ้นไป: ไม่เกิน 28rem และหดตามความสูงจอ ให้กระดานรูป 2×2 (4:3) + แถบผลอยู่ในจอโดยไม่ต้องเลื่อน
+ * (ส่วนบนของเกม + แถบผลตอนตอบถูก ≈ 29rem — เป็น rem จึงคิดรวมขนาดตัวอักษรที่ตั้งไว้แล้ว · กระดานสูง ≈ 0.75 × กว้าง → กว้าง ≈ 1.33 × ที่เหลือ) · ต่ำสุด 12rem
+ * แชททดสอบ 7.2.1: จอ 768 + ตัวใหญ่ max-w-md (rem) ขยายเป็น 560px แถบผลหลุดจอ · มือถือเต็มกว้างเหมือนเดิม
+ * จอเตี้ยมาก + ตัวใหญ่ที่ต่ำสุด 12rem ยังเกิน → แถบผล sticky ติดขอบล่างจอแทน
+ */
+const BOARD_WIDTH = "md:max-w-[min(28rem,max(12rem,calc((100dvh_-_29rem)*1.33)))]";
 
 // พื้นทึบ + ตัวอักษรคู่สีของ token (≥ 4.5:1 ทั้งสว่าง/มืด: ขาวบน #137a43 5.4 · ขาวบน #c8262c 5.6 · #5c3d00 บน #ffc531 7+) · ไอคอนในวงจาง
 const FEEDBACK_STYLE = {
@@ -135,12 +154,14 @@ const FEEDBACK_STYLE = {
   timeout: { Icon: HourglassIcon, className: "bg-warning text-warning-foreground shadow-[0_12px_28px_rgb(255_197_49/0.3)]" },
 } as const;
 
-function FeedbackBar({ feedback }: { feedback: GameFeedback }) {
+function FeedbackBar({ feedback, advance }: { feedback: GameFeedback; advance: GameAdvance | null }) {
   const t = useTranslations("game.feedback");
+  const tGame = useTranslations("game");
   const style = feedback ? FEEDBACK_STYLE[feedback] : null;
   // กล่อง role=status อยู่ในหน้าตลอด (ว่างได้) — screen reader จะอ่านเมื่อข้อความเปลี่ยน · key = ผล → เล่นแอนิเมชันใหม่ทุกครั้งที่ผลเปลี่ยน
   return (
-    <div role="status" aria-live="polite" className="min-h-16">
+    // sticky: เนื้อหาสูงเกินจอ (จอเตี้ย/ตัวใหญ่/มือถือ) แถบผลติดขอบล่างจอให้เห็นเสมอ · เลื่อนลงสุดแล้วกลับที่ปกติใต้กระดาน (แชททดสอบ 7.2.1)
+    <div role="status" aria-live="polite" className="pointer-events-none sticky bottom-3 z-10 min-h-16">
       {style && feedback && (
         <p
           key={feedback}
@@ -152,10 +173,35 @@ function FeedbackBar({ feedback }: { feedback: GameFeedback }) {
           <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/25 dark:bg-black/15">
             <style.Icon className="size-5" strokeWidth={3} aria-hidden />
           </span>
-          {t(feedback)}
+          <span className="flex min-w-0 flex-1 flex-col gap-1.5">
+            {t(feedback)}
+            {advance && (
+              <>
+                <span className="text-sm font-medium">{tGame(advance.last ? "advancingLast" : "advancing")}</span>
+                <AdvanceLine key={`${feedback}-${advance.ms}`} ms={advance.ms} />
+              </>
+            )}
+          </span>
         </p>
       )}
     </div>
+  );
+}
+
+/** เส้นหดจากเต็มเป็นศูนย์ภายใน ms (ตกแต่ง — ข้อความ "กำลังไปข้อถัดไป…" บอกแล้ว) · reduced motion = ไม่แสดงเส้น */
+function AdvanceLine({ ms }: { ms: number }) {
+  const [started, setStarted] = useState(false);
+  useEffect(() => {
+    const id = window.requestAnimationFrame(() => setStarted(true));
+    return () => window.cancelAnimationFrame(id);
+  }, []);
+  return (
+    <span aria-hidden className="h-1 w-full overflow-hidden rounded-full bg-current/25 motion-reduce:hidden">
+      <span
+        className="block h-full rounded-full bg-current ease-linear"
+        style={{ width: started ? "0%" : "100%", transitionProperty: "width", transitionDuration: `${ms}ms` }}
+      />
+    </span>
   );
 }
 

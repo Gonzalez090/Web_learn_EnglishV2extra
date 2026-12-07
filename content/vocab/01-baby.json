@@ -1359,7 +1359,7 @@
       "audioSentenceSlow": "audio/sentences/slow/balloon.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-balloon"]
     },
     {
       "id": "play",
@@ -2336,7 +2336,7 @@
       "audioSentenceSlow": "audio/sentences/slow/love.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-affection"]
+      "tags": ["feelings", "look-alike-affection", "look-alike-balloon"]
     },
     {
       "id": "angry",

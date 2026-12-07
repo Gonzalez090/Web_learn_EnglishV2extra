@@ -21,6 +21,8 @@ export type VocabCardData = {
   /** คำแทนที่เจ้าของภาษาใช้ในบริบทนี้ (mom ← mommy, mother) — ข้อพูดยอมรับเป็นคำตอบ */
   substitutes: string[];
   audio: { word?: string; wordSlow?: string; sentence?: string; sentenceSlow?: string };
+  /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
+  lookAlike: string[];
   image?: { path: string; width: number; height: number };
 };
 
@@ -29,6 +31,8 @@ export type VocabCardData = {
  * ผู้ใช้เลือก 2026-12-03: ฝึกฟังแบบเด็กเจ้าของภาษา แต่ผู้ใหญ่ที่พอรู้ภาษาเปิดดูได้เมื่ออยาก
  */
 export type VocabTextMode = "always" | "reveal";
+
+const LOOK_ALIKE_PREFIX = "look-alike-";
 
 export function vocabTextMode(stageNumber: number): VocabTextMode {
   const stage = stages.find((s) => s.number === stageNumber);
@@ -45,6 +49,7 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): Voca
     thaiPhonetic: word.thaiPhonetic,
     exampleSentence: word.exampleSentence,
     substitutes: word.substitutes,
+    lookAlike: word.tags.filter((tag) => tag.startsWith(LOOK_ALIKE_PREFIX)),
     audio: {
       word: word.audioWord,
       wordSlow: word.audioWordSlow,
