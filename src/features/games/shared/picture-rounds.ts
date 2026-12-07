@@ -58,3 +58,40 @@ export function buildPictureRounds<T extends PictureItem>(
     options: shuffle([target, ...pickDistractors(target, pool, optionCount - 1, random)], random),
   }));
 }
+
+/**
+ * แบ่งคำเป็นชุด ชุดละไม่เกิน maxPerGroup โดยคำที่ชนกัน (picturesClash) อยู่คนละชุด — เกมที่เห็นหลายรูปพร้อมกัน (จับคู่เสียงกับรูป)
+ * เริ่มจากจำนวนชุดน้อยที่สุด (ขนาดเท่าๆ กัน) · จัดไม่ได้ → เพิ่มทีละชุด · ทุกจำนวนชุดจัดไม่ได้ → คืนแบบชนน้อยที่สุดที่หาได้ (best effort)
+ */
+export function groupWithoutClashes<T extends PictureItem>(items: readonly T[], maxPerGroup: number, random: () => number = Math.random): T[][] {
+  if (items.length === 0) return [];
+  const minGroups = Math.ceil(items.length / maxPerGroup);
+  let best: { groups: T[][]; clashes: number } | null = null;
+  for (let groupCount = minGroups; groupCount <= items.length; groupCount++) {
+    const result = fillGroups(items, groupCount, random);
+    if (result.clashes === 0) return result.groups;
+    if (!best || result.clashes < best.clashes) best = result;
+  }
+  return best ? best.groups : [];
+}
+
+/** ใส่คำทีละคำ (คำที่ชนกับคำอื่นมากใส่ก่อน) ลงชุดที่ยังว่างและไม่ชน · ชุดเต็มขนาดตามที่แบ่งเท่าๆ กัน · นับจำนวนครั้งที่ต้องยอมชน */
+function fillGroups<T extends PictureItem>(items: readonly T[], groupCount: number, random: () => number): { groups: T[][]; clashes: number } {
+  const base = Math.floor(items.length / groupCount);
+  const extra = items.length % groupCount;
+  const capacity = Array.from({ length: groupCount }, (_, i) => base + (i < extra ? 1 : 0));
+  const groups: T[][] = Array.from({ length: groupCount }, () => []);
+  const clashCount = (item: T) => items.filter((other) => other !== item && picturesClash(item, other)).length;
+  const ordered = shuffle(items, random).sort((a, b) => clashCount(b) - clashCount(a));
+  let clashes = 0;
+  for (const item of ordered) {
+    const open = groups.map((group, i) => ({ group, i })).filter(({ group, i }) => group.length < capacity[i]);
+    const clean = open.filter(({ group }) => !group.some((other) => picturesClash(other, item)));
+    const pool = clean.length > 0 ? clean : open;
+    if (clean.length === 0) clashes++;
+    // ชุดที่ยังว่างมากที่สุดก่อน (กระจายคำ) · เท่ากันเลือกชุดแรก
+    const target = pool.reduce((most, current) => (capacity[current.i] - current.group.length > capacity[most.i] - most.group.length ? current : most));
+    target.group.push(item);
+  }
+  return { groups, clashes };
+}

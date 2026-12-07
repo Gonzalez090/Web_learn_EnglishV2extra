@@ -7,6 +7,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/listen-and-pick-picture";
 import { GameResult } from "@/features/games/shared/game-result";
+import { SoundMemory } from "@/features/games/sound-memory/sound-memory";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
@@ -17,8 +18,14 @@ import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-d
 
 export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 
+/** เกมที่ทำแล้ว (เพิ่มทีละขั้น 7.2.x) */
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory"] as const;
+type PreviewGameId = (typeof PREVIEW_GAMES)[number];
+
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
   const t = useTranslations("devUiPreview");
+  const tGame = useTranslations("game");
+  const [gameId, setGameId] = useState<PreviewGameId>(PREVIEW_GAMES[0]);
   const [lessonSlug, setLessonSlug] = useState(lessons[0]?.slug ?? "");
   const [run, setRun] = useState(0);
   const [view, setView] = useState<"idle" | "playing" | "result">("idle");
@@ -32,6 +39,11 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
   const toCards = (ids: readonly string[]) => ids.flatMap((id) => byId.get(id) ?? []);
   const words = toCards(lessons[lessonIndex]?.vocab ?? []);
   const pool = toCards([...new Set(lessons.slice(0, lessonIndex + 1).flatMap((lesson) => lesson.vocab))]);
+
+  function finish(result: GameAnswer[]) {
+    setAnswers(result);
+    setView("result");
+  }
 
   function start() {
     setAnswers([]);
@@ -78,6 +90,23 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
             ))}
           </select>
         </label>
+        <label className="flex min-w-0 flex-1 flex-col gap-1 text-base">
+          {t("realGameGame")}
+          <select
+            value={gameId}
+            onChange={(event) => {
+              setGameId(event.target.value as PreviewGameId);
+              setView("idle");
+            }}
+            className="min-h-11 rounded-xl border border-input bg-card px-3 text-base"
+          >
+            {PREVIEW_GAMES.map((id) => (
+              <option key={id} value={id}>
+                {tGame(`names.${id}`)}
+              </option>
+            ))}
+          </select>
+        </label>
         {view === "playing" ? (
           <Button size="lg" variant="outline" onClick={() => setView("idle")}>
             <SquareIcon aria-hidden />
@@ -91,17 +120,12 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
         )}
       </div>
 
-      {view === "playing" && (
-        <ListenAndPickPicture
-          key={`${lessonSlug}-${run}`}
-          words={words}
-          pool={pool}
-          onFinish={(result) => {
-            setAnswers(result);
-            setView("result");
-          }}
-        />
-      )}
+      {view === "playing" &&
+        (gameId === "sound-memory" ? (
+          <SoundMemory key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
+        ) : (
+          <ListenAndPickPicture key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
+        ))}
     </div>
   );
 }

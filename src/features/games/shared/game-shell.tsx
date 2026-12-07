@@ -161,16 +161,17 @@ function FeedbackBar({ feedback, advance }: { feedback: GameFeedback; advance: G
   // กล่อง role=status อยู่ในหน้าตลอด (ว่างได้) — screen reader จะอ่านเมื่อข้อความเปลี่ยน · key = ผล → เล่นแอนิเมชันใหม่ทุกครั้งที่ผลเปลี่ยน
   return (
     // sticky: เนื้อหาสูงเกินจอ (จอเตี้ย/ตัวใหญ่/มือถือ) แถบผลติดขอบล่างจอให้เห็นเสมอ · เลื่อนลงสุดแล้วกลับที่ปกติใต้กระดาน (แชททดสอบ 7.2.1)
+    // จอแคบ (< sm) แถบกะทัดรัด (ตัว 16px, padding น้อย) ให้บังรูปแถวล่างน้อยลงตอนลอย (ข้อเสนอแชททดสอบ 7.2.1 รอบ 4)
     <div role="status" aria-live="polite" className="pointer-events-none sticky bottom-3 z-10 min-h-16">
       {style && feedback && (
         <p
           key={feedback}
           className={cn(
-            "flex items-center gap-3 rounded-[1.375rem] px-4 py-3 text-lg font-bold motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2 motion-safe:duration-200",
+            "flex items-center gap-2.5 rounded-[1.375rem] px-3 py-2.5 text-base font-bold sm:gap-3 sm:px-4 sm:py-3 sm:text-lg motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2 motion-safe:duration-200",
             style.className,
           )}
         >
-          <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/25 dark:bg-black/15">
+          <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-white/25 sm:size-9 dark:bg-black/15">
             <style.Icon className="size-5" strokeWidth={3} aria-hidden />
           </span>
           <span className="flex min-w-0 flex-1 flex-col gap-1.5">
