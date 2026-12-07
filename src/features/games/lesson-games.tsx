@@ -5,6 +5,7 @@ import { useState } from "react";
 import type { LessonGameResult } from "@/features/progress/save-game-results";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
+import { FillInTheBlank } from "./fill-in-the-blank/fill-in-the-blank";
 import { ListenAndPickPicture } from "./listen-and-pick-picture/listen-and-pick-picture";
 import { ListenAndPickScene } from "./listen-and-pick-scene/listen-and-pick-scene";
 import { MemoryCards } from "./memory-cards/memory-cards";
@@ -50,6 +51,9 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   "memory-cards": ({ words, game, exitHref, onFinish }) => <MemoryCards words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "word-builder": ({ words, game, exitHref, onFinish }) => <WordBuilder words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "type-the-word": ({ words, game, exitHref, onFinish }) => <TypeTheWord words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
+  "fill-in-the-blank": ({ words, pool, game, exitHref, onFinish }) => (
+    <FillInTheBlank words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
+  ),
   "listen-and-pick-scene": ({ words, pool, game, exitHref, onFinish }) => (
     <ListenAndPickScene words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),

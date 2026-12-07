@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { FillInTheBlank } from "@/features/games/fill-in-the-blank/fill-in-the-blank";
 import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/listen-and-pick-picture";
 import { ListenAndPickScene } from "@/features/games/listen-and-pick-scene/listen-and-pick-scene";
 import { MemoryCards } from "@/features/games/memory-cards/memory-cards";
@@ -29,7 +30,7 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 
 /** เกมที่ทำแล้ว (เพิ่มทีละขั้น 7.2.x) */
 // เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word"] as const;
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -138,6 +139,8 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
           <ListenAndPickScene key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
         ) : gameId === "read-and-pick-picture" ? (
           <ReadAndPickPicture key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
+        ) : gameId === "fill-in-the-blank" ? (
+          <FillInTheBlank key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
         ) : gameId === "type-the-word" ? (
           <TypeTheWord key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
         ) : gameId === "word-builder" ? (

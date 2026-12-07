@@ -15,6 +15,8 @@ type ImageManifest = z.infer<typeof imageManifestSchema>;
 export type VocabCardData = {
   id: string;
   word: string;
+  /** ชนิดคำ — เกมประโยคเลือกคำหลอกชนิดเดียวกัน (7.4.1) */
+  partOfSpeech: string;
   thaiMeaning: string;
   thaiPhonetic: string;
   exampleSentence: { en: string; th: string };
@@ -45,6 +47,7 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): Voca
   return {
     id: word.id,
     word: word.word,
+    partOfSpeech: word.partOfSpeech,
     thaiMeaning: word.thaiMeaning,
     thaiPhonetic: word.thaiPhonetic,
     exampleSentence: word.exampleSentence,

@@ -46,6 +46,8 @@ export const GAMES = [
   { id: "word-builder", skills: ["READ", "WRITE"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
   // Type the Word: ดูรูปแล้วพิมพ์คำ — เฉพาะ 20 บทท้ายของ stage (7.3.5)
   { id: "type-the-word", skills: ["READ", "WRITE"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true, lastLessonsOfStage: 20 },
+  // Stage 5 — อ่านและเขียนประโยค (7.4): เติมคำในช่องว่างของประโยคตัวอย่าง (ไม่ใช้รูป)
+  { id: "fill-in-the-blank", skills: ["READ"], minStage: 5, needsImages: false, timed: false, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -66,6 +68,7 @@ export const PLAYABLE_GAME_IDS = [
   "memory-cards",
   "word-builder",
   "type-the-word",
+  "fill-in-the-blank",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 
