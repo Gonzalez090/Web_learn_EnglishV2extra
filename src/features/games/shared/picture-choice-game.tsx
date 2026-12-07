@@ -14,7 +14,7 @@ import { cn } from "@/lib/utils";
 import { findGame } from "../registry";
 import type { GameAnswer } from "./game-scoring";
 import { AUTO_ADVANCE_MS, type GameFeedback, GameShell } from "./game-shell";
-import { buildPictureRounds } from "./picture-rounds";
+import { buildPictureRounds, sentenceMentions } from "./picture-rounds";
 
 /**
  * เกมฟังแล้วแตะรูป (ใช้ร่วม: "ฟังแล้วเลือกรูป" 4 รูป 2×2 · "แตะรูปให้ทัน" 6 รูป 3×2 จับเวลาสั้นกว่า — 7.2.3)
@@ -30,7 +30,10 @@ const DEFAULT_ROUND_SECONDS = 20;
 
 type Status = "playing" | "correct" | "timeout";
 
-export type PictureChoiceGameId = "listen-and-pick-picture" | "tap-the-picture";
+export type PictureChoiceGameId = "listen-and-pick-picture" | "tap-the-picture" | "listen-and-pick-scene";
+
+/** เสียงที่ให้ฟัง: word = คำ (Stage 1) · sentence = ประโยคตัวอย่างของคำ (ฟังประโยคแล้วเลือกรูป — Stage 3 · 7.3.1) */
+export type PictureChoicePrompt = "word" | "sentence";
 
 /** four = 4 รูป 2×2 (4:3) · six = 6 รูป 3×2 (สี่เหลี่ยมจัตุรัส) เด้งขึ้นทีละรูปตอนเริ่มข้อ */
 export type PictureChoiceLayout = "four" | "six";
@@ -38,6 +41,7 @@ export type PictureChoiceLayout = "four" | "six";
 export function PictureChoiceGame({
   gameId,
   layout,
+  prompt = "word",
   instructionIcon,
   words,
   pool,
@@ -47,6 +51,7 @@ export function PictureChoiceGame({
 }: {
   gameId: PictureChoiceGameId;
   layout: PictureChoiceLayout;
+  prompt?: PictureChoicePrompt;
   instructionIcon: React.ReactNode;
   /** คำที่เล่นในเกมนี้ (ช่วงคำของบทจาก splitWordsForGames) */
   words: readonly VocabCardData[];
@@ -59,7 +64,10 @@ export function PictureChoiceGame({
   const t = useTranslations("game");
   const roundSeconds = findGame(gameId)?.roundSeconds ?? DEFAULT_ROUND_SECONDS;
   const six = layout === "six";
-  const [rounds] = useState(() => buildPictureRounds(words, pool, Math.random, six ? 6 : 4));
+  // ฟังประโยค: ตัดตัวหลอกที่ประโยคของคำตอบเอ่ยถึง (เช่น "Dad lifts the baby…" ห้ามมีรูป baby — แชททดสอบ 7.3.1)
+  const [rounds] = useState(() =>
+    buildPictureRounds(words, pool, Math.random, six ? 6 : 4, prompt === "sentence" ? (target, candidate) => sentenceMentions(target.exampleSentence.en, [candidate.word, ...candidate.substitutes]) : undefined),
+  );
   const [index, setIndex] = useState(0);
   const [wrongIds, setWrongIds] = useState<string[]>([]);
   const [status, setStatus] = useState<Status>("playing");
@@ -72,7 +80,8 @@ export function PictureChoiceGame({
 
   const round = rounds[index];
   const last = index === rounds.length - 1;
-  const promptSrc = mediaUrl(round?.target.audio.word);
+  const audio = round ? (prompt === "sentence" ? { normal: round.target.audio.sentence, slow: round.target.audio.sentenceSlow } : { normal: round.target.audio.word, slow: round.target.audio.wordSlow }) : null;
+  const promptSrc = mediaUrl(audio?.normal);
 
   // เริ่มข้อ: focus หัวข้อ (ข้อเปลี่ยนเอง ปุ่มที่กดหายไป) + เล่นเสียงคำ (เบราว์เซอร์ไม่ให้เล่น → ผู้ใช้กดปุ่มฟังเอง)
   useEffect(() => {
@@ -137,8 +146,8 @@ export function PictureChoiceGame({
       advance={done ? { ms: AUTO_ADVANCE_MS[status], last } : null}
     >
       <div className="grid grid-cols-2 gap-3">
-        <AudioButton variant="labeled" path={target.audio.word} speed="normal" label={t("thisWord")} />
-        <AudioButton variant="labeled" path={target.audio.wordSlow} speed="slow" label={t("thisWord")} />
+        <AudioButton variant="labeled" path={audio?.normal} speed="normal" label={t(prompt === "sentence" ? "thisSentence" : "thisWord")} />
+        <AudioButton variant="labeled" path={audio?.slow} speed="slow" label={t(prompt === "sentence" ? "thisSentence" : "thisWord")} />
       </div>
 
       <ul aria-label={t("picturesLabel")} className={cn("grid", six ? "grid-cols-3 gap-2" : "grid-cols-2 gap-3")}>
@@ -149,7 +158,7 @@ export function PictureChoiceGame({
           const label = showAnswer
             ? t("pictureAnswer", { meaning: option.thaiMeaning })
             : isWrong
-              ? t("pictureWrong", { meaning: option.thaiMeaning })
+              ? t(prompt === "sentence" ? "pictureWrongSentence" : "pictureWrong", { meaning: option.thaiMeaning })
               : t("pictureOf", { meaning: option.thaiMeaning });
           const src = option.image ? mediaUrl(option.image.path) : null;
           return (

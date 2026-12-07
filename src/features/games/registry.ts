@@ -31,6 +31,8 @@ export const GAMES = [
   // Stage 2 — พูดคำเดียว / สองคำ
   { id: "say-it", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
   { id: "two-word-talk", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
+  // Stage 3 — ประโยคสั้น (ยังไม่มีตัวหนังสือ) · Listen & Pick Scene: ฟังประโยคตัวอย่างของคำ → เลือกรูปของคำนั้น (7.3.1)
+  { id: "listen-and-pick-scene", skills: ["LISTEN"], minStage: 3, needsImages: true, timed: true, roundSeconds: 25, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -39,7 +41,14 @@ export type GameId = (typeof GAMES)[number]["id"];
  * เกมที่มี component แล้ว (เล่นในบทได้จริง) — เพิ่มเมื่อทำเกมเสร็จ (7.2.5 เกมพูด ฯลฯ)
  * ใช้ทั้ง client (features/games/lesson-games.tsx — ต้องมี component ครบทุกตัวในนี้) และ server (ตรวจชุดคำของเกมตอนบันทึกคะแนน)
  */
-export const PLAYABLE_GAME_IDS = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk"] as const satisfies readonly GameId[];
+export const PLAYABLE_GAME_IDS = [
+  "listen-and-pick-picture",
+  "sound-memory",
+  "tap-the-picture",
+  "say-it",
+  "two-word-talk",
+  "listen-and-pick-scene",
+] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 
 export function isPlayableGame(id: string): id is PlayableGameId {

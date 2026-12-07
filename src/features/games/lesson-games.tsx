@@ -6,6 +6,7 @@ import type { LessonGameResult } from "@/features/progress/save-game-results";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
 import { ListenAndPickPicture } from "./listen-and-pick-picture/listen-and-pick-picture";
+import { ListenAndPickScene } from "./listen-and-pick-scene/listen-and-pick-scene";
 import { SayIt } from "./say-it/say-it";
 import type { PlayableGameId } from "./registry";
 import { type GameAnswer, planGameWords } from "./shared/game-scoring";
@@ -37,6 +38,9 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   "sound-memory": ({ words, game, exitHref, onFinish }) => <SoundMemory words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "tap-the-picture": ({ words, pool, game, exitHref, onFinish }) => <TapThePicture words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "say-it": (props) => <SayIt {...props} />,
+  "listen-and-pick-scene": ({ words, pool, game, exitHref, onFinish }) => (
+    <ListenAndPickScene words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
+  ),
   "two-word-talk": (props) => <TwoWordTalk {...props} />,
 };
 

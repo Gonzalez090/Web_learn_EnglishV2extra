@@ -367,8 +367,10 @@
     "advancingLast": "Last one — showing your results…",
     "advancingNextGame": "This game is done — next game coming up…",
     "thisWord": "this word",
+    "thisSentence": "this sentence",
     "pictureOf": "Picture: {meaning}",
     "pictureWrong": "Picture: {meaning} — not this word",
+    "pictureWrongSentence": "Picture: {meaning} — not what the sentence is about",
     "pictureAnswer": "Picture: {meaning} — the right answer",
     "picturesLabel": "Pictures to choose from",
     "speakPicture": "Picture to say: {meaning}",
@@ -395,7 +397,8 @@
       "sound-memory": "Sound Memory",
       "tap-the-picture": "Tap the Picture",
       "say-it": "Say It!",
-      "two-word-talk": "Two-Word Talk"
+      "two-word-talk": "Two-Word Talk",
+      "listen-and-pick-scene": "Listen & Pick Scene"
     },
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
@@ -403,6 +406,7 @@
       "tap-the-picture": "Listen, then tap the right picture before time runs out",
       "say-it": "Look at the picture, then tap the mic and say the word",
       "two-word-talk": "Look at the picture, then tap the mic and say the two-word phrase",
+      "listen-and-pick-scene": "Listen to the sentence, then tap the picture it talks about",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {

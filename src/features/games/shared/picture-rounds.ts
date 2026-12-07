@@ -31,12 +31,21 @@ export function shuffle<T>(items: readonly T[], random: () => number = Math.rand
   return result;
 }
 
+/** กฎเพิ่มของเกมนั้น: true = ตัวหลอกนี้ใช้กับคำตอบนี้ไม่ได้ (เช่น ประโยคของคำตอบเอ่ยถึงคำของตัวหลอก) */
+export type ExtraClash<T> = (target: T, candidate: T) => boolean;
+
 /** ตัวหลอกสูงสุด count รูป: มีภาพ · ไม่ชนกับคำตอบ · ไม่ชนกันเอง (pool เล็ก/ชนกันมาก → ได้น้อยกว่า count) */
-export function pickDistractors<T extends PictureItem>(target: T, pool: readonly T[], count: number, random: () => number = Math.random): T[] {
+export function pickDistractors<T extends PictureItem>(
+  target: T,
+  pool: readonly T[],
+  count: number,
+  random: () => number = Math.random,
+  extraClash?: ExtraClash<T>,
+): T[] {
   const chosen: T[] = [];
   for (const candidate of shuffle(pool, random)) {
     if (chosen.length >= count) break;
-    if (!candidate.image || picturesClash(candidate, target)) continue;
+    if (!candidate.image || picturesClash(candidate, target) || extraClash?.(target, candidate)) continue;
     if (chosen.some((other) => picturesClash(other, candidate))) continue;
     chosen.push(candidate);
   }
@@ -49,13 +58,14 @@ export function buildPictureRounds<T extends PictureItem>(
   pool: readonly T[],
   random: () => number = Math.random,
   optionCount: number = PICTURE_OPTION_COUNT,
+  extraClash?: ExtraClash<T>,
 ): PictureRound<T>[] {
   return shuffle(
     targets.filter((target) => target.image),
     random,
   ).map((target) => ({
     target,
-    options: shuffle([target, ...pickDistractors(target, pool, optionCount - 1, random)], random),
+    options: shuffle([target, ...pickDistractors(target, pool, optionCount - 1, random, extraClash)], random),
   }));
 }
 
@@ -94,4 +104,22 @@ function fillGroups<T extends PictureItem>(items: readonly T[], groupCount: numb
     target.group.push(item);
   }
   return { groups, clashes };
+}
+
+/**
+ * คำ (หรือคำแทน) อยู่ในประโยคแบบทั้งคำ ไม่สนตัวพิมพ์ — รวมรูปที่เติมท้าย s/es/'s/ing/ed/d และ y → ies
+ * ("baby" ตรงกับ "the baby's ear", "babies" · "hand" ตรงกับ "hands" · "play" ตรงกับ "plays" · ไม่ตรงกับ "babysitter" — แชททดสอบ 7.3.1)
+ */
+export function sentenceMentions(sentence: string, words: readonly string[]): boolean {
+  const lower = sentence.toLowerCase();
+  return words.some((word) => {
+    const base = word.toLowerCase();
+    const forms = [`${escapeRegExp(base)}(?:s|es|'s|ing|ed|d)?`];
+    if (/[^aeiou]y$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -1))}ies`);
+    return new RegExp(`(^|[^a-z0-9])(?:${forms.join("|")})($|[^a-z0-9])`).test(lower);
+  });
+}
+
+function escapeRegExp(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
