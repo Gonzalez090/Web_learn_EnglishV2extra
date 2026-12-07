@@ -7,7 +7,7 @@ import { useEffect, useId, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { AudioButton } from "@/features/audio/audio-button";
-import { stopAllAudio } from "@/features/audio/audio-player";
+import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
 import { mediaUrl } from "@/features/media/media-url";
 import type { VocabCardData } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
@@ -19,7 +19,8 @@ import { shuffle } from "../shared/picture-rounds";
 /**
  * เกม "พิมพ์คำ" (Stage 4 · spec "Type the Word — ดูรูปแล้วพิมพ์คำ" เฉพาะ 20 บทท้าย · 7.3.5) — ไม่จับเวลา
  * ดูรูป (+ ปุ่มฟัง/ฟังช้าเป็นตัวช่วย) → พิมพ์คำในช่อง → Enter หรือ "ตรวจ" · ตรวจแบบไม่สนตัวพิมพ์/ช่องว่างเกิน/เครื่องหมาย ' แบบโค้ง ·
- * รับคำแทน (substitutes) ด้วย · ถูก → ไปข้อถัดไปเอง · ผิด → แก้ได้ (บอกจำนวนตัวอักษรเป็นตัวช่วย) · ผิด 3 ครั้ง → เฉลยแล้วไปเอง
+ * รับคำแทน (substitutes) ด้วย · ช่องว่างกับขีดในคำเทียบเท่ากัน (uh oh = uh-oh) · ถูก → ไปข้อถัดไปเอง · ผิด 3 ครั้ง → เฉลยแล้วไปเอง
+ * ผิดแล้ว (ข้อเสนอแชททดสอบ 7.3.5): ตัวช่วย = ความหมายไทย + จำนวนคำ/ตัวอักษร + เล่นเสียงคำให้ฟังเอง (รูปคล้ายกันเช่น hello/bye เดาจากรูปอย่างเดียวยาก)
  * ผลต่อข้อ: ถูกครั้งแรก correct · ผิดแล้วแก้ถูก retried · เฉลย missed · เริ่มข้อ focus ช่องพิมพ์ (label ของช่องบอกข้อที่เท่าไร)
  */
 
@@ -28,12 +29,12 @@ const MAX_TRIES = 3;
 
 type Status = "playing" | "correct" | "revealed";
 
-/** ทำให้เทียบกันได้: ตัวเล็ก · ตัดช่องว่างหัวท้าย · ช่องว่างหลายตัวเป็นตัวเดียว · ’ ‘ → ' · – — → - */
+/** ทำให้เทียบกันได้: ตัวเล็ก · ’ ‘ → ' · ขีดทุกแบบ (- – —) เป็นช่องว่าง · ตัดช่องว่างหัวท้าย · ช่องว่างหลายตัวเป็นตัวเดียว */
 export function normalizeTyped(text: string): string {
   return text
     .toLowerCase()
     .replace(/[‘’]/g, "'")
-    .replace(/[–—]/g, "-")
+    .replace(/[-–—]/g, " ")
     .trim()
     .replace(/\s+/g, " ");
 }
@@ -51,6 +52,7 @@ export function TypeTheWord({
 }) {
   const t = useTranslations("game");
   const inputId = useId();
+  const hintId = `${inputId}-hint`;
   const [rounds] = useState(() => shuffle(words.filter((word) => word.image)));
   const [index, setIndex] = useState(0);
   const [value, setValue] = useState("");
@@ -100,6 +102,7 @@ export function TypeTheWord({
   const done = status !== "playing";
   const accepted = [card.word, ...card.substitutes].map(normalizeTyped);
   const letterCount = [...card.word].filter((char) => /[a-z]/i.test(char)).length;
+  const wordCount = normalizeTyped(card.word).split(" ").length;
 
   function submit(event: React.FormEvent) {
     event.preventDefault();
@@ -114,18 +117,27 @@ export function TypeTheWord({
     }
     const tries = wrongTries + 1;
     setWrongTries(tries);
-    setLastWrong(true);
     if (tries >= MAX_TRIES) {
       setAnswers((list) => [...list, { itemId: card.id, outcome: "missed" }]);
       setValue(card.word);
+      setLastWrong(false); // เฉลยแล้ว ช่องไม่ใช่ "ผิด" (aria-invalid)
       setStatus("revealed");
+      return;
     }
+    setLastWrong(true);
+    // ตัวช่วยหลังผิด: เล่นเสียงคำให้ฟัง
+    const src = mediaUrl(card.audio.word);
+    if (src) void getAudioPlayer().play(src, { id: "game-prompt" });
   }
 
   const src = card.image ? mediaUrl(card.image.path) : null;
   const feedback: GameFeedback = status === "correct" ? "correct" : status === "revealed" ? "timeout" : lastWrong ? "wrong" : null;
   const feedbackText =
-    status === "revealed" ? t("wordBuilderRevealed", { word: card.word }) : lastWrong ? t("typeWordWrong", { count: letterCount }) : undefined;
+    status === "revealed"
+      ? t("wordBuilderRevealed", { word: card.word })
+      : lastWrong
+        ? t(wordCount > 1 ? "typeWordWrongPhrase" : "typeWordWrong", { meaning: card.thaiMeaning, words: wordCount, count: letterCount })
+        : undefined;
 
   return (
     <GameShell
@@ -137,7 +149,9 @@ export function TypeTheWord({
       round={{ current: index + 1, total: rounds.length }}
       game={game}
       feedback={feedback}
-      feedbackText={feedbackText}
+      // ผิด: แถบผลสั้น (ข้อความมาตรฐาน) — ตัวช่วยเต็มอยู่ใต้ช่องพิมพ์ · แถบไม่ลอย (คีย์บอร์ดมือถือบัง)
+      feedbackText={status === "revealed" ? feedbackText : lastWrong ? t("wordBuilderWrong") : undefined}
+      stickyFeedback={false}
       advance={done ? { ms: status === "correct" ? AUTO_ADVANCE_MS.correct : AUTO_ADVANCE_MS.timeout, last } : null}
     >
       {src && card.image && (
@@ -178,8 +192,10 @@ export function TypeTheWord({
             enterKeyHint="done"
             maxLength={60}
             aria-invalid={lastWrong || undefined}
+            aria-describedby={lastWrong ? hintId : undefined}
             className={cn(
-              "min-h-12 min-w-0 flex-1 basis-48 rounded-xl border-2 bg-card px-4 font-heading text-2xl font-bold outline-none",
+              // สูง h-14 (rem) เท่าปุ่มตรวจทุกขนาดตัวอักษร (ข้อเสนอแชททดสอบ 7.3.5)
+              "h-14 min-w-0 flex-1 basis-48 rounded-xl border-2 bg-card px-4 font-heading text-2xl font-bold outline-none",
               "focus-visible:ring-3 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
               status === "correct"
                 ? "border-success bg-success-soft"
@@ -193,13 +209,19 @@ export function TypeTheWord({
           <Button
             type="submit"
             size="lg"
-            className="h-auto min-h-12 flex-1 basis-32 whitespace-normal"
+            className="h-auto min-h-14 flex-1 basis-32 whitespace-normal"
             aria-disabled={done || value.trim() === "" ? true : undefined}
           >
             <CheckIcon aria-hidden />
             {t("typeWordCheck")}
           </Button>
         </div>
+        {/* ตัวช่วยหลังผิด: อยู่ติดช่องพิมพ์ (เห็นแม้คีย์บอร์ดมือถือเปิด) · screen reader อ่านผ่าน aria-describedby ของช่อง */}
+        {lastWrong && feedbackText && (
+          <p id={hintId} className="rounded-xl border-2 border-destructive bg-card px-3 py-2 text-base font-semibold">
+            {feedbackText}
+          </p>
+        )}
       </form>
     </GameShell>
   );

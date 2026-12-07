@@ -45,6 +45,7 @@ export function GameShell({
   timer,
   feedback,
   feedbackText,
+  stickyFeedback = true,
   advance,
   children,
   footer,
@@ -63,6 +64,8 @@ export function GameShell({
   feedback: GameFeedback;
   /** ข้อความแทนข้อความมาตรฐานของผล (เช่น เฉลยคำในเกมเรียงตัวอักษร) — สี/ไอคอนยังตาม feedback */
   feedbackText?: string;
+  /** false = แถบผลอยู่ใต้กระดานตามปกติ ไม่ลอยติดล่างจอ (เกมพิมพ์: คีย์บอร์ดมือถือบังแถบลอย — แชททดสอบ 7.3.5) */
+  stickyFeedback?: boolean;
   /** ไม่ใส่/null = ไม่ได้กำลังไปข้อถัดไปเอง */
   advance?: GameAdvance | null;
   children: React.ReactNode;
@@ -133,7 +136,7 @@ export function GameShell({
       <div className={cn("mx-auto flex w-full flex-col gap-4", BOARD_WIDTH)}>
         {children}
         {/* ข้อสุดท้ายของเกมที่ยังไม่ใช่เกมสุดท้ายของบท → "กำลังไปเกมถัดไป…" (ไม่ใช่ "ไปดูผล" — แชททดสอบ 7.2.4.1) */}
-        <FeedbackBar feedback={feedback} text={feedbackText} advance={advance ?? null} nextGame={game !== undefined && game.current < game.total} />
+        <FeedbackBar feedback={feedback} text={feedbackText} sticky={stickyFeedback} advance={advance ?? null} nextGame={game !== undefined && game.current < game.total} />
         {footer}
       </div>
     </section>
@@ -158,7 +161,19 @@ const FEEDBACK_STYLE = {
   timeout: { Icon: HourglassIcon, className: "bg-warning text-warning-foreground shadow-[0_12px_28px_rgb(255_197_49/0.3)]" },
 } as const;
 
-function FeedbackBar({ feedback, text, advance, nextGame }: { feedback: GameFeedback; text?: string; advance: GameAdvance | null; nextGame: boolean }) {
+function FeedbackBar({
+  feedback,
+  text,
+  sticky,
+  advance,
+  nextGame,
+}: {
+  feedback: GameFeedback;
+  text?: string;
+  sticky: boolean;
+  advance: GameAdvance | null;
+  nextGame: boolean;
+}) {
   const t = useTranslations("game.feedback");
   const tGame = useTranslations("game");
   const style = feedback ? FEEDBACK_STYLE[feedback] : null;
@@ -166,7 +181,7 @@ function FeedbackBar({ feedback, text, advance, nextGame }: { feedback: GameFeed
   return (
     // sticky: เนื้อหาสูงเกินจอ (จอเตี้ย/ตัวใหญ่/มือถือ) แถบผลติดขอบล่างจอให้เห็นเสมอ · เลื่อนลงสุดแล้วกลับที่ปกติใต้กระดาน (แชททดสอบ 7.2.1)
     // จอแคบ (< sm) แถบกะทัดรัด (ตัว 16px, padding น้อย) ให้บังรูปแถวล่างน้อยลงตอนลอย (ข้อเสนอแชททดสอบ 7.2.1 รอบ 4)
-    <div role="status" aria-live="polite" className="pointer-events-none sticky bottom-3 z-10 min-h-16">
+    <div role="status" aria-live="polite" className={cn("pointer-events-none min-h-16", sticky && "sticky bottom-3 z-10")}>
       {style && feedback && (
         <p
           key={feedback}
