@@ -50,6 +50,8 @@ export const GAMES = [
   { id: "fill-in-the-blank", skills: ["READ"], minStage: 5, needsImages: false, timed: false, allowsPassiveWords: true },
   // Sentence Order: เรียงคำเป็นประโยคตัวอย่าง (7.4.2)
   { id: "sentence-order", skills: ["READ", "WRITE"], minStage: 5, needsImages: false, timed: false, allowsPassiveWords: true },
+  // Stage 6 — Dictation: ฟังประโยคตัวอย่างแล้วพิมพ์ (7.4.3)
+  { id: "dictation", skills: ["LISTEN", "WRITE"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -72,6 +74,7 @@ export const PLAYABLE_GAME_IDS = [
   "type-the-word",
   "fill-in-the-blank",
   "sentence-order",
+  "dictation",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 

@@ -373,6 +373,9 @@
     "pictureWrongSentence": "รูป: {meaning} — ไม่ใช่สิ่งที่ประโยคพูดถึง",
     "pictureAnswer": "รูป: {meaning} — คำตอบที่ถูก",
     "picturesLabel": "รูปให้เลือก",
+    "dictationLabel": "พิมพ์ประโยคที่ได้ยิน (ข้อ {current} จาก {total})",
+    "dictationWrong": "ยังไม่ใช่ — ถูก {matched} จาก {total} คำ · แปลว่า \"{th}\" ฟังช้าแล้วแก้ดู (ผิดครั้งที่ {tries} จาก {max})",
+    "dictationRevealed": "นี่คือประโยคที่ถูก — ไปข้อถัดไปกัน",
     "sentenceOrderMeaning": "ความหมาย: {th}",
     "sentenceOrderAnswer": "ประโยคที่เรียง",
     "sentenceOrderPlaced": "{word} — แตะเพื่อเอาออก",
@@ -439,7 +442,8 @@
       "word-builder": "เรียงตัวอักษร",
       "type-the-word": "พิมพ์คำ",
       "fill-in-the-blank": "เติมคำในช่องว่าง",
-      "sentence-order": "เรียงประโยค"
+      "sentence-order": "เรียงประโยค",
+      "dictation": "ฟังแล้วพิมพ์ประโยค"
     },
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
@@ -455,6 +459,7 @@
       "type-the-word": "ดูรูป แล้วพิมพ์คำภาษาอังกฤษ",
       "fill-in-the-blank": "อ่านประโยค แล้วแตะคำที่เติมในช่องว่างได้ถูก",
       "sentence-order": "แตะคำเรียงให้เป็นประโยคตามความหมาย",
+      "dictation": "ฟังประโยค แล้วพิมพ์ให้ครบทุกคำ",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {
