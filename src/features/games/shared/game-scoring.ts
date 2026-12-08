@@ -12,7 +12,8 @@ export type AnswerOutcome = "correct" | "retried" | "missed";
 
 export type GameAnswer = { itemId: string; outcome: AnswerOutcome };
 
-/** ดาว (spec ให้กำหนดใน 7.1): สัดส่วนข้อที่ถูกครั้งแรก ≥ 90% = 3 ดาว · ≥ 60% = 2 ดาว · เล่นจบ = อย่างน้อย 1 ดาว */
+/** ดาว (spec ให้กำหนดใน 7.1): สัดส่วนข้อที่ถูกครั้งแรก ≥ 90% = 3 ดาว · ≥ 60% = 2 ดาว · ถูกอย่างน้อย 1 ข้อ = 1 ดาว ·
+ *  ไม่ถูกครั้งแรกเลย (ผิด/หมดเวลาทุกข้อ) = 0 ดาว (ผู้ใช้สั่ง 2026-12-08) */
 export const STAR_THRESHOLDS = { three: 0.9, two: 0.6 } as const;
 export const MAX_STARS = 3;
 
@@ -30,7 +31,7 @@ export type GameSummary = {
 };
 
 export function starsFor(correct: number, total: number): number {
-  if (total <= 0) return 0;
+  if (total <= 0 || correct <= 0) return 0;
   const ratio = correct / total;
   if (ratio >= STAR_THRESHOLDS.three) return 3;
   if (ratio >= STAR_THRESHOLDS.two) return 2;
