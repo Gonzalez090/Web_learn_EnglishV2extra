@@ -133,7 +133,10 @@ export function RingStatTile({ percent, label }: { percent: number; label: strin
         <span className="size-9 rounded-full bg-card" />
       </span>
       <span className="flex min-w-0 flex-col items-center gap-1.5">
-        <span className="font-heading text-lg leading-tight font-bold text-success">{percent}%</span>
+        {/* 0% = สีเทา (ไม่ใช้สีสำเร็จคู่กับดาวว่าง — ผู้ใช้สั่ง 2026-12-08) */}
+        <span className={cn("font-heading text-lg leading-tight font-bold", percent > 0 ? "text-success" : "text-muted-foreground")}>
+          {percent}%
+        </span>
         <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{label}</span>
       </span>
     </li>
