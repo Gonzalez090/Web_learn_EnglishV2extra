@@ -54,16 +54,31 @@ export const GAME_ANSWERS_MAX = 60;
  * body ของ POST /api/progress/games — ผลเกม 1 เกมของบท (userId มาจาก session เท่านั้น)
  * ส่งแค่ผลต่อข้อ — คะแนน/ดาว/XP server คำนวณเองจาก answers (ไม่เชื่อค่าจาก client) และตรวจว่าเกม/คำอยู่ในบทจริง
  */
+const gameAnswerSchema = z.object({ itemId: contentIdSchema, outcome: z.enum(["correct", "retried", "missed"]) }).strict();
+
 export const recordGameResultSchema = z
   .object({
     stage: stageNumberSchema,
     lessonSlug: lessonSlugSchema,
     gameId: gameIdSchema,
-    answers: z
-      .array(z.object({ itemId: contentIdSchema, outcome: z.enum(["correct", "retried", "missed"]) }).strict())
-      .min(1)
-      .max(GAME_ANSWERS_MAX),
+    answers: z.array(gameAnswerSchema).min(1).max(GAME_ANSWERS_MAX),
   })
   .strict();
 
 export type RecordGameResultInput = z.infer<typeof recordGameResultSchema>;
+
+/**
+ * body ของ POST /api/progress/games แบบมินิเกม (mode "mini" · 7.6.2)
+ * from = "all" หรือ "<stage>/<lessonSlug>" (server ตรวจว่าเป็นบทที่จบแล้ว) · localDate = วันที่ตามเครื่องผู้ใช้ (XP วันละครั้งต่อเกม)
+ */
+export const recordMiniGameResultSchema = z
+  .object({
+    mode: z.literal("mini"),
+    gameId: gameIdSchema,
+    from: z.string().regex(/^[a-z0-9/-]{1,80}$/),
+    localDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    answers: z.array(gameAnswerSchema).min(1).max(GAME_ANSWERS_MAX),
+  })
+  .strict();
+
+export type RecordMiniGameResultInput = z.infer<typeof recordMiniGameResultSchema>;

@@ -63,6 +63,7 @@ export function GameResult({
   lesson,
   lessonXp = 0,
   mini = false,
+  xpUsedToday = false,
 }: {
   headingRef?: React.Ref<HTMLHeadingElement>;
   summary: GameSummary;
@@ -78,8 +79,10 @@ export function GameResult({
   lesson?: LessonRecap;
   /** XP จบบทที่บัญชีได้จริง (หน้าสรุปรวม → รวมกับ XP เกมในช่อง XP) · "pending" = กำลังบันทึก */
   lessonXp?: number | "pending";
-  /** มินิเกม (7.6.1): กากบาท/ปุ่มกลับ → หน้ามินิเกม · ยังไม่บันทึกผล → ไม่แสดง XP และไม่บอกว่าคำผิดจะกลับมาให้ทบทวน */
+  /** มินิเกม (7.6.1): กากบาท/ปุ่มกลับ → หน้ามินิเกม · ข้อความคำผิดไม่บอกว่าจะกลับมาให้ทบทวน (ทบทวนประจำวันทำเฟส 10) */
   mini?: boolean;
+  /** มินิเกม (7.6.2): วันนี้ได้ XP เกมนี้ไปแล้ว (บัญชีได้ 0) → บอกใต้ผลว่าพรุ่งนี้ได้อีก */
+  xpUsedToday?: boolean;
 }) {
   const t = useTranslations("game.result");
   const tLesson = useTranslations("lesson.finished");
@@ -92,9 +95,7 @@ export function GameResult({
   const gameStats = (
     <>
       <RingStatTile percent={percent} label={t("correct", { correct: summary.correct, total: summary.total })} />
-      {!mini && (
-        <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={pending ? "…" : `+${totalXp}`} label={t("statXp")} />
-      )}
+      <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={pending ? "…" : `+${totalXp}`} label={t("statXp")} />
     </>
   );
 
@@ -139,9 +140,16 @@ export function GameResult({
           title={t("title")}
           subtitle={t("starsLabel", { stars: summary.stars, max: MAX_STARS })}
           visual={<Stars stars={summary.stars} />}
-          statCount={mini ? 1 : 2}
+          statCount={2}
           stats={gameStats}
         />
+      )}
+
+      {xpUsedToday && !pending && (
+        <p className="flex items-center gap-3 rounded-2xl bg-warning-soft px-4 py-3 text-base">
+          <ZapIcon className="size-5 shrink-0 text-warning-text" aria-hidden />
+          {t("xpUsedToday")}
+        </p>
       )}
 
       {summary.total > 0 && wrongCards.length === 0 ? (

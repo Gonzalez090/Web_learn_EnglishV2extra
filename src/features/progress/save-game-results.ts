@@ -32,3 +32,32 @@ export async function saveGameResults(
   const saved = outcomes.filter((value): value is number => value !== null);
   return { account: results.length > 0 && saved.length === results.length, xpAwarded: saved.reduce((sum, value) => sum + value, 0) };
 }
+
+/** วันที่ตามเครื่องผู้ใช้ "YYYY-MM-DD" (ตัดเที่ยงคืนตามเวลาเครื่อง — XP มินิเกมวันละครั้งต่อเกม) */
+export function localDateKey(date: Date = new Date()): string {
+  const pad = (value: number) => String(value).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+}
+
+/**
+ * ส่งผลมินิเกม 1 รอบไปบันทึกในบัญชี (7.6.2) · ยังไม่ login / ส่งไม่สำเร็จ → account false (ไม่เก็บในเครื่อง) — ไม่ throw
+ * xpAwarded = XP ที่ server ให้จริง (วันนี้ได้ XP เกมนี้ไปแล้ว = 0)
+ */
+export async function saveMiniGameResult(
+  gameId: string,
+  from: string,
+  answers: readonly GameAnswer[],
+): Promise<{ account: boolean; xpAwarded: number }> {
+  try {
+    const response = await fetch("/api/progress/games", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "mini", gameId, from, localDate: localDateKey(), answers }),
+    });
+    if (!response.ok) return { account: false, xpAwarded: 0 };
+    const body = (await response.json()) as { xpAwarded?: unknown };
+    return { account: true, xpAwarded: typeof body.xpAwarded === "number" ? body.xpAwarded : 0 };
+  } catch {
+    return { account: false, xpAwarded: 0 };
+  }
+}

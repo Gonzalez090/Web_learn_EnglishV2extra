@@ -481,7 +481,8 @@
       "playAgain": "Play again",
       "home": "Back to home",
       "backToGames": "Back to mini games",
-      "wrongNoteMini": "Tap to listen again, then press \"Play again\" for a new set of words"
+      "wrongNoteMini": "Tap to listen again, then press \"Play again\" for a new set of words",
+      "xpUsedToday": "You already earned XP from this game today — play again tomorrow to earn more"
     }
   },
   "settings": {

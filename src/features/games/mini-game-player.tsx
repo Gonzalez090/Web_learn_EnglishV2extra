@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { buttonVariants } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
 import { loadCompletedLessons } from "@/features/progress/load-progress";
+import { saveMiniGameResult } from "@/features/progress/save-game-results";
 import { type VocabCardData, vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -30,7 +31,8 @@ import { type GameAnswer, summarizeAnswers } from "./shared/game-scoring";
 /**
  * เล่นมินิเกมเต็มจอ /games/play?game=<id>&from=<all | stage/lessonSlug> (7.6.1)
  * ตรวจฝั่ง browser: เกมต้องปลดล็อกแล้ว + from ต้องเป็นบทที่จบแล้ว (หรือ all) + คำพอ (≥ 4) — ไม่ผ่าน = ข้อความ + กลับหน้ามินิเกม
- * สุ่ม 10 คำต่อรอบ · ตัวหลอก = คำที่เล่นได้จากทุกบทที่จบแล้ว · ตัวหนังสือตาม stage สูงสุดที่เรียนจบ · ยังไม่บันทึกผล (7.6.2)
+ * สุ่ม 10 คำต่อรอบ · ตัวหลอก = คำที่เล่นได้จากทุกบทที่จบแล้ว · ตัวหนังสือตาม stage สูงสุดที่เรียนจบ
+ * จบรอบ → บันทึกในบัญชี (7.6.2 · XP วันละครั้งต่อเกม) · ยังไม่ login = ไม่บันทึก แสดง XP ตามกติกา (เหมือนเกมในบท)
  */
 
 type Ready = { gameId: PlayableGameId; words: VocabCardData[]; pool: VocabCardData[]; stage: number };
@@ -54,6 +56,11 @@ export function MiniGamePlayer({
   const [round, setRound] = useState<VocabCardData[]>([]);
   const [run, setRun] = useState(0);
   const [answers, setAnswers] = useState<GameAnswer[] | null>(null);
+  // XP ที่บัญชีได้จริง · "pending" = กำลังบันทึก · null = ไม่ได้บันทึก (ยังไม่ login / ส่งไม่สำเร็จ)
+  const [xp, setXp] = useState<number | "pending" | null>(null);
+  const [saved, setSaved] = useState(false);
+  // รอบปัจจุบัน — ผลบันทึกที่กลับมาช้าของรอบก่อน (กดเล่นอีกครั้ง/ออกจากหน้า) ไม่ทับรอบใหม่
+  const roundRef = useRef(0);
 
   useEffect(() => {
     let active = true;
@@ -71,8 +78,11 @@ export function MiniGamePlayer({
     return () => {
       active = false;
       // cacheComponents (Activity) เก็บ state ไว้ตอนออกจากหน้า → กลับมาเล่นใหม่ต้องเริ่มรอบใหม่ ไม่ใช่หน้าผลรอบก่อน
+      roundRef.current += 1;
       setReady(undefined);
       setAnswers(null);
+      setXp(null);
+      setSaved(false);
       setRun((value) => value + 1);
     };
   }, [lessons, cards, passiveIds, gameParam, from]);
@@ -80,6 +90,17 @@ export function MiniGamePlayer({
   useEffect(() => {
     if (answers) headingRef.current?.focus();
   }, [answers]);
+
+  function finish(gameId: PlayableGameId, roundAnswers: GameAnswer[]) {
+    const token = roundRef.current;
+    setAnswers(roundAnswers);
+    setXp("pending");
+    void saveMiniGameResult(gameId, from, roundAnswers).then(({ account, xpAwarded }) => {
+      if (token !== roundRef.current) return;
+      setXp(account ? xpAwarded : null);
+      setSaved(account);
+    });
+  }
 
   if (ready === undefined) {
     return (
@@ -113,10 +134,16 @@ export function MiniGamePlayer({
         wrongCards={summary.wrongItemIds.flatMap((id) => byId.get(id) ?? [])}
         textMode={textMode}
         nextLessonHref={null}
+        saveStatus={xp === "pending" ? "saving" : saved ? "account" : null}
+        xpAwarded={xp}
+        xpUsedToday={saved && xp === 0 && summary.xp > 0}
         onPlayAgain={() => {
           stopAllAudio();
+          roundRef.current += 1;
           setRound(pickRoundWords(ready.words));
           setAnswers(null);
+          setXp(null);
+          setSaved(false);
           setRun((value) => value + 1);
         }}
         mini
@@ -131,7 +158,7 @@ export function MiniGamePlayer({
       pool={ready.pool}
       textMode={textMode}
       exitHref="/games"
-      onFinish={(results) => setAnswers(results.flatMap((result) => result.answers))}
+      onFinish={(results) => finish(ready.gameId, results.flatMap((result) => result.answers))}
     />
   );
 }
