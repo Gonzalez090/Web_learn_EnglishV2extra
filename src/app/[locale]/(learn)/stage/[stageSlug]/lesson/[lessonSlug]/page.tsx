@@ -60,6 +60,7 @@ export default async function LessonPage({ params }: Props) {
       textMode={vocabTextMode(lesson.stage)}
       nextLessonHref={nextLessonSlug ? `/stage/${stageSlug}/lesson/${nextLessonSlug}` : null}
       games={lesson.games}
+      lessonNumber={lesson.number}
       gamePool={loadVocabCards(stageSlug, listVocabUpToLesson(stageSlug, lessonSlug))}
     />
   );

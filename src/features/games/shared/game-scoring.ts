@@ -67,12 +67,24 @@ export function splitWordsForGames<T>(items: readonly T[], gameCount: number): T
   return chunks;
 }
 
+/** จำนวนเกมที่เล่นต่อบท (ผู้ใช้เลือก 2026-12-08 — เดิม 3 เกมต่อบท): บทปกติ 1 เกม · บททบทวน 2 เกม (คำเยอะ — 40 คำ = 20/20) */
+export const GAMES_PER_LESSON = { lesson: 1, review: 2 } as const;
+
 /**
- * แผนเกมของบท: เกมที่เล่นได้จริง (PLAYABLE_GAME_IDS) ตามลำดับใน lesson.games + ช่วงคำของแต่ละเกม (splitWordsForGames · ช่วงว่างข้าม)
+ * แผนเกมของบท: เลือกเกมจาก lesson.games (เฉพาะที่เล่นได้จริง — PLAYABLE_GAME_IDS) แบบสลับตามเลขบท + ช่วงคำของแต่ละเกม
+ * บทที่ n เริ่มที่เกมลำดับ (n − 1) mod จำนวนเกม (บท 1 → เกมแรก · บท 2 → เกมที่สอง · … วนกลับ) · บททบทวนเอา 2 เกมติดกัน
+ * คำของบทแบ่งให้เกมที่เลือก (splitWordsForGames — ทุกคำ 1 ครั้ง · ช่วงว่างข้าม)
  * ใช้ทั้งหน้าบท (สร้างเกม) และ server (ตรวจว่าคำตอบที่ส่งมา = ชุดคำของเกมนั้นครบพอดี — แชททดสอบ 7.2.4.2) → ต้องได้ผลเดียวกันเสมอ
  */
-export function planGameWords<T>(games: readonly string[], words: readonly T[]): { gameId: PlayableGameId; words: T[] }[] {
+export function planGameWords<T>(
+  games: readonly string[],
+  words: readonly T[],
+  lesson: { number: number; isReview: boolean },
+): { gameId: PlayableGameId; words: T[] }[] {
   const playable = games.filter(isPlayableGame);
   if (playable.length === 0) return [];
-  return splitWordsForGames(words, playable.length).flatMap((chunk, i) => (chunk.length > 0 ? [{ gameId: playable[i], words: chunk }] : []));
+  const count = Math.min(lesson.isReview ? GAMES_PER_LESSON.review : GAMES_PER_LESSON.lesson, playable.length);
+  const start = (Math.max(1, lesson.number) - 1) % playable.length;
+  const selected = Array.from({ length: count }, (_, i) => playable[(start + i) % playable.length]);
+  return splitWordsForGames(words, selected.length).flatMap((chunk, i) => (chunk.length > 0 ? [{ gameId: selected[i], words: chunk }] : []));
 }

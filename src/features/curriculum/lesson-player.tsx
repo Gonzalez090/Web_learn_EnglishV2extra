@@ -72,6 +72,8 @@ export type LessonPlayerProps = {
   saveResults?: boolean;
   /** id เกมของบท (lesson.games) — ไม่ใส่ = ไม่มีเกม */
   games?: readonly string[];
+  /** เลขบทใน stage — เลือกเกมแบบสลับตามบท (planGameWords) */
+  lessonNumber?: number;
   /** คำของบทนี้และบทก่อนหน้า (ตัวหลอกของเกมรูป) */
   gamePool?: VocabCardData[];
 };
@@ -105,7 +107,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** true = รอบเกมนี้ต่อจากการเรียน → จบเกมแล้วบันทึกผลบท · false = เล่นเกมอย่างเดียว (บทที่จบแล้ว / เล่นอีกครั้ง) */
   const [gamesAfterLearning, setGamesAfterLearning] = useState(false);
   const [lessonDone, setLessonDone] = useState(false);
-  const gamePlan = planLessonGames(props.games ?? [], cards);
+  const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview });
   const gamePool = props.gamePool ?? cards;
 
   // บทนี้จบแล้วหรือยัง (บัญชี + ในเครื่อง) → หน้าแนะนำบทแสดงปุ่ม "เล่นเกมของบทนี้"

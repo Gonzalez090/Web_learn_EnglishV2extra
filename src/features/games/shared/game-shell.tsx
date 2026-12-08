@@ -119,7 +119,7 @@ export function GameShell({
       >
         <span className="font-heading text-xl font-bold">{title}</span>
         <span className="text-base font-normal text-muted-foreground">
-          {game && `${t("gameOf", game)} · `}
+          {game && game.total > 1 && `${t("gameOf", game)} · `}
           {t("roundOf", round)}
         </span>
       </h1>

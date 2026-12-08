@@ -21,7 +21,9 @@ export async function recordGameResult(userId: string, input: RecordGameResultIn
   const stageSlug = STAGE_SLUGS[input.stage - 1];
   const lesson = stageSlug ? loadLesson(stageSlug, input.lessonSlug)?.lesson : undefined;
   if (!lesson) return null;
-  const expected = planGameWords(lesson.games, lesson.vocab).find((game) => game.gameId === input.gameId)?.words;
+  const expected = planGameWords(lesson.games, lesson.vocab, { number: lesson.number, isReview: lesson.kind === "review" }).find(
+    (game) => game.gameId === input.gameId,
+  )?.words;
   if (!expected) return null;
 
   const itemIds = input.answers.map((answer) => answer.itemId);

@@ -67,8 +67,8 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
 export type LessonGamePlan = { gameId: PlayableGameId; words: VocabCardData[] }[];
 
 /** เกมที่เล่นได้จริงในบทนี้ (มี component แล้ว + ได้คำอย่างน้อย 1 คำ) — ไม่มีเลย = บทนี้จบได้โดยไม่ต้องเล่นเกม */
-export function planLessonGames(games: readonly string[], words: readonly VocabCardData[]): LessonGamePlan {
-  return planGameWords(games, words);
+export function planLessonGames(games: readonly string[], words: readonly VocabCardData[], lesson: { number: number; isReview: boolean }): LessonGamePlan {
+  return planGameWords(games, words, lesson);
 }
 
 export function LessonGames({
