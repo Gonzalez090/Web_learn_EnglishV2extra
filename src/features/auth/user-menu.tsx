@@ -3,17 +3,20 @@ import { connection } from "next/server";
 import { getLocale, getTranslations } from "next-intl/server";
 
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { MergeLocalProgress } from "@/features/progress/merge-local-progress";
 import { auth } from "@/lib/auth.server";
 
 import { signInWithGoogle } from "./auth.actions";
-import { SignOutButton } from "./sign-out-button";
+import { AccountMenu } from "./account-menu";
 
 /**
- * ปุ่ม login/logout ใน navbar (อ่าน session ฝั่ง server — ต้องอยู่ใน <Suspense> เพราะอ่าน cookie)
- * มือถือแสดงแค่ไอคอน (มี aria-label) · จอกว้างแสดงข้อความ/ชื่อ
+ * บัญชีใน sidebar/แถบบน (อ่าน session ฝั่ง server — ต้องอยู่ใน <Suspense> เพราะอ่าน cookie)
+ * login แล้ว = วงกลมบัญชีแบบ Gmail (AccountMenu: ชี้ดูชื่อ · กดเปิดเมนูออกจากระบบ) ชิดขวาของแถว
+ * ยังไม่ login: sidebar = ปุ่ม "เข้าสู่ระบบ" เต็มแถว (เด่น) · แถบบนมือถือ = ปุ่มไอคอน (มี aria-label)
+ * render เป็นลูกของแถว flex-wrap โดยตรง (ใช้ ml-auto / basis-full จัดตำแหน่ง)
  */
-export async function UserMenu() {
+export async function UserMenu({ placement }: { placement: "sidebar" | "navbar" }) {
   // บอก Next ว่าส่วนนี้ render ตอนมี request จริงเท่านั้น — auth() ใช้ crypto ก่อนอ่าน cookie
   // (ไม่งั้น cacheComponents จะ error "crypto.getRandomValues() while prerendering" ทุก request)
   await connection();
@@ -22,32 +25,33 @@ export async function UserMenu() {
 
   if (!session?.user) {
     return (
-      <form action={signInWithGoogle}>
+      <form action={signInWithGoogle} className={cn(placement === "sidebar" && "basis-full")}>
         <input type="hidden" name="redirectTo" value={homePath} />
-        <Button type="submit" size="sm" className="min-w-11 md:px-3" aria-label={t("signInWithGoogle")}>
-          <LogInIcon aria-hidden />
-          <span className="hidden md:inline">{t("signIn")}</span>
-        </Button>
+        {placement === "sidebar" ? (
+          <Button type="submit" size="lg" className="w-full" aria-label={t("signInWithGoogle")}>
+            <LogInIcon aria-hidden />
+            {t("signIn")}
+          </Button>
+        ) : (
+          <Button type="submit" size="icon" className="size-11" aria-label={t("signInWithGoogle")} title={t("signInWithGoogle")}>
+            <LogInIcon aria-hidden />
+          </Button>
+        )}
       </form>
     );
   }
 
-  const name = session.user.name ?? session.user.email ?? "";
-
   return (
-    <div className="flex min-w-0 flex-wrap items-center gap-2">
+    <div className="ml-auto flex shrink-0">
       {/* login แล้ว → รวมความคืบหน้าที่เก็บในเครื่องตอนยังไม่ login เข้า DB (ไม่มี UI) */}
       <MergeLocalProgress />
-      <span className="hidden max-w-40 truncate text-sm text-muted-foreground lg:inline" title={name}>
-        {t("signedInAs", { name })}
-      </span>
-      {/* ออกจากระบบต้องยืนยันก่อน (หลักการใช้งาน ข้อ 5) */}
-      <SignOutButton redirectTo={homePath} />
+      {/* ออกจากระบบอยู่ในเมนูของวงกลม และต้องยืนยันก่อน (หลักการใช้งาน ข้อ 5) */}
+      <AccountMenu name={session.user.name ?? ""} email={session.user.email ?? ""} redirectTo={homePath} placement={placement} />
     </div>
   );
 }
 
 /** ที่ว่างขนาดเท่าปุ่ม ระหว่างรอ session (กัน layout กระโดด) */
 export function UserMenuFallback() {
-  return <div className="size-11" aria-hidden />;
+  return <div className="ml-auto size-11 shrink-0" aria-hidden />;
 }

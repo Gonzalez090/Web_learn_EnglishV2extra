@@ -27,7 +27,7 @@
     "signIn": "เข้าสู่ระบบ",
     "signInWithGoogle": "เข้าสู่ระบบด้วย Google",
     "signOut": "ออกจากระบบ",
-    "signedInAs": "สวัสดี {name}",
+    "accountOf": "บัญชี: {name}",
     "signOutConfirmTitle": "ออกจากระบบไหม?",
     "signOutConfirmBody": "ความคืบหน้าที่บันทึกในบัญชียังอยู่ครบ เข้าสู่ระบบอีกครั้งเมื่อไรก็เรียนต่อได้",
     "cancel": "ยกเลิก"

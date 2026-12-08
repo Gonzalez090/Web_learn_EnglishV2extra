@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils";
  * การสลับแบบ client ทำให้ tree ของภาษาเดิมถูกเก็บซ่อนไว้ (cacheComponents) แล้ว ThemeProvider ตัวเก่า
  * เอาค่าธีมเก่ามาทับเมื่อกลับไปภาษานั้น + script ของ next-themes ไม่ทำงาน — โหลดใหม่จึงถูกต้องที่สุด
  *
+ * ทรงแคปซูล (เข้าชุดกับปุ่มธีม/วงกลมบัญชี — ผู้ใช้ขอ 2026-12-08)
  * ชื่อที่ screen reader อ่าน = "TH ภาษาไทย" (มีคำที่เห็นบนปุ่ม ตาม WCAG 2.5.3) · ไม่ใช้อิโมจิธงชาติ
  */
 export function LanguageSwitcher() {
@@ -21,7 +22,7 @@ export function LanguageSwitcher() {
   const t = useTranslations("languageSwitcher");
 
   return (
-    <div role="group" aria-label={t("label")} className="flex items-center rounded-xl border bg-muted p-0.5">
+    <div role="group" aria-label={t("label")} className="flex shrink-0 items-center rounded-full border bg-muted p-0.5">
       {routing.locales.map((locale) => {
         const isCurrent = locale === currentLocale;
         return (
@@ -32,9 +33,9 @@ export function LanguageSwitcher() {
             hrefLang={locale}
             aria-current={isCurrent ? "true" : undefined}
             className={cn(
-              "flex h-11 min-w-11 items-center justify-center rounded-[10px] px-2 text-base font-semibold transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+              "flex h-11 min-w-12 items-center justify-center rounded-full px-3 text-base font-semibold transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
               isCurrent
-                ? "bg-primary text-primary-foreground"
+                ? "bg-primary text-primary-foreground shadow-sm"
                 : "text-muted-foreground hover:bg-background hover:text-foreground",
             )}
           >

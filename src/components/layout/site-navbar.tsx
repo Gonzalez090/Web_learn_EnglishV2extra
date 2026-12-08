@@ -29,7 +29,7 @@ export function SiteNavbar() {
           <LanguageSwitcher />
           <ThemeToggle label={t("toggleTheme")} />
           <Suspense fallback={<UserMenuFallback />}>
-            <UserMenu />
+            <UserMenu placement="navbar" />
           </Suspense>
         </div>
       </div>

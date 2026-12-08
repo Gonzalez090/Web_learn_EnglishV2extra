@@ -13,6 +13,7 @@ export function ThemeToggle({ label }: { label: string }) {
     <Button
       variant="ghost"
       size="icon"
+      className="size-11 shrink-0 rounded-full"
       aria-label={label}
       title={label}
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}

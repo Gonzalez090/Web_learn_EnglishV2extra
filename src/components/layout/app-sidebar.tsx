@@ -23,17 +23,13 @@ export function AppSidebar() {
         {t("appName")}
       </Link>
       <NavLinks />
-      {/* ล่างสุด: ภาษา + ธีม แถวแรก · บัญชี (ชื่อ + ออกจากระบบ) แถวของตัวเอง — กันล้นแนวนอนตอนชื่อยาว/ตัวอักษรใหญ่ */}
-      <div className="mt-auto flex flex-col gap-3 border-t pt-4">
-        <div className="flex items-center gap-2">
-          <LanguageSwitcher />
-          <ThemeToggle label={t("toggleTheme")} />
-        </div>
-        <div className="min-w-0">
-          <Suspense fallback={<UserMenuFallback />}>
-            <UserMenu />
-          </Suspense>
-        </div>
+      {/* ล่างสุด แถวเดียว: ภาษา + ธีม ซ้าย · วงกลมบัญชีชิดขวา (ผู้ใช้ขอ 2026-12-08 แบบ Gmail) · ยังไม่ login = ปุ่มเข้าสู่ระบบเต็มแถวถัดไป */}
+      <div className="mt-auto flex flex-wrap items-center gap-2 border-t pt-4">
+        <LanguageSwitcher />
+        <ThemeToggle label={t("toggleTheme")} />
+        <Suspense fallback={<UserMenuFallback />}>
+          <UserMenu placement="sidebar" />
+        </Suspense>
       </div>
     </aside>
   );

@@ -27,7 +27,7 @@
     "signIn": "Sign in",
     "signInWithGoogle": "Sign in with Google",
     "signOut": "Sign out",
-    "signedInAs": "Hi, {name}",
+    "accountOf": "Account: {name}",
     "signOutConfirmTitle": "Sign out?",
     "signOutConfirmBody": "Your progress stays saved in your account. Sign in again anytime to pick up where you left off.",
     "cancel": "Cancel"
