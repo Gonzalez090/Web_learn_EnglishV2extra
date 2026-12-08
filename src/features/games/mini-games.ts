@@ -64,6 +64,22 @@ export function wordsForGame(
   });
 }
 
+/**
+ * ค. ท้าทายความเร็ว — Speed Tap (7.6.3 · ผู้ใช้เลือก 2026-12-08): 60 วิ ฟังคำแล้วแตะรูปที่ถูกจาก 4 รูป ให้ได้มากที่สุด ·
+ * ถูก = +1 ไปข้อถัดไปทันที · ผิด = เสียเวลา 2 วิ แล้วไปข้อถัดไป · คำ = ทุกคำที่มีภาพของทุกบทที่จบแล้ว (เกมฟัง ใช้คำ passive ได้)
+ */
+export const SPEED_TAP_ID = "speed-tap";
+export const SPEED_TAP_SECONDS = 60;
+export const SPEED_TAP_WRONG_PENALTY_SECONDS = 2;
+
+export function speedTapWords(completedLessons: readonly MiniGameLesson[], cardsById: ReadonlyMap<string, VocabCardData>): VocabCardData[] {
+  const ids = [...new Set(completedLessons.flatMap((lesson) => lesson.vocab))];
+  return ids.flatMap((id) => {
+    const card = cardsById.get(id);
+    return card?.image ? [card] : [];
+  });
+}
+
 /** สุ่มคำของรอบนี้ (สูงสุด MINI_GAME_ROUND) */
 export function pickRoundWords(words: readonly VocabCardData[]): VocabCardData[] {
   return shuffle(words).slice(0, MINI_GAME_ROUND);

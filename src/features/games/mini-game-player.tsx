@@ -21,11 +21,13 @@ import {
   MINI_GAME_MIN_WORDS,
   type MiniGameLesson,
   pickRoundWords,
+  SPEED_TAP_ID,
   unlockedMiniGames,
   wordsForGame,
 } from "./mini-games";
 import { isPlayableGame, type PlayableGameId } from "./registry";
 import { GameResult } from "./shared/game-result";
+import { SpeedTapPlayer } from "./speed-tap/speed-tap-player";
 import { type GameAnswer, summarizeAnswers } from "./shared/game-scoring";
 
 /**
@@ -37,7 +39,13 @@ import { type GameAnswer, summarizeAnswers } from "./shared/game-scoring";
 
 type Ready = { gameId: PlayableGameId; words: VocabCardData[]; pool: VocabCardData[]; stage: number };
 
-export function MiniGamePlayer({
+/** เล่นมินิเกม: ?game=speed-tap = ค. ท้าทายความเร็ว (7.6.3) · อื่นๆ = ก. ทบทวนคำที่เรียนแล้ว */
+export function MiniGamePlayer(props: { lessons: readonly MiniGameLesson[]; cards: readonly VocabCardData[]; passiveIds: readonly string[] }) {
+  const params = useSearchParams();
+  return params.get("game") === SPEED_TAP_ID ? <SpeedTapPlayer lessons={props.lessons} cards={props.cards} /> : <ReviewGamePlayer {...props} />;
+}
+
+function ReviewGamePlayer({
   lessons,
   cards,
   passiveIds,

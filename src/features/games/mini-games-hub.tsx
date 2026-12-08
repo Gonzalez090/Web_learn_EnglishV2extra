@@ -10,13 +10,14 @@ import { loadCompletedLessons } from "@/features/progress/load-progress";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
-import { ALL_COMPLETED, completedLessonsOf, type MiniGameLesson, unlockedMiniGames } from "./mini-games";
+import { ALL_COMPLETED, completedLessonsOf, type MiniGameLesson, SPEED_TAP_ID, unlockedMiniGames } from "./mini-games";
 import { findGame, PLAYABLE_GAME_IDS, type PlayableGameId } from "./registry";
 
 /**
  * หน้ามินิเกม /games (spec "มินิเกม" · 7.6.1) — ก. ทบทวนคำที่เรียนแล้ว: เลือก "ใช้คำจาก" (ทุกบทที่จบ / ทีละบท) แล้วกดเกม
  * → /games/play?game=&from= (เต็มจอ) · เกมที่ยังล็อก = ไอคอนกุญแจ + "ปลดล็อกที่ Stage x" (ไม่ใช่ลิงก์)
- * ข. ฝึกใช้จริง / ค. ท้าทายความเร็ว = "เร็วๆ นี้" (ต้องมีเนื้อหาเมือง/Speed Tap) · สถานะจบบทอ่านฝั่ง browser (หน้า static)
+ * ข. ฝึกใช้จริง = "เร็วๆ นี้" (ต้องมีเนื้อหาเมือง) · ค. ท้าทายความเร็ว = Speed Tap (7.6.3 · ปลดล็อกเมื่อจบบทแรก — คำไม่พอ หน้าเล่นบอกเอง)
+ * สถานะจบบทอ่านฝั่ง browser (หน้า static)
  */
 
 const SKILL_ICON: Record<Skill, typeof EarIcon> = { LISTEN: EarIcon, SPEAK: MicIcon, READ: BookOpenIcon, WRITE: PencilLineIcon };
@@ -138,7 +139,34 @@ export function MiniGamesHub({ lessons }: { lessons: readonly MiniGameLesson[] }
         </h2>
         <ul className="grid gap-3 sm:grid-cols-2">
           <ComingSoonCard icon={<ShoppingBasketIcon />} title={t("practice.title")} body={t("practice.body")} badge={tLayout("comingSoon")} />
-          <ComingSoonCard icon={<TimerIcon />} title={t("speed.title")} body={t("speed.body")} badge={tLayout("comingSoon")} />
+          {done.length > 0 ? (
+            <li>
+              <Link
+                href={{ pathname: "/games/play", query: { game: SPEED_TAP_ID } }}
+                className="surface flex items-start gap-3 p-4 transition-colors outline-none hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              >
+                <span aria-hidden className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-warning-soft text-warning-text [&_svg]:size-6">
+                  <TimerIcon />
+                </span>
+                <span className="flex min-w-0 flex-1 flex-col gap-1">
+                  <span className="font-heading text-lg font-bold">{t("speed.title")}</span>
+                  <span className="text-base text-muted-foreground">{t("speed.body")}</span>
+                </span>
+                <span className={cn(buttonVariants({ size: "sm" }), "pointer-events-none shrink-0 self-center")} aria-hidden>
+                  <PlayIcon />
+                  {t("review.play")}
+                </span>
+              </Link>
+            </li>
+          ) : (
+            <li className="flex items-start gap-3 rounded-2xl border border-dashed p-4 text-muted-foreground">
+              <LockIcon className="mt-0.5 size-5 shrink-0" aria-hidden />
+              <span className="flex min-w-0 flex-1 flex-col gap-1">
+                <span className="font-heading text-lg font-bold text-foreground">{t("speed.title")}</span>
+                <span className="text-base">{t("speed.lockedHint")}</span>
+              </span>
+            </li>
+          )}
         </ul>
       </section>
     </div>

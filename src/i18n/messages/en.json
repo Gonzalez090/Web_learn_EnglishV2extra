@@ -648,7 +648,21 @@
     },
     "speed": {
       "title": "Speed challenge",
-      "body": "Speed Tap: tap as fast as you can and beat your own best"
+      "body": "Speed Tap: tap as fast as you can and beat your own best",
+      "lockedHint": "Unlocks when you finish your first lesson",
+      "gameTitle": "Speed Tap",
+      "introRule": "Listen to the word and tap the right picture — get as many as you can in {seconds} seconds",
+      "introPenalty": "A wrong tap costs {seconds} seconds, then you move on",
+      "start": "Start",
+      "timeLeft": "{seconds} seconds left",
+      "scoreLabel": "Score {score}",
+      "flashCorrect": "Right +1",
+      "flashWrong": "Wrong −{seconds} seconds",
+      "resultTitle": "Time's up!",
+      "resultSubtitle": "{score, plural, one {# right answer} other {# right answers}} in {seconds} seconds",
+      "statCorrect": "Right",
+      "statWrong": "Wrong taps",
+      "unavailableBody": "Finish at least 1 lesson with 4 or more picture words first — pick another game from the mini games page"
     },
     "player": {
       "loading": "Getting the game ready…",
