@@ -89,6 +89,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const [phase, setPhase] = useState<Phase>("intro");
   const [index, setIndex] = useState(0);
   const [saveStatus, setSaveStatus] = useState<SaveLessonResultOutcome | "saving" | null>(null);
+  // XP จบบทที่บัญชีได้จริง (แสดงรวมในหน้าสรุปรวม — แชททดสอบ: บัญชีได้ +400 แต่หน้าแสดง +390) · "pending" = กำลังบันทึก
+  const [lessonXp, setLessonXp] = useState<number | "pending">(0);
   const [elapsed, setElapsed] = useElapsedSeconds(phase === "steps");
   const [speakResults, setSpeakResults] = useState<Record<string, SpeakResult>>({});
   /** null = ใช้ไมค์ได้ · unsupported = เบราว์เซอร์ไม่รองรับ (รู้ตั้งแต่เริ่ม) · mic = ไมค์ใช้ไม่ได้ (ไม่อนุญาต/ไม่มี/ถูกใช้อยู่) */
@@ -207,6 +209,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   }
 
   function saveLessonResults(results: Record<string, SpeakResult>) {
+    setLessonXp(0);
     if (props.saveResults === false) return;
     const scores = lessonSectionsOf(steps).flatMap((skill) => {
       const score = skill === "LISTEN" ? LISTEN_SECTION_SCORE : speakSectionScore(summarizeSpeak(results));
@@ -214,9 +217,11 @@ export function LessonPlayer(props: LessonPlayerProps) {
     });
     if (scores.length === 0) return;
     setSaveStatus("saving");
-    void Promise.all(scores.map(({ skill, score }) => saveLessonResult({ stage, lessonSlug, skill, score }))).then((outcomes) =>
-      setSaveStatus(outcomes.every((outcome) => outcome === "account") ? "account" : "device"),
-    );
+    setLessonXp("pending");
+    void Promise.all(scores.map(({ skill, score }) => saveLessonResult({ stage, lessonSlug, skill, score }))).then((outcomes) => {
+      setSaveStatus(outcomes.every((outcome) => outcome.where === "account") ? "account" : "device");
+      setLessonXp(outcomes.reduce((sum, outcome) => sum + outcome.xpAwarded, 0));
+    });
   }
 
   function next(results = speakResults) {
@@ -260,6 +265,19 @@ export function LessonPlayer(props: LessonPlayerProps) {
           // ต่อจากการเรียน = สถานะบันทึกผลบท (บัญชี/ในเครื่อง) · เล่นเกมอย่างเดียว = สถานะบันทึกคะแนนเกม (เฉพาะบัญชี)
           saveStatus={gamesAfterLearning ? saveStatus : gameSaveStatus}
           xpAwarded={gameXp}
+          lessonXp={gamesAfterLearning ? lessonXp : 0}
+          // ต่อจากการเรียน = หน้าสรุปรวมจบบท (สถิติการเรียน + ผลเกม — ผู้ใช้ขอ 2026-12-08) · เล่นเกมอีกครั้ง = ผลเกมอย่างเดียว
+          lesson={
+            gamesAfterLearning
+              ? {
+                  stageLabel: props.stageLabel,
+                  lessonTitle: props.title,
+                  wordCount: cards.length,
+                  elapsedSeconds: elapsed,
+                  speak: lessonSectionsOf(steps).includes("SPEAK") ? summarizeSpeak(speakResults) : null,
+                }
+              : undefined
+          }
         />
       </div>
     );

@@ -464,8 +464,10 @@
     },
     "result": {
       "title": "เล่นเกมจบแล้ว!",
+      "gameSection": "ผลเกม",
       "starsLabel": "ได้ {stars} จาก {max} ดาว",
       "statXp": "XP ที่ได้รับ",
+      "lessonXpNote": "รวม XP จากการจบบท +{xp}",
       "correct": "ถูกตั้งแต่ครั้งแรก {correct} จาก {total} ข้อ",
       "allCorrect": "ถูกทุกข้อตั้งแต่ครั้งแรก เก่งมาก!",
       "wrongTitle": "คำที่ต้องฝึกอีก ({count} คำ)",

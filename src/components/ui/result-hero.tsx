@@ -68,7 +68,37 @@ export function ResultHero({
       </section>
 
       {/* สถิติ: ตัวเลขก่อนแล้วคำอธิบาย (screen reader อ่านต่อกันเป็นประโยค เช่น "8 คำที่ฟังครบ") */}
-      <ul className={cn("surface relative mx-3 -mt-12 grid gap-2 p-4 md:mx-6", statCount === 3 ? "grid-cols-3" : "grid-cols-2")}>{stats}</ul>
+      <StatGrid count={statCount} className="relative mx-3 -mt-12 md:mx-6" listClassName="surface p-4">
+        {stats}
+      </StatGrid>
+    </div>
+  );
+}
+
+/**
+ * แถวกล่องสถิติ: กว้างพอ = เรียงเป็นช่อง (ไอคอนบน ตัวเลข ป้าย) · แคบ (จอ 320 / ตัวอักษรใหญ่) = เรียงเป็นแถว ไอคอน + ตัวเลข + ป้าย
+ * (ข้อเสนอแชททดสอบ: ช่องละ ~34px ป้ายขึ้น 3–5 บรรทัด) — วัดจากความกว้างกล่องเอง (container query เป็น rem → ตัวใหญ่สลับเร็วขึ้นเอง)
+ */
+// แถว = ไอคอนซ้าย + (ตัวเลข / ป้าย ซ้อนกัน) กินที่ที่เหลือทั้งหมด (รอบ 2: ไอคอน+ตัวเลข+ป้ายเรียงข้างกัน ป้ายเหลือ 18–55px)
+const STAT_GRID: Record<2 | 3, string> = {
+  2: "grid-cols-2 @max-[15rem]:grid-cols-1 @max-[15rem]:[&>li]:flex-row @max-[15rem]:[&>li]:gap-3 @max-[15rem]:[&>li]:text-left @max-[15rem]:[&>li>:last-child]:flex-1 @max-[15rem]:[&>li>:last-child]:items-start @max-[15rem]:[&>li>:last-child]:gap-0.5",
+  3: "grid-cols-3 @max-[19rem]:grid-cols-1 @max-[19rem]:[&>li]:flex-row @max-[19rem]:[&>li]:gap-3 @max-[19rem]:[&>li]:text-left @max-[19rem]:[&>li>:last-child]:flex-1 @max-[19rem]:[&>li>:last-child]:items-start @max-[19rem]:[&>li>:last-child]:gap-0.5",
+};
+
+export function StatGrid({
+  count,
+  className,
+  listClassName,
+  children,
+}: {
+  count: 2 | 3;
+  className?: string;
+  listClassName?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className={cn("@container", className)}>
+      <ul className={cn("grid gap-2", STAT_GRID[count], listClassName)}>{children}</ul>
     </div>
   );
 }
@@ -76,11 +106,13 @@ export function ResultHero({
 export function StatTile({ icon, tone, value, label }: { icon: React.ReactNode; tone: string; value: string; label: string }) {
   return (
     <li className="flex min-w-0 flex-col items-center gap-1.5 text-center">
-      <span aria-hidden className={cn("flex size-12 items-center justify-center rounded-2xl [&_svg]:size-6", tone)}>
+      <span aria-hidden className={cn("flex size-12 shrink-0 items-center justify-center rounded-2xl [&_svg]:size-6", tone)}>
         {icon}
       </span>
-      <span className="font-heading text-lg leading-tight font-bold">{value}</span>
-      <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{label}</span>
+      <span className="flex min-w-0 flex-col items-center gap-1.5">
+        <span className="font-heading text-lg leading-tight font-bold">{value}</span>
+        <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{label}</span>
+      </span>
     </li>
   );
 }
@@ -91,13 +123,15 @@ export function RingStatTile({ percent, label }: { percent: number; label: strin
     <li className="flex min-w-0 flex-col items-center gap-1.5 text-center">
       <span
         aria-hidden
-        className="flex size-12 items-center justify-center rounded-full"
+        className="flex size-12 shrink-0 items-center justify-center rounded-full"
         style={{ background: `conic-gradient(var(--success) 0 ${percent}%, var(--border) ${percent}% 100%)` }}
       >
         <span className="size-9 rounded-full bg-card" />
       </span>
-      <span className="font-heading text-lg leading-tight font-bold text-success">{percent}%</span>
-      <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{label}</span>
+      <span className="flex min-w-0 flex-col items-center gap-1.5">
+        <span className="font-heading text-lg leading-tight font-bold text-success">{percent}%</span>
+        <span className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{label}</span>
+      </span>
     </li>
   );
 }

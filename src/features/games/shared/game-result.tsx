@@ -16,9 +16,11 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 
 import { Button, buttonVariants } from "@/components/ui/button";
-import { ResultHero, RingStatTile, StatTile } from "@/components/ui/result-hero";
+import { ResultHero, RingStatTile, StatGrid, StatTile } from "@/components/ui/result-hero";
 import { AudioButton } from "@/features/audio/audio-button";
 import { LessonConfetti } from "@/features/curriculum/lesson-confetti";
+import { hasSpeakNotes, LessonStatTiles, LessonTrophy, SpeakNoteItems, speakStatShown } from "@/features/curriculum/lesson-finish";
+import type { SpeakSummary } from "@/features/curriculum/lesson-steps";
 import { mediaUrl } from "@/features/media/media-url";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
@@ -31,7 +33,20 @@ import { type GameSummary, MAX_STARS } from "./game-scoring";
  * (วงเขียว % ถูกตั้งแต่ครั้งแรก / +XP) + "ถูกทุกข้อ" หรือ คำที่ผิด + ปุ่ม "บทถัดไป" (เด่น) / "เล่นอีกครั้ง" / "กลับหน้าหลัก"
  * คำที่ผิด = รูป + ปุ่มฟังปกติ/ช้า · Stage 1–3 (textMode reveal) ไม่แสดงตัวหนังสืออังกฤษ (alt/ชื่อปุ่มใช้คำแปลไทย)
  * ไม่มีบทถัดไป (บทสุดท้าย/มินิเกม) → "กลับหน้าหลัก" เป็นปุ่มเด่นแทน · confetti ตอนเปิด (ปิดเมื่อ reduced motion)
+ * ต่อจากการเรียน (prop lesson — ผู้ใช้ขอ 2026-12-08): หน้าสรุปรวมหน้าเดียว — การ์ดฟ้า = จบบท + สถิติการเรียน
+ * (คำที่ฟังครบ / เวลาเรียน / พูดผ่าน %) + หมายเหตุการพูด แล้วตามด้วยกล่อง "ผลเกม" (ดาว + % ถูก + XP)
  */
+
+/** สถิติการเรียนของบท (ส่งมาเมื่อเล่นเกมต่อจากการเรียน) */
+export type LessonRecap = {
+  /** "Stage 1 · บทที่ 3" */
+  stageLabel: string;
+  lessonTitle: string;
+  wordCount: number;
+  elapsedSeconds: number;
+  /** null = บทนี้ไม่มีส่วนพูด */
+  speak: SpeakSummary | null;
+};
 
 const SAVE_ICON = { saving: LoaderCircleIcon, account: CloudCheckIcon, device: SmartphoneIcon } as const;
 
@@ -44,6 +59,8 @@ export function GameResult({
   onPlayAgain,
   saveStatus,
   xpAwarded,
+  lesson,
+  lessonXp = 0,
 }: {
   headingRef?: React.Ref<HTMLHeadingElement>;
   summary: GameSummary;
@@ -55,29 +72,69 @@ export function GameResult({
   saveStatus?: "saving" | "account" | "device" | null;
   /** XP ที่บัญชีได้จริงจาก server (เล่นซ้ำ = 0) · "pending" = กำลังบันทึก (แสดง "…" ไม่ให้ตัวเลขกระโดด) · ไม่ใส่/null = XP ตามกติกา (ยังไม่ login / หน้า dev) */
   xpAwarded?: number | "pending" | null;
+  /** มี = หน้าสรุปรวมจบบท (สถิติการเรียน + ผลเกม) · ไม่มี = ผลเกมอย่างเดียว (เล่นเกมอีกครั้ง / มินิเกม) */
+  lesson?: LessonRecap;
+  /** XP จบบทที่บัญชีได้จริง (หน้าสรุปรวม → รวมกับ XP เกมในช่อง XP) · "pending" = กำลังบันทึก */
+  lessonXp?: number | "pending";
 }) {
   const t = useTranslations("game.result");
+  const tLesson = useTranslations("lesson.finished");
   const percent = summary.total > 0 ? Math.round((summary.correct / summary.total) * 100) : 0;
   const SaveIcon = saveStatus ? SAVE_ICON[saveStatus] : null;
+  const pending = xpAwarded === "pending" || lessonXp === "pending";
+  // หน้าสรุปรวม: ช่อง XP = XP เกม + XP จบบท (ตรงกับที่บัญชีได้จริง) · บอกส่วนของจบบทใต้กล่อง
+  const totalXp = pending ? 0 : (xpAwarded ?? summary.xp) + lessonXp;
+  const gameStats = (
+    <>
+      <RingStatTile percent={percent} label={t("correct", { correct: summary.correct, total: summary.total })} />
+      <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={pending ? "…" : `+${totalXp}`} label={t("statXp")} />
+    </>
+  );
 
   return (
     <div className="flex flex-col gap-5">
       <LessonConfetti />
 
-      <ResultHero
-        exitLabel={t("home")}
-        headingRef={headingRef}
-        title={t("title")}
-        subtitle={t("starsLabel", { stars: summary.stars, max: MAX_STARS })}
-        visual={<Stars stars={summary.stars} />}
-        statCount={2}
-        stats={
-          <>
-            <RingStatTile percent={percent} label={t("correct", { correct: summary.correct, total: summary.total })} />
-            <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={xpAwarded === "pending" ? "…" : `+${xpAwarded ?? summary.xp}`} label={t("statXp")} />
-          </>
-        }
-      />
+      {lesson ? (
+        <>
+          <ResultHero
+            exitLabel={t("home")}
+            badge={lesson.stageLabel}
+            headingRef={headingRef}
+            title={tLesson("title")}
+            subtitle={lesson.lessonTitle}
+            visual={<LessonTrophy />}
+            statCount={speakStatShown(lesson.speak) ? 3 : 2}
+            stats={<LessonStatTiles wordCount={lesson.wordCount} elapsedSeconds={lesson.elapsedSeconds} speak={lesson.speak} />}
+          />
+          {hasSpeakNotes(lesson.speak) && (
+            <ul className="flex flex-col gap-2">
+              <SpeakNoteItems speak={lesson.speak} />
+            </ul>
+          )}
+          <section aria-labelledby="game-score-title" className="surface flex flex-col items-center gap-3 p-4">
+            <h2 id="game-score-title" className="font-heading text-lg font-bold">
+              {t("gameSection")}
+            </h2>
+            <Stars stars={summary.stars} onCard />
+            <p className="text-base font-medium">{t("starsLabel", { stars: summary.stars, max: MAX_STARS })}</p>
+            <StatGrid count={2} className="w-full">
+              {gameStats}
+            </StatGrid>
+            {!pending && lessonXp > 0 && <p className="text-center text-sm text-muted-foreground">{t("lessonXpNote", { xp: lessonXp })}</p>}
+          </section>
+        </>
+      ) : (
+        <ResultHero
+          exitLabel={t("home")}
+          headingRef={headingRef}
+          title={t("title")}
+          subtitle={t("starsLabel", { stars: summary.stars, max: MAX_STARS })}
+          visual={<Stars stars={summary.stars} />}
+          statCount={2}
+          stats={gameStats}
+        />
+      )}
 
       {summary.total > 0 && wrongCards.length === 0 ? (
         <p className="flex items-center gap-3 rounded-2xl bg-success-soft px-4 py-3 text-base font-semibold">
@@ -138,8 +195,10 @@ export function GameResult({
   );
 }
 
-/** ดาว 3 ดวง (ดวงกลางใหญ่ยกขึ้น) — ตกแต่ง: จำนวนดาวบอกเป็นข้อความใน subtitle แล้ว · ดาวว่าง = ขาวจาง + ขอบขาว */
-function Stars({ stars }: { stars: number }) {
+/** ดาว 3 ดวง (ดวงกลางใหญ่ยกขึ้น) — ตกแต่ง: จำนวนดาวบอกเป็นข้อความข้างใต้แล้ว
+ *  บนการ์ดฟ้า: ดาวว่าง = ขาวจาง + ขอบขาว · onCard (กล่อง "ผลเกม"): ดาวว่าง = พื้นเทาจาง + ขอบสี muted-foreground
+ *  (เห็นชัดทั้งสว่าง/มืด — แชททดสอบ: โหมดมืดเดิมใช้สี muted/border แทบมองไม่เห็น) */
+function Stars({ stars, onCard = false }: { stars: number; onCard?: boolean }) {
   return (
     <span aria-hidden className="flex items-end gap-1">
       {Array.from({ length: MAX_STARS }, (_, i) => (
@@ -148,7 +207,11 @@ function Stars({ stars }: { stars: number }) {
           strokeWidth={1.5}
           className={cn(
             i === 1 ? "mb-2 size-14" : "size-10",
-            i < stars ? "fill-[#ffc531] text-[#ffe7a0]" : "fill-white/20 text-white/60",
+            i < stars
+              ? cn("fill-[#ffc531]", onCard ? "text-[#e0a800]" : "text-[#ffe7a0]")
+              : onCard
+                ? "fill-muted-foreground/20 text-muted-foreground"
+                : "fill-white/20 text-white/60",
           )}
         />
       ))}

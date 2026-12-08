@@ -28,6 +28,7 @@ import type { SpeakSummary } from "./lesson-steps";
  * หน้าจบบท (หลักการใช้งาน ข้อ 6 · แนวหน้าตา 6.8.7): ResultHero (ถ้วย + หัวข้อ + ชื่อบท) + กล่องสถิติลอยทับขอบล่าง
  * (คำที่ฟัง / เวลา / พูดผ่าน %) + หมายเหตุ (ทบทวนพรุ่งนี้ / ตอบแบบกดเลือก / สถานะบันทึก) + ปุ่ม
  * โหมดเต็มจอ: ปุ่มกากบาทมุมซ้ายบน = กลับหน้าหลัก
+ * บทมีเกม (7.2.4.1): จบคำสุดท้ายแล้วไปเกมทันที → สรุปรวม (สถิติการเรียน + ผลเกม) อยู่ที่ game-result (prop lesson) · หน้านี้ใช้กับบทที่ไม่มีเกม
  * 7.2.4: บทมีเกม (gameCount > 0) → หน้านี้ = "เรียนครบแล้ว" + ปุ่มเด่น "เล่นเกม" (บทจบเมื่อเล่นเกมครบ — ยังไม่บันทึก/ไม่มี "บทถัดไป")
  *        บทไม่มีเกมที่เล่นได้ → แบบเดิม: บันทึกผลตอนนี้ + ปุ่มเด่น "บทถัดไป"
  * ตัวอักษรขาวบนฟ้า #1d64d8–#2563eb ≥ 4.5:1 · ของตกแต่งอยู่ข้างถ้วยเท่านั้น (ไม่ทับข้อความ) · confetti ตอนเปิดหน้านี้
@@ -73,10 +74,8 @@ export function LessonFinish({
   onRestart: () => void;
 }) {
   const t = useTranslations("lesson.finished");
-  const spoke = speak !== null && speak.spoken > 0;
-  const speakPercent = spoke ? Math.round((speak.passed / speak.spoken) * 100) : 0;
   const SaveIcon = saveStatus ? SAVE_ICON[saveStatus] : null;
-  const hasNotes = (speak !== null && (speak.review > 0 || speak.choice > 0)) || saveStatus !== null;
+  const hasNotes = hasSpeakNotes(speak) || saveStatus !== null;
 
   return (
     <div className="flex flex-col gap-5">
@@ -88,33 +87,14 @@ export function LessonFinish({
         headingRef={headingRef}
         title={gameCount > 0 ? t("titleLearned") : t("title")}
         subtitle={lessonTitle}
-        visual={
-          <span aria-hidden className="flex size-20 items-center justify-center rounded-full bg-white/15 ring-4 ring-white/20">
-            <TrophyIcon className="size-10 fill-[#ffc531] text-[#ffe7a0]" />
-          </span>
-        }
-        statCount={spoke ? 3 : 2}
-        stats={
-          <>
-            <StatTile icon={<WholeWordIcon />} tone="bg-primary-soft text-primary" value={String(wordCount)} label={t("statWords")} />
-            <StatTile icon={<ClockIcon />} tone="bg-warning-soft text-warning-text" value={formatDuration(elapsedSeconds)} label={t("statTime")} />
-            {spoke && <RingStatTile percent={speakPercent} label={t("speakPassed", { passed: speak.passed, total: speak.spoken })} />}
-          </>
-        }
+        visual={<LessonTrophy />}
+        statCount={speakStatShown(speak) ? 3 : 2}
+        stats={<LessonStatTiles wordCount={wordCount} elapsedSeconds={elapsedSeconds} speak={speak} />}
       />
 
       {hasNotes && (
         <ul className="flex flex-col gap-2">
-          {speak && speak.review > 0 && (
-            <Note icon={<CalendarClockIcon aria-hidden />} className="bg-review-soft font-semibold [&>svg]:text-review">
-              {t("speakReview", { count: speak.review })}
-            </Note>
-          )}
-          {speak && speak.choice > 0 && (
-            <Note icon={<MousePointerClickIcon aria-hidden />} className="bg-muted text-muted-foreground">
-              {t("speakChoice", { count: speak.choice })}
-            </Note>
-          )}
+          <SpeakNoteItems speak={speak} />
           {SaveIcon && saveStatus && (
             <li role="status" className="flex items-center gap-2 px-1 text-sm text-muted-foreground">
               <SaveIcon className={cn("size-4 shrink-0", saveStatus === "saving" && "motion-safe:animate-spin")} aria-hidden />
@@ -166,6 +146,58 @@ export function LessonFinish({
         </div>
       </div>
     </div>
+  );
+}
+
+/** ถ้วยในการ์ดฟ้า (ตกแต่ง) — ใช้ร่วมกับหน้าสรุปจบบท+ผลเกม (game-result) */
+export function LessonTrophy() {
+  return (
+    <span aria-hidden className="flex size-20 items-center justify-center rounded-full bg-white/15 ring-4 ring-white/20">
+      <TrophyIcon className="size-10 fill-[#ffc531] text-[#ffe7a0]" />
+    </span>
+  );
+}
+
+/** แสดงวงพูดผ่านเมื่อบทมีส่วนพูดและพูดด้วยไมค์อย่างน้อย 1 คำ */
+export function speakStatShown(speak: SpeakSummary | null): speak is SpeakSummary {
+  return speak !== null && speak.spoken > 0;
+}
+
+export function hasSpeakNotes(speak: SpeakSummary | null): boolean {
+  return speak !== null && (speak.review > 0 || speak.choice > 0);
+}
+
+/** สถิติการเรียน: คำที่ฟังครบ / เวลาเรียน / พูดผ่าน % (ถ้ามี) — ใส่ใน ResultHero stats */
+export function LessonStatTiles({ wordCount, elapsedSeconds, speak }: { wordCount: number; elapsedSeconds: number; speak: SpeakSummary | null }) {
+  const t = useTranslations("lesson.finished");
+  return (
+    <>
+      <StatTile icon={<WholeWordIcon />} tone="bg-primary-soft text-primary" value={String(wordCount)} label={t("statWords")} />
+      <StatTile icon={<ClockIcon />} tone="bg-warning-soft text-warning-text" value={formatDuration(elapsedSeconds)} label={t("statTime")} />
+      {speakStatShown(speak) && (
+        <RingStatTile percent={Math.round((speak.passed / speak.spoken) * 100)} label={t("speakPassed", { passed: speak.passed, total: speak.spoken })} />
+      )}
+    </>
+  );
+}
+
+/** หมายเหตุผลการพูด (ทบทวนพรุ่งนี้ / ตอบแบบกดเลือก) เป็น <li> — ใส่ใน <ul> ของผู้เรียก */
+export function SpeakNoteItems({ speak }: { speak: SpeakSummary | null }) {
+  const t = useTranslations("lesson.finished");
+  if (!speak) return null;
+  return (
+    <>
+      {speak.review > 0 && (
+        <Note icon={<CalendarClockIcon aria-hidden />} className="bg-review-soft font-semibold [&>svg]:text-review">
+          {t("speakReview", { count: speak.review })}
+        </Note>
+      )}
+      {speak.choice > 0 && (
+        <Note icon={<MousePointerClickIcon aria-hidden />} className="bg-muted text-muted-foreground">
+          {t("speakChoice", { count: speak.choice })}
+        </Note>
+      )}
+    </>
   );
 }
 

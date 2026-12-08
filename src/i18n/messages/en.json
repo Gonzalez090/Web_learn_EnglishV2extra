@@ -464,8 +464,10 @@
     },
     "result": {
       "title": "Game finished!",
+      "gameSection": "Game results",
       "starsLabel": "{stars} of {max} stars",
       "statXp": "XP earned",
+      "lessonXpNote": "Includes +{xp} XP for finishing the lesson",
       "correct": "{correct} of {total} right on the first try",
       "allCorrect": "Everything right on the first try. Great job!",
       "wrongTitle": "Words to practice ({count})",
