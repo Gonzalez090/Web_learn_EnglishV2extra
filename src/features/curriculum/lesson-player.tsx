@@ -166,9 +166,13 @@ export function LessonPlayer(props: LessonPlayerProps) {
   }
 
   function finish(results: Record<string, SpeakResult>) {
+    // มีเกม → เข้าเกมทันที ไม่ต้องผ่านหน้า "เรียนครบทุกคำแล้ว" (ผู้ใช้สั่ง 2026-12-08) · บันทึกผลบทหลังเล่นเกมครบ (onGamesDone)
+    if (gamePlan.length > 0) {
+      startGames(true);
+      return;
+    }
     goTo("finished", index);
-    // มีเกม → บันทึกหลังเล่นเกมครบ (onGamesDone)
-    if (gamePlan.length === 0) saveLessonResults(results);
+    saveLessonResults(results);
   }
 
   function startGames(afterLearning: boolean) {
