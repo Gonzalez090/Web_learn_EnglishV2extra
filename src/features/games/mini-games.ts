@@ -71,6 +71,16 @@ export function wordsForGame(
 export const SPEED_TAP_ID = "speed-tap";
 export const SPEED_TAP_SECONDS = 60;
 export const SPEED_TAP_WRONG_PENALTY_SECONDS = 2;
+/** แตะผิดได้มากสุดเท่านี้ (ทุกครั้ง −2 วิ) · คำตอบทั้งหมดไม่เกินนี้ (แตะถูกเร็วสุด ~2 ครั้ง/วิ) — server ใช้ตรวจความสมเหตุสมผล */
+export const SPEED_TAP_MAX_WRONG = SPEED_TAP_SECONDS / SPEED_TAP_WRONG_PENALTY_SECONDS;
+export const SPEED_TAP_MAX_ANSWERS = 120;
+/** XP วันละครั้ง (7.6.3.2 · ผู้ใช้เลือก 2026-12-08): ถูก × 5 สูงสุด 100 */
+export const SPEED_TAP_XP_PER_CORRECT = 5;
+export const SPEED_TAP_XP_MAX = 100;
+
+export function speedTapXp(correct: number): number {
+  return Math.min(Math.max(0, correct) * SPEED_TAP_XP_PER_CORRECT, SPEED_TAP_XP_MAX);
+}
 
 export function speedTapWords(completedLessons: readonly MiniGameLesson[], cardsById: ReadonlyMap<string, VocabCardData>): VocabCardData[] {
   const ids = [...new Set(completedLessons.flatMap((lesson) => lesson.vocab))];

@@ -61,3 +61,38 @@ export async function saveMiniGameResult(
     return { account: false, xpAwarded: 0 };
   }
 }
+
+export type SpeedTapSaved = { account: true; xpAwarded: number; best: number; newBest: boolean } | { account: false };
+
+/** ส่งผล Speed Tap 1 รอบ (7.6.3.2) · ยังไม่ login / ส่งไม่สำเร็จ → account false (ไม่เก็บในเครื่อง — ผู้ใช้เลือก) — ไม่ throw */
+export async function saveSpeedTapResult(answers: readonly GameAnswer[]): Promise<SpeedTapSaved> {
+  try {
+    const response = await fetch("/api/progress/games", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "speed", localDate: localDateKey(), answers }),
+    });
+    if (!response.ok) return { account: false };
+    const body = (await response.json()) as { xpAwarded?: unknown; best?: unknown; newBest?: unknown };
+    return {
+      account: true,
+      xpAwarded: typeof body.xpAwarded === "number" ? body.xpAwarded : 0,
+      best: typeof body.best === "number" ? body.best : 0,
+      newBest: body.newBest === true,
+    };
+  } catch {
+    return { account: false };
+  }
+}
+
+/** สถิติดีสุด Speed Tap ในบัญชี · undefined = ยังไม่ login / โหลดไม่ได้ · null = ยังไม่เคยเล่น */
+export async function loadSpeedTapBest(): Promise<number | null | undefined> {
+  try {
+    const response = await fetch("/api/progress/games", { cache: "no-store" });
+    if (!response.ok) return undefined;
+    const body = (await response.json()) as { speedTapBest?: unknown };
+    return typeof body.speedTapBest === "number" ? body.speedTapBest : null;
+  } catch {
+    return undefined;
+  }
+}

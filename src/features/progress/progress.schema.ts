@@ -82,3 +82,25 @@ export const recordMiniGameResultSchema = z
   .strict();
 
 export type RecordMiniGameResultInput = z.infer<typeof recordMiniGameResultSchema>;
+
+/** คำตอบ Speed Tap ได้สูงสุดเท่านี้ (= SPEED_TAP_MAX_ANSWERS ใน features/games/mini-games — server ตรวจซ้ำ) */
+const SPEED_TAP_ANSWERS_MAX = 120;
+
+/**
+ * body ของ POST /api/progress/games แบบ Speed Tap (mode "speed" · 7.6.3.2) — 60 วิ ผลต่อการแตะตามลำดับ (ถูก = correct · ผิด = missed)
+ * คำวนซ้ำได้ · ว่างได้ (ไม่แตะเลย = 0 คะแนน) · localDate = วันที่ตามเครื่อง (XP วันละครั้ง)
+ */
+export const recordSpeedTapResultSchema = z
+  .object({
+    mode: z.literal("speed"),
+    localDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    answers: z
+      .array(z.object({ itemId: contentIdSchema, outcome: z.enum(["correct", "missed"]) }).strict())
+      .max(SPEED_TAP_ANSWERS_MAX),
+  })
+  .strict();
+
+export type RecordSpeedTapResultInput = z.infer<typeof recordSpeedTapResultSchema>;
+
+/** ผล Speed Tap ที่ส่งกลับ: best = สถิติดีสุดรวมรอบนี้ · newBest = รอบนี้ทำลายสถิติเดิม (รอบแรก = true ถ้าคะแนน > 0) */
+export type SpeedTapSaveResult = { xpAwarded: number; best: number; newBest: boolean };

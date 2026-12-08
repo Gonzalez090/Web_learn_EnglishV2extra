@@ -662,7 +662,10 @@
       "resultSubtitle": "{score, plural, one {# right answer} other {# right answers}} in {seconds} seconds",
       "statCorrect": "Right",
       "statWrong": "Wrong taps",
-      "unavailableBody": "Finish at least 1 lesson with 4 or more picture words first — pick another game from the mini games page"
+      "unavailableBody": "Finish at least 1 lesson with 4 or more picture words first — pick another game from the mini games page",
+      "newBest": "New best! Your record is now {best, plural, one {# right answer} other {# right answers}}",
+      "bestSoFar": "Your best: {best, plural, one {# right answer} other {# right answers}}",
+      "signInForBest": "Sign in to keep your XP and best score"
     },
     "player": {
       "loading": "Getting the game ready…",
