@@ -3,6 +3,7 @@
 import {
   ArrowRightIcon,
   CloudCheckIcon,
+  Gamepad2Icon,
   HouseIcon,
   ImageIcon,
   LoaderCircleIcon,
@@ -61,6 +62,7 @@ export function GameResult({
   xpAwarded,
   lesson,
   lessonXp = 0,
+  mini = false,
 }: {
   headingRef?: React.Ref<HTMLHeadingElement>;
   summary: GameSummary;
@@ -76,18 +78,23 @@ export function GameResult({
   lesson?: LessonRecap;
   /** XP จบบทที่บัญชีได้จริง (หน้าสรุปรวม → รวมกับ XP เกมในช่อง XP) · "pending" = กำลังบันทึก */
   lessonXp?: number | "pending";
+  /** มินิเกม (7.6.1): กากบาท/ปุ่มกลับ → หน้ามินิเกม · ยังไม่บันทึกผล → ไม่แสดง XP และไม่บอกว่าคำผิดจะกลับมาให้ทบทวน */
+  mini?: boolean;
 }) {
   const t = useTranslations("game.result");
   const tLesson = useTranslations("lesson.finished");
   const percent = summary.total > 0 ? Math.round((summary.correct / summary.total) * 100) : 0;
   const SaveIcon = saveStatus ? SAVE_ICON[saveStatus] : null;
+  const back = mini ? { href: "/games", label: t("backToGames") } : { href: "/", label: t("home") };
   const pending = xpAwarded === "pending" || lessonXp === "pending";
   // หน้าสรุปรวม: ช่อง XP = XP เกม + XP จบบท (ตรงกับที่บัญชีได้จริง) · บอกส่วนของจบบทใต้กล่อง
   const totalXp = pending ? 0 : (xpAwarded ?? summary.xp) + lessonXp;
   const gameStats = (
     <>
       <RingStatTile percent={percent} label={t("correct", { correct: summary.correct, total: summary.total })} />
-      <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={pending ? "…" : `+${totalXp}`} label={t("statXp")} />
+      {!mini && (
+        <StatTile icon={<ZapIcon className="fill-[#ffc531]" />} tone="bg-warning-soft text-warning-text" value={pending ? "…" : `+${totalXp}`} label={t("statXp")} />
+      )}
     </>
   );
 
@@ -126,12 +133,13 @@ export function GameResult({
         </>
       ) : (
         <ResultHero
-          exitLabel={t("home")}
+          exitLabel={back.label}
+          exitHref={back.href}
           headingRef={headingRef}
           title={t("title")}
           subtitle={t("starsLabel", { stars: summary.stars, max: MAX_STARS })}
           visual={<Stars stars={summary.stars} />}
-          statCount={2}
+          statCount={mini ? 1 : 2}
           stats={gameStats}
         />
       )}
@@ -146,7 +154,7 @@ export function GameResult({
           <h2 id="game-wrong-title" className="font-heading text-lg font-bold">
             {t("wrongTitle", { count: wrongCards.length })}
           </h2>
-          <p className="text-base text-muted-foreground">{t("wrongNote")}</p>
+          <p className="text-base text-muted-foreground">{mini ? t("wrongNoteMini") : t("wrongNote")}</p>
           {/* ความกว้างขั้นต่ำเป็น rem → ตัวอักษรใหญ่/จอแคบ ลดจำนวนคอลัมน์เอง (ปุ่มฟัง 2 ปุ่มไม่ยื่นออกนอกการ์ดจนทับกัน) */}
           <ul className="grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-3">
             {wrongCards.map((card) => (
@@ -170,9 +178,9 @@ export function GameResult({
             <ArrowRightIcon aria-hidden />
           </Link>
         ) : (
-          <Link href="/" className={cn(buttonVariants({ size: "lg", className: "w-full" }))}>
-            <HouseIcon aria-hidden />
-            {t("home")}
+          <Link href={back.href} className={cn(buttonVariants({ size: "lg", className: "w-full" }))}>
+            {mini ? <Gamepad2Icon aria-hidden /> : <HouseIcon aria-hidden />}
+            {back.label}
           </Link>
         )}
         <div className={cn("grid gap-3", nextLessonHref && "sm:grid-cols-2")}>

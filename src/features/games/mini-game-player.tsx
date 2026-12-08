@@ -1,0 +1,137 @@
+"use client";
+
+import { useSearchParams } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { useEffect, useRef, useState } from "react";
+
+import { buttonVariants } from "@/components/ui/button";
+import { stopAllAudio } from "@/features/audio/audio-player";
+import { loadCompletedLessons } from "@/features/progress/load-progress";
+import { type VocabCardData, vocabTextMode } from "@/features/vocab/vocab-card-data";
+import { Link } from "@/i18n/navigation";
+import { cn } from "@/lib/utils";
+
+import { LessonGames } from "./lesson-games";
+import {
+  ALL_COMPLETED,
+  completedLessonsOf,
+  highestStageOf,
+  lessonsForFrom,
+  MINI_GAME_MIN_WORDS,
+  type MiniGameLesson,
+  pickRoundWords,
+  unlockedMiniGames,
+  wordsForGame,
+} from "./mini-games";
+import { isPlayableGame, type PlayableGameId } from "./registry";
+import { GameResult } from "./shared/game-result";
+import { type GameAnswer, summarizeAnswers } from "./shared/game-scoring";
+
+/**
+ * เล่นมินิเกมเต็มจอ /games/play?game=<id>&from=<all | stage/lessonSlug> (7.6.1)
+ * ตรวจฝั่ง browser: เกมต้องปลดล็อกแล้ว + from ต้องเป็นบทที่จบแล้ว (หรือ all) + คำพอ (≥ 4) — ไม่ผ่าน = ข้อความ + กลับหน้ามินิเกม
+ * สุ่ม 10 คำต่อรอบ · ตัวหลอก = คำที่เล่นได้จากทุกบทที่จบแล้ว · ตัวหนังสือตาม stage สูงสุดที่เรียนจบ · ยังไม่บันทึกผล (7.6.2)
+ */
+
+type Ready = { gameId: PlayableGameId; words: VocabCardData[]; pool: VocabCardData[]; stage: number };
+
+export function MiniGamePlayer({
+  lessons,
+  cards,
+  passiveIds,
+}: {
+  lessons: readonly MiniGameLesson[];
+  cards: readonly VocabCardData[];
+  passiveIds: readonly string[];
+}) {
+  const t = useTranslations("miniGames.player");
+  const params = useSearchParams();
+  const gameParam = params.get("game") ?? "";
+  const from = params.get("from") ?? ALL_COMPLETED;
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  // undefined = กำลังโหลด · null = เล่นชุดนี้ไม่ได้
+  const [ready, setReady] = useState<Ready | null | undefined>(undefined);
+  const [round, setRound] = useState<VocabCardData[]>([]);
+  const [run, setRun] = useState(0);
+  const [answers, setAnswers] = useState<GameAnswer[] | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    void loadCompletedLessons().then((completed) => {
+      if (!active) return;
+      const done = completedLessonsOf(lessons, completed);
+      const byId = new Map(cards.map((card) => [card.id, card]));
+      const passive = new Set(passiveIds);
+      if (!isPlayableGame(gameParam) || !unlockedMiniGames(done).includes(gameParam)) return setReady(null);
+      const words = wordsForGame(gameParam, lessonsForFrom(done, from), byId, passive);
+      if (words.length < MINI_GAME_MIN_WORDS) return setReady(null);
+      setReady({ gameId: gameParam, words, pool: wordsForGame(gameParam, done, byId, passive), stage: highestStageOf(done) });
+      setRound(pickRoundWords(words));
+    });
+    return () => {
+      active = false;
+      // cacheComponents (Activity) เก็บ state ไว้ตอนออกจากหน้า → กลับมาเล่นใหม่ต้องเริ่มรอบใหม่ ไม่ใช่หน้าผลรอบก่อน
+      setReady(undefined);
+      setAnswers(null);
+      setRun((value) => value + 1);
+    };
+  }, [lessons, cards, passiveIds, gameParam, from]);
+
+  useEffect(() => {
+    if (answers) headingRef.current?.focus();
+  }, [answers]);
+
+  if (ready === undefined) {
+    return (
+      <div role="status" aria-busy="true" className="surface min-h-64">
+        <span className="sr-only">{t("loading")}</span>
+      </div>
+    );
+  }
+
+  if (ready === null) {
+    return (
+      <section className="surface flex flex-col items-start gap-3 p-6">
+        <h1 className="font-heading text-2xl font-bold">{t("unavailableTitle")}</h1>
+        <p className="text-base text-muted-foreground">{t("unavailableBody")}</p>
+        <Link href="/games" className={cn(buttonVariants({ size: "lg" }))}>
+          {t("back")}
+        </Link>
+      </section>
+    );
+  }
+
+  const textMode = vocabTextMode(Math.max(1, ready.stage));
+
+  if (answers) {
+    const summary = summarizeAnswers(answers);
+    const byId = new Map(ready.pool.map((card) => [card.id, card]));
+    return (
+      <GameResult
+        headingRef={headingRef}
+        summary={summary}
+        wrongCards={summary.wrongItemIds.flatMap((id) => byId.get(id) ?? [])}
+        textMode={textMode}
+        nextLessonHref={null}
+        onPlayAgain={() => {
+          stopAllAudio();
+          setRound(pickRoundWords(ready.words));
+          setAnswers(null);
+          setRun((value) => value + 1);
+        }}
+        mini
+      />
+    );
+  }
+
+  return (
+    <LessonGames
+      key={run}
+      plan={[{ gameId: ready.gameId, words: round }]}
+      pool={ready.pool}
+      textMode={textMode}
+      exitHref="/games"
+      onFinish={(results) => setAnswers(results.flatMap((result) => result.answers))}
+    />
+  );
+}

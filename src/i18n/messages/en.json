@@ -479,7 +479,9 @@
       },
       "nextLesson": "Next lesson",
       "playAgain": "Play again",
-      "home": "Back to home"
+      "home": "Back to home",
+      "backToGames": "Back to mini games",
+      "wrongNoteMini": "Tap to listen again, then press \"Play again\" for a new set of words"
     }
   },
   "settings": {
@@ -615,6 +617,43 @@
       "server_error": "Search failed — check PIXABAY_API_KEY in .env.local and restart the dev server (see terminal for details).",
       "bad_gateway": "Pixabay returned an unexpected response — try again.",
       "network": "Can't reach the server — check that the dev server is running."
+    }
+  },
+  "miniGames": {
+    "metaTitle": "Mini games",
+    "title": "Mini games",
+    "intro": "Play review games with words from lessons you've finished — new words every round",
+    "loading": "Loading mini games…",
+    "empty": {
+      "title": "No finished lessons yet",
+      "body": "Finish your first lesson (learn every word and play its game), then come back here to play review games",
+      "cta": "Choose a lesson"
+    },
+    "review": {
+      "title": "Review words you've learned",
+      "fromLabel": "Use words from",
+      "fromAll": "All finished lessons ({count, plural, one {# lesson} other {# lessons}} · random words)",
+      "stageGroup": "Stage {stage}",
+      "lessonOption": "Lesson {number} · {title}",
+      "play": "Play",
+      "lockedTitle": "Locked games ({count})",
+      "lockedAt": "Unlocks when you reach Stage {stage}",
+      "lockedLate": "Unlocks in the last {count} lessons of Stage {stage}"
+    },
+    "moreTitle": "More mini games",
+    "practice": {
+      "title": "Real-life practice",
+      "body": "Hear prices, order in time, read signs, tell the time — coming with the city map"
+    },
+    "speed": {
+      "title": "Speed challenge",
+      "body": "Speed Tap: tap as fast as you can and beat your own best"
+    },
+    "player": {
+      "loading": "Getting the game ready…",
+      "unavailableTitle": "This game isn't available yet",
+      "unavailableBody": "The lesson isn't finished, the game is still locked, or there aren't enough words yet — pick another game on the mini games page",
+      "back": "Back to mini games"
     }
   }
 }

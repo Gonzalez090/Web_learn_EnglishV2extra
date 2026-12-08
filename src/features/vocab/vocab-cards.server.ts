@@ -36,3 +36,13 @@ export function loadVocabCards(stageSlug: string, ids?: readonly string[]): Voca
   const selected = ids ? [...new Set(ids)].flatMap((id) => byId.get(id) ?? []) : words;
   return selected.map((word) => toVocabCardData(word, manifest));
 }
+
+/** id คำ passive ของ stage (ฝึกด้วยเกมฟัง/อ่าน ไม่ใช้ในเกมพูด) — มินิเกมกรองคำของเกมพูด (7.6.1) */
+export function listPassiveVocabIds(stageSlug: string): string[] {
+  const raw = readJsonOrNull(path.join(CONTENT_DIR, "vocab", `${path.basename(stageSlug)}.json`));
+  if (raw === null) return [];
+  return vocabFileSchema
+    .parse(raw)
+    .words.filter((word) => word.usage === "passive")
+    .map((word) => word.id);
+}

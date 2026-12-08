@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
  */
 export function ResultHero({
   exitLabel,
+  exitHref = "/",
   badge,
   visual,
   headingRef,
@@ -19,6 +20,8 @@ export function ResultHero({
   statCount,
 }: {
   exitLabel: string;
+  /** กากบาทมุมซ้ายบนพาไปที่ไหน (ค่าเริ่มต้น หน้าหลัก · มินิเกม = /games) */
+  exitHref?: string;
   badge?: string;
   /** ถ้วย/ดาว ใต้แถวบน (ตกแต่ง — ใส่ aria-hidden หรือมีข้อความใน subtitle แทน) */
   visual: React.ReactNode;
@@ -27,7 +30,7 @@ export function ResultHero({
   subtitle?: React.ReactNode;
   /** <StatTile /> / <RingStatTile /> */
   stats: React.ReactNode;
-  statCount: 2 | 3;
+  statCount: 1 | 2 | 3;
 }) {
   return (
     <div>
@@ -41,7 +44,7 @@ export function ResultHero({
 
         <div className="relative flex min-h-11 items-center justify-between gap-3">
           <Link
-            href="/"
+            href={exitHref}
             aria-label={exitLabel}
             title={exitLabel}
             className="-ml-1 inline-flex size-11 shrink-0 items-center justify-center rounded-xl outline-none hover:bg-white/15 focus-visible:ring-2 focus-visible:ring-white [&_svg]:size-6"
@@ -80,7 +83,8 @@ export function ResultHero({
  * (ข้อเสนอแชททดสอบ: ช่องละ ~34px ป้ายขึ้น 3–5 บรรทัด) — วัดจากความกว้างกล่องเอง (container query เป็น rem → ตัวใหญ่สลับเร็วขึ้นเอง)
  */
 // แถว = ไอคอนซ้าย + (ตัวเลข / ป้าย ซ้อนกัน) กินที่ที่เหลือทั้งหมด (รอบ 2: ไอคอน+ตัวเลข+ป้ายเรียงข้างกัน ป้ายเหลือ 18–55px)
-const STAT_GRID: Record<2 | 3, string> = {
+const STAT_GRID: Record<1 | 2 | 3, string> = {
+  1: "grid-cols-1",
   2: "grid-cols-2 @max-[15rem]:grid-cols-1 @max-[15rem]:[&>li]:flex-row @max-[15rem]:[&>li]:gap-3 @max-[15rem]:[&>li]:text-left @max-[15rem]:[&>li>:last-child]:flex-1 @max-[15rem]:[&>li>:last-child]:items-start @max-[15rem]:[&>li>:last-child]:gap-0.5",
   3: "grid-cols-3 @max-[19rem]:grid-cols-1 @max-[19rem]:[&>li]:flex-row @max-[19rem]:[&>li]:gap-3 @max-[19rem]:[&>li]:text-left @max-[19rem]:[&>li>:last-child]:flex-1 @max-[19rem]:[&>li>:last-child]:items-start @max-[19rem]:[&>li>:last-child]:gap-0.5",
 };
@@ -91,7 +95,7 @@ export function StatGrid({
   listClassName,
   children,
 }: {
-  count: 2 | 3;
+  count: 1 | 2 | 3;
   className?: string;
   listClassName?: string;
   children: React.ReactNode;
