@@ -243,7 +243,14 @@
     "noPath": "No audio file (button disabled)",
     "lessonTitle": "Mock lesson: listen + speak (6.5.2)",
     "lessonLabel": "Mock lesson · results not saved",
-    "lessonNote": "Words mom, dad, baby: 3 listening items, then 3 speaking items (if the mic is unavailable, tap \"Skip\" to switch to tap-to-answer)."
+    "lessonNote": "Words mom, dad, baby: 3 listening items, then 3 speaking items (if the mic is unavailable, tap \"Skip\" to switch to tap-to-answer).",
+    "dialogueTitle": "Sample conversation (8.1)",
+    "dialogueNote": "No real conversation files yet (they start at Stage 2) — uses Stage 1 example sentences that already have audio · Emma = female voice · Tom = male voice · the last turn has no scene picture (placeholder test)",
+    "dialogueModeLabel": "Text mode",
+    "dialogueModeReveal": "Stage 2–3 (hidden, tap to show)",
+    "dialogueModeAlways": "Stage 4+ (always shown)",
+    "dialogueDone": "Conversation finished (onFinish fired)",
+    "dialogueRestart": "Start again"
   },
   "vocab": {
     "guessHint": "Listen and guess the meaning",
@@ -673,5 +680,23 @@
       "unavailableBody": "The lesson isn't finished, the game is still locked, or there aren't enough words yet — pick another game on the mini games page",
       "back": "Back to mini games"
     }
+  },
+  "dialogue": {
+    "title": "Conversation",
+    "progress": "{current} / {total}",
+    "next": "Next",
+    "finish": "Finish conversation",
+    "you": "You",
+    "learnerHint": "Your turn — listen to the example, then try saying this sentence",
+    "showText": "Show sentence",
+    "hideText": "Hide sentence",
+    "translation": "Thai translation",
+    "phonetic": "Thai pronunciation",
+    "thisLine": "this sentence",
+    "textHidden": "Listen and guess — tap \"Show sentence\" to see the words",
+    "noScene": "No scene picture yet",
+    "toolsLabel": "Buttons for {name}'s line",
+    "scene": "Scene picture",
+    "toolsLabelYou": "Buttons for your line"
   }
 }

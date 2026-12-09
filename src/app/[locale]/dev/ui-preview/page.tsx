@@ -15,6 +15,7 @@ import { vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
 
+import { DialoguePreview } from "./dialogue-preview";
 import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
 import { type PreviewLesson, RealGamePreview } from "./real-game-preview";
@@ -59,6 +60,10 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
     return lesson ? [{ slug, title: `${lesson.number}. ${lesson.title[locale]}`, vocab: lesson.vocab }] : [];
   });
   const stageOneCards = loadVocabCards("01-baby");
+  // บทสนทนาตัวอย่าง (8.1): ประโยคตัวอย่างที่มีเสียงแล้ว แยกเสียงหญิง/ชาย (Emma / Tom)
+  const sentenceIds = (voice: "female" | "male") => words.filter((word) => word.voice === voice && word.audioSentence).map((word) => word.id);
+  const dialogueFemale = loadVocabCards("01-baby", sentenceIds("female"));
+  const dialogueMale = loadVocabCards("01-baby", sentenceIds("male"));
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4 md:p-8">
@@ -70,6 +75,14 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       <StopAllButton />
 
       <TokensPreview />
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-dialogue">
+        <h2 id="preview-dialogue" className="font-heading text-xl font-bold">
+          {t("dialogueTitle")}
+        </h2>
+        <p className="text-base text-muted-foreground">{t("dialogueNote")}</p>
+        <DialoguePreview female={dialogueFemale} male={dialogueMale} />
+      </section>
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-real-game">
         <h2 id="preview-real-game" className="font-heading text-xl font-bold">
