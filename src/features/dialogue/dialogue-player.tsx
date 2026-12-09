@@ -25,10 +25,13 @@ import type { DialogueLearnerResult, DialogueTurnView } from "./dialogue-view";
 const PROMPT_AUDIO_ID = "dialogue-turn";
 
 export function DialoguePlayer({
+  headingRef,
   turns,
   textMode,
   onFinish,
 }: {
+  /** หัวข้อ "บทสนทนา" (focus ได้) — หน้าบทย้าย focus มาที่นี่ตอนเข้าบทสนทนา (8.3) */
+  headingRef?: React.Ref<HTMLHeadingElement>;
   turns: readonly DialogueTurnView[];
   textMode: VocabTextMode;
   onFinish: (results: DialogueLearnerResult[]) => void;
@@ -70,7 +73,12 @@ export function DialoguePlayer({
 
   return (
     <section aria-labelledby="dialogue-title" className="flex flex-col gap-4">
-      <h2 id="dialogue-title" className="flex items-center gap-2 font-heading text-xl font-bold">
+      <h2
+        ref={headingRef}
+        tabIndex={-1}
+        id="dialogue-title"
+        className="flex items-center gap-2 rounded-md font-heading text-xl font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+      >
         <MessagesSquareIcon className="size-6 text-primary" aria-hidden />
         {t("title")}
       </h2>

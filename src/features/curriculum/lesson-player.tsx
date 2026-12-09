@@ -19,6 +19,8 @@ import { useEffect, useRef, useState } from "react";
 
 import { Button, buttonVariants } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
+import { DialoguePlayer } from "@/features/dialogue/dialogue-player";
+import type { DialogueLearnerResult, DialogueTurnView } from "@/features/dialogue/dialogue-view";
 import { LessonGames, planLessonGames } from "@/features/games/lesson-games";
 import { GameResult } from "@/features/games/shared/game-result";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
@@ -52,9 +54,11 @@ import { SpeakChoice } from "./speak-choice";
  *   บทที่จบแล้ว: หน้าแนะนำบทมีปุ่ม "เล่นเกมของบทนี้" (เล่นเกมอย่างเดียว ไม่บันทึกผลบทซ้ำ)
  * ส่วนพูด: การ์ด + ข้อพูด (SpeechCheck) — "ไปต่อ" ของข้อพูดพาไปข้อถัดไป (แถบล่างไม่มี "ต่อไป" ในส่วนนี้)
  *   ไมค์ใช้ไม่ได้ (ข้ามด้วยเหตุ unavailable) → ข้อนี้และข้อพูดที่เหลือของบทเปลี่ยนเป็นโหมดกดเลือก (SpeakChoice)
+ * บทสนทนา (8.3 · ผู้ใช้เลือก 2026-12-09): เรียนคำครบ → บทสนทนา (ถ้าบทมี) → เกม → หน้าสรุป · บทไม่มีบทสนทนา = ข้ามไปเกมเหมือนเดิม
+ *   นับเวลาเรียนต่อระหว่างบทสนทนา · ผลพูดในบทสนทนายังไม่บันทึก (ทบทวน/AnswerLog เฟส 10) · จบบทยังนับเมื่อเล่นเกมครบ
  */
 
-type Phase = "intro" | "steps" | "finished" | "games" | "result";
+type Phase = "intro" | "steps" | "dialogue" | "finished" | "games" | "result";
 
 export type LessonPlayerProps = {
   stage: number;
@@ -76,6 +80,8 @@ export type LessonPlayerProps = {
   lessonNumber?: number;
   /** คำของบทนี้และบทก่อนหน้า (ตัวหลอกของเกมรูป) */
   gamePool?: VocabCardData[];
+  /** บทสนทนาของบท (content/dialogues — 8.3) · ไม่ใส่/ว่าง = ไม่มี (ข้ามไปเกม) */
+  dialogue?: DialogueTurnView[];
 };
 
 const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
@@ -91,7 +97,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const [saveStatus, setSaveStatus] = useState<SaveLessonResultOutcome | "saving" | null>(null);
   // XP จบบทที่บัญชีได้จริง (แสดงรวมในหน้าสรุปรวม — แชททดสอบ: บัญชีได้ +400 แต่หน้าแสดง +390) · "pending" = กำลังบันทึก
   const [lessonXp, setLessonXp] = useState<number | "pending">(0);
-  const [elapsed, setElapsed] = useElapsedSeconds(phase === "steps");
+  const [elapsed, setElapsed] = useElapsedSeconds(phase === "steps" || phase === "dialogue");
   const [speakResults, setSpeakResults] = useState<Record<string, SpeakResult>>({});
   /** null = ใช้ไมค์ได้ · unsupported = เบราว์เซอร์ไม่รองรับ (รู้ตั้งแต่เริ่ม) · mic = ไมค์ใช้ไม่ได้ (ไม่อนุญาต/ไม่มี/ถูกใช้อยู่) */
   const [micUnavailable, setMicUnavailable] = useState<"unsupported" | "mic" | null>(null);
@@ -109,6 +115,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** true = รอบเกมนี้ต่อจากการเรียน → จบเกมแล้วบันทึกผลบท · false = เล่นเกมอย่างเดียว (บทที่จบแล้ว / เล่นอีกครั้ง) */
   const [gamesAfterLearning, setGamesAfterLearning] = useState(false);
   const [lessonDone, setLessonDone] = useState(false);
+  /** ผลเทิร์นผู้เรียนในบทสนทนารอบนี้ (ยังไม่บันทึก — เฟส 10 ทบทวน) */
+  const [, setDialogueResults] = useState<DialogueLearnerResult[]>([]);
+  const hasDialogue = (props.dialogue?.length ?? 0) > 0;
   const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview });
   const gamePool = props.gamePool ?? cards;
 
@@ -165,11 +174,21 @@ export function LessonPlayer(props: LessonPlayerProps) {
     setElapsed(0);
     setSaveStatus(null);
     setSpeakResults({});
+    setDialogueResults([]);
     setMicUnavailable(isSpeechRecognitionSupported() ? null : "unsupported");
     goTo("steps", 0);
   }
 
   function finish(results: Record<string, SpeakResult>) {
+    // มีบทสนทนา → บทสนทนาก่อนเกม (ผลพูดของการ์ดอยู่ใน speakResults แล้ว)
+    if (hasDialogue) {
+      goTo("dialogue", index);
+      return;
+    }
+    afterLearning(results);
+  }
+
+  function afterLearning(results: Record<string, SpeakResult>) {
     // มีเกม → เข้าเกมทันที ไม่ต้องผ่านหน้า "เรียนครบทุกคำแล้ว" (ผู้ใช้สั่ง 2026-12-08) · บันทึกผลบทหลังเล่นเกมครบ (onGamesDone)
     if (gamePlan.length > 0) {
       startGames(true);
@@ -235,12 +254,44 @@ export function LessonPlayer(props: LessonPlayerProps) {
     next(results);
   }
 
+  // ระหว่างเรียน (6.8.6): ปุ่มออกเป็นไอคอนกากบาท (spec อนุญาตปุ่ม "ปิด" ไอคอนอย่างเดียว + aria-label + tooltip)
+  const exitIcon = (
+    <Link
+      href="/"
+      aria-label={t("exit")}
+      title={t("exit")}
+      className={cn(buttonVariants({ variant: "outline", size: "icon", className: "shrink-0 bg-card" }))}
+    >
+      <XIcon aria-hidden />
+    </Link>
+  );
+
   const exitLink = (
     <Link href="/" className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "self-start" }))}>
       <LogOutIcon aria-hidden />
       {t("exit")}
     </Link>
   );
+
+  if (phase === "dialogue" && props.dialogue) {
+    return (
+      <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+        <div className="flex items-center gap-3">
+          {exitIcon}
+          <span className="min-w-0 flex-1 text-sm font-semibold text-muted-foreground">{props.stageLabel}</span>
+        </div>
+        <DialoguePlayer
+          headingRef={headingRef}
+          turns={props.dialogue}
+          textMode={textMode}
+          onFinish={(results) => {
+            setDialogueResults(results);
+            afterLearning(speakResults);
+          }}
+        />
+      </div>
+    );
+  }
 
   if (phase === "games") {
     return (
@@ -352,18 +403,6 @@ export function LessonPlayer(props: LessonPlayerProps) {
       </div>
     );
   }
-
-  // ระหว่างเรียน (6.8.6): ปุ่มออกเป็นไอคอนกากบาท (spec อนุญาตปุ่ม "ปิด" ไอคอนอย่างเดียว + aria-label + tooltip)
-  const exitIcon = (
-    <Link
-      href="/"
-      aria-label={t("exit")}
-      title={t("exit")}
-      className={cn(buttonVariants({ variant: "outline", size: "icon", className: "shrink-0 bg-card" }))}
-    >
-      <XIcon aria-hidden />
-    </Link>
-  );
 
   const isLast = index === steps.length - 1;
   const isSpeak = step.section === "SPEAK";

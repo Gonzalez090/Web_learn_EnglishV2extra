@@ -19,6 +19,7 @@ import { DialoguePreview } from "./dialogue-preview";
 import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
 import { type PreviewLesson, RealGamePreview } from "./real-game-preview";
+import { sampleDialogueTurns } from "./sample-dialogue";
 import { StopAllButton } from "./stop-all-button";
 import { TokensPreview } from "./tokens-preview";
 
@@ -118,6 +119,11 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
           textMode={vocabTextMode(2)}
           nextLessonHref={null}
           saveResults={false}
+          // 8.3: ลอง flow เต็ม เรียนคำ → บทสนทนาตัวอย่าง → เกม (ฟังแล้วเลือกรูป · ตัวหลอกจากคำ Stage 1) → หน้าสรุปรวม
+          dialogue={sampleDialogueTurns(dialogueFemale, dialogueMale)}
+          games={["listen-and-pick-picture"]}
+          lessonNumber={1}
+          gamePool={stageOneCards}
         />
       </section>
 
