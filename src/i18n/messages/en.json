@@ -256,7 +256,11 @@
     "placeStatusNote": "Pick the stage reached + relationship level → status of every place (locked/listen/speak) and which topics are open or why not — same logic the server uses · the real content has 3 relationship-gated topics",
     "placeStageLabel": "Stage reached",
     "placeStageOption": "Stage {stage}",
-    "placeLevelLabel": "Relationship level (to try topic rules)"
+    "placeLevelLabel": "Relationship level (to try topic rules)",
+    "phrasesTitle": "Place phrases (9.3)",
+    "phrasesNote": "places.json has no phrases yet → Stage 1 example sentences · sample place opens at Stage 2, learner is at Stage 2, relationship \"Just met\" · phrase 3 needs Stage 5 · phrase 4 needs \"Friend\"",
+    "phrasesListen": "Listen status (Thai translation always shown)",
+    "phrasesSpeak": "Speak status (Thai translation hidden, tap to show)"
   },
   "vocab": {
     "guessHint": "Listen and guess the meaning",
@@ -738,6 +742,28 @@
       "nextPlaceSoon": "{place} opens after Stage {stage} — lessons for the next Stage are coming soon",
       "allOpen": "Every place is open — go talk to people in the city",
       "cta": "Next lesson"
+    }
+  },
+  "place": {
+    "loading": "Loading the place…",
+    "backToMap": "Back to city map",
+    "bannerLabel": "Status of this place",
+    "banner": {
+      "listen": "You can listen here now — {count, plural, one {# more lesson} other {# more lessons}} until Stage {stage} and you can talk freely",
+      "listenSoon": "You can listen here now — you can talk freely at Stage {stage} (lessons for the next Stage are coming soon)",
+      "speak": "You're ready to talk here — try answering with your voice",
+      "locked": "This place isn't open yet — it opens after Stage {stage}"
+    },
+    "residentsTitle": "People here",
+    "topicsTitle": "Things to talk about",
+    "topicSoon": "Conversation coming soon",
+    "phrasesTitle": "Phrases used here",
+    "phrasesEmpty": "No phrases for this place yet — they come with the next Stage's lessons",
+    "phraseTools": "Buttons for this phrase",
+    "gamesTitle": "Games here",
+    "comingSoon": "Coming soon",
+    "gameNames": {
+      "speed-order": "Speed Order"
     }
   }
 }

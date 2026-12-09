@@ -6,7 +6,10 @@ import path from "node:path";
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { listLessonRoutes } from "@/features/curriculum/lessons.server";
 import { completedLessonKeysForUser } from "@/features/progress/completed-lessons.server";
+import { imageManifestSchema } from "@/features/media/media-manifest.schema";
 import { lessonKey } from "@/features/progress/load-progress";
+
+import type { CityLesson } from "./city-map-view";
 
 import { type Place, placesFileSchema } from "./place.schema";
 import { type PlaceStatus, placeStatus, reachedStage, type StageLesson, statusAtLeast } from "./place-status";
@@ -21,6 +24,22 @@ const CONTENT_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), "content"
 
 export function loadPlaces(): Place[] {
   return placesFileSchema.parse(JSON.parse(readFileSync(/*turbopackIgnore: true*/ path.join(CONTENT_DIR, "places.json"), "utf-8"))).places;
+}
+
+/** ภาพสถานที่ (imageId ใน image-manifest) — ยังไม่มีใน content = undefined (หน้าเว็บใช้ไอคอน) */
+export function placeImage(imageId: string | undefined): { path: string; width: number; height: number } | undefined {
+  if (!imageId) return undefined;
+  const file = path.join(CONTENT_DIR, "image-manifest.json");
+  const image = imageManifestSchema.parse(JSON.parse(readFileSync(/*turbopackIgnore: true*/ file, "utf-8"))).images.find((item) => item.id === imageId);
+  return image ? { path: image.path, width: image.width, height: image.height } : undefined;
+}
+
+/** บทตามลำดับเรียน + ลิงก์ของบท (แบนเนอร์แผนที่/หน้าสถานที่: ปุ่มไปบทถัดไป) */
+export function cityLessons(): CityLesson[] {
+  return listLessonRoutes().flatMap(({ stageSlug, lessonSlug }) => {
+    const stage = STAGE_SLUGS.indexOf(stageSlug as (typeof STAGE_SLUGS)[number]) + 1;
+    return stage > 0 ? [{ stage, key: lessonKey(stage, lessonSlug), href: `/stage/${stageSlug}/lesson/${lessonSlug}` }] : [];
+  });
 }
 
 /** ทุกบทตามลำดับเรียน (stage → เลขบท) ในรูปที่ reachedStage ใช้ */

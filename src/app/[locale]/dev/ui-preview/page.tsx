@@ -8,6 +8,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AudioButton } from "@/features/audio/audio-button";
 import { loadPlaces } from "@/features/city-map/city-map.server";
+import { type PlacePhrase, PlacePhrases } from "@/features/city-map/place-phrases";
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
 import { listLessonSlugs, loadLesson } from "@/features/curriculum/lessons.server";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
@@ -67,6 +68,16 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
   const sentenceIds = (voice: "female" | "male") => words.filter((word) => word.voice === voice && word.audioSentence).map((word) => word.id);
   const dialogueFemale = loadVocabCards("01-baby", sentenceIds("female"));
   const dialogueMale = loadVocabCards("01-baby", sentenceIds("male"));
+  // วลีของสถานที่ตัวอย่าง (9.3): places.json ยังไม่มีวลี → ประโยคตัวอย่าง Stage 1 · 2 วลีเปิด + 1 ติด stage + 1 ติดความสนิท
+  const samplePhrases: PlacePhrase[] = dialogueFemale.slice(0, 4).map((card, index) => ({
+    id: `sample-${card.id}`,
+    text: card.exampleSentence.en,
+    thai: card.exampleSentence.th,
+    thaiPhonetic: card.thaiPhonetic,
+    audio: card.audio.sentence,
+    ...(index === 2 ? { minStage: 5 } : {}),
+    ...(index === 3 ? { minRelationship: "FRIEND" as const } : {}),
+  }));
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4 md:p-8">
@@ -78,6 +89,23 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       <StopAllButton />
 
       <TokensPreview />
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-phrases">
+        <h2 id="preview-phrases" className="font-heading text-xl font-bold">
+          {t("phrasesTitle")}
+        </h2>
+        <p className="text-base text-muted-foreground">{t("phrasesNote")}</p>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <div className="flex flex-col gap-2">
+            <h3 className="font-semibold">{t("phrasesListen")}</h3>
+            <PlacePhrases phrases={samplePhrases} status="listen" unlockStage={2} stage={2} level="STRANGER" />
+          </div>
+          <div className="flex flex-col gap-2">
+            <h3 className="font-semibold">{t("phrasesSpeak")}</h3>
+            <PlacePhrases phrases={samplePhrases} status="speak" unlockStage={2} stage={2} level="STRANGER" />
+          </div>
+        </div>
+      </section>
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-places">
         <h2 id="preview-places" className="font-heading text-xl font-bold">
