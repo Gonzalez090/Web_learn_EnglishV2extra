@@ -251,7 +251,12 @@
     "dialogueModeAlways": "Stage 4+ (แสดงเลย)",
     "dialogueDone": "จบบทสนทนาแล้ว (onFinish ทำงาน)",
     "dialogueRestart": "เริ่มใหม่",
-    "dialogueSummary": "พูดผ่าน {passed} จาก {total} เทิร์น"
+    "dialogueSummary": "พูดผ่าน {passed} จาก {total} เทิร์น",
+    "placeStatusTitle": "สถานะสถานที่ (9.1)",
+    "placeStatusNote": "เลือก stage ที่ไปถึง + ระดับความสนิท → สถานะทุกสถานที่ (ล็อก/ฟังได้/พูดได้) และหัวข้อที่เปิด/ติดอะไร — logic เดียวกับที่ server ใช้ตรวจสิทธิ์ · หัวข้อที่ต้องใช้ความสนิทมีในข้อมูลจริง 3 หัวข้อ",
+    "placeStageLabel": "stage ที่ไปถึง",
+    "placeStageOption": "Stage {stage}",
+    "placeLevelLabel": "ระดับความสนิท (ลองเงื่อนไขหัวข้อ)"
   },
   "vocab": {
     "guessHint": "ฟังแล้วลองเดาความหมาย",
@@ -703,5 +708,25 @@
     "resultPassed": "พูดผ่าน {score}%",
     "resultFailed": "ยังไม่ผ่าน — ทบทวนพรุ่งนี้",
     "resultUnavailable": "ข้าม (ไมค์ใช้ไม่ได้)"
+  },
+  "cityMap": {
+    "status": {
+      "locked": "เปิดเมื่อจบ Stage {stage}",
+      "listen": "ฟังได้ · พูดได้ตั้งแต่ Stage {stage}",
+      "speak": "พูดได้แล้ว",
+      "listenFrom": "ฟังได้ Stage {stage}",
+      "speakFrom": "พูดได้ Stage {stage}"
+    },
+    "topic": {
+      "open": "เปิดแล้ว",
+      "lockedStage": "เปิดที่ Stage {stage}",
+      "lockedRelationship": "ต้องสนิทระดับ \"{level}\""
+    },
+    "levels": {
+      "STRANGER": "เพิ่งรู้จัก",
+      "ACQUAINTANCE": "คนคุ้นหน้า",
+      "FRIEND": "เพื่อน",
+      "CLOSE_FRIEND": "เพื่อนสนิท"
+    }
   }
 }

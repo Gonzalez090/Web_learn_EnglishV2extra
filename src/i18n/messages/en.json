@@ -251,7 +251,12 @@
     "dialogueModeAlways": "Stage 4+ (always shown)",
     "dialogueDone": "Conversation finished (onFinish fired)",
     "dialogueRestart": "Start again",
-    "dialogueSummary": "Passed {passed} of {total} turns"
+    "dialogueSummary": "Passed {passed} of {total} turns",
+    "placeStatusTitle": "Place status (9.1)",
+    "placeStatusNote": "Pick the stage reached + relationship level → status of every place (locked/listen/speak) and which topics are open or why not — same logic the server uses · the real content has 3 relationship-gated topics",
+    "placeStageLabel": "Stage reached",
+    "placeStageOption": "Stage {stage}",
+    "placeLevelLabel": "Relationship level (to try topic rules)"
   },
   "vocab": {
     "guessHint": "Listen and guess the meaning",
@@ -703,5 +708,25 @@
     "resultPassed": "Passed {score}%",
     "resultFailed": "Not yet — review tomorrow",
     "resultUnavailable": "Skipped (mic not available)"
+  },
+  "cityMap": {
+    "status": {
+      "locked": "Opens after Stage {stage}",
+      "listen": "Listen now · speak from Stage {stage}",
+      "speak": "Ready to speak",
+      "listenFrom": "Listen Stage {stage}",
+      "speakFrom": "Speak Stage {stage}"
+    },
+    "topic": {
+      "open": "Open",
+      "lockedStage": "Opens at Stage {stage}",
+      "lockedRelationship": "Needs to be \"{level}\""
+    },
+    "levels": {
+      "STRANGER": "Just met",
+      "ACQUAINTANCE": "Familiar face",
+      "FRIEND": "Friend",
+      "CLOSE_FRIEND": "Close friend"
+    }
   }
 }

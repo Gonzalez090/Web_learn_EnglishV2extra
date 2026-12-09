@@ -7,6 +7,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AudioButton } from "@/features/audio/audio-button";
+import { loadPlaces } from "@/features/city-map/city-map.server";
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
 import { listLessonSlugs, loadLesson } from "@/features/curriculum/lessons.server";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
@@ -18,6 +19,7 @@ import { routing } from "@/i18n/routing";
 import { DialoguePreview } from "./dialogue-preview";
 import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
+import { PlaceStatusPreview } from "./place-status-preview";
 import { type PreviewLesson, RealGamePreview } from "./real-game-preview";
 import { sampleDialogueTurns } from "./sample-dialogue";
 import { StopAllButton } from "./stop-all-button";
@@ -76,6 +78,14 @@ export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev
       <StopAllButton />
 
       <TokensPreview />
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-places">
+        <h2 id="preview-places" className="font-heading text-xl font-bold">
+          {t("placeStatusTitle")}
+        </h2>
+        <p className="text-base text-muted-foreground">{t("placeStatusNote")}</p>
+        <PlaceStatusPreview places={loadPlaces()} />
+      </section>
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-dialogue">
         <h2 id="preview-dialogue" className="font-heading text-xl font-bold">

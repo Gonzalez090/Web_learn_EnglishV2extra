@@ -22,8 +22,7 @@ import { db } from "@/lib/db.server";
 
 import type { Prisma } from "../../../prisma/generated/client/client";
 
-import { lessonKey } from "./load-progress";
-import { LESSON_PASS_SCORE } from "./progress.constants";
+import { completedLessonKeysForUser } from "./completed-lessons.server";
 import type { RecordMiniGameResultInput, RecordSpeedTapResultInput, SpeedTapSaveResult } from "./progress.schema";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -41,18 +40,9 @@ export function isNewerXpDate(localDate: string, latestKey: string): boolean {
   return localDate > latestKey.slice("mini:".length, "mini:".length + 10);
 }
 
-/** บทที่ผู้ใช้เรียนจบแล้ว (ตาราง progress · กติกาเดียวกับ loadCompletedLessons ฝั่ง browser) */
+/** บทที่ผู้ใช้เรียนจบแล้ว (ตาราง progress — completed-lessons.server) */
 async function completedLessonsForUser(userId: string): Promise<MiniGameLesson[]> {
-  const rows = await db().progress.findMany({
-    where: { userId },
-    select: { stage: true, lessonSlug: true, bestScore: true, completedAt: true },
-  });
-  const completed = new Set(
-    rows
-      .filter((row) => row.completedAt !== null || (row.bestScore ?? 0) >= LESSON_PASS_SCORE)
-      .map((row) => lessonKey(row.stage, row.lessonSlug)),
-  );
-  return completedLessonsOf(loadMiniGameLessons("th"), completed);
+  return completedLessonsOf(loadMiniGameLessons("th"), await completedLessonKeysForUser(userId));
 }
 
 /**

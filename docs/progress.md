@@ -1,10 +1,10 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-09 (8.3 ผ่าน · เฟส 8 จบ — รอผู้ใช้ยืนยันขึ้นเฟส 9)
+2026-12-09 (9.1 สถานะสถานที่ ผ่าน)
 
 ## เฟสปัจจุบัน
-เฟส 8 — บทสนทนา (ผู้ใช้ยืนยัน 2026-12-08 "next") · เฟส 7 จบแล้ว 2026-12-08 (เกมที่ต้องใช้เนื้อหาชนิดใหม่เลื่อนไปเฟส 8/9/13)
+เฟส 9 — แผนที่เมือง (ผู้ใช้ยืนยัน 2026-12-09) · เฟส 8 จบ 2026-12-09 · เฟส 7 จบ 2026-12-08
 
 ## ขั้นของเฟสนี้ (เฟส 6)
 - [x] 6.0 เพิ่ม "หลักการใช้งาน" ใน spec (UI/UX) — ผู้ใช้สั่ง 2026-12-03: ใส่ตามพรอมต์ ยกเว้น "โหมดไม่จับเวลาในเกม" (เกมจับเวลาตามปกติ)
@@ -1238,7 +1238,14 @@
   · หน้าบทส่ง dialogue={loadLessonDialogue(...)} · dev: sample-dialogue.ts (ใช้ร่วม) · บทจำลองใน /dev/ui-preview มีบทสนทนา + เกมฟังแล้วเลือกรูป · build ผ่าน
 
 ### เฟส 9 — แผนที่เมือง
-- [ ] 9.1 logic สถานะ + ตรวจสิทธิ์ฝั่ง server
+- [x] 9.1 logic สถานะ + ตรวจสิทธิ์ฝั่ง server — แชททดสอบผ่าน (11 การ์ด × 8 stage ผิด 0 · ทดสอบใน Chrome ของผู้ใช้ · ยังไม่ได้ทดสอบจอแคบ 375: หน้าต่างผู้ใช้ maximize อยู่ resize ไม่ได้) — ผู้ใช้ยืนยันขึ้นเฟส 9 (2026-12-09 "ทำต่อ")
+  · city-map/place-status.ts (ใช้ทั้ง server/browser): reachedStage = stage ของบทแรกที่ยังไม่จบ · จบทุกบทที่มี = stage สุดท้าย + 1 (สูงสุด 8)
+    → จบ Stage 1 ครบ = บ้านเปิด (spec "เปิดเมื่อจบ Stage {unlockStage − 1}") · placeStatus locked/listen/speak · statusAtLeast ·
+    itemAccess (topic/phrase: ติด stage ก่อน แล้วค่อยความสนิท) · lessonsLeftBefore / nextPlaceToUnlock (แบนเนอร์ 9.2)
+  · city-map.server.ts: loadPlaces · stageLessons · placeAccessFor (ไม่แตะ DB) · requirePlaceStatus(userId, slug, listen|speak) → ok / not_found / locked / listen_only
+  · progress/completed-lessons.server.ts: completedLessonKeysForUser (แยกจาก mini-game-scores — ใช้ร่วม) · ตรวจด้วยสคริปต์ + content จริงแล้ว
+  · city-map/place-status-badge.tsx: PlaceStatusBadge (กุญแจ/หู/ฟองคำพูด + ข้อความ) · PlaceStages ("ฟังได้ Stage x · พูดได้ Stage y")
+  · /dev/ui-preview "สถานะสถานที่ (9.1)": เลือก stage + ระดับความสนิท · i18n cityMap.* (ใช้ต่อใน 9.2)
 - [ ] 9.2 หน้าแผนที่เมือง + แบนเนอร์
 - [ ] 9.3 หน้าสถานที่
 - [ ] 9.4 คนประจำที่ + ระดับความสนิท
