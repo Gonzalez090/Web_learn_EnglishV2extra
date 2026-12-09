@@ -11,6 +11,8 @@ import { MobileDock } from "@/components/layout/mobile-dock";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteNavbar } from "@/components/layout/site-navbar";
 import { ThemeProvider } from "@/components/layout/theme-provider";
+import { loadPlaces, stageLessons } from "@/features/city-map/city-map.server";
+import { CityUnlockNotifier } from "@/features/city-map/city-unlock-notifier";
 import { routing } from "@/i18n/routing";
 
 import "../globals.css";
@@ -45,6 +47,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const tLayout = await getTranslations("layout");
+  // toast ปลดล็อกสถานที่ (9.5): ข้อมูลย่อจาก content (static) — ตัวแจ้งเตือนตรวจ stage ฝั่ง browser
+  const unlockPlaces = loadPlaces().map(({ slug, name, unlockStage, speakStage }) => ({ slug, name: name[locale], unlockStage, speakStage }));
 
   return (
     <html
@@ -87,6 +91,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <HideInFocus>
               <MobileDock />
             </HideInFocus>
+            <CityUnlockNotifier places={unlockPlaces} lessons={stageLessons()} />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

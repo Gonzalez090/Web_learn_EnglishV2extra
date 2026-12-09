@@ -742,6 +742,16 @@
       "nextPlaceSoon": "{place} opens after Stage {stage} — lessons for the next Stage are coming soon",
       "allOpen": "Every place is open — go talk to people in the city",
       "cta": "Next lesson"
+    },
+    "unlockToast": {
+      "openTitle": "{place} is open!",
+      "openBody": "Go listen to people talking there",
+      "speakTitle": "You can talk at {place} now!",
+      "speakBody": "Try answering with your voice",
+      "openSpeakTitle": "{place} is open — and you can talk!",
+      "openSpeakBody": "Listen and answer with your voice right away",
+      "cta": "Visit the place",
+      "close": "Close notification"
     }
   },
   "place": {

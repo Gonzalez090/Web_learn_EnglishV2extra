@@ -99,3 +99,25 @@ export function conversationCounts(outcomes: readonly ("passed" | "failed" | "un
   if (outcomes.length === 0) return false;
   return outcomes.filter((outcome) => outcome === "passed").length / outcomes.length >= CONVERSATION_PASS_RATIO;
 }
+
+export type PlaceUnlock<T> = { place: T; kind: "open" | "speak" | "openSpeak" };
+
+/**
+ * สถานที่ที่เพิ่งเปิด/เพิ่งพูดได้ ตอน stage เปลี่ยนจาก fromStage → toStage (toast 9.5)
+ * open = เพิ่งเปิดให้ฟัง · speak = เพิ่งถึง speakStage · openSpeak = เปิดและพูดได้พร้อมกัน (unlockStage = speakStage เช่น สวน 3/3)
+ */
+export function newlyUnlockedPlaces<T extends { unlockStage: number; speakStage: number }>(
+  places: readonly T[],
+  fromStage: number,
+  toStage: number,
+): PlaceUnlock<T>[] {
+  if (toStage <= fromStage) return [];
+  return places.flatMap((place): PlaceUnlock<T>[] => {
+    const opened = fromStage < place.unlockStage && place.unlockStage <= toStage;
+    const speaking = fromStage < place.speakStage && place.speakStage <= toStage;
+    if (opened && speaking) return [{ place, kind: "openSpeak" }];
+    if (opened) return [{ place, kind: "open" }];
+    if (speaking) return [{ place, kind: "speak" }];
+    return [];
+  });
+}
