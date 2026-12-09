@@ -778,8 +778,15 @@
     "relationship": {
       "signIn": "Sign in to keep your friendships with people here",
       "listenNote": "You get closer by finishing conversations once you can speak here (pass at least 60% · each topic counts once a day)",
-      "toNext": "{done}/{target} conversations — {count, plural, one {# more} other {# more}} to become \"{level}\"",
+      "toNext": "{done, plural, one {# conversation} other {# conversations}} — {count} more to become \"{level}\"",
       "max": "As close as it gets"
     }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The link may be mistyped, or this page has moved. Go back home or pick a lesson",
+    "home": "Back to home",
+    "lessons": "Pick a lesson",
+    "metaTitle": "Page not found"
   }
 }

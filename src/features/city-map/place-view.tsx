@@ -184,13 +184,12 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
                             <span aria-hidden className="h-2 overflow-hidden rounded-full bg-muted">
                               <span
                                 className="block h-full rounded-full bg-success"
-                                style={{ width: `${Math.min(100, (relationship.conversationsCompleted / next.target) * 100)}%` }}
+                                style={{ width: `${Math.round(next.progress * 100)}%` }}
                               />
                             </span>
                             <span className="text-sm text-muted-foreground">
                               {t("relationship.toNext", {
                                 done: relationship.conversationsCompleted,
-                                target: next.target,
                                 count: next.needed,
                                 level: tMap(`levels.${next.level}`),
                               })}

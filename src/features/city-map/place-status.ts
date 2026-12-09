@@ -83,10 +83,16 @@ export function levelForConversations(count: number): RelationshipLevel {
   return [...RELATIONSHIP_LEVELS].reverse().find((level) => count >= RELATIONSHIP_THRESHOLDS[level]) ?? "STRANGER";
 }
 
-/** ระดับถัดไป + ต้องคุยจบอีกกี่ครั้ง (ระดับสูงสุดแล้ว = null) */
-export function nextRelationship(count: number): { level: RelationshipLevel; needed: number; target: number } | null {
+/**
+ * ระดับถัดไป + ต้องคุยจบอีกกี่ครั้ง (ระดับสูงสุดแล้ว = null)
+ * progress = ความคืบหน้าเฉพาะช่วงของระดับปัจจุบัน 0–1 (ผู้ใช้สั่ง 2026-12-09: เช่น 3 ครั้ง ช่วง 2→5 = 1/3 ไม่ใช่ 3/5)
+ */
+export function nextRelationship(count: number): { level: RelationshipLevel; needed: number; target: number; progress: number } | null {
   const next = RELATIONSHIP_LEVELS.find((level) => RELATIONSHIP_THRESHOLDS[level] > count);
-  return next ? { level: next, needed: RELATIONSHIP_THRESHOLDS[next] - count, target: RELATIONSHIP_THRESHOLDS[next] } : null;
+  if (!next) return null;
+  const target = RELATIONSHIP_THRESHOLDS[next];
+  const from = RELATIONSHIP_THRESHOLDS[levelForConversations(count)];
+  return { level: next, needed: target - count, target, progress: (count - from) / (target - from) };
 }
 
 /** ระดับที่ใช้ตรวจหัวข้อ/วลีของสถานที่ = ระดับสูงสุดในบรรดาคนประจำที่ของที่นั้น */
