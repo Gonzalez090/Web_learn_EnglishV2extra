@@ -727,6 +727,17 @@
       "ACQUAINTANCE": "Familiar face",
       "FRIEND": "Friend",
       "CLOSE_FRIEND": "Close friend"
+    },
+    "metaTitle": "City map",
+    "title": "City map",
+    "intro": "Places open as you reach each Stage — listen first, then talk when you're ready",
+    "loading": "Loading the city map…",
+    "banner": {
+      "stage": "You're at Stage {stage}",
+      "nextPlace": "{place} opens after Stage {stage} — {count, plural, one {# more lesson} other {# more lessons}} to go",
+      "nextPlaceSoon": "{place} opens after Stage {stage} — lessons for the next Stage are coming soon",
+      "allOpen": "Every place is open — go talk to people in the city",
+      "cta": "Next lesson"
     }
   }
 }

@@ -11,11 +11,11 @@ export type NavItem = {
   inDock: boolean;
 };
 
-/** spec UI/UX "เมนู" (ผู้ใช้กำหนด 2026-12-06) — Stage เปิดแล้ว (6.8.4.2) · มินิเกม เปิดแล้ว (7.6.1) · เมือง เฟส 9 · ทบทวน เฟส 10 */
+/** spec UI/UX "เมนู" (ผู้ใช้กำหนด 2026-12-06) — Stage เปิดแล้ว (6.8.4.2) · มินิเกม เปิดแล้ว (7.6.1) · เมือง เปิดแล้ว (9.2) · ทบทวน เฟส 10 */
 export const NAV_ITEMS: readonly NavItem[] = [
   { href: "/", labelKey: "home", icon: HomeIcon, inDock: true },
   { href: "/stage", labelKey: "stage", icon: RouteIcon, inDock: true },
-  { href: "/city", labelKey: "city", icon: MapIcon, comingSoon: true, inDock: true },
+  { href: "/city", labelKey: "city", icon: MapIcon, inDock: true },
   { href: "/games", labelKey: "games", icon: Gamepad2Icon, inDock: true },
   { href: "/review", labelKey: "review", icon: RotateCcwIcon, comingSoon: true, inDock: false },
   { href: "/settings", labelKey: "settings", icon: SettingsIcon, inDock: true },
