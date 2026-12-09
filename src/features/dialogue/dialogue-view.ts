@@ -18,7 +18,12 @@ export type DialogueTurnView = {
   audio?: string;
   /** ภาพฉากของเทิร์น (ยังไม่มีภาพ = placeholder) */
   image?: { path: string; width: number; height: number };
+  /** เทิร์นผู้เรียน: คำตอบอื่นที่ยอมรับ (ตรวจแบบ fuzzy match ร่วมกับ text — 8.2) */
+  acceptedAnswers?: string[];
 };
+
+/** ผลของเทิร์นผู้เรียน 1 เทิร์น (8.2) — passed / failed (ครบ 3 ครั้ง หรือข้าม) / unavailable (ไมค์ใช้ไม่ได้) */
+export type DialogueLearnerResult = { turnId: string; outcome: "passed" | "failed" | "unavailable"; score: number | null };
 
 /** ฟังช้าของบทสนทนา: ลด playbackRate + คงระดับเสียง (spec "เสียง" — ไม่มีไฟล์ช้าแยก) */
 export const DIALOGUE_SLOW_RATE = 0.85;

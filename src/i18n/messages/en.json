@@ -245,12 +245,13 @@
     "lessonLabel": "Mock lesson · results not saved",
     "lessonNote": "Words mom, dad, baby: 3 listening items, then 3 speaking items (if the mic is unavailable, tap \"Skip\" to switch to tap-to-answer).",
     "dialogueTitle": "Sample conversation (8.1)",
-    "dialogueNote": "No real conversation files yet (they start at Stage 2) — uses Stage 1 example sentences that already have audio · Emma = female voice · Tom = male voice · the last turn has no scene picture (placeholder test)",
+    "dialogueNote": "No real conversation files yet (they start at Stage 2) — uses Stage 1 example sentences that already have audio · Emma = female voice · Tom = male voice · the last turn has no scene picture (placeholder test) · Your turn: the full sentence = main answer · just the key word (e.g. mom) = another accepted answer → shows the more natural sentence",
     "dialogueModeLabel": "Text mode",
     "dialogueModeReveal": "Stage 2–3 (hidden, tap to show)",
     "dialogueModeAlways": "Stage 4+ (always shown)",
     "dialogueDone": "Conversation finished (onFinish fired)",
-    "dialogueRestart": "Start again"
+    "dialogueRestart": "Start again",
+    "dialogueSummary": "Passed {passed} of {total} turns"
   },
   "vocab": {
     "guessHint": "Listen and guess the meaning",
@@ -304,7 +305,8 @@
     "continue": "Continue",
     "failedReview": "You've tried {max} times. This one will be in tomorrow's review (you can keep practicing).",
     "skippedReview": "Skipped. This one will be in tomorrow's review.",
-    "unavailable": "The mic isn't available. Skip this speaking item and answer by tapping instead."
+    "unavailable": "The mic isn't available. Skip this speaking item and answer by tapping instead.",
+    "naturalTip": "Good answer — but native speakers usually say it like this"
   },
   "lesson": {
     "metaTitle": "{title} · Lesson {number}",
@@ -687,7 +689,7 @@
     "next": "Next",
     "finish": "Finish conversation",
     "you": "You",
-    "learnerHint": "Your turn — listen to the example, then try saying this sentence",
+    "learnerHint": "Your turn — tap the mic and answer (hear an example with this turn's listen buttons)",
     "showText": "Show sentence",
     "hideText": "Hide sentence",
     "translation": "Thai translation",
@@ -697,6 +699,9 @@
     "noScene": "No scene picture yet",
     "toolsLabel": "Buttons for {name}'s line",
     "scene": "Scene picture",
-    "toolsLabelYou": "Buttons for your line"
+    "toolsLabelYou": "Buttons for your line",
+    "resultPassed": "Passed {score}%",
+    "resultFailed": "Not yet — review tomorrow",
+    "resultUnavailable": "Skipped (mic not available)"
   }
 }

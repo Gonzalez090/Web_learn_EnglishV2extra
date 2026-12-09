@@ -161,19 +161,21 @@ export type SpeechMatch = {
   passed: boolean;
   /** ตัวเลือกที่ได้คะแนนสูงสุด (ไว้แสดง "ได้ยินว่า …") */
   heard: string;
+  /** ลำดับใน accepted ที่ได้คะแนนสูงสุด (0 = คำตอบหลัก · −1 = ไม่ตรงอะไรเลย) — บทสนทนาใช้แนะนำคำตอบที่เป็นธรรมชาติกว่า (8.2) */
+  matchedIndex: number;
 };
 
 /**
  * heard = ข้อความที่ระบบได้ยิน (ตัวแรก = มั่นใจสุด) · accepted = คำตอบที่ยอมรับ (ตัวแรก = คำตอบหลัก)
  */
 export function matchSpeech(heard: readonly string[], accepted: readonly string[], threshold = SPEECH_PASS_THRESHOLD): SpeechMatch {
-  const targets = accepted.map(normalizeSpeech).filter(Boolean);
-  let best: SpeechMatch = { score: 0, passed: false, heard: heard[0] ?? "" };
+  const targets = accepted.map((text, index) => ({ text: normalizeSpeech(text), index })).filter((target) => target.text);
+  let best: SpeechMatch = { score: 0, passed: false, heard: heard[0] ?? "", matchedIndex: -1 };
   for (const raw of heard) {
     const normalized = normalizeSpeech(raw);
     for (const target of targets) {
-      const score = Math.round(pairScore(normalized, target));
-      if (score > best.score) best = { score, passed: score >= threshold, heard: raw };
+      const score = Math.round(pairScore(normalized, target.text));
+      if (score > best.score) best = { score, passed: score >= threshold, heard: raw, matchedIndex: target.index };
     }
   }
   return best;

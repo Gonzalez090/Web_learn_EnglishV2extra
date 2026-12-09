@@ -6,7 +6,7 @@ import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { DialoguePlayer } from "@/features/dialogue/dialogue-player";
-import type { DialogueTurnView } from "@/features/dialogue/dialogue-view";
+import type { DialogueLearnerResult, DialogueTurnView } from "@/features/dialogue/dialogue-view";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
 /**
@@ -26,6 +26,8 @@ function turnOf(card: VocabCardData, kind: DialogueTurnView["kind"], speaker?: D
     thaiPhonetic: card.thaiPhonetic,
     audio: card.audio.sentence,
     image: card.image,
+    // ตัวอย่าง: พูดแค่คำหลัก = คำตอบอื่นที่ยอมรับ (ลองคำแนะนำ "ประโยคที่เป็นธรรมชาติกว่า" — 8.2)
+    acceptedAnswers: kind === "learner" ? [card.word] : undefined,
   };
 }
 
@@ -49,12 +51,12 @@ export function DialoguePreview({ female, male }: { female: readonly VocabCardDa
   const t = useTranslations("devUiPreview");
   const [mode, setMode] = useState<VocabTextMode>("reveal");
   const [run, setRun] = useState(0);
-  const [done, setDone] = useState(false);
+  const [done, setDone] = useState<DialogueLearnerResult[] | null>(null);
   const turns = sampleTurns(female, male);
 
   function restart(next: VocabTextMode = mode) {
     setMode(next);
-    setDone(false);
+    setDone(null);
     setRun((value) => value + 1);
   }
 
@@ -71,7 +73,7 @@ export function DialoguePreview({ female, male }: { female: readonly VocabCardDa
       {done ? (
         <div className="surface flex flex-col items-start gap-3 p-4">
           <p role="status" className="text-base font-semibold">
-            {t("dialogueDone")}
+            {t("dialogueDone")} · {t("dialogueSummary", { passed: done.filter((result) => result.outcome === "passed").length, total: done.length })}
           </p>
           <Button variant="outline" onClick={() => restart()}>
             <RotateCcwIcon aria-hidden />
@@ -79,7 +81,7 @@ export function DialoguePreview({ female, male }: { female: readonly VocabCardDa
           </Button>
         </div>
       ) : (
-        <DialoguePlayer key={`${mode}-${run}`} turns={turns} textMode={mode} onFinish={() => setDone(true)} />
+        <DialoguePlayer key={`${mode}-${run}`} turns={turns} textMode={mode} onFinish={setDone} />
       )}
     </div>
   );

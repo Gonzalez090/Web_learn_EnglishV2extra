@@ -31,6 +31,7 @@ export function SpeechCheck({
   audioSlowPath,
   mode = "check",
   revealAnswer = true,
+  suggestNatural = false,
   onDone,
 }: {
   /** คำ/ประโยคที่ต้องพูด */
@@ -44,6 +45,8 @@ export function SpeechCheck({
   mode?: "check" | "repeat";
   /** false = ไม่เฉลยคำที่ถูกเป็นตัวหนังสือ (การ์ด Stage 1–3 ที่ยังไม่กด "ดูคำ") — เหลือแค่ปุ่มฟังเสียงที่ถูก */
   revealAnswer?: boolean;
+  /** บทสนทนา (8.2): ผ่านด้วยคำตอบอื่นใน accepted (ไม่ใช่ expected) → แนะนำ expected ว่าเป็นแบบที่เจ้าของภาษาพูดบ่อยกว่า + ปุ่มฟัง */
+  suggestNatural?: boolean;
   onDone?: (result: { outcome: SpeechOutcome | "practiced"; attempts: number; score: number | null }) => void;
 }) {
   const t = useTranslations("speechCheck");
@@ -118,6 +121,24 @@ export function SpeechCheck({
               ? t(state.outcome === "failed" ? "correctPractice" : "correct", { score: last.score })
               : t(done ? "notYetFinal" : "notYet", { score: last.score })}
           </p>
+          {last.passed && suggestNatural && last.matchedIndex > 0 && (
+            <div className="flex flex-col items-center gap-2 pt-1">
+              <p className="text-base">{t("naturalTip")}</p>
+              {revealAnswer && (
+                <p lang="en" className="text-lg font-semibold">
+                  {expected}
+                </p>
+              )}
+              <div className="flex items-center gap-2">
+                <AudioButton path={audioPath} speed="normal" label={answerLabel} />
+                {audioSlowPath ? (
+                  <AudioButton path={audioSlowPath} speed="slow" label={answerLabel} />
+                ) : (
+                  <AudioButton path={audioPath} speed="slow" rate={0.85} label={answerLabel} />
+                )}
+              </div>
+            </div>
+          )}
           {!last.passed && (
             <>
               <p className="text-base">

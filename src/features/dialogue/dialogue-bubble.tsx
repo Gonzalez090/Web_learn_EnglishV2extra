@@ -1,6 +1,6 @@
 "use client";
 
-import { EyeIcon, EyeOffIcon, ImageIcon, LanguagesIcon, SpeechIcon, UserRoundIcon } from "lucide-react";
+import { CircleCheckIcon, CircleMinusIcon, EyeIcon, EyeOffIcon, ImageIcon, LanguagesIcon, SpeechIcon, UserRoundIcon } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useId, useState } from "react";
@@ -11,7 +11,7 @@ import { mediaUrl } from "@/features/media/media-url";
 import type { VocabTextMode } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
 
-import { DIALOGUE_SLOW_RATE, type DialogueTurnView } from "./dialogue-view";
+import { DIALOGUE_SLOW_RATE, type DialogueLearnerResult, type DialogueTurnView } from "./dialogue-view";
 
 /**
  * 1 เทิร์นของบทสนทนา (spec "บทสนทนา" · 8.1): ภาพฉาก (ทุกเทิร์น — ยังไม่มีภาพ = placeholder) + chat bubble
@@ -20,7 +20,18 @@ import { DIALOGUE_SLOW_RATE, type DialogueTurnView } from "./dialogue-view";
  * ชื่อปุ่มฟังตอนซ่อนประโยค = "ประโยคนี้" (ไม่เฉลยตัวหนังสือ) · active = เทิร์นล่าสุด (กรอบเน้น)
  * alt ภาพฉาก = "ภาพฉากประกอบ" (ไม่ใช้คำแปล — ไม่เฉลยก่อนกด "ดูคำแปล" · แชททดสอบ 8.1) — ถ้าเนื้อหามีคำบรรยายฉากค่อยใช้ใน 8.3
  */
-export function DialogueBubble({ turn, textMode, active }: { turn: DialogueTurnView; textMode: VocabTextMode; active: boolean }) {
+export function DialogueBubble({
+  turn,
+  textMode,
+  active,
+  result,
+}: {
+  turn: DialogueTurnView;
+  textMode: VocabTextMode;
+  active: boolean;
+  /** เทิร์นผู้เรียนที่พูดแล้ว (8.2) → ป้ายผลใต้ bubble */
+  result?: DialogueLearnerResult;
+}) {
   const t = useTranslations("dialogue");
   const textId = useId();
   const [revealed, setRevealed] = useState(false);
@@ -80,6 +91,22 @@ export function DialogueBubble({ turn, textMode, active }: { turn: DialogueTurnV
           {showThai && <p className="text-base">{turn.thai}</p>}
         </div>
       </div>
+
+      {result && (
+        <p
+          className={cn(
+            "flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold",
+            result.outcome === "passed" ? "bg-success-soft text-success" : "bg-muted text-muted-foreground",
+          )}
+        >
+          {result.outcome === "passed" ? <CircleCheckIcon className="size-4" aria-hidden /> : <CircleMinusIcon className="size-4" aria-hidden />}
+          {result.outcome === "passed"
+            ? t("resultPassed", { score: result.score ?? 0 })
+            : result.outcome === "failed"
+              ? t("resultFailed")
+              : t("resultUnavailable")}
+        </p>
+      )}
 
       <div role="group" aria-label={learner ? t("toolsLabelYou") : t("toolsLabel", { name })} className={cn("flex flex-wrap gap-2", learner ? "justify-end" : "justify-start")}>
         <AudioButton path={turn.audio} speed="normal" label={label} />
