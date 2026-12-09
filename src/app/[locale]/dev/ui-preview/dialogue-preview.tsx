@@ -32,10 +32,10 @@ export function DialoguePreview({ female, male }: { female: readonly VocabCardDa
   return (
     <div className="flex flex-col gap-4">
       <div role="group" aria-label={t("dialogueModeLabel")} className="flex flex-wrap gap-2">
-        <Button variant={mode === "reveal" ? "default" : "outline"} aria-pressed={mode === "reveal"} onClick={() => restart("reveal")} className="h-auto min-h-11 py-2 whitespace-normal">
+        <Button variant={mode === "reveal" ? "default" : "outline"} aria-pressed={mode === "reveal"} onClick={() => restart("reveal")} className="h-auto min-h-11 max-w-full min-w-0 shrink py-2 whitespace-normal">
           {t("dialogueModeReveal")}
         </Button>
-        <Button variant={mode === "always" ? "default" : "outline"} aria-pressed={mode === "always"} onClick={() => restart("always")} className="h-auto min-h-11 py-2 whitespace-normal">
+        <Button variant={mode === "always" ? "default" : "outline"} aria-pressed={mode === "always"} onClick={() => restart("always")} className="h-auto min-h-11 max-w-full min-w-0 shrink py-2 whitespace-normal">
           {t("dialogueModeAlways")}
         </Button>
       </div>
