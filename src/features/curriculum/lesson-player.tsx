@@ -20,6 +20,7 @@ import { useEffect, useRef, useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
 import { DialoguePlayer } from "@/features/dialogue/dialogue-player";
+import { saveLessonAnswers } from "@/features/daily-review/save-answers";
 import type { DialogueLearnerResult, DialogueTurnView } from "@/features/dialogue/dialogue-view";
 import { LessonGames, planLessonGames } from "@/features/games/lesson-games";
 import { GameResult } from "@/features/games/shared/game-result";
@@ -115,8 +116,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** true = รอบเกมนี้ต่อจากการเรียน → จบเกมแล้วบันทึกผลบท · false = เล่นเกมอย่างเดียว (บทที่จบแล้ว / เล่นอีกครั้ง) */
   const [gamesAfterLearning, setGamesAfterLearning] = useState(false);
   const [lessonDone, setLessonDone] = useState(false);
-  /** ผลเทิร์นผู้เรียนในบทสนทนารอบนี้ (ยังไม่บันทึก — เฟส 10 ทบทวน) */
-  const [, setDialogueResults] = useState<DialogueLearnerResult[]>([]);
+  /** ผลเทิร์นผู้เรียนในบทสนทนารอบนี้ — ref (บทไม่มีเกมบันทึกทันทีหลังบทสนทนา ก่อน state อัปเดต) · ส่งไปทบทวนตอนบันทึกผลบท (10.1.2) */
+  const dialogueResults = useRef<DialogueLearnerResult[]>([]);
   const hasDialogue = (props.dialogue?.length ?? 0) > 0;
   const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview });
   const gamePool = props.gamePool ?? cards;
@@ -174,7 +175,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
     setElapsed(0);
     setSaveStatus(null);
     setSpeakResults({});
-    setDialogueResults([]);
+    dialogueResults.current = [];
     setMicUnavailable(isSpeechRecognitionSupported() ? null : "unsupported");
     goTo("steps", 0);
   }
@@ -230,6 +231,13 @@ export function LessonPlayer(props: LessonPlayerProps) {
   function saveLessonResults(results: Record<string, SpeakResult>) {
     setLessonXp(0);
     if (props.saveResults === false) return;
+    // 10.1.2: ผลการพูดรายข้อ (การ์ด + บทสนทนา) → ทบทวนประจำวัน (เฉพาะบัญชี · ไม่ login = ไม่บันทึก)
+    void saveLessonAnswers({
+      stage,
+      lessonSlug,
+      speak: Object.entries(results).map(([itemId, result]) => ({ itemId, result })),
+      dialogue: dialogueResults.current.map(({ turnId, outcome }) => ({ turnId, outcome })),
+    });
     const scores = lessonSectionsOf(steps).flatMap((skill) => {
       const score = skill === "LISTEN" ? LISTEN_SECTION_SCORE : speakSectionScore(summarizeSpeak(results));
       return score === null ? [] : [{ skill, score }];
@@ -285,7 +293,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
           turns={props.dialogue}
           textMode={textMode}
           onFinish={(results) => {
-            setDialogueResults(results);
+            dialogueResults.current = results;
             afterLearning(speakResults);
           }}
         />
