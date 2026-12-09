@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { Inter, Noto_Sans_Thai } from "next/font/google";
+import Script from "next/script";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AppSidebar } from "@/components/layout/app-sidebar";
 import { FONT_SIZE_INIT_SCRIPT } from "@/components/layout/font-size";
+import { FontSizeSync } from "@/components/layout/font-size-sync";
 import { DockSpacer, HideInFocus } from "@/components/layout/hide-in-focus";
 import { MobileDock } from "@/components/layout/mobile-dock";
 import { SiteFooter } from "@/components/layout/site-footer";
@@ -56,11 +58,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       className={`${inter.variable} ${notoSansThai.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <head>
-        {/* ขนาดตัวอักษรที่ผู้ใช้เลือก (data-font-size) ก่อนวาดหน้า — ไม่กระพริบ · suppressHydrationWarning ที่ <html> ครอบ attribute นี้ด้วย */}
-        <script dangerouslySetInnerHTML={{ __html: FONT_SIZE_INIT_SCRIPT }} />
-      </head>
       <body className="flex min-h-full flex-col">
+        {/* ขนาดตัวอักษรที่ผู้ใช้เลือก (data-font-size) ก่อนวาดหน้า — ไม่กระพริบ · suppressHydrationWarning ที่ <html> ครอบ attribute นี้ด้วย
+            next/script beforeInteractive (แทน <script> ใน <head>): Next ใส่ใน HTML จาก server เอง — React ไม่ต้องวาด <script> ฝั่ง client
+            (แชททดสอบ: หน้า 404 มี console "Encountered a script tag…") · FontSizeSync ตั้งซ้ำหลังโหลด/เปลี่ยนหน้า */}
+        <Script id="font-size-init" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: FONT_SIZE_INIT_SCRIPT }} />
+        <FontSizeSync />
         <NextIntlClientProvider>
           <ThemeProvider>
             <a

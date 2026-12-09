@@ -1295,6 +1295,12 @@
   · แถบความสนิทนับเฉพาะช่วงของระดับปัจจุบัน (3 ครั้ง ช่วง 2→5 = 33%) · ข้อความ "คุยจบแล้ว x ครั้ง — อีก n ครั้ง จะเป็น …" · build ผ่าน
   · ข้อเสนอค้าง: หน้า 404 ไม่ใช้ขนาดตัวอักษรที่ผู้ใช้ตั้ง (html ไม่มี data-font-size) + console "Encountered a script tag…" (สคริปต์ตั้งขนาดตัวอักษรใน <head>
     ถูก render ฝั่ง client ตอนแสดง 404) · title แท็บหน้า 404 เป็นชื่อเว็บ · /th/abc ยังเป็น 404 default (ต้องมี catch-all — รอผู้ใช้)
+- ผู้ใช้สั่ง (2026-12-09 "แก้ตามข้อเสนอทั้งหมด") — แชททดสอบผ่าน (รอบ 2): สคริปต์ขนาดตัวอักษรเปลี่ยนเป็น next/script beforeInteractive (แทน <script> ใน <head>)
+  + FontSizeSync (ตั้งซ้ำตอน mount — ไม่ใช้ usePathname เพราะ build ล้มใต้ Cache Components) · หน้า 404 generateMetadata ชื่อแท็บ "ไม่พบหน้านี้" ·
+  catch-all src/app/[locale]/[...rest]/page.tsx → notFound() (spec โครงโฟลเดอร์แก้แล้ว) · build ผ่าน
+  · แชททดสอบรอบแรก: ขนาดตัวอักษร + catch-all ผ่าน · ไม่ผ่าน: ชื่อแท็บถูก metadata ของ layout เขียนทับฝั่ง client · console ยังมี "script tag" +
+    catch-all "Could not validate instant" → DocumentTitle (ตั้ง document.title ฝั่ง client) · catch-all instant = false ·
+    "script tag" น่าจะมาจาก next-themes (ThemeProvider วาด <script> เอง — React 19 เตือนเมื่อหน้า 404 ถูกวาดฝั่ง client ใน dev) → รอบ 2 ผ่าน: production ไม่มี error เลย ("script tag" เป็นคำเตือนของ dev เท่านั้น) · title ถูกทั้ง dev/production
 
 ### เฟส 10 — ภารกิจ ทบทวน เวลาเรียน
 - [ ] 10.1 AnswerLog + algorithm หารายการผิดบ่อย

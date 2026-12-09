@@ -437,6 +437,7 @@ src/
   app/
     [locale]/
       (marketing)/            ← หน้าที่ไม่ต้อง login (หน้าแรก, credits)
+      [...rest]/              ← URL ที่ไม่ตรง route ไหน → notFound() (ผู้ใช้สั่ง 2026-12-09) · not-found.tsx = หน้า 404 ของเว็บ
       (learn)/                ← หน้าที่ต้อง login
         home/                 ← หน้าหลัก (แผนที่ stage, ภารกิจ, เวลาเรียน)
         stage/                ← รายการ Stage (เพิ่ม 2026-12-06)

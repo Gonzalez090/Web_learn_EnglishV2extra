@@ -28,6 +28,11 @@ export function readFontSize(): FontSize {
   }
 }
 
+/** ตั้งขนาดตัวอักษรที่บันทึกไว้ให้ <html> อีกครั้ง (FontSizeSync — หน้าที่ React วาด <html> ใหม่ฝั่ง client เช่นหน้า 404 ทำให้ค่าที่สคริปต์ตั้งไว้หาย) */
+export function applyStoredFontSize(): void {
+  applyToDocument(readFontSize());
+}
+
 function applyToDocument(size: FontSize): void {
   const root = document.documentElement;
   if (size === DEFAULT_FONT_SIZE) delete root.dataset.fontSize;
