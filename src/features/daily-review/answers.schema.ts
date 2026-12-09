@@ -24,6 +24,27 @@ export const recordLessonAnswersSchema = z
 
 export type RecordLessonAnswersInput = z.infer<typeof recordLessonAnswersSchema>;
 
+/**
+ * body ของ POST /api/answers แบบทบทวนประจำวัน (mode "review" · 10.2) — ผลต่อข้อของชุดทบทวน
+ * server ตรวจว่าทุกรายการเป็นรายการทบทวนของผู้ใช้จริง (มีใน ReviewItem) · XP วันละครั้ง (ถูก × 5 สูงสุด 100)
+ */
+export const recordReviewAnswersSchema = z.strictObject({
+  mode: z.literal("review"),
+  localDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  answers: z
+    .array(
+      z.strictObject({
+        itemType: z.enum(["WORD", "PRONUNCIATION", "SENTENCE", "DIALOGUE_LINE"]),
+        itemId: z.string().regex(/^[a-z0-9/-]{1,120}$/),
+        correct: z.boolean(),
+      }),
+    )
+    .min(1)
+    .max(60),
+});
+
+export type RecordReviewAnswersInput = z.infer<typeof recordReviewAnswersSchema>;
+
 /** รายการทบทวนที่ GET /api/answers ส่งกลับ (หน้าทบทวน 10.2) */
 export type ReviewCandidate = {
   itemType: "WORD" | "PRONUNCIATION" | "SENTENCE" | "DIALOGUE_LINE";

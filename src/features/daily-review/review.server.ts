@@ -3,11 +3,11 @@ import "server-only";
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
 import { loadLessonDialogue } from "@/features/dialogue/dialogue.server";
-import { isPlausibleLocalDate } from "@/features/progress/daily-xp.server";
+import { awardDailyXp, isPlausibleLocalDate } from "@/features/progress/daily-xp.server";
 import { db } from "@/lib/db.server";
 
 import { type AnswerRecord, recordAnswers } from "./answer-log.server";
-import type { RecordLessonAnswersInput, ReviewCandidate } from "./answers.schema";
+import type { RecordLessonAnswersInput, RecordReviewAnswersInput, ReviewCandidate } from "./answers.schema";
 import { pickReviewItems, REVIEW_SESSION_SIZE } from "./review-priority";
 
 /**
@@ -56,6 +56,51 @@ export async function recordLessonAnswers(userId: string, input: RecordLessonAns
   ];
   if (records.length > 0) await db().$transaction((tx) => recordAnswers(tx, userId, records, input.localDate, now));
   return { recorded: records.length };
+}
+
+export const REVIEW_XP_PER_CORRECT = 5;
+export const REVIEW_XP_MAX = 100;
+
+/**
+ * บันทึกผลทบทวนประจำวัน (10.2): ทุกรายการต้องมีใน ReviewItem ของผู้ใช้ (ไม่ใช่ = 400) → AnswerLog/ReviewItem (กติกาเดียวกับ 10.1)
+ * XP: ทบทวนวันละครั้ง (ถูก × 5 สูงสุด 100 · คีย์ "review:<วันที่>:daily" · กติกาวันที่เดียวกับมินิเกม)
+ */
+export async function recordReviewAnswers(
+  userId: string,
+  input: RecordReviewAnswersInput,
+  now: Date = new Date(),
+): Promise<{ recorded: number; xpAwarded: number } | null> {
+  if (!isPlausibleLocalDate(input.localDate, now)) return null;
+  // รายการซ้ำในชุดเดียว = 400 (แชททดสอบ 10.2: ส่ง mom ✓ ×20 ได้ XP เต็ม) — ชุดทบทวนเล่นแต่ละรายการครั้งเดียว
+  const keys = input.answers.map((answer) => `${answer.itemType}:${answer.itemId}`);
+  if (new Set(keys).size !== keys.length) return null;
+  const known = await db().reviewItem.findMany({
+    where: { userId, OR: input.answers.map(({ itemType, itemId }) => ({ itemType, itemId })) },
+    select: { itemType: true, itemId: true, stage: true },
+  });
+  const byKey = new Map(known.map((row) => [`${row.itemType}:${row.itemId}`, row]));
+  if (!input.answers.every((answer) => byKey.has(`${answer.itemType}:${answer.itemId}`))) return null;
+
+  const correct = input.answers.filter((answer) => answer.correct).length;
+  return db().$transaction(async (tx) => {
+    await recordAnswers(
+      tx,
+      userId,
+      input.answers.map((answer) => ({ ...answer, stage: byKey.get(`${answer.itemType}:${answer.itemId}`)?.stage ?? undefined })),
+      input.localDate,
+      now,
+    );
+    const xpAwarded = await awardDailyXp(tx, {
+      userId,
+      prefix: "review",
+      scope: "daily",
+      localDate: input.localDate,
+      amount: Math.min(correct * REVIEW_XP_PER_CORRECT, REVIEW_XP_MAX),
+      source: "REVIEW",
+      sourceRef: "review:daily",
+    });
+    return { recorded: input.answers.length, xpAwarded };
+  });
 }
 
 /** อ่านเพื่อเรียงลำดับ: ทุกรายการที่ยังไม่จำได้ + ที่เคยเห็น (จำกัดจำนวนกันโหลดหนัก) */

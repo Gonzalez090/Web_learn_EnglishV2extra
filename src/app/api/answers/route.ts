@@ -1,5 +1,5 @@
-import { recordLessonAnswersSchema } from "@/features/daily-review/answers.schema";
-import { listReviewCandidates, recordLessonAnswers } from "@/features/daily-review/review.server";
+import { recordLessonAnswersSchema, recordReviewAnswersSchema } from "@/features/daily-review/answers.schema";
+import { listReviewCandidates, recordLessonAnswers, recordReviewAnswers } from "@/features/daily-review/review.server";
 import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
 import { createRateLimiter } from "@/lib/rate-limit.server";
 
@@ -7,6 +7,7 @@ import { createRateLimiter } from "@/lib/rate-limit.server";
  * ทบทวนประจำวัน (10.1.2 · โฟลเดอร์ api/answers ตามโครงใน spec — ผู้ใช้อนุญาต API ทบทวน 2026-12-09) — login เท่านั้น (401 = ยังไม่ login)
  * GET  /api/answers → { items: ReviewCandidate[] } รายการทบทวนตามความสำคัญ (สูงสุด 20)
  * POST /api/answers body { stage, lessonSlug, localDate, speak[], dialogue[] } → { recorded } · server ตรวจคำ/เทิร์นกับ content (ไม่ผ่าน = 400)
+ * POST /api/answers body { mode: "review", localDate, answers[] } → { recorded, xpAwarded } (ทบทวนประจำวัน 10.2 · ต้องเป็นรายการทบทวนของผู้ใช้)
  * rate limit 30 ครั้ง/นาที/ผู้ใช้
  */
 
@@ -30,11 +31,17 @@ export async function POST(request: Request): Promise<Response> {
   const limit = limiter.tryAcquire(`answers:${guard.userId}`);
   if (!limit.ok) return jsonError("too_many_requests", { retryAfterSeconds: limit.retryAfterMs / 1000 });
 
-  const parsed = recordLessonAnswersSchema.safeParse(await readJsonBody(request));
-  if (!parsed.success) return jsonError("bad_request");
+  const body = await readJsonBody(request);
+  const review = recordReviewAnswersSchema.safeParse(body);
+  const lesson = recordLessonAnswersSchema.safeParse(body);
+  if (!review.success && !lesson.success) return jsonError("bad_request");
 
   try {
-    const result = await recordLessonAnswers(guard.userId, parsed.data);
+    const result = review.success
+      ? await recordReviewAnswers(guard.userId, review.data)
+      : lesson.success
+        ? await recordLessonAnswers(guard.userId, lesson.data)
+        : null;
     return result ? jsonOk(result) : jsonError("bad_request");
   } catch (error) {
     // log แค่ชื่อ error — ไม่ log ข้อมูลผู้ใช้/SQL/stack ลง console

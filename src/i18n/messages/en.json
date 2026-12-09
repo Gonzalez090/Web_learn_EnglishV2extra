@@ -788,5 +788,26 @@
     "home": "Back to home",
     "lessons": "Pick a lesson",
     "metaTitle": "Page not found"
+  },
+  "review": {
+    "metaTitle": "Daily review",
+    "title": "Daily review",
+    "loading": "Getting your review ready…",
+    "intro": {
+      "lead": "Practise the words you still get wrong with short games — right on 3 different days means you've got it",
+      "title": "{count, plural, one {# item} other {# items}} to review today",
+      "body": "{games, plural, one {# short game} other {# short games}}, mixed · XP once a day",
+      "start": "Start review"
+    },
+    "guest": {
+      "title": "Sign in to review",
+      "body": "Your review list lives in your account — sign in, then learn and play; we'll remember the words you miss",
+      "cta": "Go to settings"
+    },
+    "empty": {
+      "title": "Nothing to review yet",
+      "body": "Learn a lesson and play its games first — words you miss will wait for you here",
+      "cta": "Pick a lesson"
+    }
   }
 }
