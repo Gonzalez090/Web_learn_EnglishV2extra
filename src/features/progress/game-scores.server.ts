@@ -3,8 +3,10 @@ import "server-only";
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
 import { planGameWords, summarizeAnswers } from "@/features/games/shared/game-scoring";
+import { answerItemTypeForGame, recordAnswers, utcDateKey } from "@/features/daily-review/answer-log.server";
 import { db } from "@/lib/db.server";
 
+import { isPlausibleLocalDate } from "./daily-xp.server";
 import { lessonKey } from "./load-progress";
 import type { RecordGameResultInput } from "./progress.schema";
 
@@ -33,10 +35,24 @@ export async function recordGameResult(userId: string, input: RecordGameResultIn
   const summary = summarizeAnswers(input.answers);
   const key = lessonKey(input.stage, input.lessonSlug);
 
+  // localDate: ไม่ส่ง = วันที่ UTC (client เก่า) · ส่งมาแต่ไม่สมเหตุสมผล (วันไม่มีจริง/ห่างเกิน 1 วัน) = 400 เหมือนมินิเกม (แชททดสอบ 10.1.1)
+  const now = new Date();
+  if (input.localDate !== undefined && !isPlausibleLocalDate(input.localDate, now)) return null;
+  const localDate = input.localDate ?? utcDateKey(now);
+
   return db().$transaction(async (tx) => {
     await tx.gameScore.create({
       data: { userId, gameId: input.gameId, lessonSlug: key, score: summary.correct, maxScore: summary.total },
     });
+    // 10.1: ทุกข้อเข้า AnswerLog/ReviewItem (ถูกครั้งแรก = ถูก · เลือกใหม่/หมดเวลา = ผิด)
+    const itemType = answerItemTypeForGame(input.gameId);
+    await recordAnswers(
+      tx,
+      userId,
+      input.answers.map((answer) => ({ itemType, itemId: answer.itemId, correct: answer.outcome === "correct", stage: input.stage })),
+      localDate,
+      now,
+    );
     if (summary.xp <= 0) return { xpAwarded: 0 };
     const created = await tx.xpEvent.createMany({
       data: [

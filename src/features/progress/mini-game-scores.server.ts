@@ -18,6 +18,7 @@ import {
 import { loadMiniGameCards, loadMiniGameLessons } from "@/features/games/mini-games.server";
 import { isPlayableGame } from "@/features/games/registry";
 import { summarizeAnswers } from "@/features/games/shared/game-scoring";
+import { answerItemTypeForGame, recordAnswers } from "@/features/daily-review/answer-log.server";
 import { db } from "@/lib/db.server";
 
 import type { Prisma } from "../../../prisma/generated/client/client";
@@ -84,6 +85,14 @@ export async function recordMiniGameResult(
     await tx.gameScore.create({
       data: { userId, gameId: input.gameId, lessonSlug: sourceRef, score: summary.correct, maxScore: summary.total },
     });
+    // 10.1: ทุกข้อเข้า AnswerLog/ReviewItem
+    const itemType = answerItemTypeForGame(input.gameId);
+    await recordAnswers(
+      tx,
+      userId,
+      input.answers.map((answer) => ({ itemType, itemId: answer.itemId, correct: answer.outcome === "correct" })),
+      input.localDate,
+    );
     const xpAwarded = await awardDailyMiniXp(tx, { userId, gameId: input.gameId, localDate: input.localDate, amount: summary.xp, sourceRef });
     return { xpAwarded };
   });
@@ -126,6 +135,13 @@ export async function recordSpeedTapResult(userId: string, input: RecordSpeedTap
         durationSeconds: SPEED_TAP_SECONDS,
       },
     });
+    // 10.1: ทุกการแตะเข้า AnswerLog/ReviewItem (คำวนซ้ำได้ — คิดตามลำดับ)
+    await recordAnswers(
+      tx,
+      userId,
+      input.answers.map((answer) => ({ itemType: "WORD" as const, itemId: answer.itemId, correct: answer.outcome === "correct" })),
+      input.localDate,
+    );
     const xpAwarded = await awardDailyMiniXp(tx, {
       userId,
       gameId: SPEED_TAP_ID,

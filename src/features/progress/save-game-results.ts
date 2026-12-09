@@ -19,7 +19,7 @@ export async function saveGameResults(
         const response = await fetch("/api/progress/games", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ stage, lessonSlug, gameId, answers }),
+          body: JSON.stringify({ stage, lessonSlug, gameId, answers, localDate: localDateKey() }),
         });
         if (!response.ok) return null;
         const body = (await response.json()) as { xpAwarded?: unknown };

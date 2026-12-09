@@ -62,6 +62,11 @@ export const recordGameResultSchema = z
     lessonSlug: lessonSlugSchema,
     gameId: gameIdSchema,
     answers: z.array(gameAnswerSchema).min(1).max(GAME_ANSWERS_MAX),
+    /** วันที่ตามเครื่อง (10.1 — นับ "ถูกต่างวัน" ของรายการทบทวน) · ไม่ส่ง/ไม่สมเหตุสมผล = ใช้วันที่ UTC */
+    localDate: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/)
+      .optional(),
   })
   .strict();
 
