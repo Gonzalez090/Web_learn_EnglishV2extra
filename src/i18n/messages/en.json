@@ -764,6 +764,12 @@
     "comingSoon": "Coming soon",
     "gameNames": {
       "speed-order": "Speed Order"
+    },
+    "relationship": {
+      "signIn": "Sign in to keep your friendships with people here",
+      "listenNote": "You get closer by finishing conversations once you can speak here (pass at least 60% · each topic counts once a day)",
+      "toNext": "{done}/{target} conversations — {count, plural, one {# more} other {# more}} to become \"{level}\"",
+      "max": "As close as it gets"
     }
   }
 }

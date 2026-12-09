@@ -13,15 +13,24 @@ import { cn } from "@/lib/utils";
 
 import { type CityLesson, type CityPlace, PLACE_ICON } from "./city-map-view";
 import { type PlacePhrase, PlacePhrases } from "./place-phrases";
-import { itemAccess, lessonsLeftBefore, placeStatus, reachedStage, type RelationshipLevel } from "./place-status";
+import {
+  itemAccess,
+  lessonsLeftBefore,
+  nextRelationship,
+  placeRelationshipLevel,
+  placeStatus,
+  reachedStage,
+  type RelationshipLevel,
+} from "./place-status";
 import { PlaceStages, PlaceStatusBadge } from "./place-status-badge";
 
 /**
  * หน้าสถานที่ (spec "แผนที่เมือง" + UI/UX · 9.3): ภาพปก (ยังไม่มีภาพ → ไอคอน) + ชื่อ/คำอธิบาย/ป้ายสถานะ + แบนเนอร์ตามสถานะ
  * listen: "ตอนนี้คุณฟังได้แล้ว เรียนถึง Stage {speakStage} อีก {n} บท…" · speak: "คุณพร้อมคุยที่นี่แล้ว…" · locked: บอกว่าเปิดเมื่อไร + ปุ่มไปบทถัดไป (ไม่แสดงเนื้อหา)
- * คนประจำที่ (ชื่อ — ระดับความสนิท + progress มาใน 9.4) · เรื่องที่คุยได้ (ล็อกบอกเหตุผล · บทสนทนาของสถานที่ยังไม่มีใน content → "เร็วๆ นี้")
- * วลีที่ใช้ที่นี่ (PlacePhrases) · เกมเฉพาะที่ (ยังไม่มีเกม → "เร็วๆ นี้")
- * ความสนิทยังไม่มี (9.4) → ถือเป็น "เพิ่งรู้จัก" ตอนตรวจเงื่อนไขหัวข้อ/วลี · stage จากบทที่จบ (บัญชี + ในเครื่อง)
+ * คนประจำที่ (9.4): ระดับความสนิท + แถบไปถึงระดับถัดไป ("คุยจบอีก n ครั้ง จะเป็น …") จาก GET /api/city/relationships
+ *   ยังไม่ login (401) = เพิ่งรู้จักทุกคน + ชวนเข้าสู่ระบบ · ความสนิทเพิ่มเฉพาะคุยจบในสถานะพูดได้ (listen แสดงหมายเหตุ)
+ * เรื่องที่คุยได้ (ล็อกบอกเหตุผล · บทสนทนาของสถานที่ยังไม่มีใน content → "เร็วๆ นี้") · วลีที่ใช้ที่นี่ (PlacePhrases) · เกมเฉพาะที่ ("เร็วๆ นี้")
+ * เงื่อนไขความสนิทของหัวข้อ/วลี = ระดับสูงสุดในบรรดาคนประจำที่ · stage จากบทที่จบ (บัญชี + ในเครื่อง)
  */
 
 export type PlaceDetail = CityPlace & {
@@ -31,22 +40,40 @@ export type PlaceDetail = CityPlace & {
   games: { id: string; name: string }[];
 };
 
-const DEFAULT_LEVEL: RelationshipLevel = "STRANGER";
+type Relationship = { level: RelationshipLevel; conversationsCompleted: number };
+/** undefined = กำลังโหลด · null = ยังไม่ login / โหลดไม่ได้ (ทุกคน = เพิ่งรู้จัก) */
+type Relationships = Map<string, Relationship> | null | undefined;
+
+const STRANGER: Relationship = { level: "STRANGER", conversationsCompleted: 0 };
+
+async function loadRelationships(placeSlug: string): Promise<Map<string, Relationship> | null> {
+  try {
+    const response = await fetch(`/api/city/relationships?place=${encodeURIComponent(placeSlug)}`, { cache: "no-store" });
+    if (!response.ok) return null;
+    const body = (await response.json()) as { residents?: ({ residentId: string } & Relationship)[] };
+    return new Map((body.residents ?? []).map(({ residentId, level, conversationsCompleted }) => [residentId, { level, conversationsCompleted }]));
+  } catch {
+    return null;
+  }
+}
 
 export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: readonly CityLesson[] }) {
   const t = useTranslations("place");
   const tMap = useTranslations("cityMap");
   const [completed, setCompleted] = useState<ReadonlySet<string> | null>(null);
+  const [relationships, setRelationships] = useState<Relationships>(undefined);
 
   useEffect(() => {
     let active = true;
-    void loadCompletedLessons().then((done) => {
-      if (active) setCompleted(done);
+    void Promise.all([loadCompletedLessons(), loadRelationships(place.slug)]).then(([done, levels]) => {
+      if (!active) return;
+      setCompleted(done);
+      setRelationships(levels);
     });
     return () => {
       active = false;
     };
-  }, []);
+  }, [place.slug]);
 
   const back = (
     <Link href="/city" className={cn(buttonVariants({ variant: "ghost", size: "lg" }), "self-start")}>
@@ -71,6 +98,8 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
   const nextLesson = lessons.find((lesson) => !completed.has(lesson.key));
   const Icon = PLACE_ICON[place.slug];
   const src = place.image ? mediaUrl(place.image.path) : null;
+  const relationshipOf = (residentId: string): Relationship => relationships?.get(residentId) ?? STRANGER;
+  const placeLevel = placeRelationshipLevel(place.residents.map((resident) => relationshipOf(resident.id).level));
 
   return (
     <div className="flex flex-col gap-6">
@@ -130,15 +159,50 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
             <h2 id="place-residents" className="font-heading text-xl font-bold">
               {t("residentsTitle")}
             </h2>
+            {relationships === null ? (
+              <p className="text-base text-muted-foreground">{t("relationship.signIn")}</p>
+            ) : status === "listen" ? (
+              <p className="text-base text-muted-foreground">{t("relationship.listenNote")}</p>
+            ) : null}
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {place.residents.map((resident) => (
-                <li key={resident.id} className="surface flex items-center gap-3 p-4">
-                  <span aria-hidden className="flex size-12 shrink-0 items-center justify-center rounded-full bg-speak-soft font-heading text-lg font-bold">
-                    {resident.name.slice(0, 1)}
-                  </span>
-                  <span className="font-semibold">{resident.name}</span>
-                </li>
-              ))}
+              {place.residents.map((resident) => {
+                const relationship = relationshipOf(resident.id);
+                const next = nextRelationship(relationship.conversationsCompleted);
+                return (
+                  <li key={resident.id} className="surface flex items-start gap-3 p-4">
+                    <span aria-hidden className="flex size-12 shrink-0 items-center justify-center rounded-full bg-speak-soft font-heading text-lg font-bold">
+                      {resident.name.slice(0, 1)}
+                    </span>
+                    <span className="flex min-w-0 flex-1 flex-col gap-1.5">
+                      <span className="font-semibold">{resident.name}</span>
+                      <span className="self-start rounded-full bg-primary-soft px-2.5 py-0.5 text-sm font-semibold text-primary">
+                        {tMap(`levels.${relationship.level}`)}
+                      </span>
+                      {relationships !== undefined &&
+                        (next ? (
+                          <>
+                            <span aria-hidden className="h-2 overflow-hidden rounded-full bg-muted">
+                              <span
+                                className="block h-full rounded-full bg-success"
+                                style={{ width: `${Math.min(100, (relationship.conversationsCompleted / next.target) * 100)}%` }}
+                              />
+                            </span>
+                            <span className="text-sm text-muted-foreground">
+                              {t("relationship.toNext", {
+                                done: relationship.conversationsCompleted,
+                                target: next.target,
+                                count: next.needed,
+                                level: tMap(`levels.${next.level}`),
+                              })}
+                            </span>
+                          </>
+                        ) : (
+                          <span className="text-sm text-muted-foreground">{t("relationship.max")}</span>
+                        ))}
+                    </span>
+                  </li>
+                );
+              })}
             </ul>
           </section>
 
@@ -148,7 +212,7 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
             </h2>
             <ul className="flex flex-col gap-2">
               {place.topics.map((topic) => {
-                const access = itemAccess(topic, place, stage, DEFAULT_LEVEL);
+                const access = itemAccess(topic, place, stage, placeLevel);
                 return (
                   <li
                     key={topic.slug}
@@ -180,7 +244,7 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
               {t("phrasesTitle")}
             </h2>
             {place.phrases.length > 0 ? (
-              <PlacePhrases phrases={place.phrases} status={status} unlockStage={place.unlockStage} stage={stage} level={DEFAULT_LEVEL} />
+              <PlacePhrases phrases={place.phrases} status={status} unlockStage={place.unlockStage} stage={stage} level={placeLevel} />
             ) : (
               <p className="text-base text-muted-foreground">{t("phrasesEmpty")}</p>
             )}

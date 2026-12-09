@@ -145,3 +145,20 @@ export const placeDialogueSchema = z
   });
 
 export type PlaceDialogue = z.infer<typeof placeDialogueSchema>;
+
+/**
+ * body ของ POST /api/city/relationships — คุยจบ 1 หัวข้อในสถานที่ (9.4) · คนที่คุยด้วย = residentId ในไฟล์บทสนทนา (ไม่รับจาก client)
+ * turns = ผลของเทิร์นผู้เรียนทุกเทิร์น (server ตรวจว่าครบตรงกับไฟล์) · localDate = วันที่ตามเครื่อง (นับ/ให้ XP วันละครั้งต่อหัวข้อ)
+ */
+export const recordConversationSchema = z
+  .strictObject({
+    placeSlug: placeSlugSchema,
+    topicSlug: contentIdSchema,
+    localDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    turns: z
+      .array(z.strictObject({ turnId: contentIdSchema, outcome: z.enum(["passed", "failed", "unavailable"]) }))
+      .min(1)
+      .max(40),
+  });
+
+export type RecordConversationInput = z.infer<typeof recordConversationSchema>;

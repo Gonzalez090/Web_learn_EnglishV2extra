@@ -1,7 +1,7 @@
 # Progress — สมุดบันทึกงาน
 
 ## อัปเดตล่าสุด
-2026-12-09 (9.3 หน้าสถานที่ ผ่าน)
+2026-12-09 (9.4 ความสนิท ผ่าน)
 
 ## เฟสปัจจุบัน
 เฟส 9 — แผนที่เมือง (ผู้ใช้ยืนยัน 2026-12-09) · เฟส 8 จบ 2026-12-09 · เฟส 7 จบ 2026-12-08
@@ -1271,7 +1271,15 @@
   · แชททดสอบรอบแรก: หน้าตา/การทำงานผ่าน · ไม่ผ่าน 1: console error "params accessed outside <Suspense>…" ทุกครั้งที่เข้าหน้าสถานที่
     → export const instant = false (เหมือนหน้าบท) · ข้อเสนอ: ปุ่มในการ์ดวลีไม่ตัดบรรทัด (320 ตัวใหญ่ล้น) → whitespace-normal + หดได้ → รอบ 2 ผ่าน
   · ข้อเสนอค้าง (ของเดิมทั้งเว็บ): slug ผิด = หน้า 404 default ของ Next (อังกฤษ) + console "Encountered a script tag…" (หน้าบทก็เป็น) → ทำหน้า not-found ของเว็บเอง
-- [ ] 9.4 คนประจำที่ + ระดับความสนิท
+- [x] 9.4 คนประจำที่ + ระดับความสนิท — แชททดสอบผ่าน (POST สำเร็จทดสอบได้แค่สคริปต์ — ยังไม่มี place-dialogues + บัญชี Stage 1) — ผู้ใช้เลือก (2026-12-09): แสดงผล + บันทึกได้ · เกณฑ์ให้ Claude เลือกแบบเน้นพูด → 2/5/10 ·
+      อนุญาตโฟลเดอร์ api/city/relationships
+  · place-status: RELATIONSHIP_THRESHOLDS · levelForConversations · nextRelationship · placeRelationshipLevel (สูงสุดในคนประจำที่) · conversationCounts (≥ 60%)
+  · progress/daily-xp.server.ts: awardDailyXp + isPlausibleLocalDate (แยกจาก mini-game-scores — คีย์มินิเกมเดิม "mini:<วันที่>:<gameId>")
+  · city-map/relationships.server.ts: getPlaceRelationships · loadPlaceDialogue · checkConversation (ไม่แตะ DB · ตรวจด้วยสคริปต์ครบ) · recordConversation
+    (speak + หัวข้อ/บทสนทนาเปิด + เทิร์นครบ → นับวันละครั้งต่อหัวข้อ ผูกกับ XP 20 · upsert increment แบบ atomic · ระดับคิดจากจำนวน)
+  · api/city/relationships: GET ?place= / POST · place.schema recordConversationSchema · ยังไม่มี place-dialogues → POST = 400 ทุกครั้งจนเฟส 13
+  · place-view: การ์ดคนประจำที่ = ระดับ + แถบ "คุยจบแล้ว x/y ครั้ง — อีก n ครั้ง จะเป็น …" · ไม่ login = ชวนเข้าสู่ระบบ · listen = หมายเหตุวิธีเพิ่มความสนิท ·
+    หัวข้อ/วลีใช้ระดับจริง · build ผ่าน
 - [ ] 9.5 toast ปลดล็อก
 
 ### เฟส 10 — ภารกิจ ทบทวน เวลาเรียน

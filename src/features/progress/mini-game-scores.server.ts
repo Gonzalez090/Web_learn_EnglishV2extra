@@ -23,57 +23,28 @@ import { db } from "@/lib/db.server";
 import type { Prisma } from "../../../prisma/generated/client/client";
 
 import { completedLessonKeysForUser } from "./completed-lessons.server";
+import { awardDailyXp, isPlausibleLocalDate } from "./daily-xp.server";
 import type { RecordMiniGameResultInput, RecordSpeedTapResultInput, SpeedTapSaveResult } from "./progress.schema";
-
-const DAY_MS = 24 * 60 * 60 * 1000;
-
-/** วันที่ตามเครื่องผู้ใช้ต้องอยู่ห่างวันที่ UTC ตอนนี้ไม่เกิน 1 วัน (เขตเวลา −12 ถึง +14) — กันส่งวันอื่นมาปั๊ม XP */
-export function isPlausibleLocalDate(localDate: string, now: Date): boolean {
-  const date = Date.parse(`${localDate}T00:00:00Z`);
-  if (Number.isNaN(date) || new Date(date).toISOString().slice(0, 10) !== localDate) return false;
-  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-  return Math.abs(date - today) <= DAY_MS;
-}
-
-/** localDate ใหม่กว่าวันในคีย์ XP ล่าสุด ("mini:YYYY-MM-DD:<gameId>") หรือไม่ */
-export function isNewerXpDate(localDate: string, latestKey: string): boolean {
-  return localDate > latestKey.slice("mini:".length, "mini:".length + 10);
-}
 
 /** บทที่ผู้ใช้เรียนจบแล้ว (ตาราง progress — completed-lessons.server) */
 async function completedLessonsForUser(userId: string): Promise<MiniGameLesson[]> {
   return completedLessonsOf(loadMiniGameLessons("th"), await completedLessonKeysForUser(userId));
 }
 
-/**
- * XP มินิเกมวันละครั้งต่อเกม (ผู้ใช้เลือก 2026-12-08) — idempotencyKey "mini:<วันที่ตามเครื่อง>:<gameId>" · ON CONFLICT DO NOTHING ·
- * วันที่ต้องใหม่กว่าวันล่าสุดที่เกมนี้เคยได้ XP — กันส่ง เมื่อวาน/วันนี้/พรุ่งนี้ (ยอม ±1 วัน) แล้วได้ XP 3 ครั้งในวันจริงวันเดียว
- * (แชททดสอบ 7.6.2) → รวม XP ไม่เกินจำนวนวันจริง + 1 · คีย์เรียงตามวันที่ได้ด้วยการเรียงตัวอักษร
- */
-async function awardDailyMiniXp(
+/** XP มินิเกมวันละครั้งต่อเกม (ผู้ใช้เลือก 2026-12-08) — คีย์ "mini:<วันที่>:<gameId>" · กติกาวันที่อยู่ใน daily-xp.server */
+function awardDailyMiniXp(
   tx: Prisma.TransactionClient,
   args: { userId: string; gameId: string; localDate: string; amount: number; sourceRef: string },
 ): Promise<number> {
-  if (args.amount <= 0) return 0;
-  const latest = await tx.xpEvent.findFirst({
-    where: { userId: args.userId, idempotencyKey: { startsWith: "mini:", endsWith: `:${args.gameId}` } },
-    orderBy: { idempotencyKey: "desc" },
-    select: { idempotencyKey: true },
+  return awardDailyXp(tx, {
+    userId: args.userId,
+    prefix: "mini",
+    scope: args.gameId,
+    localDate: args.localDate,
+    amount: args.amount,
+    source: "GAME",
+    sourceRef: `${args.sourceRef}:${args.gameId}`,
   });
-  if (latest?.idempotencyKey && !isNewerXpDate(args.localDate, latest.idempotencyKey)) return 0;
-  const created = await tx.xpEvent.createMany({
-    data: [
-      {
-        userId: args.userId,
-        amount: args.amount,
-        source: "GAME",
-        sourceRef: `${args.sourceRef}:${args.gameId}`,
-        idempotencyKey: `mini:${args.localDate}:${args.gameId}`,
-      },
-    ],
-    skipDuplicates: true,
-  });
-  return created.count > 0 ? args.amount : 0;
 }
 
 /**

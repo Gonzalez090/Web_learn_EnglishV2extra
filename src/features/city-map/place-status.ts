@@ -68,3 +68,34 @@ export function itemAccess(
 export function nextPlaceToUnlock<T extends { unlockStage: number }>(places: readonly T[], stage: number): T | undefined {
   return places.filter((place) => place.unlockStage > stage).sort((a, b) => a.unlockStage - b.unlockStage)[0];
 }
+
+/**
+ * ความสนิทกับคนประจำที่ (9.4 · ผู้ใช้ให้เลือกแบบเน้นพูดและใช้ได้จริง 2026-12-09):
+ * ขึ้นระดับเมื่อ "คุยจบ" รวมครบ 2 / 5 / 10 ครั้ง (คนคุ้นหน้า / เพื่อน / เพื่อนสนิท)
+ * คุยจบ = จบบทสนทนาของหัวข้อในสถานะพูดได้ + พูดผ่าน ≥ 60% ของเทิร์นผู้เรียน · หัวข้อเดิมนับได้วันละครั้ง (ต้องกลับมาพูดหลายวัน/หลายหัวข้อ)
+ */
+export const RELATIONSHIP_THRESHOLDS: Record<RelationshipLevel, number> = { STRANGER: 0, ACQUAINTANCE: 2, FRIEND: 5, CLOSE_FRIEND: 10 };
+export const CONVERSATION_PASS_RATIO = 0.6;
+/** XP ต่อการคุยจบที่นับ (วันละครั้งต่อหัวข้อ) */
+export const PLACE_CONVERSATION_XP = 20;
+
+export function levelForConversations(count: number): RelationshipLevel {
+  return [...RELATIONSHIP_LEVELS].reverse().find((level) => count >= RELATIONSHIP_THRESHOLDS[level]) ?? "STRANGER";
+}
+
+/** ระดับถัดไป + ต้องคุยจบอีกกี่ครั้ง (ระดับสูงสุดแล้ว = null) */
+export function nextRelationship(count: number): { level: RelationshipLevel; needed: number; target: number } | null {
+  const next = RELATIONSHIP_LEVELS.find((level) => RELATIONSHIP_THRESHOLDS[level] > count);
+  return next ? { level: next, needed: RELATIONSHIP_THRESHOLDS[next] - count, target: RELATIONSHIP_THRESHOLDS[next] } : null;
+}
+
+/** ระดับที่ใช้ตรวจหัวข้อ/วลีของสถานที่ = ระดับสูงสุดในบรรดาคนประจำที่ของที่นั้น */
+export function placeRelationshipLevel(levels: readonly RelationshipLevel[]): RelationshipLevel {
+  return levels.reduce<RelationshipLevel>((best, level) => (relationshipAtLeast(level, best) ? level : best), "STRANGER");
+}
+
+/** คุยจบนับไหม: พูดผ่าน ≥ 60% ของเทิร์นผู้เรียน (ไมค์ใช้ไม่ได้ = ไม่ผ่าน) */
+export function conversationCounts(outcomes: readonly ("passed" | "failed" | "unavailable")[]): boolean {
+  if (outcomes.length === 0) return false;
+  return outcomes.filter((outcome) => outcome === "passed").length / outcomes.length >= CONVERSATION_PASS_RATIO;
+}
