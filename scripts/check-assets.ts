@@ -8,12 +8,13 @@
  *   ผิดพลาด (exit 1): ไฟล์ที่ content อ้างถึงแต่ไม่มีใน media/ · imageId ที่ไม่มีใน image-manifest · ไฟล์ชื่อผิดรูปแบบ ·
  *     ไฟล์เสียงของคำที่ชื่อไม่ตรง id คำ · ไฟล์ที่ content อ้างถึงแต่ยังไม่อยู่บน R2
  *   คำเตือน: ภาพ/เสียงที่ content ยังไม่มี (คำไม่มีภาพ/เสียงครบ 4 ไฟล์ รวม slow, ภาพ Stage, ภาพสถานที่, เสียงวลีของสถานที่) ·
- *     ไฟล์ใน media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id) · ขนาดเกินมาตรฐาน (ภาพ > 60 KB / กว้างเกิน 600 px — ภาพสถานที่ 1000 px ·
+ *     ไฟล์ใน media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id) · ขนาดเกินมาตรฐาน (ภาพ > 60 KB / กว้างเกิน 600 px — ภาพสถานที่ 1000 px
+ *     อ่านจาก header WebP จริง + เทียบกับ width/height ใน image-manifest ·
  *     เสียงไม่ใช่ mono หรือเกิน 48 kbps) · ไฟล์ readme ที่ชื่อไม่ใช่ README.md ตรงตัว
  * exit: 0 ผ่าน · 1 มีข้อผิดพลาด (หรือมีคำเตือนเมื่อใช้ --strict) / argument ผิด
  * รันผ่าน tsx --conditions=react-server + --env-file-if-exists=.env.local (อ่านแค่ NEXT_PUBLIC_MEDIA_BASE_URL ซึ่งไม่ใช่ค่าลับ)
  */
-import { readdir, readFile, stat } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { parseArgs } from "node:util";
 
@@ -107,6 +108,19 @@ function mp3Info(buffer: Buffer): { kbps: number; mono: boolean } | null {
     if (version === 1 || layer !== 1 || bitrateIndex === 0 || bitrateIndex === 15) continue;
     const kbps = (version === 3 ? MPEG1_L3_KBPS : MPEG2_L3_KBPS)[bitrateIndex] ?? 0;
     return { kbps, mono: buffer[i + 3] >> 6 === 0b11 };
+  }
+  return null;
+}
+
+/** กว้าง×สูงจาก header ของ WebP (VP8 lossy / VP8L lossless / VP8X extended) — อ่านไม่ได้ = null */
+function webpSize(buffer: Buffer): { width: number; height: number } | null {
+  if (buffer.length < 30 || buffer.toString("latin1", 0, 4) !== "RIFF" || buffer.toString("latin1", 8, 12) !== "WEBP") return null;
+  const chunk = buffer.toString("latin1", 12, 16);
+  if (chunk === "VP8X") return { width: 1 + buffer.readUIntLE(24, 3), height: 1 + buffer.readUIntLE(27, 3) };
+  if (chunk === "VP8 ") return { width: buffer.readUInt16LE(26) & 0x3fff, height: buffer.readUInt16LE(28) & 0x3fff };
+  if (chunk === "VP8L") {
+    const bits = buffer.readUInt32LE(21);
+    return { width: (bits & 0x3fff) + 1, height: ((bits >> 14) & 0x3fff) + 1 };
   }
   return null;
 }
@@ -223,11 +237,22 @@ async function main(): Promise<number> {
   for (const file of onDisk) {
     const full = path.join(MEDIA, ...file.split("/"));
     if (file.endsWith(".webp")) {
-      const { size } = await stat(full);
-      if (size > IMAGE_MAX_BYTES) add(report.warnings, "ภาพเกิน 60 KB", `${file} (${kb(size)})`);
+      const buffer = await readFile(full);
+      if (buffer.length > IMAGE_MAX_BYTES) add(report.warnings, "ภาพเกิน 60 KB", `${file} (${kb(buffer.length)})`);
       const maxWidth = file.startsWith("images/places/") ? PLACE_IMAGE_MAX_WIDTH : IMAGE_MAX_WIDTH;
-      const width = imageByPath.get(file)?.width;
-      if (width && width > maxWidth) add(report.warnings, "ภาพกว้างเกินมาตรฐาน", `${file} (${width}px > ${maxWidth}px)`);
+      const actual = webpSize(buffer);
+      const listed = imageByPath.get(file);
+      if (!actual) add(report.warnings, "อ่านหัวไฟล์ WebP ไม่ได้", file);
+      else {
+        if (actual.width > maxWidth) add(report.warnings, "ภาพกว้างเกินมาตรฐาน", `${file} (${actual.width}px > ${maxWidth}px)`);
+        if (listed && (listed.width !== actual.width || listed.height !== actual.height)) {
+          add(
+            report.warnings,
+            "ขนาดภาพใน image-manifest ไม่ตรงกับไฟล์จริง",
+            `${file} (manifest ${listed.width}×${listed.height} · ไฟล์ ${actual.width}×${actual.height})`,
+          );
+        }
+      }
     } else {
       const info = mp3Info(await readFile(full));
       if (!info) add(report.warnings, "อ่านหัวไฟล์ MP3 ไม่ได้", file);

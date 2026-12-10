@@ -1397,7 +1397,13 @@
     MP3 ไม่ใช่ mono ≤ 48 kbps (อ่าน frame แรก) · readme ชื่อไม่ตรง · --strict = คำเตือนก็ไม่ผ่าน
   · ผลตอนนี้: ผิดพลาด 0 · คำเตือน 47 (สถานที่ไม่มีภาพ 11 · ตัวละครไม่มีภาพ 20 · ไฟล์เก่าไม่มีใครอ้างถึง 14 เช่น mom.webp (ใช้ mom.v2) / rattle · door.webp 127 KB · grass.webp 60.8 KB)
   · ข้อเสนอ 11.2: argument ผิด (--dryrun) → "argument ไม่ถูกต้อง: Unknown option" + วิธีใช้ exit 1 (ทั้ง 2 สคริปต์) · README บอกให้ใช้ prefix ไม่มี / นำหน้า
-- [ ] 11.4 เปลี่ยนเป็น media-url จาก R2
+- [x] 11.4 เปลี่ยนเป็น media-url จาก R2 — แชททดสอบผ่าน (production :3001 ภาพ/เสียงจาก :4000 ทั้งหมด · /_next/image 0 · CSP ไม่มี violation · dev ยังใช้ /api/dev/media) · build ใหม่แบบปกติแล้ว
+  · ค้าง: อัปโหลดขึ้น R2 จริง + ตั้ง NEXT_PUBLIC_MEDIA_BASE_URL — รอผู้ใช้ตั้งบัญชี R2 (docs/api-keys.md ข้อ 7) แล้วรัน npm run media:upload → media:check
+  · ตรวจแล้ว: ทุกจุดที่โหลดภาพ/เสียงใช้ mediaUrl (ตั้ง NEXT_PUBLIC_MEDIA_BASE_URL = <base>/<path> · dev ไม่ตั้ง = /api/dev/media · production ไม่ตั้ง = placeholder) ·
+    CSP img-src/media-src ใส่ origin ของ base แล้ว · <Image> ทุกตัวมี unoptimized (19 จุด)
+  · next.config images.unoptimized = true ทั้งแอป (ไม่มี /_next/image · กันลืม) · check-assets อ่านกว้าง×สูงจาก header WebP จริง + เตือนถ้าไม่ตรง manifest
+  · ทดสอบแทน R2: build production ด้วย NEXT_PUBLIC_MEDIA_BASE_URL=http://127.0.0.1:4000 (python http.server เสิร์ฟ media/) → next start :3001
+    (ก่อน commit ต้อง build ใหม่แบบปกติ ไม่ให้ .next ค้างค่าทดสอบ)
 
 ### เฟส 12 — ความปลอดภัย
 - [ ] 12.1 rate limit API สำคัญ

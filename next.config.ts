@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
+  // ภาพทั้งหมดเตรียมขนาดไว้แล้ว (webp 600px) และมาจาก R2 → ไม่ใช้ Image Optimization ของ Vercel (spec · 11.4 กันโควตาหมด)
+  // ตั้งทั้งแอปกันลืมใส่ unoptimized ทีละ <Image> (ไม่มี /_next/image และไม่ต้องตั้ง remotePatterns)
+  images: { unoptimized: true },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
