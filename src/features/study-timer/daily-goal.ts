@@ -1,6 +1,6 @@
 /**
  * เป้าเวลาเรียนต่อวัน (spec "เวลาเรียนและการแจ้งเตือนพัก": 5 / 10 / 15 / 20 นาที ค่าเริ่มต้น 10)
- * ตอนนี้เก็บใน localStorage ต่ออุปกรณ์ · เฟส 10.4 (นับเวลา + sync) จะเก็บลง Settings.dailyGoalMinutes ใน DB ให้คนที่ login
+ * ตอนนี้เก็บใน localStorage ต่ออุปกรณ์ · 10.5 (streak — server ต้องรู้เป้า) จะเก็บลง Settings.dailyGoalMinutes ใน DB ให้คนที่ login
  * (ตาราง settings มี CHECK daily_goal_minutes IN (5,10,15,20) อยู่แล้ว)
  */
 

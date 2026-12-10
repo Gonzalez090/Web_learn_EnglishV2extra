@@ -6,6 +6,7 @@ import { Suspense } from "react";
 
 import { MiniGamePlayer } from "@/features/games/mini-game-player";
 import { loadMiniGameCards, loadMiniGameLessons } from "@/features/games/mini-games.server";
+import { StudyTimerActive } from "@/features/study-timer/study-timer-badge";
 import { routing } from "@/i18n/routing";
 
 /**
@@ -29,6 +30,8 @@ export default async function MiniGamePlayPage({ params }: PageProps<"/[locale]/
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
+      {/* โหมดเต็มจอ (มีเวลาของเกมเอง) — นับเวลาเรียนแต่ไม่แสดงป้าย · 10.4 */}
+      <StudyTimerActive />
       <Suspense fallback={fallback}>
         <MiniGamePlayer lessons={loadMiniGameLessons(locale)} cards={cards} passiveIds={passiveIds} />
       </Suspense>

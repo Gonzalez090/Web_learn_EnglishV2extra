@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { ReviewWord } from "@/features/daily-review/review-session";
 import { ReviewView } from "@/features/daily-review/review-view";
 import { loadMiniGameCards, loadMiniGameLessons } from "@/features/games/mini-games.server";
+import { StudyTimerBadge } from "@/features/study-timer/study-timer-badge";
 import { routing } from "@/i18n/routing";
 
 /**
@@ -37,9 +38,12 @@ export default async function ReviewPage({ params }: PageProps<"/[locale]/review
 
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-5 p-4 md:p-8">
-      <header className="flex flex-col gap-1">
-        <h1 className="font-heading text-2xl font-bold md:text-3xl">{t("title")}</h1>
-        <p className="text-base text-muted-foreground">{t("intro.lead")}</p>
+      <header className="flex flex-wrap items-start justify-between gap-x-4 gap-y-1">
+        <div className="flex min-w-0 flex-col gap-1">
+          <h1 className="font-heading text-2xl font-bold md:text-3xl">{t("title")}</h1>
+          <p className="text-base text-muted-foreground">{t("intro.lead")}</p>
+        </div>
+        <StudyTimerBadge />
       </header>
       <ReviewView words={words} pool={cards} lessons={lessons.map(({ key, vocab }) => ({ key, vocab }))} />
     </div>

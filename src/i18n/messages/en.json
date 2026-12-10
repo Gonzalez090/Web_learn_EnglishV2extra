@@ -46,7 +46,10 @@
     "stagePercent": "{percent}% of this stage done",
     "goalTitle": "Daily goal",
     "goalValue": "{minutes} min",
-    "goalNote": "Tracking your study time against the goal is coming soon",
+    "goalToday": "Today: {minutes} of {goal} min",
+    "goalReached": "Goal reached today. Great job!",
+    "goalProgress": "Study time today against your goal",
+    "goalNote": "Only time on learning pages counts (lessons, games, review, places)",
     "goalChange": "Change goal",
     "upcomingTitle": "Coming soon",
     "upcomingQuests": "Daily quests",
@@ -331,7 +334,6 @@
     },
     "start": "Start lesson",
     "notReady": "This lesson isn't ready yet. We're preparing the content.",
-    "timeLabel": "Time spent",
     "progressLabel": "Lesson progress",
     "stepOf": "Word {current} of {total}",
     "sections": {
@@ -828,5 +830,10 @@
     "bonus": "Finish all 3 quests for a +{xp} XP bonus",
     "bonusDone": "All 3 quests done — bonus +{xp} XP",
     "lesson": "Lesson {number}: {title}"
+  },
+  "studyTimer": {
+    "label": "Study time today",
+    "paused": "Paused",
+    "pausedHint": "Timer paused — tap or press anything to keep counting"
   }
 }

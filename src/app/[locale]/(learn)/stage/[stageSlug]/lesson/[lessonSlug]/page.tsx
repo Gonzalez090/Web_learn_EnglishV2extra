@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
 import { listLessonRoutes, listVocabUpToLesson, loadLesson } from "@/features/curriculum/lessons.server";
 import { loadLessonDialogue } from "@/features/dialogue/dialogue.server";
+import { StudyTimerActive } from "@/features/study-timer/study-timer-badge";
 import { vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
@@ -49,7 +50,10 @@ export default async function LessonPage({ params }: Props) {
   const t = await getTranslations("lesson");
 
   return (
-    <LessonPlayer
+    <>
+      {/* นับเวลาเรียนทุกช่วงของบท (ป้ายเวลาแสดงที่แถบบนตอนเรียนคำ) — 10.4 */}
+      <StudyTimerActive />
+      <LessonPlayer
       stage={lesson.stage}
       lessonSlug={lesson.slug}
       stageLabel={t("stageLesson", { stage: lesson.stage, number: lesson.number })}
@@ -65,6 +69,7 @@ export default async function LessonPage({ params }: Props) {
       lessonNumber={lesson.number}
       gamePool={loadVocabCards(stageSlug, listVocabUpToLesson(stageSlug, lessonSlug))}
       dialogue={loadLessonDialogue(stageSlug, lessonSlug) ?? undefined}
-    />
+      />
+    </>
   );
 }

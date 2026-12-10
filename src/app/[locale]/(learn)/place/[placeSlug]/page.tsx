@@ -10,6 +10,7 @@ import { PLACE_SLUGS } from "@/features/city-map/city-map.constants";
 import { cityLessons, loadPlaces, placeImage } from "@/features/city-map/city-map.server";
 import { type PlaceDetail, PlaceView } from "@/features/city-map/place-view";
 import { charactersFileSchema } from "@/features/dialogue/character.schema";
+import { StudyTimerBadge } from "@/features/study-timer/study-timer-badge";
 import { routing } from "@/i18n/routing";
 
 /**
@@ -86,6 +87,7 @@ export default async function PlacePage({ params }: Props) {
 
   return (
     <div className="mx-auto flex w-full max-w-5xl flex-col gap-5 p-4 md:p-8">
+      <StudyTimerBadge className="-mb-3 self-end" />
       <PlaceView place={detail} lessons={cityLessons()} />
     </div>
   );

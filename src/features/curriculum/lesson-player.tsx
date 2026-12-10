@@ -10,7 +10,6 @@ import {
   LogOutIcon,
   MicIcon,
   PlayIcon,
-  TimerIcon,
   WholeWordIcon,
   XIcon,
 } from "lucide-react";
@@ -29,13 +28,14 @@ import { lessonKey, loadCompletedLessons } from "@/features/progress/load-progre
 import { type LessonGameResult, saveGameResults } from "@/features/progress/save-game-results";
 import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
+import { StudyTimerBadge } from "@/features/study-timer/study-timer-badge";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import type { Skill } from "./content.schema";
-import { formatDuration, LessonFinish } from "./lesson-finish";
+import { LessonFinish } from "./lesson-finish";
 import {
   buildLessonSteps,
   lessonSectionsOf,
@@ -437,11 +437,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
             style={{ width: `${((index + 1) / steps.length) * 100}%` }}
           />
         </div>
-        <p className="flex shrink-0 items-center gap-1.5 text-base tabular-nums text-muted-foreground">
-          <TimerIcon className="size-5" aria-hidden />
-          <span className="sr-only">{t("timeLabel")}</span>
-          {formatDuration(elapsed)}
-        </p>
+        <StudyTimerBadge className="px-0" />
       </div>
 
       <div className="flex flex-col gap-2">
