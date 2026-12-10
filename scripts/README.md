@@ -19,6 +19,10 @@
   · exit 0 ครบ · 1 error/มีไฟล์ไม่สำเร็จ · 2 จะเกินโควตา · 130 กด Ctrl+C
   · `--force` สร้างใหม่ทับไฟล์เดิมทั้งหมด (เช่น เปลี่ยนวิธีแปลงเสียง) — **ใช้เฉพาะก่อนอัปโหลดขึ้น R2** (ไฟล์บน R2 immutable)
 - Kokoro (ฟรี ในเครื่อง): Docker Desktop + container `kokoro` ที่ 127.0.0.1:8880 (`TTS_PROVIDER=kokoro`) — วิธีติดตั้งดู docs/progress.md 5.5
+- `npm run media:upload -- --dry-run [--prefix images/]` — ดูว่าจะอัปโหลดอะไรขึ้น R2 (ยังไม่ตั้ง R2 ก็รันได้ = นับว่าทุกไฟล์ใหม่)
+- `npm run media:upload -- [--prefix images/] [--concurrency 4]` — อัปโหลดจริงเฉพาะไฟล์ใหม่ (เทียบ MD5 กับ ETag) · Cache-Control immutable ·
+  ไฟล์ที่มีบน R2 แล้วแต่เนื้อหาไม่ตรง = ข้าม+เตือน (ให้เปลี่ยนชื่อ .v2 · `--overwrite` = ทับ) · ไม่ลบไฟล์บน R2 ·
+  exit 0 ครบ · 1 มีไฟล์ไม่สำเร็จ · 2 ยังไม่ได้ตั้ง R2_* · 130 กด Ctrl+C
 - ffmpeg มาจาก `ffmpeg-static` (devDependency, GPL — ใช้แปลงไฟล์ในเครื่องเท่านั้น ไม่ติดไปกับเว็บ)
 - สคริปต์รันด้วย tsx (devDependency) — package.json ไม่ใช่ ESM: ไฟล์ .ts ใช้ top-level await ไม่ได้ (ใช้ `main().catch()`)
 

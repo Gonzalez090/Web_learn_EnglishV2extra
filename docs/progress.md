@@ -1382,8 +1382,14 @@
       (2) ต้องว่างต่อเนื่อง ≥ 1.5 วิ นับจากเข้าหน้า/สถานะค้างเปลี่ยน — กันขึ้นทับข้อแรกตอนหน้าเกมยังโหลด
 
 ### เฟส 11 — ไฟล์สื่อบน R2
-- [ ] 11.1 R2 client
-- [ ] 11.2 script upload-media
+- ผู้ใช้เลือก (2026-12-10): ยังไม่ได้ตั้ง R2 ใน .env.local → เขียนโค้ดก่อน ทดสอบแบบ dry-run · อัปโหลดจริงทีหลังเมื่อตั้ง R2 แล้ว
+- [x] 11.1+11.2 R2 client + script upload-media (รวมขั้น — client อย่างเดียวทดสอบไม่ได้) — แชททดสอบผ่าน (dry-run · ข้อเสนอ: argument ผิดบอกชัดๆ + README บอกให้ใช้ prefix ไม่มี / นำหน้า (Git Bash แปลง path) → ทำใน 11.3)
+  · dependency @aws-sdk/client-s3 · src/lib/r2.server.ts: createR2Bucket (serverEnv.r2 · endpoint <account>.r2.cloudflarestorage.com · region auto) ·
+    listR2Objects (ทีละ 1,000 → key/etag/size) · putR2Object (Content-Type จากนามสกุล webp/mp3 · Cache-Control immutable 1 ปี · ContentMD5)
+  · npm run media:upload -- [--dry-run] [--prefix images/] [--concurrency 4] [--overwrite] · เทียบ MD5 ในเครื่องกับ ETag บน R2 ·
+    ใหม่ = อัปโหลด · ไม่ตรง = ข้าม+เตือน (immutable → เปลี่ยนชื่อ .v2) เว้นแต่ --overwrite · ไม่ลบไฟล์บน R2 · ข้าม README.md ·
+    ชื่อไม่ตรงรูปแบบ = ไม่อัปโหลด+เตือน · exit 0/1/2 (ไม่ได้ตั้ง R2)/130
+  · ทดสอบในเครื่อง (ไม่มี R2): dry-run 822 ไฟล์ 9.6 MB (824 − README 2) · ไม่ dry-run = exit 2 พร้อมบอก key ที่ขาด · build ผ่าน
 - [ ] 11.3 script check-assets
 - [ ] 11.4 เปลี่ยนเป็น media-url จาก R2
 
