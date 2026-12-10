@@ -1,9 +1,11 @@
 "use client";
 
 import { BookOpenIcon, CircleCheckIcon, Gamepad2Icon, GiftIcon, type LucideIcon, MessagesSquareIcon, MicIcon, RotateCcwIcon, StoreIcon } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 
+import { Button } from "@/components/ui/button";
+import { signInWithGoogle } from "@/features/auth/auth.actions";
 import { localDateKey } from "@/features/progress/save-game-results";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -29,11 +31,13 @@ type Quests = QuestView[] | null | undefined;
 
 export function DailyQuestsCard() {
   const t = useTranslations("quests");
+  const tAuth = useTranslations("auth");
+  const locale = useLocale();
   const [quests, setQuests] = useState<Quests>(undefined);
 
   useEffect(() => {
     let active = true;
-    void fetch(`/api/quests?date=${localDateKey()}`, { cache: "no-store" })
+    void fetch(`/api/quests?date=${localDateKey()}&locale=${locale}`, { cache: "no-store" })
       .then(async (response) => (response.ok ? ((await response.json()) as { quests?: QuestView[] }).quests ?? [] : null))
       .catch(() => null)
       .then((value) => {
@@ -42,7 +46,7 @@ export function DailyQuestsCard() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [locale]);
 
   return (
     <section aria-labelledby="home-quests-title" className="flex flex-col gap-3">
@@ -53,8 +57,16 @@ export function DailyQuestsCard() {
         <div role="status" aria-busy="true" className="surface min-h-28">
           <span className="sr-only">{t("loading")}</span>
         </div>
-      ) : quests === null || quests.length === 0 ? (
-        <p className="surface p-4 text-base text-muted-foreground">{quests === null ? t("signIn") : t("none")}</p>
+      ) : quests === null ? (
+        // ยังไม่ login: ข้อความ + ปุ่มเข้าสู่ระบบในการ์ด (ข้อเสนอแชททดสอบ 10.3.1) — server action เดียวกับปุ่มใน sidebar
+        <form action={signInWithGoogle} className="surface flex flex-col items-start gap-3 p-4">
+          <p className="text-base text-muted-foreground">{t("signIn")}</p>
+          <Button type="submit" size="lg">
+            {tAuth("signInWithGoogle")}
+          </Button>
+        </form>
+      ) : quests.length === 0 ? (
+        <p className="surface p-4 text-base text-muted-foreground">{t("none")}</p>
       ) : (
         <>
           <ul className="surface grid divide-y p-0">
@@ -76,7 +88,12 @@ export function DailyQuestsCard() {
                       {quest.completed ? <CircleCheckIcon /> : <Icon />}
                     </span>
                     <span className="flex min-w-0 flex-1 flex-col gap-1">
-                      <span className="text-base font-semibold">{t(`types.${quest.type}`, { goal: quest.goal, percent: GAME_SCORE_PERCENT })}</span>
+                      <span className="text-base font-semibold">
+                        {t(`types.${quest.type}`, { goal: quest.goal, percent: GAME_SCORE_PERCENT })}
+                        {quest.lesson && quest.type !== "LEARN_NEW_WORDS" && (
+                          <span className="font-normal text-muted-foreground"> · {t("lesson", { number: quest.lesson.number, title: quest.lesson.title })}</span>
+                        )}
+                      </span>
                       <span aria-hidden className="h-2 overflow-hidden rounded-full bg-muted">
                         <span className="block h-full rounded-full bg-success" style={{ width: `${Math.round((quest.progress / quest.goal) * 100)}%` }} />
                       </span>

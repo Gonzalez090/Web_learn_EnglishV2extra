@@ -802,7 +802,7 @@
     "guest": {
       "title": "Sign in to review",
       "body": "Your review list lives in your account — sign in, then learn and play; we'll remember the words you miss",
-      "cta": "Go to settings"
+      "cta": "Sign in with Google"
     },
     "empty": {
       "title": "Nothing to review yet",
@@ -826,6 +826,7 @@
     "progress": "{progress}/{goal} done · +{xp} XP",
     "done": "Done · +{xp} XP",
     "bonus": "Finish all 3 quests for a +{xp} XP bonus",
-    "bonusDone": "All 3 quests done — bonus +{xp} XP"
+    "bonusDone": "All 3 quests done — bonus +{xp} XP",
+    "lesson": "Lesson {number}: {title}"
   }
 }

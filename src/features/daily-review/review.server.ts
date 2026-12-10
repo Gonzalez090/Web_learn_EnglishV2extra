@@ -4,6 +4,7 @@ import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
 import { loadLessonDialogue } from "@/features/dialogue/dialogue.server";
 import { awardDailyXp, isPlausibleLocalDate } from "@/features/progress/daily-xp.server";
+import { applyQuestEvent } from "@/features/daily-quests/quests.server";
 import { db } from "@/lib/db.server";
 
 import { type AnswerRecord, recordAnswers } from "./answer-log.server";
@@ -54,7 +55,14 @@ export async function recordLessonAnswers(userId: string, input: RecordLessonAns
         stage: input.stage,
       })),
   ];
-  if (records.length > 0) await db().$transaction((tx) => recordAnswers(tx, userId, records, input.localDate, now));
+  if (records.length > 0) {
+    // 10.3.2 ภารกิจ "ออกเสียงให้ผ่าน n คำ" = จำนวนข้อพูดที่ผ่าน
+    const passed = input.speak.filter((item) => item.result === "passed").length;
+    await db().$transaction(async (tx) => {
+      await recordAnswers(tx, userId, records, input.localDate, now);
+      await applyQuestEvent(tx, userId, { type: "PRONOUNCE_WORDS", passed }, input.localDate);
+    });
+  }
   return { recorded: records.length };
 }
 
@@ -99,6 +107,8 @@ export async function recordReviewAnswers(
       source: "REVIEW",
       sourceRef: "review:daily",
     });
+    // 10.3.2 ภารกิจ "ทบทวนให้จบ 1 รอบ"
+    await applyQuestEvent(tx, userId, { type: "REVIEW_MISTAKES" }, input.localDate);
     return { recorded: input.answers.length, xpAwarded };
   });
 }

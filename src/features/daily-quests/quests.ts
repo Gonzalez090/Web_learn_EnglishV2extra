@@ -13,7 +13,14 @@ export type QuestType = "LEARN_NEW_WORDS" | "GAME_SCORE" | "FINISH_DIALOGUE" | "
 /** ภารกิจที่เลือกได้วันนี้: ชนิด + เป้า + จุดที่ deep link ไป (targetRef = key บท "<stage>/<slug>" หรือ "review") */
 export type QuestCandidate = { type: QuestType; goal: number; targetRef: string };
 
-export type QuestView = QuestCandidate & { slot: number; progress: number; completed: boolean; href: string };
+export type QuestView = QuestCandidate & {
+  slot: number;
+  progress: number;
+  completed: boolean;
+  href: string;
+  /** ภารกิจที่ชี้ไปบท: เลข + ชื่อบท (แสดงต่อท้าย) */
+  lesson?: { number: number; title: string };
+};
 
 /** เกณฑ์ภารกิจเกม: เล่นเกมของบทให้ได้ ≥ 80% */
 export const GAME_SCORE_PERCENT = 80;

@@ -4,6 +4,7 @@ import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
 import { planGameWords, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import { answerItemTypeForGame, recordAnswers, utcDateKey } from "@/features/daily-review/answer-log.server";
+import { applyQuestEvent } from "@/features/daily-quests/quests.server";
 import { db } from "@/lib/db.server";
 
 import { isPlausibleLocalDate } from "./daily-xp.server";
@@ -53,6 +54,8 @@ export async function recordGameResult(userId: string, input: RecordGameResultIn
       localDate,
       now,
     );
+    // 10.3.2 ภารกิจ "เล่นเกมของบทให้ได้ 80%": บทตรงกับเป้า + % ถูกครั้งแรก
+    await applyQuestEvent(tx, userId, { type: "GAME_SCORE", lessonKey: key, percent: Math.round((summary.correct / summary.total) * 100) }, localDate);
     if (summary.xp <= 0) return { xpAwarded: 0 };
     const created = await tx.xpEvent.createMany({
       data: [

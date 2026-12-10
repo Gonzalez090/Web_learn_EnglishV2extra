@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { Button, buttonVariants } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
+import { signInWithGoogle } from "@/features/auth/auth.actions";
 import { LessonGames } from "@/features/games/lesson-games";
 import { isPlayableGame } from "@/features/games/registry";
 import { GameResult } from "@/features/games/shared/game-result";
@@ -94,14 +95,29 @@ export function ReviewView({
     );
   }
 
-  if (phase.kind === "guest" || phase.kind === "empty") {
+  if (phase.kind === "guest") {
+    // ยังไม่ login: ปุ่มเข้าสู่ระบบตรงนี้เลย (เดิมพาไปหน้าตั้งค่า) — server action เดียวกับปุ่มใน sidebar
+    return (
+      <form action={signInWithGoogle} className="surface flex flex-col items-start gap-3 p-6">
+        <h2 ref={headingRef} tabIndex={-1} className="rounded-md font-heading text-xl font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring">
+          {t("guest.title")}
+        </h2>
+        <p className="text-base text-muted-foreground">{t("guest.body")}</p>
+        <Button type="submit" size="lg">
+          {t("guest.cta")}
+        </Button>
+      </form>
+    );
+  }
+
+  if (phase.kind === "empty") {
     return (
       <section className="surface flex flex-col items-start gap-3 p-6">
         <h2 ref={headingRef} tabIndex={-1} className="rounded-md font-heading text-xl font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring">
           {t(`${phase.kind}.title`)}
         </h2>
         <p className="text-base text-muted-foreground">{t(`${phase.kind}.body`)}</p>
-        <Link href={phase.kind === "guest" ? "/settings" : "/stage"} className={cn(buttonVariants({ size: "lg" }))}>
+        <Link href="/stage" className={cn(buttonVariants({ size: "lg" }))}>
           {t(`${phase.kind}.cta`)}
         </Link>
       </section>

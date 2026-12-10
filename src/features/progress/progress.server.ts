@@ -1,5 +1,8 @@
 import "server-only";
 
+import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
+import { loadLesson } from "@/features/curriculum/lessons.server";
+import { applyQuestEvent } from "@/features/daily-quests/quests.server";
 import { db } from "@/lib/db.server";
 
 import { LESSON_PASS_SCORE, LESSON_SKILL_XP } from "./progress.constants";
@@ -90,6 +93,12 @@ export async function recordLessonResult(
         skipDuplicates: true,
       });
       xpAwarded = created.count > 0 ? LESSON_SKILL_XP : 0;
+      // 10.3.2 ภารกิจ "เรียนคำใหม่": จบบทครั้งแรก (XP ทักษะฟังเพิ่งได้ = ครั้งแรก · ทุกบทมีทักษะฟัง → นับบทละครั้ง) = +จำนวนคำของบท
+      if (xpAwarded > 0 && input.skill === "LISTEN") {
+        const stageSlug = STAGE_SLUGS[input.stage - 1];
+        const words = stageSlug ? (loadLesson(stageSlug, input.lessonSlug)?.lesson.vocab.length ?? 0) : 0;
+        await applyQuestEvent(tx, userId, { type: "LEARN_NEW_WORDS", words });
+      }
     }
 
     return { entry: toEntry(row), xpAwarded };
