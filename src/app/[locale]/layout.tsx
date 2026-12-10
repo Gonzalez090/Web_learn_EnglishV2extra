@@ -15,6 +15,7 @@ import { SiteNavbar } from "@/components/layout/site-navbar";
 import { ThemeProvider } from "@/components/layout/theme-provider";
 import { loadPlaces, stageLessons } from "@/features/city-map/city-map.server";
 import { CityUnlockNotifier } from "@/features/city-map/city-unlock-notifier";
+import { BreakReminderDialog } from "@/features/study-timer/break-reminder-dialog";
 import { routing } from "@/i18n/routing";
 
 import "../globals.css";
@@ -95,6 +96,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
               <MobileDock />
             </HideInFocus>
             <CityUnlockNotifier places={unlockPlaces} lessons={stageLessons()} />
+            <BreakReminderDialog />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

@@ -5,6 +5,8 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 import { IconTile } from "@/components/ui/icon-tile";
+import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
+import { isBreakReminderOpen } from "@/features/study-timer/study-timer-store";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -72,6 +74,9 @@ export function GameShell({
   footer?: React.ReactNode;
 }) {
   const t = useTranslations("game");
+  // ข้อที่ยังไม่ตอบ / ตอบผิดแต่ยังลองใหม่ได้ (เวลายังเดิน) / กำลังไปข้อถัดไปเอง = ทำข้อค้างอยู่ → แจ้งเตือนพักรอ
+  // (แสดงได้ตอนรอกด "ต่อไป" / หน้าผล) — 10.5.2 · แชททดสอบ: "ยังไม่ใช่ — ลองเลือกใหม่" มี feedback แต่ข้อยังเปิด
+  useStudyBusy(feedback === null || Boolean(advance) || Boolean(timer?.running));
 
   const segmented = round.total > 0 && round.total <= MAX_SEGMENTS;
   return (
@@ -239,7 +244,8 @@ function Countdown({ totalSeconds, running, onTimeout }: GameTimer) {
   useEffect(() => {
     if (!running) return;
     const id = window.setInterval(() => {
-      if (document.visibilityState === "visible") setLeft((value) => Math.max(0, value - 1));
+      // ป๊อปอัปแจ้งเตือนพักเปิดอยู่ = หยุดเวลาของข้อ (กันเสียข้อตอนอ่านป๊อปอัป)
+      if (document.visibilityState === "visible" && !isBreakReminderOpen()) setLeft((value) => Math.max(0, value - 1));
     }, 1000);
     return () => window.clearInterval(id);
   }, [running]);

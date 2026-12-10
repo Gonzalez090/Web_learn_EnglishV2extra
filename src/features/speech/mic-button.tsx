@@ -4,6 +4,7 @@ import { CircleAlertIcon, HourglassIcon, LoaderCircleIcon, MicIcon, MicOffIcon, 
 import { useTranslations } from "next-intl";
 import { useEffect, useRef } from "react";
 
+import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
 import { cn } from "@/lib/utils";
 
 import { MicLevelMeter } from "./mic-level-meter";
@@ -54,6 +55,8 @@ export function MicButton({
 
   const busy = state.status === "requesting-permission" || state.status === "preparing" || state.status === "processing";
   const hearing = state.status === "ready" || state.status === "listening";
+  // ไมค์กำลังเตรียม/ฟัง/ประมวลผล → แจ้งเตือนพักรอ (spec: รวมตอนไมค์กำลังฟัง · 10.5.2)
+  useStudyBusy(busy || hearing);
   const status = state.status === "idle" && repeat ? t("status.idleRepeat") : statusText(state, t);
 
   return (

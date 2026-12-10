@@ -7,7 +7,7 @@ import { db } from "@/lib/db.server";
 import type { Prisma } from "../../../prisma/generated/client/client";
 
 import { DEFAULT_DAILY_GOAL } from "./daily-goal";
-import type { RecordStudyTimeInput, UpdateDailyGoalInput } from "./study-time.schema";
+import type { MarkRemindersInput, RecordStudyTimeInput, UpdateDailyGoalInput } from "./study-time.schema";
 
 /**
  * เวลาเรียนรวมต่อวันในตาราง study_time (10.4) — ไม่เชื่อจำนวนวินาทีจาก client ตรงๆ:
@@ -87,18 +87,39 @@ export async function updateDailyGoal(userId: string, input: UpdateDailyGoalInpu
   });
 }
 
+/** จำว่าแจ้งเตือนพักขั้นไหนไปแล้ววันนี้ (study_time.notified_milestones · รวมกับของเดิม ไม่ซ้ำ) — 10.5.2 */
+export async function markReminders(userId: string, input: MarkRemindersInput, now: Date = new Date()): Promise<{ notifiedMilestones: number[] }> {
+  if (!isPlausibleLocalDate(input.localDate, now)) throw new StudyTimeDateError();
+  return db().$transaction(async (tx) => {
+    await lockUser(tx, userId);
+    const date = toDbDate(input.localDate);
+    const row = await tx.studyTime.findUnique({ where: { userId_date: { userId, date } }, select: { notifiedMilestones: true } });
+    const merged = [...new Set([...(row?.notifiedMilestones ?? []), ...input.notified])].sort((a, b) => a - b);
+    await tx.studyTime.upsert({
+      where: { userId_date: { userId, date } },
+      create: { userId, date, notifiedMilestones: merged },
+      update: { notifiedMilestones: merged },
+    });
+    return { notifiedMilestones: merged };
+  });
+}
+
 export type StudyDay = {
   seconds: number;
   /** null = ยังไม่เคยตั้งในบัญชี (browser ส่งเป้าที่ตั้งไว้ในเครื่องขึ้นมาแทน) */
   goalMinutes: number | null;
   streak: StreakView;
   xpTotal: number;
+  notifiedMilestones: number[];
 };
 
 /** ยอดของวัน + เป้า + streak + XP รวม (การ์ดหน้าหลัก/ป้ายเวลา) */
 export async function getStudyDay(userId: string, localDate: string): Promise<StudyDay> {
   const [row, settings, streak, xp] = await Promise.all([
-    db().studyTime.findUnique({ where: { userId_date: { userId, date: toDbDate(localDate) } }, select: { activeSeconds: true } }),
+    db().studyTime.findUnique({
+      where: { userId_date: { userId, date: toDbDate(localDate) } },
+      select: { activeSeconds: true, notifiedMilestones: true },
+    }),
     db().settings.findUnique({ where: { userId }, select: { dailyGoalMinutes: true } }),
     db().streak.findUnique({ where: { userId } }),
     db().xpEvent.aggregate({ where: { userId }, _sum: { amount: true } }),
@@ -108,5 +129,6 @@ export async function getStudyDay(userId: string, localDate: string): Promise<St
     goalMinutes: settings?.dailyGoalMinutes ?? null,
     streak: toStreakView(streak, localDate),
     xpTotal: xp._sum.amount ?? 0,
+    notifiedMilestones: row?.notifiedMilestones ?? [],
   };
 }

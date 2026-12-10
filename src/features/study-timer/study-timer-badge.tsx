@@ -10,6 +10,7 @@ import {
   activateStudyTimer,
   getStudyTimerServerSnapshot,
   getStudyTimerSnapshot,
+  markStudyBusy,
   type StudyTimerSnapshot,
   subscribeStudyTimer,
 } from "./study-timer-store";
@@ -25,6 +26,11 @@ export function formatStudyTime(totalSeconds: number): string {
   const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = String(totalSeconds % 60).padStart(2, "0");
   return hours > 0 ? `${hours}:${String(minutes).padStart(2, "0")}:${seconds}` : `${minutes}:${seconds}`;
+}
+
+/** active = กำลังทำข้ออยู่ (ข้อที่ยังไม่จบ/ไมค์ฟังอยู่) — แจ้งเตือนพักรอจนจบก่อน (spec · 10.5.2) */
+export function useStudyBusy(active: boolean): void {
+  useEffect(() => (active ? markStudyBusy() : undefined), [active]);
 }
 
 /** ใส่ในหน้าเรียนที่ไม่แสดงป้ายเวลา (เช่น ตอนเล่นเกม/หน้าเริ่มบท) — นับเวลาอย่างเดียว ไม่แสดงอะไร */

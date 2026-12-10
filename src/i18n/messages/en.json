@@ -53,7 +53,7 @@
     "goalChange": "Change goal",
     "summaryLoading": "Loading your streak and XP",
     "streakDays": "{count, plural, one {# day} other {# days}}",
-    "streakToday": "Streak — today's goal is done",
+    "streakToday": "Streak — today counted",
     "streakKeep": "Streak — reach today's goal to keep it going",
     "streakStart": "Streak — reach today's goal to start one",
     "streakLongest": "{count, plural, one {Best: # day} other {Best: # days}}",
@@ -838,5 +838,25 @@
     "label": "Study time today",
     "paused": "Paused",
     "pausedHint": "Timer paused — tap or press anything to keep counting"
+  },
+  "breakReminder": {
+    "description": "Study time reminder. Take a break or keep going.",
+    "goal": {
+      "message": "You hit your {n}-minute goal! Take a short break, then come back anytime."
+    },
+    "twenty": {
+      "message": "20 minutes today — beyond your goal! Stretch a bit before you continue."
+    },
+    "thirty": {
+      "message": "30 minutes in. Your brain is getting tired — how about reviewing tricky words instead of a new lesson?"
+    },
+    "forty": {
+      "message": "40 minutes today! Your brain needs time to lock in what you learned. Rest now and continue tomorrow."
+    },
+    "rest": "Take a break",
+    "continue": "Keep learning",
+    "review": "Go to review",
+    "endDay": "Done for today",
+    "more": "A little more"
   }
 }

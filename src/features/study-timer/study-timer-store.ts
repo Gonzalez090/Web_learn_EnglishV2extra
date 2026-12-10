@@ -12,10 +12,15 @@ import { STUDY_IDLE_MS, STUDY_SYNC_INTERVAL_MS, STUDY_SYNC_MAX_SECONDS } from ".
  * - ข้ามเที่ยงคืน: ส่งยอดค้างของวันเก่าก่อน แล้วเริ่มนับวันใหม่จาก 0
  * - 10.5.1: GET ได้เป้า/streak/XP รวมด้วย · เป้าในบัญชีทับค่าในเครื่อง (ยังไม่เคยตั้งในบัญชี = ส่งค่าในเครื่องขึ้นไป) ·
  *   หน้าหลักเรียก refreshStudyDay ทุกครั้งที่เปิด (XP/streak เปลี่ยนจากหน้าอื่น)
+ * - 10.5.2 แจ้งเตือนพัก: ถึงเป้า / 20 นาที (เฉพาะเป้า < 20) / 30 / 40 — ครั้งเดียวต่อวัน (จำในเครื่อง + บัญชี notifiedMilestones) ·
+ *   แสดงเฉพาะตอนอยู่หน้าเรียน และรอจนไม่มีอะไร "ทำค้าง" (markStudyBusy: ข้อในเกมที่ยังไม่ตอบ/กำลังไปข้อถัดไป, ไมค์กำลังฟัง, Speed Tap) ·
+ *   ข้ามหลายขั้นพร้อมกัน (เช่น เปิดมาตอนเกิน 30 แล้ว) = แสดงขั้นสูงสุดอันเดียว ขั้นที่ต่ำกว่านับว่าแจ้งแล้ว ·
+ *   ต้องว่างต่อเนื่อง ≥ 1.5 วิ (นับจากเข้าหน้า/สถานะค้างเปลี่ยนล่าสุด) — กันขึ้นทับข้อแรกตอนหน้าเกมยังโหลดไม่เสร็จ (แชททดสอบ 10.5.2)
  */
 
 export type StudyTimerStatus = "idle" | "counting" | "paused";
 export type StreakView = { current: number; longest: number; reachedToday: boolean };
+export type BreakMilestone = { minutes: number; kind: "goal" | "twenty" | "thirty" | "forty" };
 export type StudyTimerSnapshot = {
   date: string;
   seconds: number;
@@ -25,9 +30,12 @@ export type StudyTimerSnapshot = {
   account: boolean | null;
   streak: StreakView | null;
   xpTotal: number | null;
+  /** ป๊อปอัปแจ้งเตือนพักที่ต้องแสดงตอนนี้ (null = ไม่มี) */
+  reminder: BreakMilestone | null;
 };
 
 const LOCAL_STORAGE_NAME = "wle.study-time.v1";
+const REMINDERS_STORAGE_NAME = "wle.study-reminders.v1";
 const MAX_TICK_MS = 5_000;
 const ENDPOINT = "/api/study-time";
 
@@ -39,6 +47,7 @@ const SERVER_SNAPSHOT: StudyTimerSnapshot = {
   account: null,
   streak: null,
   xpTotal: null,
+  reminder: null,
 };
 
 let snapshot: StudyTimerSnapshot = SERVER_SNAPSHOT;
@@ -65,6 +74,14 @@ let syncing = false;
 /** คำตอบที่เก่ากว่าคำตอบที่ใช้ไปแล้วไม่ทับ (GET กับ POST ตอบสลับลำดับได้) */
 let requestSeq = 0;
 let appliedSeq = 0;
+/** จำนวนสิ่งที่ "ทำค้าง" อยู่ (ข้อที่ยังไม่จบ/ไมค์ฟังอยู่) — > 0 = ยังไม่แสดงแจ้งเตือน */
+let busyCount = 0;
+/** นาทีที่แจ้งเตือนไปแล้วของวัน date */
+let notified = new Set<number>();
+let reminder: BreakMilestone | null = null;
+/** เวลาที่เข้าหน้าเรียน/สถานะค้างเปลี่ยนล่าสุด */
+let lastBusyChange = 0;
+const REMINDER_SETTLE_MS = 1_500;
 
 function isCounting(now: number): boolean {
   return activeCount > 0 && document.visibilityState === "visible" && now - lastActivity < STUDY_IDLE_MS;
@@ -80,11 +97,12 @@ function emit(): void {
     snapshot.loaded === loaded &&
     snapshot.account === account &&
     snapshot.streak === streak &&
-    snapshot.xpTotal === xpTotal
+    snapshot.xpTotal === xpTotal &&
+    snapshot.reminder === reminder
   ) {
     return;
   }
-  snapshot = { date, seconds, status, loaded, account, streak, xpTotal };
+  snapshot = { date, seconds, status, loaded, account, streak, xpTotal, reminder };
   for (const listener of listeners) listener();
 }
 
@@ -127,6 +145,61 @@ function applyStreak(day: string, value: unknown): void {
   }
 }
 
+function readNotifiedLocal(day: string): Set<number> {
+  try {
+    const stored = JSON.parse(window.localStorage.getItem(REMINDERS_STORAGE_NAME) ?? "null") as { date?: unknown; minutes?: unknown } | null;
+    if (stored?.date !== day || !Array.isArray(stored.minutes)) return new Set();
+    return new Set(stored.minutes.filter((value): value is number => typeof value === "number"));
+  } catch {
+    return new Set();
+  }
+}
+
+function writeNotifiedLocal(day: string): void {
+  try {
+    window.localStorage.setItem(REMINDERS_STORAGE_NAME, JSON.stringify({ date: day, minutes: [...notified] }));
+  } catch {
+    // เก็บไม่ได้ — จำในหน้านี้ไปก่อน
+  }
+}
+
+/** ขั้นแจ้งเตือนของวันตามเป้า: เป้า · 20 (เฉพาะเป้า < 20) · 30 · 40 */
+export function breakMilestones(goal: number): BreakMilestone[] {
+  return [
+    { minutes: goal, kind: "goal" },
+    ...(goal < 20 ? [{ minutes: 20, kind: "twenty" } as const] : []),
+    { minutes: 30, kind: "thirty" },
+    { minutes: 40, kind: "forty" },
+  ];
+}
+
+function saveNotified(day: string, minutes: number[]): void {
+  writeNotifiedLocal(day);
+  if (account === false) return;
+  void fetch(ENDPOINT, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ localDate: day, notified: minutes }),
+  })
+    .then((response) => {
+      if (response.status === 401) account = false;
+    })
+    .catch(() => undefined); // ส่งไม่ได้ — ในเครื่องจำไว้แล้ว
+}
+
+/** ถึงขั้นใหม่ + อยู่หน้าเรียน + ไม่มีอะไรทำค้าง → ตั้ง reminder (ขั้นสูงสุดที่ถึง) */
+function checkReminder(): void {
+  if (reminder || activeCount === 0 || busyCount > 0 || !loaded) return;
+  if (Date.now() - lastBusyChange < REMINDER_SETTLE_MS) return;
+  const seconds = baseSeconds + inflightSeconds + Math.floor(pendingMs / 1000);
+  const due = breakMilestones(readDailyGoal()).filter((milestone) => seconds >= milestone.minutes * 60 && !notified.has(milestone.minutes));
+  const top = due.at(-1);
+  if (!top) return;
+  for (const milestone of due) notified.add(milestone.minutes);
+  saveNotified(date, due.map((milestone) => milestone.minutes));
+  reminder = top;
+}
+
 function isDailyGoal(value: unknown): value is DailyGoalMinutes {
   return typeof value === "number" && (DAILY_GOAL_OPTIONS as readonly number[]).includes(value);
 }
@@ -162,8 +235,19 @@ async function load(day: string): Promise<void> {
       if (day === date) baseSeconds = readLocal(day);
     } else if (response.ok) {
       account = true;
-      const body = (await response.json()) as { seconds?: unknown; goalMinutes?: unknown; streak?: unknown; xpTotal?: unknown };
+      const body = (await response.json()) as {
+        seconds?: unknown;
+        goalMinutes?: unknown;
+        streak?: unknown;
+        xpTotal?: unknown;
+        notifiedMilestones?: unknown;
+      };
       if (typeof body.seconds === "number") applyServerTotal(seq, day, body.seconds);
+      // แจ้งไปแล้วจากเครื่องอื่น = ไม่แจ้งซ้ำ
+      if (day === date && Array.isArray(body.notifiedMilestones)) {
+        for (const minutes of body.notifiedMilestones) if (typeof minutes === "number") notified.add(minutes);
+        writeNotifiedLocal(day);
+      }
       applyStreak(day, body.streak);
       if (typeof body.xpTotal === "number") xpTotal = body.xpTotal;
       // เป้าในบัญชีทับค่าในเครื่อง (ทุกเครื่องเห็นเท่ากัน) · บัญชียังไม่มีเป้า = ส่งค่าที่เลือกไว้ในเครื่องขึ้นไป
@@ -253,6 +337,8 @@ function rollDate(): void {
   inflightSeconds = 0;
   pendingMs = 0;
   streak = null;
+  notified = readNotifiedLocal(today);
+  reminder = null;
   loaded = false;
   void load(today);
 }
@@ -266,6 +352,7 @@ function tick(): void {
     lastSyncAttempt = now;
     sync();
   }
+  checkReminder();
   emit();
 }
 
@@ -288,6 +375,7 @@ function ensureStarted(): void {
   if (started || typeof window === "undefined") return;
   started = true;
   date = localDateKey();
+  notified = readNotifiedLocal(date);
   lastTick = Date.now();
   lastSyncAttempt = lastTick;
   void load(date);
@@ -304,6 +392,7 @@ export function activateStudyTimer(): () => void {
   ensureStarted();
   activeCount += 1;
   const now = Date.now();
+  lastBusyChange = now;
   lastActivity = now; // เข้าหน้าเรียน = เริ่มนับ
   lastTick = now;
   emit();
@@ -311,6 +400,30 @@ export function activateStudyTimer(): () => void {
     activeCount -= 1;
     emit();
   };
+}
+
+/** มีสิ่งที่ทำค้างอยู่ (ข้อที่ยังไม่จบ/ไมค์ฟังอยู่) — แจ้งเตือนพักรอจนเลิกทุกตัว · คืนฟังก์ชันเลิก */
+export function markStudyBusy(): () => void {
+  busyCount += 1;
+  lastBusyChange = Date.now();
+  let released = false;
+  return () => {
+    if (released) return;
+    released = true;
+    busyCount -= 1;
+    lastBusyChange = Date.now(); // แสดงได้ที่ tick หลังว่างครบ 1.5 วิ
+  };
+}
+
+/** ป๊อปอัปแจ้งเตือนพักเปิดอยู่ไหม — ตัวนับถอยหลังของเกมหยุดระหว่างนี้ */
+export function isBreakReminderOpen(): boolean {
+  return reminder !== null;
+}
+
+/** ปิดป๊อปอัปแจ้งเตือนพัก (ทุกปุ่ม/Esc) */
+export function closeBreakReminder(): void {
+  reminder = null;
+  emit();
 }
 
 export function subscribeStudyTimer(listener: () => void): () => void {

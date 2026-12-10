@@ -32,3 +32,16 @@ export const updateDailyGoalSchema = z
   .strict();
 
 export type UpdateDailyGoalInput = z.infer<typeof updateDailyGoalSchema>;
+
+/** นาทีที่มีแจ้งเตือนพักได้ (เป้า 5/10/15/20 + 20/30/40) — 10.5.2 */
+export const BREAK_MILESTONE_MINUTES = [5, 10, 15, 20, 30, 40] as const;
+
+/** PATCH บันทึกว่าแจ้งเตือนพักขั้นไหนไปแล้ววันนี้ (ไม่แจ้งซ้ำทุกเครื่อง) */
+export const markRemindersSchema = z
+  .object({
+    localDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    notified: z.array(z.literal(BREAK_MILESTONE_MINUTES)).min(1).max(BREAK_MILESTONE_MINUTES.length),
+  })
+  .strict();
+
+export type MarkRemindersInput = z.infer<typeof markRemindersSchema>;

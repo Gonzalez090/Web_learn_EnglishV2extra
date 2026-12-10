@@ -1,6 +1,6 @@
 import { isPlausibleLocalDate } from "@/features/progress/daily-xp.server";
-import { recordStudyTimeSchema, updateDailyGoalSchema } from "@/features/study-timer/study-time.schema";
-import { getStudyDay, recordStudyTime, StudyTimeDateError, updateDailyGoal } from "@/features/study-timer/study-time.server";
+import { markRemindersSchema, recordStudyTimeSchema, updateDailyGoalSchema } from "@/features/study-timer/study-time.schema";
+import { getStudyDay, markReminders, recordStudyTime, StudyTimeDateError, updateDailyGoal } from "@/features/study-timer/study-time.server";
 import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
 import { createRateLimiter } from "@/lib/rate-limit.server";
 
@@ -9,6 +9,8 @@ import { createRateLimiter } from "@/lib/rate-limit.server";
  * GET   /api/study-time?date=YYYY-MM-DD → { seconds, goalMinutes (null = ยังไม่ตั้งในบัญชี), streak, xpTotal } (ทุกเครื่องเห็นยอดเดียวกัน)
  * POST  /api/study-time body { localDate, seconds } → { seconds, accepted, streak } · seconds ที่รับไม่เกินเวลาจริงตั้งแต่ส่งครั้งก่อน
  * PATCH /api/study-time body { dailyGoalMinutes 5|10|15|20, localDate } → { streak } เป้าเวลาต่อวันในบัญชี (10.5.1)
+ * PATCH /api/study-time body { localDate, notified: [นาที] } → { notifiedMilestones } แจ้งเตือนพักที่แสดงแล้ววันนี้ (10.5.2)
+ * GET คืน notifiedMilestones ด้วย
  * วันที่ไม่สมเหตุสมผล = 400 · rate limit 20 ครั้ง/นาที/ผู้ใช้ (ปกติส่งทุก 30 วิ + ตอนออกจากหน้า)
  */
 
@@ -53,11 +55,15 @@ export async function PATCH(request: Request): Promise<Response> {
   const limit = limiter.tryAcquire(`study-time:${guard.userId}`);
   if (!limit.ok) return jsonError("too_many_requests", { retryAfterSeconds: limit.retryAfterMs / 1000 });
 
-  const parsed = updateDailyGoalSchema.safeParse(await readJsonBody(request));
-  if (!parsed.success) return jsonError("bad_request");
+  const body = await readJsonBody(request);
+  const goal = updateDailyGoalSchema.safeParse(body);
+  const reminders = markRemindersSchema.safeParse(body);
+  if (!goal.success && !reminders.success) return jsonError("bad_request");
 
   try {
-    return jsonOk(await updateDailyGoal(guard.userId, parsed.data));
+    if (goal.success) return jsonOk(await updateDailyGoal(guard.userId, goal.data));
+    if (reminders.success) return jsonOk(await markReminders(guard.userId, reminders.data));
+    return jsonError("bad_request");
   } catch (error) {
     if (error instanceof StudyTimeDateError) return jsonError("bad_request");
     console.error("[api/study-time] PATCH failed", error instanceof Error ? error.name : "unknown");

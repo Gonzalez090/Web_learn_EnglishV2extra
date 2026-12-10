@@ -8,6 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
 import { mediaUrl } from "@/features/media/media-url";
+import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
 import type { VocabCardData } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -72,6 +73,8 @@ export function SpeedTap({
   });
 
   const over = leftMs <= 0;
+  // ทั้งเกม 60 วิ = ข้อเดียว → แจ้งเตือนพักรอจนหมดเวลา (10.5.2)
+  useStudyBusy(!over);
   const target = deck.round.target;
   const promptSrc = mediaUrl(target.audio.word);
   const score = answers.filter((answer) => answer.outcome === "correct").length;
