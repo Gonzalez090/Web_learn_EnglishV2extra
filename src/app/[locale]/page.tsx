@@ -1,4 +1,4 @@
-import { FlameIcon, ListChecksIcon, RotateCcwIcon } from "lucide-react";
+import { FlameIcon } from "lucide-react";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -6,19 +6,16 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { OnboardingGuide } from "@/components/layout/onboarding-guide";
 import { listLessonSummaries } from "@/features/curriculum/lessons.server";
 import { HomeLessonOverview } from "@/features/curriculum/next-lesson-card";
+import { DailyQuestsCard } from "@/features/daily-quests/daily-quests-card";
 import { DailyGoalTile } from "@/features/study-timer/daily-goal-tile";
 import { routing } from "@/i18n/routing";
 
 /**
  * หน้าหลักแบบใหม่ (6.8.3 — spec UI/UX "แนวหน้าตา"): คำทักทาย + การ์ดบทถัดไป (ปุ่มเด่นปุ่มเดียว) + Stage ที่กำลังเรียน + เป้าเวลาต่อวัน
- * ภารกิจ 3 อัน / เรียนต่อเนื่อง + XP / ทบทวนประจำวัน ยังไม่มีระบบ (เฟส 10) — แสดงเป็น "กำลังจะมา" ไม่ใส่ตัวเลขปลอม
+ * ภารกิจประจำวัน 3 อัน (10.3) · ทบทวนประจำวันอยู่ในเมนู (10.2) · เรียนต่อเนื่อง + XP ยังไม่มีระบบ (10.5) — แสดงเป็น "กำลังจะมา" ไม่ใส่ตัวเลขปลอม
  */
 
-const UPCOMING = [
-  { key: "upcomingQuests", icon: ListChecksIcon, tone: "bg-primary-soft text-secondary-foreground" },
-  { key: "upcomingStreak", icon: FlameIcon, tone: "bg-speak-soft text-speak-foreground" },
-  { key: "upcomingReview", icon: RotateCcwIcon, tone: "bg-review-soft text-review" },
-] as const;
+const UPCOMING = [{ key: "upcomingStreak", icon: FlameIcon, tone: "bg-speak-soft text-speak-foreground" }] as const;
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
@@ -34,6 +31,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       </header>
 
       <HomeLessonOverview lessons={listLessonSummaries(locale)} aside={<DailyGoalTile />}>
+        <DailyQuestsCard />
         <section aria-labelledby="home-upcoming-title" className="@container flex flex-col gap-3">
           <h2 id="home-upcoming-title" className="font-heading text-lg font-bold">
             {t("upcomingTitle")}

@@ -809,5 +809,23 @@
       "body": "Learn a lesson and play its games first — words you miss will wait for you here",
       "cta": "Pick a lesson"
     }
+  },
+  "quests": {
+    "title": "Today's quests",
+    "loading": "Loading quests…",
+    "signIn": "Sign in to get daily quests — finish them for XP and a bonus",
+    "none": "No quests you can do yet today — start your first lesson",
+    "types": {
+      "LEARN_NEW_WORDS": "Learn {goal} new words",
+      "GAME_SCORE": "Score {percent}% or more in a lesson game",
+      "FINISH_DIALOGUE": "Finish {goal, plural, one {# conversation} other {# conversations}}",
+      "PRONOUNCE_WORDS": "Pronounce {goal} words correctly",
+      "REVIEW_MISTAKES": "Finish one review of your tricky words",
+      "PLACE_CONVERSATION": "Finish {goal, plural, one {# chat} other {# chats}} in the city"
+    },
+    "progress": "{progress}/{goal} done · +{xp} XP",
+    "done": "Done · +{xp} XP",
+    "bonus": "Finish all 3 quests for a +{xp} XP bonus",
+    "bonusDone": "All 3 quests done — bonus +{xp} XP"
   }
 }
