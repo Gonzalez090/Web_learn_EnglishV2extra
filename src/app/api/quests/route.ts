@@ -1,6 +1,7 @@
 import { getOrCreateQuests } from "@/features/daily-quests/quests.server";
 import { isPlausibleLocalDate } from "@/features/progress/daily-xp.server";
-import { jsonError, jsonOk, requireUser } from "@/lib/api-guard.server";
+import { jsonError, jsonOk, limitRequest, requireUser } from "@/lib/api-guard.server";
+import { apiReadLimiter } from "@/lib/rate-limit.server";
 
 /**
  * GET /api/quests?date=YYYY-MM-DD&locale=th|en → { quests: QuestView[] } (locale = ภาษาชื่อบทในภารกิจ) ภารกิจของวัน (วันที่ตามเครื่อง · ไม่มี = สร้างให้ 3 อัน) — 10.3.1
@@ -9,6 +10,8 @@ import { jsonError, jsonOk, requireUser } from "@/lib/api-guard.server";
 export async function GET(request: Request): Promise<Response> {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(apiReadLimiter, `quests:${guard.userId}`);
+  if (limited) return limited;
   const params = new URL(request.url).searchParams;
   const date = params.get("date") ?? "";
   const locale = params.get("locale") === "en" ? "en" : "th";

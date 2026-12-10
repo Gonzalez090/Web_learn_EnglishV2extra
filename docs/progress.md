@@ -1415,7 +1415,13 @@
     (ก่อน commit ต้อง build ใหม่แบบปกติ ไม่ให้ .next ค้างค่าทดสอบ)
 
 ### เฟส 12 — ความปลอดภัย
-- [ ] 12.1 rate limit API สำคัญ
+- ผู้ใช้ยืนยันขึ้นเฟส 12 (2026-12-10 "next")
+- [x] 12.1 rate limit API สำคัญ — แชททดสอบผ่าน (quests 120 แล้ว 429 · merge 5 · progress POST 30 · ไม่ login = 401 · ใช้งานปกติไม่โดน 429 · ข้อเสนอ: หน้าเว็บเรียก GET /api/progress ซ้ำ ~4–5 ครั้งต่อหน้าหลัก)
+  · เดิมมีแล้ว: POST answers/relationships/games 30 · study-time POST/PATCH 20 · Pixabay 100 (ต่อนาที/ผู้ใช้)
+  · เพิ่ม: GET ทุก API ที่ต้อง login (answers, city/relationships, progress, progress/games, quests, study-time) ใช้ apiReadLimiter ร่วม 120/นาที/route/ผู้ใช้ ·
+    POST /api/progress 30/นาที · POST /api/progress/merge 5/นาที · helper limitRequest (429 + Retry-After)
+  · limiter ในหน่วยความจำต่อ instance (ตัดสินคงไว้: ผู้ใช้คนเดียว · ที่เก็บกลางต้องเพิ่มตาราง/บริการ) + ล้าง key ที่หมดเวลาทุก 500 ครั้ง (กันหน่วยความจำโต)
+  · ไม่ใส่: /api/auth (NextAuth/Google) · /api/dev/* (production 404 · Pixabay มี limiter เอง)
 - [ ] 12.2 script predeploy-check
 - [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ (แตกเป็นข้อย่อยตอนเริ่มเฟส)
 

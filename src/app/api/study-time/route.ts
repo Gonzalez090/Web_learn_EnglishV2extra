@@ -1,8 +1,8 @@
 import { isPlausibleLocalDate } from "@/features/progress/daily-xp.server";
 import { markRemindersSchema, recordStudyTimeSchema, updateDailyGoalSchema } from "@/features/study-timer/study-time.schema";
 import { getStudyDay, markReminders, recordStudyTime, StudyTimeDateError, updateDailyGoal } from "@/features/study-timer/study-time.server";
-import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
-import { createRateLimiter } from "@/lib/rate-limit.server";
+import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
+import { apiReadLimiter, createRateLimiter } from "@/lib/rate-limit.server";
 
 /**
  * เวลาเรียนต่อวัน (10.4 · โฟลเดอร์ api/study-time ตามโครงใน spec) — login เท่านั้น (401 = ยังไม่ login → browser นับในเครื่อง)
@@ -19,6 +19,8 @@ const limiter = createRateLimiter({ limit: 20, windowMs: 60_000 });
 export async function GET(request: Request): Promise<Response> {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(apiReadLimiter, `study-time:${guard.userId}`);
+  if (limited) return limited;
   const date = new URL(request.url).searchParams.get("date") ?? "";
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !isPlausibleLocalDate(date, new Date())) return jsonError("bad_request");
   try {

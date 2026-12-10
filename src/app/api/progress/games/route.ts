@@ -1,8 +1,8 @@
 import { recordGameResult } from "@/features/progress/game-scores.server";
 import { getSpeedTapBest, recordMiniGameResult, recordSpeedTapResult } from "@/features/progress/mini-game-scores.server";
 import { recordGameResultSchema, recordMiniGameResultSchema, recordSpeedTapResultSchema } from "@/features/progress/progress.schema";
-import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
-import { createRateLimiter } from "@/lib/rate-limit.server";
+import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
+import { apiReadLimiter, createRateLimiter } from "@/lib/rate-limit.server";
 
 /**
  * POST /api/progress/games → { xpAwarded }
@@ -19,6 +19,8 @@ const limiter = createRateLimiter({ limit: 30, windowMs: 60_000 });
 export async function GET(): Promise<Response> {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(apiReadLimiter, `games:${guard.userId}`);
+  if (limited) return limited;
 
   try {
     return jsonOk({ speedTapBest: await getSpeedTapBest(guard.userId) });

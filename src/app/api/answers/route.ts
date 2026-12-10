@@ -1,7 +1,7 @@
 import { recordLessonAnswersSchema, recordReviewAnswersSchema } from "@/features/daily-review/answers.schema";
 import { listReviewCandidates, recordLessonAnswers, recordReviewAnswers } from "@/features/daily-review/review.server";
-import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
-import { createRateLimiter } from "@/lib/rate-limit.server";
+import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
+import { apiReadLimiter, createRateLimiter } from "@/lib/rate-limit.server";
 
 /**
  * ทบทวนประจำวัน (10.1.2 · โฟลเดอร์ api/answers ตามโครงใน spec — ผู้ใช้อนุญาต API ทบทวน 2026-12-09) — login เท่านั้น (401 = ยังไม่ login)
@@ -16,6 +16,8 @@ const limiter = createRateLimiter({ limit: 30, windowMs: 60_000 });
 export async function GET(): Promise<Response> {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(apiReadLimiter, `answers:${guard.userId}`);
+  if (limited) return limited;
   try {
     return jsonOk({ items: await listReviewCandidates(guard.userId) });
   } catch (error) {

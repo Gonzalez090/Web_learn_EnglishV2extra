@@ -1,7 +1,7 @@
 import { recordConversationSchema } from "@/features/city-map/place.schema";
 import { getPlaceRelationships, recordConversation } from "@/features/city-map/relationships.server";
-import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
-import { createRateLimiter } from "@/lib/rate-limit.server";
+import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
+import { apiReadLimiter, createRateLimiter } from "@/lib/rate-limit.server";
 
 /**
  * ความสนิทกับคนประจำที่ (9.4 · โฟลเดอร์ api/city/ ผู้ใช้อนุญาต 2026-12-09) — login เท่านั้น (401 = ยังไม่ login: หน้าเว็บถือเป็นเพิ่งรู้จัก)
@@ -15,6 +15,8 @@ const limiter = createRateLimiter({ limit: 30, windowMs: 60_000 });
 export async function GET(request: Request): Promise<Response> {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(apiReadLimiter, `city:${guard.userId}`);
+  if (limited) return limited;
   const placeSlug = new URL(request.url).searchParams.get("place") ?? "";
   try {
     const residents = await getPlaceRelationships(guard.userId, placeSlug);

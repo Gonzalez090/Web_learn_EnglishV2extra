@@ -1,16 +1,19 @@
 import { recordLessonResultSchema } from "@/features/progress/progress.schema";
 import { getProgressSummary, recordLessonResult } from "@/features/progress/progress.server";
-import { jsonError, jsonOk, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
+import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
+import { apiReadLimiter, createRateLimiter } from "@/lib/rate-limit.server";
 
 /**
  * GET  /api/progress → { entries, xpTotal } ของผู้ใช้ที่ login (401 ถ้าไม่ login)
  * POST /api/progress → body { stage, lessonSlug, skill, score } → { entry, xpAwarded }
- * TODO(12.1): rate limit
+ * rate limit (12.1): GET 120/นาที (ร่วม apiReadLimiter) · POST 30 ครั้ง/นาที/ผู้ใช้
  */
 
 export async function GET(): Promise<Response> {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(apiReadLimiter, `progress:${guard.userId}`);
+  if (limited) return limited;
 
   try {
     return jsonOk(await getProgressSummary(guard.userId));
@@ -20,9 +23,13 @@ export async function GET(): Promise<Response> {
   }
 }
 
+const writeLimiter = createRateLimiter({ limit: 30, windowMs: 60_000 });
+
 export async function POST(request: Request): Promise<Response> {
   const guard = await requireUserForMutation(request);
   if (!guard.ok) return guard.response;
+  const limited = limitRequest(writeLimiter, `progress:${guard.userId}`);
+  if (limited) return limited;
 
   const parsed = recordLessonResultSchema.safeParse(await readJsonBody(request));
   if (!parsed.success) return jsonError("bad_request");

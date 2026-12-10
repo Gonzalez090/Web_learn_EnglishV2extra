@@ -3,6 +3,7 @@ import "server-only";
 import { connection } from "next/server";
 
 import { auth } from "./auth.server";
+import type { RateLimiter } from "./rate-limit.server";
 
 /**
  * ตัวช่วยร่วมของ API route ทุกตัวที่ใช้ข้อมูลผู้ใช้
@@ -43,6 +44,12 @@ export function jsonError(code: ApiErrorCode, init?: { retryAfterSeconds?: numbe
   const headers: Record<string, string> = { ...NO_STORE };
   if (init?.retryAfterSeconds !== undefined) headers["Retry-After"] = String(Math.max(1, Math.ceil(init.retryAfterSeconds)));
   return Response.json({ error: code }, { status: STATUS[code], headers });
+}
+
+/** ใช้ 1 ครั้งจาก limiter — เกิน = Response 429 + Retry-After · ผ่าน = null (12.1) */
+export function limitRequest(limiter: RateLimiter, key: string): Response | null {
+  const result = limiter.tryAcquire(key);
+  return result.ok ? null : jsonError("too_many_requests", { retryAfterSeconds: result.retryAfterMs / 1000 });
 }
 
 /** ผลของการตรวจ: ผ่าน = ได้ userId · ไม่ผ่าน = Response ที่ส่งกลับได้ทันที */
