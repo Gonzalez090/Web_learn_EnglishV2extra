@@ -8,7 +8,11 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // CSP, nosniff, Referrer/Permissions-Policy, กันถูกฝัง iframe — รายละเอียดใน src/lib/security-headers.ts
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      // ไฟล์สื่อใน public/media/ ไม่เปลี่ยนเนื้อหา (แก้ไฟล์ = ตั้งชื่อใหม่ .v2) → browser จำไว้ 1 ปี ไม่โหลดซ้ำ (ประหยัดโควตา Vercel · 11.5)
+      { source: "/media/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+    ];
   },
   // ภาพทั้งหมดเตรียมขนาดไว้แล้ว (webp 600px) และมาจาก R2 → ไม่ใช้ Image Optimization ของ Vercel (spec · 11.4 กันโควตาหมด)
   // ตั้งทั้งแอปกันลืมใส่ unoptimized ทีละ <Image> (ไม่มี /_next/image และไม่ต้องตั้ง remotePatterns)

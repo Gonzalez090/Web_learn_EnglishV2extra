@@ -15,8 +15,8 @@ import type { SaveImageErrorCode, SaveImageResponse } from "./save-image.schema"
 
 /**
  * บันทึกภาพจาก Pixabay ที่ผู้ใช้กดเลือก (dev-only — spec: ห้าม bulk download อัตโนมัติ)
- * ดาวน์โหลด largeImageURL → sharp แปลงเป็น .webp ตามมาตรฐาน media/images (600px / ปกสถานที่ 1000px, quality 75, ≤ 60KB)
- * → บันทึก media/images/<folder>/<id>.webp (ห้ามเขียนทับ: มีแล้ว → <id>.v2.webp) → อัปเดต content/image-manifest.json
+ * ดาวน์โหลด largeImageURL → sharp แปลงเป็น .webp ตามมาตรฐาน public/media/images (600px / ปกสถานที่ 1000px, quality 75, ≤ 60KB)
+ * → บันทึก public/media/images/<folder>/<id>.webp (ห้ามเขียนทับ: มีแล้ว → <id>.v2.webp) → อัปเดต content/image-manifest.json
  * path ของไฟล์ทุกจุดใส่ turbopackIgnore — route นี้ใช้เฉพาะ dev และห้ามให้ build รวม media/ เข้า output ของ server
  */
 
@@ -39,7 +39,7 @@ export class SaveImageError extends Error {
 export type ImageSaverDeps = {
   client?: PixabayClient;
   fetchImpl?: typeof fetch;
-  /** โฟลเดอร์ media/ (ค่าเริ่มต้น <project>/media) */
+  /** โฟลเดอร์สื่อ (ค่าเริ่มต้น <project>/public/media) */
   mediaDir?: string;
   /** ใช้ไฟล์ manifest อื่น (ทดสอบ) — ไม่ใส่ = content/image-manifest.json ผ่านคิวกลาง */
   manifestFile?: string;
@@ -73,7 +73,7 @@ async function readLimited(response: Response, maxBytes: number): Promise<Buffer
 export function createImageSaver(deps: ImageSaverDeps = {}) {
   const client = deps.client ?? pixabayClient;
   const fetchImpl = deps.fetchImpl ?? fetch;
-  const mediaDir = deps.mediaDir ?? path.join(/*turbopackIgnore: true*/ process.cwd(), "media");
+  const mediaDir = deps.mediaDir ?? path.join(/*turbopackIgnore: true*/ process.cwd(), "public", "media");
   const store: ManifestStore = deps.manifestFile ? createManifestStore(deps.manifestFile) : manifestStore;
 
   async function findImage(search: PixabaySearchQuery, pixabayId: number, fresh: boolean): Promise<PixabayImage> {

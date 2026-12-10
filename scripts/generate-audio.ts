@@ -46,7 +46,7 @@ import { stages } from "../content/stages";
 
 const ROOT = process.cwd();
 const CONTENT = path.join(ROOT, "content");
-const MEDIA = path.join(ROOT, "media");
+const MEDIA = path.join(ROOT, "public", "media");
 const MANIFEST_FILE = path.join(CONTENT, "audio-manifest.json");
 
 const fmt = (value: number) => value.toLocaleString("en-US");

@@ -21,10 +21,9 @@ next-env.d.ts
 .env.*
 !.env.example
 
-# ===== Media ต้นฉบับ (เก็บบน Cloudflare R2) — ขึ้น Git เฉพาะ README.md ที่อธิบายโครงโฟลเดอร์ =====
-/media/**
-!/media/**/
-!/media/**/README.md
+# ===== Media: ไฟล์ภาพ/เสียงอยู่ใน public/media/ และขึ้น Git (เสิร์ฟจาก Vercel — ผู้ใช้เลือก 2026-12-10 แทน R2) =====
+# โฟลเดอร์ media/ เดิมที่ root ไม่ใช้แล้ว — กันเผลอสร้างไฟล์ไว้ที่เดิม
+/media/
 
 # ===== Cache (รวม cache Pixabay) / graphify =====
 /.cache/

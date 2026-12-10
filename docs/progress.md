@@ -1399,6 +1399,15 @@
   · ข้อเสนอ 11.2: argument ผิด (--dryrun) → "argument ไม่ถูกต้อง: Unknown option" + วิธีใช้ exit 1 (ทั้ง 2 สคริปต์) · README บอกให้ใช้ prefix ไม่มี / นำหน้า
 - [x] 11.4 เปลี่ยนเป็น media-url จาก R2 — แชททดสอบผ่าน (production :3001 ภาพ/เสียงจาก :4000 ทั้งหมด · /_next/image 0 · CSP ไม่มี violation · dev ยังใช้ /api/dev/media) · build ใหม่แบบปกติแล้ว
   · ค้าง: อัปโหลดขึ้น R2 จริง + ตั้ง NEXT_PUBLIC_MEDIA_BASE_URL — รอผู้ใช้ตั้งบัญชี R2 (docs/api-keys.md ข้อ 7) แล้วรัน npm run media:upload → media:check
+  · 2026-12-10 ผู้ใช้สั่งเอาไฟล์ที่เว็บไม่ได้ใช้ออก: ย้ายไฟล์เก่า 14 ไฟล์ (ภาพ 10 ที่มี .v2 แทนแล้ว + rattle.mp3 ×4 ที่ใช้ rattle.v2) ไป .cache/media-unused/
+    (ไม่ลบ — media/ ไม่อยู่ใน Git กู้ไม่ได้ · .cache ไม่ขึ้น Git) · media/ 822 → 808 ไฟล์ (−252 KB) · check-assets ไม่มีไฟล์ไม่มีใครอ้างถึงแล้ว
+  · ผู้ใช้ถามทางฟรีไม่ต้องใส่บัตร (R2 ต้องผูกบัตร) · ใช้คนเดียวตอนนี้ → ผู้ใช้เลือกเก็บสื่อใน Vercel แทน R2
+- [ ] 11.5 ย้ายไฟล์สื่อไป public/media/ เสิร์ฟจาก Vercel (ผู้ใช้เลือก 2026-12-10 · ไม่ได้ tag before-media-vercel — ย้อนกลับใช้ commit b316462 + ย้ายโฟลเดอร์กลับ) — แชททดสอบผ่าน (ทุกหน้า /media/ 200/206 · immutable · /api/dev/media 0 · 808 ไฟล์ · ข้อเสนอ: upload-media ข้อความ "public/media/" แก้แล้ว)
+  · mv media/images, media/audio → public/media/ (808 ไฟล์ ~12 MB ขึ้น Git) · README 2 ไฟล์รวมเข้า src/features/media/README.md (ไฟล์ใน public/ เปิดได้จากเว็บ)
+  · mediaUrl → /media/<path> ทุกโหมด (ตั้ง NEXT_PUBLIC_MEDIA_BASE_URL = ใช้ base นั้นแทน) · ลบ route /api/dev/media · next.config /media/* Cache-Control immutable 1 ปี
+  · สคริปต์ generate-audio / check-assets / upload-media + image-picker (save-image) ใช้ public/media/ · check-assets: ไฟล์ไม่ใช่สื่อ (รวม README) = ผิดพลาด
+  · .gitignore เลิก ignore สื่อ (กัน /media/ ที่ root แทน) · .graphifyignore /public/media/ (เดิม "media/" ตัด src/features/media ด้วย)
+  · แก้ CLAUDE.md / spec (บันทึกการแก้ spec) / api-keys ข้อ 7 (ไม่ต้องทำตอนนี้) / scripts README · build ผ่าน
   · ตรวจแล้ว: ทุกจุดที่โหลดภาพ/เสียงใช้ mediaUrl (ตั้ง NEXT_PUBLIC_MEDIA_BASE_URL = <base>/<path> · dev ไม่ตั้ง = /api/dev/media · production ไม่ตั้ง = placeholder) ·
     CSP img-src/media-src ใส่ origin ของ base แล้ว · <Image> ทุกตัวมี unoptimized (19 จุด)
   · next.config images.unoptimized = true ทั้งแอป (ไม่มี /_next/image · กันลืม) · check-assets อ่านกว้าง×สูงจาก header WebP จริง + เตือนถ้าไม่ตรง manifest
@@ -1421,6 +1430,7 @@
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
+- 2026-12-10 (11.5): ไฟล์ภาพ/เสียงย้ายจาก media/ (ไม่ขึ้น Git, R2) ไป public/media/ (ขึ้น Git, เสิร์ฟจาก Vercel) — ผู้ใช้เลือก: ใช้คนเดียว ไม่เกินโควตาฟรี, R2 ต้องผูกบัตร · แก้ส่วน "ไฟล์สื่อและโฮสติ้ง", โครงโฟลเดอร์, .gitignore, predeploy ข้อ 8–9, graphify, CLAUDE.md
 - 2026-12-01 (ผู้ใช้สั่ง): UI ใช้ไอคอน (lucide-react) แทนอิโมจิ — เพิ่มกฎในหัวข้อ UI/UX ("ห้ามใช้อิโมจิใน UI ทั้งหมด
   รวมข้อความ i18n, ไอคอนประกอบข้อความ aria-hidden, ปุ่มไอคอนต้องมี aria-label") และเปลี่ยนจุดที่เคยระบุอิโมจิเป็นไอคอน:
   ปุ่มฟังปกติ/ช้า (ลำโพง/เต่า), สถานะไมค์ preparing/ready, สถานะสถานที่ locked/listen/speak (กุญแจ/หู/พูด),

@@ -5,19 +5,19 @@
 | ไฟล์ | ทำอะไร | เฟส |
 |---|---|---|
 | `migrate-stages.ts` | ย้ายเนื้อหา/ความคืบหน้าจากโครง stage เดิม (มี `--dry-run`) | 3 |
-| `generate-audio.ts` | สร้างไฟล์เสียง normal/slow ลง `media/audio/` ตาม manifest (จำกัดโควตา TTS) | 5 |
-| `upload-media.ts` | อัปโหลดเฉพาะไฟล์ใหม่/ที่เปลี่ยน (เทียบ hash) จาก `media/` ขึ้น R2 | 11 |
+| `generate-audio.ts` | สร้างไฟล์เสียง normal/slow ลง `public/media/audio/` ตาม manifest (จำกัดโควตา TTS) | 5 |
+| `upload-media.ts` | อัปโหลดเฉพาะไฟล์ใหม่/ที่เปลี่ยน (เทียบ hash) จาก `public/media/` ขึ้น R2 — ใช้เมื่อย้ายไป R2 เท่านั้น (11.5: ตอนนี้สื่อเสิร์ฟจาก Vercel) | 11 |
 | `check-assets.ts` | หาภาพ/เสียงที่ขาด, ชื่อไม่ตรง id, ขนาดเกิน, ยังไม่อัปโหลด | 11 |
 | `predeploy-check.ts` | เช็กลิสต์ความปลอดภัยก่อน push (`npm run predeploy`) | 12 |
 
 ## วิธีรัน
 - `npm run audio:generate -- --dry-run [--stage 1]` — นับไฟล์เสียงที่ต้องสร้าง + ตัวอักษร + ยอดใช้ TTS เดือนนี้ (ไม่เรียก TTS)
 - `npm run audio:generate -- [--stage 1] [--limit 20] [--delay 250]` — สร้างจริง: TTS → ffmpeg (mono 48kbps, ตัดเงียบ,
-  normalize -16 LUFS) → `media/audio/` → `content/audio-manifest.json` → ใส่ path เสียงลง `content/vocab/<stage>.json`
+  normalize -16 LUFS) → `public/media/audio/` → `content/audio-manifest.json` → ใส่ path เสียงลง `content/vocab/<stage>.json`
   · ข้ามไฟล์ที่มีแล้ว · ข้อความ/เสียงเปลี่ยน → ไฟล์ `.v2` (ไม่เขียนทับ) · Ctrl+C = หยุดหลังไฟล์ปัจจุบันแล้วบันทึก
   · ยอดใช้สะสมรายเดือน `.cache/tts-usage.json` (นับเฉพาะเครื่องนี้) หยุดก่อนเกิน `TTS_MONTHLY_CHAR_LIMIT` (Google เท่านั้น)
   · exit 0 ครบ · 1 error/มีไฟล์ไม่สำเร็จ · 2 จะเกินโควตา · 130 กด Ctrl+C
-  · `--force` สร้างใหม่ทับไฟล์เดิมทั้งหมด (เช่น เปลี่ยนวิธีแปลงเสียง) — **ใช้เฉพาะก่อนอัปโหลดขึ้น R2** (ไฟล์บน R2 immutable)
+  · `--force` สร้างใหม่ทับไฟล์เดิมทั้งหมด (เช่น เปลี่ยนวิธีแปลงเสียง) — **ระวัง:** /media/* ตั้ง immutable 1 ปี browser อาจจำไฟล์เก่า (แก้ไฟล์ที่ใช้งานแล้วให้ทำ .v2)
 - Kokoro (ฟรี ในเครื่อง): Docker Desktop + container `kokoro` ที่ 127.0.0.1:8880 (`TTS_PROVIDER=kokoro`) — วิธีติดตั้งดู docs/progress.md 5.5
 - `npm run media:upload -- --dry-run [--prefix images/]` — ดูว่าจะอัปโหลดอะไรขึ้น R2 (ยังไม่ตั้ง R2 ก็รันได้ = นับว่าทุกไฟล์ใหม่)
   · `--prefix` ใส่แบบไม่มี `/` นำหน้า (`images/`) — Git Bash แปลง `/images/` เป็น path ของ Git เอง (ได้ 0 ไฟล์) · argument ผิด = exit 1 พร้อมบอกว่าผิดตรงไหน
@@ -25,10 +25,10 @@
   ไฟล์ที่มีบน R2 แล้วแต่เนื้อหาไม่ตรง = ข้าม+เตือน (ให้เปลี่ยนชื่อ .v2 · `--overwrite` = ทับ) · ไม่ลบไฟล์บน R2 ·
   exit 0 ครบ · 1 มีไฟล์ไม่สำเร็จ · 2 ยังไม่ได้ตั้ง R2_* · 130 กด Ctrl+C
 - `npm run media:check -- [--skip-remote] [--strict]` — ตรวจไฟล์สื่อเทียบ content (อ่านอย่างเดียว):
-  ผิดพลาด = ไฟล์ที่อ้างถึงแต่ไม่มี · imageId ไม่มีใน manifest · ชื่อผิดรูปแบบ · เสียงคำชื่อไม่ตรง id · ยังไม่ขึ้น R2
-  (เช็ก R2 ด้วย HEAD ผ่าน NEXT_PUBLIC_MEDIA_BASE_URL — ไม่ใช้ key · ยังไม่ตั้ง = ข้าม) ·
+  ผิดพลาด = ไฟล์ที่อ้างถึงแต่ไม่มีใน public/media/ · imageId ไม่มีใน manifest · ไฟล์ที่ไม่ใช่สื่อ/ชื่อผิดรูปแบบ (รวม README) ·
+  เสียงคำชื่อไม่ตรง id · ยังไม่อยู่บนที่เก็บภายนอก (เช็กเฉพาะเมื่อตั้ง NEXT_PUBLIC_MEDIA_BASE_URL — HEAD ไม่ใช้ key) ·
   คำเตือน = content ยังไม่มีภาพ/เสียง (รวม slow, Stage, สถานที่, วลี) · ไฟล์ที่ไม่มีใครอ้างถึง · ภาพ > 60 KB/กว้างเกิน ·
-  เสียงไม่ใช่ mono ≤ 48 kbps · readme ชื่อไม่ตรง · exit 0 ผ่าน · 1 มีข้อผิดพลาด (`--strict` = มีคำเตือนก็ไม่ผ่าน)
+  เสียงไม่ใช่ mono ≤ 48 kbps · exit 0 ผ่าน · 1 มีข้อผิดพลาด (`--strict` = มีคำเตือนก็ไม่ผ่าน)
 - ffmpeg มาจาก `ffmpeg-static` (devDependency, GPL — ใช้แปลงไฟล์ในเครื่องเท่านั้น ไม่ติดไปกับเว็บ)
 - สคริปต์รันด้วย tsx (devDependency) — package.json ไม่ใช่ ESM: ไฟล์ .ts ใช้ top-level await ไม่ได้ (ใช้ `main().catch()`)
 
@@ -38,5 +38,5 @@
   ไม่งั้น `server-only` จะ throw
 - สคริปต์ที่แก้ข้อมูลจริงต้องมีโหมด `--dry-run` และห้ามพิมพ์ค่า key/secret ลง console
 - key สำหรับเขียน R2 ใช้ได้เฉพาะใน `upload-media.ts`
-- `upload-media.ts` และ `check-assets.ts` ต้องข้ามไฟล์ `README.md` ใน media/ (เทียบชื่อแบบไม่สนตัวพิมพ์
-  เพราะ Git บน Windows ใช้ core.ignorecase=true) และ check-assets ควรเตือนไฟล์ readme ที่ชื่อไม่ใช่ `README.md` ตรงตัว
+- ห้ามวาง README หรือไฟล์อื่นที่ไม่ใช่สื่อใน `public/media/` (เปิดได้จากเว็บ — check-assets นับเป็นข้อผิดพลาด) · upload-media ยังข้าม `README.md` เผื่อไว้ (เทียบชื่อแบบไม่สนตัวพิมพ์
+  เพราะ Git บน Windows ใช้ core.ignorecase=true)

@@ -29,7 +29,7 @@ import { TokensPreview } from "./tokens-preview";
 /**
  * /dev/ui-preview — ลองชิ้นส่วนหน้าบทเรียน (ปุ่มฟัง 6.1, การ์ดคำศัพท์ 6.2, ปุ่มไมค์ 6.3–6.4, บทจำลองฟัง+พูด 6.5.2) (dev-only: production ตอบ 404)
  * บทจำลอง: Stage 1 มีแต่ทักษะฟัง จึงใช้คำของ Stage 1 ลองส่วนพูด + โหมดกดเลือก (ไม่บันทึกผล)
- * ไฟล์เสียงมาจาก media/ ผ่าน /api/dev/media · คำตัวอย่างจาก content/vocab/01-baby.json (คำที่มีไฟล์เสียงแล้ว)
+ * ไฟล์เสียงมาจาก public/media/ (URL /media/…) · คำตัวอย่างจาก content/vocab/01-baby.json (คำที่มีไฟล์เสียงแล้ว)
  */
 
 export const metadata: Metadata = { robots: { index: false, follow: false } };

@@ -27,9 +27,9 @@ Spec หลัก: docs/spec.md · สมุดงาน: docs/progress.md (ห�
 - ห้ามเอา secret / API key / .env ขึ้น Git · ห้ามใส่ NEXT_PUBLIC_ ให้ค่าลับ
 - ห้ามเขียนค่า key/secret/อีเมลผู้ใช้ลงใน docs, CLAUDE.md หรือข้อความ commit
 - ห้ามลบเนื้อหาบทเรียนที่มีอยู่ ถ้าต้องย้ายให้ทำผ่าน migration script
-- ไฟล์ภาพ/เสียงเนื้อหาอยู่ใน media/ (ไม่ขึ้น Git) ไม่ใช่ public/
+- ไฟล์ภาพ/เสียงเนื้อหาอยู่ใน public/media/ (ขึ้น Git · เสิร์ฟจาก Vercel — ผมเลือก 2026-12-10 แทน R2) วางได้เฉพาะ .webp/.mp3
 - ข้อความ UI ทุกตัวอยู่ในไฟล์ i18n (src/i18n/messages/th.json, en.json)
-- graphify: local เท่านั้น ห้าม --strict ห้ามอ่าน .env*, media/, .cache/, node_modules/, .next/
+- graphify: local เท่านั้น ห้าม --strict ห้ามอ่าน .env*, public/media/, .cache/, node_modules/, .next/
   ใช้ `graphify query "<คำถาม>"` / `graphify path "<A>" "<B>"` / `graphify explain "<x>"` ก่อนอ่าน GRAPH_REPORT.md
 - Next.js 16 มี API เปลี่ยนจากเดิม: อ่าน node_modules/next/dist/docs/ ก่อนเขียนโค้ด (ดู AGENTS.md)
 

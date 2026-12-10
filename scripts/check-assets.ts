@@ -5,12 +5,14 @@
  *   --skip-remote  ไม่เช็กว่าไฟล์อยู่บน R2 (ปกติเช็กเมื่อตั้ง NEXT_PUBLIC_MEDIA_BASE_URL — HEAD ผ่าน URL สาธารณะ ไม่ใช้ key)
  *   --strict       มีคำเตือนก็ถือว่าไม่ผ่าน (exit 1) — สำหรับเช็กก่อน deploy
  * ตรวจ:
- *   ผิดพลาด (exit 1): ไฟล์ที่ content อ้างถึงแต่ไม่มีใน media/ · imageId ที่ไม่มีใน image-manifest · ไฟล์ชื่อผิดรูปแบบ ·
+ *   ผิดพลาด (exit 1): ไฟล์ที่ content อ้างถึงแต่ไม่มีใน public/media/ · imageId ที่ไม่มีใน image-manifest ·
+ *     ไฟล์ที่ไม่ใช่สื่อ/ชื่อผิดรูปแบบ (รวม README — ทุกไฟล์ใน public/ เปิดได้จากเว็บ) ·
  *     ไฟล์เสียงของคำที่ชื่อไม่ตรง id คำ · ไฟล์ที่ content อ้างถึงแต่ยังไม่อยู่บน R2
  *   คำเตือน: ภาพ/เสียงที่ content ยังไม่มี (คำไม่มีภาพ/เสียงครบ 4 ไฟล์ รวม slow, ภาพ Stage, ภาพสถานที่, เสียงวลีของสถานที่) ·
- *     ไฟล์ใน media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id) · ขนาดเกินมาตรฐาน (ภาพ > 60 KB / กว้างเกิน 600 px — ภาพสถานที่ 1000 px
+ *     ไฟล์ใน public/media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id) · ขนาดเกินมาตรฐาน (ภาพ > 60 KB / กว้างเกิน 600 px — ภาพสถานที่ 1000 px
  *     อ่านจาก header WebP จริง + เทียบกับ width/height ใน image-manifest ·
- *     เสียงไม่ใช่ mono หรือเกิน 48 kbps) · ไฟล์ readme ที่ชื่อไม่ใช่ README.md ตรงตัว
+ *     เสียงไม่ใช่ mono หรือเกิน 48 kbps)
+ * ไฟล์สื่ออยู่ใน public/media/ (11.5 — เสิร์ฟจาก Vercel) · เช็ก "อยู่บนที่เก็บภายนอกแล้ว" เฉพาะเมื่อตั้ง NEXT_PUBLIC_MEDIA_BASE_URL
  * exit: 0 ผ่าน · 1 มีข้อผิดพลาด (หรือมีคำเตือนเมื่อใช้ --strict) / argument ผิด
  * รันผ่าน tsx --conditions=react-server + --env-file-if-exists=.env.local (อ่านแค่ NEXT_PUBLIC_MEDIA_BASE_URL ซึ่งไม่ใช่ค่าลับ)
  */
@@ -27,7 +29,7 @@ import { vocabFileSchema } from "@/features/vocab/vocab.schema";
 import { stages } from "../content/stages";
 
 const ROOT = process.cwd();
-const MEDIA = path.join(ROOT, "media");
+const MEDIA = path.join(ROOT, "public", "media");
 const CONTENT = path.join(ROOT, "content");
 const LIST_PREVIEW = 20;
 
@@ -163,15 +165,12 @@ async function main(): Promise<number> {
   if (!args) return 1;
   const report: Report = { errors: new Map(), warnings: new Map() };
 
-  // ---------- ไฟล์ใน media/ ----------
-  const allFiles = await walk(MEDIA);
-  const readmes = allFiles.filter((file) => path.posix.basename(file).toLowerCase() === "readme.md");
-  for (const file of readmes) {
-    if (path.posix.basename(file) !== "README.md") add(report.warnings, "ไฟล์ readme ที่ชื่อไม่ใช่ README.md ตรงตัว", file);
-  }
-  const mediaFiles = allFiles.filter((file) => !readmes.includes(file));
+  // ---------- ไฟล์ใน public/media/ ----------
+  const mediaFiles = await walk(MEDIA);
   for (const file of mediaFiles) {
-    if (!isMediaPath(file)) add(report.errors, "ไฟล์ชื่อผิดรูปแบบ (ต้องเป็น images|audio/…/<ชื่อ a-z0-9->.webp|mp3)", file);
+    if (!isMediaPath(file)) {
+      add(report.errors, "ไฟล์ที่ไม่ใช่สื่อ/ชื่อผิดรูปแบบ (ต้องเป็น images|audio/…/<ชื่อ a-z0-9->.webp|mp3 · ไฟล์ใน public/ เปิดได้จากเว็บ)", file);
+    }
   }
   const onDisk = new Set(mediaFiles.filter((file) => isMediaPath(file)));
 
@@ -226,10 +225,10 @@ async function main(): Promise<number> {
   // ---------- เทียบไฟล์ ----------
   const referenced = [...refs.paths].sort();
   for (const file of referenced) {
-    if (!onDisk.has(file)) add(report.errors, "ไฟล์ที่ content อ้างถึงแต่ไม่มีใน media/", file);
+    if (!onDisk.has(file)) add(report.errors, "ไฟล์ที่ content อ้างถึงแต่ไม่มีใน public/media/", file);
   }
   for (const file of onDisk) {
-    if (!refs.paths.has(file)) add(report.warnings, "ไฟล์ใน media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id / ไฟล์เก่า)", file);
+    if (!refs.paths.has(file)) add(report.warnings, "ไฟล์ใน public/media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id / ไฟล์เก่า)", file);
   }
 
   // ---------- ขนาดตามมาตรฐาน ----------
@@ -270,14 +269,14 @@ async function main(): Promise<number> {
   else {
     const uploadable = referenced.filter((file) => onDisk.has(file));
     const { missing, failed } = await findNotUploaded(base, uploadable);
-    for (const file of missing) add(report.errors, "ไฟล์ที่ยังไม่ได้อัปโหลดขึ้น R2 (npm run media:upload)", file);
-    for (const file of failed) add(report.errors, "เช็กบน R2 ไม่สำเร็จ", file);
+    for (const file of missing) add(report.errors, "ไฟล์ที่ยังไม่อยู่บนที่เก็บภายนอก (NEXT_PUBLIC_MEDIA_BASE_URL)", file);
+    for (const file of failed) add(report.errors, "เช็กที่เก็บภายนอกไม่สำเร็จ", file);
     remoteNote = `เช็ก ${fmt(uploadable.length)} ไฟล์ · ยังไม่ขึ้น ${fmt(missing.length)} · เช็กไม่ได้ ${fmt(failed.length)}`;
   }
 
   // ---------- สรุป ----------
   console.log(
-    `media/ ${fmt(onDisk.size)} ไฟล์ · content อ้างถึง ${fmt(referenced.length)} ไฟล์ · คำ ${fmt(wordCount)} · สถานที่ ${fmt(places.length)} · R2: ${remoteNote}`,
+    `public/media/ ${fmt(onDisk.size)} ไฟล์ · content อ้างถึง ${fmt(referenced.length)} ไฟล์ · คำ ${fmt(wordCount)} · สถานที่ ${fmt(places.length)} · ที่เก็บภายนอก: ${remoteNote}`,
   );
   printBucket("✗", report.errors);
   printBucket("!", report.warnings);

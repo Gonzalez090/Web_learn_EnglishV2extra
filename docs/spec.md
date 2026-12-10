@@ -42,7 +42,7 @@ Spec หลักของโปรเจกต์ — แก้ไขได้�
   - ตั้งชื่อโฟลเดอร์/ไฟล์ตามหัวข้อ "โครงสร้างโฟลเดอร์และการตั้งชื่อ" ใน spec ห้ามสร้างโฟลเดอร์นอกโครงสร้างโดยไม่ถาม
   - ห้ามเอา secret / API key / ไฟล์ .env ขึ้น Git และห้ามใส่ NEXT_PUBLIC_ ให้ค่าที่เป็นความลับ
   - ห้ามลบเนื้อหาบทเรียนที่มีอยู่ ถ้าต้องย้ายให้ทำผ่าน migration script
-  - ไฟล์ภาพ/เสียงเนื้อหาเก็บใน media/ (ไม่ขึ้น Git) ไม่ใช่ public/
+  - ไฟล์ภาพ/เสียงเนื้อหาเก็บใน public/media/ (ขึ้น Git · เสิร์ฟจาก Vercel — ผู้ใช้เลือก 2026-12-10 แทน R2)
   - ข้อความ UI ทุกตัวอยู่ในไฟล์ i18n
 - คำสั่งที่ใช้บ่อย: dev, build, lint, typecheck, predeploy (ใส่ตามที่มีจริงใน package.json), graphify update .
 - ตอบผมเป็นภาษาไทย สั้น กระชับ
@@ -69,7 +69,7 @@ Spec หลักของโปรเจกต์ — แก้ไขได้�
 ### Commit (Claude ทำเอง — เปลี่ยนจาก "ผม commit เอง" เมื่อ 2026-12-02)
 - commit ในเครื่องได้เฉพาะหลังแชททดสอบรายงานว่าผ่าน (รวมการทดสอบซ้ำหลังแก้บั๊ก) — 1 ขั้น = 1 commit
 - git add ระบุชื่อไฟล์ของขั้นนั้นทีละไฟล์ (ห้าม git add -A / git add .) และตรวจ git status ก่อน commit
-  ว่าไม่มี .env*, media/, ไฟล์ลับ หรือไฟล์ที่ไม่เกี่ยวกับขั้นนี้
+  ว่าไม่มี .env*, ไฟล์ลับ หรือไฟล์ที่ไม่เกี่ยวกับขั้นนี้ (ไฟล์ใน public/media/ add ได้เฉพาะขั้นที่เพิ่ม/แก้สื่อ)
 - ห้าม --no-verify (pre-commit gitleaks ต้องทำงานทุกครั้ง) · ห้าม --amend / reset / rebase / force · ห้าม push / tag
 - ถ้า pre-commit block (เช่น gitleaks เจอ secret) ให้หยุดรายงานผม ห้ามหาทางเลี่ยง
 - push ผมทำเองตอนจบเฟส หลังดู git log ของเฟสนั้น · ย้อนขั้นที่ผิดด้วย git revert <hash> (ผมสั่ง)
@@ -117,7 +117,7 @@ Spec หลักของโปรเจกต์ — แก้ไขได้�
 - ถ้าผลจากกราฟขัดกับโค้ดจริง ให้เชื่อโค้ดจริง แล้วรัน graphify update .
 
 ### ข้อห้าม
-- ห้ามให้ graphify อ่าน .env*, media/, .cache/, node_modules/, .next/ และไฟล์ที่อยู่ใน .gitignore
+- ห้ามให้ graphify อ่าน .env*, public/media/, .cache/, node_modules/, .next/ และไฟล์ที่อยู่ใน .gitignore
   ก่อนสร้างกราฟครั้งแรก ให้ตรวจว่า graphify ข้ามไฟล์ตาม .gitignore หรือมีไฟล์ ignore ของตัวเอง
   ถ้าไม่แน่ใจ ให้ถามผมก่อนสร้างกราฟ
 - ห้ามเชื่อมต่อกราฟแบบ hosted (api.graphify.com) ใช้แบบ local เท่านั้น
@@ -135,7 +135,8 @@ Spec หลักของโปรเจกต์ — แก้ไขได้�
   ทำ provider เป็น abstraction และรองรับ Kokoro (รันในเครื่อง, ฟรี) เป็นตัวสำรอง
 - sharp สำหรับแปลงและย่อขนาดภาพ
 - zod สำหรับ validate ข้อมูลทุกจุดที่รับเข้า
-- Cloudflare R2 สำหรับเก็บภาพและเสียง (ใช้ S3-compatible SDK)
+- ภาพและเสียงเก็บใน public/media/ เสิร์ฟจาก Vercel (ผู้ใช้เลือก 2026-12-10: ใช้คนเดียว ไม่เกินโควตาฟรี · R2 ต้องผูกบัตร)
+  เผื่อย้ายไป R2/CDN วันหลัง: ตั้ง NEXT_PUBLIC_MEDIA_BASE_URL + scripts/upload-media.ts (S3-compatible SDK)
 - Deploy โค้ดบน Vercel (แพ็กเกจ Hobby ฟรี — ผู้ใช้ไม่เกิน ~20 คนใช้โควตาไม่ถึง 10%)
 - graphify (เครื่องมือ dev) สำหรับทำแผนที่โค้ดให้ Claude Code
 - เก็บเนื้อหาบทเรียนเป็นไฟล์ JSON/TS ใน /content (ไม่ hardcode ใน component)
@@ -392,19 +393,19 @@ PlaceVisit (userId, placeId, firstVisitedAt, speakUnlockedNotifiedAt)
 - ถ้าถึงเป้าวันนี้ ให้นับเป็น streak
 
 ## ไฟล์สื่อและโฮสติ้ง (ภาพ/เสียงรวม ~0.9 GB)
-- Vercel โฮสต์เฉพาะโค้ด ภาพและเสียงเนื้อหาทั้งหมดเก็บที่ Cloudflare R2 และเรียกผ่าน custom domain
-  (เช่น media.<โดเมน>) ตั้งค่า base URL ผ่าน NEXT_PUBLIC_MEDIA_BASE_URL
-- ในเครื่อง dev เก็บไฟล์ต้นฉบับไว้ในโฟลเดอร์ media/ (อยู่ใน .gitignore ไม่ขึ้น Git)
-  โครงสร้างใน R2 ต้องตรงกับใน media/ ทุกประการ
+- (แก้ 2026-12-10 · 11.5) ภาพและเสียงเนื้อหาเก็บใน public/media/ ขึ้น Git และเสิร์ฟจาก Vercel พร้อมเว็บ (URL /media/<path>)
+  เหตุผล: R2 ต้องผูกบัตร · ตอนนี้ผู้ใช้คนเดียว → โควตาฟรี Vercel 100 GB/เดือน ใช้ไม่ถึง 1%
+  ถ้าผู้ใช้เยอะขึ้น: ย้ายไป Cloudflare Pages/R2 แล้วตั้ง NEXT_PUBLIC_MEDIA_BASE_URL (โครง path เดิมทุกประการ)
+- ใน public/media/ วางได้เฉพาะไฟล์สื่อ (.webp/.mp3) — ทุกไฟล์ใน public/ เปิดได้จากเว็บ
 - public/ เก็บแค่ไฟล์เล็กที่เป็นส่วนของ UI (ไอคอน, sfx, favicon)
 - มาตรฐานไฟล์:
   - ภาพ: .webp กว้าง 600px, quality 75, เป้า ≤ 60KB ต่อภาพ (ภาพปกสถานที่กว้าง 1000px ได้)
   - เสียง: .mp3 mono 48kbps, ตัดเงียบหัวท้าย, normalize ความดัง
-- ไม่ใช้ Vercel Image Optimization กับภาพจาก R2 (ตั้ง unoptimized) เพราะเตรียมขนาดไว้แล้ว และกันโควตาหมด
-- ตั้ง Cache-Control: public, max-age=31536000, immutable ให้ไฟล์ใน R2
+- ไม่ใช้ Vercel Image Optimization (next.config images.unoptimized) เพราะเตรียมขนาดไว้แล้ว และกันโควตาหมด
+- ตั้ง Cache-Control: public, max-age=31536000, immutable ให้ /media/* (next.config)
   ถ้าแก้ไฟล์ ให้เปลี่ยนชื่อ (ใส่ version เช่น dog.v2.webp) แทนการเขียนทับ
 - โหลดภาพแบบ lazy และ preload เฉพาะการ์ด/เทิร์นถัดไป ไม่โหลดทั้งบทล่วงหน้า
-- ทำ script scripts/upload-media.ts อัปโหลดเฉพาะไฟล์ใหม่หรือไฟล์ที่เปลี่ยน (เทียบ hash) ขึ้น R2
+- script scripts/upload-media.ts อัปโหลดเฉพาะไฟล์ใหม่หรือไฟล์ที่เปลี่ยน (เทียบ hash) ขึ้น R2 — ใช้เมื่อย้ายไป R2 เท่านั้น
 
 ## โครงสร้างโฟลเดอร์และการตั้งชื่อ
 
@@ -422,10 +423,10 @@ PlaceVisit (userId, placeId, firstVisitedAt, speakUnlockedNotifiedAt)
   05-early-grade, 06-grade-school, 07-middle-school, 08-teen-real-life
 - place slug ใช้ภาษาอังกฤษสั้นๆ: home, park, store, cafe, school, restaurant, station,
   hospital, airport-hotel, bank-post, office
-- ไฟล์สื่อตั้งชื่อตามคำหรือ id ที่ใช้งาน เช่น media/images/vocab/animals/dog.webp,
-  media/audio/words/normal/dog.mp3, media/audio/words/slow/dog.mp3
+- ไฟล์สื่อตั้งชื่อตามคำหรือ id ที่ใช้งาน เช่น public/media/images/vocab/animals/dog.webp,
+  public/media/audio/words/normal/dog.mp3, public/media/audio/words/slow/dog.mp3
   ให้ id ใน content, ชื่อไฟล์ภาพ และชื่อไฟล์เสียงตรงกัน จะได้หาเจอง่าย
-- ทุกโฟลเดอร์หลัก (features/*, content, scripts, media/images, media/audio, docs) มี README.md สั้นๆ
+- ทุกโฟลเดอร์หลัก (features/*, content, scripts, docs) มี README.md สั้นๆ (โครง public/media/ อธิบายใน features/media/README.md — ห้ามวาง README ใน public/)
   บอกว่าโฟลเดอร์นี้เก็บอะไร ใช้ทำอะไร และวิธีตั้งชื่อไฟล์ในนั้น
 - ถ้าต้องสร้างโฟลเดอร์ใหม่นอกโครงสร้างนี้ ให้ถามผมก่อน
 
@@ -456,7 +457,6 @@ src/
       progress/  answers/  quests/  study-time/  relationships/
       dev/pixabay/            ← dev-only
       dev/images/             ← dev-only (บันทึกภาพ/ใช้ภาพร่วม — 4.3)
-      dev/media/[...path]/    ← dev-only (เสิร์ฟไฟล์จาก media/ ก่อนมี R2 — เพิ่ม 6.1 ผู้ใช้อนุญาต)
   features/                   ← โค้ดแยกตามฟีเจอร์
     auth/
     curriculum/               ← stage, lesson, ลำดับการปลดล็อก
@@ -478,7 +478,7 @@ src/
     speech/                   ← ปุ่มไมค์ + state machine + fuzzy match + โหมด check/repeat
                                 (mic-button.tsx, use-speech-recognition.ts, mic-level-meter.tsx)
     audio/                    ← audio player (normal/slow, หยุดเสียงซ้อน)
-    media/                    ← สร้าง URL ไฟล์สื่อจาก R2 (media-url.ts)
+    media/                    ← สร้าง URL ไฟล์สื่อ /media/<path> (media-url.ts) + โครง public/media/ (README)
     daily-quests/
     daily-review/
     study-timer/              ← นับเวลาเรียน + แจ้งเตือนพัก
@@ -504,7 +504,7 @@ content/
   place-dialogues/<place-slug>/<topic-slug>.json
   image-manifest.json   ← map คำ → imageId พร้อมข้อมูลที่มาของภาพ
   audio-manifest.json
-media/                  ← ไม่ขึ้น Git, ซิงก์ขึ้น R2
+public/media/           ← ไฟล์ภาพ/เสียง ขึ้น Git เสิร์ฟจาก Vercel (11.5)
   images/
     vocab/<category>/<image-id>.webp   ← ภาพคำศัพท์ แบ่งหมวด (animals, food, body, family, actions...)
     scenes/<stage-slug>/<lesson-slug>/ ← ภาพประกอบประโยค/สถานการณ์
@@ -529,7 +529,7 @@ prisma/
 scripts/
   generate-audio.ts   upload-media.ts   check-assets.ts   predeploy-check.ts   migrate-stages.ts
 
-- script generate-audio.ts สร้างไฟล์เสียงลง media/audio/ ตาม manifest
+- script generate-audio.ts สร้างไฟล์เสียงลง public/media/audio/ ตาม manifest
   - สร้างทั้ง normal และ slow (speakingRate 0.8) สำหรับคำและประโยคตัวอย่าง
   - สร้างเสียงบทสนทนาในบทเรียนและในสถานที่ (place-dialogues)
   - เลือกเสียงตาม field voice ของคำ และ voiceId ของตัวละคร/คนประจำที่
@@ -537,7 +537,7 @@ scripts/
   - แสดงจำนวนตัวอักษรที่จะใช้ก่อนเริ่ม และหยุดถ้าจะเกินโควตาฟรีที่ตั้งไว้ (TTS_MONTHLY_CHAR_LIMIT)
   - เลือก provider ด้วย TTS_PROVIDER=google | kokoro
 - script check-assets.ts แสดงรายการภาพ/เสียงที่ยังขาด (รวมไฟล์ slow และไฟล์ของสถานที่),
-  ไฟล์ที่ตั้งชื่อไม่ตรงกับ id ใน content, ไฟล์ที่ขนาดเกินมาตรฐาน และไฟล์ที่ยังไม่ได้อัปโหลดขึ้น R2
+  ไฟล์ที่ตั้งชื่อไม่ตรงกับ id ใน content, ไฟล์ที่ขนาดเกินมาตรฐาน และ (ถ้าตั้ง NEXT_PUBLIC_MEDIA_BASE_URL) ไฟล์ที่ยังไม่อยู่บนที่เก็บภายนอก
 - script migrate-stages.ts ย้ายเนื้อหา ความคืบหน้าผู้ใช้ และค่า stage ของสถานที่
   จากโครงสร้าง stage เดิมไปโครงสร้างใหม่ (มีโหมด --dry-run แสดงผลก่อนย้ายจริง)
 - ระหว่างที่ยังไม่มีภาพจริง ให้แสดง placeholder (ไอคอนรูปภาพ + ชื่อคำ) แทน
@@ -600,7 +600,7 @@ scripts/
 - สร้าง .gitignore ตั้งแต่เริ่มโปรเจกต์ (ก่อน commit แรก) ให้ครอบคลุม:
   .env, .env.local, .env.*.local, .env.production (ทุกไฟล์ .env ยกเว้น .env.example)
   node_modules/, .next/, out/, build/, coverage/
-  media/ (ไฟล์สื่อต้นฉบับ), .cache/ (รวม cache Pixabay), graphify-out/, *.log, npm-debug.log*
+  .cache/ (รวม cache Pixabay), graphify-out/, *.log, npm-debug.log*
   .vercel/, .DS_Store, Thumbs.db, .vscode/ (ยกเว้น settings ที่ตั้งใจแชร์)
   *.pem, *.key, ไฟล์ service account (*.json ของ Google Cloud credentials)
   prisma/*.db, ไฟล์ dump/backup ฐานข้อมูล (*.sql, *.dump)
@@ -618,7 +618,7 @@ scripts/
   และใช้ import "server-only" ในไฟล์ที่แตะ secret, DB, Prisma, R2, TTS หรือ API ภายนอก (ไฟล์ *.server.ts)
 - เรียก API ภายนอก (Pixabay, TTS) ผ่าน Route Handler, Server Action หรือ script เท่านั้น
   เว็บจริงเล่นแค่ไฟล์เสียงที่สร้างไว้แล้ว ไม่เรียก TTS ตอนผู้ใช้กดฟัง
-- R2 bucket เปิดให้อ่านสาธารณะได้อย่างเดียว ห้ามเขียนจากฝั่ง client
+- (ถ้าย้ายไป R2) bucket เปิดให้อ่านสาธารณะได้อย่างเดียว ห้ามเขียนจากฝั่ง client
   key สำหรับอัปโหลดใช้เฉพาะใน scripts/upload-media.ts
 - ปิด source map ใน production (productionBrowserSourceMaps: false)
 - ลบ console.log / console.debug ออกตอน build production (ใช้ compiler.removeConsole)
@@ -643,7 +643,7 @@ scripts/
 - ตรวจสิทธิ์เข้าสถานที่และบทสนทนาฝั่ง server ด้วย (stage + ระดับความสนิท)
   ไม่ใช่แค่ซ่อนปุ่มฝั่ง client
 - ทำ rate limit ที่ API สำคัญ (sync progress, answer log, relationships, เรียก Pixabay)
-- ตั้ง security headers ใน next.config: Content-Security-Policy (อนุญาตโดเมน media ของ R2),
+- ตั้ง security headers ใน next.config: Content-Security-Policy (สื่อมาจาก self · ถ้าตั้ง NEXT_PUBLIC_MEDIA_BASE_URL อนุญาตโดเมนนั้น),
   X-Content-Type-Options, Referrer-Policy, Permissions-Policy (อนุญาต microphone เฉพาะ self),
   X-Frame-Options/frame-ancestors
 - cookie ของ session ต้องเป็น httpOnly, secure, sameSite=lax (Auth.js ตั้งไว้ให้ ห้ามปิด)
@@ -660,8 +660,8 @@ scripts/
 5. เช็กว่า /dev/image-picker และ /api/dev/* ตอบ 404 ใน production build
 6. รัน npm audit และแจ้งช่องโหว่ระดับ high/critical
 7. รัน lint + typecheck + test ให้ผ่านทั้งหมด
-8. เช็กว่าไม่มีไฟล์ภาพ/เสียงเนื้อหาอยู่ใน public/ หรือ build output (ขนาด public/ ต้องไม่เกิน 10 MB)
-9. รัน check-assets ว่าไฟล์สื่อที่ content อ้างถึงมีอยู่บน R2 ครบ (รวมไฟล์เสียง slow และไฟล์ของสถานที่)
+8. เช็กว่า public/ นอก public/media/ ไม่เกิน 10 MB และใน public/media/ มีแต่ไฟล์สื่อ (.webp/.mp3)
+9. รัน check-assets ว่าไฟล์สื่อที่ content อ้างถึงมีครบ (รวมไฟล์เสียง slow และไฟล์ของสถานที่)
 10. เตือนถ้า commit ล่าสุดยังเป็น wip: (จะไม่ถูก deploy)
 11. สรุปผลเป็นรายการ ✅/❌ ถ้ามี ❌ ให้บอกผมว่ายังไม่ควร push
 - ทดสอบด้วย npm run build && npm start ในเครื่องให้ผ่านก่อนผม push ทุกครั้ง
@@ -871,6 +871,7 @@ scripts/
 11.2 script upload-media
 11.3 script check-assets
 11.4 เปลี่ยนการเรียกไฟล์สื่อเป็น media-url จาก R2
+11.5 (เพิ่ม 2026-12-10) ย้ายไฟล์สื่อไป public/media/ เสิร์ฟจาก Vercel แทน R2
 
 ### เฟส 12 — ความปลอดภัย
 12.1 rate limit API สำคัญ
@@ -883,7 +884,7 @@ scripts/
 13.X.2 บทเรียน (ครั้งละ 10 บท = 1 ขั้น)
 13.X.3 บทสนทนาในบท + บทสนทนาของสถานที่ที่ปลดล็อกใน stage นี้
 13.X.4 ภาพ (ผ่าน /dev/image-picker)
-13.X.5 เสียง + upload ขึ้น R2 + check-assets
+13.X.5 เสียง + check-assets (ไฟล์อยู่ใน public/media/)
 จบแต่ละ stage รัน npm run predeploy ก่อนผม push
 
 - จบแต่ละขั้น: ตรวจผ่าน → อัปเดต progress.md → รายงาน + เสนอข้อความ commit → หยุดรอผม

@@ -21,7 +21,7 @@ import { isMediaPath } from "@/features/media/media-url";
 import { EnvError } from "@/lib/env-validation";
 import { createR2Bucket, listR2Objects, putR2Object, type R2Bucket, type R2Object } from "@/lib/r2.server";
 
-const MEDIA = path.join(process.cwd(), "media");
+const MEDIA = path.join(process.cwd(), "public", "media");
 const LIST_PREVIEW = 20;
 
 type LocalFile = { key: string; size: number; md5Hex: string };
@@ -134,7 +134,7 @@ async function main(): Promise<number> {
     locals.set(key, { key, size: body.length, md5Hex: md5Of(body).toString("hex") });
   }
   const localBytes = [...locals.values()].reduce((sum, file) => sum + file.size, 0);
-  console.log(`media/${prefix} → ${fmt(locals.size)} ไฟล์ (${formatBytes(localBytes)})${dryRun ? " · dry-run (ไม่อัปโหลด)" : ""}`);
+  console.log(`public/media/${prefix} → ${fmt(locals.size)} ไฟล์ (${formatBytes(localBytes)})${dryRun ? " · dry-run (ไม่อัปโหลด)" : ""}`);
   printList("ข้าม — ชื่อ/นามสกุลไม่ตรงรูปแบบ images|audio/…/<ชื่อ>.webp|mp3 (ไม่อัปโหลด)", invalid);
 
   // 2) เทียบกับ R2

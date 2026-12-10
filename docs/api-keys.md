@@ -11,7 +11,7 @@
 | AUTH_SECRET, AUTH_GOOGLE_ID, AUTH_GOOGLE_SECRET | Login ด้วย Google | 2 |
 | PIXABAY_API_KEY | หาภาพในหน้า /dev/image-picker | 4 |
 | TTS_PROVIDER, GOOGLE_TTS_API_KEY, KOKORO_URL, TTS_MONTHLY_CHAR_LIMIT | สร้างไฟล์เสียง | 5 |
-| R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET | อัปโหลดภาพ/เสียงขึ้น R2 | 11 |
+| R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET | อัปโหลดภาพ/เสียงขึ้น R2 (ตอนนี้ไม่ใช้ — สื่ออยู่ใน public/media/ · 11.5) | 11 |
 | NEXT_PUBLIC_MEDIA_BASE_URL | URL สาธารณะของไฟล์สื่อ | 11 |
 
 ---
@@ -91,6 +91,9 @@
 4. สลับไปใช้ด้วย `TTS_PROVIDER=kokoro`
 
 ## 7. Cloudflare R2 (R2_* และ NEXT_PUBLIC_MEDIA_BASE_URL)
+
+> **ตอนนี้ไม่ต้องทำ (11.5 · 2026-12-10):** ไฟล์ภาพ/เสียงอยู่ใน `public/media/` และเสิร์ฟจาก Vercel แล้ว (ใช้คนเดียว ไม่เกินโควตาฟรี)
+> ไม่ต้องตั้ง R2_* และ NEXT_PUBLIC_MEDIA_BASE_URL · ขั้นตอนด้านล่างเก็บไว้เผื่อย้ายไป R2 วันหลัง (R2 ต้องผูกบัตร)
 
 1. เข้า https://dash.cloudflare.com → เมนู **R2 Object Storage** → เปิดใช้ (ต้องใส่วิธีชำระเงิน แต่มีโควตาฟรี)
 2. **Create bucket** → ตั้งชื่อ (เช่น `web-learn-english-media`) → `R2_BUCKET=`

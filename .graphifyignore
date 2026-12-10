@@ -1,7 +1,9 @@
 # ไฟล์ที่ graphify ห้ามอ่าน (กันซ้ำกับ .gitignore เผื่อมีคนรันด้วย --no-gitignore)
 .env
 .env.*
-media/
+# ไฟล์ภาพ/เสียง (11.5 ย้ายจาก media/ ไป public/media/) — ระบุจาก root ไม่ให้ไปตัด src/features/media/
+/public/media/
+/media/
 .cache/
 node_modules/
 .next/
