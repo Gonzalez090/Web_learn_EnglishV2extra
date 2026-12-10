@@ -94,15 +94,27 @@ async function upload(bucket: R2Bucket, keys: string[], concurrency: number): Pr
   return failed.length > 0 ? 1 : 0;
 }
 
+const OPTIONS = {
+  "dry-run": { type: "boolean", default: false },
+  prefix: { type: "string", default: "" },
+  concurrency: { type: "string", default: "4" },
+  overwrite: { type: "boolean", default: false },
+} as const;
+
+/** argument ผิด/พิมพ์ผิด (เช่น --dryrun) → บอกชัดๆ แล้วหยุด (แชททดสอบ 11.2: เดิมได้แค่ "TypeError") */
+function readArgs() {
+  try {
+    return parseArgs({ options: OPTIONS }).values;
+  } catch (error) {
+    console.error(`argument ไม่ถูกต้อง: ${error instanceof Error ? error.message : "unknown"}`);
+    console.error("วิธีใช้ดู scripts/README.md (npm run media:upload -- [--dry-run] [--prefix images/] [--concurrency 4] [--overwrite])");
+    return null;
+  }
+}
+
 async function main(): Promise<number> {
-  const { values } = parseArgs({
-    options: {
-      "dry-run": { type: "boolean", default: false },
-      prefix: { type: "string", default: "" },
-      concurrency: { type: "string", default: "4" },
-      overwrite: { type: "boolean", default: false },
-    },
-  });
+  const values = readArgs();
+  if (!values) return 1;
   const dryRun = values["dry-run"];
   const prefix = values.prefix.replace(/^\/+/, "");
   const concurrency = Number(values.concurrency);

@@ -10,6 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "audio:generate": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/generate-audio.ts",
     "media:upload": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/upload-media.ts",
+    "media:check": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/check-assets.ts",
     "prepare": "husky",
     "postinstall": "prisma generate",
     "db:generate": "prisma generate",
