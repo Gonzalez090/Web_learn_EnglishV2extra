@@ -603,7 +603,7 @@ scripts/
   .cache/ (รวม cache Pixabay), graphify-out/, *.log, npm-debug.log*
   .vercel/, .DS_Store, Thumbs.db, .vscode/ (ยกเว้น settings ที่ตั้งใจแชร์)
   *.pem, *.key, ไฟล์ service account (*.json ของ Google Cloud credentials)
-  prisma/*.db, ไฟล์ dump/backup ฐานข้อมูล (*.sql, *.dump)
+  prisma/*.db, ไฟล์ dump/backup ฐานข้อมูล (*.sql, *.dump) — ยกเว้น prisma/migrations/*/migration.sql ที่ต้องขึ้น Git (12.3.1)
 - ติดตั้ง secret scanner (gitleaks) ร่วมกับ husky pre-commit hook
   ถ้าเจอ key หรือ secret ตอนผม commit ให้ block ทันที
 - ถ้าตรวจพบว่าเคยเผลอ commit key ไปแล้ว ต้องแจ้งผมทันที และบอกให้เปลี่ยน (rotate) key นั้นใหม่

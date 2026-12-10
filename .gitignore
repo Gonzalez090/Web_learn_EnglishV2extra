@@ -60,3 +60,5 @@ prisma/*.db
 prisma/*.db-journal
 *.sql
 *.dump
+# migration ของ Prisma ต้องขึ้น Git (โครงฐานข้อมูล — ไม่มีข้อมูลผู้ใช้) · *.sql ข้างบนมีไว้กันไฟล์ dump/backup (12.3.1)
+!/prisma/migrations/*/migration.sql

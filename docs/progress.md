@@ -1433,7 +1433,17 @@
     (ยัง 3.x · prisma validate/generate/migrate status ผ่าน) → npm audit 0 · predeploy ✅ 13 ❌ 0
   · แชททดสอบรอบ 1 ไม่ผ่าน: พอร์ต 3005 ถูกโปรแกรมอื่นใช้ → ข้อ 5 ไปตรวจ server ตัวอื่น (ถือว่าพร้อมเมื่อ /th < 500) → แก้: เช็กพอร์ตว่างก่อน (ไม่ว่าง = ❌ ทันที) ·
     next start ปิดไปก่อน = ❌ · พร้อม = /th ตอบ 200 เท่านั้น · แชททดสอบห้าม build → แบบ build ผู้สร้างรันเอง (✅ 13)
-- [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ (แตกเป็นข้อย่อยตอนเริ่มเฟส)
+- [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ — ตรวจแล้ว 2026-12-10 (ผู้ใช้ push ถึง 2f6a294 แล้ว) · ข้อที่ต้องแก้ (1 ข้อ = 1 ขั้น):
+  - [x] 12.3.1 prisma/migrations/*/migration.sql ไม่อยู่ใน Git (.gitignore "*.sql" กันไฟล์ dump แต่กิน migration ไปด้วย) → ยกเว้น migration.sql แล้ว commit — แชททดสอบผ่าน
+        · .gitignore เพิ่ม !/prisma/migrations/*/migration.sql (ไฟล์ .sql อื่นยังถูกกัน) · gitleaks dir prisma/migrations ไม่เจอ · db:status up to date
+  - [ ] 12.3.2 หน้า/route /dev/* ยังถูก build เข้า production (JS ของ image-picker อยู่ใน .next/static แม้หน้าตอบ 404) + proxy ไม่ได้เช็ก /dev
+        → ให้ production ไม่ build ไฟล์ dev เลย (pageExtensions เฉพาะ dev เช่น page.dev.tsx / route.dev.ts) + proxy ตอบ 404
+  - [ ] 12.3.3 next.config ยังไม่ตั้ง compiler.removeConsole (เว้น error) และ productionBrowserSourceMaps: false แบบชัดเจน (ค่าเริ่มต้นปิดอยู่แล้ว · ตอนนี้ไม่มี console.log ในโค้ด)
+  - ผ่านแล้ว: .env ไม่อยู่ใน git · gitleaks pre-commit + ประวัติ · secret ไม่มี NEXT_PUBLIC_ · server-only · ไม่มี .map · API ใช้ userId จาก session + zod ·
+    ตรวจ XP/คะแนน/เวลาเรียน/ความสนิทฝั่ง server · ตรวจสิทธิ์สถานที่ฝั่ง server · rate limit · security headers (CSP, nosniff, Referrer, Permissions mic=self, X-Frame DENY) ·
+    cookie Auth.js ค่าเริ่มต้น (ไม่ได้ปิด) · AUTH_SECRET ในเครื่องยาว 64 · error ทั่วไป ไม่ส่ง stack · localStorage มีแค่ความคืบหน้า/ตั้งค่า UI/เวลาเรียน · ไม่เก็บเสียงผู้ใช้
+  - ผู้ใช้ต้องเช็กเองในหน้าเว็บของผู้ให้บริการ: Google OAuth redirect URI มีแค่โดเมนจริง + localhost · AUTH_SECRET ของ Vercel ต่างจากในเครื่อง ·
+    GOOGLE_TTS_API_KEY จำกัดเฉพาะ Text-to-Speech API (ถ้าใช้ Google TTS)
 
 ### เฟส 13 — เติมเนื้อหา Stage 2–8
 แต่ละ stage: .1 คำศัพท์ / .2 บทเรียนครั้งละ 10 บท / .3 บทสนทนา / .4 ภาพ / .5 เสียง + R2
