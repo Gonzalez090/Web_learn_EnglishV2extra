@@ -34,7 +34,8 @@ Spec หลัก: docs/spec.md · สมุดงาน: docs/progress.md (ห�
 - Next.js 16 มี API เปลี่ยนจากเดิม: อ่าน node_modules/next/dist/docs/ ก่อนเขียนโค้ด (ดู AGENTS.md)
 
 ## คำสั่งที่ใช้บ่อย
-- npm run dev / build / start / lint / typecheck (predeploy จะเพิ่มในเฟส 12)
+- npm run dev / build / start / lint / typecheck / predeploy (เช็กลิสต์ก่อน push — build เอง ต้องรีสตาร์ท dev หลังรัน)
+- npm run media:check (ตรวจไฟล์สื่อ) · audio:generate (สร้างเสียง)
 - graphify update . (หลังแก้โค้ด)
 
 ตอบผมเป็นภาษาไทย สั้น กระชับ

@@ -1424,7 +1424,15 @@
   · ไม่ใส่: /api/auth (NextAuth/Google) · /api/dev/* (production 404 · Pixabay มี limiter เอง)
   - [x] 12.1.1 แก้ข้อเสนอ: GET /api/progress ซ้ำ (ผู้ใช้สั่ง) — แชททดสอบผ่าน (หน้าหลัก 5 → 1 ครั้ง · สลับ 12 หน้า 24 → 4 ครั้ง · 401/429 ไม่ค้างผล)
     · load-progress: คำขอที่ค้างอยู่ใช้ร่วมกัน + ใช้ผลซ้ำ 5 วิ · โหลดไม่สำเร็จไม่เก็บ · invalidateAccountProgress() หลังบันทึกผลบทสำเร็จ (save-lesson-result) และหลัง merge สำเร็จ
-- [ ] 12.2 script predeploy-check
+- [x] 12.2 script predeploy-check — แชททดสอบผ่านรอบ 2 (--skip-build ✅ 12 · พอร์ตถูกใช้ = ❌ ชัดเจน · แบบ build ผู้สร้างรัน ✅ 13)
+  · npm run predeploy -- [--skip-build] (scripts/predeploy-check.ts) ตามเช็กลิสต์ spec 10 ข้อ → ✅/❌ · มี ❌ = exit 1 "ยังไม่ควร push"
+    1 gitleaks git (ประวัติทั้งหมด) · 2 .env* ใน git · 3 build + ค้นชื่อ/ค่าลับ (จาก .env.local ไม่พิมพ์ค่า) ใน .next/static · 4 ไม่มี .map ·
+    5 next start ชั่วคราว 127.0.0.1:3005 → path dev 5 ตัวได้ 404 · 6 npm audit --omit=dev ไม่มี high/critical · 7 lint/typecheck (test: ยังไม่มี script = ข้าม) ·
+    8 public/ นอก media ≤ 10 MB + public/media มีแต่ .webp/.mp3 · 9 media:check · 10 commit ล่าสุดไม่ใช่ wip:
+  · รันครั้งแรกเจอ npm audit high 3: effect ≤ 3.22.0 (ReDoS) ที่ prisma CLI ใช้ (@prisma/config) → package.json overrides effect 3.22.6
+    (ยัง 3.x · prisma validate/generate/migrate status ผ่าน) → npm audit 0 · predeploy ✅ 13 ❌ 0
+  · แชททดสอบรอบ 1 ไม่ผ่าน: พอร์ต 3005 ถูกโปรแกรมอื่นใช้ → ข้อ 5 ไปตรวจ server ตัวอื่น (ถือว่าพร้อมเมื่อ /th < 500) → แก้: เช็กพอร์ตว่างก่อน (ไม่ว่าง = ❌ ทันที) ·
+    next start ปิดไปก่อน = ❌ · พร้อม = /th ตอบ 200 เท่านั้น · แชททดสอบห้าม build → แบบ build ผู้สร้างรันเอง (✅ 13)
 - [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ (แตกเป็นข้อย่อยตอนเริ่มเฟส)
 
 ### เฟส 13 — เติมเนื้อหา Stage 2–8
