@@ -437,7 +437,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
             style={{ width: `${((index + 1) / steps.length) * 100}%` }}
           />
         </div>
-        <StudyTimerBadge className="px-0" />
+        <StudyTimerBadge compact />
       </div>
 
       <div className="flex flex-col gap-2">

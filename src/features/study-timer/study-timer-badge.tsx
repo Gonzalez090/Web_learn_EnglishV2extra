@@ -35,8 +35,9 @@ export function StudyTimerActive() {
 
 /**
  * ป้ายเวลาเรียนวันนี้ที่หัวหน้าเรียน (spec: ตัวจับเวลาเล็กๆ ที่ header + ไอคอนหยุด "หยุดนับชั่วคราว" เมื่อหยุดนับ) — mount = เริ่มนับ
+ * compact = จอแคบ (< sm) ตอนหยุดแสดงแค่ไอคอนหยุด + เวลา คำเต็มอยู่ใน sr-only/title — ใช้ในแถบบนของบท ไม่ให้ดันแถบความคืบหน้า (แชททดสอบ 10.4)
  */
-export function StudyTimerBadge({ className }: { className?: string }) {
+export function StudyTimerBadge({ className, compact = false }: { className?: string; compact?: boolean }) {
   const t = useTranslations("studyTimer");
   useEffect(() => activateStudyTimer(), []);
   const { seconds, status } = useStudyTimer();
@@ -54,7 +55,7 @@ export function StudyTimerBadge({ className }: { className?: string }) {
       <Icon className="size-5" aria-hidden />
       <span className="sr-only">{t("label")}</span>
       {formatStudyTime(seconds)}
-      {paused && <span className="text-sm font-semibold">{t("paused")}</span>}
+      {paused && <span className={cn("text-sm font-semibold", compact && "sr-only sm:not-sr-only")}>{t("paused")}</span>}
     </p>
   );
 }
