@@ -221,7 +221,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
     } else {
       setGameSaveStatus("saving");
     }
-    // คะแนนเกม/XP เก็บเฉพาะในบัญชี (ยังไม่ login = ไม่บันทึก) · เล่นซ้ำ → XP 0 (server กันให้ซ้ำ)
+    // คะแนนเกม/XP เก็บเฉพาะในบัญชี (ยังไม่ login = ไม่บันทึก) · เล่นซ้ำ → ได้เฉพาะส่วนต่างเมื่อ XP ดีกว่าเดิม (server คิดให้)
     void saveGameResults(stage, lessonSlug, results).then(({ account, xpAwarded }) => {
       setGameXp(account ? xpAwarded : null);
       setGameSaveStatus(account ? "account" : null);

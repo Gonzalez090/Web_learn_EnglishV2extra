@@ -73,7 +73,7 @@ export function GameResult({
   nextLessonHref: string | null;
   onPlayAgain: () => void;
   saveStatus?: "saving" | "account" | "device" | null;
-  /** XP ที่บัญชีได้จริงจาก server (เล่นซ้ำ = 0) · "pending" = กำลังบันทึก (แสดง "…" ไม่ให้ตัวเลขกระโดด) · ไม่ใส่/null = XP ตามกติกา (ยังไม่ login / หน้า dev) */
+  /** XP ที่บัญชีได้จริงจาก server (เล่นซ้ำ = ส่วนต่างเมื่อดีกว่าเดิม ไม่ดีกว่า = 0) · "pending" = กำลังบันทึก (แสดง "…" ไม่ให้ตัวเลขกระโดด) · ไม่ใส่/null = XP ตามกติกา (ยังไม่ login / หน้า dev) */
   xpAwarded?: number | "pending" | null;
   /** มี = หน้าสรุปรวมจบบท (สถิติการเรียน + ผลเกม) · ไม่มี = ผลเกมอย่างเดียว (เล่นเกมอีกครั้ง / มินิเกม) */
   lesson?: LessonRecap;

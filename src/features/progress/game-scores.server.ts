@@ -17,7 +17,8 @@ import type { RecordGameResultInput } from "./progress.schema";
  *   → ไม่ผ่าน = null (route ตอบ 400) · แชททดสอบ 7.2.4.2: เดิมรับคำของบทคำเดียวแล้วได้ XP เกมไปก่อน
  * คะแนน/XP คำนวณเองด้วย summarizeAnswers (กติกาเดียวกับหน้าผลเกม) · game_scores: score = ถูกครั้งแรก, max_score = จำนวนข้อ,
  *   lesson_slug = "<stage>/<lesson-slug>" (slug ซ้ำกันข้าม stage ได้ — ตารางไม่มีคอลัมน์ stage)
- * XP: ได้ครั้งแรกต่อบทต่อเกม (idempotencyKey · ON CONFLICT DO NOTHING) — เล่นซ้ำบันทึกคะแนนแต่ไม่ได้ XP เพิ่ม (กันปั๊ม XP)
+ * XP: ตามคะแนนดีที่สุดต่อบทต่อเกม (ผู้ใช้สั่ง 2026-12-10 — เดิมได้ครั้งแรกครั้งเดียว): ได้เฉพาะส่วนต่างเมื่อทำ XP ได้มากกว่าที่เคยได้
+ *   (รวม XP เกมนี้ของบทนี้ที่เคยได้ จาก sourceRef) · เล่นซ้ำได้เท่าเดิม/น้อยกว่า = 0 · advisory lock ต่อ ผู้ใช้+บท+เกม กันส่งพร้อมกันแล้วได้ส่วนต่างซ้ำ
  * ข้อที่ผิดเข้าทบทวนประจำวัน (AnswerLog/ReviewItem) — เฟส 10.1
  */
 export async function recordGameResult(userId: string, input: RecordGameResultInput): Promise<{ xpAwarded: number } | null> {
@@ -57,18 +58,24 @@ export async function recordGameResult(userId: string, input: RecordGameResultIn
     // 10.3.2 ภารกิจ "เล่นเกมของบทให้ได้ 80%": บทตรงกับเป้า + % ถูกครั้งแรก
     await applyQuestEvent(tx, userId, { type: "GAME_SCORE", lessonKey: key, percent: Math.round((summary.correct / summary.total) * 100) }, localDate);
     if (summary.xp <= 0) return { xpAwarded: 0 };
+    const sourceRef = `${key}:${input.gameId}`;
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`game-xp:${userId}:${sourceRef}`}))`;
+    const earned = await tx.xpEvent.aggregate({ where: { userId, source: "GAME", sourceRef }, _sum: { amount: true } });
+    const delta = summary.xp - (earned._sum.amount ?? 0);
+    if (delta <= 0) return { xpAwarded: 0 };
+    // คีย์ตามยอดรวมใหม่ (ส่งคะแนนเดิมซ้ำไม่ได้ซ้ำ) · ครั้งแรกใช้คีย์เดิม "game:<บท>:<เกม>"
     const created = await tx.xpEvent.createMany({
       data: [
         {
           userId,
-          amount: summary.xp,
+          amount: delta,
           source: "GAME",
-          sourceRef: `${key}:${input.gameId}`,
-          idempotencyKey: `game:${key}:${input.gameId}`,
+          sourceRef,
+          idempotencyKey: earned._sum.amount ? `game:${sourceRef}:upto:${summary.xp}` : `game:${sourceRef}`,
         },
       ],
       skipDuplicates: true,
     });
-    return { xpAwarded: created.count > 0 ? summary.xp : 0 };
+    return { xpAwarded: created.count > 0 ? delta : 0 };
   });
 }
