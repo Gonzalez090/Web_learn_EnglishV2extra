@@ -1422,6 +1422,8 @@
     POST /api/progress 30/นาที · POST /api/progress/merge 5/นาที · helper limitRequest (429 + Retry-After)
   · limiter ในหน่วยความจำต่อ instance (ตัดสินคงไว้: ผู้ใช้คนเดียว · ที่เก็บกลางต้องเพิ่มตาราง/บริการ) + ล้าง key ที่หมดเวลาทุก 500 ครั้ง (กันหน่วยความจำโต)
   · ไม่ใส่: /api/auth (NextAuth/Google) · /api/dev/* (production 404 · Pixabay มี limiter เอง)
+  - [x] 12.1.1 แก้ข้อเสนอ: GET /api/progress ซ้ำ (ผู้ใช้สั่ง) — แชททดสอบผ่าน (หน้าหลัก 5 → 1 ครั้ง · สลับ 12 หน้า 24 → 4 ครั้ง · 401/429 ไม่ค้างผล)
+    · load-progress: คำขอที่ค้างอยู่ใช้ร่วมกัน + ใช้ผลซ้ำ 5 วิ · โหลดไม่สำเร็จไม่เก็บ · invalidateAccountProgress() หลังบันทึกผลบทสำเร็จ (save-lesson-result) และหลัง merge สำเร็จ
 - [ ] 12.2 script predeploy-check
 - [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ (แตกเป็นข้อย่อยตอนเริ่มเฟส)
 

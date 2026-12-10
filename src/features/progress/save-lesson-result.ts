@@ -1,3 +1,4 @@
+import { invalidateAccountProgress } from "./load-progress";
 import { recordLocalResult } from "./local-progress-store";
 import type { RecordLessonResultInput } from "./progress.schema";
 
@@ -18,7 +19,10 @@ export async function saveLessonResult(input: RecordLessonResultInput): Promise<
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(input),
     });
-    if (response.ok) return { where: "account", xpAwarded: await readXpAwarded(response) };
+    if (response.ok) {
+      invalidateAccountProgress();
+      return { where: "account", xpAwarded: await readXpAwarded(response) };
+    }
   } catch {
     // เน็ตหลุด → เก็บในเครื่อง
   }

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
+import { invalidateAccountProgress } from "./load-progress";
 import {
   clearLocalProgress,
   readLocalProgress,
@@ -39,7 +40,8 @@ export function MergeLocalProgress() {
       body: JSON.stringify({ entries }),
     })
       .then((response) => {
-        if (!response.ok && response.status !== 400) restore();
+        if (response.ok) invalidateAccountProgress(); // บทที่รวมเข้าบัญชีแล้ว → หน้าอื่นโหลดใหม่
+        else if (response.status !== 400) restore();
       })
       .catch(restore);
   }, []);
