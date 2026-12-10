@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+import { DAILY_GOAL_OPTIONS } from "./daily-goal";
+
 /**
  * เวลาเรียนต่อวัน (spec "เวลาเรียนและการแจ้งเตือนพัก" · 10.4) — ค่าที่ใช้ทั้ง browser และ server
  */
@@ -20,3 +22,13 @@ export const recordStudyTimeSchema = z
   .strict();
 
 export type RecordStudyTimeInput = z.infer<typeof recordStudyTimeSchema>;
+
+/** PATCH เป้าเวลาต่อวัน 5/10/15/20 (ตาราง settings มี CHECK อยู่แล้ว) · localDate = วันนี้ของผู้ใช้ (นับ streak ถ้าถึงเป้าใหม่แล้ว) */
+export const updateDailyGoalSchema = z
+  .object({
+    dailyGoalMinutes: z.literal(DAILY_GOAL_OPTIONS),
+    localDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  })
+  .strict();
+
+export type UpdateDailyGoalInput = z.infer<typeof updateDailyGoalSchema>;

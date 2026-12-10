@@ -1,5 +1,6 @@
 import { localDateKey } from "@/features/progress/save-game-results";
 
+import { type DailyGoalMinutes, DAILY_GOAL_OPTIONS, readDailyGoal, setDailyGoal } from "./daily-goal";
 import { STUDY_IDLE_MS, STUDY_SYNC_INTERVAL_MS, STUDY_SYNC_MAX_SECONDS } from "./study-time.schema";
 
 /**
@@ -9,16 +10,36 @@ import { STUDY_IDLE_MS, STUDY_SYNC_INTERVAL_MS, STUDY_SYNC_MAX_SECONDS } from ".
  * - login: ส่งยอดเพิ่มไป /api/study-time ทุก 30 วิ + ตอนซ่อนแท็บ/ออกจากหน้า (keepalive) · ยอดรวมใช้ค่าจาก server (ทุกเครื่องเห็นเท่ากัน)
  * - ยังไม่ login (401): เก็บยอดของวันในเครื่อง (localStorage) — ไม่รวมเข้าบัญชีตอน login
  * - ข้ามเที่ยงคืน: ส่งยอดค้างของวันเก่าก่อน แล้วเริ่มนับวันใหม่จาก 0
+ * - 10.5.1: GET ได้เป้า/streak/XP รวมด้วย · เป้าในบัญชีทับค่าในเครื่อง (ยังไม่เคยตั้งในบัญชี = ส่งค่าในเครื่องขึ้นไป) ·
+ *   หน้าหลักเรียก refreshStudyDay ทุกครั้งที่เปิด (XP/streak เปลี่ยนจากหน้าอื่น)
  */
 
 export type StudyTimerStatus = "idle" | "counting" | "paused";
-export type StudyTimerSnapshot = { date: string; seconds: number; status: StudyTimerStatus; loaded: boolean };
+export type StreakView = { current: number; longest: number; reachedToday: boolean };
+export type StudyTimerSnapshot = {
+  date: string;
+  seconds: number;
+  status: StudyTimerStatus;
+  loaded: boolean;
+  /** null = ยังไม่รู้ · false = ยังไม่ login (นับในเครื่อง) */
+  account: boolean | null;
+  streak: StreakView | null;
+  xpTotal: number | null;
+};
 
 const LOCAL_STORAGE_NAME = "wle.study-time.v1";
 const MAX_TICK_MS = 5_000;
 const ENDPOINT = "/api/study-time";
 
-const SERVER_SNAPSHOT: StudyTimerSnapshot = { date: "", seconds: 0, status: "idle", loaded: false };
+const SERVER_SNAPSHOT: StudyTimerSnapshot = {
+  date: "",
+  seconds: 0,
+  status: "idle",
+  loaded: false,
+  account: null,
+  streak: null,
+  xpTotal: null,
+};
 
 let snapshot: StudyTimerSnapshot = SERVER_SNAPSHOT;
 const listeners = new Set<() => void>();
@@ -34,6 +55,9 @@ let baseSeconds = 0;
 /** ส่งออกไปแล้ว รอคำตอบ */
 let inflightSeconds = 0;
 let pendingMs = 0;
+let streak: StreakView | null = null;
+let lastLoadStarted = 0;
+let xpTotal: number | null = null;
 let lastActivity = 0;
 let lastTick = 0;
 let lastSyncAttempt = 0;
@@ -49,8 +73,18 @@ function isCounting(now: number): boolean {
 function emit(): void {
   const status: StudyTimerStatus = activeCount === 0 ? "idle" : isCounting(Date.now()) ? "counting" : "paused";
   const seconds = baseSeconds + inflightSeconds + Math.floor(pendingMs / 1000);
-  if (snapshot.date === date && snapshot.seconds === seconds && snapshot.status === status && snapshot.loaded === loaded) return;
-  snapshot = { date, seconds, status, loaded };
+  if (
+    snapshot.date === date &&
+    snapshot.seconds === seconds &&
+    snapshot.status === status &&
+    snapshot.loaded === loaded &&
+    snapshot.account === account &&
+    snapshot.streak === streak &&
+    snapshot.xpTotal === xpTotal
+  ) {
+    return;
+  }
+  snapshot = { date, seconds, status, loaded, account, streak, xpTotal };
   for (const listener of listeners) listener();
 }
 
@@ -77,8 +111,50 @@ function applyServerTotal(seq: number, day: string, seconds: number): void {
   baseSeconds = seconds;
 }
 
+function readStreak(value: unknown): StreakView | null {
+  if (typeof value !== "object" || value === null) return null;
+  const { current, longest, reachedToday } = value as Record<string, unknown>;
+  return typeof current === "number" && typeof longest === "number" && typeof reachedToday === "boolean"
+    ? { current, longest, reachedToday }
+    : null;
+}
+
+function applyStreak(day: string, value: unknown): void {
+  const next = readStreak(value);
+  if (!next || day !== date) return;
+  if (!streak || streak.current !== next.current || streak.longest !== next.longest || streak.reachedToday !== next.reachedToday) {
+    streak = next;
+  }
+}
+
+function isDailyGoal(value: unknown): value is DailyGoalMinutes {
+  return typeof value === "number" && (DAILY_GOAL_OPTIONS as readonly number[]).includes(value);
+}
+
+/** บันทึกเป้าเวลาต่อวันลงบัญชี (หน้าตั้งค่า/แนะนำครั้งแรก · ยังไม่ login = เก็บในเครื่องอย่างเดียว) */
+export async function saveDailyGoalToAccount(minutes: DailyGoalMinutes): Promise<void> {
+  if (account === false) return;
+  const day = date || localDateKey();
+  try {
+    const response = await fetch(ENDPOINT, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ dailyGoalMinutes: minutes, localDate: day }),
+    });
+    if (response.status === 401) account = false;
+    else if (response.ok) {
+      account = true;
+      applyStreak(day, ((await response.json()) as { streak?: unknown }).streak);
+    }
+  } catch {
+    // ออฟไลน์ — เป้าในเครื่องยังใช้ได้ · โหลดครั้งหน้าจะส่งขึ้นไปถ้าบัญชียังไม่มีเป้า
+  }
+  emit();
+}
+
 async function load(day: string): Promise<void> {
   const seq = ++requestSeq;
+  lastLoadStarted = Date.now();
   try {
     const response = await fetch(`${ENDPOINT}?date=${day}`, { cache: "no-store" });
     if (response.status === 401) {
@@ -86,8 +162,16 @@ async function load(day: string): Promise<void> {
       if (day === date) baseSeconds = readLocal(day);
     } else if (response.ok) {
       account = true;
-      const body = (await response.json()) as { seconds?: unknown };
+      const body = (await response.json()) as { seconds?: unknown; goalMinutes?: unknown; streak?: unknown; xpTotal?: unknown };
       if (typeof body.seconds === "number") applyServerTotal(seq, day, body.seconds);
+      applyStreak(day, body.streak);
+      if (typeof body.xpTotal === "number") xpTotal = body.xpTotal;
+      // เป้าในบัญชีทับค่าในเครื่อง (ทุกเครื่องเห็นเท่ากัน) · บัญชียังไม่มีเป้า = ส่งค่าที่เลือกไว้ในเครื่องขึ้นไป
+      if (isDailyGoal(body.goalMinutes)) {
+        if (body.goalMinutes !== readDailyGoal()) setDailyGoal(body.goalMinutes);
+      } else if (body.goalMinutes === null) {
+        void saveDailyGoalToAccount(readDailyGoal());
+      }
     }
   } catch {
     // ออฟไลน์ — นับต่อในหน้า แล้วส่งรอบถัดไป
@@ -133,8 +217,9 @@ function sync(keepalive = false): void {
         }
       } else if (response.ok) {
         account = true;
-        const body = (await response.json()) as { seconds?: unknown };
+        const body = (await response.json()) as { seconds?: unknown; streak?: unknown };
         if (typeof body.seconds === "number") applyServerTotal(seq, day, body.seconds);
+        applyStreak(day, body.streak);
       } else if (response.status >= 500 && day === date) {
         pendingMs += seconds * 1000; // server ล่ม → ส่งใหม่รอบหน้า (400/429 = ทิ้ง ไม่วนส่งซ้ำ)
       }
@@ -149,6 +234,16 @@ function sync(keepalive = false): void {
     });
 }
 
+/** โหลดยอด/streak/XP ของวันนี้ใหม่ (หน้าหลักเรียกทุกครั้งที่เปิด) */
+export function refreshStudyDay(): void {
+  if (!started) {
+    ensureStarted();
+    return;
+  }
+  if (Date.now() - lastLoadStarted < 2000) return; // เพิ่งโหลดตอนเริ่ม (subscribe) — ไม่ยิงซ้ำ
+  void load(date);
+}
+
 function rollDate(): void {
   const today = localDateKey();
   if (today === date) return;
@@ -157,6 +252,7 @@ function rollDate(): void {
   baseSeconds = 0;
   inflightSeconds = 0;
   pendingMs = 0;
+  streak = null;
   loaded = false;
   void load(today);
 }

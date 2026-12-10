@@ -51,10 +51,13 @@
     "goalProgress": "Study time today against your goal",
     "goalNote": "Only time on learning pages counts (lessons, games, review, places)",
     "goalChange": "Change goal",
-    "upcomingTitle": "Coming soon",
-    "upcomingQuests": "Daily quests",
-    "upcomingStreak": "Streak and XP",
-    "upcomingReview": "Daily review"
+    "summaryLoading": "Loading your streak and XP",
+    "streakDays": "{count, plural, one {# day} other {# days}}",
+    "streakToday": "Streak — today's goal is done",
+    "streakKeep": "Streak — reach today's goal to keep it going",
+    "streakStart": "Streak — reach today's goal to start one",
+    "streakLongest": "{count, plural, one {Best: # day} other {Best: # days}}",
+    "xpTotal": "{xp} XP"
   },
   "nextLesson": {
     "loading": "Loading your next lesson",

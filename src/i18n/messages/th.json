@@ -51,10 +51,13 @@
     "goalProgress": "เวลาเรียนวันนี้เทียบกับเป้า",
     "goalNote": "นับเฉพาะเวลาที่อยู่ในหน้าเรียน (บทเรียน เกม ทบทวน สถานที่)",
     "goalChange": "เปลี่ยนเป้า",
-    "upcomingTitle": "กำลังจะมา",
-    "upcomingQuests": "ภารกิจประจำวัน",
-    "upcomingStreak": "เรียนต่อเนื่องและ XP",
-    "upcomingReview": "ทบทวนประจำวัน"
+    "summaryLoading": "กำลังโหลดวันต่อเนื่องและ XP",
+    "streakDays": "{count} วัน",
+    "streakToday": "เรียนต่อเนื่อง — วันนี้ครบเป้าแล้ว",
+    "streakKeep": "เรียนต่อเนื่อง — เรียนให้ครบเป้าวันนี้เพื่อต่อวัน",
+    "streakStart": "เรียนต่อเนื่อง — เรียนให้ครบเป้าวันนี้เพื่อเริ่มนับ",
+    "streakLongest": "สูงสุด {count} วัน",
+    "xpTotal": "{xp} XP"
   },
   "nextLesson": {
     "loading": "กำลังโหลดบทถัดไป",
