@@ -1493,7 +1493,19 @@
           002-zoo-animals → 002-more-animals (fish/rabbit/mouse ไม่ใช่สัตว์สวนสัตว์) · this/that/what/where tags[0] = question-words
           (picker ใช้เป็นโฟลเดอร์ภาพ) · popcorn/candy → waffle/muffin (เด็ก 1–3 ปีเสี่ยงสำลัก) · cut/carry ให้ภาพตรงประโยค
         · หมายเหตุ: image-picker เลือกภาพ Stage 2 ได้หลังมีไฟล์บท (13.2.2) — picker ดึงคำจาก lesson.vocab
-  - [ ] 13.2.1b คำศัพท์บท 21–40 (160 คำ)
+  - [x] 13.2.1b คำศัพท์บท 21–40 (160 คำ — รวม Stage 2 = 320) — แชททดสอบผ่าน (รอบ 2 · 5/5) + ทำข้อเสนอสุดท้าย:
+        confetti "เคิ่น-เฟ-ดี้" (flap t) · look-alike-pig (oink, piggy-bank) · crown เข้า look-alike-party (ตรวจ 3,029 เคสผ่าน)
+        · generator ต่อท้ายไฟล์เดิม · ตรวจ 3,018 เคสผ่าน (ทั้ง 320 คำ)
+        · เลี่ยง: buy (= bye ของ Stage 1 /baɪ/) → shop · pool (คำอ่านซ้ำ pull "พูล") → restaurant · roar/fly (ภาพชน lion/over) → tweet/dig ·
+          popcorn/candy ไม่ใช้ (สำลัก) · coat ไม่ใช้ (ชน raincoat)
+        · แก้คำเดิม 3 คำ: hairbrush ลบ substitutes "brush" (เป็นการ์ดใหม่) · carry + look-alike-basket · off + look-alike-dressing
+        · look-alike ใหม่: door, hurt, cough-sneeze, stir-mix, pot-pan, sand, cart-basket, basket, money, puddle-boots, storm, dressing,
+          cake, present, funny, broom, bee (+ groceries เข้า bag)
+        · แชททดสอบรอบ 1: โครงสร้างผ่าน · แก้ 26 ข้อ: คำอ่านไทยชนกัน card/cart → crown, party/potty → confetti, peach/peas → blueberries,
+          three "ทรี" (= tree S1) → "ธรี", put on อาน · coin → piggy bank (เด็กกลืนเหรียญ) · name ประโยค Max (เสียงชาย) ·
+          ลบ substitutes boot/mitten/pea/zip · searchQuery + tag ภาพคล้าย (wave, stop, turn-wait, oven, knife, in-bed, book, checkout,
+          party, hide, sink, laundry, dog, berries; คำเดิมเพิ่ม tag: cut, read, hide, grapes) · medicine/funny/better/proud/mop/dishes/
+          hungry/go/turn/bake/neighbor q ใหม่ · oink ออยงค์, restaurant รานท์ · ตรวจ 3,028 เคสผ่าน
 - [ ] 13.3 Stage 3
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
