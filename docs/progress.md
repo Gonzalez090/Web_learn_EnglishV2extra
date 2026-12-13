@@ -1555,6 +1555,13 @@
   - [x] 13.2.1f ตัวตรวจการพูดรองรับวลี Stage 2 (โค้ด — งานค้างจาก 13.2.1d/e) — แชททดสอบผ่าน (รอบ 2 · 2/2)
         · ค้าง (ข้อสังเกตแชททดสอบ — มีตั้งแต่ก่อนขั้นนี้): required แค่เพิ่มน้ำหนัก ไม่บังคับ → ประโยคยาว 8+ คำไม่พูดคำการ์ดเลยยังผ่าน
           36/434 ประโยค (80–86 เช่น lion, bear, zebra) · ข้อเสนอ: คำใน required ไม่อยู่ในสิ่งที่ได้ยิน (ยอมรูปคำ) → คะแนนไม่เกิน 70
+  - [x] 13.2.1g คำการ์ดต้องพูดจริงในประโยค/วลี (โค้ด — ต่อจากข้อสังเกต 13.2.1f) — แชททดสอบผ่าน (2/2 · tester-speech-g 2,257 เคส)
+        · ข้อสังเกต (รับได้ ไม่ทำ): พูดคำแทน (substitutes) แทนคำการ์ดในประโยค ตอนนี้ไม่ผ่าน 3 เคส (night-night, motorbike, hey —
+          เดิมผ่านเพราะประโยคยาว) — โหมดประโยคไม่รับ substitutes อยู่แล้ว · ถ้าจะให้ผ่าน: missesRequired นับ substitutes เป็นคำการ์ด
+        · fuzzy-match sentenceScore: คำ required ที่อยู่ในคำตอบแต่ไม่ได้ยิน (ยอมรูปคำ s/ed/ing · คำประสมติดกัน icecream) → คะแนนไม่เกิน 70
+          · คำการ์ดที่ประโยคไม่ได้ใช้ (bedtime: "It is, so let's turn off the light.") ไม่นับ · บทสนทนา (ไม่ส่ง required) ไม่เปลี่ยน
+        · ตรวจ: check-speech-f 1,601 ผ่าน · ตัวทดสอบของแชททดสอบ tester-speech-f 1,305/0 · tester-speech-f2 500/1
+          (เคส "you are shoes are on" = 68 เท่ากับ HEAD — ไม่เกี่ยวกับขั้นนี้) · lint/tsc ผ่าน
         · speech/fuzzy-match.ts normalizeSpeech (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (n't/'m/'re/'ve/'ll · 's เฉพาะ it/that/what/where/who/he/she/
           there/here/how/when/why — Daddy's ไม่ขยาย · รูปไม่มี ' ที่ไม่ชนคำจริง dont/im/whats …) · คำพ้องเสียง → ตัวแทน
           (high/hi, too/two/to, four/for, ya/you, by/buy/bye, know/no …) · "zip her" → zipper

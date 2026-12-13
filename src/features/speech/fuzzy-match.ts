@@ -224,7 +224,20 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     }
     previous = current;
   }
-  return Math.max(0, 1 - previous[t.length] / total) * 100;
+  const score = Math.max(0, 1 - previous[t.length] / total) * 100;
+  return missesRequired(h, t, required) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+}
+
+/**
+ * คำของการ์ดที่อยู่ในคำตอบ ต้องได้ยินครบ (ยอมรูปคำ s/ed/ing · คำประสมพูดติดกัน icecream) —
+ * ไม่ครบ = ไม่ผ่านแม้ประโยคยาวจะได้คะแนนรวมสูง (13.2.1g) · คำการ์ดที่ไม่อยู่ในคำตอบ (ประโยคไม่ได้ใช้คำนั้น) ไม่นับ
+ */
+function missesRequired(heard: readonly string[], target: readonly string[], required: ReadonlySet<string>): boolean {
+  const sameWord = (word: string, key: string) => word === key || isInflection(word, key);
+  const inTarget = [...required].filter((key) => target.some((word) => sameWord(word, key)));
+  if (inTarget.length === 0) return false;
+  if (inTarget.every((key) => heard.some((word) => sameWord(word, key)))) return false;
+  return !heard.join("").includes(inTarget.join(""));
 }
 
 function pairScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
