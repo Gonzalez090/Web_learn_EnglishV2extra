@@ -27,6 +27,7 @@ import {
 export function SpeechCheck({
   expected,
   accepted = [],
+  required,
   audioPath,
   audioSlowPath,
   mode = "check",
@@ -38,6 +39,8 @@ export function SpeechCheck({
   expected: string;
   /** คำตอบอื่นที่ยอมรับ */
   accepted?: string[];
+  /** คำที่ต้องพูดครบทุกคำในคำตอบ (Two-Word Talk: คำของการ์ดในวลี — come in please ต้องมี in) */
+  required?: string;
   /** ไฟล์เสียงที่ถูก (path ใน media/) — ปุ่ม "ฟังเสียงที่ถูก" */
   audioPath?: string;
   /** ไฟล์เสียงช้า (คำ/ประโยค) · ไม่มี = เล่นไฟล์ปกติที่ 0.85 */
@@ -98,7 +101,7 @@ export function SpeechCheck({
         showResult={false}
         onStart={() => setShowFeedback(false)}
         onResult={(result) => {
-          dispatch({ type: "ATTEMPT", match: matchSpeech([result.transcript, ...result.alternatives], [expected, ...accepted]) });
+          dispatch({ type: "ATTEMPT", match: matchSpeech([result.transcript, ...result.alternatives], [expected, ...accepted], { required }) });
           setShowFeedback(true);
         }}
         onError={(error) => dispatch({ type: "MIC_ERROR", error })}

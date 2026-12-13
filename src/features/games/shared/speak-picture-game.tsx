@@ -96,9 +96,9 @@ export function SpeakPictureGame({
   const phrase = prompt === "phrase" ? card.phrase : undefined;
   // สิ่งที่ต้องพูด: ประโยคตัวอย่าง / วลีสองคำ / คำของการ์ด (คำแทนยอมรับเฉพาะตอนพูดคำ)
   const target = sentence
-    ? { expected: card.exampleSentence.en, accepted: [], audio: card.audio.sentence, audioSlow: card.audio.sentenceSlow }
+    ? { expected: card.exampleSentence.en, accepted: [], required: card.word, audio: card.audio.sentence, audioSlow: card.audio.sentenceSlow }
     : phrase
-      ? { expected: phrase.en, accepted: [], audio: card.audio.phrase, audioSlow: card.audio.phraseSlow }
+      ? { expected: phrase.en, accepted: [], required: card.word, audio: card.audio.phrase, audioSlow: card.audio.phraseSlow }
       : { expected: card.word, accepted: card.substitutes, audio: card.audio.word, audioSlow: card.audio.wordSlow };
 
   return (
@@ -137,6 +137,7 @@ export function SpeakPictureGame({
             key={card.id}
             expected={target.expected}
             accepted={target.accepted}
+            required={"required" in target ? target.required : undefined}
             audioPath={target.audio}
             audioSlowPath={target.audioSlow}
             revealAnswer={textMode === "always"}

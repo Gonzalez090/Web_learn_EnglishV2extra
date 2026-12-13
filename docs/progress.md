@@ -1552,6 +1552,23 @@
           ลบ substitutes boot/mitten/pea/zip · searchQuery + tag ภาพคล้าย (wave, stop, turn-wait, oven, knife, in-bed, book, checkout,
           party, hide, sink, laundry, dog, berries; คำเดิมเพิ่ม tag: cut, read, hide, grapes) · medicine/funny/better/proud/mop/dishes/
           hungry/go/turn/bake/neighbor q ใหม่ · oink ออยงค์, restaurant รานท์ · ตรวจ 3,028 เคสผ่าน
+  - [x] 13.2.1f ตัวตรวจการพูดรองรับวลี Stage 2 (โค้ด — งานค้างจาก 13.2.1d/e) — แชททดสอบผ่าน (รอบ 2 · 2/2)
+        · ค้าง (ข้อสังเกตแชททดสอบ — มีตั้งแต่ก่อนขั้นนี้): required แค่เพิ่มน้ำหนัก ไม่บังคับ → ประโยคยาว 8+ คำไม่พูดคำการ์ดเลยยังผ่าน
+          36/434 ประโยค (80–86 เช่น lion, bear, zebra) · ข้อเสนอ: คำใน required ไม่อยู่ในสิ่งที่ได้ยิน (ยอมรูปคำ) → คะแนนไม่เกิน 70
+        · speech/fuzzy-match.ts normalizeSpeech (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (n't/'m/'re/'ve/'ll · 's เฉพาะ it/that/what/where/who/he/she/
+          there/here/how/when/why — Daddy's ไม่ขยาย · รูปไม่มี ' ที่ไม่ชนคำจริง dont/im/whats …) · คำพ้องเสียง → ตัวแทน
+          (high/hi, too/two/to, four/for, ya/you, by/buy/bye, know/no …) · "zip her" → zipper
+        · matchSpeech(heard, accepted, { threshold, required }) · required = คำการ์ดในวลี → ทุกคำนับเป็นคำเนื้อหา
+          (come please / wake daddy / put shoes / next dog ไม่ผ่าน) · เติม a/an/the เองหัก 0.05 ("in the box" ผ่าน)
+        · SpeechCheck prop required · speak-picture-game โหมด phrase ส่ง card.word · spec "การพูด"
+        · ตรวจ 1,583 เคสผ่าน (เคสแชททดสอบ + หลัก Stage 1 did/dad tree/three + คำ/คำแทน/ประโยคทุกคำ = 100 + วลี 240 = 100
+          + วลีขาดคำการ์ดทุกคำไม่ผ่าน) · lint/tsc ผ่าน · ยังไม่มีบทสนทนาให้ตรวจ (13.2.3)
+        · ไม่ทำ: "zip up" (คนละคำกับ zipper) ยังไม่ผ่าน — ถูกต้องตามหลัก
+        · แชททดสอบรอบ 1: ข้อ 1,2,4,5 ผ่าน · เทียบ HEAD ตัดคำทีละคำเจอผ่านง่ายขึ้น 19 เคส + รูปไม่มี ' ถอยหลัง → แก้:
+          น้ำหนักคำคิดจากคำที่พูดจริงก่อนแปลงคำพ้องเสียง (two/four = คำเนื้อหา — "has shoes" ไม่พูด two ไม่ผ่าน) ·
+          let's = คำเดียว "lets" แบบเดิม + "let us" → lets · ฝั่งที่ได้ยินลองแบบขยายด้วย its/were/well/your/there/their
+          (its okay, were here, well go, your nice = 100) · โหมดประโยคส่ง required: card.word ด้วย
+          · เหลือผ่านง่ายขึ้น 1: "what's" เฉย ๆ ของวลี what's that = 81 (ขาด that คำเล็ก) · "he has happy" 87 (is/has คำเล็ก)
 - [ ] 13.3 Stage 3
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5

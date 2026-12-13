@@ -8,6 +8,9 @@
  *   · อย่างอื่นได้คะแนนตามความเหมือนของตัวอักษร แต่ไม่เกิน 70 (ไม่ผ่าน — คะแนนไว้บอกว่าใกล้แค่ไหน)
  * - ประโยค: เทียบทีละคำ (weighted word edit distance) — คำเนื้อหาผิด/หาย หัก 1.5, คำเล็ก (the, a, is …) 0.3,
  *   รูปคำ (lift/lifts) หัก 0.15 × น้ำหนัก · คำเกิน 0.5 (คำเล็ก 0.3)
+ *   · เติม a/an/the เองหัก 0.05 · คำใน required (คำของการ์ดในวลี) นับเป็นคำเนื้อหาเสมอ
+ * - ก่อนเทียบ (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (I'm = I am, don't = do not, what's = what is) · คำพ้องเสียง → ตัวแทนเดียวกัน
+ *   (high/hi, too/two/to, ya/you — 13.2.1f)
  * ผ่านเมื่อคะแนน ≥ SPEECH_PASS_THRESHOLD (ผู้ใช้กำหนดให้มีเกณฑ์เป็นเปอร์เซ็นต์ — 6.4 ใช้ 80)
  */
 
@@ -35,16 +38,84 @@ const NUMBER_WORDS = [
   "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty",
 ];
 
-/** ตัวพิมพ์เล็ก · ตัด ' ’ และเครื่องหมาย · ตัวเลข 0–20 → คำ · ช่องว่างเดียว */
-export function normalizeSpeech(text: string): string {
+/**
+ * คำย่อ → รูปเต็ม (ทำทั้งสองฝั่ง → "I'm hungry" = "I am hungry") · 's เฉพาะสรรพนาม/คำถาม (Daddy's = ความเป็นเจ้าของ ไม่ขยาย)
+ * · รูปไม่มี ' เฉพาะที่ไม่ชนคำจริง (its/lets/were/well/id ไม่ขยาย)
+ */
+/** let's = คำเดียว "lets" (คำเนื้อหา — แบบเดิม) · พูดรูปเต็ม "let us" → "lets" (SPLIT_MISHEARS) */
+const CONTRACTIONS: Record<string, string> = { "can't": "can not", "won't": "will not", "shan't": "shall not", "let's": "lets" };
+const S_IS = new Set(["it", "that", "what", "where", "who", "he", "she", "there", "here", "how", "when", "why"]);
+const ENDINGS: Record<string, string> = { re: "are", ve: "have", ll: "will", m: "am" };
+const NO_APOSTROPHE: Record<string, string> = {
+  dont: "do not", doesnt: "does not", didnt: "did not", cant: "can not", wont: "will not", isnt: "is not",
+  arent: "are not", wasnt: "was not", havent: "have not", im: "i am", ive: "i have", youre: "you are",
+  theyre: "they are", whats: "what is", wheres: "where is", thats: "that is", hes: "he is", shes: "she is",
+  theres: "there is", heres: "here is",
+};
+function expandContractions(text: string): string {
   return text
-    .toLowerCase()
-    .replace(/[’'`]/g, "")
+    .replace(/[’`]/g, "'")
+    .replace(/\b[a-z]+'[a-z]+\b/g, (word) => {
+      if (CONTRACTIONS[word]) return CONTRACTIONS[word];
+      const [stem, ending] = word.split("'");
+      if (ending === "t" && stem.endsWith("n")) return `${stem.slice(0, -1)} not`;
+      if (ending === "s") return S_IS.has(stem) ? `${stem} is` : word;
+      return ENDINGS[ending] ? `${stem} ${ENDINGS[ending]}` : word;
+    })
+    .replace(/\bcannot\b/g, "can not");
+}
+
+/**
+ * คำพ้องเสียง → ตัวแทนเดียวกัน (ทำทั้งสองฝั่ง): ระบบฟังเสียงเลือกตัวสะกดเอง (high five → "hi five", me too → "me to")
+ * — เสียงเดียวกันจริงจึงไม่ขัดหลัก "ออกเสียงเป็นคำอื่นไม่ผ่าน" · กลุ่มที่มีคำเล็กใช้คำเล็กเป็นตัวแทน
+ */
+const HOMOPHONES: Record<string, string> = {
+  high: "hi", too: "to", two: "to", four: "for", ya: "you", by: "bye", buy: "bye", know: "no", write: "right",
+  ate: "eight", won: "one", son: "sun", sea: "see", pear: "pair", flour: "flower", dear: "deer", knight: "night",
+};
+/** หลายคำที่นับเป็นคำเดียว: ระบบฟังแยกคำผิด ("zipper up" → "zip her up") · let us = let's */
+const SPLIT_MISHEARS: [RegExp, string][] = [
+  [/\bzip her\b/g, "zipper"],
+  [/\blet us\b/g, "lets"],
+];
+/**
+ * ระบบฟังส่งรูปไม่มี ' หรือสะกดพ้องเสียงที่ชนคำจริง — ฝั่งที่ได้ยินลองทั้งแบบเดิมและแบบขยาย แล้วเอาคะแนนสูงสุด
+ * ("its okay" = "it's okay", "your nice" = "you're nice") · ฝั่งคำตอบไม่ขยาย (เป็นคำจริงได้)
+ */
+const AMBIGUOUS_NO_APOSTROPHE: Record<string, string> = {
+  its: "it is", were: "we are", well: "we will", your: "you are", there: "they are", their: "they are",
+};
+
+/** คำที่พูด (ก่อนแปลงคำพ้องเสียง — ใช้หาน้ำหนักคำ: two/four เป็นคำเนื้อหา แม้ตัวแทนเป็น to/for) */
+function spokenWords(text: string): string[] {
+  let normalized = expandContractions(text.toLowerCase())
+    .replace(/'/g, "")
     .replace(/[^a-z0-9\s]/g, " ")
     .replace(/\b\d+\b/g, (digits) => NUMBER_WORDS[Number(digits)] ?? digits)
     .replace(/\bok\b/g, "okay")
     .replace(/\s+/g, " ")
     .trim();
+  for (const [pattern, replacement] of SPLIT_MISHEARS) normalized = normalized.replace(pattern, replacement);
+  return normalized ? normalized.split(" ").flatMap((word) => NO_APOSTROPHE[word]?.split(" ") ?? [word]) : [];
+}
+
+/** ข้อความหลัง normalize: words = ใช้เทียบ (คำพ้องเสียง → ตัวแทน · แปลง 1:1) · spoken = คำเดิมตำแหน่งเดียวกัน ใช้หาน้ำหนัก */
+type Normalized = { text: string; words: string[]; spoken: string[] };
+function toNormalized(spoken: string[]): Normalized {
+  const words = spoken.map((word) => HOMOPHONES[word] ?? word);
+  return { text: words.join(" "), words, spoken };
+}
+
+/** ตัวพิมพ์เล็ก · คำย่อ → รูปเต็ม · ตัดเครื่องหมาย · ตัวเลข 0–20 → คำ · คำพ้องเสียง → ตัวแทน · ช่องว่างเดียว */
+export function normalizeSpeech(text: string): string {
+  return toNormalized(spokenWords(text)).text;
+}
+
+/** ฝั่งที่ได้ยิน: แบบปกติ + แบบขยาย its/lets/were/well (ถ้ามี) */
+function heardVariants(text: string): Normalized[] {
+  const spoken = spokenWords(text);
+  const expanded = spoken.flatMap((word) => AMBIGUOUS_NO_APOSTROPHE[word]?.split(" ") ?? [word]);
+  return expanded.length === spoken.length ? [toNormalized(spoken)] : [toNormalized(spoken), toNormalized(expanded)];
 }
 
 function levenshtein(a: string, b: string): number {
@@ -104,44 +175,51 @@ function isInflection(a: string, b: string): boolean {
 /** รูปคำในประโยคหัก 0.15 × น้ำหนักคำ */
 const INFLECTION_COST = 0.15;
 
-function singleWordScore(heard: string, target: string): number {
-  const heardWords = heard.split(" ");
-  if (heardWords.length === 1 && isInflection(heard, target)) return INFLECTION_SCORE;
-  // คำเกินต้องเป็นคำเล็ก ("my mom" ได้ · "mom dad" = พูดเดาหลายคำ ไม่ได้)
-  const extra = heardWords.filter((word) => word !== target);
+function singleWordScore(heard: Normalized, target: string): number {
+  const heardWords = heard.words;
+  if (heardWords.length === 1 && isInflection(heard.text, target)) return INFLECTION_SCORE;
+  // คำเกินต้องเป็นคำเล็ก (ดูจากคำที่พูดจริง — "my mom" ได้ · "two mom"/"mom dad" = พูดเดาหลายคำ ไม่ได้)
+  const extra = heard.spoken.filter((_, i) => heardWords[i] !== target);
   if (heardWords.length > 1 && extra.length <= MAX_EXTRA_WORDS && heardWords.includes(target) && extra.every((word) => FUNCTION_WORDS.has(word))) {
     return CONTAINS_SCORE;
   }
   // คนละคำ (แม้สะกดคล้าย เช่น tree/three, bandana/banana) — บอกความใกล้ได้ แต่ไม่ผ่าน
-  return Math.min(NOT_SAME_WORD_MAX, similarity(heard, target) * 100);
+  return Math.min(NOT_SAME_WORD_MAX, similarity(heard.text, target) * 100);
 }
 
-const weightOf = (word: string) => (FUNCTION_WORDS.has(word) ? FUNCTION_WEIGHT : CONTENT_WEIGHT);
+/** เติม a/an/the เอง ("on the table" แทน "on table") ถูกไวยากรณ์กว่า → หักน้อยมาก */
+const ARTICLES = new Set(["a", "an", "the"]);
+const ARTICLE_INSERT_COST = 0.05;
 
-function substituteCost(heardWord: string, targetWord: string): number {
-  if (heardWord === targetWord) return 0;
-  const weight = weightOf(targetWord);
-  if (isInflection(heardWord, targetWord)) return weight * INFLECTION_COST;
-  // คนละคำ = ผิดทั้งคำ (คำเนื้อหาหักหนัก)
-  return weight * (weight === CONTENT_WEIGHT ? CONTENT_MISS_FACTOR : 1);
-}
-
-/** ประโยค: weighted edit distance ระดับคำ → 1 − ค่าเสียหาย / น้ำหนักรวมของคำตอบ */
-function sentenceScore(heard: string, target: string): number {
-  const h = heard ? heard.split(" ") : [];
-  const t = target.split(" ");
-  const total = t.reduce((sum, word) => sum + weightOf(word), 0);
-  const deleteCost = (word: string) => weightOf(word) * (weightOf(word) === CONTENT_WEIGHT ? CONTENT_MISS_FACTOR : 1);
-  const insertCost = (word: string) => (FUNCTION_WORDS.has(word) ? FUNCTION_WEIGHT : INSERT_CONTENT_COST);
+/**
+ * required = คำของการ์ด — ทุกคำนับเป็นคำเนื้อหา (ขาด particle ของ come in / put on / next to ไม่ผ่าน)
+ * น้ำหนักคิดจากคำที่พูดจริง (target.spoken) — two/four เป็นคำเนื้อหา แม้เทียบด้วยตัวแทน to/for
+ */
+function sentenceScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
+  const h = heard.words;
+  const t = target.words;
+  const weights = t.map((word, j) =>
+    FUNCTION_WORDS.has(target.spoken[j]) && !required.has(word) ? FUNCTION_WEIGHT : CONTENT_WEIGHT,
+  );
+  const missCost = (j: number) => weights[j] * (weights[j] === CONTENT_WEIGHT ? CONTENT_MISS_FACTOR : 1);
+  const total = weights.reduce((sum, weight) => sum + weight, 0);
+  const insertCost = (i: number) =>
+    ARTICLES.has(h[i]) ? ARTICLE_INSERT_COST : FUNCTION_WORDS.has(heard.spoken[i]) ? FUNCTION_WEIGHT : INSERT_CONTENT_COST;
+  const substituteCost = (i: number, j: number) => {
+    if (h[i] === t[j]) return 0;
+    if (isInflection(h[i], t[j])) return weights[j] * INFLECTION_COST;
+    // คนละคำ = ผิดทั้งคำ (คำเนื้อหาหักหนัก)
+    return missCost(j);
+  };
   let previous = [0];
-  for (let j = 1; j <= t.length; j++) previous[j] = previous[j - 1] + deleteCost(t[j - 1]);
+  for (let j = 1; j <= t.length; j++) previous[j] = previous[j - 1] + missCost(j - 1);
   for (let i = 1; i <= h.length; i++) {
-    const current = [previous[0] + insertCost(h[i - 1])];
+    const current = [previous[0] + insertCost(i - 1)];
     for (let j = 1; j <= t.length; j++) {
       current[j] = Math.min(
-        previous[j] + insertCost(h[i - 1]),
-        current[j - 1] + deleteCost(t[j - 1]),
-        previous[j - 1] + substituteCost(h[i - 1], t[j - 1]),
+        previous[j] + insertCost(i - 1),
+        current[j - 1] + missCost(j - 1),
+        previous[j - 1] + substituteCost(i - 1, j - 1),
       );
     }
     previous = current;
@@ -149,10 +227,10 @@ function sentenceScore(heard: string, target: string): number {
   return Math.max(0, 1 - previous[t.length] / total) * 100;
 }
 
-function pairScore(heard: string, target: string): number {
-  if (!heard || !target) return 0;
-  if (heard.replace(/ /g, "") === target.replace(/ /g, "")) return 100;
-  return target.includes(" ") ? sentenceScore(heard, target) : singleWordScore(heard, target);
+function pairScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
+  if (!heard.text || !target.text) return 0;
+  if (heard.words.join("") === target.words.join("")) return 100;
+  return target.words.length > 1 ? sentenceScore(heard, target, required) : singleWordScore(heard, target.text);
 }
 
 export type SpeechMatch = {
@@ -167,15 +245,24 @@ export type SpeechMatch = {
 
 /**
  * heard = ข้อความที่ระบบได้ยิน (ตัวแรก = มั่นใจสุด) · accepted = คำตอบที่ยอมรับ (ตัวแรก = คำตอบหลัก)
+ * · required = คำ/วลีที่ต้องพูดครบทุกคำ (Two-Word Talk: คำของการ์ดในวลี)
  */
-export function matchSpeech(heard: readonly string[], accepted: readonly string[], threshold = SPEECH_PASS_THRESHOLD): SpeechMatch {
-  const targets = accepted.map((text, index) => ({ text: normalizeSpeech(text), index })).filter((target) => target.text);
+export function matchSpeech(
+  heard: readonly string[],
+  accepted: readonly string[],
+  { threshold = SPEECH_PASS_THRESHOLD, required }: { threshold?: number; required?: string } = {},
+): SpeechMatch {
+  const targets = accepted
+    .map((text, index) => ({ normalized: toNormalized(spokenWords(text)), index }))
+    .filter((target) => target.normalized.text);
+  const requiredWords = new Set(required ? normalizeSpeech(required).split(" ").filter(Boolean) : []);
   let best: SpeechMatch = { score: 0, passed: false, heard: heard[0] ?? "", matchedIndex: -1 };
   for (const raw of heard) {
-    const normalized = normalizeSpeech(raw);
-    for (const target of targets) {
-      const score = Math.round(pairScore(normalized, target.text));
-      if (score > best.score) best = { score, passed: score >= threshold, heard: raw, matchedIndex: target.index };
+    for (const variant of heardVariants(raw)) {
+      for (const target of targets) {
+        const score = Math.round(pairScore(variant, target.normalized, requiredWords));
+        if (score > best.score) best = { score, passed: score >= threshold, heard: raw, matchedIndex: target.index };
+      }
     }
   }
   return best;
