@@ -42,6 +42,8 @@ export function vocabAudioPaths(wordId: string) {
     wordSlow: `audio/words/slow/${wordId}.mp3`,
     sentenceNormal: `audio/sentences/normal/${wordId}.mp3`,
     sentenceSlow: `audio/sentences/slow/${wordId}.mp3`,
+    phraseNormal: `audio/phrases/normal/${wordId}.mp3`,
+    phraseSlow: `audio/phrases/slow/${wordId}.mp3`,
   };
 }
 
@@ -55,6 +57,13 @@ export function planVocabAudio(words: readonly VocabEntry[]): AudioFileEntry[] {
       { path: paths.wordSlow, text: word.word, voiceId, speed: "slow" as const },
       { path: paths.sentenceNormal, text: sentence, voiceId, speed: "normal" as const },
       { path: paths.sentenceSlow, text: sentence, voiceId, speed: "slow" as const },
+      // วลีสองคำ (Stage 2 บท 11–40) — มีเฉพาะคำที่มี phrase · ชื่อไฟล์ = id คำ (1 คำ 1 วลี)
+      ...(word.phrase
+        ? [
+            { path: paths.phraseNormal, text: word.phrase.en, voiceId, speed: "normal" as const },
+            { path: paths.phraseSlow, text: word.phrase.en, voiceId, speed: "slow" as const },
+          ]
+        : []),
     ];
   });
 }
@@ -107,6 +116,8 @@ const VOCAB_FIELD_BY_FOLDER = {
   "audio/words/slow": "audioWordSlow",
   "audio/sentences/normal": "audioSentence",
   "audio/sentences/slow": "audioSentenceSlow",
+  "audio/phrases/normal": "audioPhrase",
+  "audio/phrases/slow": "audioPhraseSlow",
 } as const;
 type VocabAudioField = (typeof VOCAB_FIELD_BY_FOLDER)[keyof typeof VOCAB_FIELD_BY_FOLDER];
 

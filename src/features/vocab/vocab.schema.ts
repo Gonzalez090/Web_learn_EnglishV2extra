@@ -46,6 +46,17 @@ export const vocabEntrySchema = z.strictObject({
   exampleSentence: z.strictObject({ en: contentText(300), th: contentText(300) }),
   /** คำที่ใช้แทนได้ในบริบทนั้น */
   substitutes: z.array(contentText(60)).max(10),
+  /**
+   * วลีสองคำแบบเด็กเจ้าของภาษา (Stage 2 บท 11–40 · ผู้ใช้เลือก 2026-12-13) เช่น yogurt → "more yogurt"
+   * เกม Two-Word Talk ให้ฟังแล้วพูดวลีนี้ · บทสนทนาใช้วลีเดียวกัน · ไม่มี = เกมพูดคำของการ์ดแทน
+   */
+  phrase: z
+    .strictObject({
+      en: englishWordSchema.refine((text) => text.trim().split(/\s+/).length >= 2, { error: "phrase ต้องมีอย่างน้อย 2 คำ" }),
+      th: contentText(120),
+      thaiPhonetic: contentText(120),
+    })
+    .optional(),
   /** passive = ฝึกด้วยเกมฟัง/อ่าน ไม่บังคับพูด */
   usage: z.enum(["active", "passive"]),
   /** เสียงที่ตรงกับความหมายของคำหรือภาพ */
@@ -59,6 +70,9 @@ export const vocabEntrySchema = z.strictObject({
   audioWordSlow: audioInFolder("audio/words/slow").optional(),
   audioSentence: audioInFolder("audio/sentences/normal").optional(),
   audioSentenceSlow: audioInFolder("audio/sentences/slow").optional(),
+  /** เสียงวลีสองคำ (มีเฉพาะคำที่มี phrase) */
+  audioPhrase: audioInFolder("audio/phrases/normal").optional(),
+  audioPhraseSlow: audioInFolder("audio/phrases/slow").optional(),
   stage: stageNumberSchema,
   /** บทที่สอนคำนี้ครั้งแรก */
   lesson: lessonSlugSchema,
@@ -83,6 +97,9 @@ export const vocabFileSchema = z
     file.words.forEach((word, index) => {
       if (word.stage !== file.stage) {
         ctx.addIssue({ code: "custom", path: ["words", index, "stage"], message: `stage ต้องเป็น ${file.stage} ตามไฟล์` });
+      }
+      if (!word.phrase && (word.audioPhrase || word.audioPhraseSlow)) {
+        ctx.addIssue({ code: "custom", path: ["words", index, "audioPhrase"], message: "มีเสียงวลีแต่ไม่มี phrase" });
       }
     });
   });

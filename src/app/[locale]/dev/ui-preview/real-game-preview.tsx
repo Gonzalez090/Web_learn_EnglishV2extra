@@ -52,7 +52,13 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
   const toCards = (ids: readonly string[]) => ids.flatMap((id) => byId.get(id) ?? []);
   const words = toCards(lessons[lessonIndex]?.vocab ?? []);
   const pool = toCards([...new Set(lessons.slice(0, lessonIndex + 1).flatMap((lesson) => lesson.vocab))]);
-  const phrases = cards.filter((card) => card.word.includes(" "));
+  // Two-Word Talk: การ์ด Stage 1 + วลีสองคำตัวอย่าง (โหมดวลี 13.2.1c — วลีจริงอยู่ใน Stage 2 ที่ยังไม่มีภาพ · ยังไม่มีไฟล์เสียงวลี)
+  const samplePhrases: Record<string, { en: string; th: string; thaiPhonetic: string }> = {
+    milk: { en: "more milk", th: "เอานมอีก", thaiPhonetic: "มอร์-มิลค์" },
+    ball: { en: "my ball", th: "ลูกบอลของหนู", thaiPhonetic: "มาย-บอล" },
+    dog: { en: "big dog", th: "หมาตัวใหญ่", thaiPhonetic: "บิก-ดอก" },
+  };
+  const phrases = toCards(Object.keys(samplePhrases)).map((card) => ({ ...card, phrase: samplePhrases[card.id] }));
 
   function finish(result: GameAnswer[]) {
     setAnswers(result);

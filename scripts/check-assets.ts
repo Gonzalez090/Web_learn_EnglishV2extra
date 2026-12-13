@@ -40,6 +40,7 @@ const AUDIO_MAX_KBPS = 48;
 const REMOTE_CONCURRENCY = 8;
 
 const VOCAB_AUDIO_FIELDS = ["audioWord", "audioWordSlow", "audioSentence", "audioSentenceSlow"] as const;
+const PHRASE_AUDIO_FIELDS = ["audioPhrase", "audioPhraseSlow"] as const;
 
 const fmt = (value: number) => value.toLocaleString("en-US");
 const kb = (bytes: number) => `${(bytes / 1024).toFixed(1)} KB`;
@@ -202,7 +203,8 @@ async function main(): Promise<number> {
       if (!imageManifest.words[word.id]) {
         add(report.warnings, needsAi.has(word.id) ? "คำที่รอภาพ AI (needsAi)" : "คำที่ยังไม่มีภาพ", `${vocab.stage}/${word.id}`);
       }
-      for (const field of VOCAB_AUDIO_FIELDS) {
+      // เสียงวลี (audioPhrase*) ต้องมีเฉพาะคำที่มี phrase
+      for (const field of word.phrase ? [...VOCAB_AUDIO_FIELDS, ...PHRASE_AUDIO_FIELDS] : VOCAB_AUDIO_FIELDS) {
         const audio = word[field];
         if (!audio) add(report.warnings, "คำที่ยังไม่มีไฟล์เสียง (รวม slow)", `${vocab.stage}/${word.id} · ${field}`);
         else if (baseId(audio) !== word.id) add(report.errors, "ไฟล์เสียงที่ชื่อไม่ตรง id คำ", `${word.id} · ${field} = ${audio}`);

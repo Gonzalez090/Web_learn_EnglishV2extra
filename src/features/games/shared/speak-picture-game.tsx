@@ -43,8 +43,11 @@ export function SpeakPictureGame({
 }: {
   gameId: SpeakGameId;
   instructionIcon: React.ReactNode;
-  /** word = พูดคำ/วลีของการ์ด · sentence = พูดประโยคตัวอย่าง (ฟังก่อนแล้วพูดตาม) */
-  prompt?: "word" | "sentence";
+  /**
+   * word = พูดคำ/วลีของการ์ด · sentence = พูดประโยคตัวอย่าง (ฟังก่อนแล้วพูดตาม)
+   * phrase = พูดวลีสองคำของการ์ด (ฟังก่อนแล้วพูดตาม · Two-Word Talk 13.2.1c) — การ์ดที่ไม่มีวลีพูดคำแทน
+   */
+  prompt?: "word" | "sentence" | "phrase";
   /** คำ/วลีที่พูดในเกมนี้ (ช่วงคำของบท) */
   words: readonly VocabCardData[];
   /** ตัวเลือกของโหมดกดเลือก (ไมค์ใช้ไม่ได้) */
@@ -62,12 +65,14 @@ export function SpeakPictureGame({
   const [micUnavailable, setMicUnavailable] = useState<"unsupported" | "mic" | null>(() => (isSpeechRecognitionSupported() ? null : "unsupported"));
   const headingRef = useRef<HTMLHeadingElement>(null);
 
-  // ข้อใหม่ → focus หัวข้อ (ปุ่ม "ไปต่อ" ของข้อเดิมหายไป) · เกมพูดประโยค: เล่นเสียงประโยคให้ฟังก่อน (โหมดไมค์เท่านั้น)
-  const sentencePromptSrc = prompt === "sentence" && !micUnavailable ? mediaUrl(rounds[index]?.audio.sentence) : null;
+  // ข้อใหม่ → focus หัวข้อ (ปุ่ม "ไปต่อ" ของข้อเดิมหายไป) · เกมพูดประโยค/วลี: เล่นเสียงให้ฟังก่อน (โหมดไมค์เท่านั้น)
+  const promptCard = rounds[index];
+  const promptPath = prompt === "sentence" ? promptCard?.audio.sentence : prompt === "phrase" && promptCard?.phrase ? promptCard.audio.phrase : undefined;
+  const listenFirstSrc = !micUnavailable ? mediaUrl(promptPath) : null;
   useEffect(() => {
     headingRef.current?.focus();
-    if (sentencePromptSrc) void getAudioPlayer().play(sentencePromptSrc, { id: "game-prompt" });
-  }, [index, sentencePromptSrc]);
+    if (listenFirstSrc) void getAudioPlayer().play(listenFirstSrc, { id: "game-prompt" });
+  }, [index, listenFirstSrc]);
 
   useEffect(() => () => stopAllAudio(), []);
 
@@ -88,6 +93,13 @@ export function SpeakPictureGame({
 
   const src = card.image ? mediaUrl(card.image.path) : null;
   const sentence = prompt === "sentence";
+  const phrase = prompt === "phrase" ? card.phrase : undefined;
+  // สิ่งที่ต้องพูด: ประโยคตัวอย่าง / วลีสองคำ / คำของการ์ด (คำแทนยอมรับเฉพาะตอนพูดคำ)
+  const target = sentence
+    ? { expected: card.exampleSentence.en, accepted: [], audio: card.audio.sentence, audioSlow: card.audio.sentenceSlow }
+    : phrase
+      ? { expected: phrase.en, accepted: [], audio: card.audio.phrase, audioSlow: card.audio.phraseSlow }
+      : { expected: card.word, accepted: card.substitutes, audio: card.audio.word, audioSlow: card.audio.wordSlow };
 
   return (
     <GameShell
@@ -104,11 +116,11 @@ export function SpeakPictureGame({
         <SpeakChoice key={`choice-${card.id}`} card={card} lessonCards={pool} reason={micUnavailable} onDone={(correct) => record(correct ? "correct" : "missed")} />
       ) : (
         <>
-          {sentence && (
-            // ฟังประโยคก่อนแล้วพูดตาม (Stage 3 ยังไม่อ่าน — ไม่มีตัวหนังสือ)
+          {(sentence || phrase) && (
+            // ฟังประโยค/วลีก่อนแล้วพูดตาม (Stage 2–3 ยังไม่อ่าน — ไม่มีตัวหนังสือ)
             <div className="grid grid-cols-2 gap-3">
-              <AudioButton variant="labeled" path={card.audio.sentence} speed="normal" label={t("thisSentence")} />
-              <AudioButton variant="labeled" path={card.audio.sentenceSlow} speed="slow" label={t("thisSentence")} />
+              <AudioButton variant="labeled" path={target.audio} speed="normal" label={t(sentence ? "thisSentence" : "thisPhrase")} />
+              <AudioButton variant="labeled" path={target.audioSlow} speed="slow" label={t(sentence ? "thisSentence" : "thisPhrase")} />
             </div>
           )}
           {src && card.image && (
@@ -123,10 +135,10 @@ export function SpeakPictureGame({
           )}
           <SpeechCheck
             key={card.id}
-            expected={sentence ? card.exampleSentence.en : card.word}
-            accepted={sentence ? [] : card.substitutes}
-            audioPath={sentence ? card.audio.sentence : card.audio.word}
-            audioSlowPath={sentence ? card.audio.sentenceSlow : card.audio.wordSlow}
+            expected={target.expected}
+            accepted={target.accepted}
+            audioPath={target.audio}
+            audioSlowPath={target.audioSlow}
             revealAnswer={textMode === "always"}
             onDone={({ outcome, attempts }) => {
               if (outcome === "unavailable") {

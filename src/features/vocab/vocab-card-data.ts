@@ -22,7 +22,9 @@ export type VocabCardData = {
   exampleSentence: { en: string; th: string };
   /** คำแทนที่เจ้าของภาษาใช้ในบริบทนี้ (mom ← mommy, mother) — ข้อพูดยอมรับเป็นคำตอบ */
   substitutes: string[];
-  audio: { word?: string; wordSlow?: string; sentence?: string; sentenceSlow?: string };
+  audio: { word?: string; wordSlow?: string; sentence?: string; sentenceSlow?: string; phrase?: string; phraseSlow?: string };
+  /** วลีสองคำของการ์ด (Stage 2 บท 11–40) — เกม Two-Word Talk ให้ฟังแล้วพูดวลีนี้ */
+  phrase?: { en: string; th: string; thaiPhonetic: string };
   /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
   lookAlike: string[];
   image?: { path: string; width: number; height: number };
@@ -58,7 +60,10 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): Voca
       wordSlow: word.audioWordSlow,
       sentence: word.audioSentence,
       sentenceSlow: word.audioSentenceSlow,
+      phrase: word.audioPhrase,
+      phraseSlow: word.audioPhraseSlow,
     },
+    ...(word.phrase ? { phrase: word.phrase } : {}),
     ...(image ? { image: { path: image.path, width: image.width, height: image.height } } : {}),
   };
 }

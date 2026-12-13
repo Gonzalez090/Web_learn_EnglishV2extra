@@ -79,8 +79,8 @@ export const audioFileEntrySchema = z
     /** slow = speakingRate 0.8 — เฉพาะคำ/ประโยคตัวอย่าง (บทสนทนาใช้ playbackRate ตอนเล่น) */
     speed: z.enum(["normal", "slow"]),
   })
-  .refine((file) => (file.speed === "slow") === /^audio\/(?:words|sentences)\/slow\//.test(file.path), {
-    error: "speed slow ต้องอยู่ใน audio/words/slow/ หรือ audio/sentences/slow/ (และ normal ห้ามอยู่ในโฟลเดอร์ slow)",
+  .refine((file) => (file.speed === "slow") === /^audio\/(?:words|sentences|phrases)\/slow\//.test(file.path), {
+    error: "speed slow ต้องอยู่ใน audio/words|sentences|phrases/slow/ (และ normal ห้ามอยู่ในโฟลเดอร์ slow)",
     path: ["speed"],
   });
 

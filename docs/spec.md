@@ -190,6 +190,7 @@ usage ("active" | "passive"),
 voice ("male" | "female") — เสียงที่ตรงกับความหมายของคำหรือภาพ,
 imageId, searchQuery (คำค้นภาพ ถ้าต่างจาก word),
 audioWord, audioWordSlow, audioSentence, audioSentenceSlow, stage, lesson, tags
+phrase (ไม่บังคับ — วลีสองคำแบบเด็กเจ้าของภาษา Stage 2 บท 11–40 เช่น yogurt → "more yogurt": en, th, thaiPhonetic) + audioPhrase, audioPhraseSlow
 
 ## หลักการภาพ (สำคัญที่สุด)
 - การจำคำศัพท์และบทสนทนาต้องใช้ภาพเป็นหลัก ผู้เรียนต้องเห็นภาพแล้วรู้ทันทีว่าหมายถึงคำนี้ โดยไม่ต้องอ่านคำแปล
@@ -296,7 +297,7 @@ audioWord, audioWordSlow, audioSentence, audioSentenceSlow, stage, lesson, tags
   Tap the Picture (ฟังแล้วแตะรูปให้ทันเวลาแบบไม่กดดัน)
 - Stage 2 Toddler – คำแรกและสองคำ (ตัวหนังสือแสดงแค่เป็นตัวเลือกเสริม):
   - ช่วงคำเดียว: เกม stage 1 + Say It! (ดูรูปแล้วพูดคำเดียว)
-  - ช่วงสองคำ: + Two-Word Talk (ดูรูปแล้วพูดวลีสองคำ)
+  - ช่วงสองคำ: + Two-Word Talk (ดูรูป ฟังวลีสองคำของการ์ด แล้วพูดตาม — การ์ดไม่มีวลี = พูดคำ)
 - Stage 3 Preschool – ประโยคสั้น:
   Listen & Pick Scene (ฟังประโยคแล้วเลือกรูปฉาก), Say the Sentence, Mini Role-play (2–3 เทิร์น)
 - Stage 4 Kindergarten – เริ่มอ่าน:

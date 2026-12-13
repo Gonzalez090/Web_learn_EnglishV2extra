@@ -113,7 +113,9 @@ async function syncVocabAudioFields(groups: VocabGroup[], manifest: readonly Aud
       const fields = current.get(word.id) ?? {};
       const update: VocabAudioUpdate = {};
       for (const field of VOCAB_AUDIO_FIELDS) {
-        const desired = fields[field] ?? null;
+        // คำที่ไม่มี phrase (เช่น ลบวลีออกภายหลัง) ห้ามได้เสียงวลีกลับจากไฟล์เก่าใน manifest — schema ไม่ยอม (แชททดสอบ 13.2.1c)
+        const isPhraseField = field === "audioPhrase" || field === "audioPhraseSlow";
+        const desired = isPhraseField && !word.phrase ? null : (fields[field] ?? null);
         if ((word[field] ?? null) !== desired) update[field] = desired;
       }
       if (Object.keys(update).length > 0) updates.set(word.id, update);
