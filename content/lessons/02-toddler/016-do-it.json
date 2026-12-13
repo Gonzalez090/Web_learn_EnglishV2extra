@@ -1,0 +1,12 @@
+{
+  "slug": "016-do-it",
+  "stage": 2,
+  "number": 16,
+  "kind": "lesson",
+  "title": {"th": "ลงมือทำ", "en": "Do it!"},
+  "situation": {"th": "ลูกกับพ่อทำงานประดิษฐ์ เล่นของเล่น และกินขนมกันที่ระเบียงบ้าน", "en": "The toddler and Dad do crafts, play with toys and have a snack on the porch."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["cut", "pour", "build", "find", "touch", "bite", "blow", "shake", "roll", "pick-up"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

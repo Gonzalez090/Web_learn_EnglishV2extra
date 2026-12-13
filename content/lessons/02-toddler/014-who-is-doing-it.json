@@ -1,0 +1,12 @@
+{
+  "slug": "014-who-is-doing-it",
+  "stage": 2,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "ใครทำอะไร", "en": "Who is doing it?"},
+  "situation": {"th": "วันหยุดของครอบครัว ลูกบอกว่าแต่ละคนกำลังทำอะไรอยู่", "en": "On a family day off, the toddler says what each person is doing."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["dance", "swim", "climb", "cook", "read", "draw", "ride", "fall", "hide", "fix"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

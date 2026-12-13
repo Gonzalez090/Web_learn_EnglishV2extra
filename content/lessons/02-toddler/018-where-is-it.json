@@ -1,0 +1,12 @@
+{
+  "slug": "018-where-is-it",
+  "stage": 2,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "อยู่ที่ไหน", "en": "Where is it?"},
+  "situation": {"th": "ลูกเล่นซ่อนหาของเล่นกับพ่อทั่วบ้านและสวน", "en": "The toddler plays a find-the-toy game with Dad around the house and garden."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["in", "on", "under", "out", "off", "here", "there", "behind", "next-to", "over"],
+  "games": ["listen-and-pick-picture", "say-it", "two-word-talk", "sound-memory", "tap-the-picture"]
+}

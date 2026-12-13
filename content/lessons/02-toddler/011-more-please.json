@@ -1,0 +1,12 @@
+{
+  "slug": "011-more-please",
+  "stage": 2,
+  "number": 11,
+  "kind": "lesson",
+  "title": {"th": "ขออีก", "en": "More, please"},
+  "situation": {"th": "ลูกนั่งกินข้าวกับครอบครัวที่โต๊ะ แล้วขออาหารที่ชอบเพิ่มอีก", "en": "The toddler eats with the family at the table and asks for more of their favorite foods."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["yogurt", "pancake", "noodles", "soup", "sandwich", "pizza", "ice-cream", "waffle", "muffin", "pretzel"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "019-what-is-that",
+  "stage": 2,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "นั่นอะไร", "en": "What is that?"},
+  "situation": {"th": "ลูกกับพี่สาวใช้แว่นขยายส่องหาแมลงในสวนหลังบ้าน", "en": "The toddler and big sister look for bugs in the backyard with a magnifying glass."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["this", "that", "what", "where", "bug", "butterfly", "ladybug", "spider", "worm", "snail"],
+  "games": ["two-word-talk", "say-it", "sound-memory", "listen-and-pick-picture", "tap-the-picture"]
+}

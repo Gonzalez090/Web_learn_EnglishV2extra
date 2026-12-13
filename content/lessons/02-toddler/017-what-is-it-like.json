@@ -1,0 +1,12 @@
+{
+  "slug": "017-what-is-it-like",
+  "stage": 2,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "เป็นแบบไหน", "en": "What is it like?"},
+  "situation": {"th": "ลูกกับแม่จัดห้องของเล่น แล้วบอกว่าของแต่ละชิ้นเป็นแบบไหน", "en": "The toddler and Mom tidy the playroom and describe each thing they pick up."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["new", "old", "pretty", "yucky", "tall", "short", "long", "heavy", "broken", "round"],
+  "games": ["two-word-talk", "tap-the-picture", "listen-and-pick-picture", "say-it", "sound-memory"]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "015-review-more-mine-who",
+  "stage": 2,
+  "number": 15,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ขออีก หมดแล้ว ของของหนู ใครทำอะไร", "en": "Review: more, all gone, my things and who does it"},
+  "situation": {"th": "ทบทวนคำจากบท 11–14 ในงานวันเกิดของเพื่อน", "en": "Review words from lessons 11–14 at a friend's birthday party."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["yogurt", "pancake", "noodles", "soup", "sandwich", "pizza", "ice-cream", "waffle", "muffin", "pretzel", "all-gone", "plate", "napkin", "mess", "wipe", "spill", "sticky", "clean", "dirty", "crumb", "my", "mine", "your", "me", "you", "backpack", "comb", "hairbrush", "lunchbox", "sticker", "dance", "swim", "climb", "cook", "read", "draw", "ride", "fall", "hide", "fix"],
+  "reviewOf": ["011-more-please", "012-all-gone", "013-my-things", "014-who-is-doing-it"],
+  "games": ["tap-the-picture", "listen-and-pick-picture", "say-it", "sound-memory", "two-word-talk"]
+}

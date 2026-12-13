@@ -1558,6 +1558,16 @@
   - [x] 13.2.1g คำการ์ดต้องพูดจริงในประโยค/วลี (โค้ด — ต่อจากข้อสังเกต 13.2.1f) — แชททดสอบผ่าน (2/2 · tester-speech-g 2,257 เคส)
         · ข้อสังเกต (รับได้ ไม่ทำ): พูดคำแทน (substitutes) แทนคำการ์ดในประโยค ตอนนี้ไม่ผ่าน 3 เคส (night-night, motorbike, hey —
           เดิมผ่านเพราะประโยคยาว) — โหมดประโยคไม่รับ substitutes อยู่แล้ว · ถ้าจะให้ผ่าน: missesRequired นับ substitutes เป็นคำการ์ด
+  - [x] 13.2.2b บทเรียน Stage 2 บท 011–020 (ช่วงสองคำ) — แชททดสอบผ่าน (2/2)
+        · แก้ตามข้อเสนอ: 013 "เนิร์สเซอรี่" · 016 situation เพิ่ม "กินขนม" (ครอบคลุม bite/pour)
+        · ข้อสังเกตสำหรับ 13.2.4 (หาภาพ): คำนามธรรม my/mine/your/me/you/this/that/what/where/here/there/out/off/over วาดภาพยาก
+          → เกมเลือกภาพอาจกำกวม · ถ้าไม่ใส่ภาพ ตัวกรอง 13.2.2a ตัดออกเอง (แต่ระวังค้างเดิม: server คาดคำครบช่วง)
+        · generator gen-lessons-02b (scratchpad · อ่าน id จาก vocab) · บทสอน 6 นาที 10 คำ · บททบทวน 015/020 8 นาที 40 คำ + reviewOf
+        · games 5 เกม: two-word-talk, listen-and-pick-picture, say-it, sound-memory, tap-the-picture — ระบบเล่น 1 เกม/บท (ทบทวน 2)
+          เลือกตำแหน่ง (เลขบท − 1) mod 5 → จัดลำดับรายการต่อบทให้บทสอนสลับ Two-Word Talk (011/013/016/018) กับเกมฟัง
+          (012 listen-and-pick · 014 sound-memory · 017 tap · 019 listen-and-pick) · ทบทวน 015 two-word + tap · 020 two-word + sound-memory
+        · situation ใหม่ไม่ซ้ำบท 1–10 · ตรวจ 742 เคสผ่าน (เพิ่ม: เกมไม่ซ้ำ · บท 11+ มี two-word-talk · บททบทวนเล่น two-word-talk ·
+          บท 1–10 ไม่มี two-word-talk) · dev: บท 001/011/015/020 → 200 · 021 → 404 · ยังไม่มีภาพ → เกมรูปข้ามทั้งหมด (ตามแบบ 13.2.2a)
         · fuzzy-match sentenceScore: คำ required ที่อยู่ในคำตอบแต่ไม่ได้ยิน (ยอมรูปคำ s/ed/ing · คำประสมติดกัน icecream) → คะแนนไม่เกิน 70
           · คำการ์ดที่ประโยคไม่ได้ใช้ (bedtime: "It is, so let's turn off the light.") ไม่นับ · บทสนทนา (ไม่ส่ง required) ไม่เปลี่ยน
         · ตรวจ: check-speech-f 1,601 ผ่าน · ตัวทดสอบของแชททดสอบ tester-speech-f 1,305/0 · tester-speech-f2 500/1

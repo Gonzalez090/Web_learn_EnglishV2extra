@@ -1,0 +1,12 @@
+{
+  "slug": "013-my-things",
+  "stage": 2,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "ของของหนู", "en": "My things"},
+  "situation": {"th": "ก่อนไปเนิร์สเซอรี่ ลูกหยิบของของตัวเองใส่กระเป๋าและผลัดกันเล่นกับพี่ชาย", "en": "Before nursery, the toddler packs their own things and takes turns with big brother."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["my", "mine", "your", "me", "you", "backpack", "comb", "hairbrush", "lunchbox", "sticker"],
+  "games": ["listen-and-pick-picture", "say-it", "two-word-talk", "sound-memory", "tap-the-picture"]
+}

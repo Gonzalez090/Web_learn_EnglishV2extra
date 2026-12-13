@@ -1,0 +1,13 @@
+{
+  "slug": "020-review-do-where-what",
+  "stage": 2,
+  "number": 20,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ลงมือทำ เป็นแบบไหน อยู่ที่ไหน นั่นอะไร", "en": "Review: doing, describing, where and what"},
+  "situation": {"th": "ทบทวนคำจากบท 16–19 ตอนไปเที่ยวฟาร์มกับครอบครัว", "en": "Review words from lessons 16–19 on a family trip to a farm."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["cut", "pour", "build", "find", "touch", "bite", "blow", "shake", "roll", "pick-up", "new", "old", "pretty", "yucky", "tall", "short", "long", "heavy", "broken", "round", "in", "on", "under", "out", "off", "here", "there", "behind", "next-to", "over", "this", "that", "what", "where", "bug", "butterfly", "ladybug", "spider", "worm", "snail"],
+  "reviewOf": ["016-do-it", "017-what-is-it-like", "018-where-is-it", "019-what-is-that"],
+  "games": ["sound-memory", "listen-and-pick-picture", "say-it", "tap-the-picture", "two-word-talk"]
+}

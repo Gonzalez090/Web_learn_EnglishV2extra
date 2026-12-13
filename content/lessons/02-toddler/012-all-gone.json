@@ -1,0 +1,12 @@
+{
+  "slug": "012-all-gone",
+  "stage": 2,
+  "number": 12,
+  "kind": "lesson",
+  "title": {"th": "หมดแล้ว เก็บกวาดกัน", "en": "All gone, clean up"},
+  "situation": {"th": "กินข้าวเสร็จแล้ว ลูกช่วยแม่เช็ดโต๊ะและเก็บจาน", "en": "After the meal, the toddler helps Mom wipe the table and clear the plates."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["all-gone", "plate", "napkin", "mess", "wipe", "spill", "sticky", "clean", "dirty", "crumb"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}
