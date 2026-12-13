@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-first-words",
+  "stage": 2,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อาหาร สัตว์ ยานพาหนะ ของในบ้าน", "en": "Review: foods, animals, vehicles and the house"},
+  "situation": {"th": "ทบทวนคำจากบท 1–4 ระหว่างปิกนิกในสวนหลังบ้าน", "en": "Review words from lessons 1–4 during a backyard picnic."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["juice", "cookie", "bread", "egg", "cheese", "rice", "cracker", "grapes", "carrot", "cereal", "lion", "monkey", "elephant", "bear", "fish", "rabbit", "mouse", "tiger", "giraffe", "zebra", "truck", "bus", "train", "boat", "airplane", "bike", "tractor", "helicopter", "motorcycle", "rocket", "chair", "table", "box", "key", "bag", "couch", "stairs", "tv", "kitchen", "trash-can"],
+  "reviewOf": ["001-first-foods", "002-more-animals", "003-things-that-go", "004-around-the-house"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

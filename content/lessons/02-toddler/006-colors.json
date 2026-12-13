@@ -1,0 +1,12 @@
+{
+  "slug": "006-colors",
+  "stage": 2,
+  "number": 6,
+  "kind": "lesson",
+  "title": {"th": "สีสันรอบตัว", "en": "Colors"},
+  "situation": {"th": "ลูกระบายสีภาพกับพี่สาว แล้วพูดชื่อสีที่ใช้ทีละสี", "en": "The toddler paints with big sister and says the name of each color."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["red", "blue", "yellow", "green", "white", "black", "pink", "orange", "purple", "brown"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

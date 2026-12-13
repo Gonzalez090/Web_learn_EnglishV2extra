@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-colors-numbers-people",
+  "stage": 2,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สี ตัวเลข คำกริยา คนรอบตัว", "en": "Review: colors, numbers, actions and people"},
+  "situation": {"th": "ทบทวนคำจากบท 6–9 ในงานวันเด็กที่สวนสาธารณะ", "en": "Review words from lessons 6–9 at a children's day fair in the park."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["red", "blue", "yellow", "green", "white", "black", "pink", "orange", "purple", "brown", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "give", "open", "close", "push", "pull", "help", "carry", "throw", "kick", "drop", "boy", "girl", "man", "woman", "friend", "aunt", "uncle", "doctor", "firefighter", "police-officer"],
+  "reviewOf": ["006-colors", "007-numbers", "008-action-words", "009-people-around-me"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

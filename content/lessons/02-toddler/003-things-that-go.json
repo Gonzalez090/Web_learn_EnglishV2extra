@@ -1,0 +1,12 @@
+{
+  "slug": "003-things-that-go",
+  "stage": 2,
+  "number": 3,
+  "kind": "lesson",
+  "title": {"th": "ยานพาหนะ", "en": "Things that go"},
+  "situation": {"th": "พ่อกับลูกนั่งดูรถ เรือ และเครื่องบินผ่านไปจากริมหน้าต่าง", "en": "Dad and the toddler watch trucks, boats and planes go by from the window."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["truck", "bus", "train", "boat", "airplane", "bike", "tractor", "helicopter", "motorcycle", "rocket"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

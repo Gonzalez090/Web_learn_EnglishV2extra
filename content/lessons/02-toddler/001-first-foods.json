@@ -1,0 +1,12 @@
+{
+  "slug": "001-first-foods",
+  "stage": 2,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "อาหารแรกของหนู", "en": "First foods"},
+  "situation": {"th": "ลูกน้อยนั่งเก้าอี้สูงกินข้าวเช้า แม่ชี้ให้ดูอาหารทีละอย่างแล้วให้ลูกพูดชื่อ", "en": "The toddler sits in the high chair at breakfast while Mom points to each food and the toddler says its name."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["juice", "cookie", "bread", "egg", "cheese", "rice", "cracker", "grapes", "carrot", "cereal"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

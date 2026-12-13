@@ -1,0 +1,12 @@
+{
+  "slug": "009-people-around-me",
+  "stage": 2,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "คนรอบตัวหนู", "en": "People around me"},
+  "situation": {"th": "ลูกเดินเล่นในเมืองกับแม่และทักทายคนที่พบระหว่างทาง", "en": "The toddler walks around town with Mom and greets the people they meet."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["boy", "girl", "man", "woman", "friend", "aunt", "uncle", "doctor", "firefighter", "police-officer"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

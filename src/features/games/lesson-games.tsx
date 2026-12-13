@@ -14,7 +14,7 @@ import { ReadAndPickPicture } from "./read-and-pick-picture/read-and-pick-pictur
 import { SayIt } from "./say-it/say-it";
 import { SayTheSentence } from "./say-the-sentence/say-the-sentence";
 import { SentenceOrder } from "./sentence-order/sentence-order";
-import type { PlayableGameId } from "./registry";
+import { findGame, type PlayableGameId } from "./registry";
 import { type GameAnswer, planGameWords } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
@@ -68,7 +68,9 @@ export type LessonGamePlan = { gameId: PlayableGameId; words: VocabCardData[] }[
 
 /** เกมที่เล่นได้จริงในบทนี้ (มี component แล้ว + ได้คำอย่างน้อย 1 คำ) — ไม่มีเลย = บทนี้จบได้โดยไม่ต้องเล่นเกม */
 export function planLessonGames(games: readonly string[], words: readonly VocabCardData[], lesson: { number: number; isReview: boolean }): LessonGamePlan {
-  return planGameWords(games, words, lesson);
+  // เกมรูปที่คำในช่วงของมันไม่มีภาพเลย → ตัดออก (เกมกรองเฉพาะคำที่มีภาพ → ไม่มีข้อ → ค้างหน้าว่างไม่บันทึกผล · แชททดสอบ 13.2.2a)
+  // แผนว่าง = บทจบได้โดยไม่ต้องเล่นเกม · ไม่เปลี่ยนการแบ่งคำ (server ใช้ planGameWords ชุดเดียวกันตรวจคำตอบ)
+  return planGameWords(games, words, lesson).filter(({ gameId, words: gameWords }) => !findGame(gameId)?.needsImages || gameWords.some((word) => word.image));
 }
 
 export function LessonGames({

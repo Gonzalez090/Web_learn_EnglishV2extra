@@ -1,0 +1,12 @@
+{
+  "slug": "002-more-animals",
+  "stage": 2,
+  "number": 2,
+  "kind": "lesson",
+  "title": {"th": "สัตว์น่ารัก", "en": "More animals"},
+  "situation": {"th": "พ่อกับลูกเปิดหนังสือภาพสัตว์ ลูกชี้สัตว์แต่ละตัวแล้วพูดชื่อ", "en": "Dad and the toddler look at an animal picture book, and the toddler points at each animal and says its name."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["lion", "monkey", "elephant", "bear", "fish", "rabbit", "mouse", "tiger", "giraffe", "zebra"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

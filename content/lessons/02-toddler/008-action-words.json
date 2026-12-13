@@ -1,0 +1,12 @@
+{
+  "slug": "008-action-words",
+  "stage": 2,
+  "number": 8,
+  "kind": "lesson",
+  "title": {"th": "คำกริยาแรก", "en": "Action words"},
+  "situation": {"th": "เด็กๆ เล่นลูกบอลและของเล่นด้วยกันในห้องนั่งเล่น", "en": "The kids play with a ball and toys together in the living room."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["give", "open", "close", "push", "pull", "help", "carry", "throw", "kick", "drop"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

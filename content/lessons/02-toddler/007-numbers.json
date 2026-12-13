@@ -1,0 +1,12 @@
+{
+  "slug": "007-numbers",
+  "stage": 2,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "นับเลข 1 ถึง 10", "en": "Numbers"},
+  "situation": {"th": "พ่อกับลูกนับบล็อกทีละก้อนขณะต่อเป็นหอคอยสูง", "en": "Dad and the toddler count blocks one by one as they build a tall tower."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

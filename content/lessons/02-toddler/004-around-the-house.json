@@ -1,0 +1,12 @@
+{
+  "slug": "004-around-the-house",
+  "stage": 2,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "ของในบ้าน", "en": "Around the house"},
+  "situation": {"th": "ลูกเดินสำรวจทั่วบ้านกับแม่แล้วบอกชื่อของที่เจอ", "en": "The toddler explores the house with Mom and names what they find."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["chair", "table", "box", "key", "bag", "couch", "stairs", "tv", "kitchen", "trash-can"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}
