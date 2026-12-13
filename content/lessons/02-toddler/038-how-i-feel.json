@@ -1,0 +1,12 @@
+{
+  "slug": "038-how-i-feel",
+  "stage": 2,
+  "number": 38,
+  "kind": "lesson",
+  "title": {"th": "หนูรู้สึกยังไง", "en": "How I feel"},
+  "situation": {"th": "ตลอดทั้งวัน ลูกบอกแม่ว่ารู้สึกอย่างไร ทั้งหิว กลัว ตื่นเต้น และภูมิใจ", "en": "Throughout the day, the toddler tells Mom how they feel: hungry, scared, excited and proud."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["hungry", "thirsty", "scared", "silly", "funny", "excited", "proud", "shy", "grumpy", "calm"],
+  "games": ["listen-and-pick-picture", "say-it", "two-word-talk", "sound-memory", "tap-the-picture"]
+}

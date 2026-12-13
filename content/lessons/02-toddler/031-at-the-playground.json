@@ -1,0 +1,12 @@
+{
+  "slug": "031-at-the-playground",
+  "stage": 2,
+  "number": 31,
+  "kind": "lesson",
+  "title": {"th": "ที่สนามเด็กเล่น", "en": "At the playground"},
+  "situation": {"th": "ลูกเล่นกระดานลื่น ขุดทราย และวาดชอล์กกับเพื่อนที่สนามเด็กเล่น", "en": "The toddler slides, digs in the sand and draws with chalk with friends at the playground."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["slide", "sandbox", "bucket", "shovel", "seesaw", "ladder", "sand", "tunnel", "bench", "chalk"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

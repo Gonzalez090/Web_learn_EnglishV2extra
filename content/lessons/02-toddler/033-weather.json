@@ -1,0 +1,12 @@
+{
+  "slug": "033-weather",
+  "stage": 2,
+  "number": 33,
+  "kind": "lesson",
+  "title": {"th": "สภาพอากาศ", "en": "Weather"},
+  "situation": {"th": "ลูกกับแม่ดูท้องฟ้าจากหน้าต่างทุกเช้า แล้วแต่งตัวให้เข้ากับอากาศก่อนออกไปเล่น", "en": "Every morning the toddler and Mom look at the sky from the window and dress for the weather before going out to play."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["snow", "cloud", "rainbow", "puddle", "umbrella", "boots", "raincoat", "storm", "thunder", "ice"],
+  "games": ["listen-and-pick-picture", "say-it", "two-word-talk", "sound-memory", "tap-the-picture"]
+}

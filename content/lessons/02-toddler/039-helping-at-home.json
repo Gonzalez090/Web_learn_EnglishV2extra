@@ -1,0 +1,12 @@
+{
+  "slug": "039-helping-at-home",
+  "stage": 2,
+  "number": 39,
+  "kind": "lesson",
+  "title": {"th": "ช่วยงานบ้าน", "en": "Helping at home"},
+  "situation": {"th": "วันเสาร์ ลูกช่วยพ่อแม่กวาดบ้าน พับผ้า ล้างจาน และให้อาหารปลา", "en": "On Saturday, the toddler helps Mom and Dad sweep, fold laundry, wash dishes and feed the fish."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["sweep", "broom", "mop", "laundry", "fold", "vacuum", "dishes", "feed", "sponge", "apron"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "tap-the-picture", "sound-memory"]
+}

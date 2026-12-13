@@ -1,0 +1,12 @@
+{
+  "slug": "036-on-and-off",
+  "stage": 2,
+  "number": 36,
+  "kind": "lesson",
+  "title": {"th": "ใส่และถอด", "en": "On and off"},
+  "situation": {"th": "ลูกเล่นแต่งตัวกับกล่องเสื้อผ้าของครอบครัว ลองใส่และถอดทีละชิ้น", "en": "The toddler plays dress-up with the family's clothes box, putting things on and taking them off one by one."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["put-on", "take-off", "skirt", "mittens", "sweater", "scarf", "belt", "glasses", "zipper", "sandals"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

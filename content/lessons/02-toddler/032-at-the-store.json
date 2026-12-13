@@ -1,0 +1,12 @@
+{
+  "slug": "032-at-the-store",
+  "stage": 2,
+  "number": 32,
+  "kind": "lesson",
+  "title": {"th": "ที่ซูเปอร์มาร์เก็ต", "en": "At the store"},
+  "situation": {"th": "ลูกเอาเงินจากกระปุกออมสินใส่กระเป๋าสตางค์ แล้วไปซูเปอร์มาร์เก็ตกับพ่อ ช่วยเข็นรถ หยิบของจากชั้น แล้วจ่ายเงินที่แคชเชียร์", "en": "The toddler takes coins from the piggy bank into a wallet, then goes to the supermarket with Dad, pushes the cart, takes things off the shelf and pays the cashier."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["shop", "cart", "money", "basket", "pay", "piggy-bank", "cashier", "shelf", "wallet", "groceries"],
+  "games": ["two-word-talk", "tap-the-picture", "listen-and-pick-picture", "say-it", "sound-memory"]
+}

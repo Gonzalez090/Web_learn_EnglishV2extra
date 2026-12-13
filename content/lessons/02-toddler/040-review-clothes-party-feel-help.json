@@ -1,0 +1,13 @@
+{
+  "slug": "040-review-clothes-party-feel-help",
+  "stage": 2,
+  "number": 40,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ใส่และถอด งานวันเกิด ความรู้สึก งานบ้าน", "en": "Review: clothes, birthdays, feelings and chores"},
+  "situation": {"th": "ทบทวนคำจากบท 36–39 ตอนไปพักผ่อนที่บ้านพักริมทะเล", "en": "Review words from lessons 36–39 on a vacation at a beach house."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["put-on", "take-off", "skirt", "mittens", "sweater", "scarf", "belt", "glasses", "zipper", "sandals", "birthday", "cake", "candle", "present", "confetti", "crown", "wrap", "guest", "wish", "surprise", "hungry", "thirsty", "scared", "silly", "funny", "excited", "proud", "shy", "grumpy", "calm", "sweep", "broom", "mop", "laundry", "fold", "vacuum", "dishes", "feed", "sponge", "apron"],
+  "reviewOf": ["036-on-and-off", "037-birthday-party", "038-how-i-feel", "039-helping-at-home"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture", "two-word-talk"]
+}

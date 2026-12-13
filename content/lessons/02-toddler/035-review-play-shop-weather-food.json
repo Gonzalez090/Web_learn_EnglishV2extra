@@ -1,0 +1,13 @@
+{
+  "slug": "035-review-play-shop-weather-food",
+  "stage": 2,
+  "number": 35,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สนามเด็กเล่น ซูเปอร์มาร์เก็ต สภาพอากาศ ผักผลไม้", "en": "Review: the playground, the store, weather and fruits and veggies"},
+  "situation": {"th": "ทบทวนคำจากบท 31–34 ตอนไปเที่ยวสวนสนุกกับครอบครัว", "en": "Review words from lessons 31–34 on a family trip to an amusement park."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["slide", "sandbox", "bucket", "shovel", "seesaw", "ladder", "sand", "tunnel", "bench", "chalk", "shop", "cart", "money", "basket", "pay", "piggy-bank", "cashier", "shelf", "wallet", "groceries", "snow", "cloud", "rainbow", "puddle", "umbrella", "boots", "raincoat", "storm", "thunder", "ice", "strawberry", "watermelon", "peas", "corn", "tomato", "potato", "broccoli", "pear", "blueberries", "lemon"],
+  "reviewOf": ["031-at-the-playground", "032-at-the-store", "033-weather", "034-fruits-and-veggies"],
+  "games": ["sound-memory", "listen-and-pick-picture", "say-it", "tap-the-picture", "two-word-talk"]
+}

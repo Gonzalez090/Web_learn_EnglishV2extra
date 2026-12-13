@@ -1,0 +1,12 @@
+{
+  "slug": "037-birthday-party",
+  "stage": 2,
+  "number": 37,
+  "kind": "lesson",
+  "title": {"th": "งานวันเกิด", "en": "Birthday party"},
+  "situation": {"th": "ลูกฉลองวันเกิดกับครอบครัวและเพื่อน เป่าเทียน อธิษฐาน และแกะของขวัญ", "en": "The toddler celebrates their birthday with family and friends, blowing out the candles, making a wish and opening presents."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["birthday", "cake", "candle", "present", "confetti", "crown", "wrap", "guest", "wish", "surprise"],
+  "games": ["two-word-talk", "sound-memory", "listen-and-pick-picture", "say-it", "tap-the-picture"]
+}

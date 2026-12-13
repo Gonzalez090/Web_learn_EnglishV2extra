@@ -1,0 +1,12 @@
+{
+  "slug": "034-fruits-and-veggies",
+  "stage": 2,
+  "number": 34,
+  "kind": "lesson",
+  "title": {"th": "ผักและผลไม้", "en": "Fruits and veggies"},
+  "situation": {"th": "ลูกไปตลาดนัดเกษตรกรกับยาย ชิมผลไม้และเลือกผักใส่ตะกร้า", "en": "The toddler visits the farmers market with Grandma, tasting fruit and choosing vegetables for the basket."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["strawberry", "watermelon", "peas", "corn", "tomato", "potato", "broccoli", "pear", "blueberries", "lemon"],
+  "games": ["two-word-talk", "say-it", "sound-memory", "listen-and-pick-picture", "tap-the-picture"]
+}
