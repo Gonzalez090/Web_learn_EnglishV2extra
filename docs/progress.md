@@ -1441,8 +1441,16 @@
         — แชททดสอบผ่าน (9/9: dev ใช้หน้า dev ได้ · production /dev/* 404, /api/dev/* JSON 404 · predeploy ✅13) · git mv หน้า dev 2 + route dev 3 → page.dev.tsx / route.dev.ts · next.config pageExtensions มี dev.tsx/dev.ts เฉพาะ NODE_ENV=development ·
         props ของหน้า dev เขียนชนิดเอง (production ไม่มี type ของ route) · proxy: production /<locale>/dev/* ตอบ 404 ตรงๆ, /api/dev/* JSON 404 (matcher เพิ่ม /api/dev/:path*) ·
         dev: /api/dev ผ่าน proxy โดยไม่เข้า next-intl · build: หน้า 121 → 112 · ไม่มี JS ของ image-picker ใน .next/static · predeploy ✅ 13
-  - [ ] 12.3.4 (เจอระหว่าง 12.3.2 · มีมาก่อน) บท/Stage ที่ไม่มีจริงใน production: คำขอแรกหลัง build ได้ 200 (ครั้งต่อไป 404) · /th/stage/<slug ผิด> ได้ 200
+  - [x] 12.3.4 (เจอระหว่าง 12.3.2 · มีมาก่อน) บท/Stage ที่ไม่มีจริงใน production: คำขอแรกหลัง build ได้ 200 (ครั้งต่อไป 404) · /th/stage/<slug ผิด> ได้ 200
         — rewrite ไป /stage/_not-found ของ proxy (6.x) ไม่ได้ 404 เสมอ → ตอบ 404 ให้แน่นอน (ไม่ใช่ความปลอดภัยโดยตรง แต่ status ผิด)
+        — แชททดสอบผ่าน (10/10: คำขอแรกหลัง start ได้ 404 · หน้าจริง 200 · predeploy ✅13) · สาเหตุ: /stage/_not-found ตกหน้า Stage ที่ render ตอนมีคำขอ → shell ส่ง 200 ก่อน notFound() ·
+        proxy: rewrite ไป /<locale>/_not-found (ตก [locale]/[...rest] ที่ notFound ตอน prerender → 404 ตั้งแต่คำขอแรก + หน้า 404 ของเว็บ noindex) ·
+        เพิ่มเช็กแผนที่ Stage (slug ผิด/Stage ยังไม่มีบท → 404) · locale ผิดปล่อย next-intl · ใช้ nextUrl.clone() แทน new URL(…, request.url)
+        (เดิม origin เป็น localhost ขณะ next start -H 127.0.0.1 → Next proxy ออกนอกแล้วค้าง) ·
+        ลองแล้วไม่ได้: prerender slug _not-found ในหน้า Stage → meta status 404 แต่เป็น shell postponed → คำขอค้าง ·
+        build 112 หน้า · next start: บท/Stage ผิด 10 URL → 404 ทุกครั้ง (ครั้งแรกด้วย) · หน้า Stage/บทจริง 200
+        · เจอระหว่างทดสอบ (มีมาก่อน · dev เท่านั้น): ทุกหน้า 404 ขึ้นป้าย "1 Issue" — "Encountered a script tag while rendering React component"
+          (รวม /th/abc ที่ไม่ผ่านโค้ดใหม่ · น่าจะเป็น script ของธีม · production ไม่มี error) → ยังไม่แก้ ดูภายหลัง
   - [ ] 12.3.3 next.config ยังไม่ตั้ง compiler.removeConsole (เว้น error) และ productionBrowserSourceMaps: false แบบชัดเจน (ค่าเริ่มต้นปิดอยู่แล้ว · ตอนนี้ไม่มี console.log ในโค้ด)
   - ผ่านแล้ว: .env ไม่อยู่ใน git · gitleaks pre-commit + ประวัติ · secret ไม่มี NEXT_PUBLIC_ · server-only · ไม่มี .map · API ใช้ userId จาก session + zod ·
     ตรวจ XP/คะแนน/เวลาเรียน/ความสนิทฝั่ง server · ตรวจสิทธิ์สถานที่ฝั่ง server · rate limit · security headers (CSP, nosniff, Referrer, Permissions mic=self, X-Frame DENY) ·

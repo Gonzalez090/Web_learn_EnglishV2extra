@@ -1,7 +1,8 @@
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 
 import { type NextRequest, NextResponse } from "next/server";
+import { hasLocale } from "next-intl";
 import createMiddleware from "next-intl/middleware";
 
 import { STAGE_SLUGS } from "./features/curriculum/curriculum.constants";
@@ -28,6 +29,25 @@ function isMissingLesson(pathname: string): boolean {
   return !existsSync(/*turbopackIgnore: true*/ path.join(LESSONS_DIR, stageSlug, `${lessonSlug}.json`));
 }
 
+const STAGE_PATH = /^\/([a-z]{2})\/stage\/([^/]+)\/?$/;
+
+/**
+ * แผนที่ Stage ที่ไม่มีจริง (slug ผิด หรือ Stage ที่ยังไม่มีบท — เหมือน findStage ในหน้า) ต้องได้ 404 เหมือนบท (12.3.4)
+ * เช็คแค่ว่าโฟลเดอร์ของ Stage มีไฟล์บท .json อย่างน้อย 1 ไฟล์ · ไม่เห็นโฟลเดอร์ content → ไม่เช็ค (เหมือน isMissingLesson)
+ */
+function isMissingStage(pathname: string): boolean {
+  const match = STAGE_PATH.exec(pathname);
+  if (!match) return false;
+  const stageSlug = match[2];
+  if (!(STAGE_SLUGS as readonly string[]).includes(stageSlug)) return true;
+  if (!existsSync(/*turbopackIgnore: true*/ LESSONS_DIR)) return false;
+  try {
+    return !readdirSync(/*turbopackIgnore: true*/ path.join(LESSONS_DIR, stageSlug)).some((file) => file.endsWith(".json"));
+  } catch {
+    return true;
+  }
+}
+
 /** หน้า/API dev (/<locale>/dev/…, /api/dev/…) — production ตอบ 404 ที่ proxy อีกชั้น (ไฟล์ .dev.* ไม่ถูก build อยู่แล้ว · spec: เช็กทั้ง middleware และ route · 12.3.2) */
 const DEV_PAGE_PATH = /^\/[a-z]{2}\/dev(?:\/|$)/;
 const DEV_API_PATH = /^\/api\/dev(?:\/|$)/;
@@ -45,10 +65,14 @@ export default function proxy(request: NextRequest) {
       return new NextResponse("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
     }
   }
-  if (isMissingLesson(pathname)) {
-    // rewrite ไป path ที่ไม่มี route → Next ตอบหน้า not-found พร้อม status 404 (URL ในเบราว์เซอร์ไม่เปลี่ยน)
-    const [, locale] = request.nextUrl.pathname.split("/");
-    return NextResponse.rewrite(new URL(`/${locale}/stage/_not-found`, request.url));
+  const [, locale] = pathname.split("/");
+  if (hasLocale(routing.locales, locale) && (isMissingLesson(pathname) || isMissingStage(pathname))) {
+    // rewrite ไป path ที่ตกลง [locale]/[...rest] (notFound() ตอน prerender → 404 แน่นอนตั้งแต่คำขอแรก + หน้า 404 ของเว็บ · URL ในเบราว์เซอร์ไม่เปลี่ยน)
+    // เดิม rewrite ไป /stage/_not-found = หน้า Stage ที่ render ตอนมีคำขอ → shell ส่ง 200 ก่อน notFound() (คำขอแรกหลัง build ได้ 200 · 12.3.4)
+    // locale ผิด → ปล่อยให้ next-intl จัดการ · clone nextUrl: origin ตรงกับเซิร์ฟเวอร์เสมอ → rewrite ภายใน ไม่ proxy ออกนอก
+    const target = request.nextUrl.clone();
+    target.pathname = `/${locale}/_not-found`;
+    return NextResponse.rewrite(target);
   }
   return intlMiddleware(request);
 }
