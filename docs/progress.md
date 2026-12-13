@@ -1451,7 +1451,11 @@
         build 112 หน้า · next start: บท/Stage ผิด 10 URL → 404 ทุกครั้ง (ครั้งแรกด้วย) · หน้า Stage/บทจริง 200
         · เจอระหว่างทดสอบ (มีมาก่อน · dev เท่านั้น): ทุกหน้า 404 ขึ้นป้าย "1 Issue" — "Encountered a script tag while rendering React component"
           (รวม /th/abc ที่ไม่ผ่านโค้ดใหม่ · น่าจะเป็น script ของธีม · production ไม่มี error) → ยังไม่แก้ ดูภายหลัง
-  - [ ] 12.3.3 next.config ยังไม่ตั้ง compiler.removeConsole (เว้น error) และ productionBrowserSourceMaps: false แบบชัดเจน (ค่าเริ่มต้นปิดอยู่แล้ว · ตอนนี้ไม่มี console.log ในโค้ด)
+  - [x] 12.3.3 next.config ยังไม่ตั้ง compiler.removeConsole (เว้น error) และ productionBrowserSourceMaps: false แบบชัดเจน (ค่าเริ่มต้นปิดอยู่แล้ว · ตอนนี้ไม่มี console.log ในโค้ด)
+        — แชททดสอบผ่าน (7/7: dev ไม่ตัด console · production 0 .map, .js.map 404, chunks ไม่มี console.log/warn/info/debug,
+        console.error เหลือแค่ใน library · เล่นบท 001 จบ · predeploy ✅13) · next.config: compiler.removeConsole { exclude: ["error"] } เฉพาะเมื่อไม่ใช่ dev + productionBrowserSourceMaps: false ·
+        พิสูจน์กับ Turbopack: ใส่ console.log/warn/error ชั่วคราวใน client component แล้ว build → .next/static ไม่มี log/warn, มี error · ไม่มี .map ·
+        ลบโค้ดชั่วคราวแล้ว build ใหม่ · lint + typecheck ผ่าน
   - ผ่านแล้ว: .env ไม่อยู่ใน git · gitleaks pre-commit + ประวัติ · secret ไม่มี NEXT_PUBLIC_ · server-only · ไม่มี .map · API ใช้ userId จาก session + zod ·
     ตรวจ XP/คะแนน/เวลาเรียน/ความสนิทฝั่ง server · ตรวจสิทธิ์สถานที่ฝั่ง server · rate limit · security headers (CSP, nosniff, Referrer, Permissions mic=self, X-Frame DENY) ·
     cookie Auth.js ค่าเริ่มต้น (ไม่ได้ปิด) · AUTH_SECRET ในเครื่องยาว 64 · error ทั่วไป ไม่ส่ง stack · localStorage มีแค่ความคืบหน้า/ตั้งค่า UI/เวลาเรียน · ไม่เก็บเสียงผู้ใช้

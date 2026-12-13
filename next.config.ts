@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
   pageExtensions: includeDevRoutes ? ["dev.tsx", "dev.ts", "tsx", "ts", "jsx", "js"] : ["tsx", "ts", "jsx", "js"],
   // ไม่ส่ง header X-Powered-By (ไม่บอกคนภายนอกว่าใช้ framework อะไร)
   poweredByHeader: false,
+  // production: ตัด console.* ออกจากโค้ด (เว้น console.error ไว้ดู error จริง) — กันข้อมูลหลุดทาง console ของ browser · dev ไม่ตัด · 12.3.3
+  compiler: includeDevRoutes ? {} : { removeConsole: { exclude: ["error"] } },
+  // ไม่สร้าง .map ของ JS ฝั่ง browser ใน production (ค่าเริ่มต้นปิดอยู่แล้ว — ตั้งชัดกันเผลอเปิด · ไม่ให้คนภายนอกอ่านโค้ดต้นฉบับ)
+  productionBrowserSourceMaps: false,
   // CSP, nosniff, Referrer/Permissions-Policy, กันถูกฝัง iframe — รายละเอียดใน src/lib/security-headers.ts
   async headers() {
     return [
