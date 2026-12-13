@@ -1461,10 +1461,39 @@
     cookie Auth.js ค่าเริ่มต้น (ไม่ได้ปิด) · AUTH_SECRET ในเครื่องยาว 64 · error ทั่วไป ไม่ส่ง stack · localStorage มีแค่ความคืบหน้า/ตั้งค่า UI/เวลาเรียน · ไม่เก็บเสียงผู้ใช้
   - ผู้ใช้ต้องเช็กเองในหน้าเว็บของผู้ให้บริการ: Google OAuth redirect URI มีแค่โดเมนจริง + localhost · AUTH_SECRET ของ Vercel ต่างจากในเครื่อง ·
     GOOGLE_TTS_API_KEY จำกัดเฉพาะ Text-to-Speech API (ถ้าใช้ Google TTS)
+    — เช็กแล้ว 2026-12-13 (ผู้ใช้เปิด 2-Step ของ Google และ 2FA ของ Vercel ก่อน — Google Cloud บล็อกบัญชีที่ไม่มี 2-Step):
+    OAuth client ของเว็บนี้ (Web Learn EnglishV2) redirect URI มีแค่ localhost:3000 ✅ · ไคลเอนต์ "English Town Web" = callback ของ Supabase (ไม่ใช่เว็บนี้) ·
+    ไม่มี API key ในโปรเจกต์ Google → ข้อ TTS ไม่เกี่ยว ✅ · Vercel ยังไม่มีโปรเจกต์ → ตั้ง AUTH_SECRET ใหม่ (ไม่ใช้ค่าในเครื่อง) + เพิ่ม redirect URI โดเมนจริงตอน deploy ครั้งแรก
 
 ### เฟส 13 — เติมเนื้อหา Stage 2–8
 แต่ละ stage: .1 คำศัพท์ / .2 บทเรียนครั้งละ 10 บท / .3 บทสนทนา / .4 ภาพ / .5 เสียง + R2
-- [ ] 13.2 Stage 2
+- [ ] 13.2 Stage 2 (เริ่ม 2026-12-13 · ผู้ใช้ยืนยันขึ้นเฟส 13)
+  แนวสอน (ผู้ใช้เห็นด้วย 2026-12-13 — อิงพัฒนาการเด็กเจ้าของภาษา): การ์ด = คำใหม่ 1 คำ + ภาพ (บทละ 10 คำ = 320 คำ ผู้ใช้เลือก) ·
+  บท 1–10 ช่วงคำเดียว · บท 11–40 ช่วงสองคำ: แต่ละบทมี 1 รูปแบบวลีสองคำของเด็ก (more X, all gone, my X, คน+ทำ, ทำ+ของ,
+  ลักษณะ+ของ, ของ+ที่, that X, no X, want X, hi/bye X, go X …) ฝึกพูดวลีในบทสนทนา (13.2.3) ตัวละครพูดต่อเป็นประโยคเต็ม (recast)
+  แผน 40 บท (slug ที่คำศัพท์อ้างถึง):
+  001-first-foods · 002-more-animals · 003-things-that-go · 004-around-the-house · 005 ทบทวน ·
+  006-colors · 007-numbers · 008-action-words · 009-people-around-me · 010 ทบทวน ·
+  011-more-please · 012-all-gone · 013-my-things · 014-who-is-doing-it · 015 ทบทวน ·
+  016-do-it · 017-what-is-it-like · 018-where-is-it · 019-what-is-that · 020 ทบทวน ·
+  021-no-thank-you · 022-i-want · 023-hi-and-bye · 024-lets-go · 025 ทบทวน ·
+  026-what-animals-do · 027-ouch · 028-in-the-kitchen · 029-bedtime-routine · 030 ทบทวน ·
+  031-at-the-playground · 032-at-the-store · 033-weather · 034-fruits-and-veggies · 035 ทบทวน ·
+  036-on-and-off · 037-birthday-party · 038-how-i-feel · 039-helping-at-home · 040 ทบทวน
+  - [x] 13.2.1a คำศัพท์บท 1–20 (content/vocab/02-toddler.json 160 คำ) — แชททดสอบผ่าน (รอบ 2 · 4/4) + ทำข้อเสนอเลือกทำ:
+        pancake/waffle tag look-alike-pancake-waffle + q "stack of pancakes with syrup" / "waffle closeup grid pattern" (ตรวจ 1,506 เคสผ่าน)
+        · สร้างด้วย generator ใน scratchpad (แบบ 3.6.1) · ไม่มีภาพ/เสียง (13.2.4–5) · usage active ทั้งหมด · voice เพศชัดตามคำ คำกลางสลับในบท
+        · ตรวจ 1,505 เคสผ่าน: zod · ไม่ซ้ำ Stage 1 (id/ตัวสะกด/word family หยาบ) · บทละ 10 · ประโยคมีคำนั้น · substitutes ไม่ชนคำการ์ดอื่น
+          (give เอา "hand" ออก) · look-alike ≥ 2 คำ/กลุ่ม · media:check ผิดพลาด 0
+        · ant ↔ aunt ออกเสียง US เหมือนกัน (/ænt/) → ใช้ ladybug แทน ant · สี 10 สี + ตัวเลข 1–10 ย้ายมาจาก Stage 1 ตามแผน 3.6.1
+        · look-alike: bag, clean-dirty, mine, hair-tools, new-old, tall-short, cat-box
+        · แชททดสอบรอบ 1: โครงสร้างผ่านหมด · แก้เนื้อหา 31 ข้อ: on อาน · bite/this ประโยคใช้คำผิดหน้าที่ · ลบ substitutes ที่แทนในประโยคไม่ได้
+          (all gone/candy/noodles/grapes/police) · searchQuery+tag ภาพคล้ายในบทเดียวกัน (man-uncle, woman-aunt, mess, old-broken, pointing,
+          tall giraffe, stack of plates, saltine crackers, spaghetti, toddler shrugging, baby rattle) · คำแปลไทย 8 จุด ·
+          002-zoo-animals → 002-more-animals (fish/rabbit/mouse ไม่ใช่สัตว์สวนสัตว์) · this/that/what/where tags[0] = question-words
+          (picker ใช้เป็นโฟลเดอร์ภาพ) · popcorn/candy → waffle/muffin (เด็ก 1–3 ปีเสี่ยงสำลัก) · cut/carry ให้ภาพตรงประโยค
+        · หมายเหตุ: image-picker เลือกภาพ Stage 2 ได้หลังมีไฟล์บท (13.2.2) — picker ดึงคำจาก lesson.vocab
+  - [ ] 13.2.1b คำศัพท์บท 21–40 (160 คำ)
 - [ ] 13.3 Stage 3
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
