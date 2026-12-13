@@ -1520,6 +1520,15 @@
           (please เป็นคำการ์ด Stage 1 — ถ้าเป็น function word พูดผิดอาจผ่าน) · ข้อความ orphan ของ --stage (มีมาก่อน)
         · ถัดไป 13.2.1d: ใส่ phrase ให้ 240 คำของบท 11–40
   - [x] 13.2.1d วลีสองคำของบท 11–19 (80 คำ · ส่วนบท 21–40 = 13.2.1e) — แชททดสอบผ่าน (รอบ 2 · 3/3)
+  - [x] 13.2.1e วลีสองคำของบท 21–39 (160 คำ — ครบ 240 คำของช่วงสองคำ) — แชททดสอบผ่าน (รอบ 2 · 3/3)
+        · หลักเดียวกับ 13.2.1d (ตามรูปแบบบท · มีคำการ์ด · ถูกไวยากรณ์ · คำอ่านตรงการ์ด) · วลีบางอันยาว 3–4 คำเมื่อจำเป็นต่อไวยากรณ์
+          (I want juice, dig a hole, make a wish, at the park, guests are here)
+        · ตัวตรวจคำอ่านเจอ 3 จุด → books บุ๊คส์, guests เกสท์ส์, play dough: แก้คำอ่านการ์ดเป็น "เพลย์-โดว์" ให้ตรงการ์ด play (S1)
+        · 4,468 เคสผ่าน · audio:generate --dry-run --stage 2 = 1,760 ไฟล์ (+480 เสียงวลี) · media:check ผิดพลาด 0
+        · แชททดสอบรอบ 1: ระบบผ่าน · แก้: what's your name · at the restaurant · th ไม่มี "ค่ะ" (ภาษากลาง) · not now "ตอนนี้ยังไม่ได้นะ" ·
+          เลือกทำ: puppy digs (สัตว์เป็นผู้ทำ) · ลด big X: dinosaur roars, sleepy yawn, fluffy cloud, scary storm · th มีด/เตาอบ + "ระวังนะ"
+        · ค้าง (โค้ดตัวตรวจการพูด รวมกับ 13.2.1d): รูปเต็มของ contraction ตกหนัก ("i am hungry" 10, "do not touch" 10) ·
+          ASR "hi five"/"zip up"/"see ya" · คำการ์ด phrasal ขาด particle ยังผ่าน ("come please" 87) → ต้องทำก่อน Stage 2 ใช้งานจริง
         · generator ใส่ phrase ต่อจาก substitutes (รันซ้ำได้) · ตามรูปแบบบท: more X · หมดแล้ว/เก็บกวาด · my X · ใคร+ทำ · ทำ+ของ ·
           ลักษณะ+ของ · ที่ไหน · this/that/what/where · วลีต้องมีคำของการ์ด + ถูกไวยากรณ์ (ผู้เรียนพูดตาม — ไม่ใช้ "me climb",
           "where ball" → "I climb", "where's Daddy"; รูปเด็กที่ถูกต้องยังใช้ เช่น more milk, under bed)
