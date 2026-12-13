@@ -1,0 +1,12 @@
+{
+  "slug": "021-no-thank-you",
+  "stage": 2,
+  "number": 21,
+  "kind": "lesson",
+  "title": {"th": "เล่นด้วยกันดีๆ", "en": "Play nicely"},
+  "situation": {"th": "ลูกเล่นกับเพื่อนที่บ้าน ผลัดกันเล่นของเล่นโดยมีแม่คอยบอกกติกา", "en": "The toddler plays with a friend at home, taking turns with toys while Mom reminds them of the rules."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["stop", "wait", "dont", "not", "share", "turn", "sorry", "okay", "gentle", "nice"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

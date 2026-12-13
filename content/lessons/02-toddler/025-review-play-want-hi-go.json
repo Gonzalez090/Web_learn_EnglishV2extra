@@ -1,0 +1,13 @@
+{
+  "slug": "025-review-play-want-hi-go",
+  "stage": 2,
+  "number": 25,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เล่นดีๆ อยากได้ ทักทาย ไปกันเถอะ", "en": "Review: playing nicely, wants, greetings and places"},
+  "situation": {"th": "ทบทวนคำจากบท 21–24 ตอนไปเยี่ยมญาติที่ต่างจังหวัด", "en": "Review words from lessons 21–24 on a trip to visit relatives in the countryside."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["stop", "wait", "dont", "not", "share", "turn", "sorry", "okay", "gentle", "nice", "want", "puzzle", "crayon", "kite", "robot", "dinosaur", "scooter", "puppet", "play-dough", "whistle", "hi", "good-morning", "high-five", "name", "neighbor", "visit", "knock", "come-in", "welcome", "see-you", "go", "park", "store", "school", "zoo", "beach", "farm", "library", "home", "restaurant"],
+  "reviewOf": ["021-no-thank-you", "022-i-want", "023-hi-and-bye", "024-lets-go"],
+  "games": ["listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture", "two-word-talk"]
+}

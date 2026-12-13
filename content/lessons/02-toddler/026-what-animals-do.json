@@ -1,0 +1,12 @@
+{
+  "slug": "026-what-animals-do",
+  "stage": 2,
+  "number": 26,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ทำอะไร", "en": "What animals do"},
+  "situation": {"th": "ลูกร้องเพลงสัตว์กับยาย แล้วทำเสียงและท่าทางของสัตว์แต่ละตัว", "en": "The toddler sings an animal song with Grandma and makes each animal's sound and moves."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["bark", "meow", "moo", "quack", "oink", "tweet", "buzz", "bee", "hop", "dig"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

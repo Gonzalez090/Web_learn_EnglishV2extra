@@ -1,0 +1,12 @@
+{
+  "slug": "024-lets-go",
+  "stage": 2,
+  "number": 24,
+  "kind": "lesson",
+  "title": {"th": "ไปกันเถอะ", "en": "Let's go!"},
+  "situation": {"th": "ลูกนั่งรถไปกับพ่อแม่หลายที่ในวันเดียว ทั้งร้านค้า สวนสาธารณะ และห้องสมุด", "en": "The toddler rides along with Mom and Dad to many places in one day: the store, the park and the library."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["go", "park", "store", "school", "zoo", "beach", "farm", "library", "home", "restaurant"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "tap-the-picture", "sound-memory"]
+}

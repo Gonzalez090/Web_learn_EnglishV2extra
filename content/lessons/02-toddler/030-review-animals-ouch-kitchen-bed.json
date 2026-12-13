@@ -1,0 +1,13 @@
+{
+  "slug": "030-review-animals-ouch-kitchen-bed",
+  "stage": 2,
+  "number": 30,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สัตว์ทำอะไร โอ๊ย ในครัว ก่อนนอน", "en": "Review: animals, ouch, the kitchen and bedtime"},
+  "situation": {"th": "ทบทวนคำจากบท 26–29 ในวันตั้งแคมป์ของครอบครัว", "en": "Review words from lessons 26–29 on a family camping day."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["bark", "meow", "moo", "quack", "oink", "tweet", "buzz", "bee", "hop", "dig", "ouch", "hurt", "boo-boo", "bandage", "sick", "medicine", "cough", "sneeze", "tissue", "better", "stir", "mix", "bake", "oven", "pot", "pan", "fork", "knife", "fridge", "sink", "brush", "toothpaste", "potty", "bedtime", "story", "lamp", "dream", "yawn", "wake-up", "snuggle"],
+  "reviewOf": ["026-what-animals-do", "027-ouch", "028-in-the-kitchen", "029-bedtime-routine"],
+  "games": ["tap-the-picture", "listen-and-pick-picture", "say-it", "sound-memory", "two-word-talk"]
+}

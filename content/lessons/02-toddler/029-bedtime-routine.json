@@ -1,0 +1,12 @@
+{
+  "slug": "029-bedtime-routine",
+  "stage": 2,
+  "number": 29,
+  "kind": "lesson",
+  "title": {"th": "ก่อนนอน", "en": "Bedtime routine"},
+  "situation": {"th": "ตอนกลางคืน ลูกแปรงฟัน เข้าห้องน้ำ ฟังนิทาน แล้วกอดแม่ก่อนนอน", "en": "At night, the toddler brushes teeth, uses the potty, hears a story and snuggles Mom before sleep."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["brush", "toothpaste", "potty", "bedtime", "story", "lamp", "dream", "yawn", "wake-up", "snuggle"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

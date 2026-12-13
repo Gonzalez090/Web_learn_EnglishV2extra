@@ -1,0 +1,12 @@
+{
+  "slug": "028-in-the-kitchen",
+  "stage": 2,
+  "number": 28,
+  "kind": "lesson",
+  "title": {"th": "ในครัว", "en": "In the kitchen"},
+  "situation": {"th": "ลูกช่วยพ่ออบคุกกี้ในครัว คนแป้งและดูพ่อใช้เตาอบ", "en": "The toddler helps Dad bake cookies, stirring the dough and watching Dad use the oven."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["stir", "mix", "bake", "oven", "pot", "pan", "fork", "knife", "fridge", "sink"],
+  "games": ["listen-and-pick-picture", "say-it", "two-word-talk", "sound-memory", "tap-the-picture"]
+}

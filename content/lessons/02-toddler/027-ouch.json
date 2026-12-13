@@ -1,0 +1,12 @@
+{
+  "slug": "027-ouch",
+  "stage": 2,
+  "number": 27,
+  "kind": "lesson",
+  "title": {"th": "โอ๊ย เจ็บ", "en": "Ouch!"},
+  "situation": {"th": "ลูกหกล้มและเป็นหวัด แม่ทำแผลและดูแลจนลูกหายดี", "en": "The toddler falls and catches a cold, and Mom patches the scrape and looks after them until they feel better."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["ouch", "hurt", "boo-boo", "bandage", "sick", "medicine", "cough", "sneeze", "tissue", "better"],
+  "games": ["two-word-talk", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "023-hi-and-bye",
+  "stage": 2,
+  "number": 23,
+  "kind": "lesson",
+  "title": {"th": "สวัสดีและบ๊ายบาย", "en": "Hi and bye"},
+  "situation": {"th": "ยายมาเยี่ยมที่บ้าน ลูกเปิดประตูทักทาย ชวนเข้าบ้าน ทักเพื่อนบ้านที่เดินผ่าน แล้วโบกมือลาตอนยายกลับ", "en": "Grandma visits; the toddler opens the door, greets her, invites her in, says hi to a neighbor walking by and waves goodbye when she leaves."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["hi", "good-morning", "high-five", "name", "neighbor", "visit", "knock", "come-in", "welcome", "see-you"],
+  "games": ["listen-and-pick-picture", "say-it", "two-word-talk", "sound-memory", "tap-the-picture"]
+}

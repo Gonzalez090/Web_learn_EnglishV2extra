@@ -1,0 +1,12 @@
+{
+  "slug": "022-i-want",
+  "stage": 2,
+  "number": 22,
+  "kind": "lesson",
+  "title": {"th": "หนูอยากได้", "en": "I want"},
+  "situation": {"th": "ที่ศูนย์เด็กเล็ก ลูกเลือกของเล่นจากชั้นแล้วบอกครูว่าอยากเล่นอะไร", "en": "At daycare, the toddler picks toys from the shelf and tells the teacher what they want to play with."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["want", "puzzle", "crayon", "kite", "robot", "dinosaur", "scooter", "puppet", "play-dough", "whistle"],
+  "games": ["two-word-talk", "sound-memory", "listen-and-pick-picture", "say-it", "tap-the-picture"]
+}

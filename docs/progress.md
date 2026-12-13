@@ -1562,6 +1562,14 @@
         · แก้ตามข้อเสนอ: 013 "เนิร์สเซอรี่" · 016 situation เพิ่ม "กินขนม" (ครอบคลุม bite/pour)
         · ข้อสังเกตสำหรับ 13.2.4 (หาภาพ): คำนามธรรม my/mine/your/me/you/this/that/what/where/here/there/out/off/over วาดภาพยาก
           → เกมเลือกภาพอาจกำกวม · ถ้าไม่ใส่ภาพ ตัวกรอง 13.2.2a ตัดออกเอง (แต่ระวังค้างเดิม: server คาดคำครบช่วง)
+  - [x] 13.2.2c บทเรียน Stage 2 บท 021–030 — แชททดสอบผ่าน (2/2)
+        · แก้ตามข้อเสนอ: 026 ร้องเพลงสัตว์กับยาย (ไม่ซ้ำหนังสือภาพสัตว์บท 002) · 023 เพิ่มทักเพื่อนบ้าน (คำ neighbor)
+        · ไม่แก้: slug 021-no-thank-you ไม่ตรงชื่อบท "เล่นด้วยกันดีๆ" — มาจาก field lesson ของ vocab 10 คำ · เห็นแค่ใน URL
+        · generator เดิม (gen-lessons-02b ต่อรายการ — บท 011–020 ออกมาเหมือนเดิม) · หลักเดียวกับ 13.2.2b
+        · เกม: Two-Word Talk 021/023/026/028 · เกมฟัง 022 sound-memory · 024 tap · 027 listen-and-pick · 029 sound-memory ·
+          ทบทวน 025 two-word + listen-and-pick · 030 two-word + tap
+        · ตรวจ 1,124 เคสผ่าน (30 บท) · dev: 021/025/030 → 200 · 031 → 404
+        · ค้าง 13.2.2d: situation บททบทวน 015 (งานวันเกิดเพื่อน) ซ้ำธีมบท 037 birthday-party → เปลี่ยนตอนทำบท 031–040
         · generator gen-lessons-02b (scratchpad · อ่าน id จาก vocab) · บทสอน 6 นาที 10 คำ · บททบทวน 015/020 8 นาที 40 คำ + reviewOf
         · games 5 เกม: two-word-talk, listen-and-pick-picture, say-it, sound-memory, tap-the-picture — ระบบเล่น 1 เกม/บท (ทบทวน 2)
           เลือกตำแหน่ง (เลขบท − 1) mod 5 → จัดลำดับรายการต่อบทให้บทสอนสลับ Two-Word Talk (011/013/016/018) กับเกมฟัง
