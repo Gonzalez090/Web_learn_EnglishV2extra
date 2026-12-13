@@ -9,10 +9,11 @@
  *   6 npm audit ไม่มี high/critical · 7 lint + typecheck (+ test ถ้ามี script "test") ·
  *   8 public/ นอก public/media/ ≤ 10 MB และ public/media/ มีแต่ .webp/.mp3 · 9 check-assets ไม่มีข้อผิดพลาด · 10 commit ล่าสุดไม่ใช่ wip:
  * ผล: รายการ ✅/❌ · มี ❌ = exit 1 ("ยังไม่ควร push") · ค่าลับอ่านจาก .env.local เพื่อค้นหาเท่านั้น ไม่พิมพ์ออกมา
- * หลังรัน (build) ถ้า dev server เปิดอยู่ ให้รีสตาร์ท dev (dev ค้างไฟล์เก่าหลัง build)
+ * next typegen/build เขียน next-env.d.ts ไปชี้ type ของ production → dev server ที่เปิดอยู่รีโหลดวน (แชททดสอบ 12.3.2)
+ *   สคริปต์คืน next-env.d.ts เป็นแบบเดิมตอนจบ · ถ้า dev เปิดอยู่ ให้รีสตาร์ท dev หลังรันทุกครั้ง (ทั้งแบบ build และ --skip-build)
  */
 import { spawn, spawnSync } from "node:child_process";
-import { readdir, readFile, stat } from "node:fs/promises";
+import { readdir, readFile, stat, writeFile } from "node:fs/promises";
 import { createServer } from "node:net";
 import path from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
@@ -23,6 +24,7 @@ const STATIC_DIR = path.join(ROOT, ".next", "static");
 const PUBLIC_DIR = path.join(ROOT, "public");
 const PUBLIC_LIMIT_BYTES = 10 * 1024 * 1024;
 const CHECK_PORT = 3005;
+const NEXT_ENV_FILE = path.join(ROOT, "next-env.d.ts");
 
 /** ชื่อตัวแปรลับที่ต้องไม่โผล่ในไฟล์ฝั่ง browser + ค่าของตัวแปรเหล่านี้ (ถ้าตั้งไว้) ต้องไม่โผล่ด้วย */
 const SECRET_NAMES = [
@@ -262,6 +264,17 @@ function readArgs(): { skipBuild: boolean } | null {
 async function main(): Promise<number> {
   const args = readArgs();
   if (!args) return 1;
+  const originalNextEnv = await readFile(NEXT_ENV_FILE, "utf-8").catch(() => null);
+  try {
+    return await runChecks(args);
+  } finally {
+    // คืน next-env.d.ts (typegen/build เปลี่ยนไปชี้ .next/types ของ production) — ไฟล์นี้ไม่ขึ้น Git
+    const current = await readFile(NEXT_ENV_FILE, "utf-8").catch(() => null);
+    if (originalNextEnv !== null && current !== originalNextEnv) await writeFile(NEXT_ENV_FILE, originalNextEnv);
+  }
+}
+
+async function runChecks(args: { skipBuild: boolean }): Promise<number> {
 
   checkGitleaks();
   checkTrackedEnv();
@@ -285,8 +298,9 @@ async function main(): Promise<number> {
     console.log("❌ ยังไม่ควร push — แก้ข้อที่ ❌ ก่อน");
     for (const result of failed) console.log(`  - ${result.name}`);
   } else {
-    console.log("✅ push ได้ (ถ้า dev server เปิดอยู่ ให้รีสตาร์ท dev — build ทำให้ dev ใช้ไฟล์เก่า)");
+    console.log("✅ push ได้");
   }
+  console.log("ถ้า dev server เปิดอยู่ ให้รีสตาร์ท dev (typegen/build ทำให้ dev ใช้ไฟล์เก่าหรือรีโหลดวน)");
   return failed.length > 0 ? 1 : 0;
 }
 

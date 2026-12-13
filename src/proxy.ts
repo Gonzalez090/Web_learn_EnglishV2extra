@@ -28,8 +28,24 @@ function isMissingLesson(pathname: string): boolean {
   return !existsSync(/*turbopackIgnore: true*/ path.join(LESSONS_DIR, stageSlug, `${lessonSlug}.json`));
 }
 
+/** หน้า/API dev (/<locale>/dev/…, /api/dev/…) — production ตอบ 404 ที่ proxy อีกชั้น (ไฟล์ .dev.* ไม่ถูก build อยู่แล้ว · spec: เช็กทั้ง middleware และ route · 12.3.2) */
+const DEV_PAGE_PATH = /^\/[a-z]{2}\/dev(?:\/|$)/;
+const DEV_API_PATH = /^\/api\/dev(?:\/|$)/;
+
 export default function proxy(request: NextRequest) {
-  if (isMissingLesson(request.nextUrl.pathname)) {
+  const { pathname } = request.nextUrl;
+  if (DEV_API_PATH.test(pathname)) {
+    // dev: ปล่อยผ่านไป route ตามปกติ (ห้ามเข้า next-intl — จะ redirect ไป /th/api/…)
+    if (process.env.NODE_ENV === "development") return NextResponse.next();
+    return NextResponse.json({ error: "not_found" }, { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
+  if (process.env.NODE_ENV !== "development") {
+    // ตอบ 404 ตรงๆ (ไม่ rewrite ไปหน้า not-found — คำขอแรกหลัง build ใหม่เคยได้ 200 ก่อนหน้า not-found ถูกสร้าง · predeploy 12.3.2)
+    if (DEV_PAGE_PATH.test(pathname)) {
+      return new NextResponse("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
+    }
+  }
+  if (isMissingLesson(pathname)) {
     // rewrite ไป path ที่ไม่มี route → Next ตอบหน้า not-found พร้อม status 404 (URL ในเบราว์เซอร์ไม่เปลี่ยน)
     const [, locale] = request.nextUrl.pathname.split("/");
     return NextResponse.rewrite(new URL(`/${locale}/stage/_not-found`, request.url));
@@ -39,5 +55,6 @@ export default function proxy(request: NextRequest) {
 
 export const config = {
   // ไม่ยุ่งกับ /api, ไฟล์ภายในของ Next/Vercel และไฟล์ที่มีนามสกุล (favicon.ico, รูป ฯลฯ)
-  matcher: "/((?!api|trpc|_next|_vercel|.*\\..*).*)",
+  // + /api/dev/* เพื่อตอบ 404 ใน production (12.3.2)
+  matcher: ["/((?!api|trpc|_next|_vercel|.*\\..*).*)", "/api/dev/:path*"],
 };

@@ -1436,8 +1436,13 @@
 - [ ] 12.3 ตรวจความปลอดภัยทั้งระบบ — ตรวจแล้ว 2026-12-10 (ผู้ใช้ push ถึง 2f6a294 แล้ว) · ข้อที่ต้องแก้ (1 ข้อ = 1 ขั้น):
   - [x] 12.3.1 prisma/migrations/*/migration.sql ไม่อยู่ใน Git (.gitignore "*.sql" กันไฟล์ dump แต่กิน migration ไปด้วย) → ยกเว้น migration.sql แล้ว commit — แชททดสอบผ่าน
         · .gitignore เพิ่ม !/prisma/migrations/*/migration.sql (ไฟล์ .sql อื่นยังถูกกัน) · gitleaks dir prisma/migrations ไม่เจอ · db:status up to date
-  - [ ] 12.3.2 หน้า/route /dev/* ยังถูก build เข้า production (JS ของ image-picker อยู่ใน .next/static แม้หน้าตอบ 404) + proxy ไม่ได้เช็ก /dev
+  - [x] 12.3.2 หน้า/route /dev/* ยังถูก build เข้า production (JS ของ image-picker อยู่ใน .next/static แม้หน้าตอบ 404) + proxy ไม่ได้เช็ก /dev
         → ให้ production ไม่ build ไฟล์ dev เลย (pageExtensions เฉพาะ dev เช่น page.dev.tsx / route.dev.ts) + proxy ตอบ 404
+        — แชททดสอบผ่าน (9/9: dev ใช้หน้า dev ได้ · production /dev/* 404, /api/dev/* JSON 404 · predeploy ✅13) · git mv หน้า dev 2 + route dev 3 → page.dev.tsx / route.dev.ts · next.config pageExtensions มี dev.tsx/dev.ts เฉพาะ NODE_ENV=development ·
+        props ของหน้า dev เขียนชนิดเอง (production ไม่มี type ของ route) · proxy: production /<locale>/dev/* ตอบ 404 ตรงๆ, /api/dev/* JSON 404 (matcher เพิ่ม /api/dev/:path*) ·
+        dev: /api/dev ผ่าน proxy โดยไม่เข้า next-intl · build: หน้า 121 → 112 · ไม่มี JS ของ image-picker ใน .next/static · predeploy ✅ 13
+  - [ ] 12.3.4 (เจอระหว่าง 12.3.2 · มีมาก่อน) บท/Stage ที่ไม่มีจริงใน production: คำขอแรกหลัง build ได้ 200 (ครั้งต่อไป 404) · /th/stage/<slug ผิด> ได้ 200
+        — rewrite ไป /stage/_not-found ของ proxy (6.x) ไม่ได้ 404 เสมอ → ตอบ 404 ให้แน่นอน (ไม่ใช่ความปลอดภัยโดยตรง แต่ status ผิด)
   - [ ] 12.3.3 next.config ยังไม่ตั้ง compiler.removeConsole (เว้น error) และ productionBrowserSourceMaps: false แบบชัดเจน (ค่าเริ่มต้นปิดอยู่แล้ว · ตอนนี้ไม่มี console.log ในโค้ด)
   - ผ่านแล้ว: .env ไม่อยู่ใน git · gitleaks pre-commit + ประวัติ · secret ไม่มี NEXT_PUBLIC_ · server-only · ไม่มี .map · API ใช้ userId จาก session + zod ·
     ตรวจ XP/คะแนน/เวลาเรียน/ความสนิทฝั่ง server · ตรวจสิทธิ์สถานที่ฝั่ง server · rate limit · security headers (CSP, nosniff, Referrer, Permissions mic=self, X-Frame DENY) ·

@@ -30,7 +30,8 @@
   คำเตือน = content ยังไม่มีภาพ/เสียง (รวม slow, Stage, สถานที่, วลี) · ไฟล์ที่ไม่มีใครอ้างถึง · ภาพ > 60 KB/กว้างเกิน ·
   เสียงไม่ใช่ mono ≤ 48 kbps · exit 0 ผ่าน · 1 มีข้อผิดพลาด (`--strict` = มีคำเตือนก็ไม่ผ่าน)
 - `npm run predeploy -- [--skip-build]` — เช็กลิสต์ความปลอดภัยก่อน push (spec) → ✅/❌ · มี ❌ = exit 1 ห้าม push ·
-  build เอง (ราว 1 นาที) แล้วเปิด next start ชั่วคราวที่ 127.0.0.1:3005 · หลังรันให้รีสตาร์ท dev server (dev ค้างไฟล์เก่าหลัง build)
+  build เอง (ราว 1 นาที) แล้วเปิด next start ชั่วคราวที่ 127.0.0.1:3005 · หลังรันให้รีสตาร์ท dev server ทุกครั้ง (รวม --skip-build —
+  next typegen/build เขียน next-env.d.ts ไปชี้ type ของ production ทำให้ dev รีโหลดวน · สคริปต์คืนไฟล์ให้ตอนจบ)
 - ffmpeg มาจาก `ffmpeg-static` (devDependency, GPL — ใช้แปลงไฟล์ในเครื่องเท่านั้น ไม่ติดไปกับเว็บ)
 - สคริปต์รันด้วย tsx (devDependency) — package.json ไม่ใช่ ESM: ไฟล์ .ts ใช้ top-level await ไม่ได้ (ใช้ `main().catch()`)
 

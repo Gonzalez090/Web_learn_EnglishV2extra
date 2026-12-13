@@ -235,7 +235,7 @@
     "cardAlways": "Stage 4 and up: text shown",
     "audioTitle": "Audio buttons (6.1)",
     "title": "Lesson UI preview",
-    "devOnly": "Dev-only tool (not available on the live site). Audio comes from the local media/ folder.",
+    "devOnly": "Dev-only tool (not available on the live site). Audio comes from the public/media/ folder (URL /media/…).",
     "stopAll": "Stop all audio",
     "status": "Player status: {status}",
     "noAudio": "No words with audio yet. Run npm run audio:generate first.",

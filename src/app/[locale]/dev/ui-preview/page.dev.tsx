@@ -47,7 +47,10 @@ function loadSampleWords() {
   return [...female, ...male];
 }
 
-export default async function UiPreviewPage({ params }: PageProps<"/[locale]/dev/ui-preview">) {
+/** ชนิด props เขียนเอง (ไม่ใช้ PageProps<"/…/dev/…">) — production ไม่ build ไฟล์ .dev.tsx จึงไม่มี type ของ route นี้ (12.3.2) */
+type DevPageProps = { params: Promise<{ locale: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
+
+export default async function UiPreviewPage({ params }: Pick<DevPageProps, "params">) {
   if (process.env.NODE_ENV !== "development") notFound();
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();

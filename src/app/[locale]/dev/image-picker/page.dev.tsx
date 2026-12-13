@@ -33,7 +33,10 @@ function single(value: string | string[] | undefined): string | undefined {
   return typeof value === "string" ? value : undefined;
 }
 
-export default async function ImagePickerPage({ params, searchParams }: PageProps<"/[locale]/dev/image-picker">) {
+/** ชนิด props เขียนเอง (ไม่ใช้ PageProps<"/…/dev/…">) — production ไม่ build ไฟล์ .dev.tsx จึงไม่มี type ของ route นี้ (12.3.2) */
+type DevPageProps = { params: Promise<{ locale: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
+
+export default async function ImagePickerPage({ params, searchParams }: DevPageProps) {
   if (process.env.NODE_ENV !== "development") notFound();
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();

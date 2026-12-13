@@ -3,7 +3,14 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 import { securityHeaders } from "./src/lib/security-headers";
 
+/**
+ * ไฟล์หน้า/route ที่ใช้เฉพาะตอน dev ตั้งชื่อ page.dev.tsx / route.dev.ts — production build ไม่รู้จักนามสกุลนี้ จึงไม่ build เลย
+ * (ไม่มี JS ของหน้า dev ใน .next/static · path /dev/* และ /api/dev/* = ไม่มี route → 404) — spec ความปลอดภัย · 12.3.2
+ */
+const includeDevRoutes = process.env.NODE_ENV === "development";
+
 const nextConfig: NextConfig = {
+  pageExtensions: includeDevRoutes ? ["dev.tsx", "dev.ts", "tsx", "ts", "jsx", "js"] : ["tsx", "ts", "jsx", "js"],
   // ไม่ส่ง header X-Powered-By (ไม่บอกคนภายนอกว่าใช้ framework อะไร)
   poweredByHeader: false,
   // CSP, nosniff, Referrer/Permissions-Policy, กันถูกฝัง iframe — รายละเอียดใน src/lib/security-headers.ts
