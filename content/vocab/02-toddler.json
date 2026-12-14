@@ -47,7 +47,7 @@
       "searchQuery": "loaf of bread",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-bread"]
     },
     {
       "id": "egg",
@@ -623,7 +623,7 @@
       "searchQuery": "home kitchen",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-kitchen"]
     },
     {
       "id": "trash-can",
@@ -1466,7 +1466,7 @@
       "searchQuery": "toddler showing empty bowl",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup"]
+      "tags": ["cleanup", "look-alike-all-gone"]
     },
     {
       "id": "plate",
@@ -1551,7 +1551,7 @@
       "searchQuery": "spilled glass of juice",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup", "look-alike-mess"]
+      "tags": ["cleanup", "look-alike-mess", "look-alike-milk"]
     },
     {
       "id": "sticky",
@@ -1602,7 +1602,7 @@
       "searchQuery": "child with muddy dirty clothes",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup", "look-alike-clean-dirty"]
+      "tags": ["cleanup", "look-alike-clean-dirty", "look-alike-mess"]
     },
     {
       "id": "crumb",
@@ -1619,7 +1619,7 @@
       "searchQuery": "cookie crumbs",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup", "look-alike-mess"]
+      "tags": ["cleanup", "look-alike-mess", "look-alike-bread"]
     },
     {
       "id": "my",
@@ -1636,7 +1636,7 @@
       "searchQuery": "toddler hugging own toy",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things", "look-alike-mine"]
+      "tags": ["my-things", "look-alike-mine", "look-alike-shoes"]
     },
     {
       "id": "mine",
@@ -1649,7 +1649,7 @@
       "substitutes": [],
       "phrase": {"en": "that's mine", "th": "นั่นของหนู", "thaiPhonetic": "แด็ทส์-ไมน์"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "toddler holding toy tightly",
       "stage": 2,
       "lesson": "013-my-things",
@@ -1687,7 +1687,7 @@
       "searchQuery": "child pointing at self",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things", "look-alike-pointing"]
+      "tags": ["my-things", "look-alike-pointing", "look-alike-hand"]
     },
     {
       "id": "you",
@@ -1704,7 +1704,7 @@
       "searchQuery": "mother pointing at smiling child",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things", "look-alike-pointing"]
+      "tags": ["my-things", "look-alike-pointing", "look-alike-woman-aunt"]
     },
     {
       "id": "backpack",
@@ -1857,7 +1857,7 @@
       "searchQuery": "father cooking at stove",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-kitchen"]
     },
     {
       "id": "read",

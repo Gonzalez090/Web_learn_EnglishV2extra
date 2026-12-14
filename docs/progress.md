@@ -1647,6 +1647,22 @@
         · แก้ค้างเดิม server คาดคำครบช่วง: game-scoring playableGameWords(gameId, cards) = กรอง needsImages + needsAudio ·
           planLessonGames ใช้ตัดคำ/ข้ามเกม · game-scores.server ใช้ loadVocabCards หาชุดคำที่ต้องตอบครบ (กติกาเดียวกัน) →
           ภาพ/เสียงขาดบางคำบันทึกผลได้ · บท 010: say-it 20 คำ · sound-memory ตอนนี้ 0 (ไม่มีเสียง → ข้าม) · หลังมีเสียง 18 (ไม่มี close/drop)
+  - [x] 13.2.4c ภาพบท 011–014 (39/40 คำ · fall = needsAi) — แชททดสอบผ่าน (รอบ 2)
+        · 011 อาหาร: yogurt ถ้วยโยเกิร์ตขาว (ไม่ใช้ซอฟต์เสิร์ฟ — ชน ice cream) · pancake ราดน้ำเชื่อม · noodles เส้นม้วนส้อม · soup ถ้วยขาว ·
+          sandwich · pizza ทั้งถาด · ice cream โคน · waffle · muffin · pretzel ชิ้นเดียว
+        · 012: all-gone แก้วเปล่า (juice all gone) + tag look-alike-all-gone กับ all-done (S1) · plate กองจาน · napkin · mess หน้าเปื้อนช็อกโกแลต ·
+          wipe มือเช็ดผ้า · spill แก้วล้มน้ำหก · sticky เด็กหญิงสายไหม · clean ล้างมือ · dirty เด็กหญิงเปื้อนโคลน · crumb คุกกี้แตกมีเศษ ·
+          tag ใหม่: dirty เข้า look-alike-mess · look-alike-cookie (cookie, crumb)
+        · 013 (คำนามธรรม ใช้ภาพตามวลี): my เท้าเด็กหญิงใส่รองเท้า (my shoes · look-alike-shoes กับ shoes S1) · mine เด็กหญิงกอดหมี
+          (that's mine · voice male → female) · your เด็กหญิงสองคนแบ่งเครื่องดื่ม (your turn) · me เด็กชายชูนิ้ว (me too) ·
+          you แม่หอมแก้มลูก (love you · look-alike-woman-aunt) · backpack · comb · hairbrush · lunchbox · sticker แผ่นสติกเกอร์
+        · 014 (ตามวลี): dance นักบัลเลต์ · swim ผู้ชาย · climb เด็กหญิงปีนต้นไม้ · cook ผู้ชายหั่นผัก · read ผู้หญิงอ่านคนเดียว (ไม่ใช้แม่อ่านให้ลูก — ชน aunt) ·
+          draw เด็กวาดรูป · ride เด็กหญิงสามล้อ (ไม่ใช้จักรยาน — ชน bike) · hide แมวใต้ผ้า (cat S1 เข้า look-alike-hide) · fix คุณตากับหลาน ·
+          fall ค้นหลายแบบไม่เจอ → needsAi
+        · check-vocab-02 นับกลุ่ม look-alike ข้าม stage (4,477 ผ่าน) · media:check ผิดพลาด 0 (needsAi: close, drop, fall)
+        · แก้ตามแชททดสอบ: backpack → ภาพวาดกระเป๋าเป้ใบเดียว (เดิมมีตัวละคร/โลโก้) · spill → นมหกรอบแก้ว · crumb → เศษขนมปังบนโต๊ะ
+          (เดิมคุกกี้หัวใจ) · comb → หวีฟันถี่สีแดง (เดิมหวีแอฟโฟร) · tag: me + look-alike-hand · look-alike-kitchen (cook, kitchen) ·
+          look-alike-bread (bread, crumb) แทน look-alike-cookie · look-alike-milk (milk S1, spill) · ตรวจ 4,479 ผ่าน
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

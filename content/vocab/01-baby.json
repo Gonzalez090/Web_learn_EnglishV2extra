@@ -636,7 +636,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cat.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-hide"]
     },
     {
       "id": "cow",
@@ -1007,7 +1007,7 @@
       "audioSentenceSlow": "audio/sentences/slow/milk.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-milk"]
     },
     {
       "id": "eat",
@@ -1638,7 +1638,7 @@
       "audioSentenceSlow": "audio/sentences/slow/shoes.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-shoes"]
     },
     {
       "id": "socks",
@@ -2896,7 +2896,7 @@
       "audioSentenceSlow": "audio/sentences/slow/all-done.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-all-gone"]
     },
     {
       "id": "uh-oh",
