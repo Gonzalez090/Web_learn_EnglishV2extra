@@ -1,4 +1,4 @@
-import { isPlayableGame, type PlayableGameId } from "../registry";
+import { findGame, isPlayableGame, type PlayableGameId } from "../registry";
 
 /**
  * กติกากลางของเกมในบท (docs/spec.md "หลักการใช้งาน" ข้อ 6) — ฟังก์ชันล้วน ใช้ได้ทั้ง client และ server
@@ -88,4 +88,18 @@ export function planGameWords<T>(
   const start = (Math.max(1, lesson.number) - 1) % playable.length;
   const selected = Array.from({ length: count }, (_, i) => playable[(start + i) % playable.length]);
   return splitWordsForGames(words, selected.length).flatMap((chunk, i) => (chunk.length > 0 ? [{ gameId: selected[i], words: chunk }] : []));
+}
+
+/** ภาพ/เสียงของคำที่เกมต้องใช้ (VocabCardData มี field ตรงนี้ — server ใช้การ์ดชุดเดียวกับหน้าบท) */
+export type GameWordMedia = { image?: unknown; audio: { word?: string; sentence?: string; phrase?: string } };
+
+/**
+ * คำที่เกมนี้เล่นได้จริง (13.2.4b): เกมรูป (needsImages) ต้องมีภาพ · เกมที่ฟังก่อนตอบ (needsAudio) ต้องมีไฟล์เสียงนั้น
+ * หน้าบทใช้ตัดข้อ/ข้ามเกม และ server ใช้หาชุดคำที่ต้องได้คำตอบครบ → ภาพ/เสียงขาดบางคำไม่ทำให้บันทึกผลไม่ได้อีก
+ * (เดิม server คาดทุกคำของช่วง แต่เกมกรองคำไม่มีภาพทิ้ง → 400 · แชททดสอบ 13.2.2a / 13.2.4b)
+ */
+export function playableGameWords<T extends GameWordMedia>(gameId: string, words: readonly T[]): T[] {
+  const game = findGame(gameId);
+  const audio = game?.needsAudio;
+  return words.filter((word) => (!game?.needsImages || Boolean(word.image)) && (!audio || Boolean(word.audio[audio])));
 }

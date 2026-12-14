@@ -10,7 +10,8 @@ import { SpeakChoice } from "@/features/curriculum/speak-choice";
 import { mediaUrl } from "@/features/media/media-url";
 import { SpeechCheck } from "@/features/speech/speech-check";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
-import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, type VocabCardData, type VocabTextMode } from "@/features/vocab/vocab-card-data";
+import { cn } from "@/lib/utils";
 
 import type { GameAnswer } from "./game-scoring";
 import { GameShell } from "./game-shell";
@@ -130,7 +131,7 @@ export function SpeakPictureGame({
               width={card.image.width}
               height={card.image.height}
               unoptimized
-              className="aspect-[4/3] w-full rounded-[1.375rem] border-2 border-border bg-card object-cover"
+              className={cn("aspect-[4/3] w-full rounded-[1.375rem] border-2 border-border bg-card", imageFitClass(card.image))}
             />
           )}
           <SpeechCheck

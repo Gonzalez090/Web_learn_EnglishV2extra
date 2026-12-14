@@ -2,9 +2,10 @@ import "server-only";
 
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
-import { planGameWords, summarizeAnswers } from "@/features/games/shared/game-scoring";
+import { planGameWords, playableGameWords, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import { answerItemTypeForGame, recordAnswers, utcDateKey } from "@/features/daily-review/answer-log.server";
 import { applyQuestEvent } from "@/features/daily-quests/quests.server";
+import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { db } from "@/lib/db.server";
 
 import { isPlausibleLocalDate } from "./daily-xp.server";
@@ -13,7 +14,8 @@ import type { RecordGameResultInput } from "./progress.schema";
 
 /**
  * บันทึกผลเกม 1 เกมของบท (7.2.4.2 · spec "ตรวจความสมเหตุสมผลฝั่ง server")
- * ตรวจกับ content: บทมีจริง · เกมอยู่ในแผนเกมของบท · itemId = ชุดคำของเกมนั้นครบพอดี ไม่ซ้ำ (planGameWords เดียวกับหน้าบท)
+ * ตรวจกับ content: บทมีจริง · เกมอยู่ในแผนเกมของบท · itemId = ชุดคำของเกมนั้นที่เล่นได้จริง (มีภาพ/เสียง — playableGameWords) ครบพอดี ไม่ซ้ำ
+ *   (planGameWords + playableGameWords เดียวกับหน้าบท)
  *   → ไม่ผ่าน = null (route ตอบ 400) · แชททดสอบ 7.2.4.2: เดิมรับคำของบทคำเดียวแล้วได้ XP เกมไปก่อน
  * คะแนน/XP คำนวณเองด้วย summarizeAnswers (กติกาเดียวกับหน้าผลเกม) · game_scores: score = ถูกครั้งแรก, max_score = จำนวนข้อ,
  *   lesson_slug = "<stage>/<lesson-slug>" (slug ซ้ำกันข้าม stage ได้ — ตารางไม่มีคอลัมน์ stage)
@@ -25,10 +27,14 @@ export async function recordGameResult(userId: string, input: RecordGameResultIn
   const stageSlug = STAGE_SLUGS[input.stage - 1];
   const lesson = stageSlug ? loadLesson(stageSlug, input.lessonSlug)?.lesson : undefined;
   if (!lesson) return null;
-  const expected = planGameWords(lesson.games, lesson.vocab, { number: lesson.number, isReview: lesson.kind === "review" }).find(
+  const range = planGameWords(lesson.games, lesson.vocab, { number: lesson.number, isReview: lesson.kind === "review" }).find(
     (game) => game.gameId === input.gameId,
   )?.words;
-  if (!expected) return null;
+  if (!range) return null;
+  // คำที่เกมเล่นได้จริง (มีภาพ/เสียงที่เกมต้องใช้ — กติกาเดียวกับหน้าบท · 13.2.4b) · ไม่เหลือ = เกมนี้ไม่ได้เล่น
+  const cards = new Map(loadVocabCards(stageSlug, range).map((card) => [card.id, card]));
+  const expected = playableGameWords(input.gameId, range.flatMap((id) => cards.get(id) ?? [])).map((card) => card.id);
+  if (expected.length === 0) return null;
 
   const itemIds = input.answers.map((answer) => answer.itemId);
   const unique = new Set(itemIds);

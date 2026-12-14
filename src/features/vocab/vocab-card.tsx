@@ -11,7 +11,7 @@ import { mediaUrl } from "@/features/media/media-url";
 import { SpeechCheck } from "@/features/speech/speech-check";
 import { cn } from "@/lib/utils";
 
-import type { VocabCardData, VocabTextMode } from "./vocab-card-data";
+import { imageFitClass, type VocabCardData, type VocabTextMode } from "./vocab-card-data";
 
 /**
  * การ์ดคำศัพท์ (spec "UI/UX" + "หลักการภาพ"): ภาพใหญ่เป็นจุดเด่น → ปุ่มฟังคำ (ลำโพง/เต่า) → คำ/คำอ่าน/คำแปล
@@ -57,7 +57,7 @@ export function VocabCard({
             height={card.image.height}
             unoptimized
             priority
-            className={cn("aspect-[4/3] w-full", card.image.height > card.image.width ? "object-contain" : "object-cover")}
+            className={cn("aspect-[4/3] w-full", imageFitClass(card.image))}
           />
         ) : (
           <div className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 text-muted-foreground">

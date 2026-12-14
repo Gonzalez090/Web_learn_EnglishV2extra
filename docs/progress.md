@@ -1627,6 +1627,26 @@
           มินิเกม: คำที่ไม่มีเสียงไม่เข้ารอบ · Speed Tap ต้องมีทั้งภาพ+เสียงคำ
         · แชททดสอบรอบ 2: needsAudio ผ่าน (บท 001 ข้ามเกม · 005 เล่นแค่ say-it · มินิเกมไม่มีคำ S2 · S1 ปกติ) · stairs.v2 เป็นครัว (ชน kitchen) →
           บันไดไม้ราวจับเต็มกรอบ (347318 · stairs.webp) · ข้อสังเกต: เสียงไม่ครบบางคำ (--limit) คำนั้นยังต้องเดาในเกม → 13.2.5 สร้างเสียง S2 ครบในรอบเดียว + media:check ไม่มีเสียงขาดก่อนทดสอบ
+  - [x] 13.2.4b ภาพบท 006–009 (38/40 คำ · close/drop = needsAi) — แชททดสอบผ่าน (รอบ 2 · 4/4 · + tag look-alike-give-help)
+        · สี: ชุดหยดสีเดียวกัน (Pixabay 866082–87: black/green/yellow/blue/red) · ส่วนที่ชุดไม่มี ใช้ของที่เป็นสีนั้นทั้งชิ้นและไม่ใช่คำการ์ดใกล้ ๆ:
+          pink นกฟลามิงโก · orange ผลส้ม · purple มะเขือม่วง · brown ช็อกโกแลตแท่ง · white นกยูงขาว
+        · ตัวเลข: two–nine = เทียนตัวเลขสีครีมชุดเดียวกัน (ไม่ใช้ชุดฟ้า/แดง เพราะบททบทวน 010 มีทั้งสีและตัวเลข — "2" สีฟ้าจะชน blue) ·
+          one = มือชูนิ้วเดียว · ten = มือสองข้างกางนิ้ว (ชุดเทียนไม่มี 1 และ 10 ตัวเดียว)
+        · กริยา: open เด็กชายเปิดกล่องของขวัญ · push เด็กชายดันรถหัดเดิน · pull เด็กหญิงลากรถ · give มือยื่นของขวัญ · carry เด็กหญิงทูนตะกร้า ·
+          throw เด็กชายยกบอลเหนือหัว (ไม่ใช้ภาพเสื้อมีเลข 3 — ชนตัวเลขในบททบทวน) · kick เด็กชายเตะบอล → voice kick: female → male (ตรงภาพ+ประโยค He kicks) ·
+          help เด็กชายช่วยเช็ดกระจกรถ · close/drop ค้นหลายแบบไม่เจอภาพที่สื่อการกระทำ → needsAi (รอภาพ AI)
+        · คน: boy/girl/man/woman คนเดียวชัด · friend เด็กสองคนจูงมือ · aunt ผู้หญิงอ่านหนังสือกับเด็ก · uncle ผู้ชายให้เด็กขี่คอ ·
+          doctor หมอหญิงฟังเสียงเด็ก → voice doctor: male → female · firefighter ฉีดน้ำดับไฟ · police-officer ตำรวจหญิง (ตรง voice)
+        · โค้ด: imageFitClass ใน vocab-card-data — ภาพแนวตั้งใช้ object-contain ทั้งการ์ดและเกมรูป (picture-choice/speak-picture/sound-memory/
+          speed-tap/game-result) · เดิมเกมใช้ cover ทุกภาพ → ภาพแนวตั้ง (เทียน 1:2, ยีราฟ, ลิง) ถูกตัดเหลือกลางภาพ
+        · ระวัง: บททบทวน 010 เกม sound-memory (ช่วงคำ actions+people) มี close/drop ไม่มีภาพ → หลังมีเสียง เกมเล่นเฉพาะคำที่มีภาพแต่ server
+          คาดคำครบช่วง (ค้างเดิมจาก 13.2.2a) → ต้องได้ภาพ AI หรือแก้ server ก่อน 13.2.5 ทดสอบเกม
+        · แชททดสอบรอบ 1: imageFitClass ผ่าน · แก้: pink ฟลามิงโกในน้ำเขียว (เด็กอาจตอบ green) → กลีบกุหลาบชมพูเต็มภาพ ·
+          help เด็กเช็ดกระจก (อ่านเป็น wipe) → ภาพวาดเด็กชายช่วยเด็กหญิงเก็บหนังสือ · one/ten (มือ) ชน hand/finger S1 ในมินิเกม "ทุกบท" →
+          tag look-alike-hand (one, ten, hand, finger) · aunt/uncle ดูเป็น mom/dad → เพิ่ม mom ใน look-alike-woman-aunt · dad ใน look-alike-man-uncle
+        · แก้ค้างเดิม server คาดคำครบช่วง: game-scoring playableGameWords(gameId, cards) = กรอง needsImages + needsAudio ·
+          planLessonGames ใช้ตัดคำ/ข้ามเกม · game-scores.server ใช้ loadVocabCards หาชุดคำที่ต้องตอบครบ (กติกาเดียวกัน) →
+          ภาพ/เสียงขาดบางคำบันทึกผลได้ · บท 010: say-it 20 คำ · sound-memory ตอนนี้ 0 (ไม่มีเสียง → ข้าม) · หลังมีเสียง 18 (ไม่มี close/drop)
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

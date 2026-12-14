@@ -815,7 +815,7 @@
       "searchQuery": "number 1",
       "stage": 2,
       "lesson": "007-numbers",
-      "tags": ["numbers"]
+      "tags": ["numbers", "look-alike-hand"]
     },
     {
       "id": "two",
@@ -959,7 +959,7 @@
       "searchQuery": "number 10",
       "stage": 2,
       "lesson": "007-numbers",
-      "tags": ["numbers"]
+      "tags": ["numbers", "look-alike-hand"]
     },
     {
       "id": "give",
@@ -975,7 +975,7 @@
       "searchQuery": "child giving toy to friend",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-give-help"]
     },
     {
       "id": "open",
@@ -1055,7 +1055,7 @@
       "searchQuery": "father helping son tie shoes",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-give-help"]
     },
     {
       "id": "carry",
@@ -1099,7 +1099,7 @@
       "exampleSentence": {"en": "He kicks the ball into the goal.", "th": "เขาเตะลูกบอลเข้าประตู"},
       "substitutes": [],
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child kicking soccer ball",
       "stage": 2,
       "lesson": "008-action-words",
@@ -1243,7 +1243,7 @@
       "exampleSentence": {"en": "The doctor listens to my heart.", "th": "คุณหมอฟังเสียงหัวใจของฉัน"},
       "substitutes": [],
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "doctor with stethoscope and child",
       "stage": 2,
       "lesson": "009-people-around-me",

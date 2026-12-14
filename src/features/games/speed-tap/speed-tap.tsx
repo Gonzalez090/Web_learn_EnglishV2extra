@@ -9,7 +9,7 @@ import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
 import { mediaUrl } from "@/features/media/media-url";
 import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
-import type { VocabCardData } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, type VocabCardData } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -191,7 +191,7 @@ export function SpeedTap({
                 className="block w-full overflow-hidden rounded-[1.375rem] border-2 border-border bg-card outline-none transition-colors hover:border-primary focus-visible:ring-3 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none"
               >
                 {src && option.image ? (
-                  <Image key={option.id} src={src} alt="" width={option.image.width} height={option.image.height} unoptimized className="aspect-[4/3] w-full object-cover" />
+                  <Image key={option.id} src={src} alt="" width={option.image.width} height={option.image.height} unoptimized className={cn("aspect-[4/3] w-full", imageFitClass(option.image))} />
                 ) : (
                   <span className="block aspect-[4/3] w-full bg-muted" />
                 )}

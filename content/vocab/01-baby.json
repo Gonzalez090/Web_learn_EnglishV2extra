@@ -19,7 +19,7 @@
       "audioSentenceSlow": "audio/sentences/slow/mom.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-woman-aunt"]
     },
     {
       "id": "dad",
@@ -39,7 +39,7 @@
       "audioSentenceSlow": "audio/sentences/slow/dad.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-man-uncle"]
     },
     {
       "id": "baby",
@@ -418,7 +418,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hand.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-hand"]
     },
     {
       "id": "foot",
@@ -498,7 +498,7 @@
       "audioSentenceSlow": "audio/sentences/slow/finger.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-hand"]
     },
     {
       "id": "toe",

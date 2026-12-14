@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
 import { mediaUrl } from "@/features/media/media-url";
-import type { VocabCardData } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, type VocabCardData } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
 
 import type { GameAnswer } from "../shared/game-scoring";
@@ -213,7 +213,7 @@ export function SoundMemory({
                     {word.word}
                   </span>
                 ) : src && word.image ? (
-                  <Image src={src} alt="" width={word.image.width} height={word.image.height} unoptimized className="size-full object-cover opacity-90" />
+                  <Image src={src} alt="" width={word.image.width} height={word.image.height} unoptimized className={cn("size-full opacity-90", imageFitClass(word.image))} />
                 ) : wordFace ? (
                   <CaseSensitiveIcon aria-hidden />
                 ) : (
@@ -280,7 +280,7 @@ export function SoundMemory({
                     width={word.image.width}
                     height={word.image.height}
                     unoptimized
-                    className="aspect-[4/3] w-full object-cover motion-safe:animate-in motion-safe:fade-in motion-safe:duration-200"
+                    className={cn("aspect-[4/3] w-full motion-safe:animate-in motion-safe:fade-in motion-safe:duration-200", imageFitClass(word.image))}
                   />
                 ) : (
                   <span className="flex aspect-[4/3] w-full items-center justify-center bg-[repeating-linear-gradient(45deg,var(--primary-soft)_0_12px,transparent_12px_24px)] text-primary [&_svg]:size-9">

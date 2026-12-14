@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
 import { mediaUrl } from "@/features/media/media-url";
-import type { VocabCardData } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, type VocabCardData } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
 
 import { findGame } from "../registry";
@@ -205,7 +205,7 @@ export function PictureChoiceGame({
                     width={option.image.width}
                     height={option.image.height}
                     unoptimized
-                    className={cn(six ? "aspect-square" : "aspect-[4/3]", "w-full object-cover", isWrong && "grayscale-[.6]")}
+                    className={cn(six ? "aspect-square" : "aspect-[4/3]", "w-full", imageFitClass(option.image), isWrong && "grayscale-[.6]")}
                   />
                 ) : (
                   <span className={cn("block w-full bg-muted", six ? "aspect-square" : "aspect-[4/3]")} />

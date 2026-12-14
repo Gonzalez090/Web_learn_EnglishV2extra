@@ -23,7 +23,7 @@ import { LessonConfetti } from "@/features/curriculum/lesson-confetti";
 import { hasSpeakNotes, LessonStatTiles, LessonTrophy, SpeakNoteItems, speakStatShown } from "@/features/curriculum/lesson-finish";
 import type { SpeakSummary } from "@/features/curriculum/lesson-steps";
 import { mediaUrl } from "@/features/media/media-url";
-import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, type VocabCardData, type VocabTextMode } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -249,7 +249,7 @@ function WrongWord({ card, textMode }: { card: VocabCardData; textMode: VocabTex
           width={card.image.width}
           height={card.image.height}
           unoptimized
-          className="aspect-[4/3] w-full rounded-xl object-cover"
+          className={cn("aspect-[4/3] w-full rounded-xl", imageFitClass(card.image))}
         />
       ) : (
         <span className="flex aspect-[4/3] w-full items-center justify-center rounded-xl bg-muted text-muted-foreground" role="img" aria-label={label}>

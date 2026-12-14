@@ -38,6 +38,14 @@ export type VocabTextMode = "always" | "reveal";
 
 const LOOK_ALIKE_PREFIX = "look-alike-";
 
+/**
+ * วางภาพในกรอบ 4:3: ภาพแนวตั้งใช้ contain (ไม่ตัดหัว/ท้าย — ตัวเลขเทียน 1:2, ยีราฟ) · แนวนอนใช้ cover เต็มกรอบ
+ * ใช้ทั้งการ์ดและเกมรูป (13.2.4b: เดิมเกมใช้ cover ทุกภาพ → ภาพแนวตั้งถูกตัดเหลือกลางภาพ)
+ */
+export function imageFitClass(image: { width: number; height: number }): string {
+  return image.height > image.width ? "object-contain" : "object-cover";
+}
+
 export function vocabTextMode(stageNumber: number): VocabTextMode {
   const stage = stages.find((s) => s.number === stageNumber);
   return stage?.skills.includes("READ") ? "always" : "reveal";
