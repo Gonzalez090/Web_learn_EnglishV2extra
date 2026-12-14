@@ -1663,6 +1663,26 @@
         · แก้ตามแชททดสอบ: backpack → ภาพวาดกระเป๋าเป้ใบเดียว (เดิมมีตัวละคร/โลโก้) · spill → นมหกรอบแก้ว · crumb → เศษขนมปังบนโต๊ะ
           (เดิมคุกกี้หัวใจ) · comb → หวีฟันถี่สีแดง (เดิมหวีแอฟโฟร) · tag: me + look-alike-hand · look-alike-kitchen (cook, kitchen) ·
           look-alike-bread (bread, crumb) แทน look-alike-cookie · look-alike-milk (milk S1, spill) · ตรวจ 4,479 ผ่าน
+  - [x] 13.2.4d ภาพบท 016–019 (38/40 คำ · off, roll = needsAi) — แชททดสอบผ่าน (รอบ 3)
+        · 016: cut เด็กหญิงสองคนตัดกระดาษ · pour รินนมใส่แก้ว · build เด็กหญิงต่อตึกบล็อก · find เด็กชายส่องแว่นขยายหาของ ·
+          touch เด็กหญิงจับลูกหมา · bite เด็กชายกัดแอปเปิล · blow เด็กหญิงเป่าฟองสบู่ · shake เด็กชายถือของเล่นเขย่า ·
+          roll เด็กกับแม่กลิ้งลูกโบว์ลิ่ง (ใกล้สุดที่หาได้) · pick-up เด็กชายก้มเก็บของ
+        · 017: new รองเท้าผ้าใบใหม่ · old ตุ๊กตาหมีเก่า · pretty เด็กหญิงถือดอกไม้ · yucky เด็กชายทำหน้าเบ้ · tall ยีราฟสูงกลางม้าลาย ·
+          short ต้นไม้เตี้ยกลางทุ่ง · long งูการ์ตูนตัวยาว · heavy ผู้ชายยกบาร์เบล · broken รถพัง · round ลูกบอลบนหญ้า
+        · 018: in แมวนั่งในกล่อง (เปลี่ยนจากภาพแรกที่กล่องมีตัวหนังสือ) · on แมวบนโต๊ะ · under หมาใต้โซฟา · out ประตูเปิดออกไปสวน ·
+          here เด็กเดินมาหา (พ่อจับมือ) · there ผู้หญิงชี้ไปทางโน้น · behind แพนด้าแดงโผล่หลังต้นไม้ · next-to เด็กหญิงยืนข้างหมา ·
+          over หมากระโดดข้ามรั้ว · off (hat off) ค้นหลายแบบไม่เจอภาพถอดหมวกชัดๆ → needsAi
+        · 019: this เด็กหญิงกอดของเล่น · that เด็กชายชี้ไปไกล · what เด็กหญิงมองนอกหน้าต่าง · where เด็กหญิงแบมือ "อยู่ไหน"
+          (voice male → female) · bug ด้วงเขาตัวใหญ่ · butterfly · ladybug เต่าทองแดง · spider แมงมุมบนใย · worm ไส้เดือน · snail หอยทาก
+        · tag ใหม่ (ข้าม stage): apple(bite) · dog(touch, under, next-to, over) · shoes(new) · teddy(old, mine) · flower(pretty) ·
+          giraffe(tall) · tree(short, behind) · car(broken) · ball(round) · door(out) · window(what) · walk(here) · jump(over) ·
+          milk(pour) · hide(in, on) · pointing(that, there) · bug(bug, ladybug) · ลบ look-alike-cat-box (out ไม่ใช่ภาพแมวแล้ว)
+        · บีบ worm/find ให้ต่ำกว่า 60 KB · check-vocab-02 4,489 ผ่าน · media:check ผิดพลาด 0 (needsAi: close, drop, fall, off)
+        · แก้ตามแชททดสอบ: heavy → ภาพวาดบีเวอร์ลากซุงหนัก (เดิมผู้ชายยกบาร์เบลในยิม) · pretty → เด็กหญิงดมดอกไม้พื้นหลังเรียบ
+          (เดิมมีเครื่องบินด้านหลัง ชน airplane) · roll → เด็กหญิงนั่งกับลูกบอลบนพื้น (เดิมโบว์ลิ่ง) · tag เพิ่ม: block(build) · bubble(blow) ·
+          rattle(shake) · box(in) · table(on) · couch(under) · toy+teddy(this) · zebra(tall · แยกจาก giraffe เพื่อให้ยีราฟกับม้าลายยังเป็นตัวเลือกคู่กันได้) ·
+          ball(+roll) · ตรวจ 4,497 ผ่าน
+        · รอบ 2: roll ยังอ่านเป็น "ถือบอล" → เอาภาพออกจาก manifest + needsAi (ตามแชททดสอบ) · pink เข้า look-alike-flower (ภาพกลีบกุหลาบ ↔ pretty)
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

@@ -303,7 +303,7 @@
       "searchQuery": "giraffe",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-giraffe"]
     },
     {
       "id": "zebra",
@@ -319,7 +319,7 @@
       "searchQuery": "zebra",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-zebra"]
     },
     {
       "id": "truck",
@@ -511,7 +511,7 @@
       "searchQuery": "wooden dining table",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-table"]
     },
     {
       "id": "box",
@@ -527,7 +527,7 @@
       "searchQuery": "cardboard box",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-box"]
     },
     {
       "id": "key",
@@ -575,7 +575,7 @@
       "searchQuery": "couch living room",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-couch"]
     },
     {
       "id": "stairs",
@@ -751,7 +751,7 @@
       "searchQuery": "pink color paint splash",
       "stage": 2,
       "lesson": "006-colors",
-      "tags": ["colors"]
+      "tags": ["colors", "look-alike-flower"]
     },
     {
       "id": "orange",
@@ -1653,7 +1653,7 @@
       "searchQuery": "toddler holding toy tightly",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things", "look-alike-mine"]
+      "tags": ["my-things", "look-alike-mine", "look-alike-teddy"]
     },
     {
       "id": "your",
@@ -1993,7 +1993,7 @@
       "searchQuery": "pouring milk into glass",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-milk"]
     },
     {
       "id": "build",
@@ -2010,7 +2010,7 @@
       "searchQuery": "child building block tower",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-block"]
     },
     {
       "id": "find",
@@ -2044,7 +2044,7 @@
       "searchQuery": "child touching puppy",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-dog"]
     },
     {
       "id": "bite",
@@ -2061,7 +2061,7 @@
       "searchQuery": "child biting apple",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-apple"]
     },
     {
       "id": "blow",
@@ -2078,7 +2078,7 @@
       "searchQuery": "child blowing dandelion",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-bubble"]
     },
     {
       "id": "shake",
@@ -2095,7 +2095,7 @@
       "searchQuery": "baby shaking rattle",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-rattle"]
     },
     {
       "id": "roll",
@@ -2112,7 +2112,7 @@
       "searchQuery": "child rolling ball on floor",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-ball"]
     },
     {
       "id": "pick-up",
@@ -2146,7 +2146,7 @@
       "searchQuery": "new shoes in box",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-new-old"]
+      "tags": ["describing", "look-alike-new-old", "look-alike-shoes"]
     },
     {
       "id": "old",
@@ -2163,7 +2163,7 @@
       "searchQuery": "old worn teddy bear",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-new-old", "look-alike-old-broken"]
+      "tags": ["describing", "look-alike-new-old", "look-alike-old-broken", "look-alike-teddy"]
     },
     {
       "id": "pretty",
@@ -2180,7 +2180,7 @@
       "searchQuery": "pretty flower bouquet",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-flower"]
     },
     {
       "id": "yucky",
@@ -2214,7 +2214,7 @@
       "searchQuery": "tall giraffe",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-tall-short"]
+      "tags": ["describing", "look-alike-tall-short", "look-alike-giraffe", "look-alike-zebra"]
     },
     {
       "id": "short",
@@ -2231,7 +2231,7 @@
       "searchQuery": "short child next to tall adult",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-tall-short"]
+      "tags": ["describing", "look-alike-tall-short", "look-alike-tree"]
     },
     {
       "id": "long",
@@ -2282,7 +2282,7 @@
       "searchQuery": "broken toy",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-old-broken"]
+      "tags": ["describing", "look-alike-old-broken", "look-alike-car"]
     },
     {
       "id": "round",
@@ -2299,7 +2299,7 @@
       "searchQuery": "round circle shape",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-ball"]
     },
     {
       "id": "in",
@@ -2316,7 +2316,7 @@
       "searchQuery": "cat in a box",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words", "look-alike-cat-box"]
+      "tags": ["location-words", "look-alike-hide", "look-alike-box"]
     },
     {
       "id": "on",
@@ -2333,7 +2333,7 @@
       "searchQuery": "cup on table",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-hide", "look-alike-table"]
     },
     {
       "id": "under",
@@ -2350,7 +2350,7 @@
       "searchQuery": "ball under bed",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-dog", "look-alike-couch"]
     },
     {
       "id": "out",
@@ -2367,7 +2367,7 @@
       "searchQuery": "cat jumping out of box",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words", "look-alike-cat-box"]
+      "tags": ["location-words", "look-alike-door"]
     },
     {
       "id": "off",
@@ -2401,7 +2401,7 @@
       "searchQuery": "parent waving child to come here",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-walk"]
     },
     {
       "id": "there",
@@ -2418,7 +2418,7 @@
       "searchQuery": "child pointing far away",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-pointing"]
     },
     {
       "id": "behind",
@@ -2435,7 +2435,7 @@
       "searchQuery": "puppy behind tree",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-tree"]
     },
     {
       "id": "next-to",
@@ -2452,7 +2452,7 @@
       "searchQuery": "cat sleeping next to dog",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-dog"]
     },
     {
       "id": "over",
@@ -2469,7 +2469,7 @@
       "searchQuery": "bird flying over house",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-dog", "look-alike-jump"]
     },
     {
       "id": "this",
@@ -2486,7 +2486,7 @@
       "searchQuery": "child holding book close",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["question-words"]
+      "tags": ["question-words", "look-alike-teddy", "look-alike-toy"]
     },
     {
       "id": "that",
@@ -2503,7 +2503,7 @@
       "searchQuery": "child pointing at bird in tree",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["question-words"]
+      "tags": ["question-words", "look-alike-pointing"]
     },
     {
       "id": "what",
@@ -2520,7 +2520,7 @@
       "searchQuery": "toddler shrugging curious face",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["question-words"]
+      "tags": ["question-words", "look-alike-window"]
     },
     {
       "id": "where",
@@ -2533,7 +2533,7 @@
       "substitutes": [],
       "phrase": {"en": "where's Daddy", "th": "พ่ออยู่ไหน", "thaiPhonetic": "แวร์ส-แด-ดี้"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "toddler searching under blanket",
       "stage": 2,
       "lesson": "019-what-is-that",
@@ -2554,7 +2554,7 @@
       "searchQuery": "beetle on leaf",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-bug"]
     },
     {
       "id": "butterfly",
@@ -2588,7 +2588,7 @@
       "searchQuery": "ladybug",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-bug"]
     },
     {
       "id": "spider",

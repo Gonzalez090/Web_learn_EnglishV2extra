@@ -617,7 +617,7 @@
       "audioSentenceSlow": "audio/sentences/slow/dog.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-dog"]
     },
     {
       "id": "cat",
@@ -888,7 +888,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bubble.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-bubble"]
     },
     {
       "id": "wash",
@@ -1144,7 +1144,7 @@
       "audioSentenceSlow": "audio/sentences/slow/apple.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-apple"]
     },
     {
       "id": "banana",
@@ -1202,7 +1202,7 @@
       "audioSentenceSlow": "audio/sentences/slow/ball.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-ball"]
     },
     {
       "id": "toy",
@@ -1222,7 +1222,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toy.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-toy"]
     },
     {
       "id": "teddy-bear",
@@ -1241,7 +1241,7 @@
       "audioSentenceSlow": "audio/sentences/slow/teddy-bear.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-teddy"]
     },
     {
       "id": "block",
@@ -1261,7 +1261,7 @@
       "audioSentenceSlow": "audio/sentences/slow/block.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-block"]
     },
     {
       "id": "car",
@@ -1281,7 +1281,7 @@
       "audioSentenceSlow": "audio/sentences/slow/car.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-car"]
     },
     {
       "id": "doll",
@@ -1797,7 +1797,7 @@
       "audioSentenceSlow": "audio/sentences/slow/door.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-door"]
     },
     {
       "id": "window",
@@ -1816,7 +1816,7 @@
       "audioSentenceSlow": "audio/sentences/slow/window.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-window"]
     },
     {
       "id": "phone",
@@ -2036,7 +2036,7 @@
       "audioSentenceSlow": "audio/sentences/slow/tree.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-tree"]
     },
     {
       "id": "flower",
@@ -2056,7 +2056,7 @@
       "audioSentenceSlow": "audio/sentences/slow/flower.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-flower"]
     },
     {
       "id": "grass",
@@ -2156,7 +2156,7 @@
       "audioSentenceSlow": "audio/sentences/slow/walk.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-walk"]
     },
     {
       "id": "stroller",
@@ -2476,7 +2476,7 @@
       "audioSentenceSlow": "audio/sentences/slow/jump.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-jump"]
     },
     {
       "id": "run",
@@ -3075,7 +3075,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rattle.v2.mp3",
       "stage": 1,
       "lesson": "019-baby-things",
-      "tags": ["baby-things"]
+      "tags": ["baby-things", "look-alike-rattle"]
     },
     {
       "id": "nap",
