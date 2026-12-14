@@ -1,0 +1,103 @@
+{
+  "place": "home",
+  "topic": "meal-time",
+  "residentId": "dad-tom",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Dinner time! Come and sit down.",
+      "thai": "ได้เวลากินข้าวเย็นแล้ว มานั่งเร็ว",
+      "thaiPhonetic": "ดิน-เน่อร์ ไทม์ คัม แอนด์ ซิท ดาวน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm hungry!",
+      "thai": "หนูหิว",
+      "thaiPhonetic": "อายม์ ฮัง-กรี้",
+      "acceptedAnswers": [
+        "i am hungry",
+        "hungry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Here's some rice and soup.",
+      "thai": "นี่ข้าวกับซุปจ้ะ",
+      "thaiPhonetic": "เฮียร์ส ซัม ไร้ซ์ แอนด์ ซูพ"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-4",
+      "text": "Careful, it's hot!",
+      "thai": "ระวังนะ ร้อน",
+      "thaiPhonetic": "แคร์-ฟุล อิทส์ ฮาท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Ouch, hot!",
+      "thai": "โอ๊ย ร้อน",
+      "thaiPhonetic": "เอาช์ ฮาท",
+      "acceptedAnswers": [
+        "it's hot",
+        "hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-6",
+      "text": "Blow on it first. Yummy? Do you want more?",
+      "thai": "เป่าก่อนนะ อร่อยไหม อยากได้อีกไหม",
+      "thaiPhonetic": "โบลว์ อาน อิท เฟิร์สท์ ยัม-มี่ ดู ยู วานท์ มอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "More soup, please!",
+      "thai": "ขอซุปอีกหน่อย",
+      "thaiPhonetic": "มอร์ ซูพ พลีส",
+      "acceptedAnswers": [
+        "more soup",
+        "yes please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "Here you go. Wow, your bowl is empty! All done?",
+      "thai": "นี่จ้ะ ว้าว ชามว่างแล้ว กินเสร็จหรือยัง",
+      "thaiPhonetic": "เฮียร์ ยู โก ว้าว ยัวร์ โบวล์ อิซ เอ็มพ์-ตี้ ออล-ดัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "All gone!",
+      "thai": "หมดแล้ว",
+      "thaiPhonetic": "ออล-กอน",
+      "acceptedAnswers": [
+        "all done",
+        "i'm done"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "Good job! Let's clean up.",
+      "thai": "เก่งมาก มาเก็บกวาดกันเถอะ",
+      "thaiPhonetic": "กู๊ด จ็อบ เล็ทส์ คลีน อัพ"
+    }
+  ]
+}

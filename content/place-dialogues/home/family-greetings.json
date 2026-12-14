@@ -1,0 +1,84 @@
+{
+  "place": "home",
+  "topic": "family-greetings",
+  "residentId": "mom-emma",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Good morning, sweetie!",
+      "thai": "อรุณสวัสดิ์จ้ะลูก",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สวี-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Good morning, Mommy!",
+      "thai": "อรุณสวัสดิ์จ้ะแม่",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง มา-มี่",
+      "acceptedAnswers": [
+        "good morning",
+        "morning mommy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look, Daddy is going to work.",
+      "thai": "ดูสิ พ่อกำลังจะไปทำงาน",
+      "thaiPhonetic": "ลุค แด-ดี้ อิซ โก-อิ้ง ทู เวิร์ค"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-4",
+      "text": "Bye-bye! See you later!",
+      "thai": "บ๊ายบาย แล้วเจอกันนะ",
+      "thaiPhonetic": "บาย-บาย ซี-ยู เล-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "See you later!",
+      "thai": "แล้วเจอกันนะ",
+      "thaiPhonetic": "ซี-ยู เล-เด้อร์",
+      "acceptedAnswers": [
+        "see you later daddy",
+        "bye-bye daddy",
+        "bye daddy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-6",
+      "text": "Give me a high five!",
+      "thai": "ไฮไฟว์หน่อย",
+      "thaiPhonetic": "กิฟว์ มี อะ ไฮ-ไฟว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "High five!",
+      "thai": "ไฮไฟว์",
+      "thaiPhonetic": "ไฮ-ไฟว์",
+      "acceptedAnswers": [
+        "high five daddy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "Have a good day!",
+      "thai": "ขอให้เป็นวันที่ดีนะ",
+      "thaiPhonetic": "แฮฟว์ อะ กู๊ด เด"
+    }
+  ]
+}

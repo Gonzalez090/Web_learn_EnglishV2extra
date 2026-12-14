@@ -1599,6 +1599,14 @@
         · แก้ตามข้อเสนอ: 036 "แว่นของคุณตา" · ประโยคท้าย "You look so cool!" · คง Jake เป็นแคชเชียร์ (ตัวละครซ้ำให้จำได้ในเมือง)
         · ตัวละครเพิ่ม Jake (แคชเชียร์ 032 — คนประจำร้านสะดวกซื้อในเมือง) · หลักเดียวกับ 13.2.3b–c (accepted ต้องมีคำการ์ด)
         · ตรวจ 1,583 เคสผ่าน (40 ไฟล์) · dev: 032/035/040 → 200 มีชื่อตัวละคร
+  - [x] 13.2.3e บทสนทนาสถานที่ "บ้าน" (family-greetings แม่ Emma · meal-time พ่อ Tom) — แชททดสอบผ่าน
+        · แก้ตามข้อเสนอ: meal-time เรียงเทิร์นใหม่ (ร้อน → เป่า/อยากได้อีก → ชามว่าง/กินเสร็จ) · family-greetings ตัด "Did you sleep well?" ·
+          ทดสอบ 13.2.3f ต้องไม่ใช้บัญชีจริง (บัญชีผู้ใช้ยังไม่จบ Stage 1 → บ้านล็อก) — ใช้ ui-preview / บัญชีทดสอบ
+        · content/place-dialogues/home/<topic>.json (โครงตาม placeDialogueSchema เดิม) · generator เดียวกัน (PLACE_DIALOGUES)
+        · ตัวตรวจ check-place-dialogues: schema + loadPlaceDialogue จริง + หัวข้อมีใน places.json + ตัวละคร/resident เป็นคนประจำที่ +
+          คำอ่านครบ + คำตอบผ่านตัวตรวจการพูด 100 → 60 เคสผ่าน · media:check ผิดพลาด 0
+        · พบ: หน้าสถานที่ยังไม่มีตัวเล่นบทสนทนาของหัวข้อ (ขึ้น "บทสนทนาเร็วๆ นี้" ตั้งแต่ 9.x) → ขั้นโค้ดแยก 13.2.3f:
+          กดหัวข้อ → เล่นบทสนทนา (listen = คำแปลไทยตลอด + ไมค์ repeat ไม่นับ · speak = check + POST /api/city/relationships ตาม spec)
         · generator เดิม · เกม: Two-Word Talk 031/033/036/038 · เกมฟัง 032 tap · 034 listen-and-pick · 037 sound-memory · 039 tap ·
           ทบทวน 035 two-word + sound-memory · 040 two-word + listen-and-pick
         · แก้ 015 situation: งานวันเกิดเพื่อน → นั่งรถไฟไปเที่ยวกับครอบครัว (ไม่ซ้ำธีมบท 037)
