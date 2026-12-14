@@ -1581,6 +1581,14 @@
           (B) ข้อความ "ตาคุณ" ชี้ปุ่มฟังที่กดไม่ได้ → learnerHintNoAudio เมื่อเทิร์นไม่มีเสียง · (C) placeholder ภาพฉาก 4:3 ทุกเทิร์น → แถบเล็ก
         · แก้เนื้อหา: 004 ถามใช้อะไรเปิดประตู (ตอบ Key) · 008 "Push or pull?" · ตัด accepted "help"/"here" ที่หลวม · sweetie สวี-ดี้ ·
           009 "โอ้ ดูสิ" · การ์ด good-morning + วลี: กุด → กู๊ด (ตรง good night) → check-vocab-02 4,465 ผ่าน · บทสนทนา 388 ผ่าน
+  - [x] 13.2.3b บทสนทนาบท 011–020 (ช่วงสองคำ) — แชททดสอบผ่าน (2/2)
+        · แก้ตามข้อเสนอ: ตัด accepted "more please" · 019 ถาม "What do you see?" (accepted a red ladybug / ladybug) · cutting คั-ดิ้ง ·
+          013 daycare แทน nursery (US · บท 013 situation "ก่อนไปศูนย์เด็กเล็ก" ด้วย) · 011 ตัด "for breakfast" + scoop "อีกลูกเดียว" · 020 "What do you want to do with it?"
+        · ผู้เรียนตอบด้วยวลีของการ์ด (ตรงวลีบนการ์ด · คำอ่านตรงวลี) · ตัวละครเพิ่ม Grandma Rose (014)
+        · บางเทิร์นยอมรับคำตอบที่สั้นกว่า ("all gone", "mine", "broken", "red", "snail", "pretty", "there") → ได้คำใบ้คำตอบเต็ม
+          (ทดสอบกรณีไม่มีเสียง = แสดงตัวหนังสือ ที่ค้างจาก 13.2.3a ได้)
+        · คำอ่านคำใหม่ในบทสนทนาใช้แบบเดียวกับวลีการ์ด (pancakes/hands/mommy/daddy/puppy/teddy …) · ตรวจ 771 เคสผ่าน (20 ไฟล์) ·
+          dev: บท 011/015/020 → 200 มีชื่อตัวละคร
         · generator เดิม · เกม: Two-Word Talk 031/033/036/038 · เกมฟัง 032 tap · 034 listen-and-pick · 037 sound-memory · 039 tap ·
           ทบทวน 035 two-word + sound-memory · 040 two-word + listen-and-pick
         · แก้ 015 situation: งานวันเกิดเพื่อน → นั่งรถไฟไปเที่ยวกับครอบครัว (ไม่ซ้ำธีมบท 037)

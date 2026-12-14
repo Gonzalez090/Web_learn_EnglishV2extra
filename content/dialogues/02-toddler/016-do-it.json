@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "016-do-it",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's make a card for Grandma. Here are the scissors.",
+      "thai": "มาทำการ์ดให้ยายกัน นี่กรรไกร",
+      "thaiPhonetic": "เล็ทส์ เมค อะ คาร์ด ฟอร์ แกรน-ม่า เฮียร์ อาร์ เดอะ ซิ-เซอร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Cut paper!",
+      "thai": "ตัดกระดาษ",
+      "thaiPhonetic": "คัท เพ-เพ่อร์",
+      "acceptedAnswers": [
+        "i cut paper",
+        "cut the paper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Nice cutting! Snack time. What do we do with the milk?",
+      "thai": "ตัดเก่งมาก ได้เวลากินขนมแล้ว เราจะทำอะไรกับนมดี",
+      "thaiPhonetic": "ไนซ์ คั-ดิ้ง สแน็ก ไทม์ วัท ดู วี ดู วิธ เดอะ มิลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Pour milk!",
+      "thai": "เทนม",
+      "thaiPhonetic": "พอร์ มิลค์",
+      "acceptedAnswers": [
+        "i pour milk",
+        "pour the milk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Careful, not too much! Look what I have. Bubbles!",
+      "thai": "ระวังนะ อย่าเยอะเกิน ดูสิพ่อมีอะไร ฟองสบู่",
+      "thaiPhonetic": "แคร์-ฟุล นาท ทู มัช ลุค วัท อาย แฮฟว์ บับ-เบิ้ลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Blow bubbles!",
+      "thai": "เป่าฟองสบู่",
+      "thaiPhonetic": "โบลว์ บับ-เบิ้ลส์",
+      "acceptedAnswers": [
+        "i blow bubbles"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Wow, so many bubbles!",
+      "thai": "ว้าว ฟองสบู่เยอะเลย",
+      "thaiPhonetic": "ว้าว โซ เม-นี่ บับ-เบิ้ลส์"
+    }
+  ]
+}

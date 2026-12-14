@@ -1,0 +1,72 @@
+{
+  "stage": 2,
+  "lesson": "012-all-gone",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Wow, you drank all your juice!",
+      "thai": "ว้าว หนูดื่มน้ำผลไม้หมดเลย",
+      "thaiPhonetic": "ว้าว ยู แดรงค์ ออล ยัวร์ จูส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Juice all gone!",
+      "thai": "น้ำผลไม้หมดแล้ว",
+      "thaiPhonetic": "จูส ออล-กอน",
+      "acceptedAnswers": [
+        "all gone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Uh-oh! What happened to your hands?",
+      "thai": "อุ๊ย มือหนูเป็นอะไรน่ะ",
+      "thaiPhonetic": "อะ-โอ วัท แฮพ-เพ่นด์ ทู ยัวร์ แฮนด์ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Sticky hands!",
+      "thai": "มือเหนียว",
+      "thaiPhonetic": "สติ-กี้ แฮนด์ส์",
+      "acceptedAnswers": [
+        "my hands are sticky"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Let's wash them. Now look at your hands!",
+      "thai": "ไปล้างกันเถอะ ทีนี้ดูมือหนูสิ",
+      "thaiPhonetic": "เล็ทส์ วอช เดม นาว ลุค แอท ยัวร์ แฮนด์ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Clean hands!",
+      "thai": "มือสะอาด",
+      "thaiPhonetic": "คลีน แฮนด์ส์",
+      "acceptedAnswers": [
+        "my hands are clean",
+        "clean"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good job! Now help me wipe the table.",
+      "thai": "เก่งมาก ทีนี้ช่วยแม่เช็ดโต๊ะหน่อย",
+      "thaiPhonetic": "กู๊ด จ็อบ นาว เฮลพ์ มี ไวพ์ เดอะ เท-เบิ้ล"
+    }
+  ]
+}

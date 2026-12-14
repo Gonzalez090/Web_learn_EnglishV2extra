@@ -4,7 +4,7 @@
   "number": 13,
   "kind": "lesson",
   "title": {"th": "ของของหนู", "en": "My things"},
-  "situation": {"th": "ก่อนไปเนิร์สเซอรี่ ลูกหยิบของของตัวเองใส่กระเป๋าและผลัดกันเล่นกับพี่ชาย", "en": "Before nursery, the toddler packs their own things and takes turns with big brother."},
+  "situation": {"th": "ก่อนไปศูนย์เด็กเล็ก ลูกหยิบของของตัวเองใส่กระเป๋าและผลัดกันเล่นกับพี่ชาย", "en": "Before daycare, the toddler packs their own things and takes turns with big brother."},
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["my", "mine", "your", "me", "you", "backpack", "comb", "hairbrush", "lunchbox", "sticker"],

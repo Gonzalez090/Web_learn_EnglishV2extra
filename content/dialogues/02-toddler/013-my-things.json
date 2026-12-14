@@ -1,0 +1,71 @@
+{
+  "stage": 2,
+  "lesson": "013-my-things",
+  "characters": [
+    "mom-emma",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Time for daycare! What do you need?",
+      "thai": "ได้เวลาไปศูนย์เด็กเล็กแล้ว หนูต้องใช้อะไรบ้าง",
+      "thaiPhonetic": "ไทม์ ฟอร์ เดย์-แคร์ วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My backpack!",
+      "thai": "กระเป๋าเป้ของหนู",
+      "thaiPhonetic": "มาย แบค-แพค",
+      "acceptedAnswers": [
+        "backpack"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Hey, is this my lunchbox?",
+      "thai": "เฮ้ นี่กล่องข้าวของพี่หรือเปล่า",
+      "thaiPhonetic": "เฮ อิซ ดิส มาย ลันช์-บากซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "That's mine!",
+      "thai": "นั่นของหนู",
+      "thaiPhonetic": "แด็ทส์ ไมน์",
+      "acceptedAnswers": [
+        "it's mine",
+        "mine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Oops, sorry! I love going to school.",
+      "thai": "อุ๊ย ขอโทษนะ พี่ชอบไปโรงเรียนมากเลย",
+      "thaiPhonetic": "อุ๊ปส์ ซา-รี่ อาย เลิฟ โก-อิ้ง ทู สกูล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Me too!",
+      "thai": "หนูด้วย",
+      "thaiPhonetic": "มี ทู",
+      "acceptedAnswers": []
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Okay, let's go!",
+      "thai": "โอเค ไปกันเถอะ",
+      "thaiPhonetic": "โอ-เค เล็ทส์ โก"
+    }
+  ]
+}

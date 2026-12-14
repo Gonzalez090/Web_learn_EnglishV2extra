@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "014-who-is-doing-it",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Where is everybody? What's Mommy doing?",
+      "thai": "ทุกคนอยู่ไหนกันนะ แม่ทำอะไรอยู่",
+      "thaiPhonetic": "แวร์ อิซ เอฟ-รี่-บา-ดี้ วัทส์ มา-มี่ ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Mommy reads!",
+      "thai": "แม่อ่านหนังสือ",
+      "thaiPhonetic": "มา-มี่ รีดส์",
+      "acceptedAnswers": [
+        "mommy is reading",
+        "mommy's reading"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "And what about Daddy?",
+      "thai": "แล้วพ่อล่ะ",
+      "thaiPhonetic": "แอนด์ วัท อะ-เบาท์ แด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Daddy cooks!",
+      "thai": "พ่อทำกับข้าว",
+      "thaiPhonetic": "แด-ดี้ คุกส์",
+      "acceptedAnswers": [
+        "daddy is cooking",
+        "daddy's cooking"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Mmm, it smells good! And what do you want to do?",
+      "thai": "อืม หอมจัง แล้วหนูอยากทำอะไร",
+      "thaiPhonetic": "อึมม์ อิท สเมลส์ กู๊ด แอนด์ วัท ดู ยู วานท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I draw!",
+      "thai": "หนูวาดรูป",
+      "thaiPhonetic": "อาย ดรอ",
+      "acceptedAnswers": [
+        "i want to draw",
+        "draw"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Let's draw together!",
+      "thai": "มาวาดรูปด้วยกันนะ",
+      "thaiPhonetic": "เล็ทส์ ดรอ ทู-เก-เธ่อร์"
+    }
+  ]
+}

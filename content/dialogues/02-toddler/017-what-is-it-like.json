@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "017-what-is-it-like",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look what I found! Your teddy bear.",
+      "thai": "ดูสิแม่เจออะไร ตุ๊กตาหมีของหนู",
+      "thaiPhonetic": "ลุค วัท อาย ฟาวนด์ ยัวร์ เท็ด-ดี้-แบร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Old teddy!",
+      "thai": "ตุ๊กตาหมีตัวเก่า",
+      "thaiPhonetic": "โอลด์ เท็ด-ดี้",
+      "acceptedAnswers": [
+        "my old teddy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes, your old teddy. And what's wrong with this car?",
+      "thai": "ใช่ ตุ๊กตาหมีตัวเก่า แล้วรถคันนี้เป็นอะไร",
+      "thaiPhonetic": "เยส ยัวร์ โอลด์ เท็ด-ดี้ แอนด์ วัทส์ รอง วิธ ดิส คาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Broken car!",
+      "thai": "รถพัง",
+      "thaiPhonetic": "โบร-เคิ่น คาร์",
+      "acceptedAnswers": [
+        "it's broken",
+        "broken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Daddy can fix it. Can you lift this box?",
+      "thai": "พ่อซ่อมได้จ้ะ หนูยกกล่องนี้ไหวไหม",
+      "thaiPhonetic": "แด-ดี้ แคน ฟิกซ์ อิท แคน ยู ลิฟท์ ดิส บากซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Heavy box!",
+      "thai": "กล่องหนัก",
+      "thaiPhonetic": "เฮ-วี่ บากซ์",
+      "acceptedAnswers": [
+        "it's heavy",
+        "too heavy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Okay, I'll carry it.",
+      "thai": "โอเค เดี๋ยวแม่ยกเอง",
+      "thaiPhonetic": "โอ-เค อายล์ แค-รี่ อิท"
+    }
+  ]
+}

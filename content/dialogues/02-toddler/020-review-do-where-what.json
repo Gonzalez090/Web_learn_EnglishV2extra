@@ -1,0 +1,94 @@
+{
+  "stage": 2,
+  "lesson": "020-review-do-where-what",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look at the farm puppy! Do you want to pet it?",
+      "thai": "ดูลูกหมาที่ฟาร์มสิ อยากลูบมันไหม",
+      "thaiPhonetic": "ลุค แอท เดอะ ฟาร์ม พัพ-พี่ ดู ยู วานท์ ทู เพ็ท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Touch puppy!",
+      "thai": "จับลูกหมา",
+      "thaiPhonetic": "ทัช พัพ-พี่",
+      "acceptedAnswers": [
+        "touch the puppy",
+        "i touch puppy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Gently! Oh, look at the flowers.",
+      "thai": "เบาๆ นะ โอ้ ดูดอกไม้สิ",
+      "thaiPhonetic": "เจนท์-ลี่ โอ ลุค แอท เดอะ ฟลาว-เวอร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Pretty flower!",
+      "thai": "ดอกไม้สวย",
+      "thaiPhonetic": "พริ-ดี้ ฟลาว-เวอร์",
+      "acceptedAnswers": [
+        "pretty flowers",
+        "pretty"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Peekaboo! Can you find me?",
+      "thai": "จ๊ะเอ๋ หาพ่อเจอไหม",
+      "thaiPhonetic": "พีค-อะ-บู แคน ยู ไฟนด์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Over there!",
+      "thai": "อยู่ตรงนั้น",
+      "thaiPhonetic": "โอ-เว่อร์ แดร์",
+      "acceptedAnswers": [
+        "daddy's over there",
+        "there"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Here's an apple from the farm. What do you want to do with it?",
+      "thai": "นี่แอปเปิ้ลจากฟาร์ม หนูจะทำอะไรกับมันดี",
+      "thaiPhonetic": "เฮียร์ส แอน แอป-เปิ้ล ฟรอม เดอะ ฟาร์ม วัท ดู ยู วานท์ ทู ดู วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Bite apple!",
+      "thai": "กัดแอปเปิ้ล",
+      "thaiPhonetic": "ไบท์ แอป-เปิ้ล",
+      "acceptedAnswers": [
+        "bite the apple",
+        "i bite apple"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Crunch! Yummy!",
+      "thai": "กร้วม อร่อยจัง",
+      "thaiPhonetic": "ครันช์ ยัม-มี่"
+    }
+  ]
+}

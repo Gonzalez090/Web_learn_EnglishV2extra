@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "011-more-please",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Mmm, pancakes! Oh, your plate is empty.",
+      "thai": "อืม แพนเค้ก อ้อ จานของหนูว่างแล้ว",
+      "thaiPhonetic": "อึมม์ แพน-เค้กส์ โอ ยัวร์ เพลท อิซ เอ็มพ์-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "More pancakes!",
+      "thai": "เอาแพนเค้กอีก",
+      "thaiPhonetic": "มอร์ แพน-เค้กส์",
+      "acceptedAnswers": [
+        "more pancakes please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Here you go. What else do you want?",
+      "thai": "นี่จ้ะ อยากได้อะไรอีก",
+      "thaiPhonetic": "เฮียร์ ยู โก วัท เอลส์ ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "More yogurt!",
+      "thai": "เอาโยเกิร์ตอีก",
+      "thaiPhonetic": "มอร์ โย-เกิร์ท",
+      "acceptedAnswers": [
+        "more yogurt please",
+        "yogurt please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Here's your ice cream. Oh, it's all gone already!",
+      "thai": "นี่ไอศกรีมจ้ะ อ้าว หมดแล้วเหรอ",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ ไอซ์-ครีม โอ อิทส์ ออล-กอน ออล-เร-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "More ice cream!",
+      "thai": "เอาไอศกรีมอีก",
+      "thaiPhonetic": "มอร์ ไอซ์-ครีม",
+      "acceptedAnswers": [
+        "more ice cream please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Just one more scoop. Then we're done!",
+      "thai": "อีกลูกเดียวนะ แล้วก็พอแล้ว",
+      "thaiPhonetic": "จัสท์ วัน มอร์ สกูพ เด็น เวียร์ ดัน"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "018-where-is-it",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's find your toys. Where's your ball?",
+      "thai": "มาหาของเล่นกัน ลูกบอลของหนูอยู่ไหน",
+      "thaiPhonetic": "เล็ทส์ ไฟนด์ ยัวร์ ทอยส์ แวร์ส ยัวร์ บอล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Under bed!",
+      "thai": "ใต้เตียง",
+      "thaiPhonetic": "อัน-เด้อร์ เบด",
+      "acceptedAnswers": [
+        "under the bed",
+        "it's under the bed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Got it! And where's your teddy?",
+      "thai": "เจอแล้ว แล้วตุ๊กตาหมีอยู่ไหน",
+      "thaiPhonetic": "กาท อิท แอนด์ แวร์ส ยัวร์ เท็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "On table!",
+      "thai": "บนโต๊ะ",
+      "thaiPhonetic": "อาน เท-เบิ้ล",
+      "acceptedAnswers": [
+        "on the table",
+        "it's on the table"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Yes! Now, where's Kitty?",
+      "thai": "ใช่แล้ว แล้วน้องแมวอยู่ไหน",
+      "thaiPhonetic": "เยส นาว แวร์ส คิ-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Behind tree!",
+      "thai": "หลังต้นไม้",
+      "thaiPhonetic": "บิ-ไฮนด์ ทรี",
+      "acceptedAnswers": [
+        "behind the tree"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "We found everything! Good job!",
+      "thai": "เราหาเจอครบแล้ว เก่งมาก",
+      "thaiPhonetic": "วี ฟาวนด์ เอฟ-รี่-ธิง กู๊ด จ็อบ"
+    }
+  ]
+}

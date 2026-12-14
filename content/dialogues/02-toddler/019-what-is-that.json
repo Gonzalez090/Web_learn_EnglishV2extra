@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "019-what-is-that",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Look in the grass! Do you see it?",
+      "thai": "ดูในหญ้าสิ เห็นไหม",
+      "thaiPhonetic": "ลุค อิน เดอะ แกรส ดู ยู ซี อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What's that?",
+      "thai": "นั่นอะไร",
+      "thaiPhonetic": "วัทส์ แด็ท",
+      "acceptedAnswers": [
+        "what is that"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Look on the flower! What do you see?",
+      "thai": "ดูบนดอกไม้สิ เห็นอะไร",
+      "thaiPhonetic": "ลุค อาน เดอะ ฟลาว-เวอร์ วัท ดู ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Red ladybug!",
+      "thai": "เต่าทองสีแดง",
+      "thaiPhonetic": "เร้ด เล-ดี้-บัก",
+      "acceptedAnswers": [
+        "a red ladybug",
+        "ladybug"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "And look on the leaf. It's so slow!",
+      "thai": "แล้วดูบนใบไม้สิ ช้ามากเลย",
+      "thaiPhonetic": "แอนด์ ลุค อาน เดอะ ลีฟ อิทส์ โซ สโลว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Slow snail!",
+      "thai": "หอยทากช้า",
+      "thaiPhonetic": "สโลว์ สเนล",
+      "acceptedAnswers": [
+        "a slow snail",
+        "snail"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Let's find more bugs!",
+      "thai": "ไปหาแมลงกันอีกเถอะ",
+      "thaiPhonetic": "เล็ทส์ ไฟนด์ มอร์ บักส์"
+    }
+  ]
+}

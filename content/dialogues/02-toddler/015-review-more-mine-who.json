@@ -1,0 +1,92 @@
+{
+  "stage": 2,
+  "lesson": "015-review-more-mine-who",
+  "characters": [
+    "mom-emma",
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Here's half a sandwich for the train ride.",
+      "thai": "นี่แซนด์วิชครึ่งชิ้นไว้กินบนรถไฟ",
+      "thaiPhonetic": "เฮียร์ส แฮฟ อะ แซน-วิช ฟอร์ เดอะ เทรน ไรด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "More sandwich!",
+      "thai": "เอาแซนด์วิชอีก",
+      "thaiPhonetic": "มอร์ แซน-วิช",
+      "acceptedAnswers": [
+        "more sandwich please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "I'm wiping up the crumbs. There!",
+      "thai": "พ่อเช็ดเศษขนมปังออกแล้ว เรียบร้อย",
+      "thaiPhonetic": "อายม์ ไว-ปิ้ง อัพ เดอะ ครัมส์ แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Crumbs all gone!",
+      "thai": "เศษขนมหมดแล้ว",
+      "thaiPhonetic": "ครัมส์ ออล-กอน",
+      "acceptedAnswers": [
+        "all gone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Can I have a turn at the window?",
+      "thai": "พี่ขอนั่งริมหน้าต่างบ้างได้ไหม",
+      "thaiPhonetic": "แคน อาย แฮฟว์ อะ เทิร์น แอท เดอะ วิน-โดว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Your turn!",
+      "thai": "ตาพี่แล้ว",
+      "thaiPhonetic": "ยัวร์ เทิร์น",
+      "acceptedAnswers": [
+        "okay your turn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Thanks! Look, what is Mommy doing?",
+      "thai": "ขอบใจนะ ดูสิ แม่กำลังทำอะไร",
+      "thaiPhonetic": "แธงค์ส ลุค วัท อิซ มา-มี่ ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Mommy reads!",
+      "thai": "แม่อ่านหนังสือ",
+      "thaiPhonetic": "มา-มี่ รีดส์",
+      "acceptedAnswers": [
+        "mommy is reading",
+        "mommy's reading"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yes, I'm reading my book. Shh!",
+      "thai": "ใช่ แม่อ่านหนังสืออยู่ จุ๊ จุ๊",
+      "thaiPhonetic": "เยส อายม์ รี-ดิ้ง มาย บุ๊ค ชู่ว์"
+    }
+  ]
+}
