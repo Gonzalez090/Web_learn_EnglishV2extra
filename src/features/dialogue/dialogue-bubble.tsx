@@ -23,11 +23,14 @@ import { DIALOGUE_SLOW_RATE, type DialogueLearnerResult, type DialogueTurnView }
 export function DialogueBubble({
   turn,
   textMode,
+  alwaysShowThai = false,
   active,
   result,
 }: {
   turn: DialogueTurnView;
   textMode: VocabTextMode;
+  /** สถานที่สถานะ listen: คำแปลไทยแสดงตลอด (ไม่มีปุ่มซ่อน — spec "แผนที่เมือง") */
+  alwaysShowThai?: boolean;
   active: boolean;
   /** เทิร์นผู้เรียนที่พูดแล้ว (8.2) → ป้ายผลใต้ bubble */
   result?: DialogueLearnerResult;
@@ -89,7 +92,7 @@ export function DialogueBubble({
             {showText ? turn.text : t("textHidden")}
           </p>
           {showPhonetic && <p className="text-base">{turn.thaiPhonetic}</p>}
-          {showThai && <p className="text-base">{turn.thai}</p>}
+          {(showThai || alwaysShowThai) && <p className="text-base">{turn.thai}</p>}
         </div>
       </div>
 
@@ -118,10 +121,12 @@ export function DialogueBubble({
             {revealed ? t("hideText") : t("showText")}
           </Button>
         )}
-        <Button variant="outline" aria-pressed={showThai} onClick={() => setShowThai((value) => !value)}>
-          <LanguagesIcon aria-hidden />
-          {t("translation")}
-        </Button>
+        {!alwaysShowThai && (
+          <Button variant="outline" aria-pressed={showThai} onClick={() => setShowThai((value) => !value)}>
+            <LanguagesIcon aria-hidden />
+            {t("translation")}
+          </Button>
+        )}
         <Button variant="outline" aria-pressed={showPhonetic} onClick={() => setShowPhonetic((value) => !value)}>
           <SpeechIcon aria-hidden />
           {t("phonetic")}

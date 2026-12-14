@@ -28,12 +28,15 @@ export function DialoguePlayer({
   headingRef,
   turns,
   textMode,
+  practice = false,
   onFinish,
 }: {
   /** หัวข้อ "บทสนทนา" (focus ได้) — หน้าบทย้าย focus มาที่นี่ตอนเข้าบทสนทนา (8.3) */
   headingRef?: React.Ref<HTMLHeadingElement>;
   turns: readonly DialogueTurnView[];
   textMode: VocabTextMode;
+  /** สถานที่สถานะ listen (spec "แผนที่เมือง" · 13.2.3f): คำแปลไทยแสดงตลอด + ไมค์โหมด repeat ("พูดตาม") ไม่ตรวจ ไม่นับคะแนน */
+  practice?: boolean;
   onFinish: (results: DialogueLearnerResult[]) => void;
 }) {
   const t = useTranslations("dialogue");
@@ -91,8 +94,10 @@ export function DialoguePlayer({
             key={turn.id}
             turn={turn}
             textMode={textMode}
+            alwaysShowThai={practice}
             active={index === count - 1}
-            result={results.find((result) => result.turnId === turn.id)}
+            // พูดตาม (practice) ไม่ตรวจ → ไม่มีป้ายผล
+            result={practice ? undefined : results.find((result) => result.turnId === turn.id)}
           />
         ))}
       </ol>
@@ -101,10 +106,11 @@ export function DialoguePlayer({
         <div ref={speakRef} className="surface flex scroll-mb-28 flex-col items-center gap-3 p-4 [&_button]:scroll-mb-28">
           <p ref={hintRef} tabIndex={-1} className="rounded-md text-center text-base font-semibold outline-none focus-visible:ring-2 focus-visible:ring-ring">
             {/* ไม่มีเสียงตัวอย่าง (ยังไม่สร้างเสียง) → ไม่ชี้ไปที่ปุ่มฟังที่กดไม่ได้ */}
-            {t(current.audio ? "learnerHint" : "learnerHintNoAudio")}
+            {t(practice ? "learnerHintPractice" : current.audio ? "learnerHint" : "learnerHintNoAudio")}
           </p>
           <SpeechCheck
             key={current.id}
+            mode={practice ? "repeat" : "check"}
             expected={current.text}
             accepted={current.acceptedAnswers}
             audioPath={current.audio}
@@ -122,7 +128,8 @@ export function DialoguePlayer({
 
       <div className="sticky bottom-0 z-10 -mx-1 flex items-center gap-3 bg-background/95 px-1 py-3 backdrop-blur">
         <span className="shrink-0 text-sm text-muted-foreground tabular-nums">{t("progress", { current: count, total: turns.length })}</span>
-        {!learnerTurn && (
+        {/* practice: พูดตามไม่บังคับ (ไมค์ใช้ไม่ได้ก็ไปต่อได้) → ปุ่ม "ต่อไป" ทุกเทิร์น */}
+        {(!learnerTurn || practice) && (
           <Button ref={nextRef} size="lg" className="flex-1" onClick={() => advance(results)}>
             {last ? <CheckIcon aria-hidden /> : <ArrowRightIcon aria-hidden />}
             {last ? t("finish") : t("next")}

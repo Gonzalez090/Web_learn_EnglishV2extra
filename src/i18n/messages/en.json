@@ -718,7 +718,8 @@
     "toolsLabelYou": "Buttons for your line",
     "resultPassed": "Passed {score}%",
     "resultFailed": "Not yet — review tomorrow",
-    "resultUnavailable": "Skipped (mic not available)"
+    "resultUnavailable": "Skipped (mic not available)",
+    "learnerHintPractice": "Your turn — tap the mic and repeat (not scored)"
   },
   "cityMap": {
     "status": {
@@ -787,7 +788,19 @@
       "listenNote": "You get closer by finishing conversations once you can speak here (pass at least 60% · each topic counts once a day)",
       "toNext": "{done, plural, one {# conversation} other {# conversations}} — {count} more to become \"{level}\"",
       "max": "As close as it gets"
-    }
+    },
+    "topicStart": "Start talking",
+    "topicListen": "Listen to the conversation",
+    "topicBack": "Back to the place",
+    "talkListenNote": "Listening mode: the Thai translation is always shown · tap the mic to repeat — not scored, no relationship points",
+    "talkSpeakNote": "Speaking mode: answer out loud · pass 60% or more of your turns to finish the talk, earn XP and relationship points (each topic counts once a day)",
+    "talkDoneListen": "Done listening — you can really talk here at Stage {stage}",
+    "talkSaving": "Saving…",
+    "talkCounted": "Conversation done! +{xp} XP · you and {name} are closer now",
+    "talkLeveledUp": "{name} is now your {level}",
+    "talkNotCounted": "Conversation done — this one didn't count (under 60% passed, or this topic already counted today)",
+    "talkNotSaved": "Conversation done — couldn't save to your account (not signed in or a connection problem)",
+    "talkAgain": "Talk again"
   },
   "notFound": {
     "title": "Page not found",

@@ -3,15 +3,18 @@
 import { ArrowLeftIcon, ArrowRightIcon, Gamepad2Icon, LockIcon, MessagesSquareIcon } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
-import { buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
+import type { DialogueTurnView } from "@/features/dialogue/dialogue-view";
 import { mediaUrl } from "@/features/media/media-url";
 import { loadCompletedLessons } from "@/features/progress/load-progress";
+import { vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import { type CityLesson, type CityPlace, PLACE_ICON } from "./city-map-view";
+import { PlaceConversation } from "./place-conversation";
 import { type PlacePhrase, PlacePhrases } from "./place-phrases";
 import {
   itemAccess,
@@ -35,7 +38,8 @@ import { PlaceStages, PlaceStatusBadge } from "./place-status-badge";
 
 export type PlaceDetail = CityPlace & {
   residents: { id: string; name: string }[];
-  topics: { slug: string; title: string; minStage?: number; minRelationship?: RelationshipLevel }[];
+  /** dialogue = บทสนทนาของหัวข้อ (content/place-dialogues — ยังไม่มีไฟล์ = ไม่มี → "เร็วๆ นี้") */
+  topics: { slug: string; title: string; minStage?: number; minRelationship?: RelationshipLevel; dialogue?: DialogueTurnView[] }[];
   phrases: PlacePhrase[];
   games: { id: string; name: string }[];
 };
@@ -62,6 +66,15 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
   const tMap = useTranslations("cityMap");
   const [completed, setCompleted] = useState<ReadonlySet<string> | null>(null);
   const [relationships, setRelationships] = useState<Relationships>(undefined);
+  // หัวข้อที่กำลังคุย (13.2.3f) · ปิด → กลับมาที่ปุ่มของหัวข้อนั้น
+  const [activeTopic, setActiveTopic] = useState<string | null>(null);
+  const returnFocusRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    if (activeTopic !== null || !returnFocusRef.current) return;
+    document.getElementById(`topic-${returnFocusRef.current}`)?.focus();
+    returnFocusRef.current = null;
+  }, [activeTopic]);
 
   useEffect(() => {
     let active = true;
@@ -100,6 +113,32 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
   const src = place.image ? mediaUrl(place.image.path) : null;
   const relationshipOf = (residentId: string): Relationship => relationships?.get(residentId) ?? STRANGER;
   const placeLevel = placeRelationshipLevel(place.residents.map((resident) => relationshipOf(resident.id).level));
+
+  // คุยหัวข้อ (13.2.3f): เปิดได้เฉพาะหัวข้อที่ปลดล็อกแล้ว + มีบทสนทนา · listen = ฟัง/พูดตาม · speak = ตรวจ + บันทึกความสนิท
+  const talking = activeTopic ? place.topics.find((topic) => topic.slug === activeTopic) : undefined;
+  if (talking?.dialogue && status !== "locked" && itemAccess(talking, place, stage, placeLevel).ok) {
+    const closeTalk = () => {
+      returnFocusRef.current = talking.slug;
+      setActiveTopic(null);
+    };
+    return (
+      <div className="flex flex-col gap-6">
+        {back}
+        <PlaceConversation
+          placeSlug={place.slug}
+          topic={{ slug: talking.slug, title: talking.title }}
+          turns={talking.dialogue}
+          mode={status === "speak" ? "speak" : "listen"}
+          textMode={vocabTextMode(stage)}
+          speakStage={place.speakStage}
+          residentName={(id) => place.residents.find((resident) => resident.id === id)?.name ?? id}
+          levelName={(level) => tMap(`levels.${level}`)}
+          onClose={closeTalk}
+          onRecorded={() => void loadRelationships(place.slug).then(setRelationships)}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="flex flex-col gap-6">
@@ -224,13 +263,26 @@ export function PlaceView({ place, lessons }: { place: PlaceDetail; lessons: rea
                     )}
                     <span className="flex min-w-0 flex-col gap-0.5">
                       <span className={cn("font-semibold", !access.ok && "text-foreground")}>{topic.title}</span>
-                      <span className="text-sm">
-                        {access.ok
-                          ? t("topicSoon")
-                          : access.reason === "stage"
-                            ? tMap("topic.lockedStage", { stage: access.stage })
-                            : tMap("topic.lockedRelationship", { level: tMap(`levels.${access.level}`) })}
-                      </span>
+                      {access.ok && topic.dialogue ? (
+                        <Button
+                          id={`topic-${topic.slug}`}
+                          size="lg"
+                          variant={status === "speak" ? "default" : "outline"}
+                          className="mt-1 self-start"
+                          onClick={() => setActiveTopic(topic.slug)}
+                        >
+                          <MessagesSquareIcon aria-hidden />
+                          {t(status === "speak" ? "topicStart" : "topicListen")}
+                        </Button>
+                      ) : (
+                        <span className="text-sm">
+                          {access.ok
+                            ? t("topicSoon")
+                            : access.reason === "stage"
+                              ? tMap("topic.lockedStage", { stage: access.stage })
+                              : tMap("topic.lockedRelationship", { level: tMap(`levels.${access.level}`) })}
+                        </span>
+                      )}
                     </span>
                   </li>
                 );

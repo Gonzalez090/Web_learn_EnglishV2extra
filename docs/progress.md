@@ -1602,6 +1602,15 @@
   - [x] 13.2.3e บทสนทนาสถานที่ "บ้าน" (family-greetings แม่ Emma · meal-time พ่อ Tom) — แชททดสอบผ่าน
         · แก้ตามข้อเสนอ: meal-time เรียงเทิร์นใหม่ (ร้อน → เป่า/อยากได้อีก → ชามว่าง/กินเสร็จ) · family-greetings ตัด "Did you sleep well?" ·
           ทดสอบ 13.2.3f ต้องไม่ใช้บัญชีจริง (บัญชีผู้ใช้ยังไม่จบ Stage 1 → บ้านล็อก) — ใช้ ui-preview / บัญชีทดสอบ
+  - [x] 13.2.3f ตัวเล่นบทสนทนาในสถานที่ (โค้ด) — แชททดสอบผ่านฝั่งหน้าจอ (listen + speak ด้วย API จำลอง)
+        · ค้าง: ทดสอบ server จริง (นับ +20 XP / คุยซ้ำวันเดียวกันไม่นับ / <60% ไม่นับ) กับบัญชี — รอผู้ใช้ยืนยันกับแชททดสอบ (logic 9.4 เดิม ไม่ได้แก้ในขั้นนี้)
+        · หน้า place: server โหลด place-dialogues ของแต่ละหัวข้อ (loadPlaceDialogue + loadDialogueTurnViews ใหม่ใน dialogue.server —
+          toDialogueTurns รับบทสนทนาใดก็ได้ + label) · หัวข้อที่ปลดล็อก + มีบทสนทนา → ปุ่ม "ฟังบทสนทนา" (listen) / "เริ่มคุย" (speak) · ไม่มีไฟล์ = "เร็วๆ นี้" เดิม
+        · city-map/place-conversation.tsx ใหม่: DialoguePlayer เดิม · listen = practice (คำแปลไทยแสดงตลอด ไม่มีปุ่มซ่อน · ไมค์ repeat ·
+          ไม่มีป้ายผล · ปุ่ม "ต่อไป" ทุกเทิร์น — พูดตามไม่บังคับ) ไม่ส่งผล · speak = check → POST /api/city/relationships → ผล
+          (+XP/ความสนิท · ไม่นับ · บันทึกไม่ได้ · เลื่อนระดับ) + โหลดความสนิทใหม่ · ปุ่มคุยอีกครั้ง/กลับ (focus กลับปุ่มหัวข้อ)
+        · dialogue-player prop practice · dialogue-bubble prop alwaysShowThai · i18n dialogue.learnerHintPractice + place.topic*/talk*
+        · ตรวจ: lint/tsc ผ่าน · dev /th/place/home → 200 (มีบทสนทนาใน payload) · บทเรียน 001/012 → 200 · check-dialogues-02 1,583 ผ่าน
         · content/place-dialogues/home/<topic>.json (โครงตาม placeDialogueSchema เดิม) · generator เดียวกัน (PLACE_DIALOGUES)
         · ตัวตรวจ check-place-dialogues: schema + loadPlaceDialogue จริง + หัวข้อมีใน places.json + ตัวละคร/resident เป็นคนประจำที่ +
           คำอ่านครบ + คำตอบผ่านตัวตรวจการพูด 100 → 60 เคสผ่าน · media:check ผิดพลาด 0

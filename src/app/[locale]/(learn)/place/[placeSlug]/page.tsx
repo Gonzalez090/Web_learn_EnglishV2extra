@@ -9,7 +9,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PLACE_SLUGS } from "@/features/city-map/city-map.constants";
 import { cityLessons, loadPlaces, placeImage } from "@/features/city-map/city-map.server";
 import { type PlaceDetail, PlaceView } from "@/features/city-map/place-view";
+import { loadPlaceDialogue } from "@/features/city-map/relationships.server";
 import { charactersFileSchema } from "@/features/dialogue/character.schema";
+import { loadDialogueTurnViews } from "@/features/dialogue/dialogue.server";
 import { StudyTimerBadge } from "@/features/study-timer/study-timer-badge";
 import { routing } from "@/i18n/routing";
 
@@ -66,12 +68,17 @@ export default async function PlacePage({ params }: Props) {
     speakStage: place.speakStage,
     ...(image ? { image } : {}),
     residents: place.residents.map((id) => ({ id, name: names.get(id) ?? id })),
-    topics: place.topics.map((topic) => ({
-      slug: topic.slug,
-      title: topic.title[locale],
-      ...(topic.minStage !== undefined ? { minStage: topic.minStage } : {}),
-      ...(topic.minRelationship ? { minRelationship: topic.minRelationship } : {}),
-    })),
+    topics: place.topics.map((topic) => {
+      // บทสนทนาของหัวข้อ (13.2.3f) — ยังไม่มีไฟล์ = ไม่ส่ง ("เร็วๆ นี้") · ไฟล์ผิด = build ล้ม (ตาม loadLessonDialogue)
+      const dialogue = loadPlaceDialogue(place.slug, topic.slug);
+      return {
+        slug: topic.slug,
+        title: topic.title[locale],
+        ...(topic.minStage !== undefined ? { minStage: topic.minStage } : {}),
+        ...(topic.minRelationship ? { minRelationship: topic.minRelationship } : {}),
+        ...(dialogue ? { dialogue: loadDialogueTurnViews(dialogue, `${place.slug}/${topic.slug}`) } : {}),
+      };
+    }),
     phrases: place.phrases.map((phrase) => ({
       id: phrase.id,
       text: phrase.text,
