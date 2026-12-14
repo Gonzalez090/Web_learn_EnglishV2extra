@@ -1,0 +1,93 @@
+{
+  "stage": 2,
+  "lesson": "037-birthday-party",
+  "characters": [
+    "dad-tom",
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Ding-dong! Who's at the door?",
+      "thai": "ติ๊งต่อง ใครมาที่ประตูน่ะ",
+      "thaiPhonetic": "ดิง-ดอง ฮูส์ แอท เดอะ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Guests are here!",
+      "thai": "แขกมาแล้ว",
+      "thaiPhonetic": "เกสท์ส์ อาร์ เฮียร์",
+      "acceptedAnswers": [
+        "the guests are here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Happy birthday! This is for you.",
+      "thai": "สุขสันต์วันเกิด นี่ของขวัญให้เธอ",
+      "thaiPhonetic": "แฮพ-พี่ เบิร์ธ-เดย์ ดิส อิซ ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Open present!",
+      "thai": "แกะของขวัญ",
+      "thaiPhonetic": "โอ-เพิ่น เพร-เซิ่นท์",
+      "acceptedAnswers": [
+        "open the present",
+        "i open present"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Here comes the cake! What do you do first?",
+      "thai": "เค้กมาแล้ว อย่างแรกต้องทำอะไร",
+      "thaiPhonetic": "เฮียร์ คัมส์ เดอะ เคค วัท ดู ยู ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Make a wish!",
+      "thai": "อธิษฐาน",
+      "thaiPhonetic": "เมค อะ วิช",
+      "acceptedAnswers": [
+        "i make a wish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good! Now what?",
+      "thai": "เก่งมาก แล้วยังไงต่อ",
+      "thaiPhonetic": "กู๊ด นาว วัท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Blow candles!",
+      "thai": "เป่าเทียน",
+      "thaiPhonetic": "โบลว์ แคน-เดิ้ลส์",
+      "acceptedAnswers": [
+        "blow out the candles",
+        "blow the candles"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Hooray! Happy birthday, sweetie!",
+      "thai": "เย้ สุขสันต์วันเกิดนะลูก",
+      "thaiPhonetic": "ฮู-เร แฮพ-พี่ เบิร์ธ-เดย์ สวี-ดี้"
+    }
+  ]
+}

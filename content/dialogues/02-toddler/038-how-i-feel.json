@@ -1,0 +1,75 @@
+{
+  "stage": 2,
+  "lesson": "038-how-i-feel",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "You didn't eat lunch. How do you feel?",
+      "thai": "หนูยังไม่ได้กินข้าวเที่ยง รู้สึกยังไงบ้าง",
+      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ลันช์ ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm hungry!",
+      "thai": "หนูหิว",
+      "thaiPhonetic": "อายม์ ฮัง-กรี้",
+      "acceptedAnswers": [
+        "i am hungry",
+        "hungry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Here's a sandwich. Did you play outside? You look hot.",
+      "thai": "นี่แซนด์วิช หนูไปเล่นข้างนอกมาเหรอ ดูร้อนนะ",
+      "thaiPhonetic": "เฮียร์ส อะ แซน-วิช ดิด ยู เพลย์ เอาท์-ไซด์ ยู ลุค ฮาท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "So thirsty!",
+      "thai": "หิวน้ำมาก",
+      "thaiPhonetic": "โซ เธิร์ส-ตี้",
+      "acceptedAnswers": [
+        "i'm so thirsty",
+        "thirsty"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Look at Daddy! Bleh!",
+      "thai": "ดูพ่อสิ แบร่",
+      "thaiPhonetic": "ลุค แอท แด-ดี้ เบลอะ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Silly Daddy!",
+      "thai": "พ่อตลกจัง",
+      "thaiPhonetic": "ซิล-ลี่ แด-ดี้",
+      "acceptedAnswers": [
+        "daddy is silly",
+        "silly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ha ha! You're laughing!",
+      "thai": "ฮ่า ฮ่า หนูหัวเราะแล้ว",
+      "thaiPhonetic": "ฮา ฮา ยัวร์ แลฟ-ฟิ่ง"
+    }
+  ]
+}

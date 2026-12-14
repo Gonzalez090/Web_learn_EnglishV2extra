@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "036-on-and-off",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Let's play dress-up! Here are Daddy's shoes. What do you do?",
+      "thai": "มาเล่นแต่งตัวกัน นี่รองเท้าพ่อ หนูจะทำยังไง",
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดรส-อัพ เฮียร์ อาร์ แด-ดี้ส์ ชูส์ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Put on shoes!",
+      "thai": "ใส่รองเท้า",
+      "thaiPhonetic": "พุท-อาน ชูส์",
+      "acceptedAnswers": [
+        "put on the shoes",
+        "put them on"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Ha ha, so big! Now what are these?",
+      "thai": "ฮ่า ฮ่า ใหญ่จัง ทีนี้นี่อะไรน่ะ",
+      "thaiPhonetic": "ฮา ฮา โซ บิก นาว วัท อาร์ ดีส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Grandpa's glasses!",
+      "thai": "แว่นของคุณตา",
+      "thaiPhonetic": "แกรน-ป้าส์ แกล-ซิส",
+      "acceptedAnswers": [
+        "glasses"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Phew, it's hot! What do you take off?",
+      "thai": "เฮ้อ ร้อนจัง จะถอดอะไรออก",
+      "thaiPhonetic": "ฟิว อิทส์ ฮาท วัท ดู ยู เทค-ออฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Take off hat!",
+      "thai": "ถอดหมวก",
+      "thaiPhonetic": "เทค-ออฟ แฮท",
+      "acceptedAnswers": [
+        "take off the hat",
+        "take off my hat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Good idea! You look so cool!",
+      "thai": "ความคิดดี หนูดูเท่มากเลย",
+      "thaiPhonetic": "กู๊ด ไอ-ดี-อะ ยู ลุค โซ คูล"
+    }
+  ]
+}

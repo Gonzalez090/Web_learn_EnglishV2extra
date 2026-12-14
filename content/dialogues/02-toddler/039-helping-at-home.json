@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "039-helping-at-home",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's clean up! There's dirt on the floor. What do we do?",
+      "thai": "มาทำความสะอาดกัน มีฝุ่นบนพื้น เราทำอะไรดี",
+      "thaiPhonetic": "เล็ทส์ คลีน อัพ แดร์ส เดิร์ท อาน เดอะ ฟลอร์ วัท ดู วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Sweep floor!",
+      "thai": "กวาดพื้น",
+      "thaiPhonetic": "สวีพ ฟลอร์",
+      "acceptedAnswers": [
+        "sweep the floor",
+        "i sweep floor"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Great! Now let's help in the kitchen. Look at the sink!",
+      "thai": "เยี่ยม ทีนี้ไปช่วยในครัวกัน ดูอ่างล้างจานสิ",
+      "thaiPhonetic": "เกรท นาว เล็ทส์ เฮลพ์ อิน เดอะ คิ-เชิ่น ลุค แอท เดอะ ซิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Wash dishes!",
+      "thai": "ล้างจาน",
+      "thaiPhonetic": "วอช ดิช-ชิส",
+      "acceptedAnswers": [
+        "wash the dishes",
+        "i wash dishes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Last job! Look at the fish tank. What do they need?",
+      "thai": "งานสุดท้าย ดูตู้ปลาสิ ปลาต้องการอะไร",
+      "thaiPhonetic": "แลสท์ จ็อบ ลุค แอท เดอะ ฟิช แทงค์ วัท ดู เด นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Feed fish!",
+      "thai": "ให้อาหารปลา",
+      "thaiPhonetic": "ฟีด ฟิช",
+      "acceptedAnswers": [
+        "feed the fish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Thank you for helping, sweetie!",
+      "thai": "ขอบใจที่ช่วยนะลูก",
+      "thaiPhonetic": "แธงค์-ยู ฟอร์ เฮล-ปิ้ง สวี-ดี้"
+    }
+  ]
+}

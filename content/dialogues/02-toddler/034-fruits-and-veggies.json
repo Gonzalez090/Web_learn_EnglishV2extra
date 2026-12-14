@@ -1,0 +1,73 @@
+{
+  "stage": 2,
+  "lesson": "034-fruits-and-veggies",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Look at this big fruit! It's green outside and red inside.",
+      "thai": "ดูผลไม้ลูกใหญ่นี่สิ ข้างนอกสีเขียว ข้างในสีแดง",
+      "thaiPhonetic": "ลุค แอท ดิส บิก ฟรูท อิทส์ กรีน เอาท์-ไซด์ แอนด์ เร้ด อิน-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Juicy watermelon!",
+      "thai": "แตงโมฉ่ำๆ",
+      "thaiPhonetic": "จู-ซี่ วอ-เด้อร์-เม-เลิ่น",
+      "acceptedAnswers": [
+        "watermelon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Taste this yellow fruit. What is it?",
+      "thai": "ชิมผลไม้สีเหลืองนี่สิ มันคืออะไร",
+      "thaiPhonetic": "เทสท์ ดิส เย-โล่ว ฟรูท วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Sour lemon!",
+      "thai": "มะนาวเปรี้ยว",
+      "thaiPhonetic": "ซาว-เว่อร์ เล-เมิ่น",
+      "acceptedAnswers": [
+        "a sour lemon",
+        "lemon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Ha ha, look at your face! Now let's get vegetables. What do you want?",
+      "thai": "ฮ่า ฮ่า ดูหน้าหนูสิ ทีนี้ไปซื้อผักกัน อยากได้อะไร",
+      "thaiPhonetic": "ฮา ฮา ลุค แอท ยัวร์ เฟส นาว เล็ทส์ เก็ท เว็จ-ทะ-เบิ้ลส์ วัท ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Yummy corn!",
+      "thai": "ข้าวโพดอร่อย",
+      "thaiPhonetic": "ยัม-มี่ คอร์น",
+      "acceptedAnswers": [
+        "corn please",
+        "corn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Okay, corn for dinner!",
+      "thai": "ได้เลย มื้อเย็นกินข้าวโพดกัน",
+      "thaiPhonetic": "โอ-เค คอร์น ฟอร์ ดิน-เน่อร์"
+    }
+  ]
+}

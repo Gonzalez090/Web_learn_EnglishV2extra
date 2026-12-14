@@ -1,0 +1,93 @@
+{
+  "stage": 2,
+  "lesson": "033-weather",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look outside! It's raining. What do we open?",
+      "thai": "ดูข้างนอกสิ ฝนตก เราต้องกางอะไร",
+      "thaiPhonetic": "ลุค เอาท์-ไซด์ อิทส์ เร-นิ่ง วัท ดู วี โอ-เพิ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Open umbrella!",
+      "thai": "กางร่ม",
+      "thaiPhonetic": "โอ-เพิ่น อัม-เบรล-ล่า",
+      "acceptedAnswers": [
+        "open the umbrella",
+        "umbrella"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Good! And what goes on your feet?",
+      "thai": "เก่งมาก แล้วอะไรใส่ที่เท้า",
+      "thaiPhonetic": "กู๊ด แอนด์ วัท โกส์ อาน ยัวร์ ฟีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Rain boots!",
+      "thai": "รองเท้าบูทกันฝน",
+      "thaiPhonetic": "เรน บูทส์",
+      "acceptedAnswers": [
+        "my rain boots",
+        "boots"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Uh-oh, mud! What did you jump in?",
+      "thai": "อุ๊ย โคลน หนูกระโดดลงอะไรน่ะ",
+      "thaiPhonetic": "อะ-โอ มัด วัท ดิด ยู จัมพ์ อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Muddy puddle!",
+      "thai": "แอ่งน้ำโคลน",
+      "thaiPhonetic": "มัด-ดี้ พัด-เดิ้ล",
+      "acceptedAnswers": [
+        "a muddy puddle",
+        "puddle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Look up! The rain stopped. What's in the sky?",
+      "thai": "ดูข้างบนสิ ฝนหยุดแล้ว บนฟ้ามีอะไร",
+      "thaiPhonetic": "ลุค อัพ เดอะ เรน สตาพท์ วัทส์ อิน เดอะ สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Pretty rainbow!",
+      "thai": "รุ้งสวย",
+      "thaiPhonetic": "พริ-ดี้ เรน-โบว์",
+      "acceptedAnswers": [
+        "a pretty rainbow",
+        "rainbow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "So many colors!",
+      "thai": "สีเยอะแยะเลย",
+      "thaiPhonetic": "โซ เม-นี่ คัล-เล่อร์ส"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "032-at-the-store",
+  "characters": [
+    "dad-tom",
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We need lots of food today. What do we push?",
+      "thai": "วันนี้เราต้องซื้อของเยอะ เราต้องเข็นอะไร",
+      "thaiPhonetic": "วี นีด ลาทส์ ออฟ ฟูด ทู-เด วัท ดู วี พุช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Push cart!",
+      "thai": "เข็นรถเข็น",
+      "thaiPhonetic": "พุช คาร์ท",
+      "acceptedAnswers": [
+        "push the cart",
+        "i push cart"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "The cereal is way up high. Where is it?",
+      "thai": "ซีเรียลอยู่สูงมาก มันอยู่ตรงไหน",
+      "thaiPhonetic": "เดอะ เซีย-เรียล อิซ เว อัพ ไฮ แวร์ อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Top shelf!",
+      "thai": "ชั้นบนสุด",
+      "thaiPhonetic": "ทาพ เชลฟ์",
+      "acceptedAnswers": [
+        "on the top shelf"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Hi there! That's ten dollars, please.",
+      "thai": "สวัสดีครับ ทั้งหมดสิบดอลลาร์ครับ",
+      "thaiPhonetic": "ไฮ แดร์ แด็ทส์ เท็น ดา-เล่อร์ส พลีส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I pay!",
+      "thai": "หนูจ่าย",
+      "thaiPhonetic": "อาย เพ",
+      "acceptedAnswers": [
+        "i'll pay",
+        "i pay with my money"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Thank you! Have a nice day!",
+      "thai": "ขอบคุณครับ ขอให้เป็นวันที่ดีนะครับ",
+      "thaiPhonetic": "แธงค์-ยู แฮฟว์ อะ ไนซ์ เด"
+    }
+  ]
+}

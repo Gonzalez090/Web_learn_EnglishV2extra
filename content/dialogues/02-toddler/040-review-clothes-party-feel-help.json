@@ -1,0 +1,96 @@
+{
+  "stage": 2,
+  "lesson": "040-review-clothes-party-feel-help",
+  "characters": [
+    "sister-lily",
+    "brother-max",
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Brr, it's cold this morning! What do you need?",
+      "thai": "บรื๋อ เช้านี้หนาวจัง หนูต้องใช้อะไร",
+      "thaiPhonetic": "เบอร์ร อิทส์ โคลด์ ดิส มอร์-นิ่ง วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Warm sweater!",
+      "thai": "เสื้อกันหนาวอุ่นๆ",
+      "thaiPhonetic": "วอร์ม สเว-เด้อร์",
+      "acceptedAnswers": [
+        "my warm sweater",
+        "sweater"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Look, I'm making a face!",
+      "thai": "ดูสิ พี่ทำหน้าตลก",
+      "thaiPhonetic": "ลุค อายม์ เม-คิ่ง อะ เฟส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Funny face!",
+      "thai": "หน้าตลก",
+      "thaiPhonetic": "ฟัน-นี่ เฟส",
+      "acceptedAnswers": [
+        "a funny face",
+        "that's a funny face"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Can you help me with the dishes? What do we use?",
+      "thai": "ช่วยแม่ล้างจานหน่อยได้ไหม เราใช้อะไรล้าง",
+      "thaiPhonetic": "แคน ยู เฮลพ์ มี วิธ เดอะ ดิช-ชิส วัท ดู วี ยูส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Wet sponge!",
+      "thai": "ฟองน้ำเปียก",
+      "thaiPhonetic": "เว็ท สปันจ์",
+      "acceptedAnswers": [
+        "a wet sponge",
+        "sponge"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Time for bed. Are you excited for tomorrow?",
+      "thai": "ได้เวลานอนแล้ว ตื่นเต้นกับพรุ่งนี้ไหม",
+      "thaiPhonetic": "ไทม์ ฟอร์ เบด อาร์ ยู อิก-ไซ-ดิด ฟอร์ ทู-มา-โร่ว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "So excited!",
+      "thai": "ตื่นเต้นมาก",
+      "thaiPhonetic": "โซ อิก-ไซ-ดิด",
+      "acceptedAnswers": [
+        "i'm so excited",
+        "excited"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Me too! Good night!",
+      "thai": "พ่อก็ด้วย ราตรีสวัสดิ์",
+      "thaiPhonetic": "มี ทู กู๊ด-ไนท์"
+    }
+  ]
+}

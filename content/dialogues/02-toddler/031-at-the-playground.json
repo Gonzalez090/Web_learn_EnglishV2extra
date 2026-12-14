@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "031-at-the-playground",
+  "characters": [
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Come on! Let's go on the slide!",
+      "thai": "มาเร็ว ไปเล่นกระดานลื่นกัน",
+      "thaiPhonetic": "คัม อาน เล็ทส์ โก อาน เดอะ สไลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Slide down!",
+      "thai": "ไถลลงมา",
+      "thaiPhonetic": "สไลด์ ดาวน์",
+      "acceptedAnswers": [
+        "i slide down"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Wheee! Now let's play in the sand. Where should we dig?",
+      "thai": "วี้ ทีนี้ไปเล่นทรายกัน เราจะขุดตรงไหนดี",
+      "thaiPhonetic": "วี้ นาว เล็ทส์ เพลย์ อิน เดอะ แซนด์ แวร์ ชู้ด วี ดิก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "In the sandbox!",
+      "thai": "ในบ่อทราย",
+      "thaiPhonetic": "อิน เดอะ แซนด์-บากซ์",
+      "acceptedAnswers": [
+        "the sandbox",
+        "sandbox"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "I have the bucket. What do you have?",
+      "thai": "เรามีถัง แล้วเธอมีอะไร",
+      "thaiPhonetic": "อาย แฮฟว์ เดอะ บัค-คิท วัท ดู ยู แฮฟว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My shovel!",
+      "thai": "พลั่วของหนู",
+      "thaiPhonetic": "มาย ชัฟ-เวิ่ล",
+      "acceptedAnswers": [
+        "i have my shovel",
+        "shovel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Ten more minutes, then we go home!",
+      "thai": "อีกสิบนาทีนะ แล้วกลับบ้านกัน",
+      "thaiPhonetic": "เท็น มอร์ มิ-นิทส์ เด็น วี โก โฮม"
+    }
+  ]
+}
