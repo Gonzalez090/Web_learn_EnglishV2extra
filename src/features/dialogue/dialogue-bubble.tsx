@@ -57,8 +57,9 @@ export function DialogueBubble({
             className="aspect-[4/3] w-full object-cover"
           />
         ) : (
-          <span role="img" aria-label={t("noScene")} className="flex aspect-[4/3] w-full flex-col items-center justify-center gap-2 text-muted-foreground">
-            <ImageIcon className="size-10" aria-hidden />
+          // ไม่มีภาพ → แถบเล็ก (ไม่กินที่ 4:3 ทุกเทิร์น — แชททดสอบ 13.2.3a)
+          <span role="img" aria-label={t("noScene")} className="flex h-11 w-full items-center justify-center gap-2 text-muted-foreground">
+            <ImageIcon className="size-5" aria-hidden />
             <span aria-hidden className="text-sm">
               {t("noScene")}
             </span>

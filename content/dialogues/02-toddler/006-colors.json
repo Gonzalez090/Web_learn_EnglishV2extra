@@ -1,0 +1,71 @@
+{
+  "stage": 2,
+  "lesson": "006-colors",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Let's paint! What color is the sun?",
+      "thai": "มาระบายสีกัน ดวงอาทิตย์สีอะไรนะ",
+      "thaiPhonetic": "เล็ทส์ เพนท์ วัท คัล-เล่อร์ อิซ เดอะ ซัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yellow!",
+      "thai": "สีเหลือง",
+      "thaiPhonetic": "เย-โล่ว",
+      "acceptedAnswers": [
+        "it's yellow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Yes! And the grass?",
+      "thai": "ใช่ แล้วหญ้าล่ะ",
+      "thaiPhonetic": "เยส แอนด์ เดอะ แกรส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Green!",
+      "thai": "สีเขียว",
+      "thaiPhonetic": "กรีน",
+      "acceptedAnswers": [
+        "it's green"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Good! And what color is this apple?",
+      "thai": "เก่งมาก แล้วแอปเปิ้ลลูกนี้สีอะไร",
+      "thaiPhonetic": "กู๊ด แอนด์ วัท คัล-เล่อร์ อิซ ดิส แอป-เปิ้ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Red!",
+      "thai": "สีแดง",
+      "thaiPhonetic": "เร้ด",
+      "acceptedAnswers": [
+        "it's red"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Right! You're so good at colors.",
+      "thai": "ถูกต้อง หนูเก่งเรื่องสีมากเลย",
+      "thaiPhonetic": "ไรท์ ยัวร์ โซ กู๊ด แอท คัล-เล่อร์ส"
+    }
+  ]
+}

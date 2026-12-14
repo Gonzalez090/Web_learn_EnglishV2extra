@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "002-more-animals",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look at this book! Who's this?",
+      "thai": "ดูหนังสือเล่มนี้สิ นี่ใครเอ่ย",
+      "thaiPhonetic": "ลุค แอท ดิส บุ๊ค ฮูส์ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Lion!",
+      "thai": "สิงโต",
+      "thaiPhonetic": "ไล-เอิ่น",
+      "acceptedAnswers": [
+        "a lion",
+        "it's a lion"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Yes, a big lion! And who's this?",
+      "thai": "ใช่แล้ว สิงโตตัวใหญ่ แล้วนี่ใครเอ่ย",
+      "thaiPhonetic": "เยส อะ บิก ไล-เอิ่น แอนด์ ฮูส์ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Monkey!",
+      "thai": "ลิง",
+      "thaiPhonetic": "มัง-กี้",
+      "acceptedAnswers": [
+        "a monkey",
+        "it's a monkey"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Good job! This one has stripes. What is it?",
+      "thai": "เก่งมาก ตัวนี้มีลายทาง ตัวอะไรเอ่ย",
+      "thaiPhonetic": "กู๊ด จ็อบ ดิส วัน แฮซ สไตรพ์ส วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Zebra!",
+      "thai": "ม้าลาย",
+      "thaiPhonetic": "ซี-บร้า",
+      "acceptedAnswers": [
+        "a zebra",
+        "it's a zebra"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "That's right! You know so many animals.",
+      "thai": "ถูกต้อง หนูรู้จักสัตว์ตั้งหลายตัวเลย",
+      "thaiPhonetic": "แด็ทส์ ไรท์ ยู โน โซ เม-นี่ แอ-นิ-เมิ่ลส์"
+    }
+  ]
+}

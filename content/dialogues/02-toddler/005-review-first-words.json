@@ -1,0 +1,95 @@
+{
+  "stage": 2,
+  "lesson": "005-review-first-words",
+  "characters": [
+    "mom-emma",
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Picnic time! What's in the bag?",
+      "thai": "ได้เวลาปิกนิกแล้ว ในกระเป๋ามีอะไรเอ่ย",
+      "thaiPhonetic": "พิก-นิก ไทม์ วัทส์ อิน เดอะ แบ็ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Cookie!",
+      "thai": "คุกกี้",
+      "thaiPhonetic": "คุ-กี้",
+      "acceptedAnswers": [
+        "cookies",
+        "a cookie"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Look over there! What animal is that?",
+      "thai": "ดูตรงนั้นสิ นั่นสัตว์อะไร",
+      "thaiPhonetic": "ลุค โอ-เว่อร์ แดร์ วัท แอ-นิ-เมิ่ล อิซ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Rabbit!",
+      "thai": "กระต่าย",
+      "thaiPhonetic": "แร-บิท",
+      "acceptedAnswers": [
+        "a rabbit",
+        "bunny"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Listen! Choo choo! What's coming?",
+      "thai": "ฟังสิ ฉึกฉัก อะไรกำลังมา",
+      "thaiPhonetic": "ลิ-เซิ่น ชู ชู วัทส์ คัม-มิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Train!",
+      "thai": "รถไฟ",
+      "thaiPhonetic": "เทรน",
+      "acceptedAnswers": [
+        "a train",
+        "it's a train"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Let's eat! What do you want to sit on?",
+      "thai": "มากินกันเถอะ อยากนั่งบนอะไรจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ อีท วัท ดู ยู วานท์ ทู ซิท อาน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Chair!",
+      "thai": "เก้าอี้",
+      "thaiPhonetic": "แชร์",
+      "acceptedAnswers": [
+        "a chair",
+        "the chair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Okay! Here's your chair.",
+      "thai": "ได้จ้ะ นี่เก้าอี้ของหนู",
+      "thaiPhonetic": "โอ-เค เฮียร์ส ยัวร์ แชร์"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "stage": 2,
+  "lesson": "008-action-words",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "I have the ball. What should I do?",
+      "thai": "พี่มีลูกบอล พี่ควรทำอะไรดี",
+      "thaiPhonetic": "อาย แฮฟว์ เดอะ บอล วัท ชู้ด อาย ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Kick!",
+      "thai": "เตะ",
+      "thaiPhonetic": "คิก",
+      "acceptedAnswers": [
+        "kick it",
+        "throw",
+        "throw it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "This box is heavy. Push or pull?",
+      "thai": "กล่องนี้หนัก ดันหรือดึงดี",
+      "thaiPhonetic": "ดิส บากซ์ อิซ เฮ-วี่ พุช ออร์ พูล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Push!",
+      "thai": "ดัน",
+      "thaiPhonetic": "พุช",
+      "acceptedAnswers": [
+        "push it",
+        "pull",
+        "pull it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Thank you! The door is open. What do we do?",
+      "thai": "ขอบใจจ้ะ ประตูเปิดอยู่ เราต้องทำอะไร",
+      "thaiPhonetic": "แธงค์-ยู เดอะ ดอร์ อิซ โอ-เพิ่น วัท ดู วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Close!",
+      "thai": "ปิด",
+      "thaiPhonetic": "โคลส",
+      "acceptedAnswers": [
+        "close it",
+        "close the door"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Good job!",
+      "thai": "เก่งมาก",
+      "thaiPhonetic": "กู๊ด จ็อบ"
+    }
+  ]
+}

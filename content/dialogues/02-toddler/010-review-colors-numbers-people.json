@@ -1,0 +1,94 @@
+{
+  "stage": 2,
+  "lesson": "010-review-colors-numbers-people",
+  "characters": [
+    "sister-lily",
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Look at the balloons! What color is that one?",
+      "thai": "ดูลูกโป่งสิ ลูกนั้นสีอะไร",
+      "thaiPhonetic": "ลุค แอท เดอะ เบอะ-ลูนส์ วัท คัล-เล่อร์ อิซ แด็ท วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Blue!",
+      "thai": "สีฟ้า",
+      "thaiPhonetic": "บลู",
+      "acceptedAnswers": [
+        "it's blue"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "How many balloons do you want?",
+      "thai": "หนูอยากได้ลูกโป่งกี่ลูก",
+      "thaiPhonetic": "ฮาว เม-นี่ เบอะ-ลูนส์ ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Two!",
+      "thai": "สอง",
+      "thaiPhonetic": "ทู",
+      "acceptedAnswers": [
+        "two balloons",
+        "one",
+        "three"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Here you go. Who's that man in the white coat?",
+      "thai": "นี่จ้ะ ผู้ชายที่ใส่เสื้อคลุมสีขาวคนนั้นคือใคร",
+      "thaiPhonetic": "เฮียร์ ยู โก ฮูส์ แด็ท แมน อิน เดอะ ไวท์ โคท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Doctor!",
+      "thai": "คุณหมอ",
+      "thaiPhonetic": "ดาก-เท่อร์",
+      "acceptedAnswers": [
+        "a doctor",
+        "it's a doctor"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Can you help me open the bag?",
+      "thai": "ช่วยพ่อเปิดถุงหน่อยได้ไหม",
+      "thaiPhonetic": "แคน ยู เฮลพ์ มี โอ-เพิ่น เดอะ แบ็ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Open!",
+      "thai": "เปิด",
+      "thaiPhonetic": "โอ-เพิ่น",
+      "acceptedAnswers": [
+        "open it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Thanks, sweetie!",
+      "thai": "ขอบใจจ้ะลูก",
+      "thaiPhonetic": "แธงค์ส สวี-ดี้"
+    }
+  ]
+}

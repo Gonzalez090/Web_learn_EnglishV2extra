@@ -100,7 +100,8 @@ export function DialoguePlayer({
       {learnerTurn && (
         <div ref={speakRef} className="surface flex scroll-mb-28 flex-col items-center gap-3 p-4 [&_button]:scroll-mb-28">
           <p ref={hintRef} tabIndex={-1} className="rounded-md text-center text-base font-semibold outline-none focus-visible:ring-2 focus-visible:ring-ring">
-            {t("learnerHint")}
+            {/* ไม่มีเสียงตัวอย่าง (ยังไม่สร้างเสียง) → ไม่ชี้ไปที่ปุ่มฟังที่กดไม่ได้ */}
+            {t(current.audio ? "learnerHint" : "learnerHintNoAudio")}
           </p>
           <SpeechCheck
             key={current.id}

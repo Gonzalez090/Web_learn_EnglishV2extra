@@ -7,7 +7,7 @@ import { useEffect, useReducer, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { AudioButton } from "@/features/audio/audio-button";
 
-import { matchSpeech } from "./fuzzy-match";
+import { matchSpeech, normalizeSpeech } from "./fuzzy-match";
 import { MicButton } from "./mic-button";
 import { isSpeechRecognitionSupported } from "./speech-recognizer";
 import {
@@ -94,6 +94,11 @@ export function SpeechCheck({
   const last = state.last;
   const done = state.outcome !== null;
   const answerLabel = revealAnswer ? expected : t("hiddenAnswer");
+  // แนะนำคำตอบหลักเฉพาะเมื่อตอบสั้นกว่า (ห้วน เช่น "coffee" แทน "I'd like a coffee, please") —
+  // คำตอบที่ยาวเท่า/ยาวกว่า (ตัวเลือก bread/cereal, "it's an egg") เป็นธรรมชาติอยู่แล้ว (แชททดสอบ 13.2.3a)
+  const wordCount = (text: string) => normalizeSpeech(text).split(" ").filter(Boolean).length;
+  const matchedAnswer = last && last.matchedIndex > 0 ? accepted[last.matchedIndex - 1] : undefined;
+  const showNaturalTip = Boolean(last?.passed && suggestNatural && matchedAnswer && wordCount(matchedAnswer) < wordCount(expected));
   return (
     <div className="flex w-full flex-col items-center gap-4">
       <MicButton
@@ -124,22 +129,25 @@ export function SpeechCheck({
               ? t(state.outcome === "failed" ? "correctPractice" : "correct", { score: last.score })
               : t(done ? "notYetFinal" : "notYet", { score: last.score })}
           </p>
-          {last.passed && suggestNatural && last.matchedIndex > 0 && (
+          {showNaturalTip && (
             <div className="flex flex-col items-center gap-2 pt-1">
               <p className="text-base">{t("naturalTip")}</p>
-              {revealAnswer && (
+              {/* ผ่านแล้ว = ไม่ใช่การเฉลย · ไม่มีเสียงให้ฟัง → ต้องเห็นตัวหนังสือ ไม่งั้นไม่รู้ว่า "แบบนี้" คืออะไร */}
+              {(revealAnswer || !audioPath) && (
                 <p lang="en" className="text-lg font-semibold">
                   {expected}
                 </p>
               )}
-              <div className="flex items-center gap-2">
-                <AudioButton path={audioPath} speed="normal" label={answerLabel} />
-                {audioSlowPath ? (
-                  <AudioButton path={audioSlowPath} speed="slow" label={answerLabel} />
-                ) : (
-                  <AudioButton path={audioPath} speed="slow" rate={0.85} label={answerLabel} />
-                )}
-              </div>
+              {audioPath && (
+                <div className="flex items-center gap-2">
+                  <AudioButton path={audioPath} speed="normal" label={answerLabel} />
+                  {audioSlowPath ? (
+                    <AudioButton path={audioSlowPath} speed="slow" label={answerLabel} />
+                  ) : (
+                    <AudioButton path={audioPath} speed="slow" rate={0.85} label={answerLabel} />
+                  )}
+                </div>
+              )}
             </div>
           )}
           {!last.passed && (

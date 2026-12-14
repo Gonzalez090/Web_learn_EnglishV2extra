@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "003-things-that-go",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Listen! Beep beep! What's that?",
+      "thai": "ฟังสิ ปี๊น ปี๊น นั่นอะไรเอ่ย",
+      "thaiPhonetic": "ลิ-เซิ่น บีพ บีพ วัทส์ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Truck!",
+      "thai": "รถบรรทุก",
+      "thaiPhonetic": "ทรัค",
+      "acceptedAnswers": [
+        "a truck",
+        "big truck"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "A big truck! Look up in the sky. What's that?",
+      "thai": "รถบรรทุกคันใหญ่ ดูบนฟ้าสิ นั่นอะไรเอ่ย",
+      "thaiPhonetic": "อะ บิก ทรัค ลุค อัพ อิน เดอะ สกาย วัทส์ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Airplane!",
+      "thai": "เครื่องบิน",
+      "thaiPhonetic": "แอร์-เพลน",
+      "acceptedAnswers": [
+        "an airplane",
+        "plane"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Yes, an airplane! And what's on the water?",
+      "thai": "ใช่แล้ว เครื่องบิน แล้วบนน้ำมีอะไรเอ่ย",
+      "thaiPhonetic": "เยส แอน แอร์-เพลน แอนด์ วัทส์ อาน เดอะ วอ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Boat!",
+      "thai": "เรือ",
+      "thaiPhonetic": "โบท",
+      "acceptedAnswers": [
+        "a boat",
+        "it's a boat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Good job! Bye-bye, boat!",
+      "thai": "เก่งมาก บ๊ายบาย เรือ",
+      "thaiPhonetic": "กู๊ด จ็อบ บาย-บาย โบท"
+    }
+  ]
+}

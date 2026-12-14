@@ -705,6 +705,7 @@
     "finish": "Finish conversation",
     "you": "You",
     "learnerHint": "Your turn — tap the mic and answer (hear an example with this turn's listen buttons)",
+    "learnerHintNoAudio": "Your turn — tap the mic and answer",
     "showText": "Show sentence",
     "hideText": "Hide sentence",
     "translation": "Thai translation",

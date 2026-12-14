@@ -1,0 +1,69 @@
+{
+  "stage": 2,
+  "lesson": "007-numbers",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's build a tower! How many blocks do you have?",
+      "thai": "มาต่อหอคอยกัน หนูมีบล็อกกี่ก้อน",
+      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ทาว-เว่อร์ ฮาว เม-นี่ บล็อกส์ ดู ยู แฮฟว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Three!",
+      "thai": "สาม",
+      "thaiPhonetic": "ธรี",
+      "acceptedAnswers": [
+        "three blocks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Three blocks. I have two more. How many now?",
+      "thai": "สามก้อน พ่อมีอีกสองก้อน ตอนนี้มีกี่ก้อน",
+      "thaiPhonetic": "ธรี บล็อกส์ อาย แฮฟว์ ทู มอร์ ฮาว เม-นี่ นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Five!",
+      "thai": "ห้า",
+      "thaiPhonetic": "ไฟว์",
+      "acceptedAnswers": [
+        "five blocks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Good counting! What comes after nine?",
+      "thai": "นับเก่งมาก ต่อจากเก้าคือเลขอะไร",
+      "thaiPhonetic": "กู๊ด เคาน์-ทิ่ง วัท คัมส์ แอฟ-เท่อร์ ไนน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Ten!",
+      "thai": "สิบ",
+      "thaiPhonetic": "เท็น",
+      "acceptedAnswers": []
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Yes, ten! Uh-oh, the tower fell down!",
+      "thai": "ใช่แล้ว สิบ อุ๊ย หอคอยล้มแล้ว",
+      "thaiPhonetic": "เยส เท็น อะ-โอ เดอะ ทาว-เว่อร์ เฟล ดาวน์"
+    }
+  ]
+}

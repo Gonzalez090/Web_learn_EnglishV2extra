@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "001-first-foods",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Good morning, sweetie! What do you want to drink?",
+      "thai": "อรุณสวัสดิ์จ้ะลูก อยากดื่มอะไรจ๊ะ",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สวี-ดี้ วัท ดู ยู วานท์ ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Juice!",
+      "thai": "น้ำผลไม้",
+      "thaiPhonetic": "จูส",
+      "acceptedAnswers": [
+        "juice please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Here's your juice. And what's this?",
+      "thai": "นี่จ้ะ น้ำผลไม้ แล้วนี่อะไรเอ่ย",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ จูส แอนด์ วัทส์ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Egg!",
+      "thai": "ไข่",
+      "thaiPhonetic": "เอ้ก",
+      "acceptedAnswers": [
+        "an egg",
+        "it's an egg"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Yes, an egg! Do you want bread or cereal?",
+      "thai": "ใช่แล้ว ไข่ หนูอยากกินขนมปังหรือซีเรียลจ๊ะ",
+      "thaiPhonetic": "เยส แอน เอ้ก ดู ยู วานท์ เบรด ออร์ เซีย-เรียล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Cereal!",
+      "thai": "ซีเรียล",
+      "thaiPhonetic": "เซีย-เรียล",
+      "acceptedAnswers": [
+        "bread",
+        "cereal please",
+        "bread please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good choice. Let's eat!",
+      "thai": "เลือกเก่งมาก มากินกันเถอะ",
+      "thaiPhonetic": "กู๊ด ชอยส์ เล็ทส์ อีท"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "009-people-around-me",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look! Who's in the red truck?",
+      "thai": "ดูสิ ใครอยู่ในรถสีแดงคันนั้น",
+      "thaiPhonetic": "ลุค ฮูส์ อิน เดอะ เร้ด ทรัค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Firefighter!",
+      "thai": "นักดับเพลิง",
+      "thaiPhonetic": "ไฟ-เออร์-ไฟ-เด้อร์",
+      "acceptedAnswers": [
+        "a firefighter",
+        "fireman"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes! And who helps us cross the street?",
+      "thai": "ใช่แล้ว แล้วใครช่วยให้เราข้ามถนน",
+      "thaiPhonetic": "เยส แอนด์ ฮู เฮลพ์ส อัส ครอส เดอะ สตรีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Police officer!",
+      "thai": "ตำรวจ",
+      "thaiPhonetic": "เพอะ-ลีส-อา-ฟิ-เซ่อร์",
+      "acceptedAnswers": [
+        "police",
+        "a police officer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Right. Oh, look! Who's coming to say hi?",
+      "thai": "ถูกต้อง โอ้ ดูสิ ใครมาทักทายเรา",
+      "thaiPhonetic": "ไรท์ โอ ลุค ฮูส์ คัม-มิ่ง ทู เซ ไฮ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Aunt!",
+      "thai": "คุณป้า",
+      "thaiPhonetic": "แอนท์",
+      "acceptedAnswers": [
+        "auntie",
+        "my aunt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Say hi to your aunt!",
+      "thai": "ทักทายคุณป้าสิลูก",
+      "thaiPhonetic": "เซ ไฮ ทู ยัวร์ แอนท์"
+    }
+  ]
+}
