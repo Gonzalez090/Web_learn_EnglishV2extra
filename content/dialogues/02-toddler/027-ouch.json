@@ -1,0 +1,90 @@
+{
+  "stage": 2,
+  "lesson": "027-ouch",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Oh no, you fell down! What's wrong?",
+      "thai": "แย่แล้ว หนูล้ม เป็นอะไรไหม",
+      "thaiPhonetic": "โอ โน ยู เฟล ดาวน์ วัทส์ รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It hurts!",
+      "thai": "เจ็บ",
+      "thaiPhonetic": "อิท เฮิร์ทส์",
+      "acceptedAnswers": [
+        "ouch it hurts",
+        "my knee hurts"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Let me see your knee. Poor baby.",
+      "thai": "ขอแม่ดูเข่าหน่อย น่าสงสารจัง",
+      "thaiPhonetic": "เล็ท มี ซี ยัวร์ นี พัวร์ เบ-บี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Kiss boo-boo!",
+      "thai": "หอมแผลหน่อย",
+      "thaiPhonetic": "คิส บู-บู",
+      "acceptedAnswers": [
+        "kiss my boo-boo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Mwah! All better. Oh, your nose is runny.",
+      "thai": "จุ๊บ หายแล้ว อ้าว น้ำมูกไหลนี่นา",
+      "thaiPhonetic": "มวา ออล เบ-เด้อร์ โอ ยัวร์ โนส อิซ รัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Tissue, please!",
+      "thai": "ขอทิชชู่หน่อย",
+      "thaiPhonetic": "ทิ-ชู พลีส",
+      "acceptedAnswers": [
+        "tissue"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Here you go. Do you feel better now?",
+      "thai": "นี่จ้ะ รู้สึกดีขึ้นหรือยัง",
+      "thaiPhonetic": "เฮียร์ ยู โก ดู ยู ฟีล เบ-เด้อร์ นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Feel better!",
+      "thai": "ดีขึ้นแล้ว",
+      "thaiPhonetic": "ฟีล เบ-เด้อร์",
+      "acceptedAnswers": [
+        "i feel better"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Good! Let's rest on the couch.",
+      "thai": "ดีจัง ไปพักบนโซฟากันนะ",
+      "thaiPhonetic": "กู๊ด เล็ทส์ เรสท์ อาน เดอะ เคาช์"
+    }
+  ]
+}

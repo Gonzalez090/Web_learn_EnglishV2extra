@@ -1,0 +1,71 @@
+{
+  "stage": 2,
+  "lesson": "026-what-animals-do",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Let's sing the animal song! Woof, woof! Who's that?",
+      "thai": "มาร้องเพลงสัตว์กัน โฮ่ง โฮ่ง นั่นใครเอ่ย",
+      "thaiPhonetic": "เล็ทส์ ซิง เดอะ แอ-นิ-เมิ่ล ซอง วูฟ วูฟ ฮูส์ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Dog barks!",
+      "thai": "หมาเห่า",
+      "thaiPhonetic": "ด็อก บาร์คส์",
+      "acceptedAnswers": [
+        "the dog barks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Moo, moo! Who's that?",
+      "thai": "มอ มอ นั่นใครเอ่ย",
+      "thaiPhonetic": "มู มู ฮูส์ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Cow moos!",
+      "thai": "วัวร้องมอ",
+      "thaiPhonetic": "คาว มูส์",
+      "acceptedAnswers": [
+        "the cow moos"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Now let's hop like a frog! Who hops?",
+      "thai": "ทีนี้มากระโดดเหมือนกบกัน ใครกระโดดเอ่ย",
+      "thaiPhonetic": "นาว เล็ทส์ ฮาพ ไลค์ อะ ฟราก ฮู ฮาพส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Frog hops!",
+      "thai": "กบกระโดด",
+      "thaiPhonetic": "ฟราก ฮาพส์",
+      "acceptedAnswers": [
+        "the frog hops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Hop, hop, hop! You're a great frog!",
+      "thai": "กระโดด กระโดด กระโดด หนูเป็นกบที่เก่งมาก",
+      "thaiPhonetic": "ฮาพ ฮาพ ฮาพ ยัวร์ อะ เกรท ฟราก"
+    }
+  ]
+}

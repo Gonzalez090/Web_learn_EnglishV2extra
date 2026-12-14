@@ -1,0 +1,75 @@
+{
+  "stage": 2,
+  "lesson": "024-lets-go",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Shoes on? Okay, everybody in the car!",
+      "thai": "ใส่รองเท้าแล้วนะ โอเค ทุกคนขึ้นรถ",
+      "thaiPhonetic": "ชูส์ อาน โอ-เค เอฟ-รี่-บา-ดี้ อิน เดอะ คาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's go!",
+      "thai": "ไปกันเถอะ",
+      "thaiPhonetic": "เล็ทส์ โก",
+      "acceptedAnswers": [
+        "let's go daddy",
+        "go"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "First, we need milk and bread. Where are we going?",
+      "thai": "อย่างแรก เราต้องซื้อนมกับขนมปัง เราจะไปไหนกันจ๊ะ",
+      "thaiPhonetic": "เฟิร์สท์ วี นีด มิลค์ แอนด์ เบรด แวร์ อาร์ วี โก-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "To the store!",
+      "thai": "ไปร้านค้า",
+      "thaiPhonetic": "ทู เดอะ สตอร์",
+      "acceptedAnswers": [
+        "we're going to the store",
+        "the store"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Next, whose books are these?",
+      "thai": "ต่อไป หนังสือพวกนี้ของใครนะ",
+      "thaiPhonetic": "เน็กซ์ ฮูซ บุ๊คส์ อาร์ ดีส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Library books!",
+      "thai": "หนังสือห้องสมุด",
+      "thaiPhonetic": "ไล-เบร-รี่ บุ๊คส์",
+      "acceptedAnswers": [
+        "the library books",
+        "library"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "And then we can play at the park!",
+      "thai": "แล้วเราก็ไปเล่นที่สวนสาธารณะกัน",
+      "thaiPhonetic": "แอนด์ เด็น วี แคน เพลย์ แอท เดอะ พาร์ค"
+    }
+  ]
+}

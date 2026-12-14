@@ -1,0 +1,91 @@
+{
+  "stage": 2,
+  "lesson": "029-bedtime-routine",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Bedtime! First, what do we do in the bathroom?",
+      "thai": "ได้เวลานอนแล้ว อย่างแรก เราทำอะไรในห้องน้ำ",
+      "thaiPhonetic": "เบด-ไทม์ เฟิร์สท์ วัท ดู วี ดู อิน เดอะ แบธ-รูม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Brush teeth!",
+      "thai": "แปรงฟัน",
+      "thaiPhonetic": "บรัช ทีธ",
+      "acceptedAnswers": [
+        "brush my teeth",
+        "i brush teeth"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Good job! Now get in bed. What do you want?",
+      "thai": "เก่งมาก ทีนี้ขึ้นเตียงเลย อยากได้อะไรจ๊ะ",
+      "thaiPhonetic": "กู๊ด จ็อบ นาว เก็ท อิน เบด วัท ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Bedtime story!",
+      "thai": "นิทานก่อนนอน",
+      "thaiPhonetic": "เบด-ไทม์ สตอ-รี่",
+      "acceptedAnswers": [
+        "a bedtime story",
+        "read story"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The end! Do you want a hug?",
+      "thai": "จบแล้ว อยากให้แม่กอดไหม",
+      "thaiPhonetic": "เดอะ เอนด์ ดู ยู วานท์ อะ ฮัก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Snuggle Mommy!",
+      "thai": "กอดแม่",
+      "thaiPhonetic": "สนัก-เกิ้ล มา-มี่",
+      "acceptedAnswers": [
+        "snuggle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Time to sleep. Good night!",
+      "thai": "ได้เวลานอนแล้ว ราตรีสวัสดิ์",
+      "thaiPhonetic": "ไทม์ ทู สลีพ กู๊ด-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Sweet dreams!",
+      "thai": "ฝันดีนะ",
+      "thaiPhonetic": "สวีท ดรีมส์",
+      "acceptedAnswers": [
+        "sweet dreams mommy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Sweet dreams, my love.",
+      "thai": "ฝันดีนะจ๊ะ ลูกรัก",
+      "thaiPhonetic": "สวีท ดรีมส์ มาย เลิฟ"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "stage": 2,
+  "lesson": "030-review-animals-ouch-kitchen-bed",
+  "characters": [
+    "sister-lily",
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Listen! Quack, quack! What's that?",
+      "thai": "ฟังสิ ก๊าบ ก๊าบ นั่นอะไร",
+      "thaiPhonetic": "ลิ-เซิ่น แควก แควก วัทส์ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Duck quacks!",
+      "thai": "เป็ดร้องก๊าบ ก๊าบ",
+      "thaiPhonetic": "ดั๊ค แควกส์",
+      "acceptedAnswers": [
+        "the duck quacks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Dinner is soup! Can you help me?",
+      "thai": "มื้อเย็นเป็นซุป ช่วยพ่อหน่อยได้ไหม",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ ซูพ แคน ยู เฮลพ์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Stir soup!",
+      "thai": "คนซุป",
+      "thaiPhonetic": "สเตอร์ ซูพ",
+      "acceptedAnswers": [
+        "i stir soup",
+        "stir the soup"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Achoo! Wow, that was so loud!",
+      "thai": "ฮัดชิ่ว ว้าว เสียงดังจัง",
+      "thaiPhonetic": "อะ-ชู ว้าว แด็ท วัซ โซ เลาด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Big sneeze!",
+      "thai": "จามแรงจัง",
+      "thaiPhonetic": "บิก สนีซ",
+      "acceptedAnswers": [
+        "a big sneeze"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "It's late. Good night, sweetie!",
+      "thai": "ดึกแล้ว ราตรีสวัสดิ์นะลูก",
+      "thaiPhonetic": "อิทส์ เลท กู๊ด-ไนท์ สวี-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Sweet dreams!",
+      "thai": "ฝันดีนะ",
+      "thaiPhonetic": "สวีท ดรีมส์",
+      "acceptedAnswers": [
+        "sweet dreams mommy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Good night, little camper!",
+      "thai": "ราตรีสวัสดิ์ นักตั้งแคมป์ตัวน้อย",
+      "thaiPhonetic": "กู๊ด-ไนท์ ลิ-เดิ้ล แคม-เพ่อร์"
+    }
+  ]
+}

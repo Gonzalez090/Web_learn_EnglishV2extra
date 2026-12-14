@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "021-no-thank-you",
+  "characters": [
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Ha ha! I'm taking all the blocks!",
+      "thai": "ฮ่า ฮ่า เราจะเอาบล็อกไปหมดเลย",
+      "thaiPhonetic": "ฮา ฮา อายม์ เท-คิ่ง ออล เดอะ บลากส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Share toys!",
+      "thai": "แบ่งของเล่นกันสิ",
+      "thaiPhonetic": "เชร์ ทอยส์",
+      "acceptedAnswers": [
+        "please share toys",
+        "share"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Okay, okay. I go first!",
+      "thai": "ก็ได้ ก็ได้ เราเล่นก่อนนะ",
+      "thaiPhonetic": "โอ-เค โอ-เค อาย โก เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My turn!",
+      "thai": "ตาหนู",
+      "thaiPhonetic": "มาย เทิร์น",
+      "acceptedAnswers": [
+        "it's my turn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Oh no, you threw a block! That's not nice.",
+      "thai": "แย่แล้ว หนูขว้างบล็อก แบบนั้นไม่น่ารักนะ",
+      "thaiPhonetic": "โอ โน ยู ธรู อะ บลาก แด็ทส์ นาท ไนซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Sorry, Mommy.",
+      "thai": "ขอโทษนะแม่",
+      "thaiPhonetic": "ซา-รี่ มา-มี่",
+      "acceptedAnswers": [
+        "i'm sorry mommy",
+        "sorry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "It's okay. Be gentle with your friend.",
+      "thai": "ไม่เป็นไรจ้ะ เล่นกับเพื่อนเบาๆ นะ",
+      "thaiPhonetic": "อิทส์ โอ-เค บี เจ็น-เทิ่ล วิธ ยัวร์ เฟรนด์"
+    }
+  ]
+}

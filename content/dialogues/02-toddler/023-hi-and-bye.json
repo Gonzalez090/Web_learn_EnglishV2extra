@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "023-hi-and-bye",
+  "characters": [
+    "grandma-rose",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Knock, knock! Is anybody home?",
+      "thai": "ก๊อก ก๊อก มีใครอยู่บ้านไหม",
+      "thaiPhonetic": "นาก นาก อิซ เอ-นี่-บา-ดี้ โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Hi, Grandma!",
+      "thai": "สวัสดียาย",
+      "thaiPhonetic": "ไฮ แกรน-ม่า",
+      "acceptedAnswers": [
+        "hello grandma",
+        "hi"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Hello, sweetie! Can I come in?",
+      "thai": "สวัสดีจ้ะหลาน ยายเข้าไปได้ไหม",
+      "thaiPhonetic": "เฮล-โล่ว สวี-ดี้ แคน อาย คัม-อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Come in, please!",
+      "thai": "เชิญเข้ามาเลย",
+      "thaiPhonetic": "คัม-อิน พลีส",
+      "acceptedAnswers": [
+        "come in"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "What a lovely visit! Now I have to go home.",
+      "thai": "มาเยี่ยมสนุกจังเลย ตอนนี้ยายต้องกลับบ้านแล้ว",
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ วิ-ซิท นาว อาย แฮฟว์ ทู โก โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "See you later!",
+      "thai": "แล้วเจอกันนะ",
+      "thaiPhonetic": "ซี-ยู เล-เด้อร์",
+      "acceptedAnswers": [
+        "see you later grandma",
+        "see ya later"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Wave bye-bye to Grandma!",
+      "thai": "โบกมือบ๊ายบายยายสิลูก",
+      "thaiPhonetic": "เวฟ บาย-บาย ทู แกรน-ม่า"
+    }
+  ]
+}

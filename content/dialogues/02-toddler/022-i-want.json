@@ -1,0 +1,74 @@
+{
+  "stage": 2,
+  "lesson": "022-i-want",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Snack time! What would you like?",
+      "thai": "ได้เวลากินขนมแล้ว อยากได้อะไรจ๊ะ",
+      "thaiPhonetic": "สแน็ก ไทม์ วัท วู้ด ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want juice.",
+      "thai": "หนูอยากได้น้ำผลไม้",
+      "thaiPhonetic": "อาย วานท์ จูส",
+      "acceptedAnswers": [
+        "i want juice please",
+        "juice please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Here you go. What do you want to play with?",
+      "thai": "นี่จ้ะ แล้วอยากเล่นอะไร",
+      "thaiPhonetic": "เฮียร์ ยู โก วัท ดู ยู วานท์ ทู เพลย์ วิธ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Toy robot!",
+      "thai": "หุ่นยนต์ของเล่น",
+      "thaiPhonetic": "ทอย โร-บาท",
+      "acceptedAnswers": [
+        "the toy robot",
+        "robot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Great! Now let's draw. What do you need?",
+      "thai": "ดีเลย ทีนี้มาวาดรูปกัน จะวาดรูปต้องใช้อะไรจ๊ะ",
+      "thaiPhonetic": "เกรท นาว เล็ทส์ ดรอ วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Red crayon!",
+      "thai": "สีเทียนสีแดง",
+      "thaiPhonetic": "เร้ด เคร-ยาน",
+      "acceptedAnswers": [
+        "the red crayon",
+        "crayon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Here's your red crayon. Have fun!",
+      "thai": "นี่สีเทียนสีแดงจ้ะ สนุกนะ",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ เร้ด เคร-ยาน แฮฟว์ ฟัน"
+    }
+  ]
+}

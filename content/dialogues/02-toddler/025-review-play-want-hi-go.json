@@ -1,0 +1,92 @@
+{
+  "stage": 2,
+  "lesson": "025-review-play-want-hi-go",
+  "characters": [
+    "grandma-rose",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "You're here! Come in, come in!",
+      "thai": "มาถึงแล้ว เข้ามาเลย เข้ามา",
+      "thaiPhonetic": "ยัวร์ เฮียร์ คัม-อิน คัม-อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Hi, Grandma!",
+      "thai": "สวัสดียาย",
+      "thaiPhonetic": "ไฮ แกรน-ม่า",
+      "acceptedAnswers": [
+        "hello grandma",
+        "hi"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Hello, buddy! Give me five!",
+      "thai": "สวัสดีเจ้าหนู ไฮไฟว์หน่อย",
+      "thaiPhonetic": "เฮล-โล่ว บัด-ดี้ กิฟว์ มี ไฟว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "High five, buddy!",
+      "thai": "ไฮไฟว์",
+      "thaiPhonetic": "ไฮ-ไฟว์ บัด-ดี้",
+      "acceptedAnswers": [
+        "high five"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Lunch is ready. What do you want to drink?",
+      "thai": "ข้าวเที่ยงพร้อมแล้ว อยากดื่มอะไรจ๊ะ",
+      "thaiPhonetic": "ลันช์ อิซ เร-ดี้ วัท ดู ยู วานท์ ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want juice.",
+      "thai": "หนูอยากได้น้ำผลไม้",
+      "thaiPhonetic": "อาย วานท์ จูส",
+      "acceptedAnswers": [
+        "i want juice please",
+        "juice please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "After lunch, let's play outside. Ready?",
+      "thai": "กินข้าวเสร็จไปเล่นข้างนอกกัน พร้อมไหม",
+      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ เล็ทส์ เพลย์ เอาท์-ไซด์ เร-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's go!",
+      "thai": "ไปกันเถอะ",
+      "thaiPhonetic": "เล็ทส์ โก",
+      "acceptedAnswers": [
+        "let's go grandpa"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Hold my hand!",
+      "thai": "จับมือตาไว้นะ",
+      "thaiPhonetic": "โฮลด์ มาย แฮนด์"
+    }
+  ]
+}
