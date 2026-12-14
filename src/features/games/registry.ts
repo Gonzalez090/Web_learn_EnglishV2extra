@@ -17,6 +17,8 @@ export type GameDefinition = {
   minStage: number;
   /** true = ต้องมีภาพครบทุกคำที่เล่น (เกมรูป) */
   needsImages: boolean;
+  /** เสียงที่เกมต้องเล่นให้ฟังก่อนตอบ (word/sentence/phrase) — คำที่ไม่มีไฟล์เสียงนี้เล่นไม่ได้ (ต้องเดา) · ไม่มี = ไม่ต้องใช้เสียง (13.2.4a) */
+  needsAudio?: "word" | "sentence" | "phrase";
   /** true = มีนับถอยหลังต่อข้อ หมดเวลาแล้วไปข้อถัดไปเอง (หยุดรอที่หน้าผลเกม — หลักการใช้งาน ข้อ 3) */
   timed: boolean;
   /** วินาทีต่อข้อ (เฉพาะ timed) — Stage 1–2 ให้เผื่อมาก (หลักการใช้งาน ข้อ 4 "ทันเวลาแบบไม่กดดัน") */
@@ -29,16 +31,16 @@ export type GameDefinition = {
 
 export const GAMES = [
   // Stage 1 — ฟังล้วน ห้ามมีตัวหนังสือในเกม
-  { id: "listen-and-pick-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, roundSeconds: 20, allowsPassiveWords: true },
-  { id: "sound-memory", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: false, allowsPassiveWords: true },
-  { id: "tap-the-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, timed: true, roundSeconds: 12, allowsPassiveWords: true },
+  { id: "listen-and-pick-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, needsAudio: "word", timed: true, roundSeconds: 20, allowsPassiveWords: true },
+  { id: "sound-memory", skills: ["LISTEN"], minStage: 1, needsImages: true, needsAudio: "word", timed: false, allowsPassiveWords: true },
+  { id: "tap-the-picture", skills: ["LISTEN"], minStage: 1, needsImages: true, needsAudio: "word", timed: true, roundSeconds: 12, allowsPassiveWords: true },
   // Stage 2 — พูดคำเดียว / สองคำ
   { id: "say-it", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
-  { id: "two-word-talk", skills: ["SPEAK"], minStage: 2, needsImages: true, timed: false, allowsPassiveWords: false },
+  { id: "two-word-talk", skills: ["SPEAK"], minStage: 2, needsImages: true, needsAudio: "phrase", timed: false, allowsPassiveWords: false },
   // Stage 3 — ประโยคสั้น (ยังไม่มีตัวหนังสือ) · Listen & Pick Scene: ฟังประโยคตัวอย่างของคำ → เลือกรูปของคำนั้น (7.3.1)
-  { id: "listen-and-pick-scene", skills: ["LISTEN"], minStage: 3, needsImages: true, timed: true, roundSeconds: 25, allowsPassiveWords: true },
+  { id: "listen-and-pick-scene", skills: ["LISTEN"], minStage: 3, needsImages: true, needsAudio: "sentence", timed: true, roundSeconds: 25, allowsPassiveWords: true },
   // Say the Sentence: ฟังประโยคตัวอย่างแล้วพูดตาม (7.3.2)
-  { id: "say-the-sentence", skills: ["SPEAK"], minStage: 3, needsImages: true, timed: false, allowsPassiveWords: false },
+  { id: "say-the-sentence", skills: ["SPEAK"], minStage: 3, needsImages: true, needsAudio: "sentence", timed: false, allowsPassiveWords: false },
   // Stage 4 — เริ่มอ่าน (7.3.3): อ่านคำแล้วเลือกรูป · จับคู่คำกับรูป (ไม่มีเสียง · ไม่จับเวลา)
   { id: "read-and-pick-picture", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
   { id: "memory-cards", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },

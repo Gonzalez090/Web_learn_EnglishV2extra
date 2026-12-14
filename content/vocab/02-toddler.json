@@ -603,7 +603,7 @@
       "exampleSentence": {"en": "We watch a cartoon on TV after dinner.", "th": "เราดูการ์ตูนทางทีวีหลังกินข้าวเย็น"},
       "substitutes": ["television"],
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "television",
       "stage": 2,
       "lesson": "004-around-the-house",

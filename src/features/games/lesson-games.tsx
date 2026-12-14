@@ -70,7 +70,13 @@ export type LessonGamePlan = { gameId: PlayableGameId; words: VocabCardData[] }[
 export function planLessonGames(games: readonly string[], words: readonly VocabCardData[], lesson: { number: number; isReview: boolean }): LessonGamePlan {
   // เกมรูปที่คำในช่วงของมันไม่มีภาพเลย → ตัดออก (เกมกรองเฉพาะคำที่มีภาพ → ไม่มีข้อ → ค้างหน้าว่างไม่บันทึกผล · แชททดสอบ 13.2.2a)
   // แผนว่าง = บทจบได้โดยไม่ต้องเล่นเกม · ไม่เปลี่ยนการแบ่งคำ (server ใช้ planGameWords ชุดเดียวกันตรวจคำตอบ)
-  return planGameWords(games, words, lesson).filter(({ gameId, words: gameWords }) => !findGame(gameId)?.needsImages || gameWords.some((word) => word.image));
+  // เกมรูป: ช่วงคำไม่มีภาพเลย = ข้าม · เกมที่ต้องฟังก่อนตอบ: ช่วงคำไม่มีไฟล์เสียงเลย = ข้าม (ต้องเดา — แชททดสอบ 13.2.4a)
+  return planGameWords(games, words, lesson).filter(({ gameId, words: gameWords }) => {
+    const game = findGame(gameId);
+    if (game?.needsImages && !gameWords.some((word) => word.image)) return false;
+    const audio = game?.needsAudio;
+    return !audio || gameWords.some((word) => word.audio[audio]);
+  });
 }
 
 export function LessonGames({

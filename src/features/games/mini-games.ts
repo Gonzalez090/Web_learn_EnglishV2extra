@@ -59,6 +59,7 @@ export function wordsForGame(
     const card = cardsById.get(id);
     if (!card) return [];
     if (game.needsImages && !card.image) return [];
+    if (game.needsAudio && !card.audio[game.needsAudio]) return [];
     if (!game.allowsPassiveWords && passiveIds.has(id)) return [];
     return [card];
   });
@@ -86,7 +87,8 @@ export function speedTapWords(completedLessons: readonly MiniGameLesson[], cards
   const ids = [...new Set(completedLessons.flatMap((lesson) => lesson.vocab))];
   return ids.flatMap((id) => {
     const card = cardsById.get(id);
-    return card?.image ? [card] : [];
+    // ฟังคำแล้วแตะรูป → ต้องมีทั้งภาพและเสียงคำ
+    return card?.image && card.audio.word ? [card] : [];
   });
 }
 
