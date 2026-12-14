@@ -1,5 +1,6 @@
 /**
- * สร้างไฟล์เสียงคำศัพท์ (คำ + ประโยคตัวอย่าง × ปกติ/ช้า) ลง media/audio/ — docs/spec.md "scripts" และ "เสียง (TTS)"
+ * สร้างไฟล์เสียงคำศัพท์ (คำ + ประโยคตัวอย่าง + วลี × ปกติ/ช้า) + บทสนทนา (บทเรียน/สถานที่ — 1 ไฟล์ต่อเทิร์น) ลง media/audio/
+ *   — docs/spec.md "scripts" และ "เสียง (TTS)"
  *
  * ใช้: npm run audio:generate -- [--dry-run] [--stage 1 | --stage 01-baby] [--limit 20] [--delay 250]
  *   --dry-run  นับไฟล์/ตัวอักษร + เทียบโควตาเดือนนี้ โดยไม่เรียก TTS และไม่เขียนไฟล์
@@ -8,7 +9,7 @@
  *   --force    สร้างใหม่ทับไฟล์เดิมทุกไฟล์ (เช่น เปลี่ยนวิธีแปลงเสียง) — ใช้ได้เฉพาะก่อนอัปโหลดขึ้น R2
  *              เพราะไฟล์บน R2 ตั้ง immutable (แก้ข้อความ/เสียงของคำ ไม่ต้องใช้ — สคริปต์สร้าง .v2 ให้เอง)
  * ขั้นตอนต่อไฟล์: TTS (ลองใหม่เมื่อล่ม/ถี่เกิน) → บวกยอดใช้ → ffmpeg (mono 48kbps, ตัดเงียบ, normalize) → media/audio/
- *   → content/audio-manifest.json · จบรอบ (หรือกด Ctrl+C) → ใส่ path เสียงลง content/vocab/<stage>.json
+ *   → content/audio-manifest.json · จบรอบ (หรือกด Ctrl+C) → ใส่ path เสียงลง content/vocab/<stage>.json + field audio ของเทิร์นบทสนทนา
  * โควตา Google: หยุดก่อนเริ่มถ้าจะเกิน TTS_MONTHLY_CHAR_LIMIT และเช็กซ้ำก่อนทุกไฟล์ (ยอดสะสม .cache/tts-usage.json)
  *
  * exit: 0 ครบ · 1 error/มีไฟล์ที่สร้างไม่สำเร็จ · 2 จะเกินโควตา · 130 ผู้ใช้กด Ctrl+C
@@ -24,13 +25,22 @@ import {
   type AudioFileEntry,
   type AudioJobStatus,
   checkMonthlyQuota,
+  currentDialogueAudio,
   currentVocabAudio,
+  type DialogueAudioSource,
+  dialogueAudioFolder,
   diffAudioPlan,
   formatAudioManifest,
+  pickLearnerVoice,
+  placeDialogueAudioFolder,
+  planDialogueAudio,
   planVocabAudio,
   upsertAudioEntry,
 } from "@/features/audio/audio-plan";
 import { type Voice, voicesFileSchema } from "@/features/audio/voice.schema";
+import { placeDialogueSchema, placesFileSchema } from "@/features/city-map/place.schema";
+import { charactersFileSchema } from "@/features/dialogue/character.schema";
+import { lessonDialogueSchema } from "@/features/dialogue/dialogue.schema";
 import { audioManifestSchema } from "@/features/media/media-manifest.schema";
 import { applyVocabAudioFields, VOCAB_AUDIO_FIELDS, type VocabAudioUpdate } from "@/features/vocab/vocab-audio-fields";
 import { type VocabEntry, vocabFileSchema } from "@/features/vocab/vocab.schema";
@@ -76,6 +86,72 @@ function positiveInt(value: string | undefined, name: string, fallback?: number)
 }
 
 type VocabGroup = { slug: string; file: string; words: VocabEntry[] };
+
+/** ไฟล์บทสนทนา 1 ไฟล์ (บทเรียน/สถานที่) + แหล่งวางแผนเสียง · label = ชื่อสั้นไว้แสดง */
+type DialogueFile = { file: string; label: string; source: DialogueAudioSource };
+
+async function jsonFiles(dir: string): Promise<string[]> {
+  try {
+    return (await readdir(dir)).filter((name) => name.endsWith(".json")).sort();
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw error;
+  }
+}
+
+/**
+ * บทสนทนาที่ต้องมีเสียง (13.2.3g): บทเรียน content/dialogues/<stage>/ · สถานที่ content/place-dialogues/<place>/
+ * --stage N = บทเรียนของ stage N + สถานที่ที่ปลดล็อกที่ stage N (unlockStage) · เสียงผู้เรียนตามวัยที่ไม่ชนตัวละครในบท (pickLearnerVoice)
+ */
+async function loadDialogues(characterVoice: ReadonlyMap<string, string>, only?: { slug: string; number: number }): Promise<DialogueFile[]> {
+  const voicesOf = (ids: readonly string[]) => ids.flatMap((id) => characterVoice.get(id) ?? []);
+  const result: DialogueFile[] = [];
+  for (const stage of stages) {
+    if (only && stage.slug !== only.slug) continue;
+    const dir = path.join(CONTENT, "dialogues", stage.slug);
+    for (const name of await jsonFiles(dir)) {
+      const dialogue = lessonDialogueSchema.parse(await readJson(path.join(dir, name)));
+      const folder = dialogueAudioFolder(stage.slug, dialogue.lesson);
+      result.push({ file: path.join(dir, name), label: `${stage.slug}/${dialogue.lesson}`, source: { folder, learnerVoiceId: pickLearnerVoice(stage.number, voicesOf(dialogue.characters), folder), turns: dialogue.turns } });
+    }
+  }
+  const places = placesFileSchema.parse(await readJson(path.join(CONTENT, "places.json"))).places;
+  for (const place of places) {
+    if (only && place.unlockStage !== only.number) continue;
+    const dir = path.join(CONTENT, "place-dialogues", place.slug);
+    for (const name of await jsonFiles(dir)) {
+      const dialogue = placeDialogueSchema.parse(await readJson(path.join(dir, name)));
+      const folder = placeDialogueAudioFolder(place.slug, dialogue.topic);
+      result.push({ file: path.join(dir, name), label: `${place.slug}/${dialogue.topic}`, source: { folder, learnerVoiceId: pickLearnerVoice(place.speakStage, voicesOf(dialogue.characters), folder), turns: dialogue.turns } });
+    }
+  }
+  return result;
+}
+
+/**
+ * ให้ field audio ของแต่ละเทิร์นตรงกับไฟล์ที่มีจริง (เหมือน syncVocabAudioFields) — คืนจำนวนไฟล์บทสนทนาที่อัปเดต
+ * แก้ JSON เดิมทีละเทิร์น (คงลำดับ field อื่น) · ไม่มีไฟล์เสียง = ลบ audio ออก
+ */
+async function syncDialogueAudioFields(dialogues: DialogueFile[], manifest: readonly AudioFileEntry[]): Promise<number> {
+  let updated = 0;
+  for (const dialogue of dialogues) {
+    const current = currentDialogueAudio(manifest, dialogue.source.folder, fileExists);
+    const raw = (await readJson(dialogue.file)) as { turns: Record<string, unknown>[] };
+    let changed = false;
+    raw.turns = raw.turns.map((turn) => {
+      const desired = current.get(String(turn.id)) ?? null;
+      if ((turn.audio ?? null) === desired) return turn;
+      changed = true;
+      const rest = { ...turn };
+      delete rest.audio;
+      return desired ? { ...rest, audio: desired } : rest;
+    });
+    if (!changed) continue;
+    await writeFileAtomic(dialogue.file, `${JSON.stringify(raw, null, 2)}\n`);
+    updated++;
+  }
+  return updated;
+}
 
 /** คำศัพท์ทุก stage ที่มีไฟล์ (หรือเฉพาะ stage ที่เลือก) */
 async function loadVocab(only?: { slug: string }): Promise<VocabGroup[]> {
@@ -156,8 +232,14 @@ async function main(): Promise<number> {
 
   const groups = await loadVocab(stage);
   if (groups.length === 0) throw new Error(stage ? `ยังไม่มีคำศัพท์ของ ${stage.slug}` : "ยังไม่มีไฟล์คำศัพท์ใน content/vocab/");
+  const characterVoice = new Map(
+    charactersFileSchema.parse(await readJson(path.join(CONTENT, "characters.json"))).characters.map((character) => [character.id, character.voiceId]),
+  );
+  const dialogues = await loadDialogues(characterVoice, stage);
+  const vocabPlan = groups.map((group) => ({ group, entries: planVocabAudio(group.words) }));
+  const dialoguePlan = planDialogueAudio(dialogues.map((dialogue) => dialogue.source), characterVoice);
   // --force: ทำเหมือนไม่มีไฟล์ → ทุกไฟล์ใน manifest ถูกสร้างใหม่ที่ path เดิม
-  const diff = diffAudioPlan(planVocabAudio(groups.flatMap((group) => group.words)), manifest, values.force ? () => false : fileExists);
+  const diff = diffAudioPlan([...vocabPlan.flatMap((plan) => plan.entries), ...dialoguePlan], manifest, values.force ? () => false : fileExists);
   const jobs = limit === undefined ? diff.jobs : diff.jobs.slice(0, limit);
 
   const chars = jobs.reduce((sum, job) => sum + job.chars, 0);
@@ -168,15 +250,22 @@ async function main(): Promise<number> {
   const quota = monthlyLimit === null ? null : checkMonthlyQuota({ used: usedAtStart, planned: chars, limit: monthlyLimit });
 
   const counts = (status: AudioJobStatus) => diff.jobs.filter((job) => job.status === status).length;
-  console.log(`สร้างไฟล์เสียงคำศัพท์${dryRun ? " — โหมดทดลอง (ไม่เรียก TTS · ไม่เขียนไฟล์)" : ""}`);
+  console.log(`สร้างไฟล์เสียง (คำศัพท์ + บทสนทนา)${dryRun ? " — โหมดทดลอง (ไม่เรียก TTS · ไม่เขียนไฟล์)" : ""}`);
   console.log(`ระบบเสียง: ${providerId}${keyProblem ? ` (ยังสร้างจริงไม่ได้: ${keyProblem})` : ""}`);
   if (values.force) console.log("--force: สร้างใหม่ทับไฟล์เดิมทั้งหมด (นับเป็น \"ไฟล์หาย\") — ใช้เฉพาะก่อนอัปโหลดขึ้น R2");
-  for (const group of groups) console.log(`- ${group.slug}: ${fmt(group.words.length)} คำ → ${fmt(group.words.length * 4)} ไฟล์`);
+  // นับจากแผนจริง (คำที่มีวลี = 6 ไฟล์ · บทสนทนา 1 ไฟล์ต่อเทิร์น)
+  for (const { group, entries } of vocabPlan) console.log(`- ${group.slug}: ${fmt(group.words.length)} คำ → ${fmt(entries.length)} ไฟล์`);
+  const lessonDialogues = dialogues.filter((dialogue) => dialogue.source.folder.startsWith("audio/dialogues/"));
+  const placeDialogues = dialogues.filter((dialogue) => dialogue.source.folder.startsWith("audio/places/"));
+  const turnsOf = (list: DialogueFile[]) => list.reduce((sum, dialogue) => sum + dialogue.source.turns.length, 0);
+  if (lessonDialogues.length > 0) console.log(`- บทสนทนาในบทเรียน: ${fmt(lessonDialogues.length)} บท → ${fmt(turnsOf(lessonDialogues))} ไฟล์`);
+  if (placeDialogues.length > 0) console.log(`- บทสนทนาในสถานที่: ${fmt(placeDialogues.length)} หัวข้อ → ${fmt(turnsOf(placeDialogues))} ไฟล์`);
   console.log(
     `ต้องสร้าง ${fmt(diff.jobs.length)} ไฟล์ (${(["new", "missing", "changed"] as const).map((s) => `${STATUS_LABEL[s]} ${fmt(counts(s))}`).join(" · ")}) · มีครบแล้ว ${fmt(diff.upToDate)} ไฟล์`,
   );
   if (limit !== undefined && jobs.length < diff.jobs.length) console.log(`รอบนี้ทำแค่ ${fmt(jobs.length)} ไฟล์ (--limit ${limit})`);
-  if (diff.orphans.length > 0) {
+  // --stage วางแผนแค่ stage เดียว → ไฟล์ของ stage อื่นใน manifest ไม่ใช่ไฟล์เก่า (ไม่รายงาน — แชททดสอบ 13.2.1c)
+  if (!stage && diff.orphans.length > 0) {
     console.log(`ใน audio-manifest แต่ไม่มีคำนี้แล้ว ${fmt(diff.orphans.length)} ไฟล์ (ไม่ลบ): ${diff.orphans.slice(0, 5).join(", ")}${diff.orphans.length > 5 ? " …" : ""}`);
   }
   console.log(`ตัวอักษรที่จะใช้รอบนี้: ${fmt(chars)}`);
@@ -271,8 +360,9 @@ async function main(): Promise<number> {
     process.off("SIGINT", onSigint);
     // บันทึกสิ่งที่ทำไปแล้วเสมอ (รวมกรณีหยุดกลางคัน) — ไฟล์คำศัพท์ชี้ไปไฟล์เสียงที่มีจริงเท่านั้น
     const updatedWords = await syncVocabAudioFields(groups, manifest);
+    const updatedDialogues = await syncDialogueAudioFields(dialogues, manifest);
     console.log("");
-    console.log(`สร้างสำเร็จ ${fmt(created)}/${fmt(jobs.length)} ไฟล์ · อัปเดตไฟล์คำศัพท์ ${fmt(updatedWords)} คำ`);
+    console.log(`สร้างสำเร็จ ${fmt(created)}/${fmt(jobs.length)} ไฟล์ · อัปเดตไฟล์คำศัพท์ ${fmt(updatedWords)} คำ · บทสนทนา ${fmt(updatedDialogues)} ไฟล์`);
     console.log(`ใช้ตัวอักษรรอบนี้ ${fmt(usedChars)} · ยอดเดือนนี้ (${providerId}) ${fmt(used)}${monthlyLimit !== null ? ` / ${fmt(monthlyLimit)} → เหลือ ${fmt(Math.max(0, monthlyLimit - used))}` : ""}`);
     if (failures.length > 0) {
       console.log(`ไม่สำเร็จ ${fmt(failures.length)} ไฟล์:`);

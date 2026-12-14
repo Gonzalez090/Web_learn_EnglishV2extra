@@ -20,8 +20,9 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { parseArgs } from "node:util";
 
-import { placesFileSchema } from "@/features/city-map/place.schema";
+import { placeDialogueSchema, placesFileSchema } from "@/features/city-map/place.schema";
 import { charactersFileSchema } from "@/features/dialogue/character.schema";
+import { lessonDialogueSchema } from "@/features/dialogue/dialogue.schema";
 import { audioManifestSchema, imageManifestSchema } from "@/features/media/media-manifest.schema";
 import { isMediaPath } from "@/features/media/media-url";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
@@ -211,6 +212,19 @@ async function main(): Promise<number> {
       }
     }
   }
+  // บทสนทนา (13.2.3g): schema ตรวจชื่อไฟล์เสียง = โฟลเดอร์ของบทสนทนา/<turn-id> · เทิร์นที่ยังไม่มีเสียง = คำเตือน (1 บรรทัดต่อไฟล์)
+  let dialogueTurns = 0;
+  for (const file of contentFiles.filter((name) => name.startsWith("dialogues/") || name.startsWith("place-dialogues/"))) {
+    const raw = await readJson(file);
+    const parsed = file.startsWith("dialogues/") ? lessonDialogueSchema.safeParse(raw) : placeDialogueSchema.safeParse(raw);
+    if (!parsed.success) {
+      add(report.errors, "ไฟล์บทสนทนาผิดรูปแบบ", `${file}: ${parsed.error.issues[0]?.message ?? "?"}`);
+      continue;
+    }
+    dialogueTurns += parsed.data.turns.length;
+    const missing = parsed.data.turns.filter((turn) => !turn.audio).length;
+    if (missing > 0) add(report.warnings, "บทสนทนาที่ยังไม่มีเสียงครบ", `${file} (${missing}/${parsed.data.turns.length} เทิร์น)`);
+  }
   for (const stage of stages) {
     if (!imageById.has(`stage-${stage.slug}`)) add(report.warnings, "Stage ที่ยังไม่มีภาพประจำ Stage", `stage-${stage.slug}`);
   }
@@ -278,7 +292,7 @@ async function main(): Promise<number> {
 
   // ---------- สรุป ----------
   console.log(
-    `public/media/ ${fmt(onDisk.size)} ไฟล์ · content อ้างถึง ${fmt(referenced.length)} ไฟล์ · คำ ${fmt(wordCount)} · สถานที่ ${fmt(places.length)} · ที่เก็บภายนอก: ${remoteNote}`,
+    `public/media/ ${fmt(onDisk.size)} ไฟล์ · content อ้างถึง ${fmt(referenced.length)} ไฟล์ · คำ ${fmt(wordCount)} · เทิร์นบทสนทนา ${fmt(dialogueTurns)} · สถานที่ ${fmt(places.length)} · ที่เก็บภายนอก: ${remoteNote}`,
   );
   printBucket("✗", report.errors);
   printBucket("!", report.warnings);

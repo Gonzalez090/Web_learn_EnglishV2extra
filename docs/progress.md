@@ -1604,6 +1604,19 @@
           ทดสอบ 13.2.3f ต้องไม่ใช้บัญชีจริง (บัญชีผู้ใช้ยังไม่จบ Stage 1 → บ้านล็อก) — ใช้ ui-preview / บัญชีทดสอบ
   - [x] 13.2.3f ตัวเล่นบทสนทนาในสถานที่ (โค้ด) — แชททดสอบผ่านฝั่งหน้าจอ (listen + speak ด้วย API จำลอง)
         · ค้าง: ทดสอบ server จริง (นับ +20 XP / คุยซ้ำวันเดียวกันไม่นับ / <60% ไม่นับ) กับบัญชี — รอผู้ใช้ยืนยันกับแชททดสอบ (logic 9.4 เดิม ไม่ได้แก้ในขั้นนี้)
+  - [x] 13.2.3g เสียงบทสนทนาใน audio:generate + media:check (โค้ด) — แชททดสอบผ่าน (รอบ 2 · 3/3)
+        · ตอนสร้างจริง (13.2.5): ฟังเทียบ 008/040 Lily (af_sky) กับผู้เรียน (af_kore) — ถ้าคล้ายเกินไป เปลี่ยน child-female-2 เป็น af_aoede
+        · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
+          Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
+        · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น
+          (มีไฟล์ = ใส่ · ไม่มี = ลบ) · บรรทัดราย stage นับจากแผนจริง (02-toddler 1,760 · เดิมแสดง 1,280) · --stage ไม่รายงาน orphan ของ stage อื่น
+        · check-assets: ตรวจ schema ไฟล์บทสนทนา + คำเตือน "บทสนทนาที่ยังไม่มีเสียงครบ" (1 บรรทัดต่อไฟล์) + นับเทิร์นในสรุป
+        · spec "เสียง (TTS)": เสียงเทิร์นผู้เรียนตามวัยของ stage
+        · ตรวจ: lint/tsc ผ่าน · dry-run --stage 2 = 2,082 ไฟล์ (คำ 1,760 + บทสนทนา 304 + สถานที่ 18) · media:check ผิดพลาด 0 (เตือน 42 บทสนทนา) ·
+          check-dialogue-audio-plan 931 เคสผ่าน · ยังไม่ได้สร้างเสียงจริง (13.2.5)
+        · แชททดสอบรอบ 1: สคริปต์/โค้ดผ่าน · แก้: เสียงผู้เรียน child-female ชน Lily (10/42 บท — 006/019/036 ฟังเหมือนพูดคนเดียว) →
+          pickLearnerVoice = เสียงแรกตามวัยที่ตัวละครในบทไม่ได้ใช้ (ใช้หมด = throw) · เพิ่มเสียง child-female-2 (Google Chirp3-HD-Despina · kokoro af_kore)
+          สำหรับบทที่มีทั้ง Lily + Max · Stage 2: child-female 30 · child-male 8 · child-female-2 2 · ตัวตรวจ 1,083 เคสผ่าน (เพิ่ม: ไม่ชนตัวละคร)
         · หน้า place: server โหลด place-dialogues ของแต่ละหัวข้อ (loadPlaceDialogue + loadDialogueTurnViews ใหม่ใน dialogue.server —
           toDialogueTurns รับบทสนทนาใดก็ได้ + label) · หัวข้อที่ปลดล็อก + มีบทสนทนา → ปุ่ม "ฟังบทสนทนา" (listen) / "เริ่มคุย" (speak) · ไม่มีไฟล์ = "เร็วๆ นี้" เดิม
         · city-map/place-conversation.tsx ใหม่: DialoguePlayer เดิม · listen = practice (คำแปลไทยแสดงตลอด ไม่มีปุ่มซ่อน · ไมค์ repeat ·
@@ -1657,6 +1670,7 @@
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
+- 2026-12-14 (13.2.3g · Claude เลือก แจ้งผู้ใช้): เสียงเทิร์นผู้เรียนในบทสนทนาตามวัยของ stage (1–6 เด็ก · 7 วัยรุ่น · 8 ผู้ใหญ่ · สถานที่ใช้ speakStage) + ไม่ซ้ำเสียงตัวละครในบท (เพิ่ม voice child-female-2) · บทสนทนา 1 ไฟล์ต่อเทิร์น · แก้ "เสียง (TTS)"
 - 2026-12-13 (13.2.1c · ผู้ใช้ให้เลือกแบบที่ดีที่สุด): Stage 2 ช่วงสองคำ — การ์ดยังเป็นคำใหม่ 1 คำ + ภาพ แต่มี field phrase (วลีสองคำ) + เสียงวลี (audio/phrases/) · เกม Two-Word Talk ฟังวลีแล้วพูดตาม · บทสนทนาใช้วลีเดียวกัน · แก้ spec "ข้อมูลคำศัพท์" และ "เกม"
 - 2026-12-10 (11.5): ไฟล์ภาพ/เสียงย้ายจาก media/ (ไม่ขึ้น Git, R2) ไป public/media/ (ขึ้น Git, เสิร์ฟจาก Vercel) — ผู้ใช้เลือก: ใช้คนเดียว ไม่เกินโควตาฟรี, R2 ต้องผูกบัตร · แก้ส่วน "ไฟล์สื่อและโฮสติ้ง", โครงโฟลเดอร์, .gitignore, predeploy ข้อ 8–9, graphify, CLAUDE.md
 - 2026-12-01 (ผู้ใช้สั่ง): UI ใช้ไอคอน (lucide-react) แทนอิโมจิ — เพิ่มกฎในหัวข้อ UI/UX ("ห้ามใช้อิโมจิใน UI ทั้งหมด

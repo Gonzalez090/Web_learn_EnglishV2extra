@@ -6,6 +6,7 @@
     { "id": "male-2", "gender": "male", "age": "adult", "google": { "name": "en-US-Chirp3-HD-Puck" }, "kokoro": { "voice": "am_eric" } },
     { "id": "child-female", "gender": "female", "age": "child", "google": { "name": "en-US-Chirp3-HD-Leda" }, "kokoro": { "voice": "af_sky" } },
     { "id": "child-male", "gender": "male", "age": "child", "google": { "name": "en-US-Chirp3-HD-Fenrir" }, "kokoro": { "voice": "am_puck" } },
+    { "id": "child-female-2", "gender": "female", "age": "child", "google": { "name": "en-US-Chirp3-HD-Despina" }, "kokoro": { "voice": "af_kore" } },
     { "id": "teen-female", "gender": "female", "age": "teen", "google": { "name": "en-US-Chirp3-HD-Zephyr" }, "kokoro": { "voice": "af_nova" } },
     { "id": "teen-male", "gender": "male", "age": "teen", "google": { "name": "en-US-Chirp3-HD-Umbriel" }, "kokoro": { "voice": "am_liam" } },
     { "id": "elder-female", "gender": "female", "age": "elder", "google": { "name": "en-US-Chirp3-HD-Gacrux" }, "kokoro": { "voice": "af_sarah" } },

@@ -68,6 +68,64 @@ export function planVocabAudio(words: readonly VocabEntry[]): AudioFileEntry[] {
   });
 }
 
+/**
+ * บทสนทนา (13.2.3g): 1 เทิร์น = 1 ไฟล์ความเร็วปกติ (ฟังช้าใช้ playbackRate 0.85 ตอนเล่น — spec "เสียง (TTS)")
+ * ตัวละคร = voiceId ใน characters.json · เทิร์นผู้เรียน (เสียงตัวอย่างคำตอบ) = learnerVoiceId ของบทสนทนา (pickLearnerVoice)
+ * path: บทเรียน audio/dialogues/<stage-slug>/<lesson-slug>/<turn-id>.mp3 · สถานที่ audio/places/<place>/<topic>/<turn-id>.mp3
+ */
+export type DialogueAudioSource = {
+  /** โฟลเดอร์เสียงของบทสนทนา (ไม่มี / ท้าย) */
+  folder: string;
+  learnerVoiceId: string;
+  turns: readonly { id: string; kind: "character" | "learner"; text: string; characterId?: string }[];
+};
+
+export const dialogueAudioFolder = (stageSlug: string, lessonSlug: string) => `audio/dialogues/${stageSlug}/${lessonSlug}`;
+export const placeDialogueAudioFolder = (placeSlug: string, topicSlug: string) => `audio/places/${placeSlug}/${topicSlug}`;
+
+/** เสียงผู้เรียนตามวัยของบทที่ผู้เรียนเล่น (เรียงตามลำดับที่เลือก): Stage 1–6 เด็ก · 7 วัยรุ่น · 8 ผู้ใหญ่ (สถานที่ใช้ speakStage) */
+export function learnerVoiceCandidates(stage: number): readonly string[] {
+  if (stage <= 6) return ["child-female", "child-male", "child-female-2"];
+  if (stage === 7) return ["teen-female", "teen-male", "female-2"];
+  return ["female-main", "female-2", "male-main", "male-2"];
+}
+
+/**
+ * เสียงผู้เรียนของบทสนทนา 1 บท = เสียงแรกตามวัยที่ไม่มีตัวละครในบทนั้นใช้ — เสียงเดียวกันสลับไปมาฟังเหมือนพูดคนเดียว
+ * ผู้เรียนแยกไม่ออกว่าตาไหนเป็นของตัวเอง (แชททดสอบ 13.2.3g: Lily เสียง child-female) · ใช้หมด = throw (เพิ่มเสียงใน voices.json)
+ */
+export function pickLearnerVoice(stage: number, characterVoiceIds: Iterable<string>, label = ""): string {
+  const used = new Set(characterVoiceIds);
+  const voice = learnerVoiceCandidates(stage).find((id) => !used.has(id));
+  if (!voice) throw new Error(`${label}: เสียงผู้เรียนของ Stage ${stage} ถูกตัวละครในบทใช้หมด — เพิ่มเสียงใน voices.json`);
+  return voice;
+}
+
+export function planDialogueAudio(dialogues: readonly DialogueAudioSource[], characterVoice: ReadonlyMap<string, string>): AudioFileEntry[] {
+  return dialogues.flatMap((dialogue) =>
+    dialogue.turns.map((turn) => {
+      const voiceId = turn.kind === "character" ? characterVoice.get(turn.characterId ?? "") : dialogue.learnerVoiceId;
+      if (!voiceId) throw new Error(`${dialogue.folder}/${turn.id}: ไม่มีเสียงของตัวละคร ${turn.characterId ?? "?"} ใน characters.json`);
+      return { path: `${dialogue.folder}/${turn.id}.mp3`, text: turn.text, voiceId, speed: "normal" as const };
+    }),
+  );
+}
+
+/** เสียงปัจจุบัน (รวม version · มีไฟล์จริง) ของแต่ละเทิร์นในโฟลเดอร์บทสนทนา: turnId → path */
+export function currentDialogueAudio(
+  manifest: readonly AudioFileEntry[],
+  folder: string,
+  fileExists: (path: string) => boolean,
+): Map<string, string> {
+  const result = new Map<string, string>();
+  for (const entry of manifest) {
+    const slash = entry.path.lastIndexOf("/");
+    if (entry.path.slice(0, slash) !== folder || !fileExists(entry.path)) continue;
+    result.set(baseAudioPath(entry.path).slice(slash + 1, -".mp3".length), entry.path);
+  }
+  return result;
+}
+
 const VERSION = /(?:\.v(\d+))?\.mp3$/;
 
 /** audio/words/normal/dog.v2.mp3 → audio/words/normal/dog.mp3 */
