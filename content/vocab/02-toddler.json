@@ -31,7 +31,7 @@
       "searchQuery": "chocolate chip cookie",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-cookie"]
     },
     {
       "id": "bread",
@@ -1347,7 +1347,7 @@
       "searchQuery": "bowl of vegetable soup",
       "stage": 2,
       "lesson": "011-more-please",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-soup"]
     },
     {
       "id": "sandwich",
@@ -3353,7 +3353,7 @@
       "searchQuery": "cat meowing",
       "stage": 2,
       "lesson": "026-what-animals-do",
-      "tags": ["animal-actions"]
+      "tags": ["animal-actions", "look-alike-hide"]
     },
     {
       "id": "moo",
@@ -3370,7 +3370,7 @@
       "searchQuery": "cow mooing in field",
       "stage": 2,
       "lesson": "026-what-animals-do",
-      "tags": ["animal-actions"]
+      "tags": ["animal-actions", "look-alike-cow"]
     },
     {
       "id": "quack",
@@ -3387,7 +3387,7 @@
       "searchQuery": "duck quacking",
       "stage": 2,
       "lesson": "026-what-animals-do",
-      "tags": ["animal-actions"]
+      "tags": ["animal-actions", "look-alike-duck"]
     },
     {
       "id": "oink",
@@ -3421,7 +3421,7 @@
       "searchQuery": "small bird singing on branch",
       "stage": 2,
       "lesson": "026-what-animals-do",
-      "tags": ["animal-actions"]
+      "tags": ["animal-actions", "look-alike-bird"]
     },
     {
       "id": "buzz",
@@ -3472,7 +3472,7 @@
       "searchQuery": "frog hopping",
       "stage": 2,
       "lesson": "026-what-animals-do",
-      "tags": ["animal-actions"]
+      "tags": ["animal-actions", "look-alike-frog"]
     },
     {
       "id": "dig",
@@ -3523,7 +3523,7 @@
       "searchQuery": "child holding hurt knee",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-crying"]
     },
     {
       "id": "boo-boo",
@@ -3570,7 +3570,7 @@
       "substitutes": [],
       "phrase": {"en": "sick baby", "th": "น้องไม่สบาย", "thaiPhonetic": "ซิก-เบ-บี้"},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "sick child in bed with thermometer",
       "stage": 2,
       "lesson": "027-ouch",
@@ -3676,7 +3676,7 @@
       "searchQuery": "stirring pot with wooden spoon",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-stir-mix"]
+      "tags": ["kitchen", "look-alike-stir-mix", "look-alike-pot-pan", "look-alike-soup"]
     },
     {
       "id": "mix",
@@ -3710,7 +3710,7 @@
       "searchQuery": "parent and child rolling dough",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-oven"]
+      "tags": ["kitchen", "look-alike-oven", "look-alike-cookie"]
     },
     {
       "id": "oven",
@@ -3723,7 +3723,7 @@
       "substitutes": [],
       "phrase": {"en": "hot oven", "th": "เตาอบร้อน ระวังนะ", "thaiPhonetic": "ฮาท-อะ-เวิ่น"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "kitchen oven",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
@@ -3778,7 +3778,7 @@
       "searchQuery": "fork",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen"]
+      "tags": ["kitchen", "look-alike-cutlery"]
     },
     {
       "id": "knife",
@@ -3846,7 +3846,7 @@
       "searchQuery": "child brushing teeth",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-teeth"]
     },
     {
       "id": "toothpaste",
@@ -3863,7 +3863,7 @@
       "searchQuery": "toothpaste tube",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-teeth"]
     },
     {
       "id": "potty",
@@ -3897,7 +3897,7 @@
       "searchQuery": "clock and moon in bedroom window",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-book"]
     },
     {
       "id": "story",
@@ -3914,7 +3914,7 @@
       "searchQuery": "open storybook with pictures",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime", "look-alike-book"]
+      "tags": ["bedtime", "look-alike-book", "look-alike-lamp", "look-alike-woman-aunt"]
     },
     {
       "id": "lamp",
@@ -3931,7 +3931,7 @@
       "searchQuery": "bedside lamp",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-lamp"]
     },
     {
       "id": "dream",
@@ -3965,7 +3965,7 @@
       "searchQuery": "toddler yawning",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-yawn"]
     },
     {
       "id": "wake-up",
@@ -3999,7 +3999,7 @@
       "searchQuery": "parent and child snuggling under blanket",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime", "look-alike-in-bed"]
+      "tags": ["bedtime", "look-alike-in-bed", "look-alike-mom-hug", "look-alike-affection"]
     },
     {
       "id": "slide",

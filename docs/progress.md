@@ -1709,6 +1709,23 @@
         · ⚠️ ค้างไว้ทำตอนใส่ภาพ AI: id ที่ entry ถูกถอดออกจาก manifest (ตอนนี้มี roll — เคยเสิร์ฟ roll.webp, roll.v2.webp ใน dev) จะเริ่มชื่อที่ <id>.webp ใหม่
           → ภาพ AI ของ roll ต้องเป็น .v3 ขึ้นไป · ก่อนเริ่มงานภาพ AI ให้แก้ให้ปลอดภัยถาวร (เช่น เก็บ version สูงสุดที่เคยใช้ใน manifest หรือใช้ชื่อแบบ hash)
           และภาพ AI ที่ไม่ได้บันทึกผ่าน save-image ต้องใช้กติกาเดียวกัน
+  - [x] 13.2.4f ภาพบท 026–029 (37/40 คำ · ouch, boo-boo, better = needsAi) — แชททดสอบผ่าน (รอบ 2)
+        · 026 (สัตว์ทำเสียง): bark หมาเห่า · meow ลูกแมวร้อง · moo วัวเงยหน้าร้อง · quack เป็ดอ้าปาก · oink จมูกหมูลอดรั้ว ·
+          tweet นกโรบินร้อง · buzz ผึ้งบิน · bee ผึ้งบนรังผึ้ง · hop กบกระโดด · dig ลูกหมาขุดดิน
+        · 027: hurt เด็กชายนั่งร้องไห้ · bandage พลาสเตอร์ที่หัวเข่า · sick เด็กชายป่วยบนเตียงอมปรอท (voice female → male) ·
+          medicine ยาน้ำรินใส่ช้อน · cough เด็กหญิงไอ (ภาพวาด) · sneeze เด็กชายจามใส่ข้อศอก (ภาพวาด) · tissue กล่องทิชชู ·
+          ouch ("ouch hot") / boo-boo ("kiss boo-boo") / better ("feel better") ไม่เจอภาพที่สื่อได้ → needsAi
+        · 028: stir มือคนซุปในหม้อ · mix ตะกร้อตีแป้ง · bake มือเด็กแต่งคุกกี้บนถาด · oven คุณยายมองพายในเตาอบ (voice male → female) ·
+          pot หม้อสแตนเลส · pan กระทะ · fork ส้อมคันเดียว · knife มีดกับพริกหวาน · fridge ตู้เย็นเปิด · sink ก๊อกน้ำไหลลงซิงก์
+        · 029: brush เด็กหญิงแปรงฟัน · toothpaste แปรงสีฟันบีบยาสีฟัน · potty เด็กนั่งกระโถน · bedtime พ่ออ่านนิทานกับลูกสองคนในเต็นท์ผ้าห่ม
+          (ภาพแรกมีตุ๊กตา Minecraft → เปลี่ยน) · story แม่อ่านนิทานให้ลูกสาวบนเตียง (ภาพแรกเป็นหนังสือตัวหนังสือเยอะ → เปลี่ยน) ·
+          lamp โคมไฟหัวเตียง · dream เด็กหญิงหลับกอดตุ๊กตา · yawn เด็กทารกหาว · wake-up เด็กหญิงตื่นบนเตียง · snuggle แม่กอดลูกชาย
+        · tag ใหม่ (ข้าม stage): cow(moo) · duck(quack) · pig(oink, pig S1) · bird(tweet) · frog(+hop) · hide/แมว(+meow) ·
+          pot-pan(+stir) · soup(stir, soup) · cookie(bake, cookie) · cutlery(fork, spoon S1) · teeth(brush, toothpaste, teeth/toothbrush S1) ·
+          yawn(yawn, tired S1) · in-bed(+sleep S1) · mom-hug(+snuggle) · book(+bedtime, read) · lamp(story, lamp) · crying(+hurt)
+        · check-vocab-02 4,524 ผ่าน · media:check ผิดพลาด 0 (needsAi 12)
+        · แก้ตามแชททดสอบ: fridge → ภาพวาดตู้เย็นเปิด ของข้างในไม่มีฉลาก (เดิมเห็นขวดโค้ก/เป๊ปซี่) · pot → ภาพวาดหม้อแดงมีฝา (เดิมมีมันฝรั่งเต็มภาพ ชน potato) ·
+          potty → ภาพวาดกระโถนสีฟ้าเปล่า (เดิมทารกเปลือย) · tag: story + look-alike-woman-aunt (ชน aunt) · snuggle + look-alike-affection (ชน hug S1)
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

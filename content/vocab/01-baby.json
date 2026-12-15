@@ -378,7 +378,7 @@
       "audioSentenceSlow": "audio/sentences/slow/teeth.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-teeth"]
     },
     {
       "id": "tongue",
@@ -655,7 +655,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cow.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-cow"]
     },
     {
       "id": "duck",
@@ -674,7 +674,7 @@
       "audioSentenceSlow": "audio/sentences/slow/duck.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-duck"]
     },
     {
       "id": "pig",
@@ -693,7 +693,7 @@
       "audioSentenceSlow": "audio/sentences/slow/pig.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-pig"]
     },
     {
       "id": "bird",
@@ -712,7 +712,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bird.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-bird"]
     },
     {
       "id": "sheep",
@@ -967,7 +967,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toothbrush.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-teeth"]
     },
     {
       "id": "splash",
@@ -1066,7 +1066,7 @@
       "audioSentenceSlow": "audio/sentences/slow/spoon.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-cutlery"]
     },
     {
       "id": "bowl",
@@ -1419,7 +1419,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sleep.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-in-bed"]
     },
     {
       "id": "pillow",
@@ -2376,7 +2376,7 @@
       "audioSentenceSlow": "audio/sentences/slow/tired.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-yawn"]
     },
     {
       "id": "up",
