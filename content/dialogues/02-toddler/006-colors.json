@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's paint! What color is the sun?",
       "thai": "มาระบายสีกัน ดวงอาทิตย์สีอะไรนะ",
-      "thaiPhonetic": "เล็ทส์ เพนท์ วัท คัล-เล่อร์ อิซ เดอะ ซัน"
+      "thaiPhonetic": "เล็ทส์ เพนท์ วัท คัล-เล่อร์ อิซ เดอะ ซัน",
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "เย-โล่ว",
       "acceptedAnswers": [
         "it's yellow"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Yes! And the grass?",
       "thai": "ใช่ แล้วหญ้าล่ะ",
-      "thaiPhonetic": "เยส แอนด์ เดอะ แกรส"
+      "thaiPhonetic": "เยส แอนด์ เดอะ แกรส",
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -39,7 +42,8 @@
       "thaiPhonetic": "กรีน",
       "acceptedAnswers": [
         "it's green"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +51,8 @@
       "id": "turn-5",
       "text": "Good! And what color is this apple?",
       "thai": "เก่งมาก แล้วแอปเปิ้ลลูกนี้สีอะไร",
-      "thaiPhonetic": "กู๊ด แอนด์ วัท คัล-เล่อร์ อิซ ดิส แอป-เปิ้ล"
+      "thaiPhonetic": "กู๊ด แอนด์ วัท คัล-เล่อร์ อิซ ดิส แอป-เปิ้ล",
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +62,8 @@
       "thaiPhonetic": "เร้ด",
       "acceptedAnswers": [
         "it's red"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +71,8 @@
       "id": "turn-7",
       "text": "Right! You're so good at colors.",
       "thai": "ถูกต้อง หนูเก่งเรื่องสีมากเลย",
-      "thaiPhonetic": "ไรท์ ยัวร์ โซ กู๊ด แอท คัล-เล่อร์ส"
+      "thaiPhonetic": "ไรท์ ยัวร์ โซ กู๊ด แอท คัล-เล่อร์ส",
+      "audio": "audio/dialogues/02-toddler/006-colors/turn-7.mp3"
     }
   ]
 }

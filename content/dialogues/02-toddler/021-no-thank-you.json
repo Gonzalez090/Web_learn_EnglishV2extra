@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Ha ha! I'm taking all the blocks!",
       "thai": "ฮ่า ฮ่า เราจะเอาบล็อกไปหมดเลย",
-      "thaiPhonetic": "ฮา ฮา อายม์ เท-คิ่ง ออล เดอะ บลากส์"
+      "thaiPhonetic": "ฮา ฮา อายม์ เท-คิ่ง ออล เดอะ บลากส์",
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "please share toys",
         "share"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Okay, okay. I go first!",
       "thai": "ก็ได้ ก็ได้ เราเล่นก่อนนะ",
-      "thaiPhonetic": "โอ-เค โอ-เค อาย โก เฟิร์สท์"
+      "thaiPhonetic": "โอ-เค โอ-เค อาย โก เฟิร์สท์",
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "มาย เทิร์น",
       "acceptedAnswers": [
         "it's my turn"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Oh no, you threw a block! That's not nice.",
       "thai": "แย่แล้ว หนูขว้างบล็อก แบบนั้นไม่น่ารักนะ",
-      "thaiPhonetic": "โอ โน ยู ธรู อะ บลาก แด็ทส์ นาท ไนซ์"
+      "thaiPhonetic": "โอ โน ยู ธรู อะ บลาก แด็ทส์ นาท ไนซ์",
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i'm sorry mommy",
         "sorry"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "It's okay. Be gentle with your friend.",
       "thai": "ไม่เป็นไรจ้ะ เล่นกับเพื่อนเบาๆ นะ",
-      "thaiPhonetic": "อิทส์ โอ-เค บี เจ็น-เทิ่ล วิธ ยัวร์ เฟรนด์"
+      "thaiPhonetic": "อิทส์ โอ-เค บี เจ็น-เทิ่ล วิธ ยัวร์ เฟรนด์",
+      "audio": "audio/dialogues/02-toddler/021-no-thank-you/turn-7.mp3"
     }
   ]
 }

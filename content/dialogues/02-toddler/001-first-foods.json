@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Good morning, sweetie! What do you want to drink?",
       "thai": "อรุณสวัสดิ์จ้ะลูก อยากดื่มอะไรจ๊ะ",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สวี-ดี้ วัท ดู ยู วานท์ ทู ดริงค์"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สวี-ดี้ วัท ดู ยู วานท์ ทู ดริงค์",
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "จูส",
       "acceptedAnswers": [
         "juice please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Here's your juice. And what's this?",
       "thai": "นี่จ้ะ น้ำผลไม้ แล้วนี่อะไรเอ่ย",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ จูส แอนด์ วัทส์ ดิส"
+      "thaiPhonetic": "เฮียร์ส ยัวร์ จูส แอนด์ วัทส์ ดิส",
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "acceptedAnswers": [
         "an egg",
         "it's an egg"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Yes, an egg! Do you want bread or cereal?",
       "thai": "ใช่แล้ว ไข่ หนูอยากกินขนมปังหรือซีเรียลจ๊ะ",
-      "thaiPhonetic": "เยส แอน เอ้ก ดู ยู วานท์ เบรด ออร์ เซีย-เรียล"
+      "thaiPhonetic": "เยส แอน เอ้ก ดู ยู วานท์ เบรด ออร์ เซีย-เรียล",
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
         "bread",
         "cereal please",
         "bread please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Good choice. Let's eat!",
       "thai": "เลือกเก่งมาก มากินกันเถอะ",
-      "thaiPhonetic": "กู๊ด ชอยส์ เล็ทส์ อีท"
+      "thaiPhonetic": "กู๊ด ชอยส์ เล็ทส์ อีท",
+      "audio": "audio/dialogues/02-toddler/001-first-foods/turn-7.mp3"
     }
   ]
 }

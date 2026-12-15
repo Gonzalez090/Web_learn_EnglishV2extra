@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Knock, knock! Is anybody home?",
       "thai": "ก๊อก ก๊อก มีใครอยู่บ้านไหม",
-      "thaiPhonetic": "นาก นาก อิซ เอ-นี่-บา-ดี้ โฮม"
+      "thaiPhonetic": "นาก นาก อิซ เอ-นี่-บา-ดี้ โฮม",
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "hello grandma",
         "hi"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Hello, sweetie! Can I come in?",
       "thai": "สวัสดีจ้ะหลาน ยายเข้าไปได้ไหม",
-      "thaiPhonetic": "เฮล-โล่ว สวี-ดี้ แคน อาย คัม-อิน"
+      "thaiPhonetic": "เฮล-โล่ว สวี-ดี้ แคน อาย คัม-อิน",
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "คัม-อิน พลีส",
       "acceptedAnswers": [
         "come in"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "What a lovely visit! Now I have to go home.",
       "thai": "มาเยี่ยมสนุกจังเลย ตอนนี้ยายต้องกลับบ้านแล้ว",
-      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ วิ-ซิท นาว อาย แฮฟว์ ทู โก โฮม"
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ วิ-ซิท นาว อาย แฮฟว์ ทู โก โฮม",
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "see you later grandma",
         "see ya later"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Wave bye-bye to Grandma!",
       "thai": "โบกมือบ๊ายบายยายสิลูก",
-      "thaiPhonetic": "เวฟ บาย-บาย ทู แกรน-ม่า"
+      "thaiPhonetic": "เวฟ บาย-บาย ทู แกรน-ม่า",
+      "audio": "audio/dialogues/02-toddler/023-hi-and-bye/turn-7.mp3"
     }
   ]
 }

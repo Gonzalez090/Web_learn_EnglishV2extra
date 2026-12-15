@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Wow, you drank all your juice!",
       "thai": "ว้าว หนูดื่มน้ำผลไม้หมดเลย",
-      "thaiPhonetic": "ว้าว ยู แดรงค์ ออล ยัวร์ จูส"
+      "thaiPhonetic": "ว้าว ยู แดรงค์ ออล ยัวร์ จูส",
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "จูส ออล-กอน",
       "acceptedAnswers": [
         "all gone"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Uh-oh! What happened to your hands?",
       "thai": "อุ๊ย มือหนูเป็นอะไรน่ะ",
-      "thaiPhonetic": "อะ-โอ วัท แฮพ-เพ่นด์ ทู ยัวร์ แฮนด์ส์"
+      "thaiPhonetic": "อะ-โอ วัท แฮพ-เพ่นด์ ทู ยัวร์ แฮนด์ส์",
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -39,7 +42,8 @@
       "thaiPhonetic": "สติ-กี้ แฮนด์ส์",
       "acceptedAnswers": [
         "my hands are sticky"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +51,8 @@
       "id": "turn-5",
       "text": "Let's wash them. Now look at your hands!",
       "thai": "ไปล้างกันเถอะ ทีนี้ดูมือหนูสิ",
-      "thaiPhonetic": "เล็ทส์ วอช เดม นาว ลุค แอท ยัวร์ แฮนด์ส์"
+      "thaiPhonetic": "เล็ทส์ วอช เดม นาว ลุค แอท ยัวร์ แฮนด์ส์",
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +63,8 @@
       "acceptedAnswers": [
         "my hands are clean",
         "clean"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +72,8 @@
       "id": "turn-7",
       "text": "Good job! Now help me wipe the table.",
       "thai": "เก่งมาก ทีนี้ช่วยแม่เช็ดโต๊ะหน่อย",
-      "thaiPhonetic": "กู๊ด จ็อบ นาว เฮลพ์ มี ไวพ์ เดอะ เท-เบิ้ล"
+      "thaiPhonetic": "กู๊ด จ็อบ นาว เฮลพ์ มี ไวพ์ เดอะ เท-เบิ้ล",
+      "audio": "audio/dialogues/02-toddler/012-all-gone/turn-7.mp3"
     }
   ]
 }

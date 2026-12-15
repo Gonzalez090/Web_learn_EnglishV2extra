@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's find your toys. Where's your ball?",
       "thai": "มาหาของเล่นกัน ลูกบอลของหนูอยู่ไหน",
-      "thaiPhonetic": "เล็ทส์ ไฟนด์ ยัวร์ ทอยส์ แวร์ส ยัวร์ บอล"
+      "thaiPhonetic": "เล็ทส์ ไฟนด์ ยัวร์ ทอยส์ แวร์ส ยัวร์ บอล",
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "under the bed",
         "it's under the bed"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Got it! And where's your teddy?",
       "thai": "เจอแล้ว แล้วตุ๊กตาหมีอยู่ไหน",
-      "thaiPhonetic": "กาท อิท แอนด์ แวร์ส ยัวร์ เท็ด-ดี้"
+      "thaiPhonetic": "กาท อิท แอนด์ แวร์ส ยัวร์ เท็ด-ดี้",
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "on the table",
         "it's on the table"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yes! Now, where's Kitty?",
       "thai": "ใช่แล้ว แล้วน้องแมวอยู่ไหน",
-      "thaiPhonetic": "เยส นาว แวร์ส คิ-ดี้"
+      "thaiPhonetic": "เยส นาว แวร์ส คิ-ดี้",
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "thaiPhonetic": "บิ-ไฮนด์ ทรี",
       "acceptedAnswers": [
         "behind the tree"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "We found everything! Good job!",
       "thai": "เราหาเจอครบแล้ว เก่งมาก",
-      "thaiPhonetic": "วี ฟาวนด์ เอฟ-รี่-ธิง กู๊ด จ็อบ"
+      "thaiPhonetic": "วี ฟาวนด์ เอฟ-รี่-ธิง กู๊ด จ็อบ",
+      "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-7.mp3"
     }
   ]
 }

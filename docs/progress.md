@@ -1768,6 +1768,19 @@
           lint/typecheck ผ่าน · check-vocab-02 4,543 ผ่าน · media:check ผิดพลาด 0
         · รอบ 3: shake → ลูกแซกหลากสี (v2 มีชื่อยี่ห้อ) · woman → ผู้หญิงผู้ใหญ่ชุดม่วง (v2 ดูเป็นเด็กสาว ชน girl) · bandage → ภาพวาดพลาสเตอร์ไขว้
           (v2 มีคราบแดงเหมือนเลือด) · ⚠️ ค้างไว้ทำตอนใส่ภาพ AI: guard ภาพซ้ำให้เทียบ hash ไฟล์ด้วย (ภาพ AI ไม่มี pageUrl)
+  - [ ] 13.2.5 สร้างเสียง Stage 2 ครบ (2,082 ไฟล์) — รอแชททดสอบ
+        · Docker ใช้ไม่ได้: Virtual Machine Platform ถูกปิด (สงสัย LDPlayer หรืออัปเดต Windows Insider 26300) และเปิดใหม่ไม่ได้เพราะ Windows Update
+          ค้างดาวน์โหลด 0% → ผู้ใช้เลือก Kokoro-FastAPI แบบไม่ใช้ Docker (CPU — ตัวเดียวกับ image เดิม)
+        · ติดตั้งนอกโปรเจกต์ที่ C:\tools\kokoro-fastapi: git tag v0.10.0 · uv venv Python 3.12 + `uv pip install -e ".[cpu]"` (torch 2.8.0+cpu) ·
+          โมเดล Kokoro-82M ผ่าน docker/scripts/download_model.py (ปัก commit HF + ตรวจ sha256) · ลบ inno_tuner (ฟีเจอร์โคลนเสียง ปิดอยู่ ไม่ใช้) ·
+          eSpeak NG 1.52.0 (ผู้ใช้ติดตั้ง C:\Program Files\eSpeak NG) · เสียงตัวละครที่ voices.json ใช้ครบ 11 ตัว
+        · เปิดเซิร์ฟเวอร์ (ผูก 127.0.0.1 เท่านั้น — สคริปต์ของเขาผูก 0.0.0.0): ใน C:\tools\kokoro-fastapi ตั้ง PHONEMIZER_ESPEAK_LIBRARY=
+          "C:\Program Files\eSpeak NG\libespeak-ng.dll", PYTHONUTF8=1, USE_GPU=false, PROJECT_ROOT/PYTHONPATH/MODEL_DIR/VOICES_DIR ตาม start-cpu.ps1 แล้ว
+          `.venv\Scripts\python.exe -m uvicorn api.src.main:app --host 127.0.0.1 --port 8880` · .env.local ไม่ต้องแก้
+        · เทียบกับไฟล์ Stage 1 เดิม 4 ไฟล์ (dog/mom/ประโยค): ความยาว + ขนาดไฟล์ตรงกันทุกไฟล์ · ผู้ใช้ฟังแล้ว "ok"
+        · `npm run audio:generate -- --stage 2`: สำเร็จ 2,082/2,082 (คำศัพท์ 1,760 · บทสนทนาบทเรียน 40 บท 304 · สถานที่ 2 หัวข้อ 18) ·
+          อัปเดตไฟล์คำศัพท์ 320 คำ + บทสนทนา 42 ไฟล์ · ตัวอักษร 41,158 (kokoro ฟรี) · dry-run ซ้ำ = 0 · media:check ผิดพลาด 0 (คำเตือน 46 = ภาพเท่านั้น) ·
+          public/media/audio รวม 29 MB · ผู้ใช้ฟัง Lily (af_sky) เทียบผู้เรียน (af_kore) บท 008/040 แล้ว "โอเค" → ไม่ต้องเปลี่ยนเป็น af_aoede
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

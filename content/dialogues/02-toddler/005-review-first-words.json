@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Picnic time! What's in the bag?",
       "thai": "ได้เวลาปิกนิกแล้ว ในกระเป๋ามีอะไรเอ่ย",
-      "thaiPhonetic": "พิก-นิก ไทม์ วัทส์ อิน เดอะ แบ็ก"
+      "thaiPhonetic": "พิก-นิก ไทม์ วัทส์ อิน เดอะ แบ็ก",
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
       "acceptedAnswers": [
         "cookies",
         "a cookie"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look over there! What animal is that?",
       "thai": "ดูตรงนั้นสิ นั่นสัตว์อะไร",
-      "thaiPhonetic": "ลุค โอ-เว่อร์ แดร์ วัท แอ-นิ-เมิ่ล อิซ แด็ท"
+      "thaiPhonetic": "ลุค โอ-เว่อร์ แดร์ วัท แอ-นิ-เมิ่ล อิซ แด็ท",
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "a rabbit",
         "bunny"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Listen! Choo choo! What's coming?",
       "thai": "ฟังสิ ฉึกฉัก อะไรกำลังมา",
-      "thaiPhonetic": "ลิ-เซิ่น ชู ชู วัทส์ คัม-มิ่ง"
+      "thaiPhonetic": "ลิ-เซิ่น ชู ชู วัทส์ คัม-มิ่ง",
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a train",
         "it's a train"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Let's eat! What do you want to sit on?",
       "thai": "มากินกันเถอะ อยากนั่งบนอะไรจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ อีท วัท ดู ยู วานท์ ทู ซิท อาน"
+      "thaiPhonetic": "เล็ทส์ อีท วัท ดู ยู วานท์ ทู ซิท อาน",
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "a chair",
         "the chair"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Okay! Here's your chair.",
       "thai": "ได้จ้ะ นี่เก้าอี้ของหนู",
-      "thaiPhonetic": "โอ-เค เฮียร์ส ยัวร์ แชร์"
+      "thaiPhonetic": "โอ-เค เฮียร์ส ยัวร์ แชร์",
+      "audio": "audio/dialogues/02-toddler/005-review-first-words/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's clean up! There's dirt on the floor. What do we do?",
       "thai": "มาทำความสะอาดกัน มีฝุ่นบนพื้น เราทำอะไรดี",
-      "thaiPhonetic": "เล็ทส์ คลีน อัพ แดร์ส เดิร์ท อาน เดอะ ฟลอร์ วัท ดู วี ดู"
+      "thaiPhonetic": "เล็ทส์ คลีน อัพ แดร์ส เดิร์ท อาน เดอะ ฟลอร์ วัท ดู วี ดู",
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "sweep the floor",
         "i sweep floor"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Great! Now let's help in the kitchen. Look at the sink!",
       "thai": "เยี่ยม ทีนี้ไปช่วยในครัวกัน ดูอ่างล้างจานสิ",
-      "thaiPhonetic": "เกรท นาว เล็ทส์ เฮลพ์ อิน เดอะ คิ-เชิ่น ลุค แอท เดอะ ซิงค์"
+      "thaiPhonetic": "เกรท นาว เล็ทส์ เฮลพ์ อิน เดอะ คิ-เชิ่น ลุค แอท เดอะ ซิงค์",
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "wash the dishes",
         "i wash dishes"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Last job! Look at the fish tank. What do they need?",
       "thai": "งานสุดท้าย ดูตู้ปลาสิ ปลาต้องการอะไร",
-      "thaiPhonetic": "แลสท์ จ็อบ ลุค แอท เดอะ ฟิช แทงค์ วัท ดู เด นีด"
+      "thaiPhonetic": "แลสท์ จ็อบ ลุค แอท เดอะ ฟิช แทงค์ วัท ดู เด นีด",
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "thaiPhonetic": "ฟีด ฟิช",
       "acceptedAnswers": [
         "feed the fish"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Thank you for helping, sweetie!",
       "thai": "ขอบใจที่ช่วยนะลูก",
-      "thaiPhonetic": "แธงค์-ยู ฟอร์ เฮล-ปิ้ง สวี-ดี้"
+      "thaiPhonetic": "แธงค์-ยู ฟอร์ เฮล-ปิ้ง สวี-ดี้",
+      "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-7.mp3"
     }
   ]
 }

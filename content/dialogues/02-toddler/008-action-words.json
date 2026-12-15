@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I have the ball. What should I do?",
       "thai": "พี่มีลูกบอล พี่ควรทำอะไรดี",
-      "thaiPhonetic": "อาย แฮฟว์ เดอะ บอล วัท ชู้ด อาย ดู"
+      "thaiPhonetic": "อาย แฮฟว์ เดอะ บอล วัท ชู้ด อาย ดู",
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "kick it",
         "throw",
         "throw it"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "This box is heavy. Push or pull?",
       "thai": "กล่องนี้หนัก ดันหรือดึงดี",
-      "thaiPhonetic": "ดิส บากซ์ อิซ เฮ-วี่ พุช ออร์ พูล"
+      "thaiPhonetic": "ดิส บากซ์ อิซ เฮ-วี่ พุช ออร์ พูล",
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "push it",
         "pull",
         "pull it"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Thank you! The door is open. What do we do?",
       "thai": "ขอบใจจ้ะ ประตูเปิดอยู่ เราต้องทำอะไร",
-      "thaiPhonetic": "แธงค์-ยู เดอะ ดอร์ อิซ โอ-เพิ่น วัท ดู วี ดู"
+      "thaiPhonetic": "แธงค์-ยู เดอะ ดอร์ อิซ โอ-เพิ่น วัท ดู วี ดู",
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "close it",
         "close the door"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Good job!",
       "thai": "เก่งมาก",
-      "thaiPhonetic": "กู๊ด จ็อบ"
+      "thaiPhonetic": "กู๊ด จ็อบ",
+      "audio": "audio/dialogues/02-toddler/008-action-words/turn-7.mp3"
     }
   ]
 }

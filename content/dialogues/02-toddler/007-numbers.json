@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's build a tower! How many blocks do you have?",
       "thai": "มาต่อหอคอยกัน หนูมีบล็อกกี่ก้อน",
-      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ทาว-เว่อร์ ฮาว เม-นี่ บลากส์ ดู ยู แฮฟว์"
+      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ทาว-เว่อร์ ฮาว เม-นี่ บลากส์ ดู ยู แฮฟว์",
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "ธรี",
       "acceptedAnswers": [
         "three blocks"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Three blocks. I have two more. How many now?",
       "thai": "สามก้อน พ่อมีอีกสองก้อน ตอนนี้มีกี่ก้อน",
-      "thaiPhonetic": "ธรี บลากส์ อาย แฮฟว์ ทู มอร์ ฮาว เม-นี่ นาว"
+      "thaiPhonetic": "ธรี บลากส์ อาย แฮฟว์ ทู มอร์ ฮาว เม-นี่ นาว",
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -39,7 +42,8 @@
       "thaiPhonetic": "ไฟว์",
       "acceptedAnswers": [
         "five blocks"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +51,8 @@
       "id": "turn-5",
       "text": "Good counting! What comes after nine?",
       "thai": "นับเก่งมาก ต่อจากเก้าคือเลขอะไร",
-      "thaiPhonetic": "กู๊ด เคาน์-ทิ่ง วัท คัมส์ แอฟ-เท่อร์ ไนน์"
+      "thaiPhonetic": "กู๊ด เคาน์-ทิ่ง วัท คัมส์ แอฟ-เท่อร์ ไนน์",
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +60,8 @@
       "text": "Ten!",
       "thai": "สิบ",
       "thaiPhonetic": "เท็น",
-      "acceptedAnswers": []
+      "acceptedAnswers": [],
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +69,8 @@
       "id": "turn-7",
       "text": "Yes, ten! Uh-oh, the tower fell down!",
       "thai": "ใช่แล้ว สิบ อุ๊ย หอคอยล้มแล้ว",
-      "thaiPhonetic": "เยส เท็น อะ-โอ เดอะ ทาว-เว่อร์ เฟล ดาวน์"
+      "thaiPhonetic": "เยส เท็น อะ-โอ เดอะ ทาว-เว่อร์ เฟล ดาวน์",
+      "audio": "audio/dialogues/02-toddler/007-numbers/turn-7.mp3"
     }
   ]
 }

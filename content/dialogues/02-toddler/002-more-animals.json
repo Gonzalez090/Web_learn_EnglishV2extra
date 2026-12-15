@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at this book! Who's this?",
       "thai": "ดูหนังสือเล่มนี้สิ นี่ใครเอ่ย",
-      "thaiPhonetic": "ลุค แอท ดิส บุ๊ค ฮูส์ ดิส"
+      "thaiPhonetic": "ลุค แอท ดิส บุ๊ค ฮูส์ ดิส",
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a lion",
         "it's a lion"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yes, a big lion! And who's this?",
       "thai": "ใช่แล้ว สิงโตตัวใหญ่ แล้วนี่ใครเอ่ย",
-      "thaiPhonetic": "เยส อะ บิก ไล-เอิ่น แอนด์ ฮูส์ ดิส"
+      "thaiPhonetic": "เยส อะ บิก ไล-เอิ่น แอนด์ ฮูส์ ดิส",
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a monkey",
         "it's a monkey"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Good job! This one has stripes. What is it?",
       "thai": "เก่งมาก ตัวนี้มีลายทาง ตัวอะไรเอ่ย",
-      "thaiPhonetic": "กู๊ด จ็อบ ดิส วัน แฮซ สไตรพ์ส วัท อิซ อิท"
+      "thaiPhonetic": "กู๊ด จ็อบ ดิส วัน แฮซ สไตรพ์ส วัท อิซ อิท",
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "a zebra",
         "it's a zebra"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "That's right! You know so many animals.",
       "thai": "ถูกต้อง หนูรู้จักสัตว์ตั้งหลายตัวเลย",
-      "thaiPhonetic": "แด็ทส์ ไรท์ ยู โน โซ เม-นี่ แอ-นิ-เมิ่ลส์"
+      "thaiPhonetic": "แด็ทส์ ไรท์ ยู โน โซ เม-นี่ แอ-นิ-เมิ่ลส์",
+      "audio": "audio/dialogues/02-toddler/002-more-animals/turn-7.mp3"
     }
   ]
 }

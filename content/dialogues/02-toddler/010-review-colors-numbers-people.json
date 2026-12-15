@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Look at the balloons! What color is that one?",
       "thai": "ดูลูกโป่งสิ ลูกนั้นสีอะไร",
-      "thaiPhonetic": "ลุค แอท เดอะ บะ-ลูนส์ วัท คัล-เล่อร์ อิซ แด็ท วัน"
+      "thaiPhonetic": "ลุค แอท เดอะ บะ-ลูนส์ วัท คัล-เล่อร์ อิซ แด็ท วัน",
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "thaiPhonetic": "บลู",
       "acceptedAnswers": [
         "it's blue"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "How many balloons do you want?",
       "thai": "หนูอยากได้ลูกโป่งกี่ลูก",
-      "thaiPhonetic": "ฮาว เม-นี่ บะ-ลูนส์ ดู ยู วานท์"
+      "thaiPhonetic": "ฮาว เม-นี่ บะ-ลูนส์ ดู ยู วานท์",
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "two balloons",
         "one",
         "three"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Here you go. Who's that man in the white coat?",
       "thai": "นี่จ้ะ ผู้ชายที่ใส่เสื้อคลุมสีขาวคนนั้นคือใคร",
-      "thaiPhonetic": "เฮียร์ ยู โก ฮูส์ แด็ท แมน อิน เดอะ ไวท์ โคท"
+      "thaiPhonetic": "เฮียร์ ยู โก ฮูส์ แด็ท แมน อิน เดอะ ไวท์ โคท",
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a doctor",
         "it's a doctor"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Can you help me open the bag?",
       "thai": "ช่วยพ่อเปิดถุงหน่อยได้ไหม",
-      "thaiPhonetic": "แคน ยู เฮลพ์ มี โอ-เพิ่น เดอะ แบ็ก"
+      "thaiPhonetic": "แคน ยู เฮลพ์ มี โอ-เพิ่น เดอะ แบ็ก",
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "thaiPhonetic": "โอ-เพิ่น",
       "acceptedAnswers": [
         "open it"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Thanks, sweetie!",
       "thai": "ขอบใจจ้ะลูก",
-      "thaiPhonetic": "แธงค์ส สวี-ดี้"
+      "thaiPhonetic": "แธงค์ส สวี-ดี้",
+      "audio": "audio/dialogues/02-toddler/010-review-colors-numbers-people/turn-9.mp3"
     }
   ]
 }

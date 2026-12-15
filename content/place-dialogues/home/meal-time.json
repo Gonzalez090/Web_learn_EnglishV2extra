@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Dinner time! Come and sit down.",
       "thai": "ได้เวลากินข้าวเย็นแล้ว มานั่งเร็ว",
-      "thaiPhonetic": "ดิน-เน่อร์ ไทม์ คัม แอนด์ ซิท ดาวน์"
+      "thaiPhonetic": "ดิน-เน่อร์ ไทม์ คัม แอนด์ ซิท ดาวน์",
+      "audio": "audio/places/home/meal-time/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
       "acceptedAnswers": [
         "i am hungry",
         "hungry"
-      ]
+      ],
+      "audio": "audio/places/home/meal-time/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Here's some rice and soup.",
       "thai": "นี่ข้าวกับซุปจ้ะ",
-      "thaiPhonetic": "เฮียร์ส ซัม ไร้ซ์ แอนด์ ซูพ"
+      "thaiPhonetic": "เฮียร์ส ซัม ไร้ซ์ แอนด์ ซูพ",
+      "audio": "audio/places/home/meal-time/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -40,7 +43,8 @@
       "id": "turn-4",
       "text": "Careful, it's hot!",
       "thai": "ระวังนะ ร้อน",
-      "thaiPhonetic": "แคร์-ฟุล อิทส์ ฮาท"
+      "thaiPhonetic": "แคร์-ฟุล อิทส์ ฮาท",
+      "audio": "audio/places/home/meal-time/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +55,8 @@
       "acceptedAnswers": [
         "it's hot",
         "hot"
-      ]
+      ],
+      "audio": "audio/places/home/meal-time/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +64,8 @@
       "id": "turn-6",
       "text": "Blow on it first. Yummy? Do you want more?",
       "thai": "เป่าก่อนนะ อร่อยไหม อยากได้อีกไหม",
-      "thaiPhonetic": "โบลว์ อาน อิท เฟิร์สท์ ยัม-มี่ ดู ยู วานท์ มอร์"
+      "thaiPhonetic": "โบลว์ อาน อิท เฟิร์สท์ ยัม-มี่ ดู ยู วานท์ มอร์",
+      "audio": "audio/places/home/meal-time/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -70,7 +76,8 @@
       "acceptedAnswers": [
         "more soup",
         "yes please"
-      ]
+      ],
+      "audio": "audio/places/home/meal-time/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -78,7 +85,8 @@
       "id": "turn-8",
       "text": "Here you go. Wow, your bowl is empty! All done?",
       "thai": "นี่จ้ะ ว้าว ชามว่างแล้ว กินเสร็จหรือยัง",
-      "thaiPhonetic": "เฮียร์ ยู โก ว้าว ยัวร์ โบวล์ อิซ เอ็มพ์-ตี้ ออล-ดัน"
+      "thaiPhonetic": "เฮียร์ ยู โก ว้าว ยัวร์ โบวล์ อิซ เอ็มพ์-ตี้ ออล-ดัน",
+      "audio": "audio/places/home/meal-time/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +97,8 @@
       "acceptedAnswers": [
         "all done",
         "i'm done"
-      ]
+      ],
+      "audio": "audio/places/home/meal-time/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +106,8 @@
       "id": "turn-10",
       "text": "Good job! Let's clean up.",
       "thai": "เก่งมาก มาเก็บกวาดกันเถอะ",
-      "thaiPhonetic": "กู๊ด จ็อบ เล็ทส์ คลีน อัพ"
+      "thaiPhonetic": "กู๊ด จ็อบ เล็ทส์ คลีน อัพ",
+      "audio": "audio/places/home/meal-time/turn-10.mp3"
     }
   ]
 }

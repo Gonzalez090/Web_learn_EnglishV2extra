@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's bake! I put flour and eggs in the bowl. Can you help?",
       "thai": "มาอบขนมกัน พ่อใส่แป้งกับไข่ลงในชาม ช่วยพ่อหน่อยได้ไหม",
-      "thaiPhonetic": "เล็ทส์ เบค อาย พุท ฟลาว-เวอร์ แอนด์ เอ้กส์ อิน เดอะ โบวล์ แคน ยู เฮลพ์"
+      "thaiPhonetic": "เล็ทส์ เบค อาย พุท ฟลาว-เวอร์ แอนด์ เอ้กส์ อิน เดอะ โบวล์ แคน ยู เฮลพ์",
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "i mix it",
         "i can mix it"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Good mixing! Now what do we make?",
       "thai": "คนเก่งมาก ทีนี้เราจะทำอะไรกัน",
-      "thaiPhonetic": "กู๊ด มิก-ซิ่ง นาว วัท ดู วี เมค"
+      "thaiPhonetic": "กู๊ด มิก-ซิ่ง นาว วัท ดู วี เมค",
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "we bake cookies",
         "cookies"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yes! Stay back, it's very hot. What is it?",
       "thai": "ใช่ ถอยออกมาหน่อยนะ ร้อนมาก นั่นคืออะไร",
-      "thaiPhonetic": "เยส สเต แบ็ค อิทส์ เว-รี่ ฮาท วัท อิซ อิท"
+      "thaiPhonetic": "เยส สเต แบ็ค อิทส์ เว-รี่ ฮาท วัท อิซ อิท",
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "the oven is hot",
         "oven"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "That's right. Only grown-ups touch the oven.",
       "thai": "ถูกต้อง เตาอบให้ผู้ใหญ่จับเท่านั้นนะ",
-      "thaiPhonetic": "แด็ทส์ ไรท์ โอน-ลี่ โกรน-อัพส์ ทัช เดอะ อะ-เวิ่น"
+      "thaiPhonetic": "แด็ทส์ ไรท์ โอน-ลี่ โกรน-อัพส์ ทัช เดอะ อะ-เวิ่น",
+      "audio": "audio/dialogues/02-toddler/028-in-the-kitchen/turn-7.mp3"
     }
   ]
 }

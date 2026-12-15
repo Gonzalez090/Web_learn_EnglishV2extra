@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's sing the animal song! Woof, woof! Who's that?",
       "thai": "มาร้องเพลงสัตว์กัน โฮ่ง โฮ่ง นั่นใครเอ่ย",
-      "thaiPhonetic": "เล็ทส์ ซิง เดอะ แอ-นิ-เมิ่ล ซอง วูฟ วูฟ ฮูส์ แด็ท"
+      "thaiPhonetic": "เล็ทส์ ซิง เดอะ แอ-นิ-เมิ่ล ซอง วูฟ วูฟ ฮูส์ แด็ท",
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "ด็อก บาร์คส์",
       "acceptedAnswers": [
         "the dog barks"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Moo, moo! Who's that?",
       "thai": "มอ มอ นั่นใครเอ่ย",
-      "thaiPhonetic": "มู มู ฮูส์ แด็ท"
+      "thaiPhonetic": "มู มู ฮูส์ แด็ท",
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -39,7 +42,8 @@
       "thaiPhonetic": "คาว มูส์",
       "acceptedAnswers": [
         "the cow moos"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +51,8 @@
       "id": "turn-5",
       "text": "Now let's hop like a frog! Who hops?",
       "thai": "ทีนี้มากระโดดเหมือนกบกัน ใครกระโดดเอ่ย",
-      "thaiPhonetic": "นาว เล็ทส์ ฮาพ ไลค์ อะ ฟราก ฮู ฮาพส์"
+      "thaiPhonetic": "นาว เล็ทส์ ฮาพ ไลค์ อะ ฟราก ฮู ฮาพส์",
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +62,8 @@
       "thaiPhonetic": "ฟราก ฮาพส์",
       "acceptedAnswers": [
         "the frog hops"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +71,8 @@
       "id": "turn-7",
       "text": "Hop, hop, hop! You're a great frog!",
       "thai": "กระโดด กระโดด กระโดด หนูเป็นกบที่เก่งมาก",
-      "thaiPhonetic": "ฮาพ ฮาพ ฮาพ ยัวร์ อะ เกรท ฟราก"
+      "thaiPhonetic": "ฮาพ ฮาพ ฮาพ ยัวร์ อะ เกรท ฟราก",
+      "audio": "audio/dialogues/02-toddler/026-what-animals-do/turn-7.mp3"
     }
   ]
 }

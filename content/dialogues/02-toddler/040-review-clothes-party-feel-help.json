@@ -14,7 +14,8 @@
       "id": "turn-1",
       "text": "Brr, it's cold this morning! What do you need?",
       "thai": "บรื๋อ เช้านี้หนาวจัง หนูต้องใช้อะไร",
-      "thaiPhonetic": "เบอร์ร อิทส์ โคลด์ ดิส มอร์-นิ่ง วัท ดู ยู นีด"
+      "thaiPhonetic": "เบอร์ร อิทส์ โคลด์ ดิส มอร์-นิ่ง วัท ดู ยู นีด",
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
       "acceptedAnswers": [
         "my warm sweater",
         "sweater"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Look, I'm making a face!",
       "thai": "ดูสิ พี่ทำหน้าตลก",
-      "thaiPhonetic": "ลุค อายม์ เม-คิ่ง อะ เฟส"
+      "thaiPhonetic": "ลุค อายม์ เม-คิ่ง อะ เฟส",
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
       "acceptedAnswers": [
         "a funny face",
         "that's a funny face"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Can you help me with the dishes? What do we use?",
       "thai": "ช่วยแม่ล้างจานหน่อยได้ไหม เราใช้อะไรล้าง",
-      "thaiPhonetic": "แคน ยู เฮลพ์ มี วิธ เดอะ ดิช-ชิส วัท ดู วี ยูส"
+      "thaiPhonetic": "แคน ยู เฮลพ์ มี วิธ เดอะ ดิช-ชิส วัท ดู วี ยูส",
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "a wet sponge",
         "sponge"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Time for bed. Are you excited for tomorrow?",
       "thai": "ได้เวลานอนแล้ว ตื่นเต้นกับพรุ่งนี้ไหม",
-      "thaiPhonetic": "ไทม์ ฟอร์ เบด อาร์ ยู อิก-ไซ-ดิด ฟอร์ ทู-มา-โร่ว"
+      "thaiPhonetic": "ไทม์ ฟอร์ เบด อาร์ ยู อิก-ไซ-ดิด ฟอร์ ทู-มา-โร่ว",
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "i'm so excited",
         "excited"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Me too! Good night!",
       "thai": "พ่อก็ด้วย ราตรีสวัสดิ์",
-      "thaiPhonetic": "มี ทู กู๊ด-ไนท์"
+      "thaiPhonetic": "มี ทู กู๊ด-ไนท์",
+      "audio": "audio/dialogues/02-toddler/040-review-clothes-party-feel-help/turn-9.mp3"
     }
   ]
 }

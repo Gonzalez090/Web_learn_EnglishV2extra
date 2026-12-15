@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Oh no, you fell down! What's wrong?",
       "thai": "แย่แล้ว หนูล้ม เป็นอะไรไหม",
-      "thaiPhonetic": "โอ โน ยู เฟล ดาวน์ วัทส์ รอง"
+      "thaiPhonetic": "โอ โน ยู เฟล ดาวน์ วัทส์ รอง",
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "ouch it hurts",
         "my knee hurts"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Let me see your knee. Poor baby.",
       "thai": "ขอแม่ดูเข่าหน่อย น่าสงสารจัง",
-      "thaiPhonetic": "เล็ท มี ซี ยัวร์ นี พัวร์ เบ-บี้"
+      "thaiPhonetic": "เล็ท มี ซี ยัวร์ นี พัวร์ เบ-บี้",
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "thaiPhonetic": "คิส บู-บู",
       "acceptedAnswers": [
         "kiss my boo-boo"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Mwah! All better. Oh, your nose is runny.",
       "thai": "จุ๊บ หายแล้ว อ้าว น้ำมูกไหลนี่นา",
-      "thaiPhonetic": "มวา ออล เบ-เด้อร์ โอ ยัวร์ โนส อิซ รัน-นี่"
+      "thaiPhonetic": "มวา ออล เบ-เด้อร์ โอ ยัวร์ โนส อิซ รัน-นี่",
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +63,8 @@
       "thaiPhonetic": "ทิ-ชู พลีส",
       "acceptedAnswers": [
         "tissue"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +72,8 @@
       "id": "turn-7",
       "text": "Here you go. Do you feel better now?",
       "thai": "นี่จ้ะ รู้สึกดีขึ้นหรือยัง",
-      "thaiPhonetic": "เฮียร์ ยู โก ดู ยู ฟีล เบ-เด้อร์ นาว"
+      "thaiPhonetic": "เฮียร์ ยู โก ดู ยู ฟีล เบ-เด้อร์ นาว",
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -76,7 +83,8 @@
       "thaiPhonetic": "ฟีล เบ-เด้อร์",
       "acceptedAnswers": [
         "i feel better"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +92,8 @@
       "id": "turn-9",
       "text": "Good! Let's rest on the couch.",
       "thai": "ดีจัง ไปพักบนโซฟากันนะ",
-      "thaiPhonetic": "กู๊ด เล็ทส์ เรสท์ อาน เดอะ เคาช์"
+      "thaiPhonetic": "กู๊ด เล็ทส์ เรสท์ อาน เดอะ เคาช์",
+      "audio": "audio/dialogues/02-toddler/027-ouch/turn-9.mp3"
     }
   ]
 }

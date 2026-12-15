@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Snack time! What would you like?",
       "thai": "ได้เวลากินขนมแล้ว อยากได้อะไรจ๊ะ",
-      "thaiPhonetic": "สแน็ก ไทม์ วัท วู้ด ยู ไลค์"
+      "thaiPhonetic": "สแน็ก ไทม์ วัท วู้ด ยู ไลค์",
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "i want juice please",
         "juice please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Here you go. What do you want to play with?",
       "thai": "นี่จ้ะ แล้วอยากเล่นอะไร",
-      "thaiPhonetic": "เฮียร์ ยู โก วัท ดู ยู วานท์ ทู เพลย์ วิธ"
+      "thaiPhonetic": "เฮียร์ ยู โก วัท ดู ยู วานท์ ทู เพลย์ วิธ",
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "the toy robot",
         "robot"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Great! Now let's draw. What do you need?",
       "thai": "ดีเลย ทีนี้มาวาดรูปกัน จะวาดรูปต้องใช้อะไรจ๊ะ",
-      "thaiPhonetic": "เกรท นาว เล็ทส์ ดรอ วัท ดู ยู นีด"
+      "thaiPhonetic": "เกรท นาว เล็ทส์ ดรอ วัท ดู ยู นีด",
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "the red crayon",
         "crayon"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Here's your red crayon. Have fun!",
       "thai": "นี่สีเทียนสีแดงจ้ะ สนุกนะ",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ เร้ด เคร-ยาน แฮฟว์ ฟัน"
+      "thaiPhonetic": "เฮียร์ส ยัวร์ เร้ด เคร-ยาน แฮฟว์ ฟัน",
+      "audio": "audio/dialogues/02-toddler/022-i-want/turn-7.mp3"
     }
   ]
 }

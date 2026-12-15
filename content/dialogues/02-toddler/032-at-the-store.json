@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We need lots of food today. What do we push?",
       "thai": "วันนี้เราต้องซื้อของเยอะ เราต้องเข็นอะไร",
-      "thaiPhonetic": "วี นีด ลาทส์ ออฟ ฟูด ทู-เด วัท ดู วี พุช"
+      "thaiPhonetic": "วี นีด ลาทส์ ออฟ ฟูด ทู-เด วัท ดู วี พุช",
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "push the cart",
         "i push cart"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "The cereal is way up high. Where is it?",
       "thai": "ซีเรียลอยู่สูงมาก มันอยู่ตรงไหน",
-      "thaiPhonetic": "เดอะ เซีย-เรียล อิซ เว อัพ ไฮ แวร์ อิซ อิท"
+      "thaiPhonetic": "เดอะ เซีย-เรียล อิซ เว อัพ ไฮ แวร์ อิซ อิท",
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "ทาพ เชลฟ์",
       "acceptedAnswers": [
         "on the top shelf"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Hi there! That's ten dollars, please.",
       "thai": "สวัสดีครับ ทั้งหมดสิบดอลลาร์ครับ",
-      "thaiPhonetic": "ไฮ แดร์ แด็ทส์ เท็น ดา-เล่อร์ส พลีส"
+      "thaiPhonetic": "ไฮ แดร์ แด็ทส์ เท็น ดา-เล่อร์ส พลีส",
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i'll pay",
         "i pay with my money"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Thank you! Have a nice day!",
       "thai": "ขอบคุณครับ ขอให้เป็นวันที่ดีนะครับ",
-      "thaiPhonetic": "แธงค์-ยู แฮฟว์ อะ ไนซ์ เด"
+      "thaiPhonetic": "แธงค์-ยู แฮฟว์ อะ ไนซ์ เด",
+      "audio": "audio/dialogues/02-toddler/032-at-the-store/turn-7.mp3"
     }
   ]
 }

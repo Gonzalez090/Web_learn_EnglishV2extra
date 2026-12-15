@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Oh no, what do I need to open the door?",
       "thai": "แย่แล้ว แม่ต้องใช้อะไรเปิดประตูนะ",
-      "thaiPhonetic": "โอ โน วัท ดู อาย นีด ทู โอ-เพิ่น เดอะ ดอร์"
+      "thaiPhonetic": "โอ โน วัท ดู อาย นีด ทู โอ-เพิ่น เดอะ ดอร์",
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "keys",
         "the key"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Thank you! Now, where do we sit?",
       "thai": "ขอบใจจ้ะ แล้วเรานั่งตรงไหนดี",
-      "thaiPhonetic": "แธงค์-ยู นาว แวร์ ดู วี ซิท"
+      "thaiPhonetic": "แธงค์-ยู นาว แวร์ ดู วี ซิท",
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "chair",
         "the couch"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yes, on the couch. And where does the trash go?",
       "thai": "ใช่ นั่งบนโซฟา แล้วขยะต้องทิ้งที่ไหนจ๊ะ",
-      "thaiPhonetic": "เยส อาน เดอะ เคาช์ แอนด์ แวร์ ดัซ เดอะ แทรช โก"
+      "thaiPhonetic": "เยส อาน เดอะ เคาช์ แอนด์ แวร์ ดัซ เดอะ แทรช โก",
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "thaiPhonetic": "แทรช-แคน",
       "acceptedAnswers": [
         "in the trash can"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Good job, little helper!",
       "thai": "เก่งมากเลย ผู้ช่วยตัวน้อย",
-      "thaiPhonetic": "กู๊ด จ็อบ ลิ-เดิ้ล เฮล-เพ่อร์"
+      "thaiPhonetic": "กู๊ด จ็อบ ลิ-เดิ้ล เฮล-เพ่อร์",
+      "audio": "audio/dialogues/02-toddler/004-around-the-house/turn-7.mp3"
     }
   ]
 }

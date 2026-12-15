@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Wow, a giant slide! What do you want to do?",
       "thai": "ว้าว กระดานลื่นยักษ์ หนูอยากทำอะไร",
-      "thaiPhonetic": "ว้าว อะ ไจ-เอิ่นท์ สไลด์ วัท ดู ยู วานท์ ทู ดู"
+      "thaiPhonetic": "ว้าว อะ ไจ-เอิ่นท์ สไลด์ วัท ดู ยู วานท์ ทู ดู",
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "thaiPhonetic": "สไลด์ ดาวน์",
       "acceptedAnswers": [
         "i slide down"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Uh-oh, dark clouds. What's coming?",
       "thai": "อุ๊ย เมฆดำ อะไรกำลังมา",
-      "thaiPhonetic": "อะ-โอ ดาร์ค คลาวด์ส วัทส์ คัม-มิ่ง"
+      "thaiPhonetic": "อะ-โอ ดาร์ค คลาวด์ส วัทส์ คัม-มิ่ง",
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "a scary storm",
         "storm"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Quick, under here! Are you hungry? Look, a fruit stand.",
       "thai": "เร็ว มาหลบตรงนี้ หิวไหม ดูสิ ร้านผลไม้",
-      "thaiPhonetic": "ควิก อัน-เด้อร์ เฮียร์ อาร์ ยู ฮัง-กรี้ ลุค อะ ฟรูท สแตนด์"
+      "thaiPhonetic": "ควิก อัน-เด้อร์ เฮียร์ อาร์ ยู ฮัง-กรี้ ลุค อะ ฟรูท สแตนด์",
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "strawberry please",
         "strawberry"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Who wants to pay?",
       "thai": "ใครอยากจ่ายเงิน",
-      "thaiPhonetic": "ฮู วานท์ส ทู เพ"
+      "thaiPhonetic": "ฮู วานท์ส ทู เพ",
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "i'll pay",
         "i pay daddy"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Okay, here's the money!",
       "thai": "ได้เลย นี่เงินจ้ะ",
-      "thaiPhonetic": "โอ-เค เฮียร์ส เดอะ มัน-นี่"
+      "thaiPhonetic": "โอ-เค เฮียร์ส เดอะ มัน-นี่",
+      "audio": "audio/dialogues/02-toddler/035-review-play-shop-weather-food/turn-9.mp3"
     }
   ]
 }

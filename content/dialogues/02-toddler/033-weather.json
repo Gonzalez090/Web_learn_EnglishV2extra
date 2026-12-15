@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look outside! It's raining. What do we open?",
       "thai": "ดูข้างนอกสิ ฝนตก เราต้องกางอะไร",
-      "thaiPhonetic": "ลุค เอาท์-ไซด์ อิทส์ เร-นิ่ง วัท ดู วี โอ-เพิ่น"
+      "thaiPhonetic": "ลุค เอาท์-ไซด์ อิทส์ เร-นิ่ง วัท ดู วี โอ-เพิ่น",
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "open the umbrella",
         "umbrella"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Good! And what goes on your feet?",
       "thai": "เก่งมาก แล้วอะไรใส่ที่เท้า",
-      "thaiPhonetic": "กู๊ด แอนด์ วัท โกส์ อาน ยัวร์ ฟีท"
+      "thaiPhonetic": "กู๊ด แอนด์ วัท โกส์ อาน ยัวร์ ฟีท",
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "my rain boots",
         "boots"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Uh-oh, mud! What did you jump in?",
       "thai": "อุ๊ย โคลน หนูกระโดดลงอะไรน่ะ",
-      "thaiPhonetic": "อะ-โอ มัด วัท ดิด ยู จัมพ์ อิน"
+      "thaiPhonetic": "อะ-โอ มัด วัท ดิด ยู จัมพ์ อิน",
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "a muddy puddle",
         "puddle"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Look up! The rain stopped. What's in the sky?",
       "thai": "ดูข้างบนสิ ฝนหยุดแล้ว บนฟ้ามีอะไร",
-      "thaiPhonetic": "ลุค อัพ เดอะ เรน สตาพท์ วัทส์ อิน เดอะ สกาย"
+      "thaiPhonetic": "ลุค อัพ เดอะ เรน สตาพท์ วัทส์ อิน เดอะ สกาย",
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "a pretty rainbow",
         "rainbow"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "So many colors!",
       "thai": "สีเยอะแยะเลย",
-      "thaiPhonetic": "โซ เม-นี่ คัล-เล่อร์ส"
+      "thaiPhonetic": "โซ เม-นี่ คัล-เล่อร์ส",
+      "audio": "audio/dialogues/02-toddler/033-weather/turn-9.mp3"
     }
   ]
 }

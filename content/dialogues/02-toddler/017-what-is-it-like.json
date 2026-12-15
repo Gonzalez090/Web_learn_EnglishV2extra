@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look what I found! Your teddy bear.",
       "thai": "ดูสิแม่เจออะไร ตุ๊กตาหมีของหนู",
-      "thaiPhonetic": "ลุค วัท อาย ฟาวนด์ ยัวร์ เท็ด-ดี้-แบร์"
+      "thaiPhonetic": "ลุค วัท อาย ฟาวนด์ ยัวร์ เท็ด-ดี้-แบร์",
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "โอลด์ เท็ด-ดี้",
       "acceptedAnswers": [
         "my old teddy"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Yes, your old teddy. And what's wrong with this car?",
       "thai": "ใช่ ตุ๊กตาหมีตัวเก่า แล้วรถคันนี้เป็นอะไร",
-      "thaiPhonetic": "เยส ยัวร์ โอลด์ เท็ด-ดี้ แอนด์ วัทส์ รอง วิธ ดิส คาร์"
+      "thaiPhonetic": "เยส ยัวร์ โอลด์ เท็ด-ดี้ แอนด์ วัทส์ รอง วิธ ดิส คาร์",
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "acceptedAnswers": [
         "it's broken",
         "broken"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Daddy can fix it. Can you lift this box?",
       "thai": "พ่อซ่อมได้จ้ะ หนูยกกล่องนี้ไหวไหม",
-      "thaiPhonetic": "แด-ดี้ แคน ฟิกซ์ อิท แคน ยู ลิฟท์ ดิส บากซ์"
+      "thaiPhonetic": "แด-ดี้ แคน ฟิกซ์ อิท แคน ยู ลิฟท์ ดิส บากซ์",
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "acceptedAnswers": [
         "it's heavy",
         "too heavy"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Okay, I'll carry it.",
       "thai": "โอเค เดี๋ยวแม่ยกเอง",
-      "thaiPhonetic": "โอ-เค อายล์ แค-รี่ อิท"
+      "thaiPhonetic": "โอ-เค อายล์ แค-รี่ อิท",
+      "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-7.mp3"
     }
   ]
 }

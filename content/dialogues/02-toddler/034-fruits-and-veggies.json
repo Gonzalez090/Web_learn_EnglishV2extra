@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at this big fruit! It's green outside and red inside.",
       "thai": "ดูผลไม้ลูกใหญ่นี่สิ ข้างนอกสีเขียว ข้างในสีแดง",
-      "thaiPhonetic": "ลุค แอท ดิส บิก ฟรูท อิทส์ กรีน เอาท์-ไซด์ แอนด์ เร้ด อิน-ไซด์"
+      "thaiPhonetic": "ลุค แอท ดิส บิก ฟรูท อิทส์ กรีน เอาท์-ไซด์ แอนด์ เร้ด อิน-ไซด์",
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "จู-ซี่ วอ-เด้อร์-เม-เลิ่น",
       "acceptedAnswers": [
         "watermelon"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Taste this yellow fruit. What is it?",
       "thai": "ชิมผลไม้สีเหลืองนี่สิ มันคืออะไร",
-      "thaiPhonetic": "เทสท์ ดิส เย-โล่ว ฟรูท วัท อิซ อิท"
+      "thaiPhonetic": "เทสท์ ดิส เย-โล่ว ฟรูท วัท อิซ อิท",
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "acceptedAnswers": [
         "a sour lemon",
         "lemon"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Ha ha, look at your face! Now let's get vegetables. What do you want?",
       "thai": "ฮ่า ฮ่า ดูหน้าหนูสิ ทีนี้ไปซื้อผักกัน อยากได้อะไร",
-      "thaiPhonetic": "ฮา ฮา ลุค แอท ยัวร์ เฟส นาว เล็ทส์ เก็ท เว็จ-ทะ-เบิ้ลส์ วัท ดู ยู วานท์"
+      "thaiPhonetic": "ฮา ฮา ลุค แอท ยัวร์ เฟส นาว เล็ทส์ เก็ท เว็จ-ทะ-เบิ้ลส์ วัท ดู ยู วานท์",
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "acceptedAnswers": [
         "corn please",
         "corn"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Okay, corn for dinner!",
       "thai": "ได้เลย มื้อเย็นกินข้าวโพดกัน",
-      "thaiPhonetic": "โอ-เค คอร์น ฟอร์ ดิน-เน่อร์"
+      "thaiPhonetic": "โอ-เค คอร์น ฟอร์ ดิน-เน่อร์",
+      "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-7.mp3"
     }
   ]
 }

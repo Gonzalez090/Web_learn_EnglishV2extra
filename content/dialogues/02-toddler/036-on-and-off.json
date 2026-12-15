@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's play dress-up! Here are Daddy's shoes. What do you do?",
       "thai": "มาเล่นแต่งตัวกัน นี่รองเท้าพ่อ หนูจะทำยังไง",
-      "thaiPhonetic": "เล็ทส์ เพลย์ เดรส-อัพ เฮียร์ อาร์ แด-ดี้ส์ ชูส์ วัท ดู ยู ดู"
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดรส-อัพ เฮียร์ อาร์ แด-ดี้ส์ ชูส์ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "put on the shoes",
         "put them on"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Ha ha, so big! Now what are these?",
       "thai": "ฮ่า ฮ่า ใหญ่จัง ทีนี้นี่อะไรน่ะ",
-      "thaiPhonetic": "ฮา ฮา โซ บิก นาว วัท อาร์ ดีส"
+      "thaiPhonetic": "ฮา ฮา โซ บิก นาว วัท อาร์ ดีส",
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "thaiPhonetic": "แกรน-ป้าส์ แกล-ซิส",
       "acceptedAnswers": [
         "glasses"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Phew, it's hot! What do you take off?",
       "thai": "เฮ้อ ร้อนจัง จะถอดอะไรออก",
-      "thaiPhonetic": "ฟิว อิทส์ ฮาท วัท ดู ยู เทค-ออฟ"
+      "thaiPhonetic": "ฟิว อิทส์ ฮาท วัท ดู ยู เทค-ออฟ",
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "acceptedAnswers": [
         "take off the hat",
         "take off my hat"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Good idea! You look so cool!",
       "thai": "ความคิดดี หนูดูเท่มากเลย",
-      "thaiPhonetic": "กู๊ด ไอ-ดี-อะ ยู ลุค โซ คูล"
+      "thaiPhonetic": "กู๊ด ไอ-ดี-อะ ยู ลุค โซ คูล",
+      "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-7.mp3"
     }
   ]
 }

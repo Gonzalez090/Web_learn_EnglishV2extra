@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's make a card for Grandma. Here are the scissors.",
       "thai": "มาทำการ์ดให้ยายกัน นี่กรรไกร",
-      "thaiPhonetic": "เล็ทส์ เมค อะ คาร์ด ฟอร์ แกรน-ม่า เฮียร์ อาร์ เดอะ ซิ-เซอร์ส"
+      "thaiPhonetic": "เล็ทส์ เมค อะ คาร์ด ฟอร์ แกรน-ม่า เฮียร์ อาร์ เดอะ ซิ-เซอร์ส",
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "i cut paper",
         "cut the paper"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Nice cutting! Snack time. What do we do with the milk?",
       "thai": "ตัดเก่งมาก ได้เวลากินขนมแล้ว เราจะทำอะไรกับนมดี",
-      "thaiPhonetic": "ไนซ์ คั-ดิ้ง สแน็ก ไทม์ วัท ดู วี ดู วิธ เดอะ มิลค์"
+      "thaiPhonetic": "ไนซ์ คั-ดิ้ง สแน็ก ไทม์ วัท ดู วี ดู วิธ เดอะ มิลค์",
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "i pour milk",
         "pour the milk"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Careful, not too much! Look what I have. Bubbles!",
       "thai": "ระวังนะ อย่าเยอะเกิน ดูสิพ่อมีอะไร ฟองสบู่",
-      "thaiPhonetic": "แคร์-ฟุล นาท ทู มัช ลุค วัท อาย แฮฟว์ บับ-เบิ้ลส์"
+      "thaiPhonetic": "แคร์-ฟุล นาท ทู มัช ลุค วัท อาย แฮฟว์ บับ-เบิ้ลส์",
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "thaiPhonetic": "โบลว์ บับ-เบิ้ลส์",
       "acceptedAnswers": [
         "i blow bubbles"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Wow, so many bubbles!",
       "thai": "ว้าว ฟองสบู่เยอะเลย",
-      "thaiPhonetic": "ว้าว โซ เม-นี่ บับ-เบิ้ลส์"
+      "thaiPhonetic": "ว้าว โซ เม-นี่ บับ-เบิ้ลส์",
+      "audio": "audio/dialogues/02-toddler/016-do-it/turn-7.mp3"
     }
   ]
 }

@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Here's half a sandwich for the train ride.",
       "thai": "นี่แซนด์วิชครึ่งชิ้นไว้กินบนรถไฟ",
-      "thaiPhonetic": "เฮียร์ส แฮฟ อะ แซน-วิช ฟอร์ เดอะ เทรน ไรด์"
+      "thaiPhonetic": "เฮียร์ส แฮฟ อะ แซน-วิช ฟอร์ เดอะ เทรน ไรด์",
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "thaiPhonetic": "มอร์ แซน-วิช",
       "acceptedAnswers": [
         "more sandwich please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "I'm wiping up the crumbs. There!",
       "thai": "พ่อเช็ดเศษขนมปังออกแล้ว เรียบร้อย",
-      "thaiPhonetic": "อายม์ ไว-ปิ้ง อัพ เดอะ ครัมส์ แดร์"
+      "thaiPhonetic": "อายม์ ไว-ปิ้ง อัพ เดอะ ครัมส์ แดร์",
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "ครัมส์ ออล-กอน",
       "acceptedAnswers": [
         "all gone"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Can I have a turn at the window?",
       "thai": "พี่ขอนั่งริมหน้าต่างบ้างได้ไหม",
-      "thaiPhonetic": "แคน อาย แฮฟว์ อะ เทิร์น แอท เดอะ วิน-โดว์"
+      "thaiPhonetic": "แคน อาย แฮฟว์ อะ เทิร์น แอท เดอะ วิน-โดว์",
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "thaiPhonetic": "ยัวร์ เทิร์น",
       "acceptedAnswers": [
         "okay your turn"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Thanks! Look, what is Mommy doing?",
       "thai": "ขอบใจนะ ดูสิ แม่กำลังทำอะไร",
-      "thaiPhonetic": "แธงค์ส ลุค วัท อิซ มา-มี่ ดู-อิ้ง"
+      "thaiPhonetic": "แธงค์ส ลุค วัท อิซ มา-มี่ ดู-อิ้ง",
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +85,8 @@
       "acceptedAnswers": [
         "mommy is reading",
         "mommy's reading"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +94,8 @@
       "id": "turn-9",
       "text": "Yes, I'm reading my book. Shh!",
       "thai": "ใช่ แม่อ่านหนังสืออยู่ จุ๊ จุ๊",
-      "thaiPhonetic": "เยส อายม์ รี-ดิ้ง มาย บุ๊ค ชู่ว์"
+      "thaiPhonetic": "เยส อายม์ รี-ดิ้ง มาย บุ๊ค ชู่ว์",
+      "audio": "audio/dialogues/02-toddler/015-review-more-mine-who/turn-9.mp3"
     }
   ]
 }

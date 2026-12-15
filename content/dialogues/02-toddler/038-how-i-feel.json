@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You didn't eat lunch. How do you feel?",
       "thai": "หนูยังไม่ได้กินข้าวเที่ยง รู้สึกยังไงบ้าง",
-      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ลันช์ ฮาว ดู ยู ฟีล"
+      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ลันช์ ฮาว ดู ยู ฟีล",
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "i am hungry",
         "hungry"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Here's a sandwich. Did you play outside? You look hot.",
       "thai": "นี่แซนด์วิช หนูไปเล่นข้างนอกมาเหรอ ดูร้อนนะ",
-      "thaiPhonetic": "เฮียร์ส อะ แซน-วิช ดิด ยู เพลย์ เอาท์-ไซด์ ยู ลุค ฮาท"
+      "thaiPhonetic": "เฮียร์ส อะ แซน-วิช ดิด ยู เพลย์ เอาท์-ไซด์ ยู ลุค ฮาท",
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "i'm so thirsty",
         "thirsty"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Look at Daddy! Bleh!",
       "thai": "ดูพ่อสิ แบร่",
-      "thaiPhonetic": "ลุค แอท แด-ดี้ เบลอะ"
+      "thaiPhonetic": "ลุค แอท แด-ดี้ เบลอะ",
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "daddy is silly",
         "silly"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Ha ha! You're laughing!",
       "thai": "ฮ่า ฮ่า หนูหัวเราะแล้ว",
-      "thaiPhonetic": "ฮา ฮา ยัวร์ แลฟ-ฟิ่ง"
+      "thaiPhonetic": "ฮา ฮา ยัวร์ แลฟ-ฟิ่ง",
+      "audio": "audio/dialogues/02-toddler/038-how-i-feel/turn-7.mp3"
     }
   ]
 }

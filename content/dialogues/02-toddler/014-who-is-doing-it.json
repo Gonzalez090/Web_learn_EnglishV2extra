@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Where is everybody? What's Mommy doing?",
       "thai": "ทุกคนอยู่ไหนกันนะ แม่ทำอะไรอยู่",
-      "thaiPhonetic": "แวร์ อิซ เอฟ-รี่-บา-ดี้ วัทส์ มา-มี่ ดู-อิ้ง"
+      "thaiPhonetic": "แวร์ อิซ เอฟ-รี่-บา-ดี้ วัทส์ มา-มี่ ดู-อิ้ง",
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "mommy is reading",
         "mommy's reading"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "And what about Daddy?",
       "thai": "แล้วพ่อล่ะ",
-      "thaiPhonetic": "แอนด์ วัท อะ-เบาท์ แด-ดี้"
+      "thaiPhonetic": "แอนด์ วัท อะ-เบาท์ แด-ดี้",
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "daddy is cooking",
         "daddy's cooking"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Mmm, it smells good! And what do you want to do?",
       "thai": "อืม หอมจัง แล้วหนูอยากทำอะไร",
-      "thaiPhonetic": "อึมม์ อิท สเมลส์ กู๊ด แอนด์ วัท ดู ยู วานท์ ทู ดู"
+      "thaiPhonetic": "อึมม์ อิท สเมลส์ กู๊ด แอนด์ วัท ดู ยู วานท์ ทู ดู",
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i want to draw",
         "draw"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Let's draw together!",
       "thai": "มาวาดรูปด้วยกันนะ",
-      "thaiPhonetic": "เล็ทส์ ดรอ ทู-เก-เธ่อร์"
+      "thaiPhonetic": "เล็ทส์ ดรอ ทู-เก-เธ่อร์",
+      "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-7.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Come on! Let's go on the slide!",
       "thai": "มาเร็ว ไปเล่นกระดานลื่นกัน",
-      "thaiPhonetic": "คัม อาน เล็ทส์ โก อาน เดอะ สไลด์"
+      "thaiPhonetic": "คัม อาน เล็ทส์ โก อาน เดอะ สไลด์",
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "thaiPhonetic": "สไลด์ ดาวน์",
       "acceptedAnswers": [
         "i slide down"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Wheee! Now let's play in the sand. Where should we dig?",
       "thai": "วี้ ทีนี้ไปเล่นทรายกัน เราจะขุดตรงไหนดี",
-      "thaiPhonetic": "วี้ นาว เล็ทส์ เพลย์ อิน เดอะ แซนด์ แวร์ ชู้ด วี ดิก"
+      "thaiPhonetic": "วี้ นาว เล็ทส์ เพลย์ อิน เดอะ แซนด์ แวร์ ชู้ด วี ดิก",
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "the sandbox",
         "sandbox"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "I have the bucket. What do you have?",
       "thai": "เรามีถัง แล้วเธอมีอะไร",
-      "thaiPhonetic": "อาย แฮฟว์ เดอะ บัค-คิท วัท ดู ยู แฮฟว์"
+      "thaiPhonetic": "อาย แฮฟว์ เดอะ บัค-คิท วัท ดู ยู แฮฟว์",
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i have my shovel",
         "shovel"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Ten more minutes, then we go home!",
       "thai": "อีกสิบนาทีนะ แล้วกลับบ้านกัน",
-      "thaiPhonetic": "เท็น มอร์ มิ-นิทส์ เด็น วี โก โฮม"
+      "thaiPhonetic": "เท็น มอร์ มิ-นิทส์ เด็น วี โก โฮม",
+      "audio": "audio/dialogues/02-toddler/031-at-the-playground/turn-7.mp3"
     }
   ]
 }

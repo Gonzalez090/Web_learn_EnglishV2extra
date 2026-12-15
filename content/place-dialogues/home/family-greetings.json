@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Good morning, sweetie!",
       "thai": "อรุณสวัสดิ์จ้ะลูก",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สวี-ดี้"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สวี-ดี้",
+      "audio": "audio/places/home/family-greetings/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
       "acceptedAnswers": [
         "good morning",
         "morning mommy"
-      ]
+      ],
+      "audio": "audio/places/home/family-greetings/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look, Daddy is going to work.",
       "thai": "ดูสิ พ่อกำลังจะไปทำงาน",
-      "thaiPhonetic": "ลุค แด-ดี้ อิซ โก-อิ้ง ทู เวิร์ค"
+      "thaiPhonetic": "ลุค แด-ดี้ อิซ โก-อิ้ง ทู เวิร์ค",
+      "audio": "audio/places/home/family-greetings/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -40,7 +43,8 @@
       "id": "turn-4",
       "text": "Bye-bye! See you later!",
       "thai": "บ๊ายบาย แล้วเจอกันนะ",
-      "thaiPhonetic": "บาย-บาย ซี-ยู เล-เด้อร์"
+      "thaiPhonetic": "บาย-บาย ซี-ยู เล-เด้อร์",
+      "audio": "audio/places/home/family-greetings/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +56,8 @@
         "see you later daddy",
         "bye-bye daddy",
         "bye daddy"
-      ]
+      ],
+      "audio": "audio/places/home/family-greetings/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +65,8 @@
       "id": "turn-6",
       "text": "Give me a high five!",
       "thai": "ไฮไฟว์หน่อย",
-      "thaiPhonetic": "กิฟว์ มี อะ ไฮ-ไฟว์"
+      "thaiPhonetic": "กิฟว์ มี อะ ไฮ-ไฟว์",
+      "audio": "audio/places/home/family-greetings/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -70,7 +76,8 @@
       "thaiPhonetic": "ไฮ-ไฟว์",
       "acceptedAnswers": [
         "high five daddy"
-      ]
+      ],
+      "audio": "audio/places/home/family-greetings/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -78,7 +85,8 @@
       "id": "turn-8",
       "text": "Have a good day!",
       "thai": "ขอให้เป็นวันที่ดีนะ",
-      "thaiPhonetic": "แฮฟว์ อะ กู๊ด เด"
+      "thaiPhonetic": "แฮฟว์ อะ กู๊ด เด",
+      "audio": "audio/places/home/family-greetings/turn-8.mp3"
     }
   ]
 }

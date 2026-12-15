@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Listen! Quack, quack! What's that?",
       "thai": "ฟังสิ ก๊าบ ก๊าบ นั่นอะไร",
-      "thaiPhonetic": "ลิ-เซิ่น แควก แควก วัทส์ แด็ท"
+      "thaiPhonetic": "ลิ-เซิ่น แควก แควก วัทส์ แด็ท",
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "thaiPhonetic": "ดั๊ค แควกส์",
       "acceptedAnswers": [
         "the duck quacks"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Dinner is soup! Can you help me?",
       "thai": "มื้อเย็นเป็นซุป ช่วยพ่อหน่อยได้ไหม",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ ซูพ แคน ยู เฮลพ์ มี"
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ ซูพ แคน ยู เฮลพ์ มี",
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "i stir soup",
         "stir the soup"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Achoo! Wow, that was so loud!",
       "thai": "ฮัดชิ่ว ว้าว เสียงดังจัง",
-      "thaiPhonetic": "อะ-ชู ว้าว แด็ท วัซ โซ เลาด์"
+      "thaiPhonetic": "อะ-ชู ว้าว แด็ท วัซ โซ เลาด์",
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "thaiPhonetic": "บิก สนีซ",
       "acceptedAnswers": [
         "a big sneeze"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "It's late. Good night, sweetie!",
       "thai": "ดึกแล้ว ราตรีสวัสดิ์นะลูก",
-      "thaiPhonetic": "อิทส์ เลท กู๊ด-ไนท์ สวี-ดี้"
+      "thaiPhonetic": "อิทส์ เลท กู๊ด-ไนท์ สวี-ดี้",
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +85,8 @@
       "thaiPhonetic": "สวีท ดรีมส์",
       "acceptedAnswers": [
         "sweet dreams mommy"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +94,8 @@
       "id": "turn-9",
       "text": "Good night, little camper!",
       "thai": "ราตรีสวัสดิ์ นักตั้งแคมป์ตัวน้อย",
-      "thaiPhonetic": "กู๊ด-ไนท์ ลิ-เดิ้ล แคม-เพ่อร์"
+      "thaiPhonetic": "กู๊ด-ไนท์ ลิ-เดิ้ล แคม-เพ่อร์",
+      "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-9.mp3"
     }
   ]
 }

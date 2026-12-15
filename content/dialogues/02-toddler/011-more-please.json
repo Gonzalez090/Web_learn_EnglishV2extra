@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Mmm, pancakes! Oh, your plate is empty.",
       "thai": "อืม แพนเค้ก อ้อ จานของหนูว่างแล้ว",
-      "thaiPhonetic": "อึมม์ แพน-เค้กส์ โอ ยัวร์ เพลท อิซ เอ็มพ์-ตี้"
+      "thaiPhonetic": "อึมม์ แพน-เค้กส์ โอ ยัวร์ เพลท อิซ เอ็มพ์-ตี้",
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "thaiPhonetic": "มอร์ แพน-เค้กส์",
       "acceptedAnswers": [
         "more pancakes please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Here you go. What else do you want?",
       "thai": "นี่จ้ะ อยากได้อะไรอีก",
-      "thaiPhonetic": "เฮียร์ ยู โก วัท เอลส์ ดู ยู วานท์"
+      "thaiPhonetic": "เฮียร์ ยู โก วัท เอลส์ ดู ยู วานท์",
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "more yogurt please",
         "yogurt please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Here's your ice cream. Oh, it's all gone already!",
       "thai": "นี่ไอศกรีมจ้ะ อ้าว หมดแล้วเหรอ",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ ไอซ์-ครีม โอ อิทส์ ออล-กอน ออล-เร-ดี้"
+      "thaiPhonetic": "เฮียร์ส ยัวร์ ไอซ์-ครีม โอ อิทส์ ออล-กอน ออล-เร-ดี้",
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "thaiPhonetic": "มอร์ ไอซ์-ครีม",
       "acceptedAnswers": [
         "more ice cream please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Just one more scoop. Then we're done!",
       "thai": "อีกลูกเดียวนะ แล้วก็พอแล้ว",
-      "thaiPhonetic": "จัสท์ วัน มอร์ สกูพ เด็น เวียร์ ดัน"
+      "thaiPhonetic": "จัสท์ วัน มอร์ สกูพ เด็น เวียร์ ดัน",
+      "audio": "audio/dialogues/02-toddler/011-more-please/turn-7.mp3"
     }
   ]
 }

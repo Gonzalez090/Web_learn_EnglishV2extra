@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You're here! Come in, come in!",
       "thai": "มาถึงแล้ว เข้ามาเลย เข้ามา",
-      "thaiPhonetic": "ยัวร์ เฮียร์ คัม-อิน คัม-อิน"
+      "thaiPhonetic": "ยัวร์ เฮียร์ คัม-อิน คัม-อิน",
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "hello grandma",
         "hi"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Hello, buddy! Give me five!",
       "thai": "สวัสดีเจ้าหนู ไฮไฟว์หน่อย",
-      "thaiPhonetic": "เฮล-โล่ว บัด-ดี้ กิฟว์ มี ไฟว์"
+      "thaiPhonetic": "เฮล-โล่ว บัด-ดี้ กิฟว์ มี ไฟว์",
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "ไฮ-ไฟว์ บัด-ดี้",
       "acceptedAnswers": [
         "high five"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Lunch is ready. What do you want to drink?",
       "thai": "ข้าวเที่ยงพร้อมแล้ว อยากดื่มอะไรจ๊ะ",
-      "thaiPhonetic": "ลันช์ อิซ เร-ดี้ วัท ดู ยู วานท์ ทู ดริงค์"
+      "thaiPhonetic": "ลันช์ อิซ เร-ดี้ วัท ดู ยู วานท์ ทู ดริงค์",
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i want juice please",
         "juice please"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "After lunch, let's play outside. Ready?",
       "thai": "กินข้าวเสร็จไปเล่นข้างนอกกัน พร้อมไหม",
-      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ เล็ทส์ เพลย์ เอาท์-ไซด์ เร-ดี้"
+      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ เล็ทส์ เพลย์ เอาท์-ไซด์ เร-ดี้",
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +85,8 @@
       "thaiPhonetic": "เล็ทส์ โก",
       "acceptedAnswers": [
         "let's go grandpa"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +94,8 @@
       "id": "turn-9",
       "text": "Hold my hand!",
       "thai": "จับมือตาไว้นะ",
-      "thaiPhonetic": "โฮลด์ มาย แฮนด์"
+      "thaiPhonetic": "โฮลด์ มาย แฮนด์",
+      "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-9.mp3"
     }
   ]
 }

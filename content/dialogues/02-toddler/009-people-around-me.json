@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look! Who's in the red truck?",
       "thai": "ดูสิ ใครอยู่ในรถสีแดงคันนั้น",
-      "thaiPhonetic": "ลุค ฮูส์ อิน เดอะ เร้ด ทรัค"
+      "thaiPhonetic": "ลุค ฮูส์ อิน เดอะ เร้ด ทรัค",
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a firefighter",
         "fireman"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yes! And who helps us cross the street?",
       "thai": "ใช่แล้ว แล้วใครช่วยให้เราข้ามถนน",
-      "thaiPhonetic": "เยส แอนด์ ฮู เฮลพ์ส อัส ครอส เดอะ สตรีท"
+      "thaiPhonetic": "เยส แอนด์ ฮู เฮลพ์ส อัส ครอส เดอะ สตรีท",
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "police",
         "a police officer"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Right. Oh, look! Who's coming to say hi?",
       "thai": "ถูกต้อง โอ้ ดูสิ ใครมาทักทายเรา",
-      "thaiPhonetic": "ไรท์ โอ ลุค ฮูส์ คัม-มิ่ง ทู เซ ไฮ"
+      "thaiPhonetic": "ไรท์ โอ ลุค ฮูส์ คัม-มิ่ง ทู เซ ไฮ",
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "auntie",
         "my aunt"
-      ]
+      ],
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Say hi to your aunt!",
       "thai": "ทักทายคุณป้าสิลูก",
-      "thaiPhonetic": "เซ ไฮ ทู ยัวร์ แอนท์"
+      "thaiPhonetic": "เซ ไฮ ทู ยัวร์ แอนท์",
+      "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-7.mp3"
     }
   ]
 }
