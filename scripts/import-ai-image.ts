@@ -28,6 +28,7 @@ const VOCAB_IMAGES = path.join(MEDIA, "images", "vocab");
 const VOCAB_WIDTH = 600;
 const INPUT_TYPES = /\.(?:png|jpe?g|webp)$/i;
 const MAX_INPUT_BYTES = 20 * 1024 * 1024;
+const TARGET_BYTES = 60 * 1024; // มาตรฐานภาพ (เหมือน image-file.server / check-assets)
 
 const USAGE = 'npm run image:import-ai -- --id <คำ> --file <ไฟล์ png|jpg|webp> --tool "<ชื่อเครื่องมือ AI>" [--voice male|female] [--dry-run]';
 
@@ -44,7 +45,9 @@ function readArgs(): Args | null {
         "dry-run": { type: "boolean", default: false },
       },
     });
-    const id = contentIdSchema.parse(values.id);
+    const parsedId = contentIdSchema.safeParse(values.id);
+    if (!parsedId.success) throw new Error("--id ต้องเป็น id คำแบบ kebab-case (a-z 0-9 -) เช่น come-in");
+    const id = parsedId.data;
     if (!values.file || !INPUT_TYPES.test(values.file)) throw new Error("--file ต้องเป็นไฟล์ .png / .jpg / .webp");
     const tool = values.tool?.trim() ?? "";
     if (tool.length === 0 || tool.length > 60) throw new Error("--tool ต้องมี 1–60 ตัวอักษร (แสดงในหน้า /credits)");
@@ -89,7 +92,14 @@ async function main(): Promise<number> {
     console.error(`ไม่พบคำ "${args.id}" ใน content/vocab/ (นำเข้าได้เฉพาะภาพคำศัพท์)`);
     return 1;
   }
-  const input = await readFile(args.file);
+  let input: Buffer;
+  try {
+    input = await readFile(args.file);
+  } catch (error) {
+    const code = (error as NodeJS.ErrnoException).code;
+    console.error(code === "ENOENT" ? `ไม่พบไฟล์ ${args.file}` : `อ่านไฟล์ ${args.file} ไม่ได้ (${code ?? "unknown"})`);
+    return 1;
+  }
   if (input.byteLength > MAX_INPUT_BYTES) {
     console.error("ไฟล์ใหญ่เกิน 20 MB");
     return 1;
@@ -111,6 +121,9 @@ async function main(): Promise<number> {
   const manifest = await manifestStore.read();
   const wasNeedsAi = (manifest.needsAi ?? []).includes(args.id);
   const summary = `${info.width}×${info.height} · ${(data.byteLength / 1024).toFixed(1)} KB`;
+  if (data.byteLength > TARGET_BYTES) {
+    console.warn(`คำเตือน: บีบถึง quality ต่ำสุดแล้วยังเกิน 60 KB (${summary}) — นำเข้าได้ แต่ media:check จะเตือน · ลองภาพที่รายละเอียดน้อยลง`);
+  }
   if (args.dryRun) {
     const relative = await nextFreeImagePath(MEDIA, word.folder, args.id, usedVersion(manifest, args.id));
     console.log(`[dry-run] ${args.id} → ${relative} (${summary}) · ${wasNeedsAi ? "อยู่ใน needsAi" : "ไม่อยู่ใน needsAi"} · ไม่ได้เขียนไฟล์`);

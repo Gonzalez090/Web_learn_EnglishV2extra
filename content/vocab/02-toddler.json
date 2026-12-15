@@ -1259,7 +1259,7 @@
       "audioSentenceSlow": "audio/sentences/slow/close.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-door"]
     },
     {
       "id": "push",
@@ -1391,15 +1391,15 @@
       "exampleSentence": {"en": "Oops! She drops her toy on the ground.", "th": "อุ๊ย เธอทำของเล่นตกพื้น"},
       "substitutes": [],
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child dropping toy",
-      "audioWord": "audio/words/normal/drop.mp3",
-      "audioWordSlow": "audio/words/slow/drop.mp3",
-      "audioSentence": "audio/sentences/normal/drop.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/drop.mp3",
+      "audioWord": "audio/words/normal/drop.v2.mp3",
+      "audioWordSlow": "audio/words/slow/drop.v2.mp3",
+      "audioSentence": "audio/sentences/normal/drop.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/drop.v2.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-teddy"]
     },
     {
       "id": "boy",
@@ -3084,17 +3084,17 @@
       "substitutes": [],
       "phrase": {"en": "hat off", "th": "ถอดหมวก", "thaiPhonetic": "แฮท-ออฟ"},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child taking hat off",
-      "audioWord": "audio/words/normal/off.mp3",
-      "audioWordSlow": "audio/words/slow/off.mp3",
-      "audioSentence": "audio/sentences/normal/off.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/off.mp3",
-      "audioPhrase": "audio/phrases/normal/off.mp3",
-      "audioPhraseSlow": "audio/phrases/slow/off.mp3",
+      "audioWord": "audio/words/normal/off.v2.mp3",
+      "audioWordSlow": "audio/words/slow/off.v2.mp3",
+      "audioSentence": "audio/sentences/normal/off.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/off.v2.mp3",
+      "audioPhrase": "audio/phrases/normal/off.v2.mp3",
+      "audioPhraseSlow": "audio/phrases/slow/off.v2.mp3",
       "stage": 2,
       "lesson": "018-where-is-it",
-      "tags": ["location-words", "look-alike-dressing"]
+      "tags": ["location-words", "look-alike-dressing", "look-alike-hat", "look-alike-waving"]
     },
     {
       "id": "here",
@@ -3521,17 +3521,17 @@
       "substitutes": [],
       "phrase": {"en": "not now", "th": "ตอนนี้ยังไม่ได้นะ", "thaiPhonetic": "นาท-นาว"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "toddler shaking head no",
-      "audioWord": "audio/words/normal/not.mp3",
-      "audioWordSlow": "audio/words/slow/not.mp3",
-      "audioSentence": "audio/sentences/normal/not.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/not.mp3",
-      "audioPhrase": "audio/phrases/normal/not.mp3",
-      "audioPhraseSlow": "audio/phrases/slow/not.mp3",
+      "audioWord": "audio/words/normal/not.v2.mp3",
+      "audioWordSlow": "audio/words/slow/not.v2.mp3",
+      "audioSentence": "audio/sentences/normal/not.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/not.v2.mp3",
+      "audioPhrase": "audio/phrases/normal/not.v2.mp3",
+      "audioPhraseSlow": "audio/phrases/slow/not.v2.mp3",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-in-bed"]
     },
     {
       "id": "share",
@@ -3991,7 +3991,7 @@
       "audioPhraseSlow": "audio/phrases/slow/name.mp3",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings"]
+      "tags": ["greetings", "look-alike-pointing"]
     },
     {
       "id": "neighbor",
@@ -4014,7 +4014,7 @@
       "audioPhraseSlow": "audio/phrases/slow/neighbor.mp3",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings"]
+      "tags": ["greetings", "look-alike-waving"]
     },
     {
       "id": "visit",
@@ -4612,7 +4612,7 @@
       "audioPhraseSlow": "audio/phrases/slow/ouch.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-kitchen"]
     },
     {
       "id": "hurt",
@@ -4658,7 +4658,7 @@
       "audioPhraseSlow": "audio/phrases/slow/boo-boo.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-mom-hug", "look-alike-bench"]
     },
     {
       "id": "bandage",
@@ -4809,17 +4809,17 @@
       "substitutes": [],
       "phrase": {"en": "feel better", "th": "รู้สึกดีขึ้น", "thaiPhonetic": "ฟีล-เบ-เด้อร์"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "smiling child hugging parent after being sick",
-      "audioWord": "audio/words/normal/better.mp3",
-      "audioWordSlow": "audio/words/slow/better.mp3",
-      "audioSentence": "audio/sentences/normal/better.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/better.mp3",
-      "audioPhrase": "audio/phrases/normal/better.mp3",
-      "audioPhraseSlow": "audio/phrases/slow/better.mp3",
+      "audioWord": "audio/words/normal/better.v2.mp3",
+      "audioWordSlow": "audio/words/slow/better.v2.mp3",
+      "audioSentence": "audio/sentences/normal/better.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/better.v2.mp3",
+      "audioPhrase": "audio/phrases/normal/better.v2.mp3",
+      "audioPhraseSlow": "audio/phrases/slow/better.v2.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-in-bed"]
     },
     {
       "id": "stir",
@@ -6613,7 +6613,7 @@
       "audioPhraseSlow": "audio/phrases/slow/guest.mp3",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-door", "look-alike-balloon"]
     },
     {
       "id": "wish",
