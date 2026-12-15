@@ -16,7 +16,7 @@ import type { SaveImageErrorCode, SaveImageResponse } from "./save-image.schema"
 /**
  * บันทึกภาพจาก Pixabay ที่ผู้ใช้กดเลือก (dev-only — spec: ห้าม bulk download อัตโนมัติ)
  * ดาวน์โหลด largeImageURL → sharp แปลงเป็น .webp ตามมาตรฐาน public/media/images (600px / ปกสถานที่ 1000px, quality 75, ≤ 60KB)
- * → บันทึก public/media/images/<folder>/<id>.webp (ห้ามเขียนทับ: มีแล้ว → <id>.v2.webp) → อัปเดต content/image-manifest.json
+ * → บันทึก public/media/images/<folder>/<id>.webp (ห้ามเขียนทับ/ห้ามใช้ชื่อซ้ำ: แทนภาพเดิม → version ถัดไป <id>.vN.webp) → อัปเดต content/image-manifest.json
  * path ของไฟล์ทุกจุดใส่ turbopackIgnore — route นี้ใช้เฉพาะ dev และห้ามให้ build รวม media/ เข้า output ของ server
  */
 
@@ -49,6 +49,12 @@ export type SaveImageInput = { item: PickerItem; pixabayId: number; search: Pixa
 
 function isPixabayHttps(url: URL): boolean {
   return url.protocol === "https:" && PIXABAY_HOST.test(url.hostname);
+}
+
+/** เลข version ของไฟล์ภาพ: <id>.webp = 1 · <id>.vN.webp = N */
+function imageVersion(relative: string): number {
+  const match = /\.v(\d+)\.webp$/.exec(relative);
+  return match ? Number(match[1]) : 1;
 }
 
 /** อ่าน body ทีละส่วน หยุดทันทีเมื่อเกิน maxBytes (ไม่โหลดไฟล์ใหญ่ทั้งก้อนเข้าหน่วยความจำ) */
@@ -142,9 +148,12 @@ export function createImageSaver(deps: ImageSaverDeps = {}) {
     );
   }
 
-  /** path ใหม่ที่ยังไม่มีไฟล์: <id>.webp → <id>.v2.webp → <id>.v3.webp … */
-  async function nextFreePath(folder: string, id: string): Promise<string> {
-    for (let version = 1; version < 100; version++) {
+  /**
+   * path ใหม่ที่ยังไม่มีไฟล์และเลข version มากกว่าภาพปัจจุบัน: <id>.webp → <id>.v2.webp → <id>.v3.webp …
+   * ห้ามย้อนไปใช้ชื่อที่เคยเสิร์ฟแล้ว (ไฟล์เก่าอาจถูกลบไปแล้ว) — /media ส่ง cache immutable 1 ปี เบราว์เซอร์จะโชว์ภาพเก่า
+   */
+  async function nextFreePath(folder: string, id: string, currentVersion: number): Promise<string> {
+    for (let version = currentVersion + 1; version < 100; version++) {
       const relative = `images/${folder}/${id}${version === 1 ? "" : `.v${version}`}.webp`;
       if (!(await exists(path.join(/*turbopackIgnore: true*/ mediaDir, relative)))) return relative;
     }
@@ -163,8 +172,9 @@ export function createImageSaver(deps: ImageSaverDeps = {}) {
       const { data, info } = await toWebp(original, item.maxWidth);
 
       return store.update(async (manifest) => {
-        const replaced = manifest.images.some((entry) => entry.id === item.id);
-        const relative = await nextFreePath(item.folder, item.id);
+        const current = manifest.images.find((entry) => entry.id === item.id);
+        const replaced = current !== undefined;
+        const relative = await nextFreePath(item.folder, item.id, current ? imageVersion(current.path) : 0);
         const entry: ImageEntry = {
           id: item.id,
           path: relative,

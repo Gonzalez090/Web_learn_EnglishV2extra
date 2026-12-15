@@ -7,7 +7,7 @@
   · `image-search-panel.tsx` (แผงค้นภาพ) · หน้า `src/app/[locale]/dev/image-picker/page.tsx`
 - id ภาพสถานที่: `<place>-cover` (ปก), `<place>-<topic>` (เรื่องที่คุย)
 - `save-image.server.ts` + `save-image.schema.ts` + route `src/app/api/dev/images/route.ts` — กดเลือกภาพ → ดาวน์โหลด
-  (เฉพาะ *.pixabay.com) → sharp webp → `media/images/<folder>/<id>.webp` (มีแล้ว → `.v2`) → `content/image-manifest.json`
+  (เฉพาะ *.pixabay.com) → sharp webp → `media/images/<folder>/<id>.webp` (แทนภาพเดิม → version ถัดไป `.vN` ห้ามย้อนใช้ชื่อเก่า เพราะ /media cache immutable) → `content/image-manifest.json`
 - `image-manifest-store.server.ts` — อ่าน/เขียน manifest ที่เดียว (คิวต่อไฟล์) · `image-actions.server.ts` + route
   `api/dev/images/actions` — ใช้ภาพคำศัพท์ที่มีอยู่ร่วมกัน (reuse — เฉพาะ `images/vocab/`), รายการ "ต้องใช้ภาพ AI"
   (manifest.needsAi) และเพศคนในภาพ → `voice` ของคำ (`vocab-voice.server.ts` แก้แค่บรรทัด voice ใน `content/vocab/<stage>.json`)

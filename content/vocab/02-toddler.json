@@ -15,7 +15,7 @@
       "searchQuery": "glass of juice",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-juice"]
     },
     {
       "id": "cookie",
@@ -175,7 +175,7 @@
       "searchQuery": "lion",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-lion"]
     },
     {
       "id": "monkey",
@@ -495,7 +495,7 @@
       "searchQuery": "wooden chair",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-chair"]
     },
     {
       "id": "table",
@@ -655,7 +655,7 @@
       "searchQuery": "red color paint splash",
       "stage": 2,
       "lesson": "006-colors",
-      "tags": ["colors"]
+      "tags": ["colors", "look-alike-red"]
     },
     {
       "id": "blue",
@@ -1670,7 +1670,7 @@
       "searchQuery": "child handing cup to friend",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things"]
+      "tags": ["my-things", "look-alike-juice"]
     },
     {
       "id": "me",
@@ -1704,7 +1704,7 @@
       "searchQuery": "mother pointing at smiling child",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things", "look-alike-pointing", "look-alike-woman-aunt"]
+      "tags": ["my-things", "look-alike-pointing", "look-alike-woman-aunt", "look-alike-mom-hug"]
     },
     {
       "id": "backpack",
@@ -1908,7 +1908,7 @@
       "searchQuery": "child riding tricycle",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-ride"]
     },
     {
       "id": "fall",
@@ -1959,7 +1959,7 @@
       "searchQuery": "grandfather fixing toy",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-robot"]
     },
     {
       "id": "cut",
@@ -2656,7 +2656,7 @@
       "searchQuery": "child stopping at crosswalk holding hand",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners", "look-alike-stop"]
+      "tags": ["manners", "look-alike-stop", "look-alike-palm"]
     },
     {
       "id": "wait",
@@ -2673,7 +2673,7 @@
       "searchQuery": "child waiting patiently in line",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners", "look-alike-turn-wait"]
+      "tags": ["manners", "look-alike-turn-wait", "look-alike-bench"]
     },
     {
       "id": "dont",
@@ -2724,7 +2724,7 @@
       "searchQuery": "children sharing toys",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-watermelon"]
     },
     {
       "id": "turn",
@@ -2758,7 +2758,7 @@
       "searchQuery": "child apologizing to friend",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-mom-hug"]
     },
     {
       "id": "okay",
@@ -2775,7 +2775,7 @@
       "searchQuery": "child thumbs up",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-grandpa"]
     },
     {
       "id": "gentle",
@@ -2792,7 +2792,7 @@
       "searchQuery": "child gently petting kitten",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-horse"]
     },
     {
       "id": "nice",
@@ -2809,7 +2809,7 @@
       "searchQuery": "child helping friend stand up",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-thumbs"]
     },
     {
       "id": "want",
@@ -2826,7 +2826,7 @@
       "searchQuery": "toddler reaching for toy on shelf",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-juice"]
     },
     {
       "id": "puzzle",
@@ -2860,7 +2860,7 @@
       "searchQuery": "box of crayons",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-red"]
     },
     {
       "id": "kite",
@@ -2894,7 +2894,7 @@
       "searchQuery": "toy robot",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-robot"]
     },
     {
       "id": "dinosaur",
@@ -2928,7 +2928,7 @@
       "searchQuery": "kids kick scooter",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-ride"]
     },
     {
       "id": "puppet",
@@ -2996,7 +2996,7 @@
       "searchQuery": "toddler waving hi",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings", "look-alike-wave"]
+      "tags": ["greetings", "look-alike-wave", "look-alike-waving", "look-alike-palm"]
     },
     {
       "id": "good-morning",
@@ -3013,7 +3013,7 @@
       "searchQuery": "mother opening curtains morning sunlight",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings"]
+      "tags": ["greetings", "look-alike-clock"]
     },
     {
       "id": "high-five",
@@ -3030,7 +3030,7 @@
       "searchQuery": "child giving high five",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings"]
+      "tags": ["greetings", "look-alike-palm"]
     },
     {
       "id": "name",
@@ -3081,7 +3081,7 @@
       "searchQuery": "family visiting grandmother at front door",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings", "look-alike-door"]
+      "tags": ["greetings", "look-alike-grandma"]
     },
     {
       "id": "knock",
@@ -3098,7 +3098,7 @@
       "searchQuery": "hand knocking on door",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings", "look-alike-door"]
+      "tags": ["greetings", "look-alike-door", "look-alike-lion"]
     },
     {
       "id": "come-in",
@@ -3132,7 +3132,7 @@
       "searchQuery": "welcome mat at front door",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings", "look-alike-door"]
+      "tags": ["greetings", "look-alike-mom-hug"]
     },
     {
       "id": "see-you",
@@ -3149,7 +3149,7 @@
       "searchQuery": "kids waving goodbye at school gate",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings", "look-alike-wave"]
+      "tags": ["greetings", "look-alike-wave", "look-alike-waving", "look-alike-frog"]
     },
     {
       "id": "go",
@@ -3166,7 +3166,7 @@
       "searchQuery": "toddler walking holding parent hand on sidewalk",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-walk"]
     },
     {
       "id": "park",
@@ -3183,7 +3183,7 @@
       "searchQuery": "green city park with trees",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-swing"]
     },
     {
       "id": "store",
@@ -3200,7 +3200,7 @@
       "searchQuery": "grocery store front",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-store"]
     },
     {
       "id": "school",
@@ -3217,7 +3217,7 @@
       "searchQuery": "school building",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-table", "look-alike-chair"]
     },
     {
       "id": "zoo",
@@ -3251,7 +3251,7 @@
       "searchQuery": "sandy beach and sea",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-sand"]
     },
     {
       "id": "farm",
@@ -3285,7 +3285,7 @@
       "searchQuery": "children's library bookshelves",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-book"]
     },
     {
       "id": "home",
@@ -3319,7 +3319,7 @@
       "searchQuery": "family eating at restaurant",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-table"]
     },
     {
       "id": "bark",
@@ -4152,7 +4152,7 @@
       "searchQuery": "park bench",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-bench"]
     },
     {
       "id": "chalk",
@@ -4186,7 +4186,7 @@
       "searchQuery": "family shopping in supermarket",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-cart-basket"]
+      "tags": ["shopping", "look-alike-cart-basket", "look-alike-store"]
     },
     {
       "id": "cart",
@@ -4305,7 +4305,7 @@
       "searchQuery": "store shelf with products",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-store"]
     },
     {
       "id": "wallet",
@@ -4339,7 +4339,7 @@
       "searchQuery": "grocery bag with vegetables",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-bag"]
+      "tags": ["shopping", "look-alike-bag", "look-alike-store"]
     },
     {
       "id": "snow",
@@ -4543,7 +4543,7 @@
       "searchQuery": "watermelon slice",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-watermelon"]
     },
     {
       "id": "peas",

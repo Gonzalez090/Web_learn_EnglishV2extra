@@ -78,7 +78,7 @@
       "audioSentenceSlow": "audio/sentences/slow/grandma.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-grandma"]
     },
     {
       "id": "grandpa",
@@ -98,7 +98,7 @@
       "audioSentenceSlow": "audio/sentences/slow/grandpa.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-grandpa"]
     },
     {
       "id": "sister",
@@ -750,7 +750,7 @@
       "audioSentenceSlow": "audio/sentences/slow/horse.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-horse"]
     },
     {
       "id": "chicken",
@@ -788,7 +788,7 @@
       "audioSentenceSlow": "audio/sentences/slow/frog.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-frog"]
     },
     {
       "id": "bath",
@@ -1320,7 +1320,7 @@
       "audioSentenceSlow": "audio/sentences/slow/book.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-book"]
     },
     {
       "id": "drum",
@@ -1856,7 +1856,7 @@
       "audioSentenceSlow": "audio/sentences/slow/clock.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-clock"]
     },
     {
       "id": "bell",
@@ -2796,7 +2796,7 @@
       "audioSentenceSlow": "audio/sentences/slow/yes.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-thumbs"]
     },
     {
       "id": "no",
@@ -3135,7 +3135,7 @@
       "audioSentenceSlow": "audio/sentences/slow/swing.mp3",
       "stage": 1,
       "lesson": "019-baby-things",
-      "tags": ["baby-things"]
+      "tags": ["baby-things", "look-alike-swing"]
     },
     {
       "id": "playpen",

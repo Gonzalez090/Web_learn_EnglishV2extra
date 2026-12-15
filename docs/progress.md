@@ -1683,6 +1683,32 @@
           rattle(shake) · box(in) · table(on) · couch(under) · toy+teddy(this) · zebra(tall · แยกจาก giraffe เพื่อให้ยีราฟกับม้าลายยังเป็นตัวเลือกคู่กันได้) ·
           ball(+roll) · ตรวจ 4,497 ผ่าน
         · รอบ 2: roll ยังอ่านเป็น "ถือบอล" → เอาภาพออกจาก manifest + needsAi (ตามแชททดสอบ) · pink เข้า look-alike-flower (ภาพกลีบกุหลาบ ↔ pretty)
+  - [x] 13.2.4e ภาพบท 021–024 (36/40 คำ · not, come-in, name, neighbor = needsAi) — แชททดสอบผ่าน (รอบ 3)
+        · 021: stop เด็กหญิงยกมือห้าม · wait เด็กชายนั่งรอบนม้านั่ง · dont ป้ายห้ามจับ (รูปมือ ไม่มีตัวหนังสือ) · share เด็กหญิงสองคนแบ่งแตงโม ·
+          turn เด็กชายถึงตาตีเบสบอล · sorry แม่กอดลูกสาวหน้าชนกัน · okay คุณตาหอมหัวหลานปลอบ · gentle เด็กหญิงลูบจมูกม้าเบาๆ ·
+          nice เด็กชายชูนิ้วโป้ง · not ("not now") ไม่เจอภาพที่สื่อได้ → needsAi
+        · 022: want เด็กหญิงถือแก้วน้ำ · puzzle จิ๊กซอว์ชิ้นสุดท้าย · crayon สีเทียนแดง+หัวใจที่วาด · kite เงาเด็กชายเล่นว่าว ·
+          robot ภาพวาดหุ่นยนต์ (ภาพแรกมีคำ ROBOT บนอก → เปลี่ยน) · dinosaur ตุ๊กตาไดโนเสาร์อ้าปาก · scooter เด็กหญิงไถสกู๊ตเตอร์ ·
+          puppet โรงหุ่นมือ · play-dough กระปุกแป้งโดว์หลายสี (ภาพวาด) · whistle นกหวีดพลาสติกชมพู (ภาพแรกมีชื่อยี่ห้อสลัก → เปลี่ยน)
+        · 023: hi เด็กหญิงโบกมือสองข้าง · good-morning นาฬิกาปลุก+แก้ว (เบลอคำ QUARTZ บนหน้าปัด) · high-five เด็กหญิงไฮไฟว์แม่ ·
+          visit คุณยายกับหลานชายสองคน · knock ห่วงเคาะประตูหัวสิงโต · welcome แม่กอดลูกสาวหน้าบ้าน · see-you ตุ๊กตากบโบกมือ ·
+          come-in / name / neighbor ค้นหลายแบบไม่เจอภาพที่สื่อได้ → needsAi
+        · 024: go ครอบครัวเดินในสวน · park ชิงช้าในสวน · store ซูเปอร์มาร์เก็ตมุมสูง · school โรงเรียนหลังเล็กสีแดง · zoo ฝูงเมียร์แคต ·
+          beach หาดทรายขาว · farm โรงนาแดง · library ชั้นหนังสือ · home บ้านเปิดไฟ · restaurant โต๊ะจัดในร้านอาหาร
+        · tag ใหม่ (ข้าม stage): waving(hi, see-you + hello/bye S1) · grandma(visit) · grandpa(okay) · horse(gentle) · thumbs(nice, yes S1) ·
+          mom-hug(sorry, welcome, you) · juice(want, juice, your) · watermelon(share, watermelon) · swing(park, swing S1) · book(library, book S1) ·
+          table(+restaurant) · walk(+go) · draw(crayon, draw) · robot(robot, fix) · ride(scooter, ride) · ลบ look-alike-door จาก visit/welcome (ภาพไม่ใช่ประตูแล้ว)
+        · บีบ store ให้ต่ำกว่า 60 KB · check-vocab-02 4,508 ผ่าน · media:check ผิดพลาด 0 (needsAi 9: close, drop, fall, roll, off, not, name, neighbor, come-in)
+        · แก้ตามแชททดสอบ: school → ห้องเรียนอนุบาลสีสด (เดิมบ้านไม้หลังคาแดงกลางทุ่ง ชน farm) · crayon → ภาพวาดสีเทียนแท่งแดงแท่งเดียว
+          (ครอปจากชุดสีเทียน · แก้ width/height ใน manifest เป็น 450×600) · tag เพิ่ม: clock(good-morning) · frog(see-you) · lion(knock) ·
+          bench(wait) · sand(+beach) · store(store, shop, shelf, groceries) · palm(stop, high-five, hi) · table(+school) · red(crayon, red) ·
+          ลบ look-alike-draw (crayon ไม่ใช่ภาพวาดรูปแล้ว) · ตรวจ 4,514 ผ่าน
+        · รอบ 2 (แชททดสอบเจอ): /media ส่ง cache immutable 1 ปี แต่เครื่องมือเลือกภาพใช้ชื่อไฟล์แรกที่ว่าง → พอลบไฟล์เก่า ชื่อเดิมถูกใช้ซ้ำ
+          เบราว์เซอร์เลยโชว์ภาพเก่า → แก้ save-image.server.ts ให้ version ใหม่ > version ปัจจุบันใน manifest เสมอ (ไม่ย้อนใช้ชื่อเก่า) ·
+          เปลี่ยนชื่อ crayon → crayon.v3.webp และ stairs (commit ไปแล้วใน 13.2.4a) → stairs.v3.webp · school + chair เข้า look-alike-chair
+        · ⚠️ ค้างไว้ทำตอนใส่ภาพ AI: id ที่ entry ถูกถอดออกจาก manifest (ตอนนี้มี roll — เคยเสิร์ฟ roll.webp, roll.v2.webp ใน dev) จะเริ่มชื่อที่ <id>.webp ใหม่
+          → ภาพ AI ของ roll ต้องเป็น .v3 ขึ้นไป · ก่อนเริ่มงานภาพ AI ให้แก้ให้ปลอดภัยถาวร (เช่น เก็บ version สูงสุดที่เคยใช้ใน manifest หรือใช้ชื่อแบบ hash)
+          และภาพ AI ที่ไม่ได้บันทึกผ่าน save-image ต้องใช้กติกาเดียวกัน
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น
