@@ -1743,6 +1743,31 @@
         · check-vocab-02 4,529 ผ่าน · media:check ผิดพลาด 0 (needsAi 12 เท่าเดิม)
         · tag เพิ่มตามแชททดสอบ (ไม่บล็อก): sky(cloud, storm, sky S1) · cold(+ice) · raincoat-jacket / -shirt / -pants (แยกคู่ เพื่อให้ jacket, shirt, pants บท 1/011 ยังเป็นตัวเลือกคู่กันได้) · shoes(+raincoat) ·
           tree(+snow) · ข้อเสนอไม่บังคับ: sandbox ภาพสอนเป็นถังมากกว่าบ่อทราย — มี tag sand กันชนแล้ว · ตรวจ 4,531 ผ่าน
+  - [x] 13.2.4h ภาพบท 036–039 (39/40 คำ · guest = needsAi) — แชททดสอบผ่าน (รอบ 3) · ภาพคำศัพท์ Stage 2 ครบ (307/320 · needsAi 13)
+        · 036: put-on เด็กหญิงผูกเชือกรองเท้า · take-off เด็กจับหมวก (ใกล้สุดที่หาได้) · skirt เด็กหญิงกระโปรงแดงในหิมะ ·
+          mittens ถุงมือถือเกล็ดหิมะ · sweater เสื้อไหมพรมพับ · scarf เด็กหญิงพันผ้าพันคอ (voice male → female) · belt เข็มขัดหนัง ·
+          glasses แว่นตาวางเดี่ยว · zipper ซิปเสื้อไหมพรม · sandals รองเท้าแตะเด็ก
+        · 037: birthday ม้ายูนิคอร์นปิญาต้า+หมวกปาร์ตี้ · cake เค้กขาวเทียนเล่มเดียว · candle เด็กหญิงเป่าเทียน · present เด็กชายเปิดกล่องของขวัญ ·
+          confetti ผู้หญิงเป่าคอนเฟตตี · crown เด็กชายสวมมงกุฎกระดาษ · wrap ริบบิ้น กรรไกร โบว์ห่อของขวัญ · wish เด็กหญิงเป่าดอกแดนดิไลออน ·
+          surprise เด็กชายทำหน้าตกใจ · guest ("guests are here") ไม่เจอภาพ → needsAi
+        · 038: hungry เด็กหญิงกินก๋วยเตี๋ยว · thirsty เด็กชายดื่มน้ำ · scared เด็กหญิงเอามือปิดปากตกใจ · silly ผู้ชายทำหน้าตลก ·
+          funny เด็กหญิงแลบลิ้น · excited เด็กชายดีใจ · proud เด็กหญิงชูเหรียญ (เบลอโลโก้บนเสื้อ) · shy เด็กชายเขินพิงกำแพง ·
+          grumpy เด็กชายหน้าบึ้ง (voice female → male) · calm เด็กชายนั่งสมาธิ
+        · 039: sweep ผู้หญิงกวาดพื้น · broom หัวไม้กวาด · mop ผู้หญิงถูพื้น · laundry ตะกร้าผ้าหวาย · fold ผ้าขนหนูพับซ้อน ·
+          vacuum เครื่องดูดฝุ่น (ภาพวาด) · dishes ผู้หญิงล้างจาน (ภาพวาด) · feed ปลาทอง · sponge ฟองน้ำล้างจาน · apron เด็กชายใส่ผ้ากันเปื้อน
+        · tag ใหม่ (ข้าม stage): shoes(+put-on, sandals) · hat(take-off, hat S1) · cold(+skirt, scarf, mittens) · sweater-shirt(sweater, shirt S1) ·
+          blowing(blow, wish, candle) · balloon(+birthday) · shocked(surprise, scared) · noodles(hungry, noodles, eat S1) · drink(thirsty, drink S1) ·
+          smiling(+excited) · angry(grumpy, angry S1) · funny(+yucky) · basket(+laundry) · towel(fold, towel S1) · fish(feed, fish)
+        · check-vocab-02 4,542 ผ่าน · media:check ผิดพลาด 0 · needsAi 13: close, drop, fall, roll, off, not, name, neighbor, come-in, ouch, boo-boo, better, guest
+        · รอบ 2 (แชททดสอบเจอ): ภาพ Pixabay เดียวกันถูกบันทึกให้ 2 คำ 11 คู่ (การ์ดสองคำภาพเดียวกันเป๊ะ · เกมเทียบแค่ path จึงไม่กันชน) →
+          เปลี่ยนภาพคำ S2 ใหม่: give (มือเด็กยื่นดอกเดซี่) · woman (ผู้หญิงเอเชีย) · shake (กุ๊งกิ๊งเดี่ยว) · out (ประตูหินเปิดสู่ทาง) · that (ภาพมือชี้) ·
+          hi (เด็กๆ โบกมือ · voice female → male) · tweet (นกเรนร้อง) · bandage (พลาสเตอร์บนเสื้อ) · lamp (โคมไฟหัวเตียงทรงเหลี่ยม) · ice (น้ำแข็งละลาย) ·
+          present (เด็กหญิงเปิดของขวัญ · voice male → female) · ลบไฟล์เก่าที่ไม่มีใครใช้ 12 ไฟล์ (git rm 10) ·
+          กันซ้ำถาวร: scripts/check-assets.ts ให้ error เมื่อภาพคำศัพท์ต่าง entry มาจาก pageUrl เดียวกัน (ภาพปก/สถานที่ยกเว้น) ·
+          tag: knit(zipper, sweater) · hat(+scarf) · broom(+mop) · kitchen(+apron) · flower(+give) · present(+open) · lamp(+light S1) · pointing(+look S1) ·
+          lint/typecheck ผ่าน · check-vocab-02 4,543 ผ่าน · media:check ผิดพลาด 0
+        · รอบ 3: shake → ลูกแซกหลากสี (v2 มีชื่อยี่ห้อ) · woman → ผู้หญิงผู้ใหญ่ชุดม่วง (v2 ดูเป็นเด็กสาว ชน girl) · bandage → ภาพวาดพลาสเตอร์ไขว้
+          (v2 มีคราบแดงเหมือนเลือด) · ⚠️ ค้างไว้ทำตอนใส่ภาพ AI: guard ภาพซ้ำให้เทียบ hash ไฟล์ด้วย (ภาพ AI ไม่มี pageUrl)
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

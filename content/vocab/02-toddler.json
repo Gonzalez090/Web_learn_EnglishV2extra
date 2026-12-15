@@ -239,7 +239,7 @@
       "searchQuery": "goldfish",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-fish"]
     },
     {
       "id": "rabbit",
@@ -975,7 +975,7 @@
       "searchQuery": "child giving toy to friend",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions", "look-alike-give-help"]
+      "tags": ["actions", "look-alike-give-help", "look-alike-flower"]
     },
     {
       "id": "open",
@@ -991,7 +991,7 @@
       "searchQuery": "child opening gift box",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-present"]
     },
     {
       "id": "close",
@@ -1330,7 +1330,7 @@
       "searchQuery": "spaghetti noodles on a plate",
       "stage": 2,
       "lesson": "011-more-please",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-noodles"]
     },
     {
       "id": "soup",
@@ -2078,7 +2078,7 @@
       "searchQuery": "child blowing dandelion",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions", "look-alike-bubble"]
+      "tags": ["actions", "look-alike-bubble", "look-alike-blowing"]
     },
     {
       "id": "shake",
@@ -2197,7 +2197,7 @@
       "searchQuery": "baby disgusted face eating",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-funny"]
     },
     {
       "id": "tall",
@@ -2992,7 +2992,7 @@
       "substitutes": ["hey"],
       "phrase": {"en": "hi Grandma", "th": "หวัดดีคุณยาย", "thaiPhonetic": "ไฮ-แกรน-ม่า"},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "toddler waving hi",
       "stage": 2,
       "lesson": "023-hi-and-bye",
@@ -4696,7 +4696,7 @@
       "searchQuery": "child putting on jacket",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes", "look-alike-dressing"]
+      "tags": ["clothes", "look-alike-dressing", "look-alike-shoes"]
     },
     {
       "id": "take-off",
@@ -4713,7 +4713,7 @@
       "searchQuery": "child taking off shoes",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes", "look-alike-dressing"]
+      "tags": ["clothes", "look-alike-dressing", "look-alike-hat"]
     },
     {
       "id": "skirt",
@@ -4730,7 +4730,7 @@
       "searchQuery": "girl's skirt",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-cold"]
     },
     {
       "id": "mittens",
@@ -4747,7 +4747,7 @@
       "searchQuery": "knitted mittens",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-cold"]
     },
     {
       "id": "sweater",
@@ -4764,7 +4764,7 @@
       "searchQuery": "knitted sweater",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-sweater-shirt", "look-alike-knit"]
     },
     {
       "id": "scarf",
@@ -4777,11 +4777,11 @@
       "substitutes": [],
       "phrase": {"en": "my scarf", "th": "ผ้าพันคอของหนู", "thaiPhonetic": "มาย-สการ์ฟ"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "winter scarf",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-cold", "look-alike-hat"]
     },
     {
       "id": "belt",
@@ -4832,7 +4832,7 @@
       "searchQuery": "zipper closeup",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-knit"]
     },
     {
       "id": "sandals",
@@ -4849,7 +4849,7 @@
       "searchQuery": "kids sandals",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-shoes"]
     },
     {
       "id": "birthday",
@@ -4866,7 +4866,7 @@
       "searchQuery": "child birthday celebration",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-balloon"]
     },
     {
       "id": "cake",
@@ -4900,7 +4900,7 @@
       "searchQuery": "birthday candle flame closeup",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-cake"]
+      "tags": ["party", "look-alike-cake", "look-alike-blowing"]
     },
     {
       "id": "present",
@@ -4913,7 +4913,7 @@
       "substitutes": ["gift"],
       "phrase": {"en": "open present", "th": "แกะของขวัญ", "thaiPhonetic": "โอ-เพิ่น-เพร-เซิ่นท์"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "wrapped gift box with bow",
       "stage": 2,
       "lesson": "037-birthday-party",
@@ -5002,7 +5002,7 @@
       "searchQuery": "child eyes closed making wish",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-cake"]
+      "tags": ["party", "look-alike-cake", "look-alike-blowing"]
     },
     {
       "id": "surprise",
@@ -5019,7 +5019,7 @@
       "searchQuery": "surprised child at party",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-shocked"]
     },
     {
       "id": "hungry",
@@ -5036,7 +5036,7 @@
       "searchQuery": "hungry child rubbing tummy",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-noodles"]
     },
     {
       "id": "thirsty",
@@ -5053,7 +5053,7 @@
       "searchQuery": "thirsty child drinking water",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-drink"]
     },
     {
       "id": "scared",
@@ -5070,7 +5070,7 @@
       "searchQuery": "scared child covering face",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings", "look-alike-hide"]
+      "tags": ["feelings", "look-alike-hide", "look-alike-shocked"]
     },
     {
       "id": "silly",
@@ -5121,7 +5121,7 @@
       "searchQuery": "excited child jumping with joy",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-smiling"]
     },
     {
       "id": "proud",
@@ -5168,11 +5168,11 @@
       "substitutes": ["cranky"],
       "phrase": {"en": "grumpy baby", "th": "น้องหงุดหงิด", "thaiPhonetic": "กรัม-ปี้-เบ-บี้"},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "grumpy toddler arms crossed",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-angry"]
     },
     {
       "id": "calm",
@@ -5240,7 +5240,7 @@
       "searchQuery": "child mopping floor",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-broom"]
     },
     {
       "id": "laundry",
@@ -5257,7 +5257,7 @@
       "searchQuery": "laundry pile",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores", "look-alike-laundry"]
+      "tags": ["chores", "look-alike-laundry", "look-alike-basket"]
     },
     {
       "id": "fold",
@@ -5274,7 +5274,7 @@
       "searchQuery": "child folding towels",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores", "look-alike-laundry"]
+      "tags": ["chores", "look-alike-laundry", "look-alike-towel"]
     },
     {
       "id": "vacuum",
@@ -5325,7 +5325,7 @@
       "searchQuery": "child feeding cat",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-fish"]
     },
     {
       "id": "sponge",
@@ -5359,7 +5359,7 @@
       "searchQuery": "apron",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-kitchen"]
     }
   ]
 }

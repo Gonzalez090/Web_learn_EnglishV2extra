@@ -868,7 +868,7 @@
       "audioSentenceSlow": "audio/sentences/slow/towel.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-towel"]
     },
     {
       "id": "bubble",
@@ -1027,7 +1027,7 @@
       "audioSentenceSlow": "audio/sentences/slow/eat.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-noodles"]
     },
     {
       "id": "drink",
@@ -1047,7 +1047,7 @@
       "audioSentenceSlow": "audio/sentences/slow/drink.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-drink"]
     },
     {
       "id": "spoon",
@@ -1558,7 +1558,7 @@
       "audioSentenceSlow": "audio/sentences/slow/light.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-lamp"]
     },
     {
       "id": "dark",
@@ -1598,7 +1598,7 @@
       "audioSentenceSlow": "audio/sentences/slow/shirt.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-raincoat-shirt"]
+      "tags": ["clothes", "look-alike-raincoat-shirt", "look-alike-sweater-shirt"]
     },
     {
       "id": "pants",
@@ -1678,7 +1678,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hat.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-hat"]
     },
     {
       "id": "diaper",
@@ -2356,7 +2356,7 @@
       "audioSentenceSlow": "audio/sentences/slow/angry.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-angry"]
     },
     {
       "id": "tired",
@@ -2976,7 +2976,7 @@
       "audioSentenceSlow": "audio/sentences/slow/look.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-pointing"]
     },
     {
       "id": "pacifier",

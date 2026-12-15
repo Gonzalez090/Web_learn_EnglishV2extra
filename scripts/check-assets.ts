@@ -7,7 +7,8 @@
  * ตรวจ:
  *   ผิดพลาด (exit 1): ไฟล์ที่ content อ้างถึงแต่ไม่มีใน public/media/ · imageId ที่ไม่มีใน image-manifest ·
  *     ไฟล์ที่ไม่ใช่สื่อ/ชื่อผิดรูปแบบ (รวม README — ทุกไฟล์ใน public/ เปิดได้จากเว็บ) ·
- *     ไฟล์เสียงของคำที่ชื่อไม่ตรง id คำ · ไฟล์ที่ content อ้างถึงแต่ยังไม่อยู่บน R2
+ *     ไฟล์เสียงของคำที่ชื่อไม่ตรง id คำ · ไฟล์ที่ content อ้างถึงแต่ยังไม่อยู่บน R2 ·
+ *     ภาพต้นฉบับ (source.pageUrl) เดียวกันถูกบันทึกเป็นหลาย entry
  *   คำเตือน: ภาพ/เสียงที่ content ยังไม่มี (คำไม่มีภาพ/เสียงครบ 4 ไฟล์ รวม slow, ภาพ Stage, ภาพสถานที่, เสียงวลีของสถานที่) ·
  *     ไฟล์ใน public/media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id) · ขนาดเกินมาตรฐาน (ภาพ > 60 KB / กว้างเกิน 600 px — ภาพสถานที่ 1000 px
  *     อ่านจาก header WebP จริง + เทียบกับ width/height ใน image-manifest ·
@@ -193,6 +194,17 @@ async function main(): Promise<number> {
     const image = imageById.get(imageId);
     if (image) refs.paths.add(image.path);
     else add(report.errors, "imageId ที่ไม่มีใน image-manifest", imageId);
+  }
+  // ภาพต้นฉบับเดียวกันห้ามมีหลาย entry: การ์ดสองคำจะเป็นภาพเดียวกันเป๊ะ และเกมเทียบแค่ path จึงไม่กันชน
+  // (ตั้งใจให้หลายคำใช้ภาพเดียวกัน → ใช้ action "reuse" ซึ่งชี้ words ไปที่ entry เดิม)
+  const idsBySource = new Map<string, string[]>();
+  for (const image of imageManifest.images) {
+    const source = image.source;
+    const pageUrl = image.path.startsWith("images/vocab/") && source && "pageUrl" in source ? source.pageUrl : undefined; // ภาพปก/สถานที่ใช้ภาพเดียวกับการ์ดได้
+    if (pageUrl) idsBySource.set(pageUrl, [...(idsBySource.get(pageUrl) ?? []), image.id]);
+  }
+  for (const [pageUrl, ids] of idsBySource) {
+    if (ids.length > 1) add(report.errors, "ภาพต้นฉบับเดียวกันถูกบันทึกเป็นหลาย entry (การ์ดหลายคำเป็นภาพเดียวกัน)", `${ids.join(", ")} ← ${pageUrl}`);
   }
 
   // คำศัพท์: ภาพ + เสียง 4 ไฟล์ (คำ/ประโยค × ปกติ/ช้า) · ชื่อไฟล์เสียงต้องตรง id คำ
