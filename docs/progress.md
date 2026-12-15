@@ -1793,6 +1793,27 @@
           เหตุครั้งแรกน่าจะมาจากนอกเว็บ (เช่น session อื่นใช้แท็บเดียวกัน)
         · ในเกมไม่มี router.push · จุดเดียวที่ไป /th คือปุ่ม X ออก (lesson-player.tsx:307 exitHref="/") · ชุดใหม่ใน sound-memory focus หัวข้อ
           (headingRef.focus()) → เบราว์เซอร์อาจเลื่อนจอ → สคริปต์ที่คลิกตามพิกัดเดิมโดนปุ่ม X ได้ · การกดการ์ดเสียงซ้ำไม่เปลี่ยนหน้า → ให้แชททดสอบลองซ้ำแบบคลิกตาม element
+  - 13.2.6 ภาพ AI 13 คำ (needsAi: close, drop, fall, roll, off, not, name, neighbor, come-in, ouch, boo-boo, better, guest) — ผู้ใช้เลือกทำก่อน Stage 3 (2026-12-15)
+        · แบ่ง: a ระบบนำเข้า + กันชื่อ/ภาพซ้ำ (โค้ด · ขั้นเสี่ยง — ผู้ใช้ tag before-13.2.6a แล้ว) · b Claude เขียน prompt → ผู้ใช้สร้างภาพด้วยเครื่องมือ AI → นำเข้า
+  - [x] 13.2.6a ระบบนำเข้าภาพ AI (โค้ด) — แชททดสอบผ่าน (มีข้อเสนอ)
+        · แชททดสอบ: media:check จริง ผิดพลาด 0 + git ไม่เปลี่ยน · บนสำเนา: import roll → roll.v3.webp + diff manifest/vocab ตรงตามคาด ·
+          ไฟล์ซ้ำ/argument ผิด 11 แบบ → exit 1 ไม่เขียนไฟล์ · jpg ใช้ได้ · media:check จับไฟล์ซ้ำ + roll.v2.webp ชน retiredVersions ·
+          เบราว์เซอร์: image-picker 2/016 roll "รอภาพ AI" · /credits · เล่นบท 2/016 จบ (roll ไม่มีภาพไม่พัง · เกมรูปข้าม)
+        · บัญชีจริง (แชททดสอบเขียน): จบบท 2/016 1 ครั้ง · เกม 3 ดาว 9/9 · XP +100 เกม +10 จบบท
+        · ⚠️ ข้อเสนอ → ทำใน 13.2.6b: (a) --id ผิด/ไม่ใส่ แสดง ZodError อังกฤษ → ข้อความไทย (b) --file ไม่มีจริง → "ไม่พบไฟล์ …"
+          แทน ENOENT (c) quality 50 แล้วยังเกิน 60 KB → พิมพ์คำเตือนตอนนำเข้า
+        · manifest.retiredVersions (ไม่บังคับ · id → version สูงสุดที่เคยใช้ 1–99) · schema ไม่ให้ภาพของ id นั้นใช้ version ≤ ค่านี้ ·
+          ใส่ roll: 2 (เคยเสิร์ฟ roll.webp / roll.v2.webp ใน dev — ภาพ AI จะได้ roll.v3.webp) · ประวัติ manifest ใน git ไม่มี id อื่นที่ถูกถอดออก
+        · image-file.server.ts ใหม่ (แยกจาก save-image): convertToWebp · nextFreeImagePath (เริ่มเหนือ usedVersion) · writeNewImageFile (wx)
+        · image-manifest-store: usedVersion (version ภาพปัจจุบัน / retiredVersions) · withNeedsAi · withImageSaved (เอาออกจาก needsAi + retiredVersions)
+          · formatManifest เขียน retiredVersions · save-image + image-actions (reuse/setNeedsAi) เก็บฟิลด์อื่นของ manifest ไว้ (เดิมสร้างใหม่แค่ images/words/needsAi)
+        · scripts/import-ai-image.ts + `npm run image:import-ai -- --id --file --tool [--voice] [--dry-run]` · เฉพาะคำศัพท์ · โฟลเดอร์ = tag แรก (เหมือน picker) ·
+          source { provider: "ai", tool } · ภาพตรงกับภาพคำศัพท์ที่มีอยู่ทุก byte = ไม่นำเข้า
+        · check-assets: ไฟล์ภาพคำศัพท์ต่าง entry ที่ sha256 ตรงกัน = ผิดพลาด (ค้างจาก 13.2.4h — ภาพ AI ไม่มี pageUrl)
+        · ตรวจ: tsc + lint ผ่าน · media:check ของจริง ผิดพลาด 0 (ภาพเดิมไม่มีคู่ซ้ำ) · dev: /th/dev/image-picker, บท 2/016, /th/credits → 200 ·
+          ทดสอบบนสำเนา content+media ใน scratchpad: import roll → roll.v3.webp + ออกจาก needsAi + retiredVersions หาย + --voice แก้แค่บรรทัดเดียว ·
+          ไฟล์เดิมซ้ำให้คำอื่น/คำไม่มีจริง/ไฟล์เสีย/.gif/ไม่มี --tool/--voice ผิด → exit 1 · media:check จับไฟล์ซ้ำ (close, roll) ·
+          ตัวทดสอบ store/schema 14 ข้อผ่าน (round-trip manifest เท่าเดิม · reuse/setNeedsAi เก็บ retiredVersions · manifest เดิมไม่มีฟิลด์ใหม่ยัง parse ได้)
         · Docker ใช้ไม่ได้: Virtual Machine Platform ถูกปิด (สงสัย LDPlayer หรืออัปเดต Windows Insider 26300) และเปิดใหม่ไม่ได้เพราะ Windows Update
           ค้างดาวน์โหลด 0% → ผู้ใช้เลือก Kokoro-FastAPI แบบไม่ใช้ Docker (CPU — ตัวเดียวกับ image เดิม)
         · ติดตั้งนอกโปรเจกต์ที่ C:\tools\kokoro-fastapi: git tag v0.10.0 · uv venv Python 3.12 + `uv pip install -e ".[cpu]"` (torch 2.8.0+cpu) ·
@@ -1869,6 +1890,7 @@
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
+- 2026-12-15 (13.2.6a · ผู้ใช้เลือกทำภาพ AI ก่อน Stage 3): ภาพ AI นำเข้าด้วย scripts/import-ai-image.ts + manifest.retiredVersions (ห้ามใช้ version ภาพซ้ำ) · แก้ "ระบบหาภาพ" และโครง scripts/
 - 2026-12-14 (13.2.3g · Claude เลือก แจ้งผู้ใช้): เสียงเทิร์นผู้เรียนในบทสนทนาตามวัยของ stage (1–6 เด็ก · 7 วัยรุ่น · 8 ผู้ใหญ่ · สถานที่ใช้ speakStage) + ไม่ซ้ำเสียงตัวละครในบท (เพิ่ม voice child-female-2) · บทสนทนา 1 ไฟล์ต่อเทิร์น · แก้ "เสียง (TTS)"
 - 2026-12-13 (13.2.1c · ผู้ใช้ให้เลือกแบบที่ดีที่สุด): Stage 2 ช่วงสองคำ — การ์ดยังเป็นคำใหม่ 1 คำ + ภาพ แต่มี field phrase (วลีสองคำ) + เสียงวลี (audio/phrases/) · เกม Two-Word Talk ฟังวลีแล้วพูดตาม · บทสนทนาใช้วลีเดียวกัน · แก้ spec "ข้อมูลคำศัพท์" และ "เกม"
 - 2026-12-10 (11.5): ไฟล์ภาพ/เสียงย้ายจาก media/ (ไม่ขึ้น Git, R2) ไป public/media/ (ขึ้น Git, เสิร์ฟจาก Vercel) — ผู้ใช้เลือก: ใช้คนเดียว ไม่เกินโควตาฟรี, R2 ต้องผูกบัตร · แก้ส่วน "ไฟล์สื่อและโฮสติ้ง", โครงโฟลเดอร์, .gitignore, predeploy ข้อ 8–9, graphify, CLAUDE.md

@@ -533,7 +533,7 @@ docs/
 prisma/
   schema.prisma  migrations/  seed.ts
 scripts/
-  generate-audio.ts   upload-media.ts   check-assets.ts   predeploy-check.ts   migrate-stages.ts
+  generate-audio.ts   upload-media.ts   check-assets.ts   predeploy-check.ts   migrate-stages.ts   import-ai-image.ts
 
 - script generate-audio.ts สร้างไฟล์เสียงลง public/media/audio/ ตาม manifest
   - สร้างทั้ง normal และ slow (speakingRate 0.8) สำหรับคำและประโยคตัวอย่าง
@@ -589,6 +589,8 @@ scripts/
     pixabayId, author, pageURL
   - มีปุ่มกดเลือกภาพที่มีอยู่แล้วให้คำนี้ใช้ร่วมกัน (reuse) แทนการโหลดภาพใหม่
   - ถ้าหาภาพที่ตรงไม่ได้ ให้มีปุ่ม "ทำเครื่องหมายว่าต้องใช้ภาพ AI" เพื่อทำรายการไว้สร้างภาพภายหลัง
+    (ผู้ใช้สร้างภาพเองด้วยเครื่องมือ AI แล้วนำเข้าด้วย scripts/import-ai-image.ts — แปลงตามมาตรฐานเดียวกัน, source "ai" + ชื่อเครื่องมือ)
+  - ชื่อไฟล์ภาพห้ามใช้ version ที่เคยใช้แล้ว (/media cache immutable) — entry ที่ถูกถอดออกต้องจด version สูงสุดไว้ใน manifest.retiredVersions
   - ถ้าภาพเป็นคน ให้มีตัวเลือกเพศของคนในภาพ เพื่ออัปเดต field voice ของคำให้ตรงกับภาพ
 - ปฏิบัติตามเงื่อนไขของ Pixabay:
   - cache ผลการค้นหาไว้ 24 ชั่วโมง (เก็บเป็นไฟล์ใน .cache/pixabay/ และใส่ใน .gitignore)

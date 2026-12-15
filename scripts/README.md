@@ -8,6 +8,7 @@
 | `generate-audio.ts` | สร้างไฟล์เสียง normal/slow ลง `public/media/audio/` ตาม manifest (จำกัดโควตา TTS) | 5 |
 | `upload-media.ts` | อัปโหลดเฉพาะไฟล์ใหม่/ที่เปลี่ยน (เทียบ hash) จาก `public/media/` ขึ้น R2 — ใช้เมื่อย้ายไป R2 เท่านั้น (11.5: ตอนนี้สื่อเสิร์ฟจาก Vercel) | 11 |
 | `check-assets.ts` | หาภาพ/เสียงที่ขาด, ชื่อไม่ตรง id, ขนาดเกิน, ยังไม่อัปโหลด | 11 |
+| `import-ai-image.ts` | นำเข้าภาพ AI ของคำศัพท์ (คำใน needsAi) → .webp ตามมาตรฐาน + manifest | 13 |
 | `predeploy-check.ts` | เช็กลิสต์ความปลอดภัยก่อน push (`npm run predeploy`) | 12 |
 
 ## วิธีรัน
@@ -29,6 +30,11 @@
   เสียงคำชื่อไม่ตรง id · ยังไม่อยู่บนที่เก็บภายนอก (เช็กเฉพาะเมื่อตั้ง NEXT_PUBLIC_MEDIA_BASE_URL — HEAD ไม่ใช้ key) ·
   คำเตือน = content ยังไม่มีภาพ/เสียง (รวม slow, Stage, สถานที่, วลี) · ไฟล์ที่ไม่มีใครอ้างถึง · ภาพ > 60 KB/กว้างเกิน ·
   เสียงไม่ใช่ mono ≤ 48 kbps · exit 0 ผ่าน · 1 มีข้อผิดพลาด (`--strict` = มีคำเตือนก็ไม่ผ่าน)
+  · ผิดพลาดเพิ่ม: ภาพต้นฉบับ Pixabay เดียวกันหลาย entry · ไฟล์ภาพคำศัพท์ต่าง entry ที่เนื้อไฟล์ตรงกันทุก byte (sha256)
+- `npm run image:import-ai -- --id <คำ> --file <png|jpg|webp> --tool "<ชื่อเครื่องมือ AI>" [--voice male|female] [--dry-run]` —
+  แปลงเป็น .webp 600px ≤ 60 KB (มาตรฐานเดียวกับ /dev/image-picker) → `public/media/images/vocab/<tag แรก>/<id>[.vN].webp` →
+  manifest: source `ai` + `words[id]` + เอาออกจาก needsAi · ไม่เขียนทับ/ไม่ใช้ version ที่เคยใช้ (`retiredVersions`) ·
+  ภาพตรงกับภาพคำศัพท์ที่มีอยู่ทุก byte = ไม่นำเข้า · `--voice` ตั้งเพศเสียงของคำ (แล้วสร้างเสียงคำนั้นใหม่) · exit 0 สำเร็จ · 1 ผิดพลาด
 - `npm run predeploy -- [--skip-build]` — เช็กลิสต์ความปลอดภัยก่อน push (spec) → ✅/❌ · มี ❌ = exit 1 ห้าม push ·
   build เอง (ราว 1 นาที) แล้วเปิด next start ชั่วคราวที่ 127.0.0.1:3005 · หลังรันให้รีสตาร์ท dev server ทุกครั้ง (รวม --skip-build —
   next typegen/build เขียน next-env.d.ts ไปชี้ type ของ production ทำให้ dev รีโหลดวน · สคริปต์คืนไฟล์ให้ตอนจบ)

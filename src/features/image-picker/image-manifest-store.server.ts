@@ -5,7 +5,7 @@ import path from "node:path";
 
 import type { z } from "zod";
 
-import { imageManifestSchema } from "@/features/media/media-manifest.schema";
+import { imageManifestSchema, imageVersion } from "@/features/media/media-manifest.schema";
 
 import { writeFileAtomic } from "@/lib/atomic-write.server";
 
@@ -19,11 +19,38 @@ export type ImageManifest = z.infer<typeof imageManifestSchema>;
 
 const EMPTY: ImageManifest = { images: [], words: {} };
 
-/** 1 บรรทัดต่อภาพ/คำ (diff อ่านง่าย) เรียงตาม id · needsAi เขียนเฉพาะเมื่อมีรายการ */
+/** แทนรายการ needsAi (ว่าง = ไม่มีฟิลด์) — ฟิลด์อื่นคงเดิม (รวม retiredVersions) */
+export function withNeedsAi(manifest: ImageManifest, needsAi: string[]): ImageManifest {
+  const next: ImageManifest = { ...manifest };
+  delete next.needsAi;
+  if (needsAi.length > 0) next.needsAi = needsAi;
+  return next;
+}
+
+/**
+ * บันทึกไฟล์ภาพใหม่ของ id นี้แล้ว: เอาออกจาก needsAi และ retiredVersions (ภาพใหม่ได้ version สูงกว่าที่เคยใช้แล้ว
+ * และ entry ใน images จำ version ล่าสุดแทน) · ฟิลด์อื่นคงเดิม
+ */
+export function withImageSaved(manifest: ImageManifest, id: string): ImageManifest {
+  const next = withNeedsAi(manifest, (manifest.needsAi ?? []).filter((other) => other !== id));
+  const retired = Object.entries(manifest.retiredVersions ?? {}).filter(([other]) => other !== id);
+  delete next.retiredVersions;
+  if (retired.length > 0) next.retiredVersions = Object.fromEntries(retired);
+  return next;
+}
+
+/** version ต่ำสุดที่ห้ามใช้ซ้ำของ id: version ของภาพปัจจุบัน หรือที่บันทึกไว้ใน retiredVersions (ไม่มีทั้งคู่ = 0) */
+export function usedVersion(manifest: ImageManifest, id: string): number {
+  const current = manifest.images.find((entry) => entry.id === id);
+  return Math.max(current ? imageVersion(current.path) : 0, manifest.retiredVersions?.[id] ?? 0);
+}
+
+/** 1 บรรทัดต่อภาพ/คำ (diff อ่านง่าย) เรียงตาม id · needsAi/retiredVersions เขียนเฉพาะเมื่อมีรายการ */
 export function formatManifest(manifest: ImageManifest): string {
   const images = [...manifest.images].sort((a, b) => a.id.localeCompare(b.id));
   const words = Object.entries(manifest.words).sort(([a], [b]) => a.localeCompare(b));
   const needsAi = [...(manifest.needsAi ?? [])].sort((a, b) => a.localeCompare(b));
+  const retired = Object.entries(manifest.retiredVersions ?? {}).sort(([a], [b]) => a.localeCompare(b));
   const block = (open: string, lines: string[], close: string) =>
     lines.length > 0 ? `${open}\n${lines.map((line) => `    ${line}`).join(",\n")}\n  ${close}` : `${open}${close}`;
   const parts = [
@@ -31,6 +58,9 @@ export function formatManifest(manifest: ImageManifest): string {
     block('"words": {', words.map(([word, image]) => `${JSON.stringify(word)}: ${JSON.stringify(image)}`), "}"),
   ];
   if (needsAi.length > 0) parts.push(block('"needsAi": [', needsAi.map((id) => JSON.stringify(id)), "]"));
+  if (retired.length > 0) {
+    parts.push(block('"retiredVersions": {', retired.map(([id, version]) => `${JSON.stringify(id)}: ${version}`), "}"));
+  }
   return `{\n  ${parts.join(",\n  ")}\n}\n`;
 }
 

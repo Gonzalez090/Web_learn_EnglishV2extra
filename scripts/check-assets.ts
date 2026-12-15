@@ -8,7 +8,7 @@
  *   ผิดพลาด (exit 1): ไฟล์ที่ content อ้างถึงแต่ไม่มีใน public/media/ · imageId ที่ไม่มีใน image-manifest ·
  *     ไฟล์ที่ไม่ใช่สื่อ/ชื่อผิดรูปแบบ (รวม README — ทุกไฟล์ใน public/ เปิดได้จากเว็บ) ·
  *     ไฟล์เสียงของคำที่ชื่อไม่ตรง id คำ · ไฟล์ที่ content อ้างถึงแต่ยังไม่อยู่บน R2 ·
- *     ภาพต้นฉบับ (source.pageUrl) เดียวกันถูกบันทึกเป็นหลาย entry
+ *     ภาพต้นฉบับ (source.pageUrl) เดียวกันถูกบันทึกเป็นหลาย entry · ไฟล์ภาพคำศัพท์ต่าง entry ที่เนื้อไฟล์ตรงกันทุก byte (sha256 — ภาพ AI ไม่มี pageUrl)
  *   คำเตือน: ภาพ/เสียงที่ content ยังไม่มี (คำไม่มีภาพ/เสียงครบ 4 ไฟล์ รวม slow, ภาพ Stage, ภาพสถานที่, เสียงวลีของสถานที่) ·
  *     ไฟล์ใน public/media/ ที่ไม่มี content อ้างถึง (ชื่ออาจไม่ตรง id) · ขนาดเกินมาตรฐาน (ภาพ > 60 KB / กว้างเกิน 600 px — ภาพสถานที่ 1000 px
  *     อ่านจาก header WebP จริง + เทียบกับ width/height ใน image-manifest ·
@@ -17,6 +17,7 @@
  * exit: 0 ผ่าน · 1 มีข้อผิดพลาด (หรือมีคำเตือนเมื่อใช้ --strict) / argument ผิด
  * รันผ่าน tsx --conditions=react-server + --env-file-if-exists=.env.local (อ่านแค่ NEXT_PUBLIC_MEDIA_BASE_URL ซึ่งไม่ใช่ค่าลับ)
  */
+import { createHash } from "node:crypto";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { parseArgs } from "node:util";
@@ -261,10 +262,16 @@ async function main(): Promise<number> {
 
   // ---------- ขนาดตามมาตรฐาน ----------
   const imageByPath = new Map(imageManifest.images.map((image) => [image.path, image]));
+  const idsByHash = new Map<string, string[]>(); // ภาพคำศัพท์ใน manifest: sha256 → id
   for (const file of onDisk) {
     const full = path.join(MEDIA, ...file.split("/"));
     if (file.endsWith(".webp")) {
       const buffer = await readFile(full);
+      const entry = imageByPath.get(file);
+      if (entry && file.startsWith("images/vocab/")) {
+        const hash = createHash("sha256").update(buffer).digest("hex");
+        idsByHash.set(hash, [...(idsByHash.get(hash) ?? []), entry.id]);
+      }
       if (buffer.length > IMAGE_MAX_BYTES) add(report.warnings, "ภาพเกิน 60 KB", `${file} (${kb(buffer.length)})`);
       const maxWidth = file.startsWith("images/places/") ? PLACE_IMAGE_MAX_WIDTH : IMAGE_MAX_WIDTH;
       const actual = webpSize(buffer);
@@ -287,6 +294,10 @@ async function main(): Promise<number> {
         add(report.warnings, "เสียงไม่ตรงมาตรฐาน (mono ≤ 48 kbps)", `${file} (${info.kbps} kbps ${info.mono ? "mono" : "stereo"})`);
       }
     }
+  }
+
+  for (const ids of idsByHash.values()) {
+    if (ids.length > 1) add(report.errors, "ไฟล์ภาพคำศัพท์ต่าง entry ที่เนื้อไฟล์ตรงกันทุก byte (การ์ดหลายคำเป็นภาพเดียวกัน)", ids.join(", "));
   }
 
   // ---------- บน R2 ----------

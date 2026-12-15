@@ -44,6 +44,12 @@ export const imageEntrySchema = z
 
 export type ImageEntry = z.infer<typeof imageEntrySchema>;
 
+/** เลข version ของไฟล์ภาพ: <id>.webp = 1 · <id>.vN.webp = N */
+export function imageVersion(imagePath: string): number {
+  const match = /\.v(\d+)\.webp$/.exec(imagePath);
+  return match ? Number(match[1]) : 1;
+}
+
 export const imageManifestSchema = z
   .strictObject({
     images: z.array(imageEntrySchema).max(10_000),
@@ -51,6 +57,11 @@ export const imageManifestSchema = z
     words: z.record(contentIdSchema, contentIdSchema),
     /** id คำ/ภาพสถานที่ที่หาภาพตรงความหมายไม่ได้ — รอสร้างภาพ AI ภายหลัง (spec: ปุ่ม "ทำเครื่องหมายว่าต้องใช้ภาพ AI") */
     needsAi: z.array(contentIdSchema).max(10_000).optional(),
+    /**
+     * id ที่ entry ถูกถอดออก → เลข version สูงสุดที่เคยใช้ (13.2.6a) — ภาพใหม่ของ id นี้ต้องได้ version สูงกว่า
+     * เพราะ /media ส่ง cache immutable 1 ปี ถ้าใช้ชื่อเดิมซ้ำ เบราว์เซอร์ที่เคยเปิดจะโชว์ภาพเก่า
+     */
+    retiredVersions: z.record(contentIdSchema, z.number().int().min(1).max(99)).optional(),
   })
   .superRefine((manifest, ctx) => {
     for (const [field, values] of [
@@ -63,6 +74,12 @@ export const imageManifestSchema = z
     const needsAiDuplicates = findDuplicates(manifest.needsAi ?? []);
     if (needsAiDuplicates.length > 0) {
       ctx.addIssue({ code: "custom", path: ["needsAi"], message: `ซ้ำ: ${needsAiDuplicates.join(", ")}` });
+    }
+    for (const image of manifest.images) {
+      const retired = manifest.retiredVersions?.[image.id];
+      if (retired !== undefined && imageVersion(image.path) <= retired) {
+        ctx.addIssue({ code: "custom", path: ["images"], message: `${image.path} ใช้ version ที่เคยใช้แล้ว (retiredVersions ${image.id} = ${retired})` });
+      }
     }
     const imageIds = new Set(manifest.images.map((i) => i.id));
     for (const [wordId, imageId] of Object.entries(manifest.words)) {

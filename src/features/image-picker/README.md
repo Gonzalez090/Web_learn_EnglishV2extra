@@ -10,7 +10,7 @@
   (เฉพาะ *.pixabay.com) → sharp webp → `media/images/<folder>/<id>.webp` (แทนภาพเดิม → version ถัดไป `.vN` ห้ามย้อนใช้ชื่อเก่า เพราะ /media cache immutable) → `content/image-manifest.json`
 - `image-manifest-store.server.ts` — อ่าน/เขียน manifest ที่เดียว (คิวต่อไฟล์) · `image-actions.server.ts` + route
   `api/dev/images/actions` — ใช้ภาพคำศัพท์ที่มีอยู่ร่วมกัน (reuse — เฉพาะ `images/vocab/`), รายการ "ต้องใช้ภาพ AI"
-  (manifest.needsAi) และเพศคนในภาพ → `voice` ของคำ (`vocab-voice.server.ts` แก้แค่บรรทัด voice ใน `content/vocab/<stage>.json`)
+  (manifest.needsAi — ภาพ AI นำเข้าด้วย `npm run image:import-ai`) และเพศคนในภาพ → `voice` ของคำ (`vocab-voice.server.ts` แก้แค่บรรทัด voice ใน `content/vocab/<stage>.json`)
 - `src/lib/atomic-write.server.ts` — เขียนไฟล์ content ผ่าน tmp + rename (Windows: ลองใหม่เมื่อ EPERM/EBUSY, ลบ tmp เมื่อพัง)
 - path ไฟล์แบบ dynamic ต้องใส่ `/*turbopackIgnore: true*/` ไม่งั้น build จะรวม media/ เข้า output ของ server
 - กฎ: เรียก Pixabay จาก server เท่านั้น (key ห้ามไป client) · cache ผลค้น 24 ชม. ใน `.cache/pixabay/` ·

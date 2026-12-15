@@ -1,6 +1,6 @@
 import "server-only";
 
-import { type ManifestStore, manifestStore } from "./image-manifest-store.server";
+import { type ManifestStore, manifestStore, withNeedsAi } from "./image-manifest-store.server";
 import type { PickerItem } from "./image-picker-data.server";
 import type { ImageActionErrorCode, ImageActionResponse } from "./save-image.schema";
 import { type VocabVoice, vocabVoiceWriter } from "./vocab-voice.server";
@@ -32,7 +32,8 @@ export function createImageActions(store: ManifestStore = manifestStore, voiceWr
         if (!image.path.startsWith(VOCAB_IMAGE_PREFIX)) throw new ImageActionError("not_vocab_image");
         const needsAi = (manifest.needsAi ?? []).filter((id) => id !== item.id);
         return {
-          next: { images: manifest.images, words: { ...manifest.words, [item.id]: imageId }, ...(needsAi.length > 0 ? { needsAi } : {}) },
+          // retiredVersions คงเดิม: reuse ไม่ได้สร้างไฟล์ของ id นี้
+          next: withNeedsAi({ ...manifest, words: { ...manifest.words, [item.id]: imageId } }, needsAi),
           result: { imageId, needsAi: false },
         };
       });
@@ -44,7 +45,7 @@ export function createImageActions(store: ManifestStore = manifestStore, voiceWr
         const others = (manifest.needsAi ?? []).filter((id) => id !== item.id);
         const list = needsAi ? [...others, item.id] : others;
         return {
-          next: { images: manifest.images, words: manifest.words, ...(list.length > 0 ? { needsAi: list } : {}) },
+          next: withNeedsAi(manifest, list),
           result: { needsAi },
         };
       });

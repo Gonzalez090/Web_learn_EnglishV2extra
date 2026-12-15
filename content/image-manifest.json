@@ -959,5 +959,8 @@
     "off",
     "ouch",
     "roll"
-  ]
+  ],
+  "retiredVersions": {
+    "roll": 2
+  }
 }

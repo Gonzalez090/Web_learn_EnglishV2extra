@@ -1,13 +1,12 @@
 import "server-only";
 
-import { access, mkdir, rm, writeFile } from "node:fs/promises";
+import { rm } from "node:fs/promises";
 import path from "node:path";
-
-import sharp, { type OutputInfo } from "sharp";
 
 import type { ImageEntry } from "@/features/media/media-manifest.schema";
 
-import { createManifestStore, type ManifestStore, manifestStore } from "./image-manifest-store.server";
+import { convertToWebp, nextFreeImagePath, writeNewImageFile } from "./image-file.server";
+import { createManifestStore, type ManifestStore, manifestStore, usedVersion, withImageSaved } from "./image-manifest-store.server";
 import type { PickerItem } from "./image-picker-data.server";
 import { type PixabayClient, pixabayClient } from "./pixabay-client.server";
 import type { PixabayImage, PixabaySearchQuery } from "./pixabay.schema";
@@ -15,17 +14,14 @@ import type { SaveImageErrorCode, SaveImageResponse } from "./save-image.schema"
 
 /**
  * บันทึกภาพจาก Pixabay ที่ผู้ใช้กดเลือก (dev-only — spec: ห้าม bulk download อัตโนมัติ)
- * ดาวน์โหลด largeImageURL → sharp แปลงเป็น .webp ตามมาตรฐาน public/media/images (600px / ปกสถานที่ 1000px, quality 75, ≤ 60KB)
- * → บันทึก public/media/images/<folder>/<id>.webp (ห้ามเขียนทับ/ห้ามใช้ชื่อซ้ำ: แทนภาพเดิม → version ถัดไป <id>.vN.webp) → อัปเดต content/image-manifest.json
+ * ดาวน์โหลด largeImageURL → แปลง/ตั้งชื่อตามมาตรฐานใน image-file.server (.webp ≤ 60KB · ห้ามเขียนทับ/ห้ามใช้ version ที่เคยใช้)
+ * → บันทึก public/media/images/<folder>/<id>[.vN].webp → อัปเดต content/image-manifest.json
  * path ของไฟล์ทุกจุดใส่ turbopackIgnore — route นี้ใช้เฉพาะ dev และห้ามให้ build รวม media/ เข้า output ของ server
  */
 
 const MAX_DOWNLOAD_BYTES = 20 * 1024 * 1024;
 const DOWNLOAD_TIMEOUT_MS = 20_000;
 const MAX_REDIRECTS = 3;
-const TARGET_BYTES = 60 * 1024;
-const QUALITIES = [75, 65, 55, 50];
-const MAX_HEIGHT = 2000; // ตรงกับ imageEntrySchema
 const PIXABAY_HOST = /^(?:[a-z0-9-]+\.)*pixabay\.com$/;
 const IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"];
 
@@ -49,12 +45,6 @@ export type SaveImageInput = { item: PickerItem; pixabayId: number; search: Pixa
 
 function isPixabayHttps(url: URL): boolean {
   return url.protocol === "https:" && PIXABAY_HOST.test(url.hostname);
-}
-
-/** เลข version ของไฟล์ภาพ: <id>.webp = 1 · <id>.vN.webp = N */
-function imageVersion(relative: string): number {
-  const match = /\.v(\d+)\.webp$/.exec(relative);
-  return match ? Number(match[1]) : 1;
 }
 
 /** อ่าน body ทีละส่วน หยุดทันทีเมื่อเกิน maxBytes (ไม่โหลดไฟล์ใหญ่ทั้งก้อนเข้าหน่วยความจำ) */
@@ -126,38 +116,10 @@ export function createImageSaver(deps: ImageSaverDeps = {}) {
 
   async function toWebp(input: Buffer, maxWidth: number) {
     try {
-      let last: { data: Buffer; info: OutputInfo } | undefined;
-      for (const quality of QUALITIES) {
-        last = await sharp(input, { limitInputPixels: 50_000_000 })
-          .rotate() // หมุนตาม EXIF
-          .resize({ width: maxWidth, height: MAX_HEIGHT, fit: "inside", withoutEnlargement: true })
-          .webp({ quality })
-          .toBuffer({ resolveWithObject: true });
-        if (last.data.byteLength <= TARGET_BYTES) break; // ใหญ่เกินเป้า → ลด quality ทีละขั้น (ต่ำสุด 50)
-      }
-      return last!;
+      return await convertToWebp(input, maxWidth);
     } catch {
       throw new SaveImageError("invalid_image");
     }
-  }
-
-  async function exists(file: string): Promise<boolean> {
-    return access(/*turbopackIgnore: true*/ file).then(
-      () => true,
-      () => false,
-    );
-  }
-
-  /**
-   * path ใหม่ที่ยังไม่มีไฟล์และเลข version มากกว่าภาพปัจจุบัน: <id>.webp → <id>.v2.webp → <id>.v3.webp …
-   * ห้ามย้อนไปใช้ชื่อที่เคยเสิร์ฟแล้ว (ไฟล์เก่าอาจถูกลบไปแล้ว) — /media ส่ง cache immutable 1 ปี เบราว์เซอร์จะโชว์ภาพเก่า
-   */
-  async function nextFreePath(folder: string, id: string, currentVersion: number): Promise<string> {
-    for (let version = currentVersion + 1; version < 100; version++) {
-      const relative = `images/${folder}/${id}${version === 1 ? "" : `.v${version}`}.webp`;
-      if (!(await exists(path.join(/*turbopackIgnore: true*/ mediaDir, relative)))) return relative;
-    }
-    throw new SaveImageError("invalid_image");
   }
 
   return {
@@ -172,9 +134,10 @@ export function createImageSaver(deps: ImageSaverDeps = {}) {
       const { data, info } = await toWebp(original, item.maxWidth);
 
       return store.update(async (manifest) => {
-        const current = manifest.images.find((entry) => entry.id === item.id);
-        const replaced = current !== undefined;
-        const relative = await nextFreePath(item.folder, item.id, current ? imageVersion(current.path) : 0);
+        const replaced = manifest.images.some((entry) => entry.id === item.id);
+        const relative = await nextFreeImagePath(mediaDir, item.folder, item.id, usedVersion(manifest, item.id)).catch(() => {
+          throw new SaveImageError("invalid_image");
+        });
         const entry: ImageEntry = {
           id: item.id,
           path: relative,
@@ -182,16 +145,17 @@ export function createImageSaver(deps: ImageSaverDeps = {}) {
           height: info.height,
           source: { provider: "pixabay", pageUrl: image.pageUrl, author: image.author.trim().slice(0, 100) || "Pixabay" },
         };
-        const file = path.join(/*turbopackIgnore: true*/ mediaDir, relative);
-        await mkdir(/*turbopackIgnore: true*/ path.dirname(file), { recursive: true });
-        await writeFile(/*turbopackIgnore: true*/ file, data, { flag: "wx" }); // wx = ห้ามเขียนทับไฟล์ที่มีอยู่
-        const needsAi = (manifest.needsAi ?? []).filter((id) => id !== item.id); // ได้ภาพแล้ว → ไม่ต้องรอภาพ AI
+        const file = await writeNewImageFile(mediaDir, relative, data);
         return {
-          next: {
-            images: [...manifest.images.filter((existing) => existing.id !== item.id), entry],
-            words: item.kind === "vocab" ? { ...manifest.words, [item.id]: item.id } : manifest.words,
-            ...(needsAi.length > 0 ? { needsAi } : {}),
-          },
+          // ได้ภาพแล้ว → ไม่ต้องรอภาพ AI · ฟิลด์อื่นของ manifest คงเดิม
+          next: withImageSaved(
+            {
+              ...manifest,
+              images: [...manifest.images.filter((existing) => existing.id !== item.id), entry],
+              words: item.kind === "vocab" ? { ...manifest.words, [item.id]: item.id } : manifest.words,
+            },
+            item.id,
+          ),
           result: { imageId: item.id, path: relative, width: info.width, height: info.height, bytes: data.byteLength, replaced },
           rollback: () => rm(/*turbopackIgnore: true*/ file, { force: true }), // manifest เขียนไม่ได้ → ไม่ทิ้งไฟล์ที่ไม่มีใครอ้างถึง
         };
