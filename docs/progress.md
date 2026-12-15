@@ -1726,6 +1726,23 @@
         · check-vocab-02 4,524 ผ่าน · media:check ผิดพลาด 0 (needsAi 12)
         · แก้ตามแชททดสอบ: fridge → ภาพวาดตู้เย็นเปิด ของข้างในไม่มีฉลาก (เดิมเห็นขวดโค้ก/เป๊ปซี่) · pot → ภาพวาดหม้อแดงมีฝา (เดิมมีมันฝรั่งเต็มภาพ ชน potato) ·
           potty → ภาพวาดกระโถนสีฟ้าเปล่า (เดิมทารกเปลือย) · tag: story + look-alike-woman-aunt (ชน aunt) · snuggle + look-alike-affection (ชน hug S1)
+  - [x] 13.2.4g ภาพบท 031–034 (40/40 คำ) — แชททดสอบผ่าน
+        · 031: slide เด็กหญิงบนสไลเดอร์แดง · sandbox ถังหน้ายิ้มบนขอบกระบะทราย · bucket ถังแดงในทราย · shovel พลั่วม่วงปักทราย ·
+          seesaw กระดานหกรูปปลา · ladder เด็กหญิงปีนบันไดไม้ (voice male → female) · sand เด็กหญิงขุดทรายชายหาด ·
+          tunnel เด็กชายสองคนในอุโมงค์ · bench ม้านั่งในสวนฤดูใบไม้ร่วง · chalk ชอล์กหลายสีบนพื้น
+        · 032: shop แม่ลูกเข็นรถเข็น (ภาพวาด · ภาพแรกมีตัวหนังสือบนถุงขนม → เปลี่ยน) · cart รถเข็นเดี่ยว (ลบพื้นโปร่งใส ให้ไฟล์ < 60 KB) ·
+          money เหรียญซ้อน · basket ตะกร้าหวาย · pay ลูกค้าจ่ายเงินแคชเชียร์ (การ์ตูน) · piggy-bank กระปุกหมูชมพู ·
+          cashier แคชเชียร์ผู้หญิง (ภาพวาด · ภาพแรกมีป้ายร้านและโลโก้ → เปลี่ยน) · shelf ชั้นสินค้ากับรถเข็น · wallet กระเป๋าสตางค์เหลือง ·
+          groceries ถุงกระดาษใส่ผัก
+        · 033: snow ต้นไม้หิมะ · cloud เมฆปุย · rainbow รุ้งเหนือเนินเขา · puddle เด็กชายยืนข้างแอ่งน้ำ · umbrella ร่มหลากสี ·
+          boots บู๊ตยางในแอ่งน้ำ · raincoat เสื้อกันฝนเหลืองวางพื้น · storm เมฆพายุ · thunder ฟ้าผ่าสีม่วง · ice ก้อนน้ำแข็ง
+        · 034: strawberry · watermelon แตงโมผ่าครึ่ง · peas ฝักถั่วลันเตา · corn ข้าวโพด · tomato · potato มันฝรั่งในตะกร้า ·
+          broccoli · pear ลูกแพร์เขียวบนต้น · blueberries · lemon
+        · tag ใหม่ (ข้าม stage): strawberry(strawberry, yogurt) · berries(+muffin บลูเบอร์รี) · apple(+pear) · cold(snow, cold S1) ·
+          rain(umbrella, rain S1) · sand(+bucket, shovel) · climb(ladder, climb) · chalk(chalk, crayon) · cart-basket(+shelf) · money(+piggy-bank)
+        · check-vocab-02 4,529 ผ่าน · media:check ผิดพลาด 0 (needsAi 12 เท่าเดิม)
+        · tag เพิ่มตามแชททดสอบ (ไม่บล็อก): sky(cloud, storm, sky S1) · cold(+ice) · raincoat-jacket / -shirt / -pants (แยกคู่ เพื่อให้ jacket, shirt, pants บท 1/011 ยังเป็นตัวเลือกคู่กันได้) · shoes(+raincoat) ·
+          tree(+snow) · ข้อเสนอไม่บังคับ: sandbox ภาพสอนเป็นถังมากกว่าบ่อทราย — มี tag sand กันชนแล้ว · ตรวจ 4,531 ผ่าน
         · audio-plan: planDialogueAudio (1 ไฟล์ปกติต่อเทิร์น · ตัวละคร = voiceId ใน characters.json · ผู้เรียน = learnerVoiceForStage:
           Stage 1–6 child-female · 7 teen-female · 8 female-main · สถานที่ใช้ speakStage) · currentDialogueAudio · โฟลเดอร์ audio/dialogues/… audio/places/…
         · generate-audio: โหลดบทสนทนาบทเรียน + สถานที่ (--stage N = บทของ stage N + สถานที่ unlockStage N) · จบรอบ sync field audio ของเทิร์น

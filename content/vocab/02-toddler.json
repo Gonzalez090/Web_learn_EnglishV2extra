@@ -1296,7 +1296,7 @@
       "searchQuery": "cup of yogurt",
       "stage": 2,
       "lesson": "011-more-please",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-strawberry"]
     },
     {
       "id": "pancake",
@@ -1432,7 +1432,7 @@
       "searchQuery": "blueberry muffin",
       "stage": 2,
       "lesson": "011-more-please",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-berries"]
     },
     {
       "id": "pretzel",
@@ -1840,7 +1840,7 @@
       "searchQuery": "child climbing",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-climb"]
     },
     {
       "id": "cook",
@@ -2860,7 +2860,7 @@
       "searchQuery": "box of crayons",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys", "look-alike-red"]
+      "tags": ["toys", "look-alike-red", "look-alike-chalk"]
     },
     {
       "id": "kite",
@@ -4050,7 +4050,7 @@
       "searchQuery": "toy bucket",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-sand"]
     },
     {
       "id": "shovel",
@@ -4067,7 +4067,7 @@
       "searchQuery": "toy shovel",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-sand"]
     },
     {
       "id": "seesaw",
@@ -4097,11 +4097,11 @@
       "substitutes": [],
       "phrase": {"en": "climb ladder", "th": "ปีนบันได", "thaiPhonetic": "ไคลม์-แล-เด้อร์"},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "playground ladder",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-climb"]
     },
     {
       "id": "sand",
@@ -4169,7 +4169,7 @@
       "searchQuery": "colorful sidewalk chalk",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-chalk"]
     },
     {
       "id": "shop",
@@ -4271,7 +4271,7 @@
       "searchQuery": "pink piggy bank",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-pig"]
+      "tags": ["shopping", "look-alike-pig", "look-alike-money"]
     },
     {
       "id": "cashier",
@@ -4305,7 +4305,7 @@
       "searchQuery": "store shelf with products",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-store"]
+      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket"]
     },
     {
       "id": "wallet",
@@ -4356,7 +4356,7 @@
       "searchQuery": "kids playing in snow",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-cold", "look-alike-tree"]
     },
     {
       "id": "cloud",
@@ -4373,7 +4373,7 @@
       "searchQuery": "cloud in blue sky",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-sky"]
     },
     {
       "id": "rainbow",
@@ -4424,7 +4424,7 @@
       "searchQuery": "umbrella",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-rain"]
     },
     {
       "id": "boots",
@@ -4458,7 +4458,7 @@
       "searchQuery": "child in yellow raincoat",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather", "look-alike-puddle-boots"]
+      "tags": ["weather", "look-alike-puddle-boots", "look-alike-raincoat-jacket", "look-alike-raincoat-shirt", "look-alike-raincoat-pants", "look-alike-shoes"]
     },
     {
       "id": "storm",
@@ -4475,7 +4475,7 @@
       "searchQuery": "storm dark clouds",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather", "look-alike-storm"]
+      "tags": ["weather", "look-alike-storm", "look-alike-sky"]
     },
     {
       "id": "thunder",
@@ -4509,7 +4509,7 @@
       "searchQuery": "ice cubes",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-cold"]
     },
     {
       "id": "strawberry",
@@ -4526,7 +4526,7 @@
       "searchQuery": "strawberry",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-strawberry"]
     },
     {
       "id": "watermelon",
@@ -4645,7 +4645,7 @@
       "searchQuery": "green pear",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-apple"]
     },
     {
       "id": "blueberries",

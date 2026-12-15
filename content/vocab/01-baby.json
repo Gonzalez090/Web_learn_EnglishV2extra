@@ -1598,7 +1598,7 @@
       "audioSentenceSlow": "audio/sentences/slow/shirt.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-raincoat-shirt"]
     },
     {
       "id": "pants",
@@ -1618,7 +1618,7 @@
       "audioSentenceSlow": "audio/sentences/slow/pants.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-raincoat-pants"]
     },
     {
       "id": "shoes",
@@ -1737,7 +1737,7 @@
       "audioSentenceSlow": "audio/sentences/slow/jacket.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-raincoat-jacket"]
     },
     {
       "id": "pajamas",
@@ -2016,7 +2016,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rain.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-rain"]
     },
     {
       "id": "tree",
@@ -2096,7 +2096,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sky.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-sky"]
     },
     {
       "id": "wind",
@@ -2656,7 +2656,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cold.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-cold"]
     },
     {
       "id": "soft",
