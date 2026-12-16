@@ -2022,6 +2022,18 @@
           travel ex ให้เป็นเครื่องบิน · คำอ่านไทย croissant / piano / cafe ให้ใกล้เสียงจริง
         · ⚠️ ดูตอนเลือกภาพ: vanilla/flavor +icecream · donut ↔ bagel · how ↔ maybe · think ↔ wonder · curious ↔ clue · know ↔ question · bring ↔ gift ·
           stay ↔ playdate · arrive ↔ host · whose ↔ turn-wait · machine ↔ dishwasher · cafe ↔ order/menu · chore ↔ dust/rake/clear · idea ↔ lamp
+  - [x] 13.3.1f ตัวตรวจการพูด: รูปที่ระบบฟังเสียงถอดต่างจากที่พูด (โค้ด) + เนื้อหาเล็กน้อย — แชททดสอบผ่าน (มีข้อเสนอ)
+        · src/features/speech/fuzzy-match.ts: ตัดเครื่องหมายเสียง (NFD — café → cafe เดิมเหลือ "caf") · "N:00" → "N oclock" (ก่อนแปลงเลขเป็นคำ) ·
+          NO_APOSTROPHE + gonna → going to, wanna → want to (ทั้งสองฝั่ง) · HOMOPHONES + doughnut → donut ·
+          ฝั่งที่ได้ยินลองเพิ่มแบบ who's/whos → whose (ฝั่งคำตอบไม่แปลง — "Who is that?" ยังผ่าน)
+        · เนื้อหา: buckle "I can buckle my seatbelt." · travel ex เครื่องบิน · คำอ่าน croissant เคร่อ-ซานท์ · piano พี-แอ-โน่ · cafe แค-เฟ (+ phrase)
+        · spec "การพูด": รูปที่ระบบฟังถอดต่าง
+        · ตรวจ: tsc + lint ผ่าน · check-vocab-03 6,389 ผ่าน · เทียบ HEAD: คำ/วลี/ประโยคตัวอย่าง/คำตอบบทสนทนา S1–3 3,120 ประโยค + แบบตัดคำทีละคำ
+          → คะแนนเปลี่ยน 0 · เคสใหม่ 11 ผ่าน (7:00, gonna, wanna, who's/whos, café, doughnut) · เคสที่ต้องไม่ผ่าน 4 ไม่ผ่าน (who is ≠ whose, 7:30, 8:00, ขาด pack)
+        · แชททดสอบ: เทียบ HEAD 63,484 การเทียบ → เปลี่ยนเฉพาะรูปแบบใหม่ ไม่มีผ่าน↔ไม่ผ่านนอกที่ตั้งใจ · เคสใหม่ผ่านครบ (รวม ’ โค้ง, CAFÉ) ·
+          เวลาอื่น / gonna ในประโยคผิด ไม่ผ่าน · เบราว์เซอร์ไมค์จำลอง บท 2/004: "The chaír!" 90% (HEAD 44) · "tablé" 100% · fox ≠ box
+        · บัญชีจริง: เริ่มบท 2/004 พูดถูก 3 คำแรกแล้วออก (ไม่จบ · ไม่มีข้อข้าม · ไม่ได้ XP) · ไม่ได้ใช้ไมค์จริง
+        · ⚠️ ข้อเสนอ → ทำในขั้นถัดไป: NO_APOSTROPHE + whos → who is (HEAD ก็ 72 ไม่ถอยหลัง) · buckle phrase.th ตัด "เอง" (อังกฤษไม่มี by myself)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

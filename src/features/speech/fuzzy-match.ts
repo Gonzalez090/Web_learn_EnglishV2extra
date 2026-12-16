@@ -51,6 +51,8 @@ const NO_APOSTROPHE: Record<string, string> = {
   arent: "are not", wasnt: "was not", havent: "have not", im: "i am", ive: "i have", youre: "you are",
   theyre: "they are", whats: "what is", wheres: "where is", thats: "that is", hes: "he is", shes: "she is",
   theres: "there is", heres: "here is",
+  // ระบบฟังเสียงถอดภาษาพูดแบบนี้ (13.3.1f — "I'm going to pack" → "I'm gonna pack")
+  gonna: "going to", wanna: "want to",
 };
 function expandContractions(text: string): string {
   return text
@@ -72,6 +74,8 @@ function expandContractions(text: string): string {
 const HOMOPHONES: Record<string, string> = {
   high: "hi", too: "to", two: "to", four: "for", ya: "you", by: "bye", buy: "bye", know: "no", write: "right",
   ate: "eight", won: "one", son: "sun", sea: "see", pear: "pair", flour: "flower", dear: "deer", knight: "night",
+  // ตัวสะกดอีกแบบของคำเดียวกัน (13.3.1f)
+  doughnut: "donut",
 };
 /** หลายคำที่นับเป็นคำเดียว: ระบบฟังแยกคำผิด ("zipper up" → "zip her up") · let us = let's */
 const SPLIT_MISHEARS: [RegExp, string][] = [
@@ -88,7 +92,12 @@ const AMBIGUOUS_NO_APOSTROPHE: Record<string, string> = {
 
 /** คำที่พูด (ก่อนแปลงคำพ้องเสียง — ใช้หาน้ำหนักคำ: two/four เป็นคำเนื้อหา แม้ตัวแทนเป็น to/for) */
 function spokenWords(text: string): string[] {
-  let normalized = expandContractions(text.toLowerCase())
+  const plain = text
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "") // café → cafe (เดิมตัด é ทิ้งเหลือ "caf")
+    .toLowerCase()
+    .replace(/\b(\d{1,2}):00\b/g, "$1 oclock"); // ระบบฟังถอด "seven o'clock" เป็น "7:00"
+  let normalized = expandContractions(plain)
     .replace(/'/g, "")
     .replace(/[^a-z0-9\s]/g, " ")
     .replace(/\b\d+\b/g, (digits) => NUMBER_WORDS[Number(digits)] ?? digits)
@@ -111,11 +120,20 @@ export function normalizeSpeech(text: string): string {
   return toNormalized(spokenWords(text)).text;
 }
 
-/** ฝั่งที่ได้ยิน: แบบปกติ + แบบขยาย its/lets/were/well (ถ้ามี) */
+/**
+ * คำพ้องเสียงที่ระบบฟังสะกดเป็นคำย่อ — ฝั่งที่ได้ยินลองแบบนี้เพิ่ม (เดิม who's ถูกขยายเป็น "who is"
+ * → "Whose turn is it?" ไม่ผ่าน · 13.3.1f) · ฝั่งคำตอบไม่แปลง
+ */
+const HEARD_HOMOPHONE_CONTRACTIONS: [RegExp, string][] = [[/\bwho['’]?s\b/gi, "whose"]];
+
+/** ฝั่งที่ได้ยิน: แบบปกติ + แบบขยาย its/lets/were/well (ถ้ามี) + แบบคำย่อพ้องเสียง who's → whose (ถ้ามี) */
 function heardVariants(text: string): Normalized[] {
   const spoken = spokenWords(text);
   const expanded = spoken.flatMap((word) => AMBIGUOUS_NO_APOSTROPHE[word]?.split(" ") ?? [word]);
-  return expanded.length === spoken.length ? [toNormalized(spoken)] : [toNormalized(spoken), toNormalized(expanded)];
+  const variants = expanded.length === spoken.length ? [toNormalized(spoken)] : [toNormalized(spoken), toNormalized(expanded)];
+  const swapped = HEARD_HOMOPHONE_CONTRACTIONS.reduce((current, [pattern, word]) => current.replace(pattern, word), text);
+  if (swapped !== text) variants.push(toNormalized(spokenWords(swapped)));
+  return variants;
 }
 
 function levenshtein(a: string, b: string): number {
