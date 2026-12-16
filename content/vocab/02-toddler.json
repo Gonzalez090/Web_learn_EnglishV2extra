@@ -3738,7 +3738,7 @@
       "audioPhraseSlow": "audio/phrases/slow/crayon.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys", "look-alike-red", "look-alike-chalk"]
+      "tags": ["toys", "look-alike-red", "look-alike-chalk", "look-alike-crayon"]
     },
     {
       "id": "kite",

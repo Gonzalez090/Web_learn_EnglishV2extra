@@ -1467,7 +1467,7 @@
 
 ### เฟส 13 — เติมเนื้อหา Stage 2–8
 แต่ละ stage: .1 คำศัพท์ / .2 บทเรียนครั้งละ 10 บท / .3 บทสนทนา / .4 ภาพ / .5 เสียง + R2
-- [ ] 13.2 Stage 2 (เริ่ม 2026-12-13 · ผู้ใช้ยืนยันขึ้นเฟส 13)
+- [x] 13.2 Stage 2 (เริ่ม 2026-12-13 · ผู้ใช้ยืนยันขึ้นเฟส 13 · จบ 2026-12-16 — predeploy ✅13 · ผู้ใช้ push แล้ว cc87275)
   แนวสอน (ผู้ใช้เห็นด้วย 2026-12-13 — อิงพัฒนาการเด็กเจ้าของภาษา): การ์ด = คำใหม่ 1 คำ + ภาพ (บทละ 10 คำ = 320 คำ ผู้ใช้เลือก) ·
   บท 1–10 ช่วงคำเดียว · บท 11–40 ช่วงสองคำ: แต่ละบทมี 1 รูปแบบวลีสองคำของเด็ก (more X, all gone, my X, คน+ทำ, ทำ+ของ,
   ลักษณะ+ของ, ของ+ที่, that X, no X, want X, hi/bye X, go X …) ฝึกพูดวลีในบทสนทนา (13.2.3) ตัวละครพูดต่อเป็นประโยคเต็ม (recast)
@@ -1911,7 +1911,40 @@
           let's = คำเดียว "lets" แบบเดิม + "let us" → lets · ฝั่งที่ได้ยินลองแบบขยายด้วย its/were/well/your/there/their
           (its okay, were here, well go, your nice = 100) · โหมดประโยคส่ง required: card.word ด้วย
           · เหลือผ่านง่ายขึ้น 1: "what's" เฉย ๆ ของวลี what's that = 81 (ขาด that คำเล็ก) · "he has happy" 87 (is/has คำเล็ก)
-- [ ] 13.3 Stage 3
+- [ ] 13.3 Stage 3 Preschool – ประโยคสั้น (เริ่ม 2026-12-16 · ผู้ใช้ "ตามที่แนะนำ")
+  แนวสอน: 100 บท = 80 บทสอน × 8 คำ (640 คำ) + บททบทวน 20 (ทุก 5 บท) · 20 หน่วย หน่วยละ 1 รูปประโยคหลัก ·
+  การ์ด = คำ + ภาพ + "ประโยคสั้น" 2–7 คำตามรูปประโยคของหน่วย (ใช้ field phrase เดิม — เช่น swing → "Can I play on the swing?") ·
+  exampleSentence ยังเป็นประโยคยาวมีบริบท · Say the Sentence + บทสนทนาใช้ประโยคสั้น (ขั้นโค้ดก่อนบทเรียน) · Mini Role-play = ขั้นโค้ดหลังบทสนทนา ·
+  สถานที่ที่ปลดล็อก Stage 3: park, store, cafe (9 หัวข้อ) + บ้าน speakStage 3
+  แผน 20 หน่วย (บทสอน 4 + ทบทวน 1):
+  001–005 กิจวัตรตอนเช้า "I ___ every morning." · 006–010 ที่โรงเรียนอนุบาล "Can I ___?" · 011–015 ความรู้สึก "I feel ___ because ___." ·
+  016–020 ร่างกายและสุขภาพ "My ___ hurts." · 021–025 อาหาร "I like / I don't like ___." · 026–030 บ้าน "Where is ___? It's in/on/under ___." ·
+  031–035 สัตว์ "It can ___." · 036–040 ธรรมชาติ "Look! There is/are ___." · 041–045 อากาศและฤดู "It's ___ today." ·
+  046–050 ของเล่นและการเล่น "Let's play ___." · 051–055 ซื้อของ (store) "Can I have ___? How many?" · 056–060 การเดินทาง "We go by ___." ·
+  061–065 อาชีพ "He/She is a ___." · 066–070 เวลา "in the morning / on Monday" · 071–075 เรื่องที่ผ่านมา "I went / I saw / I ate ___." ·
+  076–080 บรรยายของ "It's bigger than ___." · 081–085 คำถาม "Why/How ___?" · 086–090 ร้านกาแฟและขนม (cafe) "I'd like ___, please." ·
+  091–095 วางแผน (park) "I'm going to ___." · 096–100 ทำเองได้ "I can ___ by myself."
+  - [x] 13.3.1a คำศัพท์บท 1–20 (content/vocab/03-preschool.json 128 คำ = บทสอน 16 × 8) — แชททดสอบผ่าน (รอบ 2 · มีข้อเสนอ)
+        · บท: 001-morning-routine · 002-getting-dressed · 003-breakfast-time · 004-off-to-preschool · 006-classroom-things · 007-circle-time ·
+          008-art-time · 009-snack-time · 011-how-do-you-feel · 012-calming-down · 013-being-kind · 014-making-friends · 016-my-body ·
+          017-staying-healthy · 018-at-the-doctor · 019-at-the-dentist
+        · ทุกคำมี phrase (ประโยคสั้นตามรูปประโยคของหน่วย) · usage active ทั้งหมด · voice หญิง 66 ชาย 62 (ปรับตามคนในภาพตอนเลือกภาพ) ·
+          tag แรก = หมวด/โฟลเดอร์ภาพ (หมวดใหม่: routine, school, art, friends, dentist)
+        · generator gen-vocab-03a + ตัวตรวจ check-vocab-03 (scratchpad): schema · ไม่ซ้ำ Stage 1–2 (id + รูปคำ s/ed/ing — ยกเว้น shorts ≠ short) ·
+          บทละ 8 คำ ไม่ลงบททบทวน · phrase มีคำการ์ด 2–7 คำ · ตัวตรวจการพูด: พูดตรง = 100 / ขาดคำการ์ด = ไม่ผ่าน · exampleSentence มีคำการ์ด ·
+          tag look-alike ต้องมีคำอื่นร่วม (เอาออก 14 tag ที่ยังไม่มีกลุ่ม — ดูอีกทีตอนเลือกภาพ) → 1,250 ข้อผ่าน
+        · media:check ผิดพลาด 0 (เตือนเพิ่ม: ภาพ 128 · เสียง 768) · dev: /th, Stage 2, บท 2/027, image-picker, /games → 200 · /th/stage/03-preschool → 404 (ยังไม่มีบท)
+        · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) · บัญชีจริง: จบ 2/001 (3 ดาว 100% · XP +110) → ทำข้อเสนอ (รอบ 2):
+          (a) ใช้รูปประโยคของหน่วยมากขึ้นเท่าที่เป็นธรรมชาติ: หน่วย 1 "every morning" 3 → 21/32 · หน่วย 3 "feel … because" 9 → 13/32 ·
+          หน่วย 4 "hurts" 7 → 10/32 (บท 017/019 เป็นนิสัยสุขภาพ ใส่ "hurts" ไม่เป็นธรรมชาติ) · (b) teacher → "I see my teacher every morning." ·
+          count → "Can I count the blocks?" · (c) polite th "พูดจาสุภาพ แล้วพูดว่า please นะ" · เอา substitutes hand/since/rubber ออก ·
+          (d) look-alike: alarm +clock · get-up/stretch +in-bed · glad +grandma · brave/strong +strong ใหม่ · worried/nervous +worried ใหม่ ·
+          snack searchQuery "crackers and cheese snack" (ไม่ชน healthy) · ใส่ tag ให้คำหลักของ Stage 1–2: crayon +crayon · pants +pants · bath +bath · cup +drink ·
+          (e) mask ex "over his nose" + voice male (ตรง dentist) · กลุ่มภาพเด็กหลายคน (classmate/partner/together/join/team/meet) ดูตอนเลือกภาพ ·
+          check-vocab-03 1,258 ผ่าน · voice หญิง 65 ชาย 63
+        · แชททดสอบรอบ 2: ผ่าน · ⚠️ ข้อเสนอ (ความเป็นธรรมชาติ ไม่ใช่ข้อผิด) → ทำใน 13.3.1b: glad "I'm glad because you came." ·
+          mug "Dad drinks from his mug every morning." · nervous "I feel nervous at my new school." · sleepy "I'm always sleepy in the morning." ·
+          shoelace กลับเป็น "Can you tie my shoelace?" · lonely "I feel lonely because my friend is sick."
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
@@ -1919,6 +1952,7 @@
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
+- 2026-12-16 (13.3 · ผู้ใช้ "ตามที่แนะนำ"): Stage 3 บทละ 8 คำ (640 คำ) · field phrase ของ Stage 3 = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย (Say the Sentence/บทสนทนาใช้) · Mini Role-play ทำหลังบทสนทนา Stage 3 · แก้ "ข้อมูลคำศัพท์"
 - 2026-12-15 (13.2.6a · ผู้ใช้เลือกทำภาพ AI ก่อน Stage 3): ภาพ AI นำเข้าด้วย scripts/import-ai-image.ts + manifest.retiredVersions (ห้ามใช้ version ภาพซ้ำ) · แก้ "ระบบหาภาพ" และโครง scripts/
 - 2026-12-14 (13.2.3g · Claude เลือก แจ้งผู้ใช้): เสียงเทิร์นผู้เรียนในบทสนทนาตามวัยของ stage (1–6 เด็ก · 7 วัยรุ่น · 8 ผู้ใหญ่ · สถานที่ใช้ speakStage) + ไม่ซ้ำเสียงตัวละครในบท (เพิ่ม voice child-female-2) · บทสนทนา 1 ไฟล์ต่อเทิร์น · แก้ "เสียง (TTS)"
 - 2026-12-13 (13.2.1c · ผู้ใช้ให้เลือกแบบที่ดีที่สุด): Stage 2 ช่วงสองคำ — การ์ดยังเป็นคำใหม่ 1 คำ + ภาพ แต่มี field phrase (วลีสองคำ) + เสียงวลี (audio/phrases/) · เกม Two-Word Talk ฟังวลีแล้วพูดตาม · บทสนทนาใช้วลีเดียวกัน · แก้ spec "ข้อมูลคำศัพท์" และ "เกม"

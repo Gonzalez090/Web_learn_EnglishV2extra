@@ -808,7 +808,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bath.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-bath"]
     },
     {
       "id": "water",
@@ -1105,7 +1105,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cup.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-drink"]
     },
     {
       "id": "bottle",
@@ -1618,7 +1618,7 @@
       "audioSentenceSlow": "audio/sentences/slow/pants.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-raincoat-pants"]
+      "tags": ["clothes", "look-alike-raincoat-pants", "look-alike-pants"]
     },
     {
       "id": "shoes",

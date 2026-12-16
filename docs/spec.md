@@ -191,6 +191,7 @@ voice ("male" | "female") — เสียงที่ตรงกับคว�
 imageId, searchQuery (คำค้นภาพ ถ้าต่างจาก word),
 audioWord, audioWordSlow, audioSentence, audioSentenceSlow, stage, lesson, tags
 phrase (ไม่บังคับ — วลีสองคำแบบเด็กเจ้าของภาษา Stage 2 บท 11–40 เช่น yogurt → "more yogurt": en, th, thaiPhonetic) + audioPhrase, audioPhraseSlow
+  · Stage 3 (ผู้ใช้เลือก 2026-12-16): phrase = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย เช่น swing → "Can I play on the swing?" (บทละ 8 คำ)
 
 ## หลักการภาพ (สำคัญที่สุด)
 - การจำคำศัพท์และบทสนทนาต้องใช้ภาพเป็นหลัก ผู้เรียนต้องเห็นภาพแล้วรู้ทันทีว่าหมายถึงคำนี้ โดยไม่ต้องอ่านคำแปล
