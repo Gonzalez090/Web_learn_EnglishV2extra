@@ -133,7 +133,14 @@ export function StageMap({
             return (
               <li key={lesson.slug} className="contents">
                 <Island x={xOf(index)} y={y(index)} big={status === "current"} muted={status === "locked"} />
-                <LessonNode lesson={lesson} status={status} x={xOf(index)} y={y(index)} href={`/stage/${stageSlug}/lesson/${lesson.slug}`} />
+                <LessonNode
+                  lesson={lesson}
+                  status={status}
+                  linked={stageOpen}
+                  x={xOf(index)}
+                  y={y(index)}
+                  href={`/stage/${stageSlug}/lesson/${lesson.slug}`}
+                />
               </li>
             );
           })}
@@ -169,7 +176,22 @@ function shortTitle(lesson: MapLesson): string {
   return lesson.kind === "review" ? lesson.title.replace(/^(ทบทวน|review)\s*[:：]\s*/i, "") : lesson.title;
 }
 
-function LessonNode({ lesson, status, x, y, href }: { lesson: MapLesson; status: "done" | "current" | "locked"; x: number; y: number; href: string }) {
+/** linked = stage เปิดอยู่ · stage ที่ล็อก (13.3.2b) บทที่เคยจบไม่เป็นลิงก์ เพราะหน้าบทจะขึ้นว่าล็อก (ข้อเสนอแชททดสอบ 13.3.2b) */
+function LessonNode({
+  lesson,
+  status,
+  linked,
+  x,
+  y,
+  href,
+}: {
+  lesson: MapLesson;
+  status: "done" | "current" | "locked";
+  linked: boolean;
+  x: number;
+  y: number;
+  href: string;
+}) {
   const t = useTranslations("stageMap");
   const right = x <= 50;
   const isReview = lesson.kind === "review";
@@ -182,19 +204,26 @@ function LessonNode({ lesson, status, x, y, href }: { lesson: MapLesson; status:
   // ชื่อที่ screen reader อ่าน: "บทที่ 5 ทบทวน: …" (ไม่ซ้ำคำว่าทบทวน)
   const spoken = t("lessonTag", { number: lesson.number });
   // วงบททุกแบบมีขอบชัด ≥ 3:1 กับเกาะ/ทะเล (แชททดสอบ 6.8.5) · focus ring สีเข้ม/สว่างตามโหมด เห็นชัดบนทะเล
+  const doneClass =
+    "absolute flex size-14 -translate-x-1/2 items-center justify-center rounded-full border-[3px] border-white bg-[#137a43] text-white shadow-[0_4px_0_#0c5230]";
   const focus = "outline-none focus-visible:ring-4 focus-visible:ring-foreground focus-visible:ring-offset-2 focus-visible:ring-offset-transparent";
 
   return (
     <>
-      {status === "done" && (
+      {status === "done" && linked && (
         <Link
           href={href}
           aria-label={t("doneLabel", { tag: spoken, title: lesson.title })}
-          className={cn("absolute flex size-14 -translate-x-1/2 items-center justify-center rounded-full border-[3px] border-white bg-[#137a43] text-white shadow-[0_4px_0_#0c5230]", focus)}
+          className={cn(doneClass, focus)}
           style={{ left: `${x}%`, top: rem(y - 1.75) }}
         >
           <CheckIcon className="size-6" strokeWidth={3} aria-hidden />
         </Link>
+      )}
+      {status === "done" && !linked && (
+        <span role="img" aria-label={t("doneLockedLabel", { tag: spoken, title: lesson.title })} className={doneClass} style={{ left: `${x}%`, top: rem(y - 1.75) }}>
+          <CheckIcon className="size-6" strokeWidth={3} aria-hidden />
+        </span>
       )}
       {status === "current" && (
         <Link

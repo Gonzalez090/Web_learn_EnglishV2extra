@@ -7,6 +7,7 @@ import {
   ClockIcon,
   EarIcon,
   Gamepad2Icon,
+  Loader2Icon,
   LockIcon,
   LogOutIcon,
   MicIcon,
@@ -414,9 +415,15 @@ export function LessonPlayer(props: LessonPlayerProps) {
                 </Link>
               )}
             </div>
+          ) : lockState === "checking" ? (
+            // กำลังโหลดว่าจบบทไหนแล้ว — ยังไม่โชว์ปุ่มเริ่ม (ข้อเสนอแชททดสอบ 13.3.2b: เดิมเห็นปุ่ม disabled ~2 วิ)
+            <p role="status" className="mt-2 flex min-h-11 items-center justify-center gap-2 rounded-2xl bg-muted p-4 text-base font-semibold">
+              <Loader2Icon className="size-5 animate-spin motion-reduce:animate-none" aria-hidden />
+              {t("checking")}
+            </p>
           ) : steps.length > 0 ? (
             <div className="mt-2 flex flex-col gap-3">
-              <Button size="lg" className="w-full" onClick={start} disabled={lockState === "checking"}>
+              <Button size="lg" className="w-full" onClick={start}>
                 <PlayIcon aria-hidden />
                 {t("start")}
               </Button>

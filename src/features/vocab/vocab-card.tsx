@@ -15,7 +15,7 @@ import { imageFitClass, type VocabCardData, type VocabTextMode } from "./vocab-c
 
 /**
  * การ์ดคำศัพท์ (spec "UI/UX" + "หลักการภาพ"): ภาพใหญ่เป็นจุดเด่น → ปุ่มฟังคำ (ลำโพง/เต่า) → คำ/คำอ่าน/คำแปล
- * → ประโยคตัวอย่าง + ปุ่มฟัง → ช่อง actions (ปุ่มไมค์ 6.3)
+ * → ประโยคสั้น/วลีสองคำ (ถ้ามี · 13.3.2c) → ประโยคตัวอย่าง + ปุ่มฟัง → ช่อง actions (ปุ่มไมค์ 6.3)
  * textMode "reveal" (Stage 1–3): ซ่อนตัวหนังสือไว้ กด "ดูคำ" เพื่อเปิด · "always" (Stage 4+): แสดงเลย
  * ยังไม่มีภาพ → placeholder (ไอคอนรูปภาพ + คำ) ตาม spec · เปลี่ยนคำ → ใส่ key={card.id} ให้สถานะ "ดูคำ" เริ่มใหม่
  */
@@ -44,6 +44,9 @@ export function VocabCard({
   // โหมดซ่อน: ชื่อปุ่มฟัง (aria-label + tooltip) และ alt ของภาพต้องไม่เฉลยคำ/ประโยค
   const wordLabel = showText ? card.word : t("hiddenWord");
   const sentenceLabel = showText ? card.exampleSentence.en : t("exampleSentence");
+  // Stage 3 = ประโยคสั้น (practiceSentence) · Stage 2 = วลีสองคำ
+  const phraseTitle = card.practiceSentence ? t("shortSentence") : t("twoWordPhrase");
+  const phraseLabel = showText && card.phrase ? card.phrase.en : phraseTitle;
 
   return (
     <article aria-label={t("cardLabel")} className={cn("flex w-full max-w-xl flex-col gap-4", className)}>
@@ -102,6 +105,28 @@ export function VocabCard({
         <p className="text-lg text-muted-foreground">{card.thaiPhonetic}</p>
         <p className="text-xl">{card.thaiMeaning}</p>
       </div>
+
+      {card.phrase && (
+        // 13.3.2c: ประโยคสั้น (Stage 3) / วลีสองคำ (Stage 2) ที่เกมใช้ — ฟังได้ก่อน · ตัวหนังสือซ่อนจนกด "ดูคำ" เหมือนส่วนอื่น
+        <section aria-labelledby={`${textId}-phrase`} className="surface flex flex-col gap-3 p-4">
+          <h3 id={`${textId}-phrase`} className="text-base font-semibold">
+            {phraseTitle}
+          </h3>
+          <div className="flex gap-4">
+            <AudioButton path={card.audio.phrase} speed="normal" label={phraseLabel} />
+            <AudioButton path={card.audio.phraseSlow} speed="slow" label={phraseLabel} />
+          </div>
+          {showText && (
+            <div className="flex flex-col gap-1">
+              <p lang="en" className="text-lg">
+                {card.phrase.en}
+              </p>
+              <p className="text-base text-muted-foreground">{card.phrase.thaiPhonetic}</p>
+              <p className="text-base text-muted-foreground">{card.phrase.th}</p>
+            </div>
+          )}
+        </section>
+      )}
 
       <section aria-labelledby={`${textId}-sentence`} className="surface flex flex-col gap-3 p-4">
         <h3 id={`${textId}-sentence`} className="text-base font-semibold">

@@ -84,6 +84,7 @@
     "nextTag": "Next · {tag}",
     "start": "Start",
     "doneLabel": "{tag} {title} — completed, play again",
+    "doneLockedLabel": "{tag} {title} — completed (this stage is locked)",
     "currentLabel": "{tag} {title} — next lesson, start",
     "lockedLabel": "{tag} {title} — locked",
     "moreLessons": "{count} more lessons in this stage"
@@ -234,6 +235,8 @@
     "cardsTitle": "Vocabulary cards (6.2)",
     "cardReveal": "Stage 1–3: text hidden, tap \"Show word\"",
     "cardAlways": "Stage 4 and up: text shown",
+    "cardPhrase": "Stage 2: card with a two-word phrase",
+    "cardSentence": "Stage 3: card with a short sentence",
     "audioTitle": "Audio buttons (6.1)",
     "title": "Lesson UI preview",
     "devOnly": "Dev-only tool (not available on the live site). Audio comes from the public/media/ folder (URL /media/…).",
@@ -278,7 +281,9 @@
     "hiddenImageAlt": "Vocabulary picture",
     "showText": "Show word",
     "hideText": "Hide word",
-    "exampleSentence": "Example sentence"
+    "exampleSentence": "Example sentence",
+    "shortSentence": "Short sentence",
+    "twoWordPhrase": "Two-word phrase"
   },
   "speech": {
     "level": "Microphone level",
@@ -325,6 +330,7 @@
     "naturalTip": "Good answer — but native speakers usually say it like this"
   },
   "lesson": {
+    "checking": "Checking your progress…",
     "locked": "This lesson is locked",
     "lockedHint": "Finish the earlier lessons first (and the stage before this one), then come back.",
     "lockedBack": "Go to the lesson map",

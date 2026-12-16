@@ -84,6 +84,7 @@
     "nextTag": "บทถัดไป · {tag}",
     "start": "เริ่มเรียน",
     "doneLabel": "{tag} {title} — เรียนจบแล้ว เรียนซ้ำได้",
+    "doneLockedLabel": "{tag} {title} — เรียนจบแล้ว (Stage นี้ยังล็อก)",
     "currentLabel": "{tag} {title} — บทถัดไป เริ่มเรียน",
     "lockedLabel": "{tag} {title} — ยังล็อก",
     "moreLessons": "อีก {count} บทใน Stage นี้"
@@ -234,6 +235,8 @@
     "cardsTitle": "การ์ดคำศัพท์ (6.2)",
     "cardReveal": "Stage 1–3: ซ่อนตัวหนังสือ กด \"ดูคำ\"",
     "cardAlways": "Stage 4 ขึ้นไป: แสดงตัวหนังสือเลย",
+    "cardPhrase": "Stage 2: การ์ดที่มีวลีสองคำ",
+    "cardSentence": "Stage 3: การ์ดที่มีประโยคสั้น",
     "audioTitle": "ปุ่มฟังเสียง (6.1)",
     "title": "ทดลองชิ้นส่วนหน้าบทเรียน",
     "devOnly": "เครื่องมือสำหรับ dev เท่านั้น (เว็บจริงเปิดหน้านี้ไม่ได้) — ไฟล์เสียงมาจากโฟลเดอร์ public/media/ (URL /media/…)",
@@ -278,7 +281,9 @@
     "hiddenImageAlt": "ภาพคำศัพท์",
     "showText": "ดูคำ",
     "hideText": "ซ่อนคำ",
-    "exampleSentence": "ประโยคตัวอย่าง"
+    "exampleSentence": "ประโยคตัวอย่าง",
+    "shortSentence": "ประโยคสั้น",
+    "twoWordPhrase": "วลีสองคำ"
   },
   "speech": {
     "level": "ระดับเสียงไมค์",
@@ -325,6 +330,7 @@
     "naturalTip": "ตอบได้แล้ว — แต่เจ้าของภาษามักพูดแบบนี้"
   },
   "lesson": {
+    "checking": "กำลังตรวจความคืบหน้า…",
     "locked": "บทนี้ยังล็อก",
     "lockedHint": "เรียนบทก่อนหน้าให้จบก่อน (Stage ก่อนหน้าต้องจบด้วย) แล้วค่อยกลับมานะ",
     "lockedBack": "ไปที่แผนที่บทเรียน",

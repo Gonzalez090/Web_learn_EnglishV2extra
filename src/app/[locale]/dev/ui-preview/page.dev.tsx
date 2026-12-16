@@ -60,6 +60,9 @@ export default async function UiPreviewPage({ params }: Pick<DevPageProps, "para
   const dialogue = words[0];
   // การ์ดตัวอย่าง: mom (Stage 1 = ซ่อนตัวหนังสือ) + dad (แสดงแบบ Stage 4+)
   const [revealCard, alwaysCard] = loadVocabCards("01-baby", ["mom", "dad"]);
+  // 13.3.2c: การ์ดที่มีวลีสองคำ (Stage 2) / ประโยคสั้น (Stage 3)
+  const [phraseCard] = loadVocabCards("02-toddler", ["yogurt"]);
+  const [sentenceCard] = loadVocabCards("03-preschool", ["alarm"]);
   const mockLessonCards = loadVocabCards("01-baby", ["mom", "dad", "baby"]);
   // เกมจริง (7.2): ทุกบทของ Stage 1 + การ์ดทุกคำของ Stage 1 (ตัวหลอกมาจากบทก่อนหน้าได้)
   const stageOneLessons: PreviewLesson[] = listLessonSlugs("01-baby").flatMap((slug) => {
@@ -183,6 +186,18 @@ export default async function UiPreviewPage({ params }: Pick<DevPageProps, "para
             <div className="flex flex-col gap-2">
               <p className="text-sm font-semibold">{t("cardAlways")}</p>
               <VocabCard key={alwaysCard.id} card={alwaysCard} textMode={vocabTextMode(4)} />
+            </div>
+          )}
+          {phraseCard && (
+            <div className="flex flex-col gap-2">
+              <p className="text-sm font-semibold">{t("cardPhrase")}</p>
+              <VocabCard key={phraseCard.id} card={phraseCard} textMode={vocabTextMode(2)} />
+            </div>
+          )}
+          {sentenceCard && (
+            <div className="flex flex-col gap-2">
+              <p className="text-sm font-semibold">{t("cardSentence")}</p>
+              <VocabCard key={sentenceCard.id} card={sentenceCard} textMode={vocabTextMode(3)} />
             </div>
           )}
         </div>
