@@ -2473,7 +2473,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fall.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-fall"]
     },
     {
       "id": "hide",
@@ -4014,7 +4014,7 @@
       "audioPhraseSlow": "audio/phrases/slow/neighbor.mp3",
       "stage": 2,
       "lesson": "023-hi-and-bye",
-      "tags": ["greetings", "look-alike-waving"]
+      "tags": ["greetings", "look-alike-waving", "look-alike-grandma"]
     },
     {
       "id": "visit",

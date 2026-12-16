@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { AudioButton } from "@/features/audio/audio-button";
+import { picturesClash, shuffle } from "@/features/games/shared/picture-rounds";
 import { mediaUrl } from "@/features/media/media-url";
 import type { VocabCardData } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
@@ -100,18 +101,24 @@ export function SpeakChoice({
   );
 }
 
-/** ตัวเลือก: คำที่ถูก + คำอื่นในบท (ความหมายไม่ซ้ำกัน) สูงสุด 2 คำ · สลับตำแหน่ง (เรียกครั้งเดียวต่อข้อ) */
+/**
+ * ตัวเลือก: คำที่ถูก + คำอื่นในบท (ความหมายไม่ซ้ำกัน) สูงสุด 2 คำ · สลับตำแหน่ง (เรียกครั้งเดียวต่อข้อ)
+ * ตัวเลือกมีภาพ → ใช้กฎเกมรูป (picturesClash: tag look-alike-* เดียวกัน/ภาพไฟล์เดียวกัน ห้ามอยู่ข้อเดียวกัน — แชททดสอบ 13.2.6b)
+ * คำในบทชนกันมากจนได้ไม่ครบ 2 → เติมด้วยคำที่ความหมายไม่ซ้ำ (เหมือนเดิม) ดีกว่าตัวเลือกน้อยลง
+ */
 export function pickChoiceOptions(card: VocabCardData, cards: readonly VocabCardData[], random: () => number = Math.random): VocabCardData[] {
-  const pool = cards.filter((other) => other.id !== card.id && other.thaiMeaning !== card.thaiMeaning);
+  const pool = shuffle(
+    cards.filter((other) => other.id !== card.id && other.thaiMeaning !== card.thaiMeaning),
+    random,
+  );
   const distractors: VocabCardData[] = [];
-  while (distractors.length < 2 && pool.length > 0) {
-    const [picked] = pool.splice(Math.floor(random() * pool.length), 1);
-    if (!distractors.some((d) => d.thaiMeaning === picked.thaiMeaning)) distractors.push(picked);
+  for (const strict of [true, false]) {
+    for (const candidate of pool) {
+      if (distractors.length >= 2) break;
+      if (distractors.some((d) => d.id === candidate.id || d.thaiMeaning === candidate.thaiMeaning)) continue;
+      if (strict && (picturesClash(candidate, card) || distractors.some((d) => picturesClash(d, candidate)))) continue;
+      distractors.push(candidate);
+    }
   }
-  const options = [card, ...distractors];
-  for (let i = options.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(random() * (i + 1));
-    [options[i], options[j]] = [options[j], options[i]];
-  }
-  return options;
+  return shuffle([card, ...distractors], random);
 }
