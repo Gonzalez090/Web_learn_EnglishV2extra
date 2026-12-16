@@ -731,7 +731,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sheep.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-sheep"]
     },
     {
       "id": "horse",
@@ -769,7 +769,7 @@
       "audioSentenceSlow": "audio/sentences/slow/chicken.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-chicken"]
     },
     {
       "id": "frog",
@@ -1163,7 +1163,7 @@
       "audioSentenceSlow": "audio/sentences/slow/banana.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-banana"]
     },
     {
       "id": "yummy",
@@ -1183,7 +1183,7 @@
       "audioSentenceSlow": "audio/sentences/slow/yummy.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-yummy"]
     },
     {
       "id": "ball",
@@ -1438,7 +1438,7 @@
       "audioSentenceSlow": "audio/sentences/slow/pillow.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-pillow"]
     },
     {
       "id": "blanket",

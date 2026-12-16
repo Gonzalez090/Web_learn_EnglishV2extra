@@ -1945,6 +1945,22 @@
         · แชททดสอบรอบ 2: ผ่าน · ⚠️ ข้อเสนอ (ความเป็นธรรมชาติ ไม่ใช่ข้อผิด) → ทำใน 13.3.1b: glad "I'm glad because you came." ·
           mug "Dad drinks from his mug every morning." · nervous "I feel nervous at my new school." · sleepy "I'm always sleepy in the morning." ·
           shoelace กลับเป็น "Can you tie my shoelace?" · lonely "I feel lonely because my friend is sick."
+  - [x] 13.3.1b คำศัพท์บท 21–40 (+128 คำ — รวม Stage 3 = 256) — แชททดสอบผ่าน (มีข้อเสนอ)
+        · บท: 021-lunch-time · 022-cooking-together · 023-tastes · 024-at-the-market · 026-rooms-of-the-house · 027-in-my-bedroom ·
+          028-bath-time · 029-cleaning-up · 031-farm-animals · 032-zoo-animals · 033-pets · 034-bugs-and-small-animals · 036-at-the-park ·
+          037-in-the-garden · 038-at-the-sea · 039-the-sky-at-night
+        · รูปประโยคของหน่วยตั้งแต่แรก: หน่วย 5 "I (don't) like" 31/32 · 6 "where / in / on / under" 25/32 (กริยาเก็บของใช้ประโยคคำสั่ง) ·
+          7 "… can …" 30/32 · 8 "Look! There is/are …" 32/32 · ไม่ใช้ flour (เสียงพ้อง flower — ระบบฟังแยกไม่ได้) · ประโยคใช้รูปเอกพจน์เมื่อพหูพจน์ไม่ปกติ
+          (leaf ไม่ใช้ "leaves" — ตัวตรวจการพูดนับ leaves ≠ leaf)
+        · ข้อเสนอค้างจาก 13.3.1a ทำแล้ว: glad · mug · nervous · sleepy · shoelace · lonely ("I'm lonely because my friend is sick.")
+        · look-alike: กลุ่มใหม่ fries, greens, pepper, lemon, egg, banana, yummy, pillow, potty, trash, hanger, sheep, chicken, farm, monkey, bear,
+          mouse, worm, butterfly, rabbit, shell, sunset, space + ใช้กลุ่มเดิม · Stage 1–2 แก้แค่ tags 16 คำ (sheep, chicken, banana, yummy, pillow,
+          mouse, monkey, bear, worm, butterfly, farm, lemon, egg, potty, trash-can, rabbit) · hanger (13.3.1a) +look-alike-hanger
+        · check-vocab-03 2,545 ผ่าน · voice หญิง 128 ชาย 128 · media:check ผิดพลาด 0 (เตือน 1,825 = เดิม 33 + ภาพ 256 + เสียง 1,536)
+        · แชททดสอบ: ทุกข้อผ่าน (ตัดคำการ์ดแม้อยู่ในรูปผันแล้วไม่ผ่าน 256/256 · คำผสมพูดไม่ครบไม่ผ่าน · leaves = 54 ยืนยันใช้เอกพจน์) ·
+          บัญชีจริง: จบ 2/002 (3 ดาว 100% · XP +110)
+        · ⚠️ ข้อเสนอ → ทำใน 13.3.1c: oven-mitt "I like Mom's red oven mitt." · recycle "We recycle the bottles." · hay เอา substitute straw ออก (ชนการ์ด straw)
+        · ⚠️ ดูตอนเลือกภาพ: starfish ↔ star (S1) · crocodile ↔ lizard · bat ↔ owl · กลุ่มเด็กหลายคน (classmate/partner/together/join/team/meet)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

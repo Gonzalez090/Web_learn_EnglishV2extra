@@ -79,7 +79,7 @@
       "audioSentenceSlow": "audio/sentences/slow/egg.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-egg"]
     },
     {
       "id": "cheese",
@@ -239,7 +239,7 @@
       "audioSentenceSlow": "audio/sentences/slow/monkey.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-monkey"]
     },
     {
       "id": "elephant",
@@ -279,7 +279,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bear.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-bear"]
     },
     {
       "id": "fish",
@@ -319,7 +319,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rabbit.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-rabbit"]
     },
     {
       "id": "mouse",
@@ -339,7 +339,7 @@
       "audioSentenceSlow": "audio/sentences/slow/mouse.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-mouse"]
     },
     {
       "id": "tiger",
@@ -799,7 +799,7 @@
       "audioSentenceSlow": "audio/sentences/slow/trash-can.mp3",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-trash"]
     },
     {
       "id": "red",
@@ -3347,7 +3347,7 @@
       "audioPhraseSlow": "audio/phrases/slow/butterfly.mp3",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-butterfly"]
     },
     {
       "id": "ladybug",
@@ -3416,7 +3416,7 @@
       "audioPhraseSlow": "audio/phrases/slow/worm.mp3",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-worm"]
     },
     {
       "id": "snail",
@@ -4290,7 +4290,7 @@
       "audioPhraseSlow": "audio/phrases/slow/farm.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-farm"]
     },
     {
       "id": "library",
@@ -5118,7 +5118,7 @@
       "audioPhraseSlow": "audio/phrases/slow/potty.mp3",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-potty"]
     },
     {
       "id": "bedtime",
@@ -6199,7 +6199,7 @@
       "audioPhraseSlow": "audio/phrases/slow/lemon.mp3",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-lemon"]
     },
     {
       "id": "put-on",
