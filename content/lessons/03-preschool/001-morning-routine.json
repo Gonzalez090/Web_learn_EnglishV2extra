@@ -1,0 +1,12 @@
+{
+  "slug": "001-morning-routine",
+  "stage": 3,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "กิจวัตรตอนเช้า", "en": "My morning routine"},
+  "situation": {"th": "ลูกตื่นนอนตอนเช้า ยืดตัว ไปห้องน้ำ แล้วส่องกระจก", "en": "The child wakes up, stretches, goes to the bathroom and looks in the mirror."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["alarm", "get-up", "stretch", "slippers", "bathroom", "mirror", "shower", "sleepy"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

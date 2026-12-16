@@ -2048,6 +2048,19 @@
           whos 4 เคสตามความหมาย + คลัง 63,489 เทียบ → เปลี่ยนแค่เคส whos · ui-preview เกมประโยค S1 ยังใช้ประโยคตัวอย่าง · ไมค์จำลองเท่านั้น
         · บัญชีจริง: มินิเกม "พูดสองคำ" บท 2/023 10/10 (+100 XP) · ทบทวนประจำวันกดเริ่มแล้วออกข้อ 1 ไม่ได้ตอบ (frog อาจค้างคิว)
         · ข้อสังเกต (เดิม): ข้อแรกของเกมเรียก play() 2 ครั้ง — น่าจะ StrictMode ของ dev
+  - [x] 13.3.2a บทเรียน Stage 3 บท 001–010 (content/lessons/03-preschool/ 10 ไฟล์) — แชททดสอบผ่าน (มีข้อเสนอ)
+        · บทสอน 6 นาที 8 คำ (ตามลำดับในไฟล์คำศัพท์) · บททบทวน 005/010 8 นาที 32 คำ + reviewOf · skills LISTEN, SPEAK
+        · เกม Stage 3 (6): listen-and-pick-scene, say-the-sentence, listen-and-pick-picture, sound-memory, tap-the-picture, say-it ·
+          ไม่ใช้ two-word-talk (การ์ด Stage 3 มีประโยคสั้นแล้ว ซ้ำกับ say-the-sentence) · ระบบเล่นตำแหน่ง (เลขบท − 1) mod 6 → generator จัดลำดับให้เกมที่ตั้งใจถูกเล่น:
+          001 scene · 002 sentence · 003 sound-memory · 004 sentence · 005 scene + sentence · 006 scene · 007 sentence · 008 tap · 009 sentence · 010 sentence + scene
+        · generator gen-lessons-03 + ตัวตรวจ check-lessons-03 (scratchpad · ใช้ lessonSchema / registry / planGameWords จริง): schema · vocab ตรงไฟล์คำศัพท์ ·
+          บททบทวนรวมคำครบ · situation ไม่ซ้ำทุกบท S1–3 · เกมเล่นได้ใน Stage 3 · เกมที่เล่นจริงตรงที่ตั้งใจ → 162 ข้อผ่าน
+        · dev: /th/stage/03-preschool + บท 001/005/010 → 200 · 011 → 404 · Stage 2, /games, image-picker → 200 · media:check ผิดพลาด 0 · tsc ผ่าน
+        · ยังไม่มีภาพ/เสียง/บทสนทนา Stage 3 → เกมรูป/เกมฟังข้าม (ตามกติกา 13.2.2a) · บทสนทนา = 13.3.3
+        · แชททดสอบ: schema/vocab/เกม (planGameWords จริง) ตรงทุกบท · situation ไม่ซ้ำ · แผนที่ Stage 3 แสดง 10 บท · การ์ดไม่มีภาพ/เสียงไม่พัง ·
+          image-picker มี Stage 3 · บัญชีจริง: ไม่ได้เขียน (เปิดบท 3/001 ดูการ์ดแล้วออก)
+        · ⚠️ ข้อเสนอ: (C) title 002 "แต่งตัว / Getting dressed" ซ้ำ Stage 1 บท 011 → แก้ใน 13.3.2b · (A — มีมาก่อน) ล็อก Stage บังคับแค่หน้า /th/stage ·
+          เข้า URL ตรงของ stage/บทที่ล็อกได้และเล่นได้ → ถามผู้ใช้ · (B) การ์ดไม่แสดงประโยคสั้น (phrase) — Stage 2 ก็ไม่แสดงวลี → ถามผู้ใช้
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

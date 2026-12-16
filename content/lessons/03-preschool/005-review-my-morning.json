@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-my-morning",
+  "stage": 3,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เช้าของฉัน", "en": "Review: my morning"},
+  "situation": {"th": "ทบทวนคำจากบท 1–4 ในวันจันทร์ที่ลูกตื่นสายแล้วต้องรีบไปโรงเรียน", "en": "Review words from lessons 1–4 on a Monday when the child wakes up late and has to hurry to school."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["alarm", "get-up", "stretch", "slippers", "bathroom", "mirror", "shower", "sleepy", "get-dressed", "t-shirt", "shorts", "jeans", "sneakers", "shoelace", "closet", "hanger", "breakfast", "toast", "butter", "jam", "honey", "oatmeal", "sausage", "mug", "teacher", "classmate", "hurry", "late", "early", "bus-stop", "gate", "ready"],
+  "reviewOf": ["001-morning-routine", "002-getting-dressed", "003-breakfast-time", "004-off-to-preschool"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene", "say-the-sentence"]
+}

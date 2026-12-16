@@ -1,0 +1,12 @@
+{
+  "slug": "009-snack-time",
+  "stage": 3,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "เวลาของว่าง", "en": "Snack time"},
+  "situation": {"th": "เด็กๆ กินของว่างด้วยกัน ขอลูกเกด ส่งถาด และขอให้ครูช่วยเปิดฝา", "en": "The children share a snack, ask for raisins, pass the tray and ask the teacher to open a lid."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["snack", "fruit", "raisins", "popcorn", "straw", "pass", "tray", "lid"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

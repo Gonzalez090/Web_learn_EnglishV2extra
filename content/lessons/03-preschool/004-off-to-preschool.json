@@ -1,0 +1,12 @@
+{
+  "slug": "004-off-to-preschool",
+  "stage": 3,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "ไปโรงเรียนอนุบาล", "en": "Off to preschool"},
+  "situation": {"th": "ลูกกับแม่รีบไปป้ายรถเมล์แล้วเดินถึงประตูโรงเรียนทันเวลา", "en": "The child and Mom hurry to the bus stop and reach the school gate on time."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["teacher", "classmate", "hurry", "late", "early", "bus-stop", "gate", "ready"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"]
+}

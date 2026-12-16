@@ -1,0 +1,12 @@
+{
+  "slug": "006-classroom-things",
+  "stage": 3,
+  "number": 6,
+  "kind": "lesson",
+  "title": {"th": "ของในห้องเรียน", "en": "Things in the classroom"},
+  "situation": {"th": "ลูกขอยืมกรรไกร กาว และดินสอจากเพื่อนเพื่อทำการ์ด", "en": "The child asks to borrow scissors, glue and a pencil to make a card."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["paper", "scissors", "glue", "pencil", "eraser", "desk", "marker", "whiteboard"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+}

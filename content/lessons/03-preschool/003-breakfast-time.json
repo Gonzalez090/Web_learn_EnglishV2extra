@@ -1,0 +1,12 @@
+{
+  "slug": "003-breakfast-time",
+  "stage": 3,
+  "number": 3,
+  "kind": "lesson",
+  "title": {"th": "อาหารเช้า", "en": "Breakfast time"},
+  "situation": {"th": "ครอบครัวกินอาหารเช้าด้วยกันที่โต๊ะ มีขนมปังปิ้ง แยม และข้าวโอ๊ต", "en": "The family eats breakfast together: toast, jam and oatmeal."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["breakfast", "toast", "butter", "jam", "honey", "oatmeal", "sausage", "mug"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

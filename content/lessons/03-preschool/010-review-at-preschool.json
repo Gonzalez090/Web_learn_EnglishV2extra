@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-at-preschool",
+  "stage": 3,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ที่โรงเรียนอนุบาล", "en": "Review: at preschool"},
+  "situation": {"th": "ทบทวนคำจากบท 6–9 ในวันเปิดบ้านที่พ่อแม่มาเยี่ยมห้องเรียน", "en": "Review words from lessons 6–9 on open day when parents visit the classroom."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["paper", "scissors", "glue", "pencil", "eraser", "desk", "marker", "whiteboard", "circle", "listen", "raise", "line-up", "count", "show-and-tell", "partner", "carpet", "paint", "paintbrush", "glitter", "tape", "picture", "color", "easel", "stamp", "snack", "fruit", "raisins", "popcorn", "straw", "pass", "tray", "lid"],
+  "reviewOf": ["006-classroom-things", "007-circle-time", "008-art-time", "009-snack-time"],
+  "games": ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-scene", "say-it"]
+}

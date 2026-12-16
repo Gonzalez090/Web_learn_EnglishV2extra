@@ -1,0 +1,12 @@
+{
+  "slug": "007-circle-time",
+  "stage": 3,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "เวลานั่งล้อมวง", "en": "Circle time"},
+  "situation": {"th": "เด็กๆ นั่งเป็นวงกลมบนพรม ยกมือ และผลัดกันเล่าโชว์แอนด์เทล", "en": "The children sit in a circle on the carpet, raise their hands and take turns at show and tell."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["circle", "listen", "raise", "line-up", "count", "show-and-tell", "partner", "carpet"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
