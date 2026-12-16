@@ -10,7 +10,7 @@ import { SpeakChoice } from "@/features/curriculum/speak-choice";
 import { mediaUrl } from "@/features/media/media-url";
 import { SpeechCheck } from "@/features/speech/speech-check";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
-import { imageFitClass, type VocabCardData, type VocabTextMode } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, sentencePrompt, type VocabCardData, type VocabTextMode } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
 
 import type { GameAnswer } from "./game-scoring";
@@ -68,7 +68,8 @@ export function SpeakPictureGame({
 
   // ข้อใหม่ → focus หัวข้อ (ปุ่ม "ไปต่อ" ของข้อเดิมหายไป) · เกมพูดประโยค/วลี: เล่นเสียงให้ฟังก่อน (โหมดไมค์เท่านั้น)
   const promptCard = rounds[index];
-  const promptPath = prompt === "sentence" ? promptCard?.audio.sentence : prompt === "phrase" && promptCard?.phrase ? promptCard.audio.phrase : undefined;
+  const promptPath =
+    prompt === "sentence" && promptCard ? sentencePrompt(promptCard).audio : prompt === "phrase" && promptCard?.phrase ? promptCard.audio.phrase : undefined;
   const listenFirstSrc = !micUnavailable ? mediaUrl(promptPath) : null;
   useEffect(() => {
     headingRef.current?.focus();
@@ -95,9 +96,10 @@ export function SpeakPictureGame({
   const src = card.image ? mediaUrl(card.image.path) : null;
   const sentence = prompt === "sentence";
   const phrase = prompt === "phrase" ? card.phrase : undefined;
-  // สิ่งที่ต้องพูด: ประโยคตัวอย่าง / วลีสองคำ / คำของการ์ด (คำแทนยอมรับเฉพาะตอนพูดคำ)
-  const target = sentence
-    ? { expected: card.exampleSentence.en, accepted: [], required: card.word, audio: card.audio.sentence, audioSlow: card.audio.sentenceSlow }
+  // สิ่งที่ต้องพูด: ประโยค (ประโยคสั้นของการ์ด Stage 3 / ประโยคตัวอย่าง — sentencePrompt) / วลีสองคำ / คำของการ์ด (คำแทนยอมรับเฉพาะตอนพูดคำ)
+  const practice = sentence ? sentencePrompt(card) : null;
+  const target = practice
+    ? { expected: practice.en, accepted: [], required: card.word, audio: practice.audio, audioSlow: practice.audioSlow }
     : phrase
       ? { expected: phrase.en, accepted: [], required: card.word, audio: card.audio.phrase, audioSlow: card.audio.phraseSlow }
       : { expected: card.word, accepted: card.substitutes, audio: card.audio.word, audioSlow: card.audio.wordSlow };

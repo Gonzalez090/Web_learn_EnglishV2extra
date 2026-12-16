@@ -1,4 +1,4 @@
-import type { VocabCardData } from "@/features/vocab/vocab-card-data";
+import { sentencePrompt, type VocabCardData } from "@/features/vocab/vocab-card-data";
 
 import { findGame, isPlayableGame, PLAYABLE_GAME_IDS, type PlayableGameId } from "./registry";
 import { shuffle } from "./shared/picture-rounds";
@@ -59,7 +59,7 @@ export function wordsForGame(
     const card = cardsById.get(id);
     if (!card) return [];
     if (game.needsImages && !card.image) return [];
-    if (game.needsAudio && !card.audio[game.needsAudio]) return [];
+    if (game.needsAudio && !(game.needsAudio === "sentence" ? sentencePrompt(card).audio : card.audio[game.needsAudio])) return [];
     if (!game.allowsPassiveWords && passiveIds.has(id)) return [];
     return [card];
   });

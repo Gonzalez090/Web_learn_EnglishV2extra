@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
 import { mediaUrl } from "@/features/media/media-url";
-import { imageFitClass, type VocabCardData } from "@/features/vocab/vocab-card-data";
+import { imageFitClass, sentencePrompt, type VocabCardData } from "@/features/vocab/vocab-card-data";
 import { cn } from "@/lib/utils";
 
 import { findGame } from "../registry";
@@ -32,7 +32,7 @@ type Status = "playing" | "correct" | "timeout";
 
 export type PictureChoiceGameId = "listen-and-pick-picture" | "tap-the-picture" | "listen-and-pick-scene" | "read-and-pick-picture";
 
-/** เสียงที่ให้ฟัง: word = คำ (Stage 1) · sentence = ประโยคตัวอย่างของคำ (ฟังประโยคแล้วเลือกรูป — Stage 3 · 7.3.1) */
+/** เสียงที่ให้ฟัง: word = คำ (Stage 1) · sentence = ประโยคของคำ (ฟังประโยคแล้วเลือกรูป — Stage 3 ใช้ประโยคสั้นของการ์ด · sentencePrompt) */
 export type PictureChoicePrompt = "word" | "sentence" | "text";
 // text = อ่านคำภาษาอังกฤษบนจอ ไม่มีเสียง (Read & Pick Picture — Stage 4 · 7.3.3)
 
@@ -69,7 +69,7 @@ export function PictureChoiceGame({
   const six = layout === "six";
   // ฟังประโยค: ตัดตัวหลอกที่ประโยคของคำตอบเอ่ยถึง (เช่น "Dad lifts the baby…" ห้ามมีรูป baby — แชททดสอบ 7.3.1)
   const [rounds] = useState(() =>
-    buildPictureRounds(words, pool, Math.random, six ? 6 : 4, prompt === "sentence" ? (target, candidate) => sentenceMentions(target.exampleSentence.en, [candidate.word, ...candidate.substitutes]) : undefined),
+    buildPictureRounds(words, pool, Math.random, six ? 6 : 4, prompt === "sentence" ? (target, candidate) => sentenceMentions(sentencePrompt(target).en, [candidate.word, ...candidate.substitutes]) : undefined),
   );
   const [index, setIndex] = useState(0);
   const [wrongIds, setWrongIds] = useState<string[]>([]);
@@ -83,7 +83,8 @@ export function PictureChoiceGame({
 
   const round = rounds[index];
   const last = index === rounds.length - 1;
-  const audio = round ? (prompt === "sentence" ? { normal: round.target.audio.sentence, slow: round.target.audio.sentenceSlow } : { normal: round.target.audio.word, slow: round.target.audio.wordSlow }) : null;
+  const sentence = round && prompt === "sentence" ? sentencePrompt(round.target) : null;
+  const audio = round ? (sentence ? { normal: sentence.audio, slow: sentence.audioSlow } : { normal: round.target.audio.word, slow: round.target.audio.wordSlow }) : null;
   // อ่านคำ: ไม่เล่นเสียงเอง
   const promptSrc = prompt === "text" ? null : mediaUrl(audio?.normal);
 

@@ -25,6 +25,11 @@ export type VocabCardData = {
   audio: { word?: string; wordSlow?: string; sentence?: string; sentenceSlow?: string; phrase?: string; phraseSlow?: string };
   /** วลีสองคำของการ์ด (Stage 2 บท 11–40) — เกม Two-Word Talk ให้ฟังแล้วพูดวลีนี้ */
   phrase?: { en: string; th: string; thaiPhonetic: string };
+  /**
+   * ประโยคสั้นของการ์ด Stage 3 (field phrase ของคำ Stage 3 = ประโยคสั้นตามรูปประโยคของหน่วย · 13.3.1g)
+   * เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้แทนประโยคตัวอย่างยาว — อ่านผ่าน sentencePrompt()
+   */
+  practiceSentence?: { en: string; audio?: string; audioSlow?: string };
   /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
   lookAlike: string[];
   image?: { path: string; width: number; height: number };
@@ -72,6 +77,21 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): Voca
       phraseSlow: word.audioPhraseSlow,
     },
     ...(word.phrase ? { phrase: word.phrase } : {}),
+    ...(word.phrase && word.stage === SHORT_SENTENCE_STAGE
+      ? { practiceSentence: { en: word.phrase.en, audio: word.audioPhrase, audioSlow: word.audioPhraseSlow } }
+      : {}),
     ...(image ? { image: { path: image.path, width: image.width, height: image.height } } : {}),
   };
+}
+
+/** stage ที่ field phrase เป็น "ประโยคสั้น" (spec "ข้อมูลคำศัพท์" · ผู้ใช้เลือก 2026-12-16) — Stage 2 เป็นวลีสองคำ ไม่ใช่ประโยค */
+const SHORT_SENTENCE_STAGE = 3;
+
+/** ประโยคที่เกมประโยคใช้: ประโยคสั้นของการ์ด Stage 3 ถ้ามี · ไม่งั้นประโยคตัวอย่าง (เดิม) */
+export function sentencePrompt(card: Pick<VocabCardData, "exampleSentence" | "audio" | "practiceSentence">): {
+  en: string;
+  audio?: string;
+  audioSlow?: string;
+} {
+  return card.practiceSentence ?? { en: card.exampleSentence.en, audio: card.audio.sentence, audioSlow: card.audio.sentenceSlow };
 }

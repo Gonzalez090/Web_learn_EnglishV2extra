@@ -91,7 +91,17 @@ export function planGameWords<T>(
 }
 
 /** ภาพ/เสียงของคำที่เกมต้องใช้ (VocabCardData มี field ตรงนี้ — server ใช้การ์ดชุดเดียวกับหน้าบท) */
-export type GameWordMedia = { image?: unknown; audio: { word?: string; sentence?: string; phrase?: string } };
+export type GameWordMedia = {
+  image?: unknown;
+  audio: { word?: string; sentence?: string; phrase?: string };
+  /** ประโยคสั้นของการ์ด Stage 3 — เกมประโยคเล่นเสียงนี้แทนประโยคตัวอย่าง (13.3.1g) */
+  practiceSentence?: { audio?: string };
+};
+
+/** ไฟล์เสียงที่เกมต้องใช้จริง: เกมประโยคใช้ประโยคสั้นของการ์ด (ถ้ามี) — ตรงกับ sentencePrompt() */
+function neededAudio(word: GameWordMedia, kind: "word" | "sentence" | "phrase"): string | undefined {
+  return kind === "sentence" && word.practiceSentence ? word.practiceSentence.audio : word.audio[kind];
+}
 
 /**
  * คำที่เกมนี้เล่นได้จริง (13.2.4b): เกมรูป (needsImages) ต้องมีภาพ · เกมที่ฟังก่อนตอบ (needsAudio) ต้องมีไฟล์เสียงนั้น
@@ -101,5 +111,5 @@ export type GameWordMedia = { image?: unknown; audio: { word?: string; sentence?
 export function playableGameWords<T extends GameWordMedia>(gameId: string, words: readonly T[]): T[] {
   const game = findGame(gameId);
   const audio = game?.needsAudio;
-  return words.filter((word) => (!game?.needsImages || Boolean(word.image)) && (!audio || Boolean(word.audio[audio])));
+  return words.filter((word) => (!game?.needsImages || Boolean(word.image)) && (!audio || Boolean(neededAudio(word, audio))));
 }
