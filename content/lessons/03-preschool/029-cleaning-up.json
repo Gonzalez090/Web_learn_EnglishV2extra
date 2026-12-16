@@ -1,0 +1,12 @@
+{
+  "slug": "029-cleaning-up",
+  "stage": 3,
+  "number": 29,
+  "kind": "lesson",
+  "title": {"th": "เก็บห้องให้เรียบร้อย", "en": "Tidying up"},
+  "situation": {"th": "ก่อนเพื่อนมาเล่นที่บ้าน ลูกเก็บสีเทียน แขวนเสื้อ และแยกขวดไปรีไซเคิล", "en": "Before a friend comes over, the child puts away crayons, hangs up a coat and sorts bottles for recycling."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["tidy-up", "put-away", "hang-up", "sort", "recycle", "dustpan", "garbage", "neat"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

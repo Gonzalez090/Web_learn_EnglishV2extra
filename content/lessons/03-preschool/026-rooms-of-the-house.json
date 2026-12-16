@@ -1,0 +1,12 @@
+{
+  "slug": "026-rooms-of-the-house",
+  "stage": 3,
+  "number": 26,
+  "kind": "lesson",
+  "title": {"th": "ห้องต่างๆ ในบ้าน", "en": "Rooms of the house"},
+  "situation": {"th": "ลูกเล่นซ่อนหาในบ้าน ถามว่าพ่ออยู่ไหน ในห้องนั่งเล่นหรือในโรงรถ", "en": "The child plays hide-and-seek at home and asks where Dad is: in the living room or in the garage?"},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["living-room", "bedroom", "dining-room", "garage", "yard", "hallway", "roof", "floor"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

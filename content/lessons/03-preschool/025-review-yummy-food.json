@@ -1,0 +1,13 @@
+{
+  "slug": "025-review-yummy-food",
+  "stage": 3,
+  "number": 25,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อร่อยจัง", "en": "Review: yummy food"},
+  "situation": {"th": "ทบทวนคำจากบท 21–24 ในวันปิกนิกที่ทุกคนเอาอาหารมาแบ่งกันกิน", "en": "Review words from lessons 21–24 at a picnic where everyone shares food."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["lunch", "burger", "fries", "salad", "ketchup", "spaghetti", "hot-dog", "dessert", "crack", "measure", "sprinkle", "whisk", "oven-mitt", "peel", "taste", "spatula", "sweet", "sour", "salty", "spicy", "bitter", "crunchy", "juicy", "delicious", "market", "cucumber", "pumpkin", "onion", "pepper", "mushroom", "lettuce", "coconut"],
+  "reviewOf": ["021-lunch-time", "022-cooking-together", "023-tastes", "024-at-the-market"],
+  "games": ["listen-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+}

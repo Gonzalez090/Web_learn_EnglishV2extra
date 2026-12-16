@@ -1,0 +1,12 @@
+{
+  "slug": "027-in-my-bedroom",
+  "stage": 3,
+  "number": 27,
+  "kind": "lesson",
+  "title": {"th": "ในห้องนอนของฉัน", "en": "In my bedroom"},
+  "situation": {"th": "ลูกหาถุงเท้าในห้องนอน เปิดลิ้นชัก ดูหลังผ้าม่าน และในกล่องของเล่น", "en": "The child looks for socks in the bedroom: in the drawer, behind the curtain and in the toy box."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["drawer", "curtain", "toy-box", "nightlight", "poster", "hook", "wall", "cushion"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

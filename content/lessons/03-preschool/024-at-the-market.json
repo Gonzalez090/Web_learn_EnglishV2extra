@@ -1,0 +1,12 @@
+{
+  "slug": "024-at-the-market",
+  "stage": 3,
+  "number": 24,
+  "kind": "lesson",
+  "title": {"th": "ไปตลาด", "en": "At the market"},
+  "situation": {"th": "ลูกไปตลาดกับยาย เลือกฟักทอง แตงกวา และมะพร้าว", "en": "The child goes to the market with Grandma and picks a pumpkin, cucumbers and a coconut."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["market", "cucumber", "pumpkin", "onion", "pepper", "mushroom", "lettuce", "coconut"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture"]
+}

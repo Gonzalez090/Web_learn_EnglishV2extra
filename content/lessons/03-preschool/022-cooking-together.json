@@ -1,0 +1,12 @@
+{
+  "slug": "022-cooking-together",
+  "stage": 3,
+  "number": 22,
+  "kind": "lesson",
+  "title": {"th": "ทำอาหารด้วยกัน", "en": "Cooking together"},
+  "situation": {"th": "ลูกช่วยแม่ทำอาหาร ตอกไข่ ตีไข่ ตวงนม แล้วโรยชีส", "en": "The child helps Mom cook: cracking and whisking eggs, measuring milk and sprinkling cheese."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["crack", "measure", "sprinkle", "whisk", "oven-mitt", "peel", "taste", "spatula"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "tap-the-picture", "say-it"]
+}

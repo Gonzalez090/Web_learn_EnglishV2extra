@@ -1,0 +1,12 @@
+{
+  "slug": "021-lunch-time",
+  "stage": 3,
+  "number": 21,
+  "kind": "lesson",
+  "title": {"th": "มื้อกลางวันที่โรงเรียน", "en": "Lunch at school"},
+  "situation": {"th": "ที่โรงอาหาร เด็กๆ บอกกันว่าชอบและไม่ชอบอะไร เบอร์เกอร์ เฟรนช์ฟรายส์ หรือสลัด", "en": "In the lunchroom the children say what they like and don't like: burgers, fries or salad."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["lunch", "burger", "fries", "salad", "ketchup", "spaghetti", "hot-dog", "dessert"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

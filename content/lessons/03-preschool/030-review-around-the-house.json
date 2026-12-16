@@ -1,0 +1,13 @@
+{
+  "slug": "030-review-around-the-house",
+  "stage": 3,
+  "number": 30,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ทั่วบ้าน", "en": "Review: around the house"},
+  "situation": {"th": "ทบทวนคำจากบท 26–29 ในวันเสาร์ที่ทั้งบ้านช่วยกันทำความสะอาดครั้งใหญ่", "en": "Review words from lessons 26–29 on a Saturday when the whole family does a big clean-up."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["living-room", "bedroom", "dining-room", "garage", "yard", "hallway", "roof", "floor", "drawer", "curtain", "toy-box", "nightlight", "poster", "hook", "wall", "cushion", "shampoo", "washcloth", "faucet", "drain", "toilet", "hair-dryer", "rubber-duck", "scrub", "tidy-up", "put-away", "hang-up", "sort", "recycle", "dustpan", "garbage", "neat"],
+  "reviewOf": ["026-rooms-of-the-house", "027-in-my-bedroom", "028-bath-time", "029-cleaning-up"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}

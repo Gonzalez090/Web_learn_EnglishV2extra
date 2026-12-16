@@ -1,0 +1,12 @@
+{
+  "slug": "028-bath-time",
+  "stage": 3,
+  "number": 28,
+  "kind": "lesson",
+  "title": {"th": "อาบน้ำสระผม", "en": "Bath and shampoo"},
+  "situation": {"th": "ลูกอาบน้ำในอ่าง สระผมด้วยแชมพู ขัดเข่า แล้วเล่นเป็ดยาง", "en": "The child takes a bath, washes their hair with shampoo, scrubs their knees and plays with a rubber duck."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["shampoo", "washcloth", "faucet", "drain", "toilet", "hair-dryer", "rubber-duck", "scrub"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
