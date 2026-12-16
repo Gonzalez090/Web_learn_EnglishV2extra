@@ -4,7 +4,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
-import { listLessonRoutes, listVocabUpToLesson, loadLesson } from "@/features/curriculum/lessons.server";
+import { listLessonRoutes, listVocabUpToLesson, loadLesson, unlockContextFor } from "@/features/curriculum/lessons.server";
 import { loadLessonDialogue } from "@/features/dialogue/dialogue.server";
 import { StudyTimerActive } from "@/features/study-timer/study-timer-badge";
 import { vocabTextMode } from "@/features/vocab/vocab-card-data";
@@ -69,6 +69,8 @@ export default async function LessonPage({ params }: Props) {
       lessonNumber={lesson.number}
       gamePool={loadVocabCards(stageSlug, listVocabUpToLesson(stageSlug, lessonSlug))}
       dialogue={loadLessonDialogue(stageSlug, lessonSlug) ?? undefined}
+      unlock={unlockContextFor(stageSlug) ?? undefined}
+      mapHref={`/stage/${stageSlug}`}
       />
     </>
   );

@@ -8,6 +8,8 @@ import { lessonKey, loadCompletedLessons } from "@/features/progress/load-progre
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
+import { isStageUnlocked, type UnlockContext } from "./lesson-lock";
+
 /**
  * แผนที่เกาะของ Stage (6.8.5 — spec UI/UX "เมนู Stage 2 ชั้น" ชั้นที่ 2): ทะเล + บทละเกาะ + เส้นทางคดซ้ายขวา
  * ตำแหน่งแนวนอนเป็น % ของความกว้าง (พอดีทุกจอ 320px–คอม) · แนวตั้งเป็น px ทีละบท
@@ -34,7 +36,20 @@ const xOf = (index: number) => X_PATTERN[index % X_PATTERN.length];
 const yOf = (index: number, currentIndex: number) => TOP + index * STEP + (currentIndex >= 0 && index > currentIndex ? CURRENT_EXTRA : 0);
 const rem = (value: number) => `${value}rem`;
 
-export function StageMap({ stage, stageSlug, lessons, plannedCount }: { stage: number; stageSlug: string; lessons: MapLesson[]; plannedCount: number }) {
+export function StageMap({
+  stage,
+  stageSlug,
+  lessons,
+  plannedCount,
+  unlock,
+}: {
+  stage: number;
+  stageSlug: string;
+  lessons: MapLesson[];
+  plannedCount: number;
+  /** ล็อก stage (13.3.2b): stage ยังล็อก = ทุกบทที่ยังไม่จบล็อก ไม่มี "บทถัดไป" */
+  unlock?: UnlockContext;
+}) {
   const t = useTranslations("stageMap");
   const [completed, setCompleted] = useState<Set<string> | null>(null);
 
@@ -57,7 +72,9 @@ export function StageMap({ stage, stageSlug, lessons, plannedCount }: { stage: n
   }
 
   const isDone = (lesson: MapLesson) => completed.has(lessonKey(stage, lesson.slug));
-  const currentIndex = lessons.findIndex((lesson) => !isDone(lesson));
+  const stageOpen = !unlock || isStageUnlocked(unlock, completed);
+  const firstNotDone = lessons.findIndex((lesson) => !isDone(lesson));
+  const currentIndex = stageOpen ? firstNotDone : -1;
   const doneCount = lessons.filter(isDone).length;
   const y = (index: number) => yOf(index, currentIndex);
   const height = y(lessons.length - 1) + BOTTOM + (plannedCount > lessons.length ? 2.5 : 0);
@@ -70,7 +87,7 @@ export function StageMap({ stage, stageSlug, lessons, plannedCount }: { stage: n
   };
   const pathFrom = (from: number, to: number) =>
     to <= from ? "" : `M${point(from).x} ${point(from).y} ${Array.from({ length: to - from }, (_, i) => segment(from + i, from + i + 1)).join(" ")}`;
-  const lastDone = currentIndex === -1 ? lessons.length - 1 : currentIndex;
+  const lastDone = firstNotDone === -1 ? lessons.length - 1 : firstNotDone;
 
   return (
     <div className="flex flex-col gap-4">
@@ -88,6 +105,11 @@ export function StageMap({ stage, stageSlug, lessons, plannedCount }: { stage: n
           </div>
           <span className="shrink-0 text-sm text-muted-foreground">{t("progress", { done: doneCount, total: plannedCount })}</span>
         </div>
+        {!stageOpen && unlock?.previous && (
+          <p role="status" className="text-base font-semibold">
+            {t("stageLocked", { number: unlock.previous.stage })}
+          </p>
+        )}
       </div>
 
       <div className="relative overflow-hidden rounded-3xl bg-[#cfebfb] dark:bg-[#12304a]" style={{ height: rem(height) }}>

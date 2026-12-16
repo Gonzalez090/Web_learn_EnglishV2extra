@@ -1,4 +1,5 @@
 import { recordGameResult } from "@/features/progress/game-scores.server";
+import { canRecordLesson } from "@/features/progress/lesson-access.server";
 import { getSpeedTapBest, recordMiniGameResult, recordSpeedTapResult } from "@/features/progress/mini-game-scores.server";
 import { recordGameResultSchema, recordMiniGameResultSchema, recordSpeedTapResultSchema } from "@/features/progress/progress.schema";
 import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
@@ -44,6 +45,10 @@ export async function POST(request: Request): Promise<Response> {
   if (!speed.success && !mini.success && !lesson.success) return jsonError("bad_request");
 
   try {
+    // ผลเกมของบทที่ยังล็อก = ไม่บันทึก (13.3.2b) · มินิเกม/Speed Tap ตรวจสิทธิ์ของตัวเองอยู่แล้ว
+    if (!speed.success && !mini.success && lesson.success && !(await canRecordLesson(guard.userId, lesson.data.stage, lesson.data.lessonSlug))) {
+      return jsonError("forbidden");
+    }
     const result = speed.success
       ? await recordSpeedTapResult(guard.userId, speed.data)
       : mini.success

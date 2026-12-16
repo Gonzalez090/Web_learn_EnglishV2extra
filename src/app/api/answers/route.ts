@@ -1,4 +1,5 @@
 import { recordLessonAnswersSchema, recordReviewAnswersSchema } from "@/features/daily-review/answers.schema";
+import { canRecordLesson } from "@/features/progress/lesson-access.server";
 import { listReviewCandidates, recordLessonAnswers, recordReviewAnswers } from "@/features/daily-review/review.server";
 import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
 import { apiReadLimiter, createRateLimiter } from "@/lib/rate-limit.server";
@@ -39,6 +40,10 @@ export async function POST(request: Request): Promise<Response> {
   if (!review.success && !lesson.success) return jsonError("bad_request");
 
   try {
+    // คำตอบของบทที่ยังล็อก = ไม่บันทึก (13.3.2b)
+    if (!review.success && lesson.success && !(await canRecordLesson(guard.userId, lesson.data.stage, lesson.data.lessonSlug))) {
+      return jsonError("forbidden");
+    }
     const result = review.success
       ? await recordReviewAnswers(guard.userId, review.data)
       : lesson.success

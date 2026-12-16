@@ -7,6 +7,7 @@ import {
   ClockIcon,
   EarIcon,
   Gamepad2Icon,
+  LockIcon,
   LogOutIcon,
   MicIcon,
   PlayIcon,
@@ -25,6 +26,8 @@ import { LessonGames, planLessonGames } from "@/features/games/lesson-games";
 import { GameResult } from "@/features/games/shared/game-result";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import { lessonKey, loadCompletedLessons } from "@/features/progress/load-progress";
+
+import { isLessonUnlocked, type UnlockContext } from "./lesson-lock";
 import { type LessonGameResult, saveGameResults } from "@/features/progress/save-game-results";
 import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
@@ -83,6 +86,10 @@ export type LessonPlayerProps = {
   gamePool?: VocabCardData[];
   /** บทสนทนาของบท (content/dialogues — 8.3) · ไม่ใส่/ว่าง = ไม่มี (ข้ามไปเกม) */
   dialogue?: DialogueTurnView[];
+  /** ล็อก stage/บท (13.3.2b) — ไม่ใส่ = ไม่ตรวจ (หน้า /dev/ui-preview) · บทที่ล็อก: ไม่มีปุ่มเริ่มเรียน */
+  unlock?: UnlockContext;
+  /** ลิงก์แผนที่บทของ stage นี้ (ปุ่มกลับเมื่อบทยังล็อก) */
+  mapHref?: string;
 };
 
 const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
@@ -116,6 +123,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** true = รอบเกมนี้ต่อจากการเรียน → จบเกมแล้วบันทึกผลบท · false = เล่นเกมอย่างเดียว (บทที่จบแล้ว / เล่นอีกครั้ง) */
   const [gamesAfterLearning, setGamesAfterLearning] = useState(false);
   const [lessonDone, setLessonDone] = useState(false);
+  /** checking = กำลังโหลดว่าจบบทไหนแล้ว · locked = บทนี้ยังล็อก (13.3.2b) */
+  const [lockState, setLockState] = useState<"checking" | "open" | "locked">(props.unlock && props.saveResults !== false ? "checking" : "open");
   /** ผลเทิร์นผู้เรียนในบทสนทนารอบนี้ — ref (บทไม่มีเกมบันทึกทันทีหลังบทสนทนา ก่อน state อัปเดต) · ส่งไปทบทวนตอนบันทึกผลบท (10.1.2) */
   const dialogueResults = useRef<DialogueLearnerResult[]>([]);
   const hasDialogue = (props.dialogue?.length ?? 0) > 0;
@@ -126,13 +135,16 @@ export function LessonPlayer(props: LessonPlayerProps) {
   useEffect(() => {
     if (props.saveResults === false) return;
     let cancelled = false;
+    const unlock = props.unlock;
     void loadCompletedLessons().then((done) => {
-      if (!cancelled) setLessonDone(done.has(lessonKey(stage, lessonSlug)));
+      if (cancelled) return;
+      setLessonDone(done.has(lessonKey(stage, lessonSlug)));
+      if (unlock) setLockState(isLessonUnlocked(unlock, lessonSlug, done) ? "open" : "locked");
     });
     return () => {
       cancelled = true;
     };
-  }, [stage, lessonSlug, props.saveResults]);
+  }, [stage, lessonSlug, props.saveResults, props.unlock]);
 
   const cardsById = new Map(cards.map((card) => [card.id, card]));
   const steps = buildLessonSteps(props.skills, cards.map((card) => card.id));
@@ -388,9 +400,23 @@ export function LessonPlayer(props: LessonPlayerProps) {
               );
             })}
           </ul>
-          {steps.length > 0 ? (
+          {lockState === "locked" ? (
+            // บทยังล็อก: เรียนบทก่อนหน้า / stage ก่อนหน้าให้จบก่อน (13.3.2b)
+            <div role="status" className="mt-2 flex flex-col gap-3 rounded-2xl bg-muted p-4">
+              <p className="flex items-center gap-2 text-lg font-semibold">
+                <LockIcon className="size-5" aria-hidden />
+                {t("locked")}
+              </p>
+              <p className="text-base">{t("lockedHint")}</p>
+              {props.mapHref && (
+                <Link href={props.mapHref} className={cn(buttonVariants({ size: "lg", className: "w-full" }))}>
+                  {t("lockedBack")}
+                </Link>
+              )}
+            </div>
+          ) : steps.length > 0 ? (
             <div className="mt-2 flex flex-col gap-3">
-              <Button size="lg" className="w-full" onClick={start}>
+              <Button size="lg" className="w-full" onClick={start} disabled={lockState === "checking"}>
                 <PlayIcon aria-hidden />
                 {t("start")}
               </Button>

@@ -71,6 +71,7 @@
     "allDoneBody": "New lessons are on the way. Review earlier lessons in the meantime."
   },
   "stageMap": {
+    "stageLocked": "This stage is locked — finish Stage {number} first.",
     "metaTitle": "Stage {number} · {name}",
     "title": "Stage {number} · {name}",
     "back": "All stages",
@@ -324,6 +325,9 @@
     "naturalTip": "Good answer — but native speakers usually say it like this"
   },
   "lesson": {
+    "locked": "This lesson is locked",
+    "lockedHint": "Finish the earlier lessons first (and the stage before this one), then come back.",
+    "lockedBack": "Go to the lesson map",
     "metaTitle": "{title} · Lesson {number}",
     "exit": "Leave lesson",
     "playGamesAgain": "Play this lesson's games",

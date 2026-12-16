@@ -6,7 +6,9 @@ import path from "node:path";
 import { gameProblemForLesson } from "@/features/games/registry";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 
+import { stages } from "../../../content/stages";
 import { STAGE_SLUGS } from "./curriculum.constants";
+import type { UnlockContext } from "./lesson-lock";
 import { type Lesson, lessonSchema } from "./lesson.schema";
 
 /**
@@ -33,6 +35,19 @@ export function listLessonSlugs(stageSlug: string): string[] {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
     throw error;
   }
+}
+
+/** ข้อมูลที่ใช้ตัดสินว่า stage/บทนี้ล็อกไหม (lesson-lock · 13.3.2b) — stage ไม่มีจริง = null */
+export function unlockContextFor(stageSlug: string): UnlockContext | null {
+  const index = stages.findIndex((stage) => stage.slug === stageSlug);
+  if (index < 0) return null;
+  const stage = stages[index];
+  const previous = stages[index - 1];
+  return {
+    stage: stage.number,
+    lessonSlugs: listLessonSlugs(stage.slug),
+    ...(previous ? { previous: { stage: previous.number, lessonCount: previous.lessonCount, lessonSlugs: listLessonSlugs(previous.slug) } } : {}),
+  };
 }
 
 /** ทุกบทของทุก stage — ใช้ใน generateStaticParams */

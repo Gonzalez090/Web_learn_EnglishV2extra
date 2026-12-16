@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { listLessonSlugs, listLessonSummaries } from "@/features/curriculum/lessons.server";
+import { listLessonSlugs, listLessonSummaries, unlockContextFor } from "@/features/curriculum/lessons.server";
 import { StageMap } from "@/features/curriculum/stage-map";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -66,7 +66,7 @@ export default async function StageMapPage({ params }: Props) {
           {tStages(`${stage.slug}.focus`)} · {age} · {tStages(`${stage.slug}.description`)}
         </p>
       </header>
-      <StageMap stage={stage.number} stageSlug={stage.slug} lessons={lessons} plannedCount={stage.lessonCount} />
+      <StageMap stage={stage.number} stageSlug={stage.slug} lessons={lessons} plannedCount={stage.lessonCount} unlock={unlockContextFor(stage.slug) ?? undefined} />
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { canRecordLesson } from "@/features/progress/lesson-access.server";
 import { recordLessonResultSchema } from "@/features/progress/progress.schema";
 import { getProgressSummary, recordLessonResult } from "@/features/progress/progress.server";
 import { jsonError, jsonOk, limitRequest, readJsonBody, requireUser, requireUserForMutation } from "@/lib/api-guard.server";
@@ -35,6 +36,8 @@ export async function POST(request: Request): Promise<Response> {
   if (!parsed.success) return jsonError("bad_request");
 
   try {
+    // บทที่ยังล็อก (stage ก่อนหน้ายังไม่จบ / บทก่อนหน้ายังไม่จบ) = ไม่บันทึก · 13.3.2b
+    if (!(await canRecordLesson(guard.userId, parsed.data.stage, parsed.data.lessonSlug))) return jsonError("forbidden");
     return jsonOk(await recordLessonResult(guard.userId, parsed.data));
   } catch (error) {
     // log แค่ชื่อ error — ไม่ log ข้อมูลผู้ใช้/SQL/stack ลง console

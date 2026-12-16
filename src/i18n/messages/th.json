@@ -71,6 +71,7 @@
     "allDoneBody": "บทใหม่กำลังมา ระหว่างนี้ทบทวนบทเก่าได้เลย"
   },
   "stageMap": {
+    "stageLocked": "Stage นี้ยังล็อก — เรียน Stage {number} ให้จบก่อนนะ",
     "metaTitle": "Stage {number} · {name}",
     "title": "Stage {number} · {name}",
     "back": "ทุก Stage",
@@ -324,6 +325,9 @@
     "naturalTip": "ตอบได้แล้ว — แต่เจ้าของภาษามักพูดแบบนี้"
   },
   "lesson": {
+    "locked": "บทนี้ยังล็อก",
+    "lockedHint": "เรียนบทก่อนหน้าให้จบก่อน (Stage ก่อนหน้าต้องจบด้วย) แล้วค่อยกลับมานะ",
+    "lockedBack": "ไปที่แผนที่บทเรียน",
     "metaTitle": "{title} · บทที่ {number}",
     "exit": "ออกจากบทเรียน",
     "playGamesAgain": "เล่นเกมของบทนี้",
