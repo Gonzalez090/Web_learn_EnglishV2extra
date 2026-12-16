@@ -1,0 +1,12 @@
+{
+  "slug": "033-pets",
+  "stage": 3,
+  "number": 33,
+  "kind": "lesson",
+  "title": {"th": "สัตว์เลี้ยงบ้านเพื่อน", "en": "Pets at a friend's house"},
+  "situation": {"th": "ลูกไปบ้านเพื่อน เล่นกับลูกสุนัข ให้อาหารแฮมสเตอร์ และคุยกับนกแก้ว", "en": "The child visits a friend's house, plays with a puppy, feeds the hamster and talks to a parrot."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["pet", "puppy", "kitten", "hamster", "parrot", "turtle", "leash", "cage"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

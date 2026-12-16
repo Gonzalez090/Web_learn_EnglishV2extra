@@ -1,0 +1,12 @@
+{
+  "slug": "031-farm-animals",
+  "stage": 3,
+  "number": 31,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ในฟาร์ม", "en": "Farm animals"},
+  "situation": {"th": "ครอบครัวไปเที่ยวฟาร์ม เห็นแพะปีนหิน ไก่ตัวผู้ขัน และม้ากินหญ้าแห้งในโรงนา", "en": "The family visits a farm and sees a goat climbing rocks, a rooster crowing and a horse eating hay in the barn."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["goat", "donkey", "rooster", "turkey", "goose", "lamb", "barn", "hay"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "032-zoo-animals",
+  "stage": 3,
+  "number": 32,
+  "kind": "lesson",
+  "title": {"th": "ไปสวนสัตว์", "en": "At the zoo"},
+  "situation": {"th": "ลูกไปสวนสัตว์ ดูจิงโจ้กระโดด เพนกวินว่ายน้ำ และนกยูงรำแพน", "en": "The child visits the zoo and watches kangaroos jump, penguins swim and a peacock open its tail."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["kangaroo", "penguin", "hippo", "crocodile", "snake", "gorilla", "panda", "peacock"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

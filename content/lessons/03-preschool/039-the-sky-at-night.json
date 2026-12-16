@@ -1,0 +1,12 @@
+{
+  "slug": "039-the-sky-at-night",
+  "stage": 3,
+  "number": 39,
+  "kind": "lesson",
+  "title": {"th": "ท้องฟ้ายามค่ำ", "en": "The sky at night"},
+  "situation": {"th": "ลูกกับพ่อนั่งดูพระอาทิตย์ตก แล้วส่องกล้องดูดาวเคราะห์ เห็นหิ่งห้อยและนกฮูก", "en": "The child and Dad watch the sunset, then look at a planet through a telescope and spot fireflies and an owl."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["sunset", "sunrise", "planet", "astronaut", "telescope", "owl", "bat", "firefly"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

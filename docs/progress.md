@@ -2098,6 +2098,12 @@
           026 scene · 027 say-the-sentence · 028 sound-memory · 029 say-the-sentence · 030 say-the-sentence + scene
         · ข้อเสนอ 13.3.2d: situation ไทย 018 → "…คุณหมอฟังเสียงหัวใจ แล้วลูกก็กล้าหาญตอนฉีดยา" (แก้บรรทัดเดียว)
         · ตรวจ: 546 จุดผ่าน (30 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3)
+  - [x] 13.3.2f บทเรียน Stage 3 บท 031–040 (เนื้อหา) — แชททดสอบผ่าน 2026-12-16 (ตัวตรวจแยก 40 บท ISSUES 0 · th/en ถูก · หลังรีสตาร์ท dev ช่วง checking ~1–1.5 วิ · บัญชีจริงไม่ได้เขียน)
+        · หน่วยสัตว์ (031–034 + ทบทวน 035) · หน่วยนอกบ้าน/ธรรมชาติ (036–039 + ทบทวน 040)
+        · เกมที่เล่นจริง: 031 scene · 032 say-the-sentence · 033 listen-and-pick-picture · 034 say-it · 035 tap-the-picture + say-the-sentence ·
+          036 scene · 037 say-the-sentence · 038 tap-the-picture · 039 sound-memory · 040 say-the-sentence + listen-and-pick-picture
+        · ตรวจ: 728 จุดผ่าน (40 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3) · บท 001–030 ไม่เปลี่ยน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.2g): 038 "เห็นปูเดินข้างๆ" → "เห็นปูเดินตะแคง" (ตรง sideways) · 031 "ม้ากินหญ้าแห้ง / a horse" → "ลา / a donkey" (คำของบท)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

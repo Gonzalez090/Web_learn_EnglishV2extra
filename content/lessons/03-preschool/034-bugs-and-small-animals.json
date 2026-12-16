@@ -1,0 +1,12 @@
+{
+  "slug": "034-bugs-and-small-animals",
+  "stage": 3,
+  "number": 34,
+  "kind": "lesson",
+  "title": {"th": "แมลงและสัตว์ตัวเล็ก", "en": "Bugs and little animals"},
+  "situation": {"th": "ลูกกับพ่อสำรวจสวนหลังบ้าน เจอมดขนอาหาร ตั๊กแตนกระโดด และกระรอกปีนต้นไม้", "en": "The child and Dad explore the backyard and find ants carrying food, a jumping grasshopper and a squirrel climbing a tree."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["ant", "caterpillar", "grasshopper", "beetle", "dragonfly", "squirrel", "lizard", "mosquito"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

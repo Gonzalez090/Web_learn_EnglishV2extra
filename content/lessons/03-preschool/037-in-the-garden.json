@@ -1,0 +1,12 @@
+{
+  "slug": "037-in-the-garden",
+  "stage": 3,
+  "number": 37,
+  "kind": "lesson",
+  "title": {"th": "ปลูกต้นไม้กับยาย", "en": "Planting with Grandma"},
+  "situation": {"th": "ลูกช่วยยายปลูกเมล็ดทานตะวัน รดน้ำด้วยบัวรดน้ำ แล้วรองเท้าบูทก็เปื้อนโคลน", "en": "The child helps Grandma plant sunflower seeds, waters them with a watering can and gets mud on their boots."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["seed", "plant", "garden", "watering-can", "sunflower", "rose", "mud", "grow"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

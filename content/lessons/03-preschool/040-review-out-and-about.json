@@ -1,0 +1,13 @@
+{
+  "slug": "040-review-out-and-about",
+  "stage": 3,
+  "number": 40,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เที่ยวนอกบ้าน", "en": "Review: out and about"},
+  "situation": {"th": "ทบทวนคำจากบท 36–39 ในทริปวันหยุดยาวที่ครอบครัวไปทั้งสวน ทะเล และตั้งแคมป์ดูดาว", "en": "Review words from lessons 36–39 on a long holiday trip to a park, the sea and a stargazing camp."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["pond", "path", "bridge", "fountain", "bush", "leaf", "hill", "fence", "seed", "plant", "garden", "watering-can", "sunflower", "rose", "mud", "grow", "ocean", "shell", "crab", "starfish", "seagull", "sandcastle", "whale", "island", "sunset", "sunrise", "planet", "astronaut", "telescope", "owl", "bat", "firefly"],
+  "reviewOf": ["036-at-the-park", "037-in-the-garden", "038-at-the-sea", "039-the-sky-at-night"],
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it"]
+}

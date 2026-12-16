@@ -1,0 +1,12 @@
+{
+  "slug": "036-at-the-park",
+  "stage": 3,
+  "number": 36,
+  "kind": "lesson",
+  "title": {"th": "เดินเล่นในสวนสาธารณะ", "en": "A walk in the park"},
+  "situation": {"th": "ลูกกับแม่เดินเล่นในสวนสาธารณะ ข้ามสะพาน ผ่านบ่อน้ำ แล้วเดินขึ้นเนิน", "en": "The child and Mom walk in the park, cross a bridge, pass a pond and climb a hill."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["pond", "path", "bridge", "fountain", "bush", "leaf", "hill", "fence"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+}
