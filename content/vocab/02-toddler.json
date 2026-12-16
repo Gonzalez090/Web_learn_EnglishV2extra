@@ -439,7 +439,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bus.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-bus"]
     },
     {
       "id": "train",
@@ -459,7 +459,7 @@
       "audioSentenceSlow": "audio/sentences/slow/train.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-train"]
     },
     {
       "id": "boat",
@@ -479,7 +479,7 @@
       "audioSentenceSlow": "audio/sentences/slow/boat.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-boat"]
     },
     {
       "id": "airplane",
@@ -519,7 +519,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bike.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-bike"]
     },
     {
       "id": "tractor",
@@ -2335,7 +2335,7 @@
       "audioPhraseSlow": "audio/phrases/slow/swim.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-swim"]
     },
     {
       "id": "climb",
@@ -3807,7 +3807,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dinosaur.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-dinosaur"]
     },
     {
       "id": "scooter",
@@ -6061,7 +6061,7 @@
       "audioPhraseSlow": "audio/phrases/slow/corn.mp3",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-corn"]
     },
     {
       "id": "tomato",
@@ -6383,7 +6383,7 @@
       "audioPhraseSlow": "audio/phrases/slow/glasses.mp3",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-glasses"]
     },
     {
       "id": "zipper",
@@ -6567,7 +6567,7 @@
       "audioPhraseSlow": "audio/phrases/slow/crown.mp3",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-crown"]
     },
     {
       "id": "wrap",
@@ -6820,7 +6820,7 @@
       "audioPhraseSlow": "audio/phrases/slow/proud.mp3",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-proud"]
     },
     {
       "id": "shy",

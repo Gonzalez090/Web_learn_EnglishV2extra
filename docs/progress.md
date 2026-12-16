@@ -1961,6 +1961,25 @@
           บัญชีจริง: จบ 2/002 (3 ดาว 100% · XP +110)
         · ⚠️ ข้อเสนอ → ทำใน 13.3.1c: oven-mitt "I like Mom's red oven mitt." · recycle "We recycle the bottles." · hay เอา substitute straw ออก (ชนการ์ด straw)
         · ⚠️ ดูตอนเลือกภาพ: starfish ↔ star (S1) · crocodile ↔ lizard · bat ↔ owl · กลุ่มเด็กหลายคน (classmate/partner/together/join/team/meet)
+  - [x] 13.3.1c คำศัพท์บท 41–60 (+128 คำ — รวม Stage 3 = 384) — แชททดสอบผ่าน (มีข้อเสนอ)
+        · บท: 041-sunny-and-rainy · 042-hot-and-cold-days · 043-the-four-seasons · 044-what-to-wear · 046-my-toys · 047-pretend-play ·
+          048-building-and-making · 049-games-we-play · 051-at-the-store · 052-how-many · 053-at-the-toy-shop · 054-paying ·
+          056-vehicles-in-town · 057-on-the-bus · 058-road-safety · 059-places-in-town
+        · รูปประโยค: หน่วย 9 "It's … today/now" 30/32 · 10 "Let's …" 28/32 · 11 "Can I/you …? / How many/much" 18/32 ·
+          12 "We go by/to …" 12/32 (บท 057 บนรถเมล์ / 058 ความปลอดภัยบนถนน ใช้ประโยคคำสั่งเป็นธรรมชาติกว่า)
+        · คำที่สร้างจากคำเดิมด้วย -y (sunny, rainy, cloudy, windy ← sun, rain, cloud, wind): นับเป็นคำใหม่ — spec อ้าง NGSL ซึ่งนับแบบ lemma
+          (รูปผันเท่านั้น run/runs/ran) · ไม่ใช้ closed (รูปผันของ close S2) · autumn แทน fall (ชน fall S2)
+        · ข้อเสนอค้างจาก 13.3.1b ทำแล้ว: oven-mitt "I like Mom's red oven mitt." · recycle "We recycle the bottles." · hay เอา substitute straw ออก
+        · look-alike กลุ่มใหม่: sunny, wind, glasses, numbers, price, emergency, street, chase, win, beads, costume, castle (+sandcastle), doll,
+          dinosaur, train, boat, bike, swim, bus (get on/off + bus เท่านั้น — ไม่ให้ทั้งบท 057 ชนกันหมด), crown, corn (+popcorn), proud ·
+          Stage 1–2 แก้แค่ tags 12 คำ: wind, doll (S1) · glasses, dinosaur, train, boat, bike, swim, bus, crown, corn, proud (S2)
+        · check-vocab-03 3,833 ผ่าน · voice หญิง 195 ชาย 189 · media:check ผิดพลาด 0 (เตือน 2,721 = 33 + ภาพ 384 + เสียง 2,304)
+        · แชททดสอบ: ทุกข้อผ่าน · เห็นด้วยคำ -y และคำผสมเป็นคำใหม่ · คำผสม 17 คำพูดไม่ครบไม่ผ่าน · บัญชีจริง: จบ 2/003 (3 ดาว 90% · XP +105)
+        · ⚠️ ข้อเสนอ → ทำใน 13.3.1d: customer "Here comes a customer!" · season "What season is it now?" · beep "The machine beeps." ·
+          lightning "Look, lightning!" · enough partOfSpeech determiner
+        · ⚠️ ดูตอนเลือกภาพ: sun (S1) ↔ sunny group · truck (S2) ↔ fire/garbage truck · brave ↔ superhero · safe ↔ careful · passenger ↔ crowded ·
+          game ↔ rules · beep ↔ checkout · weather ↔ sunny/rainy/cloudy
+        · ข้อสังเกตแชททดสอบ (เดิม): sound-memory เปิดการ์ดสำรวจผิดไม่นับเป็นผิด — ตั้งใจ (เกมจับคู่ความจำ นับแค่จับคู่ครั้งแรก)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

@@ -1300,7 +1300,7 @@
       "audioSentenceSlow": "audio/sentences/slow/doll.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-doll"]
     },
     {
       "id": "book",
@@ -2116,7 +2116,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wind.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-wind"]
     },
     {
       "id": "outside",
