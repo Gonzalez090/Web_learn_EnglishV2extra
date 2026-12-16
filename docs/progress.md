@@ -1980,6 +1980,29 @@
         · ⚠️ ดูตอนเลือกภาพ: sun (S1) ↔ sunny group · truck (S2) ↔ fire/garbage truck · brave ↔ superhero · safe ↔ careful · passenger ↔ crowded ·
           game ↔ rules · beep ↔ checkout · weather ↔ sunny/rainy/cloudy
         · ข้อสังเกตแชททดสอบ (เดิม): sound-memory เปิดการ์ดสำรวจผิดไม่นับเป็นผิด — ตั้งใจ (เกมจับคู่ความจำ นับแค่จับคู่ครั้งแรก)
+  - [x] 13.3.1d คำศัพท์บท 61–80 (+128 คำ — รวม Stage 3 = 512) — แชททดสอบผ่าน (มีข้อเสนอ)
+        · บท: 061-community-helpers · 062-what-do-they-do · 063-at-the-fire-station · 064-grown-up-jobs · 066-day-and-night ·
+          067-days-of-the-week · 068-yesterday-and-tomorrow · 069-the-calendar · 071-a-fun-day-out · 072-a-camping-trip ·
+          073-a-visit-to-the-city · 074-what-happened · 076-shapes · 077-big-and-small · 078-how-does-it-feel · 079-opposites
+        · รูปประโยค: หน่วย 13 "He/She is a …" 16/32 (061/064 ครบ · 062–063 ประโยคการกระทำ) · 14 เวลา 28/32 · 15 อดีต 30/32 · 16 บรรยาย 23/32
+        · หน่วย 15: การ์ดเป็นคำนาม กริยาอดีตไม่ปกติ (went/saw/ate/rode/slept) อยู่ในประโยค — ตัวตรวจการพูดจับคู่ went ↔ go ไม่ได้ ·
+          ไม่ใช้ building (รูป -ing ของ build S2) → apartment · ไม่ใช้ crowd (ชน crowded) · ไม่ใช้ fair (ชน fair S3) → theme park ·
+          หน่วย 16 ไม่ใช้คำเปรียบเทียบของคำการ์ด (-er ตัวตรวจไม่นับ) — ใช้การ์ด than แทน · วันในสัปดาห์ภาพจะสื่อด้วยกิจกรรมของวัน (ไม่ใส่ look-alike กันทั้งบท)
+        · ข้อเสนอค้างจาก 13.3.1c ทำแล้ว: customer "Here comes a customer!" · season "What season is it now?" · beep "The machine beeps." (+checkout) ·
+          lightning "Look, lightning!" · enough = determiner
+        · look-alike กลุ่มใหม่: mail (+post office), tools, fire, hose, airplane, art (+paint, easel), dance, zoo, team (+team S3), moon, calendar,
+          rides, tent, city, stairs, huge, small, snail, soft, thick, far, same, left · Stage 1–2 แก้แค่ tags 8 คำ: moon, small, soft (S1) ·
+          airplane, dance, zoo, stairs, snail (S2)
+        · check-vocab-03 5,106 ผ่าน · voice หญิง 256 ชาย 256 · media:check ผิดพลาด 0 (เตือน 3,617 = 33 + ภาพ 512 + เสียง 3,072)
+        · แชททดสอบ: ทุกข้อผ่าน · วันในสัปดาห์ตัวเล็ก/ใหญ่ = 100 · o'clock / oclock / 7 o'clock = 100 · picturesClash ของ tag ใหม่กันจริงทุกคู่
+        · บัญชีจริง: ไม่ได้จบบท · บท 2/024 ค้างช่วงพูดคำ (ข้าม 3 คำ — อาจมี go/park/store เข้าคิวทบทวน) · ⚠️ แชททดสอบกดไมค์จริงของเครื่องผู้ใช้
+          3–4 ครั้ง (ได้ยินเสียงในห้อง) แล้วหยุดเอง — ไม่มีการเก็บเสียง (spec: ไม่เก็บเสียงผู้ใช้)
+        · ⚠️ ข้อเสนอ → ทำใน 13.3.1e: (b) วันจันทร์–อาทิตย์: exampleSentence ให้ตรงกิจกรรมใน phrase + tag วัน ↔ กิจกรรม (tuesday~swim, wednesday~paint,
+          thursday~visit, friday~pizza, monday~school, sunday~park) · (c) fluffy searchQuery ให้ตรงเมฆ · huge ให้ตรงปลาวาฬ · (d) dancer ex/searchQuery ให้เป็นผู้ชาย ·
+          mail carrier thaiMeaning "พนักงานส่งไปรษณีย์" · (f) photo เอา substitute picture ออก · tool thaiPhonetic "ยู-ซิซ"
+        · ⚠️ ขั้นโค้ดค้าง (ก่อนเสียง/เกม Stage 3): normalizeSpeech แปลง "N:00" → "N o'clock" (Web Speech ถอด seven o'clock เป็น 7:00 → ได้ 42 ไม่ผ่าน)
+        · ⚠️ ดูตอนเลือกภาพ: fuzzy ↔ juicy (พีช) · left/right ↔ raise · wide ↔ river · diamond ↔ kite · pole ↔ firefighter · job ↔ uniform ·
+          later ↔ see-you/bye · now ↔ hurry · show ↔ show-and-tell · yesterday ↔ zoo/zookeeper
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

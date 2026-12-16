@@ -499,7 +499,7 @@
       "audioSentenceSlow": "audio/sentences/slow/airplane.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-airplane"]
     },
     {
       "id": "bike",
@@ -739,7 +739,7 @@
       "audioSentenceSlow": "audio/sentences/slow/stairs.mp3",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-stairs"]
     },
     {
       "id": "tv",
@@ -2312,7 +2312,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dance.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-dance"]
     },
     {
       "id": "swim",
@@ -3439,7 +3439,7 @@
       "audioPhraseSlow": "audio/phrases/slow/snail.mp3",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-snail"]
     },
     {
       "id": "stop",
@@ -4244,7 +4244,7 @@
       "audioPhraseSlow": "audio/phrases/slow/zoo.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-zoo"]
     },
     {
       "id": "beach",

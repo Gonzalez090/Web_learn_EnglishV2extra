@@ -1478,7 +1478,7 @@
       "audioSentenceSlow": "audio/sentences/slow/moon.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-moon"]
     },
     {
       "id": "star",
@@ -2616,7 +2616,7 @@
       "audioSentenceSlow": "audio/sentences/slow/small.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-small"]
     },
     {
       "id": "hot",
@@ -2676,7 +2676,7 @@
       "audioSentenceSlow": "audio/sentences/slow/soft.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-soft"]
     },
     {
       "id": "hard",
