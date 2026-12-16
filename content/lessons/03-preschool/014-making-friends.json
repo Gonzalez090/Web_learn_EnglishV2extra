@@ -1,0 +1,12 @@
+{
+  "slug": "014-making-friends",
+  "stage": 3,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "หาเพื่อนใหม่", "en": "Making friends"},
+  "situation": {"th": "ลูกขอเข้าร่วมเกมของเพื่อนกลุ่มใหม่ เถียงกันนิดหน่อยแล้วก็คืนดีกัน", "en": "The child asks to join a new group's game; they argue a little, then make up."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["best-friend", "join", "meet", "ask", "team", "argue", "make-up", "fair"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

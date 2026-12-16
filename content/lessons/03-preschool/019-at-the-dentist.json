@@ -1,0 +1,12 @@
+{
+  "slug": "019-at-the-dentist",
+  "stage": 3,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "ไปหาหมอฟัน", "en": "At the dentist"},
+  "situation": {"th": "ลูกไปตรวจฟัน หมอฟันใส่หน้ากาก ให้บ้วนปาก แล้วชมว่าฟันเงางาม", "en": "The child visits the dentist, who wears a mask, asks them to rinse and spit, and says their teeth are shiny."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["dentist", "floss", "spit", "rinse", "cavity", "sugar", "shiny", "mask"],
+  "games": ["tap-the-picture", "listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it"]
+}

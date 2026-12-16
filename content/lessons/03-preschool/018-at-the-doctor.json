@@ -1,0 +1,12 @@
+{
+  "slug": "018-at-the-doctor",
+  "stage": 3,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "ไปหาหมอ", "en": "At the doctor"},
+  "situation": {"th": "ลูกมีไข้ พยาบาลวัดไข้ คุณหมอฟังเสียงหัวใจ แล้วลูกฉีดยาอย่างกล้าหาญ", "en": "The child has a fever; the nurse takes their temperature, the doctor listens to their heartbeat and the child is brave for a shot."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["nurse", "checkup", "thermometer", "fever", "shot", "brave", "heartbeat", "scale"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}

@@ -2084,6 +2084,14 @@
         · ui-preview: เพิ่มการ์ด Stage 2 (yogurt) / Stage 3 (alarm) · i18n vocab.shortSentence/twoWordPhrase, stageMap.doneLockedLabel, lesson.checking, devUiPreview.cardPhrase/cardSentence
         · ตรวจ: tsc + lint ผ่าน · ui-preview th/en, แผนที่, หน้าบท → 200 · SSR โหมดซ่อนไม่มีตัวหนังสือประโยค
         · หมายเหตุแชททดสอบ: console มี warning key ซ้ำใน HomeLessonOverview ค้างจากช่วง HMR (reload แล้วไม่เกิดซ้ำ · ไฟล์ไม่มี .map) → จับตาไว้ · บัญชีจริงรอบนี้ไม่ได้เขียน
+  - [x] 13.3.2d บทเรียน Stage 3 บท 011–020 (เนื้อหา) — แชททดสอบผ่าน 2026-12-16 (ตัวตรวจแยก 20 บท ISSUES 0 · แผนที่/หน้าบท th/en ถูก · บัญชีจริงไม่ได้เขียน)
+        · หน่วยความรู้สึก/เพื่อน (011–014 + ทบทวน 015) · หน่วยร่างกาย/สุขภาพ (016–019 + ทบทวน 020) · บทสอน 8 คำ 6 นาที · บททบทวน 32 คำ 8 นาที
+        · เกมที่เล่นจริง: 011 scene · 012 say-the-sentence · 013 listen-and-pick-picture · 014 say-the-sentence · 015 sound-memory + scene ·
+          016 say-it · 017 scene · 018 say-the-sentence · 019 tap-the-picture · 020 say-the-sentence + listen-and-pick-picture
+        · แก้ชื่อบท 002 "แต่งตัว / Getting dressed" (ซ้ำ S1 บท 011) → "แต่งตัวไปโรงเรียน / Dressing for school" · ชื่อบทใหม่เลี่ยงซ้ำ S1/S2 (My body, How I feel)
+        · ตัวตรวจเพิ่มเช็กชื่อบทไม่ซ้ำ S1–S3 · ตรวจ: 364 จุดผ่าน (schema · คำ = คำของบท · เกมที่เล่นจริงตามตั้งใจ · สถานการณ์/ชื่อไม่ซ้ำ) · media:check ผิดพลาด 0 ·
+          แผนที่ /th/stage/03-preschool แสดงชื่อใหม่ · หน้าบท 016 → 200
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.2e): situation ไทย 018 "แล้วลูกฉีดยาอย่างกล้าหาญ" → ปรับให้เป็นธรรมชาติ · (รับได้) ชื่อบททบทวนอังกฤษบนแผนที่ตัด "Review:" แล้วขึ้นตัวเล็ก เหมือน Stage 1–2
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

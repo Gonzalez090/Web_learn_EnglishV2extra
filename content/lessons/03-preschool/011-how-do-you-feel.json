@@ -1,0 +1,12 @@
+{
+  "slug": "011-how-do-you-feel",
+  "stage": 3,
+  "number": 11,
+  "kind": "lesson",
+  "title": {"th": "รู้สึกแบบนี้เพราะ…", "en": "I feel this way because…"},
+  "situation": {"th": "ลูกเล่าให้แม่ฟังว่าวันนี้รู้สึกอย่างไร แล้วบอกเหตุผลด้วยคำว่า because", "en": "The child tells Mom how they feel today and says why with \"because\"."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["feel", "upset", "worried", "bored", "lonely", "nervous", "glad", "because"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene", "say-it"]
+}

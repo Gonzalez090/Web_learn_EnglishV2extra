@@ -1,0 +1,12 @@
+{
+  "slug": "013-being-kind",
+  "stage": 3,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "ใจดีต่อกัน", "en": "Being kind"},
+  "situation": {"th": "เพื่อนร้องไห้ที่สนามเด็กเล่น ลูกเข้าไปปลอบแล้วชวนมาเล่นด้วยกัน", "en": "A friend is crying at the playground; the child comforts them and invites them to play together."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["kind", "care", "polite", "invite", "cheer-up", "comfort", "friendly", "together"],
+  "games": ["listen-and-pick-picture", "listen-and-pick-scene", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

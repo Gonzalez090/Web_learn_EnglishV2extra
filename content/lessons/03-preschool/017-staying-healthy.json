@@ -1,0 +1,12 @@
+{
+  "slug": "017-staying-healthy",
+  "stage": 3,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "ร่างกายแข็งแรง", "en": "Staying healthy"},
+  "situation": {"th": "ครอบครัวออกกำลังกายด้วยกัน กินผัก แล้วล้างมือไล่เชื้อโรค", "en": "The family exercises together, eats vegetables and washes away germs."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["healthy", "exercise", "vegetable", "strong", "germs", "cover", "rest", "sweat"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene", "say-it"]
+}

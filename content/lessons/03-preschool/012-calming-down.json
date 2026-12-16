@@ -1,0 +1,12 @@
+{
+  "slug": "012-calming-down",
+  "stage": 3,
+  "number": 12,
+  "kind": "lesson",
+  "title": {"th": "ใจเย็นลงนะ", "en": "Calming down"},
+  "situation": {"th": "ลูกโกรธเพราะต่อบล็อกล้มซ้ำๆ แม่ชวนหายใจลึกๆ แล้วบีบลูกบอลนุ่มๆ", "en": "The child gets mad when the blocks keep falling; Mom helps them breathe deeply and squeeze a soft ball."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["breathe", "relax", "frustrated", "mad", "scream", "stomp", "squeeze", "tears"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}

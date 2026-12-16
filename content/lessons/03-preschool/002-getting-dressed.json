@@ -3,7 +3,7 @@
   "stage": 3,
   "number": 2,
   "kind": "lesson",
-  "title": {"th": "แต่งตัว", "en": "Getting dressed"},
+  "title": {"th": "แต่งตัวไปโรงเรียน", "en": "Dressing for school"},
   "situation": {"th": "ลูกเลือกเสื้อผ้าจากตู้แล้วแต่งตัวเองก่อนไปโรงเรียน", "en": "The child picks clothes from the closet and gets dressed for school."},
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
