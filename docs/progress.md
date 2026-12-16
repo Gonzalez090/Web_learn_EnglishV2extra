@@ -2003,6 +2003,25 @@
         · ⚠️ ขั้นโค้ดค้าง (ก่อนเสียง/เกม Stage 3): normalizeSpeech แปลง "N:00" → "N o'clock" (Web Speech ถอด seven o'clock เป็น 7:00 → ได้ 42 ไม่ผ่าน)
         · ⚠️ ดูตอนเลือกภาพ: fuzzy ↔ juicy (พีช) · left/right ↔ raise · wide ↔ river · diamond ↔ kite · pole ↔ firefighter · job ↔ uniform ·
           later ↔ see-you/bye · now ↔ hurry · show ↔ show-and-tell · yesterday ↔ zoo/zookeeper
+  - [x] 13.3.1e คำศัพท์บท 81–100 (+128 คำ — รวม Stage 3 = 640 ครบ) — แชททดสอบผ่าน (มีข้อเสนอ)
+        · บท: 081-question-words · 082-why-questions · 083-how-does-it-work · 084-guessing-games · 086-at-the-cafe · 087-snacks-and-treats ·
+          088-ice-cream-shop · 089-table-manners · 091-weekend-plans · 092-packing-a-bag · 093-fun-at-the-park · 094-visiting-friends ·
+          096-i-can-do-it · 097-taking-turns · 098-helping-out · 099-ready-for-kindergarten
+        · รูปประโยค: หน่วย 17 คำถาม 19/32 · 18 "I'd like … please / Can I have" 23/32 · 19 "I'm going to …" 25/32 · 20 "I can … (by myself)" 20/32
+        · ไม่ใช้ fishing (รูป -ing ของ fish S1) → hiking · ไม่ใช้ sprinkles (รูปพหูพจน์ของ sprinkle S3) · picnic มีแล้ว (071) → บท 093 เป็นเครื่องเล่นในสวน ·
+          chocolate (088) กับ hot chocolate (086) เป็นคนละการ์ด + look-alike-chocolate · ตัวตรวจ: stem ต้องเหลืออย่างน้อย 3 ตัว (ring ≠ red)
+        · ข้อเสนอค้างจาก 13.3.1d ทำแล้ว: วันจันทร์–อาทิตย์ exampleSentence ตรงกิจกรรมใน phrase + tag วัน ↔ กิจกรรม
+          (monday~school, tuesday~swim, wednesday~art/paint, thursday~grandma/visit, friday~pizza, saturday~outside, sunday~swing/park) ·
+          fluffy เมฆ · huge ปลาวาฬ · dancer ผู้ชาย · mail carrier "พนักงานส่งไปรษณีย์" · photo ไม่มี substitute picture (+look-alike-camera) · tool "ยู-ซิซ"
+        · Stage 1–2 แก้แค่ tags 6 คำ: bottle, outside (S1) · tv, school, ice-cream, pizza (S2)
+        · check-vocab-03 6,389 ผ่าน · voice หญิง 322 ชาย 318 · media:check ผิดพลาด 0 (เตือน 4,513 = 33 + ภาพ 640 + เสียง 3,840)
+        · แชททดสอบ: ทุกข้อผ่าน · คู่คำใกล้กันพูดสลับไม่ผ่าน (pack/unpack, chocolate/hot chocolate, help/helper …) · 7 วัน phrase/ex/tag ตรงกัน ·
+          ไม่ได้กดไมค์จริง (กติกาใหม่) · บัญชีจริง: ไม่ได้เขียน
+        · ⚠️ ขั้นโค้ดถัดไป (13.3.1f · ตัวตรวจการพูด — รวมข้อค้าง o'clock): "7:00" → seven o'clock · gonna → going to (หน่วย 19 ~25 ประโยค) ·
+          who's ↔ whose · ตัดเครื่องหมายเสียง (café → cafe ไม่ใช่ "caf") · doughnut → donut + เนื้อหาเล็กน้อย: buckle → "I can buckle my seatbelt." ·
+          travel ex ให้เป็นเครื่องบิน · คำอ่านไทย croissant / piano / cafe ให้ใกล้เสียงจริง
+        · ⚠️ ดูตอนเลือกภาพ: vanilla/flavor +icecream · donut ↔ bagel · how ↔ maybe · think ↔ wonder · curious ↔ clue · know ↔ question · bring ↔ gift ·
+          stay ↔ playdate · arrive ↔ host · whose ↔ turn-wait · machine ↔ dishwasher · cafe ↔ order/menu · chore ↔ dust/rake/clear · idea ↔ lamp
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

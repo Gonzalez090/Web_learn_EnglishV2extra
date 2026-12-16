@@ -1125,7 +1125,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bottle.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-bottle"]
     },
     {
       "id": "apple",
@@ -2136,7 +2136,7 @@
       "audioSentenceSlow": "audio/sentences/slow/outside.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-outside"]
     },
     {
       "id": "walk",

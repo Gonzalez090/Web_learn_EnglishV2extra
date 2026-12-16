@@ -759,7 +759,7 @@
       "audioSentenceSlow": "audio/sentences/slow/tv.mp3",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-tv"]
     },
     {
       "id": "kitchen",
@@ -1737,7 +1737,7 @@
       "audioPhraseSlow": "audio/phrases/slow/pizza.mp3",
       "stage": 2,
       "lesson": "011-more-please",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-pizza"]
     },
     {
       "id": "ice-cream",
@@ -1760,7 +1760,7 @@
       "audioPhraseSlow": "audio/phrases/slow/ice-cream.mp3",
       "stage": 2,
       "lesson": "011-more-please",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-icecream"]
     },
     {
       "id": "waffle",
@@ -4221,7 +4221,7 @@
       "audioPhraseSlow": "audio/phrases/slow/school.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-table", "look-alike-chair"]
+      "tags": ["places", "look-alike-table", "look-alike-chair", "look-alike-school"]
     },
     {
       "id": "zoo",
