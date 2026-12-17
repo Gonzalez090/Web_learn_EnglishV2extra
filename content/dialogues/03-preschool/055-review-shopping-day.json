@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Let's play shop! You're the shopkeeper. I'm coming in. Ding-dong!",
       "thai": "มาเล่นขายของกัน เธอเป็นคนขายนะ เราเดินเข้าไปละ ติ๊งต่อง",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ชาพ ยัวร์ เดอะ ช็อป-คี-เป้อร์ แอม คัม-มิ่ง อิน ดิง-ดอง"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ช็อป ยัวร์ เดอะ ช็อป-คี-เป้อร์ แอม คัม-มิ่ง อิน ดิง-ดอง"
     },
     {
       "kind": "learner",
@@ -30,7 +30,7 @@
       "id": "turn-3",
       "text": "Ha ha! Now let's switch. I'm the shopkeeper. Welcome to my shop!",
       "thai": "ฮ่าๆ ทีนี้สลับกัน เราเป็นคนขาย ยินดีต้อนรับสู่ร้านของเรา",
-      "thaiPhonetic": "ฮา ฮา นาว เล็ทส์ สวิช แอม เดอะ ช็อป-คี-เป้อร์ เวล-เคิ่ม ทู มาย ชาพ"
+      "thaiPhonetic": "ฮา ฮา นาว เล็ทส์ สวิช แอม เดอะ ช็อป-คี-เป้อร์ เวล-เคิ่ม ทู มาย ช็อป"
     },
     {
       "kind": "learner",
@@ -47,9 +47,9 @@
       "kind": "character",
       "characterId": "friend-leo",
       "id": "turn-5",
-      "text": "Yes, you can! It's three dollars.",
-      "thai": "ได้สิ สามดอลลาร์",
-      "thaiPhonetic": "เยส ยู แคน อิทส์ ธรี ดอล-ล่าร์ส"
+      "text": "Yes, you can! It's four dollars.",
+      "thai": "ได้สิ สี่ดอลลาร์",
+      "thaiPhonetic": "เยส ยู แคน อิทส์ ฟอร์ ดอล-ล่าร์ส"
     },
     {
       "kind": "learner",
@@ -67,9 +67,9 @@
       "kind": "character",
       "characterId": "friend-leo",
       "id": "turn-7",
-      "text": "Thank you! Here are two coins for you. Don't lose them!",
-      "thai": "ขอบคุณ นี่เหรียญสองเหรียญของเธอ อย่าทำหายนะ",
-      "thaiPhonetic": "แธงค์-ยู เฮียร์ อาร์ ทู คอยนส์ ฟอร์ ยู โดนท์ ลูซ เดม"
+      "text": "Thank you! Here's one coin for you. Don't lose it!",
+      "thai": "ขอบคุณ นี่เงินทอนหนึ่งเหรียญ อย่าทำหายนะ",
+      "thaiPhonetic": "แธงค์-ยู เฮียร์ส วัน คอยน์ ฟอร์ ยู โดนท์ ลูซ อิท"
     },
     {
       "kind": "learner",
@@ -79,6 +79,7 @@
       "thaiPhonetic": "มาย-คอยน์-อิซ-อิน-มาย-พ็อค-เก็ท",
       "acceptedAnswers": [
         "in my pocket",
+        "it's in my pocket",
         "my pocket",
         "pocket"
       ]

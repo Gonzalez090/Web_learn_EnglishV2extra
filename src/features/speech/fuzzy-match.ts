@@ -255,9 +255,11 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
  */
 const OPPOSITES: [string, string][] = [["on", "off"], ["in", "out"], ["up", "down"], ["open", "close"]];
 const NEGATION = "not";
-function flipsMeaning(heard: readonly string[], target: readonly string[]): boolean {
+function flipsMeaning(heard: readonly string[], target: readonly string[], { allowDroppedNot = false } = {}): boolean {
   const count = (words: readonly string[], word: string) => words.filter((w) => w === word).length;
-  if ((count(heard, NEGATION) > 0) !== (count(target, NEGATION) > 0)) return true;
+  const heardNot = count(heard, NEGATION) > 0;
+  const targetNot = count(target, NEGATION) > 0;
+  if (heardNot !== targetNot && !(allowDroppedNot && targetNot)) return true;
   // นับจำนวน ("Breathe in and breathe out." ← "breathe out and breathe out" = in หาย out เกิน)
   return OPPOSITES.some(([a, b]) =>
     [[a, b], [b, a]].some(([want, other]) => count(heard, want) < count(target, want) && count(heard, other) > count(target, other)),
@@ -305,11 +307,25 @@ export function matchSpeech(
     .map((text, index) => ({ normalized: toNormalized(spokenWords(text)), index }))
     .filter((target) => target.normalized.text);
   const requiredWords = new Set(required ? normalizeSpeech(required).split(" ").filter(Boolean) : []);
+  // คำตอบหลักเป็นประโยค → กลับความหมายกับคำตอบหลัก = ไม่ผ่าน แม้จะใกล้คำตอบสั้น ("out the toy box" ← "the toy box")
+  // · คำตอบสั้นที่ตัด not ทิ้งได้ ("no salad" ← "I don't like salad") จึงไม่นับการไม่มี not
+  const main = targets.find((target) => target.index === 0)?.normalized;
+  // คำในคู่ตรงข้ามที่ไม่มีในคำตอบไหนเลย แต่คำคู่ของมันมี = กลับความหมาย
+  // ("blow in the candles" ← "Blow candles!" / "blow out the candles") · "breathe in" อยู่ในคำตอบเอง → ไม่นับ
+  const acceptedWords = new Set(targets.flatMap((target) => target.normalized.words));
+  const flipsTurn = (words: readonly string[]) =>
+    OPPOSITES.some(([a, b]) =>
+      [[a, b], [b, a]].some(([said, other]) => words.includes(said) && !acceptedWords.has(said) && acceptedWords.has(other)),
+    );
   let best: SpeechMatch = { score: 0, passed: false, heard: heard[0] ?? "", matchedIndex: -1 };
   for (const raw of heard) {
     for (const variant of heardVariants(raw)) {
+      const flipsMain =
+        flipsTurn(variant.words) ||
+        (!!main && main.words.length > 1 && flipsMeaning(variant.words, main.words, { allowDroppedNot: true }));
       for (const target of targets) {
-        const score = Math.round(pairScore(variant, target.normalized, requiredWords));
+        const pair = pairScore(variant, target.normalized, requiredWords);
+        const score = Math.round(flipsMain ? Math.min(pair, NOT_SAME_WORD_MAX) : pair);
         if (score > best.score) best = { score, passed: score >= threshold, heard: raw, matchedIndex: target.index };
       }
     }

@@ -31,7 +31,7 @@
       "id": "turn-3",
       "text": "Good job! Now we're at the toy shop. Look at all the toys!",
       "thai": "เก่งมาก ทีนี้เรามาถึงร้านของเล่นแล้ว ดูของเล่นพวกนี้สิ",
-      "thaiPhonetic": "กู๊ด จ็อบ นาว เวียร์ แอท เดอะ ทอย ชาพ ลุค แอท ออล เดอะ ทอยส์"
+      "thaiPhonetic": "กู๊ด จ็อบ นาว เวียร์ แอท เดอะ ทอย ช็อป ลุค แอท ออล เดอะ ทอยส์"
     },
     {
       "kind": "learner",
@@ -60,6 +60,7 @@
       "thaiPhonetic": "แดท-ทอย-อิซ-ทู-เอ็กซ์-เพ็น-ซีฟ",
       "acceptedAnswers": [
         "too expensive",
+        "it's expensive",
         "expensive"
       ]
     },
@@ -79,6 +80,8 @@
       "thaiPhonetic": "ดิส-บอล-อิซ-ชีพ",
       "acceptedAnswers": [
         "the ball is cheap",
+        "it's cheap",
+        "that's cheap",
         "is cheap",
         "cheap"
       ]

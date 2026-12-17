@@ -1,0 +1,96 @@
+{
+  "stage": 3,
+  "lesson": "066-day-and-night",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Tell me about your day. What do you eat in the morning?",
+      "thai": "เล่าเรื่องวันนี้ให้แม่ฟังหน่อย ตอนเช้าหนูกินอะไร",
+      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ เดย์ วัท ดู ยู อีท อิน เดอะ มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I eat breakfast in the morning.",
+      "thai": "ฉันกินอาหารเช้าตอนเช้า",
+      "thaiPhonetic": "ไอ-อีท-เบร็ค-ฟัสท์-อิน-เดอะ-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "breakfast in the morning",
+        "in the morning",
+        "morning"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "And when do you eat lunch?",
+      "thai": "แล้วหนูกินข้าวกลางวันตอนไหน",
+      "thaiPhonetic": "แอนด์ เว็น ดู ยู อีท ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We eat lunch at noon.",
+      "thai": "เรากินข้าวกลางวันตอนเที่ยง",
+      "thaiPhonetic": "วี-อีท-ลันช์-แอท-นูน",
+      "acceptedAnswers": [
+        "lunch at noon",
+        "at noon",
+        "noon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "After lunch you get so sleepy!",
+      "thai": "หลังกินข้าวกลางวันหนูง่วงมากเลย",
+      "thaiPhonetic": "อาฟ-เท่อร์ ลันช์ ยู เก็ท โซ สลี-ปี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I nap in the afternoon.",
+      "thai": "ฉันงีบตอนบ่าย",
+      "thaiPhonetic": "ไอ-แน็พ-อิน-ดิ-อาฟ-เท่อร์-นูน",
+      "acceptedAnswers": [
+        "nap in the afternoon",
+        "in the afternoon",
+        "afternoon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Now it's night. Look out the window. The moon is big and round!",
+      "thai": "ตอนนี้กลางคืนแล้ว ดูนอกหน้าต่างสิ พระจันทร์ทั้งใหญ่ทั้งกลมเลย",
+      "thaiPhonetic": "นาว อิทส์ ไนท์ ลุค เอาท์ เดอะ วิน-โดว์ เดอะ มูน อิซ บิ๊ก แอนด์ ราวนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The moon is bright tonight.",
+      "thai": "คืนนี้พระจันทร์สว่าง",
+      "thaiPhonetic": "เดอะ-มูน-อิซ-ไบรท์-ทู-ไนท์",
+      "acceptedAnswers": [
+        "bright tonight",
+        "tonight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yes, it is. Good night, sweetie!",
+      "thai": "ใช่จ้ะ ฝันดีนะลูก",
+      "thaiPhonetic": "เยส อิท อิซ กู๊ด-ไนท์ สวี-ที่"
+    }
+  ]
+}

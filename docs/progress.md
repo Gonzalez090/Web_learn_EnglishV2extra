@@ -2224,6 +2224,18 @@
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.3g): flipsMeaning เทียบแค่คำตอบที่คะแนนสูงสุด → คำตอบสั้นที่ไม่มี in/out
           ทำให้ "out the toy box" (027) · "out the living room" (026) · "blow in the candles" (S2 037) ผ่าน 85–87 → เทียบกับคำตอบหลักด้วย ·
           accepted ลำดับคำสลับ: "turn the fan on" · "put your hood up" · "put your gloves on" (ตอนนี้ 77)
+  - [x] 13.3.3g บทสนทนาบท 061–070 (อาชีพ/สถานีดับเพลิง · วัน เวลา ปฏิทิน) + ข้อเสนอ 13.3.3f/f2 (เนื้อหา + โค้ด) — แชททดสอบผ่านรอบ 2 2026-12-17
+        (ISSUES 0 · CROSS-PASS 0 · คำตรงข้ามที่ยังผ่าน 0 · regression 261,712 คู่ self-fail 0 · ui-preview ครบ · บัญชีจริงไม่ได้เขียน)
+        · dialogues-03g-data.mjs · ตัวละคร: พ่อ (061, 068, 069) · ครู Anna + Noah (062, 064, 065) · ครู Anna (063) · แม่ (066, 067, 070)
+        · fuzzy-match.ts: matchSpeech เทียบ flipsMeaning กับคำตอบหลัก (accepted[0]) ด้วย เมื่อคำตอบหลักเป็นประโยค →
+          "out the toy box" / "blow in the candles" ไม่ผ่าน (70) · คำตอบสั้นที่ตัด not ได้ ("no salad") ยังผ่าน (allowDroppedNot)
+        · ข้อเสนอ 13.3.3f: 055 ราคา four dollars + ทอน "one coin" · 056 "Wee-oo" · accepted 053 it's/that's cheap, it's expensive ·
+          055 it's in my pocket · 058 stay safe · shop ช็อป · ข้อเสนอ f2: 042 turn the fan on · 044 put your gloves on / put your hood up
+        · EXTRA +51 คำ · คำการ์ด S1/S2 ใช้แบบ S3 เพิ่ม: shop ช็อป · happy แฮป-ปี้ · firefighter ไฟร์-ไฟ-เท่อร์ · sick ซิค · audit = 0
+        · ตรวจ: check-dialogues-03 4571 เคส (001–070) · สแกนคำตรงข้าม 179 แบบ ผ่าน 0 · check-dialogues-02 / place / check-speech-f ไม่ผ่าน 0
+        · แชททดสอบรอบ 1 ไม่ผ่าน: S2 037 "blow in the candles" ยัง 87 (คำตอบหลัก "Blow candles!" ไม่มี in/out) → เพิ่ม flipsTurn:
+          คำในคู่ตรงข้ามที่ไม่มีในคำตอบไหนของเทิร์น แต่คำคู่ของมันมี = กลับความหมาย (≤70) · 012 "breathe in" ยังผ่าน (อยู่ในคำตอบ) ·
+          + ข้อเสนอ: 065 เทิร์น 5 "What is he holding?" · 062 + "she's wearing a uniform" · ตรวจซ้ำ 4573 เคส / สแกน 179 / speech-f 5571 → 0
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

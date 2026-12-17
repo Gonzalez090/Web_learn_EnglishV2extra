@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "lesson": "062-what-do-they-do",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Happy career day! Look at this police officer. What is she wearing?",
+      "thai": "สุขสันต์วันอาชีพจ้ะ ดูคุณตำรวจคนนี้สิ เธอใส่อะไรอยู่",
+      "thaiPhonetic": "แฮป-ปี้ คะ-เรียร์ เดย์ ลุค แอท ดิส เพอะ-ลีส-อา-ฟิ-เซ่อร์ วัท อิซ ชี แวร์-ริ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She wears a uniform.",
+      "thai": "เธอใส่เครื่องแบบ",
+      "thaiPhonetic": "ชี-แวร์ส-อะ-ยู-นิ-ฟอร์ม",
+      "acceptedAnswers": [
+        "wears a uniform",
+        "she's wearing a uniform",
+        "a uniform",
+        "uniform"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "My uncle builds houses. Look, he hits the nails with this!",
+      "thai": "ลุงของเราสร้างบ้าน ดูสิ ลุงตอกตะปูด้วยอันนี้",
+      "thaiPhonetic": "มาย อัง-เคิ่ล บิลด์ส เฮา-ซิซ ลุค ฮี ฮิทส์ เดอะ เนลส์ วิธ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He has a hammer.",
+      "thai": "เขามีค้อน",
+      "thaiPhonetic": "ฮี-แฮส-อะ-แฮม-เม่อร์",
+      "acceptedAnswers": [
+        "a hammer",
+        "hammer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Bzzzz! Now what's that noise?",
+      "thai": "ซซซซ ทีนี้เสียงอะไรน่ะ",
+      "thaiPhonetic": "บซซซ นาว วัทส์ แดท นอยซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The drill is loud.",
+      "thai": "สว่านเสียงดัง",
+      "thaiPhonetic": "เดอะ-ดริล-อิซ-เลาด์",
+      "acceptedAnswers": [
+        "the drill",
+        "drill"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Yes, it is! Leo's mom has a different job. She uses a computer at a desk all day.",
+      "thai": "ใช่จ้ะ คุณแม่ของ Leo ทำงานอีกแบบ เธอใช้คอมพิวเตอร์ที่โต๊ะทั้งวัน",
+      "thaiPhonetic": "เยส อิท อิซ ลี-โอส์ มัม แฮส อะ ดิฟ-เฟอ-เร้นท์ จ็อบ ชี ยู-ซิซ อะ คอม-พิว-เท่อร์ แอท อะ เดสก์ ออล เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "She works in an office.",
+      "thai": "เธอทำงานในออฟฟิศ",
+      "thaiPhonetic": "ชี-เวิร์คส์-อิน-แอน-ออฟ-ฟิส",
+      "acceptedAnswers": [
+        "in an office",
+        "an office",
+        "office"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's right! Every job is important.",
+      "thai": "ถูกต้อง ทุกอาชีพสำคัญหมดเลยจ้ะ",
+      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี จ็อบ อิซ อิม-พอร์-เทินท์"
+    }
+  ]
+}

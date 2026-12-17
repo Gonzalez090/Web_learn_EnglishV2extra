@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "067-days-of-the-week",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's look at our plan for the week. What do you do on Monday?",
+      "thai": "มาดูแผนของสัปดาห์นี้กัน วันจันทร์หนูทำอะไร",
+      "thaiPhonetic": "เล็ทส์ ลุค แอท อาวร์ แพลน ฟอร์ เดอะ วีค วัท ดู ยู ดู ออน มัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "On Monday, I go to school.",
+      "thai": "วันจันทร์ ฉันไปโรงเรียน",
+      "thaiPhonetic": "ออน-มัน-เดย์-ไอ-โก-ทู-สคูล",
+      "acceptedAnswers": [
+        "on monday",
+        "monday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes! And Tuesday is a fun day. Bring your swimsuit!",
+      "thai": "ใช่ แล้ววันอังคารเป็นวันสนุก เอาชุดว่ายน้ำไปด้วยนะ",
+      "thaiPhonetic": "เยส แอนด์ ทิวส์-เดย์ อิซ อะ ฟัน เดย์ บริง ยัวร์ สวิม-ซูท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "On Tuesday, I go swimming.",
+      "thai": "วันอังคาร ฉันไปว่ายน้ำ",
+      "thaiPhonetic": "ออน-ทิวส์-เดย์-ไอ-โก-สวิม-มิ่ง",
+      "acceptedAnswers": [
+        "on tuesday",
+        "tuesday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "On Thursday, we go see someone special. She makes yummy cookies!",
+      "thai": "วันพฤหัส เราไปหาคนพิเศษกัน เธอทำคุกกี้อร่อยมาก",
+      "thaiPhonetic": "ออน เธิร์ส-เดย์ วี โก ซี ซัม-วัน สเปช-เชิ่ล ชี เมคส์ ยัม-มี่ คุก-กี้ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "On Thursday, I visit Grandma.",
+      "thai": "วันพฤหัส ฉันไปเยี่ยมยาย",
+      "thaiPhonetic": "ออน-เธิร์ส-เดย์-ไอ-วิซ-ซิท-แกรนด์-มา",
+      "acceptedAnswers": [
+        "on thursday",
+        "thursday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "And Friday is everyone's favorite day!",
+      "thai": "แล้ววันศุกร์ก็เป็นวันที่ทุกคนชอบที่สุด",
+      "thaiPhonetic": "แอนด์ ฟราย-เดย์ อิซ เอฟ-วรี-วันส์ เฟ-เว่อ-ริท เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "On Friday, we eat pizza.",
+      "thai": "วันศุกร์ เรากินพิซซ่า",
+      "thaiPhonetic": "ออน-ฟราย-เดย์-วี-อีท-พิซ-ซ่า",
+      "acceptedAnswers": [
+        "on friday",
+        "friday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yum! What a busy week!",
+      "thai": "อร่อยจัง สัปดาห์นี้ยุ่งจังเลย",
+      "thaiPhonetic": "ยัม วัท อะ บิ-ซี่ วีค"
+    }
+  ]
+}

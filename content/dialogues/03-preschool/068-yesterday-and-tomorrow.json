@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "068-yesterday-and-tomorrow",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Time for bed! Did you have fun yesterday?",
+      "thai": "ได้เวลานอนแล้ว เมื่อวานสนุกไหม",
+      "thaiPhonetic": "ไทม์ ฟอร์ เบ็ด ดิด ยู แฮฟ ฟัน เยส-เท่อร์-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yesterday, I went to the zoo.",
+      "thai": "เมื่อวานฉันไปสวนสัตว์",
+      "thaiPhonetic": "เยส-เท่อร์-เดย์-ไอ-เว็นท์-ทู-เดอะ-ซู",
+      "acceptedAnswers": [
+        "yesterday i went",
+        "yesterday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Wow! And tomorrow is a big day, right?",
+      "thai": "ว้าว แล้วพรุ่งนี้เป็นวันสำคัญใช่ไหม",
+      "thaiPhonetic": "ว้าว แอนด์ ทู-มอ-โร่ว อิซ อะ บิ๊ก เดย์ ไรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Tomorrow is my birthday!",
+      "thai": "พรุ่งนี้วันเกิดฉัน",
+      "thaiPhonetic": "ทู-มอ-โร่ว-อิซ-มาย-เบิร์ธ-เดย์",
+      "acceptedAnswers": [
+        "my birthday is tomorrow",
+        "tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Yay! Oh, you want to play with your robot? It's too late now.",
+      "thai": "เย้ อ้าว อยากเล่นหุ่นยนต์เหรอ ตอนนี้ดึกเกินไปแล้วนะ",
+      "thaiPhonetic": "เย โอ ยู วอนท์ ทู เพลย์ วิธ ยัวร์ โร-บาท อิทส์ ทู เลท นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's play later.",
+      "thai": "ค่อยเล่นกันทีหลังนะ",
+      "thaiPhonetic": "เล็ทส์-เพลย์-เล-เท่อร์",
+      "acceptedAnswers": [
+        "play later",
+        "later"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Good idea. Now let's get ready for bed. What do you do first?",
+      "thai": "ความคิดดี ทีนี้มาเตรียมตัวนอนกัน หนูทำอะไรก่อน",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย นาว เล็ทส์ เก็ท เร็ด-ดี้ ฟอร์ เบ็ด วัท ดู ยู ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "First, I brush my teeth.",
+      "thai": "ก่อนอื่น ฉันแปรงฟัน",
+      "thaiPhonetic": "เฟิร์สท์-ไอ-บรัช-มาย-ทีธ",
+      "acceptedAnswers": [
+        "i brush my teeth first",
+        "first"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Good job! Sweet dreams.",
+      "thai": "เก่งมาก ฝันดีนะ",
+      "thaiPhonetic": "กู๊ด จ็อบ สวีท ดรีมส์"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "064-grown-up-jobs",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's look at pictures of jobs. This woman wears a white coat and mixes things in little glasses.",
+      "thai": "มาดูรูปอาชีพต่างๆ กัน ผู้หญิงคนนี้ใส่เสื้อคลุมสีขาวและผสมของในแก้วใบเล็กๆ",
+      "thaiPhonetic": "เล็ทส์ ลุค แอท พิค-เช่อร์ส อ็อฟ จ็อบส์ ดิส วู-เมิ่น แวร์ส อะ ไวท์ โค้ท แอนด์ มิก-ซิซ ธิงส์ อิน ลิท-เทิ่ล แกล-ซิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She is a scientist.",
+      "thai": "เธอเป็นนักวิทยาศาสตร์",
+      "thaiPhonetic": "ชี-อิซ-อะ-ไซ-เอ็น-ทิสท์",
+      "acceptedAnswers": [
+        "a scientist",
+        "scientist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "This man is painting a big picture!",
+      "thai": "ผู้ชายคนนี้กำลังวาดรูปใหญ่มากเลย",
+      "thaiPhonetic": "ดิส แมน อิซ เพน-ติ้ง อะ บิ๊ก พิค-เช่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He is an artist.",
+      "thai": "เขาเป็นศิลปิน",
+      "thaiPhonetic": "ฮี-อิซ-แอน-อาร์-ทิสท์",
+      "acceptedAnswers": [
+        "an artist",
+        "artist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Listen! This woman is singing on a stage.",
+      "thai": "ฟังสิ ผู้หญิงคนนี้กำลังร้องเพลงบนเวที",
+      "thaiPhonetic": "ลิส-เซ่น ดิส วู-เมิ่น อิซ ซิง-กิ้ง ออน อะ สเตจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "She is a singer.",
+      "thai": "เธอเป็นนักร้อง",
+      "thaiPhonetic": "ชี-อิซ-อะ-ซิง-เงอร์",
+      "acceptedAnswers": [
+        "a singer",
+        "singer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "And this woman feeds the lions and the elephants!",
+      "thai": "แล้วผู้หญิงคนนี้ให้อาหารสิงโตกับช้างด้วย",
+      "thaiPhonetic": "แอนด์ ดิส วู-เมิ่น ฟีดส์ เดอะ ไล-อ้อนส์ แอนด์ เดอะ เอล-ลิ-เฟินท์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "She is a zookeeper.",
+      "thai": "เธอเป็นผู้ดูแลสวนสัตว์",
+      "thaiPhonetic": "ชี-อิซ-อะ-ซู-คี-เป้อร์",
+      "acceptedAnswers": [
+        "a zookeeper",
+        "zookeeper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great! What do you want to be when you grow up?",
+      "thai": "เก่งมาก โตขึ้นหนูอยากเป็นอะไรจ๊ะ",
+      "thaiPhonetic": "เกรท วัท ดู ยู วอนท์ ทู บี เว็น ยู โกรว์ อัพ"
+    }
+  ]
+}

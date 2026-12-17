@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "070-review-days-and-times",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's plan the weekend! When do we go camping?",
+      "thai": "มาวางแผนวันหยุดกัน เราไปตั้งแคมป์ตอนไหนนะ",
+      "thaiPhonetic": "เล็ทส์ แพลน เดอะ วีค-เอ็นด์ เว็น ดู วี โก แคม-ปิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "On the weekend, we go camping.",
+      "thai": "วันหยุดสุดสัปดาห์ เราไปตั้งแคมป์",
+      "thaiPhonetic": "ออน-เดอะ-วีค-เอ็นด์-วี-โก-แคม-ปิ้ง",
+      "acceptedAnswers": [
+        "on the weekend",
+        "weekend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yay! And what do we do on Sunday?",
+      "thai": "เย้ แล้ววันอาทิตย์เราทำอะไร",
+      "thaiPhonetic": "เย แอนด์ วัท ดู วี ดู ออน ซัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "On Sunday, we go to the park.",
+      "thai": "วันอาทิตย์ เราไปสวน",
+      "thaiPhonetic": "ออน-ซัน-เดย์-วี-โก-ทู-เดอะ-พาร์ค",
+      "acceptedAnswers": [
+        "on sunday",
+        "sunday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Great plan! Now, it's time for lunch.",
+      "thai": "แผนดีมาก ทีนี้ได้เวลากินข้าวกลางวันแล้ว",
+      "thaiPhonetic": "เกรท แพลน นาว อิทส์ ไทม์ ฟอร์ ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Wash your hands before lunch.",
+      "thai": "ล้างมือก่อนกินข้าวกลางวันนะ",
+      "thaiPhonetic": "วอช-ยัวร์-แฮนด์ส-บิ-ฟอร์-ลันช์",
+      "acceptedAnswers": [
+        "before lunch",
+        "before"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good job! Wow, we planned all afternoon. What time is it?",
+      "thai": "เก่งมาก ว้าว เราวางแผนกันทั้งบ่ายเลย กี่โมงแล้วนะ",
+      "thaiPhonetic": "กู๊ด จ็อบ ว้าว วี แพลนด์ ออล อาฟ-เท่อร์-นูน วัท ไทม์ อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It's seven o'clock.",
+      "thai": "ตอนนี้เจ็ดโมง",
+      "thaiPhonetic": "อิทส์-เซฟ-เวิ่น-อะ-คล็อค",
+      "acceptedAnswers": [
+        "seven o'clock",
+        "o'clock"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Time for dinner! What a fun plan.",
+      "thai": "ได้เวลากินข้าวเย็นแล้ว แผนสนุกจังเลย",
+      "thaiPhonetic": "ไทม์ ฟอร์ ดิน-เน่อร์ วัท อะ ฟัน แพลน"
+    }
+  ]
+}

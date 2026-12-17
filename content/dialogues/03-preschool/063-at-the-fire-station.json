@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "063-at-the-fire-station",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the fire station! Look up. A firefighter is coming down fast!",
+      "thai": "ยินดีต้อนรับสู่สถานีดับเพลิงจ้ะ มองขึ้นไปสิ นักดับเพลิงกำลังลงมาเร็วมาก",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไฟร์-สเต-ชั่น ลุค อัพ อะ ไฟร์-ไฟ-เท่อร์ อิซ คัม-มิ่ง ดาวน์ ฟาสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "He slides down the pole.",
+      "thai": "เขาไถลลงมาตามเสา",
+      "thaiPhonetic": "ฮี-สไลด์ส-ดาวน์-เดอะ-โพล",
+      "acceptedAnswers": [
+        "slides down the pole",
+        "the pole",
+        "pole"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Now he's in the fire truck. Wee-oo, wee-oo! Cover your ears!",
+      "thai": "ตอนนี้เขาอยู่ในรถดับเพลิงแล้ว วี้หว่อ วี้หว่อ ปิดหูไว้นะ",
+      "thaiPhonetic": "นาว ฮีส์ อิน เดอะ ไฟร์-ทรัค วี-อู วี-อู คัฟ-เว่อร์ ยัวร์ เอียร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The siren is loud!",
+      "thai": "เสียงไซเรนดังมาก",
+      "thaiPhonetic": "เดอะ-ไซ-เริ่น-อิซ-เลาด์",
+      "acceptedAnswers": [
+        "the siren",
+        "siren"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Look, he's holding a long, long tube.",
+      "thai": "ดูสิ เขาถือท่อยาวๆ อยู่",
+      "thaiPhonetic": "ลุค ฮีส์ โฮล-ดิ้ง อะ ลอง ลอง ทูบ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "He holds the hose.",
+      "thai": "เขาถือสายฉีดน้ำ",
+      "thaiPhonetic": "ฮี-โฮลด์ส-เดอะ-โฮส",
+      "acceptedAnswers": [
+        "holds the hose",
+        "the hose",
+        "hose"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Now he turns on the water. Whoosh! What are the firefighters doing?",
+      "thai": "ตอนนี้เขาเปิดน้ำแล้ว ฟู่ นักดับเพลิงกำลังทำอะไร",
+      "thaiPhonetic": "นาว ฮี เทิร์นส์ ออน เดอะ วอ-เท่อร์ วูช วัท อาร์ เดอะ ไฟร์-ไฟ-เท่อร์ส ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "They spray the water.",
+      "thai": "พวกเขาฉีดน้ำ",
+      "thaiPhonetic": "เดย์-สเปรย์-เดอะ-วอ-เท่อร์",
+      "acceptedAnswers": [
+        "spray the water",
+        "spray"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great job, firefighters! Let's say thank you.",
+      "thai": "เก่งมากเลยนักดับเพลิง มาขอบคุณกันเถอะ",
+      "thaiPhonetic": "เกรท จ็อบ ไฟร์-ไฟ-เท่อร์ส เล็ทส์ เซย์ แธงค์-ยู"
+    }
+  ]
+}

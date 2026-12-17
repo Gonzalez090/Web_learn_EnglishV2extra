@@ -1,0 +1,96 @@
+{
+  "stage": 3,
+  "lesson": "069-the-calendar",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's cross off today. Where do we write the days?",
+      "thai": "มาขีดฆ่าวันนี้กัน เราเขียนวันไว้ที่ไหนนะ",
+      "thaiPhonetic": "เล็ทส์ ครอส ออฟ ทู-เดย์ แวร์ ดู วี ไรท์ เดอะ เดย์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look at the calendar.",
+      "thai": "ดูปฏิทินสิ",
+      "thaiPhonetic": "ลุค-แอท-เดอะ-แคล-เล็น-เด้อร์",
+      "acceptedAnswers": [
+        "the calendar",
+        "calendar"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Only one more day! Why are you so happy?",
+      "thai": "อีกแค่วันเดียว ทำไมหนูดีใจจัง",
+      "thaiPhonetic": "โอน-ลี่ วัน มอร์ เดย์ วาย อาร์ ยู โซ แฮป-ปี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Tomorrow is a holiday!",
+      "thai": "พรุ่งนี้เป็นวันหยุด",
+      "thaiPhonetic": "ทู-มอ-โร่ว-อิซ-อะ-ฮอล-ลิ-เดย์",
+      "acceptedAnswers": [
+        "a holiday",
+        "holiday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Yes! And look what I have for you. Put it on your wrist.",
+      "thai": "ใช่แล้ว แล้วดูสิพ่อมีอะไรให้ ใส่ที่ข้อมือนะ",
+      "thaiPhonetic": "เยส แอนด์ ลุค วัท ไอ แฮฟ ฟอร์ ยู พุท อิท ออน ยัวร์ ริสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look at my new watch!",
+      "thai": "ดูนาฬิกาเรือนใหม่ของฉันสิ",
+      "thaiPhonetic": "ลุค-แอท-มาย-นิว-ว็อช",
+      "acceptedAnswers": [
+        "my new watch",
+        "new watch",
+        "watch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "So, what time is it now?",
+      "thai": "งั้นตอนนี้กี่โมงแล้ว",
+      "thaiPhonetic": "โซ วัท ไทม์ อิซ อิท นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Wait one minute, please.",
+      "thai": "รอหนึ่งนาทีนะ",
+      "thaiPhonetic": "เวท-วัน-มิน-นิท-พลีส",
+      "acceptedAnswers": [
+        "wait one minute",
+        "wait a minute",
+        "one minute",
+        "minute"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Take your time! You can read it.",
+      "thai": "ค่อยๆ ดูนะ หนูอ่านได้แน่",
+      "thaiPhonetic": "เทค ยัวร์ ไทม์ ยู แคน รีด อิท"
+    }
+  ]
+}
