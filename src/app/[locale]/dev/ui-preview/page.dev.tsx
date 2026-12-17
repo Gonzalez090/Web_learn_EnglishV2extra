@@ -4,16 +4,19 @@ import path from "node:path";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
+import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { AudioButton } from "@/features/audio/audio-button";
 import { loadPlaces } from "@/features/city-map/city-map.server";
 import { type PlacePhrase, PlacePhrases } from "@/features/city-map/place-phrases";
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
+import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { listLessonSlugs, loadLesson } from "@/features/curriculum/lessons.server";
+import { loadLessonDialogue } from "@/features/dialogue/dialogue.server";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
 import { VocabCard } from "@/features/vocab/vocab-card";
-import { vocabTextMode } from "@/features/vocab/vocab-card-data";
+import { type VocabCardData, vocabTextMode } from "@/features/vocab/vocab-card-data";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
 
@@ -50,7 +53,33 @@ function loadSampleWords() {
 /** ชนิด props เขียนเอง (ไม่ใช้ PageProps<"/…/dev/…">) — production ไม่ build ไฟล์ .dev.tsx จึงไม่มี type ของ route นี้ (12.3.2) */
 type DevPageProps = { params: Promise<{ locale: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-export default async function UiPreviewPage({ params }: Pick<DevPageProps, "params">) {
+/** 13.3.3: ?dialogue=<stage-slug>/<lesson-slug> → เล่นบทสนทนาจริงของบทนั้น (ทดสอบบทที่บัญชียังล็อกได้) */
+function realDialogueOf(value: string | string[] | undefined) {
+  const [stageSlug, lessonSlug] = (typeof value === "string" ? value : "").split("/");
+  if (!stageSlug || !lessonSlug || !(STAGE_SLUGS as readonly string[]).includes(stageSlug)) return null;
+  const turns = loadLessonDialogue(stageSlug, lessonSlug);
+  return turns ? { slug: `${stageSlug}/${lessonSlug}`, turns } : null;
+}
+
+async function DialogueSection({
+  searchParams,
+  female,
+  male,
+}: Pick<DevPageProps, "searchParams"> & { female: VocabCardData[]; male: VocabCardData[] }) {
+  const t = await getTranslations("devUiPreview");
+  const realDialogue = realDialogueOf((await searchParams).dialogue);
+  return (
+    <>
+      <h2 id="preview-dialogue" className="font-heading text-xl font-bold">
+        {realDialogue ? t("realDialogueTitle", { slug: realDialogue.slug }) : t("dialogueTitle")}
+      </h2>
+      <p className="text-base text-muted-foreground">{realDialogue ? t("realDialogueNote") : t("dialogueNote")}</p>
+      <DialoguePreview female={female} male={male} turns={realDialogue?.turns} />
+    </>
+  );
+}
+
+export default async function UiPreviewPage({ params, searchParams }: DevPageProps) {
   if (process.env.NODE_ENV !== "development") notFound();
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
@@ -122,11 +151,10 @@ export default async function UiPreviewPage({ params }: Pick<DevPageProps, "para
       </section>
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-dialogue">
-        <h2 id="preview-dialogue" className="font-heading text-xl font-bold">
-          {t("dialogueTitle")}
-        </h2>
-        <p className="text-base text-muted-foreground">{t("dialogueNote")}</p>
-        <DialoguePreview female={dialogueFemale} male={dialogueMale} />
+        {/* searchParams อ่านใน <Suspense> เท่านั้น (Cache Components · docs migrating-to-cache-components "searchParams") */}
+        <Suspense fallback={<p className="text-base text-muted-foreground">{t("dialogueLoading")}</p>}>
+          <DialogueSection searchParams={searchParams} female={dialogueFemale} male={dialogueMale} />
+        </Suspense>
       </section>
 
       <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-real-game">

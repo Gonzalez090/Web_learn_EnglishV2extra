@@ -1,0 +1,74 @@
+{
+  "stage": 3,
+  "lesson": "009-snack-time",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's snack time! Please sit down.",
+      "thai": "ได้เวลาของว่างแล้ว นั่งลงนะจ๊ะ",
+      "thaiPhonetic": "อิทส์ สแน็ค ไทม์ พลีส ซิท ดาวน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I have a snack?",
+      "thai": "ขอกินของว่างได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-สแน็ค",
+      "acceptedAnswers": [
+        "a snack",
+        "snack please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Here are some raisins and a yogurt cup.",
+      "thai": "นี่ลูกเกดกับโยเกิร์ตถ้วยจ้ะ",
+      "thaiPhonetic": "เฮียร์ อาร์ ซัม เร-ซิ่นส์ แอนด์ อะ โย-เกิร์ท คัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can you open the lid?",
+      "thai": "ช่วยเปิดฝาให้หน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-โอ-เพ่น-เดอะ-ลิด",
+      "acceptedAnswers": [
+        "open the lid",
+        "the lid please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "There you go! Do you want something to drink?",
+      "thai": "เปิดแล้วจ้ะ อยากดื่มอะไรไหม",
+      "thaiPhonetic": "แดร์ ยู โก ดู ยู วอนท์ ซัม-ธิง ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can you pass the cup?",
+      "thai": "ช่วยส่งแก้วให้หน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-พาส-เดอะ-คัพ",
+      "acceptedAnswers": [
+        "pass the cup"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Here's your cup! Snack time is fun!",
+      "thai": "นี่แก้วของเธอ เวลาของว่างสนุกจัง",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ คัพ สแน็ค ไทม์ อิซ ฟัน"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "010-review-at-preschool",
+  "characters": [
+    "mom-emma",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Wow, so this is your classroom!",
+      "thai": "ว้าว นี่คือห้องเรียนของหนูเหรอ",
+      "thaiPhonetic": "ว้าว โซ ดิส อิซ ยัวร์ คลาส-รูม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "This is my desk.",
+      "thai": "นี่คือโต๊ะเรียนของฉัน",
+      "thaiPhonetic": "ดิส-อิซ-มาย-เดสก์",
+      "acceptedAnswers": [
+        "my desk",
+        "desk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "It's so neat! What's that on the wall?",
+      "thai": "เรียบร้อยมากเลย แล้วบนผนังนั่นอะไรจ๊ะ",
+      "thaiPhonetic": "อิทส์ โซ นีท วัทส์ แด็ท ออน เดอะ วอลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look at my picture!",
+      "thai": "ดูรูปของฉันสิ",
+      "thaiPhonetic": "ลุค-แอท-มาย-พิค-เช่อร์",
+      "acceptedAnswers": [
+        "my picture",
+        "picture"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Snack time! We have popcorn today.",
+      "thai": "ได้เวลาของว่างแล้ว วันนี้มีป๊อปคอร์นนะ",
+      "thaiPhonetic": "สแน็ค ไทม์ วี แฮฟ ป๊อป-คอร์น ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I have some popcorn?",
+      "thai": "ขอป๊อปคอร์นหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-ซัม-ป๊อป-คอร์น",
+      "acceptedAnswers": [
+        "some popcorn",
+        "popcorn please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Here you go. After snack, we go outside.",
+      "thai": "นี่จ้ะ กินเสร็จแล้วเราออกไปข้างนอกกัน",
+      "thaiPhonetic": "เฮียร์ ยู โก อาฟ-เท่อร์ สแน็ค วี โก เอาท์-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's line up at the door.",
+      "thai": "มาเข้าแถวที่ประตูกัน",
+      "thaiPhonetic": "เล็ทส์-ไลน์-อัพ-แอท-เดอะ-ดอร์",
+      "acceptedAnswers": [
+        "line up at the door",
+        "line up",
+        "line up please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Your class is so much fun!",
+      "thai": "ห้องเรียนของหนูสนุกจังเลย",
+      "thaiPhonetic": "ยัวร์ คลาส อิซ โซ มัช ฟัน"
+    }
+  ]
+}

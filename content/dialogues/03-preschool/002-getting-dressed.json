@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "002-getting-dressed",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's get dressed for school. Open your closet!",
+      "thai": "มาแต่งตัวไปโรงเรียนกัน เปิดตู้เสื้อผ้าเลย",
+      "thaiPhonetic": "เล็ทส์ เก็ท-เดรส-ท์ ฟอร์ สกูล โอ-เพ่น ยัวร์ คลอ-เซ็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I open my closet every morning.",
+      "thai": "ฉันเปิดตู้เสื้อผ้าทุกเช้า",
+      "thaiPhonetic": "ไอ-โอ-เพ่น-มาย-คลอ-เซ็ท-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i open my closet",
+        "open my closet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "What do you want to wear today?",
+      "thai": "วันนี้หนูอยากใส่อะไรจ๊ะ",
+      "thaiPhonetic": "วัท ดู ยู วอนท์ ทู แวร์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I wear shorts today.",
+      "thai": "วันนี้ฉันใส่กางเกงขาสั้น",
+      "thaiPhonetic": "ไอ-แวร์-ชอร์ทส์-ทู-เดย์",
+      "acceptedAnswers": [
+        "shorts",
+        "i wear shorts"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Okay! And what goes on your feet?",
+      "thai": "ได้จ้ะ แล้วเท้าล่ะ ใส่อะไรดี",
+      "thaiPhonetic": "โอ-เค แอนด์ วัท โกส์ ออน ยัวร์ ฟีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I put on my sneakers every morning.",
+      "thai": "ฉันใส่รองเท้าผ้าใบทุกเช้า",
+      "thaiPhonetic": "ไอ-พุท-ออน-มาย-สนี-เก้อร์ส-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i put on my sneakers",
+        "my sneakers"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Oh, your shoe is untied.",
+      "thai": "อ้าว เชือกรองเท้าหลุดแล้ว",
+      "thaiPhonetic": "โอ ยัวร์ ชู อิซ อัน-ไทด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can you tie my shoelace?",
+      "thai": "ช่วยผูกเชือกรองเท้าให้หน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-ไท-มาย-ชู-เลส",
+      "acceptedAnswers": [
+        "tie my shoelace",
+        "my shoelace please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Of course! There you go. You look great!",
+      "thai": "ได้สิจ๊ะ เสร็จแล้ว หนูดูดีมากเลย",
+      "thaiPhonetic": "ออฟ คอร์ส แดร์ ยู โก ยู ลุค เกรท"
+    }
+  ]
+}

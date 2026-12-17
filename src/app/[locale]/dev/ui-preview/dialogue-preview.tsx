@@ -6,7 +6,7 @@ import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { DialoguePlayer } from "@/features/dialogue/dialogue-player";
-import type { DialogueLearnerResult } from "@/features/dialogue/dialogue-view";
+import type { DialogueLearnerResult, DialogueTurnView } from "@/features/dialogue/dialogue-view";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
 import { sampleDialogueTurns } from "./sample-dialogue";
@@ -16,12 +16,21 @@ import { sampleDialogueTurns } from "./sample-dialogue";
  * สลับโหมดตัวหนังสือ: Stage 2–3 (ซ่อน กดดู) / Stage 4+ (แสดงเลย)
  */
 
-export function DialoguePreview({ female, male }: { female: readonly VocabCardData[]; male: readonly VocabCardData[] }) {
+export function DialoguePreview({
+  female,
+  male,
+  turns: realTurns,
+}: {
+  female: readonly VocabCardData[];
+  male: readonly VocabCardData[];
+  /** บทสนทนาจริงจาก ?dialogue= (13.3.3) — ไม่มี = ใช้บทสนทนาตัวอย่าง */
+  turns?: readonly DialogueTurnView[];
+}) {
   const t = useTranslations("devUiPreview");
   const [mode, setMode] = useState<VocabTextMode>("reveal");
   const [run, setRun] = useState(0);
   const [done, setDone] = useState<DialogueLearnerResult[] | null>(null);
-  const turns = sampleDialogueTurns(female, male);
+  const turns = realTurns ?? sampleDialogueTurns(female, male);
 
   function restart(next: VocabTextMode = mode) {
     setMode(next);

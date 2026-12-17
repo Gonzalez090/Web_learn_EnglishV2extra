@@ -2158,6 +2158,17 @@
           donut + look-alike-bread (~bagel) · look-alike-thinking (curious/wonder/explain/think) · look-alike-magnifier (curious/clue) · look-alike-shrug (how/maybe)
         · ตรวจ: บทเรียน 1820 จุดผ่าน (100 บท) · คำศัพท์ 6409 จุดผ่าน · media:check ผิดพลาด 0
         · ข้อสังเกตแชททดสอบ (ไม่บล็อก): 099 ชื่อ "พร้อมไปอนุบาลใหญ่" กับคำแปลการ์ด kindergarten "โรงเรียนอนุบาล (ชั้นก่อนประถม)" ใช้คำต่างกันเล็กน้อย
+  - 13.3.3 บทสนทนา Stage 3 — แบ่ง: a–j บทละ 10 (001–100) · k สถานที่ที่เปิดใน Stage 3 (บ้าน bedtime · สวน · ร้านสะดวกซื้อ · ร้านกาแฟ) · แล้ว Mini Role-play
+  - [x] 13.3.3a บทสนทนาบท 001–010 + ดูบทสนทนาจริงใน ui-preview (เนื้อหา + dev) — แชททดสอบผ่าน 2026-12-17 (รอบ 2 · console ไม่มี error · ตอบด้วย mock ผ่านครบ · บัญชีจริงไม่ได้เขียน)
+        · content/dialogues/03-preschool/<lesson>.json (โครงเดียวกับ Stage 2) · generator scratchpad s3/gen-dialogues-03.mjs + dialogues-03a-data.mjs
+        · เทิร์นผู้เรียน = ประโยคสั้นของการ์ดในบท (text/คำแปล/คำอ่านตรงการ์ดทุกตัวอักษร · ไม่ซ้ำในบท · บททบทวนใช้คำของบทที่ทบทวน) 3–4 เทิร์น ·
+          คำตอบอื่นต้องมีคำการ์ด (เช่น "i stretch", "stretch") · 7–9 เทิร์น · ตัวละคร: ครอบครัว + ครู Anna + Noah (เพื่อนร่วมชั้น)
+        · คำอ่านตัวละคร: สไตล์เดียวกับประโยคสั้น Stage 3 (ไอ/ออน/ทู-เดย์ · คำการ์ด Stage 3 อ่านตรงการ์ด · put on = พุท-ออน) · ยังไม่มีเสียง/ภาพฉาก (13.3.4–5)
+        · dev: /dev/ui-preview?dialogue=03-preschool/<บท> เล่นบทสนทนาจริงในหัวข้อบทสนทนา (บทที่บัญชีล็อกก็ทดสอบได้) · ไม่ใส่ = บทสนทนาตัวอย่างเดิม
+        · ตรวจ: check-dialogues-03 603 เคสผ่าน (schema · loadLessonDialogue จริง · ตัวละครมีจริง · คำตอบหลัก = ประโยคการ์ด · คำตอบทุกแบบได้ 100) · tsc + lint ผ่าน
+        · แชททดสอบรอบ 1: เนื้อหาผ่านทั้งหมด (กันพูดสลับ 0 · คำตอบสั้นไม่หลวม) · ไม่ผ่าน: ui-preview console error "encountered runtime data during prerendering"
+          (await searchParams ระดับ page · Cache Components) → แก้: อ่าน searchParams ใน DialogueSection ที่ครอบ <Suspense> (docs migrating-to-cache-components) ·
+          หัวข้อเป็น "บทสนทนาจริง: …" เมื่อใส่ ?dialogue= · โน้ตเดิมปรับให้บอกวิธีใช้ ?dialogue= · เพิ่ม accepted "picture", "desk", "line up please" · Come on = คัม-ออน
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "008-art-time",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's art time! What do you want to do?",
+      "thai": "ได้เวลาศิลปะแล้ว อยากทำอะไรจ๊ะ",
+      "thaiPhonetic": "อิทส์ อาร์ต ไทม์ วัท ดู ยู วอนท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I paint at the easel?",
+      "thai": "ขอไประบายสีที่ขาตั้งได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เพนท์-แอท-ดิ-อี-เซิ่ล",
+      "acceptedAnswers": [
+        "paint at the easel",
+        "the easel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Sure! Here's some paint. What will you paint?",
+      "thai": "ได้สิ นี่สีจ้ะ จะวาดอะไรดี",
+      "thaiPhonetic": "ชัวร์ เฮียร์ส ซัม เพนท์ วัท วิล ยู เพนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I paint a rainbow?",
+      "thai": "ฉันขอระบายสีรุ้งได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เพนท์-อะ-เรน-โบว์",
+      "acceptedAnswers": [
+        "paint a rainbow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Wow, it's so pretty! Add some sparkles!",
+      "thai": "ว้าว สวยมาก ใส่ประกายวิบวับด้วยสิ",
+      "thaiPhonetic": "ว้าว อิทส์ โซ พริ-ตี้ แอด ซัม สปาร์-เคิ่ลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I add some glitter?",
+      "thai": "ขอใส่กากเพชรหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แอด-ซัม-กลิท-เท่อร์",
+      "acceptedAnswers": [
+        "some glitter",
+        "glitter please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Here you go. Let it dry, then show me!",
+      "thai": "นี่จ้ะ รอให้แห้งก่อน แล้วเอามาให้ครูดูนะ",
+      "thaiPhonetic": "เฮียร์ ยู โก เล็ท อิท ดราย เด็น โชว์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look at my picture!",
+      "thai": "ดูรูปของฉันสิ",
+      "thaiPhonetic": "ลุค-แอท-มาย-พิค-เช่อร์",
+      "acceptedAnswers": [
+        "my picture",
+        "picture"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Wow, what a beautiful rainbow!",
+      "thai": "ว้าว รุ้งสวยมากเลย",
+      "thaiPhonetic": "ว้าว วัท อะ บิว-ที-ฟูล เรน-โบว์"
+    }
+  ]
+}

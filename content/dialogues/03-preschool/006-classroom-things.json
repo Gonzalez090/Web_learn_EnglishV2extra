@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "006-classroom-things",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's make a card for Mom today!",
+      "thai": "วันนี้มาทำการ์ดให้แม่กันนะ",
+      "thaiPhonetic": "เล็ทส์ เมค อะ คาร์ด ฟอร์ มัม ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I have some paper?",
+      "thai": "ขอกระดาษหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-ซัม-เพ-เพ่อร์",
+      "acceptedAnswers": [
+        "some paper",
+        "paper please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Here you go. Now cut it in half.",
+      "thai": "นี่จ้ะ ทีนี้ตัดครึ่งนะ",
+      "thaiPhonetic": "เฮียร์ ยู โก นาว คัท อิท อิน ฮาล์ฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I use the scissors?",
+      "thai": "ขอใช้กรรไกรได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-ยูส-เดอะ-ซิส-เซ่อร์ส",
+      "acceptedAnswers": [
+        "the scissors",
+        "scissors please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I'm done with the glue. Do you want it?",
+      "thai": "เราใช้กาวเสร็จแล้ว เธออยากใช้ไหม",
+      "thaiPhonetic": "แอม ดัน วิธ เดอะ กลู ดู ยู วอนท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I use the glue?",
+      "thai": "ขอใช้กาวได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-ยูส-เดอะ-กลู",
+      "acceptedAnswers": [
+        "the glue",
+        "glue please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Now write your name on the card.",
+      "thai": "ทีนี้เขียนชื่อตัวเองบนการ์ดนะ",
+      "thaiPhonetic": "นาว ไรท์ ยัวร์ เนม ออน เดอะ คาร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I borrow a pencil?",
+      "thai": "ขอยืมดินสอหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-บอ-โร่ว-อะ-เพ็น-ซิล",
+      "acceptedAnswers": [
+        "a pencil",
+        "pencil please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Here's my pencil. Your card is so pretty!",
+      "thai": "นี่ดินสอของเรา การ์ดของเธอสวยมากเลย",
+      "thaiPhonetic": "เฮียร์ส มาย เพ็น-ซิล ยัวร์ คาร์ด อิซ โซ พริ-ตี้"
+    }
+  ]
+}

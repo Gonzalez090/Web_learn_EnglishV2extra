@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "001-morning-routine",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Good morning, sleepyhead! Did you hear the alarm?",
+      "thai": "อรุณสวัสดิ์จ้ะ เจ้าขี้เซา ได้ยินนาฬิกาปลุกไหม",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สลี-ปี้-เฮด ดิด ยู เฮียร์ เดอะ อะ-ลาร์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My alarm rings every morning.",
+      "thai": "นาฬิกาปลุกของฉันดังทุกเช้า",
+      "thaiPhonetic": "มาย-อะ-ลาร์ม-ริงส์-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "my alarm rings",
+        "the alarm rings"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes, it does! Come on, time to get up.",
+      "thai": "ใช่เลย มาเร็ว ได้เวลาลุกแล้ว",
+      "thaiPhonetic": "เยส อิท ดัซ คัม-ออน ไทม์ ทู เก็ท-อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I get up every morning.",
+      "thai": "ฉันลุกขึ้นทุกเช้า",
+      "thaiPhonetic": "ไอ-เก็ท-อัพ-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i get up",
+        "get up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Good job! Now stretch your arms up high.",
+      "thai": "เก่งมาก ทีนี้ยืดแขนขึ้นสูงๆ",
+      "thaiPhonetic": "กู๊ด จ็อบ นาว สเตร็ช ยัวร์ อาร์มส์ อัพ ไฮ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I stretch every morning.",
+      "thai": "ฉันยืดตัวทุกเช้า",
+      "thaiPhonetic": "ไอ-สเตร็ช-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i stretch",
+        "stretch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Where do you go next?",
+      "thai": "แล้วต่อไปหนูไปไหนจ๊ะ",
+      "thaiPhonetic": "แวร์ ดู ยู โก เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I go to the bathroom every morning.",
+      "thai": "ฉันเข้าห้องน้ำทุกเช้า",
+      "thaiPhonetic": "ไอ-โก-ทู-เดอะ-แบธ-รูม-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i go to the bathroom",
+        "the bathroom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Great! Wash your face, and then we eat breakfast.",
+      "thai": "เยี่ยมเลย ล้างหน้านะ แล้วเรากินข้าวเช้ากัน",
+      "thaiPhonetic": "เกรท วอช ยัวร์ เฟซ แอนด์ เด็น วี อีท เบร็ค-ฟัสท์"
+    }
+  ]
+}

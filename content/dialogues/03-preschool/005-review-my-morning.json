@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "005-review-my-morning",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Wake up! It's Monday!",
+      "thai": "ตื่นได้แล้ว วันจันทร์แล้วนะ",
+      "thaiPhonetic": "เวค-อัพ อิทส์ มัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm always sleepy in the morning.",
+      "thai": "ตอนเช้าฉันง่วงตลอดเลย",
+      "thaiPhonetic": "แอม-ออล-เวย์ส-สลี-ปี้-อิน-เดอะ-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i'm sleepy",
+        "sleepy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "I know, sweetie. Quick, put on your clothes.",
+      "thai": "แม่รู้จ้ะลูก เร็วเข้า ใส่เสื้อผ้าเลย",
+      "thaiPhonetic": "ไอ โน สวี-ที่ ควิก พุท-ออน ยัวร์ โคลธส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I put on a t-shirt every morning.",
+      "thai": "ฉันใส่เสื้อยืดทุกเช้า",
+      "thaiPhonetic": "ไอ-พุท-ออน-อะ-ที-เชิ้ร์ต-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i put on a t-shirt",
+        "a t-shirt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Here's some oatmeal. Eat fast!",
+      "thai": "นี่ข้าวโอ๊ตจ้ะ กินเร็วๆ นะ",
+      "thaiPhonetic": "เฮียร์ส ซัม โอ๊ท-มีล อีท ฟาสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I eat oatmeal every morning.",
+      "thai": "ฉันกินข้าวโอ๊ตทุกเช้า",
+      "thaiPhonetic": "ไอ-อีท-โอ๊ท-มีล-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "i eat oatmeal",
+        "oatmeal"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Oh no, it's so late! What do we do?",
+      "thai": "แย่แล้ว สายมากแล้ว เราต้องทำยังไงดี",
+      "thaiPhonetic": "โอ โน อิทส์ โซ เลท วัท ดู วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We hurry every morning.",
+      "thai": "เรารีบทุกเช้า",
+      "thaiPhonetic": "วี-เฮอ-รี่-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "we hurry",
+        "hurry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yes! Let's go. Have a fun day!",
+      "thai": "ใช่ ไปกันเถอะ ขอให้วันนี้สนุกนะ",
+      "thaiPhonetic": "เยส เล็ทส์ โก แฮฟ อะ ฟัน เดย์"
+    }
+  ]
+}

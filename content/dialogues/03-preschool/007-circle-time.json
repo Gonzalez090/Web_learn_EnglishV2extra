@@ -1,0 +1,74 @@
+{
+  "stage": 3,
+  "lesson": "007-circle-time",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning, everyone! Come to the carpet.",
+      "thai": "อรุณสวัสดิ์ทุกคน มาที่พรมกันจ้ะ",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เอฟ-วรี-วัน คัม ทู เดอะ คาร์-เพ็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's sit in a circle.",
+      "thai": "มานั่งเป็นวงกลมกัน",
+      "thaiPhonetic": "เล็ทส์-ซิท-อิน-อะ-เซอร์-เคิ่ล",
+      "acceptedAnswers": [
+        "sit in a circle",
+        "in a circle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Me first! Me first!",
+      "thai": "ผมก่อน ผมก่อน",
+      "thaiPhonetic": "มี เฟิร์สท์ มี เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Raise your hand, please.",
+      "thai": "ยกมือก่อนนะ",
+      "thaiPhonetic": "เรซ-ยัวร์-แฮนด์-พลีส",
+      "acceptedAnswers": [
+        "raise your hand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Thank you! Now it's show and tell time. Who's next?",
+      "thai": "ขอบใจจ้ะ ต่อไปเป็นเวลาโชว์แอนด์เทล ใครต่อดี",
+      "thaiPhonetic": "แธงค์-ยู นาว อิทส์ โชว์-แอนด์-เทล ไทม์ ฮูส์ เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's my turn for show and tell.",
+      "thai": "ถึงตาฉันเล่าโชว์แอนด์เทลแล้ว",
+      "thaiPhonetic": "อิทส์-มาย-เทิร์น-ฟอร์-โชว์-แอนด์-เทล",
+      "acceptedAnswers": [
+        "my turn for show and tell",
+        "show and tell"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Go ahead! Everyone, please listen.",
+      "thai": "เชิญเลยจ้ะ ทุกคนฟังนะ",
+      "thaiPhonetic": "โก-อะ-เฮด เอฟ-วรี-วัน พลีส ลิส-เซ่น"
+    }
+  ]
+}

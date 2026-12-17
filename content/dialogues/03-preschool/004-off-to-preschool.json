@@ -1,0 +1,75 @@
+{
+  "stage": 3,
+  "lesson": "004-off-to-preschool",
+  "characters": [
+    "mom-emma",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Hurry, hurry! Put on your shoes!",
+      "thai": "เร็วเข้า เร็วเข้า ใส่รองเท้าเลย",
+      "thaiPhonetic": "เฮอ-รี่ เฮอ-รี่ พุท-ออน ยัวร์ ชูส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We hurry every morning.",
+      "thai": "เรารีบทุกเช้า",
+      "thaiPhonetic": "วี-เฮอ-รี่-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "we hurry",
+        "hurry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look at the clock! It's eight already.",
+      "thai": "ดูนาฬิกาสิ แปดโมงแล้ว",
+      "thaiPhonetic": "ลุค แอท เดอะ คล็อก อิทส์ เอท ออล-เร-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Oh no, we are late!",
+      "thai": "แย่แล้ว เราสายแล้ว",
+      "thaiPhonetic": "โอ-โน-วี-อาร์-เลท",
+      "acceptedAnswers": [
+        "we are late",
+        "we're late"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Run! Where do we wait for the bus?",
+      "thai": "วิ่งเร็ว เรารอรถเมล์ที่ไหนจ๊ะ",
+      "thaiPhonetic": "รัน แวร์ ดู วี เวท ฟอร์ เดอะ บัส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We wait at the bus stop.",
+      "thai": "เรารอที่ป้ายรถเมล์",
+      "thaiPhonetic": "วี-เวท-แอท-เดอะ-บัส-สต็อป",
+      "acceptedAnswers": [
+        "at the bus stop",
+        "the bus stop"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Good morning! Don't worry, you're right on time. Come in!",
+      "thai": "อรุณสวัสดิ์จ้ะ ไม่ต้องห่วงนะ มาทันเวลาพอดีเลย เข้ามาสิ",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง โดนท์ เวอ-รี่ ยัวร์ ไรท์ ออน ไทม์ คัม-อิน"
+    }
+  ]
+}
