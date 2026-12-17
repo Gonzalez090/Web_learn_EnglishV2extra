@@ -1,0 +1,92 @@
+{
+  "stage": 3,
+  "lesson": "028-bath-time",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Bath time! Let's wash your hair.",
+      "thai": "ได้เวลาอาบน้ำแล้ว มาสระผมกัน",
+      "thaiPhonetic": "แบธ ไทม์ เล็ทส์ วอช ยัวร์ แฮร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Where is the shampoo?",
+      "thai": "แชมพูอยู่ไหน",
+      "thaiPhonetic": "แวร์-อิซ-เดอะ-แชม-พู",
+      "acceptedAnswers": [
+        "the shampoo",
+        "shampoo please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Here it is. Close your eyes! Now play for a minute. Where's your duck?",
+      "thai": "นี่ไง หลับตานะ ทีนี้เล่นสักแป๊บ เป็ดของหนูอยู่ไหน",
+      "thaiPhonetic": "เฮียร์ อิท อิซ โคลส ยัวร์ อายส์ นาว เพลย์ ฟอร์ อะ มิน-นิท แวร์ส ยัวร์ ดั๊ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My rubber duck is in the bath.",
+      "thai": "เป็ดยางของฉันอยู่ในอ่าง",
+      "thaiPhonetic": "มาย-รับ-เบ้อร์-ดั๊ค-อิซ-อิน-เดอะ-บาธ",
+      "acceptedAnswers": [
+        "my rubber duck",
+        "the rubber duck"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Quack quack! Okay, bath time is over. Pull the plug!",
+      "thai": "ก๊าบ ก๊าบ เอาล่ะ อาบน้ำเสร็จแล้ว ดึงจุกออกเลย",
+      "thaiPhonetic": "แควก แควก โอ-เค แบธ ไทม์ อิซ โอ-เว่อร์ พูล เดอะ ปลั๊ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The water goes down the drain.",
+      "thai": "น้ำไหลลงรูระบาย",
+      "thaiPhonetic": "เดอะ-วอ-เท่อร์-โกส์-ดาวน์-เดอะ-เดรน",
+      "acceptedAnswers": [
+        "down the drain",
+        "the drain"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Bye-bye, water! Now let's dry your hair.",
+      "thai": "บ๊ายบาย น้ำ ทีนี้มาเป่าผมกัน",
+      "thaiPhonetic": "บาย-บาย วอ-เด้อร์ นาว เล็ทส์ ดราย ยัวร์ แฮร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The hair dryer is in the drawer.",
+      "thai": "ไดร์เป่าผมอยู่ในลิ้นชัก",
+      "thaiPhonetic": "เดอะ-แฮร์-ดราย-เออร์-อิซ-อิน-เดอะ-ดรอว์-เออร์",
+      "acceptedAnswers": [
+        "the hair dryer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Thanks! Here we go.",
+      "thai": "ขอบใจจ้ะ เริ่มเลยนะ",
+      "thaiPhonetic": "แธงค์ส เฮียร์ วี โก"
+    }
+  ]
+}

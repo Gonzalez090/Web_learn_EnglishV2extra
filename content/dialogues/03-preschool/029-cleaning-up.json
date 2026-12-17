@@ -1,0 +1,92 @@
+{
+  "stage": 3,
+  "lesson": "029-cleaning-up",
+  "characters": [
+    "mom-emma",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Leo is coming soon. Let's clean up! Where do these bottles go?",
+      "thai": "เดี๋ยวลีโอจะมาแล้ว มาเก็บกวาดกัน ขวดพวกนี้เอาไปไว้ไหนดี",
+      "thaiPhonetic": "ลี-โอ อิซ คัม-มิ่ง ซูน เล็ทส์ คลีน อัพ แวร์ ดู ดีส บ็อท-เทิ่ลส์ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We recycle the bottles.",
+      "thai": "เราเอาขวดไปรีไซเคิล",
+      "thaiPhonetic": "วี-รี-ไซ-เคิ่ล-เดอะ-บ็อท-เทิ่ลส์",
+      "acceptedAnswers": [
+        "recycle the bottles",
+        "we recycle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Right! Oops, I spilled some crumbs. I have the broom. What else do I need?",
+      "thai": "ถูกต้อง อุ๊ย แม่ทำเศษขนมหก มีไม้กวาดแล้ว ต้องใช้อะไรอีกนะ",
+      "thaiPhonetic": "ไรท์ อุ๊ปส์ ไอ สปิลด์ ซัม ครัมส์ ไอ แฮฟ เดอะ บรูม วัท เอลส์ ดู ไอ นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Where is the dustpan?",
+      "thai": "ที่ตักผงอยู่ไหน",
+      "thaiPhonetic": "แวร์-อิซ-เดอะ-ดัสท์-แพน",
+      "acceptedAnswers": [
+        "the dustpan"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Here it is. Now, what about these blocks?",
+      "thai": "อยู่นี่ไง ทีนี้บล็อกพวกนี้ล่ะ",
+      "thaiPhonetic": "เฮียร์ อิท อิซ นาว วัท อะ-เบาท์ ดีส บล็อกส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Sort the blocks by color.",
+      "thai": "แยกบล็อกตามสีนะ",
+      "thaiPhonetic": "ซอร์ท-เดอะ-บล็อกส์-บาย-คัล-เล่อร์",
+      "acceptedAnswers": [
+        "sort the blocks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good idea! Wow, look at your room now.",
+      "thai": "ความคิดดีมาก ว้าว ดูห้องหนูตอนนี้สิ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ว้าว ลุค แอท ยัวร์ รูม นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My room is neat now.",
+      "thai": "ตอนนี้ห้องฉันเรียบร้อยแล้ว",
+      "thaiPhonetic": "มาย-รูม-อิซ-นีท-นาว",
+      "acceptedAnswers": [
+        "my room is neat",
+        "so neat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Hi! Wow, your room is so nice!",
+      "thai": "สวัสดี ว้าว ห้องเธอสวยจัง",
+      "thaiPhonetic": "ไฮ ว้าว ยัวร์ รูม อิซ โซ ไนซ์"
+    }
+  ]
+}

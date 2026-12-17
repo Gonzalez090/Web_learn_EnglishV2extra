@@ -3,7 +3,7 @@
   "lesson": "011-how-do-you-feel",
   "characters": [
     "mom-emma",
-    "grandma-rose"
+    "friend-leo"
   ],
   "turns": [
     {
@@ -22,6 +22,7 @@
       "thaiPhonetic": "ไอ-ฟีล-อัพ-เซ็ท-บิ-คอส-อิท-โบรค",
       "acceptedAnswers": [
         "i feel upset",
+        "i'm upset",
         "upset"
       ]
     },
@@ -41,6 +42,7 @@
       "thaiPhonetic": "ไอ-ฟีล-บอร์ด-บิ-คอส-อิทส์-เรน-นิ่ง",
       "acceptedAnswers": [
         "i feel bored",
+        "i'm bored",
         "bored"
       ]
     },
@@ -54,11 +56,11 @@
     },
     {
       "kind": "character",
-      "characterId": "grandma-rose",
+      "characterId": "friend-leo",
       "id": "turn-6",
-      "text": "Surprise! Grandma is here!",
-      "thai": "เซอร์ไพรส์ ยายมาแล้วจ้ะ",
-      "thaiPhonetic": "เซอร์-ไพรส์ แกรน-ม่า อิซ เฮียร์"
+      "text": "Hi! I came to play with you!",
+      "thai": "สวัสดี เรามาเล่นด้วยนะ",
+      "thaiPhonetic": "ไฮ ไอ เคม ทู เพลย์ วิธ ยู"
     },
     {
       "kind": "learner",
@@ -68,15 +70,16 @@
       "thaiPhonetic": "แอม-แกลด-บิ-คอส-ยู-เคม",
       "acceptedAnswers": [
         "i'm glad",
+        "glad you came",
         "glad"
       ]
     },
     {
       "kind": "character",
-      "characterId": "grandma-rose",
+      "characterId": "friend-leo",
       "id": "turn-8",
       "text": "Me too! Let's fix your car together.",
-      "thai": "ยายก็ดีใจจ้ะ มาซ่อมรถด้วยกันนะ",
+      "thai": "เราก็ดีใจ มาซ่อมรถด้วยกันนะ",
       "thaiPhonetic": "มี ทู เล็ทส์ ฟิกซ์ ยัวร์ คาร์ ทู-เก็ด-เธ่อร์"
     }
   ]

@@ -1,0 +1,89 @@
+{
+  "stage": 3,
+  "lesson": "024-at-the-market",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Here we are at the market! Do you like it here?",
+      "thai": "ถึงตลาดแล้ว หนูชอบที่นี่ไหมจ๊ะ",
+      "thaiPhonetic": "เฮียร์ วี อาร์ แอท เดอะ มาร์-เก็ท ดู ยู ไลค์ อิท เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I like the market.",
+      "thai": "ฉันชอบตลาด",
+      "thaiPhonetic": "ไอ-ไลค์-เดอะ-มาร์-เก็ท",
+      "acceptedAnswers": [
+        "the market"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Look at this big pumpkin. I can make soup with it.",
+      "thai": "ดูฟักทองลูกใหญ่นี่สิ ยายเอาไปทำซุปได้นะ",
+      "thaiPhonetic": "ลุค แอท ดิส บิก พัมพ์-คิน ไอ แคน เมค ซูพ วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I like pumpkin soup.",
+      "thai": "ฉันชอบซุปฟักทอง",
+      "thaiPhonetic": "ไอ-ไลค์-พัมพ์-คิน-ซุป",
+      "acceptedAnswers": [
+        "pumpkin soup"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Should we buy some onions, too?",
+      "thai": "ซื้อหัวหอมด้วยดีไหม",
+      "thaiPhonetic": "ชูด วี บาย ซัม อัน-เยิ่นส์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I don't like onions.",
+      "thai": "ฉันไม่ชอบหัวหอม",
+      "thaiPhonetic": "ไอ-โดนท์-ไลค์-อัน-เยิ่นส์",
+      "acceptedAnswers": [
+        "no onions"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Okay, no onions. Oh, look, fresh coconuts!",
+      "thai": "ได้จ้ะ ไม่เอาหัวหอม อ้าว ดูสิ มะพร้าวสดๆ",
+      "thaiPhonetic": "โอ-เค โน อัน-เยิ่นส์ โอ ลุค เฟรช โค-โค-นัทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I like coconut water.",
+      "thai": "ฉันชอบน้ำมะพร้าว",
+      "thaiPhonetic": "ไอ-ไลค์-โค-โค-นัท-วอ-เท่อร์",
+      "acceptedAnswers": [
+        "coconut water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Let's buy one for you!",
+      "thai": "ซื้อให้หนูลูกนึงนะ",
+      "thaiPhonetic": "เล็ทส์ บาย วัน ฟอร์ ยู"
+    }
+  ]
+}

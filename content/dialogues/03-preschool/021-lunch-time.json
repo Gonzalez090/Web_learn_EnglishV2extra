@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "021-lunch-time",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's lunch time! Today we have burgers and salad.",
+      "thai": "ได้เวลาอาหารกลางวันแล้ว วันนี้มีแฮมเบอร์เกอร์กับสลัด",
+      "thaiPhonetic": "อิทส์ ลันช์ ไทม์ ทู-เดย์ วี แฮฟ เบอร์-เก้อร์ส แอนด์ แซ-ลัด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I like burgers.",
+      "thai": "ฉันชอบแฮมเบอร์เกอร์",
+      "thaiPhonetic": "ไอ-ไลค์-เบอร์-เก้อร์ส",
+      "acceptedAnswers": [
+        "burgers",
+        "burgers please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Me too! Do you want some salad?",
+      "thai": "เราด้วย เธออยากกินสลัดไหม",
+      "thaiPhonetic": "มี ทู ดู ยู วอนท์ ซัม แซ-ลัด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I don't like salad.",
+      "thai": "ฉันไม่ชอบสลัด",
+      "thaiPhonetic": "ไอ-โดนท์-ไลค์-แซ-ลัด",
+      "acceptedAnswers": [
+        "no salad",
+        "no salad please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "More for me, then! Look, there are fries, too.",
+      "thai": "งั้นเราได้กินเยอะขึ้น ดูสิ มีเฟรนช์ฟรายส์ด้วย",
+      "thaiPhonetic": "มอร์ ฟอร์ มี เด็น ลุค แดร์ อาร์ ไฟรส์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I like fries with ketchup.",
+      "thai": "ฉันชอบเฟรนช์ฟรายส์จิ้มซอสมะเขือเทศ",
+      "thaiPhonetic": "ไอ-ไลค์-ไฟรส์-วิธ-เค็ท-ชัพ",
+      "acceptedAnswers": [
+        "fries with ketchup",
+        "i like fries"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "And after lunch, we have ice cream!",
+      "thai": "แล้วหลังอาหารกลางวันมีไอศกรีมด้วยนะ",
+      "thaiPhonetic": "แอนด์ อาฟ-เท่อร์ ลันช์ วี แฮฟ ไอซ์-ครีม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I like dessert the best.",
+      "thai": "ฉันชอบของหวานที่สุด",
+      "thaiPhonetic": "ไอ-ไลค์-ดิ-เซิร์ท-เดอะ-เบสท์",
+      "acceptedAnswers": [
+        "i like dessert",
+        "dessert"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Ha ha, me too! Enjoy your lunch.",
+      "thai": "ฮ่าๆ ครูก็เหมือนกัน กินให้อร่อยนะ",
+      "thaiPhonetic": "ฮา ฮา มี ทู เอ็น-จอย ยัวร์ ลันช์"
+    }
+  ]
+}

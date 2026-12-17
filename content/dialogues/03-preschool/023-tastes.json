@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "023-tastes",
+  "characters": [
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's try some new food! Here's a mango.",
+      "thai": "มาลองชิมอาหารใหม่ๆ กัน นี่มะม่วงจ้ะ",
+      "thaiPhonetic": "เล็ทส์ ทราย ซัม นู ฟูด เฮียร์ส อะ แมง-โก้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I like sweet mangoes.",
+      "thai": "ฉันชอบมะม่วงหวานๆ",
+      "thaiPhonetic": "ไอ-ไลค์-สวีท-แมง-โก้ส์",
+      "acceptedAnswers": [
+        "sweet mangoes",
+        "so sweet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Now try this lime. It's so sour!",
+      "thai": "ทีนี้ลองมะนาวนี่สิ เปรี้ยวมากเลย",
+      "thaiPhonetic": "นาว ทราย ดิส ไลม์ อิทส์ โซ ซาว-เออร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I don't like sour food.",
+      "thai": "ฉันไม่ชอบอาหารเปรี้ยว",
+      "thaiPhonetic": "ไอ-โดนท์-ไลค์-ซาว-เออร์-ฟูด",
+      "acceptedAnswers": [
+        "too sour",
+        "i don't like sour"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Ha ha! Here, have some salty chips.",
+      "thai": "ฮ่าๆ นี่ กินมันฝรั่งทอดเค็มๆ สิ",
+      "thaiPhonetic": "ฮา ฮา เฮียร์ แฮฟ ซัม ซอล-ตี้ ชิพส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I like salty chips.",
+      "thai": "ฉันชอบมันฝรั่งทอดเค็มๆ",
+      "thaiPhonetic": "ไอ-ไลค์-ซอล-ตี้-ชิพส์",
+      "acceptedAnswers": [
+        "salty chips"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "And this is a red chili. Do you want to try it?",
+      "thai": "แล้วนี่พริกแดง อยากลองไหม",
+      "thaiPhonetic": "แอนด์ ดิส อิซ อะ เร้ด ชิล-ลี่ ดู ยู วอนท์ ทู ทราย อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I don't like spicy food.",
+      "thai": "ฉันไม่ชอบอาหารเผ็ด",
+      "thaiPhonetic": "ไอ-โดนท์-ไลค์-สไป-ซี่-ฟูด",
+      "acceptedAnswers": [
+        "too spicy",
+        "no spicy food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Okay, no chili for you!",
+      "thai": "ได้จ้ะ ไม่เอาพริกนะ",
+      "thaiPhonetic": "โอ-เค โน ชิล-ลี่ ฟอร์ ยู"
+    }
+  ]
+}

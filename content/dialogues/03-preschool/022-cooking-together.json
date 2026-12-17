@@ -1,0 +1,89 @@
+{
+  "stage": 3,
+  "lesson": "022-cooking-together",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's make an omelet together! What do you want to do first?",
+      "thai": "มาทำไข่เจียวด้วยกันนะ อยากทำอะไรก่อนดีจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เมค แอน ออม-เล็ท ทู-เก็ด-เธ่อร์ วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I like to crack the eggs.",
+      "thai": "ฉันชอบตอกไข่",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-แคร็ค-ดิ-เอ็กส์",
+      "acceptedAnswers": [
+        "crack the eggs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Good job! Now we mix them with a whisk.",
+      "thai": "เก่งมาก ทีนี้เราเอาที่ตีไข่มาตีให้เข้ากัน",
+      "thaiPhonetic": "กู๊ด จ็อบ นาว วี มิกซ์ เดม วิธ อะ วิสก์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I like to whisk the eggs.",
+      "thai": "ฉันชอบตีไข่",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-วิสก์-ดิ-เอ็กส์",
+      "acceptedAnswers": [
+        "whisk the eggs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Next, one cup of milk. Can you help?",
+      "thai": "ต่อไปใส่นมหนึ่งถ้วย ช่วยแม่ได้ไหม",
+      "thaiPhonetic": "เน็กซ์ วัน คัพ ออฟ มิลค์ แคน ยู เฮลพ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I like to measure the milk.",
+      "thai": "ฉันชอบตวงนม",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-เม-เช่อร์-เดอะ-มิลค์",
+      "acceptedAnswers": [
+        "measure the milk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Perfect! And here's some cheese for the top.",
+      "thai": "เยี่ยมเลย แล้วนี่ชีสสำหรับโรยหน้า",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ แอนด์ เฮียร์ส ซัม ชีส ฟอร์ เดอะ ท็อป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I like to sprinkle the cheese.",
+      "thai": "ฉันชอบโรยชีส",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-สปริง-เคิ่ล-เดอะ-ชีส",
+      "acceptedAnswers": [
+        "sprinkle the cheese"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yum! Our omelet is ready!",
+      "thai": "น่ากินจัง ไข่เจียวของเราเสร็จแล้ว",
+      "thaiPhonetic": "ยัม อาวร์ ออม-เล็ท อิซ เร็ด-ดี้"
+    }
+  ]
+}

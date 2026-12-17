@@ -1,0 +1,91 @@
+{
+  "stage": 3,
+  "lesson": "025-review-yummy-food",
+  "characters": [
+    "mom-emma",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Picnic time! I made spaghetti for you.",
+      "thai": "ได้เวลาปิกนิกแล้ว แม่ทำสปาเกตตีมาให้ด้วยนะ",
+      "thaiPhonetic": "พิค-นิค ไทม์ ไอ เมด สปะ-เก็ท-ตี้ ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I like spaghetti.",
+      "thai": "ฉันชอบสปาเกตตี",
+      "thaiPhonetic": "ไอ-ไลค์-สปะ-เก็ท-ตี้",
+      "acceptedAnswers": [
+        "spaghetti"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Do you want some of my hot dogs?",
+      "thai": "อยากกินฮอตด็อกของเราไหม",
+      "thaiPhonetic": "ดู ยู วอนท์ ซัม ออฟ มาย ฮาท ด็อกส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I don't like hot dogs.",
+      "thai": "ฉันไม่ชอบฮอตด็อก",
+      "thaiPhonetic": "ไอ-โดนท์-ไลค์-ฮ็อท-ด็อกส์",
+      "acceptedAnswers": [
+        "no hot dogs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Okay! Try my mom's chocolate cake, then.",
+      "thai": "ได้ งั้นลองเค้กช็อกโกแลตของแม่เราสิ",
+      "thaiPhonetic": "โอ-เค ทราย มาย มัมส์ ช็อค-โก-แล็ท เคค เด็น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "This cake is delicious!",
+      "thai": "เค้กนี้อร่อยมาก",
+      "thaiPhonetic": "ดิส-เค้ก-อิซ-ดิ-ลิช-ชัส",
+      "acceptedAnswers": [
+        "delicious",
+        "so delicious"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Here are some peaches, too.",
+      "thai": "นี่ลูกพีชด้วยนะ",
+      "thaiPhonetic": "เฮียร์ อาร์ ซัม พีช-ชิส ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I like juicy peaches.",
+      "thai": "ฉันชอบลูกพีชฉ่ำๆ",
+      "thaiPhonetic": "ไอ-ไลค์-จู-ซี่-พี-ชิซ",
+      "acceptedAnswers": [
+        "juicy peaches"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Picnics are the best!",
+      "thai": "ปิกนิกนี่ดีที่สุดเลย",
+      "thaiPhonetic": "พิค-นิคส์ อาร์ เดอะ เบสท์"
+    }
+  ]
+}

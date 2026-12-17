@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "026-rooms-of-the-house",
+  "characters": [
+    "mom-emma",
+    "dad-tom",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's play hide-and-seek! Dad is hiding. Where is he?",
+      "thai": "มาเล่นซ่อนหากัน พ่อซ่อนอยู่ พ่ออยู่ไหนนะ",
+      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค แด้ด อิซ ไฮ-ดิ้ง แวร์ อิซ ฮี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Where is Dad? In the living room.",
+      "thai": "พ่ออยู่ไหน อยู่ในห้องนั่งเล่น",
+      "thaiPhonetic": "แวร์-อิซ-แดด-อิน-เดอะ-ลิฟ-วิ่ง-รูม",
+      "acceptedAnswers": [
+        "in the living room",
+        "the living room"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "You found me! Max is not in the house. Let's check where the car is.",
+      "thai": "เจอพ่อแล้ว แม็กซ์ไม่ได้อยู่ในบ้าน ไปดูที่ที่รถจอดอยู่กัน",
+      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ นาท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Where is the car? In the garage.",
+      "thai": "รถอยู่ไหน อยู่ในโรงรถ",
+      "thaiPhonetic": "แวร์-อิซ-เดอะ-คาร์-อิน-เดอะ-กะ-ราจ",
+      "acceptedAnswers": [
+        "in the garage",
+        "the garage"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Boo! You found me! But where is Buddy?",
+      "thai": "แบร่ เจอพี่แล้ว แต่บัดดี้อยู่ไหนล่ะ",
+      "thaiPhonetic": "บู ยู ฟาวนด์ มี บัท แวร์ อิซ บัด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The dog is in the yard.",
+      "thai": "หมาอยู่ในสนามหลังบ้าน",
+      "thaiPhonetic": "เดอะ-ด็อก-อิซ-อิน-เดอะ-ยาร์ด",
+      "acceptedAnswers": [
+        "in the yard",
+        "the yard"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Yes! And look up there! What's that?",
+      "thai": "ใช่ แล้วดูข้างบนนั่นสิ อะไรน่ะ",
+      "thaiPhonetic": "เยส แอนด์ ลุค อัพ แดร์ วัทส์ แด็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The cat is on the roof!",
+      "thai": "แมวอยู่บนหลังคา",
+      "thaiPhonetic": "เดอะ-แคท-อิซ-ออน-เดอะ-รูฟ",
+      "acceptedAnswers": [
+        "on the roof",
+        "the roof"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "Silly cat! Come down, kitty!",
+      "thai": "แมวขี้เล่นจัง ลงมาเร็ว เหมียว",
+      "thaiPhonetic": "ซิล-ลี่ แคท คัม ดาวน์ คิท-ตี้"
+    }
+  ]
+}
