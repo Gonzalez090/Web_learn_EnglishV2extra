@@ -1,0 +1,12 @@
+{
+  "slug": "096-i-can-do-it",
+  "stage": 3,
+  "number": 96,
+  "kind": "lesson",
+  "title": {"th": "หนูทำเองได้", "en": "I can do it myself"},
+  "situation": {"th": "ลูกอยากทำทุกอย่างเอง ผูกเชือกรองเท้า คาดเข็มขัดนิรภัย ทาเนยบนขนมปัง และจัดโต๊ะอาหาร", "en": "The child wants to do everything alone: tie their shoes, buckle the seatbelt, spread butter on bread and set the table."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["myself", "tie", "buckle", "spread", "make", "fill", "flush", "set"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-picture"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "091-weekend-plans",
+  "stage": 3,
+  "number": 91,
+  "kind": "lesson",
+  "title": {"th": "เสาร์อาทิตย์นี้ทำอะไรดี", "en": "Weekend plans"},
+  "situation": {"th": "วันศุกร์เด็กๆ เล่าแผนวันหยุด ไปเดินป่ากับพ่อ เล่นฟุตบอล หรือไปค้างบ้านเพื่อน", "en": "On Friday the children share their weekend plans: hiking with Dad, playing soccer or going to a sleepover."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["plan", "hiking", "soccer", "basketball", "sleepover", "playdate", "movie", "piano"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

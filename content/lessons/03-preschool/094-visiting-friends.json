@@ -1,0 +1,12 @@
+{
+  "slug": "094-visiting-friends",
+  "stage": 3,
+  "number": 94,
+  "kind": "lesson",
+  "title": {"th": "ไปเยี่ยมบ้านเพื่อน", "en": "Visiting friends"},
+  "situation": {"th": "ครอบครัวได้การ์ดเชิญ ไปถึงบ้านเพื่อนตอนหกโมงเย็น กดกริ่ง แล้วยื่นของขวัญให้เจ้าของบ้าน", "en": "The family gets an invitation, arrives at their friends' house at six, rings the doorbell and gives the host a gift."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["doorbell", "host", "bring", "stay", "arrive", "ring", "invitation", "gift"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"]
+}

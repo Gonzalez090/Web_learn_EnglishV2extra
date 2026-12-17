@@ -1,0 +1,12 @@
+{
+  "slug": "097-taking-turns",
+  "stage": 3,
+  "number": 97,
+  "kind": "lesson",
+  "title": {"th": "รอคิวและผลัดกัน", "en": "Taking turns"},
+  "situation": {"th": "ในห้องเรียน เด็กๆ ผลัดกันเล่นเกม รอคิวอย่างใจเย็น และขอแลกของเล่นกันดีๆ", "en": "In class the children take turns at a game, wait patiently and ask nicely to swap toys."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["patient", "swap", "trade", "go-ahead", "timer", "whose", "again", "last"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

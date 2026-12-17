@@ -2150,6 +2150,14 @@
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.2l): (A) tag ภาพคล้ายที่ยังขาด: vanilla/flavor/whipped cream ~ ไอศกรีม (look-alike-icecream) ·
           cafe/order/menu (ภาพร้านกาแฟ) · donut ~ bagel · curious/wonder/explain/think · curious ~ clue (แว่นขยาย) · how ~ maybe (เด็กยักไหล่) ·
           (B) 082 → say-the-sentence (คำถาม Why/How ตรงเป้าหน่วย) · ภาพ pudding ให้ชัด (ไว้ตอนเลือกภาพ)
+  - [x] 13.3.2l บทเรียน Stage 3 บท 091–100 + tag ภาพคล้าย (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 · บทเรียน Stage 3 ครบ 100 บท (640 คำอยู่ในบทสอนครบ คำละ 1 บท · จำลองเกมรูปทุกบท 90,600 รอบ ภาพคล้ายชน 0 · แผนที่ 100 บทไม่ล้น · บัญชีจริงไม่ได้เขียน)
+        · หน่วยวันหยุด/เที่ยว/เยี่ยมเพื่อน (091–094 + ทบทวน 095) · หน่วยหนูโตแล้ว (096–099 + ทบทวน 100)
+        · เกมที่เล่นจริง: 091 say-the-sentence · 092 tap-the-picture · 093 scene · 094 say-the-sentence · 095 listen-and-pick-picture + say-the-sentence ·
+          096 listen-and-pick-picture · 097 say-the-sentence (patient/again/last นามธรรม) · 098 tap-the-picture · 099 sound-memory · 100 say-the-sentence (096–097) + listen-and-pick-picture (098–099)
+        · ข้อเสนอ 13.3.2k: 082 → say-the-sentence · tag ใหม่ look-alike-icecream (vanilla/flavor/whipped cream) · look-alike-cafe (cafe/menu/order) ·
+          donut + look-alike-bread (~bagel) · look-alike-thinking (curious/wonder/explain/think) · look-alike-magnifier (curious/clue) · look-alike-shrug (how/maybe)
+        · ตรวจ: บทเรียน 1820 จุดผ่าน (100 บท) · คำศัพท์ 6409 จุดผ่าน · media:check ผิดพลาด 0
+        · ข้อสังเกตแชททดสอบ (ไม่บล็อก): 099 ชื่อ "พร้อมไปอนุบาลใหญ่" กับคำแปลการ์ด kindergarten "โรงเรียนอนุบาล (ชั้นก่อนประถม)" ใช้คำต่างกันเล็กน้อย
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

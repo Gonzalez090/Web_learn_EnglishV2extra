@@ -1,0 +1,12 @@
+{
+  "slug": "099-ready-for-kindergarten",
+  "stage": 3,
+  "number": 99,
+  "kind": "lesson",
+  "title": {"th": "พร้อมไปอนุบาลใหญ่", "en": "Ready for kindergarten"},
+  "situation": {"th": "ก่อนขึ้นชั้นอนุบาลใหญ่ ลูกฝึกเขียนชื่อตัวเอง ร้องเพลงเอบีซี และเขียนเลขห้า", "en": "Before starting kindergarten the child practices writing their name, singing the alphabet and writing the number five."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["kindergarten", "learn", "write", "letter", "alphabet", "number", "class", "practice"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

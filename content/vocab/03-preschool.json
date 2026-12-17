@@ -8771,7 +8771,7 @@
       "searchQuery": "child shrugging how question",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words"]
+      "tags": ["question-words", "look-alike-shrug"]
     },
     {
       "id": "which",
@@ -8856,7 +8856,7 @@
       "searchQuery": "curious child with magnifying glass",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-thinking", "look-alike-magnifier"]
     },
     {
       "id": "wonder",
@@ -8873,7 +8873,7 @@
       "searchQuery": "child thinking wondering",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-thinking"]
     },
     {
       "id": "shadow",
@@ -8975,7 +8975,7 @@
       "searchQuery": "mother explaining to child",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-thinking"]
     },
     {
       "id": "machine",
@@ -9145,7 +9145,7 @@
       "searchQuery": "magnifying glass clue",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-magnifier"]
     },
     {
       "id": "riddle",
@@ -9196,7 +9196,7 @@
       "searchQuery": "child shrugging maybe",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-shrug"]
     },
     {
       "id": "think",
@@ -9213,7 +9213,7 @@
       "searchQuery": "child thinking finger on chin",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-thinking"]
     },
     {
       "id": "know",
@@ -9264,7 +9264,7 @@
       "searchQuery": "cozy cafe interior",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe"]
+      "tags": ["cafe", "look-alike-cafe"]
     },
     {
       "id": "menu",
@@ -9281,7 +9281,7 @@
       "searchQuery": "cafe menu board",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe"]
+      "tags": ["cafe", "look-alike-cafe"]
     },
     {
       "id": "order",
@@ -9298,7 +9298,7 @@
       "searchQuery": "child ordering at cafe counter",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-checkout"]
+      "tags": ["cafe", "look-alike-checkout", "look-alike-cafe"]
     },
     {
       "id": "tea",
@@ -9417,7 +9417,7 @@
       "searchQuery": "glazed donut",
       "stage": 3,
       "lesson": "087-snacks-and-treats",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-bread"]
     },
     {
       "id": "croissant",
@@ -9570,7 +9570,7 @@
       "searchQuery": "ice cream flavors display",
       "stage": 3,
       "lesson": "088-ice-cream-shop",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-icecream"]
     },
     {
       "id": "vanilla",
@@ -9587,7 +9587,7 @@
       "searchQuery": "vanilla ice cream",
       "stage": 3,
       "lesson": "088-ice-cream-shop",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-icecream"]
     },
     {
       "id": "chocolate",
@@ -9638,7 +9638,7 @@
       "searchQuery": "whipped cream topping",
       "stage": 3,
       "lesson": "088-ice-cream-shop",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-icecream"]
     },
     {
       "id": "lick",

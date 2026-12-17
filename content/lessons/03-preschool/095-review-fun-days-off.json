@@ -1,0 +1,13 @@
+{
+  "slug": "095-review-fun-days-off",
+  "stage": 3,
+  "number": 95,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วันหยุดแสนสนุก", "en": "Review: fun days off"},
+  "situation": {"th": "ทบทวนคำจากบท 91–94 ในงานวันเกิดแบบนอนค้างคืนที่บ้านเพื่อน", "en": "Review words from lessons 91–94 at a friend's birthday sleepover."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["plan", "hiking", "soccer", "basketball", "sleepover", "playdate", "movie", "piano", "pack", "suitcase", "water-bottle", "goggles", "camera", "sun-hat", "snorkel", "travel", "frisbee", "skateboard", "roller-skates", "hopscotch", "monkey-bars", "sprinkler", "trampoline", "jungle-gym", "doorbell", "host", "bring", "stay", "arrive", "ring", "invitation", "gift"],
+  "reviewOf": ["091-weekend-plans", "092-packing-a-bag", "093-fun-at-the-park", "094-visiting-friends"],
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-picture", "say-the-sentence"]
+}

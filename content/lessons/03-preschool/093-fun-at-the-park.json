@@ -1,0 +1,12 @@
+{
+  "slug": "093-fun-at-the-park",
+  "stage": 3,
+  "number": 93,
+  "kind": "lesson",
+  "title": {"th": "เล่นสนุกที่สวน", "en": "Fun at the park"},
+  "situation": {"th": "เด็กๆ ปีนเครื่องเล่น กระโดดแทรมโพลีน เล่นตั้งเต และวิ่งผ่านสปริงเกอร์", "en": "The children climb the jungle gym, jump on the trampoline, play hopscotch and run through the sprinkler."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["frisbee", "skateboard", "roller-skates", "hopscotch", "monkey-bars", "sprinkler", "trampoline", "jungle-gym"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+}

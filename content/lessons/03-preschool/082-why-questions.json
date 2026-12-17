@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["curious", "wonder", "shadow", "echo", "float", "melt", "air", "explain"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"]
 }

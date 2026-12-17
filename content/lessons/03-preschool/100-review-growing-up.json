@@ -1,0 +1,13 @@
+{
+  "slug": "100-review-growing-up",
+  "stage": 3,
+  "number": 100,
+  "kind": "review",
+  "title": {"th": "ทบทวน: หนูโตแล้ว", "en": "Review: I'm growing up"},
+  "situation": {"th": "ทบทวนคำจากบท 96–99 ในวันจบชั้นอนุบาลที่ลูกเล่าให้ทุกคนฟังว่าตอนนี้ทำอะไรได้บ้าง", "en": "Review words from lessons 96–99 at the preschool graduation, where the child tells everyone what they can do now."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["myself", "tie", "buckle", "spread", "make", "fill", "flush", "set", "patient", "swap", "trade", "go-ahead", "timer", "whose", "again", "last", "chore", "clear", "dishwasher", "rake", "dust", "polish", "helper", "unpack", "kindergarten", "learn", "write", "letter", "alphabet", "number", "class", "practice"],
+  "reviewOf": ["096-i-can-do-it", "097-taking-turns", "098-helping-out", "099-ready-for-kindergarten"],
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it"]
+}

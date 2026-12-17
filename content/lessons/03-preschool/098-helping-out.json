@@ -1,0 +1,12 @@
+{
+  "slug": "098-helping-out",
+  "stage": 3,
+  "number": 98,
+  "kind": "lesson",
+  "title": {"th": "ผู้ช่วยตัวน้อย", "en": "Little helper"},
+  "situation": {"th": "วันเสาร์ลูกช่วยงานบ้าน เก็บจานจากโต๊ะ ใส่เครื่องล้างจาน กวาดใบไม้ และเช็ดฝุ่นชั้นวางของ", "en": "On Saturday the child helps out: clearing the table, loading the dishwasher, raking leaves and dusting the shelf."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["chore", "clear", "dishwasher", "rake", "dust", "polish", "helper", "unpack"],
+  "games": ["listen-and-pick-scene", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it"]
+}

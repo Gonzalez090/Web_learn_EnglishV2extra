@@ -1,0 +1,12 @@
+{
+  "slug": "092-packing-a-bag",
+  "stage": 3,
+  "number": 92,
+  "kind": "lesson",
+  "title": {"th": "จัดกระเป๋าไปเที่ยว", "en": "Packing a bag"},
+  "situation": {"th": "ก่อนไปเที่ยวทะเล ลูกจัดกระเป๋าเดินทางเอง ใส่แว่นว่ายน้ำ หมวกกันแดด กล้อง และขวดน้ำ", "en": "Before a beach trip the child packs their own suitcase: goggles, a sun hat, a camera and a water bottle."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["pack", "suitcase", "water-bottle", "goggles", "camera", "sun-hat", "snorkel", "travel"],
+  "games": ["listen-and-pick-scene", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it"]
+}
