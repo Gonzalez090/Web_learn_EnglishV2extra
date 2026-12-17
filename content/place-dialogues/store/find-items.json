@@ -1,0 +1,75 @@
+{
+  "place": "store",
+  "topic": "find-items",
+  "residentId": "clerk-jake",
+  "characters": [
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Ding-dong! Welcome! Can I help you?",
+      "thai": "ติ๊งต่อง ยินดีต้อนรับครับ ให้ช่วยอะไรไหมครับ",
+      "thaiPhonetic": "ดิง-ดอง เวล-เคิ่ม แคน ไอ เฮลพ์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Where is the shampoo?",
+      "thai": "แชมพูอยู่ไหน",
+      "thaiPhonetic": "แวร์-อิซ-เดอะ-แชม-พู",
+      "acceptedAnswers": [
+        "the shampoo",
+        "shampoo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "It's over there, next to the soap.",
+      "thai": "อยู่ตรงโน้นครับ ข้างสบู่",
+      "thaiPhonetic": "อิทส์ โอ-เว่อร์ แดร์ เน็กซ์-ทู เดอะ โซพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look, it's on sale!",
+      "thai": "ดูสิ ลดราคาด้วย",
+      "thaiPhonetic": "ลุค-อิทส์-ออน-เซล",
+      "acceptedAnswers": [
+        "it's on sale",
+        "on sale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Yes! It's only two dollars today.",
+      "thai": "ใช่ครับ วันนี้แค่สองดอลลาร์เอง",
+      "thaiPhonetic": "เยส อิทส์ โอน-ลี่ ทู ดอล-ล่าร์ส ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I buy this, please?",
+      "thai": "ขอซื้ออันนี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-บาย-ดิส-พลีส",
+      "acceptedAnswers": [
+        "buy this",
+        "can i buy this"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Of course! Please come to the counter.",
+      "thai": "ได้เลยครับ เชิญที่เคาน์เตอร์ครับ",
+      "thaiPhonetic": "อ็อฟ คอร์ส พลีส คัม ทู เดอะ เคาน์-เท่อร์"
+    }
+  ]
+}

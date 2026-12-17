@@ -1,0 +1,95 @@
+{
+  "place": "home",
+  "topic": "bedtime",
+  "residentId": "grandma-rose",
+  "characters": [
+    "grandma-rose",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "It's late, sweetie. Time to get ready for bed.",
+      "thai": "ดึกแล้วจ้ะหลาน ได้เวลาเตรียมตัวนอนแล้ว",
+      "thaiPhonetic": "อิทส์ เลท สวี-ที่ ไทม์ ทู เก็ท เร็ด-ดี้ ฟอร์ เบ็ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "First, I brush my teeth.",
+      "thai": "ก่อนอื่น ฉันแปรงฟัน",
+      "thaiPhonetic": "เฟิร์สท์-ไอ-บรัช-มาย-ทีธ",
+      "acceptedAnswers": [
+        "first i brush my teeth",
+        "first brush my teeth"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Good! Now get into bed. Look out the window.",
+      "thai": "ดีมาก ทีนี้ขึ้นเตียงเลย ดูนอกหน้าต่างสิ",
+      "thaiPhonetic": "กู๊ด นาว เก็ท อิน-ทู เบ็ด ลุค เอาท์ เดอะ วิน-โดว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The moon is bright tonight.",
+      "thai": "คืนนี้พระจันทร์สว่าง",
+      "thaiPhonetic": "เดอะ-มูน-อิซ-ไบรท์-ทู-ไนท์",
+      "acceptedAnswers": [
+        "the moon is bright tonight",
+        "bright tonight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "It is! And look, there's a little light in the tree.",
+      "thai": "ใช่จ้ะ แล้วดูสิ มีแสงเล็กๆ อยู่บนต้นไม้",
+      "thaiPhonetic": "อิท อิซ แอนด์ ลุค แดร์ส อะ ลิท-เทิ่ล ไลท์ อิน เดอะ ทรี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is a firefly.",
+      "thai": "ดูสิ มีหิ่งห้อยด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-ไฟร์-ฟลาย",
+      "acceptedAnswers": [
+        "a firefly",
+        "firefly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "So pretty! Now let's read a story. Is your room too dark?",
+      "thai": "สวยจัง ทีนี้มาอ่านนิทานกัน ห้องมืดไปไหมจ๊ะ",
+      "thaiPhonetic": "โซ พริท-ตี้ นาว เล็ทส์ รีด อะ สตอ-รี่ อิซ ยัวร์ รูม ทู ดาร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The nightlight is on.",
+      "thai": "ไฟกลางคืนเปิดอยู่",
+      "thaiPhonetic": "เดอะ-ไนท์-ไลท์-อิซ-ออน",
+      "acceptedAnswers": [
+        "nightlight is on",
+        "nightlight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Good night, sweetie. Sweet dreams!",
+      "thai": "ราตรีสวัสดิ์จ้ะลูก ฝันดีนะ",
+      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ที่ สวีท ดรีมส์"
+    }
+  ]
+}

@@ -262,7 +262,7 @@
     "dialogueDone": "Conversation finished (onFinish fired)",
     "dialogueRestart": "Start again",
     "realDialogueTitle": "Real dialogue: {slug}",
-    "realDialogueNote": "From ?dialogue= (results not saved) · remove ?dialogue= for the sample dialogue",
+    "realDialogueNote": "From ?dialogue= (results not saved) · place dialogues use ?dialogue=place/<place>/<topic> · remove ?dialogue= for the sample dialogue",
     "dialogueLoading": "Loading the dialogue…",
     "dialogueSummary": "Passed {passed} of {total} turns",
     "placeStatusTitle": "Place status (9.1)",

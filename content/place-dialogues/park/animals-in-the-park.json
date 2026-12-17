@@ -1,0 +1,93 @@
+{
+  "place": "park",
+  "topic": "animals-in-the-park",
+  "residentId": "jogger-olivia",
+  "characters": [
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "Hi there! I'm Olivia. I run in this park every morning.",
+      "thai": "สวัสดีจ้ะ พี่ชื่อโอลิเวีย พี่วิ่งในสวนนี้ทุกเช้า",
+      "thaiPhonetic": "ไฮ แดร์ แอม โอ-ลิ-เวีย ไอ รัน อิน ดิส พาร์ค เอฟ-วรี มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Nice to meet you!",
+      "thai": "ยินดีที่ได้รู้จัก",
+      "thaiPhonetic": "ไนซ์-ทู-มีท-ยู",
+      "acceptedAnswers": [
+        "nice to meet you olivia"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "Nice to meet you, too! Shh, look up at that tree.",
+      "thai": "ยินดีที่ได้รู้จักเหมือนกันจ้ะ ชู่ว ดูบนต้นไม้นั่นสิ",
+      "thaiPhonetic": "ไนซ์ ทู มีท ยู ทู ชู่ว ลุค อัพ แอท แดท ทรี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A squirrel can climb trees.",
+      "thai": "กระรอกปีนต้นไม้ได้",
+      "thaiPhonetic": "อะ-สกเวอร์-เริ่ล-แคน-ไคลมบ์-ทรีส์",
+      "acceptedAnswers": [
+        "a squirrel",
+        "squirrel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Yes, it's so fast! Now let's walk to the water.",
+      "thai": "ใช่ มันเร็วมาก ทีนี้เดินไปที่น้ำกัน",
+      "thaiPhonetic": "เยส อิทส์ โซ ฟาสท์ นาว เล็ทส์ วอล์ค ทู เดอะ วอ-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is a pond.",
+      "thai": "ดูสิ มีสระน้ำด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พอนด์",
+      "acceptedAnswers": [
+        "a pond",
+        "pond"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "Do you see the ducks? And look, a green bug is jumping on the grass!",
+      "thai": "เห็นเป็ดไหม แล้วดูสิ มีแมลงสีเขียวกระโดดอยู่บนหญ้า",
+      "thaiPhonetic": "ดู ยู ซี เดอะ ดั๊คส์ แอนด์ ลุค อะ กรีน บัก อิซ จัมพ์-ปิ้ง ออน เดอะ แกรส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A grasshopper can jump far.",
+      "thai": "ตั๊กแตนกระโดดได้ไกล",
+      "thaiPhonetic": "อะ-กราส-ฮ็อพ-เพ่อร์-แคน-จัมพ์-ฟาร์",
+      "acceptedAnswers": [
+        "a grasshopper",
+        "grasshopper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-9",
+      "text": "Wow, look at it go! See you next time!",
+      "thai": "ว้าว ดูมันกระโดดสิ ไว้เจอกันใหม่นะ",
+      "thaiPhonetic": "ว้าว ลุค แอท อิท โก ซี-ยู เน็กซ์ ไทม์"
+    }
+  ]
+}

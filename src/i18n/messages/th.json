@@ -262,7 +262,7 @@
     "dialogueDone": "จบบทสนทนาแล้ว (onFinish ทำงาน)",
     "dialogueRestart": "เริ่มใหม่",
     "realDialogueTitle": "บทสนทนาจริง: {slug}",
-    "realDialogueNote": "จาก ?dialogue= (ไม่บันทึกผล) · เอา ?dialogue= ออก = บทสนทนาตัวอย่าง",
+    "realDialogueNote": "จาก ?dialogue= (ไม่บันทึกผล) · บทสนทนาสถานที่ใช้ ?dialogue=place/<สถานที่>/<หัวข้อ> · เอา ?dialogue= ออก = บทสนทนาตัวอย่าง",
     "dialogueLoading": "กำลังโหลดบทสนทนา…",
     "dialogueSummary": "พูดผ่าน {passed} จาก {total} เทิร์น",
     "placeStatusTitle": "สถานะสถานที่ (9.1)",

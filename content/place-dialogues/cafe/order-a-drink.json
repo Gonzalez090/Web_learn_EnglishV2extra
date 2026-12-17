@@ -1,0 +1,96 @@
+{
+  "place": "cafe",
+  "topic": "order-a-drink",
+  "residentId": "barista-chloe",
+  "characters": [
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hi! Welcome to the cafe. Have a seat!",
+      "thai": "สวัสดีค่ะ ยินดีต้อนรับค่ะ เชิญนั่งค่ะ",
+      "thaiPhonetic": "ไฮ เวล-เคิ่ม ทู เดอะ แค-เฟ แฮฟ อะ ซีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I see the menu, please?",
+      "thai": "ขอดูเมนูหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-ซี-เดอะ-เม็น-นิว-พลีส",
+      "acceptedAnswers": [
+        "the menu",
+        "menu"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "Here you go. Are you ready?",
+      "thai": "นี่ค่ะ พร้อมสั่งหรือยังคะ",
+      "thaiPhonetic": "เฮียร์ ยู โก อาร์ ยู เร็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I order now?",
+      "thai": "สั่งตอนนี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-ออร์-เด้อร์-นาว",
+      "acceptedAnswers": [
+        "order now",
+        "can i order"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "Of course! What would you like?",
+      "thai": "ได้เลยค่ะ รับอะไรดีคะ",
+      "thaiPhonetic": "อ็อฟ คอร์ส วัท วูด ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'd like a banana smoothie, please.",
+      "thai": "ขอสมูทตี้กล้วยหน่อย",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-บะ-แนน-น่า-สมู-ธี่-พลีส",
+      "acceptedAnswers": [
+        "a banana smoothie",
+        "i'd like a banana smoothie",
+        "banana smoothie",
+        "smoothie"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "Here's your smoothie! Anything else?",
+      "thai": "นี่สมูทตี้ค่ะ รับอะไรเพิ่มไหมคะ",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ สมู-ธี่ เอ-นี่-ธิง เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I have a straw?",
+      "thai": "ขอหลอดหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-สตรอ",
+      "acceptedAnswers": [
+        "a straw",
+        "straw"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "Sure, here you go. Enjoy!",
+      "thai": "ได้เลยค่ะ นี่ค่ะ ทานให้อร่อยนะคะ",
+      "thaiPhonetic": "ชัวร์ เฮียร์ ยู โก เอ็น-จอย"
+    }
+  ]
+}

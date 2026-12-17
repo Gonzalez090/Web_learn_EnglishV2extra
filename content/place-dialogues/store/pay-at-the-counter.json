@@ -1,0 +1,75 @@
+{
+  "place": "store",
+  "topic": "pay-at-the-counter",
+  "residentId": "clerk-jake",
+  "characters": [
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Next, please! Is that all?",
+      "thai": "คนต่อไปครับ แค่นี้ใช่ไหมครับ",
+      "thaiPhonetic": "เน็กซ์ พลีส อิซ แดท ออล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What is the price?",
+      "thai": "ราคาเท่าไร",
+      "thaiPhonetic": "วัท-อิซ-เดอะ-ไพรซ์",
+      "acceptedAnswers": [
+        "the price",
+        "price"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "Beep! It's three dollars.",
+      "thai": "ปิ๊บ สามดอลลาร์ครับ",
+      "thaiPhonetic": "บีพ อิทส์ ธรี ดอล-ล่าร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I pay with cash?",
+      "thai": "ขอจ่ายเงินสดได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เพย์-วิธ-แคช",
+      "acceptedAnswers": [
+        "pay with cash",
+        "cash"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Sure! Here's your change.",
+      "thai": "ได้ครับ นี่เงินทอนครับ",
+      "thaiPhonetic": "ชัวร์ เฮียร์ส ยัวร์ เชนจ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I have the receipt?",
+      "thai": "ขอใบเสร็จได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-เดอะ-รี-ซีท",
+      "acceptedAnswers": [
+        "the receipt",
+        "receipt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Here you go. Thank you! Come again!",
+      "thai": "นี่ครับ ขอบคุณครับ แล้วมาใหม่นะครับ",
+      "thaiPhonetic": "เฮียร์ ยู โก แธงค์-ยู คัม อะ-เกน"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "place": "park",
+  "topic": "playground",
+  "residentId": "friend-leo",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Hi! Do you want to play with me?",
+      "thai": "หวัดดี มาเล่นด้วยกันไหม",
+      "thaiPhonetic": "ไฮ ดู ยู วอนท์ ทู เพลย์ วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's play tag!",
+      "thai": "มาเล่นไล่จับกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-แท็ก",
+      "acceptedAnswers": [
+        "play tag",
+        "tag"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Okay, you're it! Phew, I'm tired now. What's next?",
+      "thai": "ได้เลย เธอเป็นคนไล่นะ เฮ้อ เหนื่อยแล้ว ทำอะไรต่อดี",
+      "thaiPhonetic": "โอ-เค ยัวร์ อิท ฟิว แอม ไท-เอิร์ด นาว วัทส์ เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to climb the jungle gym.",
+      "thai": "ฉันจะปีนเครื่องเล่นปีนป่าย",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-จัง-เกิ้ล-จิม",
+      "acceptedAnswers": [
+        "climb the jungle gym",
+        "the jungle gym",
+        "jungle gym"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Me too! Look, I have a bubble wand.",
+      "thai": "ฉันด้วย ดูสิ ฉันมีที่เป่าฟองด้วย",
+      "thaiPhonetic": "มี ทู ลุค ไอ แฮฟ อะ บับ-เบิ้ล วอนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's chase the bubbles!",
+      "thai": "มาไล่จับฟองสบู่กัน",
+      "thaiPhonetic": "เล็ทส์-เชส-เดอะ-บับ-เบิ้ลส์",
+      "acceptedAnswers": [
+        "chase the bubbles",
+        "chase bubbles"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Pop, pop! Now let's race to the slide. Ready, go! Oh, you got there first!",
+      "thai": "ป๊อป ป๊อป ทีนี้มาวิ่งแข่งไปที่สไลเดอร์กัน พร้อม ไป อ้าว เธอถึงก่อน",
+      "thaiPhonetic": "ป็อป ป็อป นาว เล็ทส์ เรซ ทู เดอะ สไลด์ เร็ด-ดี้ โก โอ ยู ก็อท แดร์ เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I win! Let's play again.",
+      "thai": "ฉันชนะ มาเล่นอีกรอบ",
+      "thaiPhonetic": "ไอ-วิน-เล็ทส์-เพลย์-อะ-เกน",
+      "acceptedAnswers": [
+        "i win",
+        "i win let's play again"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Okay, one more time!",
+      "thai": "ได้ อีกรอบนึง",
+      "thaiPhonetic": "โอ-เค วัน มอร์ ไทม์"
+    }
+  ]
+}

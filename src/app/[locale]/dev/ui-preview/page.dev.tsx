@@ -13,7 +13,8 @@ import { type PlacePhrase, PlacePhrases } from "@/features/city-map/place-phrase
 import { LessonPlayer } from "@/features/curriculum/lesson-player";
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { listLessonSlugs, loadLesson } from "@/features/curriculum/lessons.server";
-import { loadLessonDialogue } from "@/features/dialogue/dialogue.server";
+import { loadPlaceDialogue } from "@/features/city-map/relationships.server";
+import { loadDialogueTurnViews, loadLessonDialogue } from "@/features/dialogue/dialogue.server";
 import { vocabFileSchema } from "@/features/vocab/vocab.schema";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import { type VocabCardData, vocabTextMode } from "@/features/vocab/vocab-card-data";
@@ -53,9 +54,18 @@ function loadSampleWords() {
 /** ชนิด props เขียนเอง (ไม่ใช้ PageProps<"/…/dev/…">) — production ไม่ build ไฟล์ .dev.tsx จึงไม่มี type ของ route นี้ (12.3.2) */
 type DevPageProps = { params: Promise<{ locale: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-/** 13.3.3: ?dialogue=<stage-slug>/<lesson-slug> → เล่นบทสนทนาจริงของบทนั้น (ทดสอบบทที่บัญชียังล็อกได้) */
+/**
+ * 13.3.3: ?dialogue=<stage-slug>/<lesson-slug> → เล่นบทสนทนาจริงของบทนั้น (ทดสอบบทที่บัญชียังล็อกได้)
+ * · 13.3.3k: ?dialogue=place/<place-slug>/<topic-slug> → บทสนทนาของสถานที่ (ไม่บันทึกผล ไม่นับความสนิท)
+ */
 function realDialogueOf(value: string | string[] | undefined) {
-  const [stageSlug, lessonSlug] = (typeof value === "string" ? value : "").split("/");
+  const parts = (typeof value === "string" ? value : "").split("/");
+  if (parts[0] === "place") {
+    const [, placeSlug, topicSlug] = parts;
+    const dialogue = placeSlug && topicSlug ? loadPlaceDialogue(placeSlug, topicSlug) : null;
+    return dialogue ? { slug: `place/${placeSlug}/${topicSlug}`, turns: loadDialogueTurnViews(dialogue, `${placeSlug}/${topicSlug}`) } : null;
+  }
+  const [stageSlug, lessonSlug] = parts;
   if (!stageSlug || !lessonSlug || !(STAGE_SLUGS as readonly string[]).includes(stageSlug)) return null;
   const turns = loadLessonDialogue(stageSlug, lessonSlug);
   return turns ? { slug: `${stageSlug}/${lessonSlug}`, turns } : null;

@@ -2278,6 +2278,20 @@
         · ไฟล์เดิมที่เปลี่ยน: บทสนทนา 082, 083, 086–090 · content/vocab/03-preschool.json (phrase.th 16 ใบ)
         · ข้อสังเกตแชททดสอบ (ไว้ 13.3.3k): 094 "a cake" ได้ 35 — เพิ่มไม่ได้ (accepted ต้องมีคำการ์ด bring) · 093 คำอ่าน Hop ฮาพ (การ์ด S1/S2) vs hopscotch ฮ็อพ-สก็อช → ใช้แบบ S3
         · ถัดไป: 13.3.3k บทสนทนาสถานที่ที่เปิดใน Stage 3 → Mini Role-play
+  - [x] 13.3.3k บทสนทนาสถานที่ที่เปิดใน Stage 3 (6 หัวข้อ) + ดูใน ui-preview (เนื้อหา + dev) — แชททดสอบผ่าน 2026-12-17
+        (ข้อ 1–7 ผ่าน · เล่นจบ 6 หัวข้อ · พูดผิดเทิร์นสูงสุด 29 · slug ผิด/../ ได้บทตัวอย่าง · บัญชีจริงไม่ได้เขียน)
+        · home/bedtime (ยาย Rose + พ่อ) · park/playground (Leo) · park/animals-in-the-park (Olivia) · store/find-items + store/pay-at-the-counter (Jake) ·
+          cafe/order-a-drink (Chloe) · dialogues-03k-data.mjs (PLACE_DIALOGUES ใน gen-dialogues-03.mjs)
+        · เทิร์นผู้เรียน = ประโยคสั้นของการ์ด S3 (เหมือนบทสนทนาในบท · accepted มีคำการ์ด) · ตัวละครเป็นคนประจำของสถานที่ทุกตัว · ยังไม่มีเสียง (13.3.5)
+        · ไม่ทำ cafe/the-usual: ต้องเป็นคนคุ้นหน้ากับ Chloe ก่อน แต่ร้านกาแฟพูดได้ตั้งแต่ Stage 5 → ทำพร้อมเนื้อหา Stage 5
+        · dev: /dev/ui-preview?dialogue=place/<สถานที่>/<หัวข้อ> (ไม่บันทึกผล ไม่นับความสนิท) · i18n realDialogueNote th/en บอกวิธีใช้
+        · ข้อสังเกต 13.3.3j: คำอ่าน hop → ฮ็อพ (แบบ S3 ตรง hopscotch) → บท 093 เปลี่ยนคำอ่านเทิร์น 5 · "a cake" (094) เพิ่มไม่ได้ (ไม่มีคำการ์ด bring)
+        · EXTRA +4 (olivia pop shh hop) · audit = 0
+        · ตรวจ: check-place-dialogues 8 ไฟล์ 235 เคส · place-scan (ตรงการ์ด · คำการ์ดใน accepted · คำตรงข้าม · cross-pass) 332 เคส ·
+          check-dialogues-03 6680 · self-match 4865 → ไม่ผ่าน 0 · tsc + lint ผ่าน · ui-preview 6 หัวข้อ 200
+        · ข้อเสนอแชททดสอบ (ทำขั้นถัดไป): cafe เทิร์น 3 "Here you go. Take your time!" · cafe เทิร์น 1 "สวัสดีค่ะ ยินดีต้อนรับนะคะ เชิญนั่งเลยค่ะ" ·
+          store/pay เทิร์น 1 ตัด "Is that all?" · grass แกรส vs grasshopper กราส-ฮ็อพ-เพ่อร์ → ใช้แบบการ์ด S3
+        · ถัดไป: Mini Role-play Stage 3 (ตาม spec) → 13.3.4 ภาพ → 13.3.5 เสียง
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
