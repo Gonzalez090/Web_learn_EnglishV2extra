@@ -1,0 +1,96 @@
+{
+  "stage": 3,
+  "lesson": "094-visiting-friends",
+  "characters": [
+    "mom-emma",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look, a letter came for you!",
+      "thai": "ดูสิ มีจดหมายมาถึงหนูด้วย",
+      "thaiPhonetic": "ลุค อะ เล็ท-เท่อร์ เคม ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I got an invitation!",
+      "thai": "ฉันได้บัตรเชิญ",
+      "thaiPhonetic": "ไอ-ก็อท-แอน-อิน-วิ-เท-ชั่น",
+      "acceptedAnswers": [
+        "an invitation",
+        "invitation"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "It's from Leo's family. Dinner at their house at six! What should we take?",
+      "thai": "มาจากครอบครัวลีโอ ชวนไปกินข้าวเย็นที่บ้านตอนหกโมง เราจะเอาอะไรไปดีนะ",
+      "thaiPhonetic": "อิทส์ ฟรอม ลี-โอส์ แฟม-มะ-ลี่ ดิน-เน่อร์ แอท แดร์ เฮาส์ แอท ซิกซ์ วัท ชูด วี เทค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to bring a cake.",
+      "thai": "ฉันจะเอาเค้กไปด้วย",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-บริง-อะ-เค้ก",
+      "acceptedAnswers": [
+        "bring a cake",
+        "bring cake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Good idea! Okay, we're here. This is Leo's house.",
+      "thai": "ความคิดดี เอาล่ะ ถึงแล้ว นี่บ้านลีโอ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย โอ-เค เวียร์ เฮียร์ ดิส อิซ ลี-โอส์ เฮาส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm going to press the doorbell.",
+      "thai": "ฉันจะกดกริ่งประตู",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-เพรส-เดอะ-ดอร์-เบล",
+      "acceptedAnswers": [
+        "press the doorbell",
+        "the doorbell",
+        "doorbell"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Hi! You're here! Come in!",
+      "thai": "หวัดดี มาแล้ว เข้ามาเลย",
+      "thaiPhonetic": "ไฮ ยัวร์ เฮียร์ คัม-อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "This gift is for you.",
+      "thai": "ของขวัญนี้ให้เธอ",
+      "thaiPhonetic": "ดิส-กิฟท์-อิซ-ฟอร์-ยู",
+      "acceptedAnswers": [
+        "this gift",
+        "a gift for you",
+        "gift"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Wow, thank you! Let's eat cake together.",
+      "thai": "ว้าว ขอบใจนะ มากินเค้กด้วยกันเถอะ",
+      "thaiPhonetic": "ว้าว แธงค์-ยู เล็ทส์ อีท เค้ก ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

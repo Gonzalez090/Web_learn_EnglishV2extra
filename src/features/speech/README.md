@@ -8,6 +8,7 @@
   · `mic-level-meter.tsx` (AnalyserNode, role=meter) · `mic-button.tsx` (72px, สี/ไอคอน/ข้อความตามสถานะ, onResult) · ลองที่ `/dev/ui-preview`
 - มีแล้ว (6.4): `fuzzy-match.ts` (ตรวจแบบเจ้าของภาษา: คนละคำไม่ผ่าน, รูปคำ s/ed/ing ผ่าน, คำแทน (accepted) ผ่าน,
   ประโยคเทียบทีละคำ, คำกลับความหมาย on/off · in/out · up/down · open/close · not ไม่ตรงกัน = ไม่ผ่าน (13.3.3f2),
+  เติม "no" ที่คำตอบไม่มี no/not = ไม่ผ่าน ("I have no idea" ← "I have an idea!" · ดูคำที่ได้ยินจริง know ≠ no) (13.3.3j),
   เกณฑ์ผ่าน SPEECH_PASS_THRESHOLD = 80) · `speech-check-state.ts` (กติกาพูดก่อน 1 ครั้งจึงข้ามได้ / ครบ 3 ครั้งไม่ผ่าน / ไมค์ใช้ไม่ได้
   ข้ามได้ทันที / no_speech ไม่นับครั้ง) · `speech-check.tsx` (ข้อพูด: feedback ถูก/ผิด, ได้ยิน vs คำที่ถูก + ปุ่มฟังที่ถูก, ข้าม, ไปต่อ →
   onDone · โหมด repeat สีฟ้า ไม่ตรวจ) · MicButton: mode check/repeat, onError, onStart · รีเซ็ตเมื่อหน้าถูกซ่อน (Activity)

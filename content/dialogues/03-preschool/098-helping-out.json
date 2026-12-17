@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "098-helping-out",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "It's Saturday! Can you help me after lunch?",
+      "thai": "วันเสาร์แล้ว หลังกินข้าวกลางวันช่วยแม่หน่อยได้ไหม",
+      "thaiPhonetic": "อิทส์ แซท-เท่อร์-เดย์ แคน ยู เฮลพ์ มี อาฟ-เท่อร์ ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I can clear the table.",
+      "thai": "ฉันเก็บโต๊ะได้",
+      "thaiPhonetic": "ไอ-แคน-เคลียร์-เดอะ-เท-เบิ้ล",
+      "acceptedAnswers": [
+        "clear the table",
+        "clear"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Thank you! Now, where do the dirty plates go?",
+      "thai": "ขอบใจจ้ะ ทีนี้จานสกปรกต้องเอาไปไว้ไหน",
+      "thaiPhonetic": "แธงค์-ยู นาว แวร์ ดู เดอะ เดอร์-ดี้ เพลทส์ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can load the dishwasher.",
+      "thai": "ฉันใส่จานในเครื่องล้างจานได้",
+      "thaiPhonetic": "ไอ-แคน-โลด-เดอะ-ดิช-วอช-เช่อร์",
+      "acceptedAnswers": [
+        "load the dishwasher",
+        "the dishwasher",
+        "dishwasher"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Great! Now let's go outside. Look at all the leaves on the grass!",
+      "thai": "เยี่ยม ทีนี้ไปข้างนอกกัน ดูใบไม้บนสนามหญ้าสิ",
+      "thaiPhonetic": "เกรท นาว เล็ทส์ โก เอาท์-ไซด์ ลุค แอท ออล เดอะ ลีฟส์ ออน เดอะ แกรส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I can rake the leaves.",
+      "thai": "ฉันกวาดใบไม้ได้",
+      "thaiPhonetic": "ไอ-แคน-เรค-เดอะ-ลีฟส์",
+      "acceptedAnswers": [
+        "rake the leaves",
+        "rake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Wow, the yard is so clean now! Thank you for your help.",
+      "thai": "ว้าว สนามสะอาดแล้ว ขอบใจที่ช่วยนะ",
+      "thaiPhonetic": "ว้าว เดอะ ยาร์ด อิซ โซ คลีน นาว แธงค์-ยู ฟอร์ ยัวร์ เฮลพ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm a good helper!",
+      "thai": "ฉันเป็นผู้ช่วยที่ดี",
+      "thaiPhonetic": "แอม-อะ-กู๊ด-เฮล-เพ่อร์",
+      "acceptedAnswers": [
+        "a good helper",
+        "good helper",
+        "helper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "You're the best helper!",
+      "thai": "หนูเป็นผู้ช่วยที่เก่งที่สุดเลย",
+      "thaiPhonetic": "ยัวร์ เดอะ เบสท์ เฮล-เพ่อร์"
+    }
+  ]
+}

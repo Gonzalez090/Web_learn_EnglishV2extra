@@ -246,7 +246,7 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     previous = current;
   }
   const score = Math.max(0, 1 - previous[t.length] / total) * 100;
-  return missesRequired(h, t, required) || flipsMeaning(h, t) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+  return missesRequired(h, t, required) || flipsMeaning(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
 }
 
 /**
@@ -255,11 +255,19 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
  */
 const OPPOSITES: [string, string][] = [["on", "off"], ["in", "out"], ["up", "down"], ["open", "close"]];
 const NEGATION = "not";
-function flipsMeaning(heard: readonly string[], target: readonly string[], { allowDroppedNot = false } = {}): boolean {
+/**
+ * "no" ที่เติมเข้ามา = ปฏิเสธ ("I have no idea" ← "I have an idea!") (13.3.3j) · ตัด "no" ทิ้งไม่นับ ("Oh no, …" เป็นคำอุทาน)
+ * · ดูคำที่ได้ยินจริง (spoken) เพราะ know → no ในคำพ้องเสียง ("I know the answer" ไม่ใช่ปฏิเสธ)
+ */
+const NO = "no";
+function flipsMeaning(heardText: Normalized, targetText: Normalized, { allowDroppedNot = false } = {}): boolean {
+  const heard = heardText.words;
+  const target = targetText.words;
   const count = (words: readonly string[], word: string) => words.filter((w) => w === word).length;
   const heardNot = count(heard, NEGATION) > 0;
   const targetNot = count(target, NEGATION) > 0;
   if (heardNot !== targetNot && !(allowDroppedNot && targetNot)) return true;
+  if (heardText.spoken.includes(NO) && !target.includes(NO) && !targetNot) return true;
   // นับจำนวน ("Breathe in and breathe out." ← "breathe out and breathe out" = in หาย out เกิน)
   return OPPOSITES.some(([a, b]) =>
     [[a, b], [b, a]].some(([want, other]) => count(heard, want) < count(target, want) && count(heard, other) > count(target, other)),
@@ -322,7 +330,7 @@ export function matchSpeech(
     for (const variant of heardVariants(raw)) {
       const flipsMain =
         flipsTurn(variant.words) ||
-        (!!main && main.words.length > 1 && flipsMeaning(variant.words, main.words, { allowDroppedNot: true }));
+        (!!main && main.words.length > 1 && flipsMeaning(variant, main, { allowDroppedNot: true }));
       for (const target of targets) {
         const pair = pairScore(variant, target.normalized, requiredWords);
         const score = Math.round(flipsMain ? Math.min(pair, NOT_SAME_WORD_MAX) : pair);

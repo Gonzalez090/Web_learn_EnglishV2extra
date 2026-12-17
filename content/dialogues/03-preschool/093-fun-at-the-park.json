@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "lesson": "093-fun-at-the-park",
+  "characters": [
+    "dad-tom",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We're at the park! What do you want to do first?",
+      "thai": "ถึงสวนแล้ว หนูอยากทำอะไรก่อนจ๊ะ",
+      "thaiPhonetic": "เวียร์ แอท เดอะ พาร์ค วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going to climb the monkey bars.",
+      "thai": "ฉันจะปีนราวโหน",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-มัง-กี้-บาร์ส",
+      "acceptedAnswers": [
+        "climb the monkey bars",
+        "the monkey bars",
+        "monkey bars"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Hold on tight! Oh, look. Leo is drawing squares with chalk.",
+      "thai": "จับแน่นๆ นะ อ้าว ดูสิ ลีโอกำลังวาดช่องสี่เหลี่ยมด้วยชอล์ก",
+      "thaiPhonetic": "โฮลด์ ออน ไทท์ โอ ลุค ลี-โอ อิซ ดรอว์-อิ้ง สแควร์ส วิธ ชอค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to play hopscotch.",
+      "thai": "ฉันจะเล่นกระโดดตาราง",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-เพลย์-ฮ็อพ-สก็อช",
+      "acceptedAnswers": [
+        "play hopscotch",
+        "hopscotch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Hop, hop, hop! Phew, I'm so hot now.",
+      "thai": "กระโดด กระโดด กระโดด เฮ้อ ร้อนจังเลย",
+      "thaiPhonetic": "ฮาพ ฮาพ ฮาพ ฟิว แอม โซ ฮ็อท นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm going to run through the sprinkler.",
+      "thai": "ฉันจะวิ่งผ่านสปริงเกลอร์",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-รัน-ธรู-เดอะ-สปริง-เคล่อร์",
+      "acceptedAnswers": [
+        "run through the sprinkler",
+        "the sprinkler",
+        "sprinkler"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Me too! Splash! What's in your bag?",
+      "thai": "ฉันด้วย ซ่า ในกระเป๋าเธอมีอะไร",
+      "thaiPhonetic": "มี ทู สแปลช วัทส์ อิน ยัวร์ แบ็ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm going to throw the frisbee.",
+      "thai": "ฉันจะโยนจานร่อน",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-โธรว์-เดอะ-ฟริส-บี",
+      "acceptedAnswers": [
+        "throw the frisbee",
+        "the frisbee",
+        "frisbee"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "I'll catch it! This is the best day!",
+      "thai": "ฉันจะรับเอง วันนี้สนุกที่สุดเลย",
+      "thaiPhonetic": "ไอล์ แคช อิท ดิส อิซ เดอะ เบสท์ เดย์"
+    }
+  ]
+}

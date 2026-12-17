@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "lesson": "095-review-fun-days-off",
+  "characters": [
+    "mom-emma",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Where are you going tonight?",
+      "thai": "คืนนี้หนูจะไปไหนจ๊ะ",
+      "thaiPhonetic": "แวร์ อาร์ ยู โก-อิ้ง ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going to a sleepover!",
+      "thai": "ฉันจะไปค้างบ้านเพื่อน",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-อะ-สลีพ-โอ-เว่อร์",
+      "acceptedAnswers": [
+        "a sleepover",
+        "sleepover"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes, at Leo's house for his birthday! Get your things ready.",
+      "thai": "ใช่จ้ะ ที่บ้านลีโอ งานวันเกิดของเขา เตรียมของให้พร้อมนะ",
+      "thaiPhonetic": "เยส แอท ลี-โอส์ เฮาส์ ฟอร์ ฮิส เบิร์ธ-เดย์ เก็ท ยัวร์ ธิงส์ เร็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to fill my suitcase.",
+      "thai": "ฉันจะใส่ของในกระเป๋าเดินทาง",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-ฟิล-มาย-ซูท-เคส",
+      "acceptedAnswers": [
+        "fill my suitcase",
+        "my suitcase",
+        "suitcase"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Happy birthday to me! Come and play in the backyard!",
+      "thai": "วันเกิดฉันเอง มาเล่นที่สนามหลังบ้านกัน",
+      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ทู มี คัม แอนด์ เพลย์ อิน เดอะ แบ็ค-ยาร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm going to jump on the trampoline.",
+      "thai": "ฉันจะกระโดดบนแทรมโพลีน",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-จัมพ์-ออน-เดอะ-แทรม-โพ-ลีน",
+      "acceptedAnswers": [
+        "jump on the trampoline",
+        "the trampoline",
+        "trampoline"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good morning! The sleepover is over. Time to go home!",
+      "thai": "อรุณสวัสดิ์จ้ะ ค้างคืนเสร็จแล้ว ได้เวลากลับบ้าน",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เดอะ สลีพ-โอ-เว่อร์ อิซ โอ-เว่อร์ ไทม์ ทู โก โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I stay a little longer?",
+      "thai": "ขออยู่อีกหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-สเตย์-อะ-ลิท-เทิ่ล-ลอง-เก้อร์",
+      "acceptedAnswers": [
+        "stay a little longer",
+        "stay longer",
+        "can i stay"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Just a little! Then say thank you to Leo.",
+      "thai": "อีกนิดเดียวนะ แล้วขอบคุณลีโอด้วย",
+      "thaiPhonetic": "จัสท์ อะ ลิท-เทิ่ล เด็น เซย์ แธงค์-ยู ทู ลี-โอ"
+    }
+  ]
+}

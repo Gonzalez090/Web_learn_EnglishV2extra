@@ -76,10 +76,11 @@
       "kind": "learner",
       "id": "turn-8",
       "text": "I'd like lemonade, please.",
-      "thai": "ขอน้ำมะนาวค่ะ",
+      "thai": "ขอน้ำมะนาวหน่อย",
       "thaiPhonetic": "อายด์-ไลค์-เล็ม-มอน-เนด-พลีส",
       "acceptedAnswers": [
         "lemonade please",
+        "i'd like lemonade",
         "lemonade"
       ]
     },

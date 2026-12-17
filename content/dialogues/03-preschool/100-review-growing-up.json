@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "100-review-growing-up",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Happy graduation day! Tell us what you can do now.",
+      "thai": "สุขสันต์วันจบการศึกษาจ้ะ เล่าให้ทุกคนฟังหน่อยว่าตอนนี้ทำอะไรได้บ้าง",
+      "thaiPhonetic": "แฮป-ปี้ แกรด-จู-เอ-ชั่น เดย์ เทล อัส วัท ยู แคน ดู นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I can make my bed.",
+      "thai": "ฉันจัดเตียงเองได้",
+      "thaiPhonetic": "ไอ-แคน-เมค-มาย-เบ็ด",
+      "acceptedAnswers": [
+        "make my bed",
+        "i make my bed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Great! What else?",
+      "thai": "เก่งมาก แล้วอะไรอีกจ๊ะ",
+      "thaiPhonetic": "เกรท วัท เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can unpack the groceries.",
+      "thai": "ฉันเอาของออกจากถุงได้",
+      "thaiPhonetic": "ไอ-แคน-อัน-แพ็ค-เดอะ-โกร-เซอ-รี่ส์",
+      "acceptedAnswers": [
+        "unpack the groceries",
+        "unpack"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I can do that, too! Can I talk now?",
+      "thai": "ฉันก็ทำได้นะ ขอพูดบ้างได้ไหม",
+      "thaiPhonetic": "ไอ แคน ดู แดท ทู แคน ไอ ทอล์ค นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Go ahead, it's your turn.",
+      "thai": "เชิญเลย ถึงตาเธอแล้ว",
+      "thaiPhonetic": "โก-อะ-เฮด-อิทส์-ยัวร์-เทิร์น",
+      "acceptedAnswers": [
+        "go ahead",
+        "go ahead noah"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Thanks! I can count to one hundred. We're all so big now!",
+      "thai": "ขอบใจ ฉันนับถึงหนึ่งร้อยได้ พวกเราโตกันหมดแล้ว",
+      "thaiPhonetic": "แธงค์ส ไอ แคน เคานท์ ทู วัน ฮัน-เดร็ด เวียร์ ออล โซ บิ๊ก นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I can learn new things.",
+      "thai": "ฉันเรียนรู้สิ่งใหม่ๆ ได้",
+      "thaiPhonetic": "ไอ-แคน-เลิร์น-นิว-ธิงส์",
+      "acceptedAnswers": [
+        "learn new things",
+        "i can learn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Yes! You're all ready for kindergarten!",
+      "thai": "ใช่แล้ว ทุกคนพร้อมไปโรงเรียนอนุบาลแล้วจ้ะ",
+      "thaiPhonetic": "เยส ยัวร์ ออล เร็ด-ดี้ ฟอร์ คิน-เด้อร์-การ์-เดิ่น"
+    }
+  ]
+}

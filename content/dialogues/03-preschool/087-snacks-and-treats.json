@@ -17,10 +17,12 @@
       "kind": "learner",
       "id": "turn-2",
       "text": "I'd like a cupcake, please.",
-      "thai": "ขอคัพเค้กหนึ่งชิ้นค่ะ",
+      "thai": "ขอคัพเค้กหนึ่งชิ้น",
       "thaiPhonetic": "อายด์-ไลค์-อะ-คัพ-เค้ก-พลีส",
       "acceptedAnswers": [
         "a cupcake",
+        "i'd like a cupcake",
+        "a cupcake please",
         "cupcake"
       ]
     },
@@ -36,10 +38,12 @@
       "kind": "learner",
       "id": "turn-4",
       "text": "I'd like apple pie, please.",
-      "thai": "ขอพายแอปเปิ้ลครับ",
+      "thai": "ขอพายแอปเปิ้ลหน่อย",
       "thaiPhonetic": "อายด์-ไลค์-แอป-เปิ้ล-พาย-พลีส",
       "acceptedAnswers": [
         "apple pie",
+        "i'd like apple pie",
+        "apple pie please",
         "pie"
       ]
     },
@@ -55,10 +59,12 @@
       "kind": "learner",
       "id": "turn-6",
       "text": "I'd like a bagel, please.",
-      "thai": "ขอเบเกิลหนึ่งชิ้นครับ",
+      "thai": "ขอเบเกิลหนึ่งชิ้น",
       "thaiPhonetic": "อายด์-ไลค์-อะ-เบ-เกิ้ล-พลีส",
       "acceptedAnswers": [
         "a bagel",
+        "i'd like a bagel",
+        "a bagel please",
         "bagel"
       ]
     },
@@ -78,6 +84,7 @@
       "thaiPhonetic": "แคน-ไอ-แฮฟ-ซัม-แคน-ดี้",
       "acceptedAnswers": [
         "some candy",
+        "can i have candy",
         "candy"
       ]
     },

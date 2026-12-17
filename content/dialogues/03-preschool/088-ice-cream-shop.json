@@ -17,10 +17,11 @@
       "kind": "learner",
       "id": "turn-2",
       "text": "I'd like vanilla, please.",
-      "thai": "ขอรสวานิลลาค่ะ",
+      "thai": "ขอรสวานิลลา",
       "thaiPhonetic": "อายด์-ไลค์-วะ-นิล-ล่า-พลีส",
       "acceptedAnswers": [
         "vanilla please",
+        "i'd like vanilla",
         "vanilla"
       ]
     },
@@ -36,10 +37,12 @@
       "kind": "learner",
       "id": "turn-4",
       "text": "I'd like a cone, please.",
-      "thai": "ขอแบบโคนค่ะ",
+      "thai": "ขอแบบโคน",
       "thaiPhonetic": "อายด์-ไลค์-อะ-โคน-พลีส",
       "acceptedAnswers": [
         "a cone",
+        "i'd like a cone",
+        "a cone please",
         "cone"
       ]
     },
@@ -55,7 +58,7 @@
       "kind": "learner",
       "id": "turn-6",
       "text": "Two scoops, please!",
-      "thai": "ขอสองก้อนครับ",
+      "thai": "ขอสองก้อน",
       "thaiPhonetic": "ทู-สกูพส์-พลีส",
       "acceptedAnswers": [
         "two scoops",
@@ -74,10 +77,11 @@
       "kind": "learner",
       "id": "turn-8",
       "text": "I'd like a cherry on top.",
-      "thai": "ขอเชอร์รี่ข้างบนด้วยค่ะ",
+      "thai": "ขอเชอร์รี่ข้างบนด้วย",
       "thaiPhonetic": "อายด์-ไลค์-อะ-เชอร์-รี่-ออน-ท็อป",
       "acceptedAnswers": [
         "a cherry on top",
+        "i'd like a cherry",
         "a cherry",
         "cherry"
       ]

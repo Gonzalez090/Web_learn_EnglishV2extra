@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "099-ready-for-kindergarten",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Next week is a big day. Where are you going?",
+      "thai": "สัปดาห์หน้าเป็นวันสำคัญ หนูจะไปไหนจ๊ะ",
+      "thaiPhonetic": "เน็กซ์ วีค อิซ อะ บิ๊ก เดย์ แวร์ อาร์ ยู โก-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going to kindergarten!",
+      "thai": "ฉันจะไปโรงเรียนอนุบาล",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-คิน-เด้อร์-การ์-เดิ่น",
+      "acceptedAnswers": [
+        "going to kindergarten",
+        "kindergarten"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes! Here's a new notebook. What can you write?",
+      "thai": "ใช่แล้ว นี่สมุดเล่มใหม่ หนูเขียนอะไรได้บ้าง",
+      "thaiPhonetic": "เยส เฮียร์ส อะ นิว โน้ต-บุ๊ค วัท แคน ยู ไรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can write my name.",
+      "thai": "ฉันเขียนชื่อตัวเองได้",
+      "thaiPhonetic": "ไอ-แคน-ไรท์-มาย-เนม",
+      "acceptedAnswers": [
+        "write my name",
+        "i write my name"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Beautiful! Now let's sing a song together.",
+      "thai": "สวยมาก ทีนี้มาร้องเพลงด้วยกัน",
+      "thaiPhonetic": "บิว-ที-ฟูล นาว เล็ทส์ ซิง อะ ซอง ทู-เก็ด-เธ่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I can sing the alphabet.",
+      "thai": "ฉันร้องเพลงตัวอักษรได้",
+      "thaiPhonetic": "ไอ-แคน-ซิง-ดิ-แอล-ฟะ-เบ็ท",
+      "acceptedAnswers": [
+        "sing the alphabet",
+        "the alphabet",
+        "alphabet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Wow, how are you so good?",
+      "thai": "ว้าว ทำไมเก่งขนาดนี้",
+      "thaiPhonetic": "ว้าว ฮาว อาร์ ยู โซ กู๊ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I practice every day.",
+      "thai": "ฉันฝึกทุกวัน",
+      "thaiPhonetic": "ไอ-แพร็ค-ทิส-เอฟ-วรี-เดย์",
+      "acceptedAnswers": [
+        "practice every day",
+        "i practice",
+        "practice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "You're ready for kindergarten!",
+      "thai": "หนูพร้อมไปโรงเรียนอนุบาลแล้วจ้ะ",
+      "thaiPhonetic": "ยัวร์ เร็ด-ดี้ ฟอร์ คิน-เด้อร์-การ์-เดิ่น"
+    }
+  ]
+}

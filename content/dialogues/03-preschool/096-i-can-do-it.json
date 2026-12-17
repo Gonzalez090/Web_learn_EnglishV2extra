@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "096-i-can-do-it",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Breakfast time! Let me put butter on your bread.",
+      "thai": "ได้เวลากินข้าวเช้า ให้พ่อทาเนยบนขนมปังให้นะ",
+      "thaiPhonetic": "เบร็ค-ฟัสท์ ไทม์ เล็ท มี พุท บัท-เท่อร์ ออน ยัวร์ เบรด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I can spread the butter by myself.",
+      "thai": "ฉันทาเนยเองได้",
+      "thaiPhonetic": "ไอ-แคน-สเปร็ด-เดอะ-บัท-เท่อร์-บาย-มาย-เซลฟ์",
+      "acceptedAnswers": [
+        "spread the butter",
+        "i can spread the butter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Great! Now let me help you with your shoes.",
+      "thai": "เก่งมาก ทีนี้ให้พ่อช่วยใส่รองเท้านะ",
+      "thaiPhonetic": "เกรท นาว เล็ท มี เฮลพ์ ยู วิธ ยัวร์ ชูส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can do it myself!",
+      "thai": "ฉันทำเองได้",
+      "thaiPhonetic": "ไอ-แคน-ดู-อิท-มาย-เซลฟ์",
+      "acceptedAnswers": [
+        "do it myself",
+        "i do it myself"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Can you tie them, too?",
+      "thai": "ผูกเชือกเองได้ด้วยเหรอ",
+      "thaiPhonetic": "แคน ยู ไท เดม ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I can tie my shoes by myself.",
+      "thai": "ฉันผูกเชือกรองเท้าเองได้",
+      "thaiPhonetic": "ไอ-แคน-ไท-มาย-ชูส์-บาย-มาย-เซลฟ์",
+      "acceptedAnswers": [
+        "tie my shoes",
+        "i can tie my shoes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Wow, you're so big now! Let's get in the car.",
+      "thai": "ว้าว โตแล้วนะเนี่ย ขึ้นรถกันเถอะ",
+      "thaiPhonetic": "ว้าว ยัวร์ โซ บิ๊ก นาว เล็ทส์ เก็ท อิน เดอะ คาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I can buckle my seatbelt.",
+      "thai": "ฉันคาดเข็มขัดนิรภัยได้",
+      "thaiPhonetic": "ไอ-แคน-บัค-เคิ่ล-มาย-ซีท-เบลท์",
+      "acceptedAnswers": [
+        "buckle my seatbelt",
+        "buckle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Click! You can do so many things!",
+      "thai": "คลิก หนูทำได้ตั้งหลายอย่างเลย",
+      "thaiPhonetic": "คลิก ยู แคน ดู โซ เม-นี่ ธิงส์"
+    }
+  ]
+}

@@ -17,10 +17,11 @@
       "kind": "learner",
       "id": "turn-2",
       "text": "I'd like hot chocolate, please.",
-      "thai": "ขอช็อกโกแลตร้อนค่ะ",
+      "thai": "ขอช็อกโกแลตร้อนหน่อย",
       "thaiPhonetic": "อายด์-ไลค์-ฮ็อท-ช็อค-โก-แล็ท-พลีส",
       "acceptedAnswers": [
         "hot chocolate please",
+        "i'd like hot chocolate",
         "hot chocolate"
       ]
     },
@@ -40,6 +41,7 @@
       "thaiPhonetic": "เทค-อะ-ลิท-เทิ่ล-ซิพ",
       "acceptedAnswers": [
         "a little sip",
+        "take a sip",
         "sip"
       ]
     },
@@ -55,10 +57,12 @@
       "kind": "learner",
       "id": "turn-6",
       "text": "I'd like a donut, please.",
-      "thai": "ขอโดนัทหนึ่งชิ้นครับ",
+      "thai": "ขอโดนัทหนึ่งชิ้น",
       "thaiPhonetic": "อายด์-ไลค์-อะ-โด-นัท-พลีส",
       "acceptedAnswers": [
         "a donut",
+        "i'd like a donut",
+        "a donut please",
         "donut"
       ]
     },
@@ -78,6 +82,7 @@
       "thaiPhonetic": "แคน-ไอ-แฮฟ-เซ็ค-คั่นส์-พลีส",
       "acceptedAnswers": [
         "have seconds",
+        "can i have seconds",
         "seconds"
       ]
     },

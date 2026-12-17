@@ -2260,6 +2260,24 @@
         · แชททดสอบรอบ 1 ไม่ผ่าน: S2 037 "blow in the candles" ยัง 87 (คำตอบหลัก "Blow candles!" ไม่มี in/out) → เพิ่ม flipsTurn:
           คำในคู่ตรงข้ามที่ไม่มีในคำตอบไหนของเทิร์น แต่คำคู่ของมันมี = กลับความหมาย (≤70) · 012 "breathe in" ยังผ่าน (อยู่ในคำตอบ) ·
           + ข้อเสนอ: 065 เทิร์น 5 "What is he holding?" · 062 + "she's wearing a uniform" · ตรวจซ้ำ 4573 เคส / สแกน 179 / speech-f 5571 → 0
+  - [x] 13.3.3j บทสนทนาบท 091–100 (วันหยุด/จัดกระเป๋า/สวน/เยี่ยมบ้านเพื่อน · ทำเองได้/ผลัดกัน/ช่วยงานบ้าน/พร้อมไปอนุบาล) + ข้อเสนอ 13.3.3i ก–จ (เนื้อหา + โค้ด) — แชททดสอบผ่าน 2026-12-17
+        (ข้อ 1–6 ผ่าน · เล่นครบ 091–100 console ไม่มี error · "i have no idea" 70 · "i don't know the answer" 70 · คำตอบใหม่ไม่ผ่านเทิร์นอื่น · บัญชีจริงไม่ได้เขียน)
+        · dialogues-03j-data.mjs · ตัวละคร: ครู Anna + Noah (091, 097, 100) · แม่ (092, 098, 099) · พ่อ + Leo (093) · แม่ + Leo (094, 095) · พ่อ (096)
+        · การ์ดที่ประโยคต่างกันคำเดียวใช้ใบเดียวต่อบท (soccer/basketball/piano · sleepover/playdate · monkey bars/jungle gym · doorbell/ring · swap/trade ·
+          write my name/write the number five)
+        · ก) fuzzy-match.ts flipsMeaning: ได้ยิน "no" แต่คำตอบไม่มี no/not = กลับความหมาย (≤70) → 081 "i have no idea" ไม่ผ่าน (70) ·
+          ดูคำที่ได้ยินจริง (spoken) เพราะ know → no ในคำพ้องเสียง ("I know the answer" ยัง 100) · ตัด no ทิ้งไม่นับ ("Oh no, …") ·
+          "No, thank you" / "no salad" (คำตอบหลักมี not) ยังผ่าน · README speech อัปเดต
+        · ข) accepted "i'd like X" / "X please" (086–088, 090) · ค) คำแปลประโยคสั้นการ์ด S3 ตัด ค่ะ/ครับ 16 ใบ (เช่น ขอน้ำมะนาวหน่อย ·
+          ขอโดนัทหนึ่งชิ้น · ขอสองก้อน) → เทิร์นผู้เรียน 086–090 sync ตามการ์ด · ง) 089 Max "Oh, my spoon is so full. The soup is going to fall!" ·
+          จ) accepted 082 why does it float/melt · 083 it needs a new battery · 087 can i have candy · 088 i'd like a cherry ·
+          089 don't slurp your soup / please don't slurp · 090 take a sip / can i have seconds · (ไม่แก้) 090 "give a little sip" 85 — give/take ไม่อยู่ในคู่ตรงข้าม
+        · EXTRA +17 คำ (bean click drawing gets graduation hundred i'll line missed notebook plates smart squares staying talk their tight) · audit = 0
+        · ตรวจ: check-dialogues-03 6680 เคส (001–100) · สแกนคำตรงข้าม 244 แบบ ผ่าน 0 · cross-pass 0 · check-dialogues-02 1583 · check-speech-f 6004 →
+          ไม่ผ่าน 0 · self-match การ์ด S1–S3 + คำตอบบทสนทนาทุกตัว 4797 รายการ ได้ 100 หมด (มี no/know 19) · tsc + lint ผ่าน
+        · ไฟล์เดิมที่เปลี่ยน: บทสนทนา 082, 083, 086–090 · content/vocab/03-preschool.json (phrase.th 16 ใบ)
+        · ข้อสังเกตแชททดสอบ (ไว้ 13.3.3k): 094 "a cake" ได้ 35 — เพิ่มไม่ได้ (accepted ต้องมีคำการ์ด bring) · 093 คำอ่าน Hop ฮาพ (การ์ด S1/S2) vs hopscotch ฮ็อพ-สก็อช → ใช้แบบ S3
+        · ถัดไป: 13.3.3k บทสนทนาสถานที่ที่เปิดใน Stage 3 → Mini Role-play
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

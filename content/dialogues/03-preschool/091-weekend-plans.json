@@ -1,0 +1,96 @@
+{
+  "stage": 3,
+  "lesson": "091-weekend-plans",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's Friday! What are you going to do this weekend?",
+      "thai": "วันนี้วันศุกร์แล้ว สุดสัปดาห์นี้หนูจะทำอะไรจ๊ะ",
+      "thaiPhonetic": "อิทส์ ฟราย-เดย์ วัท อาร์ ยู โก-อิ้ง ทู ดู ดิส วีค-เอ็นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going hiking with Dad.",
+      "thai": "ฉันจะไปเดินป่ากับพ่อ",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ไฮ-คิ้ง-วิธ-แดด",
+      "acceptedAnswers": [
+        "going hiking",
+        "hiking with dad",
+        "hiking"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "That sounds fun! What about Sunday?",
+      "thai": "ฟังดูสนุกนะ แล้ววันอาทิตย์ล่ะ",
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน วัท อะ-เบาท์ ซัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to play soccer.",
+      "thai": "ฉันจะไปเตะฟุตบอล",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-เพลย์-ซ็อค-เก้อร์",
+      "acceptedAnswers": [
+        "play soccer",
+        "soccer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Me too! And on Saturday night, we're all staying at Leo's house. Are you coming?",
+      "thai": "ฉันด้วย แล้วคืนวันเสาร์ พวกเราจะไปนอนบ้านลีโอกัน เธอไปด้วยไหม",
+      "thaiPhonetic": "มี ทู แอนด์ ออน แซท-เท่อร์-เดย์ ไนท์ เวียร์ ออล สเตย์-อิ้ง แอท ลี-โอส์ เฮาส์ อาร์ ยู คัม-มิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm going to a sleepover!",
+      "thai": "ฉันจะไปค้างบ้านเพื่อน",
+      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-อะ-สลีพ-โอ-เว่อร์",
+      "acceptedAnswers": [
+        "a sleepover",
+        "sleepover"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "How fun! What will you do at Leo's house?",
+      "thai": "สนุกจัง แล้วที่บ้านลีโอจะทำอะไรกันจ๊ะ",
+      "thaiPhonetic": "ฮาว ฟัน วัท วิล ยู ดู แอท ลี-โอส์ เฮาส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We're going to watch a movie.",
+      "thai": "เราจะไปดูหนัง",
+      "thaiPhonetic": "เวียร์-โก-อิ้ง-ทู-ว็อช-อะ-มู-วี่",
+      "acceptedAnswers": [
+        "watch a movie",
+        "a movie",
+        "movie"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Have a great weekend, everyone!",
+      "thai": "ขอให้ทุกคนสนุกกับวันหยุดนะจ๊ะ",
+      "thaiPhonetic": "แฮฟ อะ เกรท วีค-เอ็นด์ เอฟ-วรี-วัน"
+    }
+  ]
+}

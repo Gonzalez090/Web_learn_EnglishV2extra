@@ -21,6 +21,8 @@
       "thai": "อย่าซดซุปเสียงดังนะ",
       "thaiPhonetic": "พลีส-โดนท์-สเลิร์พ-ยัวร์-ซุป",
       "acceptedAnswers": [
+        "don't slurp your soup",
+        "please don't slurp",
         "don't slurp",
         "slurp"
       ]
@@ -29,9 +31,9 @@
       "kind": "character",
       "characterId": "brother-max",
       "id": "turn-3",
-      "text": "Oops, sorry! Hey, there's soup on your spoon. It's going to fall!",
-      "thai": "อุ๊บส์ ขอโทษ เฮ้ มีซุปอยู่บนช้อนเธอ มันกำลังจะหกแล้ว",
-      "thaiPhonetic": "อุ๊พส์ ซา-รี่ เฮ แดร์ส ซุป ออน ยัวร์ สปูน อิทส์ โก-อิ้ง ทู ฟอล"
+      "text": "Oops, sorry! Oh, my spoon is so full. The soup is going to fall!",
+      "thai": "อุ๊บส์ ขอโทษ อ้าว ช้อนฉันเต็มเลย ซุปกำลังจะหกแล้ว",
+      "thaiPhonetic": "อุ๊พส์ ซา-รี่ โอ มาย สปูน อิซ โซ ฟูล เดอะ ซุป อิซ โก-อิ้ง ทู ฟอล"
     },
     {
       "kind": "learner",
