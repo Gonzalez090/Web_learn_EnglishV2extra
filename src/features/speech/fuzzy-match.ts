@@ -9,6 +9,7 @@
  * - ประโยค: เทียบทีละคำ (weighted word edit distance) — คำเนื้อหาผิด/หาย หัก 1.5, คำเล็ก (the, a, is …) 0.3,
  *   รูปคำ (lift/lifts) หัก 0.15 × น้ำหนัก · คำเกิน 0.5 (คำเล็ก 0.3)
  *   · เติม a/an/the เองหัก 0.05 · คำใน required (คำของการ์ดในวลี) นับเป็นคำเนื้อหาเสมอ
+ *   · คำกลับความหมาย (on↔off, in↔out, up↔down, open↔close) หรือ not มี/ไม่มีไม่ตรงกัน → ไม่เกิน 70 (ไม่ผ่าน)
  * - ก่อนเทียบ (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (I'm = I am, don't = do not, what's = what is) · คำพ้องเสียง → ตัวแทนเดียวกัน
  *   (high/hi, too/two/to, ya/you — 13.2.1f)
  * ผ่านเมื่อคะแนน ≥ SPEECH_PASS_THRESHOLD (ผู้ใช้กำหนดให้มีเกณฑ์เป็นเปอร์เซ็นต์ — 6.4 ใช้ 80)
@@ -245,7 +246,22 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     previous = current;
   }
   const score = Math.max(0, 1 - previous[t.length] / total) * 100;
-  return missesRequired(h, t, required) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+  return missesRequired(h, t, required) || flipsMeaning(h, t) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+}
+
+/**
+ * คำสั้นที่กลับความหมายทั้งประโยค (13.3.3f2): on/in/up เป็นคำเล็กหักน้อย · เติม not หักแค่คำเกิน
+ * → "Let's get off the bus." เคยได้ 92 ที่เทิร์น "Let's get on the bus." · ไม่ตรงกัน = ไม่ผ่าน
+ */
+const OPPOSITES: [string, string][] = [["on", "off"], ["in", "out"], ["up", "down"], ["open", "close"]];
+const NEGATION = "not";
+function flipsMeaning(heard: readonly string[], target: readonly string[]): boolean {
+  const count = (words: readonly string[], word: string) => words.filter((w) => w === word).length;
+  if ((count(heard, NEGATION) > 0) !== (count(target, NEGATION) > 0)) return true;
+  // นับจำนวน ("Breathe in and breathe out." ← "breathe out and breathe out" = in หาย out เกิน)
+  return OPPOSITES.some(([a, b]) =>
+    [[a, b], [b, a]].some(([want, other]) => count(heard, want) < count(target, want) && count(heard, other) > count(target, other)),
+  );
 }
 
 /**
