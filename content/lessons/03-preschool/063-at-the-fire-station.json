@@ -4,7 +4,7 @@
   "number": 63,
   "kind": "lesson",
   "title": {"th": "สถานีดับเพลิง", "en": "At the fire station"},
-  "situation": {"th": "ห้องเรียนไปเที่ยวสถานีดับเพลิง ดูนักดับเพลิงไถลลงเสา เปิดไซเรน และฉีดน้ำจากสายยาง", "en": "The class visits a fire station and watches firefighters slide down the pole, turn on the siren and spray water from the hose."},
+  "situation": {"th": "ครูพาเด็กๆ ไปเที่ยวสถานีดับเพลิง ดูนักดับเพลิงไถลลงเสา เปิดไซเรน และฉีดน้ำจากสายยาง", "en": "The class visits a fire station and watches firefighters slide down the pole, turn on the siren and spray water from the hose."},
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["fire", "smoke", "hose", "siren", "rescue", "fire-station", "spray", "pole"],

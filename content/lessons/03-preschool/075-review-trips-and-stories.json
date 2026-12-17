@@ -1,0 +1,13 @@
+{
+  "slug": "075-review-trips-and-stories",
+  "stage": 3,
+  "number": 75,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เที่ยวแล้วเล่า", "en": "Review: trips and stories"},
+  "situation": {"th": "ทบทวนคำจากบท 71–74 ในวันที่ลูกทำสมุดภาพเล่าเรื่องการเที่ยวช่วงปิดเทอม", "en": "Review words from lessons 71–74 as the child makes a picture book about their school holiday trips."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["theme-park", "aquarium", "picnic", "trip", "carousel", "ferris-wheel", "roller-coaster", "cotton-candy", "camping", "tent", "campfire", "marshmallow", "flashlight", "sleeping-bag", "forest", "river", "city", "apartment", "skyscraper", "elevator", "escalator", "statue", "traffic", "sign", "tell", "happen", "remember", "forget", "show", "fun", "photo", "special"],
+  "reviewOf": ["071-a-fun-day-out", "072-a-camping-trip", "073-a-visit-to-the-city", "074-what-happened"],
+  "games": ["listen-and-pick-scene", "sound-memory", "listen-and-pick-picture", "say-the-sentence", "tap-the-picture", "say-it"]
+}

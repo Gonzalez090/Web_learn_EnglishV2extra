@@ -1,0 +1,12 @@
+{
+  "slug": "072-a-camping-trip",
+  "stage": 3,
+  "number": 72,
+  "kind": "lesson",
+  "title": {"th": "ไปตั้งแคมป์", "en": "A camping trip"},
+  "situation": {"th": "ครอบครัวไปตั้งแคมป์ริมแม่น้ำ นั่งรอบกองไฟ ปิ้งมาร์ชเมลโล่ แล้วนอนในถุงนอนในเต็นท์", "en": "The family camps by a river, sits around the campfire, roasts marshmallows and sleeps in sleeping bags in the tent."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["camping", "tent", "campfire", "marshmallow", "flashlight", "sleeping-bag", "forest", "river"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+}

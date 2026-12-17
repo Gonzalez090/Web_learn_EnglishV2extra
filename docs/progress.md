@@ -2130,6 +2130,17 @@
           (B) คำ first: searchQuery "child first place winner" (ชนะที่หนึ่ง) ขัดกับ phrase/ex (ลำดับขั้น) → ทำภาพแนวลำดับขั้น ·
           (C) tag look-alike: tomorrow + look-alike-calendar · morning ~ sunshine/sunny · few + look-alike-cookie (มินิเกมรวมข้าม stage) ·
           063 "ห้องเรียนไปเที่ยว…" → "ครูพาเด็กๆ ไปเที่ยว…"
+  - [x] 13.3.2j บทเรียน Stage 3 บท 071–080 + แก้เกมคำนามธรรม (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ตัวตรวจแยก 80 บท ISSUES 0 · จำลองเกมรูป 36,800 รอบ ภาพคล้ายชนกัน 0 · บัญชีจริงไม่ได้เขียน)
+        · หน่วยเที่ยว/เล่าเรื่อง (071–074 + ทบทวน 075) · หน่วยรูปทรง/ขนาด/สัมผัส/ตรงข้าม (076–079 + ทบทวน 080)
+        · เกมที่เล่นจริง: 071 say-the-sentence · 072 scene · 073 tap-the-picture · 074 say-the-sentence · 075 listen-and-pick-picture + say-the-sentence ·
+          076 say-it (รูปทรงเห็นชัดจากภาพ) · 077 say-the-sentence · 078 tap-the-picture · 079 listen-and-pick-picture · 080 sound-memory + say-the-sentence
+        · ชื่อ 077 "ตัวไหนใหญ่กว่า / Which is bigger?" (ตัวตรวจจับ "ใหญ่และเล็ก / Big and small" ซ้ำ S1 บท 017)
+        · ข้อเสนอ 13.3.2i: (A) say-it กับคำนามธรรม → 049 say-the-sentence · 069 listen-and-pick-picture · 070 say-the-sentence + listen-and-pick-picture ·
+          (B) first searchQuery → "child brushing teeth first step of morning routine" (เอา look-alike-win ออก) ·
+          (C) tag: tomorrow + look-alike-calendar · morning + look-alike-sunny · few + look-alike-cookie · game/rules/whose (ภาพเกมกระดานเหมือนกัน) + look-alike-boardgame ·
+          063 situation ไทย → "ครูพาเด็กๆ ไปเที่ยวสถานีดับเพลิง…"
+        · ตรวจ: บทเรียน 1456 จุดผ่าน (80 บท) · คำศัพท์ 6394 จุดผ่าน
+        · หมายเหตุแชททดสอบ (ไว้ตอนเลือกภาพ 13.3.4): 076 say-it — shape (ภาพรวมรูปทรง), corner (มุมห้อง), diamond (ว่าว) อาจเดายาก → เลือกภาพให้ชัด
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

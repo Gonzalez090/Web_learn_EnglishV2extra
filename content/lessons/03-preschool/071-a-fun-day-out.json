@@ -1,0 +1,12 @@
+{
+  "slug": "071-a-fun-day-out",
+  "stage": 3,
+  "number": 71,
+  "kind": "lesson",
+  "title": {"th": "วันเที่ยวแสนสนุก", "en": "A fun day out"},
+  "situation": {"th": "วันจันทร์ลูกเล่าให้ครูฟังว่าเมื่อวานไปสวนสนุก นั่งม้าหมุน รถไฟเหาะ และกินสายไหมสีชมพู", "en": "On Monday the child tells the teacher about yesterday at the theme park: the carousel, the roller coaster and pink cotton candy."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["theme-park", "aquarium", "picnic", "trip", "carousel", "ferris-wheel", "roller-coaster", "cotton-candy"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

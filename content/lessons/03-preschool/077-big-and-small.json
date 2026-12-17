@@ -1,0 +1,12 @@
+{
+  "slug": "077-big-and-small",
+  "stage": 3,
+  "number": 77,
+  "kind": "lesson",
+  "title": {"th": "ตัวไหนใหญ่กว่า", "en": "Which is bigger?"},
+  "situation": {"th": "ลูกเปรียบเทียบขนาดของสิ่งต่างๆ ฟักทองยักษ์ มดตัวจิ๋ว และหมาที่ตัวใหญ่กว่าแมว", "en": "The child compares sizes: a giant pumpkin, a tiny ant and a dog that is bigger than the cat."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["size", "huge", "tiny", "giant", "medium", "than", "wide", "deep"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

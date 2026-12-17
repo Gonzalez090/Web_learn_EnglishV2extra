@@ -1,0 +1,12 @@
+{
+  "slug": "078-how-does-it-feel",
+  "stage": 3,
+  "number": 78,
+  "kind": "lesson",
+  "title": {"th": "จับแล้วรู้สึกอย่างไร", "en": "How does it feel?"},
+  "situation": {"th": "ลูกเล่นกล่องปริศนา เอามือจับของแล้วบอกว่ารู้สึกอย่างไร ลื่น ขรุขระ นุ่มฟู หรือมีหนาม", "en": "The child plays a mystery box game, touching things and saying how they feel: smooth, rough, fluffy or prickly."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["smooth", "rough", "fluffy", "bumpy", "squishy", "slimy", "prickly", "fuzzy"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture"]
+}

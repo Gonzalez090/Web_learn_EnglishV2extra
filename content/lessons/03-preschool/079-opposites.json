@@ -1,0 +1,12 @@
+{
+  "slug": "079-opposites",
+  "stage": 3,
+  "number": 79,
+  "kind": "lesson",
+  "title": {"th": "คำตรงข้าม", "en": "Opposites"},
+  "situation": {"th": "ลูกกับพ่อเล่นเกมคำตรงข้าม หนังสือหนาหรือบาง บ้านใกล้หรือไกล ยกมือซ้ายหรือมือขวา", "en": "The child and Dad play an opposites game: a thick or thin book, near or far, raise your left hand or your right hand."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["thick", "thin", "near", "far", "same", "different", "left", "right"],
+  "games": ["listen-and-pick-picture", "listen-and-pick-scene", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

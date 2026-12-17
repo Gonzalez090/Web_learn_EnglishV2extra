@@ -1,0 +1,12 @@
+{
+  "slug": "074-what-happened",
+  "stage": 3,
+  "number": 74,
+  "kind": "lesson",
+  "title": {"th": "เล่าให้ฟังหน่อย", "en": "Guess what happened!"},
+  "situation": {"th": "ตอนกินข้าวเย็น ลูกเล่าเรื่องสนุกของวันนี้ให้ยายฟัง และเอารูปที่ถ่ายมาให้ดู", "en": "At dinner the child tells Grandma about their fun day and shows her a photo they took."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["tell", "happen", "remember", "forget", "show", "fun", "photo", "special"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

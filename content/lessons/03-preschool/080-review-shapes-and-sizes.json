@@ -1,0 +1,13 @@
+{
+  "slug": "080-review-shapes-and-sizes",
+  "stage": 3,
+  "number": 80,
+  "kind": "review",
+  "title": {"th": "ทบทวน: รูปทรงและขนาด", "en": "Review: shapes and sizes"},
+  "situation": {"th": "ทบทวนคำจากบท 76–79 ในวันที่ห้องเรียนเล่นเกมล่าสมบัติหาของตามคำใบ้", "en": "Review words from lessons 76–79 on a classroom treasure hunt where the children find things from clues."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["shape", "square", "triangle", "rectangle", "heart", "oval", "diamond", "corner", "size", "huge", "tiny", "giant", "medium", "than", "wide", "deep", "smooth", "rough", "fluffy", "bumpy", "squishy", "slimy", "prickly", "fuzzy", "thick", "thin", "near", "far", "same", "different", "left", "right"],
+  "reviewOf": ["076-shapes", "077-big-and-small", "078-how-does-it-feel", "079-opposites"],
+  "games": ["listen-and-pick-scene", "sound-memory", "say-the-sentence", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

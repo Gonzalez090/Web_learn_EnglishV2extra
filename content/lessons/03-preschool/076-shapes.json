@@ -1,0 +1,12 @@
+{
+  "slug": "076-shapes",
+  "stage": 3,
+  "number": 76,
+  "kind": "lesson",
+  "title": {"th": "รูปทรงรอบตัว", "en": "Shapes all around"},
+  "situation": {"th": "ลูกกับแม่เดินหารูปทรงในบ้าน ประตูเป็นสี่เหลี่ยมผืนผ้า ไข่เป็นวงรี ว่าวเป็นรูปข้าวหลามตัด", "en": "The child and Mom hunt for shapes at home: the door is a rectangle, an egg is an oval and the kite is a diamond."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["shape", "square", "triangle", "rectangle", "heart", "oval", "diamond", "corner"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}

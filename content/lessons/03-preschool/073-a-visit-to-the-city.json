@@ -1,0 +1,12 @@
+{
+  "slug": "073-a-visit-to-the-city",
+  "stage": 3,
+  "number": 73,
+  "kind": "lesson",
+  "title": {"th": "ไปเที่ยวในเมืองใหญ่", "en": "A visit to the big city"},
+  "situation": {"th": "ลูกไปหาคุณตาที่อพาร์ตเมนต์ในเมืองใหญ่ ขึ้นลิฟต์ ขึ้นบันไดเลื่อน และเห็นตึกระฟ้า", "en": "The child visits Grandpa's apartment in the big city, rides the elevator and the escalator and sees a skyscraper."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["city", "apartment", "skyscraper", "elevator", "escalator", "statue", "traffic", "sign"],
+  "games": ["tap-the-picture", "listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it"]
+}

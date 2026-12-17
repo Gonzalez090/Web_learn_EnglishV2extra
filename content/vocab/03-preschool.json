@@ -5320,7 +5320,7 @@
       "searchQuery": "family playing board game",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play"]
+      "tags": ["play", "look-alike-boardgame"]
     },
     {
       "id": "hide-and-seek",
@@ -5439,7 +5439,7 @@
       "searchQuery": "kids board game turn",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play"]
+      "tags": ["play", "look-alike-boardgame"]
     },
     {
       "id": "buy",
@@ -5609,7 +5609,7 @@
       "searchQuery": "few cookies in jar",
       "stage": 3,
       "lesson": "052-how-many",
-      "tags": ["numbers"]
+      "tags": ["numbers", "look-alike-cookie"]
     },
     {
       "id": "enough",
@@ -7088,7 +7088,7 @@
       "searchQuery": "sunny morning bedroom window",
       "stage": 3,
       "lesson": "066-day-and-night",
-      "tags": ["time", "look-alike-sunset"]
+      "tags": ["time", "look-alike-sunset", "look-alike-sunny"]
     },
     {
       "id": "afternoon",
@@ -7377,7 +7377,7 @@
       "searchQuery": "excited child calendar tomorrow",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-calendar"]
     },
     {
       "id": "later",
@@ -7476,10 +7476,10 @@
       "phrase": {"en": "First, I brush my teeth.", "th": "ก่อนอื่น ฉันแปรงฟัน", "thaiPhonetic": "เฟิร์สท์-ไอ-บรัช-มาย-ทีธ"},
       "usage": "active",
       "voice": "male",
-      "searchQuery": "child first place winner",
+      "searchQuery": "child brushing teeth first step of morning routine",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time", "look-alike-win"]
+      "tags": ["time"]
     },
     {
       "id": "calendar",
@@ -10573,7 +10573,7 @@
       "searchQuery": "kids board game turn",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-boardgame"]
     },
     {
       "id": "again",

@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["morning", "afternoon", "evening", "noon", "day", "today", "tonight", "o-clock", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "week", "yesterday", "tomorrow", "later", "soon", "now", "before", "after", "first", "calendar", "month", "year", "weekend", "holiday", "date", "watch", "minute"],
   "reviewOf": ["066-day-and-night", "067-days-of-the-week", "068-yesterday-and-tomorrow", "069-the-calendar"],
-  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "say-it", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it"]
 }
