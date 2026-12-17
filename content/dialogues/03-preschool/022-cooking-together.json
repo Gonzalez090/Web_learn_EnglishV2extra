@@ -10,7 +10,7 @@
       "characterId": "mom-emma",
       "id": "turn-1",
       "text": "Let's make an omelet together! What do you want to do first?",
-      "thai": "มาทำไข่เจียวด้วยกันนะ อยากทำอะไรก่อนดีจ๊ะ",
+      "thai": "มาทำออมเล็ตด้วยกันนะ อยากทำอะไรก่อนดีจ๊ะ",
       "thaiPhonetic": "เล็ทส์ เมค แอน ออม-เล็ท ทู-เก็ด-เธ่อร์ วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์"
     },
     {
@@ -20,7 +20,8 @@
       "thai": "ฉันชอบตอกไข่",
       "thaiPhonetic": "ไอ-ไลค์-ทู-แคร็ค-ดิ-เอ็กส์",
       "acceptedAnswers": [
-        "crack the eggs"
+        "crack the eggs",
+        "i crack the eggs"
       ]
     },
     {
@@ -47,7 +48,7 @@
       "id": "turn-5",
       "text": "Next, one cup of milk. Can you help?",
       "thai": "ต่อไปใส่นมหนึ่งถ้วย ช่วยแม่ได้ไหม",
-      "thaiPhonetic": "เน็กซ์ วัน คัพ ออฟ มิลค์ แคน ยู เฮลพ์"
+      "thaiPhonetic": "เน็กซ์ วัน คัพ อ็อฟ มิลค์ แคน ยู เฮลพ์"
     },
     {
       "kind": "learner",
@@ -82,7 +83,7 @@
       "characterId": "mom-emma",
       "id": "turn-9",
       "text": "Yum! Our omelet is ready!",
-      "thai": "น่ากินจัง ไข่เจียวของเราเสร็จแล้ว",
+      "thai": "น่ากินจัง ออมเล็ตของเราเสร็จแล้ว",
       "thaiPhonetic": "ยัม อาวร์ ออม-เล็ท อิซ เร็ด-ดี้"
     }
   ]

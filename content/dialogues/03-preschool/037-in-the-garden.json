@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "037-in-the-garden",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Let's plant some sunflowers! What's in my hand?",
+      "thai": "มาปลูกทานตะวันกัน ในมือยายมีอะไร",
+      "thaiPhonetic": "เล็ทส์ แพลนท์ ซัม ซัน-ฟลาว-เว่อร์ส วัทส์ อิน มาย แฮนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look! There are seeds.",
+      "thai": "ดูสิ มีเมล็ดด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อาร์-ซีดส์",
+      "acceptedAnswers": [
+        "there are seeds",
+        "seeds"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Yes! Now we water them. What do we need?",
+      "thai": "ใช่แล้ว ทีนี้เรารดน้ำ ต้องใช้อะไรนะ",
+      "thaiPhonetic": "เยส นาว วี วอ-เท่อร์ เดม วัท ดู วี นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look! There is a watering can.",
+      "thai": "ดูสิ มีบัวรดน้ำด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-วอ-เท่อร์-ริ่ง-แคน",
+      "acceptedAnswers": [
+        "a watering can",
+        "watering can"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Good job! Oh, look at your boots!",
+      "thai": "เก่งมาก อ้าว ดูรองเท้าบูทของหนูสิ",
+      "thaiPhonetic": "กู๊ด จ็อบ โอ ลุค แอท ยัวร์ บูทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is mud on my boots.",
+      "thai": "ดูสิ รองเท้าบูทฉันมีโคลน",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-มัด-ออน-มาย-บูทส์",
+      "acceptedAnswers": [
+        "mud on my boots",
+        "mud"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "That's okay! Come back next week and see.",
+      "thai": "ไม่เป็นไรจ้ะ อาทิตย์หน้ากลับมาดูอีกนะ",
+      "thaiPhonetic": "แดทส์ โอ-เค คัม แบ็ค เน็กซ์ วีค แอนด์ ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look! The flowers grow so fast.",
+      "thai": "ดูสิ ดอกไม้โตเร็วมาก",
+      "thaiPhonetic": "ลุค-เดอะ-ฟลาว-เว่อร์ส-โกรว์-โซ-ฟาสท์",
+      "acceptedAnswers": [
+        "they grow so fast",
+        "grow so fast"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Yes, they do! Our garden is so pretty.",
+      "thai": "ใช่แล้ว สวนของเราสวยจังเลย",
+      "thaiPhonetic": "เยส เดย์ ดู อาวร์ การ์-เดิ่น อิซ โซ พริท-ตี้"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "039-the-sky-at-night",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "The sky is so orange now. What's happening?",
+      "thai": "ท้องฟ้าเป็นสีส้มเลย เกิดอะไรขึ้นนะ",
+      "thaiPhonetic": "เดอะ สกาย อิซ โซ ออ-ริ้นจ์ นาว วัทส์ แฮพ-เพ่น-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look! There is the sunset.",
+      "thai": "ดูสิ พระอาทิตย์ตกแล้ว",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-เดอะ-ซัน-เซ็ท",
+      "acceptedAnswers": [
+        "the sunset",
+        "sunset"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Now it's dark. Look through the telescope. What do you see?",
+      "thai": "ตอนนี้มืดแล้ว ส่องกล้องดูสิ เห็นอะไร",
+      "thaiPhonetic": "นาว อิทส์ ดาร์ค ลุค ธรู เดอะ เท-ละ-สโคป วัท ดู ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look! There is a planet.",
+      "thai": "ดูสิ มีดาวเคราะห์ด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-แพลน-เน็ท",
+      "acceptedAnswers": [
+        "a planet",
+        "planet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Wow! And what's that little light in the grass?",
+      "thai": "ว้าว แล้วแสงเล็กๆ ในหญ้านั่นอะไร",
+      "thaiPhonetic": "ว้าว แอนด์ วัทส์ แดท ลิท-เทิ่ล ไลท์ อิน เดอะ แกรส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is a firefly.",
+      "thai": "ดูสิ มีหิ่งห้อยด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-ไฟร์-ฟลาย",
+      "acceptedAnswers": [
+        "a firefly",
+        "firefly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Hoo, hoo! Who's in the tree?",
+      "thai": "ฮู้ ฮู้ ใครอยู่บนต้นไม้นะ",
+      "thaiPhonetic": "ฮู ฮู ฮูส์ อิน เดอะ ทรี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look! There is an owl.",
+      "thai": "ดูสิ มีนกฮูกด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-แอน-อาวล์",
+      "acceptedAnswers": [
+        "an owl",
+        "owl"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "What a fun night! Time for bed.",
+      "thai": "คืนนี้สนุกจัง ได้เวลานอนแล้ว",
+      "thaiPhonetic": "วัท อะ ฟัน ไนท์ ไทม์ ฟอร์ เบ็ด"
+    }
+  ]
+}

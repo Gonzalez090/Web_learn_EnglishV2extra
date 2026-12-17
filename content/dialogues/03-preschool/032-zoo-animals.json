@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "032-zoo-animals",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We're at the zoo! Look, a kangaroo!",
+      "thai": "เรามาถึงสวนสัตว์แล้ว ดูสิ จิงโจ้",
+      "thaiPhonetic": "เวียร์ แอท เดอะ ซู ลุค อะ แคง-กะ-รู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A kangaroo can jump high.",
+      "thai": "จิงโจ้กระโดดได้สูง",
+      "thaiPhonetic": "อะ-แคง-กะ-รู-แคน-จัมพ์-ไฮ",
+      "acceptedAnswers": [
+        "a kangaroo",
+        "kangaroo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Wow! Now let's see the penguins. Look at them in the water!",
+      "thai": "ว้าว ทีนี้ไปดูเพนกวินกัน ดูพวกมันในน้ำสิ",
+      "thaiPhonetic": "ว้าว นาว เล็ทส์ ซี เดอะ เพ็ง-กวินส์ ลุค แอท เดม อิน เดอะ วอ-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A penguin can swim fast.",
+      "thai": "เพนกวินว่ายน้ำได้เร็ว",
+      "thaiPhonetic": "อะ-เพ็ง-กวิน-แคน-สวิม-ฟาสท์",
+      "acceptedAnswers": [
+        "a penguin",
+        "penguin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "So fast! Oh, this bird is opening its big, pretty tail.",
+      "thai": "เร็วจัง โอ้ นกตัวนี้กำลังรำแพนหางสวยๆ",
+      "thaiPhonetic": "โซ ฟาสท์ โอ ดิส เบิร์ด อิซ โอ-เพ่น-นิ่ง อิทส์ บิ๊ก พริท-ตี้ เทล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A peacock can open its tail.",
+      "thai": "นกยูงรำแพนหางได้",
+      "thaiPhonetic": "อะ-พี-ค็อก-แคน-โอ-เพ่น-อิทส์-เทล",
+      "acceptedAnswers": [
+        "a peacock",
+        "peacock"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "It's beautiful! Uh-oh, the hippo is yawning!",
+      "thai": "สวยมาก อุ๊ย ฮิปโปกำลังหาวแน่ะ",
+      "thaiPhonetic": "อิทส์ บิว-ที-ฟูล อะ-โอ เดอะ ฮิพ-โพ อิซ ยอน-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A hippo can open its mouth wide.",
+      "thai": "ฮิปโปอ้าปากได้กว้าง",
+      "thaiPhonetic": "อะ-ฮิพ-โพ-แคน-โอ-เพ่น-อิทส์-เมาธ์-ไวด์",
+      "acceptedAnswers": [
+        "a hippo",
+        "hippo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What a big mouth! Let's go have lunch.",
+      "thai": "ปากใหญ่จัง ไปกินข้าวกลางวันกันเถอะ",
+      "thaiPhonetic": "วัท อะ บิ๊ก เมาธ์ เล็ทส์ โก แฮฟ ลันช์"
+    }
+  ]
+}

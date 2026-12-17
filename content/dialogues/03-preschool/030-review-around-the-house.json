@@ -23,7 +23,8 @@
       "thaiPhonetic": "มาย-เท็ด-ดี้-อิซ-อิน-เดอะ-เบ็ด-รูม",
       "acceptedAnswers": [
         "in the bedroom",
-        "the bedroom"
+        "the bedroom",
+        "bedroom"
       ]
     },
     {
@@ -42,7 +43,8 @@
       "thaiPhonetic": "มาย-ทอยส์-อาร์-ออน-เดอะ-ฟลอร์",
       "acceptedAnswers": [
         "on the floor",
-        "the floor"
+        "the floor",
+        "floor"
       ]
     },
     {
@@ -51,7 +53,7 @@
       "id": "turn-5",
       "text": "Oops! Let's pick them up. And where's your bag?",
       "thai": "อุ๊ย มาเก็บกันเถอะ แล้วกระเป๋าของหนูอยู่ไหน",
-      "thaiPhonetic": "อุ๊ปส์ เล็ทส์ พิค เดม อัพ แอนด์ แวร์ส ยัวร์ แบ็ก"
+      "thaiPhonetic": "อุ๊พส์ เล็ทส์ พิค เดม อัพ แอนด์ แวร์ส ยัวร์ แบ็ก"
     },
     {
       "kind": "learner",
@@ -61,7 +63,8 @@
       "thaiPhonetic": "มาย-แบ็ก-อิซ-ออน-เดอะ-ฮุค",
       "acceptedAnswers": [
         "on the hook",
-        "the hook"
+        "the hook",
+        "hook"
       ]
     },
     {
@@ -70,7 +73,7 @@
       "id": "turn-7",
       "text": "Good. I have some trash here. Where does it go?",
       "thai": "ดีจ้ะ พ่อมีขยะอยู่นี่ ทิ้งที่ไหนดี",
-      "thaiPhonetic": "กู๊ด ไอ แฮฟ ซัม แทรช เฮียร์ แวร์ ดัซ อิท โก"
+      "thaiPhonetic": "กู๊ด ไอ แฮฟ ซัม แทรช เฮียร์ แวร์ ดัส อิท โก"
     },
     {
       "kind": "learner",
@@ -79,7 +82,8 @@
       "thai": "ถังขยะอยู่ใต้อ่างล้างจาน",
       "thaiPhonetic": "เดอะ-การ์-บิจ-อิซ-อัน-เด้อร์-เดอะ-ซิงค์",
       "acceptedAnswers": [
-        "the garbage"
+        "the garbage",
+        "garbage"
       ]
     },
     {

@@ -13,7 +13,7 @@
       "id": "turn-1",
       "text": "Let's play hide-and-seek! Dad is hiding. Where is he?",
       "thai": "มาเล่นซ่อนหากัน พ่อซ่อนอยู่ พ่ออยู่ไหนนะ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค แด้ด อิซ ไฮ-ดิ้ง แวร์ อิซ ฮี"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค แดด อิซ ไฮ-ดิ้ง แวร์ อิซ ฮี"
     },
     {
       "kind": "learner",
@@ -23,7 +23,8 @@
       "thaiPhonetic": "แวร์-อิซ-แดด-อิน-เดอะ-ลิฟ-วิ่ง-รูม",
       "acceptedAnswers": [
         "in the living room",
-        "the living room"
+        "the living room",
+        "living room"
       ]
     },
     {
@@ -32,7 +33,7 @@
       "id": "turn-3",
       "text": "You found me! Max is not in the house. Let's check where the car is.",
       "thai": "เจอพ่อแล้ว แม็กซ์ไม่ได้อยู่ในบ้าน ไปดูที่ที่รถจอดอยู่กัน",
-      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ นาท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ"
+      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ น็อท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ"
     },
     {
       "kind": "learner",
@@ -42,7 +43,8 @@
       "thaiPhonetic": "แวร์-อิซ-เดอะ-คาร์-อิน-เดอะ-กะ-ราจ",
       "acceptedAnswers": [
         "in the garage",
-        "the garage"
+        "the garage",
+        "garage"
       ]
     },
     {
@@ -61,7 +63,8 @@
       "thaiPhonetic": "เดอะ-ด็อก-อิซ-อิน-เดอะ-ยาร์ด",
       "acceptedAnswers": [
         "in the yard",
-        "the yard"
+        "the yard",
+        "yard"
       ]
     },
     {
@@ -70,7 +73,7 @@
       "id": "turn-7",
       "text": "Yes! And look up there! What's that?",
       "thai": "ใช่ แล้วดูข้างบนนั่นสิ อะไรน่ะ",
-      "thaiPhonetic": "เยส แอนด์ ลุค อัพ แดร์ วัทส์ แด็ท"
+      "thaiPhonetic": "เยส แอนด์ ลุค อัพ แดร์ วัทส์ แดท"
     },
     {
       "kind": "learner",
@@ -80,7 +83,8 @@
       "thaiPhonetic": "เดอะ-แคท-อิซ-ออน-เดอะ-รูฟ",
       "acceptedAnswers": [
         "on the roof",
-        "the roof"
+        "the roof",
+        "roof"
       ]
     },
     {

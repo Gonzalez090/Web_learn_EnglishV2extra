@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "034-bugs-and-small-animals",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's explore the backyard! Look at these tiny ants.",
+      "thai": "ไปสำรวจสวนหลังบ้านกัน ดูมดตัวเล็กๆ พวกนี้สิ",
+      "thaiPhonetic": "เล็ทส์ เอ็กซ์-พลอร์ เดอะ แบ็ค-ยาร์ด ลุค แอท ดีส ไท-นี่ แอนท์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "An ant can carry food.",
+      "thai": "มดแบกอาหารได้",
+      "thaiPhonetic": "แอน-แอนท์-แคน-แคร์-รี่-ฟูด",
+      "acceptedAnswers": [
+        "an ant",
+        "ants can carry food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Boing! What just jumped over there?",
+      "thai": "ดึ๋ง เมื่อกี้อะไรกระโดดตรงนั้นน่ะ",
+      "thaiPhonetic": "บอยง์ วัท จัสท์ จัมพ์ท์ โอ-เว่อร์ แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A grasshopper can jump far.",
+      "thai": "ตั๊กแตนกระโดดได้ไกล",
+      "thaiPhonetic": "อะ-กราส-ฮ็อพ-เพ่อร์-แคน-จัมพ์-ฟาร์",
+      "acceptedAnswers": [
+        "a grasshopper",
+        "grasshopper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "And what's running up the tree?",
+      "thai": "แล้วอะไรวิ่งขึ้นต้นไม้น่ะ",
+      "thaiPhonetic": "แอนด์ วัทส์ รัน-นิ่ง อัพ เดอะ ทรี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A squirrel can climb trees.",
+      "thai": "กระรอกปีนต้นไม้ได้",
+      "thaiPhonetic": "อะ-สกเวอร์-เริ่ล-แคน-ไคลมบ์-ทรีส์",
+      "acceptedAnswers": [
+        "a squirrel",
+        "squirrel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ouch! Something bit my arm!",
+      "thai": "โอ๊ย มีอะไรกัดแขนพ่อ",
+      "thaiPhonetic": "เอาช์ ซัม-ธิง บิท มาย อาร์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A mosquito can bite you.",
+      "thai": "ยุงกัดเราได้",
+      "thaiPhonetic": "อะ-มอส-กี-โต้-แคน-ไบท์-ยู",
+      "acceptedAnswers": [
+        "a mosquito",
+        "mosquito"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Let's go inside now!",
+      "thai": "เข้าบ้านกันเถอะ",
+      "thaiPhonetic": "เล็ทส์ โก อิน-ไซด์ นาว"
+    }
+  ]
+}

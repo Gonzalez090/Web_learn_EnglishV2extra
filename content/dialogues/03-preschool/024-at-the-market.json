@@ -20,7 +20,8 @@
       "thai": "ฉันชอบตลาด",
       "thaiPhonetic": "ไอ-ไลค์-เดอะ-มาร์-เก็ท",
       "acceptedAnswers": [
-        "the market"
+        "the market",
+        "market"
       ]
     },
     {
@@ -29,7 +30,7 @@
       "id": "turn-3",
       "text": "Look at this big pumpkin. I can make soup with it.",
       "thai": "ดูฟักทองลูกใหญ่นี่สิ ยายเอาไปทำซุปได้นะ",
-      "thaiPhonetic": "ลุค แอท ดิส บิก พัมพ์-คิน ไอ แคน เมค ซูพ วิธ อิท"
+      "thaiPhonetic": "ลุค แอท ดิส บิ๊ก พัมพ์-คิน ไอ แคน เมค ซุป วิธ อิท"
     },
     {
       "kind": "learner",

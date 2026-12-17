@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "036-at-the-park",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's take a walk in the park. Which way do we go?",
+      "thai": "ไปเดินเล่นในสวนกัน เราไปทางไหนดี",
+      "thaiPhonetic": "เล็ทส์ เทค อะ วอล์ค อิน เดอะ พาร์ค วิช เวย์ ดู วี โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look! There is a path.",
+      "thai": "ดูสิ มีทางเดินด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พาธ",
+      "acceptedAnswers": [
+        "a path",
+        "path"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Let's follow it. Oh, what's over the water?",
+      "thai": "เดินตามไปกัน อ้าว อะไรอยู่เหนือน้ำนั่น",
+      "thaiPhonetic": "เล็ทส์ ฟอล-โล่ว อิท โอ วัทส์ โอ-เว่อร์ เดอะ วอ-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look! There is a bridge.",
+      "thai": "ดูสิ มีสะพานด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-บริดจ์",
+      "acceptedAnswers": [
+        "a bridge",
+        "bridge"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Let's cross it. Where are the ducks swimming?",
+      "thai": "ข้ามไปกัน เป็ดว่ายน้ำอยู่ที่ไหนนะ",
+      "thaiPhonetic": "เล็ทส์ ครอส อิท แวร์ อาร์ เดอะ ดั๊คส์ สวิม-มิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is a pond.",
+      "thai": "ดูสิ มีสระน้ำด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พอนด์",
+      "acceptedAnswers": [
+        "a pond",
+        "pond"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Yes, the ducks are in the pond. Now, let's go up high!",
+      "thai": "ใช่ เป็ดอยู่ในสระ ทีนี้ขึ้นไปที่สูงกัน",
+      "thaiPhonetic": "เยส เดอะ ดั๊คส์ อาร์ อิน เดอะ พอนด์ นาว เล็ทส์ โก อัพ ไฮ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look! There is a big hill.",
+      "thai": "ดูสิ มีเนินเขาใหญ่",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-บิ๊ก-ฮิลล์",
+      "acceptedAnswers": [
+        "a big hill",
+        "big hill",
+        "hill"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Let's race to the top!",
+      "thai": "แข่งกันวิ่งขึ้นไปข้างบนกัน",
+      "thaiPhonetic": "เล็ทส์ เรซ ทู เดอะ ท็อป"
+    }
+  ]
+}

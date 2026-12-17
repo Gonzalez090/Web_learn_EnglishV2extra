@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "031-farm-animals",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Welcome to the farm! Look at that goat on the rocks!",
+      "thai": "ยินดีต้อนรับสู่ฟาร์ม ดูแพะตัวนั้นบนก้อนหินสิ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ฟาร์ม ลุค แอท แดท โกท ออน เดอะ ร็อคส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A goat can climb rocks.",
+      "thai": "แพะปีนก้อนหินได้",
+      "thaiPhonetic": "อะ-โกท-แคน-ไคลมบ์-ร็อคส์",
+      "acceptedAnswers": [
+        "goats can climb rocks",
+        "goat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Cock-a-doodle-doo! What's that noise?",
+      "thai": "เอ้กอี้เอ้กเอ้ก เสียงอะไรน่ะ",
+      "thaiPhonetic": "ค็อก-อะ-ดูเดิ้ล-ดู วัทส์ แดท นอยซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A rooster can sing loudly.",
+      "thai": "ไก่ตัวผู้ขันเสียงดัง",
+      "thaiPhonetic": "อะ-รู-สเต้อร์-แคน-ซิง-เลาด์-ลี่",
+      "acceptedAnswers": [
+        "a rooster",
+        "rooster"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Let's go into the barn. Who lives here?",
+      "thai": "เข้าไปในโรงนากัน ใครอยู่ที่นี่นะ",
+      "thaiPhonetic": "เล็ทส์ โก อิน-ทู เดอะ บาร์น ฮู ลิฟว์ส เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The horse is in the barn.",
+      "thai": "ม้าอยู่ในโรงนา",
+      "thaiPhonetic": "เดอะ-ฮอร์ส-อิซ-อิน-เดอะ-บาร์น",
+      "acceptedAnswers": [
+        "in the barn",
+        "the barn",
+        "barn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "And what is the donkey doing? It has two bags on its back!",
+      "thai": "แล้วลาทำอะไรอยู่ มีกระเป๋าสองใบอยู่บนหลังเลย",
+      "thaiPhonetic": "แอนด์ วัท อิซ เดอะ ดอง-กี้ ดู-อิ้ง อิท แฮส ทู แบ็กส์ ออน อิทส์ แบ็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A donkey can carry bags.",
+      "thai": "ลาแบกกระเป๋าได้",
+      "thaiPhonetic": "อะ-ดอง-กี้-แคน-แคร์-รี่-แบ็กส์",
+      "acceptedAnswers": [
+        "a donkey",
+        "donkey"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "So strong! Farm animals are amazing.",
+      "thai": "แข็งแรงจัง สัตว์ในฟาร์มเก่งมากเลย",
+      "thaiPhonetic": "โซ สตรอง ฟาร์ม แอ-นิ-เมิ่ลส์ อาร์ อะ-เม-ซิ่ง"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Bath time! Let's wash your hair.",
       "thai": "ได้เวลาอาบน้ำแล้ว มาสระผมกัน",
-      "thaiPhonetic": "แบธ ไทม์ เล็ทส์ วอช ยัวร์ แฮร์"
+      "thaiPhonetic": "บาธ ไทม์ เล็ทส์ วอช ยัวร์ แฮร์"
     },
     {
       "kind": "learner",
@@ -21,7 +21,8 @@
       "thaiPhonetic": "แวร์-อิซ-เดอะ-แชม-พู",
       "acceptedAnswers": [
         "the shampoo",
-        "shampoo please"
+        "shampoo please",
+        "shampoo"
       ]
     },
     {
@@ -40,7 +41,8 @@
       "thaiPhonetic": "มาย-รับ-เบ้อร์-ดั๊ค-อิซ-อิน-เดอะ-บาธ",
       "acceptedAnswers": [
         "my rubber duck",
-        "the rubber duck"
+        "the rubber duck",
+        "rubber duck"
       ]
     },
     {
@@ -49,7 +51,7 @@
       "id": "turn-5",
       "text": "Quack quack! Okay, bath time is over. Pull the plug!",
       "thai": "ก๊าบ ก๊าบ เอาล่ะ อาบน้ำเสร็จแล้ว ดึงจุกออกเลย",
-      "thaiPhonetic": "แควก แควก โอ-เค แบธ ไทม์ อิซ โอ-เว่อร์ พูล เดอะ ปลั๊ก"
+      "thaiPhonetic": "แควก แควก โอ-เค บาธ ไทม์ อิซ โอ-เว่อร์ พูล เดอะ ปลั๊ก"
     },
     {
       "kind": "learner",
@@ -59,7 +61,8 @@
       "thaiPhonetic": "เดอะ-วอ-เท่อร์-โกส์-ดาวน์-เดอะ-เดรน",
       "acceptedAnswers": [
         "down the drain",
-        "the drain"
+        "the drain",
+        "drain"
       ]
     },
     {
@@ -68,7 +71,7 @@
       "id": "turn-7",
       "text": "Bye-bye, water! Now let's dry your hair.",
       "thai": "บ๊ายบาย น้ำ ทีนี้มาเป่าผมกัน",
-      "thaiPhonetic": "บาย-บาย วอ-เด้อร์ นาว เล็ทส์ ดราย ยัวร์ แฮร์"
+      "thaiPhonetic": "บาย-บาย วอ-เท่อร์ นาว เล็ทส์ ดราย ยัวร์ แฮร์"
     },
     {
       "kind": "learner",
@@ -77,7 +80,8 @@
       "thai": "ไดร์เป่าผมอยู่ในลิ้นชัก",
       "thaiPhonetic": "เดอะ-แฮร์-ดราย-เออร์-อิซ-อิน-เดอะ-ดรอว์-เออร์",
       "acceptedAnswers": [
-        "the hair dryer"
+        "the hair dryer",
+        "hair dryer"
       ]
     },
     {

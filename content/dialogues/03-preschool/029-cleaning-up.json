@@ -31,7 +31,7 @@
       "id": "turn-3",
       "text": "Right! Oops, I spilled some crumbs. I have the broom. What else do I need?",
       "thai": "ถูกต้อง อุ๊ย แม่ทำเศษขนมหก มีไม้กวาดแล้ว ต้องใช้อะไรอีกนะ",
-      "thaiPhonetic": "ไรท์ อุ๊ปส์ ไอ สปิลด์ ซัม ครัมส์ ไอ แฮฟ เดอะ บรูม วัท เอลส์ ดู ไอ นีด"
+      "thaiPhonetic": "ไรท์ อุ๊พส์ ไอ สปิลด์ ซัม ครัมส์ ไอ แฮฟ เดอะ บรูม วัท เอลส์ ดู ไอ นีด"
     },
     {
       "kind": "learner",
@@ -40,7 +40,8 @@
       "thai": "ที่ตักผงอยู่ไหน",
       "thaiPhonetic": "แวร์-อิซ-เดอะ-ดัสท์-แพน",
       "acceptedAnswers": [
-        "the dustpan"
+        "the dustpan",
+        "dustpan"
       ]
     },
     {

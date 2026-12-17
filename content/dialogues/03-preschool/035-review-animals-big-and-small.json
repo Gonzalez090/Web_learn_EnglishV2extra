@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "035-review-animals-big-and-small",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to our field trip! First, the farm. What can the lamb do?",
+      "thai": "ยินดีต้อนรับสู่ทัศนศึกษา ไปฟาร์มก่อนนะ ลูกแกะทำอะไรได้บ้าง",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟีลด์ ทริป เฟิร์สท์ เดอะ ฟาร์ม วัท แคน เดอะ แลม ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A lamb can jump and play.",
+      "thai": "ลูกแกะกระโดดเล่นได้",
+      "thaiPhonetic": "อะ-แลม-แคน-จัมพ์-แอนด์-เพลย์",
+      "acceptedAnswers": [
+        "a lamb",
+        "lamb"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Look at that big bird in the pond!",
+      "thai": "ดูนกตัวใหญ่ในบ่อน้ำสิ",
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก เบิร์ด อิน เดอะ พอนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A goose can swim.",
+      "thai": "ห่านว่ายน้ำได้",
+      "thaiPhonetic": "อะ-กูส-แคน-สวิม",
+      "acceptedAnswers": [
+        "a goose",
+        "goose"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Now we're at the zoo. What is the panda eating?",
+      "thai": "ตอนนี้เรามาสวนสัตว์แล้ว แพนด้ากำลังกินอะไร",
+      "thaiPhonetic": "นาว เวียร์ แอท เดอะ ซู วัท อิซ เดอะ แพน-ด้า อี-ทิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A panda can eat bamboo.",
+      "thai": "แพนด้ากินไผ่ได้",
+      "thaiPhonetic": "อะ-แพน-ด้า-แคน-อีท-แบม-บู",
+      "acceptedAnswers": [
+        "a panda",
+        "panda"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Eek! Look at that long snake. It has no legs!",
+      "thai": "ว้าย ดูงูตัวยาวนั่นสิ ไม่มีขาเลย",
+      "thaiPhonetic": "อี๊ก ลุค แอท แดท ลอง สเนค อิท แฮส โน เลกส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A snake can't walk.",
+      "thai": "งูเดินไม่ได้",
+      "thaiPhonetic": "อะ-สเนค-แคนท์-วอล์ค",
+      "acceptedAnswers": [
+        "a snake",
+        "snake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's right! What a fun trip!",
+      "thai": "ถูกต้อง ทัศนศึกษาสนุกจังเลย",
+      "thaiPhonetic": "แดทส์ ไรท์ วัท อะ ฟัน ทริป"
+    }
+  ]
+}

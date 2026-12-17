@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "040-review-out-and-about",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Good morning! The sky is pink and orange.",
+      "thai": "อรุณสวัสดิ์ ท้องฟ้าเป็นสีชมพูกับสีส้ม",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เดอะ สกาย อิซ พิงค์ แอนด์ ออ-ริ้นจ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look! There is the sunrise.",
+      "thai": "ดูสิ พระอาทิตย์ขึ้นแล้ว",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-เดอะ-ซัน-ไรส์",
+      "acceptedAnswers": [
+        "the sunrise",
+        "sunrise"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Let's walk to the park. What's that with water shooting up?",
+      "thai": "ไปเดินที่สวนกัน นั่นอะไรที่มีน้ำพุ่งขึ้นมา",
+      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค วัทส์ แดท วิธ วอ-เท่อร์ ชู-ทิ่ง อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look! There is a fountain.",
+      "thai": "ดูสิ มีน้ำพุด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-ฟาวน์-เทิ่น",
+      "acceptedAnswers": [
+        "a fountain",
+        "fountain"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Now we're at the sea! Look far, far away.",
+      "thai": "ตอนนี้เรามาถึงทะเลแล้ว มองไปไกลๆ สิ",
+      "thaiPhonetic": "นาว เวียร์ แอท เดอะ ซี ลุค ฟาร์ ฟาร์ อะ-เวย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is an island.",
+      "thai": "ดูสิ มีเกาะด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-แอน-ไอ-แลนด์",
+      "acceptedAnswers": [
+        "an island",
+        "island"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Wow, what's that big animal jumping out of the water?",
+      "thai": "ว้าว สัตว์ตัวใหญ่ที่กระโดดขึ้นจากน้ำนั่นอะไร",
+      "thaiPhonetic": "ว้าว วัทส์ แดท บิ๊ก แอ-นิ-เมิ่ล จัมพ์-ปิ้ง เอาท์ อ็อฟ เดอะ วอ-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look! There is a whale.",
+      "thai": "ดูสิ มีปลาวาฬด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-เวล",
+      "acceptedAnswers": [
+        "a whale",
+        "whale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What a great trip!",
+      "thai": "ทริปนี้สนุกมากเลย",
+      "thaiPhonetic": "วัท อะ เกรท ทริป"
+    }
+  ]
+}

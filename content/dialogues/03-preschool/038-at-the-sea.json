@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "038-at-the-sea",
+  "characters": [
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We're at the beach! What can you see?",
+      "thai": "เรามาถึงชายหาดแล้ว หนูเห็นอะไรบ้าง",
+      "thaiPhonetic": "เวียร์ แอท เดอะ บีช วัท แคน ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look! There is the ocean.",
+      "thai": "ดูสิ นั่นทะเล",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-ดิ-โอ-เชิ่น",
+      "acceptedAnswers": [
+        "the ocean",
+        "ocean"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Let's look for shells!",
+      "thai": "ไปหาเปลือกหอยกัน",
+      "thaiPhonetic": "เล็ทส์ ลุค ฟอร์ เชลล์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look! There is a pretty shell.",
+      "thai": "ดูสิ มีเปลือกหอยสวยๆ",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พริท-ตี้-เชลล์",
+      "acceptedAnswers": [
+        "a pretty shell",
+        "a shell"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Ouch! Something pinched my toe!",
+      "thai": "โอ๊ย มีอะไรหนีบนิ้วเท้าพี่",
+      "thaiPhonetic": "เอาช์ ซัม-ธิง พินช์ท์ มาย โท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look! There is a crab.",
+      "thai": "ดูสิ มีปูด้วย",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-แคร็บ",
+      "acceptedAnswers": [
+        "a crab",
+        "crab"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ha ha! Now, what did you build?",
+      "thai": "ฮ่าๆ แล้วหนูสร้างอะไรไว้",
+      "thaiPhonetic": "ฮา ฮา นาว วัท ดิด ยู บิลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look! There is my sandcastle.",
+      "thai": "ดูสิ นั่นปราสาททรายของฉัน",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-มาย-แซนด์-แคส-เซิ่ล",
+      "acceptedAnswers": [
+        "my sandcastle",
+        "sandcastle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "It's so big! Great job!",
+      "thai": "ใหญ่มากเลย เก่งมาก",
+      "thaiPhonetic": "อิทส์ โซ บิ๊ก เกรท จ็อบ"
+    }
+  ]
+}

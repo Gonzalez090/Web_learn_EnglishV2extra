@@ -30,7 +30,7 @@
       "id": "turn-3",
       "text": "Do you want some of my hot dogs?",
       "thai": "อยากกินฮอตด็อกของเราไหม",
-      "thaiPhonetic": "ดู ยู วอนท์ ซัม ออฟ มาย ฮาท ด็อกส์"
+      "thaiPhonetic": "ดู ยู วอนท์ ซัม อ็อฟ มาย ฮ็อท ด็อกส์"
     },
     {
       "kind": "learner",
@@ -48,7 +48,7 @@
       "id": "turn-5",
       "text": "Okay! Try my mom's chocolate cake, then.",
       "thai": "ได้ งั้นลองเค้กช็อกโกแลตของแม่เราสิ",
-      "thaiPhonetic": "โอ-เค ทราย มาย มัมส์ ช็อค-โก-แล็ท เคค เด็น"
+      "thaiPhonetic": "โอ-เค ทราย มาย มัมส์ ช็อค-โก-แล็ท เค้ก เด็น"
     },
     {
       "kind": "learner",
@@ -58,7 +58,8 @@
       "thaiPhonetic": "ดิส-เค้ก-อิซ-ดิ-ลิช-ชัส",
       "acceptedAnswers": [
         "delicious",
-        "so delicious"
+        "so delicious",
+        "it's delicious"
       ]
     },
     {
@@ -67,7 +68,7 @@
       "id": "turn-7",
       "text": "Here are some peaches, too.",
       "thai": "นี่ลูกพีชด้วยนะ",
-      "thaiPhonetic": "เฮียร์ อาร์ ซัม พีช-ชิส ทู"
+      "thaiPhonetic": "เฮียร์ อาร์ ซัม พี-ชิซ ทู"
     },
     {
       "kind": "learner",

@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "033-pets",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Welcome! Do you want to see my pets? This is my hamster. Look, he's running!",
+      "thai": "ยินดีต้อนรับ อยากดูสัตว์เลี้ยงของเราไหม นี่หนูแฮมสเตอร์ของเรา ดูสิ มันกำลังวิ่ง",
+      "thaiPhonetic": "เวล-เคิ่ม ดู ยู วอนท์ ทู ซี มาย เพ็ทส์ ดิส อิซ มาย แฮม-สเต้อร์ ลุค ฮีส์ รัน-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A hamster can run on a wheel.",
+      "thai": "หนูแฮมสเตอร์วิ่งบนวงล้อได้",
+      "thaiPhonetic": "อะ-แฮม-สเต้อร์-แคน-รัน-ออน-อะ-วีล",
+      "acceptedAnswers": [
+        "a hamster",
+        "hamster"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "And this is my parrot, Kiwi. Say hello, Kiwi!",
+      "thai": "แล้วนี่นกแก้วของเรา ชื่อกีวี่ ทักทายสิ กีวี่",
+      "thaiPhonetic": "แอนด์ ดิส อิซ มาย แพร์-ร็อท กี-วี่ เซย์ เฮล-โล่ว กี-วี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A parrot can talk.",
+      "thai": "นกแก้วพูดได้",
+      "thaiPhonetic": "อะ-แพร์-ร็อท-แคน-ทอล์ค",
+      "acceptedAnswers": [
+        "a parrot",
+        "parrot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Ha ha! Where should Kiwi go now?",
+      "thai": "ฮ่าๆ ทีนี้กีวี่ควรไปอยู่ไหนดี",
+      "thaiPhonetic": "ฮา ฮา แวร์ ชูด กี-วี่ โก นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The bird is in the cage.",
+      "thai": "นกอยู่ในกรง",
+      "thaiPhonetic": "เดอะ-เบิร์ด-อิซ-อิน-เดอะ-เคจ",
+      "acceptedAnswers": [
+        "in the cage",
+        "the cage",
+        "cage"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Now let's walk my puppy!",
+      "thai": "ทีนี้ไปพาลูกหมาของเราเดินเล่นกัน",
+      "thaiPhonetic": "นาว เล็ทส์ วอล์ค มาย พัพ-ปี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I hold the leash?",
+      "thai": "ขอถือสายจูงได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-โฮลด์-เดอะ-ลีช",
+      "acceptedAnswers": [
+        "the leash",
+        "leash please",
+        "leash"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Sure! Let's go!",
+      "thai": "ได้สิ ไปกันเลย",
+      "thaiPhonetic": "ชัวร์ เล็ทส์ โก"
+    }
+  ]
+}
