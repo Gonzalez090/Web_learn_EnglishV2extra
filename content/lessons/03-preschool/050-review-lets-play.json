@@ -1,0 +1,13 @@
+{
+  "slug": "050-review-lets-play",
+  "stage": 3,
+  "number": 50,
+  "kind": "review",
+  "title": {"th": "ทบทวน: มาเล่นกัน", "en": "Review: let's play"},
+  "situation": {"th": "ทบทวนคำจากบท 46–49 ในวันฝนตกที่ไปเล่นบ้านเพื่อน แล้วต้องหาอะไรเล่นในบ้าน", "en": "Review words from lessons 46–49 on a rainy playdate at a friend's house, looking for games to play indoors."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["yo-yo", "marbles", "jump-rope", "dollhouse", "stuffed-animal", "spinning-top", "race-car", "magnet", "pretend", "costume", "superhero", "princess", "pirate", "dragon", "castle", "wand", "tower", "stack", "knock-down", "fort", "cardboard", "wheel", "beads", "string", "game", "hide-and-seek", "tag", "catch", "chase", "win", "lose", "rules"],
+  "reviewOf": ["046-my-toys", "047-pretend-play", "048-building-and-making", "049-games-we-play"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "tap-the-picture", "listen-and-pick-picture", "sound-memory", "say-it"]
+}

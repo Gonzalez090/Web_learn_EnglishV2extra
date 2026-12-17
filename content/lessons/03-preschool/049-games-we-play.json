@@ -1,0 +1,12 @@
+{
+  "slug": "049-games-we-play",
+  "stage": 3,
+  "number": 49,
+  "kind": "lesson",
+  "title": {"th": "เกมที่เราเล่น", "en": "Games we play"},
+  "situation": {"th": "ตอนพักเด็กๆ เล่นซ่อนหา วิ่งไล่จับ และโยนรับลูกบอล แล้วเรียนรู้ว่าแพ้ก็ไม่เป็นไร", "en": "At recess the children play hide-and-seek, tag and catch, and learn that it's okay to lose."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["game", "hide-and-seek", "tag", "catch", "chase", "win", "lose", "rules"],
+  "games": ["say-it", "listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "048-building-and-making",
+  "stage": 3,
+  "number": 48,
+  "kind": "lesson",
+  "title": {"th": "ต่อและประดิษฐ์", "en": "Building and making"},
+  "situation": {"th": "ลูกกับพี่สาวต่อหอคอยสูงแล้วผลักให้ล้ม สร้างป้อมจากหมอน และร้อยลูกปัดใส่เชือก", "en": "The child and a big sister build a tall tower and knock it down, make a pillow fort and put beads on a string."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["tower", "stack", "knock-down", "fort", "cardboard", "wheel", "beads", "string"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "042-hot-and-cold-days",
+  "stage": 3,
+  "number": 42,
+  "kind": "lesson",
+  "title": {"th": "วันร้อนวันหนาว", "en": "Hot days and cold days"},
+  "situation": {"th": "วันร้อนครอบครัวทาครีมกันแดดแล้วนั่งในร่มไม้ ส่วนวันที่หนาวจัดก็ช่วยกันปั้นตุ๊กตาหิมะ", "en": "On a hot day the family puts on sunscreen and sits in the shade; on a freezing day they build a snowman."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["warm", "cool", "freezing", "fan", "sunscreen", "sunglasses", "snowman", "shade"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}

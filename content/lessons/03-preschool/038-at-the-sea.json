@@ -4,7 +4,7 @@
   "number": 38,
   "kind": "lesson",
   "title": {"th": "ไปทะเล", "en": "At the sea"},
-  "situation": {"th": "ครอบครัวไปเที่ยวทะเล ลูกเก็บเปลือกหอย ก่อปราสาททราย และเห็นปูเดินข้างๆ", "en": "The family goes to the sea; the child collects shells, builds a sandcastle and sees a crab walking sideways."},
+  "situation": {"th": "ครอบครัวไปเที่ยวทะเล ลูกเก็บเปลือกหอย ก่อปราสาททราย และเห็นปูเดินตะแคง", "en": "The family goes to the sea; the child collects shells, builds a sandcastle and sees a crab walking sideways."},
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["ocean", "shell", "crab", "starfish", "seagull", "sandcastle", "whale", "island"],

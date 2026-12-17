@@ -1,0 +1,12 @@
+{
+  "slug": "046-my-toys",
+  "stage": 3,
+  "number": 46,
+  "kind": "lesson",
+  "title": {"th": "กล่องของเล่นของฉัน", "en": "My toy box"},
+  "situation": {"th": "ลูกพาเพื่อนดูกล่องของเล่น มีโยโย่ ลูกแก้ว รถแข่ง และแม่เหล็ก แล้วชวนกันเล่น", "en": "The child shows a friend the toy box: a yo-yo, marbles, race cars and magnets, and they play together."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["yo-yo", "marbles", "jump-rope", "dollhouse", "stuffed-animal", "spinning-top", "race-car", "magnet"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "tap-the-picture", "sound-memory", "say-it"]
+}

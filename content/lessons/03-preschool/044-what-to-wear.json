@@ -1,0 +1,12 @@
+{
+  "slug": "044-what-to-wear",
+  "stage": 3,
+  "number": 44,
+  "kind": "lesson",
+  "title": {"th": "วันนี้ใส่อะไรดี", "en": "What should I wear?"},
+  "situation": {"th": "ก่อนออกจากบ้าน ลูกเลือกเสื้อผ้าให้เข้ากับอากาศ หนาวใส่เสื้อโค้ทกับถุงมือ ร้อนใส่ชุดว่ายน้ำ", "en": "Before going out, the child picks clothes for the weather: a coat and gloves when it's cold, a swimsuit when it's hot."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["wear", "coat", "gloves", "swimsuit", "earmuffs", "hood", "vest", "tights"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

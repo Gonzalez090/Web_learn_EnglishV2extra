@@ -2104,6 +2104,12 @@
           036 scene · 037 say-the-sentence · 038 tap-the-picture · 039 sound-memory · 040 say-the-sentence + listen-and-pick-picture
         · ตรวจ: 728 จุดผ่าน (40 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3) · บท 001–030 ไม่เปลี่ยน
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.2g): 038 "เห็นปูเดินข้างๆ" → "เห็นปูเดินตะแคง" (ตรง sideways) · 031 "ม้ากินหญ้าแห้ง / a horse" → "ลา / a donkey" (คำของบท)
+  - [x] 13.3.2g บทเรียน Stage 3 บท 041–050 (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ตัวตรวจแยก 50 บท ISSUES 0 · th/en ถูก · 031/038 แสดง situation ใหม่ · บัญชีจริงไม่ได้เขียน)
+        · หน่วยอากาศ/ฤดู/เสื้อผ้า (041–044 + ทบทวน 045) · หน่วยเล่น (046–049 + ทบทวน 050)
+        · เกมที่เล่นจริง: 041 scene · 042 say-the-sentence · 043 listen-and-pick-picture · 044 say-the-sentence · 045 sound-memory + scene ·
+          046 tap-the-picture · 047 scene · 048 say-the-sentence · 049 say-it · 050 say-the-sentence + tap-the-picture
+        · ข้อเสนอ 13.3.2f: 031 situation ม้า → ลา / a horse → a donkey · 038 "เห็นปูเดินข้างๆ" → "เห็นปูเดินตะแคง"
+        · ตรวจ: 910 จุดผ่าน (50 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

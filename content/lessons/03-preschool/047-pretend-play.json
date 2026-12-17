@@ -1,0 +1,12 @@
+{
+  "slug": "047-pretend-play",
+  "stage": 3,
+  "number": 47,
+  "kind": "lesson",
+  "title": {"th": "เล่นสมมติ", "en": "Let's pretend"},
+  "situation": {"th": "เด็กๆ ใส่ชุดแฟนซีเล่นสมมติ เป็นโจรสลัด เจ้าหญิง และมังกรในปราสาท", "en": "The children put on costumes and pretend to be pirates, a princess and a dragon in a castle."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["pretend", "costume", "superhero", "princess", "pirate", "dragon", "castle", "wand"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene", "say-it"]
+}

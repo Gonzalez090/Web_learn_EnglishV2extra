@@ -1,0 +1,12 @@
+{
+  "slug": "043-the-four-seasons",
+  "stage": 3,
+  "number": 43,
+  "kind": "lesson",
+  "title": {"th": "สี่ฤดู", "en": "The four seasons"},
+  "situation": {"th": "ลูกดูสมุดภาพสี่ฤดูกับพ่อ ฤดูใบไม้ผลิมีดอกไม้บาน ฤดูหนาวมีเกล็ดหิมะและแท่งน้ำแข็ง", "en": "The child looks at a picture book of the four seasons with Dad: blossoms in spring, snowflakes and icicles in winter."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["season", "spring", "summer", "autumn", "winter", "snowflake", "blossom", "icicle"],
+  "games": ["listen-and-pick-picture", "listen-and-pick-scene", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}
