@@ -57,6 +57,20 @@ export const vocabEntrySchema = z.strictObject({
       thaiPhonetic: contentText(120),
     })
     .optional(),
+  /**
+   * Mini Role-play (Stage 3 · ผู้ใช้เลือก 2026-12-17): ตัวละครพูดประโยคนี้ก่อน แล้วผู้เรียนตอบด้วย phrase ของการ์ด
+   * characterId อ้าง content/characters.json (ตรวจตอนโหลดการ์ด) · acceptedAnswers = คำตอบอื่นที่ยอมรับ (มีคำการ์ด — หลักเดียวกับบทสนทนา)
+   * · ต้องมี phrase · ไม่มี = เกม mini-role-play ข้ามการ์ดนี้
+   */
+  rolePlay: z
+    .strictObject({
+      characterId: contentIdSchema,
+      en: contentText(200),
+      th: contentText(200),
+      thaiPhonetic: contentText(300),
+      acceptedAnswers: z.array(contentText(80)).max(10),
+    })
+    .optional(),
   /** passive = ฝึกด้วยเกมฟัง/อ่าน ไม่บังคับพูด */
   usage: z.enum(["active", "passive"]),
   /** เสียงที่ตรงกับความหมายของคำหรือภาพ */
@@ -100,6 +114,9 @@ export const vocabFileSchema = z
       }
       if (!word.phrase && (word.audioPhrase || word.audioPhraseSlow)) {
         ctx.addIssue({ code: "custom", path: ["words", index, "audioPhrase"], message: "มีเสียงวลีแต่ไม่มี phrase" });
+      }
+      if (word.rolePlay && !word.phrase) {
+        ctx.addIssue({ code: "custom", path: ["words", index, "rolePlay"], message: "มี rolePlay แต่ไม่มี phrase (ผู้เรียนตอบด้วย phrase)" });
       }
     });
   });

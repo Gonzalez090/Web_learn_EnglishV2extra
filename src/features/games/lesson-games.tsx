@@ -10,6 +10,7 @@ import { FillInTheBlank } from "./fill-in-the-blank/fill-in-the-blank";
 import { ListenAndPickPicture } from "./listen-and-pick-picture/listen-and-pick-picture";
 import { ListenAndPickScene } from "./listen-and-pick-scene/listen-and-pick-scene";
 import { MemoryCards } from "./memory-cards/memory-cards";
+import { MiniRolePlay } from "./mini-role-play/mini-role-play";
 import { ReadAndPickPicture } from "./read-and-pick-picture/read-and-pick-picture";
 import { SayIt } from "./say-it/say-it";
 import { SayTheSentence } from "./say-the-sentence/say-the-sentence";
@@ -47,6 +48,9 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   "tap-the-picture": ({ words, pool, game, exitHref, onFinish }) => <TapThePicture words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "say-it": (props) => <SayIt {...props} />,
   "say-the-sentence": (props) => <SayTheSentence {...props} />,
+  "mini-role-play": ({ words, pool, textMode, game, exitHref, onFinish }) => (
+    <MiniRolePlay words={words} pool={pool} textMode={textMode} game={game} exitHref={exitHref} onFinish={onFinish} />
+  ),
   "read-and-pick-picture": ({ words, pool, game, exitHref, onFinish }) => (
     <ReadAndPickPicture words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),

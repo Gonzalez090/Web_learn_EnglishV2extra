@@ -15,7 +15,7 @@ export type AnswerItemType = Prisma.AnswerLogCreateManyInput["itemType"];
 export type AnswerRecord = { itemType: AnswerItemType; itemId: string; correct: boolean; stage?: number };
 
 /** ชนิดรายการทบทวนของคำตอบในเกม: เกมประโยค = SENTENCE · เกมพูดคำ/วลี = PRONUNCIATION · อื่นๆ = WORD (itemId = id คำเสมอ) */
-const SENTENCE_GAMES = new Set(["listen-and-pick-scene", "say-the-sentence", "fill-in-the-blank", "sentence-order", "dictation"]);
+const SENTENCE_GAMES = new Set(["listen-and-pick-scene", "say-the-sentence", "mini-role-play", "fill-in-the-blank", "sentence-order", "dictation"]);
 const SPEAK_WORD_GAMES = new Set(["say-it", "two-word-talk"]);
 export function answerItemTypeForGame(gameId: string): AnswerItemType {
   if (SENTENCE_GAMES.has(gameId)) return "SENTENCE";

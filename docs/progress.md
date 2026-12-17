@@ -2292,6 +2292,22 @@
         · ข้อเสนอแชททดสอบ (ทำขั้นถัดไป): cafe เทิร์น 3 "Here you go. Take your time!" · cafe เทิร์น 1 "สวัสดีค่ะ ยินดีต้อนรับนะคะ เชิญนั่งเลยค่ะ" ·
           store/pay เทิร์น 1 ตัด "Is that all?" · grass แกรส vs grasshopper กราส-ฮ็อพ-เพ่อร์ → ใช้แบบการ์ด S3
         · ถัดไป: Mini Role-play Stage 3 (ตาม spec) → 13.3.4 ภาพ → 13.3.5 เสียง
+  - 13.3.6 Mini Role-play Stage 3 (ผู้ใช้เลือก 2026-12-17 "คำถามต่อการ์ด") — a โค้ด · b–f rolePlay การ์ดขั้นละ 20 บท (ใช้ประโยคตัวละครจากบทสนทนาได้ ~350 ใบ) + ใส่เกมในบท
+  - [x] 13.3.6a เกม mini-role-play + field rolePlay ของการ์ด (โค้ด · ขั้นเสี่ยง — ผู้ใช้ tag before-13.3.6a แล้ว) — แชททดสอบผ่าน 2026-12-17
+        (8/8 · ฉาก 2/2 + ล้างกระดาน · ตอบการ์ดอื่น 0–5% · XP 10/5/0 ตรง · โหมดกดเลือกทั้ง not-allowed/ไม่มี SR · เกมเดิมปกติ · จอ 390px ปุ่ม ≥ 44px)
+        · vocab.schema rolePlay { characterId, en, th, thaiPhonetic, acceptedAnswers } (ไม่บังคับ · ต้องมี phrase) · vocab-cards.server ตรวจตัวละครมีจริง (ไม่มี = throw) +
+          ส่งชื่อตัวละคร → VocabCardData.rolePlay.speaker · registry needsRolePlay + "mini-role-play" (SPEAK · Stage 3 · ภาพ · ไม่จับเวลา) ·
+          playableGameWords / wordsForGame ข้ามการ์ดที่ไม่มี rolePlay (หน้าบท/server/มินิเกมใช้กติกาเดียวกัน) · answer-log นับเป็นเกมประโยค
+        · features/games/mini-role-play: ฉากละ 2–3 การ์ด (sceneSizes 8 = 3/3/2 · 4 = 2/2 · ไม่มีฉาก 1 ใบ) · รอบ = bubble ตัวละคร (ภาพการ์ดเป็นใบ้) →
+          SpeechCheck ประโยคสั้นของการ์ด (accepted = rolePlay.acceptedAnswers · required คำการ์ด) → bubble ผู้เรียน + ป้ายผล · ฉากใหม่ล้างกระดาน ·
+          ไมค์ใช้ไม่ได้ = กดเลือกรูป (SpeakChoice) · ผล correct/retried/missed แบบเกมพูดอื่น · i18n names/instructions/rolePlayScene/rolePlayLog th/en
+        · dev: ui-preview "ลองเกมจริง" → บทบาทสมมติสั้น (การ์ด S1 milk ball dog cat + rolePlay ตัวอย่าง · 2 ฉาก × 2) · spec "ข้อมูลคำศัพท์" เพิ่ม rolePlay
+        · ยังไม่มีบทไหนใช้เกมนี้ (lesson.games) → เนื้อหาจริงใน 13.3.6b–f · เสียงตัวละครใน 13.3.5
+        · ตรวจ: sceneSizes 0–20 · playableGameWords · schema (rolePlay ไม่มี phrase = ไม่ผ่าน) · โหลดการ์ด S3 ปกติ · tsc + lint ผ่าน · ui-preview / /th / /th/games 200
+        · ข้อเสนอ 13.3.3k (cafe/store/grass) ย้ายไป 13.3.6b (ขั้นนี้ไฟล์เกิน 10)
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.6b): ก) ป้ายผู้เรียนแยก "ลองใหม่แล้วผ่าน" กับผ่านครั้งแรก · ข) bubble ผู้เรียนในเกมไม่แสดงกล่องภาพฉาก ·
+          ค) โหมดกดเลือกซ่อนภาพการ์ดใน bubble ตัวละคร (ไม่งั้นเฉลย) · ง) (ไม่บังคับ) คำตอบสั้นแนะนำประโยคเต็มแบบบทสนทนา ·
+          ฉ) แจ้ง: เปิด /th/games ค้าง ตัวนับเวลาเรียนเดิน (~4 นาที ลงบัญชีจริง — พฤติกรรมเดิม)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
@@ -2299,6 +2315,7 @@
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
+- 2026-12-17 (13.3.6a · ผู้ใช้เลือก "คำถามต่อการ์ด"): Mini Role-play — การ์ดมี field rolePlay (ประโยคตัวละคร + คำตอบอื่น) · แก้ "ข้อมูลคำศัพท์"
 - 2026-12-16 (13.3 · ผู้ใช้ "ตามที่แนะนำ"): Stage 3 บทละ 8 คำ (640 คำ) · field phrase ของ Stage 3 = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย (Say the Sentence/บทสนทนาใช้) · Mini Role-play ทำหลังบทสนทนา Stage 3 · แก้ "ข้อมูลคำศัพท์"
 - 2026-12-15 (13.2.6a · ผู้ใช้เลือกทำภาพ AI ก่อน Stage 3): ภาพ AI นำเข้าด้วย scripts/import-ai-image.ts + manifest.retiredVersions (ห้ามใช้ version ภาพซ้ำ) · แก้ "ระบบหาภาพ" และโครง scripts/
 - 2026-12-14 (13.2.3g · Claude เลือก แจ้งผู้ใช้): เสียงเทิร์นผู้เรียนในบทสนทนาตามวัยของ stage (1–6 เด็ก · 7 วัยรุ่น · 8 ผู้ใหญ่ · สถานที่ใช้ speakStage) + ไม่ซ้ำเสียงตัวละครในบท (เพิ่ม voice child-female-2) · บทสนทนา 1 ไฟล์ต่อเทิร์น · แก้ "เสียง (TTS)"

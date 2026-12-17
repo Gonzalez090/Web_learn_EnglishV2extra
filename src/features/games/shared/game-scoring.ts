@@ -96,6 +96,8 @@ export type GameWordMedia = {
   audio: { word?: string; sentence?: string; phrase?: string };
   /** ประโยคสั้นของการ์ด Stage 3 — เกมประโยคเล่นเสียงนี้แทนประโยคตัวอย่าง (13.3.1g) */
   practiceSentence?: { audio?: string };
+  /** ประโยคตัวละครของ Mini Role-play (13.3.6a) */
+  rolePlay?: unknown;
 };
 
 /** ไฟล์เสียงที่เกมต้องใช้จริง: เกมประโยคใช้ประโยคสั้นของการ์ด (ถ้ามี) — ตรงกับ sentencePrompt() */
@@ -111,5 +113,11 @@ function neededAudio(word: GameWordMedia, kind: "word" | "sentence" | "phrase"):
 export function playableGameWords<T extends GameWordMedia>(gameId: string, words: readonly T[]): T[] {
   const game = findGame(gameId);
   const audio = game?.needsAudio;
-  return words.filter((word) => (!game?.needsImages || Boolean(word.image)) && (!audio || Boolean(neededAudio(word, audio))));
+  return words.filter(
+    (word) =>
+      (!game?.needsImages || Boolean(word.image)) &&
+      (!audio || Boolean(neededAudio(word, audio))) &&
+      // Mini Role-play: ต้องมีประโยคตัวละคร (การ์ดที่ยังไม่ได้เขียน = ข้าม · 13.3.6a)
+      (!game?.needsRolePlay || Boolean(word.rolePlay)),
+  );
 }

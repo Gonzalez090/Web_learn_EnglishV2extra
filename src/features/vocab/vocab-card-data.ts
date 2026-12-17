@@ -30,6 +30,11 @@ export type VocabCardData = {
    * เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้แทนประโยคตัวอย่างยาว — อ่านผ่าน sentencePrompt()
    */
   practiceSentence?: { en: string; audio?: string; audioSlow?: string };
+  /**
+   * Mini Role-play (13.3.6a): ตัวละครพูด en ก่อน แล้วผู้เรียนตอบด้วย phrase ของการ์ด · speaker.name จาก characters.json
+   * acceptedAnswers = คำตอบอื่นที่ยอมรับ · ยังไม่มีเสียงตัวละคร (13.3.5)
+   */
+  rolePlay?: { speaker: { id: string; name: string }; en: string; th: string; thaiPhonetic: string; acceptedAnswers: string[] };
   /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
   lookAlike: string[];
   image?: { path: string; width: number; height: number };
@@ -56,7 +61,8 @@ export function vocabTextMode(stageNumber: number): VocabTextMode {
   return stage?.skills.includes("READ") ? "always" : "reveal";
 }
 
-export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): VocabCardData {
+/** characterNames = id → ชื่อตัวละคร (ไม่ส่ง/ไม่มีชื่อ = ใช้ id — ตัวโหลดฝั่ง server ตรวจว่าตัวละครมีจริงแล้ว) */
+export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, characterNames?: ReadonlyMap<string, string>): VocabCardData {
   const imageId = word.imageId ?? manifest.words[word.id];
   const image = imageId ? manifest.images.find((entry) => entry.id === imageId) : undefined;
   return {
@@ -79,6 +85,17 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest): Voca
     ...(word.phrase ? { phrase: word.phrase } : {}),
     ...(word.phrase && word.stage === SHORT_SENTENCE_STAGE
       ? { practiceSentence: { en: word.phrase.en, audio: word.audioPhrase, audioSlow: word.audioPhraseSlow } }
+      : {}),
+    ...(word.rolePlay
+      ? {
+          rolePlay: {
+            speaker: { id: word.rolePlay.characterId, name: characterNames?.get(word.rolePlay.characterId) ?? word.rolePlay.characterId },
+            en: word.rolePlay.en,
+            th: word.rolePlay.th,
+            thaiPhonetic: word.rolePlay.thaiPhonetic,
+            acceptedAnswers: word.rolePlay.acceptedAnswers,
+          },
+        }
       : {}),
     ...(image ? { image: { path: image.path, width: image.width, height: image.height } } : {}),
   };

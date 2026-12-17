@@ -60,6 +60,7 @@ export function wordsForGame(
     if (!card) return [];
     if (game.needsImages && !card.image) return [];
     if (game.needsAudio && !(game.needsAudio === "sentence" ? sentencePrompt(card).audio : card.audio[game.needsAudio])) return [];
+    if (game.needsRolePlay && !card.rolePlay) return [];
     if (!game.allowsPassiveWords && passiveIds.has(id)) return [];
     return [card];
   });

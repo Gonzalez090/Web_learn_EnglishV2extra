@@ -10,6 +10,7 @@ import { FillInTheBlank } from "@/features/games/fill-in-the-blank/fill-in-the-b
 import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/listen-and-pick-picture";
 import { ListenAndPickScene } from "@/features/games/listen-and-pick-scene/listen-and-pick-scene";
 import { MemoryCards } from "@/features/games/memory-cards/memory-cards";
+import { MiniRolePlay } from "@/features/games/mini-role-play/mini-role-play";
 import { ReadAndPickPicture } from "@/features/games/read-and-pick-picture/read-and-pick-picture";
 import { SayIt } from "@/features/games/say-it/say-it";
 import { SayTheSentence } from "@/features/games/say-the-sentence/say-the-sentence";
@@ -32,7 +33,8 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 
 /** เกมที่ทำแล้ว (เพิ่มทีละขั้น 7.2.x) */
 // เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation"] as const;
+// บทบาทสมมติสั้น (13.3.6a) ใช้การ์ด Stage 1 + ประโยคตัวอย่าง 4 ใบ (milk ball dog cat) ไม่ขึ้นกับบทที่เลือก
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -59,6 +61,23 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
     dog: { en: "big dog", th: "หมาตัวใหญ่", thaiPhonetic: "บิก-ดอก" },
   };
   const phrases = toCards(Object.keys(samplePhrases)).map((card) => ({ ...card, phrase: samplePhrases[card.id] }));
+  // Mini Role-play (13.3.6a): rolePlay + ประโยคสั้นตัวอย่างบนการ์ด Stage 1 (การ์ด Stage 3 ยังไม่มีภาพ) · ไม่มีเสียง (ปุ่มฟังแจ้งว่าไม่มีเสียง)
+  const sampleRolePlays: Record<string, { speaker: { id: string; name: string }; en: string; th: string; thaiPhonetic: string; answer: string; answerTh: string; accepted: string[] }> = {
+    milk: { speaker: { id: "mom-emma", name: "Emma" }, en: "Are you thirsty?", th: "หิวน้ำไหมจ๊ะ", thaiPhonetic: "อาร์ ยู เธิร์ส-ตี้", answer: "I want milk, please.", answerTh: "ขอนมหน่อย", accepted: ["milk please"] },
+    ball: { speaker: { id: "friend-leo", name: "Leo" }, en: "What do you want to play with?", th: "อยากเล่นอะไร", thaiPhonetic: "วัท ดู ยู วอนท์ ทู เพลย์ วิธ", answer: "Let's play with my ball.", answerTh: "มาเล่นลูกบอลของฉันกัน", accepted: ["my ball"] },
+    dog: { speaker: { id: "dad-tom", name: "Tom" }, en: "Who is barking outside?", th: "ใครเห่าอยู่ข้างนอก", thaiPhonetic: "ฮู อิซ บาร์-กิ้ง เอาท์-ไซด์", answer: "It's my dog.", answerTh: "หมาของฉันเอง", accepted: ["my dog"] },
+    cat: { speaker: { id: "sister-lily", name: "Lily" }, en: "What is under the table?", th: "อะไรอยู่ใต้โต๊ะ", thaiPhonetic: "วัท อิซ อัน-เดอร์ เดอะ เท-เบิ้ล", answer: "It's a cat.", answerTh: "แมวนั่นเอง", accepted: ["a cat"] },
+  };
+  const rolePlays = toCards(Object.keys(sampleRolePlays)).map((card) => {
+    const sample = sampleRolePlays[card.id];
+    if (!sample) return card;
+    return {
+      ...card,
+      phrase: { en: sample.answer, th: sample.answerTh, thaiPhonetic: "" },
+      practiceSentence: { en: sample.answer },
+      rolePlay: { speaker: sample.speaker, en: sample.en, th: sample.th, thaiPhonetic: sample.thaiPhonetic, acceptedAnswers: sample.accepted },
+    };
+  });
 
   function finish(result: GameAnswer[]) {
     setAnswers(result);
@@ -163,6 +182,8 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
           <SayTheSentence key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} textMode="reveal" onFinish={finish} />
         ) : gameId === "say-it" ? (
           <SayIt key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} textMode="reveal" onFinish={finish} />
+        ) : gameId === "mini-role-play" ? (
+          <MiniRolePlay key={`${gameId}-${run}`} words={rolePlays} pool={rolePlays} textMode="reveal" onFinish={finish} />
         ) : gameId === "two-word-talk" ? (
           <TwoWordTalk key={`${gameId}-${run}`} words={phrases} pool={phrases} textMode="reveal" onFinish={finish} />
         ) : gameId === "tap-the-picture" ? (

@@ -3,6 +3,7 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
+import { charactersFileSchema } from "@/features/dialogue/character.schema";
 import { imageManifestSchema } from "@/features/media/media-manifest.schema";
 
 import { toVocabCardData, type VocabCardData } from "./vocab-card-data";
@@ -34,7 +35,19 @@ export function loadVocabCards(stageSlug: string, ids?: readonly string[]): Voca
   const byId = new Map(words.map((word) => [word.id, word]));
   // id ซ้ำ → การ์ดเดียว (เก็บตำแหน่งแรก)
   const selected = ids ? [...new Set(ids)].flatMap((id) => byId.get(id) ?? []) : words;
-  return selected.map((word) => toVocabCardData(word, manifest));
+  const characterNames = selected.some((word) => word.rolePlay) ? loadCharacterNames() : undefined;
+  return selected.map((word) => {
+    // Mini Role-play (13.3.6a): ตัวละครต้องมีจริง — ไม่มี = content ผิด → build ล้ม (เหมือนบทสนทนา)
+    if (word.rolePlay && !characterNames?.has(word.rolePlay.characterId)) {
+      throw new Error(`[vocab] ${stageSlug}/${word.id}: rolePlay.characterId "${word.rolePlay.characterId}" ไม่มีใน characters.json`);
+    }
+    return toVocabCardData(word, manifest, characterNames);
+  });
+}
+
+function loadCharacterNames(): Map<string, string> {
+  const { characters } = charactersFileSchema.parse(readJsonOrNull(path.join(CONTENT_DIR, "characters.json")));
+  return new Map(characters.map((character) => [character.id, character.name]));
 }
 
 /** id คำ passive ของ stage (ฝึกด้วยเกมฟัง/อ่าน ไม่ใช้ในเกมพูด) — มินิเกมกรองคำของเกมพูด (7.6.1) */

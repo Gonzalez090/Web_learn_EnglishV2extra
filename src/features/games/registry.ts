@@ -27,6 +27,8 @@ export type GameDefinition = {
   allowsPassiveWords: boolean;
   /** ใช้ได้เฉพาะ n บทท้ายของ stage (Type the Word: 20 บทท้ายของ Stage 4 — spec "เกม") */
   lastLessonsOfStage?: number;
+  /** true = คำต้องมี rolePlay (ประโยคตัวละคร — Mini Role-play 13.3.6a) · ไม่มี = เกมข้ามคำนั้น */
+  needsRolePlay?: boolean;
 };
 
 export const GAMES = [
@@ -41,6 +43,9 @@ export const GAMES = [
   { id: "listen-and-pick-scene", skills: ["LISTEN"], minStage: 3, needsImages: true, needsAudio: "sentence", timed: true, roundSeconds: 25, allowsPassiveWords: true },
   // Say the Sentence: ฟังประโยคตัวอย่างแล้วพูดตาม (7.3.2)
   { id: "say-the-sentence", skills: ["SPEAK"], minStage: 3, needsImages: true, needsAudio: "sentence", timed: false, allowsPassiveWords: false },
+  // Mini Role-play (spec "เกม" 2–3 เทิร์น · 13.3.6a): ฉากละ 2–3 การ์ด ตัวละครพูด (rolePlay) → ผู้เรียนพูดประโยคสั้นของการ์ดตอบ ·
+  // ภาพ = ใบ้ว่าจะตอบเรื่องอะไร + โหมดกดเลือกรูปตอนไมค์ใช้ไม่ได้ · ไม่ต้องรอเสียงตัวละคร (ยังไม่มีไฟล์ = ปุ่มฟังแจ้ง "ไม่มีเสียง")
+  { id: "mini-role-play", skills: ["SPEAK"], minStage: 3, needsImages: true, needsRolePlay: true, timed: false, allowsPassiveWords: false },
   // Stage 4 — เริ่มอ่าน (7.3.3): อ่านคำแล้วเลือกรูป · จับคู่คำกับรูป (ไม่มีเสียง · ไม่จับเวลา)
   { id: "read-and-pick-picture", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
   { id: "memory-cards", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
@@ -70,6 +75,7 @@ export const PLAYABLE_GAME_IDS = [
   "two-word-talk",
   "listen-and-pick-scene",
   "say-the-sentence",
+  "mini-role-play",
   "read-and-pick-picture",
   "memory-cards",
   "word-builder",
