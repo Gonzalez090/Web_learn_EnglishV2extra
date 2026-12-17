@@ -1,0 +1,75 @@
+{
+  "stage": 3,
+  "lesson": "018-at-the-doctor",
+  "characters": [
+    "mom-emma",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "You feel hot. What's wrong, sweetie?",
+      "thai": "ตัวหนูร้อนจัง เป็นอะไรจ๊ะลูก",
+      "thaiPhonetic": "ยู ฟีล ฮาท วัทส์ รอง สวี-ที่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have a fever.",
+      "thai": "ฉันเป็นไข้",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ฟี-เว่อร์",
+      "acceptedAnswers": [
+        "a fever",
+        "fever"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Hello! I'm Dr. Lee. Let's give you a little shot. One, two, three, all done!",
+      "thai": "สวัสดีจ้ะ หมอชื่อลี มาฉีดยานิดเดียวนะ หนึ่ง สอง สาม เสร็จแล้ว",
+      "thaiPhonetic": "เฮล-โล่ว แอม ด็อก-เท่อร์ ลี เล็ทส์ กิฟว์ ยู อะ ลิท-เทิ่ล ช็อท วัน ทู ธรี ออล-ดัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I was very brave!",
+      "thai": "ฉันกล้าหาญมาก",
+      "thaiPhonetic": "ไอ-วอซ-เว-รี่-เบรฟ",
+      "acceptedAnswers": [
+        "very brave",
+        "i was brave"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Yes, you were! Does your arm feel okay?",
+      "thai": "ใช่แล้ว เก่งมาก แขนเป็นยังไงบ้างจ๊ะ",
+      "thaiPhonetic": "เยส ยู เวอร์ ดัซ ยัวร์ อาร์ม ฟีล โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My arm hurts from the shot.",
+      "thai": "แขนฉันเจ็บเพราะฉีดยา",
+      "thaiPhonetic": "มาย-อาร์ม-เฮิร์ทส์-ฟรอม-เดอะ-ช็อท",
+      "acceptedAnswers": [
+        "from the shot",
+        "the shot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "It will feel better soon. Here's a sticker!",
+      "thai": "เดี๋ยวก็หายแล้วจ้ะ นี่สติกเกอร์",
+      "thaiPhonetic": "อิท วิล ฟีล เบ-เด้อร์ ซูน เฮียร์ส อะ สติ-เก้อร์"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "019-at-the-dentist",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Where are we going today?",
+      "thai": "วันนี้เราจะไปไหนกันจ๊ะ",
+      "thaiPhonetic": "แวร์ อาร์ วี โก-อิ้ง ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I see the dentist today.",
+      "thai": "วันนี้ฉันไปหาหมอฟัน",
+      "thaiPhonetic": "ไอ-ซี-เดอะ-เด็น-ทิสท์-ทู-เดย์",
+      "acceptedAnswers": [
+        "the dentist",
+        "dentist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look, she has something on her face. What is it?",
+      "thai": "ดูสิ หมอมีอะไรอยู่บนหน้า อะไรเอ่ย",
+      "thaiPhonetic": "ลุค ชี แฮซ ซัม-ธิง ออน เฮอร์ เฟซ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The dentist wears a mask.",
+      "thai": "หมอฟันใส่หน้ากาก",
+      "thaiPhonetic": "เดอะ-เด็น-ทิสท์-แวร์ส-อะ-มาสก์",
+      "acceptedAnswers": [
+        "a mask",
+        "mask"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The dentist says your teeth are clean. Look in the mirror!",
+      "thai": "หมอฟันบอกว่าฟันหนูสะอาด ส่องกระจกดูสิ",
+      "thaiPhonetic": "เดอะ เด็น-ทิสท์ เซซ ยัวร์ ทีธ อาร์ คลีน ลุค อิน เดอะ มิ-เร่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My teeth are shiny!",
+      "thai": "ฟันของฉันเป็นเงา",
+      "thaiPhonetic": "มาย-ทีธ-อาร์-ไช-นี่",
+      "acceptedAnswers": [
+        "shiny",
+        "so shiny"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Great job! And at home, what do you do after you brush?",
+      "thai": "เก่งมาก แล้วที่บ้าน แปรงฟันเสร็จแล้วหนูทำอะไรต่อ",
+      "thaiPhonetic": "เกรท จ็อบ แอนด์ แอท โฮม วัท ดู ยู ดู อาฟ-เท่อร์ ยู บรัช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I floss my teeth.",
+      "thai": "ฉันใช้ไหมขัดฟัน",
+      "thaiPhonetic": "ไอ-ฟลอส-มาย-ทีธ",
+      "acceptedAnswers": [
+        "i floss",
+        "floss"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Good! And no more candy before bed.",
+      "thai": "เยี่ยม แล้วก็ห้ามกินลูกอมก่อนนอนนะ",
+      "thaiPhonetic": "กู๊ด แอนด์ โน มอร์ แคน-ดี้ บิ-ฟอร์ เบด"
+    }
+  ]
+}

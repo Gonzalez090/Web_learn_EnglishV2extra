@@ -1,0 +1,83 @@
+{
+  "stage": 3,
+  "lesson": "011-how-do-you-feel",
+  "characters": [
+    "mom-emma",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Hi, sweetie! You look sad. What's wrong?",
+      "thai": "สวัสดีจ้ะลูก ดูเศร้าจัง เป็นอะไรไปจ๊ะ",
+      "thaiPhonetic": "ไฮ สวี-ที่ ยู ลุค แซด วัทส์ รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I feel upset because it broke.",
+      "thai": "ฉันเสียใจเพราะมันพัง",
+      "thaiPhonetic": "ไอ-ฟีล-อัพ-เซ็ท-บิ-คอส-อิท-โบรค",
+      "acceptedAnswers": [
+        "i feel upset",
+        "upset"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Oh no, your toy car broke? We can fix it later. Look, it's raining all day.",
+      "thai": "แย่จัง รถของเล่นพังเหรอ เดี๋ยวเราซ่อมกันนะ ดูสิ ฝนตกทั้งวันเลย",
+      "thaiPhonetic": "โอ โน ยัวร์ ทอย คาร์ โบรค วี แคน ฟิกซ์ อิท เล-เท่อร์ ลุค อิทส์ เรน-นิ่ง ออล เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I feel bored because it's raining.",
+      "thai": "ฉันเบื่อเพราะฝนตก",
+      "thaiPhonetic": "ไอ-ฟีล-บอร์ด-บิ-คอส-อิทส์-เรน-นิ่ง",
+      "acceptedAnswers": [
+        "i feel bored",
+        "bored"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "I know. Listen, the doorbell!",
+      "thai": "แม่รู้จ้ะ ฟังสิ กริ่งดัง",
+      "thaiPhonetic": "ไอ โน ลิส-เซ่น เดอะ ดอร์-เบล"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-6",
+      "text": "Surprise! Grandma is here!",
+      "thai": "เซอร์ไพรส์ ยายมาแล้วจ้ะ",
+      "thaiPhonetic": "เซอร์-ไพรส์ แกรน-ม่า อิซ เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I'm glad because you came.",
+      "thai": "ฉันดีใจเพราะเธอมา",
+      "thaiPhonetic": "แอม-แกลด-บิ-คอส-ยู-เคม",
+      "acceptedAnswers": [
+        "i'm glad",
+        "glad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "Me too! Let's fix your car together.",
+      "thai": "ยายก็ดีใจจ้ะ มาซ่อมรถด้วยกันนะ",
+      "thaiPhonetic": "มี ทู เล็ทส์ ฟิกซ์ ยัวร์ คาร์ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "stage": 3,
+  "lesson": "013-being-kind",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Boo hoo! I fell off the swing.",
+      "thai": "ฮือๆ เราตกจากชิงช้า",
+      "thaiPhonetic": "บู ฮู ไอ เฟล ออฟ เดอะ สวิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Cheer up, my friend!",
+      "thai": "ร่าเริงหน่อยนะเพื่อน",
+      "thaiPhonetic": "เชียร์-อัพ-มาย-เฟรนด์",
+      "acceptedAnswers": [
+        "cheer up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Thank you. But nobody wants to play with me.",
+      "thai": "ขอบใจนะ แต่ไม่มีใครอยากเล่นกับเราเลย",
+      "thaiPhonetic": "แธงค์-ยู บัท โน-บา-ดี้ วอนท์ส ทู เพลย์ วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's play together!",
+      "thai": "มาเล่นด้วยกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เพลย์-ทู-เก็ด-เธ่อร์",
+      "acceptedAnswers": [
+        "play together"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Really? Wow, you are so nice to me.",
+      "thai": "จริงเหรอ ว้าว เธอใจดีกับเรามากเลย",
+      "thaiPhonetic": "เรีย-ลี่ ว้าว ยู อาร์ โซ ไนซ์ ทู มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I care about you.",
+      "thai": "ฉันห่วงใยเธอนะ",
+      "thaiPhonetic": "ไอ-แคร์-อะ-เบาท์-ยู",
+      "acceptedAnswers": [
+        "i care"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "I feel much better now. Let's go to the slide!",
+      "thai": "ตอนนี้เรารู้สึกดีขึ้นเยอะเลย ไปเล่นกระดานลื่นกัน",
+      "thaiPhonetic": "ไอ ฟีล มัช เบ-เด้อร์ นาว เล็ทส์ โก ทู เดอะ สไลด์"
+    }
+  ]
+}

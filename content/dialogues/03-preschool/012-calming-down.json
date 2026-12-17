@@ -1,0 +1,92 @@
+{
+  "stage": 3,
+  "lesson": "012-calming-down",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Oh no, your tower fell down again.",
+      "thai": "แย่จัง หอคอยล้มอีกแล้ว",
+      "thaiPhonetic": "โอ โน ยัวร์ ทาว-เว่อร์ เฟล ดาวน์ อะ-เกน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I feel frustrated because it's hard.",
+      "thai": "ฉันหงุดหงิดเพราะมันยาก",
+      "thaiPhonetic": "ไอ-ฟีล-ฟรัส-เทร-ทิด-บิ-คอส-อิทส์-ฮาร์ด",
+      "acceptedAnswers": [
+        "i feel frustrated",
+        "frustrated"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "I know. Hey, no stomping, please. How do you feel?",
+      "thai": "แม่เข้าใจจ้ะ นี่ อย่ากระทืบเท้านะ หนูรู้สึกยังไง",
+      "thaiPhonetic": "ไอ โน เฮ โน สตอมพ์-ปิ้ง พลีส ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I stomp because I feel mad.",
+      "thai": "ฉันกระทืบเท้าเพราะโมโห",
+      "thaiPhonetic": "ไอ-สตอมพ์-บิ-คอส-ไอ-ฟีล-แมด",
+      "acceptedAnswers": [
+        "i stomp"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Let's calm down together. What do we do?",
+      "thai": "มาใจเย็นด้วยกันนะ เราทำอะไรดี",
+      "thaiPhonetic": "เล็ทส์ คาม ดาวน์ ทู-เก็ด-เธ่อร์ วัท ดู วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Breathe in and breathe out.",
+      "thai": "หายใจเข้า หายใจออก",
+      "thaiPhonetic": "บรีธ-อิน-แอนด์-บรีธ-เอาท์",
+      "acceptedAnswers": [
+        "breathe in",
+        "breathe out"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good! Here's your soft ball, too.",
+      "thai": "เก่งมาก นี่ลูกบอลนุ่มๆ ของหนูด้วยนะ",
+      "thaiPhonetic": "กู๊ด เฮียร์ส ยัวร์ ซอฟท์ บอล ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I squeeze my soft ball.",
+      "thai": "ฉันบีบลูกบอลนุ่มๆ ของฉัน",
+      "thaiPhonetic": "ไอ-สควีซ-มาย-ซอฟท์-บอล",
+      "acceptedAnswers": [
+        "squeeze my soft ball",
+        "i squeeze my ball"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Better now? Let's build the tower again.",
+      "thai": "ดีขึ้นหรือยังจ๊ะ มาต่อหอคอยใหม่กันนะ",
+      "thaiPhonetic": "เบ-เด้อร์ นาว เล็ทส์ บิลด์ เดอะ ทาว-เว่อร์ อะ-เกน"
+    }
+  ]
+}

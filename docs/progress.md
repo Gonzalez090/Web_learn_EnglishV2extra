@@ -2169,6 +2169,12 @@
         · แชททดสอบรอบ 1: เนื้อหาผ่านทั้งหมด (กันพูดสลับ 0 · คำตอบสั้นไม่หลวม) · ไม่ผ่าน: ui-preview console error "encountered runtime data during prerendering"
           (await searchParams ระดับ page · Cache Components) → แก้: อ่าน searchParams ใน DialogueSection ที่ครอบ <Suspense> (docs migrating-to-cache-components) ·
           หัวข้อเป็น "บทสนทนาจริง: …" เมื่อใส่ ?dialogue= · โน้ตเดิมปรับให้บอกวิธีใช้ ?dialogue= · เพิ่ม accepted "picture", "desk", "line up please" · Come on = คัม-ออน
+  - [x] 13.3.3b บทสนทนาบท 011–020 (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ISSUES 0 · CROSS-PASS 0 · เล่น mock 011/014/018/020 ครบ · บัญชีจริงไม่ได้เขียน)
+        · dialogues-03b-data.mjs · หลักเดียวกับ 13.3.3a · ตัวละคร: แม่ Emma · พ่อ Tom · ยาย Rose (011) · Leo (013–015) · Noah (014) · ครู Anna + Dr. Lee (018, 020)
+        · 019 หมอฟันไม่มีตัวละคร (characters.json ไม่มีหมอฟัน) → แม่เป็นคนคุย · คำอ่านใหม่ใช้แบบเดียวกับประโยคสั้น S3 (เรน-นิ่ง, โก-อิ้ง, ชี, แฮนด์ส, ลิท-เทิ่ล)
+        · ตรวจ: check-dialogues-03 1161 เคสผ่าน (บท 001–020) · บทสนทนา 001–010 ไม่เปลี่ยน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.3c): 011 ประโยคการ์ด "ฉันดีใจเพราะเธอมา" พูดกับยาย (เด็กไทยไม่ใช้ "เธอ" กับผู้ใหญ่) → ให้คนที่มาเป็นเพื่อน Leo ·
+          accepted เพิ่ม "i'm upset", "i'm bored", "i'm frustrated", "glad you came" (มีคำการ์ด · พูดเป็นธรรมชาติ)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

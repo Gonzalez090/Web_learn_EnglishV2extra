@@ -1,0 +1,74 @@
+{
+  "stage": 3,
+  "lesson": "016-my-body",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Oh no, you fell down! Are you okay?",
+      "thai": "แย่แล้ว หนูล้ม เป็นอะไรไหมจ๊ะ",
+      "thaiPhonetic": "โอ โน ยู เฟล ดาวน์ อาร์ ยู โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My ankle hurts.",
+      "thai": "ข้อเท้าฉันเจ็บ",
+      "thaiPhonetic": "มาย-แอง-เคิ่ล-เฮิร์ทส์",
+      "acceptedAnswers": [
+        "my ankle",
+        "ankle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Let me see. Can you move your foot? Good. Anything else?",
+      "thai": "ขอแม่ดูหน่อย ขยับเท้าได้ไหม ดีจ้ะ เจ็บตรงอื่นอีกไหม",
+      "thaiPhonetic": "เล็ท มี ซี แคน ยู มูฟ ยัวร์ ฟุต กู๊ด เอ-นี่-ธิง เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My elbow hurts.",
+      "thai": "ข้อศอกฉันเจ็บ",
+      "thaiPhonetic": "มาย-เอล-โบว์-เฮิร์ทส์",
+      "acceptedAnswers": [
+        "my elbow",
+        "elbow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Here's a bandage for your elbow. Where else?",
+      "thai": "นี่พลาสเตอร์ปิดแผลสำหรับข้อศอกนะ เจ็บตรงไหนอีก",
+      "thaiPhonetic": "เฮียร์ส อะ แบน-ดิจ ฟอร์ ยัวร์ เอล-โบว์ แวร์ เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My wrist hurts.",
+      "thai": "ข้อมือฉันเจ็บ",
+      "thaiPhonetic": "มาย-ริสท์-เฮิร์ทส์",
+      "acceptedAnswers": [
+        "my wrist",
+        "wrist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Poor thing. Let's put some ice on it.",
+      "thai": "น่าสงสารจัง มาประคบน้ำแข็งกันนะ",
+      "thaiPhonetic": "พัวร์ ธิง เล็ทส์ พุท ซัม ไอซ์ ออน อิท"
+    }
+  ]
+}

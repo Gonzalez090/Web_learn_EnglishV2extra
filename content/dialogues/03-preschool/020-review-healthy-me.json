@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "020-review-healthy-me",
+  "characters": [
+    "teacher-anna",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's checkup day! Line up, everyone.",
+      "thai": "วันนี้วันตรวจสุขภาพ ทุกคนเข้าแถวนะ",
+      "thaiPhonetic": "อิทส์ เช็ค-อัพ เดย์ ไลน์-อัพ เอฟ-วรี-วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have a checkup today.",
+      "thai": "วันนี้ฉันไปตรวจร่างกาย",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-เช็ค-อัพ-ทู-เดย์",
+      "acceptedAnswers": [
+        "a checkup",
+        "checkup"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Hi there! How do you feel today?",
+      "thai": "สวัสดีจ้ะ วันนี้รู้สึกยังไงบ้าง",
+      "thaiPhonetic": "ไฮ แดร์ ฮาว ดู ยู ฟีล ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My neck hurts.",
+      "thai": "คอฉันเจ็บ",
+      "thaiPhonetic": "มาย-เน็ค-เฮิร์ทส์",
+      "acceptedAnswers": [
+        "my neck",
+        "neck"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-5",
+      "text": "Let me check. It looks okay. Do you eat well?",
+      "thai": "ขอหมอดูหน่อย ดูปกติดีนะ กินข้าวดีไหม",
+      "thaiPhonetic": "เล็ท มี เช็ค อิท ลุคส์ โอ-เค ดู ยู อีท เวล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I eat healthy food.",
+      "thai": "ฉันกินอาหารที่ดีต่อสุขภาพ",
+      "thaiPhonetic": "ไอ-อีท-เฮล-ธี่-ฟูด",
+      "acceptedAnswers": [
+        "healthy food",
+        "i eat healthy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "Great! And do you take care of your teeth?",
+      "thai": "เยี่ยม แล้วดูแลฟันด้วยไหม",
+      "thaiPhonetic": "เกรท แอนด์ ดู ยู เทค แคร์ ออฟ ยัวร์ ทีธ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I floss my teeth.",
+      "thai": "ฉันใช้ไหมขัดฟัน",
+      "thaiPhonetic": "ไอ-ฟลอส-มาย-ทีธ",
+      "acceptedAnswers": [
+        "i floss",
+        "floss"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Wow, you are so healthy!",
+      "thai": "ว้าว หนูสุขภาพดีมากเลย",
+      "thaiPhonetic": "ว้าว ยู อาร์ โซ เฮล-ธี่"
+    }
+  ]
+}

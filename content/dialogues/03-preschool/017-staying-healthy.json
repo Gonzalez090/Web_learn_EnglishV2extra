@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "017-staying-healthy",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Good morning! Let's exercise in the yard!",
+      "thai": "อรุณสวัสดิ์ มาออกกำลังกายในสนามหญ้ากัน",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เล็ทส์ เอ็ก-เซอร์-ไซส์ อิน เดอะ ยาร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We exercise every day.",
+      "thai": "เราออกกำลังกายทุกวัน",
+      "thaiPhonetic": "วี-เอ็ก-เซอร์-ไซส์-เอฟ-วรี-เดย์",
+      "acceptedAnswers": [
+        "we exercise",
+        "exercise"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Wow, look at you run!",
+      "thai": "ว้าว ดูหนูวิ่งสิ",
+      "thaiPhonetic": "ว้าว ลุค แอท ยู รัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I sweat when I run.",
+      "thai": "ฉันเหงื่อออกตอนวิ่ง",
+      "thaiPhonetic": "ไอ-สเว็ท-เว็น-ไอ-รัน",
+      "acceptedAnswers": [
+        "i sweat",
+        "sweat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Now wash your hands before lunch.",
+      "thai": "ทีนี้ไปล้างมือก่อนกินข้าวกลางวันนะ",
+      "thaiPhonetic": "นาว วอช ยัวร์ แฮนด์ส บิ-ฟอร์ ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Wash away the germs!",
+      "thai": "ล้างเชื้อโรคออกไป",
+      "thaiPhonetic": "วอช-อะ-เวย์-เดอะ-เจิร์มส์",
+      "acceptedAnswers": [
+        "the germs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Lunch is ready. Eat your broccoli and carrots!",
+      "thai": "ข้าวกลางวันพร้อมแล้ว กินบรอกโคลีกับแครอทด้วยนะ",
+      "thaiPhonetic": "ลันช์ อิซ เร็ด-ดี้ อีท ยัวร์ บรา-เคอะ-ลี่ แอนด์ แคร์-เริทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I eat my vegetables.",
+      "thai": "ฉันกินผักของฉัน",
+      "thaiPhonetic": "ไอ-อีท-มาย-เว็จ-ทะ-เบิ้ลส์",
+      "acceptedAnswers": [
+        "my vegetables",
+        "vegetables"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "That's why you're so strong!",
+      "thai": "นี่แหละ หนูถึงได้แข็งแรงมาก",
+      "thaiPhonetic": "แด็ทส์ วาย ยัวร์ โซ สตรอง"
+    }
+  ]
+}

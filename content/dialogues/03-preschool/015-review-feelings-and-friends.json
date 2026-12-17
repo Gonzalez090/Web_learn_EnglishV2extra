@@ -1,0 +1,73 @@
+{
+  "stage": 3,
+  "lesson": "015-review-feelings-and-friends",
+  "characters": [
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Welcome to my birthday party!",
+      "thai": "ยินดีต้อนรับสู่งานวันเกิดของเรา",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย เบิร์ธ-เดย์ ปาร์-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I feel happy because you invited me.",
+      "thai": "ฉันดีใจเพราะเธอชวนฉัน",
+      "thaiPhonetic": "ไอ-ฟีล-แฮป-ปี้-บิ-คอส-ยู-อิน-ไว-ทิด-มี",
+      "acceptedAnswers": [
+        "you invited me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Oh no, my balloon popped!",
+      "thai": "แย่แล้ว ลูกโป่งของเราแตก",
+      "thaiPhonetic": "โอ โน มาย บะ-ลูน พ็อพท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Cheer up, my friend!",
+      "thai": "ร่าเริงหน่อยนะเพื่อน",
+      "thaiPhonetic": "เชียร์-อัพ-มาย-เฟรนด์",
+      "acceptedAnswers": [
+        "cheer up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Thanks! You always make me smile.",
+      "thai": "ขอบใจนะ เธอทำให้เรายิ้มได้เสมอเลย",
+      "thaiPhonetic": "แธงค์ส ยู ออล-เวย์ส เมค มี สไมล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You are my best friend.",
+      "thai": "เธอเป็นเพื่อนสนิทของฉัน",
+      "thaiPhonetic": "ยู-อาร์-มาย-เบสท์-เฟรนด์",
+      "acceptedAnswers": [
+        "my best friend",
+        "best friend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Cake time, everyone! Let's sing together!",
+      "thai": "ได้เวลากินเค้กแล้วทุกคน มาร้องเพลงด้วยกันนะ",
+      "thaiPhonetic": "เคค ไทม์ เอฟ-วรี-วัน เล็ทส์ ซิง ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}
