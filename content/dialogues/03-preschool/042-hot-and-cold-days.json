@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "042-hot-and-cold-days",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's go to the park! But look, the sun is so strong.",
+      "thai": "ไปสวนกัน แต่ดูสิ แดดแรงมากเลย",
+      "thaiPhonetic": "เล็ทส์ โก ทู เดอะ พาร์ค บัท ลุค เดอะ ซัน อิซ โซ สตรอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It's sunny. Put on sunscreen.",
+      "thai": "แดดออก ทาครีมกันแดดนะ",
+      "thaiPhonetic": "อิทส์-ซัน-นี่-พุท-ออน-ซัน-สกรีน",
+      "acceptedAnswers": [
+        "put on sunscreen",
+        "sunscreen"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Good idea! Ouch, the sun is too bright for my eyes.",
+      "thai": "ความคิดดี โอ๊ย แดดจ้าเกินไปสำหรับตาพ่อ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย เอาช์ เดอะ ซัน อิซ ทู ไบรท์ ฟอร์ มาย อายส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's sunny. I wear sunglasses.",
+      "thai": "แดดออก ฉันใส่แว่นกันแดด",
+      "thaiPhonetic": "อิทส์-ซัน-นี่-ไอ-แวร์-ซัน-กลาส-ซิส",
+      "acceptedAnswers": [
+        "i wear sunglasses",
+        "sunglasses"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Me too! Phew, I'm so hot. Where should we sit?",
+      "thai": "พ่อด้วย เฮ้อ ร้อนจัง เราควรนั่งตรงไหนดี",
+      "thaiPhonetic": "มี ทู ฟิว แอม โซ ฮ็อท แวร์ ชูด วี ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's hot. Let's sit in the shade.",
+      "thai": "ร้อนจัง ไปนั่งในที่ร่มกัน",
+      "thaiPhonetic": "อิทส์-ฮ็อท-เล็ทส์-ซิท-อิน-เดอะ-เชด",
+      "acceptedAnswers": [
+        "sit in the shade",
+        "the shade",
+        "shade"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ah, much better! Now we're home, but it's still so hot.",
+      "thai": "อา ดีขึ้นเยอะเลย ตอนนี้กลับถึงบ้านแล้ว แต่ยังร้อนอยู่เลย",
+      "thaiPhonetic": "อา มัช เบ-เด้อร์ นาว เวียร์ โฮม บัท อิทส์ สติล โซ ฮ็อท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It's hot. Turn on the fan.",
+      "thai": "ร้อนจัง เปิดพัดลมหน่อย",
+      "thaiPhonetic": "อิทส์-ฮ็อท-เทิร์น-ออน-เดอะ-แฟน",
+      "acceptedAnswers": [
+        "turn on the fan",
+        "the fan",
+        "fan"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Okay! Ahh, nice and cool.",
+      "thai": "ได้เลย อา เย็นสบายดี",
+      "thaiPhonetic": "โอ-เค อา ไนซ์ แอนด์ คูล"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "046-my-toys",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Wow, you have a big toy box! What's inside?",
+      "thai": "ว้าว เธอมีกล่องของเล่นใหญ่จัง ข้างในมีอะไรบ้าง",
+      "thaiPhonetic": "ว้าว ยู แฮฟ อะ บิ๊ก ทอย-บ็อกซ์ วัทส์ อิน-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's play with my yo-yo.",
+      "thai": "มาเล่นโยโย่ของฉันกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-วิธ-มาย-โย-โย่",
+      "acceptedAnswers": [
+        "my yo-yo",
+        "yo-yo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Up and down, up and down! Cool. What are these little glass balls?",
+      "thai": "ขึ้นลง ขึ้นลง เจ๋งจัง แล้วลูกแก้วเล็กๆ พวกนี้คืออะไร",
+      "thaiPhonetic": "อัพ แอนด์ ดาวน์ อัพ แอนด์ ดาวน์ คูล วัท อาร์ ดีส ลิท-เทิ่ล กลาส บอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's play marbles!",
+      "thai": "มาเล่นลูกแก้วกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-มาร์-เบิ้ลส์",
+      "acceptedAnswers": [
+        "play marbles",
+        "marbles"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "I got one! Oh, I like these fast cars. Vroom!",
+      "thai": "เราได้ลูกนึงแล้ว โอ้ เราชอบรถเร็วๆ พวกนี้ บรื้น",
+      "thaiPhonetic": "ไอ ก็อท วัน โอ ไอ ไลค์ ดีส ฟาสท์ คาร์ส วรูม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's play race cars!",
+      "thai": "มาเล่นรถแข่งกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-เรซ-คาร์ส",
+      "acceptedAnswers": [
+        "race cars",
+        "race car"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "My car wins! Hey, this red thing sticks to the fridge!",
+      "thai": "รถเราชนะ เฮ้ อันสีแดงนี่ติดตู้เย็นด้วย",
+      "thaiPhonetic": "มาย คาร์ วินส์ เฮ ดิส เร็ด ธิง สติ๊คส์ ทู เดอะ ฟริจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's play with the magnets.",
+      "thai": "มาเล่นแม่เหล็กกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-วิธ-เดอะ-แม็ก-เน็ทส์",
+      "acceptedAnswers": [
+        "the magnets",
+        "magnets",
+        "magnet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "So cool! Your toys are the best.",
+      "thai": "เจ๋งมาก ของเล่นของเธอดีที่สุดเลย",
+      "thaiPhonetic": "โซ คูล ยัวร์ ทอยส์ อาร์ เดอะ เบสท์"
+    }
+  ]
+}

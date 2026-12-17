@@ -1,0 +1,96 @@
+{
+  "stage": 3,
+  "lesson": "044-what-to-wear",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We're going out to play in the snow today!",
+      "thai": "วันนี้เราจะออกไปเล่นหิมะกัน",
+      "thaiPhonetic": "เวียร์ โก-อิ้ง เอาท์ ทู เพลย์ อิน เดอะ สโนว์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What should I wear today?",
+      "thai": "วันนี้ฉันควรใส่อะไรดี",
+      "thaiPhonetic": "วัท-ชูด-ไอ-แวร์-ทู-เดย์",
+      "acceptedAnswers": [
+        "what should i wear",
+        "what do i wear"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "It's very cold outside. Your warm jacket is on the bed.",
+      "thai": "ข้างนอกหนาวมาก เสื้อตัวอุ่นของหนูอยู่บนเตียง",
+      "thaiPhonetic": "อิทส์ เว-รี่ โคลด์ เอาท์-ไซด์ ยัวร์ วอร์ม แจ็ค-เก็ต อิซ ออน เดอะ เบ็ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's cold, so I wear a coat.",
+      "thai": "หนาวจัง ฉันเลยใส่เสื้อโค้ท",
+      "thaiPhonetic": "อิทส์-โคลด์-โซ-ไอ-แวร์-อะ-โค้ท",
+      "acceptedAnswers": [
+        "i wear a coat",
+        "a coat",
+        "coat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Good! I'm ready too. Oh, my hands are so cold.",
+      "thai": "ดีมาก แม่ก็พร้อมแล้ว อุ๊ย มือแม่เย็นมากเลย",
+      "thaiPhonetic": "กู๊ด แอม เร็ด-ดี้ ทู โอ มาย แฮนด์ส อาร์ โซ โคลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's cold. Put on your gloves.",
+      "thai": "หนาวนะ ใส่ถุงมือด้วย",
+      "thaiPhonetic": "อิทส์-โคลด์-พุท-ออน-ยัวร์-กลัฟส์",
+      "acceptedAnswers": [
+        "put on your gloves",
+        "your gloves",
+        "gloves"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Thank you, sweetie! Oh no, now the snow is turning into rain.",
+      "thai": "ขอบใจจ้ะลูก แย่แล้ว ตอนนี้หิมะกลายเป็นฝนแล้ว",
+      "thaiPhonetic": "แธงค์-ยู สวี-ที่ โอ โน นาว เดอะ สโนว์ อิซ เทิร์น-นิ่ง อิน-ทู เรน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It's raining. Put up your hood.",
+      "thai": "ฝนตกแล้ว ดึงฮู้ดขึ้นนะ",
+      "thaiPhonetic": "อิทส์-เรน-นิ่ง-พุท-อัพ-ยัวร์-ฮุด",
+      "acceptedAnswers": [
+        "put up your hood",
+        "your hood",
+        "hood"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Good thinking! Now we stay dry.",
+      "thai": "คิดได้ดีมาก ทีนี้เราก็ไม่เปียกแล้ว",
+      "thaiPhonetic": "กู๊ด ธิง-กิ้ง นาว วี สเตย์ ดราย"
+    }
+  ]
+}

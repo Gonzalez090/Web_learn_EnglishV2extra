@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "041-sunny-and-rainy",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Good morning! Let's look out the window.",
+      "thai": "อรุณสวัสดิ์จ้ะ มาดูนอกหน้าต่างกัน",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เล็ทส์ ลุค เอาท์ เดอะ วิน-โดว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What's the weather today?",
+      "thai": "วันนี้อากาศเป็นยังไง",
+      "thaiPhonetic": "วัทส์-เดอะ-เว็ด-เธ่อร์-ทู-เดย์",
+      "acceptedAnswers": [
+        "what's the weather",
+        "the weather",
+        "weather"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Hmm, I can't see the trees. Everything is white and gray.",
+      "thai": "อืม แม่มองไม่เห็นต้นไม้เลย ทุกอย่างเป็นสีขาวกับสีเทา",
+      "thaiPhonetic": "อืมม์ ไอ แคนท์ ซี เดอะ ทรีส เอฟ-วรี-ธิง อิซ ไวท์ แอนด์ เกรย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's foggy today.",
+      "thai": "วันนี้หมอกลง",
+      "thaiPhonetic": "อิทส์-ฟ็อก-กี้-ทู-เดย์",
+      "acceptedAnswers": [
+        "it's foggy",
+        "foggy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Now the fog is going away. Oh, look, the sun is out!",
+      "thai": "ตอนนี้หมอกจางแล้ว อ้าว ดูสิ พระอาทิตย์ออกมาแล้ว",
+      "thaiPhonetic": "นาว เดอะ ฟ็อก อิซ โก-อิ้ง อะ-เวย์ โอ ลุค เดอะ ซัน อิซ เอาท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I love the sunshine today.",
+      "thai": "ฉันชอบแสงแดดวันนี้",
+      "thaiPhonetic": "ไอ-เลิฟ-เดอะ-ซัน-ชายน์-ทู-เดย์",
+      "acceptedAnswers": [
+        "i love the sunshine",
+        "the sunshine",
+        "sunshine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Me too! Uh-oh, here come dark clouds. Did you see that big flash?",
+      "thai": "แม่ก็ชอบ อุ๊ย เมฆดำมาแล้ว เห็นแสงวาบใหญ่นั่นไหม",
+      "thaiPhonetic": "มี ทู อะ-โอ เฮียร์ คัม ดาร์ค เคลาด์ส ดิด ยู ซี แดท บิ๊ก แฟลช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look, lightning!",
+      "thai": "ดูสิ ฟ้าแลบ",
+      "thaiPhonetic": "ลุค-ไลท์-นิ่ง",
+      "acceptedAnswers": [
+        "lightning"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Wow! Let's stay inside and read a book.",
+      "thai": "ว้าว อยู่ในบ้านแล้วอ่านหนังสือกันเถอะ",
+      "thaiPhonetic": "ว้าว เล็ทส์ สเตย์ อิน-ไซด์ แอนด์ รีด อะ บุค"
+    }
+  ]
+}

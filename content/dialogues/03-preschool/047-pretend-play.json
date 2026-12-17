@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "lesson": "047-pretend-play",
+  "characters": [
+    "sister-lily",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Look what I found! A big box of dress-up clothes.",
+      "thai": "ดูสิพี่เจออะไร กล่องเสื้อผ้าแต่งตัวใบใหญ่",
+      "thaiPhonetic": "ลุค วัท ไอ ฟาวนด์ อะ บิ๊ก บ็อกซ์ อ็อฟ เดรส-อัพ โคลธส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's put on our costumes.",
+      "thai": "มาใส่ชุดแฟนซีกัน",
+      "thaiPhonetic": "เล็ทส์-พุท-ออน-อาวร์-คอส-ทูมส์",
+      "acceptedAnswers": [
+        "put on our costumes",
+        "our costumes",
+        "costumes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I have a hat, an eye patch and a sword! Arr!",
+      "thai": "เรามีหมวก ที่ปิดตา แล้วก็ดาบด้วย อ้าร์",
+      "thaiPhonetic": "ไอ แฮฟ อะ แฮท แอน อาย แพทช์ แอนด์ อะ ซอร์ด อาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's play pirates!",
+      "thai": "มาเล่นโจรสลัดกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-ไพ-เร็ทส์",
+      "acceptedAnswers": [
+        "play pirates",
+        "pirates"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "And I'm a princess! Where does a princess live?",
+      "thai": "ส่วนพี่เป็นเจ้าหญิง เจ้าหญิงอยู่ที่ไหนนะ",
+      "thaiPhonetic": "แอนด์ แอม อะ พริน-เซส แวร์ ดัส อะ พริน-เซส ลิฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's play in the castle.",
+      "thai": "มาเล่นในปราสาทกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-อิน-เดอะ-แคส-เซิ่ล",
+      "acceptedAnswers": [
+        "in the castle",
+        "the castle",
+        "castle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Roar! Oh no, a dragon is coming to the castle!",
+      "thai": "โฮก แย่แล้ว มังกรกำลังมาที่ปราสาท",
+      "thaiPhonetic": "รอร์ โอ โน อะ แดร็ก-กอน อิซ คัม-มิ่ง ทู เดอะ แคส-เซิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Wave your magic wand!",
+      "thai": "โบกไม้กายสิทธิ์ของเธอสิ",
+      "thaiPhonetic": "เวฟ-ยัวร์-แม็จ-จิค-วอนด์",
+      "acceptedAnswers": [
+        "your magic wand",
+        "magic wand",
+        "wand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Zap! Now the dragon is a little kitten. Meow!",
+      "thai": "เปรี้ยง ตอนนี้มังกรกลายเป็นลูกแมวตัวน้อยแล้ว เมี้ยว",
+      "thaiPhonetic": "แซพ นาว เดอะ แดร็ก-กอน อิซ อะ ลิท-เทิ่ล คิท-เทิ่น มี-เอา"
+    }
+  ]
+}

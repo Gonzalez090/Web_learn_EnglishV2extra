@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "049-games-we-play",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "It's recess! What do you want to do?",
+      "thai": "พักแล้ว เธออยากทำอะไร",
+      "thaiPhonetic": "อิทส์ รี-เซส วัท ดู ยู วอนท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's play a game!",
+      "thai": "มาเล่นเกมกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-อะ-เกม",
+      "acceptedAnswers": [
+        "play a game",
+        "a game",
+        "game"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Okay! I close my eyes and count to ten. You go hide!",
+      "thai": "ได้เลย เราจะหลับตานับถึงสิบ เธอไปซ่อนนะ",
+      "thaiPhonetic": "โอ-เค ไอ โคลส มาย อายส์ แอนด์ เคานท์ ทู เท็น ยู โก ไฮด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's play hide-and-seek!",
+      "thai": "มาเล่นซ่อนหากัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-ไฮด์-แอนด์-ซีค",
+      "acceptedAnswers": [
+        "hide-and-seek",
+        "hide and seek"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Found you! Now let's run. I touch you, and you're it!",
+      "thai": "เจอแล้ว ทีนี้มาวิ่งกัน เราแตะเธอ เธอเป็นคนไล่นะ",
+      "thaiPhonetic": "ฟาวนด์ ยู นาว เล็ทส์ รัน ไอ ทัช ยู แอนด์ ยัวร์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's play tag!",
+      "thai": "มาเล่นไล่จับกัน",
+      "thaiPhonetic": "เล็ทส์-เพลย์-แท็ก",
+      "acceptedAnswers": [
+        "play tag",
+        "tag"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Ha ha, you can't get me! I win!",
+      "thai": "ฮ่าๆ เธอจับเราไม่ได้ เราชนะ",
+      "thaiPhonetic": "ฮา ฮา ยู แคนท์ เก็ท มี ไอ วิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It's okay to lose.",
+      "thai": "แพ้ก็ไม่เป็นไรนะ",
+      "thaiPhonetic": "อิทส์-โอ-เค-ทู-ลูซ",
+      "acceptedAnswers": [
+        "okay to lose",
+        "lose"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's right! Good job, both of you.",
+      "thai": "ถูกต้องจ้ะ เก่งมากทั้งสองคนเลย",
+      "thaiPhonetic": "แดทส์ ไรท์ กู๊ด จ็อบ โบธ อ็อฟ ยู"
+    }
+  ]
+}

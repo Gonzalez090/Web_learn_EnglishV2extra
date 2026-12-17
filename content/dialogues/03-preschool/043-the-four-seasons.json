@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "043-the-four-seasons",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's read a book about the four seasons. Look at this tree with pink flowers!",
+      "thai": "มาอ่านหนังสือเรื่องสี่ฤดูกัน ดูต้นไม้ที่มีดอกสีชมพูนี่สิ",
+      "thaiPhonetic": "เล็ทส์ รีด อะ บุค อะ-เบาท์ เดอะ ฟอร์ ซี-ซั่นส์ ลุค แอท ดิส ทรี วิธ พิงค์ ฟลาว-เว่อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look at the pink blossoms.",
+      "thai": "ดูดอกไม้สีชมพูสิ",
+      "thaiPhonetic": "ลุค-แอท-เดอะ-พิงค์-บลอส-ซั่มส์",
+      "acceptedAnswers": [
+        "the pink blossoms",
+        "pink blossoms",
+        "blossoms"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Yes, that's spring. Next page. The leaves are red and yellow, and they fall down.",
+      "thai": "ใช่ นั่นคือฤดูใบไม้ผลิ หน้าต่อไป ใบไม้เป็นสีแดงกับสีเหลือง แล้วก็ร่วงลงมา",
+      "thaiPhonetic": "เยส แดทส์ สปริง เน็กซ์ เพจ เดอะ ลีฟส์ อาร์ เร็ด แอนด์ เย-โล่ว แอนด์ เดย์ ฟอล ดาวน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's autumn now.",
+      "thai": "ตอนนี้เป็นฤดูใบไม้ร่วง",
+      "thaiPhonetic": "อิทส์-ออ-ทั่ม-นาว",
+      "acceptedAnswers": [
+        "autumn now",
+        "autumn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Right! Now let's play a game. I'm the snow. I fall from the sky. Plop! What's on your nose?",
+      "thai": "ถูกต้อง ทีนี้มาเล่นเกมกัน พ่อเป็นหิมะ ตกลงมาจากฟ้า ปุ๊ บนจมูกหนูมีอะไร",
+      "thaiPhonetic": "ไรท์ นาว เล็ทส์ เพลย์ อะ เกม แอม เดอะ สโนว์ ไอ ฟอล ฟรอม เดอะ สกาย พล็อป วัทส์ ออน ยัวร์ โนส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A snowflake is on my nose!",
+      "thai": "มีเกล็ดหิมะอยู่บนจมูกฉัน",
+      "thaiPhonetic": "อะ-สโนว์-เฟลค-อิซ-ออน-มาย-โนส",
+      "acceptedAnswers": [
+        "a snowflake",
+        "snowflake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ha ha! Look at this picture. Something long and pointy hangs from the roof. Don't touch it!",
+      "thai": "ฮ่าๆ ดูรูปนี้สิ มีอะไรยาวๆ แหลมๆ ห้อยจากหลังคา อย่าจับนะ",
+      "thaiPhonetic": "ฮา ฮา ลุค แอท ดิส พิค-เช่อร์ ซัม-ธิง ลอง แอนด์ พอยน์-ที่ แฮงส์ ฟรอม เดอะ รูฟ โดนท์ ทัช อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The icicle is very cold.",
+      "thai": "แท่งน้ำแข็งเย็นมาก",
+      "thaiPhonetic": "ดิ-ไอ-ซิ-เคิ่ล-อิซ-เว-รี่-โคลด์",
+      "acceptedAnswers": [
+        "the icicle",
+        "icicle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "That's right! Which season do you like best?",
+      "thai": "ถูกต้อง หนูชอบฤดูไหนที่สุด",
+      "thaiPhonetic": "แดทส์ ไรท์ วิช ซี-ซั่น ดู ยู ไลค์ เบสท์"
+    }
+  ]
+}

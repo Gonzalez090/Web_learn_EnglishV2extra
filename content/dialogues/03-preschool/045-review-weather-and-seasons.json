@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "lesson": "045-review-weather-and-seasons",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning, class! Today you are our weather reporter. Tell us about today.",
+      "thai": "อรุณสวัสดิ์จ้ะทุกคน วันนี้หนูเป็นผู้ประกาศข่าวอากาศของเรา เล่าเรื่องอากาศวันนี้ให้ฟังหน่อย",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง คลาส ทู-เดย์ ยู อาร์ อาวร์ เว็ด-เธ่อร์ รี-พอร์-เท่อร์ เทล อัส อะ-เบาท์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It's windy today.",
+      "thai": "วันนี้ลมแรง",
+      "thaiPhonetic": "อิทส์-วิน-ดี้-ทู-เดย์",
+      "acceptedAnswers": [
+        "it's windy",
+        "windy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "My hat flew away this morning! Is it cold, too?",
+      "thai": "เมื่อเช้าหมวกเราปลิวไปเลย หนาวด้วยหรือเปล่า",
+      "thaiPhonetic": "มาย แฮท ฟลู อะ-เวย์ ดิส มอร์-นิ่ง อิซ อิท โคลด์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's cool, so I wear a vest.",
+      "thai": "อากาศเย็นๆ ฉันเลยใส่เสื้อกั๊ก",
+      "thaiPhonetic": "อิทส์-คูล-โซ-ไอ-แวร์-อะ-เวสท์",
+      "acceptedAnswers": [
+        "i wear a vest",
+        "a vest",
+        "vest"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Good idea. And look outside, the leaves are falling. What season is it?",
+      "thai": "ความคิดดี แล้วดูข้างนอกสิ ใบไม้กำลังร่วง ตอนนี้ฤดูอะไร",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ ลุค เอาท์-ไซด์ เดอะ ลีฟส์ อาร์ ฟอล-ลิ่ง วัท ซี-ซั่น อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's autumn now.",
+      "thai": "ตอนนี้เป็นฤดูใบไม้ร่วง",
+      "thaiPhonetic": "อิทส์-ออ-ทั่ม-นาว",
+      "acceptedAnswers": [
+        "autumn now",
+        "autumn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I can't wait for the snow. I want to play outside in the snow!",
+      "thai": "เรารอหิมะไม่ไหวแล้ว อยากออกไปเล่นหิมะข้างนอก",
+      "thaiPhonetic": "ไอ แคนท์ เวท ฟอร์ เดอะ สโนว์ ไอ วอนท์ ทู เพลย์ เอาท์-ไซด์ อิน เดอะ สโนว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It's snowy. Let's make a snowman.",
+      "thai": "หิมะตก มาปั้นตุ๊กตาหิมะกัน",
+      "thaiPhonetic": "อิทส์-สโน-วี่-เล็ทส์-เมค-อะ-สโนว์-แมน",
+      "acceptedAnswers": [
+        "let's make a snowman",
+        "make a snowman",
+        "a snowman",
+        "snowman"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That sounds fun! Thank you, little weather reporter!",
+      "thai": "ฟังดูสนุกนะ ขอบคุณจ้ะ ผู้ประกาศข่าวอากาศตัวน้อย",
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน แธงค์-ยู ลิท-เทิ่ล เว็ด-เธ่อร์ รี-พอร์-เท่อร์"
+    }
+  ]
+}

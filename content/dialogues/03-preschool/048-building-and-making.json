@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "048-building-and-making",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Look at all these blocks! What should we make?",
+      "thai": "ดูบล็อกพวกนี้สิ เราจะทำอะไรกันดี",
+      "thaiPhonetic": "ลุค แอท ออล ดีส บล็อกส์ วัท ชูด วี เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's build a tall tower.",
+      "thai": "มาสร้างหอคอยสูงๆ กัน",
+      "thaiPhonetic": "เล็ทส์-บิลด์-อะ-ทอล-ทาว-เว่อร์",
+      "acceptedAnswers": [
+        "a tall tower",
+        "tall tower"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Wow, it's taller than you! Now what?",
+      "thai": "ว้าว สูงกว่าหนูอีก ทีนี้ทำอะไรต่อ",
+      "thaiPhonetic": "ว้าว อิทส์ ทอล-เล่อร์ แดน ยู นาว วัท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's knock down the tower!",
+      "thai": "มาชนหอคอยให้ล้มกัน",
+      "thaiPhonetic": "เล็ทส์-น็อค-ดาวน์-เดอะ-ทาว-เว่อร์",
+      "acceptedAnswers": [
+        "knock down the tower",
+        "knock down"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Crash! Ha ha! Now let's use the pillows.",
+      "thai": "โครม ฮ่าๆ ทีนี้มาใช้หมอนกัน",
+      "thaiPhonetic": "แครช ฮา ฮา นาว เล็ทส์ ยูส เดอะ พิล-โลวส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's build a pillow fort.",
+      "thai": "มาสร้างป้อมหมอนกัน",
+      "thaiPhonetic": "เล็ทส์-บิลด์-อะ-พิล-โล่ว-ฟอร์ท",
+      "acceptedAnswers": [
+        "a pillow fort",
+        "pillow fort"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "It's so cozy in here! What should we do next?",
+      "thai": "ข้างในนี้อบอุ่นจัง ทำอะไรต่อดี",
+      "thaiPhonetic": "อิทส์ โซ โค-ซี่ อิน เฮียร์ วัท ชูด วี ดู เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's put beads on a string.",
+      "thai": "มาร้อยลูกปัดใส่เชือกกัน",
+      "thaiPhonetic": "เล็ทส์-พุท-บีดส์-ออน-อะ-สตริง",
+      "acceptedAnswers": [
+        "beads on a string",
+        "on a string",
+        "string"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Okay! Let's make a necklace for Mom.",
+      "thai": "ได้เลย มาทำสร้อยให้แม่กัน",
+      "thaiPhonetic": "โอ-เค เล็ทส์ เมค อะ เน็ค-เลซ ฟอร์ มัม"
+    }
+  ]
+}
