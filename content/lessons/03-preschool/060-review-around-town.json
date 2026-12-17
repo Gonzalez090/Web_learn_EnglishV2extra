@@ -1,0 +1,13 @@
+{
+  "slug": "060-review-around-town",
+  "stage": 3,
+  "number": 60,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เที่ยวรอบเมือง", "en": "Review: around town"},
+  "situation": {"th": "ทบทวนคำจากบท 56–59 ในวันที่ลูกพาตุ๊กตาหมีเที่ยวรอบเมืองด้วยรถหลายแบบ", "en": "Review words from lessons 56–59 on a day the child takes their teddy around town on lots of different rides."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["taxi", "van", "ambulance", "fire-truck", "police-car", "garbage-truck", "subway", "ferry", "driver", "ticket", "seatbelt", "passenger", "get-on", "get-off", "map", "crowded", "crosswalk", "traffic-light", "helmet", "sidewalk", "street", "careful", "safe", "honk", "hospital", "post-office", "bakery", "bank", "museum", "movie-theater", "gas-station", "swimming-pool"],
+  "reviewOf": ["056-vehicles-in-town", "057-on-the-bus", "058-road-safety", "059-places-in-town"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+}

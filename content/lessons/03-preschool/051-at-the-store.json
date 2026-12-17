@@ -1,0 +1,12 @@
+{
+  "slug": "051-at-the-store",
+  "stage": 3,
+  "number": 51,
+  "kind": "lesson",
+  "title": {"th": "ไปซื้อของ", "en": "Going shopping"},
+  "situation": {"th": "ลูกถือรายการซื้อของไปร้านกับแม่ ถามราคา แล้วขอเก็บใบเสร็จกับเงินทอน", "en": "The child holds the shopping list at the store with Mom, asks the price and asks to keep the receipt and the change."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["buy", "price", "coin", "receipt", "customer", "sale", "change", "list"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

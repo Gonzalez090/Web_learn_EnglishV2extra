@@ -1,0 +1,12 @@
+{
+  "slug": "057-on-the-bus",
+  "stage": 3,
+  "number": 57,
+  "kind": "lesson",
+  "title": {"th": "นั่งรถเมล์", "en": "On the bus"},
+  "situation": {"th": "ลูกกับยายขึ้นรถเมล์ที่คนแน่น ถือตั๋ว ดูแผนที่ แล้วลงที่ป้ายใกล้บ้าน", "en": "The child and Grandma get on a crowded bus, hold the ticket, look at the map and get off near home."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["driver", "ticket", "seatbelt", "passenger", "get-on", "get-off", "map", "crowded"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+}

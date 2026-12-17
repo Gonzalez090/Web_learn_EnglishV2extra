@@ -1,0 +1,12 @@
+{
+  "slug": "054-paying",
+  "stage": 3,
+  "number": 54,
+  "kind": "lesson",
+  "title": {"th": "จ่ายเงินที่เคาน์เตอร์", "en": "Paying at the counter"},
+  "situation": {"th": "ที่เคาน์เตอร์ แม่หยิบธนบัตรจากกระเป๋าสตางค์ เครื่องสแกนดังบี๊บ แล้วลูกเก็บเหรียญใส่กระเป๋ากางเกง", "en": "At the counter Mom takes a bill from her purse, the scanner beeps and the child puts a coin in their pocket."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["cash", "card", "bill", "purse", "pocket", "counter", "scanner", "beep"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "059-places-in-town",
+  "stage": 3,
+  "number": 59,
+  "kind": "lesson",
+  "title": {"th": "สถานที่ในเมือง", "en": "Places in town"},
+  "situation": {"th": "วันหยุดครอบครัวขับรถไปหลายที่ ปั๊มน้ำมัน ไปรษณีย์ ร้านเบเกอรี่ แล้วไปดูหนัง", "en": "On a day off the family drives around town: the gas station, the post office, the bakery and then the movie theater."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["hospital", "post-office", "bakery", "bank", "museum", "movie-theater", "gas-station", "swimming-pool"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "tap-the-picture", "sound-memory", "say-it"]
+}

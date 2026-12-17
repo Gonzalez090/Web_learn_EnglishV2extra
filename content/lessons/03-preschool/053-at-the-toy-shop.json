@@ -1,0 +1,12 @@
+{
+  "slug": "053-at-the-toy-shop",
+  "stage": 3,
+  "number": 53,
+  "kind": "lesson",
+  "title": {"th": "ร้านของเล่น", "en": "At the toy shop"},
+  "situation": {"th": "ลูกเอาเหรียญที่เก็บออมไว้ไปร้านของเล่น แล้วเลือกของเล่นที่ไม่แพงเกินไป", "en": "The child takes their saved coins to the toy shop and chooses a toy that isn't too expensive."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["choose", "expensive", "cheap", "save", "spend", "borrow", "return", "prize"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "055-review-shopping-day",
+  "stage": 3,
+  "number": 55,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วันช้อปปิ้ง", "en": "Review: shopping day"},
+  "situation": {"th": "ทบทวนคำจากบท 51–54 ในวันที่ลูกเล่นขายของกับเพื่อน ผลัดกันเป็นคนขายและลูกค้า", "en": "Review words from lessons 51–54 on a day the child plays shop with a friend, taking turns as shopkeeper and customer."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["buy", "price", "coin", "receipt", "customer", "sale", "change", "list", "many", "few", "enough", "pair", "dozen", "eleven", "twelve", "twenty", "choose", "expensive", "cheap", "save", "spend", "borrow", "return", "prize", "cash", "card", "bill", "purse", "pocket", "counter", "scanner", "beep"],
+  "reviewOf": ["051-at-the-store", "052-how-many", "053-at-the-toy-shop", "054-paying"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+}

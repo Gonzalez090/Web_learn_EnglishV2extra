@@ -1,0 +1,12 @@
+{
+  "slug": "058-road-safety",
+  "stage": 3,
+  "number": 58,
+  "kind": "lesson",
+  "title": {"th": "ข้ามถนนอย่างปลอดภัย", "en": "Safe on the road"},
+  "situation": {"th": "ลูกกับพ่อเดินไปสวน จับมือกันบนทางเท้า รอไฟแดง แล้วข้ามถนนตรงทางม้าลาย", "en": "The child and Dad walk to the park, holding hands on the sidewalk, waiting at the red light and crossing at the crosswalk."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["crosswalk", "traffic-light", "helmet", "sidewalk", "street", "careful", "safe", "honk"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"]
+}

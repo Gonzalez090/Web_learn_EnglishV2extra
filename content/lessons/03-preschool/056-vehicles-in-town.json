@@ -1,0 +1,12 @@
+{
+  "slug": "056-vehicles-in-town",
+  "stage": 3,
+  "number": 56,
+  "kind": "lesson",
+  "title": {"th": "รถในเมือง", "en": "Vehicles in town"},
+  "situation": {"th": "ลูกนั่งแท็กซี่ข้ามเมือง เห็นรถพยาบาล รถดับเพลิง และรถตำรวจวิ่งผ่าน", "en": "The child rides in a taxi across town and sees an ambulance, a fire truck and a police car go by."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["taxi", "van", "ambulance", "fire-truck", "police-car", "garbage-truck", "subway", "ferry"],
+  "games": ["listen-and-pick-scene", "say-it", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

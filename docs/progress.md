@@ -2110,6 +2110,13 @@
           046 tap-the-picture · 047 scene · 048 say-the-sentence · 049 say-it · 050 say-the-sentence + tap-the-picture
         · ข้อเสนอ 13.3.2f: 031 situation ม้า → ลา / a horse → a donkey · 038 "เห็นปูเดินข้างๆ" → "เห็นปูเดินตะแคง"
         · ตรวจ: 910 จุดผ่าน (50 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3)
+  - [x] 13.3.2h บทเรียน Stage 3 บท 051–060 (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ตัวตรวจแยก 60 บท ISSUES 0 · th/en ถูก · บัญชีจริงไม่ได้เขียน)
+        · หน่วยซื้อของ/เงิน/นับ (051–054 + ทบทวน 055) · หน่วยในเมือง/รถ/ถนน (056–059 + ทบทวน 060)
+        · เกมที่เล่นจริง: 051 say-the-sentence · 052 scene · 053 say-the-sentence · 054 tap-the-picture · 055 say-the-sentence + listen-and-pick-picture ·
+          056 say-it · 057 scene · 058 say-the-sentence · 059 sound-memory · 060 scene + say-the-sentence
+        · ตรวจ: 1092 จุดผ่าน (60 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3) · บท 001–050 ไม่เปลี่ยน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.2i): 052 เกม scene ไม่ได้ทดสอบความหมาย many/few/enough (ตอบจากคำนาม) → เปลี่ยนเป็น listen-and-pick-picture หรือ say-the-sentence ·
+          คำ few: ประโยคพูดถึงองุ่นแต่ searchQuery ภาพเป็นคุกกี้ → ทำให้ตรงกัน · 052 situation "ร้านผลไม้…ไข่หนึ่งโหล" → "ที่ตลาด / at the market"
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
