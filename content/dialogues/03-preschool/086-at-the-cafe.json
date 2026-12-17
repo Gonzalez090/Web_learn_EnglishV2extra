@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "086-at-the-cafe",
+  "characters": [
+    "dad-tom",
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Phew, I'm tired. Where should we go for a drink?",
+      "thai": "เฮ้อ พ่อเหนื่อยจัง ไปดื่มอะไรที่ไหนดี",
+      "thaiPhonetic": "ฟิว แอม ไท-เอิร์ด แวร์ ชูด วี โก ฟอร์ อะ ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's go to the cafe.",
+      "thai": "ไปร้านกาแฟกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โก-ทู-เดอะ-แค-เฟ",
+      "acceptedAnswers": [
+        "to the cafe",
+        "the cafe",
+        "cafe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "Welcome! Please have a seat.",
+      "thai": "ยินดีต้อนรับค่ะ เชิญนั่งก่อนนะคะ",
+      "thaiPhonetic": "เวล-เคิ่ม พลีส แฮฟ อะ ซีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I see the menu, please?",
+      "thai": "ขอดูเมนูหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-ซี-เดอะ-เม็น-นิว-พลีส",
+      "acceptedAnswers": [
+        "the menu",
+        "menu"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "Here you go. What would your dad like?",
+      "thai": "นี่ค่ะ คุณพ่ออยากได้อะไรคะ",
+      "thaiPhonetic": "เฮียร์ ยู โก วัท วูด ยัวร์ แดด ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Dad would like a coffee.",
+      "thai": "พ่ออยากได้กาแฟ",
+      "thaiPhonetic": "แดด-วูด-ไลค์-อะ-คอฟ-ฟี่",
+      "acceptedAnswers": [
+        "a coffee",
+        "coffee"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "And for you?",
+      "thai": "แล้วหนูล่ะคะ",
+      "thaiPhonetic": "แอนด์ ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd like lemonade, please.",
+      "thai": "ขอน้ำมะนาวค่ะ",
+      "thaiPhonetic": "อายด์-ไลค์-เล็ม-มอน-เนด-พลีส",
+      "acceptedAnswers": [
+        "lemonade please",
+        "lemonade"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "Coming right up!",
+      "thai": "ได้เลยค่ะ",
+      "thaiPhonetic": "คัม-มิ่ง ไรท์ อัพ"
+    }
+  ]
+}

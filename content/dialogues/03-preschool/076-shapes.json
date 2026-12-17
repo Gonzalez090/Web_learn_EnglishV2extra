@@ -20,6 +20,7 @@
       "thai": "ประตูเป็นสี่เหลี่ยมผืนผ้า",
       "thaiPhonetic": "เดอะ-ดอร์-อิซ-อะ-เร็ค-แทง-เกิ้ล",
       "acceptedAnswers": [
+        "it's a rectangle",
         "a rectangle",
         "rectangle"
       ]
@@ -39,6 +40,8 @@
       "thai": "ไข่เป็นวงรี",
       "thaiPhonetic": "แอน-เอ็ก-อิซ-แอน-โอ-เวิ่ล",
       "acceptedAnswers": [
+        "the egg is oval",
+        "it's an oval",
         "an oval",
         "oval"
       ]
@@ -58,6 +61,7 @@
       "thai": "ว่าวเป็นรูปข้าวหลามตัด",
       "thaiPhonetic": "เดอะ-ไคท์-อิซ-อะ-ได-มอนด์",
       "acceptedAnswers": [
+        "it's a diamond",
         "a diamond",
         "diamond"
       ]
@@ -66,9 +70,9 @@
       "kind": "character",
       "characterId": "mom-emma",
       "id": "turn-7",
-      "text": "Great! Now let's draw something for Dad.",
-      "thai": "เยี่ยมมาก ทีนี้มาวาดอะไรให้พ่อกัน",
-      "thaiPhonetic": "เกรท นาว เล็ทส์ ดรอ ซัม-ธิง ฟอร์ แดด"
+      "text": "Great! Oh, you made a picture for Dad. What did you draw?",
+      "thai": "เยี่ยมมาก อ้าว หนูวาดรูปให้พ่อด้วย หนูวาดอะไร",
+      "thaiPhonetic": "เกรท โอ ยู เมด อะ พิค-เช่อร์ ฟอร์ แดด วัท ดิด ยู ดรอ"
     },
     {
       "kind": "learner",
@@ -78,6 +82,7 @@
       "thaiPhonetic": "ไอ-ดรู-อะ-เร็ด-ฮาร์ท",
       "acceptedAnswers": [
         "a red heart",
+        "i drew a heart",
         "red heart",
         "heart"
       ]

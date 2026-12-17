@@ -2,7 +2,8 @@
   "stage": 3,
   "lesson": "074-what-happened",
   "characters": [
-    "grandma-rose"
+    "grandma-rose",
+    "sister-lily"
   ],
   "turns": [
     {
@@ -21,6 +22,7 @@
       "thaiPhonetic": "เกส-วัท-แฮพ-เพ่นด์-ทู-เดย์",
       "acceptedAnswers": [
         "what happened today",
+        "guess what happened",
         "what happened"
       ]
     },
@@ -40,16 +42,17 @@
       "thaiPhonetic": "ไอ-ทุค-อะ-โฟ-โต้-อ็อฟ-อะ-เบิร์ด",
       "acceptedAnswers": [
         "a photo of a bird",
+        "i took a photo",
         "a photo",
         "photo"
       ]
     },
     {
       "kind": "character",
-      "characterId": "grandma-rose",
+      "characterId": "sister-lily",
       "id": "turn-5",
       "text": "A photo? Can I see it?",
-      "thai": "รูปเหรอ ยายขอดูได้ไหม",
+      "thai": "รูปเหรอ พี่ขอดูได้ไหม",
       "thaiPhonetic": "อะ โฟ-โต้ แคน ไอ ซี อิท"
     },
     {
@@ -65,11 +68,11 @@
     },
     {
       "kind": "character",
-      "characterId": "grandma-rose",
+      "characterId": "sister-lily",
       "id": "turn-7",
-      "text": "Oh, what a pretty blue bird!",
-      "thai": "โอ้ นกสีฟ้าสวยจังเลย",
-      "thaiPhonetic": "โอ วัท อะ พริท-ตี้ บลู เบิร์ด"
+      "text": "Oh, what a pretty blue bird! Grandma, look!",
+      "thai": "โอ้ นกสีฟ้าสวยจังเลย ยายดูสิ",
+      "thaiPhonetic": "โอ วัท อะ พริท-ตี้ บลู เบิร์ด แกรนด์-มา ลุค"
     },
     {
       "kind": "learner",
@@ -79,6 +82,7 @@
       "thaiPhonetic": "ทู-เดย์-วอซ-อะ-สเปช-เชิ่ล-เดย์",
       "acceptedAnswers": [
         "a special day",
+        "today was special",
         "special day",
         "special"
       ]

@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "090-review-treats-and-manners",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Welcome to the teddy bear tea party! I'm the waiter today. What would you like to drink?",
+      "thai": "ยินดีต้อนรับสู่งานเลี้ยงน้ำชาของน้องหมี วันนี้พี่เป็นพนักงานเสิร์ฟ หนูอยากดื่มอะไร",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ เท็ด-ดี้-แบร์ ที ปาร์-ตี้ แอม เดอะ เว-เท่อร์ ทู-เดย์ วัท วูด ยู ไลค์ ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'd like hot chocolate, please.",
+      "thai": "ขอช็อกโกแลตร้อนค่ะ",
+      "thaiPhonetic": "อายด์-ไลค์-ฮ็อท-ช็อค-โก-แล็ท-พลีส",
+      "acceptedAnswers": [
+        "hot chocolate please",
+        "hot chocolate"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Here you go. Careful, it's very hot! Teddy wants some, too.",
+      "thai": "นี่จ้ะ ระวังนะ ร้อนมาก น้องหมีก็อยากดื่มด้วย",
+      "thaiPhonetic": "เฮียร์ ยู โก แคร์-ฟุล อิทส์ เว-รี่ ฮ็อท เท็ด-ดี้ วอนท์ส ซัม ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Take a little sip.",
+      "thai": "จิบนิดเดียวนะ",
+      "thaiPhonetic": "เทค-อะ-ลิท-เทิ่ล-ซิพ",
+      "acceptedAnswers": [
+        "a little sip",
+        "sip"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Ha ha, Teddy likes it! What sweet treat would you like?",
+      "thai": "ฮ่าๆ น้องหมีชอบ หนูอยากได้ขนมหวานอะไร",
+      "thaiPhonetic": "ฮา ฮา เท็ด-ดี้ ไลคส์ อิท วัท สวีท ทรีท วูด ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'd like a donut, please.",
+      "thai": "ขอโดนัทหนึ่งชิ้นครับ",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-โด-นัท-พลีส",
+      "acceptedAnswers": [
+        "a donut",
+        "donut"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Wow, you ate it so fast!",
+      "thai": "ว้าว หนูกินหมดเร็วจัง",
+      "thaiPhonetic": "ว้าว ยู เอท อิท โซ ฟาสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I have seconds, please?",
+      "thai": "ขอเติมอีกได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-เซ็ค-คั่นส์-พลีส",
+      "acceptedAnswers": [
+        "have seconds",
+        "seconds"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Of course! This is the best tea party.",
+      "thai": "ได้สิ งานเลี้ยงน้ำชานี้ดีที่สุดเลย",
+      "thaiPhonetic": "อ็อฟ คอร์ส ดิส อิซ เดอะ เบสท์ ที ปาร์-ตี้"
+    }
+  ]
+}

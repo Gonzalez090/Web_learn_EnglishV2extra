@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "089-table-manners",
+  "characters": [
+    "mom-emma",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Dinner is ready! Max, you're so noisy with your soup.",
+      "thai": "ข้าวเย็นพร้อมแล้ว แม็กซ์ กินซุปเสียงดังจัง",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ แม็กซ์ ยัวร์ โซ นอย-ซี่ วิธ ยัวร์ ซุป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Please don't slurp your soup.",
+      "thai": "อย่าซดซุปเสียงดังนะ",
+      "thaiPhonetic": "พลีส-โดนท์-สเลิร์พ-ยัวร์-ซุป",
+      "acceptedAnswers": [
+        "don't slurp",
+        "slurp"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Oops, sorry! Hey, there's soup on your spoon. It's going to fall!",
+      "thai": "อุ๊บส์ ขอโทษ เฮ้ มีซุปอยู่บนช้อนเธอ มันกำลังจะหกแล้ว",
+      "thaiPhonetic": "อุ๊พส์ ซา-รี่ เฮ แดร์ส ซุป ออน ยัวร์ สปูน อิทส์ โก-อิ้ง ทู ฟอล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Don't let it drip!",
+      "thai": "อย่าให้มันหยดนะ",
+      "thaiPhonetic": "โดนท์-เล็ท-อิท-ดริพ",
+      "acceptedAnswers": [
+        "don't drip",
+        "drip"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Good job! Are you thirsty?",
+      "thai": "เก่งมาก หิวน้ำไหมจ๊ะ",
+      "thaiPhonetic": "กู๊ด จ็อบ อาร์ ยู เธิร์ส-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Excuse me, can I have water?",
+      "thai": "ขอโทษนะ ขอน้ำหน่อยได้ไหม",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-แคน-ไอ-แฮฟ-วอ-เท่อร์",
+      "acceptedAnswers": [
+        "excuse me",
+        "excuse me please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Here you go. Wow, your bowl is empty!",
+      "thai": "นี่จ้ะ ว้าว ชามของหนูหมดเกลี้ยงเลย",
+      "thaiPhonetic": "เฮียร์ ยู โก ว้าว ยัวร์ โบวล์ อิซ เอ็มพ์-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I finished my dinner!",
+      "thai": "ฉันกินข้าวเย็นหมดแล้ว",
+      "thaiPhonetic": "ไอ-ฟิน-นิชท์-มาย-ดิน-เน่อร์",
+      "acceptedAnswers": [
+        "i finished",
+        "finished"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Great job! You have good manners.",
+      "thai": "เก่งมาก หนูมีมารยาทดีจังเลย",
+      "thaiPhonetic": "เกรท จ็อบ ยู แฮฟ กู๊ด แมน-เน่อร์ส"
+    }
+  ]
+}

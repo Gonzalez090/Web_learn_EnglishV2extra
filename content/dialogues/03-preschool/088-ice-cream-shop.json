@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "088-ice-cream-shop",
+  "characters": [
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hi there! What flavor do you like?",
+      "thai": "สวัสดีค่ะ หนูชอบรสอะไรคะ",
+      "thaiPhonetic": "ไฮ แดร์ วัท เฟล-เว่อร์ ดู ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'd like vanilla, please.",
+      "thai": "ขอรสวานิลลาค่ะ",
+      "thaiPhonetic": "อายด์-ไลค์-วะ-นิล-ล่า-พลีส",
+      "acceptedAnswers": [
+        "vanilla please",
+        "vanilla"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "In a cup or a cone?",
+      "thai": "ใส่ถ้วยหรือโคนดีคะ",
+      "thaiPhonetic": "อิน อะ คัพ ออร์ อะ โคน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'd like a cone, please.",
+      "thai": "ขอแบบโคนค่ะ",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-โคน-พลีส",
+      "acceptedAnswers": [
+        "a cone",
+        "cone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "How many scoops?",
+      "thai": "กี่ก้อนดีคะ",
+      "thaiPhonetic": "ฮาว เม-นี่ สกูพส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Two scoops, please!",
+      "thai": "ขอสองก้อนครับ",
+      "thaiPhonetic": "ทู-สกูพส์-พลีส",
+      "acceptedAnswers": [
+        "two scoops",
+        "scoops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "Anything on top?",
+      "thai": "จะใส่อะไรข้างบนไหมคะ",
+      "thaiPhonetic": "เอ-นี่-ธิง ออน ท็อป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd like a cherry on top.",
+      "thai": "ขอเชอร์รี่ข้างบนด้วยค่ะ",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-เชอร์-รี่-ออน-ท็อป",
+      "acceptedAnswers": [
+        "a cherry on top",
+        "a cherry",
+        "cherry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "Here you go! It's a hot day, so eat it fast.",
+      "thai": "นี่ค่ะ วันนี้อากาศร้อน กินเร็วๆ นะคะ",
+      "thaiPhonetic": "เฮียร์ ยู โก อิทส์ อะ ฮ็อท เดย์ โซ อีท อิท ฟาสท์"
+    }
+  ]
+}

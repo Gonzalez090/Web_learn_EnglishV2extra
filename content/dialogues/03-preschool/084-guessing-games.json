@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "084-guessing-games",
+  "characters": [
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "I have a riddle for you. What animal am I thinking of?",
+      "thai": "ปู่มีปริศนาให้ทาย ปู่กำลังคิดถึงสัตว์อะไรอยู่",
+      "thaiPhonetic": "ไอ แฮฟ อะ ริด-เดิ้ล ฟอร์ ยู วัท แอ-นิ-เมิ่ล แอม ไอ ธิง-กิ้ง อ็อฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Give me a clue!",
+      "thai": "ใบ้หน่อย",
+      "thaiPhonetic": "กิฟ-มี-อะ-คลู",
+      "acceptedAnswers": [
+        "a clue",
+        "clue"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "It has four legs and soft fur.",
+      "thai": "มันมีสี่ขาและมีขนนุ่ม",
+      "thaiPhonetic": "อิท แฮส ฟอร์ เลกส์ แอนด์ ซอฟท์ เฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Maybe it's a cat.",
+      "thai": "บางทีอาจจะเป็นแมว",
+      "thaiPhonetic": "เมย์-บี-อิทส์-อะ-แคท",
+      "acceptedAnswers": [
+        "maybe a cat",
+        "maybe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "No, it's not a cat. It says woof, woof!",
+      "thai": "ไม่ใช่แมวจ้ะ มันร้องโฮ่ง โฮ่ง",
+      "thaiPhonetic": "โน อิทส์ น็อท อะ แคท อิท เซซ วูฟ วูฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think it's a dog.",
+      "thai": "ฉันคิดว่าเป็นหมา",
+      "thaiPhonetic": "ไอ-ธิงค์-อิทส์-อะ-ด็อก",
+      "acceptedAnswers": [
+        "i think a dog",
+        "think it's a dog"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Yes! Now my toy dog is hiding. Where is it?",
+      "thai": "ถูกต้อง ทีนี้หมาของเล่นของปู่ซ่อนอยู่ มันอยู่ไหนนะ",
+      "thaiPhonetic": "เยส นาว มาย ทอย ด็อก อิซ ไฮ-ดิ้ง แวร์ อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I know where it is!",
+      "thai": "ฉันรู้ว่ามันอยู่ไหน",
+      "thaiPhonetic": "ไอ-โน-แวร์-อิท-อิซ",
+      "acceptedAnswers": [
+        "know where it is",
+        "i know"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Ha ha, you found it under the pillow!",
+      "thai": "ฮ่าๆ หนูหาเจอใต้หมอน",
+      "thaiPhonetic": "ฮา ฮา ยู ฟาวนด์ อิท อัน-เด้อร์ เดอะ พิล-โล่ว"
+    }
+  ]
+}

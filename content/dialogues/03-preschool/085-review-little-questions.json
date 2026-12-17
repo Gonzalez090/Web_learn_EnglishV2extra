@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "085-review-little-questions",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to our little scientists' corner! Does anyone want to ask something?",
+      "thai": "ยินดีต้อนรับสู่มุมนักวิทยาศาสตร์ตัวน้อยจ้ะ มีใครอยากถามอะไรไหม",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ลิท-เทิ่ล ไซ-เอ็น-ทิสท์ส คอร์-เน่อร์ ดัส เอ็น-นี่-วัน วอนท์ ทู อาสก์ ซัม-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have a question!",
+      "thai": "ฉันมีคำถาม",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-เควส-ชั่น",
+      "acceptedAnswers": [
+        "a question",
+        "question"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Go ahead!",
+      "thai": "ถามเลยจ้ะ",
+      "thaiPhonetic": "โก-อะ-เฮด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "How does an echo work?",
+      "thai": "เสียงสะท้อนเกิดขึ้นยังไง",
+      "thaiPhonetic": "ฮาว-ดัส-แอน-เอ็ค-โค่-เวิร์ค",
+      "acceptedAnswers": [
+        "an echo",
+        "echo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Let's try! Hello... hello... hello! Now look at this machine. It has a lot of buttons.",
+      "thai": "มาลองกัน ฮัลโหล... ฮัลโหล... ฮัลโหล ทีนี้ดูเครื่องนี้สิ มีปุ่มเยอะเลย",
+      "thaiPhonetic": "เล็ทส์ ทราย เฮล-โล่ว เฮล-โล่ว เฮล-โล่ว นาว ลุค แอท ดิส มะ-ชีน อิท แฮส อะ ล็อท อ็อฟ บัท-ทั่นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "How does this machine work?",
+      "thai": "เครื่องนี้ทำงานยังไง",
+      "thaiPhonetic": "ฮาว-ดัส-ดิส-มะ-ชีน-เวิร์ค",
+      "acceptedAnswers": [
+        "this machine",
+        "machine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Push the green button. Ta-da! Now, who knows why bubbles go up?",
+      "thai": "กดปุ่มสีเขียวสิ ตาด้า ทีนี้ ใครรู้บ้างว่าทำไมฟองลอยขึ้น",
+      "thaiPhonetic": "พุช เดอะ กรีน บัท-เทิ่น ทา-ดา นาว ฮู โนวส์ วาย บับ-เบิ้ลส์ โก อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I know the answer!",
+      "thai": "ฉันรู้คำตอบ",
+      "thaiPhonetic": "ไอ-โน-ดิ-แอน-เซ่อร์",
+      "acceptedAnswers": [
+        "the answer",
+        "answer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great! You're all little scientists!",
+      "thai": "เก่งมาก ทุกคนเป็นนักวิทยาศาสตร์ตัวน้อยเลย",
+      "thaiPhonetic": "เกรท ยัวร์ ออล ลิท-เทิ่ล ไซ-เอ็น-ทิสท์ส"
+    }
+  ]
+}

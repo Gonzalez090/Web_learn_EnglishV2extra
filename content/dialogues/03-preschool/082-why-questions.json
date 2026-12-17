@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "082-why-questions",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look, the sun is going down. Look at the ground behind you.",
+      "thai": "ดูสิ พระอาทิตย์กำลังตก ดูพื้นข้างหลังหนูสิ",
+      "thaiPhonetic": "ลุค เดอะ ซัน อิซ โก-อิ้ง ดาวน์ ลุค แอท เดอะ กราวด์ บิ-ไฮนด์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Why is my shadow so long?",
+      "thai": "ทำไมเงาฉันยาวจัง",
+      "thaiPhonetic": "วาย-อิซ-มาย-แชด-โด้ว-โซ-ลอง",
+      "acceptedAnswers": [
+        "my shadow",
+        "shadow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Because the sun is low in the sky. Now look at your toy boat on the pond.",
+      "thai": "เพราะพระอาทิตย์อยู่ต่ำ ทีนี้ดูเรือของเล่นของหนูในบ่อน้ำสิ",
+      "thaiPhonetic": "บิ-คอส เดอะ ซัน อิซ โลว์ อิน เดอะ สกาย นาว ลุค แอท ยัวร์ ทอย โบท ออน เดอะ พอนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Why does the boat float?",
+      "thai": "ทำไมเรือลอยน้ำได้",
+      "thaiPhonetic": "วาย-ดัส-เดอะ-โบท-โฟลท",
+      "acceptedAnswers": [
+        "the boat float",
+        "float"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "It's light, and the water pushes it up. Oh no, look at your ice cream!",
+      "thai": "เพราะมันเบา แล้วน้ำก็ดันมันขึ้นมา แย่แล้ว ดูไอศกรีมของหนูสิ",
+      "thaiPhonetic": "อิทส์ ไลท์ แอนด์ เดอะ วอ-เท่อร์ พุช-ชิซ อิท อัพ โอ โน ลุค แอท ยัวร์ ไอซ์-ครีม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Why does ice cream melt?",
+      "thai": "ทำไมไอศกรีมละลาย",
+      "thaiPhonetic": "วาย-ดัส-ไอซ์-ครีม-เมลท์",
+      "acceptedAnswers": [
+        "ice cream melt",
+        "melt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Because the sun is hot! Uh-oh, now it's starting to rain.",
+      "thai": "เพราะแดดร้อนน่ะสิ อุ๊ย ทีนี้ฝนเริ่มตกแล้ว",
+      "thaiPhonetic": "บิ-คอส เดอะ ซัน อิซ ฮ็อท อะ-โอ นาว อิทส์ สตาร์-ทิ่ง ทู เรน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I wonder why it rains.",
+      "thai": "ฉันสงสัยว่าทำไมฝนตก",
+      "thaiPhonetic": "ไอ-วัน-เด้อร์-วาย-อิท-เรนส์",
+      "acceptedAnswers": [
+        "i wonder why",
+        "wonder"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Let's go home and read a book about rain!",
+      "thai": "กลับบ้านไปอ่านหนังสือเรื่องฝนกันเถอะ",
+      "thaiPhonetic": "เล็ทส์ โก โฮม แอนด์ รีด อะ บุค อะ-เบาท์ เรน"
+    }
+  ]
+}

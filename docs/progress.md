@@ -2236,6 +2236,20 @@
           074 "guess what happened" / "i took a photo" / "today was special" · 075 "i saw a ferris wheel" / "i saw a stop sign" ·
           076 "it's a rectangle" / "it's a diamond" / "it's an oval" / "the egg is oval" / "i drew a heart" · 078 "it's smooth" · 079 "the park is near" ·
           074 คำแปลการ์ด "ให้เธอดู" พูดกับยาย → เปลี่ยนคนฟังเป็น Lily · 076 เทิร์น 7 แม่ถามแบบอดีต "What did you draw for Dad?"
+  - [x] 13.3.3i บทสนทนาบท 081–090 (คำถาม/ทำไม/เครื่องใช้/ทายปริศนา · ร้านกาแฟ/ขนม/ไอศกรีม/มารยาท) + ข้อเสนอ 13.3.3h (เนื้อหา) — แชททดสอบผ่าน 2026-12-17
+        (ISSUES 0 · CROSS-PASS 0 · "I'd like …" สลับกันสูงสุด 65 · regression 262,812 คู่ self-fail 0 · ui-preview 4/4 · บัญชีจริงไม่ได้เขียน)
+        · dialogues-03i-data.mjs · ตัวละคร: แม่ (081, 083, 087) · พ่อ (082) · ปู่ Joe (084) · ครู Anna + Noah (085) · พ่อ + Chloe (086) ·
+          Chloe (088) · แม่ + Max (089) · Lily (090)
+        · ประโยค "I'd like …, please." ต่างกันคำเดียว (086–088, 090) → cross-pass ผ่านตัวตรวจ (ไม่ถึง 80)
+        · ข้อเสนอ 13.3.3h ทำครบ: accepted 13 คำ (071, 072, 074, 075, 076, 078, 079) · 074 ผู้ฟังรูปเป็น Lily · 076 แม่ถาม "What did you draw?"
+        · EXTRA +27 คำ · audit = 0 · ตรวจ: check-dialogues-03 5948 เคส (001–090) · สแกนคำตรงข้าม 208 แบบ ผ่าน 0
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.3j):
+          ก) โค้ด: 081 "i have no idea" ผ่าน 91 → flipsMeaning นับ "no" ด้วย (คำตอบหลักไม่มี no/not แต่ได้ยิน no) · เช็ก "No, thank you" · "no salad"
+          ข) "I'd like X" ไม่มี please ได้ 63–70 → accepted "i'd like X" / "X please" (086–088, 090) ·
+          ค) คำแปลการ์ด S3 ลงท้าย ค่ะ 11 ใบ / ครับ 5 ใบ (tea lemonade smoothie hot-chocolate cupcake croissant brownie pudding cone vanilla cherry ·
+             donut pie bagel scoop chocolate) → ตัดคำลงท้ายให้เป็นกลาง แล้ว sync คำแปลเทิร์นผู้เรียน · ง) 089 Max พูดถึงช้อนตัวเอง ·
+          จ) accepted: 089 "don't slurp your soup" / "please don't slurp" · 090 "take a sip" / "can i have seconds" · 082 "why does it float/melt" ·
+             083 "it needs a new battery" · 087 "can i have candy" · 088 "i'd like a cherry" · (แจ้ง) 090 "give a little sip" ผ่าน 85 (give/take ไม่อยู่ในคู่ตรงข้าม)
         · dialogues-03g-data.mjs · ตัวละคร: พ่อ (061, 068, 069) · ครู Anna + Noah (062, 064, 065) · ครู Anna (063) · แม่ (066, 067, 070)
         · fuzzy-match.ts: matchSpeech เทียบ flipsMeaning กับคำตอบหลัก (accepted[0]) ด้วย เมื่อคำตอบหลักเป็นประโยค →
           "out the toy box" / "blow in the candles" ไม่ผ่าน (70) · คำตอบสั้นที่ตัด not ได้ ("no salad") ยังผ่าน (allowDroppedNot)

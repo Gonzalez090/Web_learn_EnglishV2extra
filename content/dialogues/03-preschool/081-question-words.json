@@ -1,0 +1,93 @@
+{
+  "stage": 3,
+  "lesson": "081-question-words",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Ding-dong! Someone is at the door.",
+      "thai": "ติ๊งต่อง มีคนมาที่ประตู",
+      "thaiPhonetic": "ดิง-ดอง ซัม-วัน อิซ แอท เดอะ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Who is that?",
+      "thai": "นั่นใคร",
+      "thaiPhonetic": "ฮู-อิซ-แดท",
+      "acceptedAnswers": [
+        "who is it",
+        "who"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "It's the mail carrier with a box for us! Are you hungry?",
+      "thai": "พนักงานส่งไปรษณีย์เอากล่องมาให้เรา หิวหรือยังจ๊ะ",
+      "thaiPhonetic": "อิทส์ เดอะ เมล-แคร์-รี่-เออร์ วิธ อะ บ็อกซ์ ฟอร์ อัส อาร์ ยู ฮัง-กรี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "When is lunch?",
+      "thai": "กินข้าวกลางวันเมื่อไร",
+      "thaiPhonetic": "เว็น-อิซ-ลันช์",
+      "acceptedAnswers": [
+        "when do we eat lunch",
+        "when"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "At twelve o'clock. Let's play outside first. Look up!",
+      "thai": "ตอนเที่ยงจ้ะ ไปเล่นข้างนอกก่อน มองขึ้นไปสิ",
+      "thaiPhonetic": "แอท ทเวลฟ์ อะ-คล็อค เล็ทส์ เพลย์ เอาท์-ไซด์ เฟิร์สท์ ลุค อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Why is the sky blue?",
+      "thai": "ทำไมท้องฟ้าเป็นสีฟ้า",
+      "thaiPhonetic": "วาย-อิซ-เดอะ-สกาย-บลู",
+      "acceptedAnswers": [
+        "why is it blue",
+        "why"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "That's a big question! Let's read a book about it later. What do you want to do now?",
+      "thai": "คำถามใหญ่เลยนะ เดี๋ยวไปอ่านหนังสือเรื่องนี้กัน ตอนนี้อยากทำอะไรจ๊ะ",
+      "thaiPhonetic": "แดทส์ อะ บิ๊ก เควส-ชั่น เล็ทส์ รีด อะ บุค อะ-เบาท์ อิท เล-เท่อร์ วัท ดู ยู วอนท์ ทู ดู นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I have an idea!",
+      "thai": "ฉันมีไอเดีย",
+      "thaiPhonetic": "ไอ-แฮฟ-แอน-ไอ-เดีย",
+      "acceptedAnswers": [
+        "an idea",
+        "idea"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What is it? Tell me!",
+      "thai": "อะไรเหรอ บอกแม่หน่อย",
+      "thaiPhonetic": "วัท อิซ อิท เทล มี"
+    }
+  ]
+}
