@@ -2117,6 +2117,19 @@
         · ตรวจ: 1092 จุดผ่าน (60 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3) · บท 001–050 ไม่เปลี่ยน
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.2i): 052 เกม scene ไม่ได้ทดสอบความหมาย many/few/enough (ตอบจากคำนาม) → เปลี่ยนเป็น listen-and-pick-picture หรือ say-the-sentence ·
           คำ few: ประโยคพูดถึงองุ่นแต่ searchQuery ภาพเป็นคุกกี้ → ทำให้ตรงกัน · 052 situation "ร้านผลไม้…ไข่หนึ่งโหล" → "ที่ตลาด / at the market"
+  - [x] 13.3.2i บทเรียน Stage 3 บท 061–070 + แก้บท 052 (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ตัวตรวจแยก 70 บท ISSUES 0 · th/en ถูก · ui-preview การ์ด S3 ปกติ · บัญชีจริงไม่ได้เขียน)
+        · หน่วยอาชีพ (061–064 + ทบทวน 065) · หน่วยวัน/เวลา (066–069 + ทบทวน 070)
+        · เกมที่เล่นจริง: 061 say-the-sentence · 062 scene · 063 tap-the-picture · 064 say-it · 065 listen-and-pick-picture + say-the-sentence ·
+          066 scene · 067 say-the-sentence · 068 say-the-sentence · 069 say-it · 070 say-the-sentence + say-it
+          (คำนามธรรมของหน่วยเวลา — later/soon/before/after/month/date — ไม่ใช้เกมเลือกภาพฉาก ตามข้อเสนอ 052)
+        · ข้อเสนอ 13.3.2h: 052 เกม scene → listen-and-pick-picture · situation → "ที่ตลาด… ไข่หนึ่งโหล ถุงเท้าหนึ่งคู่…" ·
+          คำ few: phrase "Can I have a few grapes?" → "Can I have a few cookies?" (ตรงกับภาพ/ประโยคตัวอย่างคุกกี้ · ไฟล์คำศัพท์เปลี่ยนแค่บรรทัดนี้ · ยังไม่มีเสียง)
+        · ตรวจ: บทเรียน 1274 จุดผ่าน (70 บท) · คำศัพท์ 6389 จุดผ่าน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.2j): (A) say-it Stage 3 = ดูภาพแล้วพูดคำ (ไม่มีเสียง/ตัวหนังสือ) ไม่เหมาะกับคำนามธรรม →
+          069 → say-the-sentence/listen-and-pick-picture · 070 say-it → listen-and-pick-picture · ดู 049 (game/rules/win/lose) ด้วย ·
+          (B) คำ first: searchQuery "child first place winner" (ชนะที่หนึ่ง) ขัดกับ phrase/ex (ลำดับขั้น) → ทำภาพแนวลำดับขั้น ·
+          (C) tag look-alike: tomorrow + look-alike-calendar · morning ~ sunshine/sunny · few + look-alike-cookie (มินิเกมรวมข้าม stage) ·
+          063 "ห้องเรียนไปเที่ยว…" → "ครูพาเด็กๆ ไปเที่ยว…"
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

@@ -4,9 +4,9 @@
   "number": 52,
   "kind": "lesson",
   "title": {"th": "กี่อันดีนะ", "en": "How many?"},
-  "situation": {"th": "ที่ร้านผลไม้ ลูกช่วยแม่นับของ ไข่หนึ่งโหล องุ่นนิดหน่อย แล้วนับเลขไปจนถึงยี่สิบ", "en": "At the fruit stand the child helps Mom count: a dozen eggs, a few grapes, all the way up to twenty."},
+  "situation": {"th": "ที่ตลาด ลูกช่วยแม่นับของ ไข่หนึ่งโหล ถุงเท้าหนึ่งคู่ แล้วนับเลขไปจนถึงยี่สิบ", "en": "At the market the child helps Mom count: a dozen eggs, a pair of socks, all the way up to twenty."},
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["many", "few", "enough", "pair", "dozen", "eleven", "twelve", "twenty"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
 }

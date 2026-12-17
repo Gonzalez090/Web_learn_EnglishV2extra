@@ -1,0 +1,12 @@
+{
+  "slug": "062-what-do-they-do",
+  "stage": 3,
+  "number": 62,
+  "kind": "lesson",
+  "title": {"th": "เขาทำงานอะไร", "en": "What's the job?"},
+  "situation": {"th": "ในวันอาชีพ คุณลุงใส่เครื่องแบบมาโชว์ค้อนกับสว่าน ส่วนคุณแม่ของเพื่อนเล่าว่าทำงานในออฟฟิศ", "en": "On career day an uncle in uniform shows his hammer and drill, and a friend's mom talks about working in an office."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["job", "work", "uniform", "tool", "deliver", "hammer", "drill", "office"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

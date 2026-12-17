@@ -1,0 +1,12 @@
+{
+  "slug": "066-day-and-night",
+  "stage": 3,
+  "number": 66,
+  "kind": "lesson",
+  "title": {"th": "เช้า กลางวัน เย็น", "en": "Morning till night"},
+  "situation": {"th": "ลูกเล่าเรื่องวันของตัวเอง กินข้าวเช้าตอนเช้า กินข้าวกลางวันตอนเที่ยง งีบตอนบ่าย และดูพระจันทร์ตอนกลางคืน", "en": "The child tells about their day: breakfast in the morning, lunch at noon, a nap in the afternoon and the moon at night."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["morning", "afternoon", "evening", "noon", "day", "today", "tonight", "o-clock"],
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "063-at-the-fire-station",
+  "stage": 3,
+  "number": 63,
+  "kind": "lesson",
+  "title": {"th": "สถานีดับเพลิง", "en": "At the fire station"},
+  "situation": {"th": "ห้องเรียนไปเที่ยวสถานีดับเพลิง ดูนักดับเพลิงไถลลงเสา เปิดไซเรน และฉีดน้ำจากสายยาง", "en": "The class visits a fire station and watches firefighters slide down the pole, turn on the siren and spray water from the hose."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["fire", "smoke", "hose", "siren", "rescue", "fire-station", "spray", "pole"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "tap-the-picture", "listen-and-pick-picture", "sound-memory", "say-it"]
+}

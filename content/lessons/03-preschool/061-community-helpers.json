@@ -1,0 +1,12 @@
+{
+  "slug": "061-community-helpers",
+  "stage": 3,
+  "number": 61,
+  "kind": "lesson",
+  "title": {"th": "คนที่ช่วยเหลือในชุมชน", "en": "Community helpers"},
+  "situation": {"th": "ลูกเดินเล่นในละแวกบ้านกับพ่อ ทักทายพนักงานส่งจดหมาย คนทำขนมปัง และช่างซ่อมรถ", "en": "The child walks around the neighborhood with Dad and says hi to the mail carrier, the baker and the mechanic."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["mail-carrier", "farmer", "baker", "chef", "mechanic", "librarian", "vet", "builder"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "069-the-calendar",
+  "stage": 3,
+  "number": 69,
+  "kind": "lesson",
+  "title": {"th": "ปฏิทินของฉัน", "en": "My calendar"},
+  "situation": {"th": "ลูกกับพ่อขีดวันบนปฏิทินนับถอยหลังถึงวันหยุด แล้วดูเวลาจากนาฬิกาข้อมือเรือนใหม่", "en": "The child and Dad cross off days on the calendar until the holiday, then check the time on a new watch."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["calendar", "month", "year", "weekend", "holiday", "date", "watch", "minute"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "say-it", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

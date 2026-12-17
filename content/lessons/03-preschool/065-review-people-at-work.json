@@ -1,0 +1,13 @@
+{
+  "slug": "065-review-people-at-work",
+  "stage": 3,
+  "number": 65,
+  "kind": "review",
+  "title": {"th": "ทบทวน: งานของทุกคน", "en": "Review: people at work"},
+  "situation": {"th": "ทบทวนคำจากบท 61–64 ในวันที่เด็กๆ แต่งชุดอาชีพในฝันมาโรงเรียน", "en": "Review words from lessons 61–64 on dress-up day when the children come to school as their dream jobs."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["mail-carrier", "farmer", "baker", "chef", "mechanic", "librarian", "vet", "builder", "job", "work", "uniform", "tool", "deliver", "hammer", "drill", "office", "fire", "smoke", "hose", "siren", "rescue", "fire-station", "spray", "pole", "pilot", "scientist", "artist", "singer", "dancer", "waiter", "zookeeper", "coach"],
+  "reviewOf": ["061-community-helpers", "062-what-do-they-do", "063-at-the-fire-station", "064-grown-up-jobs"],
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-picture", "say-the-sentence"]
+}

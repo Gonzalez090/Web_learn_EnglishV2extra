@@ -1,0 +1,12 @@
+{
+  "slug": "068-yesterday-and-tomorrow",
+  "stage": 3,
+  "number": 68,
+  "kind": "lesson",
+  "title": {"th": "เมื่อวาน วันนี้ พรุ่งนี้", "en": "Yesterday and tomorrow"},
+  "situation": {"th": "ก่อนนอนลูกเล่าว่าเมื่อวานไปสวนสัตว์มา และตื่นเต้นมากที่พรุ่งนี้เป็นวันเกิด", "en": "At bedtime the child says they went to the zoo yesterday and can't wait for their birthday tomorrow."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["yesterday", "tomorrow", "later", "soon", "now", "before", "after", "first"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

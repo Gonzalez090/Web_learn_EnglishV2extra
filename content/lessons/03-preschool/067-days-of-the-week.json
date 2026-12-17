@@ -1,0 +1,12 @@
+{
+  "slug": "067-days-of-the-week",
+  "stage": 3,
+  "number": 67,
+  "kind": "lesson",
+  "title": {"th": "เจ็ดวันในหนึ่งสัปดาห์", "en": "Days of the week"},
+  "situation": {"th": "ลูกกับแม่ดูตารางกิจกรรมทั้งสัปดาห์ วันอังคารว่ายน้ำ วันพฤหัสไปหายาย วันศุกร์กินพิซซ่า", "en": "The child and Mom look at the week's plan: swimming on Tuesday, visiting Grandma on Thursday and pizza on Friday."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "week"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

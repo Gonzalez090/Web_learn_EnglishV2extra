@@ -1,0 +1,13 @@
+{
+  "slug": "070-review-days-and-times",
+  "stage": 3,
+  "number": 70,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วันและเวลา", "en": "Review: days and times"},
+  "situation": {"th": "ทบทวนคำจากบท 66–69 ในวันที่ลูกช่วยแม่วางแผนวันหยุดสุดสัปดาห์บนปฏิทิน", "en": "Review words from lessons 66–69 as the child helps Mom plan the weekend on the calendar."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["morning", "afternoon", "evening", "noon", "day", "today", "tonight", "o-clock", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "week", "yesterday", "tomorrow", "later", "soon", "now", "before", "after", "first", "calendar", "month", "year", "weekend", "holiday", "date", "watch", "minute"],
+  "reviewOf": ["066-day-and-night", "067-days-of-the-week", "068-yesterday-and-tomorrow", "069-the-calendar"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "say-it", "tap-the-picture"]
+}

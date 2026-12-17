@@ -5603,7 +5603,7 @@
       "ipa": "/fjuː/",
       "exampleSentence": {"en": "There are only a few cookies left in the jar.", "th": "ในโหลเหลือคุกกี้อยู่ไม่กี่ชิ้น"},
       "substitutes": [],
-      "phrase": {"en": "Can I have a few grapes?", "th": "ขอองุ่นสักสองสามลูกได้ไหม", "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-ฟิว-เกรพส์"},
+      "phrase": {"en": "Can I have a few cookies?", "th": "ขอคุกกี้สักสองสามชิ้นได้ไหม", "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-ฟิว-คุก-กี้ส์"},
       "usage": "active",
       "voice": "male",
       "searchQuery": "few cookies in jar",

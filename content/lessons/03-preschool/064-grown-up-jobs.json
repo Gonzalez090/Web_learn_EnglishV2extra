@@ -1,0 +1,12 @@
+{
+  "slug": "064-grown-up-jobs",
+  "stage": 3,
+  "number": 64,
+  "kind": "lesson",
+  "title": {"th": "โตขึ้นอยากเป็นอะไร", "en": "When I grow up"},
+  "situation": {"th": "เด็กๆ ผลัดกันบอกว่าโตขึ้นอยากเป็นอะไร นักบิน นักวิทยาศาสตร์ ศิลปิน หรือนักร้อง", "en": "The children take turns saying what they want to be: a pilot, a scientist, an artist or a singer."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["pilot", "scientist", "artist", "singer", "dancer", "waiter", "zookeeper", "coach"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+}
