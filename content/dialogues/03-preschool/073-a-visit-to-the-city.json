@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "073-a-visit-to-the-city",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Did you like our trip yesterday? Where did we go?",
+      "thai": "ชอบทริปเมื่อวานไหมจ๊ะ เราไปไหนกันมา",
+      "thaiPhonetic": "ดิด ยู ไลค์ อาวร์ ทริป เยส-เท่อร์-เดย์ แวร์ ดิด วี โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We went to the big city.",
+      "thai": "เราไปเมืองใหญ่มา",
+      "thaiPhonetic": "วี-เว็นท์-ทู-เดอะ-บิ๊ก-ซิท-ตี้",
+      "acceptedAnswers": [
+        "the big city",
+        "big city",
+        "city"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Yes! And whose home did we visit?",
+      "thai": "ใช่ แล้วเราไปเยี่ยมบ้านใคร",
+      "thaiPhonetic": "เยส แอนด์ ฮูส โฮม ดิด วี วิซ-ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We went to Grandpa's apartment.",
+      "thai": "เราไปห้องชุดของปู่มา",
+      "thaiPhonetic": "วี-เว็นท์-ทู-แกรนด์-พาส์-อะ-พาร์ท-เม้นท์",
+      "acceptedAnswers": [
+        "grandpa's apartment",
+        "apartment"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "His home is on the tenth floor. How did we go up?",
+      "thai": "บ้านคุณปู่อยู่ชั้นสิบ เราขึ้นไปยังไงนะ",
+      "thaiPhonetic": "ฮิส โฮม อิซ ออน เดอะ เท็นธ์ ฟลอร์ ฮาว ดิด วี โก อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We rode the elevator.",
+      "thai": "เรานั่งลิฟต์มา",
+      "thaiPhonetic": "วี-โรด-ดิ-เอล-ละ-เว-เท่อร์",
+      "acceptedAnswers": [
+        "rode the elevator",
+        "the elevator",
+        "elevator"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "And what did you see from his window?",
+      "thai": "แล้วหนูเห็นอะไรจากหน้าต่างบ้านปู่",
+      "thaiPhonetic": "แอนด์ วัท ดิด ยู ซี ฟรอม ฮิส วิน-โดว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I saw a skyscraper!",
+      "thai": "ฉันเห็นตึกระฟ้า",
+      "thaiPhonetic": "ไอ-ซอ-อะ-สกาย-สเกร-เป้อร์",
+      "acceptedAnswers": [
+        "a skyscraper",
+        "skyscraper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "It was so tall! Let's visit Grandpa again soon.",
+      "thai": "สูงมากเลย ไปเยี่ยมคุณปู่อีกเร็วๆ นี้นะ",
+      "thaiPhonetic": "อิท วอซ โซ ทอล เล็ทส์ วิซ-ซิท แกรน-ป้า อะ-เกน ซูน"
+    }
+  ]
+}

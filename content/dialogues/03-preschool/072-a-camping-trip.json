@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "072-a-camping-trip",
+  "characters": [
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Hello! Where were you last week? I called, but nobody was home.",
+      "thai": "สวัสดีจ้ะ อาทิตย์ที่แล้วไปไหนกันมา ปู่โทรไปแต่ไม่มีใครอยู่บ้านเลย",
+      "thaiPhonetic": "เฮล-โล่ว แวร์ เวอร์ ยู ลาสท์ วีค ไอ คอลด์ บัท โน-บา-ดี้ วอซ โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We went camping last week.",
+      "thai": "เราไปตั้งแคมป์เมื่อสัปดาห์ที่แล้ว",
+      "thaiPhonetic": "วี-เว็นท์-แคม-ปิ้ง-ลาสท์-วีค",
+      "acceptedAnswers": [
+        "went camping",
+        "camping"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "How fun! Where did you sleep?",
+      "thai": "สนุกจัง แล้วหนูนอนที่ไหน",
+      "thaiPhonetic": "ฮาว ฟัน แวร์ ดิด ยู สลีพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I slept in a tent.",
+      "thai": "ฉันนอนในเต็นท์",
+      "thaiPhonetic": "ไอ-สเล็พท์-อิน-อะ-เท้นท์",
+      "acceptedAnswers": [
+        "in a tent",
+        "a tent",
+        "tent"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "At night it was cold and dark. Where did you sit?",
+      "thai": "ตอนกลางคืนทั้งหนาวทั้งมืด หนูนั่งตรงไหนกัน",
+      "thaiPhonetic": "แอท ไนท์ อิท วอซ โคลด์ แอนด์ ดาร์ค แวร์ ดิด ยู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We sat by the campfire.",
+      "thai": "เรานั่งข้างกองไฟ",
+      "thaiPhonetic": "วี-แซท-บาย-เดอะ-แคมพ์-ไฟร์",
+      "acceptedAnswers": [
+        "by the campfire",
+        "the campfire",
+        "campfire"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Did you eat something sweet by the fire?",
+      "thai": "แล้วได้กินของหวานข้างกองไฟไหม",
+      "thaiPhonetic": "ดิด ยู อีท ซัม-ธิง สวีท บาย เดอะ ไฟร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I ate a marshmallow.",
+      "thai": "ฉันกินมาร์ชเมลโลว์",
+      "thaiPhonetic": "ไอ-เอท-อะ-มาร์ช-เมล-โล่ว",
+      "acceptedAnswers": [
+        "a marshmallow",
+        "marshmallow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Yum! I love your camping stories.",
+      "thai": "น่าอร่อย ปู่ชอบเรื่องตั้งแคมป์ของหนูจัง",
+      "thaiPhonetic": "ยัม ไอ เลิฟ ยัวร์ แคม-ปิ้ง สตอ-รี่ส์"
+    }
+  ]
+}

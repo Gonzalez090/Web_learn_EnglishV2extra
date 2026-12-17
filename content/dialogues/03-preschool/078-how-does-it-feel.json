@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "078-how-does-it-feel",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Let's play the mystery box game! Close your eyes and touch this. It's a stone from the river.",
+      "thai": "มาเล่นเกมกล่องปริศนากัน หลับตาแล้วจับอันนี้สิ เป็นก้อนหินจากแม่น้ำ",
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ มิส-เทอ-รี่ บ็อกซ์ เกม โคลส ยัวร์ อายส์ แอนด์ ทัช ดิส อิทส์ อะ สโตน ฟรอม เดอะ ริฟ-เว่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The stone feels smooth.",
+      "thai": "ก้อนหินจับแล้วเรียบ",
+      "thaiPhonetic": "เดอะ-สโตน-ฟีลส์-สมูธ",
+      "acceptedAnswers": [
+        "it feels smooth",
+        "feels smooth",
+        "smooth"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Now touch this. It's from a tree.",
+      "thai": "ทีนี้จับอันนี้ มาจากต้นไม้",
+      "thaiPhonetic": "นาว ทัช ดิส อิทส์ ฟรอม อะ ทรี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The tree bark is rough.",
+      "thai": "เปลือกไม้หยาบ",
+      "thaiPhonetic": "เดอะ-ทรี-บาร์ค-อิซ-รัฟ",
+      "acceptedAnswers": [
+        "the bark is rough",
+        "it's rough",
+        "rough"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Ha ha! This one has little spikes. Be careful!",
+      "thai": "ฮ่าๆ อันนี้มีหนามเล็กๆ ระวังนะ",
+      "thaiPhonetic": "ฮา ฮา ดิส วัน แฮส ลิท-เทิ่ล สไปคส์ บี แคร์-ฟุล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The cactus is prickly.",
+      "thai": "กระบองเพชรมีหนาม",
+      "thaiPhonetic": "เดอะ-แค็ค-ทัส-อิซ-พริค-ลี่",
+      "acceptedAnswers": [
+        "it's prickly",
+        "prickly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Now open your eyes. Touch this soft fruit.",
+      "thai": "ทีนี้ลืมตาได้ จับผลไม้นุ่มๆ นี่สิ",
+      "thaiPhonetic": "นาว โอ-เพ่น ยัวร์ อายส์ ทัช ดิส ซอฟท์ ฟรูท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The peach is fuzzy.",
+      "thai": "ลูกพีชมีขนนุ่ม",
+      "thaiPhonetic": "เดอะ-พีช-อิซ-ฟัซ-ซี่",
+      "acceptedAnswers": [
+        "it's fuzzy",
+        "fuzzy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "You're good at this game!",
+      "thai": "หนูเล่นเกมนี้เก่งจัง",
+      "thaiPhonetic": "ยัวร์ กู๊ด แอท ดิส เกม"
+    }
+  ]
+}

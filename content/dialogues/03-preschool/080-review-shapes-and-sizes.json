@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "080-review-shapes-and-sizes",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Treasure hunt time! First clue: find something with four sides that are all the same.",
+      "thai": "ได้เวลาล่าสมบัติแล้ว คำใบ้แรก หาของที่มีสี่ด้านยาวเท่ากันหมด",
+      "thaiPhonetic": "เทร-เชอร์ ฮันท์ ไทม์ เฟิร์สท์ คลู ไฟนด์ ซัม-ธิง วิธ ฟอร์ ไซด์ส แดท อาร์ ออล เดอะ เซม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It's a square.",
+      "thai": "มันเป็นสี่เหลี่ยมจัตุรัส",
+      "thaiPhonetic": "อิทส์-อะ-สแควร์",
+      "acceptedAnswers": [
+        "a square",
+        "square"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I found the next clue under a big picture of a whale!",
+      "thai": "เราเจอคำใบ้ต่อไปใต้รูปปลาวาฬตัวใหญ่",
+      "thaiPhonetic": "ไอ ฟาวนด์ เดอะ เน็กซ์ คลู อัน-เด้อร์ อะ บิ๊ก พิค-เช่อร์ อ็อฟ อะ เวล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The whale is huge!",
+      "thai": "ปลาวาฬตัวใหญ่มาก",
+      "thaiPhonetic": "เดอะ-เวล-อิซ-ฮิวจ์",
+      "acceptedAnswers": [
+        "it's huge",
+        "huge"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "The next clue is in a jar of green slime. Squeeze it!",
+      "thai": "คำใบ้ต่อไปอยู่ในขวดสไลม์สีเขียว บีบดูสิ",
+      "thaiPhonetic": "เดอะ เน็กซ์ คลู อิซ อิน อะ จาร์ อ็อฟ กรีน สไลม์ สควีซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The slime is squishy!",
+      "thai": "สไลม์นิ่มบีบได้",
+      "thaiPhonetic": "เดอะ-สไลม์-อิซ-สควิช-ชี่",
+      "acceptedAnswers": [
+        "it's squishy",
+        "squishy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Here's the treasure box! There are two socks inside, one red and one blue.",
+      "thai": "นี่กล่องสมบัติ ข้างในมีถุงเท้าสองข้าง ข้างนึงสีแดง อีกข้างสีฟ้า",
+      "thaiPhonetic": "เฮียร์ส เดอะ เทร-เชอร์ บ็อกซ์ แดร์ อาร์ ทู ซ็อคส์ อิน-ไซด์ วัน เร็ด แอนด์ วัน บลู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "These socks are different.",
+      "thai": "ถุงเท้าคู่นี้ไม่เหมือนกัน",
+      "thaiPhonetic": "ดีส-ซ็อคส์-อาร์-ดิฟ-เฟอ-เร้นท์",
+      "acceptedAnswers": [
+        "they're different",
+        "different"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Ha ha! Great job, treasure hunters!",
+      "thai": "ฮ่าๆ เก่งมากจ้ะ นักล่าสมบัติ",
+      "thaiPhonetic": "ฮา ฮา เกรท จ็อบ เทร-เชอร์ ฮัน-เท่อร์ส"
+    }
+  ]
+}

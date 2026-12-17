@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "079-opposites",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's play the opposites game! Look at this big dictionary. Is it thick or thin?",
+      "thai": "มาเล่นเกมคำตรงข้ามกัน ดูพจนานุกรมเล่มใหญ่นี่สิ หนาหรือบาง",
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ อ็อพ-โพ-ซิทส์ เกม ลุค แอท ดิส บิ๊ก ดิค-ชั่น-แน-รี่ อิซ อิท ธิค ออร์ ธิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "This book is thick.",
+      "thai": "หนังสือเล่มนี้หนา",
+      "thaiPhonetic": "ดิส-บุค-อิซ-ธิค",
+      "acceptedAnswers": [
+        "the book is thick",
+        "it's thick",
+        "thick"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Right! Now, our park. Is it near or far?",
+      "thai": "ถูกต้อง ทีนี้สวนของเรา ใกล้หรือไกล",
+      "thaiPhonetic": "ไรท์ นาว อาวร์ พาร์ค อิซ อิท เนียร์ ออร์ ฟาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The park is near my house.",
+      "thai": "สวนอยู่ใกล้บ้านฉัน",
+      "thaiPhonetic": "เดอะ-พาร์ค-อิซ-เนียร์-มาย-เฮาส์",
+      "acceptedAnswers": [
+        "near my house",
+        "near"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Good! Oh, look at our feet. My shoes are blue, and yours are blue, too!",
+      "thai": "เก่งมาก อ้าว ดูเท้าเราสิ รองเท้าพ่อสีฟ้า ของหนูก็สีฟ้าด้วย",
+      "thaiPhonetic": "กู๊ด โอ ลุค แอท อาวร์ ฟีท มาย ชูส์ อาร์ บลู แอนด์ ยัวร์ส อาร์ บลู ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We have the same shoes!",
+      "thai": "เรามีรองเท้าเหมือนกัน",
+      "thaiPhonetic": "วี-แฮฟ-เดอะ-เซม-ชูส์",
+      "acceptedAnswers": [
+        "the same shoes",
+        "same shoes",
+        "same"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ha ha! Now you be the teacher. Tell me which hand to raise.",
+      "thai": "ฮ่าๆ ทีนี้หนูเป็นครูนะ บอกพ่อหน่อยว่าให้ยกมือข้างไหน",
+      "thaiPhonetic": "ฮา ฮา นาว ยู บี เดอะ ที-เช่อร์ เทล มี วิช แฮนด์ ทู เรซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Raise your left hand.",
+      "thai": "ยกมือซ้าย",
+      "thaiPhonetic": "เรซ-ยัวร์-เล็ฟท์-แฮนด์",
+      "acceptedAnswers": [
+        "your left hand",
+        "left hand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Up goes my left hand! You're a great teacher.",
+      "thai": "พ่อยกมือซ้ายแล้ว หนูเป็นครูที่เก่งมาก",
+      "thaiPhonetic": "อัพ โกส์ มาย เล็ฟท์ แฮนด์ ยัวร์ อะ เกรท ที-เช่อร์"
+    }
+  ]
+}

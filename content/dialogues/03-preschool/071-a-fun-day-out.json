@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "071-a-fun-day-out",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning! Did you do anything fun yesterday?",
+      "thai": "อรุณสวัสดิ์จ้ะ เมื่อวานหนูทำอะไรสนุกๆ บ้างไหม",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง ดิด ยู ดู เอ-นี่-ธิง ฟัน เยส-เท่อร์-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I went to the theme park.",
+      "thai": "ฉันไปสวนสนุกมา",
+      "thaiPhonetic": "ไอ-เว็นท์-ทู-เดอะ-ธีม-พาร์ค",
+      "acceptedAnswers": [
+        "the theme park",
+        "theme park"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Wow! What did you ride first?",
+      "thai": "ว้าว หนูเล่นอะไรเป็นอย่างแรก",
+      "thaiPhonetic": "ว้าว วัท ดิด ยู ไรด์ เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I rode the carousel.",
+      "thai": "ฉันนั่งม้าหมุนมา",
+      "thaiPhonetic": "ไอ-โรด-เดอะ-แค-รู-เซล",
+      "acceptedAnswers": [
+        "rode the carousel",
+        "the carousel",
+        "carousel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "The horses go round and round! Did you try a fast, scary ride, too?",
+      "thai": "ม้าหมุนไปรอบๆ เลย แล้วหนูลองเครื่องเล่นเร็วๆ น่ากลัวๆ ด้วยไหม",
+      "thaiPhonetic": "เดอะ ฮอร์-ซิซ โก ราวนด์ แอนด์ ราวนด์ ดิด ยู ทราย อะ ฟาสท์ สแก-รี่ ไรด์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I went on a roller coaster.",
+      "thai": "ฉันเล่นรถไฟเหาะมา",
+      "thaiPhonetic": "ไอ-เว็นท์-ออน-อะ-โร-เล่อร์-โคส-เท่อร์",
+      "acceptedAnswers": [
+        "a roller coaster",
+        "roller coaster"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "So brave! Did you eat a snack there?",
+      "thai": "กล้ามากเลย แล้วหนูกินขนมอะไรที่นั่นไหม",
+      "thaiPhonetic": "โซ เบรฟ ดิด ยู อีท อะ สแน็ค แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I ate pink cotton candy.",
+      "thai": "ฉันกินสายไหมสีชมพู",
+      "thaiPhonetic": "ไอ-เอท-พิงค์-คอท-เทิ่น-แคน-ดี้",
+      "acceptedAnswers": [
+        "pink cotton candy",
+        "cotton candy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Yum! What a fun day!",
+      "thai": "น่าอร่อย วันนี้สนุกจังเลย",
+      "thaiPhonetic": "ยัม วัท อะ ฟัน เดย์"
+    }
+  ]
+}

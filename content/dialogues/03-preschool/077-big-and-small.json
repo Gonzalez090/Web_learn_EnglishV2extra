@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "077-big-and-small",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Wow, look at this pumpkin at the farm! It's so big!",
+      "thai": "ว้าว ดูฟักทองที่ฟาร์มนี่สิ ใหญ่มากเลย",
+      "thaiPhonetic": "ว้าว ลุค แอท ดิส พัมพ์-คิน แอท เดอะ ฟาร์ม อิทส์ โซ บิ๊ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Look at the giant pumpkin!",
+      "thai": "ดูฟักทองยักษ์สิ",
+      "thaiPhonetic": "ลุค-แอท-เดอะ-จาย-เอิ่นท์-พัมพ์-คิน",
+      "acceptedAnswers": [
+        "the giant pumpkin",
+        "giant pumpkin",
+        "giant"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "And look down. What's that little thing on the ground?",
+      "thai": "แล้วมองลงไปสิ ตัวเล็กๆ บนพื้นนั่นคืออะไร",
+      "thaiPhonetic": "แอนด์ ลุค ดาวน์ วัทส์ แดท ลิท-เทิ่ล ธิง ออน เดอะ กราวด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The ant is tiny.",
+      "thai": "มดตัวจิ๋ว",
+      "thaiPhonetic": "ดิ-แอนท์-อิซ-ไท-นี่",
+      "acceptedAnswers": [
+        "it's tiny",
+        "tiny"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Now look at our pets, Rex the dog and Kitty the cat. Who is bigger?",
+      "thai": "ทีนี้ดูสัตว์เลี้ยงของเรา หมาเร็กซ์กับแมวคิตตี้ ตัวไหนใหญ่กว่า",
+      "thaiPhonetic": "นาว ลุค แอท อาวร์ เพ็ทส์ เร็กซ์ เดอะ ด็อก แอนด์ คิท-ตี้ เดอะ แคท ฮู อิซ บิ๊ก-เก้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The dog is bigger than the cat.",
+      "thai": "หมาตัวใหญ่กว่าแมว",
+      "thaiPhonetic": "เดอะ-ด็อก-อิซ-บิ๊ก-เก้อร์-แดน-เดอะ-แคท",
+      "acceptedAnswers": [
+        "bigger than the cat",
+        "than the cat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Right! Let's get a drink. What size cup do you want?",
+      "thai": "ถูกต้อง ไปหาอะไรดื่มกัน หนูอยากได้แก้วขนาดไหน",
+      "thaiPhonetic": "ไรท์ เล็ทส์ เก็ท อะ ดริงค์ วัท ไซซ์ คัพ ดู ยู วอนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want a medium cup.",
+      "thai": "ฉันอยากได้แก้วขนาดกลาง",
+      "thaiPhonetic": "ไอ-วอนท์-อะ-มี-เดียม-คัพ",
+      "acceptedAnswers": [
+        "a medium cup",
+        "medium cup",
+        "medium"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Here you go!",
+      "thai": "นี่จ้ะ",
+      "thaiPhonetic": "เฮียร์ ยู โก"
+    }
+  ]
+}

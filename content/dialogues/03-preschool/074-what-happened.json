@@ -1,0 +1,95 @@
+{
+  "stage": 3,
+  "lesson": "074-what-happened",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Hi, sweetie! Come sit with me. How was your day?",
+      "thai": "สวัสดีจ้ะหลาน มานั่งกับยายสิ วันนี้เป็นยังไงบ้าง",
+      "thaiPhonetic": "ไฮ สวี-ที่ คัม ซิท วิธ มี ฮาว วอซ ยัวร์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Guess what happened today!",
+      "thai": "ทายสิวันนี้เกิดอะไรขึ้น",
+      "thaiPhonetic": "เกส-วัท-แฮพ-เพ่นด์-ทู-เดย์",
+      "acceptedAnswers": [
+        "what happened today",
+        "what happened"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "What happened? Tell me!",
+      "thai": "เกิดอะไรขึ้น เล่าให้ยายฟังหน่อย",
+      "thaiPhonetic": "วัท แฮพ-เพ่นด์ เทล มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I took a photo of a bird.",
+      "thai": "ฉันถ่ายรูปนก",
+      "thaiPhonetic": "ไอ-ทุค-อะ-โฟ-โต้-อ็อฟ-อะ-เบิร์ด",
+      "acceptedAnswers": [
+        "a photo of a bird",
+        "a photo",
+        "photo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "A photo? Can I see it?",
+      "thai": "รูปเหรอ ยายขอดูได้ไหม",
+      "thaiPhonetic": "อะ โฟ-โต้ แคน ไอ ซี อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want to show you this.",
+      "thai": "ฉันอยากให้เธอดูอันนี้",
+      "thaiPhonetic": "ไอ-วอนท์-ทู-โชว์-ยู-ดิส",
+      "acceptedAnswers": [
+        "show you this",
+        "show you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Oh, what a pretty blue bird!",
+      "thai": "โอ้ นกสีฟ้าสวยจังเลย",
+      "thaiPhonetic": "โอ วัท อะ พริท-ตี้ บลู เบิร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Today was a special day.",
+      "thai": "วันนี้เป็นวันพิเศษ",
+      "thaiPhonetic": "ทู-เดย์-วอซ-อะ-สเปช-เชิ่ล-เดย์",
+      "acceptedAnswers": [
+        "a special day",
+        "special day",
+        "special"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "It sure was! I'm so happy for you.",
+      "thai": "ใช่เลยจ้ะ ยายดีใจด้วยนะ",
+      "thaiPhonetic": "อิท ชัวร์ วอซ แอม โซ แฮป-ปี้ ฟอร์ ยู"
+    }
+  ]
+}

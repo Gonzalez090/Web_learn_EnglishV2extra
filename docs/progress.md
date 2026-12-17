@@ -2226,6 +2226,16 @@
           accepted ลำดับคำสลับ: "turn the fan on" · "put your hood up" · "put your gloves on" (ตอนนี้ 77)
   - [x] 13.3.3g บทสนทนาบท 061–070 (อาชีพ/สถานีดับเพลิง · วัน เวลา ปฏิทิน) + ข้อเสนอ 13.3.3f/f2 (เนื้อหา + โค้ด) — แชททดสอบผ่านรอบ 2 2026-12-17
         (ISSUES 0 · CROSS-PASS 0 · คำตรงข้ามที่ยังผ่าน 0 · regression 261,712 คู่ self-fail 0 · ui-preview ครบ · บัญชีจริงไม่ได้เขียน)
+  - [x] 13.3.3h บทสนทนาบท 071–080 (เที่ยว/แคมป์/เมือง/เล่าเรื่อง · รูปทรง/ขนาด/ผิวสัมผัส/คำตรงข้าม) (เนื้อหา) — แชททดสอบผ่าน 2026-12-17
+        (ISSUES 0 · CROSS-PASS 0 · regression 262,260 คู่ self-fail 0 · ui-preview 4/4 · บัญชีจริงไม่ได้เขียน)
+        · dialogues-03h-data.mjs · ตัวละคร: ครู Anna (071) · ปู่ Joe (072) · แม่ (073, 075, 076) · ยาย Rose (074) · พ่อ (077, 079) · Lily (078) · ครู Anna + Noah (080)
+        · การ์ดคู่ที่ประโยคต่างกันคำเดียว (thick/thin · left/right · square/triangle · tent/sleeping bag) ใช้ใบเดียวต่อบท
+        · EXTRA +23 คำ · คำการ์ด S1/S2 ใช้แบบ S3 เพิ่ม: egg เอ็ก · stop สต็อป · visit วิซ-ซิท · audit = 0
+        · ตรวจ: check-dialogues-03 5258 เคส (001–080) · สแกนคำตรงข้าม 195 แบบ ผ่าน 0 · ไฟล์เดิมไม่เปลี่ยน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.3i): accepted เพิ่ม 072 "we went camping" (75) · 071 "i ate cotton candy" ·
+          074 "guess what happened" / "i took a photo" / "today was special" · 075 "i saw a ferris wheel" / "i saw a stop sign" ·
+          076 "it's a rectangle" / "it's a diamond" / "it's an oval" / "the egg is oval" / "i drew a heart" · 078 "it's smooth" · 079 "the park is near" ·
+          074 คำแปลการ์ด "ให้เธอดู" พูดกับยาย → เปลี่ยนคนฟังเป็น Lily · 076 เทิร์น 7 แม่ถามแบบอดีต "What did you draw for Dad?"
         · dialogues-03g-data.mjs · ตัวละคร: พ่อ (061, 068, 069) · ครู Anna + Noah (062, 064, 065) · ครู Anna (063) · แม่ (066, 067, 070)
         · fuzzy-match.ts: matchSpeech เทียบ flipsMeaning กับคำตอบหลัก (accepted[0]) ด้วย เมื่อคำตอบหลักเป็นประโยค →
           "out the toy box" / "blow in the candles" ไม่ผ่าน (70) · คำตอบสั้นที่ตัด not ได้ ("no salad") ยังผ่าน (allowDroppedNot)

@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "076-shapes",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's go on a shape hunt! Look at our door. It's long, with four corners.",
+      "thai": "มาล่ารูปทรงกัน ดูประตูบ้านเราสิ ยาวๆ มีสี่มุม",
+      "thaiPhonetic": "เล็ทส์ โก ออน อะ เชพ ฮันท์ ลุค แอท อาวร์ ดอร์ อิทส์ ลอง วิธ ฟอร์ คอร์-เน่อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The door is a rectangle.",
+      "thai": "ประตูเป็นสี่เหลี่ยมผืนผ้า",
+      "thaiPhonetic": "เดอะ-ดอร์-อิซ-อะ-เร็ค-แทง-เกิ้ล",
+      "acceptedAnswers": [
+        "a rectangle",
+        "rectangle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Good! Now, here's an egg from the fridge.",
+      "thai": "เก่งมาก ทีนี้ นี่ไข่จากตู้เย็น",
+      "thaiPhonetic": "กู๊ด นาว เฮียร์ส แอน เอ็ก ฟรอม เดอะ ฟริจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "An egg is an oval.",
+      "thai": "ไข่เป็นวงรี",
+      "thaiPhonetic": "แอน-เอ็ก-อิซ-แอน-โอ-เวิ่ล",
+      "acceptedAnswers": [
+        "an oval",
+        "oval"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "And look at the kite on the wall!",
+      "thai": "แล้วดูว่าวบนผนังสิ",
+      "thaiPhonetic": "แอนด์ ลุค แอท เดอะ ไคท์ ออน เดอะ วอลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The kite is a diamond.",
+      "thai": "ว่าวเป็นรูปข้าวหลามตัด",
+      "thaiPhonetic": "เดอะ-ไคท์-อิซ-อะ-ได-มอนด์",
+      "acceptedAnswers": [
+        "a diamond",
+        "diamond"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Great! Now let's draw something for Dad.",
+      "thai": "เยี่ยมมาก ทีนี้มาวาดอะไรให้พ่อกัน",
+      "thaiPhonetic": "เกรท นาว เล็ทส์ ดรอ ซัม-ธิง ฟอร์ แดด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I drew a red heart.",
+      "thai": "ฉันวาดรูปหัวใจสีแดง",
+      "thaiPhonetic": "ไอ-ดรู-อะ-เร็ด-ฮาร์ท",
+      "acceptedAnswers": [
+        "a red heart",
+        "red heart",
+        "heart"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "He'll love it!",
+      "thai": "พ่อต้องชอบแน่ๆ",
+      "thaiPhonetic": "ฮีล เลิฟ อิท"
+    }
+  ]
+}
