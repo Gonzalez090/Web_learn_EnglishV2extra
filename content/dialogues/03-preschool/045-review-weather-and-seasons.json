@@ -60,6 +60,7 @@
       "thai": "ตอนนี้เป็นฤดูใบไม้ร่วง",
       "thaiPhonetic": "อิทส์-ออ-ทั่ม-นาว",
       "acceptedAnswers": [
+        "it's autumn",
         "autumn now",
         "autumn"
       ]
@@ -68,9 +69,9 @@
       "kind": "character",
       "characterId": "classmate-noah",
       "id": "turn-7",
-      "text": "I can't wait for the snow. I want to play outside in the snow!",
-      "thai": "เรารอหิมะไม่ไหวแล้ว อยากออกไปเล่นหิมะข้างนอก",
-      "thaiPhonetic": "ไอ แคนท์ เวท ฟอร์ เดอะ สโนว์ ไอ วอนท์ ทู เพลย์ เอาท์-ไซด์ อิน เดอะ สโนว์"
+      "text": "Let's pretend it's winter now. Look, it's snowing!",
+      "thai": "มาสมมติว่าตอนนี้เป็นฤดูหนาวกัน ดูสิ หิมะตกแล้ว",
+      "thaiPhonetic": "เล็ทส์ พรี-เทนด์ อิทส์ วิน-เท่อร์ นาว ลุค อิทส์ สโนว์-อิ้ง"
     },
     {
       "kind": "learner",

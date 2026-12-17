@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "lesson": "054-paying",
+  "characters": [
+    "mom-emma",
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We have everything we need. Where do we pay?",
+      "thai": "เราได้ของครบแล้ว เราจ่ายเงินที่ไหนนะ",
+      "thaiPhonetic": "วี แฮฟ เอฟ-วรี-ธิง วี นีด แวร์ ดู วี เพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We pay at the counter.",
+      "thai": "เราจ่ายเงินที่เคาน์เตอร์",
+      "thaiPhonetic": "วี-เพย์-แอท-เดอะ-เคาน์-เท่อร์",
+      "acceptedAnswers": [
+        "at the counter",
+        "the counter",
+        "counter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "Hi there! Let me scan your things.",
+      "thai": "สวัสดีครับ ขอสแกนของหน่อยนะครับ",
+      "thaiPhonetic": "ไฮ แดร์ เล็ท มี สแกน ยัวร์ ธิงส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look at the scanner!",
+      "thai": "ดูเครื่องสแกนสิ",
+      "thaiPhonetic": "ลุค-แอท-เดอะ-สแกน-เน่อร์",
+      "acceptedAnswers": [
+        "the scanner",
+        "scanner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Listen when I scan the milk.",
+      "thai": "ฟังนะ ตอนที่พี่สแกนนม",
+      "thaiPhonetic": "ลิส-เซ่น เว็น ไอ สแกน เดอะ มิลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The machine beeps.",
+      "thai": "เครื่องดังปิ๊บ",
+      "thaiPhonetic": "เดอะ-มะ-ชีน-บีพส์",
+      "acceptedAnswers": [
+        "the machine beeps",
+        "it beeps",
+        "beep"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Ha ha, yes! That's ten dollars. Cash or card?",
+      "thai": "ฮ่าๆ ใช่แล้ว ทั้งหมดสิบดอลลาร์ครับ เงินสดหรือบัตรครับ",
+      "thaiPhonetic": "ฮา ฮา เยส แดทส์ เท็น ดอล-ล่าร์ส แคช ออร์ คาร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I pay with cash?",
+      "thai": "ขอจ่ายเงินสดได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เพย์-วิธ-แคช",
+      "acceptedAnswers": [
+        "pay with cash",
+        "with cash",
+        "cash"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-9",
+      "text": "Sure! Thank you very much.",
+      "thai": "ได้เลยครับ ขอบคุณมากครับ",
+      "thaiPhonetic": "ชัวร์ แธงค์-ยู เว-รี่ มัช"
+    }
+  ]
+}

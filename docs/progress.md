@@ -2203,6 +2203,17 @@
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.3f): 045 เทิร์น 7 Noah ยังไม่มีหิมะ แต่ผู้เรียนตอบ "It's snowy" → ให้หิมะตกแล้ว ·
           043/045 เพิ่ม accepted "it's autumn" · รูปแปร "hide and go seek", "let's pretend", "let's stack", "let's knock it down" ·
           044 เทิร์น 3 "warm jacket" → "warm clothes"
+  - [x] 13.3.3f บทสนทนาบท 051–060 (ซื้อของ/นับ/ร้านของเล่น/จ่ายเงิน · รถในเมือง/รถเมล์/ข้ามถนน/สถานที่) + ข้อเสนอ 13.3.3e (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ISSUES 0 · CROSS-PASS 0 · ui-preview 4/4 · บัญชีจริงไม่ได้เขียน)
+        · dialogues-03f-data.mjs · ตัวละคร: แม่ + Jake (051, 054) · แม่ (052, 056, 060) · พ่อ (053, 058) · Leo (055) · ยาย Rose (057) · พ่อ + แม่ (059)
+        · ข้อเสนอ 13.3.3e ที่ทำ: 045 Noah "Let's pretend it's winter now. Look, it's snowing!" · 043/045 + "it's autumn" · 044 "warm clothes" ·
+          050 + "let's pretend", "let's stack" · ไม่ทำ: "hide and go seek", "let's knock it down" (ไม่มีคำการ์ดตรงตัว → ผิดกติกา accepted)
+        · EXTRA +36 คำ · คำการ์ด S1/S2 ใช้แบบ S3 เพิ่ม: grandma แกรนด์-มา · five ไฟฟ์ · audit-extra / audit-cards = 0
+        · ตรวจ: check-dialogues-03 3880 เคสผ่าน (บท 001–060) · ไฟล์เดิมเปลี่ยนแค่ 043, 044, 045, 050
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.3g): 055 Leo ให้ "two coins" แต่การ์ด "My coin" → ให้เหรียญเดียว · 056 "Nee-naw" (อังกฤษ) → "Wee-oo" ·
+          accepted เพิ่ม: 053 "it's cheap"/"that's cheap"/"it's expensive" · 055 "it's in my pocket" · 058 "stay safe" · คำอ่าน shop ชาพ → ช็อป (แนว S3)
+        · ⚠ ปัญหาโค้ด (ถามผู้ใช้): matchSpeech ให้ 85–94 เมื่อประโยค ≥4 คำต่างกันแค่คำตรงข้ามสั้นๆ (on/off, in/out, up/down, not)
+          เช่น 057 "Let's get off the bus." ผ่านที่เทิร์น get on (92) · 042 "turn off the fan" · 044 "put down your hood" ·
+          สแกนทั้งระบบเจอ 197 เคส (S2 17 · S3 180) → เสนอขั้นแยก: ตัดคะแนนเมื่อคำตรงข้ามคู่กันไม่ตรง
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

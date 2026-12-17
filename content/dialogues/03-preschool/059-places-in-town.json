@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "059-places-in-town",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Uh-oh, the car needs gas. Where do we go first?",
+      "thai": "อุ๊ย รถต้องเติมน้ำมัน เราไปที่ไหนก่อนดี",
+      "thaiPhonetic": "อะ-โอ เดอะ คาร์ นีดส์ แก๊ส แวร์ ดู วี โก เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We go to the gas station.",
+      "thai": "เราไปปั๊มน้ำมัน",
+      "thaiPhonetic": "วี-โก-ทู-เดอะ-แก๊ส-สเต-ชั่น",
+      "acceptedAnswers": [
+        "the gas station",
+        "gas station"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "I have a letter for Grandma. Where can we send it?",
+      "thai": "แม่มีจดหมายถึงคุณยาย เราจะส่งที่ไหนได้",
+      "thaiPhonetic": "ไอ แฮฟ อะ เล็ท-เท่อร์ ฟอร์ แกรนด์-มา แวร์ แคน วี เซนด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We go to the post office.",
+      "thai": "เราไปไปรษณีย์",
+      "thaiPhonetic": "วี-โก-ทู-เดอะ-โพสท์-ออฟ-ฟิส",
+      "acceptedAnswers": [
+        "the post office",
+        "post office"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Now I'm hungry. I want some fresh bread.",
+      "thai": "ตอนนี้พ่อหิวแล้ว อยากกินขนมปังสดๆ",
+      "thaiPhonetic": "นาว แอม ฮัง-กรี้ ไอ วอนท์ ซัม เฟรช เบรด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We go to the bakery.",
+      "thai": "เราไปร้านเบเกอรี่",
+      "thaiPhonetic": "วี-โก-ทู-เดอะ-เบ-เค่อ-รี่",
+      "acceptedAnswers": [
+        "the bakery",
+        "bakery"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Yum! What should we do now? Let's watch a movie!",
+      "thai": "อร่อยจัง ทีนี้ทำอะไรดี ไปดูหนังกันเถอะ",
+      "thaiPhonetic": "ยัม วัท ชูด วี ดู นาว เล็ทส์ ว็อช อะ มู-วี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We go to the movie theater.",
+      "thai": "เราไปโรงหนัง",
+      "thaiPhonetic": "วี-โก-ทู-เดอะ-มู-วี่-เธีย-เท่อร์",
+      "acceptedAnswers": [
+        "the movie theater",
+        "movie theater"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Popcorn time!",
+      "thai": "ได้เวลาป๊อปคอร์นแล้ว",
+      "thaiPhonetic": "ป๊อป-คอร์น ไทม์"
+    }
+  ]
+}

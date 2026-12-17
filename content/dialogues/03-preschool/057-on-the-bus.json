@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "057-on-the-bus",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Here comes our bus! Are you ready?",
+      "thai": "รถเมล์ของเรามาแล้ว พร้อมไหมจ๊ะ",
+      "thaiPhonetic": "เฮียร์ คัมส์ อาวร์ บัส อาร์ ยู เร็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's get on the bus.",
+      "thai": "ขึ้นรถเมล์กันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เก็ท-ออน-เดอะ-บัส",
+      "acceptedAnswers": [
+        "get on the bus",
+        "get on"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Here's our ticket. Do you want it?",
+      "thai": "นี่ตั๋วของเรา หนูอยากถือไหม",
+      "thaiPhonetic": "เฮียร์ส อาวร์ ทิค-เก็ท ดู ยู วอนท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I hold the ticket?",
+      "thai": "ขอถือตั๋วได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-โฮลด์-เดอะ-ทิค-เก็ท",
+      "acceptedAnswers": [
+        "hold the ticket",
+        "the ticket",
+        "ticket"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Of course. Oh my, there are so many people!",
+      "thai": "ได้สิจ๊ะ ตายจริง คนเยอะมากเลย",
+      "thaiPhonetic": "อ็อฟ คอร์ส โอ มาย แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The bus is so crowded.",
+      "thai": "รถเมล์คนแน่นมาก",
+      "thaiPhonetic": "เดอะ-บัส-อิซ-โซ-คราว-ดิด",
+      "acceptedAnswers": [
+        "so crowded",
+        "crowded"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Yes, it is. Oh, look! There's our house.",
+      "thai": "ใช่จ้ะ อ้าว ดูสิ บ้านเราอยู่นั่น",
+      "thaiPhonetic": "เยส อิท อิซ โอ ลุค แดร์ส อาวร์ เฮาส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We get off here.",
+      "thai": "เราลงที่นี่",
+      "thaiPhonetic": "วี-เก็ท-ออฟ-เฮียร์",
+      "acceptedAnswers": [
+        "get off here",
+        "get off"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "That's right! Say thank you to the driver.",
+      "thai": "ถูกต้อง ขอบคุณคนขับด้วยนะ",
+      "thaiPhonetic": "แดทส์ ไรท์ เซย์ แธงค์-ยู ทู เดอะ ดราย-เว่อร์"
+    }
+  ]
+}

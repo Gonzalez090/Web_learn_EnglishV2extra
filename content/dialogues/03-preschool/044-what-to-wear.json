@@ -28,9 +28,9 @@
       "kind": "character",
       "characterId": "mom-emma",
       "id": "turn-3",
-      "text": "It's very cold outside. Your warm jacket is on the bed.",
-      "thai": "ข้างนอกหนาวมาก เสื้อตัวอุ่นของหนูอยู่บนเตียง",
-      "thaiPhonetic": "อิทส์ เว-รี่ โคลด์ เอาท์-ไซด์ ยัวร์ วอร์ม แจ็ค-เก็ต อิซ ออน เดอะ เบ็ด"
+      "text": "It's very cold outside. Your warm clothes are on the bed.",
+      "thai": "ข้างนอกหนาวมาก เสื้อผ้าอุ่นๆ ของหนูอยู่บนเตียง",
+      "thaiPhonetic": "อิทส์ เว-รี่ โคลด์ เอาท์-ไซด์ ยัวร์ วอร์ม โคลธส์ อาร์ ออน เดอะ เบ็ด"
     },
     {
       "kind": "learner",

@@ -1,0 +1,94 @@
+{
+  "stage": 3,
+  "lesson": "052-how-many",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We need eggs for the cake. Let's buy a lot!",
+      "thai": "เราต้องใช้ไข่ทำเค้ก ซื้อเยอะๆ เลย",
+      "thaiPhonetic": "วี นีด เอ็กส์ ฟอร์ เดอะ เค้ก เล็ทส์ บาย อะ ล็อท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I have a dozen eggs?",
+      "thai": "ขอไข่หนึ่งโหลได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-ดัซ-เซิ่น-เอ็กส์",
+      "acceptedAnswers": [
+        "a dozen eggs",
+        "a dozen",
+        "dozen"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Twelve eggs, good! Now let's count the apples. Eight, nine, ten, and one more is...",
+      "thai": "ไข่สิบสองฟอง ดีมาก ทีนี้มานับแอปเปิ้ลกัน แปด เก้า สิบ แล้วอีกลูกก็เป็น...",
+      "thaiPhonetic": "ทเวลฟ์ เอ็กส์ กู๊ด นาว เล็ทส์ เคานท์ เดอะ แอป-เปิ้ลส์ เอท ไนน์ เท็น แอนด์ วัน มอร์ อิซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "How many? Eleven!",
+      "thai": "กี่อัน สิบเอ็ด",
+      "thaiPhonetic": "ฮาว-เม-นี่-อิ-เลฟ-เวิ่น",
+      "acceptedAnswers": [
+        "eleven"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Good counting! Do you want a snack, too?",
+      "thai": "นับเก่งมาก อยากได้ขนมด้วยไหมจ๊ะ",
+      "thaiPhonetic": "กู๊ด เคาน์-ติ้ง ดู ยู วอนท์ อะ สแน็ค ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I have a few cookies?",
+      "thai": "ขอคุกกี้สักสองสามชิ้นได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-ฟิว-คุก-กี้ส์",
+      "acceptedAnswers": [
+        "a few cookies",
+        "few cookies",
+        "a few"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Okay, just a few. Hmm, I only have a little money left.",
+      "thai": "ได้จ้ะ แค่นิดหน่อยนะ อืม แม่เหลือเงินนิดเดียวเอง",
+      "thaiPhonetic": "โอ-เค จัสท์ อะ ฟิว อืมม์ ไอ โอน-ลี่ แฮฟ อะ ลิท-เทิ่ล มัน-นี่ เล็ฟท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Do we have enough?",
+      "thai": "เรามีพอไหม",
+      "thaiPhonetic": "ดู-วี-แฮฟ-อิ-นัฟ",
+      "acceptedAnswers": [
+        "have enough",
+        "enough"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yes, we do! Let's go pay.",
+      "thai": "พอจ้ะ ไปจ่ายเงินกันเถอะ",
+      "thaiPhonetic": "เยส วี ดู เล็ทส์ โก เพ"
+    }
+  ]
+}

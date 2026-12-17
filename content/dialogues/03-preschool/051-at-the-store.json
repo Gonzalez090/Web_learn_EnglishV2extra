@@ -1,0 +1,98 @@
+{
+  "stage": 3,
+  "lesson": "051-at-the-store",
+  "characters": [
+    "mom-emma",
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Here we are at the store. I have our shopping list.",
+      "thai": "มาถึงร้านแล้ว แม่มีรายการซื้อของด้วย",
+      "thaiPhonetic": "เฮียร์ วี อาร์ แอท เดอะ สตอร์ ไอ แฮฟ อาวร์ ช็อป-ปิ้ง ลิสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I hold the list?",
+      "thai": "ขอถือรายการได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-โฮลด์-เดอะ-ลิสท์",
+      "acceptedAnswers": [
+        "hold the list",
+        "the list",
+        "list"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Sure! Oh, look at these cookies. They're half price today.",
+      "thai": "ได้สิ อ้าว ดูคุกกี้พวกนี้สิ วันนี้ลดครึ่งราคา",
+      "thaiPhonetic": "ชัวร์ โอ ลุค แอท ดีส คุก-กี้ส์ เดย์ร์ ฮาล์ฟ ไพรซ์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look, it's on sale!",
+      "thai": "ดูสิ ลดราคาด้วย",
+      "thaiPhonetic": "ลุค-อิทส์-ออน-เซล",
+      "acceptedAnswers": [
+        "it's on sale",
+        "on sale",
+        "sale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Hello! That's four dollars, please. Here's your bag.",
+      "thai": "สวัสดีครับ ทั้งหมดสี่ดอลลาร์ครับ นี่ถุงของคุณครับ",
+      "thaiPhonetic": "เฮล-โล่ว แดทส์ ฟอร์ ดอล-ล่าร์ส พลีส เฮียร์ส ยัวร์ แบ็ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I have the receipt?",
+      "thai": "ขอใบเสร็จได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-เดอะ-รี-ซีท",
+      "acceptedAnswers": [
+        "have the receipt",
+        "the receipt",
+        "receipt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Of course! Your mom gave me five dollars.",
+      "thai": "ได้เลยครับ คุณแม่ให้มาห้าดอลลาร์นะ",
+      "thaiPhonetic": "อ็อฟ คอร์ส ยัวร์ มัม เกฟ มี ไฟฟ์ ดอล-ล่าร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I have my change?",
+      "thai": "ขอเงินทอนด้วยได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-มาย-เชนจ์",
+      "acceptedAnswers": [
+        "have my change",
+        "my change",
+        "change"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-9",
+      "text": "Yes! Here's one dollar. Thank you, come again!",
+      "thai": "ได้ครับ นี่หนึ่งดอลลาร์ ขอบคุณครับ มาอีกนะ",
+      "thaiPhonetic": "เยส เฮียร์ส วัน ดอล-ล่าร์ แธงค์-ยู คัม อะ-เกน"
+    }
+  ]
+}

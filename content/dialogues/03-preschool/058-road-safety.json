@@ -1,0 +1,96 @@
+{
+  "stage": 3,
+  "lesson": "058-road-safety",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's walk to the park. Where do we walk?",
+      "thai": "เดินไปสวนกัน เราเดินตรงไหนดี",
+      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค แวร์ ดู วี วอล์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Walk on the sidewalk.",
+      "thai": "เดินบนทางเท้านะ",
+      "thaiPhonetic": "วอล์ค-ออน-เดอะ-ไซด์-วอล์ค",
+      "acceptedAnswers": [
+        "on the sidewalk",
+        "the sidewalk",
+        "sidewalk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Good! Here's the corner. Can we cross now?",
+      "thai": "เก่งมาก ถึงหัวมุมแล้ว ข้ามได้หรือยัง",
+      "thaiPhonetic": "กู๊ด เฮียร์ส เดอะ คอร์-เน่อร์ แคน วี ครอส นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The traffic light is red.",
+      "thai": "ไฟจราจรเป็นสีแดง",
+      "thaiPhonetic": "เดอะ-แทร็ฟ-ฟิค-ไลท์-อิซ-เร็ด",
+      "acceptedAnswers": [
+        "the traffic light",
+        "traffic light"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Right, we wait. Now it's green! Where do we cross?",
+      "thai": "ถูกต้อง เรารอก่อน ตอนนี้ไฟเขียวแล้ว เราข้ามตรงไหน",
+      "thaiPhonetic": "ไรท์ วี เวท นาว อิทส์ กรีน แวร์ ดู วี ครอส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We cross at the crosswalk.",
+      "thai": "เราข้ามที่ทางม้าลาย",
+      "thaiPhonetic": "วี-ครอส-แอท-เดอะ-ครอส-วอล์ค",
+      "acceptedAnswers": [
+        "at the crosswalk",
+        "the crosswalk",
+        "crosswalk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Good job! Look, there are lots of cars here.",
+      "thai": "เก่งมาก ดูสิ ตรงนี้มีรถเยอะเลย",
+      "thaiPhonetic": "กู๊ด จ็อบ ลุค แดร์ อาร์ ล็อทส์ อ็อฟ คาร์ส เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Hold my hand to be safe.",
+      "thai": "จับมือฉันไว้จะได้ปลอดภัย",
+      "thaiPhonetic": "โฮลด์-มาย-แฮนด์-ทู-บี-เซฟ",
+      "acceptedAnswers": [
+        "to be safe",
+        "be safe",
+        "safe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Yes, let's hold hands. We're at the park!",
+      "thai": "ใช่ จับมือกันไว้ เรามาถึงสวนแล้ว",
+      "thaiPhonetic": "เยส เล็ทส์ โฮลด์ แฮนด์ส เวียร์ แอท เดอะ พาร์ค"
+    }
+  ]
+}
