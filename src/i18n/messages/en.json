@@ -734,6 +734,7 @@
     "scene": "Scene picture",
     "toolsLabelYou": "Buttons for your line",
     "resultPassed": "Passed {score}%",
+    "resultPassedRetry": "Passed on a retry {score}%",
     "resultFailed": "Not yet — review tomorrow",
     "resultUnavailable": "Skipped (mic not available)",
     "learnerHintPractice": "Your turn — tap the mic and repeat (not scored)"

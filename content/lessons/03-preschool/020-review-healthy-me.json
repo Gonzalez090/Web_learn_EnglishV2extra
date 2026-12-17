@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["shoulder", "elbow", "wrist", "ankle", "neck", "chin", "thumb", "eyebrow", "healthy", "exercise", "vegetable", "strong", "germs", "cover", "rest", "sweat", "nurse", "checkup", "thermometer", "fever", "shot", "brave", "heartbeat", "scale", "dentist", "floss", "spit", "rinse", "cavity", "sugar", "shiny", "mask"],
   "reviewOf": ["016-my-body", "017-staying-healthy", "018-at-the-doctor", "019-at-the-dentist"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }

@@ -734,6 +734,7 @@
     "scene": "ภาพฉากประกอบ",
     "toolsLabelYou": "ปุ่มของประโยคของคุณ",
     "resultPassed": "พูดผ่าน {score}%",
+    "resultPassedRetry": "ลองใหม่แล้วผ่าน {score}%",
     "resultFailed": "ยังไม่ผ่าน — ทบทวนพรุ่งนี้",
     "resultUnavailable": "ข้าม (ไมค์ใช้ไม่ได้)",
     "learnerHintPractice": "ตาคุณ — กดไมค์แล้วพูดตาม (ไม่นับคะแนน)"

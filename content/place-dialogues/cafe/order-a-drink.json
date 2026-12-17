@@ -11,7 +11,7 @@
       "characterId": "barista-chloe",
       "id": "turn-1",
       "text": "Hi! Welcome to the cafe. Have a seat!",
-      "thai": "สวัสดีค่ะ ยินดีต้อนรับค่ะ เชิญนั่งค่ะ",
+      "thai": "สวัสดีค่ะ ยินดีต้อนรับนะคะ เชิญนั่งเลยค่ะ",
       "thaiPhonetic": "ไฮ เวล-เคิ่ม ทู เดอะ แค-เฟ แฮฟ อะ ซีท"
     },
     {
@@ -29,9 +29,9 @@
       "kind": "character",
       "characterId": "barista-chloe",
       "id": "turn-3",
-      "text": "Here you go. Are you ready?",
-      "thai": "นี่ค่ะ พร้อมสั่งหรือยังคะ",
-      "thaiPhonetic": "เฮียร์ ยู โก อาร์ ยู เร็ด-ดี้"
+      "text": "Here you go. Take your time!",
+      "thai": "นี่ค่ะ ค่อยๆ เลือกได้เลยนะคะ",
+      "thaiPhonetic": "เฮียร์ ยู โก เทค ยัวร์ ไทม์"
     },
     {
       "kind": "learner",

@@ -10,9 +10,9 @@
       "kind": "character",
       "characterId": "clerk-jake",
       "id": "turn-1",
-      "text": "Next, please! Is that all?",
-      "thai": "คนต่อไปครับ แค่นี้ใช่ไหมครับ",
-      "thaiPhonetic": "เน็กซ์ พลีส อิซ แดท ออล"
+      "text": "Next, please! Let me scan that for you.",
+      "thai": "คนต่อไปครับ ขอสแกนก่อนนะครับ",
+      "thaiPhonetic": "เน็กซ์ พลีส เล็ท มี สแกน แดท ฟอร์ ยู"
     },
     {
       "kind": "learner",

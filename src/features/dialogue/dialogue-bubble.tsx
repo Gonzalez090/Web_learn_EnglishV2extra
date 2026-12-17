@@ -26,6 +26,8 @@ export function DialogueBubble({
   alwaysShowThai = false,
   active,
   result,
+  showScene = true,
+  retried = false,
 }: {
   turn: DialogueTurnView;
   textMode: VocabTextMode;
@@ -34,6 +36,10 @@ export function DialogueBubble({
   active: boolean;
   /** เทิร์นผู้เรียนที่พูดแล้ว (8.2) → ป้ายผลใต้ bubble */
   result?: DialogueLearnerResult;
+  /** false = ไม่แสดงกรอบภาพฉาก (เกม Mini Role-play: bubble ผู้เรียน / โหมดกดเลือกรูป — 13.3.6b) */
+  showScene?: boolean;
+  /** ผ่านหลังพูดผิดก่อน (เกม Mini Role-play) → ป้าย "ลองใหม่แล้วผ่าน" แยกจากผ่านครั้งแรก */
+  retried?: boolean;
 }) {
   const t = useTranslations("dialogue");
   const textId = useId();
@@ -49,26 +55,28 @@ export function DialogueBubble({
   return (
     // scroll-mb: แถบ "ต่อไป" ลอยติดล่างจอ — เลื่อนเทิร์นใหม่เข้ามาแล้วไม่ให้แถบบังปุ่มของเทิร์น
     <li className={cn("flex scroll-mb-40 flex-col gap-2", learner ? "items-end" : "items-start")}>
-      <div className="w-full max-w-sm overflow-hidden rounded-2xl border bg-muted">
-        {src && turn.image ? (
-          <Image
-            src={src}
-            alt={t("scene")}
-            width={turn.image.width}
-            height={turn.image.height}
-            unoptimized
-            className="aspect-[4/3] w-full object-cover"
-          />
-        ) : (
-          // ไม่มีภาพ → แถบเล็ก (ไม่กินที่ 4:3 ทุกเทิร์น — แชททดสอบ 13.2.3a)
-          <span role="img" aria-label={t("noScene")} className="flex h-11 w-full items-center justify-center gap-2 text-muted-foreground">
-            <ImageIcon className="size-5" aria-hidden />
-            <span aria-hidden className="text-sm">
-              {t("noScene")}
+      {showScene && (
+        <div className="w-full max-w-sm overflow-hidden rounded-2xl border bg-muted">
+          {src && turn.image ? (
+            <Image
+              src={src}
+              alt={t("scene")}
+              width={turn.image.width}
+              height={turn.image.height}
+              unoptimized
+              className="aspect-[4/3] w-full object-cover"
+            />
+          ) : (
+            // ไม่มีภาพ → แถบเล็ก (ไม่กินที่ 4:3 ทุกเทิร์น — แชททดสอบ 13.2.3a)
+            <span role="img" aria-label={t("noScene")} className="flex h-11 w-full items-center justify-center gap-2 text-muted-foreground">
+              <ImageIcon className="size-5" aria-hidden />
+              <span aria-hidden className="text-sm">
+                {t("noScene")}
+              </span>
             </span>
-          </span>
-        )}
-      </div>
+          )}
+        </div>
+      )}
 
       <div className={cn("flex max-w-full items-end gap-2", learner && "flex-row-reverse")}>
         <span
@@ -105,7 +113,7 @@ export function DialogueBubble({
         >
           {result.outcome === "passed" ? <CircleCheckIcon className="size-4" aria-hidden /> : <CircleMinusIcon className="size-4" aria-hidden />}
           {result.outcome === "passed"
-            ? t("resultPassed", { score: result.score ?? 0 })
+            ? t(retried ? "resultPassedRetry" : "resultPassed", { score: result.score ?? 0 })
             : result.outcome === "failed"
               ? t("resultFailed")
               : t("resultUnavailable")}

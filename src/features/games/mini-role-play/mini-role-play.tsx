@@ -68,7 +68,7 @@ export function MiniRolePlay({
   });
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<GameAnswer[]>([]);
-  const [results, setResults] = useState<Record<string, DialogueLearnerResult>>({});
+  const [results, setResults] = useState<Record<string, { result: DialogueLearnerResult; retried: boolean }>>({});
   const [micUnavailable, setMicUnavailable] = useState<"unsupported" | "mic" | null>(() => (isSpeechRecognitionSupported() ? null : "unsupported"));
   const headingRef = useRef<HTMLHeadingElement>(null);
 
@@ -94,7 +94,7 @@ export function MiniRolePlay({
       return;
     }
     setAnswers(all);
-    setResults((value) => ({ ...value, [card.id]: { turnId: learnerTurnId(card), outcome: result, score } }));
+    setResults((value) => ({ ...value, [card.id]: { result: { turnId: learnerTurnId(card), outcome: result, score }, retried: outcome === "retried" } }));
     setIndex((value) => value + 1);
   }
 
@@ -114,9 +114,31 @@ export function MiniRolePlay({
       <p className="text-base font-semibold text-muted-foreground">{t("rolePlayScene", { current: round.scene + 1, total: sceneCount })}</p>
       <ol className="flex flex-col gap-4" aria-label={t("rolePlayLog")}>
         {sceneRounds.flatMap((item) => {
-          const turns = [<DialogueBubble key={characterTurnId(item.card)} turn={characterTurn(item.card)} textMode={textMode} active={item === round} />];
+          // โหมดกดเลือกรูป: ไม่แสดงภาพการ์ดใน bubble ตัวละคร (ภาพเดียวกับตัวเลือกที่ถูก = เฉลย · แชททดสอบ 13.3.6a)
+          const turns = [
+            <DialogueBubble
+              key={characterTurnId(item.card)}
+              turn={characterTurn(item.card)}
+              textMode={textMode}
+              active={item === round}
+              showScene={!micUnavailable}
+            />,
+          ];
           const done = results[item.card.id];
-          if (done) turns.push(<DialogueBubble key={learnerTurnId(item.card)} turn={learnerTurn(item.card)} textMode={textMode} active={false} result={done} />);
+          // bubble ผู้เรียนไม่มีกรอบภาพฉาก (ภาพอยู่ที่ bubble ตัวละครแล้ว) · ผ่านหลังพูดผิด = ป้าย "ลองใหม่แล้วผ่าน"
+          if (done) {
+            turns.push(
+              <DialogueBubble
+                key={learnerTurnId(item.card)}
+                turn={learnerTurn(item.card)}
+                textMode={textMode}
+                active={false}
+                result={done.result}
+                retried={done.retried}
+                showScene={false}
+              />,
+            );
+          }
           return turns;
         })}
       </ol>
