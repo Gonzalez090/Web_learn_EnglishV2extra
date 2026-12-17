@@ -1,0 +1,13 @@
+{
+  "slug": "085-review-little-questions",
+  "stage": 3,
+  "number": 85,
+  "kind": "review",
+  "title": {"th": "ทบทวน: หนูช่างสงสัย", "en": "Review: little questions"},
+  "situation": {"th": "ทบทวนคำจากบท 81–84 ในวันที่ห้องเรียนเปิดมุมนักวิทยาศาสตร์น้อยให้เด็กๆ ถามและทดลอง", "en": "Review words from lessons 81–84 on a day the classroom opens a little scientists' corner for asking and trying things out."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["who", "when", "why", "how", "which", "question", "answer", "idea", "curious", "wonder", "shadow", "echo", "float", "melt", "air", "explain", "machine", "switch", "battery", "plug", "turn-on", "turn-off", "remote", "screen", "guess", "clue", "riddle", "secret", "maybe", "think", "know", "wrong"],
+  "reviewOf": ["081-question-words", "082-why-questions", "083-how-does-it-work", "084-guessing-games"],
+  "games": ["say-the-sentence", "sound-memory", "listen-and-pick-scene", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

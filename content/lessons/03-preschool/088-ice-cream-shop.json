@@ -1,0 +1,12 @@
+{
+  "slug": "088-ice-cream-shop",
+  "stage": 3,
+  "number": 88,
+  "kind": "lesson",
+  "title": {"th": "ร้านไอศกรีม", "en": "At the ice cream shop"},
+  "situation": {"th": "ลูกเลือกไอศกรีมวานิลลาสองสกู๊ปในโคน ใส่วิปครีมกับเชอร์รี่ แล้วรีบเลียก่อนละลาย", "en": "The child picks two scoops of vanilla in a cone with whipped cream and a cherry, then licks it before it melts."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["cone", "scoop", "flavor", "vanilla", "chocolate", "cherry", "whipped-cream", "lick"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

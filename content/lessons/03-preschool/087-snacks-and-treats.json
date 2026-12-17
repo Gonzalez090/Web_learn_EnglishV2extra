@@ -1,0 +1,12 @@
+{
+  "slug": "087-snacks-and-treats",
+  "stage": 3,
+  "number": 87,
+  "kind": "lesson",
+  "title": {"th": "ขนมแสนอร่อย", "en": "Snacks and treats"},
+  "situation": {"th": "ที่ร้านเบเกอรี่ ลูกเลือกขนมหลายอย่าง คัพเค้ก โดนัท ครัวซองต์ และบราวนี่", "en": "At the bakery the child picks treats: a cupcake, a donut, a croissant and a brownie."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["cupcake", "donut", "croissant", "pie", "brownie", "candy", "bagel", "pudding"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "say-it", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

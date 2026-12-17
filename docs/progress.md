@@ -2141,6 +2141,15 @@
           063 situation ไทย → "ครูพาเด็กๆ ไปเที่ยวสถานีดับเพลิง…"
         · ตรวจ: บทเรียน 1456 จุดผ่าน (80 บท) · คำศัพท์ 6394 จุดผ่าน
         · หมายเหตุแชททดสอบ (ไว้ตอนเลือกภาพ 13.3.4): 076 say-it — shape (ภาพรวมรูปทรง), corner (มุมห้อง), diamond (ว่าว) อาจเดายาก → เลือกภาพให้ชัด
+  - [x] 13.3.2k บทเรียน Stage 3 บท 081–090 (เนื้อหา) — แชททดสอบผ่าน 2026-12-17 (ตัวตรวจแยก 90 บท ISSUES 0 · จำลองเกมรูป 20,800 รอบ tag ร่วมไม่ชน · บัญชีจริงไม่ได้เขียน)
+        · หน่วยคำถาม/สงสัย (081–084 + ทบทวน 085) · หน่วยร้านกาแฟ/ขนม/มารยาท (086–089 + ทบทวน 090)
+        · เกมที่เล่นจริง: 081 say-the-sentence · 082 listen-and-pick-picture · 083 tap-the-picture · 084 say-the-sentence · 085 say-the-sentence + sound-memory ·
+          086 scene · 087 say-it (ขนม — ภาพชัด) · 088 listen-and-pick-picture · 089 say-the-sentence · 090 scene + say-the-sentence
+          (คำนามธรรม who/when/why/guess/maybe/think → เกมประโยค · ไม่ใช้ say-it กับคำนามธรรม)
+        · ตรวจ: 1638 จุดผ่าน (90 บท · ชื่อ/สถานการณ์ไม่ซ้ำ S1–S3) · บท 001–080 และคำศัพท์ไม่เปลี่ยน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.2l): (A) tag ภาพคล้ายที่ยังขาด: vanilla/flavor/whipped cream ~ ไอศกรีม (look-alike-icecream) ·
+          cafe/order/menu (ภาพร้านกาแฟ) · donut ~ bagel · curious/wonder/explain/think · curious ~ clue (แว่นขยาย) · how ~ maybe (เด็กยักไหล่) ·
+          (B) 082 → say-the-sentence (คำถาม Why/How ตรงเป้าหน่วย) · ภาพ pudding ให้ชัด (ไว้ตอนเลือกภาพ)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

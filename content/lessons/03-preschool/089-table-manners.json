@@ -1,0 +1,12 @@
+{
+  "slug": "089-table-manners",
+  "stage": 3,
+  "number": 89,
+  "kind": "lesson",
+  "title": {"th": "มารยาทบนโต๊ะอาหาร", "en": "Table manners"},
+  "situation": {"th": "ตอนกินข้าวเย็น แม่สอนให้เคี้ยวแบบปิดปาก ไม่ซดเสียงดัง และพูดว่าขอโทษนะก่อนขอน้ำ", "en": "At dinner Mom teaches the child to chew with their mouth closed, not to slurp and to say excuse me before asking for water."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["manners", "excuse-me", "chew", "slurp", "sip", "finish", "drip", "seconds"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

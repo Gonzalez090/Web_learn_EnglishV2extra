@@ -1,0 +1,12 @@
+{
+  "slug": "086-at-the-cafe",
+  "stage": 3,
+  "number": 86,
+  "kind": "lesson",
+  "title": {"th": "ไปร้านกาแฟ", "en": "At the cafe"},
+  "situation": {"th": "ครอบครัวแวะร้านกาแฟ พ่อสั่งกาแฟ แม่สั่งชา ลูกขอดูเมนูแล้วสั่งน้ำมะนาว", "en": "The family stops at a cafe: Dad orders coffee, Mom orders tea, and the child asks for the menu and orders lemonade."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["cafe", "menu", "order", "tea", "coffee", "lemonade", "smoothie", "hot-chocolate"],
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

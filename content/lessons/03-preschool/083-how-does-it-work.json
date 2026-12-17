@@ -1,0 +1,12 @@
+{
+  "slug": "083-how-does-it-work",
+  "stage": 3,
+  "number": 83,
+  "kind": "lesson",
+  "title": {"th": "มันทำงานยังไง", "en": "How does it work?"},
+  "situation": {"th": "ลูกช่วยแม่หาสวิตช์ไฟ เปลี่ยนถ่านของเล่น และหารีโมตทีวีที่หายไป", "en": "The child helps Mom find the light switch, put a new battery in a toy and look for the lost TV remote."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["machine", "switch", "battery", "plug", "turn-on", "turn-off", "remote", "screen"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

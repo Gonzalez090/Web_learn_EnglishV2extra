@@ -1,0 +1,12 @@
+{
+  "slug": "081-question-words",
+  "stage": 3,
+  "number": 81,
+  "kind": "lesson",
+  "title": {"th": "คำถามสั้นๆ", "en": "Question words"},
+  "situation": {"th": "ลูกถามคำถามไม่หยุดทั้งวัน ใครมาหา กินข้าวเที่ยงเมื่อไหร่ ทำไมท้องฟ้าเป็นสีฟ้า", "en": "The child asks questions all day: who is at the door, when is lunch, why is the sky blue?"},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["who", "when", "why", "how", "which", "question", "answer", "idea"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

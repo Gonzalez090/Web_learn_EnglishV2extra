@@ -1,0 +1,12 @@
+{
+  "slug": "082-why-questions",
+  "stage": 3,
+  "number": 82,
+  "kind": "lesson",
+  "title": {"th": "ทำไมนะ", "en": "I wonder why"},
+  "situation": {"th": "ลูกสงสัยเรื่องรอบตัว ทำไมเงายาว ทำไมเรือลอยน้ำ ทำไมไอศกรีมละลาย แล้วให้พ่อช่วยอธิบาย", "en": "The child wonders about the world: why shadows get long, why boats float and why ice cream melts, and Dad explains."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["curious", "wonder", "shadow", "echo", "float", "melt", "air", "explain"],
+  "games": ["listen-and-pick-scene", "say-the-sentence", "sound-memory", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "084-guessing-games",
+  "stage": 3,
+  "number": 84,
+  "kind": "lesson",
+  "title": {"th": "เกมทายปริศนา", "en": "Guessing games"},
+  "situation": {"th": "คุณตาเล่นเกมทายปริศนากับหลาน ให้คำใบ้ทีละข้อจนหลานทายถูก", "en": "Grandpa plays a riddle game with the child, giving clues one by one until the child guesses right."},
+  "minutes": 6,
+  "skills": ["LISTEN", "SPEAK"],
+  "vocab": ["guess", "clue", "riddle", "secret", "maybe", "think", "know", "wrong"],
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}
