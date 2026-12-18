@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["cafe", "menu", "order", "tea", "coffee", "lemonade", "smoothie", "hot-chocolate", "cupcake", "donut", "croissant", "pie", "brownie", "candy", "bagel", "pudding", "cone", "scoop", "flavor", "vanilla", "chocolate", "cherry", "whipped-cream", "lick", "manners", "excuse-me", "chew", "slurp", "sip", "finish", "drip", "seconds"],
   "reviewOf": ["086-at-the-cafe", "087-snacks-and-treats", "088-ice-cream-shop", "089-table-manners"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene", "mini-role-play"]
 }

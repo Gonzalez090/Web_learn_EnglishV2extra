@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["myself", "tie", "buckle", "spread", "make", "fill", "flush", "set", "patient", "swap", "trade", "go-ahead", "timer", "whose", "again", "last", "chore", "clear", "dishwasher", "rake", "dust", "polish", "helper", "unpack", "kindergarten", "learn", "write", "letter", "alphabet", "number", "class", "practice"],
   "reviewOf": ["096-i-can-do-it", "097-taking-turns", "098-helping-out", "099-ready-for-kindergarten"],
-  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it", "mini-role-play"]
 }

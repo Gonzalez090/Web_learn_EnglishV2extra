@@ -2355,7 +2355,16 @@
         · EXTRA +27 คำ · audit-phonetic = 0 · ตรวจ: check-roleplay-03 บท 041–080 (รวมบททบทวน) 37,898 เคส · บทสนทนา 6684 · self 4867 → ไม่ผ่าน 0 · tsc + lint ผ่าน
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.6f): forget "Do you have your hat?" · ferris-wheel "What big wheel did you see at the theme park?" ·
           calendar "How many days until your party?" (until อัน-ทิล) · rescue "The firefighter is here! What does she do?" ·
-          (ถามผู้ใช้) farmer คำแปลการ์ด "ชาวนา" → "เกษตรกร"
+          farmer: ผู้ใช้ให้คง "ชาวนา" ถ้ามีภาพ (2026-12-18) → ค้น Pixabay เจอภาพตรง จึงคงคำแปล · rolePlay "He grows rice in the field." · searchQuery "rice farmer" ·
+          ภาพที่เลือกไว้สำหรับ 13.3.4: 10386202 (ผู้ชายดำนา) · สำรอง 9939844 (ผู้ชายยืนในนาข้าว), 1822581 (ไถนากับควาย)
+  - [x] 13.3.6f rolePlay การ์ดบท 081–100 + เกมในบท + ข้อเสนอ 13.3.6e + farmer (เนื้อหา) — แชททดสอบผ่านรอบแรก 2026-12-18 · Mini Role-play Stage 3 ครบ
+        (คำอ่าน 2,162 ประโยคตรงกัน · matchSpeech 442/442 · ข้ามการ์ดผ่านผิด 0/3094 + เฉพาะคู่ chocolate ที่รู้แล้ว 2/27342 — แชททดสอบเห็นด้วยว่าไม่แก้โค้ด ·
+        ข้อเสนอ soccer, ring ใส่ตามข้อความของแชททดสอบก่อน commit · บัญชีจริงไม่ได้เขียน · ถัดไป: 13.3.4 ภาพ Stage 3)
+        · roleplay-03e-data.mjs · การ์ดสอน 128 ใบ → rolePlay Stage 3 ครบ 640/640 · เกม mini-role-play อยู่ครบ 100 บท (เล่นจริงเมื่อมีภาพ 13.3.4)
+        · ข้อเสนอ 13.3.6e ทำครบ: forget · ferris-wheel · calendar (until อัน-ทิล) · rescue
+        · ข้อยกเว้นที่รู้แล้ว: การ์ด chocolate (ไอศกรีม) พูด "I'd like hot chocolate, please." ผ่าน 88 (เกินมาหนึ่งคำ — ความยืดหยุ่นเดิมของตัวตรวจ) ·
+          ทางกลับกัน 70 ไม่ผ่าน → ไม่แก้โค้ด (กระทบคะแนนทั้งระบบ)
+        · EXTRA +8 คำ · audit-phonetic = 0 · ตรวจ: check-roleplay-03 บท 061–100 (รวมบททบทวน) 38,162 เคส · บทสนทนา 6684 · self 4867 → ไม่ผ่าน 0 · tsc + lint ผ่าน
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

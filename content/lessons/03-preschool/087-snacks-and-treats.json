@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["cupcake", "donut", "croissant", "pie", "brownie", "candy", "bagel", "pudding"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "say-it", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "say-it", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "mini-role-play"]
 }

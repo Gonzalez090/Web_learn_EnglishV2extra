@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["who", "when", "why", "how", "which", "question", "answer", "idea", "curious", "wonder", "shadow", "echo", "float", "melt", "air", "explain", "machine", "switch", "battery", "plug", "turn-on", "turn-off", "remote", "screen", "guess", "clue", "riddle", "secret", "maybe", "think", "know", "wrong"],
   "reviewOf": ["081-question-words", "082-why-questions", "083-how-does-it-work", "084-guessing-games"],
-  "games": ["say-the-sentence", "sound-memory", "listen-and-pick-scene", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+  "games": ["say-the-sentence", "sound-memory", "listen-and-pick-scene", "listen-and-pick-picture", "tap-the-picture", "say-it", "mini-role-play"]
 }
