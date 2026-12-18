@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["shape", "square", "triangle", "rectangle", "heart", "oval", "diamond", "corner", "size", "huge", "tiny", "giant", "medium", "than", "wide", "deep", "smooth", "rough", "fluffy", "bumpy", "squishy", "slimy", "prickly", "fuzzy", "thick", "thin", "near", "far", "same", "different", "left", "right"],
   "reviewOf": ["076-shapes", "077-big-and-small", "078-how-does-it-feel", "079-opposites"],
-  "games": ["listen-and-pick-scene", "sound-memory", "say-the-sentence", "listen-and-pick-picture", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "sound-memory", "say-the-sentence", "listen-and-pick-picture", "tap-the-picture", "say-it", "mini-role-play"]
 }

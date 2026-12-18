@@ -2348,6 +2348,14 @@
           บทสนทนา 6684 · self 4867 → ไม่ผ่าน 0 · tsc + lint ผ่าน
         · ข้อเสนอแชททดสอบ (ทำใน 13.3.6e): ambulance "Is the ambulance slow?" · season "Look outside! The leaves are red. Ask me a question!" ·
           gas-station คำแปล "รถต้องเติมน้ำมันแล้ว" · icicle Max ไม่เรียกผู้เรียนว่า "หนู" · driver ถามว่าคนขับเป็นยังไง (เดิมถามว่าใคร)
+  - [x] 13.3.6e rolePlay การ์ดบท 061–080 + เกมในบท + ข้อเสนอ 13.3.6d (เนื้อหา) — แชททดสอบผ่านรอบแรก 2026-12-18
+        (คำอ่าน 2,034 ประโยคตรงกัน · matchSpeech 440/440 · ข้ามการ์ดผ่านผิด 0/3080 + 0/27125 · left/right, thick/thin, He/She ไม่สลับกัน · บัญชีจริงไม่ได้เขียน)
+        · roleplay-03d-data.mjs · การ์ดสอน 128 ใบ (รวม 512/640) · บท 071–074 ตัวละครถามเป็นอดีต · คำแปลมี "เธอ" (show) คุยกับ Leo
+        · ข้อเสนอ 13.3.6d ทำครบ 5 ใบ: ambulance · season · gas-station (คำแปล) · icicle (คำแปล) · driver "How is the driver?"
+        · EXTRA +27 คำ · audit-phonetic = 0 · ตรวจ: check-roleplay-03 บท 041–080 (รวมบททบทวน) 37,898 เคส · บทสนทนา 6684 · self 4867 → ไม่ผ่าน 0 · tsc + lint ผ่าน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.6f): forget "Do you have your hat?" · ferris-wheel "What big wheel did you see at the theme park?" ·
+          calendar "How many days until your party?" (until อัน-ทิล) · rescue "The firefighter is here! What does she do?" ·
+          (ถามผู้ใช้) farmer คำแปลการ์ด "ชาวนา" → "เกษตรกร"
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

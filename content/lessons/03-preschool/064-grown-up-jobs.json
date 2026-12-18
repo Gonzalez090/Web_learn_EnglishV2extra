@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["pilot", "scientist", "artist", "singer", "dancer", "waiter", "zookeeper", "coach"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture", "mini-role-play"]
 }

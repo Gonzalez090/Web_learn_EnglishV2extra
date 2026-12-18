@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["thick", "thin", "near", "far", "same", "different", "left", "right"],
-  "games": ["listen-and-pick-picture", "listen-and-pick-scene", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-picture", "listen-and-pick-scene", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }
