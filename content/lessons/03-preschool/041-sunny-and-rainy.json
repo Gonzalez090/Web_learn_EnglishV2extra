@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["weather", "sunny", "rainy", "cloudy", "windy", "foggy", "lightning", "sunshine"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene", "say-it"]
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene", "say-it", "mini-role-play"]
 }

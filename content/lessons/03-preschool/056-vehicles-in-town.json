@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["taxi", "van", "ambulance", "fire-truck", "police-car", "garbage-truck", "subway", "ferry"],
-  "games": ["listen-and-pick-scene", "say-it", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "say-it", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "mini-role-play"]
 }

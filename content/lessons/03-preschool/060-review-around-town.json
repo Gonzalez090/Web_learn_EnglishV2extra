@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["taxi", "van", "ambulance", "fire-truck", "police-car", "garbage-truck", "subway", "ferry", "driver", "ticket", "seatbelt", "passenger", "get-on", "get-off", "map", "crowded", "crosswalk", "traffic-light", "helmet", "sidewalk", "street", "careful", "safe", "honk", "hospital", "post-office", "bakery", "bank", "museum", "movie-theater", "gas-station", "swimming-pool"],
   "reviewOf": ["056-vehicles-in-town", "057-on-the-bus", "058-road-safety", "059-places-in-town"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene", "mini-role-play"]
 }

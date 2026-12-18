@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["driver", "ticket", "seatbelt", "passenger", "get-on", "get-off", "map", "crowded"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }

@@ -2340,6 +2340,14 @@
           เพิ่มตัวตรวจ audit-phonetic.mjs (ทุกคำใน rolePlay/บทสนทนา เทียบประโยคการ์ด S3 ทีละพยางค์) เจอเพิ่ม broken carry pizza medicine sandwich pay → แก้ครบ
           (บทสนทนา 041, 052, 054, 087 + rolePlay upset, strong เปลี่ยนคำอ่าน) · ปรับคำถาม hot-dog, whisk, crocodile ·
           ไม่แก้: สถานที่ home (S2) ใช้คำอ่านแบบ Stage 2 ตามเนื้อหา S2
+  - [x] 13.3.6d rolePlay การ์ดบท 041–060 + เกมในบท (เนื้อหา) — แชททดสอบผ่านรอบแรก 2026-12-18
+        (คำอ่าน 1,906 ประโยคตรงกัน · matchSpeech 435/435 · ข้ามการ์ดผ่านผิด 0/3045 + 0/13485 · get on/off, cash/card ไม่สลับกัน · บัญชีจริงไม่ได้เขียน)
+        · roleplay-03c-data.mjs · การ์ดสอน 128 ใบ (รวม 384/640) · การ์ดที่เป็นคำถาม/คำสั่ง = ตัวละครพูดนำให้ผู้เรียนต้องพูดประโยคนั้น ·
+          คำแปลมี "เธอ" (wand, twenty, borrow) คุยกับเด็ก (Leo, Noah)
+        · EXTRA +20 คำ · audit-phonetic = 0 (จับ magic แม็จ-จิค ได้ก่อนส่ง) · ตรวจ: check-roleplay-03 บท 041–060 (รวมบททบทวน) 18,842 เคส ·
+          บทสนทนา 6684 · self 4867 → ไม่ผ่าน 0 · tsc + lint ผ่าน
+        · ข้อเสนอแชททดสอบ (ทำใน 13.3.6e): ambulance "Is the ambulance slow?" · season "Look outside! The leaves are red. Ask me a question!" ·
+          gas-station คำแปล "รถต้องเติมน้ำมันแล้ว" · icicle Max ไม่เรียกผู้เรียนว่า "หนู" · driver ถามว่าคนขับเป็นยังไง (เดิมถามว่าใคร)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

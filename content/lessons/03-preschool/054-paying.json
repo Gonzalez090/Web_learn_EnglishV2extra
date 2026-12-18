@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["cash", "card", "bill", "purse", "pocket", "counter", "scanner", "beep"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture", "mini-role-play"]
 }

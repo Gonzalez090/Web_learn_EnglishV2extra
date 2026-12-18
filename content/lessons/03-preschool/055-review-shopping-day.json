@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["buy", "price", "coin", "receipt", "customer", "sale", "change", "list", "many", "few", "enough", "pair", "dozen", "eleven", "twelve", "twenty", "choose", "expensive", "cheap", "save", "spend", "borrow", "return", "prize", "cash", "card", "bill", "purse", "pocket", "counter", "scanner", "beep"],
   "reviewOf": ["051-at-the-store", "052-how-many", "053-at-the-toy-shop", "054-paying"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["say-the-sentence", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }

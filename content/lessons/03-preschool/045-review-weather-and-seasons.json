@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["weather", "sunny", "rainy", "cloudy", "windy", "foggy", "lightning", "sunshine", "warm", "cool", "freezing", "fan", "sunscreen", "sunglasses", "snowman", "shade", "season", "spring", "summer", "autumn", "winter", "snowflake", "blossom", "icicle", "wear", "coat", "gloves", "swimsuit", "earmuffs", "hood", "vest", "tights"],
   "reviewOf": ["041-sunny-and-rainy", "042-hot-and-cold-days", "043-the-four-seasons", "044-what-to-wear"],
-  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "tap-the-picture", "say-it"]
+  "games": ["say-the-sentence", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "tap-the-picture", "say-it", "mini-role-play"]
 }
