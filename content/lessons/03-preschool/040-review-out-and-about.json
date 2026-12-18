@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["pond", "path", "bridge", "fountain", "bush", "leaf", "hill", "fence", "seed", "plant", "garden", "watering-can", "sunflower", "rose", "mud", "grow", "ocean", "shell", "crab", "starfish", "seagull", "sandcastle", "whale", "island", "sunset", "sunrise", "planet", "astronaut", "telescope", "owl", "bat", "firefly"],
   "reviewOf": ["036-at-the-park", "037-in-the-garden", "038-at-the-sea", "039-the-sky-at-night"],
-  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-the-sentence", "listen-and-pick-picture", "say-it", "mini-role-play"]
 }

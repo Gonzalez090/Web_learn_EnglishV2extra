@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["goat", "donkey", "rooster", "turkey", "goose", "lamb", "barn", "hay"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }

@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["living-room", "bedroom", "dining-room", "garage", "yard", "hallway", "roof", "floor"],
-  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }

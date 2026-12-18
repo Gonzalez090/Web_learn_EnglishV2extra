@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["ant", "caterpillar", "grasshopper", "beetle", "dragonfly", "squirrel", "lizard", "mosquito"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "say-it", "sound-memory", "tap-the-picture", "mini-role-play"]
 }

@@ -8,5 +8,5 @@
   "minutes": 6,
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["sweet", "sour", "salty", "spicy", "bitter", "crunchy", "juicy", "delicious"],
-  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture"]
+  "games": ["listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture", "mini-role-play"]
 }

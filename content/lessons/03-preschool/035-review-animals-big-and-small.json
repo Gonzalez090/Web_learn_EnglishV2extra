@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["goat", "donkey", "rooster", "turkey", "goose", "lamb", "barn", "hay", "kangaroo", "penguin", "hippo", "crocodile", "snake", "gorilla", "panda", "peacock", "pet", "puppy", "kitten", "hamster", "parrot", "turtle", "leash", "cage", "ant", "caterpillar", "grasshopper", "beetle", "dragonfly", "squirrel", "lizard", "mosquito"],
   "reviewOf": ["031-farm-animals", "032-zoo-animals", "033-pets", "034-bugs-and-small-animals"],
-  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture", "say-the-sentence"]
+  "games": ["listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-it", "tap-the-picture", "say-the-sentence", "mini-role-play"]
 }

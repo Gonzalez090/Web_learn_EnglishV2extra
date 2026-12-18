@@ -2330,6 +2330,16 @@
         · ประโยคเดิมยังเป็นคำตอบที่รับได้ ("i wear shorts" · "i'm glad because you came") · บทสนทนา 002, 011, 019 เปลี่ยนตามการ์ด
         · คำถามของ shorts ปรับให้ตรงคำตอบ: บท 002 "It's hot outside! What are you wearing today?" · rolePlay "It's hot today. What are you wearing?"
         · ตรวจ: rolePlay 16,960 · บทสนทนา 6684 · คำตรงข้าม 245 · self 4867 · speech-f 6074 → ไม่ผ่าน 0 · tsc + lint ผ่าน
+  - [x] 13.3.6c rolePlay การ์ดบท 021–040 + เกมในบท (เนื้อหา) — แชททดสอบผ่านรอบ 2 2026-12-18
+        (คำอ่าน 1,778 ประโยคตรงกัน · matchSpeech 798/798 · ข้ามการ์ดผ่านผิด 0/5586 + 0/24738 · บัญชีจริงไม่ได้เขียน)
+        · roleplay-03b-data.mjs · การ์ดสอน 128 ใบ (รวม 256/640) · lesson.games บท 021–040 ต่อท้าย "mini-role-play" → บท 21, 28, 35 (ทบทวน) เล่นเกมนี้
+          · การ์ดยังไม่มีภาพ → ข้ามจนถึง 13.3.4
+        · หลักเดิม: คำถามเข้าใจได้เอง · ประโยคการ์ดตอบคำถามตรงๆ · สัตว์ = ปู่ Joe/พ่อ/ครู Anna ถามแบบทายสัตว์ ("What animal can …?")
+        · EXTRA +28 คำ · audit = 0 · ตรวจ: check-roleplay-03 บท 001–040 (รวมบททบทวน) 34,690 เคส · บทสนทนา 6684 · self 4867 → ไม่ผ่าน 0 · tsc + lint ผ่าน
+        · แชททดสอบรอบ 1: เนื้อหาเข้ากันครบ 128 · matchSpeech 408/408 · ข้ามการ์ดผ่านผิด 0 · ไม่ผ่าน: คำอ่าน climb/trees/flower ไม่ตรงประโยคการ์ด →
+          เพิ่มตัวตรวจ audit-phonetic.mjs (ทุกคำใน rolePlay/บทสนทนา เทียบประโยคการ์ด S3 ทีละพยางค์) เจอเพิ่ม broken carry pizza medicine sandwich pay → แก้ครบ
+          (บทสนทนา 041, 052, 054, 087 + rolePlay upset, strong เปลี่ยนคำอ่าน) · ปรับคำถาม hot-dog, whisk, crocodile ·
+          ไม่แก้: สถานที่ home (S2) ใช้คำอ่านแบบ Stage 2 ตามเนื้อหา S2
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

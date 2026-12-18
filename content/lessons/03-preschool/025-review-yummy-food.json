@@ -9,5 +9,5 @@
   "skills": ["LISTEN", "SPEAK"],
   "vocab": ["lunch", "burger", "fries", "salad", "ketchup", "spaghetti", "hot-dog", "dessert", "crack", "measure", "sprinkle", "whisk", "oven-mitt", "peel", "taste", "spatula", "sweet", "sour", "salty", "spicy", "bitter", "crunchy", "juicy", "delicious", "market", "cucumber", "pumpkin", "onion", "pepper", "mushroom", "lettuce", "coconut"],
   "reviewOf": ["021-lunch-time", "022-cooking-together", "023-tastes", "024-at-the-market"],
-  "games": ["listen-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it"]
+  "games": ["listen-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
 }
