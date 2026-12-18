@@ -28,17 +28,18 @@
       "kind": "character",
       "characterId": "mom-emma",
       "id": "turn-3",
-      "text": "What do you want to wear today?",
-      "thai": "วันนี้หนูอยากใส่อะไรจ๊ะ",
-      "thaiPhonetic": "วัท ดู ยู วอนท์ ทู แวร์ ทู-เดย์"
+      "text": "It's hot outside! What are you wearing today?",
+      "thai": "ข้างนอกร้อนนะ วันนี้หนูใส่อะไรจ๊ะ",
+      "thaiPhonetic": "อิทส์ ฮ็อท เอาท์-ไซด์ วัท อาร์ ยู แวร์-ริ่ง ทู-เดย์"
     },
     {
       "kind": "learner",
       "id": "turn-4",
-      "text": "I wear shorts today.",
+      "text": "I'm wearing shorts today.",
       "thai": "วันนี้ฉันใส่กางเกงขาสั้น",
-      "thaiPhonetic": "ไอ-แวร์-ชอร์ทส์-ทู-เดย์",
+      "thaiPhonetic": "แอม-แวร์-ริ่ง-ชอร์ทส์-ทู-เดย์",
       "acceptedAnswers": [
+        "i'm wearing shorts",
         "shorts",
         "i wear shorts"
       ]

@@ -2324,6 +2324,12 @@
           best-friend "Are we friends?" · argue คำแปล · t-shirt/sneakers/toast/hurry ถามเป็นกิจวัตร (every morning) · whiteboard "Where is Ms. Anna writing?" ·
           thermometer "What do I need?" · dentist "Who do you see today?" · show-and-tell คำแปล · ไม่แก้: heartbeat "เธอ" (คำแปลมาจากการ์ด — Lily เป็นเด็ก ไม่ผิดกติกา) ·
           ข้อสังเกตการ์ด (ไว้ทำภายหลัง ถามผู้ใช้): shorts "I wear shorts today." → "I'm wearing shorts today." · glad "I'm glad you came."
+  - [x] 13.3.6b2 แก้ประโยค/คำแปลการ์ด 3 ใบ (ผู้ใช้สั่ง 2026-12-18 · เนื้อหา) — แชททดสอบผ่าน 2026-12-18
+        (5/5 · ความหมายตรงข้าม 65–70 ไม่ผ่าน · rolePlay 390/390 · ข้ามการ์ดผ่านผิด 0 · บัญชีจริงไม่ได้เขียน)
+        · shorts "I'm wearing shorts today." · glad "I'm glad you came." / "ดีใจจังที่เธอมา" · shiny คำแปล "ฟันฉันเงาวับเลย"
+        · ประโยคเดิมยังเป็นคำตอบที่รับได้ ("i wear shorts" · "i'm glad because you came") · บทสนทนา 002, 011, 019 เปลี่ยนตามการ์ด
+        · คำถามของ shorts ปรับให้ตรงคำตอบ: บท 002 "It's hot outside! What are you wearing today?" · rolePlay "It's hot today. What are you wearing?"
+        · ตรวจ: rolePlay 16,960 · บทสนทนา 6684 · คำตรงข้าม 245 · self 4867 · speech-f 6074 → ไม่ผ่าน 0 · tsc + lint ผ่าน
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

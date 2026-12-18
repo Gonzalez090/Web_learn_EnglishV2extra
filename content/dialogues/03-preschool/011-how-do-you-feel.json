@@ -65,12 +65,13 @@
     {
       "kind": "learner",
       "id": "turn-7",
-      "text": "I'm glad because you came.",
-      "thai": "ฉันดีใจเพราะเธอมา",
-      "thaiPhonetic": "แอม-แกลด-บิ-คอส-ยู-เคม",
+      "text": "I'm glad you came.",
+      "thai": "ดีใจจังที่เธอมา",
+      "thaiPhonetic": "แอม-แกลด-ยู-เคม",
       "acceptedAnswers": [
         "i'm glad",
         "glad you came",
+        "i'm glad because you came",
         "glad"
       ]
     },
