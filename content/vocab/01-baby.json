@@ -438,7 +438,7 @@
       "audioSentenceSlow": "audio/sentences/slow/foot.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-foot"]
     },
     {
       "id": "arm",
@@ -458,7 +458,7 @@
       "audioSentenceSlow": "audio/sentences/slow/arm.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-arm"]
     },
     {
       "id": "leg",
@@ -2636,7 +2636,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hot.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-hot"]
     },
     {
       "id": "cold",

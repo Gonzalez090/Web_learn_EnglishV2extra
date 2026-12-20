@@ -2445,6 +2445,22 @@
           ⚠️ ค้างเช็กใน 13.3.5: say-it / mini-role-play ตอนไมค์ใช้ไม่ได้ → โหมดกดเลือก "ฟังเสียงแล้วเลือกรูป" แต่ S3 ยังไม่มีเสียง ผู้เล่นต้องเดา
           (เล่นได้จริงเฉพาะตอนมีไมค์) → หลังสร้างเสียงต้องทดสอบโหมดกดเลือกซ้ำ ถ้ายังมีคำที่ไม่มีเสียงให้พิจารณาข้ามเกมในโหมดนี้ ·
           ข้อสังเกต (ไม่แก้): หน้าสรุปใน preview บอกว่า "คำเหล่านี้จะกลับมาให้ทบทวนพรุ่งนี้" แม้ไม่บันทึกผล (เหมือน +XP)
+  - [x] 13.3.4d ภาพบท 016–019 (31/32 คำ · spit = needsAi · ร่างกาย/สุขภาพ/หมอ/หมอฟัน) — แชททดสอบผ่าน 2026-12-20 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 016: shoulder หลังผู้หญิงจุดแดงที่ไหล่ (voice male → female · ภาพแรกใช้กับ uncle S2) · elbow ผู้หญิงจับข้อศอกจุดแดง (voice male → female) · wrist ข้อมือใส่กำไลยื่นออกไป ·
+          ankle ข้อเท้าใส่ผ้ารัด · neck คอยาวยีราฟ (+look-alike-giraffe) · chin เด็กชายเท้าคาง · thumb เด็กชายชูนิ้วโป้ง · eyebrow ผู้ชายเลิกคิ้วตกใจ (voice female → male · +look-alike-shocked)
+        · 017: healthy สลัดผักผลไม้ · exercise เด็กชายวิดพื้นบนหญ้า · vegetable ตะกร้าผัก · strong ผู้ชายหน้ากระดานวาดกล้าม (ภาพเด็กแข็งแรงหาไม่เจอ) · germs ภาพวาดเชื้อโรคหลากสี ·
+          cover เด็กหญิงเอามือปิดปาก (ตรงวลี "Cover your mouth" · ภาพไอใส่ข้อศอกใช้กับ sneeze S2 แล้ว · +look-alike-shocked ร่วมกับ nervous) ·
+          rest ผู้หญิงป่วยนอนพักถือแก้ว (ภาพเด็กนอนใช้กับ dream/wake-up S2 แล้ว) · sweat ภาพวาดเด็กชายเหงื่อตกกลางแดด (+look-alike-hot ใหม่ ร่วมกับ hot S1)
+        · 018: nurse พยาบาลหญิงชุดเขียว · checkup หมอฟังหลังเด็กชาย · thermometer ปรอทดิจิทัล · fever เด็กชายอมปรอทมือแตะหน้าผาก (look-alike-thermometer ใหม่: thermometer, fever, sick S2) ·
+          shot ฉีดยาที่ต้นแขน · brave ภาพ 3D ซูเปอร์ฮีโร่หญิงบิน (voice male → female) · heartbeat หัวใจแดงกับหูฟังหมอ (+look-alike-affection ร่วมกับ heart/love) · scale เครื่องชั่งในห้องน้ำ
+        · 019: dentist หมอฟันหญิงตรวจฟันเด็กชาย (voice male → female · ภาพแรกชุดหมอมีลายซูเปอร์ฮีโร่ลิขสิทธิ์ → เปลี่ยน) · floss ไหมขัดฟัน · rinse ภาพวาดเด็กหญิงแปรงฟันถือแก้วน้ำ ·
+          cavity ภาพวาดฟันผุกับแว่นขยาย · sugar น้ำตาลก้อน (+look-alike-cold กันชน ice S2) · shiny เด็กหญิงยิ้มเห็นฟัน · mask มือถือหน้ากากอนามัย ·
+          spit ค้นหลายแบบ (บ้วนปาก/บ้วนยาสีฟัน) ไม่เจอภาพที่สื่อได้ → needsAi
+        · media:check ผิดพลาด 0 (needsAi 2: pass, spit) · ภาพที่บันทึกตรวจด้วยแผ่นรวม c-4d แล้ว · เกมในบท: 016–019 ต้องใช้เสียง · 020 (ทบทวน) say-it 16/16 · mini-role-play 15/16
+        · แชททดสอบรอบ 1: ไม่ผ่าน → thumb (เสื้อมีตัวหนังสือ) → มือชูนิ้วโป้งขึ้น/ลงพื้นขาว (thumb.v2) · shiny (เสื้อแจ็กเก็ตเงา ไม่ตรง "teeth are shiny") → ผู้หญิงยิ้มฟันขาว (shiny.v2) ·
+          tag: doctor (S2) +look-alike-doctor · brave +look-alike-costume (ร่วมกับ superhero บท 047) · shot + arm (S1) +look-alike-arm · wrist +look-alike-clock (มีนาฬิกา ชน watch) ·
+          ankle + foot (S1) look-alike-foot ใหม่ · cover +look-alike-smiling · thermometer + medicine (S2) look-alike-medicine ใหม่ · รับได้: scale มีเลข/"120kg" ตัวเล็ก · shoulder หลังผู้หญิงขาวดำ
+          ⚠️ ข้อสังเกตแชททดสอบรอบ 2 (โค้ด · ไว้ทำภายหลัง): say-it รวมคำที่ยังไม่มีภาพ (spit) → ตัวเลือกเป็นตัวหนังสือล้วน ดูต่างจากตัวอื่น · ควรกรองคำไม่มีภาพออกจาก say-it แบบ mini-role-play หรือรอภาพ AI
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

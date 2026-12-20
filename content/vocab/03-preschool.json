@@ -1741,7 +1741,7 @@
       "phrase": {"en": "My shoulder hurts.", "th": "ไหล่ฉันเจ็บ", "thaiPhonetic": "มาย-โชล-เด้อร์-เฮิร์ทส์"},
       "rolePlay": {"characterId": "doctor-lee", "en": "You carried a heavy bag today. Where does it hurt?", "th": "วันนี้หนูแบกกระเป๋าหนัก เจ็บตรงไหนจ๊ะ", "thaiPhonetic": "ยู แคร์-รีด อะ เฮ-วี่ แบ็ก ทู-เดย์ แวร์ ดัส อิท เฮิร์ท", "acceptedAnswers": ["my shoulder", "shoulder"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child pointing to shoulder",
       "stage": 3,
       "lesson": "016-my-body",
@@ -1759,7 +1759,7 @@
       "phrase": {"en": "My elbow hurts.", "th": "ข้อศอกฉันเจ็บ", "thaiPhonetic": "มาย-เอล-โบว์-เฮิร์ทส์"},
       "rolePlay": {"characterId": "mom-emma", "en": "You bumped your arm on the table! Where does it hurt?", "th": "หนูเอาแขนชนโต๊ะ เจ็บตรงไหนจ๊ะ", "thaiPhonetic": "ยู บัมพ์ท์ ยัวร์ อาร์ม ออน เดอะ เท-เบิ้ล แวร์ ดัส อิท เฮิร์ท", "acceptedAnswers": ["my elbow", "elbow"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child elbow close up",
       "stage": 3,
       "lesson": "016-my-body",
@@ -1781,7 +1781,7 @@
       "searchQuery": "watch on wrist",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body", "look-alike-hand"]
+      "tags": ["body", "look-alike-hand", "look-alike-clock"]
     },
     {
       "id": "ankle",
@@ -1799,7 +1799,7 @@
       "searchQuery": "child ankle sock",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-foot"]
     },
     {
       "id": "neck",
@@ -1817,7 +1817,7 @@
       "searchQuery": "child touching neck",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-giraffe"]
     },
     {
       "id": "chin",
@@ -1867,11 +1867,11 @@
       "phrase": {"en": "Raise your eyebrows!", "th": "เลิกคิ้วสิ", "thaiPhonetic": "เรซ-ยัวร์-อาย-บราวส์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Let's make funny faces! What do I do?", "th": "มาทำหน้าตลกกัน พี่ต้องทำยังไง", "thaiPhonetic": "เล็ทส์ เมค ฟัน-นี่ เฟ-ซิซ วัท ดู ไอ ดู", "acceptedAnswers": ["raise your eyebrows", "eyebrows"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child raising eyebrows",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body", "look-alike-face"]
+      "tags": ["body", "look-alike-face", "look-alike-shocked"]
     },
     {
       "id": "healthy",
@@ -1979,7 +1979,7 @@
       "searchQuery": "child covering mouth coughing into elbow",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health", "look-alike-cough-sneeze"]
+      "tags": ["health", "look-alike-cough-sneeze", "look-alike-shocked", "look-alike-smiling"]
     },
     {
       "id": "rest",
@@ -2015,7 +2015,7 @@
       "searchQuery": "sweaty child after running",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-hot"]
     },
     {
       "id": "nurse",
@@ -2069,7 +2069,7 @@
       "searchQuery": "digital thermometer",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-thermometer", "look-alike-medicine"]
     },
     {
       "id": "fever",
@@ -2087,7 +2087,7 @@
       "searchQuery": "child with fever hand on forehead",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-in-bed"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer"]
     },
     {
       "id": "shot",
@@ -2105,7 +2105,7 @@
       "searchQuery": "child getting vaccine arm",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-arm"]
     },
     {
       "id": "brave",
@@ -2119,11 +2119,11 @@
       "phrase": {"en": "I was very brave!", "th": "ฉันกล้าหาญมาก", "thaiPhonetic": "ไอ-วอซ-เว-รี่-เบรฟ"},
       "rolePlay": {"characterId": "doctor-lee", "en": "All done! You didn't cry at all!", "th": "เสร็จแล้ว หนูไม่ร้องไห้เลย", "thaiPhonetic": "ออล-ดัน ยู ดิด-เดิ้นท์ คราย แอท ออล", "acceptedAnswers": ["i was brave", "very brave"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "brave child superhero pose",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-strong"]
+      "tags": ["health", "look-alike-strong", "look-alike-costume"]
     },
     {
       "id": "heartbeat",
@@ -2141,7 +2141,7 @@
       "searchQuery": "doctor stethoscope listening to child",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-affection"]
     },
     {
       "id": "scale",
@@ -2173,7 +2173,7 @@
       "phrase": {"en": "I see the dentist today.", "th": "วันนี้ฉันไปหาหมอฟัน", "thaiPhonetic": "ไอ-ซี-เดอะ-เด็น-ทิสท์-ทู-เดย์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Who do you see today?", "th": "วันนี้หนูไปหาใครจ๊ะ", "thaiPhonetic": "ฮู ดู ยู ซี ทู-เดย์", "acceptedAnswers": ["the dentist", "dentist"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "dentist with child patient",
       "stage": 3,
       "lesson": "019-at-the-dentist",
@@ -2267,7 +2267,7 @@
       "searchQuery": "sugar cubes",
       "stage": 3,
       "lesson": "019-at-the-dentist",
-      "tags": ["dentist"]
+      "tags": ["dentist", "look-alike-cold"]
     },
     {
       "id": "shiny",

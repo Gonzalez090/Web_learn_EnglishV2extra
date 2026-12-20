@@ -1559,7 +1559,7 @@
       "audioSentenceSlow": "audio/sentences/slow/doctor.mp3",
       "stage": 2,
       "lesson": "009-people-around-me",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-doctor"]
     },
     {
       "id": "firefighter",
@@ -4704,7 +4704,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sick.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-in-bed"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer"]
     },
     {
       "id": "medicine",
@@ -4727,7 +4727,7 @@
       "audioPhraseSlow": "audio/phrases/slow/medicine.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-medicine"]
     },
     {
       "id": "cough",
