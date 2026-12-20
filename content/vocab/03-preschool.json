@@ -449,7 +449,7 @@
       "searchQuery": "preschool teacher smiling",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-teacher"]
     },
     {
       "id": "classmate",
@@ -683,7 +683,7 @@
       "searchQuery": "small school desk",
       "stage": 3,
       "lesson": "006-classroom-things",
-      "tags": ["school", "look-alike-table"]
+      "tags": ["school", "look-alike-table", "look-alike-chair"]
     },
     {
       "id": "marker",
@@ -719,7 +719,7 @@
       "searchQuery": "classroom whiteboard",
       "stage": 3,
       "lesson": "006-classroom-things",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-teacher"]
     },
     {
       "id": "circle",
@@ -737,7 +737,7 @@
       "searchQuery": "children sitting in a circle",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-holding-hands"]
     },
     {
       "id": "listen",
@@ -755,7 +755,7 @@
       "searchQuery": "child cupping ear listening",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-teacher", "look-alike-book"]
     },
     {
       "id": "raise",
@@ -773,7 +773,7 @@
       "searchQuery": "child raising hand classroom",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school", "look-alike-palm"]
+      "tags": ["school", "look-alike-palm", "look-alike-waving"]
     },
     {
       "id": "line-up",
@@ -805,7 +805,7 @@
       "phrase": {"en": "Can I count the blocks?", "th": "ฉันขอนับบล็อกได้ไหม", "thaiPhonetic": "แคน-ไอ-เคานท์-เดอะ-บล็อกส์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Look at all these blocks! How many are there?", "th": "ดูบล็อกพวกนี้สิ มีกี่ก้อนจ๊ะ", "thaiPhonetic": "ลุค แอท ออล ดีส บล็อกส์ ฮาว เม-นี่ อาร์ แดร์", "acceptedAnswers": ["count the blocks", "count"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child counting on fingers",
       "stage": 3,
       "lesson": "007-circle-time",
@@ -827,7 +827,7 @@
       "searchQuery": "child showing toy to class",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-toy", "look-alike-teddy"]
     },
     {
       "id": "partner",
@@ -845,7 +845,7 @@
       "searchQuery": "two children holding hands",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-holding-hands"]
     },
     {
       "id": "carpet",
@@ -899,7 +899,7 @@
       "searchQuery": "paintbrush with paint",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art"]
+      "tags": ["art", "look-alike-art"]
     },
     {
       "id": "glitter",
@@ -953,7 +953,7 @@
       "searchQuery": "child holding up drawing",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art"]
+      "tags": ["art", "look-alike-crayon"]
     },
     {
       "id": "color",
@@ -1025,7 +1025,7 @@
       "searchQuery": "crackers and cheese snack",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-egg", "look-alike-mushroom"]
     },
     {
       "id": "fruit",
@@ -1043,7 +1043,7 @@
       "searchQuery": "bowl of mixed fruit",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks", "look-alike-fruit"]
+      "tags": ["snacks", "look-alike-fruit", "look-alike-apple", "look-alike-orange"]
     },
     {
       "id": "raisins",
@@ -1133,7 +1133,7 @@
       "searchQuery": "lunch tray with food",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-fruit"]
     },
     {
       "id": "lid",
@@ -2843,7 +2843,7 @@
       "searchQuery": "mushrooms",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-mushroom"]
     },
     {
       "id": "lettuce",

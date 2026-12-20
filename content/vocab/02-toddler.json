@@ -959,7 +959,7 @@
       "audioSentenceSlow": "audio/sentences/slow/orange.mp3",
       "stage": 2,
       "lesson": "006-colors",
-      "tags": ["colors"]
+      "tags": ["colors", "look-alike-orange"]
     },
     {
       "id": "purple",
@@ -1499,7 +1499,7 @@
       "audioSentenceSlow": "audio/sentences/slow/friend.mp3",
       "stage": 2,
       "lesson": "009-people-around-me",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-holding-hands"]
     },
     {
       "id": "aunt",
@@ -2427,7 +2427,7 @@
       "audioPhraseSlow": "audio/phrases/slow/draw.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-crayon"]
     },
     {
       "id": "ride",

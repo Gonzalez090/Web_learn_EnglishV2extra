@@ -2407,6 +2407,25 @@
           ข้อสังเกต (ไม่แก้): หน้าผลใน preview แสดง XP ตามกติกา (+100) แม้บัญชีไม่ได้ — เหมือนบทจำลองเดิม
         · แชททดสอบรอบ 2: เหลือกากบาทมุมบนหน้าสรุป (ResultHero) ไป /th → LessonFinish/GameResult ส่ง exitHref={homeHref} ให้ ResultHero ·
           ผ่าน: note th/en · ออก/กลับ ไปรายการบท · preview ไม่มี POST /api ใดๆ (เวลา/XP/ความคืบหน้าเท่าเดิม) · หน้าบทจริงนับเวลาปกติ · มินิเกมกลับ /games
+  - [x] 13.3.4b ภาพบท 006–009 (31/32 คำ · pass = needsAi) — แชททดสอบผ่าน 2026-12-20 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 006: paper กระดาษขาวซ้อน · scissors ภาพวาดกรรไกรม่วง · glue ภาพวาดขวดกาวขาวฉลากแดง (ภาพอื่นมีคำ GLUE/ยี่ห้อ) · pencil ภาพวาดดินสอเขียว ·
+          eraser ยางลบชมพูฟ้ามีเศษ · desk ภาพวาดโต๊ะเรียนติดเก้าอี้ (+look-alike-chair) · marker ภาพวาดปากกาเมจิกแดง (ภาพแรกมียี่ห้อ COPIC → เปลี่ยน) ·
+          whiteboard ครูผู้หญิงหน้ากระดาน (+look-alike-teacher ร่วมกับ teacher)
+        · 007: circle ภาพวาดเด็กจับมือเป็นวง · listen เด็กหญิงใส่หูฟังหลับตาฟัง · raise เด็กชายยกมือในห้องเรียน · line-up เด็กยืนเข้าแถวในสนาม ·
+          count เด็กชายนับนิ้ว (voice female → male) · show-and-tell เด็กชายถือตุ๊กตาฉลามให้ดู · partner เด็กหญิงสองคนจูงมือ (ภาพแรกใช้กับ friend S2 แล้ว) ·
+          carpet ภาพวาดตัวการ์ตูนม้วนพรมแดง (ภาพพรมลายละเอียดบีบไม่ต่ำกว่า 60 KB → เปลี่ยน) · tag ใหม่ look-alike-holding-hands (friend S2, partner, circle)
+        · 008: paint เด็กหญิงถือพู่กัน · paintbrush พู่กันในแก้ว (+look-alike-art) · glitter ขวดกากเพชรหลายสี · tape เทปใส/น้ำตาล · picture ภาพวาดเด็กแบบเด็กวาด (+look-alike-crayon) ·
+          color เด็กระบายสีเทียน · easel ผู้หญิงวาดภาพบนขาตั้ง · stamp ตัวปั๊มไม้ · draw (S2) +look-alike-crayon
+        · 009: snack ไข่ต้ม+มะเขือเทศรูปเห็ด (+look-alike-egg) · fruit ชามผลไม้ส้ม ลูกแพร์ กีวี (+look-alike-apple, look-alike-orange ใหม่ร่วมกับ orange S2) ·
+          raisins ลูกเกดกองพื้นขาว · popcorn ป๊อปคอร์นชามไม้ · straw หลอดหลากสี · tray ถาดขาวใส่ของว่าง (+look-alike-fruit) · lid ขวดแก้วกับฝาแดง ·
+          pass ค้นหลายแบบ (ส่งชาม/ส่งถ้วย/ยื่นของ) ภาพที่ใกล้สุดใช้กับ more (S1) และ thank-you (S1) แล้ว → needsAi
+        · circle บีบ webp q40 ให้ต่ำกว่า 60 KB · media:check ผิดพลาด 0 (needsAi 1: pass · >60 KB door/grass ของเดิม) · ภาพที่บันทึกตรวจด้วยแผ่นรวม c-4b แล้ว ·
+          เกมในบท: 007 mini-role-play เล่นได้ 8/8 (เกมแรกของ S3 ที่ครบภาพ) · บทอื่นเกมที่หมุนมาต้องใช้เสียง → ข้ามจนถึง 13.3.5
+        · แชททดสอบรอบ 1: ไม่ผ่าน → line-up (เสื้อมีชื่อ/เลข) → ภาพวาดหุ่นยืนเข้าแถว · raise (ยกมือแค่ไหล่) → ภาพวาดเด็กชายยกมือสูงในห้องเรียน (+look-alike-waving) ·
+          listen (หูฟัง ชน music/song/sing) → ภาพวาดครูอ่านนิทานให้เด็กฟัง (+look-alike-teacher, look-alike-book) · tape (แกนเทปมียี่ห้อ) → ภาพวาดที่ตัดเทปสีฟ้า
+          (ภาพเทปกับกรรไกรที่ลองก่อน กรรไกรเด่นกว่า → ไม่ใช้) · tag: snack + mushroom (S3) look-alike-mushroom ใหม่ (ไข่ต้มแต่งเป็นเห็ด — หาภาพของว่างที่ไม่ชนคำอื่นไม่เจอ) ·
+          show-and-tell +look-alike-toy, look-alike-teddy · ไม่แก้: carpet (หุ่น 3D ม้วนพรม — ข้อสังเกตไม่บังคับ) · ผ่าน: การ์ด/needsAi/เสียงตรงเพศ/mini-role-play 007 เล่นจบ ·
+          ข้อสังเกตแชททดสอบ: ชิป pass ใน image-picker มีแค่ไอคอน (ไม่มี title/aria) · mini-role-play ไม่มีเสียงต้องกด "ดูประโยค" เอง (แก้ได้เมื่อมีเสียง 13.3.5)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
