@@ -6889,7 +6889,7 @@
       "audioPhraseSlow": "audio/phrases/slow/calm.mp3",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-calm"]
     },
     {
       "id": "sweep",

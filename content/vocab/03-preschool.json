@@ -1169,7 +1169,7 @@
       "searchQuery": "children faces different feelings",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-face"]
     },
     {
       "id": "upset",
@@ -1187,7 +1187,7 @@
       "searchQuery": "upset child broken toy",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-sad"]
+      "tags": ["feelings", "look-alike-sad", "look-alike-crying"]
     },
     {
       "id": "worried",
@@ -1223,7 +1223,7 @@
       "searchQuery": "bored child chin on hands",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-angry"]
     },
     {
       "id": "lonely",
@@ -1241,7 +1241,7 @@
       "searchQuery": "lonely child sitting alone",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-sad"]
+      "tags": ["feelings", "look-alike-sad", "look-alike-swing"]
     },
     {
       "id": "nervous",
@@ -1255,11 +1255,11 @@
       "phrase": {"en": "I feel nervous at my new school.", "th": "ฉันประหม่าที่โรงเรียนใหม่", "thaiPhonetic": "ไอ-ฟีล-เนอร์-วัส-แอท-มาย-นิว-สคูล"},
       "rolePlay": {"characterId": "mom-emma", "en": "It's your first day at the new school. How do you feel?", "th": "วันแรกที่โรงเรียนใหม่ รู้สึกยังไงจ๊ะ", "thaiPhonetic": "อิทส์ ยัวร์ เฟิร์สท์ เดย์ แอท เดอะ นิว สคูล ฮาว ดู ยู ฟีล", "acceptedAnswers": ["i feel nervous", "i'm nervous", "nervous"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "nervous child biting nails",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-hide", "look-alike-worried"]
+      "tags": ["feelings", "look-alike-hide", "look-alike-worried", "look-alike-shocked"]
     },
     {
       "id": "glad",
@@ -1277,7 +1277,7 @@
       "searchQuery": "glad child hugging grandmother",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-mom-hug", "look-alike-grandma"]
+      "tags": ["feelings", "look-alike-mom-hug", "look-alike-grandma", "look-alike-affection"]
     },
     {
       "id": "because",
@@ -1295,7 +1295,7 @@
       "searchQuery": "happy child explaining",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-affection"]
     },
     {
       "id": "breathe",
@@ -1313,7 +1313,7 @@
       "searchQuery": "child taking deep breath",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-calm"]
     },
     {
       "id": "relax",
@@ -1331,7 +1331,7 @@
       "searchQuery": "child relaxing on couch",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-couch"]
+      "tags": ["feelings"]
     },
     {
       "id": "frustrated",
@@ -1349,7 +1349,7 @@
       "searchQuery": "frustrated child with puzzle",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-angry"]
+      "tags": ["feelings", "look-alike-angry", "look-alike-hide", "look-alike-peekaboo", "look-alike-crying"]
     },
     {
       "id": "mad",
@@ -1385,7 +1385,7 @@
       "searchQuery": "child screaming",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-shocked"]
     },
     {
       "id": "stomp",
@@ -1399,11 +1399,11 @@
       "phrase": {"en": "I stomp because I feel mad.", "th": "ฉันกระทืบเท้าเพราะโมโห", "thaiPhonetic": "ไอ-สตอมพ์-บิ-คอส-ไอ-ฟีล-แมด"},
       "rolePlay": {"characterId": "mom-emma", "en": "Hey, why are you stomping your feet?", "th": "อ้าว ทำไมกระทืบเท้าล่ะ", "thaiPhonetic": "เฮ วาย อาร์ ยู สตอมพ์-ปิ้ง ยัวร์ ฟีท", "acceptedAnswers": ["i stomp because i'm mad", "i stomp"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child stomping feet",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-angry"]
     },
     {
       "id": "squeeze",
@@ -1457,7 +1457,7 @@
       "searchQuery": "child helping friend kindly",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-dog"]
     },
     {
       "id": "care",
@@ -1475,7 +1475,7 @@
       "searchQuery": "child caring for younger sibling",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends", "look-alike-mom-hug"]
+      "tags": ["friends", "look-alike-mom-hug", "look-alike-baby", "look-alike-affection"]
     },
     {
       "id": "polite",
@@ -1547,7 +1547,7 @@
       "searchQuery": "mother comforting crying baby",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends", "look-alike-mom-hug"]
+      "tags": ["friends", "look-alike-mom-hug", "look-alike-baby", "look-alike-affection"]
     },
     {
       "id": "friendly",
@@ -1583,7 +1583,7 @@
       "searchQuery": "children playing together",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-team"]
     },
     {
       "id": "best-friend",
@@ -1687,7 +1687,7 @@
       "phrase": {"en": "Please don't argue.", "th": "อย่าทะเลาะกันนะ", "thaiPhonetic": "พลีส-โดนท์-อาร์-กิว"},
       "rolePlay": {"characterId": "classmate-noah", "en": "It's my turn! No, Leo, it's my turn!", "th": "ตาฉันนะ ไม่เอาน่าลีโอ ตาฉันต่างหาก", "thaiPhonetic": "อิทส์ มาย เทิร์น โน ลี-โอ อิทส์ มาย เทิร์น", "acceptedAnswers": ["don't argue"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "two children arguing",
       "stage": 3,
       "lesson": "014-making-friends",
@@ -1709,7 +1709,7 @@
       "searchQuery": "children making up after fight",
       "stage": 3,
       "lesson": "014-making-friends",
-      "tags": ["friends", "look-alike-mom-hug"]
+      "tags": ["friends", "look-alike-mom-hug", "look-alike-affection"]
     },
     {
       "id": "fair",

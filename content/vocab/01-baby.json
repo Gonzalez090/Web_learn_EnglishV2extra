@@ -58,7 +58,7 @@
       "audioSentenceSlow": "audio/sentences/slow/baby.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-baby"]
     },
     {
       "id": "grandma",
@@ -218,7 +218,7 @@
       "audioSentenceSlow": "audio/sentences/slow/face.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-face"]
     },
     {
       "id": "eye",
@@ -2956,7 +2956,7 @@
       "audioSentenceSlow": "audio/sentences/slow/peekaboo.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-peekaboo"]
     },
     {
       "id": "look",
