@@ -413,7 +413,7 @@
       "searchQuery": "sausages on plate",
       "stage": 3,
       "lesson": "003-breakfast-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-sausage"]
     },
     {
       "id": "mug",
@@ -2321,7 +2321,7 @@
       "searchQuery": "kids eating lunch at school",
       "stage": 3,
       "lesson": "021-lunch-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-noodles"]
     },
     {
       "id": "burger",
@@ -2375,7 +2375,7 @@
       "searchQuery": "bowl of green salad",
       "stage": 3,
       "lesson": "021-lunch-time",
-      "tags": ["food", "look-alike-greens"]
+      "tags": ["food", "look-alike-greens", "look-alike-tomato"]
     },
     {
       "id": "ketchup",
@@ -2393,7 +2393,7 @@
       "searchQuery": "ketchup bottle",
       "stage": 3,
       "lesson": "021-lunch-time",
-      "tags": ["food", "look-alike-fries"]
+      "tags": ["food", "look-alike-fries", "look-alike-tomato"]
     },
     {
       "id": "spaghetti",
@@ -2429,7 +2429,7 @@
       "searchQuery": "hot dog in bun",
       "stage": 3,
       "lesson": "021-lunch-time",
-      "tags": ["food", "look-alike-fries"]
+      "tags": ["food", "look-alike-fries", "look-alike-sausage"]
     },
     {
       "id": "dessert",
@@ -2483,7 +2483,7 @@
       "searchQuery": "child measuring with measuring cup",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-cookie"]
+      "tags": ["kitchen", "look-alike-cookie", "look-alike-berries"]
     },
     {
       "id": "sprinkle",
@@ -2519,7 +2519,7 @@
       "searchQuery": "whisking eggs in bowl",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-stir-mix"]
+      "tags": ["kitchen", "look-alike-stir-mix", "look-alike-egg"]
     },
     {
       "id": "oven-mitt",
@@ -2573,7 +2573,7 @@
       "searchQuery": "child tasting from spoon",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-soup"]
+      "tags": ["kitchen", "look-alike-soup", "look-alike-stir-mix"]
     },
     {
       "id": "spatula",
@@ -2591,7 +2591,7 @@
       "searchQuery": "kitchen spatula",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-egg"]
     },
     {
       "id": "sweet",
@@ -2609,7 +2609,7 @@
       "searchQuery": "sweet candy and fruit",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes"]
+      "tags": ["tastes", "look-alike-fruit", "look-alike-lemon"]
     },
     {
       "id": "sour",
@@ -2645,7 +2645,7 @@
       "searchQuery": "salty potato chips",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes", "look-alike-fries"]
+      "tags": ["tastes", "look-alike-fries", "look-alike-cracker"]
     },
     {
       "id": "spicy",
@@ -2681,7 +2681,7 @@
       "searchQuery": "child disgusted face bitter",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes"]
+      "tags": ["tastes", "look-alike-drink"]
     },
     {
       "id": "crunchy",
@@ -2699,7 +2699,7 @@
       "searchQuery": "child biting crunchy carrot",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes"]
+      "tags": ["tastes", "look-alike-carrot"]
     },
     {
       "id": "juicy",
@@ -2717,7 +2717,7 @@
       "searchQuery": "juicy peach slice",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes", "look-alike-watermelon"]
+      "tags": ["tastes", "look-alike-watermelon", "look-alike-apple"]
     },
     {
       "id": "delicious",
@@ -2735,7 +2735,7 @@
       "searchQuery": "child enjoying delicious food",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes", "look-alike-yummy"]
+      "tags": ["tastes", "look-alike-yummy", "look-alike-cake", "look-alike-noodles"]
     },
     {
       "id": "market",
@@ -2789,7 +2789,7 @@
       "searchQuery": "orange pumpkin",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-orange"]
     },
     {
       "id": "onion",
@@ -2807,7 +2807,7 @@
       "searchQuery": "onion",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-onion-potato"]
     },
     {
       "id": "pepper",
@@ -2879,7 +2879,7 @@
       "searchQuery": "fresh coconut",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-drink"]
     },
     {
       "id": "living-room",

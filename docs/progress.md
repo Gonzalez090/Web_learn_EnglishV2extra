@@ -2461,6 +2461,19 @@
           tag: doctor (S2) +look-alike-doctor · brave +look-alike-costume (ร่วมกับ superhero บท 047) · shot + arm (S1) +look-alike-arm · wrist +look-alike-clock (มีนาฬิกา ชน watch) ·
           ankle + foot (S1) look-alike-foot ใหม่ · cover +look-alike-smiling · thermometer + medicine (S2) look-alike-medicine ใหม่ · รับได้: scale มีเลข/"120kg" ตัวเล็ก · shoulder หลังผู้หญิงขาวดำ
           ⚠️ ข้อสังเกตแชททดสอบรอบ 2 (โค้ด · ไว้ทำภายหลัง): say-it รวมคำที่ยังไม่มีภาพ (spit) → ตัวเลือกเป็นตัวหนังสือล้วน ดูต่างจากตัวอื่น · ควรกรองคำไม่มีภาพออกจาก say-it แบบ mini-role-play หรือรอภาพ AI
+  - [x] 13.3.4e ภาพบท 021–024 (32/32 คำ · อาหาร/ทำอาหาร/รสชาติ/ตลาด) — แชททดสอบผ่าน 2026-12-20 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 021: lunch เด็กนักเรียนนั่งกินข้าวกลางวัน · burger · fries · salad สลัดผักมะเขือเทศ · ketchup ภาพวาดขวดซอสมะเขือเทศ (ภาพถ่ายมียี่ห้อ/คำ KETCHUP) ·
+          spaghetti ในชามขาว · hot-dog ภาพวาดฮอตด็อกมัสตาร์ด · dessert เค้กชิ้นบนจาน
+        · 022: crack มือตอกไข่ลงชาม · measure ถ้วยตวงกับนม/ราสป์เบอร์รี · sprinkle มือโรยน้ำตาลสีบนคุกกี้ (ภาพแรกใช้กับ bake S2) · whisk ตะกร้อในชามไข่ ·
+          oven-mitt มือใส่ถุงมือยกถาดออกจากเตา · peel กล้วยปอกเปลือก · taste เด็กเลียทัพพีตอนทำขนม · spatula ไม้พายในกระทะไข่ดาว
+        · 023: sweet มะม่วงสุกกอง · sour ผู้ชายกัดมะนาวหน้าเบ้ · salty มันฝรั่งทอดกรอบในชาม · spicy แกงใส่พริก · bitter กาแฟดำ · crunchy ปากกัดแครอท ·
+          juicy ลูกพีชผ่าครึ่ง · delicious เด็กชายกินเค้ก
+        · 024: market แผงผักผลไม้ในตลาด · cucumber · pumpkin · onion กองหัวหอม · pepper พริกหวานแดงกระทบน้ำ · mushroom เห็ดน้ำตาลในป่า · lettuce หัวผักกาดหอม · coconut มะพร้าวใส่หลอด
+        · tag ใหม่: look-alike-carrot (carrot S2, crunchy) · look-alike-tomato (tomato S2, ketchup, salad) · look-alike-sausage (sausage, hot-dog) ·
+          เพิ่มกลุ่มเดิม: measure +berries · whisk, spatula +egg · juicy +apple · bitter +drink · delicious +cake
+        · media:check ผิดพลาด 0 · ภาพที่บันทึกตรวจด้วยแผ่นรวม c-4e แล้ว · เกมในบท: 021 mini-role-play 8/8 · 022–025 ต้องใช้เสียง
+        · แชททดสอบรอบ 1: ไม่ผ่าน (tag เท่านั้น · ภาพทุกใบผ่าน) → coconut +drink (หลอด) · pumpkin +orange · sweet +fruit, +lemon · salty + cracker (S2) look-alike-cracker ใหม่ ·
+          lunch, delicious +noodles (ร่วมกับ eat S1, hungry S2) · onion + potato (S2) look-alike-onion-potato ใหม่ · taste +stir-mix (ข้อสังเกต) · ไม่แก้: oven-mitt สีน้ำตาลเทา (ประโยคบอกสีแดง)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

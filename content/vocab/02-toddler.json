@@ -139,7 +139,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cracker.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-cracker"]
     },
     {
       "id": "grapes",
@@ -179,7 +179,7 @@
       "audioSentenceSlow": "audio/sentences/slow/carrot.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-carrot"]
     },
     {
       "id": "cereal",
@@ -6084,7 +6084,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tomato.mp3",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-tomato"]
     },
     {
       "id": "potato",
@@ -6107,7 +6107,7 @@
       "audioPhraseSlow": "audio/phrases/slow/potato.mp3",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-onion-potato"]
     },
     {
       "id": "broccoli",
