@@ -5219,7 +5219,7 @@
       "searchQuery": "colorful glass marbles",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys", "look-alike-ball"]
+      "tags": ["toys", "look-alike-ball", "look-alike-beads"]
     },
     {
       "id": "jump-rope",
@@ -5237,7 +5237,7 @@
       "searchQuery": "girl jumping rope",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys", "look-alike-jump"]
+      "tags": ["toys", "look-alike-jump", "look-alike-run"]
     },
     {
       "id": "dollhouse",
@@ -5255,7 +5255,7 @@
       "searchQuery": "wooden dollhouse",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys", "look-alike-doll"]
+      "tags": ["toys", "look-alike-doll", "look-alike-toy", "look-alike-bed"]
     },
     {
       "id": "stuffed-animal",
@@ -5273,7 +5273,7 @@
       "searchQuery": "stuffed animal plush toys",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys", "look-alike-teddy"]
+      "tags": ["toys", "look-alike-teddy", "look-alike-toy"]
     },
     {
       "id": "spinning-top",
@@ -5309,7 +5309,7 @@
       "searchQuery": "toy race car",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys", "look-alike-car"]
+      "tags": ["toys", "look-alike-car", "look-alike-toy"]
     },
     {
       "id": "magnet",
@@ -5345,7 +5345,7 @@
       "searchQuery": "kids pretend play",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play"]
+      "tags": ["play", "look-alike-hide"]
     },
     {
       "id": "costume",
@@ -5363,7 +5363,7 @@
       "searchQuery": "child in animal costume",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play", "look-alike-costume"]
+      "tags": ["play", "look-alike-costume", "look-alike-dinosaur"]
     },
     {
       "id": "superhero",
@@ -5399,7 +5399,7 @@
       "searchQuery": "girl princess dress up",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play", "look-alike-costume", "look-alike-crown"]
+      "tags": ["play", "look-alike-costume", "look-alike-crown", "look-alike-smiling"]
     },
     {
       "id": "pirate",
@@ -5471,7 +5471,7 @@
       "searchQuery": "magic wand with star",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play"]
+      "tags": ["play", "look-alike-star"]
     },
     {
       "id": "tower",
@@ -5543,7 +5543,7 @@
       "searchQuery": "kids blanket fort",
       "stage": 3,
       "lesson": "048-building-and-making",
-      "tags": ["toys", "look-alike-pillow"]
+      "tags": ["toys", "look-alike-pillow", "look-alike-mom-hug", "look-alike-teddy"]
     },
     {
       "id": "cardboard",
@@ -5633,7 +5633,7 @@
       "searchQuery": "family playing board game",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-boardgame"]
+      "tags": ["play", "look-alike-boardgame", "look-alike-dice"]
     },
     {
       "id": "hide-and-seek",
@@ -5651,7 +5651,7 @@
       "searchQuery": "child hiding behind tree",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-hide"]
+      "tags": ["play", "look-alike-hide", "look-alike-tree"]
     },
     {
       "id": "tag",
@@ -5669,7 +5669,7 @@
       "searchQuery": "kids playing tag running",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-chase"]
+      "tags": ["play", "look-alike-chase", "look-alike-run"]
     },
     {
       "id": "catch",
@@ -5687,7 +5687,7 @@
       "searchQuery": "child catching ball",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-ball"]
+      "tags": ["play", "look-alike-ball", "look-alike-throw"]
     },
     {
       "id": "chase",
@@ -5701,11 +5701,11 @@
       "phrase": {"en": "Let's chase the bubbles!", "th": "มาไล่จับฟองสบู่กัน", "thaiPhonetic": "เล็ทส์-เชส-เดอะ-บับ-เบิ้ลส์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Look, I made lots of bubbles!", "th": "ดูสิ พี่เป่าฟองสบู่ได้เยอะเลย", "thaiPhonetic": "ลุค ไอ เมด ล็อทส์ อ็อฟ บับ-เบิ้ลส์", "acceptedAnswers": ["chase the bubbles", "chase bubbles"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "kids chasing each other",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-chase"]
+      "tags": ["play", "look-alike-chase", "look-alike-run", "look-alike-bubble"]
     },
     {
       "id": "win",
@@ -5737,11 +5737,11 @@
       "phrase": {"en": "It's okay to lose.", "th": "แพ้ก็ไม่เป็นไรนะ", "thaiPhonetic": "อิทส์-โอ-เค-ทู-ลูซ"},
       "rolePlay": {"characterId": "friend-leo", "en": "I lost the game. I'm so sad.", "th": "ฉันแพ้เกม ฉันเสียใจจัง", "thaiPhonetic": "ไอ ลอสท์ เดอะ เกม แอม โซ แซด", "acceptedAnswers": ["okay to lose", "it's okay if you lose"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child losing game sad",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-win"]
+      "tags": ["play", "look-alike-win", "look-alike-team"]
     },
     {
       "id": "rules",

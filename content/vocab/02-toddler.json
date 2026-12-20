@@ -1359,7 +1359,7 @@
       "audioSentenceSlow": "audio/sentences/slow/throw.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-throw"]
     },
     {
       "id": "kick",
