@@ -2474,6 +2474,21 @@
         · media:check ผิดพลาด 0 · ภาพที่บันทึกตรวจด้วยแผ่นรวม c-4e แล้ว · เกมในบท: 021 mini-role-play 8/8 · 022–025 ต้องใช้เสียง
         · แชททดสอบรอบ 1: ไม่ผ่าน (tag เท่านั้น · ภาพทุกใบผ่าน) → coconut +drink (หลอด) · pumpkin +orange · sweet +fruit, +lemon · salty + cracker (S2) look-alike-cracker ใหม่ ·
           lunch, delicious +noodles (ร่วมกับ eat S1, hungry S2) · onion + potato (S2) look-alike-onion-potato ใหม่ · taste +stir-mix (ข้อสังเกต) · ไม่แก้: oven-mitt สีน้ำตาลเทา (ประโยคบอกสีแดง)
+  - [x] 13.3.4f ภาพบท 026–029 (32/32 คำ · ห้องในบ้าน/ห้องนอน/อาบน้ำ/เก็บของ) — แชททดสอบผ่าน 2026-12-20 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 026: living-room โซฟาโต๊ะกลาง · bedroom ห้องนอนเด็กสีชมพู · dining-room โต๊ะอาหารจัดจาน · garage บ้านมีโรงรถ · yard บ้านสนามหญ้า · hallway ทางเดินประตูเปิด ·
+          roof หลังคาบ้านหลายหลัง · floor เด็กชายนอนเล่นบนพื้น (voice female → male) · look-alike-house-outside ใหม่ (garage, yard, roof, home S2)
+        · 027: drawer มือเปิดลิ้นชักไม้ · curtain ผ้าม่านหน้าต่าง · toy-box กล่องใสใส่ของเล่น · nightlight โคมไฟเห็ดเรืองแสง (+look-alike-mushroom) ·
+          poster กรอบขาวบนผนังเหนือโต๊ะ (ภาพแรกโปสเตอร์มีข้อความ → เปลี่ยน) · hook ถุงผ้าแขวนตะขอ · wall ผนังอิฐขาว · cushion เก้าอี้นวมมีหมอนอิง (+look-alike-chair) · look-alike-hook ใหม่ (hook, hang-up)
+        · 028: shampoo ขวดแชมพูกับสบู่บนผ้า (+look-alike-towel, look-alike-soap ใหม่ ร่วมกับ soap S1) · washcloth ผ้าขนหนูพับซ้อน · faucet ก๊อกอ่างล้างหน้า · drain อ่างอาบน้ำมีรูระบาย (+bath) ·
+          toilet ชักโครก (+bath) · hair-dryer ผู้หญิงเป่าผม · rubber-duck เป็ดยางลอยน้ำ · scrub แปรงขัดบนฝ่ามือ (+hair-tools)
+        · 029: tidy-up เด็กหญิงดูดฝุ่นห้อง (look-alike-vacuum ใหม่ ร่วมกับ vacuum S2) · put-away เด็กเก็บชอล์กใส่กล่อง (+chalk) · hang-up ตะขอแขวนผ้า · sort ชิ้นไม้รูปดาว/ดอกไม้เรียงตามสี ·
+          recycle ขวดพลาสติกกอง · dustpan ที่ตักผงชมพูกับแปรง (+flower) · garbage ถังขยะเขียว (ภาพแรกกองขยะมีถุงขนมมีตัวหนังสือ → เปลี่ยน) · neat เสื้อผ้าพับเรียบ (+towel)
+        · media:check ผิดพลาด 0 · ภาพที่บันทึกตรวจด้วยแผ่นรวม c-4f แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน → tidy-up (เสื้อ/โซฟามีตัวอักษร · โลโก้ที่ดูดฝุ่น · ดูเป็น vacuum) → เด็กเล็กสองคนถูพื้นกวาดทางเดิน (tidy-up.v2 · voice female → male ·
+          เอา look-alike-vacuum ออก +look-alike-broom) · drawer (แขนมีรอยสัก ตู้เก่าสกปรก) → ตู้ลิ้นชักขาวสะอาด (drawer.v2) ·
+          tag: hair (S1) +hair-tools · blanket (S1) +towel · wash (S1) +sink · yard + grass (S1) look-alike-grass ใหม่ · floor +book · scrub +hand ·
+          dining-room + plate (S2) look-alike-plate ใหม่ · poster + wall look-alike-wall ใหม่ · sort + star (S1) look-alike-star ใหม่ ·
+          ไม่แก้ (หมายเหตุเล็ก): put-away เสื้อมีตัวอักษรบางส่วนที่ขอบภาพ · toilet โลโก้เล็กมากที่แผ่นกด · shampoo สบู่เด่นกว่าขวด (มี tag soap แล้ว)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

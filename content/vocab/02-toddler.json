@@ -1875,7 +1875,7 @@
       "audioPhraseSlow": "audio/phrases/slow/plate.mp3",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup"]
+      "tags": ["cleanup", "look-alike-plate"]
     },
     {
       "id": "napkin",
@@ -4336,7 +4336,7 @@
       "audioPhraseSlow": "audio/phrases/slow/home.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-house-outside"]
     },
     {
       "id": "restaurant",
@@ -7027,7 +7027,7 @@
       "audioPhraseSlow": "audio/phrases/slow/vacuum.mp3",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-vacuum"]
     },
     {
       "id": "dishes",

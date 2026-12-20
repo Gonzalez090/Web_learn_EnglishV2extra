@@ -2933,7 +2933,7 @@
       "searchQuery": "dining room table",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-table"]
+      "tags": ["house", "look-alike-table", "look-alike-plate"]
     },
     {
       "id": "garage",
@@ -2951,7 +2951,7 @@
       "searchQuery": "house garage door open with car",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-car"]
+      "tags": ["house", "look-alike-car", "look-alike-house-outside"]
     },
     {
       "id": "yard",
@@ -2969,7 +2969,7 @@
       "searchQuery": "backyard with grass and fence",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-house-outside", "look-alike-grass"]
     },
     {
       "id": "hallway",
@@ -3005,7 +3005,7 @@
       "searchQuery": "house red roof",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-house-outside"]
     },
     {
       "id": "floor",
@@ -3019,11 +3019,11 @@
       "phrase": {"en": "My toys are on the floor.", "th": "ของเล่นของฉันอยู่บนพื้น", "thaiPhonetic": "มาย-ทอยส์-อาร์-ออน-เดอะ-ฟลอร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Where are all your toys?", "th": "ของเล่นของหนูอยู่ไหนหมดจ๊ะ", "thaiPhonetic": "แวร์ อาร์ ออล ยัวร์ ทอยส์", "acceptedAnswers": ["on the floor", "the floor", "floor"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "toys on wooden floor",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-toy"]
+      "tags": ["house", "look-alike-toy", "look-alike-book"]
     },
     {
       "id": "drawer",
@@ -3095,7 +3095,7 @@
       "searchQuery": "glowing nightlight kids room",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house", "look-alike-lamp"]
+      "tags": ["house", "look-alike-lamp", "look-alike-mushroom"]
     },
     {
       "id": "poster",
@@ -3113,7 +3113,7 @@
       "searchQuery": "poster on bedroom wall",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-wall"]
     },
     {
       "id": "hook",
@@ -3131,7 +3131,7 @@
       "searchQuery": "coat hook on wall",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house", "look-alike-bag"]
+      "tags": ["house", "look-alike-bag", "look-alike-hook"]
     },
     {
       "id": "wall",
@@ -3149,7 +3149,7 @@
       "searchQuery": "colorful painted wall",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-wall"]
     },
     {
       "id": "cushion",
@@ -3167,7 +3167,7 @@
       "searchQuery": "soft cushion",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house", "look-alike-pillow"]
+      "tags": ["house", "look-alike-pillow", "look-alike-chair"]
     },
     {
       "id": "shampoo",
@@ -3185,7 +3185,7 @@
       "searchQuery": "child hair washing shampoo",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-bath"]
+      "tags": ["bath", "look-alike-bath", "look-alike-towel", "look-alike-soap"]
     },
     {
       "id": "washcloth",
@@ -3239,7 +3239,7 @@
       "searchQuery": "water going down drain",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-sink"]
+      "tags": ["bath", "look-alike-sink", "look-alike-bath"]
     },
     {
       "id": "toilet",
@@ -3257,7 +3257,7 @@
       "searchQuery": "white toilet",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-potty"]
+      "tags": ["bath", "look-alike-potty", "look-alike-bath"]
     },
     {
       "id": "hair-dryer",
@@ -3311,7 +3311,7 @@
       "searchQuery": "child scrubbing in bath",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-bath"]
+      "tags": ["bath", "look-alike-bath", "look-alike-hair-tools", "look-alike-hand"]
     },
     {
       "id": "tidy-up",
@@ -3325,11 +3325,11 @@
       "phrase": {"en": "Let's tidy up your room.", "th": "มาเก็บห้องให้เรียบร้อยกัน", "thaiPhonetic": "เล็ทส์-ไท-ดี้-อัพ-ยัวร์-รูม"},
       "rolePlay": {"characterId": "sister-lily", "en": "Oh no, my room is so messy!", "th": "แย่แล้ว ห้องพี่รกมากเลย", "thaiPhonetic": "โอ โน มาย รูม อิซ โซ เม็ส-ซี่", "acceptedAnswers": ["let's tidy up", "tidy up your room"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child tidying up toys",
       "stage": 3,
       "lesson": "029-cleaning-up",
-      "tags": ["chores", "look-alike-clean-dirty"]
+      "tags": ["chores", "look-alike-clean-dirty", "look-alike-broom"]
     },
     {
       "id": "put-away",
@@ -3347,7 +3347,7 @@
       "searchQuery": "child putting toys in box",
       "stage": 3,
       "lesson": "029-cleaning-up",
-      "tags": ["chores", "look-alike-box"]
+      "tags": ["chores", "look-alike-box", "look-alike-chalk"]
     },
     {
       "id": "hang-up",
@@ -3365,7 +3365,7 @@
       "searchQuery": "child hanging coat on hook",
       "stage": 3,
       "lesson": "029-cleaning-up",
-      "tags": ["chores", "look-alike-hanger"]
+      "tags": ["chores", "look-alike-hanger", "look-alike-hook"]
     },
     {
       "id": "sort",
@@ -3383,7 +3383,7 @@
       "searchQuery": "child sorting colored blocks",
       "stage": 3,
       "lesson": "029-cleaning-up",
-      "tags": ["chores", "look-alike-block"]
+      "tags": ["chores", "look-alike-block", "look-alike-star"]
     },
     {
       "id": "recycle",
@@ -3419,7 +3419,7 @@
       "searchQuery": "broom and dustpan",
       "stage": 3,
       "lesson": "029-cleaning-up",
-      "tags": ["chores", "look-alike-broom"]
+      "tags": ["chores", "look-alike-broom", "look-alike-flower"]
     },
     {
       "id": "garbage",
@@ -3455,7 +3455,7 @@
       "searchQuery": "neat tidy kids room",
       "stage": 3,
       "lesson": "029-cleaning-up",
-      "tags": ["chores", "look-alike-clean-dirty"]
+      "tags": ["chores", "look-alike-clean-dirty", "look-alike-towel"]
     },
     {
       "id": "goat",

@@ -318,7 +318,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hair.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-hair-tools"]
     },
     {
       "id": "head",
@@ -848,7 +848,7 @@
       "audioSentenceSlow": "audio/sentences/slow/soap.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-soap"]
     },
     {
       "id": "towel",
@@ -908,7 +908,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wash.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-sink"]
     },
     {
       "id": "wet",
@@ -1458,7 +1458,7 @@
       "audioSentenceSlow": "audio/sentences/slow/blanket.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-towel"]
     },
     {
       "id": "moon",
@@ -1498,7 +1498,7 @@
       "audioSentenceSlow": "audio/sentences/slow/star.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-star"]
     },
     {
       "id": "night",
@@ -2076,7 +2076,7 @@
       "audioSentenceSlow": "audio/sentences/slow/grass.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-grass"]
     },
     {
       "id": "sky",
