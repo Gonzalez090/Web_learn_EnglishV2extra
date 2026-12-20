@@ -2475,6 +2475,11 @@
         · แชททดสอบรอบ 1: ไม่ผ่าน (tag เท่านั้น · ภาพทุกใบผ่าน) → coconut +drink (หลอด) · pumpkin +orange · sweet +fruit, +lemon · salty + cracker (S2) look-alike-cracker ใหม่ ·
           lunch, delicious +noodles (ร่วมกับ eat S1, hungry S2) · onion + potato (S2) look-alike-onion-potato ใหม่ · taste +stir-mix (ข้อสังเกต) · ไม่แก้: oven-mitt สีน้ำตาลเทา (ประโยคบอกสีแดง)
   - [x] 13.3.4f ภาพบท 026–029 (32/32 คำ · ห้องในบ้าน/ห้องนอน/อาบน้ำ/เก็บของ) — แชททดสอบผ่าน 2026-12-20 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+  - [x] 13.3.4f2 ปรับ 2 ภาพที่ "รับได้แต่ยังไม่สมบูรณ์" จาก 13.3.4f (ผู้ใช้สั่ง 2026-12-20 ให้ปรับให้ดีที่สุด) — แชททดสอบผ่าน 2026-12-20
+        · tidy-up.v3: ตัดขอบบน 70 px แล้วต่อพื้นล่าง 40 px (สะท้อนภาพพื้นไม้) → 600×450 (4:3) หัวไม้ถูพื้นอยู่เหนือแถบ "ฟังแล้วลองเดาความหมาย" บนการ์ด
+        · drawer.v3: ตัดซ้าย 215 px (ผ้าม่านออก) แล้วต่อผนังซ้าย/ขวา (copy ขอบ) → 520×390 (4:3) · ขาตู้ยังอยู่ใต้แถบ แต่ลิ้นชักเห็นชัดทั้งสองชั้น
+        · บันทึกเป็น version ใหม่ด้วย scratchpad recrop.ts (convertToWebp + nextFreeImagePath + manifestStore · คง source Pixabay เดิม) · git rm ไฟล์ .v2 · media:check ผิดพลาด 0
+        · แชททดสอบ: จอกว้างหัวไม้ถูพื้นพ้นแถบ · รอยต่อสะท้อนอยู่ใต้แถบพอดี · drawer ผนังต่อกลมกลืน · หมายเหตุ: จอแคบจริง (< sm) แถบอยู่ใต้ภาพ ไม่ลอยทับ (vocab-card) จึงไม่บังภาพ
         · 026: living-room โซฟาโต๊ะกลาง · bedroom ห้องนอนเด็กสีชมพู · dining-room โต๊ะอาหารจัดจาน · garage บ้านมีโรงรถ · yard บ้านสนามหญ้า · hallway ทางเดินประตูเปิด ·
           roof หลังคาบ้านหลายหลัง · floor เด็กชายนอนเล่นบนพื้น (voice female → male) · look-alike-house-outside ใหม่ (garage, yard, roof, home S2)
         · 027: drawer มือเปิดลิ้นชักไม้ · curtain ผ้าม่านหน้าต่าง · toy-box กล่องใสใส่ของเล่น · nightlight โคมไฟเห็ดเรืองแสง (+look-alike-mushroom) ·
