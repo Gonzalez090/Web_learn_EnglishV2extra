@@ -4049,7 +4049,7 @@
       "searchQuery": "park pond with ducks",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-duck"]
+      "tags": ["nature", "look-alike-duck", "look-alike-flower", "look-alike-tree"]
     },
     {
       "id": "path",
@@ -4067,7 +4067,7 @@
       "searchQuery": "park path through trees",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-walk"]
+      "tags": ["nature", "look-alike-walk", "look-alike-tree"]
     },
     {
       "id": "bridge",
@@ -4085,7 +4085,7 @@
       "searchQuery": "small wooden bridge in park",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-tree"]
     },
     {
       "id": "fountain",
@@ -4121,7 +4121,7 @@
       "searchQuery": "green bush",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-grass"]
     },
     {
       "id": "leaf",
@@ -4157,7 +4157,7 @@
       "searchQuery": "green grassy hill",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-grass", "look-alike-tree"]
     },
     {
       "id": "fence",
@@ -4193,7 +4193,7 @@
       "searchQuery": "seeds in hand",
       "stage": 3,
       "lesson": "037-in-the-garden",
-      "tags": ["garden"]
+      "tags": ["garden", "look-alike-hand"]
     },
     {
       "id": "plant",
@@ -4211,7 +4211,7 @@
       "searchQuery": "small green plant in pot",
       "stage": 3,
       "lesson": "037-in-the-garden",
-      "tags": ["garden", "look-alike-flower"]
+      "tags": ["garden", "look-alike-flower", "look-alike-sprout"]
     },
     {
       "id": "garden",
@@ -4247,7 +4247,7 @@
       "searchQuery": "child with watering can",
       "stage": 3,
       "lesson": "037-in-the-garden",
-      "tags": ["garden"]
+      "tags": ["garden", "look-alike-flower"]
     },
     {
       "id": "sunflower",
@@ -4319,7 +4319,7 @@
       "searchQuery": "seedling growing stages",
       "stage": 3,
       "lesson": "037-in-the-garden",
-      "tags": ["garden", "look-alike-flower"]
+      "tags": ["garden", "look-alike-flower", "look-alike-sprout"]
     },
     {
       "id": "ocean",
@@ -4337,7 +4337,7 @@
       "searchQuery": "blue ocean waves",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-sand"]
     },
     {
       "id": "shell",
@@ -4391,7 +4391,7 @@
       "searchQuery": "orange starfish on sand",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea", "look-alike-shell"]
+      "tags": ["sea", "look-alike-shell", "look-alike-star"]
     },
     {
       "id": "seagull",
@@ -4463,7 +4463,7 @@
       "searchQuery": "small tropical island",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-sand", "look-alike-boat"]
     },
     {
       "id": "sunset",
@@ -4481,7 +4481,7 @@
       "searchQuery": "orange sunset sky",
       "stage": 3,
       "lesson": "039-the-sky-at-night",
-      "tags": ["sky", "look-alike-sunset"]
+      "tags": ["sky", "look-alike-sunset", "look-alike-sun"]
     },
     {
       "id": "sunrise",
@@ -4499,7 +4499,7 @@
       "searchQuery": "sunrise over hills",
       "stage": 3,
       "lesson": "039-the-sky-at-night",
-      "tags": ["sky", "look-alike-sunset"]
+      "tags": ["sky", "look-alike-sunset", "look-alike-sun"]
     },
     {
       "id": "planet",

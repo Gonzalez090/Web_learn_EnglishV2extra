@@ -1996,7 +1996,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sun.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-sun"]
     },
     {
       "id": "rain",

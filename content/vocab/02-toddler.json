@@ -599,7 +599,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rocket.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-space"]
     },
     {
       "id": "chair",
