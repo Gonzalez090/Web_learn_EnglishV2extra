@@ -64,6 +64,7 @@ export function GameResult({
   lessonXp = 0,
   mini = false,
   xpUsedToday = false,
+  homeHref = "/",
 }: {
   headingRef?: React.Ref<HTMLHeadingElement>;
   summary: GameSummary;
@@ -83,12 +84,14 @@ export function GameResult({
   mini?: boolean;
   /** มินิเกม (7.6.2): วันนี้ได้ XP เกมนี้ไปแล้ว (บัญชีได้ 0) → บอกใต้ผลว่าพรุ่งนี้ได้อีก */
   xpUsedToday?: boolean;
+  /** ปุ่มกลับหน้าหลัก (ค่าเริ่ม "/") — หน้า dev ui-preview ส่งรายการบทแทน (13.3.4a2) */
+  homeHref?: string;
 }) {
   const t = useTranslations("game.result");
   const tLesson = useTranslations("lesson.finished");
   const percent = summary.total > 0 ? Math.round((summary.correct / summary.total) * 100) : 0;
   const SaveIcon = saveStatus ? SAVE_ICON[saveStatus] : null;
-  const back = mini ? { href: "/games", label: t("backToGames") } : { href: "/", label: t("home") };
+  const back = mini ? { href: "/games", label: t("backToGames") } : { href: homeHref, label: t("home") };
   const pending = xpAwarded === "pending" || lessonXp === "pending";
   // หน้าสรุปรวม: ช่อง XP = XP เกม + XP จบบท (ตรงกับที่บัญชีได้จริง) · บอกส่วนของจบบทใต้กล่อง
   const totalXp = pending ? 0 : (xpAwarded ?? summary.xp) + lessonXp;
@@ -107,6 +110,7 @@ export function GameResult({
         <>
           <ResultHero
             exitLabel={t("home")}
+            exitHref={homeHref}
             badge={lesson.stageLabel}
             headingRef={headingRef}
             title={tLesson("title")}
@@ -198,7 +202,7 @@ export function GameResult({
           </Button>
           {nextLessonHref && (
             <Link
-              href="/"
+              href={homeHref}
               className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "h-auto min-h-12 w-full py-2 whitespace-normal" }))}
             >
               <HouseIcon aria-hidden />

@@ -91,6 +91,8 @@ export type LessonPlayerProps = {
   unlock?: UnlockContext;
   /** ลิงก์แผนที่บทของ stage นี้ (ปุ่มกลับเมื่อบทยังล็อก) */
   mapHref?: string;
+  /** ปลายทางปุ่มออก/กลับหน้าหลัก (ค่าเริ่ม "/") — หน้า dev ui-preview ส่งรายการบทของ stage (13.3.4a2) */
+  exitHref?: string;
 };
 
 const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
@@ -100,6 +102,7 @@ const STICKY_BAR_SCROLL_GAP = 16;
 
 export function LessonPlayer(props: LessonPlayerProps) {
   const { stage, lessonSlug, cards, textMode } = props;
+  const exitHref = props.exitHref ?? "/";
   const t = useTranslations("lesson");
   const [phase, setPhase] = useState<Phase>("intro");
   const [index, setIndex] = useState(0);
@@ -278,7 +281,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   // ระหว่างเรียน (6.8.6): ปุ่มออกเป็นไอคอนกากบาท (spec อนุญาตปุ่ม "ปิด" ไอคอนอย่างเดียว + aria-label + tooltip)
   const exitIcon = (
     <Link
-      href="/"
+      href={exitHref}
       aria-label={t("exit")}
       title={t("exit")}
       className={cn(buttonVariants({ variant: "outline", size: "icon", className: "shrink-0 bg-card" }))}
@@ -288,7 +291,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   );
 
   const exitLink = (
-    <Link href="/" className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "self-start" }))}>
+    <Link href={exitHref} className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "self-start" }))}>
       <LogOutIcon aria-hidden />
       {t("exit")}
     </Link>
@@ -317,7 +320,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   if (phase === "games") {
     return (
       <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
-        <LessonGames key={gameRun} plan={gamePlan} pool={gamePool} textMode={textMode} exitHref="/" onFinish={onGamesDone} />
+        <LessonGames key={gameRun} plan={gamePlan} pool={gamePool} textMode={textMode} exitHref={exitHref} onFinish={onGamesDone} />
       </div>
     );
   }
@@ -333,6 +336,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
           wrongCards={summary.wrongItemIds.flatMap((id) => byId.get(id) ?? [])}
           textMode={textMode}
           nextLessonHref={props.nextLessonHref}
+          homeHref={exitHref}
           onPlayAgain={() => startGames(false)}
           // ต่อจากการเรียน = สถานะบันทึกผลบท (บัญชี/ในเครื่อง) · เล่นเกมอย่างเดียว = สถานะบันทึกคะแนนเกม (เฉพาะบัญชี)
           saveStatus={gamesAfterLearning ? saveStatus : gameSaveStatus}
@@ -371,6 +375,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
           lessonDone={lessonDone}
           onPlayGames={() => startGames(true)}
           onRestart={start}
+          homeHref={exitHref}
         />
       </div>
     );
@@ -470,7 +475,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
             style={{ width: `${((index + 1) / steps.length) * 100}%` }}
           />
         </div>
-        <StudyTimerBadge compact />
+        {/* ไม่บันทึกผล (หน้า dev) = ไม่นับเวลาเรียนเข้าบัญชีด้วย (แชททดสอบ 13.3.4a2) */}
+        {props.saveResults !== false && <StudyTimerBadge compact />}
       </div>
 
       <div className="flex flex-col gap-2">

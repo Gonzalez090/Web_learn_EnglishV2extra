@@ -2393,6 +2393,20 @@
         · แชททดสอบรอบ 2: ผ่าน · แก้ตามข้อแนะนำก่อน commit: sausage.v2 ขาวซีด (อาจอ่านเป็นขนมปัง) → ไส้กรอกสีน้ำตาลทอดในกระทะ (sausage.v3) ·
           early searchQuery → "wake up early alarm sun" (ตรงภาพ) · ข้อสังเกตรับได้: ประโยคตัวอย่าง early เป็นเรื่องมาก่อนเวลา แต่ภาพตรงวลีการ์ดเรื่องตื่นเช้า ·
           หน้าบท S3 ยังล็อกในบัญชีจริง → แชททดสอบจำลองกรอบการ์ด 4:3 แทน (ตัดขอบนิดเดียว ดูรู้เรื่อง)
+  - [x] 13.3.4a2 หน้า dev เปิดบทจริงทุก Stage ทุกบท (โค้ด · ผู้ใช้ขอ 2026-12-20 ให้แชททดสอบดูได้ทุกบท) — แชททดสอบผ่าน 2026-12-20 (รอบ 3 · preview ไม่มี POST ใดๆ · หน้าจริง/มินิเกมกลับปลายทางเดิม)
+        · /dev/ui-preview ส่วนใหม่บนสุด: ปุ่มเลือก Stage (เฉพาะ stage ที่มีบท) → ?lessons=<stage> รายการบท → ?lesson=<stage>/<บท> หน้าบทจริง
+          (LessonPlayer ข้อมูลจริง: การ์ด บทสนทนา เกม · saveResults=false · ไม่ส่ง unlock = ไม่เช็คล็อก · ปุ่มบทถัดไป/แผนที่ วนอยู่ในหน้า preview)
+        · ไม่แตะหน้าบทจริงและกติกาล็อก (server ยังปฏิเสธผลบทที่ล็อก) · dev-only (page.dev.tsx — production 404)
+        · ไฟล์: ui-preview/real-lesson-section.tsx (ใหม่) · page.dev.tsx · i18n th/en (realLesson*) · lesson-player · lesson-finish · game-result · tsc + eslint ผ่าน ·
+          curl: ?lessons=03-preschool 100 ลิงก์ · ?lesson=03-preschool/004 ภาพ early.v2 อยู่ในหน้า · ?lesson=bad/x กลับเป็นรายการ
+        · แชททดสอบรอบ 1: ไม่ผ่าน → (1) ข้อความ note ขึ้นเป็นชื่อคีย์ (next-intl UNCLOSED_TAG จาก "<stage>/<บท>") → เลิกใช้ < > ·
+          (2) ปุ่มออก/กลับหน้าหลัก (หน้าเริ่มบท กากบาท หน้าจบบท หน้าผลเกม ออกจากเกม) ไป /th → LessonPlayer prop exitHref (ค่าเริ่ม "/")
+          ส่งต่อ LessonGames / LessonFinish.homeHref / GameResult.homeHref · หน้า preview ใช้รายการบทของ stage ·
+          (3) เวลาเรียนถูกนับ (POST /api/study-time · ~2 นาทีในบัญชีจริง) → saveResults=false ไม่ mount StudyTimerBadge (ไม่ activate ตัวนับ) ·
+          ผ่าน: ไม่ติดล็อก · XP/ทบทวน/ความคืบหน้าไม่เปลี่ยน · บทถัดไปอยู่ใน preview · หน้าบทจริงยังล็อก · ส่วนอื่นของ ui-preview ปกติ ·
+          ข้อสังเกต (ไม่แก้): หน้าผลใน preview แสดง XP ตามกติกา (+100) แม้บัญชีไม่ได้ — เหมือนบทจำลองเดิม
+        · แชททดสอบรอบ 2: เหลือกากบาทมุมบนหน้าสรุป (ResultHero) ไป /th → LessonFinish/GameResult ส่ง exitHref={homeHref} ให้ ResultHero ·
+          ผ่าน: note th/en · ออก/กลับ ไปรายการบท · preview ไม่มี POST /api ใดๆ (เวลา/XP/ความคืบหน้าเท่าเดิม) · หน้าบทจริงนับเวลาปกติ · มินิเกมกลับ /games
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

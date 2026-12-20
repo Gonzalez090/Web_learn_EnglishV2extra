@@ -55,6 +55,7 @@ export function LessonFinish({
   lessonDone,
   onPlayGames,
   onRestart,
+  homeHref = "/",
 }: {
   headingRef: React.Ref<HTMLHeadingElement>;
   /** "Stage 1 · บทที่ 3" */
@@ -72,6 +73,8 @@ export function LessonFinish({
   lessonDone: boolean;
   onPlayGames: () => void;
   onRestart: () => void;
+  /** ปุ่มกลับหน้าหลัก (ค่าเริ่ม "/") — หน้า dev ui-preview ส่งรายการบทแทน (13.3.4a2) */
+  homeHref?: string;
 }) {
   const t = useTranslations("lesson.finished");
   const SaveIcon = saveStatus ? SAVE_ICON[saveStatus] : null;
@@ -83,6 +86,7 @@ export function LessonFinish({
 
       <ResultHero
         exitLabel={t("home")}
+        exitHref={homeHref}
         badge={stageLabel}
         headingRef={headingRef}
         title={gameCount > 0 ? t("titleLearned") : t("title")}
@@ -137,7 +141,7 @@ export function LessonFinish({
             {t("restart")}
           </Button>
           <Link
-            href="/"
+            href={homeHref}
             className={cn(buttonVariants({ variant: "ghost", size: "lg", className: "h-auto min-h-12 w-full py-2 whitespace-normal" }))}
           >
             <HouseIcon aria-hidden />

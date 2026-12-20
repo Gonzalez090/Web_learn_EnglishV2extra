@@ -26,6 +26,7 @@ import { GamePreview } from "./game-preview";
 import { MicPreview } from "./mic-preview";
 import { PlaceStatusPreview } from "./place-status-preview";
 import { type PreviewLesson, RealGamePreview } from "./real-game-preview";
+import { RealLessonSection } from "./real-lesson-section";
 import { sampleDialogueTurns } from "./sample-dialogue";
 import { StopAllButton } from "./stop-all-button";
 import { TokensPreview } from "./tokens-preview";
@@ -132,6 +133,13 @@ export default async function UiPreviewPage({ params, searchParams }: DevPagePro
       </header>
 
       <StopAllButton />
+
+      <section className="flex flex-col gap-3 rounded-2xl border border-dashed p-4" aria-labelledby="preview-real-lesson">
+        {/* 13.3.4a: บทจริงทุก stage (?lesson= / ?lessons=) — searchParams อ่านใน <Suspense> */}
+        <Suspense fallback={<p className="text-base text-muted-foreground">{t("realLessonLoading")}</p>}>
+          <RealLessonSection searchParams={searchParams} locale={locale} />
+        </Suspense>
+      </section>
 
       <TokensPreview />
 
