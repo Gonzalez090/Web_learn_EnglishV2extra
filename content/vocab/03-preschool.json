@@ -4139,7 +4139,7 @@
       "searchQuery": "colorful autumn leaf",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-leaf"]
     },
     {
       "id": "hill",
@@ -4625,7 +4625,7 @@
       "searchQuery": "weather icons sun cloud rain",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-sky"]
     },
     {
       "id": "sunny",
@@ -4643,7 +4643,7 @@
       "searchQuery": "sunny day blue sky",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather", "look-alike-sunny"]
+      "tags": ["weather", "look-alike-sunny", "look-alike-sun"]
     },
     {
       "id": "rainy",
@@ -4679,7 +4679,7 @@
       "searchQuery": "cloudy gray sky",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather", "look-alike-sky"]
+      "tags": ["weather", "look-alike-sky", "look-alike-grass"]
     },
     {
       "id": "windy",
@@ -4715,7 +4715,7 @@
       "searchQuery": "foggy morning road",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-tree"]
     },
     {
       "id": "lightning",
@@ -4751,7 +4751,7 @@
       "searchQuery": "warm sunshine through window",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather", "look-alike-sunny"]
+      "tags": ["weather", "look-alike-sunny", "look-alike-tree", "look-alike-sun"]
     },
     {
       "id": "warm",
@@ -4769,7 +4769,7 @@
       "searchQuery": "warm sunny spring day kids",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-sun", "look-alike-tree", "look-alike-run", "look-alike-grass"]
     },
     {
       "id": "cool",
@@ -4783,11 +4783,11 @@
       "phrase": {"en": "It's cool today.", "th": "วันนี้อากาศเย็นสบาย", "thaiPhonetic": "อิทส์-คูล-ทู-เดย์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "It's not hot, and it's not cold. How is it today?", "th": "ไม่ร้อนแล้วก็ไม่หนาว วันนี้อากาศเป็นยังไงจ๊ะ", "thaiPhonetic": "อิทส์ น็อท ฮ็อท แอนด์ อิทส์ น็อท โคลด์ ฮาว อิซ อิท ทู-เดย์", "acceptedAnswers": ["it's cool", "cool"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "cool breezy evening",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-tree"]
     },
     {
       "id": "freezing",
@@ -4801,11 +4801,11 @@
       "phrase": {"en": "It's freezing today!", "th": "วันนี้หนาวจัดเลย", "thaiPhonetic": "อิทส์-ฟรี-ซิ่ง-ทู-เดย์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Brr! There's ice on the window! How is it today?", "th": "บรื๋อ มีน้ำแข็งเกาะหน้าต่างด้วย วันนี้อากาศเป็นยังไง", "thaiPhonetic": "เบอร์ร แดร์ส ไอซ์ ออน เดอะ วิน-โดว์ ฮาว อิซ อิท ทู-เดย์", "acceptedAnswers": ["it's freezing", "freezing"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child shivering in snow",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
-      "tags": ["weather", "look-alike-cold"]
+      "tags": ["weather", "look-alike-cold", "look-alike-hood"]
     },
     {
       "id": "fan",
@@ -4841,7 +4841,7 @@
       "searchQuery": "mother putting sunscreen on child",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
-      "tags": ["weather", "look-alike-sunny"]
+      "tags": ["weather", "look-alike-sunny", "look-alike-smiling"]
     },
     {
       "id": "sunglasses",
@@ -4855,7 +4855,7 @@
       "phrase": {"en": "It's sunny. I wear sunglasses.", "th": "แดดออก ฉันใส่แว่นกันแดด", "thaiPhonetic": "อิทส์-ซัน-นี่-ไอ-แวร์-ซัน-กลาส-ซิส"},
       "rolePlay": {"characterId": "dad-tom", "en": "The sun is so bright! What do you wear on your eyes?", "th": "แดดจ้ามากเลย หนูใส่อะไรที่ตา", "thaiPhonetic": "เดอะ ซัน อิซ โซ ไบรท์ วัท ดู ยู แวร์ ออน ยัวร์ อายส์", "acceptedAnswers": ["i wear sunglasses", "sunglasses"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child wearing sunglasses",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
@@ -4913,7 +4913,7 @@
       "searchQuery": "four seasons tree collage",
       "stage": 3,
       "lesson": "043-the-four-seasons",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-tree"]
     },
     {
       "id": "spring",
@@ -4931,7 +4931,7 @@
       "searchQuery": "spring flowers blooming",
       "stage": 3,
       "lesson": "043-the-four-seasons",
-      "tags": ["weather", "look-alike-flower"]
+      "tags": ["weather", "look-alike-flower", "look-alike-grass"]
     },
     {
       "id": "summer",
@@ -4949,7 +4949,7 @@
       "searchQuery": "summer beach kids",
       "stage": 3,
       "lesson": "043-the-four-seasons",
-      "tags": ["weather", "look-alike-sand"]
+      "tags": ["weather", "look-alike-sand", "look-alike-swim"]
     },
     {
       "id": "autumn",
@@ -4967,7 +4967,7 @@
       "searchQuery": "autumn trees colorful leaves",
       "stage": 3,
       "lesson": "043-the-four-seasons",
-      "tags": ["weather", "look-alike-tree"]
+      "tags": ["weather", "look-alike-tree", "look-alike-leaf"]
     },
     {
       "id": "winter",
@@ -4985,7 +4985,7 @@
       "searchQuery": "winter snowy landscape",
       "stage": 3,
       "lesson": "043-the-four-seasons",
-      "tags": ["weather", "look-alike-cold"]
+      "tags": ["weather", "look-alike-cold", "look-alike-coat"]
     },
     {
       "id": "snowflake",
@@ -5053,11 +5053,11 @@
       "phrase": {"en": "What should I wear today?", "th": "วันนี้ฉันควรใส่อะไรดี", "thaiPhonetic": "วัท-ชูด-ไอ-แวร์-ทู-เดย์"},
       "rolePlay": {"characterId": "mom-emma", "en": "We're going out to play in the snow!", "th": "เราจะออกไปเล่นหิมะกัน", "thaiPhonetic": "เวียร์ โก-อิ้ง เอาท์ ทู เพลย์ อิน เดอะ สโนว์", "acceptedAnswers": ["what should i wear", "what do i wear"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child choosing clothes",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-hat", "look-alike-sweater-shirt"]
     },
     {
       "id": "coat",
@@ -5071,11 +5071,11 @@
       "phrase": {"en": "It's cold, so I wear a coat.", "th": "หนาวจัง ฉันเลยใส่เสื้อโค้ท", "thaiPhonetic": "อิทส์-โคลด์-โซ-ไอ-แวร์-อะ-โค้ท"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Why are you wearing that big coat?", "th": "ทำไมหนูใส่เสื้อโค้ทตัวใหญ่ล่ะจ๊ะ", "thaiPhonetic": "วาย อาร์ ยู แวร์-ริ่ง แดท บิ๊ก โค้ท", "acceptedAnswers": ["i wear a coat", "a coat", "coat"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "kids winter coat",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes", "look-alike-raincoat-jacket"]
+      "tags": ["clothes", "look-alike-raincoat-jacket", "look-alike-coat", "look-alike-cold", "look-alike-dog"]
     },
     {
       "id": "gloves",
@@ -5111,7 +5111,7 @@
       "searchQuery": "kids swimsuit",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes", "look-alike-swim"]
+      "tags": ["clothes", "look-alike-swim", "look-alike-sand"]
     },
     {
       "id": "earmuffs",
@@ -5129,7 +5129,7 @@
       "searchQuery": "child wearing earmuffs",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes", "look-alike-cold"]
+      "tags": ["clothes", "look-alike-cold", "look-alike-coat"]
     },
     {
       "id": "hood",
@@ -5147,7 +5147,7 @@
       "searchQuery": "child wearing hoodie hood up",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes", "look-alike-raincoat-jacket"]
+      "tags": ["clothes", "look-alike-raincoat-jacket", "look-alike-hood"]
     },
     {
       "id": "vest",
@@ -5183,7 +5183,7 @@
       "searchQuery": "girls colorful tights",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes", "look-alike-pants"]
+      "tags": ["clothes", "look-alike-pants", "look-alike-shoes"]
     },
     {
       "id": "yo-yo",
