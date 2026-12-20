@@ -2494,6 +2494,19 @@
           tag: hair (S1) +hair-tools · blanket (S1) +towel · wash (S1) +sink · yard + grass (S1) look-alike-grass ใหม่ · floor +book · scrub +hand ·
           dining-room + plate (S2) look-alike-plate ใหม่ · poster + wall look-alike-wall ใหม่ · sort + star (S1) look-alike-star ใหม่ ·
           ไม่แก้ (หมายเหตุเล็ก): put-away เสื้อมีตัวอักษรบางส่วนที่ขอบภาพ · toilet โลโก้เล็กมากที่แผ่นกด · shampoo สบู่เด่นกว่าขวด (มี tag soap แล้ว)
+  - [x] 13.3.4g ภาพบท 031–034 (32/32 คำ · สัตว์ฟาร์ม/สวนสัตว์/สัตว์เลี้ยง/แมลง) — แชททดสอบผ่าน 2026-12-20 (รอบ 2 + เช็ก gorilla.v3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 031: goat แพะเต็มตัว · donkey ลาบรรทุกของเดินกับคน · rooster ไก่ตัวผู้เต็มตัว · turkey ไก่งวงแผ่หาง · goose ห่านว่ายน้ำ · lamb ลูกแกะนอนบนหญ้า ·
+          barn ภาพวาดโรงนาแดง (ภาพถ่ายโรงนาแดงใช้กับ farm S2 แล้ว) · hay ฟางม้วนกลางทุ่ง
+        · 032: kangaroo จิงโจ้กับลูก · penguin เพนกวินสองตัว · hippo ฮิปโปอ้าปาก · crocodile จระเข้นอนบนทราย · snake งูเขียว · gorilla · panda กินไผ่ · peacock นกยูงรำแพน
+        · 033: pet เด็กหญิงกอดกระต่าย · puppy ลูกหมาคาบกิ่งไม้ · kitten ลูกแมวปีนรั้วไม้ · hamster · parrot นกแก้วเขียว · turtle เต่าบนขอนไม้ · leash หมาเดินสายจูงกับเจ้าของ · cage นกฟินช์ในกรง
+        · 034: ant มดแบกเศษอาหาร · caterpillar หนอนผีเสื้อบนใบหญ้า · grasshopper ตั๊กแตนแดง · beetle ด้วงสีรุ้ง · dragonfly · squirrel กระรอกเทา · lizard กิ้งก่าบนกิ่ง · mosquito ยุงกัดผิว
+        · tag ใหม่: look-alike-reptile (crocodile, lizard) · tag เดิมจาก 13.3.1 ครอบคู่สัตว์คล้ายแล้ว (sheep, horse, chicken, duck, bird, monkey, bear, dog, mouse, bug, worm, butterfly, hide/cat)
+        · เสียงไม่ได้เปลี่ยน · media:check ผิดพลาด 0 · ภาพที่บันทึกตรวจด้วยแผ่นรวม c-4g แล้ว · เกมในบท: 035 (ทบทวน) mini-role-play 16/16 · 031–034 ต้องใช้เสียง
+        · แชททดสอบรอบ 1: ไม่ผ่าน → leash (ไม่มีสายจูงในภาพ) → ภาพวาดเด็กชายจูงหมาเห็นสายชัด · cage (ดูเป็นนก) → ภาพวาดกรงนกทั้งกรงมีนกข้างใน ·
+          tag: squirrel +look-alike-mouse · snake +look-alike-reptile ·
+          ปรับให้ตรงวลี (ผู้ใช้สั่งให้ปรับจุด "รับได้" ให้ดีที่สุด): goat แพะยืนบนหิน · kangaroo จิงโจ้กระโดด · penguin เพนกวินว่ายน้ำ · gorilla กอริลลาปีนต้นไม้ ·
+          lamb ลูกแกะกระโดดเล่น · kitten ลูกแมวปีนผ้าม่าน · mosquito ยุงลาย (ไม่เห็นเลือด) · ไม่แก้: turkey/peacock หางแผ่ (สีต่างกันมาก)
+        · แชททดสอบรอบ 2: ผ่าน (gorilla.v2 นั่งบนต้นไม้ ไม่ได้ปีน) → ปรับให้ดีที่สุด: gorilla.v3 กอริลลาจับเชือกห้อยตัวบนเสาไม้ (ท่าปีน) · media:check ผิดพลาด 0
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

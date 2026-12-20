@@ -3671,7 +3671,7 @@
       "searchQuery": "crocodile",
       "stage": 3,
       "lesson": "032-zoo-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-reptile"]
     },
     {
       "id": "snake",
@@ -3689,7 +3689,7 @@
       "searchQuery": "green snake",
       "stage": 3,
       "lesson": "032-zoo-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-reptile"]
     },
     {
       "id": "gorilla",
@@ -3995,7 +3995,7 @@
       "searchQuery": "squirrel holding nut",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs", "look-alike-tree"]
+      "tags": ["bugs", "look-alike-tree", "look-alike-mouse"]
     },
     {
       "id": "lizard",
@@ -4013,7 +4013,7 @@
       "searchQuery": "small lizard on rock",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-reptile"]
     },
     {
       "id": "mosquito",
