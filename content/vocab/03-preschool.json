@@ -35,7 +35,7 @@
       "searchQuery": "child getting out of bed morning",
       "stage": 3,
       "lesson": "001-morning-routine",
-      "tags": ["routine", "look-alike-in-bed"]
+      "tags": ["routine", "look-alike-in-bed", "look-alike-yawn"]
     },
     {
       "id": "stretch",
@@ -49,7 +49,7 @@
       "phrase": {"en": "I stretch every morning.", "th": "ฉันยืดตัวทุกเช้า", "thaiPhonetic": "ไอ-สเตร็ช-เอฟ-วรี-มอร์-นิ่ง"},
       "rolePlay": {"characterId": "dad-tom", "en": "Arms up high! What are you doing?", "th": "ยกแขนขึ้นสูงๆ หนูทำอะไรอยู่จ๊ะ", "thaiPhonetic": "อาร์มส์ อัพ ไฮ วัท อาร์ ยู ดู-อิ้ง", "acceptedAnswers": ["i stretch", "stretch"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child stretching arms morning",
       "stage": 3,
       "lesson": "001-morning-routine",
@@ -161,7 +161,7 @@
       "searchQuery": "child getting dressed",
       "stage": 3,
       "lesson": "002-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-sweater-shirt"]
     },
     {
       "id": "t-shirt",
@@ -305,7 +305,7 @@
       "searchQuery": "family breakfast table",
       "stage": 3,
       "lesson": "003-breakfast-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-egg", "look-alike-bread", "look-alike-drink"]
     },
     {
       "id": "toast",
@@ -359,7 +359,7 @@
       "searchQuery": "jar of strawberry jam",
       "stage": 3,
       "lesson": "003-breakfast-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-strawberry"]
     },
     {
       "id": "honey",
@@ -395,7 +395,7 @@
       "searchQuery": "bowl of oatmeal with fruit",
       "stage": 3,
       "lesson": "003-breakfast-time",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-banana"]
     },
     {
       "id": "sausage",
@@ -481,11 +481,11 @@
       "phrase": {"en": "We hurry every morning.", "th": "เรารีบทุกเช้า", "thaiPhonetic": "วี-เฮอ-รี่-เอฟ-วรี-มอร์-นิ่ง"},
       "rolePlay": {"characterId": "mom-emma", "en": "We always run to school! What do we do every morning?", "th": "เราวิ่งไปโรงเรียนทุกวันเลย ทุกเช้าเราทำยังไงกันจ๊ะ", "thaiPhonetic": "วี ออล-เวย์ส รัน ทู สคูล วัท ดู วี ดู เอฟ-วรี มอร์-นิ่ง", "acceptedAnswers": ["we hurry", "hurry"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "mother and child hurrying",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-bag", "look-alike-run"]
     },
     {
       "id": "late",
@@ -499,11 +499,11 @@
       "phrase": {"en": "Oh no, we are late!", "th": "แย่แล้ว เราสายแล้ว", "thaiPhonetic": "โอ-โน-วี-อาร์-เลท"},
       "rolePlay": {"characterId": "mom-emma", "en": "Look at the clock! It's eight already.", "th": "ดูนาฬิกาสิ แปดโมงแล้ว", "thaiPhonetic": "ลุค แอท เดอะ คล็อก อิทส์ เอท ออล-เร-ดี้", "acceptedAnswers": ["we are late", "we're late"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child running late looking at watch",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school", "look-alike-clock"]
+      "tags": ["school", "look-alike-clock", "look-alike-run"]
     },
     {
       "id": "early",
@@ -518,10 +518,10 @@
       "rolePlay": {"characterId": "teacher-anna", "en": "You're the first one here! When do you wake up?", "th": "หนูมาถึงคนแรกเลย ตื่นตอนไหนจ๊ะ", "thaiPhonetic": "ยัวร์ เดอะ เฟิร์สท์ วัน เฮียร์ เว็น ดู ยู เวค-อัพ", "acceptedAnswers": ["i wake up early", "early"]},
       "usage": "active",
       "voice": "female",
-      "searchQuery": "sunrise early morning",
+      "searchQuery": "wake up early alarm sun",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school", "look-alike-clock"]
+      "tags": ["school", "look-alike-clock", "look-alike-in-bed"]
     },
     {
       "id": "bus-stop",
@@ -557,7 +557,7 @@
       "searchQuery": "school gate",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school", "look-alike-door"]
+      "tags": ["school", "look-alike-door", "look-alike-fence"]
     },
     {
       "id": "ready",
@@ -575,7 +575,7 @@
       "searchQuery": "child with backpack ready to go",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-bag"]
     },
     {
       "id": "paper",
@@ -4175,7 +4175,7 @@
       "searchQuery": "wooden fence",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-fence"]
     },
     {
       "id": "seed",

@@ -2496,7 +2496,7 @@
       "audioSentenceSlow": "audio/sentences/slow/run.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-run"]
     },
     {
       "id": "clap",
