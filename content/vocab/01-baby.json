@@ -1518,7 +1518,7 @@
       "audioSentenceSlow": "audio/sentences/slow/night.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-night"]
     },
     {
       "id": "good-night",

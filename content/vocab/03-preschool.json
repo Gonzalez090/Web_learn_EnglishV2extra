@@ -6227,7 +6227,7 @@
       "searchQuery": "paying with card machine",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-checkout", "look-alike-money"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-money", "look-alike-card"]
     },
     {
       "id": "bill",
@@ -6497,7 +6497,7 @@
       "searchQuery": "bus driver smiling",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-bus", "look-alike-drive"]
     },
     {
       "id": "ticket",
@@ -6515,7 +6515,7 @@
       "searchQuery": "bus ticket",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-card"]
     },
     {
       "id": "seatbelt",
@@ -6551,7 +6551,7 @@
       "searchQuery": "passengers on bus",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-bus"]
     },
     {
       "id": "get-on",
@@ -6565,11 +6565,11 @@
       "phrase": {"en": "Let's get on the bus.", "th": "ขึ้นรถเมล์กันเถอะ", "thaiPhonetic": "เล็ทส์-เก็ท-ออน-เดอะ-บัส"},
       "rolePlay": {"characterId": "friend-leo", "en": "Look, our bus is here!", "th": "ดูสิ รถเมล์ของเรามาแล้ว", "thaiPhonetic": "ลุค อาวร์ บัส อิซ เฮียร์", "acceptedAnswers": ["get on the bus", "let's get on"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child getting on bus",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles", "look-alike-bus"]
+      "tags": ["vehicles", "look-alike-bus", "look-alike-school"]
     },
     {
       "id": "get-off",
@@ -6623,7 +6623,7 @@
       "searchQuery": "crowded bus",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-bus"]
     },
     {
       "id": "crosswalk",
@@ -6713,7 +6713,7 @@
       "searchQuery": "quiet neighborhood street",
       "stage": 3,
       "lesson": "058-road-safety",
-      "tags": ["safety", "look-alike-street"]
+      "tags": ["safety", "look-alike-street", "look-alike-car", "look-alike-night", "look-alike-house-outside"]
     },
     {
       "id": "careful",
@@ -6731,7 +6731,7 @@
       "searchQuery": "parent holding child hand street",
       "stage": 3,
       "lesson": "058-road-safety",
-      "tags": ["safety"]
+      "tags": ["safety", "look-alike-holding-hands", "look-alike-street"]
     },
     {
       "id": "safe",
@@ -6749,7 +6749,7 @@
       "searchQuery": "child holding parent hand crossing",
       "stage": 3,
       "lesson": "058-road-safety",
-      "tags": ["safety"]
+      "tags": ["safety", "look-alike-holding-hands"]
     },
     {
       "id": "honk",
@@ -6767,7 +6767,7 @@
       "searchQuery": "car honking traffic",
       "stage": 3,
       "lesson": "058-road-safety",
-      "tags": ["safety", "look-alike-car"]
+      "tags": ["safety", "look-alike-car", "look-alike-drive"]
     },
     {
       "id": "hospital",
@@ -6785,7 +6785,7 @@
       "searchQuery": "hospital building",
       "stage": 3,
       "lesson": "059-places-in-town",
-      "tags": ["places", "look-alike-doctor"]
+      "tags": ["places", "look-alike-doctor", "look-alike-emergency"]
     },
     {
       "id": "post-office",
