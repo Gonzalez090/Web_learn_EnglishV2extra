@@ -1115,7 +1115,7 @@
       "searchQuery": "child passing bowl to friend",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks", "look-alike-give-help"]
+      "tags": ["snacks", "look-alike-give-help", "look-alike-drink"]
     },
     {
       "id": "tray",
@@ -2213,7 +2213,7 @@
       "searchQuery": "child spitting toothpaste in sink",
       "stage": 3,
       "lesson": "019-at-the-dentist",
-      "tags": ["dentist", "look-alike-teeth"]
+      "tags": ["dentist", "look-alike-teeth", "look-alike-sink"]
     },
     {
       "id": "rinse",
@@ -5957,7 +5957,7 @@
       "searchQuery": "equal cups for everyone",
       "stage": 3,
       "lesson": "052-how-many",
-      "tags": ["numbers"]
+      "tags": ["numbers", "look-alike-cake"]
     },
     {
       "id": "pair",
@@ -6101,7 +6101,7 @@
       "searchQuery": "cheap toy small price tag",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-price"]
+      "tags": ["shopping", "look-alike-price", "look-alike-ball", "look-alike-money", "look-alike-toy"]
     },
     {
       "id": "save",
@@ -7343,7 +7343,7 @@
       "searchQuery": "firefighter sliding down pole",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-firefighter", "look-alike-emergency"]
     },
     {
       "id": "pilot",
@@ -8801,7 +8801,7 @@
       "searchQuery": "different size balls",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing", "look-alike-box"]
+      "tags": ["describing", "look-alike-box", "look-alike-sizes"]
     },
     {
       "id": "huge",
@@ -8873,7 +8873,7 @@
       "searchQuery": "small medium large cups",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-cafe", "look-alike-sizes"]
     },
     {
       "id": "than",
@@ -9125,7 +9125,7 @@
       "searchQuery": "house near park",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-far"]
+      "tags": ["describing", "look-alike-far", "look-alike-playground", "look-alike-house-outside"]
     },
     {
       "id": "far",
