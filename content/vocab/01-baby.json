@@ -1876,7 +1876,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bell.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-bell"]
     },
     {
       "id": "music",

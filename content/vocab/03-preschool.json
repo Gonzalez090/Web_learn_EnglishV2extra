@@ -10475,7 +10475,7 @@
       "searchQuery": "two kids playing together at home",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans"]
+      "tags": ["plans", "look-alike-block"]
     },
     {
       "id": "movie",
@@ -10493,7 +10493,7 @@
       "searchQuery": "family watching movie popcorn",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-corn"]
+      "tags": ["plans", "look-alike-corn", "look-alike-tv"]
     },
     {
       "id": "piano",
@@ -10565,7 +10565,7 @@
       "searchQuery": "kids water bottle",
       "stage": 3,
       "lesson": "092-packing-a-bag",
-      "tags": ["plans", "look-alike-bottle"]
+      "tags": ["plans", "look-alike-bottle", "look-alike-drink"]
     },
     {
       "id": "goggles",
@@ -10673,7 +10673,7 @@
       "searchQuery": "child throwing frisbee",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-throw"]
     },
     {
       "id": "skateboard",
@@ -10727,7 +10727,7 @@
       "searchQuery": "child playing hopscotch chalk",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground", "look-alike-chalk"]
+      "tags": ["playground", "look-alike-chalk", "look-alike-numbers"]
     },
     {
       "id": "monkey-bars",
@@ -10741,11 +10741,11 @@
       "phrase": {"en": "I'm going to climb the monkey bars.", "th": "ฉันจะปีนราวโหน", "thaiPhonetic": "แอม-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-มัง-กี้-บาร์ส"},
       "rolePlay": {"characterId": "dad-tom", "en": "Your arms are so strong! What are you going to climb?", "th": "แขนหนูแข็งแรงจัง จะปีนอะไร", "thaiPhonetic": "ยัวร์ อาร์มส์ อาร์ โซ สตรอง วัท อาร์ ยู โก-อิ้ง ทู ไคลมบ์", "acceptedAnswers": ["climb the monkey bars", "the monkey bars", "monkey bars"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child on monkey bars",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground", "look-alike-climb"]
+      "tags": ["playground", "look-alike-climb", "look-alike-playground"]
     },
     {
       "id": "sprinkler",
@@ -10763,7 +10763,7 @@
       "searchQuery": "kids running through sprinkler",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground", "look-alike-hose"]
+      "tags": ["playground", "look-alike-hose", "look-alike-water"]
     },
     {
       "id": "trampoline",
@@ -10781,7 +10781,7 @@
       "searchQuery": "child jumping on trampoline",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground", "look-alike-jump"]
+      "tags": ["playground", "look-alike-jump", "look-alike-playground"]
     },
     {
       "id": "jungle-gym",
@@ -10799,7 +10799,7 @@
       "searchQuery": "playground jungle gym",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground", "look-alike-climb"]
+      "tags": ["playground", "look-alike-climb", "look-alike-playground"]
     },
     {
       "id": "doorbell",
@@ -10907,7 +10907,7 @@
       "searchQuery": "child ringing bell",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-door", "look-alike-ring"]
+      "tags": ["visits", "look-alike-door", "look-alike-ring", "look-alike-bell"]
     },
     {
       "id": "invitation",
