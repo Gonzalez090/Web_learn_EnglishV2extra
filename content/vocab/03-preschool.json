@@ -5773,7 +5773,7 @@
       "phrase": {"en": "Can I buy this, please?", "th": "ขอซื้ออันนี้ได้ไหม", "thaiPhonetic": "แคน-ไอ-บาย-ดิส-พลีส"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Hello! Did you find something you like?", "th": "สวัสดีครับ เจอของที่ชอบไหมครับ", "thaiPhonetic": "เฮล-โล่ว ดิด ยู ไฟนด์ ซัม-ธิง ยู ไลค์", "acceptedAnswers": ["can i buy this", "buy this"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child buying at store",
       "stage": 3,
       "lesson": "051-at-the-store",
@@ -5813,7 +5813,7 @@
       "searchQuery": "coins",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-price"]
     },
     {
       "id": "receipt",
@@ -5831,7 +5831,7 @@
       "searchQuery": "shopping receipt",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-checkout"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-paper"]
     },
     {
       "id": "customer",
@@ -5849,7 +5849,7 @@
       "searchQuery": "customers in store",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-store"]
+      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket"]
     },
     {
       "id": "sale",
@@ -5903,7 +5903,7 @@
       "searchQuery": "shopping list paper",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-paper"]
     },
     {
       "id": "many",
@@ -5921,7 +5921,7 @@
       "searchQuery": "many apples",
       "stage": 3,
       "lesson": "052-how-many",
-      "tags": ["numbers"]
+      "tags": ["numbers", "look-alike-apple"]
     },
     {
       "id": "few",
@@ -5975,7 +5975,7 @@
       "searchQuery": "pair of socks",
       "stage": 3,
       "lesson": "052-how-many",
-      "tags": ["numbers", "look-alike-shoes"]
+      "tags": ["numbers", "look-alike-shoes", "look-alike-socks"]
     },
     {
       "id": "dozen",
@@ -6029,7 +6029,7 @@
       "searchQuery": "number 12",
       "stage": 3,
       "lesson": "052-how-many",
-      "tags": ["numbers", "look-alike-numbers"]
+      "tags": ["numbers", "look-alike-numbers", "look-alike-calendar"]
     },
     {
       "id": "twenty",
@@ -6047,7 +6047,7 @@
       "searchQuery": "number 20",
       "stage": 3,
       "lesson": "052-how-many",
-      "tags": ["numbers", "look-alike-numbers"]
+      "tags": ["numbers", "look-alike-numbers", "look-alike-money", "look-alike-win"]
     },
     {
       "id": "choose",
@@ -6061,7 +6061,7 @@
       "phrase": {"en": "Can I choose a toy?", "th": "ฉันขอเลือกของเล่นได้ไหม", "thaiPhonetic": "แคน-ไอ-ชูส-อะ-ทอย"},
       "rolePlay": {"characterId": "mom-emma", "en": "Happy birthday! Here we are at the toy shop.", "th": "สุขสันต์วันเกิดจ้ะ เรามาถึงร้านของเล่นแล้ว", "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ เฮียร์ วี อาร์ แอท เดอะ ทอย ช็อป", "acceptedAnswers": ["choose a toy", "i choose a toy"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child choosing toy in shop",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
@@ -6083,7 +6083,7 @@
       "searchQuery": "expensive price tag toy",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-price"]
+      "tags": ["shopping", "look-alike-price", "look-alike-ring"]
     },
     {
       "id": "cheap",
@@ -6119,7 +6119,7 @@
       "searchQuery": "child saving coins piggy bank",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-pig"]
     },
     {
       "id": "spend",
@@ -6155,7 +6155,7 @@
       "searchQuery": "child sharing toy with friend",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-give-help"]
+      "tags": ["shopping", "look-alike-give-help", "look-alike-ball"]
     },
     {
       "id": "return",
@@ -6191,7 +6191,7 @@
       "searchQuery": "child holding prize ribbon",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-proud"]
+      "tags": ["shopping", "look-alike-proud", "look-alike-win"]
     },
     {
       "id": "cash",
@@ -6227,7 +6227,7 @@
       "searchQuery": "paying with card machine",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-checkout"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-money"]
     },
     {
       "id": "bill",
@@ -6245,7 +6245,7 @@
       "searchQuery": "dollar bill",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-price"]
     },
     {
       "id": "purse",
@@ -6263,7 +6263,7 @@
       "searchQuery": "small coin purse",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-bag"]
+      "tags": ["shopping", "look-alike-bag", "look-alike-money"]
     },
     {
       "id": "pocket",
@@ -6281,7 +6281,7 @@
       "searchQuery": "hand in pants pocket",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-pants"]
     },
     {
       "id": "counter",
@@ -6299,7 +6299,7 @@
       "searchQuery": "store checkout counter",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-checkout"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-store", "look-alike-bag"]
     },
     {
       "id": "scanner",
@@ -10907,7 +10907,7 @@
       "searchQuery": "child ringing bell",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-door"]
+      "tags": ["visits", "look-alike-door", "look-alike-ring"]
     },
     {
       "id": "invitation",

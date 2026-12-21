@@ -1658,7 +1658,7 @@
       "audioSentenceSlow": "audio/sentences/slow/socks.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-socks"]
     },
     {
       "id": "hat",
