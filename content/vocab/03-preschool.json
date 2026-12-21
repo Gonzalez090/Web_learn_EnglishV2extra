@@ -8351,7 +8351,7 @@
       "searchQuery": "river through forest",
       "stage": 3,
       "lesson": "072-a-camping-trip",
-      "tags": ["outings"]
+      "tags": ["outings", "look-alike-river"]
     },
     {
       "id": "city",
@@ -8675,7 +8675,7 @@
       "searchQuery": "blue square shape",
       "stage": 3,
       "lesson": "076-shapes",
-      "tags": ["shapes"]
+      "tags": ["shapes", "look-alike-paper"]
     },
     {
       "id": "triangle",
@@ -8765,7 +8765,7 @@
       "searchQuery": "diamond shape kite",
       "stage": 3,
       "lesson": "076-shapes",
-      "tags": ["shapes"]
+      "tags": ["shapes", "look-alike-kite"]
     },
     {
       "id": "corner",
@@ -8801,7 +8801,7 @@
       "searchQuery": "different size balls",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-box"]
     },
     {
       "id": "huge",
@@ -8819,7 +8819,7 @@
       "searchQuery": "huge whale in the ocean",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing", "look-alike-huge"]
+      "tags": ["describing", "look-alike-huge", "look-alike-fish"]
     },
     {
       "id": "tiny",
@@ -8837,7 +8837,7 @@
       "searchQuery": "tiny thing in hand",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing", "look-alike-small"]
+      "tags": ["describing", "look-alike-small", "look-alike-bug"]
     },
     {
       "id": "giant",
@@ -8855,7 +8855,7 @@
       "searchQuery": "giant pumpkin",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing", "look-alike-huge"]
+      "tags": ["describing", "look-alike-huge", "look-alike-orange"]
     },
     {
       "id": "medium",
@@ -8891,7 +8891,7 @@
       "searchQuery": "big dog small cat comparison",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing", "look-alike-dog"]
+      "tags": ["describing", "look-alike-dog", "look-alike-hide"]
     },
     {
       "id": "wide",
@@ -8909,7 +8909,7 @@
       "searchQuery": "wide river",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-river"]
     },
     {
       "id": "deep",
@@ -8981,7 +8981,7 @@
       "searchQuery": "fluffy white clouds",
       "stage": 3,
       "lesson": "078-how-does-it-feel",
-      "tags": ["describing", "look-alike-soft"]
+      "tags": ["describing", "look-alike-soft", "look-alike-sky"]
     },
     {
       "id": "bumpy",
@@ -9089,7 +9089,7 @@
       "searchQuery": "thick book",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-thick"]
+      "tags": ["describing", "look-alike-thick", "look-alike-book"]
     },
     {
       "id": "thin",
@@ -9107,7 +9107,7 @@
       "searchQuery": "thin book",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-thick"]
+      "tags": ["describing", "look-alike-thick", "look-alike-book"]
     },
     {
       "id": "near",
@@ -9143,7 +9143,7 @@
       "searchQuery": "road to faraway mountains",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-far"]
+      "tags": ["describing", "look-alike-far", "look-alike-street"]
     },
     {
       "id": "same",
@@ -9161,7 +9161,7 @@
       "searchQuery": "two identical shoes",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-same"]
+      "tags": ["describing", "look-alike-same", "look-alike-shoes"]
     },
     {
       "id": "different",
@@ -9179,7 +9179,7 @@
       "searchQuery": "mismatched socks",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-same"]
+      "tags": ["describing", "look-alike-same", "look-alike-socks"]
     },
     {
       "id": "left",
@@ -9197,7 +9197,7 @@
       "searchQuery": "child raising left hand",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-left"]
+      "tags": ["describing", "look-alike-left", "look-alike-arrow"]
     },
     {
       "id": "right",
@@ -9215,7 +9215,7 @@
       "searchQuery": "child raising right hand",
       "stage": 3,
       "lesson": "079-opposites",
-      "tags": ["describing", "look-alike-left"]
+      "tags": ["describing", "look-alike-left", "look-alike-arrow"]
     },
     {
       "id": "who",

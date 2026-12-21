@@ -3761,7 +3761,7 @@
       "audioPhraseSlow": "audio/phrases/slow/kite.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-kite"]
     },
     {
       "id": "robot",
