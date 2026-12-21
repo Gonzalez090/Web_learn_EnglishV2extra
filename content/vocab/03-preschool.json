@@ -7361,7 +7361,7 @@
       "searchQuery": "pilot in cockpit",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-airplane", "look-alike-uniform"]
+      "tags": ["jobs", "look-alike-airplane", "look-alike-uniform", "look-alike-bag"]
     },
     {
       "id": "scientist",
@@ -7505,7 +7505,7 @@
       "searchQuery": "sunny morning bedroom window",
       "stage": 3,
       "lesson": "066-day-and-night",
-      "tags": ["time", "look-alike-sunset", "look-alike-sunny"]
+      "tags": ["time", "look-alike-sunset", "look-alike-sunny", "look-alike-cereal"]
     },
     {
       "id": "afternoon",
@@ -7523,7 +7523,7 @@
       "searchQuery": "afternoon park sunny",
       "stage": 3,
       "lesson": "066-day-and-night",
-      "tags": ["time", "look-alike-sunny"]
+      "tags": ["time", "look-alike-sunny", "look-alike-in-bed"]
     },
     {
       "id": "evening",
@@ -7541,7 +7541,7 @@
       "searchQuery": "family dinner evening",
       "stage": 3,
       "lesson": "066-day-and-night",
-      "tags": ["time", "look-alike-sunset"]
+      "tags": ["time", "look-alike-sunset", "look-alike-table"]
     },
     {
       "id": "noon",
@@ -7577,7 +7577,7 @@
       "searchQuery": "bright daytime sky",
       "stage": 3,
       "lesson": "066-day-and-night",
-      "tags": ["time", "look-alike-sunny"]
+      "tags": ["time", "look-alike-sunny", "look-alike-sky"]
     },
     {
       "id": "today",
@@ -7631,7 +7631,7 @@
       "searchQuery": "clock showing seven o'clock",
       "stage": 3,
       "lesson": "066-day-and-night",
-      "tags": ["time", "look-alike-clock"]
+      "tags": ["time", "look-alike-clock", "look-alike-calendar"]
     },
     {
       "id": "monday",
@@ -7649,7 +7649,7 @@
       "searchQuery": "child going to school with backpack",
       "stage": 3,
       "lesson": "067-days-of-the-week",
-      "tags": ["time", "look-alike-school"]
+      "tags": ["time", "look-alike-school", "look-alike-bag"]
     },
     {
       "id": "tuesday",
@@ -7703,7 +7703,7 @@
       "searchQuery": "child visiting grandmother",
       "stage": 3,
       "lesson": "067-days-of-the-week",
-      "tags": ["time", "look-alike-grandma"]
+      "tags": ["time", "look-alike-grandma", "look-alike-park"]
     },
     {
       "id": "friday",
@@ -7739,7 +7739,7 @@
       "searchQuery": "child playing outside weekend",
       "stage": 3,
       "lesson": "067-days-of-the-week",
-      "tags": ["time", "look-alike-outside"]
+      "tags": ["time", "look-alike-outside", "look-alike-ball", "look-alike-run"]
     },
     {
       "id": "sunday",
@@ -7757,7 +7757,7 @@
       "searchQuery": "family walking in park",
       "stage": 3,
       "lesson": "067-days-of-the-week",
-      "tags": ["time", "look-alike-swing"]
+      "tags": ["time", "look-alike-swing", "look-alike-park"]
     },
     {
       "id": "week",
@@ -7793,7 +7793,7 @@
       "searchQuery": "child at zoo memory",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-zoo"]
     },
     {
       "id": "tomorrow",
@@ -7811,7 +7811,7 @@
       "searchQuery": "excited child calendar tomorrow",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time", "look-alike-calendar"]
+      "tags": ["time", "look-alike-calendar", "look-alike-party", "look-alike-balloon", "look-alike-cake"]
     },
     {
       "id": "later",
@@ -7847,7 +7847,7 @@
       "searchQuery": "child waiting by window",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-window"]
     },
     {
       "id": "now",
@@ -7861,11 +7861,11 @@
       "phrase": {"en": "Let's go now!", "th": "ไปกันเดี๋ยวนี้เลย", "thaiPhonetic": "เล็ทส์-โก-นาว"},
       "rolePlay": {"characterId": "friend-leo", "en": "The bus is here! Are you ready?", "th": "รถเมล์มาแล้ว เธอพร้อมหรือยัง", "thaiPhonetic": "เดอะ บัส อิซ เฮียร์ อาร์ ยู เร็ด-ดี้", "acceptedAnswers": ["let's go right now", "go now"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child hurrying out door",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-run"]
     },
     {
       "id": "before",
@@ -7883,7 +7883,7 @@
       "searchQuery": "child washing hands before meal",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-sink"]
     },
     {
       "id": "after",
@@ -7897,11 +7897,11 @@
       "phrase": {"en": "We play after school.", "th": "เราเล่นกันหลังเลิกเรียน", "thaiPhonetic": "วี-เพลย์-อาฟ-เท่อร์-สคูล"},
       "rolePlay": {"characterId": "mom-emma", "en": "When do you play with your friends?", "th": "หนูเล่นกับเพื่อนตอนไหนจ๊ะ", "thaiPhonetic": "เว็น ดู ยู เพลย์ วิธ ยัวร์ เฟรนด์ส", "acceptedAnswers": ["after school", "we play after"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "kids playing after school",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-playground"]
     },
     {
       "id": "first",
@@ -7915,11 +7915,11 @@
       "phrase": {"en": "First, I brush my teeth.", "th": "ก่อนอื่น ฉันแปรงฟัน", "thaiPhonetic": "เฟิร์สท์-ไอ-บรัช-มาย-ทีธ"},
       "rolePlay": {"characterId": "dad-tom", "en": "It's bedtime! What do you do first?", "th": "ได้เวลานอนแล้ว หนูทำอะไรก่อน", "thaiPhonetic": "อิทส์ เบด-ไทม์ วัท ดู ยู ดู เฟิร์สท์", "acceptedAnswers": ["i brush my teeth first", "first"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child brushing teeth first step of morning routine",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-teeth"]
     },
     {
       "id": "calendar",
@@ -7973,7 +7973,7 @@
       "searchQuery": "child holding up four fingers birthday",
       "stage": 3,
       "lesson": "069-the-calendar",
-      "tags": ["time", "look-alike-hand"]
+      "tags": ["time", "look-alike-hand", "look-alike-cake", "look-alike-party"]
     },
     {
       "id": "weekend",
@@ -7991,7 +7991,7 @@
       "searchQuery": "family weekend fun",
       "stage": 3,
       "lesson": "069-the-calendar",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-tent", "look-alike-fire"]
     },
     {
       "id": "holiday",
@@ -8009,7 +8009,7 @@
       "searchQuery": "family holiday celebration",
       "stage": 3,
       "lesson": "069-the-calendar",
-      "tags": ["time", "look-alike-party"]
+      "tags": ["time", "look-alike-party", "look-alike-bag"]
     },
     {
       "id": "date",

@@ -199,7 +199,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cereal.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-cereal"]
     },
     {
       "id": "lion",
@@ -1379,7 +1379,7 @@
       "audioSentenceSlow": "audio/sentences/slow/kick.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-ball"]
     },
     {
       "id": "drop",
@@ -5302,7 +5302,7 @@
       "audioPhraseSlow": "audio/phrases/slow/slide.mp3",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-playground"]
     },
     {
       "id": "sandbox",
