@@ -7073,7 +7073,7 @@
       "searchQuery": "people different jobs",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-doctor", "look-alike-kitchen", "look-alike-tools", "look-alike-firefighter", "look-alike-police"]
     },
     {
       "id": "work",
@@ -7091,7 +7091,7 @@
       "searchQuery": "father going to work briefcase",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-office"]
     },
     {
       "id": "uniform",
@@ -7109,7 +7109,7 @@
       "searchQuery": "people in work uniforms",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-police", "look-alike-uniform"]
     },
     {
       "id": "tool",
@@ -7145,7 +7145,7 @@
       "searchQuery": "delivery person with box",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs", "look-alike-mail"]
+      "tags": ["jobs", "look-alike-mail", "look-alike-box"]
     },
     {
       "id": "hammer",
@@ -7199,7 +7199,7 @@
       "searchQuery": "office desk computer",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-office"]
     },
     {
       "id": "fire",
@@ -7253,7 +7253,7 @@
       "searchQuery": "fire hose spraying water",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-hose"]
+      "tags": ["jobs", "look-alike-hose", "look-alike-firefighter"]
     },
     {
       "id": "siren",
@@ -7307,7 +7307,7 @@
       "searchQuery": "fire station building",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-emergency"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-firefighter"]
     },
     {
       "id": "spray",
@@ -7325,7 +7325,7 @@
       "searchQuery": "spraying water from hose",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-hose"]
+      "tags": ["jobs", "look-alike-hose", "look-alike-firefighter"]
     },
     {
       "id": "pole",
@@ -7361,7 +7361,7 @@
       "searchQuery": "pilot in cockpit",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-airplane"]
+      "tags": ["jobs", "look-alike-airplane", "look-alike-uniform"]
     },
     {
       "id": "scientist",
@@ -7469,7 +7469,7 @@
       "searchQuery": "zookeeper feeding animals",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-zoo"]
+      "tags": ["jobs", "look-alike-zoo", "look-alike-giraffe"]
     },
     {
       "id": "coach",
@@ -7487,7 +7487,7 @@
       "searchQuery": "kids soccer coach whistle",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-team"]
+      "tags": ["jobs", "look-alike-team", "look-alike-whistle"]
     },
     {
       "id": "morning",

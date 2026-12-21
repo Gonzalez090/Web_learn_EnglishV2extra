@@ -1579,7 +1579,7 @@
       "audioSentenceSlow": "audio/sentences/slow/firefighter.mp3",
       "stage": 2,
       "lesson": "009-people-around-me",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-firefighter"]
     },
     {
       "id": "police-officer",
@@ -1599,7 +1599,7 @@
       "audioSentenceSlow": "audio/sentences/slow/police-officer.mp3",
       "stage": 2,
       "lesson": "009-people-around-me",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-police"]
     },
     {
       "id": "yogurt",
@@ -3899,7 +3899,7 @@
       "audioPhraseSlow": "audio/phrases/slow/whistle.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-whistle"]
     },
     {
       "id": "hi",
