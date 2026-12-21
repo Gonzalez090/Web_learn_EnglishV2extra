@@ -10975,7 +10975,7 @@
       "phrase": {"en": "I can tie my shoes by myself.", "th": "ฉันผูกเชือกรองเท้าเองได้", "thaiPhonetic": "ไอ-แคน-ไท-มาย-ชูส์-บาย-มาย-เซลฟ์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Let me help you with your shoes.", "th": "ให้แม่ช่วยเรื่องรองเท้านะจ๊ะ", "thaiPhonetic": "เล็ท มี เฮลพ์ ยู วิธ ยัวร์ ชูส์", "acceptedAnswers": ["tie my shoes", "i can tie my shoes"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child tying shoes",
       "stage": 3,
       "lesson": "096-i-can-do-it",
@@ -11015,7 +11015,7 @@
       "searchQuery": "child spreading jam on toast",
       "stage": 3,
       "lesson": "096-i-can-do-it",
-      "tags": ["self-care", "look-alike-bread"]
+      "tags": ["self-care", "look-alike-bread", "look-alike-egg"]
     },
     {
       "id": "make",
@@ -11051,7 +11051,7 @@
       "searchQuery": "child filling cup with water",
       "stage": 3,
       "lesson": "096-i-can-do-it",
-      "tags": ["self-care", "look-alike-milk"]
+      "tags": ["self-care", "look-alike-milk", "look-alike-drink", "look-alike-cafe"]
     },
     {
       "id": "flush",
@@ -11087,7 +11087,7 @@
       "searchQuery": "child setting the table",
       "stage": 3,
       "lesson": "096-i-can-do-it",
-      "tags": ["self-care", "look-alike-table"]
+      "tags": ["self-care", "look-alike-table", "look-alike-plate"]
     },
     {
       "id": "patient",
@@ -11195,7 +11195,7 @@
       "searchQuery": "kids board game turn",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-boardgame"]
+      "tags": ["friends", "look-alike-boardgame", "look-alike-dice"]
     },
     {
       "id": "again",
@@ -11249,7 +11249,7 @@
       "searchQuery": "child doing chores",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-sink", "look-alike-give-help"]
     },
     {
       "id": "clear",
@@ -11285,7 +11285,7 @@
       "searchQuery": "child loading dishwasher",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores", "look-alike-sink"]
+      "tags": ["chores", "look-alike-sink", "look-alike-plate"]
     },
     {
       "id": "rake",
@@ -11357,7 +11357,7 @@
       "searchQuery": "child helping mother",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores", "look-alike-give-help"]
+      "tags": ["chores", "look-alike-give-help", "look-alike-kitchen"]
     },
     {
       "id": "unpack",
@@ -11393,7 +11393,7 @@
       "searchQuery": "child first day kindergarten",
       "stage": 3,
       "lesson": "099-ready-for-kindergarten",
-      "tags": ["school", "look-alike-school"]
+      "tags": ["school", "look-alike-school", "look-alike-teacher"]
     },
     {
       "id": "learn",
@@ -11411,7 +11411,7 @@
       "searchQuery": "child learning in class",
       "stage": 3,
       "lesson": "099-ready-for-kindergarten",
-      "tags": ["school", "look-alike-school"]
+      "tags": ["school", "look-alike-school", "look-alike-book"]
     },
     {
       "id": "write",
@@ -11429,7 +11429,7 @@
       "searchQuery": "child writing with pencil",
       "stage": 3,
       "lesson": "099-ready-for-kindergarten",
-      "tags": ["school", "look-alike-crayon"]
+      "tags": ["school", "look-alike-crayon", "look-alike-paper"]
     },
     {
       "id": "letter",
@@ -11483,7 +11483,7 @@
       "searchQuery": "colorful numbers",
       "stage": 3,
       "lesson": "099-ready-for-kindergarten",
-      "tags": ["school", "look-alike-numbers"]
+      "tags": ["school", "look-alike-numbers", "look-alike-hand"]
     },
     {
       "id": "class",
@@ -11501,7 +11501,7 @@
       "searchQuery": "preschool class group",
       "stage": 3,
       "lesson": "099-ready-for-kindergarten",
-      "tags": ["school", "look-alike-school"]
+      "tags": ["school", "look-alike-school", "look-alike-teacher"]
     },
     {
       "id": "practice",
