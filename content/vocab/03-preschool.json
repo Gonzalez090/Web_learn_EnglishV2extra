@@ -8549,7 +8549,7 @@
       "searchQuery": "child thinking remembering",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-memory"]
+      "tags": ["feelings", "look-alike-memory", "look-alike-thinking"]
     },
     {
       "id": "forget",
@@ -9287,7 +9287,7 @@
       "searchQuery": "child shrugging how question",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words", "look-alike-shrug"]
+      "tags": ["question-words", "look-alike-shrug", "look-alike-thumbs"]
     },
     {
       "id": "which",
@@ -9305,7 +9305,7 @@
       "searchQuery": "child choosing between two toys",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words", "look-alike-toy"]
+      "tags": ["question-words", "look-alike-toy", "look-alike-apple"]
     },
     {
       "id": "question",
@@ -9323,7 +9323,7 @@
       "searchQuery": "child with question mark",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words", "look-alike-palm"]
+      "tags": ["question-words", "look-alike-palm", "look-alike-question-mark"]
     },
     {
       "id": "answer",
@@ -9341,7 +9341,7 @@
       "searchQuery": "child answering happily",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words"]
+      "tags": ["question-words", "look-alike-raise-hand"]
     },
     {
       "id": "idea",
@@ -9359,7 +9359,7 @@
       "searchQuery": "child light bulb idea",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words"]
+      "tags": ["question-words", "look-alike-lamp"]
     },
     {
       "id": "curious",
@@ -9377,7 +9377,7 @@
       "searchQuery": "curious child with magnifying glass",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions", "look-alike-thinking", "look-alike-magnifier"]
+      "tags": ["questions", "look-alike-thinking", "look-alike-magnifier", "look-alike-bug"]
     },
     {
       "id": "wonder",
@@ -9391,11 +9391,11 @@
       "phrase": {"en": "I wonder why it rains.", "th": "ฉันสงสัยว่าทำไมฝนตก", "thaiPhonetic": "ไอ-วัน-เด้อร์-วาย-อิท-เรนส์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "It's raining again! What are you thinking about?", "th": "ฝนตกอีกแล้ว หนูคิดอะไรอยู่", "thaiPhonetic": "อิทส์ เรน-นิ่ง อะ-เกน วัท อาร์ ยู ธิง-กิ้ง อะ-เบาท์", "acceptedAnswers": ["i wonder why", "wonder why it rains"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child thinking wondering",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions", "look-alike-thinking"]
+      "tags": ["questions", "look-alike-thinking", "look-alike-rain", "look-alike-window"]
     },
     {
       "id": "shadow",
@@ -9427,7 +9427,7 @@
       "phrase": {"en": "How does an echo work?", "th": "เสียงสะท้อนเกิดขึ้นยังไง", "thaiPhonetic": "ฮาว-ดัส-แอน-เอ็ค-โค่-เวิร์ค"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Hello! Hello! Did you hear my voice come back?", "th": "ฮัลโหล ฮัลโหล ได้ยินเสียงปู่สะท้อนกลับมาไหม", "thaiPhonetic": "เฮล-โล่ว เฮล-โล่ว ดิด ยู เฮียร์ มาย วอยซ์ คัม แบ็ค", "acceptedAnswers": ["an echo", "echo"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child shouting into cave",
       "stage": 3,
       "lesson": "082-why-questions",
@@ -9665,7 +9665,7 @@
       "searchQuery": "child guessing blindfold game",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-thinking", "look-alike-memory"]
     },
     {
       "id": "clue",
@@ -9701,7 +9701,7 @@
       "searchQuery": "grandpa telling riddle to child",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-question-mark"]
     },
     {
       "id": "secret",
@@ -9773,7 +9773,7 @@
       "searchQuery": "confident child raising hand",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-raise-hand"]
     },
     {
       "id": "wrong",
@@ -9791,7 +9791,7 @@
       "searchQuery": "shoes on wrong feet",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions", "look-alike-shoes"]
+      "tags": ["questions"]
     },
     {
       "id": "cafe",
