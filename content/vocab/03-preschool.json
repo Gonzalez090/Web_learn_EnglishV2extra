@@ -10241,7 +10241,7 @@
       "searchQuery": "family polite dinner table",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-table", "look-alike-soup"]
     },
     {
       "id": "excuse-me",
@@ -10259,7 +10259,7 @@
       "searchQuery": "child politely raising hand at table",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners", "look-alike-palm"]
+      "tags": ["manners", "look-alike-palm", "look-alike-raise-hand", "look-alike-drink"]
     },
     {
       "id": "chew",
@@ -10367,7 +10367,7 @@
       "searchQuery": "child holding out bowl for more",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners"]
+      "tags": ["manners", "look-alike-plate", "look-alike-noodles"]
     },
     {
       "id": "plan",
@@ -10385,7 +10385,7 @@
       "searchQuery": "family planning on calendar",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans"]
+      "tags": ["plans", "look-alike-art"]
     },
     {
       "id": "hiking",
@@ -10457,7 +10457,7 @@
       "searchQuery": "kids sleepover pajamas",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-in-bed"]
+      "tags": ["plans", "look-alike-in-bed", "look-alike-tent"]
     },
     {
       "id": "playdate",
@@ -10817,7 +10817,7 @@
       "searchQuery": "child pressing doorbell",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-door"]
+      "tags": ["visits", "look-alike-door", "look-alike-bell"]
     },
     {
       "id": "host",
@@ -10835,7 +10835,7 @@
       "searchQuery": "host welcoming guests at door",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-door"]
+      "tags": ["visits", "look-alike-door", "look-alike-present"]
     },
     {
       "id": "bring",
@@ -10853,7 +10853,7 @@
       "searchQuery": "child bringing cake to friend",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-cake"]
+      "tags": ["visits", "look-alike-cake", "look-alike-present"]
     },
     {
       "id": "stay",
@@ -10871,7 +10871,7 @@
       "searchQuery": "child playing at friend house",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits"]
+      "tags": ["visits", "look-alike-door"]
     },
     {
       "id": "arrive",
@@ -10889,7 +10889,7 @@
       "searchQuery": "family arriving at friends house",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits"]
+      "tags": ["visits", "look-alike-car", "look-alike-waving", "look-alike-door"]
     },
     {
       "id": "ring",
@@ -10925,7 +10925,7 @@
       "searchQuery": "party invitation card",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-party"]
+      "tags": ["visits", "look-alike-party", "look-alike-balloon"]
     },
     {
       "id": "gift",
