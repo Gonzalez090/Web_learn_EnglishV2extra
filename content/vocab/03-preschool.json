@@ -6173,7 +6173,7 @@
       "searchQuery": "returning item at store counter",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-checkout"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-box", "look-alike-money"]
     },
     {
       "id": "prize",
@@ -7289,7 +7289,7 @@
       "searchQuery": "firefighter rescuing cat from tree",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-emergency"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-hide"]
     },
     {
       "id": "fire-station",
@@ -7829,7 +7829,7 @@
       "searchQuery": "child waving goodbye see you later",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-clock"]
     },
     {
       "id": "soon",
