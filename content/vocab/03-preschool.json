@@ -9809,7 +9809,7 @@
       "searchQuery": "cozy cafe interior",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-cafe"]
+      "tags": ["cafe", "look-alike-cafe", "look-alike-table", "look-alike-checkout", "look-alike-store"]
     },
     {
       "id": "menu",
@@ -9827,7 +9827,7 @@
       "searchQuery": "cafe menu board",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-cafe"]
+      "tags": ["cafe", "look-alike-cafe", "look-alike-paper", "look-alike-bread"]
     },
     {
       "id": "order",
@@ -9863,7 +9863,7 @@
       "searchQuery": "cup of tea",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-drink"]
+      "tags": ["cafe", "look-alike-drink", "look-alike-cafe"]
     },
     {
       "id": "coffee",
@@ -9881,7 +9881,7 @@
       "searchQuery": "cup of coffee",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-drink"]
+      "tags": ["cafe", "look-alike-drink", "look-alike-cafe"]
     },
     {
       "id": "lemonade",
@@ -9935,7 +9935,7 @@
       "searchQuery": "mug of hot chocolate marshmallows",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-chocolate", "look-alike-drink"]
+      "tags": ["cafe", "look-alike-chocolate", "look-alike-drink", "look-alike-cafe"]
     },
     {
       "id": "cupcake",
@@ -10187,7 +10187,7 @@
       "searchQuery": "red cherries",
       "stage": 3,
       "lesson": "088-ice-cream-shop",
-      "tags": ["snacks"]
+      "tags": ["snacks", "look-alike-icecream"]
     },
     {
       "id": "whipped-cream",
@@ -10205,7 +10205,7 @@
       "searchQuery": "whipped cream topping",
       "stage": 3,
       "lesson": "088-ice-cream-shop",
-      "tags": ["snacks", "look-alike-icecream"]
+      "tags": ["snacks", "look-alike-icecream", "look-alike-cake"]
     },
     {
       "id": "lick",
@@ -10277,7 +10277,7 @@
       "searchQuery": "child chewing food",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners", "look-alike-noodles"]
+      "tags": ["manners", "look-alike-noodles", "look-alike-cookie"]
     },
     {
       "id": "slurp",
@@ -10291,11 +10291,11 @@
       "phrase": {"en": "Please don't slurp your soup.", "th": "อย่าซดซุปเสียงดังนะ", "thaiPhonetic": "พลีส-โดนท์-สเลิร์พ-ยัวร์-ซุป"},
       "rolePlay": {"characterId": "brother-max", "en": "Slurp, slurp! This soup is so good!", "th": "ซู้ด ซู้ด ซุปนี้อร่อยมาก", "thaiPhonetic": "สเลิร์พ สเลิร์พ ดิส ซุป อิซ โซ กู๊ด", "acceptedAnswers": ["please don't slurp", "don't slurp your soup", "don't slurp"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child slurping noodles",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners", "look-alike-noodles"]
+      "tags": ["manners", "look-alike-noodles", "look-alike-soup"]
     },
     {
       "id": "sip",
@@ -10313,7 +10313,7 @@
       "searchQuery": "child sipping drink",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners", "look-alike-drink"]
+      "tags": ["manners", "look-alike-drink", "look-alike-milk"]
     },
     {
       "id": "finish",
@@ -10331,7 +10331,7 @@
       "searchQuery": "child with empty plate",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners", "look-alike-all-gone"]
+      "tags": ["manners", "look-alike-all-gone", "look-alike-plate"]
     },
     {
       "id": "drip",
@@ -10349,7 +10349,7 @@
       "searchQuery": "dripping drink",
       "stage": 3,
       "lesson": "089-table-manners",
-      "tags": ["manners", "look-alike-milk"]
+      "tags": ["manners", "look-alike-milk", "look-alike-icecream"]
     },
     {
       "id": "seconds",
