@@ -1836,7 +1836,7 @@
       "audioSentenceSlow": "audio/sentences/slow/phone.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-phone"]
     },
     {
       "id": "clock",

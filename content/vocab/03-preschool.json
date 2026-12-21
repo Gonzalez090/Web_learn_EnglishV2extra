@@ -8095,7 +8095,7 @@
       "phrase": {"en": "I saw fish at the aquarium.", "th": "ฉันเห็นปลาที่พิพิธภัณฑ์สัตว์น้ำ", "thaiPhonetic": "ไอ-ซอ-ฟิช-แอท-ดิ-อะ-ควา-เรียม"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Where did you see so many fish?", "th": "หนูเห็นปลาเยอะแยะที่ไหนมา", "thaiPhonetic": "แวร์ ดิด ยู ซี โซ เม-นี่ ฟิช", "acceptedAnswers": ["at the aquarium", "the aquarium", "aquarium"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child at aquarium tunnel",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
@@ -8117,7 +8117,7 @@
       "searchQuery": "family picnic blanket",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
-      "tags": ["outings"]
+      "tags": ["outings", "look-alike-grass"]
     },
     {
       "id": "trip",
@@ -8135,7 +8135,7 @@
       "searchQuery": "family car road trip",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
-      "tags": ["outings"]
+      "tags": ["outings", "look-alike-car"]
     },
     {
       "id": "carousel",
@@ -8153,7 +8153,7 @@
       "searchQuery": "carousel merry-go-round",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
-      "tags": ["outings", "look-alike-rides"]
+      "tags": ["outings", "look-alike-rides", "look-alike-horse"]
     },
     {
       "id": "ferris-wheel",
@@ -8513,7 +8513,7 @@
       "searchQuery": "child telling mother story",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-smiling"]
     },
     {
       "id": "happen",
@@ -8531,7 +8531,7 @@
       "searchQuery": "excited child talking",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-smiling"]
     },
     {
       "id": "remember",
@@ -8549,7 +8549,7 @@
       "searchQuery": "child thinking remembering",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-memory"]
     },
     {
       "id": "forget",
@@ -8567,7 +8567,7 @@
       "searchQuery": "child forgetting bag",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-memory"]
     },
     {
       "id": "show",
@@ -8585,7 +8585,7 @@
       "searchQuery": "child showing drawing to grandmother",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-grandma"]
+      "tags": ["feelings", "look-alike-grandma", "look-alike-grandpa", "look-alike-book"]
     },
     {
       "id": "fun",
@@ -8621,7 +8621,7 @@
       "searchQuery": "child taking photo with camera",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-camera"]
+      "tags": ["feelings", "look-alike-camera", "look-alike-phone"]
     },
     {
       "id": "special",
@@ -8639,7 +8639,7 @@
       "searchQuery": "special celebration day child",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-party"]
+      "tags": ["feelings", "look-alike-party", "look-alike-flower"]
     },
     {
       "id": "shape",
