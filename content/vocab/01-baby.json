@@ -578,7 +578,7 @@
       "audioSentenceSlow": "audio/sentences/slow/knee.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-knee"]
     },
     {
       "id": "body",
@@ -1340,7 +1340,7 @@
       "audioSentenceSlow": "audio/sentences/slow/drum.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-drum"]
     },
     {
       "id": "balloon",
@@ -1717,7 +1717,7 @@
       "audioSentenceSlow": "audio/sentences/slow/dress.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-dress"]
     },
     {
       "id": "jacket",
@@ -2516,7 +2516,7 @@
       "audioSentenceSlow": "audio/sentences/slow/clap.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-clap"]
     },
     {
       "id": "crawl",

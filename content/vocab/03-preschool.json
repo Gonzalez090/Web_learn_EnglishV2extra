@@ -149,7 +149,7 @@
       "audioRolePlay": "audio/roleplay/mirror.mp3",
       "stage": 3,
       "lesson": "001-morning-routine",
-      "tags": ["routine"]
+      "tags": ["routine", "look-alike-mirror"]
     },
     {
       "id": "shower",
@@ -824,7 +824,7 @@
       "audioRolePlay": "audio/roleplay/paper.mp3",
       "stage": 3,
       "lesson": "006-classroom-things",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-paper"]
     },
     {
       "id": "scissors",
@@ -1274,7 +1274,7 @@
       "audioRolePlay": "audio/roleplay/glitter.mp3",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art"]
+      "tags": ["art", "look-alike-glitter"]
     },
     {
       "id": "tape",
@@ -9274,7 +9274,7 @@
       "audioRolePlay": "audio/roleplay/helmet.mp3",
       "stage": 3,
       "lesson": "058-road-safety",
-      "tags": ["safety", "look-alike-bike"]
+      "tags": ["safety", "look-alike-bike", "look-alike-helmet"]
     },
     {
       "id": "sidewalk",
@@ -9799,7 +9799,7 @@
       "audioRolePlay": "audio/roleplay/builder.mp3",
       "stage": 3,
       "lesson": "061-community-helpers",
-      "tags": ["jobs", "look-alike-tools"]
+      "tags": ["jobs", "look-alike-tools", "look-alike-helmet"]
     },
     {
       "id": "job",
@@ -11749,7 +11749,7 @@
       "audioRolePlay": "audio/roleplay/statue.mp3",
       "stage": 3,
       "lesson": "073-a-visit-to-the-city",
-      "tags": ["outings"]
+      "tags": ["outings", "look-alike-statue"]
     },
     {
       "id": "traffic",
@@ -14599,7 +14599,7 @@
       "audioRolePlay": "audio/roleplay/piano.mp3",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-singing"]
+      "tags": ["plans", "look-alike-singing", "look-alike-piano"]
     },
     {
       "id": "pack",

@@ -2863,6 +2863,21 @@
           look-alike: leak +sink · soak/wet (S1 +wet) · heat +sun · speak +singing · hail +cold · sprain +foot (ankle) · x-ray +doctor ·
           painter +climb (ladder) · eel +reptile (snake) · seat +bench · sheet +towel (blanket) · bait +hook · seaweed +fish ·
           seaweed phrase "Fish hide in the seaweed because it is safe." (ตรงกับภาพใต้น้ำ) → 5,568 ข้อผ่าน
+  - [x] 13.4.1f คำศัพท์บท 051–060 (+80 คำ → รวม 480) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · รอบ 1 เจอ ukulele/choir focus ผิด · หลังผ่าน: forecast +sky คู่ weather)
+        · หน่วย 11 ar/or/er(ir, ur) · รูปประโยค "…, so …": 051-cozy-clothes · 052-dress-up-party · 053-fixing-clothes · 054-the-school-show
+          (คำเสื้อผ้าที่มี ar/or/er ไม่พอ 40 → ธีมขยายเป็น "แต่งตัวไปงานแสดง" + เครื่องดนตรีที่มีเสียงนี้: guitar, harp, horn, recorder, organ …)
+        · หน่วย 12 sight words · ดนตรีและศิลปะ: 056-music-class · 057-the-band · 058-art-studio · 059-art-show ·
+          phrase มี sight words (said, was, they, have, there, some, our, your, again …) อย่างน้อย 2 คำ + คำเชื่อม · phonicsFocus = ทบทวนเสียงที่เรียนแล้ว
+        · ตัดคำที่เป็น substitutes ของการ์ดเก่า (large=big, beat=whisk, note=bill) และ march (ใกล้เสียง marsh) → barber, chime, harmony, harmonica, hard hat ·
+          voice หญิง 40 ชาย 40 · โฟลเดอร์ภาพใหม่: music
+        · ตัวตรวจเพิ่ม: บท 056–060 phrase ต้องมี sight words ≥ 2 · look-alike ใหม่: strings, guitar, horn, shaker, concert, flute (+flute), piano (+piano S1),
+          drum (+drum), statue (+statue)
+        · check-vocab-04 → 6,656 ข้อผ่าน (480 คำ) · media:check ผิดพลาด 0 (เตือน ภาพ 480 · เสียง 2,880) · /th, /games → 200
+        · แชททดสอบรอบ 1: ❌ ukulele focus u (ไม่ใช่ u สั้น) → k · ❌ choir (ch = /k/ คำยกเว้น) → headphones (ph) ·
+          origami "…, so I can make one." · corduroy คำอ่าน "คอร์-เดอะ-รอย" · look-alike กับคำเก่า: clap (S1) +rhythm/applause/audience · spotlight +concert ·
+          sculpture/play dough (S2) clay · hard hat/builder/helmet (S3) helmet · tambourine, band +drum · curl +hair-tools · dress (S1) +sparkle/twirl/perfect ·
+          glitter (S3) +sparkle · paper (S3) +paper · xylophone +piano · forecast +tv · smudge +chalk · mirror (S3) +smart/perfect · clerk +shoes/store ·
+          knee (S1) +dirt · pattern +zebra → 6,678 ข้อผ่าน
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
