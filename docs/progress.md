@@ -2831,6 +2831,14 @@
           look-alike: clippers knife→hand · chat/thankful/fancy dinner · cabinet +shelf · mangosteen/passion-fruit purple-fruit · lips +smiling ·
           skin/itchy arm · chest/belly-button/hip torso · well/energy +strong · dizzy headache→hurt → 2,351 ข้อผ่าน
           · ไม่แก้: saucepan/salmon/half/asparagus (a สั้นอยู่ในคำ แม้ไม่ตรงไปตรงมา) · ภาพหายาก → 13.4.4
+  - [x] 13.4.1c คำศัพท์บท 021–030 (+80 คำ → รวม 240) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · มีข้อเสนอรอบ 1)
+        · บท: 021-forest-friends · 022-on-safari · 023-little-creatures · 024-animal-park (สระ o/u สั้น · o 20 / u 20 · รูปประโยค "…, but …") ·
+          026-under-the-sea · 027-by-the-river · 028-boats-and-docks · 029-seaside-fun (sh 16 / ch 13 / th 7 / wh 4 · รูปประโยค "…, and then …") · 025/030 บททบทวน
+        · voice หญิง 40 ชาย 40 · look-alike ใหม่: tiger (+tiger S2), elephant (+elephant S2), crab (+crab S3), lobster, shark, dots (+dot), nut (+cashew), bones (+skeleton)
+        · check-vocab-04 → 3,404 ข้อผ่าน (240 คำ) · media:check ผิดพลาด 0 (เตือน ภาพ 240 · เสียง 1,440) · /th, Stage 3, /games → 200
+        · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) → look-alike กับคำเก่า: bobcat/cat (S1) cat · stuck +puddle-boots (boots S2, mud S3) · through/tunnel (S2) tunnel ·
+          puffin/penguin (S3) penguin · whoosh/crash/ocean (S3) ocean-wave (แทน wave ที่เป็นโบกมือ) · thaw/ice (S2) ice · marsh/pond (S3) pond · chips +fries ·
+          crunch ตัวอย่างเป็นคำนาม · perch "The birds fly down, and then they perch." → 3,411 ข้อผ่าน · ไม่แก้: moth /mɔːθ/ (สอนเป็น o สั้นได้)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

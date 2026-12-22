@@ -259,7 +259,7 @@
       "audioSentenceSlow": "audio/sentences/slow/elephant.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-elephant"]
     },
     {
       "id": "bear",
@@ -359,7 +359,7 @@
       "audioSentenceSlow": "audio/sentences/slow/tiger.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-tiger"]
     },
     {
       "id": "giraffe",
@@ -5463,7 +5463,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tunnel.mp3",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground"]
+      "tags": ["playground", "look-alike-tunnel"]
     },
     {
       "id": "bench",
@@ -5969,7 +5969,7 @@
       "audioPhraseSlow": "audio/phrases/slow/ice.mp3",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather", "look-alike-cold"]
+      "tags": ["weather", "look-alike-cold", "look-alike-ice"]
     },
     {
       "id": "strawberry",

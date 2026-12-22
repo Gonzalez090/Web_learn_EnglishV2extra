@@ -5049,7 +5049,7 @@
       "audioRolePlay": "audio/roleplay/penguin.mp3",
       "stage": 3,
       "lesson": "032-zoo-animals",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-penguin"]
     },
     {
       "id": "hippo",
@@ -5624,7 +5624,7 @@
       "audioRolePlay": "audio/roleplay/pond.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-duck", "look-alike-flower", "look-alike-tree"]
+      "tags": ["nature", "look-alike-duck", "look-alike-flower", "look-alike-tree", "look-alike-pond"]
     },
     {
       "id": "path",
@@ -6024,7 +6024,7 @@
       "audioRolePlay": "audio/roleplay/ocean.mp3",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea", "look-alike-sand"]
+      "tags": ["sea", "look-alike-sand", "look-alike-ocean-wave"]
     },
     {
       "id": "shell",
@@ -6074,7 +6074,7 @@
       "audioRolePlay": "audio/roleplay/crab.mp3",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea", "look-alike-sand"]
+      "tags": ["sea", "look-alike-sand", "look-alike-crab"]
     },
     {
       "id": "starfish",

@@ -636,7 +636,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cat.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals", "look-alike-hide"]
+      "tags": ["animals", "look-alike-hide", "look-alike-cat"]
     },
     {
       "id": "cow",
