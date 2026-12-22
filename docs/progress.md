@@ -2762,6 +2762,11 @@
         · `npm run audio:generate`: สร้าง 640/640 (การ์ด S3 ทุกใบมี rolePlay) · อัปเดต vocab 640 คำ · dry-run ต้องสร้าง 0 (ครบ 8,134) · สุ่ม 8 ไฟล์ -16.3 ถึง -15.9 LUFS peak ≤ -2.1
         · ตรวจ: tsc + lint ผ่าน · media:check ผิดพลาด 0 · รีสตาร์ท dev (รัน typecheck ระหว่าง dev เปิด) · หน้า 086 / ui-preview / roleplay mp3 → 200
         · แชททดสอบรอบ 1: ผ่าน (640 ไฟล์ voiceId/ข้อความ/speed ตรง · ค่ากลาง -16.1 LUFS · schema กันครบ) · roleplay/hill peak -0.1 → ตัด priming + alimiter 0.6 แบบ tell/different
+  - [x] 13.3.5c audio:generate --stage กรองหัวข้อสถานที่ตาม stage ของหัวข้อ (โค้ด · ข้อเสนอจาก 13.3.5) — แชททดสอบผ่าน 2026-12-22 (รอบแรก · บัญชีจริงไม่ได้เขียน)
+        · loadDialogues: เดิมกรองด้วย place.unlockStage → home/bedtime (minStage 3 ในบ้านที่เปิด S2) หลุดจาก --stage 3 · ใหม่: topic.minStage ?? place.unlockStage
+        · dry-run: --stage 1 = 640 (ไม่มีสถานที่) · --stage 2 = 2,082 (home 2 หัวข้อ 18 ไฟล์) · --stage 3 = 5,412 (6 หัวข้อ 50 ไฟล์ รวม bedtime) · ผลรวม = 8,134 ตรงกับไม่ใส่ --stage · ต้องสร้าง 0 ทุกแบบ
+        · ตรวจ: tsc + lint ผ่าน (tsc --noEmit ไม่เขียน next-env.d.ts)
+        · ข้อสังเกตแชททดสอบ (ไม่ขวาง · ไว้ตอนทำ Stage 4+): --stage N ที่ยังไม่มีคำศัพท์ (เช่น 5) หยุดที่ loadVocab ก่อนนับบทสนทนา → ถ้าต้องสร้างเสียงสถานที่ก่อนมีคำศัพท์ ให้ main ไม่ throw เมื่อมีบทสนทนา
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

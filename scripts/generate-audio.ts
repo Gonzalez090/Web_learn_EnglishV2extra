@@ -101,7 +101,7 @@ async function jsonFiles(dir: string): Promise<string[]> {
 
 /**
  * บทสนทนาที่ต้องมีเสียง (13.2.3g): บทเรียน content/dialogues/<stage>/ · สถานที่ content/place-dialogues/<place>/
- * --stage N = บทเรียนของ stage N + สถานที่ที่ปลดล็อกที่ stage N (unlockStage) · เสียงผู้เรียนตามวัยที่ไม่ชนตัวละครในบท (pickLearnerVoice)
+ * --stage N = บทเรียนของ stage N + หัวข้อสถานที่ของ stage N (minStage ของหัวข้อ · ไม่ใส่ = unlockStage ของสถานที่) · เสียงผู้เรียนตามวัยที่ไม่ชนตัวละครในบท (pickLearnerVoice)
  */
 async function loadDialogues(characterVoice: ReadonlyMap<string, string>, only?: { slug: string; number: number }): Promise<DialogueFile[]> {
   const voicesOf = (ids: readonly string[]) => ids.flatMap((id) => characterVoice.get(id) ?? []);
@@ -117,10 +117,12 @@ async function loadDialogues(characterVoice: ReadonlyMap<string, string>, only?:
   }
   const places = placesFileSchema.parse(await readJson(path.join(CONTENT, "places.json"))).places;
   for (const place of places) {
-    if (only && place.unlockStage !== only.number) continue;
+    // --stage: นับตาม stage ของหัวข้อ (minStage · ไม่ใส่ = unlockStage ของสถานที่) — หัวข้อ S3 ในสถานที่ที่เปิดตั้งแต่ S2 (home/bedtime) ต้องติดมาด้วย (13.3.5)
+    const topicStage = new Map(place.topics.map((topic) => [topic.slug, topic.minStage ?? place.unlockStage]));
     const dir = path.join(CONTENT, "place-dialogues", place.slug);
     for (const name of await jsonFiles(dir)) {
       const dialogue = placeDialogueSchema.parse(await readJson(path.join(dir, name)));
+      if (only && (topicStage.get(dialogue.topic) ?? place.unlockStage) !== only.number) continue;
       const folder = placeDialogueAudioFolder(place.slug, dialogue.topic);
       result.push({ file: path.join(dir, name), label: `${place.slug}/${dialogue.topic}`, source: { folder, learnerVoiceId: pickLearnerVoice(place.speakStage, voicesOf(dialogue.characters), folder), turns: dialogue.turns } });
     }
