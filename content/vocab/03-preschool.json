@@ -1074,7 +1074,7 @@
       "audioRolePlay": "audio/roleplay/raise.mp3",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school", "look-alike-palm", "look-alike-waving"]
+      "tags": ["school", "look-alike-palm", "look-alike-waving", "look-alike-raise-hand"]
     },
     {
       "id": "line-up",
@@ -1099,7 +1099,7 @@
       "audioRolePlay": "audio/roleplay/line-up.mp3",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-line"]
     },
     {
       "id": "count",
@@ -12199,7 +12199,7 @@
       "audioRolePlay": "audio/roleplay/corner.mp3",
       "stage": 3,
       "lesson": "076-shapes",
-      "tags": ["shapes"]
+      "tags": ["shapes", "look-alike-paper"]
     },
     {
       "id": "size",
@@ -15224,7 +15224,7 @@
       "audioRolePlay": "audio/roleplay/myself.mp3",
       "stage": 3,
       "lesson": "096-i-can-do-it",
-      "tags": ["self-care", "look-alike-proud"]
+      "tags": ["self-care", "look-alike-proud", "look-alike-coat"]
     },
     {
       "id": "tie",
@@ -15424,7 +15424,7 @@
       "audioRolePlay": "audio/roleplay/patient.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-turn-wait"]
+      "tags": ["friends", "look-alike-turn-wait", "look-alike-swing", "look-alike-playground"]
     },
     {
       "id": "swap",
@@ -15449,7 +15449,7 @@
       "audioRolePlay": "audio/roleplay/swap.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-swap"]
+      "tags": ["friends", "look-alike-swap", "look-alike-robot", "look-alike-toy"]
     },
     {
       "id": "trade",
@@ -15474,7 +15474,7 @@
       "audioRolePlay": "audio/roleplay/trade.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-swap"]
+      "tags": ["friends", "look-alike-swap", "look-alike-table"]
     },
     {
       "id": "go-ahead",
@@ -15499,7 +15499,7 @@
       "audioRolePlay": "audio/roleplay/go-ahead.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-turn-wait"]
+      "tags": ["friends", "look-alike-turn-wait", "look-alike-playground"]
     },
     {
       "id": "timer",
@@ -15574,7 +15574,7 @@
       "audioRolePlay": "audio/roleplay/again.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-ball"]
     },
     {
       "id": "last",
@@ -15599,7 +15599,7 @@
       "audioRolePlay": "audio/roleplay/last.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-school", "look-alike-raise-hand", "look-alike-line"]
     },
     {
       "id": "chore",
@@ -15649,7 +15649,7 @@
       "audioRolePlay": "audio/roleplay/clear.mp3",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores", "look-alike-table"]
+      "tags": ["chores", "look-alike-table", "look-alike-plate", "look-alike-sink"]
     },
     {
       "id": "dishwasher",
@@ -15799,7 +15799,7 @@
       "audioRolePlay": "audio/roleplay/unpack.mp3",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores", "look-alike-bag"]
+      "tags": ["chores", "look-alike-bag", "look-alike-bread", "look-alike-apple", "look-alike-milk"]
     },
     {
       "id": "kindergarten",
