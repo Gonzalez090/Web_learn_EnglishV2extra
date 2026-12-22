@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's go on a shape hunt! Look at our door. It's long, with four corners.",
       "thai": "มาล่ารูปทรงกัน ดูประตูบ้านเราสิ ยาวๆ มีสี่มุม",
-      "thaiPhonetic": "เล็ทส์ โก ออน อะ เชพ ฮันท์ ลุค แอท อาวร์ ดอร์ อิทส์ ลอง วิธ ฟอร์ คอร์-เน่อร์ส"
+      "thaiPhonetic": "เล็ทส์ โก ออน อะ เชพ ฮันท์ ลุค แอท อาวร์ ดอร์ อิทส์ ลอง วิธ ฟอร์ คอร์-เน่อร์ส",
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "it's a rectangle",
         "a rectangle",
         "rectangle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Good! Now, here's an egg from the fridge.",
       "thai": "เก่งมาก ทีนี้ นี่ไข่จากตู้เย็น",
-      "thaiPhonetic": "กู๊ด นาว เฮียร์ส แอน เอ็ก ฟรอม เดอะ ฟริจ"
+      "thaiPhonetic": "กู๊ด นาว เฮียร์ส แอน เอ็ก ฟรอม เดอะ ฟริจ",
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "it's an oval",
         "an oval",
         "oval"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "And look at the kite on the wall!",
       "thai": "แล้วดูว่าวบนผนังสิ",
-      "thaiPhonetic": "แอนด์ ลุค แอท เดอะ ไคท์ ออน เดอะ วอลล์"
+      "thaiPhonetic": "แอนด์ ลุค แอท เดอะ ไคท์ ออน เดอะ วอลล์",
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "it's a diamond",
         "a diamond",
         "diamond"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Great! Oh, you made a picture for Dad. What did you draw?",
       "thai": "เยี่ยมมาก อ้าว หนูวาดรูปให้พ่อด้วย หนูวาดอะไร",
-      "thaiPhonetic": "เกรท โอ ยู เมด อะ พิค-เช่อร์ ฟอร์ แดด วัท ดิด ยู ดรอ"
+      "thaiPhonetic": "เกรท โอ ยู เมด อะ พิค-เช่อร์ ฟอร์ แดด วัท ดิด ยู ดรอ",
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "i drew a heart",
         "red heart",
         "heart"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "He'll love it!",
       "thai": "พ่อต้องชอบแน่ๆ",
-      "thaiPhonetic": "ฮีล เลิฟ อิท"
+      "thaiPhonetic": "ฮีล เลิฟ อิท",
+      "audio": "audio/dialogues/03-preschool/076-shapes/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's look at pictures of jobs. This woman wears a white coat and mixes things in little glasses.",
       "thai": "มาดูรูปอาชีพต่างๆ กัน ผู้หญิงคนนี้ใส่เสื้อคลุมสีขาวและผสมของในแก้วใบเล็กๆ",
-      "thaiPhonetic": "เล็ทส์ ลุค แอท พิค-เช่อร์ส อ็อฟ จ็อบส์ ดิส วู-เมิ่น แวร์ส อะ ไวท์ โค้ท แอนด์ มิก-ซิซ ธิงส์ อิน ลิท-เทิ่ล แกล-ซิส"
+      "thaiPhonetic": "เล็ทส์ ลุค แอท พิค-เช่อร์ส อ็อฟ จ็อบส์ ดิส วู-เมิ่น แวร์ส อะ ไวท์ โค้ท แอนด์ มิก-ซิซ ธิงส์ อิน ลิท-เทิ่ล แกล-ซิส",
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a scientist",
         "scientist"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "This man is painting a big picture!",
       "thai": "ผู้ชายคนนี้กำลังวาดรูปใหญ่มากเลย",
-      "thaiPhonetic": "ดิส แมน อิซ เพน-ติ้ง อะ บิ๊ก พิค-เช่อร์"
+      "thaiPhonetic": "ดิส แมน อิซ เพน-ติ้ง อะ บิ๊ก พิค-เช่อร์",
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "an artist",
         "artist"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Listen! This woman is singing on a stage.",
       "thai": "ฟังสิ ผู้หญิงคนนี้กำลังร้องเพลงบนเวที",
-      "thaiPhonetic": "ลิส-เซ่น ดิส วู-เมิ่น อิซ ซิง-กิ้ง ออน อะ สเตจ"
+      "thaiPhonetic": "ลิส-เซ่น ดิส วู-เมิ่น อิซ ซิง-กิ้ง ออน อะ สเตจ",
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "a singer",
         "singer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "And this woman feeds the lions and the elephants!",
       "thai": "แล้วผู้หญิงคนนี้ให้อาหารสิงโตกับช้างด้วย",
-      "thaiPhonetic": "แอนด์ ดิส วู-เมิ่น ฟีดส์ เดอะ ไล-อ้อนส์ แอนด์ เดอะ เอล-ลิ-เฟินท์ส"
+      "thaiPhonetic": "แอนด์ ดิส วู-เมิ่น ฟีดส์ เดอะ ไล-อ้อนส์ แอนด์ เดอะ เอล-ลิ-เฟินท์ส",
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "a zookeeper",
         "zookeeper"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Great! What do you want to be when you grow up?",
       "thai": "เก่งมาก โตขึ้นหนูอยากเป็นอะไรจ๊ะ",
-      "thaiPhonetic": "เกรท วัท ดู ยู วอนท์ ทู บี เว็น ยู โกรว์ อัพ"
+      "thaiPhonetic": "เกรท วัท ดู ยู วอนท์ ทู บี เว็น ยู โกรว์ อัพ",
+      "audio": "audio/dialogues/03-preschool/064-grown-up-jobs/turn-9.mp3"
     }
   ]
 }

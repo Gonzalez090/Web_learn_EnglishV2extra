@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You feel hot. What's wrong, sweetie?",
       "thai": "ตัวหนูร้อนจัง เป็นอะไรจ๊ะลูก",
-      "thaiPhonetic": "ยู ฟีล ฮ็อท วัทส์ รอง สวี-ที่"
+      "thaiPhonetic": "ยู ฟีล ฮ็อท วัทส์ รอง สวี-ที่",
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a fever",
         "fever"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Hello! I'm Dr. Lee. Let's give you a little shot. One, two, three, all done!",
       "thai": "สวัสดีจ้ะ หมอชื่อลี มาฉีดยานิดเดียวนะ หนึ่ง สอง สาม เสร็จแล้ว",
-      "thaiPhonetic": "เฮล-โล่ว แอม ด็อก-เท่อร์ ลี เล็ทส์ กิฟ ยู อะ ลิท-เทิ่ล ช็อท วัน ทู ธรี ออล-ดัน"
+      "thaiPhonetic": "เฮล-โล่ว แอม ด็อก-เท่อร์ ลี เล็ทส์ กิฟ ยู อะ ลิท-เทิ่ล ช็อท วัน ทู ธรี ออล-ดัน",
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "very brave",
         "i was brave"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Yes, you were! Does your arm feel okay?",
       "thai": "ใช่แล้ว เก่งมาก แขนเป็นยังไงบ้างจ๊ะ",
-      "thaiPhonetic": "เยส ยู เวอร์ ดัส ยัวร์ อาร์ม ฟีล โอ-เค"
+      "thaiPhonetic": "เยส ยู เวอร์ ดัส ยัวร์ อาร์ม ฟีล โอ-เค",
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "from the shot",
         "the shot"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "It will feel better soon. Here's a sticker!",
       "thai": "เดี๋ยวก็หายแล้วจ้ะ นี่สติกเกอร์",
-      "thaiPhonetic": "อิท วิล ฟีล เบ-เด้อร์ ซูน เฮียร์ส อะ สติ-เก้อร์"
+      "thaiPhonetic": "อิท วิล ฟีล เบ-เด้อร์ ซูน เฮียร์ส อะ สติ-เก้อร์",
+      "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-7.mp3"
     }
   ]
 }

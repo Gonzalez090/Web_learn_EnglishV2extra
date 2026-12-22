@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We're at the beach! What can you see?",
       "thai": "เรามาถึงชายหาดแล้ว หนูเห็นอะไรบ้าง",
-      "thaiPhonetic": "เวียร์ แอท เดอะ บีช วัท แคน ยู ซี"
+      "thaiPhonetic": "เวียร์ แอท เดอะ บีช วัท แคน ยู ซี",
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "the ocean",
         "ocean"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Let's look for shells!",
       "thai": "ไปหาเปลือกหอยกัน",
-      "thaiPhonetic": "เล็ทส์ ลุค ฟอร์ เชลล์ส"
+      "thaiPhonetic": "เล็ทส์ ลุค ฟอร์ เชลล์ส",
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "a pretty shell",
         "a shell",
         "shell"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Ouch! Something pinched my toe!",
       "thai": "โอ๊ย มีอะไรหนีบนิ้วเท้าพี่",
-      "thaiPhonetic": "เอาช์ ซัม-ธิง พินช์ท์ มาย โท"
+      "thaiPhonetic": "เอาช์ ซัม-ธิง พินช์ท์ มาย โท",
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a crab",
         "crab"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Ha ha! Now, what did you build?",
       "thai": "ฮ่าๆ แล้วหนูสร้างอะไรไว้",
-      "thaiPhonetic": "ฮา ฮา นาว วัท ดิด ยู บิลด์"
+      "thaiPhonetic": "ฮา ฮา นาว วัท ดิด ยู บิลด์",
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "my sandcastle",
         "sandcastle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "It's so big! Great job!",
       "thai": "ใหญ่มากเลย เก่งมาก",
-      "thaiPhonetic": "อิทส์ โซ บิ๊ก เกรท จ็อบ"
+      "thaiPhonetic": "อิทส์ โซ บิ๊ก เกรท จ็อบ",
+      "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-9.mp3"
     }
   ]
 }

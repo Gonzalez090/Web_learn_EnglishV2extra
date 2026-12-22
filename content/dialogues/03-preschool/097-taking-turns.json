@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's play the bean bag game! Everyone, make a line.",
       "thai": "มาเล่นเกมโยนถุงถั่วกัน ทุกคนเข้าแถวจ้ะ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ บีน แบ็ก เกม เอฟ-วรี-วัน เมค อะ ไลน์"
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ บีน แบ็ก เกม เอฟ-วรี-วัน เมค อะ ไลน์",
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "last in line",
         "i'm last"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "That's okay. Everyone gets a turn. Good throw, Noah!",
       "thai": "ไม่เป็นไรจ้ะ ทุกคนได้เล่น โยนเก่งมาก โนอาห์",
-      "thaiPhonetic": "แดทส์ โอ-เค เอฟ-วรี-วัน เก็ทส์ อะ เทิร์น กู๊ด โธรว์ โน-อาห์"
+      "thaiPhonetic": "แดทส์ โอ-เค เอฟ-วรี-วัน เก็ทส์ อะ เทิร์น กู๊ด โธรว์ โน-อาห์",
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "whose turn",
         "whose turn is it now"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "It's your turn now! Oh, you missed.",
       "thai": "ถึงตาเธอแล้ว อ้าว ไม่ลง",
-      "thaiPhonetic": "อิทส์ ยัวร์ เทิร์น นาว โอ ยู มิสท์"
+      "thaiPhonetic": "อิทส์ ยัวร์ เทิร์น นาว โอ ยู มิสท์",
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "try again",
         "again please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Sure! Yay, you did it! Now it's toy time. Noah has the truck.",
       "thai": "ได้สิจ๊ะ เย้ ทำได้แล้ว ทีนี้ได้เวลาเล่นของเล่น โนอาห์ได้รถบรรทุก",
-      "thaiPhonetic": "ชัวร์ เย ยู ดิด อิท นาว อิทส์ ทอย ไทม์ โน-อาห์ แฮส เดอะ ทรัค"
+      "thaiPhonetic": "ชัวร์ เย ยู ดิด อิท นาว อิทส์ ทอย ไทม์ โน-อาห์ แฮส เดอะ ทรัค",
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "swap toys",
         "swap"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Sure! Here's my truck.",
       "thai": "ได้สิ นี่รถบรรทุกของฉัน",
-      "thaiPhonetic": "ชัวร์ เฮียร์ส มาย ทรัค"
+      "thaiPhonetic": "ชัวร์ เฮียร์ส มาย ทรัค",
+      "audio": "audio/dialogues/03-preschool/097-taking-turns/turn-9.mp3"
     }
   ]
 }

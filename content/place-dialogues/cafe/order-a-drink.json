@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! Welcome to the cafe. Have a seat!",
       "thai": "สวัสดีค่ะ ยินดีต้อนรับนะคะ เชิญนั่งเลยค่ะ",
-      "thaiPhonetic": "ไฮ เวล-เคิ่ม ทู เดอะ แค-เฟ แฮฟ อะ ซีท"
+      "thaiPhonetic": "ไฮ เวล-เคิ่ม ทู เดอะ แค-เฟ แฮฟ อะ ซีท",
+      "audio": "audio/places/cafe/order-a-drink/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "the menu",
         "menu"
-      ]
+      ],
+      "audio": "audio/places/cafe/order-a-drink/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Here you go. Take your time!",
       "thai": "นี่ค่ะ ค่อยๆ เลือกได้เลยนะคะ",
-      "thaiPhonetic": "เฮียร์ ยู โก เทค ยัวร์ ไทม์"
+      "thaiPhonetic": "เฮียร์ ยู โก เทค ยัวร์ ไทม์",
+      "audio": "audio/places/cafe/order-a-drink/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "order now",
         "can i order"
-      ]
+      ],
+      "audio": "audio/places/cafe/order-a-drink/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Of course! What would you like?",
       "thai": "ได้เลยค่ะ รับอะไรดีคะ",
-      "thaiPhonetic": "อ็อฟ คอร์ส วัท วูด ยู ไลค์"
+      "thaiPhonetic": "อ็อฟ คอร์ส วัท วูด ยู ไลค์",
+      "audio": "audio/places/cafe/order-a-drink/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "i'd like a banana smoothie",
         "banana smoothie",
         "smoothie"
-      ]
+      ],
+      "audio": "audio/places/cafe/order-a-drink/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Here's your smoothie! Anything else?",
       "thai": "นี่สมูทตี้ค่ะ รับอะไรเพิ่มไหมคะ",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ สมู-ธี่ เอ-นี่-ธิง เอลส์"
+      "thaiPhonetic": "เฮียร์ส ยัวร์ สมู-ธี่ เอ-นี่-ธิง เอลส์",
+      "audio": "audio/places/cafe/order-a-drink/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "a straw",
         "straw"
-      ]
+      ],
+      "audio": "audio/places/cafe/order-a-drink/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Sure, here you go. Enjoy!",
       "thai": "ได้เลยค่ะ นี่ค่ะ ทานให้อร่อยนะคะ",
-      "thaiPhonetic": "ชัวร์ เฮียร์ ยู โก เอ็น-จอย"
+      "thaiPhonetic": "ชัวร์ เฮียร์ ยู โก เอ็น-จอย",
+      "audio": "audio/places/cafe/order-a-drink/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Happy dress-up day! Look at Noah. He has a tall white hat and a big spoon.",
       "thai": "สุขสันต์วันแต่งตัวจ้ะ ดู Noah สิ เขามีหมวกสีขาวทรงสูงกับช้อนใหญ่",
-      "thaiPhonetic": "แฮป-ปี้ เดรส-อัพ เดย์ ลุค แอท โน-อาห์ ฮี แฮส อะ ทอล ไวท์ แฮท แอนด์ อะ บิ๊ก สปูน"
+      "thaiPhonetic": "แฮป-ปี้ เดรส-อัพ เดย์ ลุค แอท โน-อาห์ ฮี แฮส อะ ทอล ไวท์ แฮท แอนด์ อะ บิ๊ก สปูน",
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a chef",
         "chef"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Yes! I cook yummy food. Now look at Leo. He's spinning on his toes!",
       "thai": "ใช่ เราทำอาหารอร่อยๆ ทีนี้ดู Leo สิ เขากำลังหมุนตัวบนปลายเท้า",
-      "thaiPhonetic": "เยส ไอ คุก ยัม-มี่ ฟูด นาว ลุค แอท ลี-โอ ฮีส์ สปิน-นิ่ง ออน ฮิส โทส์"
+      "thaiPhonetic": "เยส ไอ คุก ยัม-มี่ ฟูด นาว ลุค แอท ลี-โอ ฮีส์ สปิน-นิ่ง ออน ฮิส โทส์",
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "a dancer",
         "dancer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Ta-da! And look at this boy with a red helmet. What is he holding?",
       "thai": "ตาด้า แล้วดูเด็กผู้ชายที่ใส่หมวกแดงคนนี้สิ เขาถืออะไรอยู่",
-      "thaiPhonetic": "ทา-ดา แอนด์ ลุค แอท ดิส บอย วิธ อะ เร็ด เฮล-เม็ท วัท อิซ ฮี โฮล-ดิ้ง"
+      "thaiPhonetic": "ทา-ดา แอนด์ ลุค แอท ดิส บอย วิธ อะ เร็ด เฮล-เม็ท วัท อิซ ฮี โฮล-ดิ้ง",
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "holds the hose",
         "the hose",
         "hose"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "He's a firefighter! And this boy is building a box.",
       "thai": "เขาเป็นนักดับเพลิง แล้วเด็กผู้ชายคนนี้กำลังต่อกล่อง",
-      "thaiPhonetic": "ฮีส์ อะ ไฟร์-ไฟ-เท่อร์ แอนด์ ดิส บอย อิซ บิล-ดิ้ง อะ บ็อกซ์"
+      "thaiPhonetic": "ฮีส์ อะ ไฟร์-ไฟ-เท่อร์ แอนด์ ดิส บอย อิซ บิล-ดิ้ง อะ บ็อกซ์",
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "a hammer",
         "hammer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Everyone looks wonderful!",
       "thai": "ทุกคนดูดีมากเลยจ้ะ",
-      "thaiPhonetic": "เอฟ-วรี-วัน ลุคส์ วัน-เดอร์-ฟุล"
+      "thaiPhonetic": "เอฟ-วรี-วัน ลุคส์ วัน-เดอร์-ฟุล",
+      "audio": "audio/dialogues/03-preschool/065-review-people-at-work/turn-9.mp3"
     }
   ]
 }

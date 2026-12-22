@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's walk to the park. Where do we walk?",
       "thai": "เดินไปสวนกัน เราเดินตรงไหนดี",
-      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค แวร์ ดู วี วอล์ค"
+      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค แวร์ ดู วี วอล์ค",
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "on the sidewalk",
         "the sidewalk",
         "sidewalk"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Good! Here's the corner. Can we cross now?",
       "thai": "เก่งมาก ถึงหัวมุมแล้ว ข้ามได้หรือยัง",
-      "thaiPhonetic": "กู๊ด เฮียร์ส เดอะ คอร์-เน่อร์ แคน วี ครอส นาว"
+      "thaiPhonetic": "กู๊ด เฮียร์ส เดอะ คอร์-เน่อร์ แคน วี ครอส นาว",
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "the traffic light",
         "traffic light"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Right, we wait. Now it's green! Where do we cross?",
       "thai": "ถูกต้อง เรารอก่อน ตอนนี้ไฟเขียวแล้ว เราข้ามตรงไหน",
-      "thaiPhonetic": "ไรท์ วี เวท นาว อิทส์ กรีน แวร์ ดู วี ครอส"
+      "thaiPhonetic": "ไรท์ วี เวท นาว อิทส์ กรีน แวร์ ดู วี ครอส",
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "at the crosswalk",
         "the crosswalk",
         "crosswalk"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Good job! Look, there are lots of cars here.",
       "thai": "เก่งมาก ดูสิ ตรงนี้มีรถเยอะเลย",
-      "thaiPhonetic": "กู๊ด จ็อบ ลุค แดร์ อาร์ ล็อทส์ อ็อฟ คาร์ส เฮียร์"
+      "thaiPhonetic": "กู๊ด จ็อบ ลุค แดร์ อาร์ ล็อทส์ อ็อฟ คาร์ส เฮียร์",
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "stay safe",
         "be safe",
         "safe"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Yes, let's hold hands. We're at the park!",
       "thai": "ใช่ จับมือกันไว้ เรามาถึงสวนแล้ว",
-      "thaiPhonetic": "เยส เล็ทส์ โฮลด์ แฮนด์ส เวียร์ แอท เดอะ พาร์ค"
+      "thaiPhonetic": "เยส เล็ทส์ โฮลด์ แฮนด์ส เวียร์ แอท เดอะ พาร์ค",
+      "audio": "audio/dialogues/03-preschool/058-road-safety/turn-9.mp3"
     }
   ]
 }

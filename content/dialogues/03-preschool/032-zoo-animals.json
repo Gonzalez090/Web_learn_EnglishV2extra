@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "We're at the zoo! Look, a kangaroo!",
       "thai": "เรามาถึงสวนสัตว์แล้ว ดูสิ จิงโจ้",
-      "thaiPhonetic": "เวียร์ แอท เดอะ ซู ลุค อะ แคง-กะ-รู"
+      "thaiPhonetic": "เวียร์ แอท เดอะ ซู ลุค อะ แคง-กะ-รู",
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a kangaroo",
         "kangaroo"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Wow! Now let's see the penguins. Look at them in the water!",
       "thai": "ว้าว ทีนี้ไปดูเพนกวินกัน ดูพวกมันในน้ำสิ",
-      "thaiPhonetic": "ว้าว นาว เล็ทส์ ซี เดอะ เพ็ง-กวินส์ ลุค แอท เดม อิน เดอะ วอ-เท่อร์"
+      "thaiPhonetic": "ว้าว นาว เล็ทส์ ซี เดอะ เพ็ง-กวินส์ ลุค แอท เดม อิน เดอะ วอ-เท่อร์",
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a penguin",
         "penguin"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "So fast! Oh, this bird is opening its big, pretty tail.",
       "thai": "เร็วจัง โอ้ นกตัวนี้กำลังรำแพนหางสวยๆ",
-      "thaiPhonetic": "โซ ฟาสท์ โอ ดิส เบิร์ด อิซ โอ-เพ่น-นิ่ง อิทส์ บิ๊ก พริท-ตี้ เทล"
+      "thaiPhonetic": "โซ ฟาสท์ โอ ดิส เบิร์ด อิซ โอ-เพ่น-นิ่ง อิทส์ บิ๊ก พริท-ตี้ เทล",
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "a peacock",
         "peacock"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "It's beautiful! Uh-oh, the hippo is yawning!",
       "thai": "สวยมาก อุ๊ย ฮิปโปกำลังหาวแน่ะ",
-      "thaiPhonetic": "อิทส์ บิว-ที-ฟูล อะ-โอ เดอะ ฮิพ-โพ อิซ ยอน-นิ่ง"
+      "thaiPhonetic": "อิทส์ บิว-ที-ฟูล อะ-โอ เดอะ ฮิพ-โพ อิซ ยอน-นิ่ง",
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "a hippo",
         "hippo"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "What a big mouth! Let's go have lunch.",
       "thai": "ปากใหญ่จัง ไปกินข้าวกลางวันกันเถอะ",
-      "thaiPhonetic": "วัท อะ บิ๊ก เมาธ์ เล็ทส์ โก แฮฟ ลันช์"
+      "thaiPhonetic": "วัท อะ บิ๊ก เมาธ์ เล็ทส์ โก แฮฟ ลันช์",
+      "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-9.mp3"
     }
   ]
 }

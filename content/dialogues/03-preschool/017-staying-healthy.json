@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! Let's exercise in the yard!",
       "thai": "อรุณสวัสดิ์ มาออกกำลังกายในสนามหญ้ากัน",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เล็ทส์ เอ็ก-เซอร์-ไซส์ อิน เดอะ ยาร์ด"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เล็ทส์ เอ็ก-เซอร์-ไซส์ อิน เดอะ ยาร์ด",
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "we exercise",
         "exercise"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Wow, look at you run!",
       "thai": "ว้าว ดูหนูวิ่งสิ",
-      "thaiPhonetic": "ว้าว ลุค แอท ยู รัน"
+      "thaiPhonetic": "ว้าว ลุค แอท ยู รัน",
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "i sweat",
         "sweat"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Now wash your hands before lunch.",
       "thai": "ทีนี้ไปล้างมือก่อนกินข้าวกลางวันนะ",
-      "thaiPhonetic": "นาว วอช ยัวร์ แฮนด์ส บิ-ฟอร์ ลันช์"
+      "thaiPhonetic": "นาว วอช ยัวร์ แฮนด์ส บิ-ฟอร์ ลันช์",
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "thaiPhonetic": "วอช-อะ-เวย์-เดอะ-เจิร์มส์",
       "acceptedAnswers": [
         "the germs"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Lunch is ready. Eat your broccoli and carrots!",
       "thai": "ข้าวกลางวันพร้อมแล้ว กินบรอกโคลีกับแครอทด้วยนะ",
-      "thaiPhonetic": "ลันช์ อิซ เร็ด-ดี้ อีท ยัวร์ บรา-เคอะ-ลี่ แอนด์ แคร์-ร็อทส์"
+      "thaiPhonetic": "ลันช์ อิซ เร็ด-ดี้ อีท ยัวร์ บรา-เคอะ-ลี่ แอนด์ แคร์-ร็อทส์",
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "my vegetables",
         "vegetables"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "That's why you're so strong!",
       "thai": "นี่แหละ หนูถึงได้แข็งแรงมาก",
-      "thaiPhonetic": "แดทส์ วาย ยัวร์ โซ สตรอง"
+      "thaiPhonetic": "แดทส์ วาย ยัวร์ โซ สตรอง",
+      "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-9.mp3"
     }
   ]
 }

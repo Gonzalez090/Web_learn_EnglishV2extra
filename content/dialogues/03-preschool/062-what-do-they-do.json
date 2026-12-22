@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Happy career day! Look at this police officer. What is she wearing?",
       "thai": "สุขสันต์วันอาชีพจ้ะ ดูคุณตำรวจคนนี้สิ เธอใส่อะไรอยู่",
-      "thaiPhonetic": "แฮป-ปี้ คะ-เรียร์ เดย์ ลุค แอท ดิส เพอะ-ลีส-อา-ฟิ-เซ่อร์ วัท อิซ ชี แวร์-ริ่ง"
+      "thaiPhonetic": "แฮป-ปี้ คะ-เรียร์ เดย์ ลุค แอท ดิส เพอะ-ลีส-อา-ฟิ-เซ่อร์ วัท อิซ ชี แวร์-ริ่ง",
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "she's wearing a uniform",
         "a uniform",
         "uniform"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "My uncle builds houses. Look, he hits the nails with this!",
       "thai": "ลุงของเราสร้างบ้าน ดูสิ ลุงตอกตะปูด้วยอันนี้",
-      "thaiPhonetic": "มาย อัง-เคิ่ล บิลด์ส เฮา-ซิซ ลุค ฮี ฮิทส์ เดอะ เนลส์ วิธ ดิส"
+      "thaiPhonetic": "มาย อัง-เคิ่ล บิลด์ส เฮา-ซิซ ลุค ฮี ฮิทส์ เดอะ เนลส์ วิธ ดิส",
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
       "acceptedAnswers": [
         "a hammer",
         "hammer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Bzzzz! Now what's that noise?",
       "thai": "ซซซซ ทีนี้เสียงอะไรน่ะ",
-      "thaiPhonetic": "บซซซ นาว วัทส์ แดท นอยซ์"
+      "thaiPhonetic": "บซซซ นาว วัทส์ แดท นอยซ์",
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "the drill",
         "drill"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Yes, it is! Leo's mom has a different job. She uses a computer at a desk all day.",
       "thai": "ใช่จ้ะ คุณแม่ของ Leo ทำงานอีกแบบ เธอใช้คอมพิวเตอร์ที่โต๊ะทั้งวัน",
-      "thaiPhonetic": "เยส อิท อิซ ลี-โอส์ มัม แฮส อะ ดิฟ-เฟอ-เร้นท์ จ็อบ ชี ยู-ซิซ อะ คอม-พิว-เท่อร์ แอท อะ เดสก์ ออล เดย์"
+      "thaiPhonetic": "เยส อิท อิซ ลี-โอส์ มัม แฮส อะ ดิฟ-เฟอ-เร้นท์ จ็อบ ชี ยู-ซิซ อะ คอม-พิว-เท่อร์ แอท อะ เดสก์ ออล เดย์",
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "in an office",
         "an office",
         "office"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "That's right! Every job is important.",
       "thai": "ถูกต้อง ทุกอาชีพสำคัญหมดเลยจ้ะ",
-      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี จ็อบ อิซ อิม-พอร์-เทินท์"
+      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี จ็อบ อิซ อิม-พอร์-เทินท์",
+      "audio": "audio/dialogues/03-preschool/062-what-do-they-do/turn-9.mp3"
     }
   ]
 }

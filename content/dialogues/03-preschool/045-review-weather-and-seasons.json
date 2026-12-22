@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning, class! Today you are our weather reporter. Tell us about today.",
       "thai": "อรุณสวัสดิ์จ้ะทุกคน วันนี้หนูเป็นผู้ประกาศข่าวอากาศของเรา เล่าเรื่องอากาศวันนี้ให้ฟังหน่อย",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง คลาส ทู-เดย์ ยู อาร์ อาวร์ เว็ด-เธ่อร์ รี-พอร์-เท่อร์ เทล อัส อะ-เบาท์ ทู-เดย์"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง คลาส ทู-เดย์ ยู อาร์ อาวร์ เว็ด-เธ่อร์ รี-พอร์-เท่อร์ เทล อัส อะ-เบาท์ ทู-เดย์",
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "it's windy",
         "windy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "My hat flew away this morning! Is it cold, too?",
       "thai": "เมื่อเช้าหมวกเราปลิวไปเลย หนาวด้วยหรือเปล่า",
-      "thaiPhonetic": "มาย แฮท ฟลู อะ-เวย์ ดิส มอร์-นิ่ง อิซ อิท โคลด์ ทู"
+      "thaiPhonetic": "มาย แฮท ฟลู อะ-เวย์ ดิส มอร์-นิ่ง อิซ อิท โคลด์ ทู",
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "i wear a vest",
         "a vest",
         "vest"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Good idea. And look outside, the leaves are falling. What season is it?",
       "thai": "ความคิดดี แล้วดูข้างนอกสิ ใบไม้กำลังร่วง ตอนนี้ฤดูอะไร",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ ลุค เอาท์-ไซด์ เดอะ ลีฟส์ อาร์ ฟอล-ลิ่ง วัท ซี-ซั่น อิซ อิท"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ ลุค เอาท์-ไซด์ เดอะ ลีฟส์ อาร์ ฟอล-ลิ่ง วัท ซี-ซั่น อิซ อิท",
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "it's autumn",
         "autumn now",
         "autumn"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Let's pretend it's winter now. Look, it's snowing!",
       "thai": "มาสมมติว่าตอนนี้เป็นฤดูหนาวกัน ดูสิ หิมะตกแล้ว",
-      "thaiPhonetic": "เล็ทส์ พรี-เทนด์ อิทส์ วิน-เท่อร์ นาว ลุค อิทส์ สโนว์-อิ้ง"
+      "thaiPhonetic": "เล็ทส์ พรี-เทนด์ อิทส์ วิน-เท่อร์ นาว ลุค อิทส์ สโนว์-อิ้ง",
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "make a snowman",
         "a snowman",
         "snowman"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "That sounds fun! Thank you, little weather reporter!",
       "thai": "ฟังดูสนุกนะ ขอบคุณจ้ะ ผู้ประกาศข่าวอากาศตัวน้อย",
-      "thaiPhonetic": "แดท ซาวนด์ส ฟัน แธงค์-ยู ลิท-เทิ่ล เว็ด-เธ่อร์ รี-พอร์-เท่อร์"
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน แธงค์-ยู ลิท-เทิ่ล เว็ด-เธ่อร์ รี-พอร์-เท่อร์",
+      "audio": "audio/dialogues/03-preschool/045-review-weather-and-seasons/turn-9.mp3"
     }
   ]
 }

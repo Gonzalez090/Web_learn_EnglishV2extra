@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Where are you going tonight?",
       "thai": "คืนนี้หนูจะไปไหนจ๊ะ",
-      "thaiPhonetic": "แวร์ อาร์ ยู โก-อิ้ง ทู-ไนท์"
+      "thaiPhonetic": "แวร์ อาร์ ยู โก-อิ้ง ทู-ไนท์",
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a sleepover",
         "sleepover"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Yes, at Leo's house for his birthday! Get your things ready.",
       "thai": "ใช่จ้ะ ที่บ้านลีโอ งานวันเกิดของเขา เตรียมของให้พร้อมนะ",
-      "thaiPhonetic": "เยส แอท ลี-โอส์ เฮาส์ ฟอร์ ฮิส เบิร์ธ-เดย์ เก็ท ยัวร์ ธิงส์ เร็ด-ดี้"
+      "thaiPhonetic": "เยส แอท ลี-โอส์ เฮาส์ ฟอร์ ฮิส เบิร์ธ-เดย์ เก็ท ยัวร์ ธิงส์ เร็ด-ดี้",
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "fill my suitcase",
         "my suitcase",
         "suitcase"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Happy birthday to me! Come and play in the backyard!",
       "thai": "วันเกิดฉันเอง มาเล่นที่สนามหลังบ้านกัน",
-      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ทู มี คัม แอนด์ เพลย์ อิน เดอะ แบ็ค-ยาร์ด"
+      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ทู มี คัม แอนด์ เพลย์ อิน เดอะ แบ็ค-ยาร์ด",
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "jump on the trampoline",
         "the trampoline",
         "trampoline"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Good morning! The sleepover is over. Time to go home!",
       "thai": "อรุณสวัสดิ์จ้ะ ค้างคืนเสร็จแล้ว ได้เวลากลับบ้าน",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เดอะ สลีพ-โอ-เว่อร์ อิซ โอ-เว่อร์ ไทม์ ทู โก โฮม"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เดอะ สลีพ-โอ-เว่อร์ อิซ โอ-เว่อร์ ไทม์ ทู โก โฮม",
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "stay a little longer",
         "stay longer",
         "can i stay"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Just a little! Then say thank you to Leo.",
       "thai": "อีกนิดเดียวนะ แล้วขอบคุณลีโอด้วย",
-      "thaiPhonetic": "จัสท์ อะ ลิท-เทิ่ล เด็น เซย์ แธงค์-ยู ทู ลี-โอ"
+      "thaiPhonetic": "จัสท์ อะ ลิท-เทิ่ล เด็น เซย์ แธงค์-ยู ทู ลี-โอ",
+      "audio": "audio/dialogues/03-preschool/095-review-fun-days-off/turn-9.mp3"
     }
   ]
 }

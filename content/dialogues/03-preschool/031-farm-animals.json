@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Welcome to the farm! Look at that goat on the rocks!",
       "thai": "ยินดีต้อนรับสู่ฟาร์ม ดูแพะตัวนั้นบนก้อนหินสิ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ฟาร์ม ลุค แอท แดท โกท ออน เดอะ ร็อคส์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ฟาร์ม ลุค แอท แดท โกท ออน เดอะ ร็อคส์",
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "goats can climb rocks",
         "goat"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Cock-a-doodle-doo! What's that noise?",
       "thai": "เอ้กอี้เอ้กเอ้ก เสียงอะไรน่ะ",
-      "thaiPhonetic": "ค็อก-อะ-ดูเดิ้ล-ดู วัทส์ แดท นอยซ์"
+      "thaiPhonetic": "ค็อก-อะ-ดูเดิ้ล-ดู วัทส์ แดท นอยซ์",
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a rooster",
         "rooster"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Let's go into the barn. Who lives here?",
       "thai": "เข้าไปในโรงนากัน ใครอยู่ที่นี่นะ",
-      "thaiPhonetic": "เล็ทส์ โก อิน-ทู เดอะ บาร์น ฮู ลิฟว์ส เฮียร์"
+      "thaiPhonetic": "เล็ทส์ โก อิน-ทู เดอะ บาร์น ฮู ลิฟว์ส เฮียร์",
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "in the barn",
         "the barn",
         "barn"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "And what is the donkey doing? It has two bags on its back!",
       "thai": "แล้วลาทำอะไรอยู่ มีกระเป๋าสองใบอยู่บนหลังเลย",
-      "thaiPhonetic": "แอนด์ วัท อิซ เดอะ ดอง-กี้ ดู-อิ้ง อิท แฮส ทู แบ็กส์ ออน อิทส์ แบ็ค"
+      "thaiPhonetic": "แอนด์ วัท อิซ เดอะ ดอง-กี้ ดู-อิ้ง อิท แฮส ทู แบ็กส์ ออน อิทส์ แบ็ค",
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "a donkey",
         "donkey"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "So strong! Farm animals are amazing.",
       "thai": "แข็งแรงจัง สัตว์ในฟาร์มเก่งมากเลย",
-      "thaiPhonetic": "โซ สตรอง ฟาร์ม แอ-นิ-เมิ่ลส์ อาร์ อะ-เม-ซิ่ง"
+      "thaiPhonetic": "โซ สตรอง ฟาร์ม แอ-นิ-เมิ่ลส์ อาร์ อะ-เม-ซิ่ง",
+      "audio": "audio/dialogues/03-preschool/031-farm-animals/turn-9.mp3"
     }
   ]
 }

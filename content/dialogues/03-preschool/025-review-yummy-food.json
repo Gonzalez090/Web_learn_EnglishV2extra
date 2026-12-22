@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Picnic time! I made spaghetti for you.",
       "thai": "ได้เวลาปิกนิกแล้ว แม่ทำสปาเกตตีมาให้ด้วยนะ",
-      "thaiPhonetic": "พิค-นิค ไทม์ ไอ เมด สปะ-เก็ท-ตี้ ฟอร์ ยู"
+      "thaiPhonetic": "พิค-นิค ไทม์ ไอ เมด สปะ-เก็ท-ตี้ ฟอร์ ยู",
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "thaiPhonetic": "ไอ-ไลค์-สปะ-เก็ท-ตี้",
       "acceptedAnswers": [
         "spaghetti"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Do you want some of my hot dogs?",
       "thai": "อยากกินฮอตด็อกของเราไหม",
-      "thaiPhonetic": "ดู ยู วอนท์ ซัม อ็อฟ มาย ฮ็อท ด็อกส์"
+      "thaiPhonetic": "ดู ยู วอนท์ ซัม อ็อฟ มาย ฮ็อท ด็อกส์",
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "thaiPhonetic": "ไอ-โดนท์-ไลค์-ฮ็อท-ด็อกส์",
       "acceptedAnswers": [
         "no hot dogs"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Okay! Try my mom's chocolate cake, then.",
       "thai": "ได้ งั้นลองเค้กช็อกโกแลตของแม่เราสิ",
-      "thaiPhonetic": "โอ-เค ทราย มาย มัมส์ ช็อค-โก-แล็ท เค้ก เด็น"
+      "thaiPhonetic": "โอ-เค ทราย มาย มัมส์ ช็อค-โก-แล็ท เค้ก เด็น",
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
         "delicious",
         "so delicious",
         "it's delicious"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Here are some peaches, too.",
       "thai": "นี่ลูกพีชด้วยนะ",
-      "thaiPhonetic": "เฮียร์ อาร์ ซัม พี-ชิซ ทู"
+      "thaiPhonetic": "เฮียร์ อาร์ ซัม พี-ชิซ ทู",
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +85,8 @@
       "thaiPhonetic": "ไอ-ไลค์-จู-ซี่-พี-ชิซ",
       "acceptedAnswers": [
         "juicy peaches"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +94,8 @@
       "id": "turn-9",
       "text": "Picnics are the best!",
       "thai": "ปิกนิกนี่ดีที่สุดเลย",
-      "thaiPhonetic": "พิค-นิคส์ อาร์ เดอะ เบสท์"
+      "thaiPhonetic": "พิค-นิคส์ อาร์ เดอะ เบสท์",
+      "audio": "audio/dialogues/03-preschool/025-review-yummy-food/turn-9.mp3"
     }
   ]
 }

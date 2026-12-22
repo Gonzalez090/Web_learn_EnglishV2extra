@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Welcome to the fire station! Look up. A firefighter is coming down fast!",
       "thai": "ยินดีต้อนรับสู่สถานีดับเพลิงจ้ะ มองขึ้นไปสิ นักดับเพลิงกำลังลงมาเร็วมาก",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไฟร์-สเต-ชั่น ลุค อัพ อะ ไฟร์-ไฟ-เท่อร์ อิซ คัม-มิ่ง ดาวน์ ฟาสท์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไฟร์-สเต-ชั่น ลุค อัพ อะ ไฟร์-ไฟ-เท่อร์ อิซ คัม-มิ่ง ดาวน์ ฟาสท์",
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "slides down the pole",
         "the pole",
         "pole"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Now he's in the fire truck. Wee-oo, wee-oo! Cover your ears!",
       "thai": "ตอนนี้เขาอยู่ในรถดับเพลิงแล้ว วี้หว่อ วี้หว่อ ปิดหูไว้นะ",
-      "thaiPhonetic": "นาว ฮีส์ อิน เดอะ ไฟร์-ทรัค วี-อู วี-อู คัฟ-เว่อร์ ยัวร์ เอียร์ส"
+      "thaiPhonetic": "นาว ฮีส์ อิน เดอะ ไฟร์-ทรัค วี-อู วี-อู คัฟ-เว่อร์ ยัวร์ เอียร์ส",
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "the siren",
         "siren"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Look, he's holding a long, long tube.",
       "thai": "ดูสิ เขาถือท่อยาวๆ อยู่",
-      "thaiPhonetic": "ลุค ฮีส์ โฮล-ดิ้ง อะ ลอง ลอง ทูบ"
+      "thaiPhonetic": "ลุค ฮีส์ โฮล-ดิ้ง อะ ลอง ลอง ทูบ",
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "holds the hose",
         "the hose",
         "hose"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Now he turns on the water. Whoosh! What are the firefighters doing?",
       "thai": "ตอนนี้เขาเปิดน้ำแล้ว ฟู่ นักดับเพลิงกำลังทำอะไร",
-      "thaiPhonetic": "นาว ฮี เทิร์นส์ ออน เดอะ วอ-เท่อร์ วูช วัท อาร์ เดอะ ไฟร์-ไฟ-เท่อร์ส ดู-อิ้ง"
+      "thaiPhonetic": "นาว ฮี เทิร์นส์ ออน เดอะ วอ-เท่อร์ วูช วัท อาร์ เดอะ ไฟร์-ไฟ-เท่อร์ส ดู-อิ้ง",
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "spray the water",
         "spray"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Great job, firefighters! Let's say thank you.",
       "thai": "เก่งมากเลยนักดับเพลิง มาขอบคุณกันเถอะ",
-      "thaiPhonetic": "เกรท จ็อบ ไฟร์-ไฟ-เท่อร์ส เล็ทส์ เซย์ แธงค์-ยู"
+      "thaiPhonetic": "เกรท จ็อบ ไฟร์-ไฟ-เท่อร์ส เล็ทส์ เซย์ แธงค์-ยู",
+      "audio": "audio/dialogues/03-preschool/063-at-the-fire-station/turn-9.mp3"
     }
   ]
 }

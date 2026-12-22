@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "It's Saturday! Can you help me after lunch?",
       "thai": "วันเสาร์แล้ว หลังกินข้าวกลางวันช่วยแม่หน่อยได้ไหม",
-      "thaiPhonetic": "อิทส์ แซท-เท่อร์-เดย์ แคน ยู เฮลพ์ มี อาฟ-เท่อร์ ลันช์"
+      "thaiPhonetic": "อิทส์ แซท-เท่อร์-เดย์ แคน ยู เฮลพ์ มี อาฟ-เท่อร์ ลันช์",
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "clear the table",
         "clear"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Thank you! Now, where do the dirty plates go?",
       "thai": "ขอบใจจ้ะ ทีนี้จานสกปรกต้องเอาไปไว้ไหน",
-      "thaiPhonetic": "แธงค์-ยู นาว แวร์ ดู เดอะ เดอร์-ดี้ เพลทส์ โก"
+      "thaiPhonetic": "แธงค์-ยู นาว แวร์ ดู เดอะ เดอร์-ดี้ เพลทส์ โก",
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
         "load the dishwasher",
         "the dishwasher",
         "dishwasher"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Great! Now let's go outside. Look at all the leaves on the grass!",
       "thai": "เยี่ยม ทีนี้ไปข้างนอกกัน ดูใบไม้บนสนามหญ้าสิ",
-      "thaiPhonetic": "เกรท นาว เล็ทส์ โก เอาท์-ไซด์ ลุค แอท ออล เดอะ ลีฟส์ ออน เดอะ กราส"
+      "thaiPhonetic": "เกรท นาว เล็ทส์ โก เอาท์-ไซด์ ลุค แอท ออล เดอะ ลีฟส์ ออน เดอะ กราส",
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "rake the leaves",
         "rake"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Wow, the yard is so clean now! Thank you for your help.",
       "thai": "ว้าว สนามสะอาดแล้ว ขอบใจที่ช่วยนะ",
-      "thaiPhonetic": "ว้าว เดอะ ยาร์ด อิซ โซ คลีน นาว แธงค์-ยู ฟอร์ ยัวร์ เฮลพ์"
+      "thaiPhonetic": "ว้าว เดอะ ยาร์ด อิซ โซ คลีน นาว แธงค์-ยู ฟอร์ ยัวร์ เฮลพ์",
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "a good helper",
         "good helper",
         "helper"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "You're the best helper!",
       "thai": "หนูเป็นผู้ช่วยที่เก่งที่สุดเลย",
-      "thaiPhonetic": "ยัวร์ เดอะ เบสท์ เฮล-เพ่อร์"
+      "thaiPhonetic": "ยัวร์ เดอะ เบสท์ เฮล-เพ่อร์",
+      "audio": "audio/dialogues/03-preschool/098-helping-out/turn-9.mp3"
     }
   ]
 }

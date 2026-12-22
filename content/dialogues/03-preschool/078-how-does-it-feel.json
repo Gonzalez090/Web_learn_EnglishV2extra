@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's play the mystery box game! Close your eyes and touch this. It's a stone from the river.",
       "thai": "มาเล่นเกมกล่องปริศนากัน หลับตาแล้วจับอันนี้สิ เป็นก้อนหินจากแม่น้ำ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ มิส-เทอ-รี่ บ็อกซ์ เกม โคลส ยัวร์ อายส์ แอนด์ ทัช ดิส อิทส์ อะ สโตน ฟรอม เดอะ ริฟ-เว่อร์"
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ มิส-เทอ-รี่ บ็อกซ์ เกม โคลส ยัวร์ อายส์ แอนด์ ทัช ดิส อิทส์ อะ สโตน ฟรอม เดอะ ริฟ-เว่อร์",
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it's smooth",
         "feels smooth",
         "smooth"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Now touch this. It's from a tree.",
       "thai": "ทีนี้จับอันนี้ มาจากต้นไม้",
-      "thaiPhonetic": "นาว ทัช ดิส อิทส์ ฟรอม อะ ทรี"
+      "thaiPhonetic": "นาว ทัช ดิส อิทส์ ฟรอม อะ ทรี",
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "the bark is rough",
         "it's rough",
         "rough"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Ha ha! This one has little spikes. Be careful!",
       "thai": "ฮ่าๆ อันนี้มีหนามเล็กๆ ระวังนะ",
-      "thaiPhonetic": "ฮา ฮา ดิส วัน แฮส ลิท-เทิ่ล สไปคส์ บี แคร์-ฟุล"
+      "thaiPhonetic": "ฮา ฮา ดิส วัน แฮส ลิท-เทิ่ล สไปคส์ บี แคร์-ฟุล",
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "it's prickly",
         "prickly"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Now open your eyes. Touch this soft fruit.",
       "thai": "ทีนี้ลืมตาได้ จับผลไม้นุ่มๆ นี่สิ",
-      "thaiPhonetic": "นาว โอ-เพ่น ยัวร์ อายส์ ทัช ดิส ซอฟท์ ฟรูท"
+      "thaiPhonetic": "นาว โอ-เพ่น ยัวร์ อายส์ ทัช ดิส ซอฟท์ ฟรูท",
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "it's fuzzy",
         "fuzzy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "You're good at this game!",
       "thai": "หนูเล่นเกมนี้เก่งจัง",
-      "thaiPhonetic": "ยัวร์ กู๊ด แอท ดิส เกม"
+      "thaiPhonetic": "ยัวร์ กู๊ด แอท ดิส เกม",
+      "audio": "audio/dialogues/03-preschool/078-how-does-it-feel/turn-9.mp3"
     }
   ]
 }

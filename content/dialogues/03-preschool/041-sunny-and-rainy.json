@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Good morning! Let's look out the window.",
       "thai": "อรุณสวัสดิ์จ้ะ มาดูนอกหน้าต่างกัน",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เล็ทส์ ลุค เอาท์ เดอะ วิน-โดว์"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เล็ทส์ ลุค เอาท์ เดอะ วิน-โดว์",
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "what's the weather",
         "the weather",
         "weather"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Hmm, I can't see the trees. Everything is white and gray.",
       "thai": "อืม แม่มองไม่เห็นต้นไม้เลย ทุกอย่างเป็นสีขาวกับสีเทา",
-      "thaiPhonetic": "อืมม์ ไอ แคนท์ ซี เดอะ ทรีส์ เอฟ-วรี-ธิง อิซ ไวท์ แอนด์ เกรย์"
+      "thaiPhonetic": "อืมม์ ไอ แคนท์ ซี เดอะ ทรีส์ เอฟ-วรี-ธิง อิซ ไวท์ แอนด์ เกรย์",
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "it's foggy",
         "foggy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Now the fog is going away. Oh, look, the sun is out!",
       "thai": "ตอนนี้หมอกจางแล้ว อ้าว ดูสิ พระอาทิตย์ออกมาแล้ว",
-      "thaiPhonetic": "นาว เดอะ ฟ็อก อิซ โก-อิ้ง อะ-เวย์ โอ ลุค เดอะ ซัน อิซ เอาท์"
+      "thaiPhonetic": "นาว เดอะ ฟ็อก อิซ โก-อิ้ง อะ-เวย์ โอ ลุค เดอะ ซัน อิซ เอาท์",
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "i love the sunshine",
         "the sunshine",
         "sunshine"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Me too! Uh-oh, here come dark clouds. Did you see that big flash?",
       "thai": "แม่ก็ชอบ อุ๊ย เมฆดำมาแล้ว เห็นแสงวาบใหญ่นั่นไหม",
-      "thaiPhonetic": "มี ทู อะ-โอ เฮียร์ คัม ดาร์ค เคลาด์ส ดิด ยู ซี แดท บิ๊ก แฟลช"
+      "thaiPhonetic": "มี ทู อะ-โอ เฮียร์ คัม ดาร์ค เคลาด์ส ดิด ยู ซี แดท บิ๊ก แฟลช",
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "thaiPhonetic": "ลุค-ไลท์-นิ่ง",
       "acceptedAnswers": [
         "lightning"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Wow! Let's stay inside and read a book.",
       "thai": "ว้าว อยู่ในบ้านแล้วอ่านหนังสือกันเถอะ",
-      "thaiPhonetic": "ว้าว เล็ทส์ สเตย์ อิน-ไซด์ แอนด์ รีด อะ บุค"
+      "thaiPhonetic": "ว้าว เล็ทส์ สเตย์ อิน-ไซด์ แอนด์ รีด อะ บุค",
+      "audio": "audio/dialogues/03-preschool/041-sunny-and-rainy/turn-9.mp3"
     }
   ]
 }

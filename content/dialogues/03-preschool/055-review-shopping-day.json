@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's play shop! You're the shopkeeper. I'm coming in. Ding-dong!",
       "thai": "มาเล่นขายของกัน เธอเป็นคนขายนะ เราเดินเข้าไปละ ติ๊งต่อง",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ช็อป ยัวร์ เดอะ ช็อป-คี-เป้อร์ แอม คัม-มิ่ง อิน ดิง-ดอง"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ช็อป ยัวร์ เดอะ ช็อป-คี-เป้อร์ แอม คัม-มิ่ง อิน ดิง-ดอง",
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a customer",
         "customer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Ha ha! Now let's switch. I'm the shopkeeper. Welcome to my shop!",
       "thai": "ฮ่าๆ ทีนี้สลับกัน เราเป็นคนขาย ยินดีต้อนรับสู่ร้านของเรา",
-      "thaiPhonetic": "ฮา ฮา นาว เล็ทส์ สวิช แอม เดอะ ช็อป-คี-เป้อร์ เวล-เคิ่ม ทู มาย ช็อป"
+      "thaiPhonetic": "ฮา ฮา นาว เล็ทส์ สวิช แอม เดอะ ช็อป-คี-เป้อร์ เวล-เคิ่ม ทู มาย ช็อป",
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "buy this",
         "buy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yes, you can! It's four dollars.",
       "thai": "ได้สิ สี่ดอลลาร์",
-      "thaiPhonetic": "เยส ยู แคน อิทส์ ฟอร์ ดอล-ล่าร์ส"
+      "thaiPhonetic": "เยส ยู แคน อิทส์ ฟอร์ ดอล-ล่าร์ส",
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "a five dollar bill",
         "five dollar bill",
         "bill"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Thank you! Here's one coin for you. Don't lose it!",
       "thai": "ขอบคุณ นี่เงินทอนหนึ่งเหรียญ อย่าทำหายนะ",
-      "thaiPhonetic": "แธงค์-ยู เฮียร์ส วัน คอยน์ ฟอร์ ยู โดนท์ ลูซ อิท"
+      "thaiPhonetic": "แธงค์-ยู เฮียร์ส วัน คอยน์ ฟอร์ ยู โดนท์ ลูซ อิท",
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
         "it's in my pocket",
         "my pocket",
         "pocket"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Good! Now it's my turn to buy!",
       "thai": "ดีมาก ทีนี้ถึงตาเราซื้อบ้างแล้ว",
-      "thaiPhonetic": "กู๊ด นาว อิทส์ มาย เทิร์น ทู บาย"
+      "thaiPhonetic": "กู๊ด นาว อิทส์ มาย เทิร์น ทู บาย",
+      "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-9.mp3"
     }
   ]
 }

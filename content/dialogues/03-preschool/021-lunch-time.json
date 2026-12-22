@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's lunch time! Today we have burgers and salad.",
       "thai": "ได้เวลาอาหารกลางวันแล้ว วันนี้มีแฮมเบอร์เกอร์กับสลัด",
-      "thaiPhonetic": "อิทส์ ลันช์ ไทม์ ทู-เดย์ วี แฮฟ เบอร์-เก้อร์ส แอนด์ แซ-ลัด"
+      "thaiPhonetic": "อิทส์ ลันช์ ไทม์ ทู-เดย์ วี แฮฟ เบอร์-เก้อร์ส แอนด์ แซ-ลัด",
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "burgers",
         "burgers please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Me too! Do you want some salad?",
       "thai": "เราด้วย เธออยากกินสลัดไหม",
-      "thaiPhonetic": "มี ทู ดู ยู วอนท์ ซัม แซ-ลัด"
+      "thaiPhonetic": "มี ทู ดู ยู วอนท์ ซัม แซ-ลัด",
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "no salad",
         "no salad please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "More for me, then! Look, there are fries, too.",
       "thai": "งั้นเราได้กินเยอะขึ้น ดูสิ มีเฟรนช์ฟรายส์ด้วย",
-      "thaiPhonetic": "มอร์ ฟอร์ มี เด็น ลุค แดร์ อาร์ ไฟรส์ ทู"
+      "thaiPhonetic": "มอร์ ฟอร์ มี เด็น ลุค แดร์ อาร์ ไฟรส์ ทู",
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "fries with ketchup",
         "i like fries"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "And after lunch, we have ice cream!",
       "thai": "แล้วหลังอาหารกลางวันมีไอศกรีมด้วยนะ",
-      "thaiPhonetic": "แอนด์ อาฟ-เท่อร์ ลันช์ วี แฮฟ ไอซ์-ครีม"
+      "thaiPhonetic": "แอนด์ อาฟ-เท่อร์ ลันช์ วี แฮฟ ไอซ์-ครีม",
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "i like dessert",
         "dessert"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Ha ha, me too! Enjoy your lunch.",
       "thai": "ฮ่าๆ ครูก็เหมือนกัน กินให้อร่อยนะ",
-      "thaiPhonetic": "ฮา ฮา มี ทู เอ็น-จอย ยัวร์ ลันช์"
+      "thaiPhonetic": "ฮา ฮา มี ทู เอ็น-จอย ยัวร์ ลันช์",
+      "audio": "audio/dialogues/03-preschool/021-lunch-time/turn-9.mp3"
     }
   ]
 }

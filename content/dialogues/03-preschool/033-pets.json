@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Welcome! Do you want to see my pets? This is my hamster. Look, he's running!",
       "thai": "ยินดีต้อนรับ อยากดูสัตว์เลี้ยงของเราไหม นี่หนูแฮมสเตอร์ของเรา ดูสิ มันกำลังวิ่ง",
-      "thaiPhonetic": "เวล-เคิ่ม ดู ยู วอนท์ ทู ซี มาย เพ็ทส์ ดิส อิซ มาย แฮม-สเต้อร์ ลุค ฮีส์ รัน-นิ่ง"
+      "thaiPhonetic": "เวล-เคิ่ม ดู ยู วอนท์ ทู ซี มาย เพ็ทส์ ดิส อิซ มาย แฮม-สเต้อร์ ลุค ฮีส์ รัน-นิ่ง",
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a hamster",
         "hamster"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "And this is my parrot, Kiwi. Say hello, Kiwi!",
       "thai": "แล้วนี่นกแก้วของเรา ชื่อกีวี่ ทักทายสิ กีวี่",
-      "thaiPhonetic": "แอนด์ ดิส อิซ มาย แพร์-ร็อท กี-วี่ เซย์ เฮล-โล่ว กี-วี่"
+      "thaiPhonetic": "แอนด์ ดิส อิซ มาย แพร์-ร็อท กี-วี่ เซย์ เฮล-โล่ว กี-วี่",
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a parrot",
         "parrot"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Ha ha! Where should Kiwi go now?",
       "thai": "ฮ่าๆ ทีนี้กีวี่ควรไปอยู่ไหนดี",
-      "thaiPhonetic": "ฮา ฮา แวร์ ชูด กี-วี่ โก นาว"
+      "thaiPhonetic": "ฮา ฮา แวร์ ชูด กี-วี่ โก นาว",
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "in the cage",
         "the cage",
         "cage"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Now let's walk my puppy!",
       "thai": "ทีนี้ไปพาลูกหมาของเราเดินเล่นกัน",
-      "thaiPhonetic": "นาว เล็ทส์ วอล์ค มาย พัพ-ปี้"
+      "thaiPhonetic": "นาว เล็ทส์ วอล์ค มาย พัพ-ปี้",
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "the leash",
         "leash please",
         "leash"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Sure! Let's go!",
       "thai": "ได้สิ ไปกันเลย",
-      "thaiPhonetic": "ชัวร์ เล็ทส์ โก"
+      "thaiPhonetic": "ชัวร์ เล็ทส์ โก",
+      "audio": "audio/dialogues/03-preschool/033-pets/turn-9.mp3"
     }
   ]
 }

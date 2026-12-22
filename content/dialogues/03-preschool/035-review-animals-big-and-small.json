@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to our field trip! First, the farm. What can the lamb do?",
       "thai": "ยินดีต้อนรับสู่ทัศนศึกษา ไปฟาร์มก่อนนะ ลูกแกะทำอะไรได้บ้าง",
-      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟีลด์ ทริป เฟิร์สท์ เดอะ ฟาร์ม วัท แคน เดอะ แลม ดู"
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟีลด์ ทริป เฟิร์สท์ เดอะ ฟาร์ม วัท แคน เดอะ แลม ดู",
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a lamb",
         "lamb"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Look at that big bird in the pond!",
       "thai": "ดูนกตัวใหญ่ในบ่อน้ำสิ",
-      "thaiPhonetic": "ลุค แอท แดท บิ๊ก เบิร์ด อิน เดอะ พอนด์"
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก เบิร์ด อิน เดอะ พอนด์",
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "a goose",
         "goose"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Now we're at the zoo. What is the panda eating?",
       "thai": "ตอนนี้เรามาสวนสัตว์แล้ว แพนด้ากำลังกินอะไร",
-      "thaiPhonetic": "นาว เวียร์ แอท เดอะ ซู วัท อิซ เดอะ แพน-ด้า อี-ทิ่ง"
+      "thaiPhonetic": "นาว เวียร์ แอท เดอะ ซู วัท อิซ เดอะ แพน-ด้า อี-ทิ่ง",
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "a panda",
         "panda"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Eek! Look at that long snake. It has no legs!",
       "thai": "ว้าย ดูงูตัวยาวนั่นสิ ไม่มีขาเลย",
-      "thaiPhonetic": "อี๊ก ลุค แอท แดท ลอง สเนค อิท แฮส โน เลกส์"
+      "thaiPhonetic": "อี๊ก ลุค แอท แดท ลอง สเนค อิท แฮส โน เลกส์",
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "a snake",
         "snake"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "That's right! What a fun trip!",
       "thai": "ถูกต้อง ทัศนศึกษาสนุกจังเลย",
-      "thaiPhonetic": "แดทส์ ไรท์ วัท อะ ฟัน ทริป"
+      "thaiPhonetic": "แดทส์ ไรท์ วัท อะ ฟัน ทริป",
+      "audio": "audio/dialogues/03-preschool/035-review-animals-big-and-small/turn-9.mp3"
     }
   ]
 }

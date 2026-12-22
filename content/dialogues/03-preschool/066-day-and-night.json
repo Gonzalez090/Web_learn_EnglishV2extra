@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Tell me about your day. What do you eat in the morning?",
       "thai": "เล่าเรื่องวันนี้ให้แม่ฟังหน่อย ตอนเช้าหนูกินอะไร",
-      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ เดย์ วัท ดู ยู อีท อิน เดอะ มอร์-นิ่ง"
+      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ เดย์ วัท ดู ยู อีท อิน เดอะ มอร์-นิ่ง",
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "breakfast in the morning",
         "in the morning",
         "morning"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "And when do you eat lunch?",
       "thai": "แล้วหนูกินข้าวกลางวันตอนไหน",
-      "thaiPhonetic": "แอนด์ เว็น ดู ยู อีท ลันช์"
+      "thaiPhonetic": "แอนด์ เว็น ดู ยู อีท ลันช์",
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "lunch at noon",
         "at noon",
         "noon"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "After lunch you get so sleepy!",
       "thai": "หลังกินข้าวกลางวันหนูง่วงมากเลย",
-      "thaiPhonetic": "อาฟ-เท่อร์ ลันช์ ยู เก็ท โซ สลี-ปี้"
+      "thaiPhonetic": "อาฟ-เท่อร์ ลันช์ ยู เก็ท โซ สลี-ปี้",
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "nap in the afternoon",
         "in the afternoon",
         "afternoon"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Now it's night. Look out the window. The moon is big and round!",
       "thai": "ตอนนี้กลางคืนแล้ว ดูนอกหน้าต่างสิ พระจันทร์ทั้งใหญ่ทั้งกลมเลย",
-      "thaiPhonetic": "นาว อิทส์ ไนท์ ลุค เอาท์ เดอะ วิน-โดว์ เดอะ มูน อิซ บิ๊ก แอนด์ ราวนด์"
+      "thaiPhonetic": "นาว อิทส์ ไนท์ ลุค เอาท์ เดอะ วิน-โดว์ เดอะ มูน อิซ บิ๊ก แอนด์ ราวนด์",
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "bright tonight",
         "tonight"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Yes, it is. Good night, sweetie!",
       "thai": "ใช่จ้ะ ฝันดีนะลูก",
-      "thaiPhonetic": "เยส อิท อิซ กู๊ด-ไนท์ สวี-ที่"
+      "thaiPhonetic": "เยส อิท อิซ กู๊ด-ไนท์ สวี-ที่",
+      "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's cross off today. Where do we write the days?",
       "thai": "มาขีดฆ่าวันนี้กัน เราเขียนวันไว้ที่ไหนนะ",
-      "thaiPhonetic": "เล็ทส์ ครอส ออฟ ทู-เดย์ แวร์ ดู วี ไรท์ เดอะ เดย์ส"
+      "thaiPhonetic": "เล็ทส์ ครอส ออฟ ทู-เดย์ แวร์ ดู วี ไรท์ เดอะ เดย์ส",
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "the calendar",
         "calendar"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Only one more day! Why are you so happy?",
       "thai": "อีกแค่วันเดียว ทำไมหนูดีใจจัง",
-      "thaiPhonetic": "โอน-ลี่ วัน มอร์ เดย์ วาย อาร์ ยู โซ แฮป-ปี้"
+      "thaiPhonetic": "โอน-ลี่ วัน มอร์ เดย์ วาย อาร์ ยู โซ แฮป-ปี้",
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a holiday",
         "holiday"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yes! And look what I have for you. Put it on your wrist.",
       "thai": "ใช่แล้ว แล้วดูสิพ่อมีอะไรให้ ใส่ที่ข้อมือนะ",
-      "thaiPhonetic": "เยส แอนด์ ลุค วัท ไอ แฮฟ ฟอร์ ยู พุท อิท ออน ยัวร์ ริสท์"
+      "thaiPhonetic": "เยส แอนด์ ลุค วัท ไอ แฮฟ ฟอร์ ยู พุท อิท ออน ยัวร์ ริสท์",
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "my new watch",
         "new watch",
         "watch"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "So, what time is it now?",
       "thai": "งั้นตอนนี้กี่โมงแล้ว",
-      "thaiPhonetic": "โซ วัท ไทม์ อิซ อิท นาว"
+      "thaiPhonetic": "โซ วัท ไทม์ อิซ อิท นาว",
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
         "wait a minute",
         "one minute",
         "minute"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Take your time! You can read it.",
       "thai": "ค่อยๆ ดูนะ หนูอ่านได้แน่",
-      "thaiPhonetic": "เทค ยัวร์ ไทม์ ยู แคน รีด อิท"
+      "thaiPhonetic": "เทค ยัวร์ ไทม์ ยู แคน รีด อิท",
+      "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-9.mp3"
     }
   ]
 }

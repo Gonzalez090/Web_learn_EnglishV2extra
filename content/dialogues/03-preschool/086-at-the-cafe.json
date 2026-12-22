@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Phew, I'm tired. Where should we go for a drink?",
       "thai": "เฮ้อ พ่อเหนื่อยจัง ไปดื่มอะไรที่ไหนดี",
-      "thaiPhonetic": "ฟิว แอม ไท-เอิร์ด แวร์ ชูด วี โก ฟอร์ อะ ดริงค์"
+      "thaiPhonetic": "ฟิว แอม ไท-เอิร์ด แวร์ ชูด วี โก ฟอร์ อะ ดริงค์",
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "to the cafe",
         "the cafe",
         "cafe"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Welcome! Please have a seat.",
       "thai": "ยินดีต้อนรับค่ะ เชิญนั่งก่อนนะคะ",
-      "thaiPhonetic": "เวล-เคิ่ม พลีส แฮฟ อะ ซีท"
+      "thaiPhonetic": "เวล-เคิ่ม พลีส แฮฟ อะ ซีท",
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "the menu",
         "menu"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Here you go. What would your dad like?",
       "thai": "นี่ค่ะ คุณพ่ออยากได้อะไรคะ",
-      "thaiPhonetic": "เฮียร์ ยู โก วัท วูด ยัวร์ แดด ไลค์"
+      "thaiPhonetic": "เฮียร์ ยู โก วัท วูด ยัวร์ แดด ไลค์",
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a coffee",
         "coffee"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "And for you?",
       "thai": "แล้วหนูล่ะคะ",
-      "thaiPhonetic": "แอนด์ ฟอร์ ยู"
+      "thaiPhonetic": "แอนด์ ฟอร์ ยู",
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
         "lemonade please",
         "i'd like lemonade",
         "lemonade"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Coming right up!",
       "thai": "ได้เลยค่ะ",
-      "thaiPhonetic": "คัม-มิ่ง ไรท์ อัพ"
+      "thaiPhonetic": "คัม-มิ่ง ไรท์ อัพ",
+      "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-9.mp3"
     }
   ]
 }

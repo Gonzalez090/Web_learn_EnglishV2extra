@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to my birthday party!",
       "thai": "ยินดีต้อนรับสู่งานวันเกิดของเรา",
-      "thaiPhonetic": "เวล-เคิ่ม ทู มาย เบิร์ธ-เดย์ ปาร์-ตี้"
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย เบิร์ธ-เดย์ ปาร์-ตี้",
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "thaiPhonetic": "ไอ-ฟีล-แฮป-ปี้-บิ-คอส-ยู-อิน-ไว-ทิด-มี",
       "acceptedAnswers": [
         "you invited me"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Oh no, my balloon popped!",
       "thai": "แย่แล้ว ลูกโป่งของเราแตก",
-      "thaiPhonetic": "โอ โน มาย บะ-ลูน พ็อพท์"
+      "thaiPhonetic": "โอ โน มาย บะ-ลูน พ็อพท์",
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "thaiPhonetic": "เชียร์-อัพ-มาย-เฟรนด์",
       "acceptedAnswers": [
         "cheer up"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Thanks! You always make me smile.",
       "thai": "ขอบใจนะ เธอทำให้เรายิ้มได้เสมอเลย",
-      "thaiPhonetic": "แธงค์ส ยู ออล-เวย์ส เมค มี สไมล์"
+      "thaiPhonetic": "แธงค์ส ยู ออล-เวย์ส เมค มี สไมล์",
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +64,8 @@
       "acceptedAnswers": [
         "my best friend",
         "best friend"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +73,8 @@
       "id": "turn-7",
       "text": "Cake time, everyone! Let's sing together!",
       "thai": "ได้เวลากินเค้กแล้วทุกคน มาร้องเพลงด้วยกันนะ",
-      "thaiPhonetic": "เค้ก ไทม์ เอฟ-วรี-วัน เล็ทส์ ซิง ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "เค้ก ไทม์ เอฟ-วรี-วัน เล็ทส์ ซิง ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-7.mp3"
     }
   ]
 }

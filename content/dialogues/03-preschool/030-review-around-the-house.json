@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "It's clean-up day! Where's your teddy?",
       "thai": "วันนี้วันทำความสะอาดใหญ่ ตุ๊กตาหมีของหนูอยู่ไหน",
-      "thaiPhonetic": "อิทส์ คลีน-อัพ เดย์ แวร์ส ยัวร์ เท็ด-ดี้"
+      "thaiPhonetic": "อิทส์ คลีน-อัพ เดย์ แวร์ส ยัวร์ เท็ด-ดี้",
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "in the bedroom",
         "the bedroom",
         "bedroom"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Okay. And where are all your toys?",
       "thai": "โอเค แล้วของเล่นทั้งหมดของหนูอยู่ไหน",
-      "thaiPhonetic": "โอ-เค แอนด์ แวร์ อาร์ ออล ยัวร์ ทอยส์"
+      "thaiPhonetic": "โอ-เค แอนด์ แวร์ อาร์ ออล ยัวร์ ทอยส์",
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "on the floor",
         "the floor",
         "floor"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Oops! Let's pick them up. And where's your bag?",
       "thai": "อุ๊ย มาเก็บกันเถอะ แล้วกระเป๋าของหนูอยู่ไหน",
-      "thaiPhonetic": "อุ๊พส์ เล็ทส์ พิค เดม อัพ แอนด์ แวร์ส ยัวร์ แบ็ก"
+      "thaiPhonetic": "อุ๊พส์ เล็ทส์ พิค เดม อัพ แอนด์ แวร์ส ยัวร์ แบ็ก",
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "on the hook",
         "the hook",
         "hook"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Good. I have some trash here. Where does it go?",
       "thai": "ดีจ้ะ พ่อมีขยะอยู่นี่ ทิ้งที่ไหนดี",
-      "thaiPhonetic": "กู๊ด ไอ แฮฟ ซัม แทรช เฮียร์ แวร์ ดัส อิท โก"
+      "thaiPhonetic": "กู๊ด ไอ แฮฟ ซัม แทรช เฮียร์ แวร์ ดัส อิท โก",
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
       "acceptedAnswers": [
         "the garbage",
         "garbage"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Wow, the house is so clean! Good job, everyone!",
       "thai": "ว้าว บ้านสะอาดมากเลย ทุกคนเก่งมาก",
-      "thaiPhonetic": "ว้าว เดอะ เฮาส์ อิซ โซ คลีน กู๊ด จ็อบ เอฟ-วรี-วัน"
+      "thaiPhonetic": "ว้าว เดอะ เฮาส์ อิซ โซ คลีน กู๊ด จ็อบ เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-9.mp3"
     }
   ]
 }

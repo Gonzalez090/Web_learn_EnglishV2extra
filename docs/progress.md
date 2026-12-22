@@ -2740,6 +2740,20 @@
           arrive ครอบครัวเพื่อนลงจากรถ พ่อลูกโบกมือที่ระเบียง (เบลอโลโก้รถ · +car, +waving, +door) · invitation เด็กหญิงชูการ์ดเชิญรูปลูกโป่ง/เค้ก (+balloon)
         · เพศตรง voice เดิมทุกคำ · ภาพ 600×450 32–55 KB · media:check ผิดพลาด 0 (needsAi 11)
         · ชุด 3 (11 คำ บท 096–098: myself, buckle, make, patient, swap, trade, go-ahead, again, last, clear, unpack) — ผู้ใช้จะสร้างพรุ่งนี้ (โควตา Gemini หมด 2026-12-21)
+  - [x] 13.3.5 สร้างเสียง Stage 3 ครบ (4,772 ไฟล์ · Kokoro CPU) — แชททดสอบผ่าน 2026-12-22 (รอบ 3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · `npm run audio:generate -- --stage 3`: คำศัพท์ 640 คำ × 6 (คำ/ประโยค/วลี × ปกติ/ช้า) = 3,840 · บทสนทนาบทเรียน 100 บท 882 · สถานที่ 5 หัวข้อ 41 ·
+          รอบแรกค้างที่ 4,740/4,753 (เซสชัน Claude ปิด Kokoro ดับ) → เปิด Kokoro ใหม่ รันซ้ำ สร้างที่เหลือ 13 ไฟล์ + ใส่ path ลง vocab/บทสนทนา (สคริปต์เขียนตอนจบรอบ)
+        · พบ: --stage 3 กรองสถานที่ด้วย unlockStage → home/bedtime (หัวข้อ S3 ในสถานที่ที่เปิดตั้งแต่ S1) ไม่ถูกนับ → รันแบบไม่ใส่ --stage สร้างเพิ่ม 9 ไฟล์ ·
+          ข้อเสนอ (ขั้นโค้ดภายหลัง): ให้ --stage กรองหัวข้อสถานที่ตาม stage ของหัวข้อ ไม่ใช่ของสถานที่
+        · ตรวจ: dry-run ทั้งหมด ต้องสร้าง 0 (มีครบ 7,494) · การ์ด S3 640/640 มี audio ครบ 6 field · media:check ผิดพลาด 0 (ไม่มีคำเตือนเสียงขาดแล้ว) · dev /media/audio/... → 200
+        · ยังไม่มีเสียง: ประโยคตัวละครของเกม mini-role-play (rolePlay.en) — ยังไม่มีโค้ดรองรับ → 13.3.5b
+        · แชททดสอบรอบ 1: ครบ 4,772 ถอดรหัสได้ หัว/ท้ายปกติ voice ตรงทุกไฟล์ · ⚠️ คำเดี่ยว S3 ดังกว่า S1–2 ราว 1–1.5 dB (words/normal ค่ากลาง -15.2 vs -16.7) ·
+          sentences/slow/tell peak +0.8 (clip 1 sample) · sentences/normal/different peak -0.2 → แก้: words/normal+slow ของ S3 1,280 ไฟล์ volume -1.4 dB ·
+          tell -2.5 dB · different -2.7 dB (เข้ารหัสใหม่ mono 48 kbps 24 kHz แล้วตัด ID3/Xing ด้วย -c:a copy ให้ตรงมาตรฐาน media:check) ·
+          วัดเทียบ (สุ่ม 60 คำ) ค่ากลาง S3 ≈ S1 (ต่าง 0.1 dB) · tell peak -2.0 · different peak -2.2
+        · แชททดสอบรอบ 2: คำเดี่ยวผ่าน · tell/different เบาเกิน (-19.5/-19.9 เทียบประโยคอื่น -16.3) · หัวไฟล์เงียบยาวขึ้น ~48 ms (เข้ารหัสซ้ำเพิ่ม priming ของ encoder) →
+          ลบ 1,282 ไฟล์แล้วสร้างใหม่จาก Kokoro (ไม่เข้ารหัสซ้ำหลายรอบ) → ปรับรอบเดียว: ตัด 1,105 samples หัวไฟล์ (priming) + คำเดี่ยว volume -1.4 dB ·
+          tell/different ใช้ alimiter 0.6 แทนลด gain · ส่งออกแบบ pipe (ไม่มี ID3/Xing) · ผล: tell -17.0 LUFS peak -2.8 · different -16.8 peak -2.6 · คำ S3 ≈ S1 (ต่าง 0.3 dB)
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

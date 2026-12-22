@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "We're going on a beach trip tomorrow! How do we get there?",
       "thai": "พรุ่งนี้เราจะไปเที่ยวทะเลกัน เราจะไปยังไงนะ",
-      "thaiPhonetic": "เวียร์ โก-อิ้ง ออน อะ บีช ทริป ทู-มอ-โร่ว ฮาว ดู วี เก็ท แดร์"
+      "thaiPhonetic": "เวียร์ โก-อิ้ง ออน อะ บีช ทริป ทู-มอ-โร่ว ฮาว ดู วี เก็ท แดร์",
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "travel by plane",
         "we travel by plane"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "That's right! So let's get ready. Here's your bag.",
       "thai": "ถูกต้อง งั้นมาเตรียมของกัน นี่กระเป๋าของหนู",
-      "thaiPhonetic": "แดทส์ ไรท์ โซ เล็ทส์ เก็ท เร็ด-ดี้ เฮียร์ส ยัวร์ แบ็ก"
+      "thaiPhonetic": "แดทส์ ไรท์ โซ เล็ทส์ เก็ท เร็ด-ดี้ เฮียร์ส ยัวร์ แบ็ก",
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "pack my bag",
         "pack"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Good! It's going to be sunny and hot there.",
       "thai": "ดีมาก ที่นั่นแดดจัดและร้อนนะ",
-      "thaiPhonetic": "กู๊ด อิทส์ โก-อิ้ง ทู บี ซัน-นี่ แอนด์ ฮ็อท แดร์"
+      "thaiPhonetic": "กู๊ด อิทส์ โก-อิ้ง ทู บี ซัน-นี่ แอนด์ ฮ็อท แดร์",
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "bring my water bottle",
         "my water bottle",
         "water bottle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Smart! What do you need for swimming?",
       "thai": "ฉลาดมาก แล้วไปว่ายน้ำต้องใช้อะไร",
-      "thaiPhonetic": "สมาร์ท วัท ดู ยู นีด ฟอร์ สวิม-มิ่ง"
+      "thaiPhonetic": "สมาร์ท วัท ดู ยู นีด ฟอร์ สวิม-มิ่ง",
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "wear my goggles",
         "my goggles",
         "goggles"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Great! Now you're ready for the beach.",
       "thai": "เยี่ยมเลย ทีนี้หนูพร้อมไปทะเลแล้ว",
-      "thaiPhonetic": "เกรท นาว ยัวร์ เร็ด-ดี้ ฟอร์ เดอะ บีช"
+      "thaiPhonetic": "เกรท นาว ยัวร์ เร็ด-ดี้ ฟอร์ เดอะ บีช",
+      "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-9.mp3"
     }
   ]
 }

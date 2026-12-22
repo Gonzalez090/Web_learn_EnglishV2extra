@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "I have a riddle for you. What animal am I thinking of?",
       "thai": "ปู่มีปริศนาให้ทาย ปู่กำลังคิดถึงสัตว์อะไรอยู่",
-      "thaiPhonetic": "ไอ แฮฟ อะ ริด-เดิ้ล ฟอร์ ยู วัท แอ-นิ-เมิ่ล แอม ไอ ธิง-กิ้ง อ็อฟ"
+      "thaiPhonetic": "ไอ แฮฟ อะ ริด-เดิ้ล ฟอร์ ยู วัท แอ-นิ-เมิ่ล แอม ไอ ธิง-กิ้ง อ็อฟ",
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a clue",
         "clue"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "It has four legs and soft fur.",
       "thai": "มันมีสี่ขาและมีขนนุ่ม",
-      "thaiPhonetic": "อิท แฮส ฟอร์ เลกส์ แอนด์ ซอฟท์ เฟอร์"
+      "thaiPhonetic": "อิท แฮส ฟอร์ เลกส์ แอนด์ ซอฟท์ เฟอร์",
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "maybe a cat",
         "maybe"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "No, it's not a cat. It says woof, woof!",
       "thai": "ไม่ใช่แมวจ้ะ มันร้องโฮ่ง โฮ่ง",
-      "thaiPhonetic": "โน อิทส์ น็อท อะ แคท อิท เซซ วูฟ วูฟ"
+      "thaiPhonetic": "โน อิทส์ น็อท อะ แคท อิท เซซ วูฟ วูฟ",
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i think a dog",
         "think it's a dog"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Yes! Now my toy dog is hiding. Where is it?",
       "thai": "ถูกต้อง ทีนี้หมาของเล่นของปู่ซ่อนอยู่ มันอยู่ไหนนะ",
-      "thaiPhonetic": "เยส นาว มาย ทอย ด็อก อิซ ไฮ-ดิ้ง แวร์ อิซ อิท"
+      "thaiPhonetic": "เยส นาว มาย ทอย ด็อก อิซ ไฮ-ดิ้ง แวร์ อิซ อิท",
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "know where it is",
         "i know"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Ha ha, you found it under the pillow!",
       "thai": "ฮ่าๆ หนูหาเจอใต้หมอน",
-      "thaiPhonetic": "ฮา ฮา ยู ฟาวนด์ อิท อัน-เด้อร์ เดอะ พิล-โล่ว"
+      "thaiPhonetic": "ฮา ฮา ยู ฟาวนด์ อิท อัน-เด้อร์ เดอะ พิล-โล่ว",
+      "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-9.mp3"
     }
   ]
 }

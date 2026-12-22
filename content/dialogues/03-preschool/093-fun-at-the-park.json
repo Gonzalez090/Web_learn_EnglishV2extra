@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We're at the park! What do you want to do first?",
       "thai": "ถึงสวนแล้ว หนูอยากทำอะไรก่อนจ๊ะ",
-      "thaiPhonetic": "เวียร์ แอท เดอะ พาร์ค วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์"
+      "thaiPhonetic": "เวียร์ แอท เดอะ พาร์ค วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์",
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "climb the monkey bars",
         "the monkey bars",
         "monkey bars"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Hold on tight! Oh, look. Leo is drawing squares with chalk.",
       "thai": "จับแน่นๆ นะ อ้าว ดูสิ ลีโอกำลังวาดช่องสี่เหลี่ยมด้วยชอล์ก",
-      "thaiPhonetic": "โฮลด์ ออน ไทท์ โอ ลุค ลี-โอ อิซ ดรอว์-อิ้ง สแควร์ส วิธ ชอค"
+      "thaiPhonetic": "โฮลด์ ออน ไทท์ โอ ลุค ลี-โอ อิซ ดรอว์-อิ้ง สแควร์ส วิธ ชอค",
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "play hopscotch",
         "hopscotch"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Hop, hop, hop! Phew, I'm so hot now.",
       "thai": "กระโดด กระโดด กระโดด เฮ้อ ร้อนจังเลย",
-      "thaiPhonetic": "ฮ็อพ ฮ็อพ ฮ็อพ ฟิว แอม โซ ฮ็อท นาว"
+      "thaiPhonetic": "ฮ็อพ ฮ็อพ ฮ็อพ ฟิว แอม โซ ฮ็อท นาว",
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "run through the sprinkler",
         "the sprinkler",
         "sprinkler"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Me too! Splash! What's in your bag?",
       "thai": "ฉันด้วย ซ่า ในกระเป๋าเธอมีอะไร",
-      "thaiPhonetic": "มี ทู สแปลช วัทส์ อิน ยัวร์ แบ็ก"
+      "thaiPhonetic": "มี ทู สแปลช วัทส์ อิน ยัวร์ แบ็ก",
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "throw the frisbee",
         "the frisbee",
         "frisbee"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "I'll catch it! This is the best day!",
       "thai": "ฉันจะรับเอง วันนี้สนุกที่สุดเลย",
-      "thaiPhonetic": "ไอล์ แคช อิท ดิส อิซ เดอะ เบสท์ เดย์"
+      "thaiPhonetic": "ไอล์ แคช อิท ดิส อิซ เดอะ เบสท์ เดย์",
+      "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Here we are at the store. I have our shopping list.",
       "thai": "มาถึงร้านแล้ว แม่มีรายการซื้อของด้วย",
-      "thaiPhonetic": "เฮียร์ วี อาร์ แอท เดอะ สตอร์ ไอ แฮฟ อาวร์ ช็อป-ปิ้ง ลิสท์"
+      "thaiPhonetic": "เฮียร์ วี อาร์ แอท เดอะ สตอร์ ไอ แฮฟ อาวร์ ช็อป-ปิ้ง ลิสท์",
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "hold the list",
         "the list",
         "list"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Sure! Oh, look at these cookies. They're half price today.",
       "thai": "ได้สิ อ้าว ดูคุกกี้พวกนี้สิ วันนี้ลดครึ่งราคา",
-      "thaiPhonetic": "ชัวร์ โอ ลุค แอท ดีส คุก-กี้ส์ เดย์ร์ ฮาล์ฟ ไพรซ์ ทู-เดย์"
+      "thaiPhonetic": "ชัวร์ โอ ลุค แอท ดีส คุก-กี้ส์ เดย์ร์ ฮาล์ฟ ไพรซ์ ทู-เดย์",
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "it's on sale",
         "on sale",
         "sale"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Hello! That's four dollars, please. Here's your bag.",
       "thai": "สวัสดีครับ ทั้งหมดสี่ดอลลาร์ครับ นี่ถุงของคุณครับ",
-      "thaiPhonetic": "เฮล-โล่ว แดทส์ ฟอร์ ดอล-ล่าร์ส พลีส เฮียร์ส ยัวร์ แบ็ก"
+      "thaiPhonetic": "เฮล-โล่ว แดทส์ ฟอร์ ดอล-ล่าร์ส พลีส เฮียร์ส ยัวร์ แบ็ก",
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "have the receipt",
         "the receipt",
         "receipt"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Of course! Your mom gave me five dollars.",
       "thai": "ได้เลยครับ คุณแม่ให้มาห้าดอลลาร์นะ",
-      "thaiPhonetic": "อ็อฟ คอร์ส ยัวร์ มัม เกฟ มี ไฟฟ์ ดอล-ล่าร์ส"
+      "thaiPhonetic": "อ็อฟ คอร์ส ยัวร์ มัม เกฟ มี ไฟฟ์ ดอล-ล่าร์ส",
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "have my change",
         "my change",
         "change"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Yes! Here's one dollar. Thank you, come again!",
       "thai": "ได้ครับ นี่หนึ่งดอลลาร์ ขอบคุณครับ มาอีกนะ",
-      "thaiPhonetic": "เยส เฮียร์ส วัน ดอล-ล่าร์ แธงค์-ยู คัม อะ-เกน"
+      "thaiPhonetic": "เยส เฮียร์ส วัน ดอล-ล่าร์ แธงค์-ยู คัม อะ-เกน",
+      "audio": "audio/dialogues/03-preschool/051-at-the-store/turn-9.mp3"
     }
   ]
 }

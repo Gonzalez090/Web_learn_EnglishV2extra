@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's read a book about the four seasons. Look at this tree with pink flowers!",
       "thai": "มาอ่านหนังสือเรื่องสี่ฤดูกัน ดูต้นไม้ที่มีดอกสีชมพูนี่สิ",
-      "thaiPhonetic": "เล็ทส์ รีด อะ บุค อะ-เบาท์ เดอะ ฟอร์ ซี-ซั่นส์ ลุค แอท ดิส ทรี วิธ พิงค์ ฟลาว-เว่อร์ส"
+      "thaiPhonetic": "เล็ทส์ รีด อะ บุค อะ-เบาท์ เดอะ ฟอร์ ซี-ซั่นส์ ลุค แอท ดิส ทรี วิธ พิงค์ ฟลาว-เว่อร์ส",
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "the pink blossoms",
         "pink blossoms",
         "blossoms"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Yes, that's spring. Next page. The leaves are red and yellow, and they fall down.",
       "thai": "ใช่ นั่นคือฤดูใบไม้ผลิ หน้าต่อไป ใบไม้เป็นสีแดงกับสีเหลือง แล้วก็ร่วงลงมา",
-      "thaiPhonetic": "เยส แดทส์ สปริง เน็กซ์ เพจ เดอะ ลีฟส์ อาร์ เร็ด แอนด์ เย-โล่ว แอนด์ เดย์ ฟอล ดาวน์"
+      "thaiPhonetic": "เยส แดทส์ สปริง เน็กซ์ เพจ เดอะ ลีฟส์ อาร์ เร็ด แอนด์ เย-โล่ว แอนด์ เดย์ ฟอล ดาวน์",
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "it's autumn",
         "autumn now",
         "autumn"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Right! Now let's play a game. I'm the snow. I fall from the sky. Plop! What's on your nose?",
       "thai": "ถูกต้อง ทีนี้มาเล่นเกมกัน พ่อเป็นหิมะ ตกลงมาจากฟ้า ปุ๊ บนจมูกหนูมีอะไร",
-      "thaiPhonetic": "ไรท์ นาว เล็ทส์ เพลย์ อะ เกม แอม เดอะ สโนว์ ไอ ฟอล ฟรอม เดอะ สกาย พล็อป วัทส์ ออน ยัวร์ โนส"
+      "thaiPhonetic": "ไรท์ นาว เล็ทส์ เพลย์ อะ เกม แอม เดอะ สโนว์ ไอ ฟอล ฟรอม เดอะ สกาย พล็อป วัทส์ ออน ยัวร์ โนส",
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a snowflake",
         "snowflake"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Ha ha! Look at this picture. Something long and pointy hangs from the roof. Don't touch it!",
       "thai": "ฮ่าๆ ดูรูปนี้สิ มีอะไรยาวๆ แหลมๆ ห้อยจากหลังคา อย่าจับนะ",
-      "thaiPhonetic": "ฮา ฮา ลุค แอท ดิส พิค-เช่อร์ ซัม-ธิง ลอง แอนด์ พอยน์-ที่ แฮงส์ ฟรอม เดอะ รูฟ โดนท์ ทัช อิท"
+      "thaiPhonetic": "ฮา ฮา ลุค แอท ดิส พิค-เช่อร์ ซัม-ธิง ลอง แอนด์ พอยน์-ที่ แฮงส์ ฟรอม เดอะ รูฟ โดนท์ ทัช อิท",
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "the icicle",
         "icicle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "That's right! Which season do you like best?",
       "thai": "ถูกต้อง หนูชอบฤดูไหนที่สุด",
-      "thaiPhonetic": "แดทส์ ไรท์ วิช ซี-ซั่น ดู ยู ไลค์ เบสท์"
+      "thaiPhonetic": "แดทส์ ไรท์ วิช ซี-ซั่น ดู ยู ไลค์ เบสท์",
+      "audio": "audio/dialogues/03-preschool/043-the-four-seasons/turn-9.mp3"
     }
   ]
 }

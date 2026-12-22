@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "What a nice picture book! What's on the first page?",
       "thai": "สมุดภาพสวยจัง หน้าแรกเป็นรูปอะไร",
-      "thaiPhonetic": "วัท อะ ไนซ์ พิค-เช่อร์ บุค วัทส์ ออน เดอะ เฟิร์สท์ เพจ"
+      "thaiPhonetic": "วัท อะ ไนซ์ พิค-เช่อร์ บุค วัทส์ ออน เดอะ เฟิร์สท์ เพจ",
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "had a picnic",
         "a picnic",
         "picnic"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "I remember! And this page has a big wheel in the sky.",
       "thai": "แม่จำได้ แล้วหน้านี้มีวงล้อใหญ่อยู่บนฟ้า",
-      "thaiPhonetic": "ไอ รี-เมม-เบ้อร์ แอนด์ ดิส เพจ แฮส อะ บิ๊ก วีล อิน เดอะ สกาย"
+      "thaiPhonetic": "ไอ รี-เมม-เบ้อร์ แอนด์ ดิส เพจ แฮส อะ บิ๊ก วีล อิน เดอะ สกาย",
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "a big ferris wheel",
         "i saw a ferris wheel",
         "ferris wheel"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "And here's a little light in the dark tent.",
       "thai": "แล้วนี่มีแสงเล็กๆ ในเต็นท์มืดๆ",
-      "thaiPhonetic": "แอนด์ เฮียร์ส อะ ลิท-เทิ่ล ไลท์ อิน เดอะ ดาร์ค เท้นท์"
+      "thaiPhonetic": "แอนด์ เฮียร์ส อะ ลิท-เทิ่ล ไลท์ อิน เดอะ ดาร์ค เท้นท์",
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "held the flashlight",
         "the flashlight",
         "flashlight"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "And on the last page, there's a red sign. It says STOP.",
       "thai": "แล้วหน้าสุดท้ายมีป้ายสีแดง เขียนว่า STOP",
-      "thaiPhonetic": "แอนด์ ออน เดอะ ลาสท์ เพจ แดร์ส อะ เร็ด ไซน์ อิท เซซ สต็อป"
+      "thaiPhonetic": "แอนด์ ออน เดอะ ลาสท์ เพจ แดร์ส อะ เร็ด ไซน์ อิท เซซ สต็อป",
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "i saw a stop sign",
         "stop sign",
         "sign"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Your book is wonderful!",
       "thai": "สมุดของหนูเยี่ยมมากเลย",
-      "thaiPhonetic": "ยัวร์ บุค อิซ วัน-เดอร์-ฟุล"
+      "thaiPhonetic": "ยัวร์ บุค อิซ วัน-เดอร์-ฟุล",
+      "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-9.mp3"
     }
   ]
 }

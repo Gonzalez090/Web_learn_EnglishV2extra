@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Let's play hide-and-seek! Dad is hiding. Where is he?",
       "thai": "มาเล่นซ่อนหากัน พ่อซ่อนอยู่ พ่ออยู่ไหนนะ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค แดด อิซ ไฮ-ดิ้ง แวร์ อิซ ฮี"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค แดด อิซ ไฮ-ดิ้ง แวร์ อิซ ฮี",
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "in the living room",
         "the living room",
         "living room"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "You found me! Max is not in the house. Let's check where the car is.",
       "thai": "เจอพ่อแล้ว แม็กซ์ไม่ได้อยู่ในบ้าน ไปดูที่ที่รถจอดอยู่กัน",
-      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ น็อท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ"
+      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ น็อท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ",
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "in the garage",
         "the garage",
         "garage"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Boo! You found me! But where is Buddy?",
       "thai": "แบร่ เจอพี่แล้ว แต่บัดดี้อยู่ไหนล่ะ",
-      "thaiPhonetic": "บู ยู ฟาวนด์ มี บัท แวร์ อิซ บัด-ดี้"
+      "thaiPhonetic": "บู ยู ฟาวนด์ มี บัท แวร์ อิซ บัด-ดี้",
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "in the yard",
         "the yard",
         "yard"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Yes! And look up there! What's that?",
       "thai": "ใช่ แล้วดูข้างบนนั่นสิ อะไรน่ะ",
-      "thaiPhonetic": "เยส แอนด์ ลุค อัพ แดร์ วัทส์ แดท"
+      "thaiPhonetic": "เยส แอนด์ ลุค อัพ แดร์ วัทส์ แดท",
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "on the roof",
         "the roof",
         "roof"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Silly cat! Come down, kitty!",
       "thai": "แมวขี้เล่นจัง ลงมาเร็ว เหมียว",
-      "thaiPhonetic": "ซิล-ลี่ แคท คัม ดาวน์ คิท-ตี้"
+      "thaiPhonetic": "ซิล-ลี่ แคท คัม ดาวน์ คิท-ตี้",
+      "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-9.mp3"
     }
   ]
 }

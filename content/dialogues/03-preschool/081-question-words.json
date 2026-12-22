@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Ding-dong! Someone is at the door.",
       "thai": "ติ๊งต่อง มีคนมาที่ประตู",
-      "thaiPhonetic": "ดิง-ดอง ซัม-วัน อิซ แอท เดอะ ดอร์"
+      "thaiPhonetic": "ดิง-ดอง ซัม-วัน อิซ แอท เดอะ ดอร์",
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "who is it",
         "who"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "It's the mail carrier with a box for us! Are you hungry?",
       "thai": "พนักงานส่งไปรษณีย์เอากล่องมาให้เรา หิวหรือยังจ๊ะ",
-      "thaiPhonetic": "อิทส์ เดอะ เมล-แคร์-รี่-เออร์ วิธ อะ บ็อกซ์ ฟอร์ อัส อาร์ ยู ฮัง-กรี้"
+      "thaiPhonetic": "อิทส์ เดอะ เมล-แคร์-รี่-เออร์ วิธ อะ บ็อกซ์ ฟอร์ อัส อาร์ ยู ฮัง-กรี้",
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "when do we eat lunch",
         "when"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "At twelve o'clock. Let's play outside first. Look up!",
       "thai": "ตอนเที่ยงจ้ะ ไปเล่นข้างนอกก่อน มองขึ้นไปสิ",
-      "thaiPhonetic": "แอท ทเวลฟ์ อะ-คล็อค เล็ทส์ เพลย์ เอาท์-ไซด์ เฟิร์สท์ ลุค อัพ"
+      "thaiPhonetic": "แอท ทเวลฟ์ อะ-คล็อค เล็ทส์ เพลย์ เอาท์-ไซด์ เฟิร์สท์ ลุค อัพ",
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "why is it blue",
         "why"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "That's a big question! Let's read a book about it later. What do you want to do now?",
       "thai": "คำถามใหญ่เลยนะ เดี๋ยวไปอ่านหนังสือเรื่องนี้กัน ตอนนี้อยากทำอะไรจ๊ะ",
-      "thaiPhonetic": "แดทส์ อะ บิ๊ก เควส-ชั่น เล็ทส์ รีด อะ บุค อะ-เบาท์ อิท เล-เท่อร์ วัท ดู ยู วอนท์ ทู ดู นาว"
+      "thaiPhonetic": "แดทส์ อะ บิ๊ก เควส-ชั่น เล็ทส์ รีด อะ บุค อะ-เบาท์ อิท เล-เท่อร์ วัท ดู ยู วอนท์ ทู ดู นาว",
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "an idea",
         "idea"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "What is it? Tell me!",
       "thai": "อะไรเหรอ บอกแม่หน่อย",
-      "thaiPhonetic": "วัท อิซ อิท เทล มี"
+      "thaiPhonetic": "วัท อิซ อิท เทล มี",
+      "audio": "audio/dialogues/03-preschool/081-question-words/turn-9.mp3"
     }
   ]
 }

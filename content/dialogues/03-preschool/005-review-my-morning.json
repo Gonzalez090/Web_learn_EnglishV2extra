@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Wake up! It's Monday!",
       "thai": "ตื่นได้แล้ว วันจันทร์แล้วนะ",
-      "thaiPhonetic": "เวค-อัพ อิทส์ มัน-เดย์"
+      "thaiPhonetic": "เวค-อัพ อิทส์ มัน-เดย์",
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "i'm sleepy",
         "sleepy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "I know, sweetie. Quick, put on your clothes.",
       "thai": "แม่รู้จ้ะลูก เร็วเข้า ใส่เสื้อผ้าเลย",
-      "thaiPhonetic": "ไอ โน สวี-ที่ ควิก พุท-ออน ยัวร์ โคลธส์"
+      "thaiPhonetic": "ไอ โน สวี-ที่ ควิก พุท-ออน ยัวร์ โคลธส์",
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "i put on a t-shirt",
         "a t-shirt"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Here's some oatmeal. Eat fast!",
       "thai": "นี่ข้าวโอ๊ตจ้ะ กินเร็วๆ นะ",
-      "thaiPhonetic": "เฮียร์ส ซัม โอ๊ท-มีล อีท ฟาสท์"
+      "thaiPhonetic": "เฮียร์ส ซัม โอ๊ท-มีล อีท ฟาสท์",
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "i eat oatmeal",
         "oatmeal"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Oh no, it's so late! What do we do?",
       "thai": "แย่แล้ว สายมากแล้ว เราต้องทำยังไงดี",
-      "thaiPhonetic": "โอ โน อิทส์ โซ เลท วัท ดู วี ดู"
+      "thaiPhonetic": "โอ โน อิทส์ โซ เลท วัท ดู วี ดู",
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "we hurry",
         "hurry"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Yes! Let's go. Have a fun day!",
       "thai": "ใช่ ไปกันเถอะ ขอให้วันนี้สนุกนะ",
-      "thaiPhonetic": "เยส เล็ทส์ โก แฮฟ อะ ฟัน เดย์"
+      "thaiPhonetic": "เยส เล็ทส์ โก แฮฟ อะ ฟัน เดย์",
+      "audio": "audio/dialogues/03-preschool/005-review-my-morning/turn-9.mp3"
     }
   ]
 }

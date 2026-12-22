@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "It's late, sweetie. Time to get ready for bed.",
       "thai": "ดึกแล้วจ้ะหลาน ได้เวลาเตรียมตัวนอนแล้ว",
-      "thaiPhonetic": "อิทส์ เลท สวี-ที่ ไทม์ ทู เก็ท เร็ด-ดี้ ฟอร์ เบ็ด"
+      "thaiPhonetic": "อิทส์ เลท สวี-ที่ ไทม์ ทู เก็ท เร็ด-ดี้ ฟอร์ เบ็ด",
+      "audio": "audio/places/home/bedtime/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
       "acceptedAnswers": [
         "first i brush my teeth",
         "first brush my teeth"
-      ]
+      ],
+      "audio": "audio/places/home/bedtime/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Good! Now get into bed. Look out the window.",
       "thai": "ดีมาก ทีนี้ขึ้นเตียงเลย ดูนอกหน้าต่างสิ",
-      "thaiPhonetic": "กู๊ด นาว เก็ท อิน-ทู เบ็ด ลุค เอาท์ เดอะ วิน-โดว์"
+      "thaiPhonetic": "กู๊ด นาว เก็ท อิน-ทู เบ็ด ลุค เอาท์ เดอะ วิน-โดว์",
+      "audio": "audio/places/home/bedtime/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "the moon is bright tonight",
         "bright tonight"
-      ]
+      ],
+      "audio": "audio/places/home/bedtime/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "It is! And look, there's a little light in the tree.",
       "thai": "ใช่จ้ะ แล้วดูสิ มีแสงเล็กๆ อยู่บนต้นไม้",
-      "thaiPhonetic": "อิท อิซ แอนด์ ลุค แดร์ส อะ ลิท-เทิ่ล ไลท์ อิน เดอะ ทรี"
+      "thaiPhonetic": "อิท อิซ แอนด์ ลุค แดร์ส อะ ลิท-เทิ่ล ไลท์ อิน เดอะ ทรี",
+      "audio": "audio/places/home/bedtime/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a firefly",
         "firefly"
-      ]
+      ],
+      "audio": "audio/places/home/bedtime/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "So pretty! Now let's read a story. Is your room too dark?",
       "thai": "สวยจัง ทีนี้มาอ่านนิทานกัน ห้องมืดไปไหมจ๊ะ",
-      "thaiPhonetic": "โซ พริท-ตี้ นาว เล็ทส์ รีด อะ สตอ-รี่ อิซ ยัวร์ รูม ทู ดาร์ค"
+      "thaiPhonetic": "โซ พริท-ตี้ นาว เล็ทส์ รีด อะ สตอ-รี่ อิซ ยัวร์ รูม ทู ดาร์ค",
+      "audio": "audio/places/home/bedtime/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "nightlight is on",
         "nightlight"
-      ]
+      ],
+      "audio": "audio/places/home/bedtime/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Good night, sweetie. Sweet dreams!",
       "thai": "ราตรีสวัสดิ์จ้ะลูก ฝันดีนะ",
-      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ที่ สวีท ดรีมส์"
+      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ที่ สวีท ดรีมส์",
+      "audio": "audio/places/home/bedtime/turn-9.mp3"
     }
   ]
 }

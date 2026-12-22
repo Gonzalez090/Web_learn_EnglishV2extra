@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's plant some sunflowers! What's in my hand?",
       "thai": "มาปลูกทานตะวันกัน ในมือยายมีอะไร",
-      "thaiPhonetic": "เล็ทส์ แพลนท์ ซัม ซัน-ฟลาว-เว่อร์ส วัทส์ อิน มาย แฮนด์"
+      "thaiPhonetic": "เล็ทส์ แพลนท์ ซัม ซัน-ฟลาว-เว่อร์ส วัทส์ อิน มาย แฮนด์",
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "there are seeds",
         "seeds"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yes! Now we water them. What do we need?",
       "thai": "ใช่แล้ว ทีนี้เรารดน้ำ ต้องใช้อะไรนะ",
-      "thaiPhonetic": "เยส นาว วี วอ-เท่อร์ เดม วัท ดู วี นีด"
+      "thaiPhonetic": "เยส นาว วี วอ-เท่อร์ เดม วัท ดู วี นีด",
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a watering can",
         "watering can"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Good job! Oh, look at your boots!",
       "thai": "เก่งมาก อ้าว ดูรองเท้าบูทของหนูสิ",
-      "thaiPhonetic": "กู๊ด จ็อบ โอ ลุค แอท ยัวร์ บูทส์"
+      "thaiPhonetic": "กู๊ด จ็อบ โอ ลุค แอท ยัวร์ บูทส์",
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "mud on my boots",
         "mud"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "That's okay! Come back next week and see.",
       "thai": "ไม่เป็นไรจ้ะ อาทิตย์หน้ากลับมาดูอีกนะ",
-      "thaiPhonetic": "แดทส์ โอ-เค คัม แบ็ค เน็กซ์ วีค แอนด์ ซี"
+      "thaiPhonetic": "แดทส์ โอ-เค คัม แบ็ค เน็กซ์ วีค แอนด์ ซี",
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "they grow so fast",
         "grow so fast"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Yes, they do! Our garden is so pretty.",
       "thai": "ใช่แล้ว สวนของเราสวยจังเลย",
-      "thaiPhonetic": "เยส เดย์ ดู อาวร์ การ์-เดิ่น อิซ โซ พริท-ตี้"
+      "thaiPhonetic": "เยส เดย์ ดู อาวร์ การ์-เดิ่น อิซ โซ พริท-ตี้",
+      "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-9.mp3"
     }
   ]
 }

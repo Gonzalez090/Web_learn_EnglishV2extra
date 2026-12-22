@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Breakfast is ready! What do you want to eat?",
       "thai": "อาหารเช้าพร้อมแล้ว อยากกินอะไรจ๊ะ",
-      "thaiPhonetic": "เบร็ค-ฟัสท์ อิซ เร็ด-ดี้ วัท ดู ยู วอนท์ ทู อีท"
+      "thaiPhonetic": "เบร็ค-ฟัสท์ อิซ เร็ด-ดี้ วัท ดู ยู วอนท์ ทู อีท",
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "toast",
         "i eat toast",
         "toast please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Here's your toast. Do you want honey or jam?",
       "thai": "นี่ขนมปังปิ้งจ้ะ อยากได้น้ำผึ้งหรือแยมดี",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ โทสท์ ดู ยู วอนท์ ฮั-นี่ ออร์ แจม"
+      "thaiPhonetic": "เฮียร์ส ยัวร์ โทสท์ ดู ยู วอนท์ ฮั-นี่ ออร์ แจม",
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "jam",
         "strawberry jam",
         "i like jam"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Mmm, these sausages are so good!",
       "thai": "อืม ไส้กรอกพวกนี้อร่อยมากเลย",
-      "thaiPhonetic": "อึมม์ ดีส ซอ-ซิ-จิซ อาร์ โซ กู๊ด"
+      "thaiPhonetic": "อึมม์ ดีส ซอ-ซิ-จิซ อาร์ โซ กู๊ด",
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "one more sausage",
         "more sausage"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Okay, one more for you. Let's eat together!",
       "thai": "ได้จ้ะ อีกชิ้นสำหรับหนู มากินด้วยกันนะ",
-      "thaiPhonetic": "โอ-เค วัน มอร์ ฟอร์ ยู เล็ทส์ อีท ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "โอ-เค วัน มอร์ ฟอร์ ยู เล็ทส์ อีท ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-7.mp3"
     }
   ]
 }

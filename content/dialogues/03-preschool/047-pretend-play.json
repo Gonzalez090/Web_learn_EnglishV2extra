@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look what I found! A big box of dress-up clothes.",
       "thai": "ดูสิพี่เจออะไร กล่องเสื้อผ้าแต่งตัวใบใหญ่",
-      "thaiPhonetic": "ลุค วัท ไอ ฟาวนด์ อะ บิ๊ก บ็อกซ์ อ็อฟ เดรส-อัพ โคลธส์"
+      "thaiPhonetic": "ลุค วัท ไอ ฟาวนด์ อะ บิ๊ก บ็อกซ์ อ็อฟ เดรส-อัพ โคลธส์",
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "put on our costumes",
         "our costumes",
         "costumes"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "I have a hat, an eye patch and a sword! Arr!",
       "thai": "เรามีหมวก ที่ปิดตา แล้วก็ดาบด้วย อ้าร์",
-      "thaiPhonetic": "ไอ แฮฟ อะ แฮท แอน อาย แพทช์ แอนด์ อะ ซอร์ด อาร์"
+      "thaiPhonetic": "ไอ แฮฟ อะ แฮท แอน อาย แพทช์ แอนด์ อะ ซอร์ด อาร์",
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "play pirates",
         "pirates"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "And I'm a princess! Where does a princess live?",
       "thai": "ส่วนพี่เป็นเจ้าหญิง เจ้าหญิงอยู่ที่ไหนนะ",
-      "thaiPhonetic": "แอนด์ แอม อะ พริน-เซส แวร์ ดัส อะ พริน-เซส ลิฟ"
+      "thaiPhonetic": "แอนด์ แอม อะ พริน-เซส แวร์ ดัส อะ พริน-เซส ลิฟ",
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "in the castle",
         "the castle",
         "castle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Roar! Oh no, a dragon is coming to the castle!",
       "thai": "โฮก แย่แล้ว มังกรกำลังมาที่ปราสาท",
-      "thaiPhonetic": "รอร์ โอ โน อะ แดร็ก-กอน อิซ คัม-มิ่ง ทู เดอะ แคส-เซิ่ล"
+      "thaiPhonetic": "รอร์ โอ โน อะ แดร็ก-กอน อิซ คัม-มิ่ง ทู เดอะ แคส-เซิ่ล",
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "your magic wand",
         "magic wand",
         "wand"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Zap! Now the dragon is a little kitten. Meow!",
       "thai": "เปรี้ยง ตอนนี้มังกรกลายเป็นลูกแมวตัวน้อยแล้ว เมี้ยว",
-      "thaiPhonetic": "แซพ นาว เดอะ แดร็ก-กอน อิซ อะ ลิท-เทิ่ล คิท-เทิ่น มี-เอา"
+      "thaiPhonetic": "แซพ นาว เดอะ แดร็ก-กอน อิซ อะ ลิท-เทิ่ล คิท-เทิ่น มี-เอา",
+      "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-9.mp3"
     }
   ]
 }

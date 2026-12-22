@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "It's dark in here. Can you turn on the light?",
       "thai": "ในนี้มืดจัง หนูเปิดไฟให้หน่อยได้ไหม",
-      "thaiPhonetic": "อิทส์ ดาร์ค อิน เฮียร์ แคน ยู เทิร์น-ออน เดอะ ไลท์"
+      "thaiPhonetic": "อิทส์ ดาร์ค อิน เฮียร์ แคน ยู เทิร์น-ออน เดอะ ไลท์",
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "the light switch",
         "light switch",
         "switch"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "It's by the door. Good! Oh, your robot isn't moving.",
       "thai": "อยู่ข้างประตูจ้ะ เก่งมาก อ้าว หุ่นยนต์ของหนูไม่ขยับเลย",
-      "thaiPhonetic": "อิทส์ บาย เดอะ ดอร์ กู๊ด โอ ยัวร์ โร-บาท อิซ-เซินท์ มู-วิ่ง"
+      "thaiPhonetic": "อิทส์ บาย เดอะ ดอร์ กู๊ด โอ ยัวร์ โร-บาท อิซ-เซินท์ มู-วิ่ง",
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "it needs a new battery",
         "new battery",
         "battery"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Here's one. Now let's watch TV. Hmm, I can't find it.",
       "thai": "นี่จ้ะ ทีนี้ไปดูทีวีกัน อืม แม่หาไม่เจอ",
-      "thaiPhonetic": "เฮียร์ส วัน นาว เล็ทส์ ว็อช ที-วี อืมม์ ไอ แคนท์ ไฟนด์ อิท"
+      "thaiPhonetic": "เฮียร์ส วัน นาว เล็ทส์ ว็อช ที-วี อืมม์ ไอ แคนท์ ไฟนด์ อิท",
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "the remote",
         "remote"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Found it! It was under the sofa. Oh, look! Kitty is playing near the wall.",
       "thai": "เจอแล้ว อยู่ใต้โซฟา อ้าว ดูสิ คิตตี้กำลังเล่นอยู่ข้างผนัง",
-      "thaiPhonetic": "ฟาวนด์ อิท อิท วอซ อัน-เด้อร์ เดอะ โซ-ฟา โอ ลุค คิท-ตี้ อิซ เพลย์-อิ้ง เนียร์ เดอะ วอลล์"
+      "thaiPhonetic": "ฟาวนด์ อิท อิท วอซ อัน-เด้อร์ เดอะ โซ-ฟา โอ ลุค คิท-ตี้ อิซ เพลย์-อิ้ง เนียร์ เดอะ วอลล์",
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "the plug",
         "plug"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Good job keeping Kitty safe!",
       "thai": "เก่งมากที่ช่วยให้คิตตี้ปลอดภัย",
-      "thaiPhonetic": "กู๊ด จ็อบ คีป-ปิ้ง คิท-ตี้ เซฟ"
+      "thaiPhonetic": "กู๊ด จ็อบ คีป-ปิ้ง คิท-ตี้ เซฟ",
+      "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-9.mp3"
     }
   ]
 }

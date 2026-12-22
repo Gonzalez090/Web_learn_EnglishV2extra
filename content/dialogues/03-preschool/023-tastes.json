@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's try some new food! Here's a mango.",
       "thai": "มาลองชิมอาหารใหม่ๆ กัน นี่มะม่วงจ้ะ",
-      "thaiPhonetic": "เล็ทส์ ทราย ซัม นิว ฟูด เฮียร์ส อะ แมง-โก้"
+      "thaiPhonetic": "เล็ทส์ ทราย ซัม นิว ฟูด เฮียร์ส อะ แมง-โก้",
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "sweet mangoes",
         "so sweet"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Now try this lime. It's so sour!",
       "thai": "ทีนี้ลองมะนาวนี่สิ เปรี้ยวมากเลย",
-      "thaiPhonetic": "นาว ทราย ดิส ไลม์ อิทส์ โซ ซาว-เออร์"
+      "thaiPhonetic": "นาว ทราย ดิส ไลม์ อิทส์ โซ ซาว-เออร์",
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "too sour",
         "i don't like sour"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Ha ha! Here, have some salty chips.",
       "thai": "ฮ่าๆ นี่ กินมันฝรั่งทอดเค็มๆ สิ",
-      "thaiPhonetic": "ฮา ฮา เฮียร์ แฮฟ ซัม ซอล-ตี้ ชิพส์"
+      "thaiPhonetic": "ฮา ฮา เฮียร์ แฮฟ ซัม ซอล-ตี้ ชิพส์",
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "thaiPhonetic": "ไอ-ไลค์-ซอล-ตี้-ชิพส์",
       "acceptedAnswers": [
         "salty chips"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "And this is a red chili. Do you want to try it?",
       "thai": "แล้วนี่พริกแดง อยากลองไหม",
-      "thaiPhonetic": "แอนด์ ดิส อิซ อะ เร็ด ชิล-ลี่ ดู ยู วอนท์ ทู ทราย อิท"
+      "thaiPhonetic": "แอนด์ ดิส อิซ อะ เร็ด ชิล-ลี่ ดู ยู วอนท์ ทู ทราย อิท",
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "too spicy",
         "no spicy food"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Okay, no chili for you!",
       "thai": "ได้จ้ะ ไม่เอาพริกนะ",
-      "thaiPhonetic": "โอ-เค โน ชิล-ลี่ ฟอร์ ยู"
+      "thaiPhonetic": "โอ-เค โน ชิล-ลี่ ฟอร์ ยู",
+      "audio": "audio/dialogues/03-preschool/023-tastes/turn-9.mp3"
     }
   ]
 }

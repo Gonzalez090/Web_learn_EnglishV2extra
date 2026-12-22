@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Uh-oh, the car needs gas. Where do we go first?",
       "thai": "อุ๊ย รถต้องเติมน้ำมัน เราไปที่ไหนก่อนดี",
-      "thaiPhonetic": "อะ-โอ เดอะ คาร์ นีดส์ แก๊ส แวร์ ดู วี โก เฟิร์สท์"
+      "thaiPhonetic": "อะ-โอ เดอะ คาร์ นีดส์ แก๊ส แวร์ ดู วี โก เฟิร์สท์",
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "the gas station",
         "gas station"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "I have a letter for Grandma. Where can we send it?",
       "thai": "แม่มีจดหมายถึงคุณยาย เราจะส่งที่ไหนได้",
-      "thaiPhonetic": "ไอ แฮฟ อะ เล็ท-เท่อร์ ฟอร์ แกรนด์-มา แวร์ แคน วี เซนด์ อิท"
+      "thaiPhonetic": "ไอ แฮฟ อะ เล็ท-เท่อร์ ฟอร์ แกรนด์-มา แวร์ แคน วี เซนด์ อิท",
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "the post office",
         "post office"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Now I'm hungry. I want some fresh bread.",
       "thai": "ตอนนี้พ่อหิวแล้ว อยากกินขนมปังสดๆ",
-      "thaiPhonetic": "นาว แอม ฮัง-กรี้ ไอ วอนท์ ซัม เฟรช เบรด"
+      "thaiPhonetic": "นาว แอม ฮัง-กรี้ ไอ วอนท์ ซัม เฟรช เบรด",
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "the bakery",
         "bakery"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Yum! What should we do now? Let's watch a movie!",
       "thai": "อร่อยจัง ทีนี้ทำอะไรดี ไปดูหนังกันเถอะ",
-      "thaiPhonetic": "ยัม วัท ชูด วี ดู นาว เล็ทส์ ว็อช อะ มู-วี่"
+      "thaiPhonetic": "ยัม วัท ชูด วี ดู นาว เล็ทส์ ว็อช อะ มู-วี่",
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "the movie theater",
         "movie theater"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Popcorn time!",
       "thai": "ได้เวลาป๊อปคอร์นแล้ว",
-      "thaiPhonetic": "ป๊อป-คอร์น ไทม์"
+      "thaiPhonetic": "ป๊อป-คอร์น ไทม์",
+      "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-9.mp3"
     }
   ]
 }

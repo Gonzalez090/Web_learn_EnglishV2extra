@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Hi there! What flavor do you like?",
       "thai": "สวัสดีค่ะ หนูชอบรสอะไรคะ",
-      "thaiPhonetic": "ไฮ แดร์ วัท เฟล-เว่อร์ ดู ยู ไลค์"
+      "thaiPhonetic": "ไฮ แดร์ วัท เฟล-เว่อร์ ดู ยู ไลค์",
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "vanilla please",
         "i'd like vanilla",
         "vanilla"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "In a cup or a cone?",
       "thai": "ใส่ถ้วยหรือโคนดีคะ",
-      "thaiPhonetic": "อิน อะ คัพ ออร์ อะ โคน"
+      "thaiPhonetic": "อิน อะ คัพ ออร์ อะ โคน",
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "i'd like a cone",
         "a cone please",
         "cone"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "How many scoops?",
       "thai": "กี่ก้อนดีคะ",
-      "thaiPhonetic": "ฮาว เม-นี่ สกูพส์"
+      "thaiPhonetic": "ฮาว เม-นี่ สกูพส์",
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
       "acceptedAnswers": [
         "two scoops",
         "scoops"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Anything on top?",
       "thai": "จะใส่อะไรข้างบนไหมคะ",
-      "thaiPhonetic": "เอ-นี่-ธิง ออน ท็อป"
+      "thaiPhonetic": "เอ-นี่-ธิง ออน ท็อป",
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "i'd like a cherry",
         "a cherry",
         "cherry"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Here you go! It's a hot day, so eat it fast.",
       "thai": "นี่ค่ะ วันนี้อากาศร้อน กินเร็วๆ นะคะ",
-      "thaiPhonetic": "เฮียร์ ยู โก อิทส์ อะ ฮ็อท เดย์ โซ อีท อิท ฟาสท์"
+      "thaiPhonetic": "เฮียร์ ยู โก อิทส์ อะ ฮ็อท เดย์ โซ อีท อิท ฟาสท์",
+      "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-9.mp3"
     }
   ]
 }

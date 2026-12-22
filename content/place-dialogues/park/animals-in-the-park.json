@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi there! I'm Olivia. I run in this park every morning.",
       "thai": "สวัสดีจ้ะ พี่ชื่อโอลิเวีย พี่วิ่งในสวนนี้ทุกเช้า",
-      "thaiPhonetic": "ไฮ แดร์ แอม โอ-ลิ-เวีย ไอ รัน อิน ดิส พาร์ค เอฟ-วรี มอร์-นิ่ง"
+      "thaiPhonetic": "ไฮ แดร์ แอม โอ-ลิ-เวีย ไอ รัน อิน ดิส พาร์ค เอฟ-วรี มอร์-นิ่ง",
+      "audio": "audio/places/park/animals-in-the-park/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "thaiPhonetic": "ไนซ์-ทู-มีท-ยู",
       "acceptedAnswers": [
         "nice to meet you olivia"
-      ]
+      ],
+      "audio": "audio/places/park/animals-in-the-park/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Nice to meet you, too! Shh, look up at that tree.",
       "thai": "ยินดีที่ได้รู้จักเหมือนกันจ้ะ ชู่ว ดูบนต้นไม้นั่นสิ",
-      "thaiPhonetic": "ไนซ์ ทู มีท ยู ทู ชู่ว ลุค อัพ แอท แดท ทรี"
+      "thaiPhonetic": "ไนซ์ ทู มีท ยู ทู ชู่ว ลุค อัพ แอท แดท ทรี",
+      "audio": "audio/places/park/animals-in-the-park/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a squirrel",
         "squirrel"
-      ]
+      ],
+      "audio": "audio/places/park/animals-in-the-park/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yes, it's so fast! Now let's walk to the water.",
       "thai": "ใช่ มันเร็วมาก ทีนี้เดินไปที่น้ำกัน",
-      "thaiPhonetic": "เยส อิทส์ โซ ฟาสท์ นาว เล็ทส์ วอล์ค ทู เดอะ วอ-เท่อร์"
+      "thaiPhonetic": "เยส อิทส์ โซ ฟาสท์ นาว เล็ทส์ วอล์ค ทู เดอะ วอ-เท่อร์",
+      "audio": "audio/places/park/animals-in-the-park/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "a pond",
         "pond"
-      ]
+      ],
+      "audio": "audio/places/park/animals-in-the-park/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Do you see the ducks? And look, a green bug is jumping on the grass!",
       "thai": "เห็นเป็ดไหม แล้วดูสิ มีแมลงสีเขียวกระโดดอยู่บนหญ้า",
-      "thaiPhonetic": "ดู ยู ซี เดอะ ดั๊คส์ แอนด์ ลุค อะ กรีน บัก อิซ จัมพ์-ปิ้ง ออน เดอะ กราส"
+      "thaiPhonetic": "ดู ยู ซี เดอะ ดั๊คส์ แอนด์ ลุค อะ กรีน บัก อิซ จัมพ์-ปิ้ง ออน เดอะ กราส",
+      "audio": "audio/places/park/animals-in-the-park/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "a grasshopper",
         "grasshopper"
-      ]
+      ],
+      "audio": "audio/places/park/animals-in-the-park/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Wow, look at it go! See you next time!",
       "thai": "ว้าว ดูมันกระโดดสิ ไว้เจอกันใหม่นะ",
-      "thaiPhonetic": "ว้าว ลุค แอท อิท โก ซี-ยู เน็กซ์ ไทม์"
+      "thaiPhonetic": "ว้าว ลุค แอท อิท โก ซี-ยู เน็กซ์ ไทม์",
+      "audio": "audio/places/park/animals-in-the-park/turn-9.mp3"
     }
   ]
 }

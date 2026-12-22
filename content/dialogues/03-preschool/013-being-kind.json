@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Boo hoo! I fell off the swing.",
       "thai": "ฮือๆ เราตกจากชิงช้า",
-      "thaiPhonetic": "บู ฮู ไอ เฟล ออฟ เดอะ สวิง"
+      "thaiPhonetic": "บู ฮู ไอ เฟล ออฟ เดอะ สวิง",
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -21,7 +22,8 @@
       "thaiPhonetic": "เชียร์-อัพ-มาย-เฟรนด์",
       "acceptedAnswers": [
         "cheer up"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -29,7 +31,8 @@
       "id": "turn-3",
       "text": "Thank you. But nobody wants to play with me.",
       "thai": "ขอบใจนะ แต่ไม่มีใครอยากเล่นกับเราเลย",
-      "thaiPhonetic": "แธงค์-ยู บัท โน-บา-ดี้ วอนท์ส ทู เพลย์ วิธ มี"
+      "thaiPhonetic": "แธงค์-ยู บัท โน-บา-ดี้ วอนท์ส ทู เพลย์ วิธ มี",
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -39,7 +42,8 @@
       "thaiPhonetic": "เล็ทส์-เพลย์-ทู-เก็ด-เธ่อร์",
       "acceptedAnswers": [
         "play together"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +51,8 @@
       "id": "turn-5",
       "text": "Really? Wow, you are so nice to me.",
       "thai": "จริงเหรอ ว้าว เธอใจดีกับเรามากเลย",
-      "thaiPhonetic": "เรีย-ลี่ ว้าว ยู อาร์ โซ ไนซ์ ทู มี"
+      "thaiPhonetic": "เรีย-ลี่ ว้าว ยู อาร์ โซ ไนซ์ ทู มี",
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +62,8 @@
       "thaiPhonetic": "ไอ-แคร์-อะ-เบาท์-ยู",
       "acceptedAnswers": [
         "i care"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +71,8 @@
       "id": "turn-7",
       "text": "I feel much better now. Let's go to the slide!",
       "thai": "ตอนนี้เรารู้สึกดีขึ้นเยอะเลย ไปเล่นกระดานลื่นกัน",
-      "thaiPhonetic": "ไอ ฟีล มัช เบ-เด้อร์ นาว เล็ทส์ โก ทู เดอะ สไลด์"
+      "thaiPhonetic": "ไอ ฟีล มัช เบ-เด้อร์ นาว เล็ทส์ โก ทู เดอะ สไลด์",
+      "audio": "audio/dialogues/03-preschool/013-being-kind/turn-7.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Welcome to the teddy bear tea party! I'm the waiter today. What would you like to drink?",
       "thai": "ยินดีต้อนรับสู่งานเลี้ยงน้ำชาของน้องหมี วันนี้พี่เป็นพนักงานเสิร์ฟ หนูอยากดื่มอะไร",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ เท็ด-ดี้-แบร์ ที ปาร์-ตี้ แอม เดอะ เว-เท่อร์ ทู-เดย์ วัท วูด ยู ไลค์ ทู ดริงค์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ เท็ด-ดี้-แบร์ ที ปาร์-ตี้ แอม เดอะ เว-เท่อร์ ทู-เดย์ วัท วูด ยู ไลค์ ทู ดริงค์",
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "hot chocolate please",
         "i'd like hot chocolate",
         "hot chocolate"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Here you go. Careful, it's very hot! Teddy wants some, too.",
       "thai": "นี่จ้ะ ระวังนะ ร้อนมาก น้องหมีก็อยากดื่มด้วย",
-      "thaiPhonetic": "เฮียร์ ยู โก แคร์-ฟุล อิทส์ เว-รี่ ฮ็อท เท็ด-ดี้ วอนท์ส ซัม ทู"
+      "thaiPhonetic": "เฮียร์ ยู โก แคร์-ฟุล อิทส์ เว-รี่ ฮ็อท เท็ด-ดี้ วอนท์ส ซัม ทู",
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "a little sip",
         "take a sip",
         "sip"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Ha ha, Teddy likes it! What sweet treat would you like?",
       "thai": "ฮ่าๆ น้องหมีชอบ หนูอยากได้ขนมหวานอะไร",
-      "thaiPhonetic": "ฮา ฮา เท็ด-ดี้ ไลคส์ อิท วัท สวีท ทรีท วูด ยู ไลค์"
+      "thaiPhonetic": "ฮา ฮา เท็ด-ดี้ ไลคส์ อิท วัท สวีท ทรีท วูด ยู ไลค์",
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "i'd like a donut",
         "a donut please",
         "donut"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Wow, you ate it so fast!",
       "thai": "ว้าว หนูกินหมดเร็วจัง",
-      "thaiPhonetic": "ว้าว ยู เอท อิท โซ ฟาสท์"
+      "thaiPhonetic": "ว้าว ยู เอท อิท โซ ฟาสท์",
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "have seconds",
         "can i have seconds",
         "seconds"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Of course! This is the best tea party.",
       "thai": "ได้สิ งานเลี้ยงน้ำชานี้ดีที่สุดเลย",
-      "thaiPhonetic": "อ็อฟ คอร์ส ดิส อิซ เดอะ เบสท์ ที ปาร์-ตี้"
+      "thaiPhonetic": "อ็อฟ คอร์ส ดิส อิซ เดอะ เบสท์ ที ปาร์-ตี้",
+      "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's checkup day! Line up, everyone.",
       "thai": "วันนี้วันตรวจสุขภาพ ทุกคนเข้าแถวนะ",
-      "thaiPhonetic": "อิทส์ เช็ค-อัพ เดย์ ไลน์-อัพ เอฟ-วรี-วัน"
+      "thaiPhonetic": "อิทส์ เช็ค-อัพ เดย์ ไลน์-อัพ เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a checkup",
         "checkup"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Hi there! How do you feel today?",
       "thai": "สวัสดีจ้ะ วันนี้รู้สึกยังไงบ้าง",
-      "thaiPhonetic": "ไฮ แดร์ ฮาว ดู ยู ฟีล ทู-เดย์"
+      "thaiPhonetic": "ไฮ แดร์ ฮาว ดู ยู ฟีล ทู-เดย์",
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "my neck",
         "neck"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Let me check. It looks okay. Do you eat well?",
       "thai": "ขอหมอดูหน่อย ดูปกติดีนะ กินข้าวดีไหม",
-      "thaiPhonetic": "เล็ท มี เช็ค อิท ลุคส์ โอ-เค ดู ยู อีท เวล"
+      "thaiPhonetic": "เล็ท มี เช็ค อิท ลุคส์ โอ-เค ดู ยู อีท เวล",
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "healthy food",
         "i eat healthy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Great! And do you take care of your teeth?",
       "thai": "เยี่ยม แล้วดูแลฟันด้วยไหม",
-      "thaiPhonetic": "เกรท แอนด์ ดู ยู เทค แคร์ อ็อฟ ยัวร์ ทีธ"
+      "thaiPhonetic": "เกรท แอนด์ ดู ยู เทค แคร์ อ็อฟ ยัวร์ ทีธ",
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "i floss",
         "floss"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Wow, you are so healthy!",
       "thai": "ว้าว หนูสุขภาพดีมากเลย",
-      "thaiPhonetic": "ว้าว ยู อาร์ โซ เฮล-ธี่"
+      "thaiPhonetic": "ว้าว ยู อาร์ โซ เฮล-ธี่",
+      "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-9.mp3"
     }
   ]
 }

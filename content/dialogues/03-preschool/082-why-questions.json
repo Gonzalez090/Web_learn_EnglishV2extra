@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look, the sun is going down. Look at the ground behind you.",
       "thai": "ดูสิ พระอาทิตย์กำลังตก ดูพื้นข้างหลังหนูสิ",
-      "thaiPhonetic": "ลุค เดอะ ซัน อิซ โก-อิ้ง ดาวน์ ลุค แอท เดอะ กราวด์ บิ-ไฮนด์ ยู"
+      "thaiPhonetic": "ลุค เดอะ ซัน อิซ โก-อิ้ง ดาวน์ ลุค แอท เดอะ กราวด์ บิ-ไฮนด์ ยู",
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "my shadow",
         "shadow"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Because the sun is low in the sky. Now look at your toy boat on the pond.",
       "thai": "เพราะพระอาทิตย์อยู่ต่ำ ทีนี้ดูเรือของเล่นของหนูในบ่อน้ำสิ",
-      "thaiPhonetic": "บิ-คอส เดอะ ซัน อิซ โลว์ อิน เดอะ สกาย นาว ลุค แอท ยัวร์ ทอย โบท ออน เดอะ พอนด์"
+      "thaiPhonetic": "บิ-คอส เดอะ ซัน อิซ โลว์ อิน เดอะ สกาย นาว ลุค แอท ยัวร์ ทอย โบท ออน เดอะ พอนด์",
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
         "the boat float",
         "why does it float",
         "float"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "It's light, and the water pushes it up. Oh no, look at your ice cream!",
       "thai": "เพราะมันเบา แล้วน้ำก็ดันมันขึ้นมา แย่แล้ว ดูไอศกรีมของหนูสิ",
-      "thaiPhonetic": "อิทส์ ไลท์ แอนด์ เดอะ วอ-เท่อร์ พุช-ชิซ อิท อัพ โอ โน ลุค แอท ยัวร์ ไอซ์-ครีม"
+      "thaiPhonetic": "อิทส์ ไลท์ แอนด์ เดอะ วอ-เท่อร์ พุช-ชิซ อิท อัพ โอ โน ลุค แอท ยัวร์ ไอซ์-ครีม",
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "ice cream melt",
         "why does it melt",
         "melt"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Because the sun is hot! Uh-oh, now it's starting to rain.",
       "thai": "เพราะแดดร้อนน่ะสิ อุ๊ย ทีนี้ฝนเริ่มตกแล้ว",
-      "thaiPhonetic": "บิ-คอส เดอะ ซัน อิซ ฮ็อท อะ-โอ นาว อิทส์ สตาร์-ทิ่ง ทู เรน"
+      "thaiPhonetic": "บิ-คอส เดอะ ซัน อิซ ฮ็อท อะ-โอ นาว อิทส์ สตาร์-ทิ่ง ทู เรน",
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "i wonder why",
         "wonder"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Let's go home and read a book about rain!",
       "thai": "กลับบ้านไปอ่านหนังสือเรื่องฝนกันเถอะ",
-      "thaiPhonetic": "เล็ทส์ โก โฮม แอนด์ รีด อะ บุค อะ-เบาท์ เรน"
+      "thaiPhonetic": "เล็ทส์ โก โฮม แอนด์ รีด อะ บุค อะ-เบาท์ เรน",
+      "audio": "audio/dialogues/03-preschool/082-why-questions/turn-9.mp3"
     }
   ]
 }

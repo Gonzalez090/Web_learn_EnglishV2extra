@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's look at our plan for the week. What do you do on Monday?",
       "thai": "มาดูแผนของสัปดาห์นี้กัน วันจันทร์หนูทำอะไร",
-      "thaiPhonetic": "เล็ทส์ ลุค แอท อาวร์ แพลน ฟอร์ เดอะ วีค วัท ดู ยู ดู ออน มัน-เดย์"
+      "thaiPhonetic": "เล็ทส์ ลุค แอท อาวร์ แพลน ฟอร์ เดอะ วีค วัท ดู ยู ดู ออน มัน-เดย์",
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "on monday",
         "monday"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yes! And Tuesday is a fun day. Bring your swimsuit!",
       "thai": "ใช่ แล้ววันอังคารเป็นวันสนุก เอาชุดว่ายน้ำไปด้วยนะ",
-      "thaiPhonetic": "เยส แอนด์ ทิวส์-เดย์ อิซ อะ ฟัน เดย์ บริง ยัวร์ สวิม-ซูท"
+      "thaiPhonetic": "เยส แอนด์ ทิวส์-เดย์ อิซ อะ ฟัน เดย์ บริง ยัวร์ สวิม-ซูท",
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "on tuesday",
         "tuesday"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "On Thursday, we go see someone special. She makes yummy cookies!",
       "thai": "วันพฤหัส เราไปหาคนพิเศษกัน เธอทำคุกกี้อร่อยมาก",
-      "thaiPhonetic": "ออน เธิร์ส-เดย์ วี โก ซี ซัม-วัน สเปช-เชิ่ล ชี เมคส์ ยัม-มี่ คุก-กี้ส์"
+      "thaiPhonetic": "ออน เธิร์ส-เดย์ วี โก ซี ซัม-วัน สเปช-เชิ่ล ชี เมคส์ ยัม-มี่ คุก-กี้ส์",
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "on thursday",
         "thursday"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "And Friday is everyone's favorite day!",
       "thai": "แล้ววันศุกร์ก็เป็นวันที่ทุกคนชอบที่สุด",
-      "thaiPhonetic": "แอนด์ ฟราย-เดย์ อิซ เอฟ-วรี-วันส์ เฟ-เว่อ-ริท เดย์"
+      "thaiPhonetic": "แอนด์ ฟราย-เดย์ อิซ เอฟ-วรี-วันส์ เฟ-เว่อ-ริท เดย์",
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "on friday",
         "friday"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Yum! What a busy week!",
       "thai": "อร่อยจัง สัปดาห์นี้ยุ่งจังเลย",
-      "thaiPhonetic": "ยัม วัท อะ บิ-ซี่ วีค"
+      "thaiPhonetic": "ยัม วัท อะ บิ-ซี่ วีค",
+      "audio": "audio/dialogues/03-preschool/067-days-of-the-week/turn-9.mp3"
     }
   ]
 }

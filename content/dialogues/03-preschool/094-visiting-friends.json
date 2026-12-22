@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look, a letter came for you!",
       "thai": "ดูสิ มีจดหมายมาถึงหนูด้วย",
-      "thaiPhonetic": "ลุค อะ เล็ท-เท่อร์ เคม ฟอร์ ยู"
+      "thaiPhonetic": "ลุค อะ เล็ท-เท่อร์ เคม ฟอร์ ยู",
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "an invitation",
         "invitation"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "It's from Leo's family. Dinner at their house at six! What should we take?",
       "thai": "มาจากครอบครัวลีโอ ชวนไปกินข้าวเย็นที่บ้านตอนหกโมง เราจะเอาอะไรไปดีนะ",
-      "thaiPhonetic": "อิทส์ ฟรอม ลี-โอส์ แฟม-มะ-ลี่ ดิน-เน่อร์ แอท แดร์ เฮาส์ แอท ซิกซ์ วัท ชูด วี เทค"
+      "thaiPhonetic": "อิทส์ ฟรอม ลี-โอส์ แฟม-มะ-ลี่ ดิน-เน่อร์ แอท แดร์ เฮาส์ แอท ซิกซ์ วัท ชูด วี เทค",
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "bring a cake",
         "bring cake"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Good idea! Okay, we're here. This is Leo's house.",
       "thai": "ความคิดดี เอาล่ะ ถึงแล้ว นี่บ้านลีโอ",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย โอ-เค เวียร์ เฮียร์ ดิส อิซ ลี-โอส์ เฮาส์"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย โอ-เค เวียร์ เฮียร์ ดิส อิซ ลี-โอส์ เฮาส์",
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "press the doorbell",
         "the doorbell",
         "doorbell"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Hi! You're here! Come in!",
       "thai": "หวัดดี มาแล้ว เข้ามาเลย",
-      "thaiPhonetic": "ไฮ ยัวร์ เฮียร์ คัม-อิน"
+      "thaiPhonetic": "ไฮ ยัวร์ เฮียร์ คัม-อิน",
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
         "this gift",
         "a gift for you",
         "gift"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Wow, thank you! Let's eat cake together.",
       "thai": "ว้าว ขอบใจนะ มากินเค้กด้วยกันเถอะ",
-      "thaiPhonetic": "ว้าว แธงค์-ยู เล็ทส์ อีท เค้ก ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "ว้าว แธงค์-ยู เล็ทส์ อีท เค้ก ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-9.mp3"
     }
   ]
 }

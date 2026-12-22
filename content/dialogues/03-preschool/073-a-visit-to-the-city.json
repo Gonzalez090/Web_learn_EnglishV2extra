@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Did you like our trip yesterday? Where did we go?",
       "thai": "ชอบทริปเมื่อวานไหมจ๊ะ เราไปไหนกันมา",
-      "thaiPhonetic": "ดิด ยู ไลค์ อาวร์ ทริป เยส-เท่อร์-เดย์ แวร์ ดิด วี โก"
+      "thaiPhonetic": "ดิด ยู ไลค์ อาวร์ ทริป เยส-เท่อร์-เดย์ แวร์ ดิด วี โก",
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "the big city",
         "big city",
         "city"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Yes! And whose home did we visit?",
       "thai": "ใช่ แล้วเราไปเยี่ยมบ้านใคร",
-      "thaiPhonetic": "เยส แอนด์ ฮูส โฮม ดิด วี วิซ-ซิท"
+      "thaiPhonetic": "เยส แอนด์ ฮูส โฮม ดิด วี วิซ-ซิท",
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "grandpa's apartment",
         "apartment"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "His home is on the tenth floor. How did we go up?",
       "thai": "บ้านคุณปู่อยู่ชั้นสิบ เราขึ้นไปยังไงนะ",
-      "thaiPhonetic": "ฮิส โฮม อิซ ออน เดอะ เท็นธ์ ฟลอร์ ฮาว ดิด วี โก อัพ"
+      "thaiPhonetic": "ฮิส โฮม อิซ ออน เดอะ เท็นธ์ ฟลอร์ ฮาว ดิด วี โก อัพ",
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
         "rode the elevator",
         "the elevator",
         "elevator"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "And what did you see from his window?",
       "thai": "แล้วหนูเห็นอะไรจากหน้าต่างบ้านปู่",
-      "thaiPhonetic": "แอนด์ วัท ดิด ยู ซี ฟรอม ฮิส วิน-โดว์"
+      "thaiPhonetic": "แอนด์ วัท ดิด ยู ซี ฟรอม ฮิส วิน-โดว์",
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "a skyscraper",
         "skyscraper"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "It was so tall! Let's visit Grandpa again soon.",
       "thai": "สูงมากเลย ไปเยี่ยมคุณปู่อีกเร็วๆ นี้นะ",
-      "thaiPhonetic": "อิท วอซ โซ ทอล เล็ทส์ วิซ-ซิท แกรน-ป้า อะ-เกน ซูน"
+      "thaiPhonetic": "อิท วอซ โซ ทอล เล็ทส์ วิซ-ซิท แกรน-ป้า อะ-เกน ซูน",
+      "audio": "audio/dialogues/03-preschool/073-a-visit-to-the-city/turn-9.mp3"
     }
   ]
 }

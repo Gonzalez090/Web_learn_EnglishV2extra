@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Oh no, you fell down! Are you okay?",
       "thai": "แย่แล้ว หนูล้ม เป็นอะไรไหมจ๊ะ",
-      "thaiPhonetic": "โอ โน ยู เฟล ดาวน์ อาร์ ยู โอ-เค"
+      "thaiPhonetic": "โอ โน ยู เฟล ดาวน์ อาร์ ยู โอ-เค",
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "my ankle",
         "ankle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Let me see. Can you move your foot? Good. Anything else?",
       "thai": "ขอแม่ดูหน่อย ขยับเท้าได้ไหม ดีจ้ะ เจ็บตรงอื่นอีกไหม",
-      "thaiPhonetic": "เล็ท มี ซี แคน ยู มูฟ ยัวร์ ฟุต กู๊ด เอ-นี่-ธิง เอลส์"
+      "thaiPhonetic": "เล็ท มี ซี แคน ยู มูฟ ยัวร์ ฟุต กู๊ด เอ-นี่-ธิง เอลส์",
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "my elbow",
         "elbow"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Here's a bandage for your elbow. Where else?",
       "thai": "นี่พลาสเตอร์ปิดแผลสำหรับข้อศอกนะ เจ็บตรงไหนอีก",
-      "thaiPhonetic": "เฮียร์ส อะ แบน-ดิจ ฟอร์ ยัวร์ เอล-โบว์ แวร์ เอลส์"
+      "thaiPhonetic": "เฮียร์ส อะ แบน-ดิจ ฟอร์ ยัวร์ เอล-โบว์ แวร์ เอลส์",
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "my wrist",
         "wrist"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Poor thing. Let's put some ice on it.",
       "thai": "น่าสงสารจัง มาประคบน้ำแข็งกันนะ",
-      "thaiPhonetic": "พัวร์ ธิง เล็ทส์ พุท ซัม ไอซ์ ออน อิท"
+      "thaiPhonetic": "พัวร์ ธิง เล็ทส์ พุท ซัม ไอซ์ ออน อิท",
+      "audio": "audio/dialogues/03-preschool/016-my-body/turn-7.mp3"
     }
   ]
 }

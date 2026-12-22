@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's make an omelet together! What do you want to do first?",
       "thai": "มาทำออมเล็ตด้วยกันนะ อยากทำอะไรก่อนดีจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ เมค แอน ออม-เล็ท ทู-เก็ด-เธ่อร์ วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์"
+      "thaiPhonetic": "เล็ทส์ เมค แอน ออม-เล็ท ทู-เก็ด-เธ่อร์ วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์",
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "crack the eggs",
         "i crack the eggs"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Good job! Now we mix them with a whisk.",
       "thai": "เก่งมาก ทีนี้เราเอาที่ตีไข่มาตีให้เข้ากัน",
-      "thaiPhonetic": "กู๊ด จ็อบ นาว วี มิกซ์ เดม วิธ อะ วิสก์"
+      "thaiPhonetic": "กู๊ด จ็อบ นาว วี มิกซ์ เดม วิธ อะ วิสก์",
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "thaiPhonetic": "ไอ-ไลค์-ทู-วิสก์-ดิ-เอ็กส์",
       "acceptedAnswers": [
         "whisk the eggs"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Next, one cup of milk. Can you help?",
       "thai": "ต่อไปใส่นมหนึ่งถ้วย ช่วยแม่ได้ไหม",
-      "thaiPhonetic": "เน็กซ์ วัน คัพ อ็อฟ มิลค์ แคน ยู เฮลพ์"
+      "thaiPhonetic": "เน็กซ์ วัน คัพ อ็อฟ มิลค์ แคน ยู เฮลพ์",
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +63,8 @@
       "thaiPhonetic": "ไอ-ไลค์-ทู-เม-เช่อร์-เดอะ-มิลค์",
       "acceptedAnswers": [
         "measure the milk"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +72,8 @@
       "id": "turn-7",
       "text": "Perfect! And here's some cheese for the top.",
       "thai": "เยี่ยมเลย แล้วนี่ชีสสำหรับโรยหน้า",
-      "thaiPhonetic": "เพอร์-เฟ็คท์ แอนด์ เฮียร์ส ซัม ชีส ฟอร์ เดอะ ท็อป"
+      "thaiPhonetic": "เพอร์-เฟ็คท์ แอนด์ เฮียร์ส ซัม ชีส ฟอร์ เดอะ ท็อป",
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -76,7 +83,8 @@
       "thaiPhonetic": "ไอ-ไลค์-ทู-สปริง-เคิ่ล-เดอะ-ชีส",
       "acceptedAnswers": [
         "sprinkle the cheese"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +92,8 @@
       "id": "turn-9",
       "text": "Yum! Our omelet is ready!",
       "thai": "น่ากินจัง ออมเล็ตของเราเสร็จแล้ว",
-      "thaiPhonetic": "ยัม อาวร์ ออม-เล็ท อิซ เร็ด-ดี้"
+      "thaiPhonetic": "ยัม อาวร์ ออม-เล็ท อิซ เร็ด-ดี้",
+      "audio": "audio/dialogues/03-preschool/022-cooking-together/turn-9.mp3"
     }
   ]
 }

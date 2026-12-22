@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Treasure hunt time! First clue: find something with four sides that are all the same.",
       "thai": "ได้เวลาล่าสมบัติแล้ว คำใบ้แรก หาของที่มีสี่ด้านยาวเท่ากันหมด",
-      "thaiPhonetic": "เทร-เชอร์ ฮันท์ ไทม์ เฟิร์สท์ คลู ไฟนด์ ซัม-ธิง วิธ ฟอร์ ไซด์ส แดท อาร์ ออล เดอะ เซม"
+      "thaiPhonetic": "เทร-เชอร์ ฮันท์ ไทม์ เฟิร์สท์ คลู ไฟนด์ ซัม-ธิง วิธ ฟอร์ ไซด์ส แดท อาร์ ออล เดอะ เซม",
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a square",
         "square"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "I found the next clue under a big picture of a whale!",
       "thai": "เราเจอคำใบ้ต่อไปใต้รูปปลาวาฬตัวใหญ่",
-      "thaiPhonetic": "ไอ ฟาวนด์ เดอะ เน็กซ์ คลู อัน-เด้อร์ อะ บิ๊ก พิค-เช่อร์ อ็อฟ อะ เวล"
+      "thaiPhonetic": "ไอ ฟาวนด์ เดอะ เน็กซ์ คลู อัน-เด้อร์ อะ บิ๊ก พิค-เช่อร์ อ็อฟ อะ เวล",
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "it's huge",
         "huge"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "The next clue is in a jar of green slime. Squeeze it!",
       "thai": "คำใบ้ต่อไปอยู่ในขวดสไลม์สีเขียว บีบดูสิ",
-      "thaiPhonetic": "เดอะ เน็กซ์ คลู อิซ อิน อะ จาร์ อ็อฟ กรีน สไลม์ สควีซ อิท"
+      "thaiPhonetic": "เดอะ เน็กซ์ คลู อิซ อิน อะ จาร์ อ็อฟ กรีน สไลม์ สควีซ อิท",
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "it's squishy",
         "squishy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Here's the treasure box! There are two socks inside, one red and one blue.",
       "thai": "นี่กล่องสมบัติ ข้างในมีถุงเท้าสองข้าง ข้างนึงสีแดง อีกข้างสีฟ้า",
-      "thaiPhonetic": "เฮียร์ส เดอะ เทร-เชอร์ บ็อกซ์ แดร์ อาร์ ทู ซ็อคส์ อิน-ไซด์ วัน เร็ด แอนด์ วัน บลู"
+      "thaiPhonetic": "เฮียร์ส เดอะ เทร-เชอร์ บ็อกซ์ แดร์ อาร์ ทู ซ็อคส์ อิน-ไซด์ วัน เร็ด แอนด์ วัน บลู",
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "they're different",
         "different"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Ha ha! Great job, treasure hunters!",
       "thai": "ฮ่าๆ เก่งมากจ้ะ นักล่าสมบัติ",
-      "thaiPhonetic": "ฮา ฮา เกรท จ็อบ เทร-เชอร์ ฮัน-เท่อร์ส"
+      "thaiPhonetic": "ฮา ฮา เกรท จ็อบ เทร-เชอร์ ฮัน-เท่อร์ส",
+      "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-9.mp3"
     }
   ]
 }

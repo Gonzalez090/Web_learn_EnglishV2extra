@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to our little scientists' corner! Does anyone want to ask something?",
       "thai": "ยินดีต้อนรับสู่มุมนักวิทยาศาสตร์ตัวน้อยจ้ะ มีใครอยากถามอะไรไหม",
-      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ลิท-เทิ่ล ไซ-เอ็น-ทิสท์ส คอร์-เน่อร์ ดัส เอ็น-นี่-วัน วอนท์ ทู อาสก์ ซัม-ธิง"
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ลิท-เทิ่ล ไซ-เอ็น-ทิสท์ส คอร์-เน่อร์ ดัส เอ็น-นี่-วัน วอนท์ ทู อาสก์ ซัม-ธิง",
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a question",
         "question"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Go ahead!",
       "thai": "ถามเลยจ้ะ",
-      "thaiPhonetic": "โก-อะ-เฮด"
+      "thaiPhonetic": "โก-อะ-เฮด",
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "an echo",
         "echo"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Let's try! Hello... hello... hello! Now look at this machine. It has a lot of buttons.",
       "thai": "มาลองกัน ฮัลโหล... ฮัลโหล... ฮัลโหล ทีนี้ดูเครื่องนี้สิ มีปุ่มเยอะเลย",
-      "thaiPhonetic": "เล็ทส์ ทราย เฮล-โล่ว เฮล-โล่ว เฮล-โล่ว นาว ลุค แอท ดิส มะ-ชีน อิท แฮส อะ ล็อท อ็อฟ บัท-ทั่นส์"
+      "thaiPhonetic": "เล็ทส์ ทราย เฮล-โล่ว เฮล-โล่ว เฮล-โล่ว นาว ลุค แอท ดิส มะ-ชีน อิท แฮส อะ ล็อท อ็อฟ บัท-ทั่นส์",
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "this machine",
         "machine"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Push the green button. Ta-da! Now, who knows why bubbles go up?",
       "thai": "กดปุ่มสีเขียวสิ ตาด้า ทีนี้ ใครรู้บ้างว่าทำไมฟองลอยขึ้น",
-      "thaiPhonetic": "พุช เดอะ กรีน บัท-เทิ่น ทา-ดา นาว ฮู โนวส์ วาย บับ-เบิ้ลส์ โก อัพ"
+      "thaiPhonetic": "พุช เดอะ กรีน บัท-เทิ่น ทา-ดา นาว ฮู โนวส์ วาย บับ-เบิ้ลส์ โก อัพ",
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "the answer",
         "answer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Great! You're all little scientists!",
       "thai": "เก่งมาก ทุกคนเป็นนักวิทยาศาสตร์ตัวน้อยเลย",
-      "thaiPhonetic": "เกรท ยัวร์ ออล ลิท-เทิ่ล ไซ-เอ็น-ทิสท์ส"
+      "thaiPhonetic": "เกรท ยัวร์ ออล ลิท-เทิ่ล ไซ-เอ็น-ทิสท์ส",
+      "audio": "audio/dialogues/03-preschool/085-review-little-questions/turn-9.mp3"
     }
   ]
 }

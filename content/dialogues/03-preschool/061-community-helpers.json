@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's walk around our neighborhood. Look, who's that woman with a big bag of letters?",
       "thai": "ไปเดินเล่นรอบละแวกบ้านกัน ดูสิ ผู้หญิงที่ถือถุงจดหมายใบใหญ่นั่นคือใคร",
-      "thaiPhonetic": "เล็ทส์ วอล์ค อะ-ราวนด์ อาวร์ เน-เบอร์-ฮุด ลุค ฮูส์ แดท วู-เมิ่น วิธ อะ บิ๊ก แบ็ก อ็อฟ เล็ท-เท่อร์ส"
+      "thaiPhonetic": "เล็ทส์ วอล์ค อะ-ราวนด์ อาวร์ เน-เบอร์-ฮุด ลุค ฮูส์ แดท วู-เมิ่น วิธ อะ บิ๊ก แบ็ก อ็อฟ เล็ท-เท่อร์ส",
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "a mail carrier",
         "mail carrier"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Thank you for our letters! Mmm, I smell fresh bread. Who made it?",
       "thai": "ขอบคุณที่เอาจดหมายมาส่งนะ อืม ได้กลิ่นขนมปังสดๆ ใครทำนะ",
-      "thaiPhonetic": "แธงค์-ยู ฟอร์ อาวร์ เล็ท-เท่อร์ส อึมม์ ไอ สเมล เฟรช เบรด ฮู เมด อิท"
+      "thaiPhonetic": "แธงค์-ยู ฟอร์ อาวร์ เล็ท-เท่อร์ส อึมม์ ไอ สเมล เฟรช เบรด ฮู เมด อิท",
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a baker",
         "baker"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Yummy! Now look in that garage. That man is fixing a car.",
       "thai": "น่าอร่อย ทีนี้ดูในอู่นั่นสิ ผู้ชายคนนั้นกำลังซ่อมรถ",
-      "thaiPhonetic": "ยัม-มี่ นาว ลุค อิน แดท กะ-ราจ แดท แมน อิซ ฟิก-ซิ่ง อะ คาร์"
+      "thaiPhonetic": "ยัม-มี่ นาว ลุค อิน แดท กะ-ราจ แดท แมน อิซ ฟิก-ซิ่ง อะ คาร์",
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "a mechanic",
         "mechanic"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "And here's the animal doctor. She helps sick dogs and cats.",
       "thai": "แล้วนี่คือหมอรักษาสัตว์ เธอช่วยหมาแมวที่ป่วย",
-      "thaiPhonetic": "แอนด์ เฮียร์ส เดอะ แอ-นิ-เมิ่ล ดาก-เท่อร์ ชี เฮลพ์ส ซิค ด็อกส์ แอนด์ แคทส์"
+      "thaiPhonetic": "แอนด์ เฮียร์ส เดอะ แอ-นิ-เมิ่ล ดาก-เท่อร์ ชี เฮลพ์ส ซิค ด็อกส์ แอนด์ แคทส์",
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "a vet",
         "vet"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "So many people help us every day!",
       "thai": "มีคนช่วยเหลือเราเยอะแยะทุกวันเลย",
-      "thaiPhonetic": "โซ เม-นี่ พี-เพิ่ล เฮลพ์ อัส เอฟ-วรี เดย์"
+      "thaiPhonetic": "โซ เม-นี่ พี-เพิ่ล เฮลพ์ อัส เอฟ-วรี เดย์",
+      "audio": "audio/dialogues/03-preschool/061-community-helpers/turn-9.mp3"
     }
   ]
 }

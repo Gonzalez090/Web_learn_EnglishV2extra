@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Get your socks, please. Where are they?",
       "thai": "ไปหยิบถุงเท้ามานะ อยู่ไหนจ๊ะ",
-      "thaiPhonetic": "เก็ท ยัวร์ ซ็อคส์ พลีส แวร์ อาร์ เดย์"
+      "thaiPhonetic": "เก็ท ยัวร์ ซ็อคส์ พลีส แวร์ อาร์ เดย์",
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "in the drawer",
         "the drawer",
         "drawer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Good. Hmm, what's that moving by the window?",
       "thai": "ดีจ้ะ อืม นั่นอะไรขยับอยู่ข้างหน้าต่าง",
-      "thaiPhonetic": "กู๊ด อืมม์ วัทส์ แดท มู-วิ่ง บาย เดอะ วิน-โดว์"
+      "thaiPhonetic": "กู๊ด อืมม์ วัทส์ แดท มู-วิ่ง บาย เดอะ วิน-โดว์",
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "under the curtain",
         "the curtain",
         "curtain"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Silly kitty! And where's your ball?",
       "thai": "เหมียวขี้เล่นจัง แล้วบอลของหนูอยู่ไหน",
-      "thaiPhonetic": "ซิล-ลี่ คิท-ตี้ แอนด์ แวร์ส ยัวร์ บอล"
+      "thaiPhonetic": "ซิล-ลี่ คิท-ตี้ แอนด์ แวร์ส ยัวร์ บอล",
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "in the toy box",
         "the toy box",
         "toy box"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Great. It's getting dark. Is your nightlight on?",
       "thai": "เยี่ยม เริ่มมืดแล้ว ไฟกลางคืนเปิดหรือยัง",
-      "thaiPhonetic": "เกรท อิทส์ เก็ท-ทิ่ง ดาร์ค อิซ ยัวร์ ไนท์-ไลท์ ออน"
+      "thaiPhonetic": "เกรท อิทส์ เก็ท-ทิ่ง ดาร์ค อิซ ยัวร์ ไนท์-ไลท์ ออน",
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "the nightlight",
         "nightlight is on"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Good night, sweetie!",
       "thai": "ฝันดีนะลูก",
-      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ที่"
+      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ที่",
+      "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-9.mp3"
     }
   ]
 }

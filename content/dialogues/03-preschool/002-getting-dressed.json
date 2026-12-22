@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's get dressed for school. Open your closet!",
       "thai": "มาแต่งตัวไปโรงเรียนกัน เปิดตู้เสื้อผ้าเลย",
-      "thaiPhonetic": "เล็ทส์ เก็ท-เดรส-ท์ ฟอร์ สคูล โอ-เพ่น ยัวร์ คลอ-เซ็ท"
+      "thaiPhonetic": "เล็ทส์ เก็ท-เดรส-ท์ ฟอร์ สคูล โอ-เพ่น ยัวร์ คลอ-เซ็ท",
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "i open my closet",
         "open my closet"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "It's hot outside! What are you wearing today?",
       "thai": "ข้างนอกร้อนนะ วันนี้หนูใส่อะไรจ๊ะ",
-      "thaiPhonetic": "อิทส์ ฮ็อท เอาท์-ไซด์ วัท อาร์ ยู แวร์-ริ่ง ทู-เดย์"
+      "thaiPhonetic": "อิทส์ ฮ็อท เอาท์-ไซด์ วัท อาร์ ยู แวร์-ริ่ง ทู-เดย์",
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
         "i'm wearing shorts",
         "shorts",
         "i wear shorts"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Okay! And what goes on your feet?",
       "thai": "ได้จ้ะ แล้วเท้าล่ะ ใส่อะไรดี",
-      "thaiPhonetic": "โอ-เค แอนด์ วัท โกส์ ออน ยัวร์ ฟีท"
+      "thaiPhonetic": "โอ-เค แอนด์ วัท โกส์ ออน ยัวร์ ฟีท",
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "i put on my sneakers",
         "my sneakers"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Oh, your shoe is untied.",
       "thai": "อ้าว เชือกรองเท้าหลุดแล้ว",
-      "thaiPhonetic": "โอ ยัวร์ ชู อิซ อัน-ไทด์"
+      "thaiPhonetic": "โอ ยัวร์ ชู อิซ อัน-ไทด์",
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "tie my shoelace",
         "my shoelace please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Of course! There you go. You look great!",
       "thai": "ได้สิจ๊ะ เสร็จแล้ว หนูดูดีมากเลย",
-      "thaiPhonetic": "อ็อฟ คอร์ส แดร์ ยู โก ยู ลุค เกรท"
+      "thaiPhonetic": "อ็อฟ คอร์ส แดร์ ยู โก ยู ลุค เกรท",
+      "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-9.mp3"
     }
   ]
 }

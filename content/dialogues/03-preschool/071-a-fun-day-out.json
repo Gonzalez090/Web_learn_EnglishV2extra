@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Good morning! Did you do anything fun yesterday?",
       "thai": "อรุณสวัสดิ์จ้ะ เมื่อวานหนูทำอะไรสนุกๆ บ้างไหม",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง ดิด ยู ดู เอ-นี่-ธิง ฟัน เยส-เท่อร์-เดย์"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง ดิด ยู ดู เอ-นี่-ธิง ฟัน เยส-เท่อร์-เดย์",
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "the theme park",
         "theme park"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Wow! What did you ride first?",
       "thai": "ว้าว หนูเล่นอะไรเป็นอย่างแรก",
-      "thaiPhonetic": "ว้าว วัท ดิด ยู ไรด์ เฟิร์สท์"
+      "thaiPhonetic": "ว้าว วัท ดิด ยู ไรด์ เฟิร์สท์",
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
         "rode the carousel",
         "the carousel",
         "carousel"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "The horses go round and round! Did you try a fast, scary ride, too?",
       "thai": "ม้าหมุนไปรอบๆ เลย แล้วหนูลองเครื่องเล่นเร็วๆ น่ากลัวๆ ด้วยไหม",
-      "thaiPhonetic": "เดอะ ฮอร์-ซิซ โก ราวนด์ แอนด์ ราวนด์ ดิด ยู ทราย อะ ฟาสท์ สแก-รี่ ไรด์ ทู"
+      "thaiPhonetic": "เดอะ ฮอร์-ซิซ โก ราวนด์ แอนด์ ราวนด์ ดิด ยู ทราย อะ ฟาสท์ สแก-รี่ ไรด์ ทู",
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "a roller coaster",
         "roller coaster"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "So brave! Did you eat a snack there?",
       "thai": "กล้ามากเลย แล้วหนูกินขนมอะไรที่นั่นไหม",
-      "thaiPhonetic": "โซ เบรฟ ดิด ยู อีท อะ สแน็ค แดร์"
+      "thaiPhonetic": "โซ เบรฟ ดิด ยู อีท อะ สแน็ค แดร์",
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "pink cotton candy",
         "i ate cotton candy",
         "cotton candy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Yum! What a fun day!",
       "thai": "น่าอร่อย วันนี้สนุกจังเลย",
-      "thaiPhonetic": "ยัม วัท อะ ฟัน เดย์"
+      "thaiPhonetic": "ยัม วัท อะ ฟัน เดย์",
+      "audio": "audio/dialogues/03-preschool/071-a-fun-day-out/turn-9.mp3"
     }
   ]
 }

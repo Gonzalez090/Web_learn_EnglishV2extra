@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning, everyone! Come to the carpet.",
       "thai": "อรุณสวัสดิ์ทุกคน มาที่พรมกันจ้ะ",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เอฟ-วรี-วัน คัม ทู เดอะ คาร์-เพ็ท"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เอฟ-วรี-วัน คัม ทู เดอะ คาร์-เพ็ท",
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "sit in a circle",
         "in a circle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Me first! Me first!",
       "thai": "ผมก่อน ผมก่อน",
-      "thaiPhonetic": "มี เฟิร์สท์ มี เฟิร์สท์"
+      "thaiPhonetic": "มี เฟิร์สท์ มี เฟิร์สท์",
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "เรซ-ยัวร์-แฮนด์-พลีส",
       "acceptedAnswers": [
         "raise your hand"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Thank you! Now it's show and tell time. Who's next?",
       "thai": "ขอบใจจ้ะ ต่อไปเป็นเวลาโชว์แอนด์เทล ใครต่อดี",
-      "thaiPhonetic": "แธงค์-ยู นาว อิทส์ โชว์-แอนด์-เทล ไทม์ ฮูส์ เน็กซ์"
+      "thaiPhonetic": "แธงค์-ยู นาว อิทส์ โชว์-แอนด์-เทล ไทม์ ฮูส์ เน็กซ์",
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "my turn for show and tell",
         "show and tell"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Go ahead! Everyone, please listen.",
       "thai": "เชิญเลยจ้ะ ทุกคนฟังนะ",
-      "thaiPhonetic": "โก-อะ-เฮด เอฟ-วรี-วัน พลีส ลิส-เซ่น"
+      "thaiPhonetic": "โก-อะ-เฮด เอฟ-วรี-วัน พลีส ลิส-เซ่น",
+      "audio": "audio/dialogues/03-preschool/007-circle-time/turn-7.mp3"
     }
   ]
 }

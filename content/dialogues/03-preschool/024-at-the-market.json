@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Here we are at the market! Do you like it here?",
       "thai": "ถึงตลาดแล้ว หนูชอบที่นี่ไหมจ๊ะ",
-      "thaiPhonetic": "เฮียร์ วี อาร์ แอท เดอะ มาร์-เก็ท ดู ยู ไลค์ อิท เฮียร์"
+      "thaiPhonetic": "เฮียร์ วี อาร์ แอท เดอะ มาร์-เก็ท ดู ยู ไลค์ อิท เฮียร์",
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "the market",
         "market"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Look at this big pumpkin. I can make soup with it.",
       "thai": "ดูฟักทองลูกใหญ่นี่สิ ยายเอาไปทำซุปได้นะ",
-      "thaiPhonetic": "ลุค แอท ดิส บิ๊ก พัมพ์-คิน ไอ แคน เมค ซุป วิธ อิท"
+      "thaiPhonetic": "ลุค แอท ดิส บิ๊ก พัมพ์-คิน ไอ แคน เมค ซุป วิธ อิท",
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -40,7 +43,8 @@
       "thaiPhonetic": "ไอ-ไลค์-พัมพ์-คิน-ซุป",
       "acceptedAnswers": [
         "pumpkin soup"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +52,8 @@
       "id": "turn-5",
       "text": "Should we buy some onions, too?",
       "thai": "ซื้อหัวหอมด้วยดีไหม",
-      "thaiPhonetic": "ชูด วี บาย ซัม อัน-เยิ่นส์ ทู"
+      "thaiPhonetic": "ชูด วี บาย ซัม อัน-เยิ่นส์ ทู",
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +63,8 @@
       "thaiPhonetic": "ไอ-โดนท์-ไลค์-อัน-เยิ่นส์",
       "acceptedAnswers": [
         "no onions"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +72,8 @@
       "id": "turn-7",
       "text": "Okay, no onions. Oh, look, fresh coconuts!",
       "thai": "ได้จ้ะ ไม่เอาหัวหอม อ้าว ดูสิ มะพร้าวสดๆ",
-      "thaiPhonetic": "โอ-เค โน อัน-เยิ่นส์ โอ ลุค เฟรช โค-โค-นัทส์"
+      "thaiPhonetic": "โอ-เค โน อัน-เยิ่นส์ โอ ลุค เฟรช โค-โค-นัทส์",
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -76,7 +83,8 @@
       "thaiPhonetic": "ไอ-ไลค์-โค-โค-นัท-วอ-เท่อร์",
       "acceptedAnswers": [
         "coconut water"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +92,8 @@
       "id": "turn-9",
       "text": "Let's buy one for you!",
       "thai": "ซื้อให้หนูลูกนึงนะ",
-      "thaiPhonetic": "เล็ทส์ บาย วัน ฟอร์ ยู"
+      "thaiPhonetic": "เล็ทส์ บาย วัน ฟอร์ ยู",
+      "audio": "audio/dialogues/03-preschool/024-at-the-market/turn-9.mp3"
     }
   ]
 }

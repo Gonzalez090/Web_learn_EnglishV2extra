@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi, sweetie! You look sad. What's wrong?",
       "thai": "สวัสดีจ้ะลูก ดูเศร้าจัง เป็นอะไรไปจ๊ะ",
-      "thaiPhonetic": "ไฮ สวี-ที่ ยู ลุค แซด วัทส์ รอง"
+      "thaiPhonetic": "ไฮ สวี-ที่ ยู ลุค แซด วัทส์ รอง",
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i feel upset",
         "i'm upset",
         "upset"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Oh no, your toy car broke? We can fix it later. Look, it's raining all day.",
       "thai": "แย่จัง รถของเล่นพังเหรอ เดี๋ยวเราซ่อมกันนะ ดูสิ ฝนตกทั้งวันเลย",
-      "thaiPhonetic": "โอ โน ยัวร์ ทอย คาร์ โบรค วี แคน ฟิกซ์ อิท เล-เท่อร์ ลุค อิทส์ เรน-นิ่ง ออล เดย์"
+      "thaiPhonetic": "โอ โน ยัวร์ ทอย คาร์ โบรค วี แคน ฟิกซ์ อิท เล-เท่อร์ ลุค อิทส์ เรน-นิ่ง ออล เดย์",
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "i feel bored",
         "i'm bored",
         "bored"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "I know. Listen, the doorbell!",
       "thai": "แม่รู้จ้ะ ฟังสิ กริ่งดัง",
-      "thaiPhonetic": "ไอ โน ลิส-เซ่น เดอะ ดอร์-เบล"
+      "thaiPhonetic": "ไอ โน ลิส-เซ่น เดอะ ดอร์-เบล",
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +65,8 @@
       "id": "turn-6",
       "text": "Hi! I came to play with you!",
       "thai": "สวัสดี เรามาเล่นด้วยนะ",
-      "thaiPhonetic": "ไฮ ไอ เคม ทู เพลย์ วิธ ยู"
+      "thaiPhonetic": "ไฮ ไอ เคม ทู เพลย์ วิธ ยู",
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -73,7 +79,8 @@
         "glad you came",
         "i'm glad because you came",
         "glad"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -81,7 +88,8 @@
       "id": "turn-8",
       "text": "Me too! Let's fix your car together.",
       "thai": "เราก็ดีใจ มาซ่อมรถด้วยกันนะ",
-      "thaiPhonetic": "มี ทู เล็ทส์ ฟิกซ์ ยัวร์ คาร์ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "มี ทู เล็ทส์ ฟิกซ์ ยัวร์ คาร์ ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-8.mp3"
     }
   ]
 }

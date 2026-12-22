@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Where are we going today?",
       "thai": "วันนี้เราจะไปไหนกันจ๊ะ",
-      "thaiPhonetic": "แวร์ อาร์ วี โก-อิ้ง ทู-เดย์"
+      "thaiPhonetic": "แวร์ อาร์ วี โก-อิ้ง ทู-เดย์",
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "the dentist",
         "dentist"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Look, she has something on her face. What is it?",
       "thai": "ดูสิ หมอมีอะไรอยู่บนหน้า อะไรเอ่ย",
-      "thaiPhonetic": "ลุค ชี แฮส ซัม-ธิง ออน เฮอร์ เฟซ วัท อิซ อิท"
+      "thaiPhonetic": "ลุค ชี แฮส ซัม-ธิง ออน เฮอร์ เฟซ วัท อิซ อิท",
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a mask",
         "mask"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "The dentist says your teeth are clean. Look in the mirror!",
       "thai": "หมอฟันบอกว่าฟันหนูสะอาด ส่องกระจกดูสิ",
-      "thaiPhonetic": "เดอะ เด็น-ทิสท์ เซซ ยัวร์ ทีธ อาร์ คลีน ลุค อิน เดอะ มิ-เร่อร์"
+      "thaiPhonetic": "เดอะ เด็น-ทิสท์ เซซ ยัวร์ ทีธ อาร์ คลีน ลุค อิน เดอะ มิ-เร่อร์",
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "shiny",
         "so shiny"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Great job! And at home, what do you do after you brush?",
       "thai": "เก่งมาก แล้วที่บ้าน แปรงฟันเสร็จแล้วหนูทำอะไรต่อ",
-      "thaiPhonetic": "เกรท จ็อบ แอนด์ แอท โฮม วัท ดู ยู ดู อาฟ-เท่อร์ ยู บรัช"
+      "thaiPhonetic": "เกรท จ็อบ แอนด์ แอท โฮม วัท ดู ยู ดู อาฟ-เท่อร์ ยู บรัช",
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "i floss",
         "floss"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Good! And no more candy before bed.",
       "thai": "เยี่ยม แล้วก็ห้ามกินลูกอมก่อนนอนนะ",
-      "thaiPhonetic": "กู๊ด แอนด์ โน มอร์ แคน-ดี้ บิ-ฟอร์ เบ็ด"
+      "thaiPhonetic": "กู๊ด แอนด์ โน มอร์ แคน-ดี้ บิ-ฟอร์ เบ็ด",
+      "audio": "audio/dialogues/03-preschool/019-at-the-dentist/turn-9.mp3"
     }
   ]
 }

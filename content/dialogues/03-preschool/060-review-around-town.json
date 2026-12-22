@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Teddy wants to ride a train under the ground today. How do we go?",
       "thai": "วันนี้เท็ดดี้อยากนั่งรถไฟใต้ดิน เราจะไปยังไงดี",
-      "thaiPhonetic": "เท็ด-ดี้ วอนท์ส ทู ไรด์ อะ เทรน อัน-เด้อร์ เดอะ กราวด์ ทู-เดย์ ฮาว ดู วี โก"
+      "thaiPhonetic": "เท็ด-ดี้ วอนท์ส ทู ไรด์ อะ เทรน อัน-เด้อร์ เดอะ กราวด์ ทู-เดย์ ฮาว ดู วี โก",
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "by subway",
         "subway"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Here we are. Hmm, which way is the park?",
       "thai": "มาถึงแล้ว อืม สวนไปทางไหนนะ",
-      "thaiPhonetic": "เฮียร์ วี อาร์ อืมม์ วิช เวย์ อิซ เดอะ พาร์ค"
+      "thaiPhonetic": "เฮียร์ วี อาร์ อืมม์ วิช เวย์ อิซ เดอะ พาร์ค",
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "the map",
         "map"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Thank you! Now let's ride bikes in the park. Teddy wants to ride, too.",
       "thai": "ขอบใจจ้ะ ทีนี้ไปปั่นจักรยานในสวนกัน เท็ดดี้ก็อยากปั่นด้วย",
-      "thaiPhonetic": "แธงค์-ยู นาว เล็ทส์ ไรด์ ไบคส์ อิน เดอะ พาร์ค เท็ด-ดี้ วอนท์ส ทู ไรด์ ทู"
+      "thaiPhonetic": "แธงค์-ยู นาว เล็ทส์ ไรด์ ไบคส์ อิน เดอะ พาร์ค เท็ด-ดี้ วอนท์ส ทู ไรด์ ทู",
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "your helmet",
         "helmet"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Good! Teddy is safe now. Oh, listen to the cars on the street.",
       "thai": "ดีมาก ตอนนี้เท็ดดี้ปลอดภัยแล้ว อ้าว ฟังเสียงรถบนถนนสิ",
-      "thaiPhonetic": "กู๊ด เท็ด-ดี้ อิซ เซฟ นาว โอ ลิส-เซ่น ทู เดอะ คาร์ส ออน เดอะ สตรีท"
+      "thaiPhonetic": "กู๊ด เท็ด-ดี้ อิซ เซฟ นาว โอ ลิส-เซ่น ทู เดอะ คาร์ส ออน เดอะ สตรีท",
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "the cars honk",
         "honk"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "So noisy! Teddy had a fun day.",
       "thai": "เสียงดังจัง วันนี้เท็ดดี้สนุกมากเลย",
-      "thaiPhonetic": "โซ นอย-ซี่ เท็ด-ดี้ แฮด อะ ฟัน เดย์"
+      "thaiPhonetic": "โซ นอย-ซี่ เท็ด-ดี้ แฮด อะ ฟัน เดย์",
+      "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-9.mp3"
     }
   ]
 }

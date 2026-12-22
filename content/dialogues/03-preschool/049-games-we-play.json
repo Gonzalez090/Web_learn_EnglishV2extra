@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's recess! What do you want to do?",
       "thai": "พักแล้ว เธออยากทำอะไร",
-      "thaiPhonetic": "อิทส์ รี-เซส วัท ดู ยู วอนท์ ทู ดู"
+      "thaiPhonetic": "อิทส์ รี-เซส วัท ดู ยู วอนท์ ทู ดู",
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "play a game",
         "a game",
         "game"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Okay! I close my eyes and count to ten. You go hide!",
       "thai": "ได้เลย เราจะหลับตานับถึงสิบ เธอไปซ่อนนะ",
-      "thaiPhonetic": "โอ-เค ไอ โคลส มาย อายส์ แอนด์ เคานท์ ทู เท็น ยู โก ไฮด์"
+      "thaiPhonetic": "โอ-เค ไอ โคลส มาย อายส์ แอนด์ เคานท์ ทู เท็น ยู โก ไฮด์",
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "hide-and-seek",
         "hide and seek"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Found you! Now let's run. I touch you, and you're it!",
       "thai": "เจอแล้ว ทีนี้มาวิ่งกัน เราแตะเธอ เธอเป็นคนไล่นะ",
-      "thaiPhonetic": "ฟาวนด์ ยู นาว เล็ทส์ รัน ไอ ทัช ยู แอนด์ ยัวร์ อิท"
+      "thaiPhonetic": "ฟาวนด์ ยู นาว เล็ทส์ รัน ไอ ทัช ยู แอนด์ ยัวร์ อิท",
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "play tag",
         "tag"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Ha ha, you can't get me! I win!",
       "thai": "ฮ่าๆ เธอจับเราไม่ได้ เราชนะ",
-      "thaiPhonetic": "ฮา ฮา ยู แคนท์ เก็ท มี ไอ วิน"
+      "thaiPhonetic": "ฮา ฮา ยู แคนท์ เก็ท มี ไอ วิน",
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
       "acceptedAnswers": [
         "okay to lose",
         "lose"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "That's right! Good job, both of you.",
       "thai": "ถูกต้องจ้ะ เก่งมากทั้งสองคนเลย",
-      "thaiPhonetic": "แดทส์ ไรท์ กู๊ด จ็อบ โบธ อ็อฟ ยู"
+      "thaiPhonetic": "แดทส์ ไรท์ กู๊ด จ็อบ โบธ อ็อฟ ยู",
+      "audio": "audio/dialogues/03-preschool/049-games-we-play/turn-9.mp3"
     }
   ]
 }

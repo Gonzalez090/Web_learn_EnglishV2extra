@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Here comes our bus! Are you ready?",
       "thai": "รถเมล์ของเรามาแล้ว พร้อมไหมจ๊ะ",
-      "thaiPhonetic": "เฮียร์ คัมส์ อาวร์ บัส อาร์ ยู เร็ด-ดี้"
+      "thaiPhonetic": "เฮียร์ คัมส์ อาวร์ บัส อาร์ ยู เร็ด-ดี้",
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "get on the bus",
         "get on"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Here's our ticket. Do you want it?",
       "thai": "นี่ตั๋วของเรา หนูอยากถือไหม",
-      "thaiPhonetic": "เฮียร์ส อาวร์ ทิค-เก็ท ดู ยู วอนท์ อิท"
+      "thaiPhonetic": "เฮียร์ส อาวร์ ทิค-เก็ท ดู ยู วอนท์ อิท",
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
         "hold the ticket",
         "the ticket",
         "ticket"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Of course. Oh my, there are so many people!",
       "thai": "ได้สิจ๊ะ ตายจริง คนเยอะมากเลย",
-      "thaiPhonetic": "อ็อฟ คอร์ส โอ มาย แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล"
+      "thaiPhonetic": "อ็อฟ คอร์ส โอ มาย แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล",
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "so crowded",
         "crowded"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Yes, it is. Oh, look! There's our house.",
       "thai": "ใช่จ้ะ อ้าว ดูสิ บ้านเราอยู่นั่น",
-      "thaiPhonetic": "เยส อิท อิซ โอ ลุค แดร์ส อาวร์ เฮาส์"
+      "thaiPhonetic": "เยส อิท อิซ โอ ลุค แดร์ส อาวร์ เฮาส์",
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "get off here",
         "get off"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "That's right! Say thank you to the driver.",
       "thai": "ถูกต้อง ขอบคุณคนขับด้วยนะ",
-      "thaiPhonetic": "แดทส์ ไรท์ เซย์ แธงค์-ยู ทู เดอะ ดราย-เว่อร์"
+      "thaiPhonetic": "แดทส์ ไรท์ เซย์ แธงค์-ยู ทู เดอะ ดราย-เว่อร์",
+      "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-9.mp3"
     }
   ]
 }

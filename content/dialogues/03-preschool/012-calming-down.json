@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Oh no, your tower fell down again.",
       "thai": "แย่จัง หอคอยล้มอีกแล้ว",
-      "thaiPhonetic": "โอ โน ยัวร์ ทาว-เว่อร์ เฟล ดาวน์ อะ-เกน"
+      "thaiPhonetic": "โอ โน ยัวร์ ทาว-เว่อร์ เฟล ดาวน์ อะ-เกน",
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "i feel frustrated",
         "i'm frustrated",
         "frustrated"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "I know. Hey, no stomping, please. How do you feel?",
       "thai": "แม่เข้าใจจ้ะ นี่ อย่ากระทืบเท้านะ หนูรู้สึกยังไง",
-      "thaiPhonetic": "ไอ โน เฮ โน สตอมพ์-ปิ้ง พลีส ฮาว ดู ยู ฟีล"
+      "thaiPhonetic": "ไอ โน เฮ โน สตอมพ์-ปิ้ง พลีส ฮาว ดู ยู ฟีล",
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "thaiPhonetic": "ไอ-สตอมพ์-บิ-คอส-ไอ-ฟีล-แมด",
       "acceptedAnswers": [
         "i stomp"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Let's calm down together. What do we do?",
       "thai": "มาใจเย็นด้วยกันนะ เราทำอะไรดี",
-      "thaiPhonetic": "เล็ทส์ คาม ดาวน์ ทู-เก็ด-เธ่อร์ วัท ดู วี ดู"
+      "thaiPhonetic": "เล็ทส์ คาม ดาวน์ ทู-เก็ด-เธ่อร์ วัท ดู วี ดู",
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "breathe in",
         "breathe out"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Good! Here's your soft ball, too.",
       "thai": "เก่งมาก นี่ลูกบอลนุ่มๆ ของหนูด้วยนะ",
-      "thaiPhonetic": "กู๊ด เฮียร์ส ยัวร์ ซอฟท์ บอล ทู"
+      "thaiPhonetic": "กู๊ด เฮียร์ส ยัวร์ ซอฟท์ บอล ทู",
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "squeeze my soft ball",
         "i squeeze my ball"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Better now? Let's build the tower again.",
       "thai": "ดีขึ้นหรือยังจ๊ะ มาต่อหอคอยใหม่กันนะ",
-      "thaiPhonetic": "เบ-เด้อร์ นาว เล็ทส์ บิลด์ เดอะ ทาว-เว่อร์ อะ-เกน"
+      "thaiPhonetic": "เบ-เด้อร์ นาว เล็ทส์ บิลด์ เดอะ ทาว-เว่อร์ อะ-เกน",
+      "audio": "audio/dialogues/03-preschool/012-calming-down/turn-9.mp3"
     }
   ]
 }

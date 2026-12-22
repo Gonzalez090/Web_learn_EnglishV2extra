@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! I'm Noah. This is Leo.",
       "thai": "สวัสดี เราชื่อโนอาห์ นี่ลีโอ",
-      "thaiPhonetic": "ไฮ แอม โน-อาห์ ดิส อิซ ลี-โอ"
+      "thaiPhonetic": "ไฮ แอม โน-อาห์ ดิส อิซ ลี-โอ",
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -20,7 +21,8 @@
       "text": "Nice to meet you!",
       "thai": "ยินดีที่ได้รู้จัก",
       "thaiPhonetic": "ไนซ์-ทู-มีท-ยู",
-      "acceptedAnswers": []
+      "acceptedAnswers": [],
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -28,7 +30,8 @@
       "id": "turn-3",
       "text": "We're playing tag.",
       "thai": "พวกเราเล่นวิ่งไล่จับกันอยู่",
-      "thaiPhonetic": "เวียร์ เพลย์-อิ้ง แท็ก"
+      "thaiPhonetic": "เวียร์ เพลย์-อิ้ง แท็ก",
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -39,7 +42,8 @@
       "acceptedAnswers": [
         "join your game",
         "can i join"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +51,8 @@
       "id": "turn-5",
       "text": "Sure! Hey Noah, you ran too fast. That's not fair!",
       "thai": "ได้สิ เฮ้ โนอาห์ นายวิ่งเร็วเกินไป ไม่ยุติธรรมนะ",
-      "thaiPhonetic": "ชัวร์ เฮ โน-อาห์ ยู แรน ทู ฟาสท์ แดทส์ น็อท แฟร์"
+      "thaiPhonetic": "ชัวร์ เฮ โน-อาห์ ยู แรน ทู ฟาสท์ แดทส์ น็อท แฟร์",
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +60,8 @@
       "id": "turn-6",
       "text": "No, it's fair!",
       "thai": "ไม่จริง ยุติธรรมดีแล้ว",
-      "thaiPhonetic": "โน อิทส์ แฟร์"
+      "thaiPhonetic": "โน อิทส์ แฟร์",
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +71,8 @@
       "thaiPhonetic": "พลีส-โดนท์-อาร์-กิว",
       "acceptedAnswers": [
         "don't argue"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +80,8 @@
       "id": "turn-8",
       "text": "You're right. Sorry, Noah. Let's all play!",
       "thai": "เธอพูดถูก ขอโทษนะโนอาห์ มาเล่นด้วยกันทุกคนเลย",
-      "thaiPhonetic": "ยัวร์ ไรท์ ซา-รี่ โน-อาห์ เล็ทส์ ออล เพลย์"
+      "thaiPhonetic": "ยัวร์ ไรท์ ซา-รี่ โน-อาห์ เล็ทส์ ออล เพลย์",
+      "audio": "audio/dialogues/03-preschool/014-making-friends/turn-8.mp3"
     }
   ]
 }

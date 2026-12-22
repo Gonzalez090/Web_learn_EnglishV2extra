@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's plan the weekend! When do we go camping?",
       "thai": "มาวางแผนวันหยุดกัน เราไปตั้งแคมป์ตอนไหนนะ",
-      "thaiPhonetic": "เล็ทส์ แพลน เดอะ วีค-เอ็นด์ เว็น ดู วี โก แคม-ปิ้ง"
+      "thaiPhonetic": "เล็ทส์ แพลน เดอะ วีค-เอ็นด์ เว็น ดู วี โก แคม-ปิ้ง",
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "on the weekend",
         "weekend"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yay! And what do we do on Sunday?",
       "thai": "เย้ แล้ววันอาทิตย์เราทำอะไร",
-      "thaiPhonetic": "เย แอนด์ วัท ดู วี ดู ออน ซัน-เดย์"
+      "thaiPhonetic": "เย แอนด์ วัท ดู วี ดู ออน ซัน-เดย์",
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "on sunday",
         "sunday"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Great plan! Now, it's time for lunch.",
       "thai": "แผนดีมาก ทีนี้ได้เวลากินข้าวกลางวันแล้ว",
-      "thaiPhonetic": "เกรท แพลน นาว อิทส์ ไทม์ ฟอร์ ลันช์"
+      "thaiPhonetic": "เกรท แพลน นาว อิทส์ ไทม์ ฟอร์ ลันช์",
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "before lunch",
         "before"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Good job! Wow, we planned all afternoon. What time is it?",
       "thai": "เก่งมาก ว้าว เราวางแผนกันทั้งบ่ายเลย กี่โมงแล้วนะ",
-      "thaiPhonetic": "กู๊ด จ็อบ ว้าว วี แพลนด์ ออล อาฟ-เท่อร์-นูน วัท ไทม์ อิซ อิท"
+      "thaiPhonetic": "กู๊ด จ็อบ ว้าว วี แพลนด์ ออล อาฟ-เท่อร์-นูน วัท ไทม์ อิซ อิท",
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "seven o'clock",
         "o'clock"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Time for dinner! What a fun plan.",
       "thai": "ได้เวลากินข้าวเย็นแล้ว แผนสนุกจังเลย",
-      "thaiPhonetic": "ไทม์ ฟอร์ ดิน-เน่อร์ วัท อะ ฟัน แพลน"
+      "thaiPhonetic": "ไทม์ ฟอร์ ดิน-เน่อร์ วัท อะ ฟัน แพลน",
+      "audio": "audio/dialogues/03-preschool/070-review-days-and-times/turn-9.mp3"
     }
   ]
 }

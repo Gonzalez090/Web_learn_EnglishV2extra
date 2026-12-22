@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Hello! Where were you last week? I called, but nobody was home.",
       "thai": "สวัสดีจ้ะ อาทิตย์ที่แล้วไปไหนกันมา ปู่โทรไปแต่ไม่มีใครอยู่บ้านเลย",
-      "thaiPhonetic": "เฮล-โล่ว แวร์ เวอร์ ยู ลาสท์ วีค ไอ คอลด์ บัท โน-บา-ดี้ วอซ โฮม"
+      "thaiPhonetic": "เฮล-โล่ว แวร์ เวอร์ ยู ลาสท์ วีค ไอ คอลด์ บัท โน-บา-ดี้ วอซ โฮม",
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "we went camping",
         "went camping",
         "camping"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "How fun! Where did you sleep?",
       "thai": "สนุกจัง แล้วหนูนอนที่ไหน",
-      "thaiPhonetic": "ฮาว ฟัน แวร์ ดิด ยู สลีพ"
+      "thaiPhonetic": "ฮาว ฟัน แวร์ ดิด ยู สลีพ",
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "in a tent",
         "a tent",
         "tent"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "At night it was cold and dark. Where did you sit?",
       "thai": "ตอนกลางคืนทั้งหนาวทั้งมืด หนูนั่งตรงไหนกัน",
-      "thaiPhonetic": "แอท ไนท์ อิท วอซ โคลด์ แอนด์ ดาร์ค แวร์ ดิด ยู ซิท"
+      "thaiPhonetic": "แอท ไนท์ อิท วอซ โคลด์ แอนด์ ดาร์ค แวร์ ดิด ยู ซิท",
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "by the campfire",
         "the campfire",
         "campfire"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Did you eat something sweet by the fire?",
       "thai": "แล้วได้กินของหวานข้างกองไฟไหม",
-      "thaiPhonetic": "ดิด ยู อีท ซัม-ธิง สวีท บาย เดอะ ไฟร์"
+      "thaiPhonetic": "ดิด ยู อีท ซัม-ธิง สวีท บาย เดอะ ไฟร์",
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "a marshmallow",
         "marshmallow"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Yum! I love your camping stories.",
       "thai": "น่าอร่อย ปู่ชอบเรื่องตั้งแคมป์ของหนูจัง",
-      "thaiPhonetic": "ยัม ไอ เลิฟ ยัวร์ แคม-ปิ้ง สตอ-รี่ส์"
+      "thaiPhonetic": "ยัม ไอ เลิฟ ยัวร์ แคม-ปิ้ง สตอ-รี่ส์",
+      "audio": "audio/dialogues/03-preschool/072-a-camping-trip/turn-9.mp3"
     }
   ]
 }

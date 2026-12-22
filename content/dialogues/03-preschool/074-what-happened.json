@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi, sweetie! Come sit with me. How was your day?",
       "thai": "สวัสดีจ้ะหลาน มานั่งกับยายสิ วันนี้เป็นยังไงบ้าง",
-      "thaiPhonetic": "ไฮ สวี-ที่ คัม ซิท วิธ มี ฮาว วอซ ยัวร์ เดย์"
+      "thaiPhonetic": "ไฮ สวี-ที่ คัม ซิท วิธ มี ฮาว วอซ ยัวร์ เดย์",
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "what happened today",
         "guess what happened",
         "what happened"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "What happened? Tell me!",
       "thai": "เกิดอะไรขึ้น เล่าให้ยายฟังหน่อย",
-      "thaiPhonetic": "วัท แฮพ-เพ่นด์ เทล มี"
+      "thaiPhonetic": "วัท แฮพ-เพ่นด์ เทล มี",
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i took a photo",
         "a photo",
         "photo"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "A photo? Can I see it?",
       "thai": "รูปเหรอ พี่ขอดูได้ไหม",
-      "thaiPhonetic": "อะ โฟ-โต้ แคน ไอ ซี อิท"
+      "thaiPhonetic": "อะ โฟ-โต้ แคน ไอ ซี อิท",
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
       "acceptedAnswers": [
         "show you this",
         "show you"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Oh, what a pretty blue bird! Grandma, look!",
       "thai": "โอ้ นกสีฟ้าสวยจังเลย ยายดูสิ",
-      "thaiPhonetic": "โอ วัท อะ พริท-ตี้ บลู เบิร์ด แกรนด์-มา ลุค"
+      "thaiPhonetic": "โอ วัท อะ พริท-ตี้ บลู เบิร์ด แกรนด์-มา ลุค",
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "today was special",
         "special day",
         "special"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "It sure was! I'm so happy for you.",
       "thai": "ใช่เลยจ้ะ ยายดีใจด้วยนะ",
-      "thaiPhonetic": "อิท ชัวร์ วอซ แอม โซ แฮป-ปี้ ฟอร์ ยู"
+      "thaiPhonetic": "อิท ชัวร์ วอซ แอม โซ แฮป-ปี้ ฟอร์ ยู",
+      "audio": "audio/dialogues/03-preschool/074-what-happened/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Leo is coming soon. Let's clean up! Where do these bottles go?",
       "thai": "เดี๋ยวลีโอจะมาแล้ว มาเก็บกวาดกัน ขวดพวกนี้เอาไปไว้ไหนดี",
-      "thaiPhonetic": "ลี-โอ อิซ คัม-มิ่ง ซูน เล็ทส์ คลีน อัพ แวร์ ดู ดีส บ็อท-เทิ่ลส์ โก"
+      "thaiPhonetic": "ลี-โอ อิซ คัม-มิ่ง ซูน เล็ทส์ คลีน อัพ แวร์ ดู ดีส บ็อท-เทิ่ลส์ โก",
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "recycle the bottles",
         "we recycle"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Right! Oops, I spilled some crumbs. I have the broom. What else do I need?",
       "thai": "ถูกต้อง อุ๊ย แม่ทำเศษขนมหก มีไม้กวาดแล้ว ต้องใช้อะไรอีกนะ",
-      "thaiPhonetic": "ไรท์ อุ๊พส์ ไอ สปิลด์ ซัม ครัมส์ ไอ แฮฟ เดอะ บรูม วัท เอลส์ ดู ไอ นีด"
+      "thaiPhonetic": "ไรท์ อุ๊พส์ ไอ สปิลด์ ซัม ครัมส์ ไอ แฮฟ เดอะ บรูม วัท เอลส์ ดู ไอ นีด",
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "the dustpan",
         "dustpan"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Here it is. Now, what about these blocks?",
       "thai": "อยู่นี่ไง ทีนี้บล็อกพวกนี้ล่ะ",
-      "thaiPhonetic": "เฮียร์ อิท อิซ นาว วัท อะ-เบาท์ ดีส บล็อกส์"
+      "thaiPhonetic": "เฮียร์ อิท อิซ นาว วัท อะ-เบาท์ ดีส บล็อกส์",
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "thaiPhonetic": "ซอร์ท-เดอะ-บล็อกส์-บาย-คัล-เล่อร์",
       "acceptedAnswers": [
         "sort the blocks"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Good idea! Wow, look at your room now.",
       "thai": "ความคิดดีมาก ว้าว ดูห้องหนูตอนนี้สิ",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย ว้าว ลุค แอท ยัวร์ รูม นาว"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ว้าว ลุค แอท ยัวร์ รูม นาว",
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "my room is neat",
         "so neat"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Hi! Wow, your room is so nice!",
       "thai": "สวัสดี ว้าว ห้องเธอสวยจัง",
-      "thaiPhonetic": "ไฮ ว้าว ยัวร์ รูม อิซ โซ ไนซ์"
+      "thaiPhonetic": "ไฮ ว้าว ยัวร์ รูม อิซ โซ ไนซ์",
+      "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-9.mp3"
     }
   ]
 }

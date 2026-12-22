@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "We're late! We can't walk today. How do we go?",
       "thai": "เราสายแล้ว วันนี้เดินไปไม่ทัน เราจะไปยังไงดี",
-      "thaiPhonetic": "เวียร์ เลท วี แคนท์ วอล์ค ทู-เดย์ ฮาว ดู วี โก"
+      "thaiPhonetic": "เวียร์ เลท วี แคนท์ วอล์ค ทู-เดย์ ฮาว ดู วี โก",
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "by taxi",
         "taxi"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Look out the window! Wee-oo, wee-oo! A white car with a red cross.",
       "thai": "ดูนอกหน้าต่างสิ วี้หว่อ วี้หว่อ รถสีขาวมีกากบาทสีแดง",
-      "thaiPhonetic": "ลุค เอาท์ เดอะ วิน-โดว์ วี-อู วี-อู อะ ไวท์ คาร์ วิธ อะ เร็ด ครอส"
+      "thaiPhonetic": "ลุค เอาท์ เดอะ วิน-โดว์ วี-อู วี-อู อะ ไวท์ คาร์ วิธ อะ เร็ด ครอส",
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "the ambulance",
         "ambulance"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Someone needs help. Oh, and there's a big truck with a long ladder!",
       "thai": "มีคนต้องการความช่วยเหลือ อ้าว แล้วก็มีรถคันใหญ่ที่มีบันไดยาวด้วย",
-      "thaiPhonetic": "ซัม-วัน นีดส์ เฮลพ์ โอ แอนด์ แดร์ส อะ บิ๊ก ทรัค วิธ อะ ลอง แล-เด้อร์"
+      "thaiPhonetic": "ซัม-วัน นีดส์ เฮลพ์ โอ แอนด์ แดร์ส อะ บิ๊ก ทรัค วิธ อะ ลอง แล-เด้อร์",
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "the red fire truck",
         "red fire truck",
         "fire truck"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Wow! And what's that blue and white car with lights?",
       "thai": "ว้าว แล้วรถสีน้ำเงินกับขาวที่มีไฟนั่นคืออะไร",
-      "thaiPhonetic": "ว้าว แอนด์ วัทส์ แดท บลู แอนด์ ไวท์ คาร์ วิธ ไลท์ส"
+      "thaiPhonetic": "ว้าว แอนด์ วัทส์ แดท บลู แอนด์ ไวท์ คาร์ วิธ ไลท์ส",
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "a police car",
         "police car"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "So many cars in town! We're almost there.",
       "thai": "ในเมืองมีรถเยอะจัง ใกล้ถึงแล้ว",
-      "thaiPhonetic": "โซ เม-นี่ คาร์ส อิน ทาวน์ เวียร์ ออล-โมสท์ แดร์"
+      "thaiPhonetic": "โซ เม-นี่ คาร์ส อิน ทาวน์ เวียร์ ออล-โมสท์ แดร์",
+      "audio": "audio/dialogues/03-preschool/056-vehicles-in-town/turn-9.mp3"
     }
   ]
 }

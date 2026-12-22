@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "The sky is so orange now. What's happening?",
       "thai": "ท้องฟ้าเป็นสีส้มเลย เกิดอะไรขึ้นนะ",
-      "thaiPhonetic": "เดอะ สกาย อิซ โซ ออ-ริ้นจ์ นาว วัทส์ แฮพ-เพ่น-นิ่ง"
+      "thaiPhonetic": "เดอะ สกาย อิซ โซ ออ-ริ้นจ์ นาว วัทส์ แฮพ-เพ่น-นิ่ง",
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "the sunset",
         "sunset"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Now it's dark. Look through the telescope. What do you see?",
       "thai": "ตอนนี้มืดแล้ว ส่องกล้องดูสิ เห็นอะไร",
-      "thaiPhonetic": "นาว อิทส์ ดาร์ค ลุค ธรู เดอะ เท-ละ-สโคป วัท ดู ยู ซี"
+      "thaiPhonetic": "นาว อิทส์ ดาร์ค ลุค ธรู เดอะ เท-ละ-สโคป วัท ดู ยู ซี",
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "a planet",
         "planet"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Wow! And what's that little light in the grass?",
       "thai": "ว้าว แล้วแสงเล็กๆ ในหญ้านั่นอะไร",
-      "thaiPhonetic": "ว้าว แอนด์ วัทส์ แดท ลิท-เทิ่ล ไลท์ อิน เดอะ กราส"
+      "thaiPhonetic": "ว้าว แอนด์ วัทส์ แดท ลิท-เทิ่ล ไลท์ อิน เดอะ กราส",
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "a firefly",
         "firefly"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Hoo, hoo! Who's in the tree?",
       "thai": "ฮู้ ฮู้ ใครอยู่บนต้นไม้นะ",
-      "thaiPhonetic": "ฮู ฮู ฮูส์ อิน เดอะ ทรี"
+      "thaiPhonetic": "ฮู ฮู ฮูส์ อิน เดอะ ทรี",
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "an owl",
         "owl"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "What a fun night! Time for bed.",
       "thai": "คืนนี้สนุกจัง ได้เวลานอนแล้ว",
-      "thaiPhonetic": "วัท อะ ฟัน ไนท์ ไทม์ ฟอร์ เบ็ด"
+      "thaiPhonetic": "วัท อะ ฟัน ไนท์ ไทม์ ฟอร์ เบ็ด",
+      "audio": "audio/dialogues/03-preschool/039-the-sky-at-night/turn-9.mp3"
     }
   ]
 }

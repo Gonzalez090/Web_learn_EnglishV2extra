@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We have everything we need. Where do we pay?",
       "thai": "เราได้ของครบแล้ว เราจ่ายเงินที่ไหนนะ",
-      "thaiPhonetic": "วี แฮฟ เอฟ-วรี-ธิง วี นีด แวร์ ดู วี เพย์"
+      "thaiPhonetic": "วี แฮฟ เอฟ-วรี-ธิง วี นีด แวร์ ดู วี เพย์",
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "at the counter",
         "the counter",
         "counter"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Hi there! Let me scan your things.",
       "thai": "สวัสดีครับ ขอสแกนของหน่อยนะครับ",
-      "thaiPhonetic": "ไฮ แดร์ เล็ท มี สแกน ยัวร์ ธิงส์"
+      "thaiPhonetic": "ไฮ แดร์ เล็ท มี สแกน ยัวร์ ธิงส์",
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "the scanner",
         "scanner"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Listen when I scan the milk.",
       "thai": "ฟังนะ ตอนที่พี่สแกนนม",
-      "thaiPhonetic": "ลิส-เซ่น เว็น ไอ สแกน เดอะ มิลค์"
+      "thaiPhonetic": "ลิส-เซ่น เว็น ไอ สแกน เดอะ มิลค์",
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "the machine beeps",
         "it beeps",
         "beep"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Ha ha, yes! That's ten dollars. Cash or card?",
       "thai": "ฮ่าๆ ใช่แล้ว ทั้งหมดสิบดอลลาร์ครับ เงินสดหรือบัตรครับ",
-      "thaiPhonetic": "ฮา ฮา เยส แดทส์ เท็น ดอล-ล่าร์ส แคช ออร์ คาร์ด"
+      "thaiPhonetic": "ฮา ฮา เยส แดทส์ เท็น ดอล-ล่าร์ส แคช ออร์ คาร์ด",
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "pay with cash",
         "with cash",
         "cash"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Sure! Thank you very much.",
       "thai": "ได้เลยครับ ขอบคุณมากครับ",
-      "thaiPhonetic": "ชัวร์ แธงค์-ยู เว-รี่ มัช"
+      "thaiPhonetic": "ชัวร์ แธงค์-ยู เว-รี่ มัช",
+      "audio": "audio/dialogues/03-preschool/054-paying/turn-9.mp3"
     }
   ]
 }

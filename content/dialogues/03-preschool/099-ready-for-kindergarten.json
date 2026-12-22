@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Next week is a big day. Where are you going?",
       "thai": "สัปดาห์หน้าเป็นวันสำคัญ หนูจะไปไหนจ๊ะ",
-      "thaiPhonetic": "เน็กซ์ วีค อิซ อะ บิ๊ก เดย์ แวร์ อาร์ ยู โก-อิ้ง"
+      "thaiPhonetic": "เน็กซ์ วีค อิซ อะ บิ๊ก เดย์ แวร์ อาร์ ยู โก-อิ้ง",
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "going to kindergarten",
         "kindergarten"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yes! Here's a new notebook. What can you write?",
       "thai": "ใช่แล้ว นี่สมุดเล่มใหม่ หนูเขียนอะไรได้บ้าง",
-      "thaiPhonetic": "เยส เฮียร์ส อะ นิว โน้ต-บุ๊ค วัท แคน ยู ไรท์"
+      "thaiPhonetic": "เยส เฮียร์ส อะ นิว โน้ต-บุ๊ค วัท แคน ยู ไรท์",
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "write my name",
         "i write my name"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Beautiful! Now let's sing a song together.",
       "thai": "สวยมาก ทีนี้มาร้องเพลงด้วยกัน",
-      "thaiPhonetic": "บิว-ที-ฟูล นาว เล็ทส์ ซิง อะ ซอง ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "บิว-ที-ฟูล นาว เล็ทส์ ซิง อะ ซอง ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
         "sing the alphabet",
         "the alphabet",
         "alphabet"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Wow, how are you so good?",
       "thai": "ว้าว ทำไมเก่งขนาดนี้",
-      "thaiPhonetic": "ว้าว ฮาว อาร์ ยู โซ กู๊ด"
+      "thaiPhonetic": "ว้าว ฮาว อาร์ ยู โซ กู๊ด",
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "practice every day",
         "i practice",
         "practice"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "You're ready for kindergarten!",
       "thai": "หนูพร้อมไปโรงเรียนอนุบาลแล้วจ้ะ",
-      "thaiPhonetic": "ยัวร์ เร็ด-ดี้ ฟอร์ คิน-เด้อร์-การ์-เดิ่น"
+      "thaiPhonetic": "ยัวร์ เร็ด-ดี้ ฟอร์ คิน-เด้อร์-การ์-เดิ่น",
+      "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-9.mp3"
     }
   ]
 }

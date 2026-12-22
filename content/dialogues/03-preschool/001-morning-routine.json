@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Good morning, sleepyhead! Did you hear the alarm?",
       "thai": "อรุณสวัสดิ์จ้ะ เจ้าขี้เซา ได้ยินนาฬิกาปลุกไหม",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สลี-ปี้-เฮด ดิด ยู เฮียร์ เดอะ อะ-ลาร์ม"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง สลี-ปี้-เฮด ดิด ยู เฮียร์ เดอะ อะ-ลาร์ม",
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "my alarm rings",
         "the alarm rings"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Yes, it does! Come on, time to get up.",
       "thai": "ใช่เลย มาเร็ว ได้เวลาลุกแล้ว",
-      "thaiPhonetic": "เยส อิท ดัส คัม-ออน ไทม์ ทู เก็ท-อัพ"
+      "thaiPhonetic": "เยส อิท ดัส คัม-ออน ไทม์ ทู เก็ท-อัพ",
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -41,7 +44,8 @@
       "acceptedAnswers": [
         "i get up",
         "get up"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +53,8 @@
       "id": "turn-5",
       "text": "Good job! Now stretch your arms up high.",
       "thai": "เก่งมาก ทีนี้ยืดแขนขึ้นสูงๆ",
-      "thaiPhonetic": "กู๊ด จ็อบ นาว สเตร็ช ยัวร์ อาร์มส์ อัพ ไฮ"
+      "thaiPhonetic": "กู๊ด จ็อบ นาว สเตร็ช ยัวร์ อาร์มส์ อัพ ไฮ",
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "acceptedAnswers": [
         "i stretch",
         "stretch"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Where do you go next?",
       "thai": "แล้วต่อไปหนูไปไหนจ๊ะ",
-      "thaiPhonetic": "แวร์ ดู ยู โก เน็กซ์"
+      "thaiPhonetic": "แวร์ ดู ยู โก เน็กซ์",
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +86,8 @@
       "acceptedAnswers": [
         "i go to the bathroom",
         "the bathroom"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +95,8 @@
       "id": "turn-9",
       "text": "Great! Wash your face, and then we eat breakfast.",
       "thai": "เยี่ยมเลย ล้างหน้านะ แล้วเรากินข้าวเช้ากัน",
-      "thaiPhonetic": "เกรท วอช ยัวร์ เฟซ แอนด์ เด็น วี อีท เบร็ค-ฟัสท์"
+      "thaiPhonetic": "เกรท วอช ยัวร์ เฟซ แอนด์ เด็น วี อีท เบร็ค-ฟัสท์",
+      "audio": "audio/dialogues/03-preschool/001-morning-routine/turn-9.mp3"
     }
   ]
 }

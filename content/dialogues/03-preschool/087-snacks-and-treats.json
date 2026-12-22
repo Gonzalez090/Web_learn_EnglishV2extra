@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at all the treats! You can pick one for now.",
       "thai": "ดูขนมพวกนี้สิ หนูเลือกได้หนึ่งอย่างนะ",
-      "thaiPhonetic": "ลุค แอท ออล เดอะ ทรีทส์ ยู แคน พิค วัน ฟอร์ นาว"
+      "thaiPhonetic": "ลุค แอท ออล เดอะ ทรีทส์ ยู แคน พิค วัน ฟอร์ นาว",
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i'd like a cupcake",
         "a cupcake please",
         "cupcake"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Okay! Let's get something for Grandma, too. She loves apples.",
       "thai": "ได้จ้ะ ซื้อให้คุณยายด้วย คุณยายชอบแอปเปิ้ล",
-      "thaiPhonetic": "โอ-เค เล็ทส์ เก็ท ซัม-ธิง ฟอร์ แกรนด์-มา ทู ชี ลัฟส์ แอป-เปิ้ลส์"
+      "thaiPhonetic": "โอ-เค เล็ทส์ เก็ท ซัม-ธิง ฟอร์ แกรนด์-มา ทู ชี ลัฟส์ แอป-เปิ้ลส์",
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i'd like apple pie",
         "apple pie please",
         "pie"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Good idea! And Dad likes bread with a hole in the middle.",
       "thai": "ความคิดดี แล้วพ่อชอบขนมปังที่มีรูตรงกลาง",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ แดด ไลคส์ เบรด วิธ อะ โฮล อิน เดอะ มิด-เดิ้ล"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ แดด ไลคส์ เบรด วิธ อะ โฮล อิน เดอะ มิด-เดิ้ล",
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "i'd like a bagel",
         "a bagel please",
         "bagel"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Great! Oh, you're looking at the sweets by the door.",
       "thai": "เยี่ยม อ้าว หนูมองขนมหวานข้างประตูอยู่",
-      "thaiPhonetic": "เกรท โอ ยัวร์ ลุค-กิ้ง แอท เดอะ สวีทส์ บาย เดอะ ดอร์"
+      "thaiPhonetic": "เกรท โอ ยัวร์ ลุค-กิ้ง แอท เดอะ สวีทส์ บาย เดอะ ดอร์",
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "some candy",
         "can i have candy",
         "candy"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Just a little! Let's pay.",
       "thai": "นิดเดียวนะ ไปจ่ายเงินกัน",
-      "thaiPhonetic": "จัสท์ อะ ลิท-เทิ่ล เล็ทส์ เพย์"
+      "thaiPhonetic": "จัสท์ อะ ลิท-เทิ่ล เล็ทส์ เพย์",
+      "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-9.mp3"
     }
   ]
 }

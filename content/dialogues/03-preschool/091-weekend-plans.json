@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's Friday! What are you going to do this weekend?",
       "thai": "วันนี้วันศุกร์แล้ว สุดสัปดาห์นี้หนูจะทำอะไรจ๊ะ",
-      "thaiPhonetic": "อิทส์ ฟราย-เดย์ วัท อาร์ ยู โก-อิ้ง ทู ดู ดิส วีค-เอ็นด์"
+      "thaiPhonetic": "อิทส์ ฟราย-เดย์ วัท อาร์ ยู โก-อิ้ง ทู ดู ดิส วีค-เอ็นด์",
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "going hiking",
         "hiking with dad",
         "hiking"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "That sounds fun! What about Sunday?",
       "thai": "ฟังดูสนุกนะ แล้ววันอาทิตย์ล่ะ",
-      "thaiPhonetic": "แดท ซาวนด์ส ฟัน วัท อะ-เบาท์ ซัน-เดย์"
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน วัท อะ-เบาท์ ซัน-เดย์",
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
       "acceptedAnswers": [
         "play soccer",
         "soccer"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Me too! And on Saturday night, we're all staying at Leo's house. Are you coming?",
       "thai": "ฉันด้วย แล้วคืนวันเสาร์ พวกเราจะไปนอนบ้านลีโอกัน เธอไปด้วยไหม",
-      "thaiPhonetic": "มี ทู แอนด์ ออน แซท-เท่อร์-เดย์ ไนท์ เวียร์ ออล สเตย์-อิ้ง แอท ลี-โอส์ เฮาส์ อาร์ ยู คัม-มิ่ง"
+      "thaiPhonetic": "มี ทู แอนด์ ออน แซท-เท่อร์-เดย์ ไนท์ เวียร์ ออล สเตย์-อิ้ง แอท ลี-โอส์ เฮาส์ อาร์ ยู คัม-มิ่ง",
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "a sleepover",
         "sleepover"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "How fun! What will you do at Leo's house?",
       "thai": "สนุกจัง แล้วที่บ้านลีโอจะทำอะไรกันจ๊ะ",
-      "thaiPhonetic": "ฮาว ฟัน วัท วิล ยู ดู แอท ลี-โอส์ เฮาส์"
+      "thaiPhonetic": "ฮาว ฟัน วัท วิล ยู ดู แอท ลี-โอส์ เฮาส์",
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
         "watch a movie",
         "a movie",
         "movie"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Have a great weekend, everyone!",
       "thai": "ขอให้ทุกคนสนุกกับวันหยุดนะจ๊ะ",
-      "thaiPhonetic": "แฮฟ อะ เกรท วีค-เอ็นด์ เอฟ-วรี-วัน"
+      "thaiPhonetic": "แฮฟ อะ เกรท วีค-เอ็นด์ เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/03-preschool/091-weekend-plans/turn-9.mp3"
     }
   ]
 }

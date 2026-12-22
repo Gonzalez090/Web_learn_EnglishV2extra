@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Wow, so this is your classroom!",
       "thai": "ว้าว นี่คือห้องเรียนของหนูเหรอ",
-      "thaiPhonetic": "ว้าว โซ ดิส อิซ ยัวร์ คลาส-รูม"
+      "thaiPhonetic": "ว้าว โซ ดิส อิซ ยัวร์ คลาส-รูม",
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "my desk",
         "desk"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "It's so neat! What's that on the wall?",
       "thai": "เรียบร้อยมากเลย แล้วบนผนังนั่นอะไรจ๊ะ",
-      "thaiPhonetic": "อิทส์ โซ นีท วัทส์ แดท ออน เดอะ วอลล์"
+      "thaiPhonetic": "อิทส์ โซ นีท วัทส์ แดท ออน เดอะ วอลล์",
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "my picture",
         "picture"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Snack time! We have popcorn today.",
       "thai": "ได้เวลาของว่างแล้ว วันนี้มีป๊อปคอร์นนะ",
-      "thaiPhonetic": "สแน็ค ไทม์ วี แฮฟ ป๊อป-คอร์น ทู-เดย์"
+      "thaiPhonetic": "สแน็ค ไทม์ วี แฮฟ ป๊อป-คอร์น ทู-เดย์",
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "some popcorn",
         "popcorn please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Here you go. After snack, we go outside.",
       "thai": "นี่จ้ะ กินเสร็จแล้วเราออกไปข้างนอกกัน",
-      "thaiPhonetic": "เฮียร์ ยู โก อาฟ-เท่อร์ สแน็ค วี โก เอาท์-ไซด์"
+      "thaiPhonetic": "เฮียร์ ยู โก อาฟ-เท่อร์ สแน็ค วี โก เอาท์-ไซด์",
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "line up at the door",
         "line up",
         "line up please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Your class is so much fun!",
       "thai": "ห้องเรียนของหนูสนุกจังเลย",
-      "thaiPhonetic": "ยัวร์ คลาส อิซ โซ มัช ฟัน"
+      "thaiPhonetic": "ยัวร์ คลาส อิซ โซ มัช ฟัน",
+      "audio": "audio/dialogues/03-preschool/010-review-at-preschool/turn-9.mp3"
     }
   ]
 }

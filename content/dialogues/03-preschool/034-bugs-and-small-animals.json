@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's explore the backyard! Look at these tiny ants.",
       "thai": "ไปสำรวจสวนหลังบ้านกัน ดูมดตัวเล็กๆ พวกนี้สิ",
-      "thaiPhonetic": "เล็ทส์ เอ็กซ์-พลอร์ เดอะ แบ็ค-ยาร์ด ลุค แอท ดีส ไท-นี่ แอนท์ส"
+      "thaiPhonetic": "เล็ทส์ เอ็กซ์-พลอร์ เดอะ แบ็ค-ยาร์ด ลุค แอท ดีส ไท-นี่ แอนท์ส",
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "an ant",
         "ants can carry food",
         "ant"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Boing! What just jumped over there?",
       "thai": "ดึ๋ง เมื่อกี้อะไรกระโดดตรงนั้นน่ะ",
-      "thaiPhonetic": "บอยง์ วัท จัสท์ จัมพ์ท์ โอ-เว่อร์ แดร์"
+      "thaiPhonetic": "บอยง์ วัท จัสท์ จัมพ์ท์ โอ-เว่อร์ แดร์",
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "a grasshopper",
         "grasshopper"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "And what's running up the tree?",
       "thai": "แล้วอะไรวิ่งขึ้นต้นไม้น่ะ",
-      "thaiPhonetic": "แอนด์ วัทส์ รัน-นิ่ง อัพ เดอะ ทรี"
+      "thaiPhonetic": "แอนด์ วัทส์ รัน-นิ่ง อัพ เดอะ ทรี",
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "a squirrel",
         "squirrel"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Ouch! Something bit my arm!",
       "thai": "โอ๊ย มีอะไรกัดแขนพ่อ",
-      "thaiPhonetic": "เอาช์ ซัม-ธิง บิท มาย อาร์ม"
+      "thaiPhonetic": "เอาช์ ซัม-ธิง บิท มาย อาร์ม",
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "a mosquito",
         "mosquito"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Let's go inside now!",
       "thai": "เข้าบ้านกันเถอะ",
-      "thaiPhonetic": "เล็ทส์ โก อิน-ไซด์ นาว"
+      "thaiPhonetic": "เล็ทส์ โก อิน-ไซด์ นาว",
+      "audio": "audio/dialogues/03-preschool/034-bugs-and-small-animals/turn-9.mp3"
     }
   ]
 }

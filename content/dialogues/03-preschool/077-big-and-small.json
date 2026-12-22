@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Wow, look at this pumpkin at the farm! It's so big!",
       "thai": "ว้าว ดูฟักทองที่ฟาร์มนี่สิ ใหญ่มากเลย",
-      "thaiPhonetic": "ว้าว ลุค แอท ดิส พัมพ์-คิน แอท เดอะ ฟาร์ม อิทส์ โซ บิ๊ก"
+      "thaiPhonetic": "ว้าว ลุค แอท ดิส พัมพ์-คิน แอท เดอะ ฟาร์ม อิทส์ โซ บิ๊ก",
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "the giant pumpkin",
         "giant pumpkin",
         "giant"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "And look down. What's that little thing on the ground?",
       "thai": "แล้วมองลงไปสิ ตัวเล็กๆ บนพื้นนั่นคืออะไร",
-      "thaiPhonetic": "แอนด์ ลุค ดาวน์ วัทส์ แดท ลิท-เทิ่ล ธิง ออน เดอะ กราวด์"
+      "thaiPhonetic": "แอนด์ ลุค ดาวน์ วัทส์ แดท ลิท-เทิ่ล ธิง ออน เดอะ กราวด์",
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "it's tiny",
         "tiny"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Now look at our pets, Rex the dog and Kitty the cat. Who is bigger?",
       "thai": "ทีนี้ดูสัตว์เลี้ยงของเรา หมาเร็กซ์กับแมวคิตตี้ ตัวไหนใหญ่กว่า",
-      "thaiPhonetic": "นาว ลุค แอท อาวร์ เพ็ทส์ เร็กซ์ เดอะ ด็อก แอนด์ คิท-ตี้ เดอะ แคท ฮู อิซ บิ๊ก-เก้อร์"
+      "thaiPhonetic": "นาว ลุค แอท อาวร์ เพ็ทส์ เร็กซ์ เดอะ ด็อก แอนด์ คิท-ตี้ เดอะ แคท ฮู อิซ บิ๊ก-เก้อร์",
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "bigger than the cat",
         "than the cat"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "Right! Let's get a drink. What size cup do you want?",
       "thai": "ถูกต้อง ไปหาอะไรดื่มกัน หนูอยากได้แก้วขนาดไหน",
-      "thaiPhonetic": "ไรท์ เล็ทส์ เก็ท อะ ดริงค์ วัท ไซซ์ คัพ ดู ยู วอนท์"
+      "thaiPhonetic": "ไรท์ เล็ทส์ เก็ท อะ ดริงค์ วัท ไซซ์ คัพ ดู ยู วอนท์",
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +88,8 @@
         "a medium cup",
         "medium cup",
         "medium"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +97,8 @@
       "id": "turn-9",
       "text": "Here you go!",
       "thai": "นี่จ้ะ",
-      "thaiPhonetic": "เฮียร์ ยู โก"
+      "thaiPhonetic": "เฮียร์ ยู โก",
+      "audio": "audio/dialogues/03-preschool/077-big-and-small/turn-9.mp3"
     }
   ]
 }

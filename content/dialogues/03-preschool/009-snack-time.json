@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's snack time! Please sit down.",
       "thai": "ได้เวลาของว่างแล้ว นั่งลงนะจ๊ะ",
-      "thaiPhonetic": "อิทส์ สแน็ค ไทม์ พลีส ซิท ดาวน์"
+      "thaiPhonetic": "อิทส์ สแน็ค ไทม์ พลีส ซิท ดาวน์",
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "a snack",
         "snack please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Here are some raisins and a yogurt cup.",
       "thai": "นี่ลูกเกดกับโยเกิร์ตถ้วยจ้ะ",
-      "thaiPhonetic": "เฮียร์ อาร์ ซัม เร-ซิ่นส์ แอนด์ อะ โย-เกิร์ท คัพ"
+      "thaiPhonetic": "เฮียร์ อาร์ ซัม เร-ซิ่นส์ แอนด์ อะ โย-เกิร์ท คัพ",
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "open the lid",
         "the lid please"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "There you go! Do you want something to drink?",
       "thai": "เปิดแล้วจ้ะ อยากดื่มอะไรไหม",
-      "thaiPhonetic": "แดร์ ยู โก ดู ยู วอนท์ ซัม-ธิง ทู ดริงค์"
+      "thaiPhonetic": "แดร์ ยู โก ดู ยู วอนท์ ซัม-ธิง ทู ดริงค์",
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +65,8 @@
       "thaiPhonetic": "แคน-ยู-พาส-เดอะ-คัพ",
       "acceptedAnswers": [
         "pass the cup"
-      ]
+      ],
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +74,8 @@
       "id": "turn-7",
       "text": "Here's your cup! Snack time is fun!",
       "thai": "นี่แก้วของเธอ เวลาของว่างสนุกจัง",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ คัพ สแน็ค ไทม์ อิซ ฟัน"
+      "thaiPhonetic": "เฮียร์ส ยัวร์ คัพ สแน็ค ไทม์ อิซ ฟัน",
+      "audio": "audio/dialogues/03-preschool/009-snack-time/turn-7.mp3"
     }
   ]
 }
