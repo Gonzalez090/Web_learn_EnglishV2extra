@@ -71,6 +71,14 @@ export const vocabEntrySchema = z.strictObject({
       acceptedAnswers: z.array(contentText(80)).max(10),
     })
     .optional(),
+  /**
+   * Phonics Sound (Stage 4 · 13.4.0 · ผู้ใช้เลือก 2026-12-22): ตัวอักษร/กลุ่มเสียงที่เกมถามจากเสียงคำนี้ — ตัวพิมพ์เล็ก 1–3 ตัว (b, sh, ee, igh)
+   * หรือสระเสียงยาวแบบมี e ท้าย (a_e, i_e, o_e, u_e, e_e) · ต้องปรากฏในคำ (ตรวจใน vocabFileSchema)
+   */
+  phonicsFocus: z
+    .string()
+    .regex(/^(?:[a-z]{1,3}|[aeiou]_e)$/, "phonicsFocus ต้องเป็นตัวพิมพ์เล็ก 1–3 ตัว หรือรูป a_e")
+    .optional(),
   /** passive = ฝึกด้วยเกมฟัง/อ่าน ไม่บังคับพูด */
   usage: z.enum(["active", "passive"]),
   /** เสียงที่ตรงกับความหมายของคำหรือภาพ */
@@ -97,6 +105,16 @@ export const vocabEntrySchema = z.strictObject({
 
 export type VocabEntry = z.infer<typeof vocabEntrySchema>;
 
+/**
+ * phonicsFocus อยู่ในคำจริง: a_e = สระ + พยัญชนะ 1 ตัว + e ท้ายคำ (cake, bikes, baked — ไม่นับ careful, over · แชททดสอบ 13.4.0)
+ * อื่นๆ = มีตัวอักษรชุดนั้นในคำ (ไม่สนตัวพิมพ์)
+ */
+export function phonicsFocusInWord(focus: string, word: string): boolean {
+  const lower = word.toLowerCase();
+  if (focus.includes("_")) return new RegExp(`${focus[0]}[b-df-hj-np-tv-z]e(?:s|d)?(?![a-z])`).test(lower);
+  return lower.includes(focus);
+}
+
 /** ไฟล์คำศัพท์ทั้ง stage */
 export const vocabFileSchema = z
   .strictObject({
@@ -116,6 +134,9 @@ export const vocabFileSchema = z
       }
       if (!word.phrase && (word.audioPhrase || word.audioPhraseSlow)) {
         ctx.addIssue({ code: "custom", path: ["words", index, "audioPhrase"], message: "มีเสียงวลีแต่ไม่มี phrase" });
+      }
+      if (word.phonicsFocus && !phonicsFocusInWord(word.phonicsFocus, word.word)) {
+        ctx.addIssue({ code: "custom", path: ["words", index, "phonicsFocus"], message: `phonicsFocus "${word.phonicsFocus}" ไม่อยู่ในคำ "${word.word}"` });
       }
       if (!word.rolePlay && word.audioRolePlay) {
         ctx.addIssue({ code: "custom", path: ["words", index, "audioRolePlay"], message: "มีเสียง rolePlay แต่ไม่มี rolePlay" });

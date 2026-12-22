@@ -29,6 +29,8 @@ export type GameDefinition = {
   lastLessonsOfStage?: number;
   /** true = คำต้องมี rolePlay (ประโยคตัวละคร — Mini Role-play 13.3.6a) · ไม่มี = เกมข้ามคำนั้น */
   needsRolePlay?: boolean;
+  /** true = คำต้องมี phonicsFocus (Phonics Sound 13.4.0) · ไม่มี = เกมข้ามคำนั้น */
+  needsPhonics?: boolean;
 };
 
 export const GAMES = [
@@ -46,6 +48,9 @@ export const GAMES = [
   // Mini Role-play (spec "เกม" 2–3 เทิร์น · 13.3.6a): ฉากละ 2–3 การ์ด ตัวละครพูด (rolePlay) → ผู้เรียนพูดประโยคสั้นของการ์ดตอบ ·
   // ภาพ = ใบ้ว่าจะตอบเรื่องอะไร + โหมดกดเลือกรูปตอนไมค์ใช้ไม่ได้ · ไม่ต้องรอเสียงตัวละคร (ยังไม่มีไฟล์ = ปุ่มฟังแจ้ง "ไม่มีเสียง")
   { id: "mini-role-play", skills: ["SPEAK"], minStage: 3, needsImages: true, needsRolePlay: true, timed: false, allowsPassiveWords: false },
+  // Stage 4 — Phonics Sound (13.4.0 · ผู้ใช้เลือก 2026-12-22): ฟังเสียงคำ (+ ภาพ) → เลือกตัวอักษร/กลุ่มเสียง phonicsFocus ของคำจาก 4 ตัวเลือก ·
+  // ใช้ไฟล์เสียงคำที่มีอยู่ (Kokoro ออกเสียงหน่วยเสียงเดี่ยวไม่ได้) · ไม่จับเวลา
+  { id: "phonics-sound", skills: ["LISTEN", "READ"], minStage: 4, needsImages: true, needsAudio: "word", needsPhonics: true, timed: false, allowsPassiveWords: true },
   // Stage 4 — เริ่มอ่าน (7.3.3): อ่านคำแล้วเลือกรูป · จับคู่คำกับรูป (ไม่มีเสียง · ไม่จับเวลา)
   { id: "read-and-pick-picture", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
   { id: "memory-cards", skills: ["READ"], minStage: 4, needsImages: true, timed: false, allowsPassiveWords: true },
@@ -76,6 +81,7 @@ export const PLAYABLE_GAME_IDS = [
   "listen-and-pick-scene",
   "say-the-sentence",
   "mini-role-play",
+  "phonics-sound",
   "read-and-pick-picture",
   "memory-cards",
   "word-builder",

@@ -98,6 +98,8 @@ export type GameWordMedia = {
   practiceSentence?: { audio?: string };
   /** ประโยคตัวละครของ Mini Role-play (13.3.6a) */
   rolePlay?: unknown;
+  /** ตัวอักษรที่ Phonics Sound ถาม (13.4.0) */
+  phonicsFocus?: string;
 };
 
 /** ไฟล์เสียงที่เกมต้องใช้จริง: เกมประโยคใช้ประโยคสั้นของการ์ด (ถ้ามี) — ตรงกับ sentencePrompt() */
@@ -118,6 +120,8 @@ export function playableGameWords<T extends GameWordMedia>(gameId: string, words
       (!game?.needsImages || Boolean(word.image)) &&
       (!audio || Boolean(neededAudio(word, audio))) &&
       // Mini Role-play: ต้องมีประโยคตัวละคร (การ์ดที่ยังไม่ได้เขียน = ข้าม · 13.3.6a)
-      (!game?.needsRolePlay || Boolean(word.rolePlay)),
+      (!game?.needsRolePlay || Boolean(word.rolePlay)) &&
+      // Phonics Sound: ต้องมี phonicsFocus (13.4.0)
+      (!game?.needsPhonics || Boolean(word.phonicsFocus)),
   );
 }

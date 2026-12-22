@@ -483,6 +483,7 @@
       "listen-and-pick-scene": "Listen & Pick Scene",
       "say-the-sentence": "Say the Sentence",
       "mini-role-play": "Mini Role-play",
+      "phonics-sound": "Phonics Sound",
       "read-and-pick-picture": "Read & Pick Picture",
       "memory-cards": "Memory Cards",
       "word-builder": "Word Builder",
@@ -491,6 +492,10 @@
       "sentence-order": "Sentence Order",
       "dictation": "Dictation"
     },
+    "phonicsOption": "Letters {letters}",
+    "phonicsWrong": "Letters {letters} — not this one",
+    "phonicsAnswer": "Letters {letters} — correct",
+    "phonicsOptionsLabel": "Letter choices",
     "instructions": {
       "listen-and-pick-picture": "Listen, then tap the picture that matches the word",
       "sound-memory": "Open the cards to hear them, then match every sound to its picture",
@@ -500,6 +505,7 @@
       "listen-and-pick-scene": "Listen to the sentence, then tap the picture it talks about",
       "say-the-sentence": "Listen to the sentence, then tap the mic and say it",
       "mini-role-play": "Listen to the character, then tap the mic and answer",
+      "phonics-sound": "Listen to the word, then tap the letters for the sound you hear",
       "read-and-pick-picture": "Read the word, then tap the matching picture",
       "memory-cards": "Open a word card, read it, then find its picture",
       "word-builder": "Look at the picture, then tap the letters to build the word",

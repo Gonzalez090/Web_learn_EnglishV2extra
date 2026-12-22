@@ -194,6 +194,7 @@ phrase (ไม่บังคับ — วลีสองคำแบบเด�
   · Stage 3 (ผู้ใช้เลือก 2026-12-16): phrase = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย เช่น swing → "Can I play on the swing?" (บทละ 8 คำ)
 rolePlay (ไม่บังคับ · ต้องมี phrase — Mini Role-play Stage 3 · ผู้ใช้เลือก 2026-12-17): ประโยคที่ตัวละครพูดก่อน แล้วผู้เรียนตอบด้วย phrase
   { characterId (characters.json), en, th, thaiPhonetic, acceptedAnswers[] (มีคำการ์ด) } เช่น lemonade → Chloe "What would you like?"
+phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอักษร/กลุ่มเสียงที่เกม Phonics Sound ถาม เช่น b, sh, ee, igh, a_e (สระยาว e ท้าย) · ต้องอยู่ในคำ
   + audioRolePlay (13.3.5b): เสียงประโยคตัวละคร audio/roleplay/<id>.mp3 · เสียงตัวละครตาม characters.json · ความเร็วปกติ 1 ไฟล์ (ฟังช้าใช้ playbackRate เหมือนบทสนทนา)
 
 ## หลักการภาพ (สำคัญที่สุด)
@@ -312,7 +313,7 @@ rolePlay (ไม่บังคับ · ต้องมี phrase — Mini Role
 - Stage 3 Preschool – ประโยคสั้น:
   Listen & Pick Scene (ฟังประโยคแล้วเลือกรูปฉาก), Say the Sentence, Mini Role-play (2–3 เทิร์น)
 - Stage 4 Kindergarten – เริ่มอ่าน:
-  Phonics Sound (ฟังเสียงตัวอักษรแล้วเลือกตัวอักษร), Word Builder (เรียงตัวอักษรตามรูป),
+  Phonics Sound (ฟังเสียงคำแล้วเลือกตัวอักษร/กลุ่มเสียง phonicsFocus ของคำจาก 4 ตัวเลือก — ใช้ไฟล์เสียงคำที่มีอยู่ เพราะ TTS ออกเสียงหน่วยเสียงเดี่ยวไม่ได้ · ผู้ใช้เลือก 2026-12-22), Word Builder (เรียงตัวอักษรตามรูป),
   Read & Pick Picture (อ่านคำแล้วเลือกรูป), Memory Cards (คำ–รูป),
   Type the Word (ดูรูปแล้วพิมพ์คำ — เฉพาะ 20 บทท้าย)
 - Stage 5 Early Grade – อ่านและเขียนประโยค:

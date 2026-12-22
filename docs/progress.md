@@ -2783,13 +2783,38 @@
         · หลังแก้: npm audit --omit=dev 0 · prisma validate / generate / migrate status (2 migrations up to date) ผ่าน · lockfile เปลี่ยนแค่ mysql2 + ตัด named-placeholders
         · predeploy รอบสอง ✅ 13 ❌ 0 "push ได้" (gitleaks · build · ไม่มีค่าลับ/map ใน .next/static · dev route 404 · audit · lint · typecheck · public/ · check-assets ผิดพลาด 0) ·
           รีสตาร์ท dev หลัง build · /th, บท 097, ui-preview → 200
-- [ ] 13.4 Stage 4
+- [ ] 13.4 Stage 4 Kindergarten – เริ่มอ่าน (เริ่ม 2026-12-22 · ผู้ใช้เลือก: Phonics Sound ใช้เสียงคำ · บทละ 10 คำ)
+  แนวสอน: 80 บท = 64 บทสอน × 10 คำ (640 คำ ≈ เป้า 650) + บททบทวน 16 (ทุก 5 บท) · 16 หน่วย หน่วยละ 1 phonics focus + 1 ธีม + 1 รูปประโยคต่อเนื่อง ·
+  ตัวหนังสืออังกฤษแสดงเลย (READ · textMode always) · เขียนคำ (WRITE) ตั้งแต่บท 61 (stages.ts skillRules) → Word Builder / Type the Word เฉพาะ 061–080 ·
+  การ์ด = คำ + ภาพ + phrase = ประโยคต่อเนื่อง 5–10 คำ มีคำเชื่อม (and / but / because / so / then) ตาม spec "พูดเป็นประโยคต่อเนื่อง" ·
+  phonicsFocus (field ใหม่) = ตัวอักษร/กลุ่มเสียงที่เกม Phonics Sound ถาม (เช่น b, sh, a_e) — เกมเล่นเสียงคำที่มีอยู่แล้วให้เลือกตัวอักษร (ไม่ต้องสร้างเสียงหน่วยเสียงแยก)
+  แผน 16 หน่วย (ร่าง — ปรับได้ตอนทำคำศัพท์ · คำใหม่ห้ามซ้ำ S1–3):
+  001–005 เสียงต้น a–m · ห้องเรียนอนุบาล · 006–010 เสียงต้น n–z · กีฬาและการเคลื่อนไหว · 011–015 สระ a สั้น · ในครัว ·
+  016–020 สระ e/i สั้น · ร่างกายและการดูแลตัวเอง · 021–025 สระ o/u สั้น · สัตว์ป่าและแมลง · 026–030 sh/ch/th/wh · ทะเลและแม่น้ำ ·
+  031–035 พยัญชนะควบ (bl, st, fr …) · สวนและต้นไม้ · 036–040 สระเสียงยาว e ท้ายคำ (a_e, i_e, o_e) · นิทานและเทพนิยาย ·
+  041–045 ee/ea · อวกาศและท้องฟ้า · 046–050 ai/ay/oa · เมืองและงาน · 051–055 ar/or/er · เสื้อผ้าและเครื่องแต่งกาย ·
+  056–060 sight words ในประโยค · ดนตรีและศิลปะ · 061–065 -ing/-ed (เริ่มเขียนคำ) · วิทยาศาสตร์ง่ายๆ · 066–070 พหูพจน์ -s/-es · วันสำคัญและฤดูกาล ·
+  071–075 คำประสม (sunflower, raincoat) · เดินทางท่องเที่ยว · 076–080 ทบทวนทุกเสียง · เตรียมขึ้นประถม
+  ลำดับงาน: 13.4.0 field phonicsFocus + เกม Phonics Sound (โค้ด · ขั้นเสี่ยง schema) → 13.4.1 คำศัพท์ (a–g ขั้นละ ~10 บท) → 13.4.2 บทเรียน → 13.4.3 บทสนทนา + สถานที่ที่ปลดล็อก S4 →
+  13.4.4 ภาพ → 13.4.5 เสียง → ปิด stage (predeploy)
+  เกม S4 ที่มีแล้ว (ทำในเฟส 7): read-and-pick-picture · memory-cards · word-builder · type-the-word · ขาด phonics-sound
+  - [x] 13.4.0 field phonicsFocus + เกม Phonics Sound (โค้ด · ขั้นเสี่ยง — ผู้ใช้ tag before-13.4.0 แล้ว) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · 123,000 ข้อเสียงซ้ำ 0 · บัญชีจริงไม่ได้เขียน · ข้อสังเกต: คู่ f/v, s/z ยังเป็นตัวหลอกกันได้ — ตั้งใจให้ฝึกแยก)
+        · vocab.schema phonicsFocus (ไม่บังคับ · a–z 1–3 ตัว หรือ [aeiou]_e) + phonicsFocusInWord ตรวจว่าอยู่ในคำ (a_e = สระ+พยัญชนะ 1 ตัว+e) · vocab-card-data ส่ง phonicsFocus ·
+          registry "phonics-sound" (LISTEN+READ · minStage 4 · ภาพ · เสียงคำ · needsPhonics · ไม่จับเวลา) · playableGameWords + มินิเกมข้ามคำที่ไม่มี phonicsFocus
+        · features/games/phonics-sound: phonics-rounds.ts (ตัวหลอก 3 ตัวชนิดเดียวกับคำตอบ — จาก phonicsFocus ของ pool ก่อน แล้วชุดมาตรฐาน · ห้ามตัวที่อยู่ในคำนั้นด้วย) ·
+          phonics-sound.tsx: ภาพ + ปุ่มฟัง/ฟังช้า (เล่นเองตอนเริ่มข้อ) → 4 ปุ่มตัวอักษร · ผิด = กากบาท เลือกใหม่ (retried) · ถูก = แสดงคำ + ไปข้อถัดไปเอง · คำไม่แสดงก่อนตอบ
+        · lesson-games + i18n th/en (names/instructions/phonicsOption/Wrong/Answer/OptionsLabel) · ui-preview "ลองเกมจริง" มีเกมนี้ (การ์ด S1 + phonicsFocus ตัวอย่าง = ตัวอักษรแรก) · spec "เกม" + "ข้อมูลคำศัพท์"
+        · ตรวจ: tsc + lint ผ่าน · สคริปต์ 2,000 รอบ: ตัวเลือก 4 ไม่ซ้ำ มีคำตอบ ไม่มีตัวหลอกที่อยู่ในคำ (ผิด 0) · schema: ตัวอักษรไม่อยู่ในคำ/รูปแบบผิด = ไม่ผ่าน
+        · แชททดสอบรอบ 1: ผ่าน 6 ข้อ · ⚠️ ตัวหลอกเสียงเดียวกับคำตอบ (cat มี k 25% · bird มี er/ur 26% · sheep/ea · rain/ay) → SAME_SOUND 14 กลุ่ม ({c,k,q,ck} {s,c} {j,g} {f,ph} {w,wh}
+          {ee,ea,e_e} {ai,ay,a_e} {oa,ow,o_e} {igh,ie,i_e} {er,ir,ur} {oo,ew,u_e} {or,aw,au} {oi,oy} {ou,ow}) ห้ามเป็นตัวหลอกของกันและกัน ·
+          a_e ต้องอยู่ท้ายคำ (+s/d) — ไม่นับ careful/over/ever · ทดสอบ 33,000 ข้อ: ครบ 4 ตัวเลือก · เสียงซ้ำ/อยู่ในคำ 0 · ไม่แก้: play() ซ้ำครั้งแรก (StrictMode dev) · focus หัวข้อทุกข้อ (a11y)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec
+- 2026-12-22 (13.4 · ผู้ใช้เลือก): Phonics Sound ใช้เสียงคำที่มีอยู่ (ฟังคำแล้วเลือกตัวอักษร/กลุ่มเสียงตาม phonicsFocus) แทนไฟล์เสียงหน่วยเสียง — Kokoro ออกเสียงหน่วยเสียงเดี่ยวไม่ได้ · Stage 4 บทละ 10 คำ (640 คำ) · แก้ "เกม" และ "ข้อมูลคำศัพท์" ในขั้น 13.4.0
 - 2026-12-17 (13.3.6a · ผู้ใช้เลือก "คำถามต่อการ์ด"): Mini Role-play — การ์ดมี field rolePlay (ประโยคตัวละคร + คำตอบอื่น) · แก้ "ข้อมูลคำศัพท์"
 - 2026-12-16 (13.3 · ผู้ใช้ "ตามที่แนะนำ"): Stage 3 บทละ 8 คำ (640 คำ) · field phrase ของ Stage 3 = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย (Say the Sentence/บทสนทนาใช้) · Mini Role-play ทำหลังบทสนทนา Stage 3 · แก้ "ข้อมูลคำศัพท์"
 - 2026-12-15 (13.2.6a · ผู้ใช้เลือกทำภาพ AI ก่อน Stage 3): ภาพ AI นำเข้าด้วย scripts/import-ai-image.ts + manifest.retiredVersions (ห้ามใช้ version ภาพซ้ำ) · แก้ "ระบบหาภาพ" และโครง scripts/

@@ -483,6 +483,7 @@
       "listen-and-pick-scene": "ฟังประโยคแล้วเลือกรูป",
       "say-the-sentence": "พูดประโยค",
       "mini-role-play": "บทบาทสมมติสั้น",
+      "phonics-sound": "ฟังเสียงแล้วเลือกตัวอักษร",
       "read-and-pick-picture": "อ่านคำแล้วเลือกรูป",
       "memory-cards": "จับคู่คำกับรูป",
       "word-builder": "เรียงตัวอักษร",
@@ -491,6 +492,10 @@
       "sentence-order": "เรียงประโยค",
       "dictation": "ฟังแล้วพิมพ์ประโยค"
     },
+    "phonicsOption": "ตัวอักษร {letters}",
+    "phonicsWrong": "ตัวอักษร {letters} — ยังไม่ใช่",
+    "phonicsAnswer": "ตัวอักษร {letters} — ถูกต้อง",
+    "phonicsOptionsLabel": "ตัวอักษรให้เลือก",
     "instructions": {
       "listen-and-pick-picture": "ฟังเสียง แล้วแตะรูปที่ตรงกับคำที่ได้ยิน",
       "sound-memory": "เปิดการ์ดฟังเสียง แล้วจับคู่เสียงกับรูปให้ครบ",
@@ -500,6 +505,7 @@
       "listen-and-pick-scene": "ฟังประโยค แล้วแตะรูปที่ประโยคพูดถึง",
       "say-the-sentence": "ฟังประโยค แล้วกดไมค์พูดตาม",
       "mini-role-play": "ฟังสิ่งที่ตัวละครพูด แล้วกดไมค์พูดตอบ",
+      "phonics-sound": "ฟังคำ แล้วแตะตัวอักษรของเสียงที่ได้ยิน",
       "read-and-pick-picture": "อ่านคำ แล้วแตะรูปที่ตรงกัน",
       "memory-cards": "เปิดการ์ดคำ อ่านแล้วหารูปที่ตรงกันให้ครบ",
       "word-builder": "ดูรูป แล้วแตะตัวอักษรเรียงเป็นคำ",

@@ -35,6 +35,8 @@ export type VocabCardData = {
    * acceptedAnswers = คำตอบอื่นที่ยอมรับ · audio = เสียงตัวละคร (audioRolePlay · 13.3.5b — ยังไม่สร้าง = ไม่มี)
    */
   rolePlay?: { speaker: { id: string; name: string }; en: string; th: string; thaiPhonetic: string; acceptedAnswers: string[]; audio?: string };
+  /** ตัวอักษร/กลุ่มเสียงที่เกม Phonics Sound ถาม (Stage 4 · 13.4.0) — ไม่มี = เกมนี้ข้ามคำนี้ */
+  phonicsFocus?: string;
   /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
   lookAlike: string[];
   image?: { path: string; width: number; height: number };
@@ -83,6 +85,7 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
       phraseSlow: word.audioPhraseSlow,
     },
     ...(word.phrase ? { phrase: word.phrase } : {}),
+    ...(word.phonicsFocus ? { phonicsFocus: word.phonicsFocus } : {}),
     ...(word.phrase && word.stage === SHORT_SENTENCE_STAGE
       ? { practiceSentence: { en: word.phrase.en, audio: word.audioPhrase, audioSlow: word.audioPhraseSlow } }
       : {}),

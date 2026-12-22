@@ -11,6 +11,7 @@ import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/l
 import { ListenAndPickScene } from "@/features/games/listen-and-pick-scene/listen-and-pick-scene";
 import { MemoryCards } from "@/features/games/memory-cards/memory-cards";
 import { MiniRolePlay } from "@/features/games/mini-role-play/mini-role-play";
+import { PhonicsSound } from "@/features/games/phonics-sound/phonics-sound";
 import { ReadAndPickPicture } from "@/features/games/read-and-pick-picture/read-and-pick-picture";
 import { SayIt } from "@/features/games/say-it/say-it";
 import { SayTheSentence } from "@/features/games/say-the-sentence/say-the-sentence";
@@ -34,7 +35,8 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 /** เกมที่ทำแล้ว (เพิ่มทีละขั้น 7.2.x) */
 // เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
 // บทบาทสมมติสั้น (13.3.6a) ใช้การ์ด Stage 1 + ประโยคตัวอย่าง 4 ใบ (milk ball dog cat) ไม่ขึ้นกับบทที่เลือก
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation"] as const;
+// ฟังเสียงแล้วเลือกตัวอักษร (13.4.0) ยังไม่มีคำ Stage 4 → การ์ดของบทที่เลือก + phonicsFocus ตัวอย่าง = ตัวอักษรแรกของคำ
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "phonics-sound", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -54,6 +56,7 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
   const toCards = (ids: readonly string[]) => ids.flatMap((id) => byId.get(id) ?? []);
   const words = toCards(lessons[lessonIndex]?.vocab ?? []);
   const pool = toCards([...new Set(lessons.slice(0, lessonIndex + 1).flatMap((lesson) => lesson.vocab))]);
+  const withFirstLetter = (list: VocabCardData[]) => list.map((card) => (card.phonicsFocus ? card : { ...card, phonicsFocus: card.word[0]?.toLowerCase() }));
   // Two-Word Talk: การ์ด Stage 1 + วลีสองคำตัวอย่าง (โหมดวลี 13.2.1c — วลีจริงอยู่ใน Stage 2 ที่ยังไม่มีภาพ · ยังไม่มีไฟล์เสียงวลี)
   const samplePhrases: Record<string, { en: string; th: string; thaiPhonetic: string }> = {
     milk: { en: "more milk", th: "เอานมอีก", thaiPhonetic: "มอร์-มิลค์" },
@@ -164,6 +167,8 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
           <SoundMemory key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
         ) : gameId === "listen-and-pick-scene" ? (
           <ListenAndPickScene key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
+        ) : gameId === "phonics-sound" ? (
+          <PhonicsSound key={`${gameId}-${lessonSlug}-${run}`} words={withFirstLetter(words)} pool={withFirstLetter(pool)} onFinish={finish} />
         ) : gameId === "read-and-pick-picture" ? (
           <ReadAndPickPicture key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} onFinish={finish} />
         ) : gameId === "dictation" ? (
