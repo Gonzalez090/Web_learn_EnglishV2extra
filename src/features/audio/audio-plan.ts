@@ -44,10 +44,15 @@ export function vocabAudioPaths(wordId: string) {
     sentenceSlow: `audio/sentences/slow/${wordId}.mp3`,
     phraseNormal: `audio/phrases/normal/${wordId}.mp3`,
     phraseSlow: `audio/phrases/slow/${wordId}.mp3`,
+    rolePlay: `audio/roleplay/${wordId}.mp3`,
   };
 }
 
-export function planVocabAudio(words: readonly VocabEntry[]): AudioFileEntry[] {
+/**
+ * characterVoice (characterId → voiceId ใน characters.json) ใช้กับประโยคตัวละครของ rolePlay (Mini Role-play · 13.3.5b)
+ * — 1 ไฟล์ความเร็วปกติ เหมือนเทิร์นบทสนทนา (ฟังช้าใช้ playbackRate) · ไม่ส่ง map = ไม่วางแผนเสียง rolePlay
+ */
+export function planVocabAudio(words: readonly VocabEntry[], characterVoice?: ReadonlyMap<string, string>): AudioFileEntry[] {
   return words.flatMap((word) => {
     const voiceId = VOCAB_VOICE_IDS[word.voice];
     const paths = vocabAudioPaths(word.id);
@@ -64,8 +69,20 @@ export function planVocabAudio(words: readonly VocabEntry[]): AudioFileEntry[] {
             { path: paths.phraseSlow, text: word.phrase.en, voiceId, speed: "slow" as const },
           ]
         : []),
+      ...(word.rolePlay && characterVoice ? [rolePlayEntry(word, word.rolePlay, characterVoice, paths.rolePlay)] : []),
     ];
   });
+}
+
+function rolePlayEntry(
+  word: VocabEntry,
+  rolePlay: NonNullable<VocabEntry["rolePlay"]>,
+  characterVoice: ReadonlyMap<string, string>,
+  path: string,
+): AudioFileEntry {
+  const voiceId = characterVoice.get(rolePlay.characterId);
+  if (!voiceId) throw new Error(`${word.id}: ไม่มีเสียงของตัวละคร ${rolePlay.characterId} ใน characters.json`);
+  return { path, text: rolePlay.en, voiceId, speed: "normal" };
 }
 
 /**
@@ -176,6 +193,7 @@ const VOCAB_FIELD_BY_FOLDER = {
   "audio/sentences/slow": "audioSentenceSlow",
   "audio/phrases/normal": "audioPhrase",
   "audio/phrases/slow": "audioPhraseSlow",
+  "audio/roleplay": "audioRolePlay",
 } as const;
 type VocabAudioField = (typeof VOCAB_FIELD_BY_FOLDER)[keyof typeof VOCAB_FIELD_BY_FOLDER];
 

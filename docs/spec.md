@@ -194,6 +194,7 @@ phrase (ไม่บังคับ — วลีสองคำแบบเด�
   · Stage 3 (ผู้ใช้เลือก 2026-12-16): phrase = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย เช่น swing → "Can I play on the swing?" (บทละ 8 คำ)
 rolePlay (ไม่บังคับ · ต้องมี phrase — Mini Role-play Stage 3 · ผู้ใช้เลือก 2026-12-17): ประโยคที่ตัวละครพูดก่อน แล้วผู้เรียนตอบด้วย phrase
   { characterId (characters.json), en, th, thaiPhonetic, acceptedAnswers[] (มีคำการ์ด) } เช่น lemonade → Chloe "What would you like?"
+  + audioRolePlay (13.3.5b): เสียงประโยคตัวละคร audio/roleplay/<id>.mp3 · เสียงตัวละครตาม characters.json · ความเร็วปกติ 1 ไฟล์ (ฟังช้าใช้ playbackRate เหมือนบทสนทนา)
 
 ## หลักการภาพ (สำคัญที่สุด)
 - การจำคำศัพท์และบทสนทนาต้องใช้ภาพเป็นหลัก ผู้เรียนต้องเห็นภาพแล้วรู้ทันทีว่าหมายถึงคำนี้ โดยไม่ต้องอ่านคำแปล

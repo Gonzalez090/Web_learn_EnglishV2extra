@@ -23,7 +23,7 @@ import { shuffle } from "../shared/picture-rounds";
  *   → กด "ไปต่อ" ของข้อ = รอบถัดไป · bubble ของฉากเดิมค้างไว้ (เห็นบทพูดต่อกัน) · ฉากใหม่เริ่มกระดานใหม่
  * ผลต่อข้อ (เหมือนเกมพูดอื่น): ผ่านครั้งแรก = correct · ผ่านหลังพูดผิด = retried · ไม่ผ่าน (ครบ 3 ครั้ง/ข้าม) = missed
  * ไมค์ใช้ไม่ได้ → ข้อนี้และข้อที่เหลือเป็นโหมดกดเลือกรูปของคำ (SpeakChoice — หลักการใช้งาน ข้อ 4)
- * Stage 3 (textMode reveal): ประโยคอังกฤษใน bubble ซ่อนไว้ กด "ดูประโยค" เปิดได้ · ยังไม่มีเสียงตัวละคร (13.3.5) → ปุ่มฟังแจ้งว่าไม่มีเสียง
+ * Stage 3 (textMode reveal): ประโยคอังกฤษใน bubble ซ่อนไว้ กด "ดูประโยค" เปิดได้ · เสียงตัวละคร = audioRolePlay (13.3.5b · ปุ่มฟัง/ฟังช้าใน bubble)
  */
 
 /** ขนาดฉาก: ฉากละ 3 การ์ด · เศษ 1 → สองฉากท้ายเป็น 2 + 2 (ไม่มีฉาก 1 การ์ด ยกเว้นทั้งเกมมีการ์ดเดียว) — 8 = 3/3/2 · 4 = 2/2 · 7 = 3/2/2 */
@@ -189,6 +189,7 @@ function characterTurn(card: VocabCardData): DialogueTurnView {
     text: rolePlay?.en ?? "",
     thai: rolePlay?.th ?? "",
     thaiPhonetic: rolePlay?.thaiPhonetic ?? "",
+    ...(rolePlay?.audio ? { audio: rolePlay.audio } : {}),
     ...(card.image ? { image: card.image } : {}),
   };
 }

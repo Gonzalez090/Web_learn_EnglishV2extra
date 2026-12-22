@@ -218,7 +218,9 @@ async function main(): Promise<number> {
         add(report.warnings, needsAi.has(word.id) ? "คำที่รอภาพ AI (needsAi)" : "คำที่ยังไม่มีภาพ", `${vocab.stage}/${word.id}`);
       }
       // เสียงวลี (audioPhrase*) ต้องมีเฉพาะคำที่มี phrase
-      for (const field of word.phrase ? [...VOCAB_AUDIO_FIELDS, ...PHRASE_AUDIO_FIELDS] : VOCAB_AUDIO_FIELDS) {
+      // เสียงประโยคตัวละคร (audioRolePlay · 13.3.5b) ต้องมีเฉพาะคำที่มี rolePlay
+      const fields = [...VOCAB_AUDIO_FIELDS, ...(word.phrase ? PHRASE_AUDIO_FIELDS : []), ...(word.rolePlay ? (["audioRolePlay"] as const) : [])];
+      for (const field of fields) {
         const audio = word[field];
         if (!audio) add(report.warnings, "คำที่ยังไม่มีไฟล์เสียง (รวม slow)", `${vocab.stage}/${word.id} · ${field}`);
         else if (baseId(audio) !== word.id) add(report.errors, "ไฟล์เสียงที่ชื่อไม่ตรง id คำ", `${word.id} · ${field} = ${audio}`);

@@ -87,6 +87,8 @@ export const vocabEntrySchema = z.strictObject({
   /** เสียงวลีสองคำ (มีเฉพาะคำที่มี phrase) */
   audioPhrase: audioInFolder("audio/phrases/normal").optional(),
   audioPhraseSlow: audioInFolder("audio/phrases/slow").optional(),
+  /** เสียงประโยคตัวละครของ rolePlay (เสียงตัวละครตาม characters.json · ความเร็วปกติ — ฟังช้าใช้ playbackRate · 13.3.5b) */
+  audioRolePlay: audioInFolder("audio/roleplay").optional(),
   stage: stageNumberSchema,
   /** บทที่สอนคำนี้ครั้งแรก */
   lesson: lessonSlugSchema,
@@ -114,6 +116,9 @@ export const vocabFileSchema = z
       }
       if (!word.phrase && (word.audioPhrase || word.audioPhraseSlow)) {
         ctx.addIssue({ code: "custom", path: ["words", index, "audioPhrase"], message: "มีเสียงวลีแต่ไม่มี phrase" });
+      }
+      if (!word.rolePlay && word.audioRolePlay) {
+        ctx.addIssue({ code: "custom", path: ["words", index, "audioRolePlay"], message: "มีเสียง rolePlay แต่ไม่มี rolePlay" });
       }
       if (word.rolePlay && !word.phrase) {
         ctx.addIssue({ code: "custom", path: ["words", index, "rolePlay"], message: "มี rolePlay แต่ไม่มี phrase (ผู้เรียนตอบด้วย phrase)" });

@@ -191,7 +191,9 @@ async function syncVocabAudioFields(groups: VocabGroup[], manifest: readonly Aud
       for (const field of VOCAB_AUDIO_FIELDS) {
         // คำที่ไม่มี phrase (เช่น ลบวลีออกภายหลัง) ห้ามได้เสียงวลีกลับจากไฟล์เก่าใน manifest — schema ไม่ยอม (แชททดสอบ 13.2.1c)
         const isPhraseField = field === "audioPhrase" || field === "audioPhraseSlow";
-        const desired = isPhraseField && !word.phrase ? null : (fields[field] ?? null);
+        // เสียง rolePlay (13.3.5b) เช่นกัน: คำที่ไม่มี rolePlay ห้ามได้ field คืน
+        const orphan = (isPhraseField && !word.phrase) || (field === "audioRolePlay" && !word.rolePlay);
+        const desired = orphan ? null : (fields[field] ?? null);
         if ((word[field] ?? null) !== desired) update[field] = desired;
       }
       if (Object.keys(update).length > 0) updates.set(word.id, update);
@@ -236,7 +238,7 @@ async function main(): Promise<number> {
     charactersFileSchema.parse(await readJson(path.join(CONTENT, "characters.json"))).characters.map((character) => [character.id, character.voiceId]),
   );
   const dialogues = await loadDialogues(characterVoice, stage);
-  const vocabPlan = groups.map((group) => ({ group, entries: planVocabAudio(group.words) }));
+  const vocabPlan = groups.map((group) => ({ group, entries: planVocabAudio(group.words, characterVoice) }));
   const dialoguePlan = planDialogueAudio(dialogues.map((dialogue) => dialogue.source), characterVoice);
   // --force: ทำเหมือนไม่มีไฟล์ → ทุกไฟล์ใน manifest ถูกสร้างใหม่ที่ path เดิม
   const diff = diffAudioPlan([...vocabPlan.flatMap((plan) => plan.entries), ...dialoguePlan], manifest, values.force ? () => false : fileExists);

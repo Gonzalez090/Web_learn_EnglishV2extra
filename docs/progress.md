@@ -2754,6 +2754,14 @@
         · แชททดสอบรอบ 2: คำเดี่ยวผ่าน · tell/different เบาเกิน (-19.5/-19.9 เทียบประโยคอื่น -16.3) · หัวไฟล์เงียบยาวขึ้น ~48 ms (เข้ารหัสซ้ำเพิ่ม priming ของ encoder) →
           ลบ 1,282 ไฟล์แล้วสร้างใหม่จาก Kokoro (ไม่เข้ารหัสซ้ำหลายรอบ) → ปรับรอบเดียว: ตัด 1,105 samples หัวไฟล์ (priming) + คำเดี่ยว volume -1.4 dB ·
           tell/different ใช้ alimiter 0.6 แทนลด gain · ส่งออกแบบ pipe (ไม่มี ID3/Xing) · ผล: tell -17.0 LUFS peak -2.8 · different -16.8 peak -2.6 · คำ S3 ≈ S1 (ต่าง 0.3 dB)
+  - [x] 13.3.5b เสียงตัวละครในเกม Mini Role-play (โค้ด + เสียง 640 ไฟล์ · ขั้นเสี่ยง — ผู้ใช้ tag before-13.3.5b แล้ว) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · vocab.schema: audioRolePlay (audio/roleplay/<id>.mp3 · ไม่บังคับ · มี audioRolePlay แต่ไม่มี rolePlay = ไม่ผ่าน) · spec "ข้อมูลคำศัพท์" เพิ่มแล้ว ·
+          audio-plan planVocabAudio(words, characterVoice) วาง 1 ไฟล์ความเร็วปกติ เสียงตัวละครจาก characters.json (ไม่มีเสียง = throw) · VOCAB_FIELD_BY_FOLDER + vocab-audio-fields รู้จัก field ใหม่ ·
+          generate-audio ส่ง characterVoice + คำที่ไม่มี rolePlay ห้ามได้ field คืน · check-assets ตรวจ audioRolePlay เฉพาะคำที่มี rolePlay ·
+          vocab-card-data rolePlay.audio → mini-role-play ส่ง audio เข้า bubble ตัวละคร (ปุ่มฟัง/ฟังช้าของ DialogueBubble เดิม)
+        · `npm run audio:generate`: สร้าง 640/640 (การ์ด S3 ทุกใบมี rolePlay) · อัปเดต vocab 640 คำ · dry-run ต้องสร้าง 0 (ครบ 8,134) · สุ่ม 8 ไฟล์ -16.3 ถึง -15.9 LUFS peak ≤ -2.1
+        · ตรวจ: tsc + lint ผ่าน · media:check ผิดพลาด 0 · รีสตาร์ท dev (รัน typecheck ระหว่าง dev เปิด) · หน้า 086 / ui-preview / roleplay mp3 → 200
+        · แชททดสอบรอบ 1: ผ่าน (640 ไฟล์ voiceId/ข้อความ/speed ตรง · ค่ากลาง -16.1 LUFS · schema กันครบ) · roleplay/hill peak -0.1 → ตัด priming + alimiter 0.6 แบบ tell/different
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6

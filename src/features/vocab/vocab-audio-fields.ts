@@ -7,7 +7,7 @@ import { type VocabEntry, type VocabFile, vocabFileSchema } from "./vocab.schema
  * ใช้ใน scripts/generate-audio.ts (pure — ไม่แตะไฟล์)
  */
 
-export const VOCAB_AUDIO_FIELDS = ["audioWord", "audioWordSlow", "audioSentence", "audioSentenceSlow", "audioPhrase", "audioPhraseSlow"] as const;
+export const VOCAB_AUDIO_FIELDS = ["audioWord", "audioWordSlow", "audioSentence", "audioSentenceSlow", "audioPhrase", "audioPhraseSlow", "audioRolePlay"] as const;
 export type VocabAudioField = (typeof VOCAB_AUDIO_FIELDS)[number];
 /** string = ตั้งค่า · null = ลบ field ออก (ไฟล์เสียงไม่มีจริงแล้ว) */
 export type VocabAudioUpdate = Partial<Record<VocabAudioField, string | null>>;

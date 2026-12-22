@@ -32,9 +32,9 @@ export type VocabCardData = {
   practiceSentence?: { en: string; audio?: string; audioSlow?: string };
   /**
    * Mini Role-play (13.3.6a): ตัวละครพูด en ก่อน แล้วผู้เรียนตอบด้วย phrase ของการ์ด · speaker.name จาก characters.json
-   * acceptedAnswers = คำตอบอื่นที่ยอมรับ · ยังไม่มีเสียงตัวละคร (13.3.5)
+   * acceptedAnswers = คำตอบอื่นที่ยอมรับ · audio = เสียงตัวละคร (audioRolePlay · 13.3.5b — ยังไม่สร้าง = ไม่มี)
    */
-  rolePlay?: { speaker: { id: string; name: string }; en: string; th: string; thaiPhonetic: string; acceptedAnswers: string[] };
+  rolePlay?: { speaker: { id: string; name: string }; en: string; th: string; thaiPhonetic: string; acceptedAnswers: string[]; audio?: string };
   /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
   lookAlike: string[];
   image?: { path: string; width: number; height: number };
@@ -94,6 +94,7 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
             th: word.rolePlay.th,
             thaiPhonetic: word.rolePlay.thaiPhonetic,
             acceptedAnswers: word.rolePlay.acceptedAnswers,
+            ...(word.audioRolePlay ? { audio: word.audioRolePlay } : {}),
           },
         }
       : {}),
