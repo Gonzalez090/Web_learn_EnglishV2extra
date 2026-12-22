@@ -119,7 +119,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rice.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-rice"]
     },
     {
       "id": "cracker",

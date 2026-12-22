@@ -13499,7 +13499,7 @@
       "audioRolePlay": "audio/roleplay/secret.mp3",
       "stage": 3,
       "lesson": "084-guessing-games",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-secret"]
     },
     {
       "id": "maybe",

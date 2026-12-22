@@ -2820,6 +2820,17 @@
         · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) → oar (เสียง /ɔːr/ ไม่ใช่ o สั้น) → otter (ว่ายเหมือนตัวนาก · โฟลเดอร์ animals) · net ใช้ตาข่ายประตูฟุตบอลทั้งตัวอย่าง/phrase/คำแปล ·
           zoom ค้นภาพลื่นสไลเดอร์ · look-alike: yell/pom-poms cheer · cubby/label/bookshelf shelf · copy/journal/doodle writing · net/volleyball net · paddle ตัด paddle (ไม่มีคู่แล้ว) → ตัวตรวจ 1,303 ข้อผ่าน
           · ไม่ทำ: rolePlay S4 (เกม mini-role-play ข้ามการ์ดที่ไม่มี rolePlay · บท S4 ใน 13.4.2 จะไม่ใส่เกมนี้) · ภาพหายาก/มีตัวหนังสือ → ดูตอนเลือกภาพ 13.4.4 · 404 script-tag error ใน dev = ปัญหาเดิมของ not-found
+  - [x] 13.4.1b คำศัพท์บท 011–020 (+80 คำ → 04-kindergarten.json รวม 160) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · มีข้อเสนอรอบ 1)
+        · บท: 011-in-the-kitchen · 012-fruit-bowl (ผลไม้ไทย mango, mangosteen, rambutan, jackfruit, tamarind …) · 013-cooking-dinner · 014-family-dinner
+          (สระ a สั้น · phonicsFocus "a" · รูปประโยค "… because …") · 016-body-parts · 017-five-senses · 018-feeling-sick · 019-healthy-habits
+          (สระ e/i สั้น · phonicsFocus "e" 15 / "i" 25 · รูปประโยค "…, so …") · 015/020 บททบทวน
+        · voice หญิง 41 ชาย 39 · โฟลเดอร์ภาพใหม่: senses · look-alike ใหม่: rice (+rice S2), secret (+secret S3), headache ·
+          ทุกคำมีเสียงสระของหน่วยตรงกับตัวอักษร (เลี่ยง a ที่ไม่ใช่ /æ/ เช่น kebab, basil, apricot)
+        · generator gen-vocab-04 (+ data 04b) + check-vocab-04 → 2,337 ข้อผ่าน (ทั้ง 160 คำ) · media:check ผิดพลาด 0 (เตือน ภาพ 160 · เสียง 960) · /th, Stage 3, /games → 200
+        · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) → headache (e สะกด ea) → temperature · mash "for the baby" · snap ใช้ long beans (ตรงคำแปลถั่วฝักยาว) ·
+          look-alike: clippers knife→hand · chat/thankful/fancy dinner · cabinet +shelf · mangosteen/passion-fruit purple-fruit · lips +smiling ·
+          skin/itchy arm · chest/belly-button/hip torso · well/energy +strong · dizzy headache→hurt → 2,351 ข้อผ่าน
+          · ไม่แก้: saucepan/salmon/half/asparagus (a สั้นอยู่ในคำ แม้ไม่ตรงไปตรงมา) · ภาพหายาก → 13.4.4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
