@@ -109,16 +109,42 @@ function fillGroups<T extends PictureItem>(items: readonly T[], groupCount: numb
 /**
  * คำ (หรือคำแทน) อยู่ในประโยคแบบทั้งคำ ไม่สนตัวพิมพ์ — รวมรูปที่เติมท้าย s/es/'s/ing/ed/d และ y → ies
  * ("baby" ตรงกับ "the baby's ear", "babies" · "hand" ตรงกับ "hands" · "play" ตรงกับ "plays" · ไม่ตรงกับ "babysitter" — แชททดสอบ 7.3.1)
+ * + รูปสะกดเปลี่ยน (Stage 4 หน่วย -ing/-ed/พหูพจน์ · 13.4.1g): ตัด e (bounce → bouncing) · y → ied/ies (magnify → magnified) ·
+ *   ซ้ำพยัญชนะท้าย (spin → spinning, flip → flipped) · f/fe → ves (elf → elves, knife → knives) · ie → ying (tie → tying) ·
+ *   รูปไม่ปกติที่พบบ่อย (mouse → mice, foot → feet, grow → grew, bite → bit — แชททดสอบ 13.4.1g)
  */
 export function sentenceMentions(sentence: string, words: readonly string[]): boolean {
   const lower = sentence.toLowerCase();
   return words.some((word) => {
     const base = word.toLowerCase();
     const forms = [`${escapeRegExp(base)}(?:s|es|'s|ing|ed|d)?`];
-    if (/[^aeiou]y$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -1))}ies`);
+    if (/[^aeiou]y$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -1))}(?:ies|ied)`);
+    if (/[^aeiou]e$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -1))}ing`);
+    if (/(^|[^aeiou])[aeiou][b-df-hj-np-tvz]$/.test(base)) forms.push(`${escapeRegExp(base)}${base.slice(-1)}(?:ing|ed)`);
+    if (/[^f]f$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -1))}ves`);
+    if (/fe$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -2))}ves`);
+    if (/ie$/.test(base)) forms.push(`${escapeRegExp(base.slice(0, -2))}ying`);
+    const irregulars = Object.hasOwn(IRREGULAR_FORMS, base) ? IRREGULAR_FORMS[base] : [];
+    for (const irregular of irregulars) forms.push(escapeRegExp(irregular));
     return new RegExp(`(^|[^a-z0-9])(?:${forms.join("|")})($|[^a-z0-9])`).test(lower);
   });
 }
+
+/** รูปไม่ปกติ (พหูพจน์/อดีต) ของคำที่มีในบทเรียน — คำการ์ดเป็นรูปฐาน ประโยคอาจใช้รูปเหล่านี้ */
+const IRREGULAR_FORMS: Readonly<Record<string, readonly string[]>> = {
+  mouse: ["mice"], foot: ["feet"], tooth: ["teeth"], child: ["children"], man: ["men"], woman: ["women"],
+  person: ["people"], goose: ["geese"], sheep: ["sheep"], fish: ["fish"],
+  grow: ["grew", "grown"], bite: ["bit", "bitten"], make: ["made"], eat: ["ate", "eaten"], run: ["ran"],
+  sit: ["sat"], give: ["gave", "given"], go: ["went", "gone"], come: ["came"], see: ["saw", "seen"],
+  take: ["took", "taken"], fly: ["flew", "flown"], swim: ["swam"], sing: ["sang", "sung"], drink: ["drank"],
+  buy: ["bought"], catch: ["caught"], fall: ["fell", "fallen"], hold: ["held"], sleep: ["slept"],
+  write: ["wrote", "written"], ride: ["rode", "ridden"], draw: ["drew", "drawn"], throw: ["threw", "thrown"],
+  blow: ["blew", "blown"], know: ["knew", "known"], wear: ["wore", "worn"], break: ["broke", "broken"],
+  find: ["found"], build: ["built"], teach: ["taught"], think: ["thought"], bring: ["brought"], feel: ["felt"],
+  keep: ["kept"], leave: ["left"], lose: ["lost"], meet: ["met"], read: ["read"], say: ["said"], tell: ["told"],
+  hide: ["hid", "hidden"], shake: ["shook"], dig: ["dug"], hang: ["hung"], sweep: ["swept"], spin: ["spun"],
+  stick: ["stuck"], shine: ["shone"], freeze: ["froze", "frozen"], wake: ["woke"], begin: ["began"],
+};
 
 function escapeRegExp(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

@@ -2878,6 +2878,23 @@
           sculpture/play dough (S2) clay · hard hat/builder/helmet (S3) helmet · tambourine, band +drum · curl +hair-tools · dress (S1) +sparkle/twirl/perfect ·
           glitter (S3) +sparkle · paper (S3) +paper · xylophone +piano · forecast +tv · smudge +chalk · mirror (S3) +smart/perfect · clerk +shoes/store ·
           knee (S1) +dirt · pattern +zebra → 6,678 ข้อผ่าน
+  - [x] 13.4.1g คำศัพท์บท 061–070 (+80 คำ → รวม 560) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · หลังผ่าน: IRREGULAR_FORMS อ่านด้วย Object.hasOwn กัน constructor/__proto__)
+        · หน่วย 13 -ing/-ed · วิทยาศาสตร์ง่ายๆ (เริ่มเขียนคำ): 061-kitchen-science · 062-nature-changes (phrase รูป -ing) · 063-science-lab · 064-fun-experiments (รูป -ed) ·
+          การ์ด = กริยารูปฐานสั้นๆ (boil, fizz, spin, test …) ให้เกมเขียนคำใช้ได้ · phrase แสดงการเติมท้าย (boiling, spinning, magnified)
+        · หน่วย 14 พหูพจน์ -s/-es · วันสำคัญและฤดูกาล: 066-festival-lights · 067-holiday-time · 068-spring-and-summer · 069-autumn-and-winter ·
+          การ์ด = นามเอกพจน์ · phrase ใช้รูปพหูพจน์ (lanterns, peaches, sashes, elves) · มีเทศกาลไทย/เอเชีย: lotus (ลอยกระทง), water gun (สงกรานต์), mooncake, dumpling
+        · phonicsFocus = ทบทวนเสียงที่เรียนแล้วในคำฐาน · เลี่ยง torch (= flashlight) · witch (พ้องเสียง which) · sled/sleigh ซ้ำกัน · voice หญิง 39 ชาย 41
+        · โค้ด: sentenceMentions (picture-rounds.ts) รู้จักรูปสะกดเปลี่ยน — ตัด e + ing (bouncing) · y → ied/ies · ซ้ำพยัญชนะ (spinning, flipped) · f → ves (elves)
+          → เกมเลือกภาพจากประโยคไม่เอาคำที่อยู่ในประโยค (รูปเปลี่ยนสะกด) มาเป็นตัวหลอก · ทดสอบ 21 กรณี (รูปเดิมยังตรงเหมือนเดิม)
+        · ตัวตรวจเพิ่ม: บท 061–064 phrase มีรูป -ing/-ed · บท 066–069 phrase มีรูปพหูพจน์ · ทดสอบ "ขาดคำการ์ด" ลบทุกรูปของคำ
+        · look-alike ใหม่: top (+spinning top), scale (+scale), magnet (+magnet), spider (+spider), fireworks
+        · check-vocab-04 → 7,813 ข้อผ่าน (560 คำ) · tsc + lint ผ่าน · media:check ผิดพลาด 0 (เตือน ภาพ 560 · เสียง 3,360) · /th, /games, ui-preview → 200
+        · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ · ทดลอง sentenceMentions 40 กรณีตรงครบ) → sentenceMentions เพิ่ม fe → ves (knives) · ie → ying (tying) ·
+          รายการรูปไม่ปกติ IRREGULAR_FORMS (mice, feet, teeth, children, grew, bit, made, ran, sat … ~60 คำ — แก้ hunt/flute→mouse, sit-up/tickle→foot,
+          inch→grow, itchy→bite ที่หลุดเป็นตัวหลอก) · คำอ่าน chestnut "เชส-นัท" · tulip "ทู-ลิพ" ·
+          look-alike: steam +pot-pan (boil) · connect +dots · festival +lamp/fireworks · chimney +fire (smoke) · patch +orange (pumpkin) · trace +hand ·
+          peach +apple/orange · smash +tools (hammer) · dissolve/sugar (S3) sugar · explore +lamp (flashlight) · kiwi +lemon (lime) · pinecone +nut (acorn) ·
+          ghost +towel (sheet) · mooncake +moon · dandelion +flower → 7,830 ข้อผ่าน · tsc + lint ผ่าน
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

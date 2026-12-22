@@ -2999,7 +2999,7 @@
       "audioRolePlay": "audio/roleplay/scale.mp3",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-scale"]
     },
     {
       "id": "dentist",
@@ -3149,7 +3149,7 @@
       "audioRolePlay": "audio/roleplay/sugar.mp3",
       "stage": 3,
       "lesson": "019-at-the-dentist",
-      "tags": ["dentist", "look-alike-cold"]
+      "tags": ["dentist", "look-alike-cold", "look-alike-sugar"]
     },
     {
       "id": "shiny",
@@ -7349,7 +7349,7 @@
       "audioRolePlay": "audio/roleplay/spinning-top.mp3",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-top"]
     },
     {
       "id": "race-car",
@@ -7399,7 +7399,7 @@
       "audioRolePlay": "audio/roleplay/magnet.mp3",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-magnet"]
     },
     {
       "id": "pretend",

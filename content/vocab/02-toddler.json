@@ -3393,7 +3393,7 @@
       "audioPhraseSlow": "audio/phrases/slow/spider.mp3",
       "stage": 2,
       "lesson": "019-what-is-that",
-      "tags": ["bugs"]
+      "tags": ["bugs", "look-alike-spider"]
     },
     {
       "id": "worm",
