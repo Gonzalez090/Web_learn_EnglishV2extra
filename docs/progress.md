@@ -2808,6 +2808,18 @@
         · แชททดสอบรอบ 1: ผ่าน 6 ข้อ · ⚠️ ตัวหลอกเสียงเดียวกับคำตอบ (cat มี k 25% · bird มี er/ur 26% · sheep/ea · rain/ay) → SAME_SOUND 14 กลุ่ม ({c,k,q,ck} {s,c} {j,g} {f,ph} {w,wh}
           {ee,ea,e_e} {ai,ay,a_e} {oa,ow,o_e} {igh,ie,i_e} {er,ir,ur} {oo,ew,u_e} {or,aw,au} {oi,oy} {ou,ow}) ห้ามเป็นตัวหลอกของกันและกัน ·
           a_e ต้องอยู่ท้ายคำ (+s/d) — ไม่นับ careful/over/ever · ทดสอบ 33,000 ข้อ: ครบ 4 ตัวเลือก · เสียงซ้ำ/อยู่ในคำ 0 · ไม่แก้: play() ซ้ำครั้งแรก (StrictMode dev) · focus หัวข้อทุกข้อ (a11y)
+  - [x] 13.4.1a คำศัพท์บท 001–010 (content/vocab/04-kindergarten.json ใหม่ 80 คำ = บทสอน 8 × 10) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · มีข้อเสนอรอบ 1)
+        · บท: 001-my-kindergarten-room · 002-art-corner · 003-science-corner · 004-classroom-jobs (เสียงต้น a–m · รูปประโยค "… and …") ·
+          006-sports-day · 007-on-your-marks · 008-team-games · 009-move-and-wiggle (เสียงต้น n–z · รูปประโยค "…, then …") · 005/010 บททบทวน
+        · phrase = ประโยคต่อเนื่อง 5–10 คำ มีคำเชื่อม · phonicsFocus = ตัวอักษรแรก (เลี่ยงคำขึ้นต้น ch/sh/th/wh/kn/wr และ c/g เสียงอ่อน · x ไม่มีคำขึ้นต้นที่เหมาะ — สอนเป็นเสียงท้ายในหน่วยทบทวน) ·
+          usage active · voice หญิง 41 ชาย 39 · tag แรก = โฟลเดอร์ภาพ (ใหม่: science, sports) · look-alike ใหม่: computer, workout, paddle, tennis, score, wiggle, mat
+        · generator gen-vocab-04 (+ data 04a) + ตัวตรวจ check-vocab-04 (scratchpad): schema · ไม่ซ้ำ Stage 1–3 และใน Stage 4 (id + รูปคำ) · บทละ 10 ไม่ลงบททบทวน ·
+          phrase มีคำการ์ด 5–10 คำ มีคำเชื่อม · ตัวตรวจการพูด: พูดตรง = 100 / ขีดเป็นเว้นวรรค (push-up, tug-of-war) ผ่าน / ขาดคำการ์ด = ไม่ผ่าน ·
+          phonicsFocus = ตัวแรก + ตัวหลอก Phonics Sound ครบ 3 ไม่อยู่ในคำ · look-alike มีคำอื่นร่วม → 1,296 ข้อผ่าน
+        · media:check ผิดพลาด 0 (เตือนเพิ่ม: ภาพ 80 · เสียง 480) · dev: /th, Stage 3, บท 3/001, /games, image-picker, ui-preview → 200 · /th/stage/04-kindergarten → 404 (ยังไม่มีบท — ทำใน 13.4.2)
+        · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) → oar (เสียง /ɔːr/ ไม่ใช่ o สั้น) → otter (ว่ายเหมือนตัวนาก · โฟลเดอร์ animals) · net ใช้ตาข่ายประตูฟุตบอลทั้งตัวอย่าง/phrase/คำแปล ·
+          zoom ค้นภาพลื่นสไลเดอร์ · look-alike: yell/pom-poms cheer · cubby/label/bookshelf shelf · copy/journal/doodle writing · net/volleyball net · paddle ตัด paddle (ไม่มีคู่แล้ว) → ตัวตรวจ 1,303 ข้อผ่าน
+          · ไม่ทำ: rolePlay S4 (เกม mini-role-play ข้ามการ์ดที่ไม่มี rolePlay · บท S4 ใน 13.4.2 จะไม่ใส่เกมนี้) · ภาพหายาก/มีตัวหนังสือ → ดูตอนเลือกภาพ 13.4.4 · 404 script-tag error ใน dev = ปัญหาเดิมของ not-found
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
