@@ -1911,7 +1911,7 @@
           let's = คำเดียว "lets" แบบเดิม + "let us" → lets · ฝั่งที่ได้ยินลองแบบขยายด้วย its/were/well/your/there/their
           (its okay, were here, well go, your nice = 100) · โหมดประโยคส่ง required: card.word ด้วย
           · เหลือผ่านง่ายขึ้น 1: "what's" เฉย ๆ ของวลี what's that = 81 (ขาด that คำเล็ก) · "he has happy" 87 (is/has คำเล็ก)
-- [ ] 13.3 Stage 3 Preschool – ประโยคสั้น (เริ่ม 2026-12-16 · ผู้ใช้ "ตามที่แนะนำ")
+- [x] 13.3 Stage 3 Preschool – ประโยคสั้น (เริ่ม 2026-12-16 · ผู้ใช้ "ตามที่แนะนำ" · จบ 2026-12-22: คำ 640 · บท 100 · บทสนทนา 100 + สถานที่ 6 · ภาพ 640/640 · เสียง 5,412 + rolePlay 640 · predeploy ✅ — รอผู้ใช้ push)
   แนวสอน: 100 บท = 80 บทสอน × 8 คำ (640 คำ) + บททบทวน 20 (ทุก 5 บท) · 20 หน่วย หน่วยละ 1 รูปประโยคหลัก ·
   การ์ด = คำ + ภาพ + "ประโยคสั้น" 2–7 คำตามรูปประโยคของหน่วย (ใช้ field phrase เดิม — เช่น swing → "Can I play on the swing?") ·
   exampleSentence ยังเป็นประโยคยาวมีบริบท · Say the Sentence + บทสนทนาใช้ประโยคสั้น (ขั้นโค้ดก่อนบทเรียน) · Mini Role-play = ขั้นโค้ดหลังบทสนทนา ·
@@ -2777,6 +2777,12 @@
           sleeping-bag.v3 เด็กหญิงหลับในถุงนอนส้มในเต็นท์ · git rm corner.webp, sleeping-bag.v2.webp
         · แชททดสอบรอบ 1: ผ่าน 12 คำ + เพิ่มแท็ก: last/line-up +look-alike-line ใหม่ (ภาพเข้าแถวคนท้ายยกมือ) · raise +raise-hand (ร่วม last) · trade นำเข้าหลังส่งทดสอบ → รอบ 2
         · trade (ผู้ใช้ส่งตามมา · prompt สไตล์เหมือนจริง) เด็กหญิง 2 คนแลกแผ่นสติกเกอร์ที่โต๊ะ (swap tag อยู่แล้ว +table) → needsAi ว่าง · ภาพคำศัพท์ S3 ครบ 640/640 · patient 108 KB (เกิน 60 KB คำเตือน) · media:check ผิดพลาด 0
+  - [x] 13.3.9 ปิด Stage 3: npm run predeploy + แก้ npm audit (security) — แชททดสอบผ่าน 2026-12-22 (audit 0 ทั้ง --omit=dev และเต็ม · prisma ผ่าน · บัญชีจริง: เปิดดูหน้า games/review ตัวจับเวลาเดิน ~20–30 วิ ไม่มีการเขียนอื่น)
+        · predeploy รอบแรก ❌ ข้อ 6: npm audit high 2 — mysql2 ≤ 3.24.6 (SQL injection ภายใต้ NO_BACKSLASH_ESCAPES) ที่ prisma 7.10.1 (CLI · devOptional) ดึงมา ·
+          npm audit fix --force จะถอย prisma เป็น 6.19.3 (breaking) → ใช้ package.json overrides mysql2 3.27.0 (แบบเดียวกับ effect ใน 12.x) · โปรเจกต์ใช้ postgresql ไม่ได้ใช้ mysql2
+        · หลังแก้: npm audit --omit=dev 0 · prisma validate / generate / migrate status (2 migrations up to date) ผ่าน · lockfile เปลี่ยนแค่ mysql2 + ตัด named-placeholders
+        · predeploy รอบสอง ✅ 13 ❌ 0 "push ได้" (gitleaks · build · ไม่มีค่าลับ/map ใน .next/static · dev route 404 · audit · lint · typecheck · public/ · check-assets ผิดพลาด 0) ·
+          รีสตาร์ท dev หลัง build · /th, บท 097, ui-preview → 200
 - [ ] 13.4 Stage 4
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
