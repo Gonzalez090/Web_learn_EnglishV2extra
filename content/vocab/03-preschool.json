@@ -674,7 +674,7 @@
       "audioRolePlay": "audio/roleplay/hurry.mp3",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school", "look-alike-bag", "look-alike-run"]
+      "tags": ["school", "look-alike-bag", "look-alike-run", "look-alike-hurry"]
     },
     {
       "id": "late",
@@ -1924,7 +1924,7 @@
       "audioRolePlay": "audio/roleplay/scream.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-shocked"]
+      "tags": ["feelings", "look-alike-shocked", "look-alike-yell"]
     },
     {
       "id": "stomp",
@@ -11699,7 +11699,7 @@
       "audioRolePlay": "audio/roleplay/elevator.mp3",
       "stage": 3,
       "lesson": "073-a-visit-to-the-city",
-      "tags": ["outings"]
+      "tags": ["outings", "look-alike-lift"]
     },
     {
       "id": "escalator",

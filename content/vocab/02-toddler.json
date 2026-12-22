@@ -539,7 +539,7 @@
       "audioSentenceSlow": "audio/sentences/slow/tractor.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-farm"]
     },
     {
       "id": "helicopter",
@@ -5371,7 +5371,7 @@
       "audioPhraseSlow": "audio/phrases/slow/shovel.mp3",
       "stage": 2,
       "lesson": "031-at-the-playground",
-      "tags": ["playground", "look-alike-sand"]
+      "tags": ["playground", "look-alike-sand", "look-alike-shovel"]
     },
     {
       "id": "seesaw",
@@ -6498,7 +6498,7 @@
       "audioPhraseSlow": "audio/phrases/slow/candle.mp3",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-cake", "look-alike-blowing"]
+      "tags": ["party", "look-alike-cake", "look-alike-blowing", "look-alike-candle"]
     },
     {
       "id": "present",

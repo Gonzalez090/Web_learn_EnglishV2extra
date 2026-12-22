@@ -2756,7 +2756,7 @@
       "audioSentenceSlow": "audio/sentences/slow/fast.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-run"]
     },
     {
       "id": "slow",

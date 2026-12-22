@@ -2839,6 +2839,18 @@
         · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) → look-alike กับคำเก่า: bobcat/cat (S1) cat · stuck +puddle-boots (boots S2, mud S3) · through/tunnel (S2) tunnel ·
           puffin/penguin (S3) penguin · whoosh/crash/ocean (S3) ocean-wave (แทน wave ที่เป็นโบกมือ) · thaw/ice (S2) ice · marsh/pond (S3) pond · chips +fries ·
           crunch ตัวอย่างเป็นคำนาม · perch "The birds fly down, and then they perch." → 3,411 ข้อผ่าน · ไม่แก้: moth /mɔːθ/ (สอนเป็น o สั้นได้)
+  - [x] 13.4.1d คำศัพท์บท 031–040 (+80 คำ → รวม 320) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · มีข้อเสนอรอบ 1 · หลังผ่าน: ตัวอย่าง mane เป็นสิงโตตามภาพ)
+        · บท: 031-in-the-garden · 032-garden-work · 033-under-the-trees · 034-garden-weather (พยัญชนะควบต้นคำ bl/br/cl/cr/dr/fl/fr/gl/gr/pl/sc/sl/sn/sp/st/sw/tr/tw ·
+          รูปประโยค "…, so …") · 036-once-upon-a-time (a_e) · 037-magic-forest (i_e) · 038-in-the-castle (o_e) · 039-the-magic-flute (u_e) (รูปประโยค "…, but …") · 035/040 บททบทวน
+        · ตัดคำที่เป็น substitutes ของการ์ดเก่าแล้ว (trail=path, clay=play dough, lake=pond, pile=stack, stone=rock) → trickle, cluck, mane, lime, doze ·
+          voice หญิง 38 ชาย 42 · โฟลเดอร์ภาพใหม่: stories · look-alike ใหม่: shovel (+shovel S2)
+        · ตัวตรวจใหม่: คำการ์ดที่เป็น substitutes ของการ์ดอื่น (คำพ้อง เช่น bunny=rabbit) ต้องมี look-alike ร่วม → เจอค้างจาก 13.4.1a–c 4 คู่ ·
+          แก้: fast (S1) +run (คู่ quick) · scream (S3)/yell yell · elevator (S3)/lift lift · hurry (S3)/rush hurry
+        · check-vocab-04 → 4,471 ข้อผ่าน (320 คำ) · media:check ผิดพลาด 0 (เตือน ภาพ 320 · เสียง 1,920) · /th, /games → 200
+        · แชททดสอบรอบ 1: ผ่าน (มีข้อเสนอ) → look-alike: flame/candle (S2 +candle) · stem +flower · trickle +sink (faucet/sink) · glow +butterfly (firefly) ·
+          plow/tractor (S2 +farm) · bride +crown · frost +cold · mane ค้นภาพแผงคอสิงโต +lion · doze +in-bed (nap) · joke +funny · tube +art · throne +crown ·
+          scarecrow +bird · twig/stick stick · gravel/rock rock · plot +farm · slippery +puddle-boots · sprout +hand (seed) ·
+          phrase: cave "…, but I am not scared." · stove "…, but the soup is not ready." · tube "…lots of paint." · duke คำอ่าน "ดูค" → 4,489 ข้อผ่าน
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
