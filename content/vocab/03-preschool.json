@@ -2524,7 +2524,7 @@
       "audioRolePlay": "audio/roleplay/neck.mp3",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body", "look-alike-giraffe"]
+      "tags": ["body", "look-alike-giraffe", "look-alike-neck"]
     },
     {
       "id": "chin",

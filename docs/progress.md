@@ -2851,6 +2851,18 @@
           plow/tractor (S2 +farm) · bride +crown · frost +cold · mane ค้นภาพแผงคอสิงโต +lion · doze +in-bed (nap) · joke +funny · tube +art · throne +crown ·
           scarecrow +bird · twig/stick stick · gravel/rock rock · plot +farm · slippery +puddle-boots · sprout +hand (seed) ·
           phrase: cave "…, but I am not scared." · stove "…, but the soup is not ready." · tube "…lots of paint." · duke คำอ่าน "ดูค" → 4,489 ข้อผ่าน
+  - [x] 13.4.1e คำศัพท์บท 041–050 (+80 คำ → รวม 400) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · รอบ 1 เจอ sail พ้องเสียง sale)
+        · บท: 041-rocket-trip · 042-sky-and-weather · 043-at-night · 044-sea-and-shore (ee 18 / ea 22 · รูปประโยค "… because …") ·
+          046-city-streets · 047-busy-workers · 048-harbor-and-airport · 049-city-park (ai 13 / ay 14 / oa 13 · รูปประโยค "… and …") · 045/050 บททบทวน
+          (นับจริง ee 19 / ea 21 — seaweed ตั้ง ee)
+        · ตัดคำที่เป็น substitutes ของการ์ดเก่า (road=street, pail=bucket, afraid=scared) และคำพ้องเสียงที่ระบบฟังแยกไม่ได้ (peak=peek, tail=tale, coast≈shore)
+          → railway, trailer, railing, sprain, teepee, hail, tugboat · voice หญิง 39 ชาย 41
+        · look-alike ใหม่: seal (+whisker), truck (+truck S2), neck (+neck S3)
+        · check-vocab-04 → 5,549 ข้อผ่าน (400 คำ) · media:check ผิดพลาด 0 (เตือน ภาพ 400 · เสียง 2,400) · /th, /games → 200
+        · แชททดสอบรอบ 1: ❌ sail พ้องเสียง sale (S3) → sailboat · ตัวตรวจเพิ่มรายการคำพ้องเสียง (HOMOPHONES ~45 คู่) ·
+          look-alike: leak +sink · soak/wet (S1 +wet) · heat +sun · speak +singing · hail +cold · sprain +foot (ankle) · x-ray +doctor ·
+          painter +climb (ladder) · eel +reptile (snake) · seat +bench · sheet +towel (blanket) · bait +hook · seaweed +fish ·
+          seaweed phrase "Fish hide in the seaweed because it is safe." (ตรงกับภาพใต้น้ำ) → 5,568 ข้อผ่าน
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

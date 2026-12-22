@@ -928,7 +928,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wet.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-wet"]
     },
     {
       "id": "dry",
