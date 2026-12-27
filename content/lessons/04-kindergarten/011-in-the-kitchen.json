@@ -1,0 +1,12 @@
+{
+  "slug": "011-in-the-kitchen",
+  "stage": 4,
+  "number": 11,
+  "kind": "lesson",
+  "title": {"th": "ผู้ช่วยในครัว", "en": "Kitchen helper"},
+  "situation": {"th": "ลูกช่วยแม่ในครัว หยิบกระป๋องจากตู้เก็บอาหาร บดมันฝรั่ง ตีไข่ แล้วเทแป้งผสมลงกระทะ", "en": "The child helps Mom in the kitchen, grabbing a tin can from the pantry, mashing potatoes, scrambling eggs and pouring batter into a pan."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["saucepan", "pantry", "cabinet", "tin-can", "mash", "snap", "grab", "flatten", "scramble", "batter"],
+  "games": ["read-and-pick-picture", "phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

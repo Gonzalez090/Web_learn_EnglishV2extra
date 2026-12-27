@@ -29,7 +29,7 @@ export type VocabCardData = {
    * ประโยคฝึกของการ์ด Stage 3+ (field phrase = ประโยคสั้นตามรูปประโยคของหน่วย · 13.3.1g · Stage 4 = ประโยคต่อเนื่องมีคำเชื่อม · 13.4.2a)
    * เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้แทนประโยคตัวอย่างยาว — อ่านผ่าน sentencePrompt()
    */
-  practiceSentence?: { en: string; audio?: string; audioSlow?: string };
+  practiceSentence?: { en: string; audio?: string; audioSlow?: string; /** ประโยคต่อเนื่องมีคำเชื่อม (Stage 4+) — การ์ดใช้หัวข้อ "ประโยค" แทน "ประโยคสั้น" */ linked?: boolean };
   /**
    * Mini Role-play (13.3.6a): ตัวละครพูด en ก่อน แล้วผู้เรียนตอบด้วย phrase ของการ์ด · speaker.name จาก characters.json
    * acceptedAnswers = คำตอบอื่นที่ยอมรับ · audio = เสียงตัวละคร (audioRolePlay · 13.3.5b — ยังไม่สร้าง = ไม่มี)
@@ -87,7 +87,14 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
     ...(word.phrase ? { phrase: word.phrase } : {}),
     ...(word.phonicsFocus ? { phonicsFocus: word.phonicsFocus } : {}),
     ...(word.phrase && word.stage >= SENTENCE_PHRASE_FROM_STAGE
-      ? { practiceSentence: { en: word.phrase.en, audio: word.audioPhrase, audioSlow: word.audioPhraseSlow } }
+      ? {
+          practiceSentence: {
+            en: word.phrase.en,
+            audio: word.audioPhrase,
+            audioSlow: word.audioPhraseSlow,
+            ...(word.stage >= LINKED_SENTENCE_FROM_STAGE ? { linked: true } : {}),
+          },
+        }
       : {}),
     ...(word.rolePlay
       ? {
@@ -107,6 +114,8 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
 
 /** stage แรกที่ field phrase เป็นประโยค (spec "ข้อมูลคำศัพท์" · ผู้ใช้เลือก 2026-12-16) — Stage 2 เป็นวลีสองคำ ไม่ใช่ประโยค · Stage 4 = ประโยคต่อเนื่อง (13.4.2a) */
 const SENTENCE_PHRASE_FROM_STAGE = 3;
+/** stage แรกที่ phrase เป็นประโยคต่อเนื่องมีคำเชื่อม 5–10 คำ (13.4.1) */
+const LINKED_SENTENCE_FROM_STAGE = 4;
 
 /** ประโยคที่เกมประโยคใช้: ประโยคของการ์ด Stage 3+ ถ้ามี · ไม่งั้นประโยคตัวอย่าง (เดิม) */
 export function sentencePrompt(card: Pick<VocabCardData, "exampleSentence" | "audio" | "practiceSentence">): {

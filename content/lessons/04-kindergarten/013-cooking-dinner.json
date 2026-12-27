@@ -1,0 +1,12 @@
+{
+  "slug": "013-cooking-dinner",
+  "stage": 4,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "ทำอาหารเย็น", "en": "Cooking dinner"},
+  "situation": {"th": "พ่อกับลูกทำอาหารเย็น หุงข้าวหอมมะลิ ทอดปลาแซลมอน ผัดกะหล่ำปลี และต้มมักกะโรนี", "en": "Dad and the child cook dinner together: jasmine rice, fried salmon, stir-fried cabbage and a pot of macaroni."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["ham", "salmon", "clam", "catfish", "macaroni", "cabbage", "radish", "asparagus", "yam", "jasmine-rice"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

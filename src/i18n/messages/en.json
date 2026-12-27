@@ -292,6 +292,7 @@
     "hideText": "Hide word",
     "exampleSentence": "Example sentence",
     "shortSentence": "Short sentence",
+    "linkedSentence": "Sentence",
     "twoWordPhrase": "Two-word phrase"
   },
   "speech": {
@@ -352,7 +353,9 @@
     "words": "{count, plural, one {# word} other {# words}}",
     "skills": {
       "LISTEN": "Listen",
-      "SPEAK": "Speak"
+      "SPEAK": "Speak",
+      "READ": "Read",
+      "WRITE": "Write"
     },
     "start": "Start lesson",
     "notReady": "This lesson isn't ready yet. We're preparing the content.",

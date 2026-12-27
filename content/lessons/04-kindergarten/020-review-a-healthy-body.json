@@ -1,0 +1,13 @@
+{
+  "slug": "020-review-a-healthy-body",
+  "stage": 4,
+  "number": 20,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สุขภาพดีทุกวัน", "en": "Review: a healthy body"},
+  "situation": {"th": "ทบทวนคำจากบท 16–19 ตอนเล่นเป็นหมอตรวจตุ๊กตาหมีที่โรงพยาบาลของเล่น", "en": "Review words from lessons 16–19 while playing doctor and checking a teddy bear at the toy hospital."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["chest", "belly-button", "skeleton", "freckles", "lips", "hip", "skin", "fist", "pinky", "dimple", "sense", "smell", "fresh", "blink", "wink", "whisper", "sniff", "tickle", "itchy", "eyelid", "hiccup", "dizzy", "shiver", "pill", "clinic", "bless-you", "well", "temperature", "stethoscope", "inhaler", "fingernail", "clippers", "fit", "lift", "chin-up", "bend", "flex", "step", "energy", "grin"],
+  "reviewOf": ["016-body-parts", "017-five-senses", "018-feeling-sick", "019-healthy-habits"],
+  "games": ["read-and-pick-picture", "listen-and-pick-scene", "phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -292,6 +292,7 @@
     "hideText": "ซ่อนคำ",
     "exampleSentence": "ประโยคตัวอย่าง",
     "shortSentence": "ประโยคสั้น",
+    "linkedSentence": "ประโยค",
     "twoWordPhrase": "วลีสองคำ"
   },
   "speech": {
@@ -352,7 +353,9 @@
     "words": "{count} คำ",
     "skills": {
       "LISTEN": "ฟัง",
-      "SPEAK": "พูด"
+      "SPEAK": "พูด",
+      "READ": "อ่าน",
+      "WRITE": "เขียน"
     },
     "start": "เริ่มเรียน",
     "notReady": "บทนี้ยังเปิดเรียนไม่ได้ — กำลังเตรียมเนื้อหา",

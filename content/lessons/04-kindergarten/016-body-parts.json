@@ -1,0 +1,12 @@
+{
+  "slug": "016-body-parts",
+  "stage": 4,
+  "number": 16,
+  "kind": "lesson",
+  "title": {"th": "ส่วนต่างๆ ของร่างกาย", "en": "Parts of my body"},
+  "situation": {"th": "ดูโครงกระดูกจำลองในห้องเรียน แล้วชี้สะดือ ลักยิ้ม และกระบนหน้าของตัวเอง", "en": "The children look at a model skeleton in class, then point to their own belly buttons, dimples and freckles."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["chest", "belly-button", "skeleton", "freckles", "lips", "hip", "skin", "fist", "pinky", "dimple"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "phonics-sound", "tap-the-picture", "say-it"]
+}

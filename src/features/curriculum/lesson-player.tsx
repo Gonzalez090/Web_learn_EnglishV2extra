@@ -3,6 +3,7 @@
 import {
   ArrowLeftIcon,
   ArrowRightIcon,
+  BookOpenIcon,
   CheckIcon,
   ClockIcon,
   EarIcon,
@@ -11,6 +12,7 @@ import {
   LockIcon,
   LogOutIcon,
   MicIcon,
+  PencilLineIcon,
   PlayIcon,
   WholeWordIcon,
   XIcon,
@@ -95,7 +97,9 @@ export type LessonPlayerProps = {
   exitHref?: string;
 };
 
-const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon } as const;
+const SKILL_ICON = { LISTEN: EarIcon, SPEAK: MicIcon, READ: BookOpenIcon, WRITE: PencilLineIcon } as const;
+/** ทักษะที่ฝึกผ่านตัวหนังสือบนการ์ดและเกม (ไม่มีส่วนแยกในหน้าบท) — แสดงเป็นชิปด้วยให้เห็นว่าบทนี้ฝึกอ่าน/เขียน (Stage 4+ · 13.4.2b) */
+const CARD_AND_GAME_SKILLS = ["READ", "WRITE"] as const;
 
 /** ระยะเผื่อเหนือแถบปุ่มติดล่าง (px) ตอนเลื่อนหา element ที่ได้ focus */
 const STICKY_BAR_SCROLL_GAP = 16;
@@ -397,7 +401,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
           <ul className="flex flex-wrap gap-2 text-base">
             <InfoChip icon={<ClockIcon aria-hidden />}>{t("minutes", { count: props.minutes })}</InfoChip>
             <InfoChip icon={<WholeWordIcon aria-hidden />}>{t("words", { count: cards.length })}</InfoChip>
-            {lessonSectionsOf(steps).map((skill) => {
+            {[...lessonSectionsOf(steps), ...CARD_AND_GAME_SKILLS.filter((skill) => props.skills.includes(skill))].map((skill) => {
               const Icon = SKILL_ICON[skill];
               return (
                 <InfoChip key={skill} icon={<Icon aria-hidden />}>

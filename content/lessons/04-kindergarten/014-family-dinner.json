@@ -1,0 +1,12 @@
+{
+  "slug": "014-family-dinner",
+  "stage": 4,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "มื้อเย็นพร้อมหน้า", "en": "Family dinner"},
+  "situation": {"th": "ทั้งครอบครัวกินผัดไทยด้วยกัน คุยเรื่องของวันนี้ น้องนั่งตักแม่ และทุกคนขอบคุณสำหรับอาหาร", "en": "The whole family eats pad thai together and chats about the day; the little sister sits on Mom's lap, and everyone is thankful for the food."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["hash-brown", "half", "pad-thai", "cashew", "fancy", "thankful", "chat", "lap", "tablet", "bland"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

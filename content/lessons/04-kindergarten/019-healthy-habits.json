@@ -1,0 +1,12 @@
+{
+  "slug": "019-healthy-habits",
+  "stage": 4,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "นิสัยดีต่อสุขภาพ", "en": "Healthy habits"},
+  "situation": {"th": "ตัดเล็บให้สั้น ก้มตัวยืดเส้น ยกของเบาๆ และโหนบาร์ ทำให้ร่างกายแข็งแรงและมีพลังทั้งวัน", "en": "Cutting fingernails short, bending and stretching, lifting light things and doing chin-ups keep the body fit and full of energy."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["fingernail", "clippers", "fit", "lift", "chin-up", "bend", "flex", "step", "energy", "grin"],
+  "games": ["memory-cards", "phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

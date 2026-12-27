@@ -1,0 +1,13 @@
+{
+  "slug": "015-review-food-and-kitchen",
+  "stage": 4,
+  "number": 15,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อาหารและครัว", "en": "Review: food and the kitchen"},
+  "situation": {"th": "ทบทวนคำจากบท 11–14 ตอนเล่นเปิดร้านอาหารจำลองกับเพื่อน", "en": "Review words from lessons 11–14 while playing pretend restaurant with a friend."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["saucepan", "pantry", "cabinet", "tin-can", "mash", "snap", "grab", "flatten", "scramble", "batter", "mango", "mangosteen", "rambutan", "jackfruit", "dragon-fruit", "passion-fruit", "tangerine", "cantaloupe", "cranberry", "tamarind", "ham", "salmon", "clam", "catfish", "macaroni", "cabbage", "radish", "asparagus", "yam", "jasmine-rice", "hash-brown", "half", "pad-thai", "cashew", "fancy", "thankful", "chat", "lap", "tablet", "bland"],
+  "reviewOf": ["011-in-the-kitchen", "012-fruit-bowl", "013-cooking-dinner", "014-family-dinner"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "phonics-sound", "tap-the-picture", "say-it"]
+}

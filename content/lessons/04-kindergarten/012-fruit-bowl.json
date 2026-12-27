@@ -1,0 +1,12 @@
+{
+  "slug": "012-fruit-bowl",
+  "stage": 4,
+  "number": 12,
+  "kind": "lesson",
+  "title": {"th": "ชามผลไม้", "en": "The fruit bowl"},
+  "situation": {"th": "ไปตลาดผลไม้กับยาย ชิมมะม่วง มังคุด เงาะ ขนุน และแก้วมังกร แล้วจัดใส่ชามผลไม้", "en": "At the fruit market with Grandma, the child tastes mango, mangosteen, rambutan, jackfruit and dragon fruit, then fills the fruit bowl."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["mango", "mangosteen", "rambutan", "jackfruit", "dragon-fruit", "passion-fruit", "tangerine", "cantaloupe", "cranberry", "tamarind"],
+  "games": ["phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

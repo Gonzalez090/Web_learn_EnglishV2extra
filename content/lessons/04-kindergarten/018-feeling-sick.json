@@ -1,0 +1,12 @@
+{
+  "slug": "018-feeling-sick",
+  "stage": 4,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "ไปหาหมอที่คลินิก", "en": "A visit to the clinic"},
+  "situation": {"th": "ลูกสะอึกและเวียนหัว แม่พาไปคลินิก คุณหมอวัดไข้ ฟังเสียงด้วยหูฟัง และให้กินยาเม็ด", "en": "The child has hiccups and feels dizzy, so Mom takes the child to the clinic; the doctor takes a temperature, listens with a stethoscope and gives a pill."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["hiccup", "dizzy", "shiver", "pill", "clinic", "bless-you", "well", "temperature", "stethoscope", "inhaler"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"]
+}

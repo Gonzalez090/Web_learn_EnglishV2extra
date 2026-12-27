@@ -1,0 +1,12 @@
+{
+  "slug": "017-five-senses",
+  "stage": 4,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "ประสาทสัมผัสทั้งห้า", "en": "The five senses"},
+  "situation": {"th": "เล่นเกมประสาทสัมผัส ดมดอกไม้สด กระซิบบอกเพื่อน กะพริบตา และจั๊กจี้กันจนหัวเราะ", "en": "The children play a senses game: they sniff fresh flowers, whisper to a friend, blink and wink, and tickle each other until they laugh."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["sense", "smell", "fresh", "blink", "wink", "whisper", "sniff", "tickle", "itchy", "eyelid"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "read-and-pick-picture", "say-it"]
+}

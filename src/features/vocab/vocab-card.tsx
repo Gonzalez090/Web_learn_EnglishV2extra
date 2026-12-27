@@ -44,8 +44,8 @@ export function VocabCard({
   // โหมดซ่อน: ชื่อปุ่มฟัง (aria-label + tooltip) และ alt ของภาพต้องไม่เฉลยคำ/ประโยค
   const wordLabel = showText ? card.word : t("hiddenWord");
   const sentenceLabel = showText ? card.exampleSentence.en : t("exampleSentence");
-  // Stage 3+ = ประโยคฝึก (practiceSentence · Stage 4 ประโยคต่อเนื่อง) · Stage 2 = วลีสองคำ
-  const phraseTitle = card.practiceSentence ? t("shortSentence") : t("twoWordPhrase");
+  // Stage 4+ = ประโยคต่อเนื่อง · Stage 3 = ประโยคสั้น (practiceSentence) · Stage 2 = วลีสองคำ
+  const phraseTitle = card.practiceSentence?.linked ? t("linkedSentence") : card.practiceSentence ? t("shortSentence") : t("twoWordPhrase");
   const phraseLabel = showText && card.phrase ? card.phrase.en : phraseTitle;
 
   return (
