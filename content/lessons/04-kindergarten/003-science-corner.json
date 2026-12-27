@@ -1,0 +1,12 @@
+{
+  "slug": "003-science-corner",
+  "stage": 4,
+  "number": 3,
+  "kind": "lesson",
+  "title": {"th": "มุมวิทยาศาสตร์", "en": "The science corner"},
+  "situation": {"th": "ที่มุมวิทยาศาสตร์ เด็กๆ ดูปลาทองกับหนูแกสบี้ รอลูกไก่ฟักออกจากไข่ แล้ววาดสิ่งที่เห็นลงสมุดบันทึก", "en": "At the science corner, the children watch the goldfish and the guinea pig, wait for a chick to hatch, and draw what they see in a journal."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["goldfish", "guinea-pig", "globe", "hen", "hatch", "hive", "insect", "inch", "jar", "journal"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

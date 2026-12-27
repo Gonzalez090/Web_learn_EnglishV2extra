@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-sports-and-moving",
+  "stage": 4,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: กีฬาและการเคลื่อนไหว", "en": "Review: sports and moving"},
+  "situation": {"th": "ทบทวนคำจากบท 6–9 ตอนเล่าเรื่องวันกีฬาสีให้ยายฟังทางวิดีโอคอล", "en": "Review words from lessons 6–9 while telling Grandma about sports day on a video call."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["net", "nod", "obstacle-course", "otter", "paddle", "pedal", "push-up", "player", "point", "pom-poms", "quick", "race", "racket", "referee", "relay", "score", "somersault", "sit-up", "skip", "stopwatch", "tennis", "trophy", "tiptoe", "tug-of-war", "teammate", "target", "track", "upside-down", "uphill", "volleyball", "warm-up", "wobble", "wiggle", "waddle", "winner", "yoga", "yell", "zigzag", "zip-line", "zoom"],
+  "reviewOf": ["006-sports-day", "007-on-your-marks", "008-team-games", "009-move-and-wiggle"],
+  "games": ["listen-and-pick-scene", "phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

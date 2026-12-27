@@ -1,0 +1,12 @@
+{
+  "slug": "006-sports-day",
+  "stage": 4,
+  "number": 6,
+  "kind": "lesson",
+  "title": {"th": "วันกีฬาสี", "en": "Sports day"},
+  "situation": {"th": "วันกีฬาสีที่โรงเรียน มาสคอตนากพยักหน้าทักทาย เด็กๆ เชียร์ด้วยพู่ วิ่งผ่านด่านอุปสรรค วิดพื้น แล้วแข่งปั่นจักรยานกับพายเรือ", "en": "On school sports day, the otter mascot nods hello, and the children cheer with pom-poms, run the obstacle course, do push-ups and race on bikes and in paddle boats."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["net", "nod", "obstacle-course", "otter", "paddle", "pedal", "push-up", "player", "point", "pom-poms"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "phonics-sound", "sound-memory", "tap-the-picture", "say-it"]
+}

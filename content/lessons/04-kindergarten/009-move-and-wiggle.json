@@ -1,0 +1,12 @@
+{
+  "slug": "009-move-and-wiggle",
+  "stage": 4,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "ขยับตัวกันเถอะ", "en": "Move and wiggle"},
+  "situation": {"th": "อบอุ่นร่างกายก่อนเล่น ทำท่าโยคะ วิ่งซิกแซก แล้วโหนสลิงลงจากเนิน", "en": "The children warm up, try yoga poses, run in a zigzag and ride the zip line down the hill."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["warm-up", "wobble", "wiggle", "waddle", "winner", "yoga", "yell", "zigzag", "zip-line", "zoom"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "memory-cards"]
+}

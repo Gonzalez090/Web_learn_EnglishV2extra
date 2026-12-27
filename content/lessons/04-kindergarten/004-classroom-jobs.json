@@ -1,0 +1,12 @@
+{
+  "slug": "004-classroom-jobs",
+  "stage": 4,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "หน้าที่ในห้องเรียน", "en": "Classroom jobs"},
+  "situation": {"th": "วันนี้ลูกได้เป็นหัวแถว เพื่อนๆ ช่วยกันติดป้ายชื่อของ ปูเสื่อ และให้เพื่อนยืมอุปกรณ์", "en": "Today the child is the line leader, and the friends help label things, lay out the mats and lend each other supplies."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["keyboard", "kit", "keep", "label", "lend", "line-leader", "mat", "math", "mistake", "middle"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

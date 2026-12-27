@@ -1,0 +1,12 @@
+{
+  "slug": "007-on-your-marks",
+  "stage": 4,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "เข้าที่ ระวัง ไป!", "en": "On your marks"},
+  "situation": {"th": "แข่งวิ่งผลัดที่สนาม กรรมการจับเวลาด้วยนาฬิกาจับเวลาและนับคะแนนของแต่ละทีม", "en": "At the relay race on the field, the referee times each run with a stopwatch and keeps the score for every team."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["quick", "race", "racket", "referee", "relay", "score", "somersault", "sit-up", "skip", "stopwatch"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "read-and-pick-picture", "tap-the-picture", "say-it"]
+}

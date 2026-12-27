@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-open-house",
+  "stage": 4,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วันเปิดบ้านอนุบาล", "en": "Review: open house day"},
+  "situation": {"th": "ทบทวนคำจากบท 1–4 ตอนพาพ่อแม่เดินชมห้องเรียนในวันเปิดบ้านของโรงเรียน", "en": "Review words from lessons 1–4 while showing Mom and Dad around the classroom on the school's open house day."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["abacus", "add", "absent", "badge", "bookshelf", "bookmark", "buddy", "cubby", "computer", "copy", "dot", "doodle", "dip", "decorate", "envelope", "edge", "feather", "frame", "flag", "foil", "goldfish", "guinea-pig", "globe", "hen", "hatch", "hive", "insect", "inch", "jar", "journal", "keyboard", "kit", "keep", "label", "lend", "line-leader", "mat", "math", "mistake", "middle"],
+  "reviewOf": ["001-my-kindergarten-room", "002-art-corner", "003-science-corner", "004-classroom-jobs"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "listen-and-pick-scene", "phonics-sound", "sound-memory", "tap-the-picture", "say-it"]
+}

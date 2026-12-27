@@ -26,7 +26,7 @@ export type VocabCardData = {
   /** วลีสองคำของการ์ด (Stage 2 บท 11–40) — เกม Two-Word Talk ให้ฟังแล้วพูดวลีนี้ */
   phrase?: { en: string; th: string; thaiPhonetic: string };
   /**
-   * ประโยคสั้นของการ์ด Stage 3 (field phrase ของคำ Stage 3 = ประโยคสั้นตามรูปประโยคของหน่วย · 13.3.1g)
+   * ประโยคฝึกของการ์ด Stage 3+ (field phrase = ประโยคสั้นตามรูปประโยคของหน่วย · 13.3.1g · Stage 4 = ประโยคต่อเนื่องมีคำเชื่อม · 13.4.2a)
    * เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้แทนประโยคตัวอย่างยาว — อ่านผ่าน sentencePrompt()
    */
   practiceSentence?: { en: string; audio?: string; audioSlow?: string };
@@ -86,7 +86,7 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
     },
     ...(word.phrase ? { phrase: word.phrase } : {}),
     ...(word.phonicsFocus ? { phonicsFocus: word.phonicsFocus } : {}),
-    ...(word.phrase && word.stage === SHORT_SENTENCE_STAGE
+    ...(word.phrase && word.stage >= SENTENCE_PHRASE_FROM_STAGE
       ? { practiceSentence: { en: word.phrase.en, audio: word.audioPhrase, audioSlow: word.audioPhraseSlow } }
       : {}),
     ...(word.rolePlay
@@ -105,10 +105,10 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
   };
 }
 
-/** stage ที่ field phrase เป็น "ประโยคสั้น" (spec "ข้อมูลคำศัพท์" · ผู้ใช้เลือก 2026-12-16) — Stage 2 เป็นวลีสองคำ ไม่ใช่ประโยค */
-const SHORT_SENTENCE_STAGE = 3;
+/** stage แรกที่ field phrase เป็นประโยค (spec "ข้อมูลคำศัพท์" · ผู้ใช้เลือก 2026-12-16) — Stage 2 เป็นวลีสองคำ ไม่ใช่ประโยค · Stage 4 = ประโยคต่อเนื่อง (13.4.2a) */
+const SENTENCE_PHRASE_FROM_STAGE = 3;
 
-/** ประโยคที่เกมประโยคใช้: ประโยคสั้นของการ์ด Stage 3 ถ้ามี · ไม่งั้นประโยคตัวอย่าง (เดิม) */
+/** ประโยคที่เกมประโยคใช้: ประโยคของการ์ด Stage 3+ ถ้ามี · ไม่งั้นประโยคตัวอย่าง (เดิม) */
 export function sentencePrompt(card: Pick<VocabCardData, "exampleSentence" | "audio" | "practiceSentence">): {
   en: string;
   audio?: string;

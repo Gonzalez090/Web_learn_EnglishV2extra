@@ -2903,6 +2903,18 @@
         · เลี่ยง: name tag (= badge ที่มีแล้ว) · glue stick (ภาพ glue เป็นกาวแท่ง) · try (substitute ของ taste) · goodbye (substitute ของ bye) · voice หญิง 38 ชาย 42
         · look-alike ใหม่: key (+key S2 ↔ keychain/padlock) · science-test (+test ↔ experiment) · คำใหม่ใช้กลุ่มเดิม (car, boat, airplane, paper, crayon, card, playground …)
         · check-vocab-04 → 8,892 ข้อผ่าน (640 คำ) · tsc + lint ผ่าน · media:check ผิดพลาด 0 (เตือน เสียง 3,840) · /th, /th/games, Stage 3, ui-preview → 200
+  - [x] 13.4.2a บทเรียน Stage 4 บท 001–010 (content/lessons/04-kindergarten/ 10 ไฟล์) + เกมประโยค S4 ใช้ phrase (โค้ด) — แชททดสอบผ่าน 2026-12-27 (รอบ 1 · S1–2 ไม่มี practiceSentence · S3/S4 = phrase · บัญชีจริงไม่ได้เขียน)
+        · บทสอน 7 นาที 10 คำ · บททบทวน 005/010 8 นาที 40 คำ + reviewOf · skills LISTEN SPEAK READ (บท 61+ เพิ่ม WRITE)
+        · เกมที่ตั้งใจ (ตำแหน่งในหน่วย): บท 1–60 ① phonics-sound ② read-and-pick-picture ③ say-the-sentence ④ memory-cards ⑤ ทบทวน listen-and-pick-scene + phonics-sound ·
+          บท 61–80 ① word-builder ② phonics-sound ③ type-the-word ④ say-the-sentence ⑤ ทบทวน memory-cards + type-the-word · ไม่ใช้ mini-role-play (การ์ด S4 ไม่มี rolePlay) / two-word-talk
+        · บท: 001 ห้องเรียนอนุบาลของฉัน · 002 มุมศิลปะ · 003 มุมวิทยาศาสตร์ · 004 หน้าที่ในห้องเรียน · 005 ทบทวน: วันเปิดบ้านอนุบาล ·
+          006 วันกีฬาสี · 007 เข้าที่ ระวัง ไป! · 008 เกมเป็นทีม · 009 ขยับตัวกันเถอะ · 010 ทบทวน: กีฬาและการเคลื่อนไหว
+        · โค้ด: vocab-card-data practiceSentence จาก phrase ตั้งแต่ Stage 3 ขึ้นไป (เดิมเฉพาะ Stage 3 → S4 เกมประโยคจะใช้ประโยคตัวอย่างยาวแทนประโยคต่อเนื่อง) · spec "ข้อมูลคำศัพท์" เพิ่ม Stage 4
+        · generator gen-lessons-04 + ตัวตรวจ check-lessons-04 (scratchpad · lessonSchema / registry / planGameWords จริง): schema · vocab = คำของบท · บททบทวน 40 คำ ·
+          skills ตามบท · เกมที่เล่นจริงตรงที่ตั้งใจ · ครอบคลุมทุกคำ · situation/ชื่อบทไม่ซ้ำ S1–4 → 482 ข้อผ่าน
+        · ข้อเสนอแชททดสอบ: (3 · ข้อความ · แก้แล้วไม่ต้องรอบ 2) situation 006 ไม่พูดถึง otter/nod/paddle/pedal → "มาสคอตนากพยักหน้าทักทาย … แข่งปั่นจักรยานกับพายเรือ" ·
+          (1 · UI → ทำใน 13.4.2b) หัวข้อการ์ด S4 "ประโยคสั้น" → "ประโยค" สำหรับ stage ≥ 4 · (2 · UI → 13.4.2b) ชิปทักษะหน้าบทมีแค่ ฟัง/พูด → เพิ่ม "อ่าน" (และ "เขียน" บท 61+)
+        · tsc + lint ผ่าน · media:check ผิดพลาด 0 · /th/stage/04-kindergarten, /en/…, บท 001/005/010 → 200 · บท 011 → 404 · Stage 3, /games, ui-preview, image-picker → 200
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

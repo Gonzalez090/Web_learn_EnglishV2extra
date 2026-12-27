@@ -1,0 +1,12 @@
+{
+  "slug": "001-my-kindergarten-room",
+  "stage": 4,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "ห้องเรียนอนุบาลของฉัน", "en": "My kindergarten room"},
+  "situation": {"th": "วันแรกในห้องอนุบาล ครูพาดูชั้นหนังสือ ช่องเก็บของ ลูกคิด และคอมพิวเตอร์ของห้อง แล้วให้จับคู่บัดดี้", "en": "On the first day in the kindergarten room, the teacher shows the bookshelf, the cubbies, the abacus and the class computer, then gives everyone a buddy."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["abacus", "add", "absent", "badge", "bookshelf", "bookmark", "buddy", "cubby", "computer", "copy"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -192,6 +192,8 @@ imageId, searchQuery (คำค้นภาพ ถ้าต่างจาก wo
 audioWord, audioWordSlow, audioSentence, audioSentenceSlow, stage, lesson, tags
 phrase (ไม่บังคับ — วลีสองคำแบบเด็กเจ้าของภาษา Stage 2 บท 11–40 เช่น yogurt → "more yogurt": en, th, thaiPhonetic) + audioPhrase, audioPhraseSlow
   · Stage 3 (ผู้ใช้เลือก 2026-12-16): phrase = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย เช่น swing → "Can I play on the swing?" (บทละ 8 คำ)
+  · Stage 4 (13.4.1): phrase = ประโยคต่อเนื่อง 5–10 คำ มีคำเชื่อม (and / but / because / so / then) เช่น boil → "The water is boiling, so don't touch the pot." (บทละ 10 คำ) ·
+    Stage 3+ เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้ phrase แทนประโยคตัวอย่าง (13.4.2a)
 rolePlay (ไม่บังคับ · ต้องมี phrase — Mini Role-play Stage 3 · ผู้ใช้เลือก 2026-12-17): ประโยคที่ตัวละครพูดก่อน แล้วผู้เรียนตอบด้วย phrase
   { characterId (characters.json), en, th, thaiPhonetic, acceptedAnswers[] (มีคำการ์ด) } เช่น lemonade → Chloe "What would you like?"
 phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอักษร/กลุ่มเสียงที่เกม Phonics Sound ถาม เช่น b, sh, ee, igh, a_e (สระยาว e ท้าย) · ต้องอยู่ในคำ

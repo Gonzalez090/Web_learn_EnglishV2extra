@@ -1,0 +1,12 @@
+{
+  "slug": "008-team-games",
+  "stage": 4,
+  "number": 8,
+  "kind": "lesson",
+  "title": {"th": "เกมเป็นทีม", "en": "Team games"},
+  "situation": {"th": "เล่นชักเย่อกับเพื่อนร่วมทีม ตีวอลเลย์บอล และยิงเป้าเพื่อชิงถ้วยรางวัล", "en": "The children play tug-of-war with their teammates, hit a volleyball and aim at a target to win a trophy."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["tennis", "trophy", "tiptoe", "tug-of-war", "teammate", "target", "track", "upside-down", "uphill", "volleyball"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

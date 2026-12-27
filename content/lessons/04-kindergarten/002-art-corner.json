@@ -1,0 +1,12 @@
+{
+  "slug": "002-art-corner",
+  "stage": 4,
+  "number": 2,
+  "kind": "lesson",
+  "title": {"th": "มุมศิลปะ", "en": "The art corner"},
+  "situation": {"th": "ที่มุมศิลปะ ลูกจุ่มพู่กันวาดจุด แปะขนนกกับฟอยล์ตกแต่งรูป แล้วใส่กรอบไปให้แม่", "en": "In the art corner, the child dips a brush to paint dots, decorates the picture with feathers and foil, and puts it in a frame for Mom."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["dot", "doodle", "dip", "decorate", "envelope", "edge", "feather", "frame", "flag", "foil"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
