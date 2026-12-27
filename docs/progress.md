@@ -2795,7 +2795,7 @@
   041–045 ee/ea · อวกาศและท้องฟ้า · 046–050 ai/ay/oa · เมืองและงาน · 051–055 ar/or/er · เสื้อผ้าและเครื่องแต่งกาย ·
   056–060 sight words ในประโยค · ดนตรีและศิลปะ · 061–065 -ing/-ed (เริ่มเขียนคำ) · วิทยาศาสตร์ง่ายๆ · 066–070 พหูพจน์ -s/-es · วันสำคัญและฤดูกาล ·
   071–075 คำประสม (sunflower, raincoat) · เดินทางท่องเที่ยว · 076–080 ทบทวนทุกเสียง · เตรียมขึ้นประถม
-  ลำดับงาน: 13.4.0 field phonicsFocus + เกม Phonics Sound (โค้ด · ขั้นเสี่ยง schema) → 13.4.1 คำศัพท์ (a–g ขั้นละ ~10 บท) → 13.4.2 บทเรียน → 13.4.3 บทสนทนา + สถานที่ที่ปลดล็อก S4 →
+  ลำดับงาน: 13.4.0 field phonicsFocus + เกม Phonics Sound (โค้ด · ขั้นเสี่ยง schema) → 13.4.1 คำศัพท์ (a–h ขั้นละ ~10 บท) → 13.4.2 บทเรียน → 13.4.3 บทสนทนา + สถานที่ที่ปลดล็อก S4 →
   13.4.4 ภาพ → 13.4.5 เสียง → ปิด stage (predeploy)
   เกม S4 ที่มีแล้ว (ทำในเฟส 7): read-and-pick-picture · memory-cards · word-builder · type-the-word · ขาด phonics-sound
   - [x] 13.4.0 field phonicsFocus + เกม Phonics Sound (โค้ด · ขั้นเสี่ยง — ผู้ใช้ tag before-13.4.0 แล้ว) — แชททดสอบผ่าน 2026-12-22 (รอบ 2 · 123,000 ข้อเสียงซ้ำ 0 · บัญชีจริงไม่ได้เขียน · ข้อสังเกต: คู่ f/v, s/z ยังเป็นตัวหลอกกันได้ — ตั้งใจให้ฝึกแยก)
@@ -2895,6 +2895,14 @@
           look-alike: steam +pot-pan (boil) · connect +dots · festival +lamp/fireworks · chimney +fire (smoke) · patch +orange (pumpkin) · trace +hand ·
           peach +apple/orange · smash +tools (hammer) · dissolve/sugar (S3) sugar · explore +lamp (flashlight) · kiwi +lemon (lime) · pinecone +nut (acorn) ·
           ghost +towel (sheet) · mooncake +moon · dandelion +flower → 7,830 ข้อผ่าน · tsc + lint ผ่าน
+  - [x] 13.4.1h คำศัพท์บท 071–080 (+80 คำ → รวม 640 · ครบคำศัพท์ Stage 4) — แชททดสอบผ่าน 2026-12-27 (รอบ 1 · มีข้อเสนอ: swing (S1) +playground — เก็บไปทำในขั้นภาพ 13.4.4)
+        · หน่วย 15 คำประสม · เดินทางท่องเที่ยว · รูปประโยค "… because …" / "…, so …": 071-packing-for-a-trip · 072-up-in-the-air · 073-road-trip · 074-seaside-holiday
+          (การ์ด = คำประสมติดกัน passport, lighthouse, headlight … หรือแยกคำ car wash, beach ball, hot-air balloon · เลี่ยงคำประสมที่มีแล้ว raincoat, sunflower, suitcase, backpack)
+        · หน่วย 16 ทบทวนทุกเสียง · เตรียมขึ้นประถม · คำเชื่อมทุกแบบ (and / but / because / so / then): 076-first-day-of-school · 077-my-school-bag · 078-school-day · 079-ready-for-grade-one ·
+          phonicsFocus กระจายทุกกลุ่มเสียง (cl, pr, q, v, igh, ow, a_e, o_e …) + x ที่ค้างจากหน่วยเสียงต้น (exit, experiment, excellent) · 075/080 บททบทวน
+        · เลี่ยง: name tag (= badge ที่มีแล้ว) · glue stick (ภาพ glue เป็นกาวแท่ง) · try (substitute ของ taste) · goodbye (substitute ของ bye) · voice หญิง 38 ชาย 42
+        · look-alike ใหม่: key (+key S2 ↔ keychain/padlock) · science-test (+test ↔ experiment) · คำใหม่ใช้กลุ่มเดิม (car, boat, airplane, paper, crayon, card, playground …)
+        · check-vocab-04 → 8,892 ข้อผ่าน (640 คำ) · tsc + lint ผ่าน · media:check ผิดพลาด 0 (เตือน เสียง 3,840) · /th, /th/games, Stage 3, ui-preview → 200
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

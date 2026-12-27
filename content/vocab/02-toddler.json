@@ -679,7 +679,7 @@
       "audioSentenceSlow": "audio/sentences/slow/key.mp3",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-key"]
     },
     {
       "id": "bag",
