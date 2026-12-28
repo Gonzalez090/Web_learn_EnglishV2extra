@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "046-city-streets",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Before we go, let's check for letters. What do you open?",
+      "thai": "ก่อนออกไป มาดูจดหมายกันก่อน หนูเปิดอะไรจ๊ะ",
+      "thaiPhonetic": "บิ-ฟอร์ วี โก เล็ทส์ เช็ค ฟอร์ เล็ท-เท่อร์ส วัท ดู ยู โอ-เพิ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I open the mailbox and find a letter.",
+      "thai": "ฉันเปิดตู้จดหมายแล้วเจอจดหมาย",
+      "thaiPhonetic": "ไอ-โอ-เพ่น-เดอะ-เมล-บ็อกซ์-แอนด์-ไฟนด์-อะ-เล็ท-เท่อร์",
+      "acceptedAnswers": [
+        "mailbox",
+        "i open the mailbox",
+        "i find a letter in the mailbox",
+        "our mailbox"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look at this shop window! What do you see?",
+      "thai": "ดูหน้าร้านนี้สิ หนูเห็นอะไรบ้าง",
+      "thaiPhonetic": "ลุค แอท ดิส ช็อป วิน-โดว์ วัท ดู ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I look at the display and point at a robot.",
+      "thai": "ฉันดูตู้โชว์แล้วชี้ไปที่หุ่นยนต์",
+      "thaiPhonetic": "ไอ-ลุค-แอท-เดอะ-ดิส-เพล-แอนด์-พอยท์-แอท-อะ-โร-บ็อท",
+      "acceptedAnswers": [
+        "display",
+        "i look at the display",
+        "a robot in the display",
+        "the toy display"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Oh, that dog has no home. It looks thirsty.",
+      "thai": "อ้าว หมาตัวนั้นไม่มีบ้าน ดูหิวน้ำนะ",
+      "thaiPhonetic": "โอ แดท ด็อก แฮส โน โฮม อิท ลุคส์ เธิร์ส-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We see a stray dog and give it water.",
+      "thai": "เราเห็นหมาจรแล้วเอาน้ำให้มันกิน",
+      "thaiPhonetic": "วี-ซี-อะ-สเตรย์-ด็อก-แอนด์-กิฟ-อิท-วอ-เท่อร์",
+      "acceptedAnswers": [
+        "a stray dog",
+        "it is a stray dog",
+        "give the stray dog water",
+        "we see a stray dog"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Look at that big truck on the highway. What is behind it?",
+      "thai": "ดูรถบรรทุกคันใหญ่บนทางหลวงสิ ข้างหลังมีอะไร",
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ทรัค ออน เดอะ ไฮ-เวย์ วัท อิซ บิ-ไฮนด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The truck has a trailer and it carries hay.",
+      "thai": "รถบรรทุกมีรถพ่วง และขนหญ้าแห้ง",
+      "thaiPhonetic": "เดอะ-ทรัค-แฮส-อะ-เทร-เล่อร์-แอนด์-อิท-แคร์-รี่ส์-เฮย์",
+      "acceptedAnswers": [
+        "trailer",
+        "it has a trailer",
+        "a trailer with hay",
+        "the truck has a trailer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What a busy town! Let's walk home now.",
+      "thai": "เมืองนี้คึกคักจัง เดินกลับบ้านกันเถอะ",
+      "thaiPhonetic": "วัท อะ บิ-ซี่ ทาวน์ เล็ทส์ วอล์ค โฮม นาว"
+    }
+  ]
+}

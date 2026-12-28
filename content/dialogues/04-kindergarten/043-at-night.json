@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "043-at-night",
+  "characters": [
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Let's play hide-and-seek! Shh, what is that noise at the old door?",
+      "thai": "มาเล่นซ่อนหากัน ชู่ว เสียงอะไรที่ประตูเก่าน่ะ",
+      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค ชู่ว วัท อิซ แดท นอยซ์ แอท เดอะ โอลด์ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I hear a creak because the door is old.",
+      "thai": "ฉันได้ยินเสียงเอี๊ยด เพราะประตูเก่า",
+      "thaiPhonetic": "ไอ-เฮียร์-อะ-ครีค-บี-คอส-เดอะ-ดอร์-อิซ-โอลด์",
+      "acceptedAnswers": [
+        "creak",
+        "it is a creak",
+        "i hear a creak",
+        "the door creaks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Something small is in the corner. What do you hear?",
+      "thai": "มีอะไรตัวเล็กๆ อยู่ตรงมุม หนูได้ยินเสียงอะไร",
+      "thaiPhonetic": "ซัม-ธิง สมอล อิซ อิน เดอะ คอร์-เน่อร์ วัท ดู ยู เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I hear a squeak because a mouse is here.",
+      "thai": "ฉันได้ยินเสียงจี๊ด เพราะมีหนูอยู่ตรงนี้",
+      "thaiPhonetic": "ไอ-เฮียร์-อะ-สควีค-บี-คอส-อะ-เมาส์-อิซ-เฮียร์",
+      "acceptedAnswers": [
+        "squeak",
+        "i hear a squeak",
+        "it is a squeak",
+        "the mouse squeaks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Mom and Dad are asleep. How do you walk?",
+      "thai": "แม่กับพ่อหลับอยู่ หนูเดินยังไง",
+      "thaiPhonetic": "มัม แอนด์ แดด อาร์ อะ-สลีพ ฮาว ดู ยู วอล์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I sneak quietly because everyone is asleep.",
+      "thai": "ฉันย่องเงียบๆ เพราะทุกคนหลับอยู่",
+      "thaiPhonetic": "ไอ-สนีค-ไคว-เอ็ท-ลี่-บี-คอส-เอฟ-วรี-วัน-อิซ-อะ-สลีพ",
+      "acceptedAnswers": [
+        "sneak",
+        "i sneak",
+        "i sneak quietly",
+        "sneak quietly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Found you in bed! Why is your sheet up so high?",
+      "thai": "เจอแล้ว อยู่บนเตียงนี่เอง ทำไมดึงผ้าปูขึ้นมาสูงจังล่ะ",
+      "thaiPhonetic": "ฟาวนด์ ยู อิน เบ็ด วาย อิซ ยัวร์ ชีท อัพ โซ ไฮ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I pull up my sheet because I feel cold.",
+      "thai": "ฉันดึงผ้าปูขึ้นมาห่ม เพราะรู้สึกหนาว",
+      "thaiPhonetic": "ไอ-พูล-อัพ-มาย-ชีท-บี-คอส-ไอ-ฟีล-โคลด์",
+      "acceptedAnswers": [
+        "sheet",
+        "i pull up my sheet",
+        "i pull up the sheet",
+        "my sheet keeps me warm"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Brr, it is cold tonight. Now it is your turn to seek!",
+      "thai": "บรื๋อ คืนนี้หนาวจริงๆ ทีนี้ตาหนูหาบ้างนะ",
+      "thaiPhonetic": "บรื๋อ อิท อิซ โคลด์ ทู-ไนท์ นาว อิท อิซ ยัวร์ เทิร์น ทู ซีค"
+    }
+  ]
+}

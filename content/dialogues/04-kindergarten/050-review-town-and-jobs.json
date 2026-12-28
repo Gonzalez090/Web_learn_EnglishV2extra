@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "050-review-town-and-jobs",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "The bus stops by the train tracks. What is this place?",
+      "thai": "รถบัสจอดข้างรางรถไฟ ที่นี่คือที่ไหนจ๊ะ",
+      "thaiPhonetic": "เดอะ บัส สต็อพส์ บาย เดอะ เทรน แทร็คส์ วัท อิซ ดิส เพลส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We wait by the railway and see the train.",
+      "thai": "เรารอข้างทางรถไฟแล้วเห็นรถไฟ",
+      "thaiPhonetic": "วี-เวท-บาย-เดอะ-เรล-เวย์-แอนด์-ซี-เดอะ-เทรน",
+      "acceptedAnswers": [
+        "railway",
+        "it is the railway",
+        "the railway station",
+        "we wait by the railway"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Now we are at the harbor. Who is that man in the white hat on the ship?",
+      "thai": "ตอนนี้มาถึงท่าเรือแล้ว ผู้ชายใส่หมวกขาวบนเรือคือใครจ๊ะ",
+      "thaiPhonetic": "นาว วี อาร์ แอท เดอะ ฮาร์-เบอร์ ฮู อิซ แดท แมน อิน เดอะ ไวท์ แฮท ออน เดอะ ชิพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The sailor waves and the ship leaves.",
+      "thai": "กะลาสีโบกมือ แล้วเรือก็ออกเดินทาง",
+      "thaiPhonetic": "เดอะ-เซ-เล่อร์-เวฟส์-แอนด์-เดอะ-ชิพ-ลีฟส์",
+      "acceptedAnswers": [
+        "sailor",
+        "he is a sailor",
+        "it is a sailor",
+        "the sailor waves"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Look, the airport! Where do the planes go before they fly?",
+      "thai": "ดูสิ สนามบิน เครื่องบินไปตรงไหนก่อนบินขึ้นจ๊ะ",
+      "thaiPhonetic": "ลุค เดอะ แอร์-พอร์ท แวร์ ดู เดอะ เพลนส์ โก บิ-ฟอร์ เดย์ ฟลาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The plane goes down the runway and flies up.",
+      "thai": "เครื่องบินวิ่งไปตามรันเวย์แล้วบินขึ้น",
+      "thaiPhonetic": "เดอะ-เพลน-โกส์-ดาวน์-เดอะ-รัน-เวย์-แอนด์-ฟลายส์-อัพ",
+      "acceptedAnswers": [
+        "runway",
+        "on the runway",
+        "down the runway",
+        "the plane goes down the runway"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Let's get off at the park. Where do we have our lunch?",
+      "thai": "ลงที่สวนกันเถอะ เรากินข้าวเที่ยงที่ไหนดีจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เก็ท ออฟ แอท เดอะ พาร์ค แวร์ ดู วี แฮฟ อาวร์ ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We sit under the oak and eat lunch.",
+      "thai": "เรานั่งใต้ต้นโอ๊กแล้วกินข้าวเที่ยง",
+      "thaiPhonetic": "วี-ซิท-อัน-เด้อร์-ดิ-โอ๊ค-แอนด์-อีท-ลันช์",
+      "acceptedAnswers": [
+        "oak",
+        "under the oak",
+        "under the oak tree",
+        "we sit under the oak"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "What a lovely city tour! I had fun with you.",
+      "thai": "นั่งรถชมเมืองสนุกจังเลย ยายสนุกมากที่ได้มากับหนู",
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ ซิท-ตี้ ทัวร์ ไอ แฮด ฟัน วิธ ยู"
+    }
+  ]
+}

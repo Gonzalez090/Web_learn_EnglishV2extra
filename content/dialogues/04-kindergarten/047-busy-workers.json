@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "047-busy-workers",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Our first stop is a clothes shop. Who makes the dresses here?",
+      "thai": "ที่แรกที่เราไปคือร้านเสื้อผ้า ใครตัดชุดที่นี่จ๊ะ",
+      "thaiPhonetic": "อาวร์ เฟิร์สท์ สต็อป อิซ อะ โคลธส์ ช็อป ฮู เมคส์ เดอะ เดรส-สิส เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The tailor cuts the cloth and sews a dress.",
+      "thai": "ช่างตัดเสื้อตัดผ้าแล้วเย็บเป็นชุด",
+      "thaiPhonetic": "เดอะ-เท-เล่อร์-คัทส์-เดอะ-คลอธ-แอนด์-โซวส์-อะ-เดรส",
+      "acceptedAnswers": [
+        "tailor",
+        "the tailor makes them",
+        "it is a tailor",
+        "the tailor sews a dress"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Look, a man is on a ladder with a brush! What is he doing?",
+      "thai": "ดูสิ มีผู้ชายอยู่บนบันไดถือแปรงด้วย เขาทำอะไรอยู่",
+      "thaiPhonetic": "ลุค อะ แมน อิซ ออน อะ แล-เด้อร์ วิธ อะ บรัช วัท อิซ ฮี ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The painter climbs a ladder and paints the wall.",
+      "thai": "ช่างทาสีปีนบันไดแล้วทาผนัง",
+      "thaiPhonetic": "เดอะ-เพน-เท่อร์-ไคลม์ส-อะ-แลด-เด้อร์-แอนด์-เพนท์ส-เดอะ-วอลล์",
+      "acceptedAnswers": [
+        "painter",
+        "he is a painter",
+        "the painter paints the wall",
+        "a painter on a ladder"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Mmm, I smell bread! What does the baker make?",
+      "thai": "หอมขนมปังจัง คนทำขนมปังทำอะไรจ๊ะ",
+      "thaiPhonetic": "อึมม์ ไอ สเมล เบรด วัท ดัส เดอะ เบ-เก้อร์ เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The baker bakes a loaf and I smell it.",
+      "thai": "คนทำขนมปังอบขนมปังก้อนหนึ่ง แล้วฉันได้กลิ่น",
+      "thaiPhonetic": "เดอะ-เบ-เค่อร์-เบคส์-อะ-โลฟ-แอนด์-ไอ-สเมล-อิท",
+      "acceptedAnswers": [
+        "loaf",
+        "a loaf of bread",
+        "the baker bakes a loaf",
+        "a big loaf"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Who is that man in the nice suit? Everyone is waving.",
+      "thai": "ผู้ชายใส่สูทคนนั้นคือใคร ทุกคนโบกมือให้เลย",
+      "thaiPhonetic": "ฮู อิซ แดท แมน อิน เดอะ ไนซ์ ซูท เอฟ-วรี-วัน อิซ เว-วิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The mayor smiles and shakes my hand.",
+      "thai": "นายกเทศมนตรียิ้มแล้วจับมือฉัน",
+      "thaiPhonetic": "เดอะ-เม-เย่อร์-สไมล์ส-แอนด์-เชคส์-มาย-แฮนด์",
+      "acceptedAnswers": [
+        "mayor",
+        "he is the mayor",
+        "it is the mayor",
+        "the mayor shakes my hand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Say thank you to all the workers, class!",
+      "thai": "ขอบคุณคนทำงานทุกคนกันจ้ะเด็กๆ",
+      "thaiPhonetic": "เซ แธงค์ ยู ทู ออล เดอะ เวิร์ค-เค่อร์ส คลาส"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "056-music-class",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Hit the colorful bars with this stick! What is it?",
+      "thai": "ตีแท่งสีสวยๆ ด้วยไม้นี้สิจ๊ะ มันคืออะไรเอ่ย",
+      "thaiPhonetic": "ฮิท เดอะ คัล-เลอร์-ฟูล บาร์ส วิธ ดิส สติค วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There are many colors on our xylophone, and they ring.",
+      "thai": "ระนาดของเรามีหลายสี และมันส่งเสียงกังวาน",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-คัล-เล่อร์ส-ออน-อาว-เออร์-ไซ-โล-โฟน-แอนด์-เดย์-ริง",
+      "acceptedAnswers": [
+        "xylophone",
+        "it is a xylophone",
+        "the xylophone rings",
+        "a colorful xylophone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I want to make music too! What can I play?",
+      "thai": "เราก็อยากเล่นดนตรีด้วย เราเล่นอะไรได้บ้าง",
+      "thaiPhonetic": "ไอ วอนท์ ทู เมค มิว-สิค ทู วัท แคน ไอ เพลย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Here are some maracas, so come and shake them.",
+      "thai": "นี่ลูกแซก มาเขย่ากันเถอะ",
+      "thaiPhonetic": "เฮียร์-อาร์-ซัม-มะ-รา-คัส-โซ-คัม-แอนด์-เชค-เด็ม",
+      "acceptedAnswers": [
+        "maracas",
+        "shake the maracas",
+        "play the maracas",
+        "here are some maracas"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Can you tell Noah what to play next?",
+      "thai": "บอกโนอาห์หน่อยได้ไหมจ๊ะว่าเล่นอะไรต่อดี",
+      "thaiPhonetic": "แคน ยู เทล โน-อาห์ วัท ทู เพลย์ เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Come here and shake the tambourine with your friend.",
+      "thai": "มาตรงนี้แล้วเขย่าแทมบูรีนกับเพื่อนสิ",
+      "thaiPhonetic": "คัม-เฮียร์-แอนด์-เชค-เดอะ-แทม-บู-รีน-วิธ-ยัวร์-เฟรนด์",
+      "acceptedAnswers": [
+        "tambourine",
+        "shake the tambourine",
+        "play the tambourine",
+        "shake the tambourine with me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Listen to the big kids! Is that instrument hard to play?",
+      "thai": "ฟังพี่ๆ สิ เครื่องดนตรีนั่นเล่นยากไหม",
+      "thaiPhonetic": "ลิส-เซ่น ทู เดอะ บิ๊ก คิดส์ อิซ แดท อิน-สตรู-เมินท์ ฮาร์ด ทู เพลย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "They said the violin was hard, but I can play.",
+      "thai": "พวกเขาบอกว่าไวโอลินยาก แต่ฉันเล่นได้",
+      "thaiPhonetic": "เดย์-เซด-เดอะ-ไว-โอ-ลิน-วอซ-ฮาร์ด-บัท-ไอ-แคน-เพลย์",
+      "acceptedAnswers": [
+        "violin",
+        "i can play the violin",
+        "the violin is hard",
+        "it is a violin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a happy music class! Let's play together.",
+      "thai": "คาบดนตรีสนุกจังเลย มาเล่นด้วยกันนะจ๊ะ",
+      "thaiPhonetic": "วัท อะ แฮป-ปี้ มิว-สิค คลาส เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

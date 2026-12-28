@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "052-dress-up-party",
+  "characters": [
+    "sister-lily",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Wow, you look so pretty with that fish tail! What are you?",
+      "thai": "ว้าว หางปลาสวยมาก หนูแต่งเป็นอะไรจ๊ะ",
+      "thaiPhonetic": "ว้าว ยู ลุค โซ พริท-ตี้ วิธ แดท ฟิช เทล วัท อาร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I love the sea, so I am a mermaid.",
+      "thai": "ฉันรักทะเล ฉันเลยแต่งเป็นนางเงือก",
+      "thaiPhonetic": "ไอ-เลิฟ-เดอะ-ซี-โซ-ไอ-แอม-อะ-เมอร์-เมด",
+      "acceptedAnswers": [
+        "mermaid",
+        "i am a mermaid",
+        "i am a little mermaid",
+        "i love mermaids"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Let's swap! You can be the knight now. What do you wear?",
+      "thai": "สลับกันนะ ทีนี้เธอเป็นอัศวิน ใส่อะไรดี",
+      "thaiPhonetic": "เล็ทส์ สว็อพ ยู แคน บี เดอะ ไนท์ นาว วัท ดู ยู แวร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I am a knight, so I wear armor.",
+      "thai": "ฉันเป็นอัศวิน ฉันเลยใส่ชุดเกราะ",
+      "thaiPhonetic": "ไอ-แอม-อะ-ไนท์-โซ-ไอ-แวร์-อาร์-เม่อร์",
+      "acceptedAnswers": [
+        "armor",
+        "i wear armor",
+        "shiny armor",
+        "knight armor"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "It is a party! What do we hang on the wall?",
+      "thai": "งานปาร์ตี้แล้ว เราแขวนอะไรไว้บนผนังดีจ๊ะ",
+      "thaiPhonetic": "อิท อิซ อะ ปาร์-ตี้ วัท ดู วี แฮง ออน เดอะ วอลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It is a party, so we hang a garland.",
+      "thai": "มีงานเลี้ยง เราเลยแขวนพวงมาลัย",
+      "thaiPhonetic": "อิท-อิซ-อะ-พาร์-ตี้-โซ-วี-แฮง-อะ-การ์-แลนด์",
+      "acceptedAnswers": [
+        "garland",
+        "we hang a garland",
+        "hang a garland",
+        "a flower garland"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "The music is on! You have your new dress. What do you do?",
+      "thai": "เพลงมาแล้ว หนูมีชุดใหม่ด้วย หนูจะทำอะไรจ๊ะ",
+      "thaiPhonetic": "เดอะ มิว-สิค อิซ ออน ยู แฮฟ ยัวร์ นิว เดรส วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I have a new dress, so I twirl.",
+      "thai": "ฉันมีชุดใหม่ เลยหมุนตัวโชว์",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-นิว-เดรส-โซ-ไอ-ทเวิร์ล",
+      "acceptedAnswers": [
+        "twirl",
+        "i twirl",
+        "i can twirl",
+        "i twirl around"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Ha ha, you twirl so fast! This carnival is fun.",
+      "thai": "ฮ่าๆ เธอหมุนเร็วมาก งานคาร์นิวัลนี้สนุกจัง",
+      "thaiPhonetic": "ฮ่า ฮ่า ยู ทเวิร์ล โซ ฟาสท์ ดิส คาร์-นิ-เวิ่ล อิซ ฟัน"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "051-cozy-clothes",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's watch the weather on TV. Do you need a raincoat tomorrow?",
+      "thai": "มาดูพยากรณ์อากาศในทีวีกัน พรุ่งนี้หนูต้องใช้เสื้อกันฝนไหมจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ ว็อช เดอะ เว็ด-เธ่อร์ ออน ที-วี ดู ยู นีด อะ เรน-โคท ทู-มอ-โร่ว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The forecast says rain, so I take a raincoat.",
+      "thai": "พยากรณ์บอกว่าฝนจะตก ฉันเลยเอาเสื้อกันฝนไป",
+      "thaiPhonetic": "เดอะ-ฟอร์-แคสท์-เซส-เรน-โซ-ไอ-เทค-อะ-เรน-โคท",
+      "acceptedAnswers": [
+        "the forecast says rain",
+        "yes the forecast says rain",
+        "forecast says rain",
+        "the forecast says it will rain"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "And it will be cold too. Your neck gets cold. What do you wear?",
+      "thai": "แล้วก็จะหนาวด้วย คอหนูจะหนาว หนูใส่อะไรดี",
+      "thaiPhonetic": "แอนด์ อิท วิล บี โคลด์ ทู ยัวร์ เน็ค เก็ทส์ โคลด์ วัท ดู ยู แวร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My neck is cold, so I wear a turtleneck.",
+      "thai": "คอฉันหนาว ฉันเลยใส่เสื้อคอเต่า",
+      "thaiPhonetic": "มาย-เน็ค-อิซ-โคลด์-โซ-ไอ-แวร์-อะ-เทอร์-เทิ่ล-เน็ค",
+      "acceptedAnswers": [
+        "turtleneck",
+        "i wear a turtleneck",
+        "it is a turtleneck",
+        "a red turtleneck"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "What if it snows? What do you put on?",
+      "thai": "ถ้าหิมะตกล่ะ หนูใส่อะไร",
+      "thaiPhonetic": "วัท อิฟ อิท สโนวส์ วัท ดู ยู พุท ออน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It is snowing, so I put on my parka.",
+      "thai": "หิมะตก ฉันเลยใส่เสื้อพาร์กา",
+      "thaiPhonetic": "อิท-อิซ-สโนว์-อิ้ง-โซ-ไอ-พุท-ออน-มาย-พาร์-ก้า",
+      "acceptedAnswers": [
+        "parka",
+        "i put on my parka",
+        "i wear my parka",
+        "a warm parka"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Touch the hood of your parka. How does it feel?",
+      "thai": "ลองจับฮู้ดเสื้อพาร์กาสิ รู้สึกยังไงจ๊ะ",
+      "thaiPhonetic": "ทัช เดอะ ฮุด อ็อฟ ยัวร์ พาร์-ก้า ฮาว ดัส อิท ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The fur is soft, so I touch it.",
+      "thai": "ขนนุ่ม ฉันเลยลูบ",
+      "thaiPhonetic": "เดอะ-เฟอร์-อิซ-ซอฟท์-โซ-ไอ-ทัช-อิท",
+      "acceptedAnswers": [
+        "fur",
+        "the fur is soft",
+        "soft fur",
+        "it is soft fur"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "You are ready for the cold now!",
+      "thai": "ทีนี้หนูพร้อมรับอากาศหนาวแล้วจ้ะ",
+      "thaiPhonetic": "ยู อาร์ เร็ด-ดี้ ฟอร์ เดอะ โคลด์ นาว"
+    }
+  ]
+}

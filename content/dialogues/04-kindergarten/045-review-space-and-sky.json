@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "045-review-space-and-sky",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look at the sky tonight. Why do the stars shine so much?",
+      "thai": "ดูท้องฟ้าคืนนี้สิ ทำไมดาวส่องแสงเยอะจัง",
+      "thaiPhonetic": "ลุค แอท เดอะ สกาย ทู-ไนท์ วาย ดู เดอะ สตาร์ส ไชน์ โซ มัช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The stars gleam because the sky is dark.",
+      "thai": "ดวงดาวส่องประกาย เพราะท้องฟ้ามืด",
+      "thaiPhonetic": "เดอะ-สตาร์ส-กลีม-บี-คอส-เดอะ-สกาย-อิซ-ดาร์ค",
+      "acceptedAnswers": [
+        "gleam",
+        "the stars gleam",
+        "they gleam",
+        "the stars gleam in the dark"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Whoa, a line of light just flew across the sky! What do you see?",
+      "thai": "โอ้โฮ แสงเป็นทางพุ่งผ่านฟ้าไปเมื่อกี้ หนูเห็นอะไร",
+      "thaiPhonetic": "โว้ว อะ ไลน์ อ็อฟ ไลท์ จัสท์ ฟลู อะ-ครอส เดอะ สกาย วัท ดู ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I make a wish because I see a streak.",
+      "thai": "ฉันอธิษฐาน เพราะเห็นแสงดาวตก",
+      "thaiPhonetic": "ไอ-เมค-อะ-วิช-บี-คอส-ไอ-ซี-อะ-สตรีค",
+      "acceptedAnswers": [
+        "streak",
+        "i see a streak",
+        "a streak of light",
+        "i make a wish on the streak"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Meow! A cat is up here with us. How can you see it up close?",
+      "thai": "เมี้ยว มีแมวขึ้นมาบนนี้กับเราด้วย หนูจะดูมันใกล้ๆ ยังไง",
+      "thaiPhonetic": "มี-เอา อะ แคท อิซ อัพ เฮียร์ วิธ อัส ฮาว แคน ยู ซี อิท อัพ โคลส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I kneel down because I want to see the cat.",
+      "thai": "ฉันคุกเข่าลง เพราะอยากดูแมว",
+      "thaiPhonetic": "ไอ-นีล-ดาวน์-บี-คอส-ไอ-วอนท์-ทู-ซี-เดอะ-แคท",
+      "acceptedAnswers": [
+        "i kneel down",
+        "kneel down",
+        "i kneel",
+        "i kneel to see the cat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Are you hungry? I have a little snack in my pocket.",
+      "thai": "หิวไหม พ่อมีของว่างนิดหน่อยในกระเป๋า",
+      "thaiPhonetic": "อาร์ ยู ฮัง-กรี้ ไอ แฮฟ อะ ลิท-เทิ่ล สแน็ค อิน มาย พ็อค-เก็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I eat a peanut because I am hungry.",
+      "thai": "ฉันกินถั่วลิสง เพราะฉันหิว",
+      "thaiPhonetic": "ไอ-อีท-อะ-พี-นัท-บี-คอส-ไอ-แอม-ฮัง-กรี้",
+      "acceptedAnswers": [
+        "peanut",
+        "peanuts please",
+        "i eat a peanut",
+        "yes a peanut please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Here you go. Let's count the stars together.",
+      "thai": "นี่จ้ะ มานับดาวด้วยกันเถอะ",
+      "thaiPhonetic": "เฮียร์ ยู โก เล็ทส์ เคานท์ เดอะ สตาร์ส ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

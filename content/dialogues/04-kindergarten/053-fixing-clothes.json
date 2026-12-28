@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "053-fixing-clothes",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Oh dear, look at your shirt! There is a hole.",
+      "thai": "ตายจริง ดูเสื้อหนูสิ มีรูด้วย",
+      "thaiPhonetic": "โอ เดียร์ ลุค แอท ยัวร์ เชิ้ร์ต แดร์ อิซ อะ โฮล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My shirt is torn, so Mom fixes it.",
+      "thai": "เสื้อฉันขาด แม่เลยซ่อมให้",
+      "thaiPhonetic": "มาย-เชิ้ร์ท-อิซ-ทอร์น-โซ-มัม-ฟิค-เซส-อิท",
+      "acceptedAnswers": [
+        "torn",
+        "my shirt is torn",
+        "it is torn",
+        "it is torn here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Did the rose do this? Roses can hurt you.",
+      "thai": "ดอกกุหลาบทำหรือเปล่า กุหลาบทำให้เจ็บได้นะ",
+      "thaiPhonetic": "ดิด เดอะ โรส ดู ดิส โร-สิส แคน เฮิร์ท ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The rose has a thorn, so I am careful.",
+      "thai": "ดอกกุหลาบมีหนาม ฉันเลยระวัง",
+      "thaiPhonetic": "เดอะ-โรส-แฮส-อะ-ธอร์น-โซ-ไอ-แอม-แคร์-ฟุล",
+      "acceptedAnswers": [
+        "thorn",
+        "the rose has a thorn",
+        "it has a thorn",
+        "a sharp thorn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "And your pants are brown here. Why?",
+      "thai": "แล้วกางเกงหนูเป็นสีน้ำตาลตรงนี้ ทำไมล่ะ",
+      "thaiPhonetic": "แอนด์ ยัวร์ แพนท์ส อาร์ บราวน์ เฮียร์ วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My pants have dirt, so I wash them.",
+      "thai": "กางเกงฉันเปื้อนดิน ฉันเลยซัก",
+      "thaiPhonetic": "มาย-แพนท์ส-แฮฟ-เดิร์ท-โซ-ไอ-วอช-เด็ม",
+      "acceptedAnswers": [
+        "dirt",
+        "it is dirt",
+        "my pants have dirt",
+        "there is dirt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Your hair is so long now. Where do we go?",
+      "thai": "ผมหนูยาวแล้ว เราไปไหนกันดี",
+      "thaiPhonetic": "ยัวร์ แฮร์ อิซ โซ ลอง นาว แวร์ ดู วี โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My hair is long, so I go to the barber.",
+      "thai": "ผมฉันยาว ฉันเลยไปร้านตัดผม",
+      "thaiPhonetic": "มาย-แฮร์-อิซ-ลอง-โซ-ไอ-โก-ทู-เดอะ-บาร์-เบ้อร์",
+      "acceptedAnswers": [
+        "barber",
+        "to the barber",
+        "we go to the barber",
+        "the barber shop"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Clean clothes and a new haircut! You look great.",
+      "thai": "เสื้อผ้าสะอาดแล้วก็ผมทรงใหม่ หนูดูดีมากเลย",
+      "thaiPhonetic": "คลีน โคลธส์ แอนด์ อะ นิว แฮร์-คัท ยู ลุค เกรท"
+    }
+  ]
+}

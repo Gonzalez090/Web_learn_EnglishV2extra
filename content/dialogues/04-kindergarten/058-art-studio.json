@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "058-art-studio",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the art studio! I want to paint too. What do I do first?",
+      "thai": "ยินดีต้อนรับสู่สตูดิโอศิลปะจ้ะ ครูอยากระบายสีด้วย ครูต้องทำอะไรก่อนจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ต สตู-ดิ-โอ ไอ วอนท์ ทู เพนท์ ทู วัท ดู ไอ ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Put some paint on your palette, and mix it.",
+      "thai": "บีบสีใส่จานสีของเธอ แล้วผสมเลย",
+      "thaiPhonetic": "พุท-ซัม-เพนท์-ออน-ยัวร์-แพ-เล็ท-แอนด์-มิกซ์-อิท",
+      "acceptedAnswers": [
+        "palette",
+        "put paint on your palette",
+        "mix it on your palette",
+        "put some paint on the palette"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "What do you draw first, before the colors?",
+      "thai": "หนูวาดอะไรก่อนลงสีจ๊ะ",
+      "thaiPhonetic": "วัท ดู ยู ดรอ เฟิร์สท์ บิ-ฟอร์ เดอะ คัล-เล่อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I do a sketch, and then I put on color.",
+      "thai": "ฉันวาดภาพร่าง แล้วค่อยลงสี",
+      "thaiPhonetic": "ไอ-ดู-อะ-สเก็ทช์-แอนด์-เด็น-ไอ-พุท-ออน-คัล-เล่อร์",
+      "acceptedAnswers": [
+        "sketch",
+        "i do a sketch",
+        "i draw a sketch",
+        "a quick sketch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "We have lots of paper scraps. What can we make?",
+      "thai": "เรามีเศษกระดาษเยอะเลย ทำอะไรได้บ้างจ๊ะ",
+      "thaiPhonetic": "วี แฮฟ ลาทส์ อ็อฟ เพ-เพ่อร์ สแครพส์ วัท แคน วี เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We have some paper, so we make a collage.",
+      "thai": "เรามีกระดาษ เลยทำภาพปะติดกัน",
+      "thaiPhonetic": "วี-แฮฟ-ซัม-เพ-เพ่อร์-โซ-วี-เมค-อะ-คอ-ลาจ",
+      "acceptedAnswers": [
+        "collage",
+        "we make a collage",
+        "a paper collage",
+        "let's make a collage"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Look, I folded a paper bird! Do you want to try?",
+      "thai": "ดูสิ ครูพับนกกระดาษ หนูอยากลองไหม",
+      "thaiPhonetic": "ลุค ไอ โฟล-ดิด อะ เพ-เพ่อร์ เบิร์ด ดู ยู วอนท์ ทู ทราย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Show me origami again, so I can make one.",
+      "thai": "สอนพับกระดาษอีกทีนะ ฉันจะได้พับเองได้",
+      "thaiPhonetic": "โชว์-มี-ออ-ริ-กา-มิ-อะ-เก็น-โซ-ไอ-แคน-เมค-วัน",
+      "acceptedAnswers": [
+        "origami",
+        "yes origami",
+        "show me origami",
+        "i want to do origami"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Here you go. Fold it in half, then fold it again. Great job!",
+      "thai": "นี่จ้ะ พับครึ่ง แล้วพับอีกที เก่งมากจ้ะ",
+      "thaiPhonetic": "เฮียร์ ยู โก โฟลด์ อิท อิน แฮฟ เด็น โฟลด์ อิท อะ-เกน เกรท จ็อบ"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "059-art-show",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We are here! What is this big room with paintings?",
+      "thai": "ถึงแล้ว ห้องใหญ่ที่มีภาพวาดนี้คืออะไรนะ",
+      "thaiPhonetic": "วี อาร์ เฮียร์ วัท อิซ ดิส บิ๊ก รูม วิธ เพน-ทิ่งส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There are many paintings in the gallery, so we look.",
+      "thai": "มีภาพวาดเยอะมากในหอศิลป์ เราเลยเดินชม",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-เพน-ทิ้งส์-อิน-เดอะ-แกล-เลอะ-รี่-โซ-วี-ลุค",
+      "acceptedAnswers": [
+        "gallery",
+        "it is a gallery",
+        "an art gallery",
+        "the art gallery"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "These paintings are so soft and light. How do you paint like this?",
+      "thai": "ภาพพวกนี้สีอ่อนนุ่มนวลจัง วาดแบบนี้ยังไงจ๊ะ",
+      "thaiPhonetic": "ดีส เพน-ทิ่งส์ อาร์ โซ ซอฟท์ แอนด์ ไลท์ ฮาว ดู ยู เพนท์ ไลค์ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Watercolor is wet, so put some water on the brush.",
+      "thai": "สีน้ำเปียก เลยต้องจุ่มน้ำที่พู่กันก่อน",
+      "thaiPhonetic": "วอ-เท่อร์-คัล-เล่อร์-อิซ-เว็ท-โซ-พุท-ซัม-วอ-เท่อร์-ออน-เดอะ-บรัช",
+      "acceptedAnswers": [
+        "watercolor",
+        "with watercolor",
+        "it is watercolor",
+        "watercolor paint"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "This painting has circles and stars. Can you finish it?",
+      "thai": "ภาพนี้มีวงกลมกับดาว หนูวาดต่อได้ไหมจ๊ะ",
+      "thaiPhonetic": "ดิส เพน-ติ้ง แฮส เซอร์-เคิ่ลส์ แอนด์ สตาร์ส แคน ยู ฟิน-นิช อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "What comes next? Look at the pattern, and draw it.",
+      "thai": "ต่อไปเป็นอะไร ดูลวดลายแล้ววาดต่อ",
+      "thaiPhonetic": "วอท-คัมส์-เน็กซ์ท-ลุค-แอท-เดอะ-แพท-เทิร์น-แอนด์-ดรอว์-อิท",
+      "acceptedAnswers": [
+        "pattern",
+        "look at the pattern",
+        "it is a pattern",
+        "i draw the pattern"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "The dancer is going on stage now. What do you say to her?",
+      "thai": "นักเต้นกำลังจะขึ้นเวทีแล้ว หนูจะบอกอะไรเธอ",
+      "thaiPhonetic": "เดอะ แดน-เซ่อร์ อิซ โก-อิ้ง ออน สเตจ นาว วัท ดู ยู เซ ทู เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Here comes the spotlight, so do your best!",
+      "thai": "ไฟส่องมาแล้ว ทำให้ดีที่สุดนะ",
+      "thaiPhonetic": "เฮียร์-คัมส์-เดอะ-สป็อท-ไลท์-โซ-ดู-ยัวร์-เบสท์",
+      "acceptedAnswers": [
+        "spotlight",
+        "here comes the spotlight",
+        "the spotlight is on you",
+        "a bright spotlight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Bravo! What a beautiful show. Let's clap!",
+      "thai": "ยอดเยี่ยม การแสดงสวยมาก มาปรบมือกัน",
+      "thaiPhonetic": "บรา-โว่ วัท อะ บิว-ที-ฟูล โชว์ เล็ทส์ แคลพ"
+    }
+  ]
+}

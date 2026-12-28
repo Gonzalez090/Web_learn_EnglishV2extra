@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "054-the-school-show",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Listen, the big kids are playing music together. What is it called?",
+      "thai": "ฟังสิ พี่ๆ กำลังเล่นดนตรีด้วยกัน เรียกว่าอะไรจ๊ะ",
+      "thaiPhonetic": "ลิส-เซ่น เดอะ บิ๊ก คิดส์ อาร์ เพลย์-อิ้ง มิว-สิค ทู-เก็ด-เธ่อร์ วัท อิซ อิท คอลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The orchestra plays, so everyone is quiet.",
+      "thai": "วงออร์เคสตราบรรเลง ทุกคนเลยเงียบ",
+      "thaiPhonetic": "ดิ-ออร์-เคส-ตร้า-เพลส์-โซ-เอฟ-วรี-วัน-อิซ-ไคว-เอ็ท",
+      "acceptedAnswers": [
+        "orchestra",
+        "it is an orchestra",
+        "the orchestra plays",
+        "a big orchestra"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Look at that big instrument with many strings. How do you play it?",
+      "thai": "ดูเครื่องดนตรีใหญ่ที่มีสายเยอะๆ นั่นสิ เล่นยังไงนะ",
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก อิน-สตรู-เมินท์ วิธ เม-นี่ สตริงส์ ฮาว ดู ยู เพลย์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The harp is big, so I sit to play.",
+      "thai": "พิณใหญ่ ฉันเลยนั่งเล่น",
+      "thaiPhonetic": "เดอะ-ฮาร์พ-อิซ-บิก-โซ-ไอ-ซิท-ทู-เพลย์",
+      "acceptedAnswers": [
+        "harp",
+        "it is a harp",
+        "i sit to play the harp",
+        "a big harp"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Toot! That one is so loud! What is it?",
+      "thai": "ปู๊น อันนั้นเสียงดังมาก มันคืออะไร",
+      "thaiPhonetic": "ปู๊น แดท วัน อิซ โซ เลาด์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The horn is loud, so I cover my ears.",
+      "thai": "แตรเสียงดัง ฉันเลยปิดหู",
+      "thaiPhonetic": "เดอะ-ฮอร์น-อิซ-ลาวด์-โซ-ไอ-คัฟ-เว่อร์-มาย-เอียร์ส",
+      "acceptedAnswers": [
+        "horn",
+        "it is a horn",
+        "the horn is loud",
+        "a loud horn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Now it is our turn. What do we play on the stage?",
+      "thai": "ทีนี้ถึงตาเราแล้ว เราจะเล่นอะไรบนเวทีจ๊ะ",
+      "thaiPhonetic": "นาว อิท อิซ อาวร์ เทิร์น วัท ดู วี เพลย์ ออน เดอะ สเตจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I practice every day, so I play the recorder well.",
+      "thai": "ฉันฝึกทุกวัน เลยเป่ารีคอร์เดอร์ได้ดี",
+      "thaiPhonetic": "ไอ-แพร็ค-ทิส-เอฟ-วรี-เดย์-โซ-ไอ-เพลย์-เดอะ-รี-คอร์-เด้อร์-เวล",
+      "acceptedAnswers": [
+        "recorder",
+        "we play the recorder",
+        "i play the recorder",
+        "our recorders"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Lovely! Everyone, take a bow.",
+      "thai": "เยี่ยมมากจ้ะ ทุกคนโค้งคำนับได้",
+      "thaiPhonetic": "เลิฟ-ลี่ เอฟ-วรี-วัน เทค อะ เบา"
+    }
+  ]
+}

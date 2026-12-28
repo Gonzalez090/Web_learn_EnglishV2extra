@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "044-sea-and-shore",
+  "characters": [
+    "staff-ken",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Welcome aboard! Later we can swim. Where do you want to go?",
+      "thai": "ยินดีต้อนรับขึ้นเรือครับ เดี๋ยวเราลงว่ายน้ำได้ หนูอยากไปที่ไหนครับ",
+      "thaiPhonetic": "เวล-เคิ่ม อะ-บอร์ด เล-เท่อร์ วี แคน สวิม แวร์ ดู ยู วอนท์ ทู โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We swim to the reef because the fish are pretty.",
+      "thai": "เราว่ายไปที่แนวปะการัง เพราะปลาสวย",
+      "thaiPhonetic": "วี-สวิม-ทู-เดอะ-รีฟ-บี-คอส-เดอะ-ฟิช-อาร์-พริท-ตี้",
+      "acceptedAnswers": [
+        "reef",
+        "to the reef",
+        "we swim to the reef",
+        "the coral reef"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look at that long fish in the rocks. Do you want to touch it?",
+      "thai": "ดูปลาตัวยาวๆ ในซอกหินนั่นสิ อยากจับไหมจ๊ะ",
+      "thaiPhonetic": "ลุค แอท แดท ลอง ฟิช อิน เดอะ ร็อคส์ ดู ยู วอนท์ ทู ทัช อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I don't touch the eel because it is slippery.",
+      "thai": "ฉันไม่จับปลาไหล เพราะมันลื่น",
+      "thaiPhonetic": "ไอ-โดนท์-ทัช-ดิ-อีล-บี-คอส-อิท-อิซ-สลิพ-เพอะ-รี่",
+      "acceptedAnswers": [
+        "eel",
+        "it is an eel",
+        "the eel is slippery",
+        "i do not touch the eel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Look down through the glass. Where are the fish hiding?",
+      "thai": "มองลงไปผ่านกระจกสิครับ ปลาซ่อนอยู่ที่ไหน",
+      "thaiPhonetic": "ลุค ดาวน์ ธรู เดอะ กลาส แวร์ อาร์ เดอะ ฟิช ไฮ-ดิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Fish hide in the seaweed because it is safe.",
+      "thai": "ปลาซ่อนในสาหร่าย เพราะมันปลอดภัย",
+      "thaiPhonetic": "ฟิช-ไฮด์-อิน-เดอะ-ซี-วีด-บี-คอส-อิท-อิซ-เซฟ",
+      "acceptedAnswers": [
+        "seaweed",
+        "in the seaweed",
+        "they hide in the seaweed",
+        "the seaweed is safe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Lunch on the deck! Why is there so much food today?",
+      "thai": "กินข้าวเที่ยงบนดาดฟ้าเรือ ทำไมวันนี้อาหารเยอะจังจ๊ะ",
+      "thaiPhonetic": "ลันช์ ออน เดอะ เด็ค วาย อิซ แดร์ โซ มัช ฟูด ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We have a feast because it is Grandma's birthday.",
+      "thai": "เรามีงานเลี้ยง เพราะเป็นวันเกิดยาย",
+      "thaiPhonetic": "วี-แฮฟ-อะ-ฟีสท์-บี-คอส-อิท-อิซ-แกรนด์-มาส์-เบิร์ธ-เดย์",
+      "acceptedAnswers": [
+        "feast",
+        "it is a feast",
+        "we have a feast",
+        "a birthday feast"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "Happy birthday to your grandma! Enjoy the feast.",
+      "thai": "สุขสันต์วันเกิดคุณยายด้วยนะครับ ทานให้อร่อยนะครับ",
+      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ทู ยัวร์ แกรน-ม่า เอ็น-จอย เดอะ ฟีสท์"
+    }
+  ]
+}

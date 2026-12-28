@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "042-sky-and-weather",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We are here! Where do we sleep tonight?",
+      "thai": "ถึงแล้ว คืนนี้เรานอนที่ไหนกันนะ",
+      "thaiPhonetic": "วี อาร์ เฮียร์ แวร์ ดู วี สลีพ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We stay in the teepee because it is warm.",
+      "thai": "เราพักในกระโจม เพราะข้างในอุ่น",
+      "thaiPhonetic": "วี-สเตย์-อิน-เดอะ-ที-พี-บี-คอส-อิท-อิซ-วอร์ม",
+      "acceptedAnswers": [
+        "teepee",
+        "in the teepee",
+        "we stay in the teepee",
+        "we sleep in the teepee"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "This hill is hard to climb. Why do you walk so slowly?",
+      "thai": "เนินนี้ปีนยากจัง ทำไมหนูเดินช้าจังจ๊ะ",
+      "thaiPhonetic": "ดิส ฮิลล์ อิซ ฮาร์ด ทู ไคลม์ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I walk slowly because the hill is steep.",
+      "thai": "ฉันเดินช้าๆ เพราะเนินชัน",
+      "thaiPhonetic": "ไอ-วอล์ค-สโล-ลี่-บี-คอส-เดอะ-ฮิล-อิซ-สตีพ",
+      "acceptedAnswers": [
+        "steep",
+        "it is steep",
+        "the hill is steep",
+        "it is so steep"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Good morning! The sun is coming up. Which way do you look?",
+      "thai": "อรุณสวัสดิ์ พระอาทิตย์กำลังขึ้น หนูมองไปทางไหน",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เดอะ ซัน อิซ คัม-มิ่ง อัพ วิช เวย์ ดู ยู ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I look east because the sun is rising.",
+      "thai": "ฉันมองไปทางทิศตะวันออก เพราะพระอาทิตย์กำลังขึ้น",
+      "thaiPhonetic": "ไอ-ลุค-อีสท์-บี-คอส-เดอะ-ซัน-อิซ-ไร-ซิ่ง",
+      "acceptedAnswers": [
+        "east",
+        "i look east",
+        "to the east",
+        "the sun rises in the east"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Look up! A big bird is flying so high. What is it?",
+      "thai": "มองขึ้นไปสิ นกตัวใหญ่บินสูงมาก ตัวอะไรจ๊ะ",
+      "thaiPhonetic": "ลุค อัพ อะ บิ๊ก เบิร์ด อิซ ฟลาย-อิ้ง โซ ไฮ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The eagle sees far because its eyes are sharp.",
+      "thai": "นกอินทรีมองเห็นไกล เพราะตามันคม",
+      "thaiPhonetic": "ดิ-อี-เกิ้ล-ซีส์-ฟาร์-บี-คอส-อิทส์-อายส์-อาร์-ชาร์พ",
+      "acceptedAnswers": [
+        "eagle",
+        "it is an eagle",
+        "the eagle sees far",
+        "a big eagle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "What a great camping trip! Let's make breakfast.",
+      "thai": "เข้าค่ายสนุกมาก มาทำอาหารเช้ากัน",
+      "thaiPhonetic": "วัท อะ เกรท แคม-ปิ้ง ทริป เล็ทส์ เมค เบร็ค-ฟัสท์"
+    }
+  ]
+}

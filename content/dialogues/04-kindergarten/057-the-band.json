@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "057-the-band",
+  "characters": [
+    "friend-leo",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Let's start a band! So many people are here. Are you scared?",
+      "thai": "มาตั้งวงดนตรีกัน คนมาเยอะมาก เธอกลัวไหม",
+      "thaiPhonetic": "เล็ทส์ สตาร์ท อะ แบนด์ โซ เม-นี่ พี-เพิ่ล อาร์ เฮียร์ อาร์ ยู สแกร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There are many people, but I go on the stage.",
+      "thai": "มีคนเยอะมาก แต่ฉันก็ขึ้นเวที",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-พี-เพิ่ล-บัท-ไอ-โก-ออน-เดอะ-สเตจ",
+      "acceptedAnswers": [
+        "stage",
+        "i go on the stage",
+        "on the stage",
+        "i go on stage"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Can you give Leo something to sing into?",
+      "thai": "ส่งของที่ใช้ร้องเพลงให้ลีโอหน่อยได้ไหมจ๊ะ",
+      "thaiPhonetic": "แคน ยู กิฟว์ ลี-โอ ซัม-ธิง ทู ซิง อิน-ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Here is your microphone, so say something.",
+      "thai": "นี่ไมโครโฟนของเธอ พูดอะไรสักหน่อยสิ",
+      "thaiPhonetic": "เฮียร์-อิซ-ยัวร์-ไม-โคร-โฟน-โซ-เซ-ซัม-ธิง",
+      "acceptedAnswers": [
+        "microphone",
+        "here is the microphone",
+        "a microphone for you",
+        "the microphone is for you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Let's sing together. What do we call it?",
+      "thai": "มาร้องด้วยกันเถอะ เรียกว่าอะไรนะ",
+      "thaiPhonetic": "เล็ทส์ ซิง ทู-เก็ด-เธ่อร์ วัท ดู วี คอล อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My friend and I sing a duet, and people clap.",
+      "thai": "เพื่อนกับฉันร้องเพลงคู่ แล้วทุกคนปรบมือ",
+      "thaiPhonetic": "มาย-เฟรนด์-แอนด์-ไอ-ซิง-อะ-ดู-เอ็ท-แอนด์-พี-เพิ่ล-แคลพ",
+      "acceptedAnswers": [
+        "duet",
+        "we sing a duet",
+        "it is a duet",
+        "let's sing a duet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Clap, clap, clap! What do you clap to?",
+      "thai": "ปรบ ปรบ ปรบ หนูปรบมือตามอะไรจ๊ะ",
+      "thaiPhonetic": "แคลพ แคลพ แคลพ วัท ดู ยู แคลพ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Clap your hands to the rhythm, and do it again.",
+      "thai": "ปรบมือตามจังหวะ แล้วทำอีกครั้งนะ",
+      "thaiPhonetic": "แคลพ-ยัวร์-แฮนด์ส-ทู-เดอะ-ริ-ทึ่ม-แอนด์-ดู-อิท-อะ-เก็น",
+      "acceptedAnswers": [
+        "rhythm",
+        "to the rhythm",
+        "clap to the rhythm",
+        "i clap to the rhythm"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Our band sounds great! Let's do one more song.",
+      "thai": "วงของเราเสียงดีมาก มาเล่นอีกสักเพลงกัน",
+      "thaiPhonetic": "อาวร์ แบนด์ ซาวนด์ส เกรท เล็ทส์ ดู วัน มอร์ ซอง"
+    }
+  ]
+}
