@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "039-the-magic-flute",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Story time! The boy has a magic instrument. Can you guess?",
+      "thai": "ได้เวลานิทานแล้วจ้ะ เด็กชายมีเครื่องดนตรีวิเศษ ทายสิว่าคืออะไร",
+      "thaiPhonetic": "สตอ-รี่ ไทม์ เดอะ บอย แฮส อะ แมจ-จิค อิน-สตรู-เมินท์ แคน ยู เกส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The flute is small, but it is loud.",
+      "thai": "ขลุ่ยเล็ก แต่เสียงดัง",
+      "thaiPhonetic": "เดอะ-ฟลูท-อิซ-สมอล-บัท-อิท-อิซ-ลาวด์",
+      "acceptedAnswers": [
+        "flute",
+        "it is a flute",
+        "a magic flute"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "He plays a sweet song. Can you sing it with me?",
+      "thai": "เขาเป่าเพลงเพราะๆ ร้องตามครูได้ไหมจ๊ะ",
+      "thaiPhonetic": "ฮี เพลย์ส อะ สวีท ซอง แคน ยู ซิง อิท วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The song is new, but the tune is easy.",
+      "thai": "เพลงนี้ใหม่ แต่ทำนองง่าย",
+      "thaiPhonetic": "เดอะ-ซอง-อิซ-นิว-บัท-เดอะ-ทูน-อิซ-อี-ซี่",
+      "acceptedAnswers": [
+        "the tune is easy",
+        "yes the tune is easy",
+        "i like the tune",
+        "it is an easy tune"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "The boy has an animal friend. It carries his bag. What is it?",
+      "thai": "เด็กชายมีเพื่อนเป็นสัตว์ มันแบกกระเป๋าให้เขา มันคือตัวอะไร",
+      "thaiPhonetic": "เดอะ บอย แฮส แอน แอ-นิ-เมิ่ล เฟรนด์ อิท แค-รี่ส์ ฮิส แบ็ก วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The mule is small, but it carries a lot.",
+      "thai": "ล่อตัวเล็ก แต่แบกของได้เยอะ",
+      "thaiPhonetic": "เดอะ-มิวล์-อิซ-สมอล-บัท-อิท-แคร์-รี่ส์-อะ-ล็อท",
+      "acceptedAnswers": [
+        "mule",
+        "it is a mule",
+        "the mule carries a lot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "They walk in the desert. Look, a big hill of sand!",
+      "thai": "พวกเขาเดินในทะเลทราย ดูสิ มีเนินทรายสูงด้วย",
+      "thaiPhonetic": "เดย์ วอล์ค อิน เดอะ เด-เซิร์ท ลุค อะ บิ๊ก ฮิลล์ อ็อฟ แซนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The dune is high, but we run up it.",
+      "thai": "เนินทรายสูง แต่เราวิ่งขึ้นไปได้",
+      "thaiPhonetic": "เดอะ-ดูน-อิซ-ไฮ-บัท-วี-รัน-อัพ-อิท",
+      "acceptedAnswers": [
+        "dune",
+        "a sand dune",
+        "it is a dune",
+        "we run up the dune"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "At last they meet the kind duke. What a happy ending!",
+      "thai": "ในที่สุดก็ได้พบท่านดยุกผู้ใจดี จบอย่างมีความสุขจ้ะ",
+      "thaiPhonetic": "แอท ลาสท์ เดย์ มีท เดอะ ไคนด์ ดูค วัท อะ แฮป-ปี้ เอน-ดิ้ง"
+    }
+  ]
+}

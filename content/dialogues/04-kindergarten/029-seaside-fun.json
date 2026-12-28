@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "029-seaside-fun",
+  "characters": [
+    "waiter-carlos",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Welcome! Here is your sushi. Do you know how to eat it?",
+      "thai": "ยินดีต้อนรับครับ นี่ซูชิครับ รู้ไหมว่ากินยังไง",
+      "thaiPhonetic": "เวล-เคิ่ม เฮียร์ อิซ ยัวร์ ซู-ชิ ดู ยู โน ฮาว ทู อีท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I dip the sushi, and then I eat it.",
+      "thai": "ฉันจิ้มซูชิ แล้วก็กิน",
+      "thaiPhonetic": "ไอ-ดิพ-เดอะ-ซู-ชิ-แอนด์-เด็น-ไอ-อีท-อิท",
+      "acceptedAnswers": [
+        "i dip the sushi",
+        "dip the sushi",
+        "i eat the sushi",
+        "i like sushi"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Do you want a fork or something else?",
+      "thai": "อยากได้ส้อมหรืออย่างอื่นจ๊ะ",
+      "thaiPhonetic": "ดู ยู วอนท์ อะ ฟอร์ค ออร์ ซัม-ธิง เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I pick up my chopsticks, and then I eat noodles.",
+      "thai": "ฉันหยิบตะเกียบ แล้วก็กินก๋วยเตี๋ยว",
+      "thaiPhonetic": "ไอ-พิค-อัพ-มาย-ช็อพ-สติคส์-แอนด์-เด็น-ไอ-อีท-นู้-เดิ้ลส์",
+      "acceptedAnswers": [
+        "chopsticks",
+        "i want chopsticks",
+        "chopsticks please",
+        "my chopsticks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "And here is your soup. Careful, it's hot!",
+      "thai": "แล้วนี่ซุปครับ ระวังร้อนนะครับ",
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ ซูพ แคร์-ฟุล อิทส์ ฮ็อท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I blow on my chowder, and then I sip.",
+      "thai": "ฉันเป่าซุป แล้วก็จิบ",
+      "thaiPhonetic": "ไอ-โบลว์-ออน-มาย-ชาว-เด้อร์-แอนด์-เด็น-ไอ-ซิพ",
+      "acceptedAnswers": [
+        "i blow on my chowder",
+        "i blow on the chowder",
+        "the chowder is hot",
+        "i like chowder"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Look at that bird with a big beak! Where does it keep the fish?",
+      "thai": "ดูนกปากใหญ่ตัวนั้นสิ มันเก็บปลาไว้ที่ไหน",
+      "thaiPhonetic": "ลุค แอท แดท เบิร์ด วิธ อะ บิ๊ก บีค แวร์ ดัส อิท คีพ เดอะ ฟิช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The pelican dives, and then it fills its pouch.",
+      "thai": "นกกระทุงโฉบลงน้ำ แล้วก็เติมปลาเข้าถุงใต้ปาก",
+      "thaiPhonetic": "เดอะ-เพ-ลิ-คั่น-ไดฟส์-แอนด์-เด็น-อิท-ฟิลส์-อิทส์-พาวช์",
+      "acceptedAnswers": [
+        "pouch",
+        "in its pouch",
+        "in the pouch",
+        "its pouch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-9",
+      "text": "That pelican is always hungry, just like you!",
+      "thai": "นกกระทุงตัวนั้นหิวตลอดเลยครับ เหมือนหนูเลย",
+      "thaiPhonetic": "แดท เพ-ลิ-คั่น อิซ ออล-เวย์ส ฮัง-กรี้ จัสท์ ไลค์ ยู"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "036-once-upon-a-time",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Time for bed! Do you want a story tonight?",
+      "thai": "ได้เวลานอนแล้ว คืนนี้อยากฟังนิทานไหมจ๊ะ",
+      "thaiPhonetic": "ไทม์ ฟอร์ เบ็ด ดู ยู วอนท์ อะ สตอ-รี่ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The tale is long, but I love it.",
+      "thai": "นิทานยาว แต่ฉันชอบมาก",
+      "thaiPhonetic": "เดอะ-เทล-อิซ-ลอง-บัท-ไอ-เลิฟ-อิท",
+      "acceptedAnswers": [
+        "tale",
+        "yes a tale please",
+        "i want a tale",
+        "i love the tale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "The dragon breathes fire. What comes out of its mouth?",
+      "thai": "มังกรพ่นไฟ อะไรพุ่งออกมาจากปากมันจ๊ะ",
+      "thaiPhonetic": "เดอะ แดร็ก-กอน บรีธส์ ไฟร์ วัท คัมส์ เอาท์ อ็อฟ อิทส์ เมาธ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The flame is pretty, but it is very hot.",
+      "thai": "เปลวไฟสวย แต่มันร้อนมาก",
+      "thaiPhonetic": "เดอะ-เฟลม-อิซ-พริท-ตี้-บัท-อิท-อิซ-เว-รี่-ฮอท",
+      "acceptedAnswers": [
+        "flame",
+        "flames",
+        "a big flame",
+        "the flame is hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The prince runs into a dark cave. Are you scared?",
+      "thai": "เจ้าชายวิ่งเข้าไปในถ้ำมืด หนูกลัวไหมจ๊ะ",
+      "thaiPhonetic": "เดอะ พรินซ์ รันส์ อิน-ทู อะ ดาร์ค เคฟว์ อาร์ ยู สแกร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The cave is dark, but I am not scared.",
+      "thai": "ถ้ำมืด แต่ฉันไม่กลัว",
+      "thaiPhonetic": "เดอะ-เคฟว์-อิซ-ดาร์ค-บัท-ไอ-แอม-น็อท-สแกร์ด",
+      "acceptedAnswers": [
+        "the cave is dark",
+        "i am not scared of the cave",
+        "not scared of the cave",
+        "a dark cave"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Then he is lost in a place with many walls and paths. What is it?",
+      "thai": "แล้วเจ้าชายก็หลงในที่ที่มีกำแพงกับทางเดินเต็มไปหมด ที่นั่นคืออะไรจ๊ะ",
+      "thaiPhonetic": "เด็น ฮี อิซ ลอสท์ อิน อะ เพลส วิธ เม-นี่ วอลล์ส แอนด์ พาธส์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The maze is tricky, but I find the way out.",
+      "thai": "เขาวงกตยาก แต่ฉันหาทางออกเจอ",
+      "thaiPhonetic": "เดอะ-เมซ-อิซ-ทริค-กี้-บัท-ไอ-ไฟนด์-เดอะ-เวย์-เอาท์",
+      "acceptedAnswers": [
+        "maze",
+        "it is a maze",
+        "the maze is tricky"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "The prince finds his way home. The end! Good night, sweetie.",
+      "thai": "เจ้าชายหาทางกลับบ้านเจอ จบแล้วจ้ะ ฝันดีนะลูก",
+      "thaiPhonetic": "เดอะ พรินซ์ ไฟนด์ส ฮิส เวย์ โฮม เดอะ เอนด์ กู๊ด ไนท์ สวี-ที่"
+    }
+  ]
+}

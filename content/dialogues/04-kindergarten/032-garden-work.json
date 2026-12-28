@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "032-garden-work",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's plant beans. The ground is so hard! What do you need?",
+      "thai": "มาปลูกถั่วกัน ดินแข็งจัง หนูต้องใช้อะไร",
+      "thaiPhonetic": "เล็ทส์ แพลนท์ บีนส์ เดอะ กราวด์ อิซ โซ ฮาร์ด วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The ground is hard, so I use a trowel.",
+      "thai": "ดินแข็ง ฉันเลยใช้ช้อนปลูก",
+      "thaiPhonetic": "เดอะ-กราวด์-อิซ-ฮาร์ด-โซ-ไอ-ยูส-อะ-ทราว-เอิ่ล",
+      "acceptedAnswers": [
+        "trowel",
+        "i need a trowel",
+        "i use a trowel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Where should we plant the beans?",
+      "thai": "เราควรปลูกถั่วตรงไหนดี",
+      "thaiPhonetic": "แวร์ ชูด วี แพลนท์ เดอะ บีนส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "This plot is sunny, so the beans grow fast.",
+      "thai": "แปลงนี้แดดดี ถั่วเลยโตเร็ว",
+      "thaiPhonetic": "ดิส-พล็อท-อิซ-ซัน-นี่-โซ-เดอะ-บีนส์-โกรว์-ฟาสท์",
+      "acceptedAnswers": [
+        "this plot",
+        "in this plot",
+        "this plot is sunny",
+        "in the sunny plot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Oh no, the birds want to eat our seeds! What can we do?",
+      "thai": "แย่แล้ว นกจะมากินเมล็ดของเรา เราทำยังไงดี",
+      "thaiPhonetic": "โอ โน เดอะ เบิร์ดส์ วอนท์ ทู อีท อาวร์ ซีดส์ วัท แคน วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We have a scarecrow, so the birds stay away.",
+      "thai": "เรามีหุ่นไล่กา นกเลยไม่เข้ามา",
+      "thaiPhonetic": "วี-แฮฟ-อะ-สแกร์-โคร-โซ-เดอะ-เบิร์ดส์-สเตย์-อะ-เวย์",
+      "acceptedAnswers": [
+        "scarecrow",
+        "we have a scarecrow",
+        "make a scarecrow",
+        "we can make a scarecrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Look at this bush. It is so messy!",
+      "thai": "ดูพุ่มไม้นี้สิ รกมากเลย",
+      "thaiPhonetic": "ลุค แอท ดิส บุช อิท อิซ โซ เมส-ซี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The bush is messy, so we trim it.",
+      "thai": "พุ่มไม้รก เราเลยตัดแต่ง",
+      "thaiPhonetic": "เดอะ-บุช-อิซ-เมส-ซี่-โซ-วี-ทริม-อิท",
+      "acceptedAnswers": [
+        "we trim it",
+        "trim the bush",
+        "we trim the bush",
+        "let's trim it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Great work! Our garden looks so neat now.",
+      "thai": "เก่งมาก สวนของเราดูเรียบร้อยแล้ว",
+      "thaiPhonetic": "เกรท เวิร์ค อาวร์ การ์-เดิ่น ลุคส์ โซ นีท นาว"
+    }
+  ]
+}

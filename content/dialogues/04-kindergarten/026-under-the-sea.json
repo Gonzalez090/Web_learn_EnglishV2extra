@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "026-under-the-sea",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look at the TV! A big fish with sharp teeth. What do you do?",
+      "thai": "ดูทีวีสิ ปลาตัวใหญ่ฟันแหลมคม ถ้าเจอหนูจะทำยังไงจ๊ะ",
+      "thaiPhonetic": "ลุค แอท เดอะ ที-วี อะ บิ๊ก ฟิช วิธ ชาร์พ ทีธ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I see a shark, and then I swim away.",
+      "thai": "ฉันเห็นฉลาม แล้วก็ว่ายหนีไป",
+      "thaiPhonetic": "ไอ-ซี-อะ-ชาร์ค-แอนด์-เด็น-ไอ-สวิม-อะ-เวย์",
+      "acceptedAnswers": [
+        "shark",
+        "it is a shark",
+        "i see a shark",
+        "i swim away from the shark"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Now something soft is floating. It looks like a bell!",
+      "thai": "ทีนี้มีอะไรนุ่มๆ ลอยอยู่ เหมือนระฆังเลย",
+      "thaiPhonetic": "นาว ซัม-ธิง ซอฟท์ อิซ โฟล-ทิ่ง อิท ลุคส์ ไลค์ อะ เบลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A jellyfish floats up, and then it sinks down.",
+      "thai": "แมงกะพรุนลอยขึ้น แล้วก็จมลง",
+      "thaiPhonetic": "อะ-เจล-ลี่-ฟิช-โฟลทส์-อัพ-แอนด์-เด็น-อิท-ซิงค์ส-ดาวน์",
+      "acceptedAnswers": [
+        "jellyfish",
+        "it is a jellyfish",
+        "the jellyfish floats",
+        "the jellyfish floats up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Oh! Why is the water going round and round?",
+      "thai": "อ้าว ทำไมน้ำหมุนวนไปรอบๆ ล่ะ",
+      "thaiPhonetic": "โอ วาย อิซ เดอะ วอ-เท่อร์ โก-อิ้ง ราวนด์ แอนด์ ราวนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The water spins fast, and then it makes a whirlpool.",
+      "thai": "น้ำหมุนเร็ว แล้วก็กลายเป็นน้ำวน",
+      "thaiPhonetic": "เดอะ-วอ-เท่อร์-สปินส์-ฟาสท์-แอนด์-เด็น-อิท-เมคส์-อะ-เวิร์ล-พูล",
+      "acceptedAnswers": [
+        "whirlpool",
+        "it is a whirlpool",
+        "it makes a whirlpool",
+        "the water makes a whirlpool"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Snack time! Here is your apple. Can you eat like a shark?",
+      "thai": "ได้เวลาของว่างแล้ว นี่แอปเปิลของหนู กินแบบฉลามได้ไหมจ๊ะ",
+      "thaiPhonetic": "สแน็ค ไทม์ เฮียร์ อิซ ยัวร์ แอป-เปิ้ล แคน ยู อีท ไลค์ อะ ชาร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I take a big bite, and then I chomp.",
+      "thai": "ฉันกัดคำใหญ่ แล้วก็เคี้ยวงับๆ",
+      "thaiPhonetic": "ไอ-เทค-อะ-บิก-ไบท์-แอนด์-เด็น-ไอ-ชอมพ์",
+      "acceptedAnswers": [
+        "chomp chomp",
+        "i chomp",
+        "i can chomp",
+        "i chomp like a shark"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Ha ha! You are a hungry little shark.",
+      "thai": "ฮ่าๆ หนูเป็นฉลามน้อยหิวโซเลย",
+      "thaiPhonetic": "ฮ่า ฮ่า ยู อาร์ อะ ฮัง-กรี้ ลิท-เทิ่ล ชาร์ค"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "024-animal-park",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the aquarium, class! Who has eight arms?",
+      "thai": "ยินดีต้อนรับสู่ตู้ปลายักษ์จ้ะเด็กๆ ใครมีแปดแขนเอ่ย",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อะ-ควา-เรียม คลาส ฮู แฮส เอท อาร์มส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The octopus has no bones, but it is strong.",
+      "thai": "ปลาหมึกยักษ์ไม่มีกระดูก แต่แข็งแรง",
+      "thaiPhonetic": "ดิ-ออค-ทะ-พุส-แฮส-โน-โบนส์-บัท-อิท-อิซ-สตรอง",
+      "acceptedAnswers": [
+        "octopus",
+        "it is an octopus",
+        "the octopus has eight arms"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Look, it jumps out of the water! Is it a fish?",
+      "thai": "ดูสิ มันกระโดดขึ้นจากน้ำ มันเป็นปลาหรือเปล่า",
+      "thaiPhonetic": "ลุค อิท จัมพ์ส เอาท์ อ็อฟ เดอะ วอ-เท่อร์ อิซ อิท อะ ฟิช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A dolphin swims like a fish, but it breathes air.",
+      "thai": "โลมาว่ายน้ำเหมือนปลา แต่มันหายใจด้วยอากาศ",
+      "thaiPhonetic": "อะ-ดอล-ฟิน-สวิมส์-ไลค์-อะ-ฟิช-บัท-อิท-บรีดส์-แอร์",
+      "acceptedAnswers": [
+        "dolphin",
+        "it is a dolphin",
+        "the dolphin breathes air"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Now come and see these old dinosaur bones in the rock.",
+      "thai": "ทีนี้มาดูกระดูกไดโนเสาร์เก่าแก่ในหินกันจ้ะ",
+      "thaiPhonetic": "นาว คัม แอนด์ ซี ดีส โอลด์ ได-เนอะ-ซอร์ โบนส์ อิน เดอะ ร็อค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The dinosaur is gone, but we find its fossil.",
+      "thai": "ไดโนเสาร์สูญพันธุ์แล้ว แต่เราเจอฟอสซิลของมัน",
+      "thaiPhonetic": "เดอะ-ได-โน-ซอร์-อิซ-กอน-บัท-วี-ไฟนด์-อิทส์-ฟอส-ซิล",
+      "acceptedAnswers": [
+        "fossil",
+        "it is a fossil",
+        "a dinosaur fossil",
+        "we find a fossil"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "The petting corner! Which animal do you want to hold?",
+      "thai": "มุมสัตว์เลี้ยงแล้ว เธออยากอุ้มตัวไหน",
+      "thaiPhonetic": "เดอะ เพ็ท-ทิ่ง คอร์-เน่อร์ วิช แอ-นิ-เมิ่ล ดู ยู วอนท์ ทู โฮลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The bunny is soft, but it can bite.",
+      "thai": "กระต่ายน้อยขนนุ่ม แต่มันกัดได้",
+      "thaiPhonetic": "เดอะ-บัน-นี่-อิซ-ซอฟท์-บัท-อิท-แคน-ไบท์",
+      "acceptedAnswers": [
+        "bunny",
+        "i want the bunny",
+        "i want to hold the bunny",
+        "the bunny is soft"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Be gentle! What a great day at the animal park.",
+      "thai": "ค่อยๆ นะจ๊ะ วันนี้เที่ยวสวนสัตว์สนุกมากเลย",
+      "thaiPhonetic": "บี เจ็น-เทิ่ล วัท อะ เกรท เดย์ แอท เดอะ แอ-นิ-เมิ่ล พาร์ค"
+    }
+  ]
+}

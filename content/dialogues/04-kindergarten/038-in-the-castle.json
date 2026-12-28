@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "038-in-the-castle",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Here is the king in his castle. Where does he sit?",
+      "thai": "นี่คือพระราชาในปราสาท พระราชานั่งที่ไหนนะ",
+      "thaiPhonetic": "เฮียร์ อิซ เดอะ คิง อิน ฮิส แคส-เซิ่ล แวร์ ดัส ฮี ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The throne is big, but the king is small.",
+      "thai": "บัลลังก์ใหญ่ แต่พระราชาตัวเล็ก",
+      "thaiPhonetic": "เดอะ-โธรน-อิซ-บิก-บัท-เดอะ-คิง-อิซ-สมอล",
+      "acceptedAnswers": [
+        "throne",
+        "on the throne",
+        "on his throne",
+        "he sits on the throne"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "The king tells a joke. Is it funny?",
+      "thai": "พระราชาเล่ามุกตลก ตลกไหมนะ",
+      "thaiPhonetic": "เดอะ คิง เทลส์ อะ โจ๊ค อิซ อิท ฟัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The joke is silly, but everyone laughs.",
+      "thai": "มุกนี้ไร้สาระ แต่ทุกคนหัวเราะ",
+      "thaiPhonetic": "เดอะ-โจ๊ค-อิซ-ซิล-ลี่-บัท-เอฟ-วรี-วัน-ลาฟส์",
+      "acceptedAnswers": [
+        "joke",
+        "it is a joke",
+        "a funny joke",
+        "the joke is funny",
+        "the joke is silly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "The castle dog finds something under the table. What is it?",
+      "thai": "หมาในปราสาทเจออะไรบางอย่างใต้โต๊ะ มันคืออะไรนะ",
+      "thaiPhonetic": "เดอะ แคส-เซิ่ล ด็อก ไฟนด์ส ซัม-ธิง อัน-เด้อร์ เดอะ เท-เบิ้ล วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The bone is old, but the dog loves it.",
+      "thai": "กระดูกเก่าแล้ว แต่หมาก็ชอบ",
+      "thaiPhonetic": "เดอะ-โบน-อิซ-โอลด์-บัท-เดอะ-ด็อก-เลิฟส์-อิท",
+      "acceptedAnswers": [
+        "bone",
+        "it is a bone",
+        "an old bone",
+        "the dog loves the bone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "The dog digs a hole, and a little mouse runs inside! Is the hole big?",
+      "thai": "หมาขุดดินจนเป็นรู แล้วหนูตัวเล็กก็วิ่งเข้าไปข้างใน รูใหญ่ไหม",
+      "thaiPhonetic": "เดอะ ด็อก ดิกส์ อะ โฮล แอนด์ อะ ลิท-เทิ่ล เมาส์ รันส์ อิน-ไซด์ อิซ เดอะ โฮล บิ๊ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The hole is small, but the mouse fits.",
+      "thai": "รูเล็ก แต่หนูลอดเข้าไปได้",
+      "thaiPhonetic": "เดอะ-โฮล-อิซ-สมอล-บัท-เดอะ-เมาส์-ฟิทส์",
+      "acceptedAnswers": [
+        "the hole is small",
+        "a small hole",
+        "it is a small hole",
+        "a little hole"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "The dog hides the bone in the hole. The end!",
+      "thai": "หมาซ่อนกระดูกไว้ในรูนั้น จบแล้วจ้ะ",
+      "thaiPhonetic": "เดอะ ด็อก ไฮด์ส เดอะ โบน อิน เดอะ โฮล เดอะ เอนด์"
+    }
+  ]
+}

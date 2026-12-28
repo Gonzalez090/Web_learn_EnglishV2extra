@@ -1,0 +1,105 @@
+{
+  "stage": 4,
+  "lesson": "022-on-safari",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look out the window! That big bird is running. Can it fly?",
+      "thai": "ดูนอกหน้าต่างสิ นกตัวใหญ่นั่นกำลังวิ่ง มันบินได้ไหม",
+      "thaiPhonetic": "ลุค เอาท์ เดอะ วิน-โดว์ แดท บิ๊ก เบิร์ด อิซ รัน-นิ่ง แคน อิท ฟลาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The ostrich has wings, but it cannot fly.",
+      "thai": "นกกระจอกเทศมีปีก แต่บินไม่ได้",
+      "thaiPhonetic": "ดิ-ออส-ทริช-แฮส-วิงส์-บัท-อิท-แคน-น็อท-ฟลาย",
+      "acceptedAnswers": [
+        "ostrich",
+        "the ostrich cannot fly",
+        "it is an ostrich",
+        "the ostrich can not fly",
+        "the ostrich has wings"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Shh, a baby lion is resting under the tree. Listen!",
+      "thai": "ชู่ว ลูกสิงโตนอนพักอยู่ใต้ต้นไม้ ฟังสิจ๊ะ",
+      "thaiPhonetic": "ชู่ว อะ เบ-บี้ ไล-เอิ่น อิซ เรส-ติ้ง อัน-เด้อร์ เดอะ ทรี ลิส-เซ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The cub is small, but it roars loudly.",
+      "thai": "ลูกสิงโตตัวเล็ก แต่คำรามเสียงดัง",
+      "thaiPhonetic": "เดอะ-คับ-อิซ-สมอล-บัท-อิท-รอร์ส-ลาวด์-ลี่",
+      "acceptedAnswers": [
+        "cub",
+        "the cub roars",
+        "a lion cub",
+        "it is a cub",
+        "the cub is small"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Now look at the elephant by the water. What does it use to drink?",
+      "thai": "ทีนี้ดูช้างที่ริมน้ำสิ มันใช้อะไรดื่มน้ำ",
+      "thaiPhonetic": "นาว ลุค แอท เดอะ เอ-ละ-เฟิ่นท์ บาย เดอะ วอ-เท่อร์ วัท ดัส อิท ยูส ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The trunk looks like a nose, but it can grab.",
+      "thai": "งวงดูเหมือนจมูก แต่มันหยิบของได้",
+      "thaiPhonetic": "เดอะ-ทรังค์-ลุคส์-ไลค์-อะ-โนส-บัท-อิท-แคน-แกรบ",
+      "acceptedAnswers": [
+        "trunk",
+        "its trunk",
+        "it uses its trunk",
+        "with its trunk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Big animals with horns are coming! What are they?",
+      "thai": "สัตว์ตัวใหญ่มีเขากำลังเดินมาแล้ว พวกมันคือตัวอะไรจ๊ะ",
+      "thaiPhonetic": "บิ๊ก แอ-นิ-เมิ่ลส์ วิธ ฮอร์นส์ อาร์ คัม-มิ่ง วัท อาร์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The buffalo is big, but it is gentle.",
+      "thai": "ควายตัวใหญ่ แต่มันใจดี",
+      "thaiPhonetic": "เดอะ-บัฟ-ฟะ-โล-อิซ-บิก-บัท-อิท-อิซ-เจ็น-เทิ่ล",
+      "acceptedAnswers": [
+        "buffalo",
+        "they are buffalo",
+        "a buffalo",
+        "it is a buffalo",
+        "the buffalo is gentle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "What a great safari! Let's drive back to the camp.",
+      "thai": "ซาฟารีสนุกมากเลย ขับรถกลับแคมป์กันเถอะ",
+      "thaiPhonetic": "วัท อะ เกรท ซะ-ฟา-รี่ เล็ทส์ ไดรฟ์ แบ็ค ทู เดอะ แคมพ์"
+    }
+  ]
+}

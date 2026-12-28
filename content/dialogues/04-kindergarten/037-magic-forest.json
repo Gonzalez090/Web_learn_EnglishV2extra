@@ -1,0 +1,103 @@
+{
+  "stage": 4,
+  "lesson": "037-magic-forest",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "In the magic forest lives an old owl. He knows everything!",
+      "thai": "ในป่าวิเศษมีนกฮูกแก่ตัวหนึ่ง มันรู้ทุกเรื่องเลยจ้ะ",
+      "thaiPhonetic": "อิน เดอะ แมจ-จิค ฟอ-เร็สท์ ลิฟว์ส แอน โอลด์ อาวล์ ฮี โนวส์ เอฟ-วรี-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The owl is old, but it is very wise.",
+      "thai": "นกฮูกแก่แล้ว แต่ฉลาดมาก",
+      "thaiPhonetic": "ดิ-อาวล์-อิซ-โอลด์-บัท-อิท-อิซ-เว-รี่-ไวซ์",
+      "acceptedAnswers": [
+        "wise",
+        "he is wise",
+        "the owl is wise",
+        "the owl is very wise",
+        "it is wise",
+        "a wise owl"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "The owl does not move its wings. How does it fly?",
+      "thai": "นกฮูกไม่ขยับปีกเลย แล้วมันบินยังไงนะ",
+      "thaiPhonetic": "เดอะ อาวล์ ดัส นาท มูฟ อิทส์ วิงส์ ฮาว ดัส อิท ฟลาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The owl does not flap, but it can glide.",
+      "thai": "นกฮูกไม่กระพือปีก แต่มันร่อนได้",
+      "thaiPhonetic": "ดิ-อาวล์-ดัส-น็อท-แฟลพ-บัท-อิท-แคน-ไกลด์",
+      "acceptedAnswers": [
+        "glide",
+        "it can glide",
+        "it glides",
+        "the owl can glide",
+        "the owl glides"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "A little fairy swings from tree to tree. What does she hold?",
+      "thai": "นางฟ้าตัวน้อยโหนจากต้นไม้ต้นหนึ่งไปอีกต้น เธอจับอะไรไว้จ๊ะ",
+      "thaiPhonetic": "อะ ลิท-เทิ่ล แฟร์-รี่ สวิงส์ ฟรอม ทรี ทู ทรี วัท ดัส ชี โฮลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The vine is thin, but it is strong.",
+      "thai": "เถาวัลย์เส้นเล็ก แต่แข็งแรง",
+      "thaiPhonetic": "เดอะ-ไวน์-อิซ-ธิน-บัท-อิท-อิซ-สตรอง",
+      "acceptedAnswers": [
+        "vine",
+        "she holds a vine",
+        "she holds the vine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Then the tiger jumps into the cold pool. Would you jump in too?",
+      "thai": "แล้วเสือก็กระโดดลงสระน้ำเย็นเจี๊ยบ หนูจะกระโดดลงไปด้วยไหม",
+      "thaiPhonetic": "เด็น เดอะ ไท-เก้อร์ จัมพ์ส อิน-ทู เดอะ โคลด์ พูล วูด ยู จัมพ์ อิน ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The water is cold, but I dive in.",
+      "thai": "น้ำเย็น แต่ฉันก็กระโดดลงไป",
+      "thaiPhonetic": "เดอะ-วอ-เท่อร์-อิซ-โคลด์-บัท-ไอ-ไดฟว์-อิน",
+      "acceptedAnswers": [
+        "i dive in",
+        "yes i dive in",
+        "i dive in too",
+        "i can dive"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Splash! What a brave little tiger you are.",
+      "thai": "ตูม หนูเป็นเสือน้อยที่กล้าหาญจริงๆ",
+      "thaiPhonetic": "สแปลช วัท อะ เบรฟ ลิท-เทิ่ล ไท-เก้อร์ ยู อาร์"
+    }
+  ]
+}

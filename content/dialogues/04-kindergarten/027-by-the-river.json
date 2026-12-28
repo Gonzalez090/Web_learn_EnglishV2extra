@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "027-by-the-river",
+  "characters": [
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "First we need some bait for the fish. Can you help me dig?",
+      "thai": "ก่อนอื่นเราต้องหาเหยื่อตกปลา ช่วยตาขุดหน่อยได้ไหม",
+      "thaiPhonetic": "เฟิร์สท์ วี นีด ซัม เบท ฟอร์ เดอะ ฟิช แคน ยู เฮลพ์ มี ดิก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I dig the mud, and then I find an earthworm.",
+      "thai": "ฉันขุดโคลน แล้วก็เจอไส้เดือน",
+      "thaiPhonetic": "ไอ-ดิก-เดอะ-มัด-แอนด์-เด็น-ไอ-ไฟนด์-แอน-เอิร์ธ-เวิร์ม",
+      "acceptedAnswers": [
+        "earthworm",
+        "i find an earthworm",
+        "i found an earthworm",
+        "here is an earthworm"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Look at that blue bird on the branch. What is it waiting for?",
+      "thai": "ดูนกสีฟ้าบนกิ่งไม้นั่นสิ มันรออะไรอยู่นะ",
+      "thaiPhonetic": "ลุค แอท แดท บลู เบิร์ด ออน เดอะ แบรนช์ วัท อิซ อิท เว-ทิ่ง ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The kingfisher waits, and then it dives for a fish.",
+      "thai": "นกกระเต็นรอ แล้วก็โฉบลงจับปลา",
+      "thaiPhonetic": "เดอะ-คิง-ฟิช-เช่อร์-เวทส์-แอนด์-เด็น-อิท-ไดฟส์-ฟอร์-อะ-ฟิช",
+      "acceptedAnswers": [
+        "kingfisher",
+        "it is a kingfisher",
+        "the kingfisher wants a fish",
+        "the kingfisher waits for a fish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Who is that man in the boat over there?",
+      "thai": "ผู้ชายในเรือตรงโน้นคือใครนะ",
+      "thaiPhonetic": "ฮู อิซ แดท แมน อิน เดอะ โบท โอ-เว่อร์ แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The fisherman waits, and then he catches a fish.",
+      "thai": "ชาวประมงรอ แล้วก็จับปลาได้",
+      "thaiPhonetic": "เดอะ-ฟิช-เช่อร์-แมน-เวทส์-แอนด์-เด็น-ฮี-แคทช์-เชส-อะ-ฟิช",
+      "acceptedAnswers": [
+        "fisherman",
+        "he is a fisherman",
+        "it is a fisherman"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Do you want to put your feet in the river?",
+      "thai": "อยากเอาเท้าจุ่มแม่น้ำไหม",
+      "thaiPhonetic": "ดู ยู วอนท์ ทู พุท ยัวร์ ฟีท อิน เดอะ ริฟ-เว่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I touch the chilly water, and then I jump back.",
+      "thai": "ฉันแตะน้ำเย็นเฉียบ แล้วก็สะดุ้งถอยหลัง",
+      "thaiPhonetic": "ไอ-ทัช-เดอะ-ชิล-ลี่-วอ-เท่อร์-แอนด์-เด็น-ไอ-จัมพ์-แบ็ค",
+      "acceptedAnswers": [
+        "the water is chilly",
+        "it is chilly",
+        "it is too chilly",
+        "chilly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Ha ha! The river is cold in the morning. Let's catch a fish!",
+      "thai": "ฮ่าๆ แม่น้ำเย็นตอนเช้า มาตกปลากันเถอะ",
+      "thaiPhonetic": "ฮ่า ฮ่า เดอะ ริฟ-เว่อร์ อิซ โคลด์ อิน เดอะ มอร์-นิ่ง เล็ทส์ แคช อะ ฟิช"
+    }
+  ]
+}

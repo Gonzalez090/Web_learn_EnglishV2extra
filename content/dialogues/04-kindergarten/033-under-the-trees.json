@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "033-under-the-trees",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Let's build a little house! Listen, what happens when I bend this?",
+      "thai": "มาสร้างบ้านหลังเล็กกัน ฟังนะ ถ้าเราหักอันนี้จะเป็นยังไง",
+      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ลิท-เทิ่ล เฮาส์ ลิส-เซ่น วัท แฮพ-เพ่นส์ เว็น ไอ เบนด์ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The twig is dry, so it snaps.",
+      "thai": "กิ่งไม้แห้ง เลยหักดังเป๊าะ",
+      "thaiPhonetic": "เดอะ-ทวิก-อิซ-ดราย-โซ-อิท-สแนพส์",
+      "acceptedAnswers": [
+        "twig",
+        "the twig snaps",
+        "the twig is dry",
+        "a dry twig",
+        "it is a twig"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Now we need a bridge over the mud. I found a long board!",
+      "thai": "ทีนี้เราต้องมีสะพานข้ามโคลน เราเจอไม้แผ่นยาวด้วย",
+      "thaiPhonetic": "นาว วี นีด อะ บริดจ์ โอ-เว่อร์ เดอะ มัด ไอ ฟาวนด์ อะ ลอง บอร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The plank is narrow, so I walk slowly.",
+      "thai": "แผ่นไม้แคบ ฉันเลยเดินช้าๆ",
+      "thaiPhonetic": "เดอะ-แพลงค์-อิซ-แนร์-โร-โซ-ไอ-วอล์ค-สโล-ลี่",
+      "acceptedAnswers": [
+        "plank",
+        "i walk on the plank",
+        "walk on the plank",
+        "the plank is narrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Phew! I'm tired. Where can we sit?",
+      "thai": "เฮ้อ เหนื่อยจัง เรานั่งตรงไหนได้บ้าง",
+      "thaiPhonetic": "ฟิ้ว แอม ไท-เอิร์ด แวร์ แคน วี ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My legs are tired, so I sit on the stump.",
+      "thai": "ขาฉันเมื่อย เลยนั่งบนตอไม้",
+      "thaiPhonetic": "มาย-เล็กส์-อาร์-ไทร์ด-โซ-ไอ-ซิท-ออน-เดอะ-สตัมพ์",
+      "acceptedAnswers": [
+        "stump",
+        "on the stump",
+        "sit on the stump",
+        "let's sit on the stump"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Look up! A big black bird is coming down!",
+      "thai": "มองขึ้นไปสิ นกตัวใหญ่สีดำบินลงมา",
+      "thaiPhonetic": "ลุค อัพ อะ บิ๊ก แบล็ก เบิร์ด อิซ คัม-มิ่ง ดาวน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The crow is clever, so it finds food.",
+      "thai": "อีกาฉลาด มันเลยหาอาหารเจอ",
+      "thaiPhonetic": "เดอะ-โคร-อิซ-เคล-เว่อร์-โซ-อิท-ไฟนด์ส-ฟู้ด",
+      "acceptedAnswers": [
+        "crow",
+        "it is a crow",
+        "the crow finds food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Ha ha, it took a crumb! Let's play here again tomorrow.",
+      "thai": "ฮ่าๆ มันคาบเศษขนมไปด้วย พรุ่งนี้มาเล่นที่นี่อีกนะ",
+      "thaiPhonetic": "ฮ่า ฮ่า อิท ทุค อะ ครัม เล็ทส์ เพลย์ เฮียร์ อะ-เกน ทู-มอ-โร่ว"
+    }
+  ]
+}

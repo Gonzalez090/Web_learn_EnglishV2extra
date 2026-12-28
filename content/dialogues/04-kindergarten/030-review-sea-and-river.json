@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "030-review-sea-and-river",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Look, my toy fish has a long nose like a sword! What is it?",
+      "thai": "ดูสิ ปลาของเล่นของเราจมูกยาวเหมือนดาบ มันคือปลาอะไร",
+      "thaiPhonetic": "ลุค มาย ทอย ฟิช แฮส อะ ลอง โนส ไลค์ อะ ซอร์ด วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The swordfish jumps, and then it splashes down.",
+      "thai": "ปลากระโทงดาบกระโดด แล้วก็ตกลงน้ำดังซ่า",
+      "thaiPhonetic": "เดอะ-ซอร์ด-ฟิช-จัมพส์-แอนด์-เด็น-อิท-สแปลช-เชส-ดาวน์",
+      "acceptedAnswers": [
+        "swordfish",
+        "it is a swordfish",
+        "the swordfish jumps"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I hid something under this rock. Lift it up!",
+      "thai": "เราซ่อนอะไรไว้ใต้ก้อนหินนี้ ยกขึ้นดูสิ",
+      "thaiPhonetic": "ไอ ฮิด ซัม-ธิง อัน-เด้อร์ ดิส ร็อค ลิฟท์ อิท อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I lift the rock, and then I see a crayfish.",
+      "thai": "ฉันยกก้อนหิน แล้วก็เห็นกุ้งน้ำจืด",
+      "thaiPhonetic": "ไอ-ลิฟท์-เดอะ-ร็อค-แอนด์-เด็น-ไอ-ซี-อะ-เคร-ฟิช",
+      "acceptedAnswers": [
+        "crayfish",
+        "i see a crayfish",
+        "it is a crayfish",
+        "a toy crayfish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "My boat is coming in now. Where does it stop?",
+      "thai": "เรือของเรากำลังเข้าฝั่งแล้ว มันจอดที่ไหนนะ",
+      "thaiPhonetic": "มาย โบท อิซ คัม-มิ่ง อิน นาว แวร์ ดัส อิท สต็อป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Our boat reaches the shore, and then we jump off.",
+      "thai": "เรือของเราถึงฝั่ง แล้วเราก็กระโดดลง",
+      "thaiPhonetic": "อาว-เออร์-โบท-รีช-เชส-เดอะ-ชอร์-แอนด์-เด็น-วี-จัมพ์-ออฟ",
+      "acceptedAnswers": [
+        "shore",
+        "at the shore",
+        "it stops at the shore"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Watch my fish go fast! What does its tail do?",
+      "thai": "ดูปลาของเราพุ่งเร็วสิ หางมันทำอะไร",
+      "thaiPhonetic": "ว็อช มาย ฟิช โก ฟาสท์ วัท ดัส อิทส์ เทล ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The fish sees me, and then its tail goes swish.",
+      "thai": "ปลาเห็นฉัน แล้วหางมันก็สะบัดฟิ้ว",
+      "thaiPhonetic": "เดอะ-ฟิช-ซีส์-มี-แอนด์-เด็น-อิทส์-เทล-โกส์-สวิช",
+      "acceptedAnswers": [
+        "swish",
+        "swish swish",
+        "it goes swish",
+        "its tail goes swish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "This pool is the best sea ever!",
+      "thai": "สระนี้เป็นทะเลที่ดีที่สุดเลย",
+      "thaiPhonetic": "ดิส พูล อิซ เดอะ เบสท์ ซี เอฟ-เว่อร์"
+    }
+  ]
+}

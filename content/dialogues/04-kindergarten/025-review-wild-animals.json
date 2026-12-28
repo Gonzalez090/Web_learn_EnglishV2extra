@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "025-review-wild-animals",
+  "characters": [
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Let's make our animal book! I drew a black and white animal. Is it cute?",
+      "thai": "มาทำสมุดภาพสัตว์กัน พี่วาดสัตว์สีดำขาว น่ารักไหม",
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ แอ-นิ-เมิ่ล บุค ไอ ดรู อะ แบล็ก แอนด์ ไวท์ แอ-นิ-เมิ่ล อิซ อิท คิวท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The skunk is cute, but it smells bad.",
+      "thai": "สกังก์น่ารัก แต่มันเหม็น",
+      "thaiPhonetic": "เดอะ-สกังค์-อิซ-คิวท์-บัท-อิท-สเมลส์-แบด",
+      "acceptedAnswers": [
+        "skunk",
+        "it is a skunk",
+        "the skunk smells bad",
+        "the skunk is cute"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "The next page is the desert. Which animal has a big bump on its back?",
+      "thai": "หน้าต่อไปเป็นทะเลทราย สัตว์ตัวไหนมีโหนกใหญ่บนหลัง",
+      "thaiPhonetic": "เดอะ เน็กซ์ เพจ อิซ เดอะ เด-เซิร์ท วิช แอ-นิ-เมิ่ล แฮส อะ บิ๊ก บัมพ์ ออน อิทส์ แบ็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The camel has a hump, but the horse does not.",
+      "thai": "อูฐมีโหนก แต่ม้าไม่มี",
+      "thaiPhonetic": "เดอะ-แค-เมิ่ล-แฮส-อะ-ฮัมพ์-บัท-เดอะ-ฮอร์ส-ดัส-น็อท",
+      "acceptedAnswers": [
+        "hump",
+        "the camel has a hump",
+        "a camel has a hump",
+        "it has a hump"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Now draw a bug that flies at night. Is it a butterfly?",
+      "thai": "ทีนี้วาดแมลงที่บินตอนกลางคืน มันคือผีเสื้อหรือเปล่า",
+      "thaiPhonetic": "นาว ดรอ อะ บัก แดท ฟลายส์ แอท ไนท์ อิซ อิท อะ บัด-เด้อร์-ฟลาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The moth is brown, but the butterfly is blue.",
+      "thai": "ผีเสื้อกลางคืนสีน้ำตาล แต่ผีเสื้อสีฟ้า",
+      "thaiPhonetic": "เดอะ-มอธ-อิซ-บราวน์-บัท-เดอะ-บัท-เทอร์-ฟลาย-อิซ-บลู",
+      "acceptedAnswers": [
+        "moth",
+        "it is a moth",
+        "it is a brown moth",
+        "the moth is brown"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Last one! This bird can swim. What is it?",
+      "thai": "ตัวสุดท้าย นกตัวนี้ว่ายน้ำได้ มันคือตัวอะไร",
+      "thaiPhonetic": "ลาสท์ วัน ดิส เบิร์ด แคน สวิม วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The puffin is a bird, but it can swim.",
+      "thai": "พัฟฟินเป็นนก แต่มันว่ายน้ำได้",
+      "thaiPhonetic": "เดอะ-พัฟ-ฟิน-อิซ-อะ-เบิร์ด-บัท-อิท-แคน-สวิม",
+      "acceptedAnswers": [
+        "puffin",
+        "it is a puffin",
+        "the puffin can swim"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "Our animal book is done! Let's show Mom.",
+      "thai": "สมุดภาพสัตว์ของเราเสร็จแล้ว ไปอวดแม่กัน",
+      "thaiPhonetic": "อาวร์ แอ-นิ-เมิ่ล บุค อิซ ดัน เล็ทส์ โชว์ มัม"
+    }
+  ]
+}

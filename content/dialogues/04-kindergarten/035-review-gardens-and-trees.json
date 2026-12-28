@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "035-review-gardens-and-trees",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Show me your garden! What is this little white flower?",
+      "thai": "พาครูดูสวนหน่อยสิจ๊ะ ดอกไม้สีขาวเล็กๆ นี้คือดอกอะไร",
+      "thaiPhonetic": "โชว์ มี ยัวร์ การ์-เดิ่น วัท อิซ ดิส ลิท-เทิ่ล ไวท์ ฟลาว-เวอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The snowdrop is white, so it looks like snow.",
+      "thai": "ดอกสโนว์ดรอปสีขาว เลยดูเหมือนหิมะ",
+      "thaiPhonetic": "เดอะ-สโนว์-ดร็อพ-อิซ-ไวท์-โซ-อิท-ลุคส์-ไลค์-สโนว์",
+      "acceptedAnswers": [
+        "snowdrop",
+        "it is a snowdrop",
+        "the snowdrop looks like snow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Brr, it is cold today. Where do the baby plants stay?",
+      "thai": "บรื๋อ วันนี้หนาวนะ ต้นไม้เล็กๆ อยู่ที่ไหนจ๊ะ",
+      "thaiPhonetic": "บรื๋อ อิท อิซ โคลด์ ทู-เดย์ แวร์ ดู เดอะ เบ-บี้ แพลนท์ส สเตย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It is cold, so the plants live in the greenhouse.",
+      "thai": "อากาศหนาว ต้นไม้เลยอยู่ในโรงเรือน",
+      "thaiPhonetic": "อิท-อิซ-โคลด์-โซ-เดอะ-แพลนท์ส-ลิฟ-อิน-เดอะ-กรีน-เฮาส์",
+      "acceptedAnswers": [
+        "greenhouse",
+        "in the greenhouse",
+        "they stay in the greenhouse",
+        "they live in the greenhouse"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Ouch! What is this bush with thorns?",
+      "thai": "โอ๊ย พุ่มไม้มีหนามนี้คืออะไรจ๊ะ",
+      "thaiPhonetic": "เอาช์ วัท อิซ ดิส บุช วิธ ธอร์นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The bramble is prickly, so I don't touch it.",
+      "thai": "พุ่มหนามแหลม ฉันเลยไม่จับ",
+      "thaiPhonetic": "เดอะ-แบรม-เบิ้ล-อิซ-พริค-ลี่-โซ-ไอ-โดนท์-ทัช-อิท",
+      "acceptedAnswers": [
+        "bramble",
+        "it is a bramble",
+        "the bramble is prickly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "I can hear water. Is there a river here?",
+      "thai": "ครูได้ยินเสียงน้ำ ที่นี่มีแม่น้ำด้วยเหรอ",
+      "thaiPhonetic": "ไอ แคน เฮียร์ วอ-เท่อร์ อิซ แดร์ อะ ริฟ-เว่อร์ เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The brook is shallow, so we cross it.",
+      "thai": "ลำธารตื้น เราเลยเดินข้ามได้",
+      "thaiPhonetic": "เดอะ-บรุค-อิซ-แชล-โล-โซ-วี-ครอส-อิท",
+      "acceptedAnswers": [
+        "brook",
+        "it is a brook",
+        "there is a brook",
+        "a little brook"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a lovely garden! You are great gardeners.",
+      "thai": "สวนน่ารักมากจ้ะ พวกหนูเป็นนักทำสวนที่เก่งมาก",
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ การ์-เดิ่น ยู อาร์ เกรท การ์-เดิ่น-เน่อร์ส"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "034-garden-weather",
+  "characters": [
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Brr, good morning! Why is the grass white today?",
+      "thai": "บรื๋อ อรุณสวัสดิ์ ทำไมหญ้าวันนี้เป็นสีขาวล่ะ",
+      "thaiPhonetic": "บรื๋อ กู๊ด มอร์-นิ่ง วาย อิซ เดอะ แกรส ไวท์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It is freezing, so frost covers the grass.",
+      "thai": "อากาศหนาวจัด น้ำค้างแข็งเลยเกาะหญ้า",
+      "thaiPhonetic": "อิท-อิซ-ฟรีซ-ซิ่ง-โซ-ฟรอสท์-คัฟ-เว่อร์ส-เดอะ-กราส",
+      "acceptedAnswers": [
+        "frost",
+        "it is frost",
+        "frost covers the grass",
+        "there is frost on the grass"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Now it is raining a little. Do we have to go inside?",
+      "thai": "ทีนี้ฝนตกนิดหน่อยแล้ว เราต้องเข้าบ้านไหม",
+      "thaiPhonetic": "นาว อิท อิซ เรน-นิ่ง อะ ลิท-เทิ่ล ดู วี แฮฟ ทู โก อิน-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It is just a drizzle, so we play outside.",
+      "thai": "แค่ฝนปรอยๆ เราเลยเล่นข้างนอก",
+      "thaiPhonetic": "อิท-อิซ-จัสท์-อะ-ดริซ-เซิ่ล-โซ-วี-เพลย์-เอาท์-ไซด์",
+      "acceptedAnswers": [
+        "drizzle",
+        "it is just a drizzle",
+        "just a drizzle",
+        "it is a drizzle",
+        "we can play in the drizzle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Careful on the path! Why do you walk so slowly?",
+      "thai": "ระวังทางเดินนะ ทำไมเดินช้าจังล่ะ",
+      "thaiPhonetic": "แคร์-ฟุล ออน เดอะ พาธ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The path is slippery, so I walk carefully.",
+      "thai": "ทางเดินลื่น ฉันเลยเดินระวังๆ",
+      "thaiPhonetic": "เดอะ-พาธ-อิซ-สลิพ-เพอะ-รี่-โซ-ไอ-วอล์ค-แคร์-ฟุล-ลี่",
+      "acceptedAnswers": [
+        "the path is slippery",
+        "it is slippery",
+        "it is so slippery",
+        "slippery"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Look at the trees moving. What makes them move?",
+      "thai": "ดูต้นไม้ขยับไปมาสิ อะไรทำให้มันขยับ",
+      "thaiPhonetic": "ลุค แอท เดอะ ทรีส์ มู-วิ่ง วัท เมคส์ เดม มูฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a breeze, so the leaves move.",
+      "thai": "มีลมพัดเบาๆ ใบไม้เลยไหว",
+      "thaiPhonetic": "แดร์-อิซ-อะ-บรีซ-โซ-เดอะ-ลีฟส์-มูฟ",
+      "acceptedAnswers": [
+        "breeze",
+        "there is a breeze",
+        "the breeze makes them move"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "That's right! Every day the garden has new weather.",
+      "thai": "ถูกต้อง สวนของเรามีอากาศเปลี่ยนไปทุกวันเลย",
+      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี เดย์ เดอะ การ์-เดิ่น แฮส นิว เว็ด-เธ่อร์"
+    }
+  ]
+}

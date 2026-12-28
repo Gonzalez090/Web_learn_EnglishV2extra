@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "040-review-fairy-tales",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "It's book day! You are the hero. What are you wearing?",
+      "thai": "วันรักการอ่านแล้ว เธอเป็นฮีโร่นะ ใส่อะไรอยู่น่ะ",
+      "thaiPhonetic": "อิทส์ บุค เดย์ ยู อาร์ เดอะ ฮี-โร่ วัท อาร์ ยู แวร์-ริ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My cape is short, but I feel like a hero.",
+      "thai": "ผ้าคลุมของฉันสั้น แต่ฉันรู้สึกเหมือนฮีโร่",
+      "thaiPhonetic": "มาย-เคพ-อิซ-ชอร์ท-บัท-ไอ-ฟีล-ไลค์-อะ-ฮี-โร่",
+      "acceptedAnswers": [
+        "cape",
+        "my cape",
+        "i am wearing a cape",
+        "a hero cape"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "In our play, the princess gets married today. Who is she?",
+      "thai": "ในละครของเรา เจ้าหญิงจะแต่งงานวันนี้ เธอเป็นใครจ๊ะ",
+      "thaiPhonetic": "อิน อาวร์ เพลย์ เดอะ พริน-เซส เก็ทส์ แม-รี่ด ทู-เดย์ ฮู อิซ ชี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The bride is nervous, but she smiles.",
+      "thai": "เจ้าสาวตื่นเต้น แต่เธอก็ยิ้ม",
+      "thaiPhonetic": "เดอะ-ไบรด์-อิซ-เนอร์-วัส-บัท-ชี-สไมล์ส",
+      "acceptedAnswers": [
+        "bride",
+        "she is the bride",
+        "she is a bride"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I am the king! Is my long coat heavy?",
+      "thai": "เราเป็นพระราชา เสื้อยาวของเราหนักไหม",
+      "thaiPhonetic": "ไอ แอม เดอะ คิง อิซ มาย ลอง โค้ท เฮฟ-วี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The robe is long, but it is not heavy.",
+      "thai": "เสื้อคลุมยาว แต่ไม่หนัก",
+      "thaiPhonetic": "เดอะ-โรบ-อิซ-ลอง-บัท-อิท-อิซ-น็อท-เฮฟ-วี่",
+      "acceptedAnswers": [
+        "robe",
+        "the robe is not heavy",
+        "your robe is not heavy",
+        "it is a robe",
+        "a long robe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "The duke gives you a tiny bottle. Smell it!",
+      "thai": "ท่านดยุกให้ขวดเล็กๆ กับหนู ลองดมสิจ๊ะ",
+      "thaiPhonetic": "เดอะ ดูค กิฟว์ส ยู อะ ไท-นี่ บ็อท-เทิ่ล สเมล อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The bottle is tiny, but the perfume smells strong.",
+      "thai": "ขวดเล็กนิดเดียว แต่น้ำหอมกลิ่นแรง",
+      "thaiPhonetic": "เดอะ-บ็อท-เทิ่ล-อิซ-ไท-นี่-บัท-เดอะ-เพอร์-ฟิวม์-สเมลส์-สตรอง",
+      "acceptedAnswers": [
+        "perfume",
+        "it is perfume",
+        "it smells like perfume",
+        "the perfume smells strong"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Our fairy tale play is the best! Let's take a bow.",
+      "thai": "ละครนิทานของเราดีที่สุดเลย มาโค้งคำนับกันเถอะ",
+      "thaiPhonetic": "อาวร์ แฟร์-รี่ เทล เพลย์ อิซ เดอะ เบสท์ เล็ทส์ เทค อะ เบา"
+    }
+  ]
+}
