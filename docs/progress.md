@@ -3227,6 +3227,34 @@
         · แชททดสอบรอบ 1: ไม่ผ่าน (ขาด tag 2 คู่ · ภาพใช้ได้ทั้งหมด) → แก้: flatten +look-alike-clay (ชน squash) · mango +look-alike-apple (มะม่วงแดงคล้าย peach) ·
           ข้อเสนอที่ทำ: เบลอยี่ห้อบนลูกบาส bounce · check-vocab-04 ALL PASS 8,974 · media:check ผิดพลาด 0
         · ข้อเสนอที่เก็บไว้ทำพร้อมรอบภาพ AI: ภาพความหมายอ่อน crush (เศษน้อย) · bounce (ลูกนิ่ง) · sleigh (เลื่อนเล็ก) · acorn (กระรอกเด่นกว่า)
+  - [x] 13.4.4h ภาพบท 071–074 + 076–079 (64/80 คำ · needsAi 16 — ส่วนใหญ่เป็นของที่มีตัวหนังสือ) — แชททดสอบผ่าน 2026-12-28 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน) · ครบภาพ Pixabay ของ Stage 4 (593/640 · needsAi 47)
+        · 071: checklist กระดานดำช่องติ๊ก · laptop แล็ปท็อปพื้นขาว · headband เด็กหญิงที่คาดผมดอกไม้ · pillowcase ปลอกหมอนลายทาง · keychain พวงกุญแจที่เปิดขวด ·
+          padlock แม่กุญแจสนิม · bathrobe ผู้หญิงชุดคลุมอาบน้ำ · earplugs ที่อุดหูในกล่อง · doorknob ลูกบิดประตูเก่า
+        · 072: airport เงาคนเดินในอาคารสนามบิน · cockpit แผงหน้าปัดห้องนักบิน · skyline ตึกสูงกลางคืน · hot-air-balloon บอลลูนเหนือทุ่ง · seaplane เครื่องบินทะเลเหลือง (เบลอตัวหนังสือที่หาง) ·
+          spaceship จรวดของเล่น · airship เรือเหาะ · skydiver คนกระโดดร่มเหนือเมือง · hang-glider เครื่องร่อนฟ้า
+        · 073: windshield กระจกหน้ารถมีฝน · headlight ไฟหน้ารถแดง · sunroof มองจากเบาะหลังเห็นซันรูฟ · car-wash เครื่องล้างรถ (เบลอป้าย) · motorhome รถบ้านริมทะเล (เบลอโลโก้ ป้ายทะเบียน) ·
+          signpost ป้ายไม้ลูกศรเปล่า · milkshake มิลค์เชคช็อกโกแลต · windmill กังหันลมฮอลแลนด์ · farmhouse บ้านไร่เก่า · haystack เด็กชายนั่งบนกองฟาง
+        · 074: lighthouse ประภาคาร · seahorse ม้าน้ำเหลือง · surfboard คนโต้คลื่น · lifeguard หอไลฟ์การ์ดบนหาด (ใกล้สุด · +look-alike-sand) · sunburn หลังไหม้แดด ·
+          beach-ball บอลชายหาด · life-jacket เด็กใส่เสื้อชูชีพพายเรือ (+look-alike-boat) · speedboat เรือเร็ว · pineapple สับปะรดผ่า
+        · 076: classroom ห้องเรียนว่าง (+look-alike-table) · playground ชิงช้าในสวน · locker ล็อกเกอร์ส้ม · cafeteria โรงอาหารว่าง (เบลอรูปวาดมีตัวหนังสือ · +look-alike-chair +school) ·
+          recess เด็กเล่นบอลในสวน (เบลอกระเป๋า) · school-bus เด็กชายข้างรถโรงเรียน (voice f → m) · exit ป้ายทางออกสีเขียว (สัญลักษณ์)
+        · 077: notebook สมุดกับดินสอ · ruler ไม้บรรทัดสามเหลี่ยมกับดินสอ (+look-alike-crayon) · sharpener กบเหลา · stapler ภาพวาดที่เย็บกระดาษ · paper-clip คลิปหลากสี ·
+          pencil-case ภาพวาดกล่องดินสอ (ภาพถ่ายมีชื่อยี่ห้อบนดินสอ) · highlighter ปากกาเน้นข้อความ · calculator เครื่องคิดเลข (เบลอปุ่มตัวอักษร)
+        · 078: homework เด็กหญิงเขียนการบ้าน · worksheet ใบระบายสี · experiment หยดน้ำมันในน้ำ · graduate เด็กชายชุดครุย
+        · 079: grown-up แม่จูงลูกข้ามถนน · confident เด็กชายกอดอกยิ้ม · promise เกี่ยวก้อยสัญญา · helpful เด็กชายช่วยเช็ดกระจกรถ (+look-alike-car +clean-dirty) ·
+          excellent เด็กสองคนชูนิ้วโป้ง · focus เด็กหญิงตั้งใจเขียน (+look-alike-writing) · teamwork มือต่อจิ๊กซอว์ (+look-alike-puzzle ร่วม puzzle S2) ·
+          volunteer เด็กยกมือในห้องเรียน (เบลอป้ายบนผนัง · +look-alike-school) · follow ลูกเป็ดเดินตามแม่ (+look-alike-duck)
+        · needsAi (มีตัวหนังสือหรือหาไม่ตรง): passport · jetpack · postcard · principal · flagpole (ภาพที่เจอเป็นธงชาติ) · crossing-guard · folder · flashcard ·
+          spell · quiz · gym (โรงยิมที่เจอมีกราฟฟิตี) · field-trip · timetable · report-card · honest
+        · check-vocab-04 ALL PASS 8,986 · tsc ผ่าน · media:check ผิดพลาด 0 (needsAi รวม 46) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-h1, c-h2 แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน 4 จุด → แก้: hot-air-balloon.v2 บอลลูนมองจากด้านล่าง (v1 มีตัวหนังสือ) · keychain.v2 พวงกุญแจป้ายสีฟ้า (v1 มีชื่อเมือง + เป็นที่เปิดขวด) ·
+          notebook.v2 สมุดเปิดกับปากกาบนโต๊ะไม้ (v1 มียี่ห้อกล้อง) · lifeguard.v2 ไลฟ์การ์ดสามคนยืนดูทะเล (เบลอโลโก้บนเสื้อ หมวก) ·
+          excellent เบลอลายตัวหนังสือบนเสื้อเด็กชาย · voice helpful → male ·
+          ข้อเสนอที่ทำ: ruler.v2 ไม้บรรทัดตรง (v1 ไม้ฉากบนสมุด) + look-alike-measure ร่วม inch · worksheet, outline +look-alike-coloring ·
+          sunburn → needsAi (เอาภาพเดิมออก · ภาพที่หาได้ไม่เหมาะกับเว็บเด็ก) · ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) ·
+          check-vocab-04 ALL PASS 8,990 · media:check ผิดพลาด 0 (needsAi รวม 47)
+        · แชททดสอบรอบ 2: ผ่าน (ภาพใหม่ 5 ภาพ + excellent ตรงคำ ไม่มีตัวหนังสืออ่านออก)
+        · ข้อเสนอที่เก็บไว้ทำพร้อมรอบภาพ AI: experiment (เห็นแค่หยดน้ำมัน) · seaplane (รอยเบลอสี่เหลี่ยมที่หาง) · excellent (กรอบเบลอโดนมือเด็กชาย)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

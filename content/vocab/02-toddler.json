@@ -3715,7 +3715,7 @@
       "audioPhraseSlow": "audio/phrases/slow/puzzle.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-puzzle"]
     },
     {
       "id": "crayon",

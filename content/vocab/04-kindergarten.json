@@ -503,7 +503,7 @@
       "searchQuery": "ruler measuring inches",
       "stage": 4,
       "lesson": "003-science-corner",
-      "tags": ["science"]
+      "tags": ["science", "look-alike-measure"]
     },
     {
       "id": "jar",
@@ -8531,7 +8531,7 @@
       "searchQuery": "coloring page outline",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["art", "look-alike-crayon"]
+      "tags": ["art", "look-alike-crayon", "look-alike-coloring"]
     },
     {
       "id": "pattern",
@@ -10691,7 +10691,7 @@
       "searchQuery": "lifeguard beach",
       "stage": 4,
       "lesson": "074-seaside-holiday",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-sand"]
     },
     {
       "id": "sunburn",
@@ -10745,7 +10745,7 @@
       "searchQuery": "child life jacket",
       "stage": 4,
       "lesson": "074-seaside-holiday",
-      "tags": ["safety", "look-alike-swim"]
+      "tags": ["safety", "look-alike-swim", "look-alike-boat"]
     },
     {
       "id": "speedboat",
@@ -10817,7 +10817,7 @@
       "searchQuery": "classroom desks",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["school", "look-alike-school", "look-alike-chair"]
+      "tags": ["school", "look-alike-school", "look-alike-chair", "look-alike-table"]
     },
     {
       "id": "playground",
@@ -10889,7 +10889,7 @@
       "searchQuery": "school cafeteria lunch",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["school", "look-alike-table"]
+      "tags": ["school", "look-alike-table", "look-alike-chair", "look-alike-school"]
     },
     {
       "id": "recess",
@@ -10921,7 +10921,7 @@
       "phrase": {"en": "I ride the school bus, and my friend waves.", "th": "ฉันนั่งรถโรงเรียน แล้วเพื่อนก็โบกมือ", "thaiPhonetic": "ไอ-ไรด์-เดอะ-สคูล-บัส-แอนด์-มาย-เฟรนด์-เวฟส์"},
       "phonicsFocus": "oo",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "yellow school bus",
       "stage": 4,
       "lesson": "076-first-day-of-school",
@@ -11015,7 +11015,7 @@
       "searchQuery": "ruler",
       "stage": 4,
       "lesson": "077-my-school-bag",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-crayon", "look-alike-measure"]
     },
     {
       "id": "sharpener",
@@ -11285,7 +11285,7 @@
       "searchQuery": "kids worksheet",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["school", "look-alike-paper"]
+      "tags": ["school", "look-alike-paper", "look-alike-coloring"]
     },
     {
       "id": "report-card",
@@ -11425,11 +11425,11 @@
       "phrase": {"en": "I am helpful, so I carry the heavy box.", "th": "ฉันมีน้ำใจ เลยช่วยยกกล่องหนัก", "thaiPhonetic": "ไอ-แอม-เฮลพ์-ฟุล-โซ-ไอ-แค-รี่-เดอะ-เฮฟ-วี่-บากซ์"},
       "phonicsFocus": "e",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "helpful child",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["manners", "look-alike-give-help"]
+      "tags": ["manners", "look-alike-give-help", "look-alike-car", "look-alike-clean-dirty"]
     },
     {
       "id": "excellent",
@@ -11465,7 +11465,7 @@
       "searchQuery": "child focused studying",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["school", "look-alike-thinking"]
+      "tags": ["school", "look-alike-thinking", "look-alike-writing"]
     },
     {
       "id": "teamwork",
@@ -11483,7 +11483,7 @@
       "searchQuery": "kids teamwork",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["friends", "look-alike-team"]
+      "tags": ["friends", "look-alike-team", "look-alike-puzzle"]
     },
     {
       "id": "volunteer",
@@ -11501,7 +11501,7 @@
       "searchQuery": "child raising hand",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["school", "look-alike-raise-hand"]
+      "tags": ["school", "look-alike-raise-hand", "look-alike-school"]
     },
     {
       "id": "follow",
@@ -11519,7 +11519,7 @@
       "searchQuery": "kids following teacher in line",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["school", "look-alike-line"]
+      "tags": ["school", "look-alike-line", "look-alike-duck"]
     }
   ]
 }
