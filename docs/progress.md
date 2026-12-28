@@ -3151,6 +3151,32 @@
           ข้อเสนอ: pluck.v2 มือเด็ดแอปเปิลจากต้น · plot +look-alike-greens · slippery.v2 ป้ายถนนลื่นไม่มีตัวหนังสือ (+look-alike-car) ·
           ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · check-vocab-04 ALL PASS 8,926 · media:check ผิดพลาด 0
         · แชททดสอบรอบ 2: ผ่าน + tag ก่อน commit: slippery +look-alike-stop (ถอด puddle-boots, cold) · doze +look-alike-baby +look-alike-affection
+  - [x] 13.4.4e ภาพบท 041–044 + 046–049 (77/80 คำ · sneak, greedy, squeal = needsAi) — แชททดสอบผ่าน 2026-12-28 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 041: seat เบาะหนังในรถ (+look-alike-car) · speed กระสวยอวกาศขึ้น · steam หม้อมีไอ · beam ลำแสงไฟในความมืด · leap เด็กหญิงกระโดดข้ามริมทะเล ·
+          peek เด็กชายโผล่หน้าต่างไม้ (voice f → m) · greet ภาพวาดไดโนเสาร์โบกมือ · gleam ทางช้างเผือก · reach เด็กชายเอื้อมมือขึ้น · between เด็กลอยระหว่างพ่อแม่
+        · 042: east พระอาทิตย์ขึ้นเหนือทะเล · heat ดวงอาทิตย์เหนือดินแตกระแหง · teepee เต็นท์ทีปี · steep ทางชันขึ้นเขา · sleet หิมะตกบนหลังคา (ใกล้สุด) ·
+          streak ดาวตก · eagle นกอินทรีบิน · beak นกกระสาปากยาว · screech หัวนกอินทรีอ้าปาก · parakeet นกหงส์หยกเขียว
+        · 043: sheet ผ้าปูเตียงขาว · sleeve แขนเสื้อพับ · creak ประตูไม้เก่า · squeak หนูกับชีส · seek เด็กชายส่องกล้อง · speak เด็กหญิงพูดไมค์ในงานโรงเรียน (voice m → f) ·
+          kneel เด็กหญิงคุกเข่า · creep แมวหมอบย่อง · queen ผู้หญิงชุดราชินีมงกุฎ
+        · 044: eel ปลาไหลมอเรย์ · seal แมวน้ำบนหิน · reef ปะการังกับปลาเหลือง · seaweed สาหร่ายใต้น้ำ · feast โต๊ะอาหารยาวเต็มจาน · leak น้ำรั่วจากท่อสนิม ·
+          peanut ถั่วลิสง · treat เด็กหญิงกับไอติมแท่ง
+        · 046: highway ทางด่วน · driveway รถในทางเข้าบ้าน · doorway เด็กหญิงยืนที่ประตู · mailbox ตู้จดหมายแดง · display ตู้โชว์บ้านตุ๊กตา (+look-alike-toy) ·
+          stray แมวลายบนถนน · roam ฝูงนกพิราบ · gray ท้องฟ้าครึ้มสีเทา (+look-alike-rain) · railway รางรถไฟ · trailer รถบรรทุกพ่วง (เบลอโลโก้ ตัวหนังสือ ป้ายทะเบียน)
+        · 047: sailor ภาพวาดหมีชุดกะลาสี · tailor สายวัด ด้าย กรรไกร (+look-alike-knife) · painter ผู้ชายทาสีผนัง · mayor ตัดริบบิ้น (voice f → m) · x-ray เอกซเรย์มือ ·
+          loaf ขนมปังบาแกตต์ · roast ย่างมาร์ชเมลโลว์ · load ผู้ชายยกกล่องลงจากรถ · stain เสื้อเปื้อนน้ำหก · cloak ผ้าคลุมมีฮู้ดสีดำ (เลี่ยงสีแดง ชน cape)
+        · 048: runway รันเวย์จากห้องนักบิน · delay ห้องรอสนามบินว่าง (+look-alike-airplane) · bay เรือในอ่าวสงบ · sailboat เรือใบ · tugboat เรือลากจูง ·
+          foam ฟองคลื่นบนทราย · soak เด็กชายเปียกฝน · bait มือถือปลาเหยื่อ (+look-alike-fish) · stingray ปลากระเบน · afloat เด็กลอยน้ำในเสื้อชูชีพ (voice f → m)
+        · 049: daisy ดอกเดซี่ · railing บันไดมีราวจับ · hail ลูกเห็บบนหญ้า · goal เด็กเล่นฟุตบอลที่ประตู · oak ต้นโอ๊กใหญ่ · sprain เด็กหญิงเข้าเฝือกกับไม้ค้ำ (voice m → f) ·
+          hooray เด็กหญิงชูมือ (+look-alike-waving) · toad คางคก · aim ผู้ชายเล็งไม้สนุกเกอร์ (ใกล้สุด · voice f → m) · throat เด็กอ้าปากให้ไม้กดลิ้น (+doctor +teeth)
+        · needsAi: sneak · greedy (นกนางนวลแย่งอาหาร) · squeal
+        · check-vocab-04 ALL PASS · media:check ผิดพลาด 0 (needsAi รวม 17) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-e1, c-e2 แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน 9 คำ (68 ใช้ได้ · ไม่มีภาพซ้ำ · บัญชีจริงไม่ได้เขียน) → แก้: between.v2 เด็กเดินจับมือผู้ใหญ่สองคนตรงกลาง ·
+          cloak.v2 ผู้หญิงใส่ผ้าคลุมยาวเห็นทั้งตัว (voice m → f · v1 มืดและน่ากลัว) · sailor.v2 ทหารเรือชุดขาวเป็นแถว (v1 ตุ๊กตาหมี ชน bear/teddy) ·
+          เบลอ: tugboat ชื่อเรือ · driveway ป้ายทะเบียน+ยี่ห้อ · ข้อเสนอ display ฉลากกล่องของเล่น · highway ป้ายโฆษณา ·
+          tag: railing +stairs · foam +sand · gray +sky · greet +dinosaur · ข้อเสนอ squeak + cheese (S2) +look-alike-cheese ·
+          ข้อเสนอ: runway.v2 รันเวย์มุมสูง · kneel.v2 เด็กหญิงคุกเข่าบนหญ้ากับแพะ (ชุดปกติ · ไม่มีการ์ด goat) ·
+          ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · check-vocab-04 ALL PASS 8,941 · media:check ผิดพลาด 0
+        · แชททดสอบรอบ 2: ผ่าน + tag ก่อน commit: kneel +look-alike-sheep (มีการ์ด goat S3 · ตัวตรวจของผมค้น goat พลาด) · cloak +look-alike-dress
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

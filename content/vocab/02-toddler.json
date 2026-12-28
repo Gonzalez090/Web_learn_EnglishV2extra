@@ -99,7 +99,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cheese.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-cheese"]
     },
     {
       "id": "rice",

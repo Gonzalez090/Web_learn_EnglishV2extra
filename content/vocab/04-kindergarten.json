@@ -5777,7 +5777,7 @@
       "searchQuery": "rocket cockpit seat",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["sky", "look-alike-chair", "look-alike-bench"]
+      "tags": ["sky", "look-alike-chair", "look-alike-bench", "look-alike-car"]
     },
     {
       "id": "speed",
@@ -5863,7 +5863,7 @@
       "phrase": {"en": "I peek outside because I want to see Earth.", "th": "ฉันแอบมองออกไป เพราะอยากเห็นโลก", "thaiPhonetic": "ไอ-พีค-เอาท์-ไซด์-บี-คอส-ไอ-วานท์-ทู-ซี-เอิร์ธ"},
       "phonicsFocus": "ee",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child peeking through window",
       "stage": 4,
       "lesson": "041-rocket-trip",
@@ -5885,7 +5885,7 @@
       "searchQuery": "children greeting waving hello",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["greetings", "look-alike-waving"]
+      "tags": ["greetings", "look-alike-waving", "look-alike-dinosaur"]
     },
     {
       "id": "gleam",
@@ -6191,7 +6191,7 @@
       "searchQuery": "small mouse squeaking",
       "stage": 4,
       "lesson": "043-at-night",
-      "tags": ["animals", "look-alike-mouse"]
+      "tags": ["animals", "look-alike-mouse", "look-alike-cheese"]
     },
     {
       "id": "seek",
@@ -6223,7 +6223,7 @@
       "phrase": {"en": "I speak loudly because everyone is listening.", "th": "ฉันพูดเสียงดัง เพราะทุกคนกำลังฟัง", "thaiPhonetic": "ไอ-สปีค-เลาด์-ลี่-บี-คอส-เอฟ-วรี-วัน-อิซ-ลิ-เซิ่น-นิ่ง"},
       "phonicsFocus": "ea",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child speaking microphone",
       "stage": 4,
       "lesson": "043-at-night",
@@ -6263,7 +6263,7 @@
       "searchQuery": "child kneeling",
       "stage": 4,
       "lesson": "043-at-night",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-sheep"]
     },
     {
       "id": "creep",
@@ -6569,7 +6569,7 @@
       "searchQuery": "shop window display toys",
       "stage": 4,
       "lesson": "046-city-streets",
-      "tags": ["shopping", "look-alike-store"]
+      "tags": ["shopping", "look-alike-store", "look-alike-toy"]
     },
     {
       "id": "stray",
@@ -6623,7 +6623,7 @@
       "searchQuery": "gray color",
       "stage": 4,
       "lesson": "046-city-streets",
-      "tags": ["colors"]
+      "tags": ["colors", "look-alike-rain", "look-alike-sky"]
     },
     {
       "id": "railway",
@@ -6695,7 +6695,7 @@
       "searchQuery": "tailor sewing",
       "stage": 4,
       "lesson": "047-busy-workers",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-knife"]
     },
     {
       "id": "painter",
@@ -6727,7 +6727,7 @@
       "phrase": {"en": "The mayor smiles and shakes my hand.", "th": "นายกเทศมนตรียิ้มแล้วจับมือฉัน", "thaiPhonetic": "เดอะ-เม-เย่อร์-สไมล์ส-แอนด์-เชคส์-มาย-แฮนด์"},
       "phonicsFocus": "ay",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "mayor ribbon cutting ceremony",
       "stage": 4,
       "lesson": "047-busy-workers",
@@ -6835,11 +6835,11 @@
       "phrase": {"en": "The tailor makes a cloak and adds a hood.", "th": "ช่างตัดเสื้อทำเสื้อคลุมแล้วเพิ่มฮู้ด", "thaiPhonetic": "เดอะ-เท-เล่อร์-เมคส์-อะ-โคลค-แอนด์-แอดส์-อะ-ฮุด"},
       "phonicsFocus": "oa",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "black cloak hood",
       "stage": 4,
       "lesson": "047-busy-workers",
-      "tags": ["clothes", "look-alike-costume"]
+      "tags": ["clothes", "look-alike-costume", "look-alike-dress"]
     },
     {
       "id": "runway",
@@ -6875,7 +6875,7 @@
       "searchQuery": "family waiting at airport tired",
       "stage": 4,
       "lesson": "048-harbor-and-airport",
-      "tags": ["places", "look-alike-turn-wait"]
+      "tags": ["places", "look-alike-turn-wait", "look-alike-airplane"]
     },
     {
       "id": "bay",
@@ -6947,7 +6947,7 @@
       "searchQuery": "sea foam waves sand",
       "stage": 4,
       "lesson": "048-harbor-and-airport",
-      "tags": ["sea", "look-alike-ocean-wave"]
+      "tags": ["sea", "look-alike-ocean-wave", "look-alike-sand"]
     },
     {
       "id": "soak",
@@ -6983,7 +6983,7 @@
       "searchQuery": "fishing bait worm hook",
       "stage": 4,
       "lesson": "048-harbor-and-airport",
-      "tags": ["sea", "look-alike-worm", "look-alike-hook"]
+      "tags": ["sea", "look-alike-worm", "look-alike-hook", "look-alike-fish"]
     },
     {
       "id": "stingray",
@@ -7015,7 +7015,7 @@
       "phrase": {"en": "I wear a life jacket and stay afloat.", "th": "ฉันใส่เสื้อชูชีพและลอยตัวอยู่ได้", "thaiPhonetic": "ไอ-แวร์-อะ-ไลฟ์-แจ็ค-เก็ท-แอนด์-สเตย์-อะ-โฟลท"},
       "phonicsFocus": "oa",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child in life jacket floating",
       "stage": 4,
       "lesson": "048-harbor-and-airport",
@@ -7055,7 +7055,7 @@
       "searchQuery": "bridge railing park",
       "stage": 4,
       "lesson": "049-city-park",
-      "tags": ["places", "look-alike-fence"]
+      "tags": ["places", "look-alike-fence", "look-alike-stairs"]
     },
     {
       "id": "hail",
@@ -7123,7 +7123,7 @@
       "phrase": {"en": "I trip on a rock and sprain my ankle.", "th": "ฉันสะดุดก้อนหินแล้วข้อเท้าแพลง", "thaiPhonetic": "ไอ-ทริป-อาน-อะ-ราค-แอนด์-สเปรน-มาย-แอง-เคิ่ล"},
       "phonicsFocus": "ai",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child sprained ankle ice pack",
       "stage": 4,
       "lesson": "049-city-park",
@@ -7145,7 +7145,7 @@
       "searchQuery": "kids cheering arms up",
       "stage": 4,
       "lesson": "049-city-park",
-      "tags": ["feelings", "look-alike-cheer", "look-alike-win"]
+      "tags": ["feelings", "look-alike-cheer", "look-alike-win", "look-alike-waving"]
     },
     {
       "id": "toad",
@@ -7177,7 +7177,7 @@
       "phrase": {"en": "I aim at the can and throw the ball.", "th": "ฉันเล็งที่กระป๋องแล้วขว้างบอล", "thaiPhonetic": "ไอ-เอม-แอท-เดอะ-แคน-แอนด์-โธรว์-เดอะ-บอล"},
       "phonicsFocus": "ai",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child aiming ball",
       "stage": 4,
       "lesson": "049-city-park",
@@ -7199,7 +7199,7 @@
       "searchQuery": "child sore throat",
       "stage": 4,
       "lesson": "049-city-park",
-      "tags": ["health", "look-alike-hurt", "look-alike-neck"]
+      "tags": ["health", "look-alike-hurt", "look-alike-neck", "look-alike-doctor", "look-alike-teeth"]
     },
     {
       "id": "cardigan",
