@@ -1,0 +1,13 @@
+{
+  "slug": "045-review-space-and-sky",
+  "stage": 4,
+  "number": 45,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อวกาศและท้องฟ้า", "en": "Review: space and sky"},
+  "situation": {"th": "ทบทวนคำจากบท 41–44 ตอนดูดาวกับพ่อบนดาดฟ้าบ้าน", "en": "Review words from lessons 41–44 while stargazing with Dad on the rooftop."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["seat", "speed", "steam", "beam", "leap", "peek", "greet", "gleam", "reach", "between", "east", "heat", "teepee", "steep", "sleet", "streak", "eagle", "beak", "screech", "parakeet", "sheet", "sleeve", "creak", "squeak", "seek", "speak", "sneak", "kneel", "creep", "queen", "eel", "seal", "reef", "seaweed", "greedy", "feast", "squeal", "leak", "peanut", "treat"],
+  "reviewOf": ["041-rocket-trip", "042-sky-and-weather", "043-at-night", "044-sea-and-shore"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene"]
+}

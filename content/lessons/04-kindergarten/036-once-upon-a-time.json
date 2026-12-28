@@ -1,0 +1,12 @@
+{
+  "slug": "036-once-upon-a-time",
+  "stage": 4,
+  "number": 36,
+  "kind": "lesson",
+  "title": {"th": "กาลครั้งหนึ่งนานมาแล้ว", "en": "Once upon a time"},
+  "situation": {"th": "แม่เล่านิทานก่อนนอน เจ้าชายใส่ผ้าคลุมหนีมังกรพ่นไฟเข้าไปซ่อนในถ้ำ แล้วหาทางออกจากเขาวงกต", "en": "At bedtime Mom tells a tale: a prince in a cape escapes a fire-breathing dragon, hides in a cave and finds his way out of a maze."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["tale", "cave", "cape", "flame", "maze", "mane", "spade", "blade", "awake", "escape"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "phonics-sound"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "038-in-the-castle",
+  "stage": 4,
+  "number": 38,
+  "kind": "lesson",
+  "title": {"th": "ในปราสาท", "en": "In the castle"},
+  "situation": {"th": "ในปราสาทนิทาน พระราชาใส่เสื้อคลุมยาวนั่งบนบัลลังก์ เล่ามุกตลกจนทุกคนหัวเราะ ส่วนหมาเฝ้าปราสาทขุดหลุมซ่อนกระดูก", "en": "In the storybook castle, the king sits on his throne in a long robe and tells a joke that makes everyone laugh, while the castle dog digs a hole to hide a bone."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["throne", "robe", "joke", "stove", "rope", "bone", "hole", "mole", "doze", "hope"],
+  "games": ["phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

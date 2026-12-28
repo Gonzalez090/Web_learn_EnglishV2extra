@@ -1,0 +1,12 @@
+{
+  "slug": "024-animal-park",
+  "stage": 4,
+  "number": 24,
+  "kind": "lesson",
+  "title": {"th": "เที่ยวสวนสัตว์ใหญ่", "en": "A day at the animal park"},
+  "situation": {"th": "เที่ยวสวนสัตว์ใหญ่ ดูโลมากับปลาหมึกยักษ์ในตู้ปลา ชมฟอสซิลไดโนเสาร์ แล้วไปมุมสัตว์เลี้ยง กอดกระต่ายน้อยและให้อาหารลูกเป็ด", "en": "At the big animal park, the children watch dolphins and an octopus in the aquarium, see a dinosaur fossil, then visit the petting corner to cuddle a bunny and feed the ducklings."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["octopus", "lobster", "wombat", "fossil", "dolphin", "puffin", "bunny", "cuddle", "duckling", "hutch"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "memory-cards", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "048-harbor-and-airport",
+  "stage": 4,
+  "number": 48,
+  "kind": "lesson",
+  "title": {"th": "ท่าเรือและสนามบิน", "en": "Harbor and airport"},
+  "situation": {"th": "ไปส่งน้าที่สนามบิน เครื่องบินล่าช้า เลยไปดูอ่าวข้างรันเวย์ มีเรือใบ เรือลากจูง และปลากระเบนว่ายผ่าน", "en": "Taking an aunt to the airport, the family hears about a delay, so they watch sailboats, tugboats and a stingray in the bay next to the runway."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["runway", "delay", "bay", "sailboat", "tugboat", "foam", "soak", "bait", "stingray", "afloat"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

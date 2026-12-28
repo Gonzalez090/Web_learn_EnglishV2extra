@@ -1,0 +1,12 @@
+{
+  "slug": "022-on-safari",
+  "stage": 4,
+  "number": 22,
+  "kind": "lesson",
+  "title": {"th": "นั่งรถชมซาฟารี", "en": "On safari"},
+  "situation": {"th": "นั่งรถชมซาฟารี เห็นนกกระจอกเทศวิ่งเหยาะ ลูกสิงโตนอนเล่น ช้างใช้งวงดูดน้ำ และฝูงควายเดินผ่าน", "en": "On a safari drive, the family sees ostriches trotting, a lion cub resting, an elephant drinking with its trunk and a herd of buffalo walking by."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["ostrich", "ox", "spots", "trot", "flock", "cub", "buffalo", "tusk", "trunk", "hump"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "read-and-pick-picture", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

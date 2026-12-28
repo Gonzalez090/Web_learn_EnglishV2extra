@@ -1,0 +1,12 @@
+{
+  "slug": "037-magic-forest",
+  "stage": 4,
+  "number": 37,
+  "kind": "lesson",
+  "title": {"th": "ป่าวิเศษ", "en": "The magic forest"},
+  "situation": {"th": "ในนิทานป่าวิเศษ นกฮูกผู้ฉลาดร่อนผ่านต้นสน เจ้าสาวนางฟ้าโหนเถาวัลย์ และเสือลายทางกระโดดพุ่งลงสระ", "en": "In the magic forest story, a wise owl glides past the pine trees, a fairy bride swings on a vine and a tiger with stripes dives into the pool."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["bride", "wise", "vine", "glide", "dive", "lime", "spike", "ripe", "pine", "stripe"],
+  "games": ["read-and-pick-picture", "phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

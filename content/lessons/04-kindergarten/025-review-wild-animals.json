@@ -1,0 +1,13 @@
+{
+  "slug": "025-review-wild-animals",
+  "stage": 4,
+  "number": 25,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สัตว์ป่าและแมลง", "en": "Review: wild animals and bugs"},
+  "situation": {"th": "ทบทวนคำจากบท 21–24 ตอนทำสมุดภาพสัตว์ที่ชอบกับพี่ชาย", "en": "Review words from lessons 21–24 while making a picture book of favorite animals with a big brother."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["fox", "possum", "robin", "bobcat", "log", "rock", "chipmunk", "skunk", "nut", "hunt", "ostrich", "ox", "spots", "trot", "flock", "cub", "buffalo", "tusk", "trunk", "hump", "cockroach", "moth", "pollen", "gobble", "slug", "bumblebee", "hummingbird", "hum", "stuck", "jungle", "octopus", "lobster", "wombat", "fossil", "dolphin", "puffin", "bunny", "cuddle", "duckling", "hutch"],
+  "reviewOf": ["021-forest-friends", "022-on-safari", "023-little-creatures", "024-animal-park"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene", "phonics-sound", "say-it"]
+}

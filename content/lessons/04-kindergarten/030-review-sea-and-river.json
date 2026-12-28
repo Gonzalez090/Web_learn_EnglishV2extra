@@ -1,0 +1,13 @@
+{
+  "slug": "030-review-sea-and-river",
+  "stage": 4,
+  "number": 30,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ทะเลและแม่น้ำ", "en": "Review: sea and river"},
+  "situation": {"th": "ทบทวนคำจากบท 26–29 ตอนเล่นเรือของเล่นในสระเป่าลมกับน้อง", "en": "Review words from lessons 26–29 while playing with toy boats in a paddling pool with a little brother."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["shark", "shrimp", "jellyfish", "swordfish", "sharp", "whirlpool", "whisker", "whoosh", "chomp", "breath", "kingfisher", "crayfish", "fisherman", "branch", "perch", "chirp", "earthworm", "thaw", "rush", "chilly", "ship", "shore", "wharf", "chain", "chug", "through", "thermos", "marsh", "crash", "shallow", "sushi", "chopsticks", "chips", "chowder", "crunch", "pinch", "pouch", "swish", "bathtub", "cloth"],
+  "reviewOf": ["026-under-the-sea", "027-by-the-river", "028-boats-and-docks", "029-seaside-fun"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "phonics-sound", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

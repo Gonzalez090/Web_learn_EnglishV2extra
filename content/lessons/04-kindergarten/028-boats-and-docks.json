@@ -1,0 +1,12 @@
+{
+  "slug": "028-boats-and-docks",
+  "stage": 4,
+  "number": 28,
+  "kind": "lesson",
+  "title": {"th": "เรือและท่าเรือ", "en": "Boats and docks"},
+  "situation": {"th": "ที่ท่าเรือ เรือใหญ่ผูกโซ่ไว้ เรือเล็กแล่นดังปุ๊ดๆ ผ่านบึง คลื่นซัดกระแทกชายฝั่ง และลูกดื่มน้ำจากกระติก", "en": "At the wharf, a big ship is held by a chain, a little boat chugs through the marsh, waves crash on the shore, and the child drinks from a thermos."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["ship", "shore", "wharf", "chain", "chug", "through", "thermos", "marsh", "crash", "shallow"],
+  "games": ["say-the-sentence", "phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

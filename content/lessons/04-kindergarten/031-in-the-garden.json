@@ -1,0 +1,12 @@
+{
+  "slug": "031-in-the-garden",
+  "stage": 4,
+  "number": 31,
+  "kind": "lesson",
+  "title": {"th": "สวนดอกไม้ของยาย", "en": "Grandma's flower garden"},
+  "situation": {"th": "ฤดูใบไม้ผลิในสวนของยาย ดอกโครคัสกับสโนว์ดรอปเริ่มบาน ต้นอ่อนงอกขึ้นมา และลูกช่วยยายเก็บผักโขม", "en": "In spring at Grandma's garden, crocuses and snowdrops start to bloom, little sprouts pop up, and the child helps Grandma pick spinach."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["bloom", "crocus", "clover", "snowdrop", "stem", "stalk", "sprout", "spinach", "plum", "blackberry"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "phonics-sound", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

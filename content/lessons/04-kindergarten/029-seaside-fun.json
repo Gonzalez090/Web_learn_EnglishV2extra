@@ -1,0 +1,12 @@
+{
+  "slug": "029-seaside-fun",
+  "stage": 4,
+  "number": 29,
+  "kind": "lesson",
+  "title": {"th": "มื้ออร่อยริมทะเล", "en": "Seaside snacks"},
+  "situation": {"th": "แวะร้านอาหารริมทะเล กินซูชิด้วยตะเกียบ ซุปหอยข้นๆ และมันฝรั่งทอดกรอบ แล้วดูนกกระทุงเก็บปลาไว้ในถุงใต้ปาก", "en": "At a seaside restaurant, the family eats sushi with chopsticks, creamy chowder and crunchy chips, then watches a pelican keep fish in its pouch."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["sushi", "chopsticks", "chips", "chowder", "crunch", "pinch", "pouch", "swish", "bathtub", "cloth"],
+  "games": ["phonics-sound", "memory-cards", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

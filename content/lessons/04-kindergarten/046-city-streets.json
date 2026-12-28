@@ -1,0 +1,12 @@
+{
+  "slug": "046-city-streets",
+  "stage": 4,
+  "number": 46,
+  "kind": "lesson",
+  "title": {"th": "ถนนในเมือง", "en": "City streets"},
+  "situation": {"th": "เดินเล่นในเมืองกับแม่ ดูของในตู้โชว์ หยอดจดหมายลงตู้ เห็นแมวจรจัดเดินเตร่ และรถพ่วงวิ่งบนทางหลวง", "en": "On a walk in town with Mom, the child looks at a shop display, drops a letter in the mailbox, sees a stray cat roaming and a trailer on the highway."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["highway", "driveway", "doorway", "mailbox", "display", "stray", "roam", "gray", "railway", "trailer"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

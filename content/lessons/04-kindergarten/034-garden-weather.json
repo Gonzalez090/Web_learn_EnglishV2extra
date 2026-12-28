@@ -1,0 +1,12 @@
+{
+  "slug": "034-garden-weather",
+  "stage": 4,
+  "number": 34,
+  "kind": "lesson",
+  "title": {"th": "อากาศในสวน", "en": "Weather in the garden"},
+  "situation": {"th": "เช้าที่หนาว น้ำค้างแข็งเกาะใบไม้ บ่ายมีฝนปรอยๆ ทางเดินลื่น ต้นไม้โอนเอนตามลม และน้ำในลำธารไหลรินเบาๆ", "en": "On a cold morning, frost covers the leaves; in the afternoon a drizzle makes the path slippery, the trees sway in the breeze and the brook trickles softly."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["breeze", "sway", "drizzle", "frost", "glow", "crisp", "slippery", "brook", "swarm", "trickle"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "memory-cards", "tap-the-picture", "say-it"]
+}

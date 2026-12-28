@@ -1,0 +1,12 @@
+{
+  "slug": "044-sea-and-shore",
+  "stage": 4,
+  "number": 44,
+  "kind": "lesson",
+  "title": {"th": "เรือท้องกระจก", "en": "The glass-bottom boat"},
+  "situation": {"th": "ล่องเรือท้องกระจกดูแนวปะการัง เห็นปลาไหลซ่อนในสาหร่ายทะเล แมวน้ำร้องกรี๊ดขอขนม และทุกคนกินเลี้ยงบนเรือ", "en": "On a glass-bottom boat over the reef, the children see an eel hiding in seaweed and a seal squealing for a treat, then everyone has a feast on deck."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["eel", "seal", "reef", "seaweed", "greedy", "feast", "squeal", "leak", "peanut", "treat"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "memory-cards", "say-it"]
+}

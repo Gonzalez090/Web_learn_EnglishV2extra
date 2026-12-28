@@ -1,0 +1,12 @@
+{
+  "slug": "041-rocket-trip",
+  "stage": 4,
+  "number": 41,
+  "kind": "lesson",
+  "title": {"th": "นั่งจรวดไปอวกาศ", "en": "A rocket trip"},
+  "situation": {"th": "เล่นนั่งจรวดในห้องเรียน นั่งประจำที่ จรวดพ่นไอน้ำแล้วพุ่งด้วยความเร็วสูง แอบดูดาวส่องแสงวับวาวผ่านหน้าต่าง แล้วทักทายมนุษย์ต่างดาว", "en": "Playing rocket ship in class, the children sit in their seats, the rocket blasts off in a cloud of steam at top speed, they peek at gleaming stars through the window and greet an alien."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["seat", "speed", "steam", "beam", "leap", "peek", "greet", "gleam", "reach", "between"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "phonics-sound", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

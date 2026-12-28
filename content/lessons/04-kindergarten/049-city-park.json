@@ -1,0 +1,12 @@
+{
+  "slug": "049-city-park",
+  "stage": 4,
+  "number": 49,
+  "kind": "lesson",
+  "title": {"th": "สวนสาธารณะในเมือง", "en": "The city park"},
+  "situation": {"th": "ที่สวนสาธารณะ เด็กๆ เล็งลูกเข้าประตูแล้วร้องไชโย เจอคางคกใต้ต้นโอ๊ก แล้วรีบกลับบ้านเมื่อลูกเห็บตก", "en": "At the city park, the children aim the ball at the goal and shout hooray when it goes in, find a toad under an oak tree, then hurry home when hail starts to fall."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["daisy", "railing", "hail", "goal", "oak", "sprain", "hooray", "toad", "aim", "throat"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "047-busy-workers",
+  "stage": 4,
+  "number": 47,
+  "kind": "lesson",
+  "title": {"th": "คนทำงานในเมือง", "en": "Busy workers"},
+  "situation": {"th": "ไปดูอาชีพต่างๆ ในเมือง ช่างตัดเสื้อเย็บเสื้อคลุม ช่างทาสีทาผนัง คนทำขนมปังอบขนมปังทั้งก้อน และนายกเทศมนตรีมาทักทาย", "en": "Visiting workers around town, the children watch a tailor sew a cloak, a painter paint a wall and a baker bake a loaf of bread, and the mayor comes to say hello."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["sailor", "tailor", "painter", "mayor", "x-ray", "loaf", "roast", "load", "stain", "cloak"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

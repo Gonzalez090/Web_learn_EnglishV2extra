@@ -1,0 +1,12 @@
+{
+  "slug": "032-garden-work",
+  "stage": 4,
+  "number": 32,
+  "kind": "lesson",
+  "title": {"th": "งานในสวน", "en": "Garden work"},
+  "situation": {"th": "ช่วยพ่อทำแปลงผัก ใช้ช้อนปลูกพรวนดิน เด็ดใบผัก ตัดแต่งกิ่ง และปักหุ่นไล่กาไว้ข้างโรงเรือน", "en": "The child helps Dad with the vegetable plot: digging with a trowel, plucking leaves, trimming branches and putting a scarecrow by the greenhouse."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["trowel", "trim", "snip", "cluck", "pluck", "plow", "plot", "gravel", "greenhouse", "scarecrow"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "read-and-pick-picture", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "027-by-the-river",
+  "stage": 4,
+  "number": 27,
+  "kind": "lesson",
+  "title": {"th": "ริมแม่น้ำ", "en": "By the river"},
+  "situation": {"th": "ไปตกปลากับคุณตาริมแม่น้ำ นกกระเต็นเกาะกิ่งไม้ ชาวประมงขุดไส้เดือน และน้ำเย็นเฉียบไหลเชี่ยวผ่านไป", "en": "Fishing with Grandpa by the river, the child sees a kingfisher perched on a branch, a fisherman digging up earthworms and chilly water rushing past."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["kingfisher", "crayfish", "fisherman", "branch", "perch", "chirp", "earthworm", "thaw", "rush", "chilly"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "read-and-pick-picture"]
+}

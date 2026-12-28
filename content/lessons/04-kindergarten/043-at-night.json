@@ -1,0 +1,12 @@
+{
+  "slug": "043-at-night",
+  "stage": 4,
+  "number": 43,
+  "kind": "lesson",
+  "title": {"th": "ยามค่ำคืน", "en": "At night"},
+  "situation": {"th": "ตอนกลางคืนเล่นซ่อนหา ย่องช้าๆ ผ่านประตูที่ดังเอี๊ยด ได้ยินหนูร้องจี๊ด แล้วแอบซ่อนใต้ผ้าปูที่นอน", "en": "At night the children play hide-and-seek: they creep past a creaking door, hear a mouse squeak and hide under a sheet."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["sheet", "sleeve", "creak", "squeak", "seek", "speak", "sneak", "kneel", "creep", "queen"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"]
+}

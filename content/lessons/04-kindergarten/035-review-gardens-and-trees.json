@@ -1,0 +1,13 @@
+{
+  "slug": "035-review-gardens-and-trees",
+  "stage": 4,
+  "number": 35,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สวนและต้นไม้", "en": "Review: gardens and trees"},
+  "situation": {"th": "ทบทวนคำจากบท 31–34 ตอนพาคุณครูเดินชมแปลงผักของโรงเรียน", "en": "Review words from lessons 31–34 while showing the teacher around the school vegetable garden."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["bloom", "crocus", "clover", "snowdrop", "stem", "stalk", "sprout", "spinach", "plum", "blackberry", "trowel", "trim", "snip", "cluck", "pluck", "plow", "plot", "gravel", "greenhouse", "scarecrow", "twig", "stick", "stump", "plank", "bramble", "brick", "ground", "crow", "swoop", "flutter", "breeze", "sway", "drizzle", "frost", "glow", "crisp", "slippery", "brook", "swarm", "trickle"],
+  "reviewOf": ["031-in-the-garden", "032-garden-work", "033-under-the-trees", "034-garden-weather"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "listen-and-pick-scene", "phonics-sound"]
+}

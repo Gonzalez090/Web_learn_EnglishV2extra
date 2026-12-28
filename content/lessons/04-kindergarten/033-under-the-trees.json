@@ -1,0 +1,12 @@
+{
+  "slug": "033-under-the-trees",
+  "stage": 4,
+  "number": 33,
+  "kind": "lesson",
+  "title": {"th": "ใต้ร่มไม้", "en": "Under the trees"},
+  "situation": {"th": "เล่นใต้ต้นไม้ใหญ่ เก็บกิ่งไม้เล็กๆ วางแผ่นไม้พาดตอไม้ทำเป็นสะพาน และดูอีกาโฉบลงมาที่พื้นดิน", "en": "Playing under the big trees, the children gather twigs, lay a plank across a stump to make a bridge and watch a crow swoop down to the ground."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["twig", "stick", "stump", "plank", "bramble", "brick", "ground", "crow", "swoop", "flutter"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

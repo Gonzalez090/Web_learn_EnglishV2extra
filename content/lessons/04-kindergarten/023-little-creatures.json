@@ -1,0 +1,12 @@
+{
+  "slug": "023-little-creatures",
+  "stage": 4,
+  "number": 23,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ตัวจิ๋ว", "en": "Little creatures"},
+  "situation": {"th": "ส่องสัตว์ตัวเล็กในสวนหลังบ้าน ผึ้งบัมเบิลบีเก็บเกสรดอกไม้ นกฮัมมิงเบิร์ดบินอยู่กับที่ และทากคลานช้าๆ บนใบไม้", "en": "In the backyard, the children watch a bumblebee collecting pollen, a hummingbird hovering by a flower and a slug crawling slowly across a leaf."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["cockroach", "moth", "pollen", "gobble", "slug", "bumblebee", "hummingbird", "hum", "stuck", "jungle"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

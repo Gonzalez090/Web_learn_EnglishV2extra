@@ -1,0 +1,13 @@
+{
+  "slug": "050-review-town-and-jobs",
+  "stage": 4,
+  "number": 50,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เมืองและงาน", "en": "Review: town and jobs"},
+  "situation": {"th": "ทบทวนคำจากบท 46–49 ตอนนั่งรถบัสชมเมืองกับยาย", "en": "Review words from lessons 46–49 while riding a city tour bus with Grandma."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["highway", "driveway", "doorway", "mailbox", "display", "stray", "roam", "gray", "railway", "trailer", "sailor", "tailor", "painter", "mayor", "x-ray", "loaf", "roast", "load", "stain", "cloak", "runway", "delay", "bay", "sailboat", "tugboat", "foam", "soak", "bait", "stingray", "afloat", "daisy", "railing", "hail", "goal", "oak", "sprain", "hooray", "toad", "aim", "throat"],
+  "reviewOf": ["046-city-streets", "047-busy-workers", "048-harbor-and-airport", "049-city-park"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "listen-and-pick-scene", "phonics-sound", "sound-memory", "tap-the-picture", "say-it"]
+}

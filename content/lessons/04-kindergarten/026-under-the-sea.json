@@ -1,0 +1,12 @@
+{
+  "slug": "026-under-the-sea",
+  "stage": 4,
+  "number": 26,
+  "kind": "lesson",
+  "title": {"th": "ใต้ท้องทะเลลึก", "en": "Deep under the sea"},
+  "situation": {"th": "ดูสารคดีทะเลลึก ปลาฉลามฟันแหลมงับอาหาร ฝูงกุ้งหนีน้ำวน และแมงกะพรุนลอยผ่านไปช้าๆ", "en": "Watching a show about the deep sea, the child sees a shark with sharp teeth chomp its food, shrimp escape a whirlpool and jellyfish drift slowly by."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["shark", "shrimp", "jellyfish", "swordfish", "sharp", "whirlpool", "whisker", "whoosh", "chomp", "breath"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "phonics-sound", "say-it"]
+}

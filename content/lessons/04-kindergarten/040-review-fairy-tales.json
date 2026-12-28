@@ -1,0 +1,13 @@
+{
+  "slug": "040-review-fairy-tales",
+  "stage": 4,
+  "number": 40,
+  "kind": "review",
+  "title": {"th": "ทบทวน: นิทานและเทพนิยาย", "en": "Review: fairy tales"},
+  "situation": {"th": "ทบทวนคำจากบท 36–39 ตอนเล่นละครนิทานกับเพื่อนๆ ในวันรักการอ่าน", "en": "Review words from lessons 36–39 while acting out fairy tales with friends on book day."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["tale", "cave", "cape", "flame", "maze", "mane", "spade", "blade", "awake", "escape", "bride", "wise", "vine", "glide", "dive", "lime", "spike", "ripe", "pine", "stripe", "throne", "robe", "joke", "stove", "rope", "bone", "hole", "mole", "doze", "hope", "flute", "tune", "cute", "mule", "prune", "dune", "cube", "duke", "tube", "perfume"],
+  "reviewOf": ["036-once-upon-a-time", "037-magic-forest", "038-in-the-castle", "039-the-magic-flute"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "phonics-sound", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

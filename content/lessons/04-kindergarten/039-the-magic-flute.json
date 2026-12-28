@@ -1,0 +1,12 @@
+{
+  "slug": "039-the-magic-flute",
+  "stage": 4,
+  "number": 39,
+  "kind": "lesson",
+  "title": {"th": "ขลุ่ยวิเศษ", "en": "The magic flute"},
+  "situation": {"th": "นิทานขลุ่ยวิเศษ เด็กเลี้ยงล่อเป่าขลุ่ยเป็นทำนองเพราะ ข้ามเนินทรายไปพบท่านดยุก และได้น้ำหอมกับลูกพรุนเป็นรางวัล", "en": "In the tale of the magic flute, a boy with a mule plays a sweet tune, crosses the sand dunes to meet the duke and gets perfume and prunes as a reward."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["flute", "tune", "cute", "mule", "prune", "dune", "cube", "duke", "tube", "perfume"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

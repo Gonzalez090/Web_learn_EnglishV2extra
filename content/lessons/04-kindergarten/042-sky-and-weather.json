@@ -1,0 +1,12 @@
+{
+  "slug": "042-sky-and-weather",
+  "stage": 4,
+  "number": 42,
+  "kind": "lesson",
+  "title": {"th": "ฟ้าบนภูเขา", "en": "Sky over the mountain"},
+  "situation": {"th": "เข้าค่ายบนภูเขาชัน กางกระโจม ดูพระอาทิตย์ขึ้นทางทิศตะวันออก เห็นนกอินทรีบินสูง และฟ้าแลบเป็นทางแสง", "en": "At camp on a steep mountain, the family sets up a teepee, watches the sun rise in the east, sees an eagle soar high and a streak of lightning across the sky."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["east", "heat", "teepee", "steep", "sleet", "streak", "eagle", "beak", "screech", "parakeet"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "read-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

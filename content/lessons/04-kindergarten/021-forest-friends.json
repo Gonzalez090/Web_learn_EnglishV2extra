@@ -1,0 +1,12 @@
+{
+  "slug": "021-forest-friends",
+  "stage": 4,
+  "number": 21,
+  "kind": "lesson",
+  "title": {"th": "เพื่อนในป่า", "en": "Forest friends"},
+  "situation": {"th": "เดินป่ากับพ่อ เห็นสุนัขจิ้งจอกวิ่งผ่านก้อนหิน ชิปมังก์เก็บลูกนัทบนท่อนไม้ และนกโรบินร้องเพลงบนต้นไม้", "en": "On a forest walk with Dad, the child sees a fox run past a rock, a chipmunk collecting nuts on a log and a robin singing in a tree."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["fox", "possum", "robin", "bobcat", "log", "rock", "chipmunk", "skunk", "nut", "hunt"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "phonics-sound", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
