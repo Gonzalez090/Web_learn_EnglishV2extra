@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "012-fruit-bowl",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Look at all the fruit at the market! Which one do you like?",
+      "thai": "ดูผลไม้ในตลาดสิ หนูชอบอันไหนจ๊ะ",
+      "thaiPhonetic": "ลุค แอท ออล เดอะ ฟรูท แอท เดอะ มาร์-เก็ท วิช วัน ดู ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I love mango because it is sweet.",
+      "thai": "ฉันชอบมะม่วง เพราะมันหวาน",
+      "thaiPhonetic": "ไอ-เลิฟ-แมง-โก-บี-คอส-อิท-อิซ-สวีท",
+      "acceptedAnswers": [
+        "i love mango",
+        "mango is sweet",
+        "i like mango",
+        "mango"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Here is a mangosteen. Do you want some?",
+      "thai": "นี่มังคุดจ้ะ อยากกินไหม",
+      "thaiPhonetic": "เฮียร์ อิซ อะ แมง-โก-สตีน ดู ยู วอนท์ ซัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I open the mangosteen because I want a bite.",
+      "thai": "ฉันแกะมังคุด เพราะอยากกินสักคำ",
+      "thaiPhonetic": "ไอ-โอ-เพ่น-เดอะ-แมง-โก-สตีน-บี-คอส-ไอ-วอนท์-อะ-ไบท์",
+      "acceptedAnswers": [
+        "i open the mangosteen",
+        "open the mangosteen",
+        "yes i want mangosteen",
+        "i want mangosteen"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "And these red ones are hairy! Do you like them?",
+      "thai": "แล้วลูกสีแดงขนเยอะพวกนี้ล่ะ หนูชอบไหม",
+      "thaiPhonetic": "แอนด์ ดีส เร็ด วันส์ อาร์ แฮร์-รี่ ดู ยู ไลค์ เดม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I like rambutan because it is juicy.",
+      "thai": "ฉันชอบเงาะ เพราะมันฉ่ำ",
+      "thaiPhonetic": "ไอ-ไลค์-แรม-บู-ทั่น-บี-คอส-อิท-อิซ-จู-ซี่",
+      "acceptedAnswers": [
+        "i like rambutan",
+        "rambutan is juicy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Now pick one more for our fruit bowl.",
+      "thai": "ทีนี้เลือกอีกลูกใส่ชามผลไม้ของเราสิจ๊ะ",
+      "thaiPhonetic": "นาว พิค วัน มอร์ ฟอร์ อาวร์ ฟรูท โบวล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I pick the dragon fruit because it is pink.",
+      "thai": "ฉันเลือกแก้วมังกร เพราะมันสีชมพู",
+      "thaiPhonetic": "ไอ-พิค-เดอะ-แดร-กอน-ฟรุท-บี-คอส-อิท-อิซ-พิงค์",
+      "acceptedAnswers": [
+        "i pick the dragon fruit",
+        "the dragon fruit",
+        "i want the dragon fruit",
+        "dragon fruit"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "What a pretty fruit bowl!",
+      "thai": "ชามผลไม้สวยจังเลย",
+      "thaiPhonetic": "วัท อะ พริท-ตี้ ฟรูท โบวล์"
+    }
+  ]
+}

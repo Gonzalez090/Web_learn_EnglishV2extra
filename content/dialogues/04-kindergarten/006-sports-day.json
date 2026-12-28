@@ -1,0 +1,98 @@
+{
+  "stage": 4,
+  "lesson": "006-sports-day",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's sports day! Our team is red. How do you cheer?",
+      "thai": "วันนี้วันกีฬาสีจ้ะ ทีมเราสีแดง หนูเชียร์ยังไงจ๊ะ",
+      "thaiPhonetic": "อิทส์ สปอร์ทส์ เดย์ อาวร์ ทีม อิซ เร็ด ฮาว ดู ยู เชียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I shake my pom-poms, then I cheer.",
+      "thai": "ฉันเขย่าพู่ แล้วก็ส่งเสียงเชียร์",
+      "thaiPhonetic": "ไอ-เชค-มาย-พอม-พอมส์-เด็น-ไอ-เชียร์",
+      "acceptedAnswers": [
+        "i shake my pom-poms",
+        "shake my pom-poms"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Our first game is the obstacle course. Are you ready?",
+      "thai": "เกมแรกคือวิ่งผ่านด่านอุปสรรค เธอพร้อมไหม",
+      "thaiPhonetic": "อาวร์ เฟิร์สท์ เกม อิซ เดอะ ออบ-สตะ-เคิ่ล-คอร์ส อาร์ ยู เร็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I run the obstacle course, then I rest.",
+      "thai": "ฉันวิ่งผ่านด่านอุปสรรค แล้วก็พัก",
+      "thaiPhonetic": "ไอ-รัน-ดิ-ออบ-สตะ-เคิ่ล-คอร์ส-เด็น-ไอ-เรสท์",
+      "acceptedAnswers": [
+        "i run the obstacle course",
+        "run the obstacle course",
+        "yes i am ready for the obstacle course"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Good job! Now show me how strong you are.",
+      "thai": "เก่งมากจ้ะ ทีนี้โชว์ให้ครูดูหน่อยว่าหนูแข็งแรงแค่ไหน",
+      "thaiPhonetic": "กู๊ด จ็อบ นาว โชว์ มี ฮาว สตรอง ยู อาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I do a push-up, then I jump up.",
+      "thai": "ฉันวิดพื้น แล้วก็กระโดดขึ้น",
+      "thaiPhonetic": "ไอ-ดู-อะ-พุช-อัพ-เด็น-ไอ-จัมพ์-อัพ",
+      "acceptedAnswers": [
+        "i do a push-up",
+        "do a push-up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Next is the bike race! What do you do?",
+      "thai": "ต่อไปแข่งปั่นจักรยาน เธอทำยังไง",
+      "thaiPhonetic": "เน็กซ์ อิซ เดอะ ไบค์ เรซ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I get on my bike, then I pedal.",
+      "thai": "ฉันขึ้นจักรยาน แล้วก็ปั่น",
+      "thaiPhonetic": "ไอ-เก็ท-ออน-มาย-ไบค์-เด็น-ไอ-เพ็ด-เดิ้ล",
+      "acceptedAnswers": [
+        "then i pedal",
+        "i get on my bike and pedal",
+        "i pedal",
+        "i pedal fast",
+        "i pedal my bike"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Go, red team, go!",
+      "thai": "สู้ๆ ทีมแดง สู้ๆ",
+      "thaiPhonetic": "โก เร็ด ทีม โก"
+    }
+  ]
+}

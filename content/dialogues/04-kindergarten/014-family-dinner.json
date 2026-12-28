@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "014-family-dinner",
+  "characters": [
+    "dad-tom",
+    "mom-emma",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "What should we eat tonight?",
+      "thai": "คืนนี้เรากินอะไรกันดี",
+      "thaiPhonetic": "วัท ชูด วี อีท ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We order pad thai because it is yummy.",
+      "thai": "เราสั่งผัดไทย เพราะมันอร่อย",
+      "thaiPhonetic": "วี-ออร์-เด้อร์-แพด-ไท-บี-คอส-อิท-อิซ-ยัม-มี่",
+      "acceptedAnswers": [
+        "we order pad thai",
+        "pad thai",
+        "i want pad thai",
+        "let us eat pad thai",
+        "let us order pad thai"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Dinner is here! Please put that away.",
+      "thai": "อาหารมาแล้ว เก็บนั่นก่อนนะจ๊ะ",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เฮียร์ พลีส พุท แดท อะ-เวย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I put the tablet away because it is dinnertime.",
+      "thai": "ฉันเก็บแท็บเล็ต เพราะถึงเวลากินข้าวเย็นแล้ว",
+      "thaiPhonetic": "ไอ-พุท-เดอะ-แท็บ-เล็ท-อะ-เวย์-บี-คอส-อิท-อิซ-ดิน-เน่อร์-ไทม์",
+      "acceptedAnswers": [
+        "i put the tablet away",
+        "put the tablet away",
+        "i put away the tablet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Dinner is my favorite time. Why do you like it?",
+      "thai": "มื้อเย็นเป็นเวลาที่พี่ชอบที่สุด แล้วหนูชอบเพราะอะไร",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ มาย เฟ-เว่อ-ริท ไทม์ วาย ดู ยู ไลค์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We chat at dinner because we like to talk.",
+      "thai": "เราคุยกันตอนกินข้าว เพราะเราชอบคุยกัน",
+      "thaiPhonetic": "วี-แชท-แอท-ดิน-เน่อร์-บี-คอส-วี-ไลค์-ทู-ทอล์ค",
+      "acceptedAnswers": [
+        "we chat at dinner",
+        "we like to chat",
+        "because we chat",
+        "we chat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Thank you for helping me cook today.",
+      "thai": "ขอบใจนะจ๊ะที่วันนี้ช่วยแม่ทำอาหาร",
+      "thaiPhonetic": "แธงค์-ยู ฟอร์ เฮล-ปิ้ง มี คุก ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I am thankful because Mom cooks for us.",
+      "thai": "ฉันรู้สึกขอบคุณ เพราะแม่ทำอาหารให้เรา",
+      "thaiPhonetic": "ไอ-แอม-แธงค์-ฟุล-บี-คอส-มัม-คุคส์-ฟอร์-อัส",
+      "acceptedAnswers": [
+        "i am thankful",
+        "i'm thankful"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "We are a happy family!",
+      "thai": "ครอบครัวเรามีความสุขจัง",
+      "thaiPhonetic": "วี อาร์ อะ แฮป-ปี้ แฟม-มะ-ลี่"
+    }
+  ]
+}

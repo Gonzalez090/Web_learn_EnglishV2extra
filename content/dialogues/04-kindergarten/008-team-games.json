@@ -1,0 +1,94 @@
+{
+  "stage": 4,
+  "lesson": "008-team-games",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Time for tug-of-war! Hold the rope, everyone.",
+      "thai": "ได้เวลาชักเย่อแล้วจ้ะ ทุกคนจับเชือกนะ",
+      "thaiPhonetic": "ไทม์ ฟอร์ ทัก-ออฟ-วอร์ โฮลด์ เดอะ โรพ เอฟ-วรี-วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We hold the rope, then we pull in tug-of-war.",
+      "thai": "เราจับเชือก แล้วก็ดึงชักเย่อ",
+      "thaiPhonetic": "วี-โฮลด์-เดอะ-โรพ-เด็น-วี-พูล-อิน-ทัก-ออฟ-วอร์",
+      "acceptedAnswers": [
+        "we pull in tug-of-war",
+        "pull in tug-of-war"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Oh no! Mia fell down. What do you do?",
+      "thai": "แย่แล้ว มีอาล้ม เธอทำยังไง",
+      "thaiPhonetic": "โอ โน มี-อา เฟล ดาวน์ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My teammate falls, then I help her up.",
+      "thai": "เพื่อนร่วมทีมล้ม แล้วฉันก็ช่วยพยุงเธอขึ้น",
+      "thaiPhonetic": "มาย-ทีม-เมท-ฟอลส์-เด็น-ไอ-เฮลพ์-เฮอร์-อัพ",
+      "acceptedAnswers": [
+        "i help my teammate up",
+        "my teammate falls"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Next game! Throw the bean bag. Where do you look?",
+      "thai": "เกมต่อไปจ้ะ โยนถุงถั่ว หนูมองตรงไหนจ๊ะ",
+      "thaiPhonetic": "เน็กซ์ เกม โธรว์ เดอะ บีน แบ็ก แวร์ ดู ยู ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I look at the target, then I throw.",
+      "thai": "ฉันมองเป้า แล้วก็โยน",
+      "thaiPhonetic": "ไอ-ลุค-แอท-เดอะ-ทาร์-เก็ท-เด็น-ไอ-โธรว์",
+      "acceptedAnswers": [
+        "i look at the target",
+        "at the target"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "We got the most points! What do we get?",
+      "thai": "เราได้แต้มเยอะที่สุด เราได้อะไรนะ",
+      "thaiPhonetic": "วี ก็อท เดอะ โมสท์ พอยท์ส วัท ดู วี เก็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We win the game, then we get a trophy.",
+      "thai": "เราชนะเกม แล้วก็ได้ถ้วยรางวัล",
+      "thaiPhonetic": "วี-วิน-เดอะ-เกม-เด็น-วี-เก็ท-อะ-โทร-ฟี่",
+      "acceptedAnswers": [
+        "we get a trophy",
+        "a trophy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Well done, team!",
+      "thai": "เก่งมากทั้งทีมเลยจ้ะ",
+      "thaiPhonetic": "เวล ดัน ทีม"
+    }
+  ]
+}

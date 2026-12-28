@@ -1,0 +1,98 @@
+{
+  "stage": 4,
+  "lesson": "017-five-senses",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's play the senses game! Smell this bread.",
+      "thai": "มาเล่นเกมประสาทสัมผัสกันจ้ะ ลองดมขนมปังนี้ดู",
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ เซ็น-ซิส เกม สเมล ดิส เบรด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The bread is fresh, so it smells good.",
+      "thai": "ขนมปังสดใหม่ เลยหอมมาก",
+      "thaiPhonetic": "เดอะ-เบรด-อิซ-เฟรช-โซ-อิท-สเมลส์-กู๊ด",
+      "acceptedAnswers": [
+        "the bread is fresh",
+        "it is fresh"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Shh! The baby doll is sleeping. How do we talk?",
+      "thai": "ชู่ว์ ตุ๊กตาเด็กกำลังหลับ เราต้องพูดยังไง",
+      "thaiPhonetic": "ชู่ว์ เดอะ เบ-บี้ ดาล อิซ สลี-ปิ้ง ฮาว ดู วี ทอล์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The baby is sleeping, so I whisper.",
+      "thai": "น้องกำลังหลับ ฉันเลยกระซิบ",
+      "thaiPhonetic": "เดอะ-เบ-บี้-อิซ-สลีพ-ปิ้ง-โซ-ไอ-วิส-เป้อร์",
+      "acceptedAnswers": [
+        "i whisper",
+        "we whisper",
+        "whisper",
+        "we have to whisper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Now I turn on the flashlight. Oh, it's bright!",
+      "thai": "ทีนี้ครูเปิดไฟฉายนะ โอ้ สว่างจัง",
+      "thaiPhonetic": "นาว ไอ เทิร์น-ออน เดอะ แฟลช-ไลท์ โอ อิทส์ ไบรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The light is bright, so I blink.",
+      "thai": "แสงจ้า ฉันเลยกะพริบตา",
+      "thaiPhonetic": "เดอะ-ไลท์-อิซ-ไบรท์-โซ-ไอ-บลิงค์",
+      "acceptedAnswers": [
+        "i blink",
+        "the light is bright so i blink",
+        "i am blinking"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "What makes you giggle at home?",
+      "thai": "ที่บ้านอะไรทำให้หนูหัวเราะคิกคักจ๊ะ",
+      "thaiPhonetic": "วัท เมคส์ ยู กิ๊ก-เกิ้ล แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Mom likes to tickle me, so I giggle.",
+      "thai": "แม่ชอบจั๊กจี้ฉัน ฉันเลยหัวเราะคิกคัก",
+      "thaiPhonetic": "มัม-ไลคส์-ทู-ทิค-เคิ่ล-มี-โซ-ไอ-กิก-เกิ้ล",
+      "acceptedAnswers": [
+        "mom likes to tickle me",
+        "mom tickles me",
+        "tickle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Our senses are so much fun!",
+      "thai": "ประสาทสัมผัสของเราสนุกมากเลยจ้ะ",
+      "thaiPhonetic": "อาวร์ เซ็น-ซิส อาร์ โซ มัช ฟัน"
+    }
+  ]
+}

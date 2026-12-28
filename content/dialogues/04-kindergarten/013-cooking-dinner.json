@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "013-cooking-dinner",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's cook dinner together! What rice do we cook?",
+      "thai": "มาทำอาหารเย็นด้วยกันเถอะ เราจะหุงข้าวอะไรดี",
+      "thaiPhonetic": "เล็ทส์ คุก ดิน-เน่อร์ ทู-เก็ด-เธ่อร์ วัท ไร้ซ์ ดู วี คุก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We cook jasmine rice because it smells nice.",
+      "thai": "เราหุงข้าวหอมมะลิ เพราะมันหอม",
+      "thaiPhonetic": "วี-คุก-แจส-มิน-ไรซ์-บี-คอส-อิท-สเมลส์-ไนซ์",
+      "acceptedAnswers": [
+        "we cook jasmine rice",
+        "jasmine rice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "I'm cooking salmon. Do you like it?",
+      "thai": "พ่อกำลังทำแซลมอน หนูชอบไหม",
+      "thaiPhonetic": "แอม คุก-กิ้ง แซม-มั่น ดู ยู ไลค์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I eat salmon because it makes me strong.",
+      "thai": "ฉันกินแซลมอน เพราะมันทำให้ฉันแข็งแรง",
+      "thaiPhonetic": "ไอ-อีท-แซม-มั่น-บี-คอส-อิท-เมคส์-มี-สตรอง",
+      "acceptedAnswers": [
+        "i eat salmon",
+        "salmon makes me strong",
+        "yes i like salmon",
+        "i love salmon",
+        "i like salmon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Why did Mom buy this big cabbage?",
+      "thai": "ทำไมแม่ซื้อกะหล่ำปลีหัวใหญ่ขนาดนี้นะ",
+      "thaiPhonetic": "วาย ดิด มัม บาย ดิส บิ๊ก แค-บิจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Mom buys cabbage because we make soup.",
+      "thai": "แม่ซื้อกะหล่ำปลี เพราะเราจะทำซุป",
+      "thaiPhonetic": "มัม-ไบส์-แค-บิจ-บี-คอส-วี-เมค-ซุพ",
+      "acceptedAnswers": [
+        "mom buys cabbage",
+        "we make cabbage soup",
+        "for cabbage soup",
+        "to make cabbage soup",
+        "because we make cabbage soup"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "The macaroni is ready! Do you like it?",
+      "thai": "มักกะโรนีเสร็จแล้ว หนูชอบไหม",
+      "thaiPhonetic": "เดอะ แม-คะ-โร-นี่ อิซ เร็ด-ดี้ ดู ยู ไลค์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I like macaroni because it is cheesy.",
+      "thai": "ฉันชอบมักกะโรนี เพราะมีชีสเยอะ",
+      "thaiPhonetic": "ไอ-ไลค์-แม-คะ-โร-นี่-บี-คอส-อิท-อิซ-ชี-ซี่",
+      "acceptedAnswers": [
+        "i like macaroni",
+        "macaroni is cheesy",
+        "i love macaroni",
+        "yes i like macaroni"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Dinner is ready! Let's call Mom.",
+      "thai": "อาหารเย็นเสร็จแล้ว ไปเรียกแม่กันเถอะ",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ เล็ทส์ คอล มัม"
+    }
+  ]
+}

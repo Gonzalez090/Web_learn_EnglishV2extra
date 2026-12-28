@@ -1,0 +1,97 @@
+{
+  "stage": 4,
+  "lesson": "011-in-the-kitchen",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Can you help me in the kitchen? Are you hungry?",
+      "thai": "มาช่วยแม่ในครัวหน่อยได้ไหมจ๊ะ หิวหรือยัง",
+      "thaiPhonetic": "แคน ยู เฮลพ์ มี อิน เดอะ คิ-เชิ่น อาร์ ยู ฮัง-กรี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I go to the pantry because I want a snack.",
+      "thai": "ฉันไปที่ตู้เก็บอาหาร เพราะอยากกินขนม",
+      "thaiPhonetic": "ไอ-โก-ทู-เดอะ-แพน-ทรี-บี-คอส-ไอ-วอนท์-อะ-สแน็ค",
+      "acceptedAnswers": [
+        "i go to the pantry",
+        "go to the pantry",
+        "i look in the pantry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look, a tin can of beans! What do you do?",
+      "thai": "ดูสิ ถั่วกระป๋อง หนูจะทำยังไงจ๊ะ",
+      "thaiPhonetic": "ลุค อะ ทิน-แคน อ็อฟ บีนส์ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I open the tin can because I want beans.",
+      "thai": "ฉันเปิดกระป๋อง เพราะอยากกินถั่ว",
+      "thaiPhonetic": "ไอ-โอ-เพ่น-เดอะ-ทิน-แคน-บี-คอส-ไอ-วอนท์-บีนส์",
+      "acceptedAnswers": [
+        "i open the tin can",
+        "open the tin can"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Now the eggs. Why do you want eggs?",
+      "thai": "ทีนี้ไข่ ทำไมหนูอยากกินไข่ล่ะจ๊ะ",
+      "thaiPhonetic": "นาว เดอะ เอ็กส์ วาย ดู ยู วอนท์ เอ็กส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I scramble the eggs because I am hungry.",
+      "thai": "ฉันทำไข่คน เพราะฉันหิว",
+      "thaiPhonetic": "ไอ-สแครม-เบิ้ล-ดิ-เอ้กส์-บี-คอส-ไอ-แอม-ฮัง-กรี้",
+      "acceptedAnswers": [
+        "i scramble the eggs",
+        "scramble the eggs",
+        "i want scrambled eggs",
+        "scrambled eggs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Look at the pancake batter. It has lumps!",
+      "thai": "ดูแป้งแพนเค้กสิ มีก้อนเต็มเลย",
+      "thaiPhonetic": "ลุค แอท เดอะ แพน-เค้ก แบท-เท่อร์ อิท แฮส ลัมพ์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I stir the batter because it is lumpy.",
+      "thai": "ฉันคนแป้ง เพราะมันเป็นก้อน",
+      "thaiPhonetic": "ไอ-สเตอร์-เดอะ-แบท-เท่อร์-บี-คอส-อิท-อิซ-ลัม-ปี้",
+      "acceptedAnswers": [
+        "i stir the batter",
+        "stir the batter",
+        "i mix the batter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Thank you, my little chef!",
+      "thai": "ขอบใจจ้ะ เชฟตัวน้อยของแม่",
+      "thaiPhonetic": "แธงค์-ยู มาย ลิท-เทิ่ล เชฟ"
+    }
+  ]
+}

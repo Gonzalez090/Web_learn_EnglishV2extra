@@ -1,0 +1,111 @@
+{
+  "stage": 4,
+  "lesson": "005-review-open-house",
+  "characters": [
+    "teacher-anna",
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to open house! Please show Mom and Dad your classroom.",
+      "thai": "ยินดีต้อนรับสู่วันเปิดบ้านจ้ะ พาพ่อกับแม่ดูห้องเรียนหน่อยนะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู โอ-เพิ่น เฮาส์ พลีส โชว์ มัม แอนด์ แดด ยัวร์ คลาส-รูม"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-2",
+      "text": "What a nice room! What do you do in the reading corner?",
+      "thai": "ห้องสวยจัง ที่มุมอ่านหนังสือหนูทำอะไรจ๊ะ",
+      "thaiPhonetic": "วัท อะ ไนซ์ รูม วัท ดู ยู ดู อิน เดอะ รี-ดิ้ง คอร์-เน่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-3",
+      "text": "I pick a book from the bookshelf and sit down.",
+      "thai": "ฉันหยิบหนังสือจากชั้นแล้วนั่งลง",
+      "thaiPhonetic": "ไอ-พิค-อะ-บุ๊ค-ฟรอม-เดอะ-บุ๊ค-เชลฟ์-แอนด์-ซิท-ดาวน์",
+      "acceptedAnswers": [
+        "i pick a book from the bookshelf",
+        "a book from the bookshelf",
+        "i take a book from the bookshelf"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-4",
+      "text": "Wow, a computer! Do you use it?",
+      "thai": "ว้าว คอมพิวเตอร์ หนูได้ใช้ด้วยเหรอ",
+      "thaiPhonetic": "ว้าว อะ คัม-พิว-เท่อร์ ดู ยู ยูส อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "I sit at the computer and play a game.",
+      "thai": "ฉันนั่งที่คอมพิวเตอร์แล้วเล่นเกม",
+      "thaiPhonetic": "ไอ-ซิท-แอท-เดอะ-คัม-พิว-เท่อร์-แอนด์-เพลย์-อะ-เกม",
+      "acceptedAnswers": [
+        "i sit at the computer",
+        "sit at the computer",
+        "i play a game on the computer",
+        "i play games on the computer",
+        "yes i play on the computer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-6",
+      "text": "And what's this big round ball?",
+      "thai": "แล้วลูกกลมๆ ใหญ่ๆ นี่คืออะไรจ๊ะ",
+      "thaiPhonetic": "แอนด์ วัทส์ ดิส บิ๊ก ราวนด์ บอล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I spin the globe and find the sea.",
+      "thai": "ฉันหมุนลูกโลกแล้วหาทะเล",
+      "thaiPhonetic": "ไอ-สปิน-เดอะ-โกลบ-แอนด์-ไฟนด์-เดอะ-ซี",
+      "acceptedAnswers": [
+        "i spin the globe",
+        "spin the globe",
+        "it is a globe",
+        "a globe",
+        "the globe",
+        "that is the globe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "Your desk looks so neat!",
+      "thai": "โต๊ะของหนูเรียบร้อยมากเลย",
+      "thaiPhonetic": "ยัวร์ เดสก์ ลุคส์ โซ นีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I keep my desk clean and neat.",
+      "thai": "ฉันดูแลโต๊ะให้สะอาดและเรียบร้อย",
+      "thaiPhonetic": "ไอ-คีพ-มาย-เดสก์-คลีน-แอนด์-นีท",
+      "acceptedAnswers": [
+        "i keep my desk clean",
+        "keep my desk clean"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "Yes, and that's a big help to the class!",
+      "thai": "ใช่จ้ะ แบบนี้ช่วยเพื่อนในห้องได้มากเลย",
+      "thaiPhonetic": "เยส แอนด์ แดทส์ อะ บิ๊ก เฮลพ์ ทู เดอะ คลาส"
+    }
+  ]
+}

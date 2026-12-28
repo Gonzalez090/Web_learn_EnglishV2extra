@@ -1,0 +1,96 @@
+{
+  "stage": 4,
+  "lesson": "015-review-food-and-kitchen",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Let's play restaurant! You're the chef. What are you making?",
+      "thai": "มาเล่นร้านอาหารกัน เธอเป็นเชฟนะ ทำอะไรอยู่เหรอ",
+      "thaiPhonetic": "เล็ทส์ เพลย์ เรส-เตอะ-รานท์ ยัวร์ เดอะ เชฟ วัท อาร์ ยู เม-คิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I flatten the dough because we make pizza.",
+      "thai": "ฉันกดแป้งให้แบน เพราะเราจะทำพิซซ่า",
+      "thaiPhonetic": "ไอ-แฟลท-เท่น-เดอะ-โด-บี-คอส-วี-เมค-พีท-ซ่า",
+      "acceptedAnswers": [
+        "i flatten the dough",
+        "flatten the dough"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Pizza! What do you want on top?",
+      "thai": "พิซซ่า อยากใส่อะไรข้างบนดี",
+      "thaiPhonetic": "พีท-ซ่า วัท ดู ยู วอนท์ ออน ท็อป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I want ham because it is salty and good.",
+      "thai": "ฉันอยากกินแฮม เพราะมันเค็มอร่อย",
+      "thaiPhonetic": "ไอ-วอนท์-แฮม-บี-คอส-อิท-อิซ-ซอล-ตี้-แอนด์-กู๊ด",
+      "acceptedAnswers": [
+        "i want ham",
+        "ham please",
+        "ham",
+        "i want ham on top"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Yum! And what fruit do we have for dessert?",
+      "thai": "น่ากิน แล้วของหวานเรามีผลไม้อะไร",
+      "thaiPhonetic": "ยัม แอนด์ วัท ฟรูท ดู วี แฮฟ ฟอร์ ดิ-เซิร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I eat cantaloupe because it is cold.",
+      "thai": "ฉันกินแคนตาลูป เพราะมันเย็นชื่นใจ",
+      "thaiPhonetic": "ไอ-อีท-แคน-ทะ-ลูป-บี-คอส-อิท-อิซ-โคลด์",
+      "acceptedAnswers": [
+        "i eat cantaloupe",
+        "cantaloupe",
+        "we have cantaloupe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Oh no, there's only one pizza!",
+      "thai": "แย่แล้ว เหลือพิซซ่าถาดเดียว",
+      "thaiPhonetic": "โอ โน แดร์ส โอน-ลี่ วัน พีท-ซ่า"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I give you half because we share.",
+      "thai": "ฉันให้เธอครึ่งหนึ่ง เพราะเราแบ่งกัน",
+      "thaiPhonetic": "ไอ-กิฟ-ยู-แฮฟ-บี-คอส-วี-แชร์",
+      "acceptedAnswers": [
+        "i give you half",
+        "you can have half"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Thanks! You're a great chef.",
+      "thai": "ขอบใจนะ เธอเป็นเชฟที่เก่งมาก",
+      "thaiPhonetic": "แธงค์ส ยัวร์ อะ เกรท เชฟ"
+    }
+  ]
+}

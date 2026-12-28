@@ -1,0 +1,97 @@
+{
+  "stage": 4,
+  "lesson": "009-move-and-wiggle",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Before we play, what do we do first?",
+      "thai": "ก่อนเล่น เราต้องทำอะไรก่อนจ๊ะ",
+      "thaiPhonetic": "บิ-ฟอร์ วี เพลย์ วัท ดู วี ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We do a warm-up, then we play.",
+      "thai": "เราวอร์มอัพ แล้วก็เล่น",
+      "thaiPhonetic": "วี-ดู-อะ-วอร์ม-อัพ-เด็น-วี-เพลย์",
+      "acceptedAnswers": [
+        "we do a warm-up",
+        "a warm-up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Good! Now sit down and breathe slowly.",
+      "thai": "ดีมากจ้ะ ทีนี้นั่งลงแล้วหายใจช้าๆ นะ",
+      "thaiPhonetic": "กู๊ด นาว ซิท ดาวน์ แอนด์ บรีธ สโลว์-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I do yoga, then I feel calm.",
+      "thai": "ฉันเล่นโยคะ แล้วก็รู้สึกสงบ",
+      "thaiPhonetic": "ไอ-ดู-โย-ก้า-เด็น-ไอ-ฟีล-คาล์ม",
+      "acceptedAnswers": [
+        "i do yoga",
+        "we do yoga",
+        "yoga"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Look at the orange cones! Let's run!",
+      "thai": "ดูกรวยสีส้มสิ วิ่งกันเถอะ",
+      "thaiPhonetic": "ลุค แอท เดอะ ออ-ริ้นจ์ โคนส์ เล็ทส์ รัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I zigzag around the cones, then I stop.",
+      "thai": "ฉันวิ่งซิกแซกรอบกรวย แล้วก็หยุด",
+      "thaiPhonetic": "ไอ-ซิก-แซก-อะ-ราวด์-เดอะ-โคนส์-เด็น-ไอ-สต็อพ",
+      "acceptedAnswers": [
+        "i zigzag around the cones",
+        "zigzag around the cones",
+        "i zigzag",
+        "we zigzag"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Wow, there's a zip line on the hill!",
+      "thai": "ว้าว บนเนินมีซิปไลน์ด้วย",
+      "thaiPhonetic": "ว้าว แดร์ส อะ ซิพ-ไลน์ ออน เดอะ ฮิลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I hold on tight, then I ride the zip line.",
+      "thai": "ฉันจับแน่นๆ แล้วก็เล่นซิปไลน์",
+      "thaiPhonetic": "ไอ-โฮลด์-ออน-ไทท์-เด็น-ไอ-ไรด์-เดอะ-ซิพ-ไลน์",
+      "acceptedAnswers": [
+        "i ride the zip line",
+        "ride the zip line"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Wheee! You're so brave!",
+      "thai": "วี้ หนูกล้ามากเลยจ้ะ",
+      "thaiPhonetic": "วี้ ยัวร์ โซ เบรฟ"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "004-classroom-jobs",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's look at the job chart. What is your job today?",
+      "thai": "มาดูตารางหน้าที่กัน วันนี้หนูมีหน้าที่อะไรจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ จ็อบ ชาร์ท วัท อิซ ยัวร์ จ็อบ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I am the line leader, and I walk first.",
+      "thai": "ฉันเป็นหัวแถว และได้เดินก่อน",
+      "thaiPhonetic": "ไอ-แอม-เดอะ-ไลน์-ลี-เด้อร์-แอนด์-ไอ-วอล์ค-เฟิร์สท์",
+      "acceptedAnswers": [
+        "i am the line leader",
+        "the line leader"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Amy doesn't have any glue. Can you help her?",
+      "thai": "เอมี่ไม่มีกาว หนูช่วยเธอได้ไหมจ๊ะ",
+      "thaiPhonetic": "เอ-มี่ ดัซ-เซินท์ แฮฟ เอ-นี่ กลู แคน ยู เฮลพ์ เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I lend Amy my glue, and she says thanks.",
+      "thai": "ฉันให้เอมี่ยืมกาว แล้วเธอก็ขอบคุณ",
+      "thaiPhonetic": "ไอ-เล็นด์-เอ-มี่-มาย-กลู-แอนด์-ชี-เซส-แธงค์ส",
+      "acceptedAnswers": [
+        "i lend amy my glue",
+        "lend amy my glue",
+        "i can lend her my glue",
+        "i lend her my glue"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "That's kind! Now it's nap time. What do you do?",
+      "thai": "ใจดีมากจ้ะ ตอนนี้ได้เวลานอนกลางวันแล้ว หนูทำอะไรจ๊ะ",
+      "thaiPhonetic": "แดทส์ ไคนด์ นาว อิทส์ แนพ ไทม์ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I roll out my mat and lie down.",
+      "thai": "ฉันปูเสื่อแล้วนอนลง",
+      "thaiPhonetic": "ไอ-โรล-เอาท์-มาย-แมท-แอนด์-ไล-ดาวน์",
+      "acceptedAnswers": [
+        "i roll out my mat",
+        "roll out my mat",
+        "i lie down on my mat",
+        "i sleep on my mat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Nap time is over. Where do the blocks go?",
+      "thai": "หมดเวลานอนแล้ว บล็อกต้องเก็บไว้ที่ไหนนะ",
+      "thaiPhonetic": "แนพ ไทม์ อิซ โอ-เว่อร์ แวร์ ดู เดอะ บลากส์ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I read the label and put the blocks away.",
+      "thai": "ฉันอ่านป้ายแล้วเก็บบล็อกเข้าที่",
+      "thaiPhonetic": "ไอ-รีด-เดอะ-เล-เบิ้ล-แอนด์-พุท-เดอะ-บล็อคส์-อะ-เวย์",
+      "acceptedAnswers": [
+        "i read the label",
+        "read the label",
+        "i look at the label"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Thank you, helpers! Our room is so tidy.",
+      "thai": "ขอบใจนะผู้ช่วยตัวน้อย ห้องของเราเรียบร้อยมากเลยจ้ะ",
+      "thaiPhonetic": "แธงค์-ยู เฮล-เพ่อร์ส อาวร์ รูม อิซ โซ ไท-ดี้"
+    }
+  ]
+}

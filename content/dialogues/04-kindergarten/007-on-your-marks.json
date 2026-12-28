@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "007-on-your-marks",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Our team is in the relay race! What do you do?",
+      "thai": "ทีมเราแข่งวิ่งผลัด เธอต้องทำอะไร",
+      "thaiPhonetic": "อาวร์ ทีม อิซ อิน เดอะ รี-เล เรซ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I run the relay, then I pass the stick.",
+      "thai": "ฉันวิ่งผลัด แล้วส่งไม้ต่อ",
+      "thaiPhonetic": "ไอ-รัน-เดอะ-รี-เล-เด็น-ไอ-พาส-เดอะ-สติค",
+      "acceptedAnswers": [
+        "i run the relay",
+        "run the relay",
+        "i run in the relay race"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Coach has a stopwatch. When do you start?",
+      "thai": "โค้ชถือนาฬิกาจับเวลา หนูออกวิ่งตอนไหนจ๊ะ",
+      "thaiPhonetic": "โค้ช แฮส อะ สต็อพ-วอทช์ เว็น ดู ยู สตาร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Coach clicks the stopwatch, then I run.",
+      "thai": "โค้ชกดนาฬิกาจับเวลา แล้วฉันก็วิ่ง",
+      "thaiPhonetic": "โค้ช-คลิคส์-เดอะ-สต็อพ-วอทช์-เด็น-ไอ-รัน",
+      "acceptedAnswers": [
+        "coach clicks the stopwatch",
+        "when coach clicks the stopwatch",
+        "when he clicks the stopwatch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Tweet! Tweet! Who blows the whistle?",
+      "thai": "ปรี๊ด ปรี๊ด ใครเป่านกหวีดนะ",
+      "thaiPhonetic": "ทวีท ทวีท ฮู โบลว์ส เดอะ วิ-เซิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The referee blows the whistle, then we stop.",
+      "thai": "กรรมการเป่านกหวีด แล้วเราก็หยุด",
+      "thaiPhonetic": "เดอะ-เร-เฟอะ-รี-โบลวส์-เดอะ-วิส-เซิ่ล-เด็น-วี-สต็อพ",
+      "acceptedAnswers": [
+        "the referee blows the whistle",
+        "it's the referee",
+        "the referee"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Now it's soccer! Here's the ball. Go, go, go!",
+      "thai": "ต่อไปเตะฟุตบอลจ้ะ นี่ลูกบอล ไปเลย ไปๆ",
+      "thaiPhonetic": "นาว อิทส์ ซ็อค-เก้อร์ เฮียร์ส เดอะ บอล โก โก โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I run to the goal, then I score.",
+      "thai": "ฉันวิ่งไปที่ประตู แล้วก็ยิงเข้า",
+      "thaiPhonetic": "ไอ-รัน-ทู-เดอะ-โกล-เด็น-ไอ-สกอร์",
+      "acceptedAnswers": [
+        "i run to the goal and score",
+        "then i score",
+        "i score a goal",
+        "i score"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Goal! We win!",
+      "thai": "เข้าประตู เราชนะแล้ว",
+      "thaiPhonetic": "โกล วี วิน"
+    }
+  ]
+}

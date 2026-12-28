@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "010-review-sports-and-moving",
+  "characters": [
+    "grandma-rose",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Hello, sweetie! Tell me about sports day!",
+      "thai": "สวัสดีจ้ะหลาน เล่าเรื่องวันกีฬาสีให้ยายฟังหน่อย",
+      "thaiPhonetic": "เฮล-โล่ว สวี-ที่ เทล มี อะ-เบาท์ สปอร์ทส์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We run a race, then we get a drink.",
+      "thai": "เราแข่งวิ่ง แล้วก็ไปดื่มน้ำ",
+      "thaiPhonetic": "วี-รัน-อะ-เรซ-เด็น-วี-เก็ท-อะ-ดริงค์",
+      "acceptedAnswers": [
+        "we run a race",
+        "run a race",
+        "we ran a race",
+        "i ran a race"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "How fun! Did you do any tricks?",
+      "thai": "สนุกจัง แล้วหนูทำท่าอะไรด้วยหรือเปล่า",
+      "thaiPhonetic": "ฮาว ฟัน ดิด ยู ดู เอ-นี่ ทริคส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I do a somersault, then I stand up.",
+      "thai": "ฉันตีลังกา แล้วก็ลุกขึ้นยืน",
+      "thaiPhonetic": "ไอ-ดู-อะ-ซัม-เมอร์-ซอลท์-เด็น-ไอ-สแตนด์-อัพ",
+      "acceptedAnswers": [
+        "i do a somersault",
+        "a somersault",
+        "i did a somersault"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "And you played a game with rackets, too!",
+      "thai": "แล้วหนูก็เล่นเกมที่ใช้ไม้ตีด้วยนี่นา",
+      "thaiPhonetic": "แอนด์ ยู เพลย์ด์ อะ เกม วิธ แร็ค-เก็ทส์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We play tennis, then we drink cold water.",
+      "thai": "เราเล่นเทนนิส แล้วก็ดื่มน้ำเย็น",
+      "thaiPhonetic": "วี-เพลย์-เท็น-นิส-เด็น-วี-ดริงค์-โคลด์-วอ-เท่อร์",
+      "acceptedAnswers": [
+        "we play tennis",
+        "play tennis",
+        "i played tennis",
+        "we played tennis"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "You ran so fast! Are you the winner?",
+      "thai": "หนูวิ่งเร็วมาก หนูเป็นผู้ชนะหรือเปล่าจ๊ะ",
+      "thaiPhonetic": "ยู แรน โซ ฟาสท์ อาร์ ยู เดอะ วิน-เน่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I cross the line, then I am the winner!",
+      "thai": "ฉันวิ่งเข้าเส้น แล้วก็เป็นผู้ชนะ",
+      "thaiPhonetic": "ไอ-ครอส-เดอะ-ไลน์-เด็น-ไอ-แอม-เดอะ-วิน-เน่อร์",
+      "acceptedAnswers": [
+        "i am the winner",
+        "i'm the winner",
+        "yes i am the winner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Hooray! I'm so proud of you!",
+      "thai": "ไชโย ยายภูมิใจในตัวหนูมากเลย",
+      "thaiPhonetic": "ฮู-เร แอม โซ พราวด์ อ็อฟ ยู"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "018-feeling-sick",
+  "characters": [
+    "mom-emma",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Are you okay, sweetie? You sound funny.",
+      "thai": "เป็นอะไรหรือเปล่าจ๊ะลูก เสียงแปลกๆ นะ",
+      "thaiPhonetic": "อาร์ ยู โอ-เค สวี-ที่ ยู ซาวนด์ ฟัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have a hiccup, so I drink water.",
+      "thai": "ฉันสะอึก เลยดื่มน้ำ",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ฮิค-คัพ-โซ-ไอ-ดริงค์-วอ-เท่อร์",
+      "acceptedAnswers": [
+        "i have a hiccup",
+        "i have the hiccups"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Oh no, you look pale. How do you feel?",
+      "thai": "แย่จัง หน้าซีดเลย รู้สึกยังไงบ้าง",
+      "thaiPhonetic": "โอ โน ยู ลุค เพล ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I feel dizzy, so I sit down.",
+      "thai": "ฉันเวียนหัว เลยนั่งลง",
+      "thaiPhonetic": "ไอ-ฟีล-ดิซ-ซี่-โซ-ไอ-ซิท-ดาวน์",
+      "acceptedAnswers": [
+        "i feel dizzy",
+        "i'm dizzy",
+        "dizzy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-5",
+      "text": "Hello! Let me check you. Hmm, you're warm.",
+      "thai": "สวัสดีจ้ะ หมอขอตรวจหน่อยนะ อืม ตัวอุ่นๆ นะ",
+      "thaiPhonetic": "เฮล-โล่ว เล็ท มี เช็ค ยู อืมม์ ยัวร์ วอร์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My temperature is high, so I rest.",
+      "thai": "ฉันตัวร้อน เลยพักผ่อน",
+      "thaiPhonetic": "มาย-เทม-เปอร์-ระ-เช่อร์-อิซ-ไฮ-โซ-ไอ-เรสท์",
+      "acceptedAnswers": [
+        "my temperature is high",
+        "i have a high temperature",
+        "i have a temperature"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Look, the doctor wants to hear your heart. What does she have?",
+      "thai": "ดูสิ คุณหมอจะฟังเสียงหัวใจหนู คุณหมอมีอะไรเอ่ย",
+      "thaiPhonetic": "ลุค เดอะ ดาก-เท่อร์ วอนท์ส ทู เฮียร์ ยัวร์ ฮาร์ท วัท ดัส ชี แฮฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The doctor has a stethoscope, so she hears my heart.",
+      "thai": "หมอมีหูฟัง เลยได้ยินเสียงหัวใจฉัน",
+      "thaiPhonetic": "เดอะ-ด็อก-เท่อร์-แฮส-อะ-สเต็ธ-โธะ-สโคพ-โซ-ชี-เฮียร์ส-มาย-ฮาร์ท",
+      "acceptedAnswers": [
+        "the doctor has a stethoscope",
+        "you have a stethoscope",
+        "with a stethoscope",
+        "that is a stethoscope",
+        "a stethoscope",
+        "is that a stethoscope"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-9",
+      "text": "Your heart is strong. Rest and drink water, okay?",
+      "thai": "หัวใจแข็งแรงดีจ้ะ พักผ่อนแล้วดื่มน้ำเยอะๆ นะ",
+      "thaiPhonetic": "ยัวร์ ฮาร์ท อิซ สตรอง เรสท์ แอนด์ ดริงค์ วอ-เท่อร์ โอ-เค"
+    }
+  ]
+}

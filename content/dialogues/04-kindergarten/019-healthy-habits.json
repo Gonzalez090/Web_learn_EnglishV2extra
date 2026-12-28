@@ -1,0 +1,98 @@
+{
+  "stage": 4,
+  "lesson": "019-healthy-habits",
+  "characters": [
+    "dad-tom",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let me see your hands. Oh, look at this one!",
+      "thai": "ขอพ่อดูมือหน่อย โอ้ ดูนิ้วนี้สิ",
+      "thaiPhonetic": "เล็ท มี ซี ยัวร์ แฮนด์ส โอ ลุค แอท ดิส วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My fingernail is long, so I cut it.",
+      "thai": "เล็บฉันยาว ฉันเลยตัด",
+      "thaiPhonetic": "มาย-ฟิง-เก้อร์-เนล-อิซ-ลอง-โซ-ไอ-คัท-อิท",
+      "acceptedAnswers": [
+        "my fingernail is long",
+        "i cut my fingernail",
+        "i need to cut my fingernail"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Let's stretch! Oops, your pencil fell.",
+      "thai": "มายืดเส้นกันเถอะ อุ๊ย ดินสอหล่นแน่ะ",
+      "thaiPhonetic": "เล็ทส์ สเตร็ช อุ๊พส์ ยัวร์ เพ็น-ซิล เฟล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I drop my pencil, so I bend down.",
+      "thai": "ฉันทำดินสอหล่น เลยก้มลง",
+      "thaiPhonetic": "ไอ-ดรอพ-มาย-เพ็น-ซิล-โซ-ไอ-เบนด์-ดาวน์",
+      "acceptedAnswers": [
+        "i bend down",
+        "bend down",
+        "i bend down and pick it up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Look at the bar! Can you do this?",
+      "thai": "ดูบาร์นี่สิ ทำแบบนี้ได้ไหม",
+      "thaiPhonetic": "ลุค แอท เดอะ บาร์ แคน ยู ดู ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want strong arms, so I do a chin-up.",
+      "thai": "ฉันอยากมีแขนแข็งแรง เลยดึงข้อ",
+      "thaiPhonetic": "ไอ-วอนท์-สตรอง-อาร์มส์-โซ-ไอ-ดู-อะ-ชิน-อัพ",
+      "acceptedAnswers": [
+        "i do a chin-up",
+        "a chin-up",
+        "yes i can do a chin-up",
+        "i can do a chin-up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "You played all morning! Why aren't you tired?",
+      "thai": "หนูเล่นมาทั้งเช้า ทำไมไม่เหนื่อยเลยล่ะ",
+      "thaiPhonetic": "ยู เพลย์ด์ ออล มอร์-นิ่ง วาย อาร์นท์ ยู ไท-เอิร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I eat breakfast, so I have energy.",
+      "thai": "ฉันกินอาหารเช้า เลยมีแรง",
+      "thaiPhonetic": "ไอ-อีท-เบร็ค-ฟัสท์-โซ-ไอ-แฮฟ-เอ็น-เนอร์-จี้",
+      "acceptedAnswers": [
+        "i have energy",
+        "i have lots of energy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Healthy habits make a healthy body!",
+      "thai": "นิสัยดีทำให้ร่างกายแข็งแรงนะ",
+      "thaiPhonetic": "เฮล-ธี่ แฮ-บิทส์ เมค อะ เฮล-ธี่ บา-ดี้"
+    }
+  ]
+}
