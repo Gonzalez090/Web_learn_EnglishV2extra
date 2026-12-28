@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Now wash your hands before lunch.",
       "thai": "ทีนี้ไปล้างมือก่อนกินข้าวกลางวันนะ",
-      "thaiPhonetic": "นาว วอช ยัวร์ แฮนด์ส บิ-ฟอร์ ลันช์",
+      "thaiPhonetic": "นาว วาช ยัวร์ แฮนด์ส บิ-ฟอร์ ลันช์",
       "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "Wash away the germs!",
       "thai": "ล้างเชื้อโรคออกไป",
-      "thaiPhonetic": "วอช-อะ-เวย์-เดอะ-เจิร์มส์",
+      "thaiPhonetic": "วาช-อะ-เวย์-เดอะ-เจิร์มส์",
       "acceptedAnswers": [
         "the germs"
       ],
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Lunch is ready. Eat your broccoli and carrots!",
       "thai": "ข้าวกลางวันพร้อมแล้ว กินบรอกโคลีกับแครอทด้วยนะ",
-      "thaiPhonetic": "ลันช์ อิซ เร็ด-ดี้ อีท ยัวร์ บรา-เคอะ-ลี่ แอนด์ แคร์-ร็อทส์",
+      "thaiPhonetic": "ลันช์ อิซ เร็ด-ดี้ อีท ยัวร์ บรา-เคอะ-ลี่ แอนด์ แคร์-เริทส์",
       "audio": "audio/dialogues/03-preschool/017-staying-healthy/turn-7.mp3"
     },
     {

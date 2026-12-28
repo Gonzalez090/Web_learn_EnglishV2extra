@@ -13,7 +13,7 @@
       "id": "turn-1",
       "text": "Welcome to open house! Please show Mom and Dad your classroom.",
       "thai": "ยินดีต้อนรับสู่วันเปิดบ้านจ้ะ พาพ่อกับแม่ดูห้องเรียนหน่อยนะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู โอ-เพิ่น เฮาส์ พลีส โชว์ มัม แอนด์ แดด ยัวร์ คลาส-รูม"
+      "thaiPhonetic": "เวล-เคิ่ม ทู โอ-เพิ่น เฮาส์ พลีส โชว์ มาม แอนด์ แดด ยัวร์ แคลส-รูม"
     },
     {
       "kind": "character",
@@ -28,7 +28,7 @@
       "id": "turn-3",
       "text": "I pick a book from the bookshelf and sit down.",
       "thai": "ฉันหยิบหนังสือจากชั้นแล้วนั่งลง",
-      "thaiPhonetic": "ไอ-พิค-อะ-บุ๊ค-ฟรอม-เดอะ-บุ๊ค-เชลฟ์-แอนด์-ซิท-ดาวน์",
+      "thaiPhonetic": "ไอ-พิค-อะ-บุค-ฟรัม-เดอะ-บุค-เชลฟ์-แอนด์-ซิท-ดาวน์",
       "acceptedAnswers": [
         "i pick a book from the bookshelf",
         "a book from the bookshelf",
@@ -41,14 +41,14 @@
       "id": "turn-4",
       "text": "Wow, a computer! Do you use it?",
       "thai": "ว้าว คอมพิวเตอร์ หนูได้ใช้ด้วยเหรอ",
-      "thaiPhonetic": "ว้าว อะ คัม-พิว-เท่อร์ ดู ยู ยูส อิท"
+      "thaiPhonetic": "ว้าว อะ คัม-พิว-เด้อร์ ดู ยู ยูส อิท"
     },
     {
       "kind": "learner",
       "id": "turn-5",
       "text": "I sit at the computer and play a game.",
       "thai": "ฉันนั่งที่คอมพิวเตอร์แล้วเล่นเกม",
-      "thaiPhonetic": "ไอ-ซิท-แอท-เดอะ-คัม-พิว-เท่อร์-แอนด์-เพลย์-อะ-เกม",
+      "thaiPhonetic": "ไอ-ซิท-แอท-เดอะ-คัม-พิว-เด้อร์-แอนด์-เพลย์-อะ-เกม",
       "acceptedAnswers": [
         "i sit at the computer",
         "sit at the computer",
@@ -105,7 +105,7 @@
       "id": "turn-10",
       "text": "Yes, and that's a big help to the class!",
       "thai": "ใช่จ้ะ แบบนี้ช่วยเพื่อนในห้องได้มากเลย",
-      "thaiPhonetic": "เยส แอนด์ แดทส์ อะ บิ๊ก เฮลพ์ ทู เดอะ คลาส"
+      "thaiPhonetic": "เยส แอนด์ แดทส์ อะ บิ๊ก เฮลพ์ ทู เดอะ แคลส"
     }
   ]
 }

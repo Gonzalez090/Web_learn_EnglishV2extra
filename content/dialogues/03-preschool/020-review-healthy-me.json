@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Great! And do you take care of your teeth?",
       "thai": "เยี่ยม แล้วดูแลฟันด้วยไหม",
-      "thaiPhonetic": "เกรท แอนด์ ดู ยู เทค แคร์ อ็อฟ ยัวร์ ทีธ",
+      "thaiPhonetic": "เกรท แอนด์ ดู ยู เทค แคร์ อัฟ ยัวร์ ทีธ",
       "audio": "audio/dialogues/03-preschool/020-review-healthy-me/turn-7.mp3"
     },
     {
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "I floss my teeth.",
       "thai": "ฉันใช้ไหมขัดฟัน",
-      "thaiPhonetic": "ไอ-ฟลอส-มาย-ทีธ",
+      "thaiPhonetic": "ไอ-ฟลาส-มาย-ทีธ",
       "acceptedAnswers": [
         "i floss",
         "floss"

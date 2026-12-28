@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Let's get dressed for school. Open your closet!",
       "thai": "มาแต่งตัวไปโรงเรียนกัน เปิดตู้เสื้อผ้าเลย",
-      "thaiPhonetic": "เล็ทส์ เก็ท-เดรส-ท์ ฟอร์ สคูล โอ-เพ่น ยัวร์ คลอ-เซ็ท",
+      "thaiPhonetic": "เล็ทส์ เก็ท-เดรส-ท์ ฟอร์ สคูล โอ-เพิ่น ยัวร์ คลา-เซ็ท",
       "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-1.mp3"
     },
     {
@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I open my closet every morning.",
       "thai": "ฉันเปิดตู้เสื้อผ้าทุกเช้า",
-      "thaiPhonetic": "ไอ-โอ-เพ่น-มาย-คลอ-เซ็ท-เอฟ-วรี-มอร์-นิ่ง",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-คลา-เซ็ท-เอฟ-วรี-มอร์-นิ่ง",
       "acceptedAnswers": [
         "i open my closet",
         "open my closet"
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "It's hot outside! What are you wearing today?",
       "thai": "ข้างนอกร้อนนะ วันนี้หนูใส่อะไรจ๊ะ",
-      "thaiPhonetic": "อิทส์ ฮ็อท เอาท์-ไซด์ วัท อาร์ ยู แวร์-ริ่ง ทู-เดย์",
+      "thaiPhonetic": "อิทส์ ฮาท เอาท์-ไซด์ วัท อาร์ ยู แวร์-ริ่ง ทู-เดย์",
       "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "I'm wearing shorts today.",
       "thai": "วันนี้ฉันใส่กางเกงขาสั้น",
-      "thaiPhonetic": "แอม-แวร์-ริ่ง-ชอร์ทส์-ทู-เดย์",
+      "thaiPhonetic": "ไอม์-แวร์-ริ่ง-ชอร์ทส์-ทู-เดย์",
       "acceptedAnswers": [
         "i'm wearing shorts",
         "shorts",
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Okay! And what goes on your feet?",
       "thai": "ได้จ้ะ แล้วเท้าล่ะ ใส่อะไรดี",
-      "thaiPhonetic": "โอ-เค แอนด์ วัท โกส์ ออน ยัวร์ ฟีท",
+      "thaiPhonetic": "โอ-เค แอนด์ วัท โกส์ อาน ยัวร์ ฟีท",
       "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "I put on my sneakers every morning.",
       "thai": "ฉันใส่รองเท้าผ้าใบทุกเช้า",
-      "thaiPhonetic": "ไอ-พุท-ออน-มาย-สนี-เก้อร์ส-เอฟ-วรี-มอร์-นิ่ง",
+      "thaiPhonetic": "ไอ-พุท-อาน-มาย-สนี-เก้อร์ส-เอฟ-วรี-มอร์-นิ่ง",
       "acceptedAnswers": [
         "i put on my sneakers",
         "my sneakers"
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "Of course! There you go. You look great!",
       "thai": "ได้สิจ๊ะ เสร็จแล้ว หนูดูดีมากเลย",
-      "thaiPhonetic": "อ็อฟ คอร์ส แดร์ ยู โก ยู ลุค เกรท",
+      "thaiPhonetic": "อัฟ คอร์ส แดร์ ยู โก ยู ลุค เกรท",
       "audio": "audio/dialogues/03-preschool/002-getting-dressed/turn-9.mp3"
     }
   ]

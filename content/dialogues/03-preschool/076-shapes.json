@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Let's go on a shape hunt! Look at our door. It's long, with four corners.",
       "thai": "มาล่ารูปทรงกัน ดูประตูบ้านเราสิ ยาวๆ มีสี่มุม",
-      "thaiPhonetic": "เล็ทส์ โก ออน อะ เชพ ฮันท์ ลุค แอท อาวร์ ดอร์ อิทส์ ลอง วิธ ฟอร์ คอร์-เน่อร์ส",
+      "thaiPhonetic": "เล็ทส์ โก อาน อะ เชพ ฮันท์ ลุค แอท อาวร์ ดอร์ อิทส์ ลอง วิธ ฟอร์ คอร์-เน่อร์ส",
       "audio": "audio/dialogues/03-preschool/076-shapes/turn-1.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Good! Now, here's an egg from the fridge.",
       "thai": "เก่งมาก ทีนี้ นี่ไข่จากตู้เย็น",
-      "thaiPhonetic": "กู๊ด นาว เฮียร์ส แอน เอ็ก ฟรอม เดอะ ฟริจ",
+      "thaiPhonetic": "กู๊ด นาว เฮียร์ส แอน เอ็ก ฟรัม เดอะ ฟริจ",
       "audio": "audio/dialogues/03-preschool/076-shapes/turn-3.mp3"
     },
     {
@@ -56,7 +56,7 @@
       "id": "turn-5",
       "text": "And look at the kite on the wall!",
       "thai": "แล้วดูว่าวบนผนังสิ",
-      "thaiPhonetic": "แอนด์ ลุค แอท เดอะ ไคท์ ออน เดอะ วอลล์",
+      "thaiPhonetic": "แอนด์ ลุค แอท เดอะ ไคท์ อาน เดอะ วอลล์",
       "audio": "audio/dialogues/03-preschool/076-shapes/turn-5.mp3"
     },
     {
@@ -64,7 +64,7 @@
       "id": "turn-6",
       "text": "The kite is a diamond.",
       "thai": "ว่าวเป็นรูปข้าวหลามตัด",
-      "thaiPhonetic": "เดอะ-ไคท์-อิซ-อะ-ได-มอนด์",
+      "thaiPhonetic": "เดอะ-ไคท์-อิซ-อะ-ได-เมินด์",
       "acceptedAnswers": [
         "it's a diamond",
         "a diamond",

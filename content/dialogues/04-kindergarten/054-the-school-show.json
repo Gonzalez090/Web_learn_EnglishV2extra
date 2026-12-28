@@ -12,14 +12,14 @@
       "id": "turn-1",
       "text": "Listen, the big kids are playing music together. What is it called?",
       "thai": "ฟังสิ พี่ๆ กำลังเล่นดนตรีด้วยกัน เรียกว่าอะไรจ๊ะ",
-      "thaiPhonetic": "ลิส-เซ่น เดอะ บิ๊ก คิดส์ อาร์ เพลย์-อิ้ง มิว-สิค ทู-เก็ด-เธ่อร์ วัท อิซ อิท คอลด์"
+      "thaiPhonetic": "ลิ-เซิ่น เดอะ บิ๊ก คิดส์ อาร์ เพลย์-อิ้ง มิว-สิค ทู-เก็ด-เธ่อร์ วัท อิซ อิท คอลด์"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "The orchestra plays, so everyone is quiet.",
       "thai": "วงออร์เคสตราบรรเลง ทุกคนเลยเงียบ",
-      "thaiPhonetic": "ดิ-ออร์-เคส-ตร้า-เพลส์-โซ-เอฟ-วรี-วัน-อิซ-ไคว-เอ็ท",
+      "thaiPhonetic": "ดิ-ออร์-เคส-ตร้า-เพลย์ส-โซ-เอฟ-วรี-วัน-อิซ-ไคว-เอ็ท",
       "acceptedAnswers": [
         "orchestra",
         "it is an orchestra",
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "The harp is big, so I sit to play.",
       "thai": "พิณใหญ่ ฉันเลยนั่งเล่น",
-      "thaiPhonetic": "เดอะ-ฮาร์พ-อิซ-บิก-โซ-ไอ-ซิท-ทู-เพลย์",
+      "thaiPhonetic": "เดอะ-ฮาร์พ-อิซ-บิ๊ก-โซ-ไอ-ซิท-ทู-เพลย์",
       "acceptedAnswers": [
         "harp",
         "it is a harp",
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "The horn is loud, so I cover my ears.",
       "thai": "แตรเสียงดัง ฉันเลยปิดหู",
-      "thaiPhonetic": "เดอะ-ฮอร์น-อิซ-ลาวด์-โซ-ไอ-คัฟ-เว่อร์-มาย-เอียร์ส",
+      "thaiPhonetic": "เดอะ-ฮอร์น-อิซ-เลาด์-โซ-ไอ-คัฟ-เว่อร์-มาย-เอียร์ส",
       "acceptedAnswers": [
         "horn",
         "it is a horn",
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Now it is our turn. What do we play on the stage?",
       "thai": "ทีนี้ถึงตาเราแล้ว เราจะเล่นอะไรบนเวทีจ๊ะ",
-      "thaiPhonetic": "นาว อิท อิซ อาวร์ เทิร์น วัท ดู วี เพลย์ ออน เดอะ สเตจ"
+      "thaiPhonetic": "นาว อิท อิซ อาวร์ เทิร์น วัท ดู วี เพลย์ อาน เดอะ สเตจ"
     },
     {
       "kind": "learner",

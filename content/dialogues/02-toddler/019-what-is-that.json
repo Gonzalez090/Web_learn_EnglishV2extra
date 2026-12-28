@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "What's that?",
       "thai": "นั่นอะไร",
-      "thaiPhonetic": "วัทส์ แด็ท",
+      "thaiPhonetic": "วัทส์ แดท",
       "acceptedAnswers": [
         "what is that"
       ],
@@ -39,7 +39,7 @@
       "id": "turn-4",
       "text": "Red ladybug!",
       "thai": "เต่าทองสีแดง",
-      "thaiPhonetic": "เร้ด เล-ดี้-บัก",
+      "thaiPhonetic": "เร็ด เล-ดี้-บัก",
       "acceptedAnswers": [
         "a red ladybug",
         "ladybug"

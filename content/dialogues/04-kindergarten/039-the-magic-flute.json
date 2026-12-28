@@ -18,7 +18,7 @@
       "id": "turn-2",
       "text": "The flute is small, but it is loud.",
       "thai": "ขลุ่ยเล็ก แต่เสียงดัง",
-      "thaiPhonetic": "เดอะ-ฟลูท-อิซ-สมอล-บัท-อิท-อิซ-ลาวด์",
+      "thaiPhonetic": "เดอะ-ฟลูท-อิซ-สมอล-บัท-อิท-อิซ-เลาด์",
       "acceptedAnswers": [
         "flute",
         "it is a flute",
@@ -38,7 +38,7 @@
       "id": "turn-4",
       "text": "The song is new, but the tune is easy.",
       "thai": "เพลงนี้ใหม่ แต่ทำนองง่าย",
-      "thaiPhonetic": "เดอะ-ซอง-อิซ-นิว-บัท-เดอะ-ทูน-อิซ-อี-ซี่",
+      "thaiPhonetic": "เดอะ-ซอง-อิซ-นู-บัท-เดอะ-ทูน-อิซ-อี-ซี่",
       "acceptedAnswers": [
         "the tune is easy",
         "yes the tune is easy",
@@ -59,7 +59,7 @@
       "id": "turn-6",
       "text": "The mule is small, but it carries a lot.",
       "thai": "ล่อตัวเล็ก แต่แบกของได้เยอะ",
-      "thaiPhonetic": "เดอะ-มิวล์-อิซ-สมอล-บัท-อิท-แคร์-รี่ส์-อะ-ล็อท",
+      "thaiPhonetic": "เดอะ-มิวล์-อิซ-สมอล-บัท-อิท-แค-รี่ส์-อะ-ลาท",
       "acceptedAnswers": [
         "mule",
         "it is a mule",
@@ -72,7 +72,7 @@
       "id": "turn-7",
       "text": "They walk in the desert. Look, a big hill of sand!",
       "thai": "พวกเขาเดินในทะเลทราย ดูสิ มีเนินทรายสูงด้วย",
-      "thaiPhonetic": "เดย์ วอล์ค อิน เดอะ เด-เซิร์ท ลุค อะ บิ๊ก ฮิลล์ อ็อฟ แซนด์"
+      "thaiPhonetic": "เดย์ วอล์ค อิน เดอะ เด-เซิร์ท ลุค อะ บิ๊ก ฮิลล์ อัฟ แซนด์"
     },
     {
       "kind": "learner",
@@ -93,7 +93,7 @@
       "id": "turn-9",
       "text": "At last they meet the kind duke. What a happy ending!",
       "thai": "ในที่สุดก็ได้พบท่านดยุกผู้ใจดี จบอย่างมีความสุขจ้ะ",
-      "thaiPhonetic": "แอท ลาสท์ เดย์ มีท เดอะ ไคนด์ ดูค วัท อะ แฮป-ปี้ เอน-ดิ้ง"
+      "thaiPhonetic": "แอท แลสท์ เดย์ มีท เดอะ ไคนด์ ดูค วัท อะ แฮป-ปี้ เอน-ดิ้ง"
     }
   ]
 }

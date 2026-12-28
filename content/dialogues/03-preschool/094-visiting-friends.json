@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "I got an invitation!",
       "thai": "ฉันได้บัตรเชิญ",
-      "thaiPhonetic": "ไอ-ก็อท-แอน-อิน-วิ-เท-ชั่น",
+      "thaiPhonetic": "ไอ-กาท-แอน-อิน-วิ-เท-ชั่น",
       "acceptedAnswers": [
         "an invitation",
         "invitation"
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "It's from Leo's family. Dinner at their house at six! What should we take?",
       "thai": "มาจากครอบครัวลีโอ ชวนไปกินข้าวเย็นที่บ้านตอนหกโมง เราจะเอาอะไรไปดีนะ",
-      "thaiPhonetic": "อิทส์ ฟรอม ลี-โอส์ แฟม-มะ-ลี่ ดิน-เน่อร์ แอท แดร์ เฮาส์ แอท ซิกซ์ วัท ชูด วี เทค",
+      "thaiPhonetic": "อิทส์ ฟรัม ลี-โอส์ แฟม-มะ-ลี่ ดิน-เน่อร์ แอท แดร์ เฮาส์ แอท ซิกซ์ วัท ชูด วี เทค",
       "audio": "audio/dialogues/03-preschool/094-visiting-friends/turn-3.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "I'm going to bring a cake.",
       "thai": "ฉันจะเอาเค้กไปด้วย",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-บริง-อะ-เค้ก",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-บริง-อะ-เค้ก",
       "acceptedAnswers": [
         "bring a cake",
         "bring cake"
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "I'm going to press the doorbell.",
       "thai": "ฉันจะกดกริ่งประตู",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-เพรส-เดอะ-ดอร์-เบล",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-เพรส-เดอะ-ดอร์-เบลล์",
       "acceptedAnswers": [
         "press the doorbell",
         "the doorbell",

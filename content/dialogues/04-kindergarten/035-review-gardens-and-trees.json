@@ -11,14 +11,14 @@
       "id": "turn-1",
       "text": "Show me your garden! What is this little white flower?",
       "thai": "พาครูดูสวนหน่อยสิจ๊ะ ดอกไม้สีขาวเล็กๆ นี้คือดอกอะไร",
-      "thaiPhonetic": "โชว์ มี ยัวร์ การ์-เดิ่น วัท อิซ ดิส ลิท-เทิ่ล ไวท์ ฟลาว-เวอร์"
+      "thaiPhonetic": "โชว์ มี ยัวร์ การ์-เดิ่น วัท อิซ ดิส ลิ-เดิ้ล ไวท์ ฟลาว-เวอร์"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "The snowdrop is white, so it looks like snow.",
       "thai": "ดอกสโนว์ดรอปสีขาว เลยดูเหมือนหิมะ",
-      "thaiPhonetic": "เดอะ-สโนว์-ดร็อพ-อิซ-ไวท์-โซ-อิท-ลุคส์-ไลค์-สโนว์",
+      "thaiPhonetic": "เดอะ-สโนว์-ดราพ-อิซ-ไวท์-โซ-อิท-ลุคส์-ไลค์-สโนว์",
       "acceptedAnswers": [
         "snowdrop",
         "it is a snowdrop",
@@ -72,7 +72,7 @@
       "id": "turn-7",
       "text": "I can hear water. Is there a river here?",
       "thai": "ครูได้ยินเสียงน้ำ ที่นี่มีแม่น้ำด้วยเหรอ",
-      "thaiPhonetic": "ไอ แคน เฮียร์ วอ-เท่อร์ อิซ แดร์ อะ ริฟ-เว่อร์ เฮียร์"
+      "thaiPhonetic": "ไอ แคน เฮียร์ วอ-เด้อร์ อิซ แดร์ อะ ริฟ-เว่อร์ เฮียร์"
     },
     {
       "kind": "learner",

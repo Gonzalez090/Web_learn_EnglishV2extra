@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Hey, your shirt is too short!",
       "thai": "เฮ้ เสื้อเธอสั้นไปนะ",
-      "thaiPhonetic": "เฮ ยัวร์ เชิ้ร์ต อิซ ทู ชอร์ท"
+      "thaiPhonetic": "เฮ ยัวร์ เชิ้ร์ท อิซ ทู ชอร์ท"
     },
     {
       "kind": "learner",
@@ -53,14 +53,14 @@
       "id": "turn-5",
       "text": "Everybody, smile big! What can we see?",
       "thai": "ทุกคนยิ้มกว้างๆ สิจ๊ะ เราเห็นอะไร",
-      "thaiPhonetic": "เอฟ-รี่-บา-ดี้ สไมล์ บิ๊ก วัท แคน วี ซี"
+      "thaiPhonetic": "เอฟ-วรี-บา-ดี้ สไมล์ บิ๊ก วัท แคน วี ซี"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "I smile big, so you see my dimple.",
       "thai": "ฉันยิ้มกว้าง เลยเห็นลักยิ้ม",
-      "thaiPhonetic": "ไอ-สไมล์-บิก-โซ-ยู-ซี-มาย-ดิม-เปิ้ล",
+      "thaiPhonetic": "ไอ-สไมล์-บิ๊ก-โซ-ยู-ซี-มาย-ดิม-เปิ้ล",
       "acceptedAnswers": [
         "you see my dimple",
         "my dimple",
@@ -75,14 +75,14 @@
       "id": "turn-7",
       "text": "Mia has little dots on her nose. Why?",
       "thai": "มีอามีจุดเล็กๆ บนจมูก ทำไมนะ",
-      "thaiPhonetic": "มี-อา แฮส ลิท-เทิ่ล ดอทส์ ออน เฮอร์ โนส วาย"
+      "thaiPhonetic": "มี-อา แฮส ลิ-เดิ้ล ดาทส์ อาน เฮอร์ โนส วาย"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "She plays in the sun, so she has freckles.",
       "thai": "เธอเล่นกลางแดด เลยมีกระ",
-      "thaiPhonetic": "ชี-เพลส์-อิน-เดอะ-ซัน-โซ-ชี-แฮส-เฟร็ค-เคิ่ลส์",
+      "thaiPhonetic": "ชี-เพลย์ส-อิน-เดอะ-ซัน-โซ-ชี-แฮส-เฟร็ค-เคิ่ลส์",
       "acceptedAnswers": [
         "she has freckles",
         "so she has freckles",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Everybody is special!",
       "thai": "ทุกคนพิเศษหมดเลยจ้ะ",
-      "thaiPhonetic": "เอฟ-รี่-บา-ดี้ อิซ สเปช-เชิ่ล"
+      "thaiPhonetic": "เอฟ-วรี-บา-ดี้ อิซ สเปช-เชิ่ล"
     }
   ]
 }

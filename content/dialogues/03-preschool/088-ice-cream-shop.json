@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Anything on top?",
       "thai": "จะใส่อะไรข้างบนไหมคะ",
-      "thaiPhonetic": "เอ-นี่-ธิง ออน ท็อป",
+      "thaiPhonetic": "เอ-นี่-ธิง อาน ทาพ",
       "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-7.mp3"
     },
     {
@@ -85,7 +85,7 @@
       "id": "turn-8",
       "text": "I'd like a cherry on top.",
       "thai": "ขอเชอร์รี่ข้างบนด้วย",
-      "thaiPhonetic": "อายด์-ไลค์-อะ-เชอร์-รี่-ออน-ท็อป",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-เชอร์-รี่-อาน-ทาพ",
       "acceptedAnswers": [
         "a cherry on top",
         "i'd like a cherry",
@@ -100,7 +100,7 @@
       "id": "turn-9",
       "text": "Here you go! It's a hot day, so eat it fast.",
       "thai": "นี่ค่ะ วันนี้อากาศร้อน กินเร็วๆ นะคะ",
-      "thaiPhonetic": "เฮียร์ ยู โก อิทส์ อะ ฮ็อท เดย์ โซ อีท อิท ฟาสท์",
+      "thaiPhonetic": "เฮียร์ ยู โก อิทส์ อะ ฮาท เดย์ โซ อีท อิท แฟสท์",
       "audio": "audio/dialogues/03-preschool/088-ice-cream-shop/turn-9.mp3"
     }
   ]

@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Phew, I'm tired. Where should we go for a drink?",
       "thai": "เฮ้อ พ่อเหนื่อยจัง ไปดื่มอะไรที่ไหนดี",
-      "thaiPhonetic": "ฟิว แอม ไท-เอิร์ด แวร์ ชูด วี โก ฟอร์ อะ ดริงค์",
+      "thaiPhonetic": "ฟิว ไอม์ ไท-เอิร์ด แวร์ ชูด วี โก ฟอร์ อะ ดริงค์",
       "audio": "audio/dialogues/03-preschool/086-at-the-cafe/turn-1.mp3"
     },
     {
@@ -84,7 +84,7 @@
       "id": "turn-8",
       "text": "I'd like lemonade, please.",
       "thai": "ขอน้ำมะนาวหน่อย",
-      "thaiPhonetic": "อายด์-ไลค์-เล็ม-มอน-เนด-พลีส",
+      "thaiPhonetic": "อายด์-ไลค์-เล็ม-เมอะ-เนด-พลีส",
       "acceptedAnswers": [
         "lemonade please",
         "i'd like lemonade",

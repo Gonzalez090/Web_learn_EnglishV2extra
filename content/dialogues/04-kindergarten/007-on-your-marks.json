@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I run the relay, then I pass the stick.",
       "thai": "ฉันวิ่งผลัด แล้วส่งไม้ต่อ",
-      "thaiPhonetic": "ไอ-รัน-เดอะ-รี-เล-เด็น-ไอ-พาส-เดอะ-สติค",
+      "thaiPhonetic": "ไอ-รัน-เดอะ-รี-เล-เด็น-ไอ-แพส-เดอะ-สติค",
       "acceptedAnswers": [
         "i run the relay",
         "run the relay",
@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "Coach has a stopwatch. When do you start?",
       "thai": "โค้ชถือนาฬิกาจับเวลา หนูออกวิ่งตอนไหนจ๊ะ",
-      "thaiPhonetic": "โค้ช แฮส อะ สต็อพ-วอทช์ เว็น ดู ยู สตาร์ท"
+      "thaiPhonetic": "โค้ช แฮส อะ สตาพ-วาช เว็น ดู ยู สตาร์ท"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "Coach clicks the stopwatch, then I run.",
       "thai": "โค้ชกดนาฬิกาจับเวลา แล้วฉันก็วิ่ง",
-      "thaiPhonetic": "โค้ช-คลิคส์-เดอะ-สต็อพ-วอทช์-เด็น-ไอ-รัน",
+      "thaiPhonetic": "โค้ช-คลิคส์-เดอะ-สตาพ-วาช-เด็น-ไอ-รัน",
       "acceptedAnswers": [
         "coach clicks the stopwatch",
         "when coach clicks the stopwatch",
@@ -52,14 +52,14 @@
       "id": "turn-5",
       "text": "Tweet! Tweet! Who blows the whistle?",
       "thai": "ปรี๊ด ปรี๊ด ใครเป่านกหวีดนะ",
-      "thaiPhonetic": "ทวีท ทวีท ฮู โบลว์ส เดอะ วิ-เซิ่ล"
+      "thaiPhonetic": "ทวีท ทวีท ฮู โบลวส์ เดอะ วิ-เซิ่ล"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "The referee blows the whistle, then we stop.",
       "thai": "กรรมการเป่านกหวีด แล้วเราก็หยุด",
-      "thaiPhonetic": "เดอะ-เร-เฟอะ-รี-โบลวส์-เดอะ-วิส-เซิ่ล-เด็น-วี-สต็อพ",
+      "thaiPhonetic": "เดอะ-เร-เฟอะ-รี-โบลวส์-เดอะ-วิ-เซิ่ล-เด็น-วี-สตาพ",
       "acceptedAnswers": [
         "the referee blows the whistle",
         "it's the referee",
@@ -72,7 +72,7 @@
       "id": "turn-7",
       "text": "Now it's soccer! Here's the ball. Go, go, go!",
       "thai": "ต่อไปเตะฟุตบอลจ้ะ นี่ลูกบอล ไปเลย ไปๆ",
-      "thaiPhonetic": "นาว อิทส์ ซ็อค-เก้อร์ เฮียร์ส เดอะ บอล โก โก โก"
+      "thaiPhonetic": "นาว อิทส์ ซาค-เก้อร์ เฮียร์ส เดอะ บอล โก โก โก"
     },
     {
       "kind": "learner",

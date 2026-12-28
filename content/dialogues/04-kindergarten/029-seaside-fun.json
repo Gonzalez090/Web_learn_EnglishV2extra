@@ -33,14 +33,14 @@
       "id": "turn-3",
       "text": "Do you want a fork or something else?",
       "thai": "อยากได้ส้อมหรืออย่างอื่นจ๊ะ",
-      "thaiPhonetic": "ดู ยู วอนท์ อะ ฟอร์ค ออร์ ซัม-ธิง เอลส์"
+      "thaiPhonetic": "ดู ยู วานท์ อะ ฟอร์ค ออร์ ซัม-ธิง เอลส์"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I pick up my chopsticks, and then I eat noodles.",
       "thai": "ฉันหยิบตะเกียบ แล้วก็กินก๋วยเตี๋ยว",
-      "thaiPhonetic": "ไอ-พิค-อัพ-มาย-ช็อพ-สติคส์-แอนด์-เด็น-ไอ-อีท-นู้-เดิ้ลส์",
+      "thaiPhonetic": "ไอ-พิค-อัพ-มาย-ชาพ-สติคส์-แอนด์-เด็น-ไอ-อีท-นู-เดิ้ลส์",
       "acceptedAnswers": [
         "chopsticks",
         "i want chopsticks",
@@ -54,14 +54,14 @@
       "id": "turn-5",
       "text": "And here is your soup. Careful, it's hot!",
       "thai": "แล้วนี่ซุปครับ ระวังร้อนนะครับ",
-      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ ซูพ แคร์-ฟุล อิทส์ ฮ็อท"
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ ซูพ แคร์-ฟุล อิทส์ ฮาท"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "I blow on my chowder, and then I sip.",
       "thai": "ฉันเป่าซุป แล้วก็จิบ",
-      "thaiPhonetic": "ไอ-โบลว์-ออน-มาย-ชาว-เด้อร์-แอนด์-เด็น-ไอ-ซิพ",
+      "thaiPhonetic": "ไอ-โบลว์-อาน-มาย-ชาว-เด้อร์-แอนด์-เด็น-ไอ-ซิพ",
       "acceptedAnswers": [
         "i blow on my chowder",
         "i blow on the chowder",

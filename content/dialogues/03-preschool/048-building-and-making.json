@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Look at all these blocks! What should we make?",
       "thai": "ดูบล็อกพวกนี้สิ เราจะทำอะไรกันดี",
-      "thaiPhonetic": "ลุค แอท ออล ดีส บล็อกส์ วัท ชูด วี เมค",
+      "thaiPhonetic": "ลุค แอท ออล ดีส บลากส์ วัท ชูด วี เมค",
       "audio": "audio/dialogues/03-preschool/048-building-and-making/turn-1.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "Let's knock down the tower!",
       "thai": "มาชนหอคอยให้ล้มกัน",
-      "thaiPhonetic": "เล็ทส์-น็อค-ดาวน์-เดอะ-ทาว-เว่อร์",
+      "thaiPhonetic": "เล็ทส์-นาค-ดาวน์-เดอะ-ทาว-เว่อร์",
       "acceptedAnswers": [
         "knock down the tower",
         "knock down"
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "Let's put beads on a string.",
       "thai": "มาร้อยลูกปัดใส่เชือกกัน",
-      "thaiPhonetic": "เล็ทส์-พุท-บีดส์-ออน-อะ-สตริง",
+      "thaiPhonetic": "เล็ทส์-พุท-บีดส์-อาน-อะ-สตริง",
       "acceptedAnswers": [
         "beads on a string",
         "on a string",
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "Okay! Let's make a necklace for Mom.",
       "thai": "ได้เลย มาทำสร้อยให้แม่กัน",
-      "thaiPhonetic": "โอ-เค เล็ทส์ เมค อะ เน็ค-เลซ ฟอร์ มัม",
+      "thaiPhonetic": "โอ-เค เล็ทส์ เมค อะ เน็ค-เลซ ฟอร์ มาม",
       "audio": "audio/dialogues/03-preschool/048-building-and-making/turn-9.mp3"
     }
   ]

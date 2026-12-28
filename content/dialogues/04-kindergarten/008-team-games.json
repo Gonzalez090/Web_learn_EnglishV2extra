@@ -12,14 +12,14 @@
       "id": "turn-1",
       "text": "Time for tug-of-war! Hold the rope, everyone.",
       "thai": "ได้เวลาชักเย่อแล้วจ้ะ ทุกคนจับเชือกนะ",
-      "thaiPhonetic": "ไทม์ ฟอร์ ทัก-ออฟ-วอร์ โฮลด์ เดอะ โรพ เอฟ-วรี-วัน"
+      "thaiPhonetic": "ไทม์ ฟอร์ ทัก-อัฟ-วอร์ โฮลด์ เดอะ โรพ เอฟ-วรี-วัน"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "We hold the rope, then we pull in tug-of-war.",
       "thai": "เราจับเชือก แล้วก็ดึงชักเย่อ",
-      "thaiPhonetic": "วี-โฮลด์-เดอะ-โรพ-เด็น-วี-พูล-อิน-ทัก-ออฟ-วอร์",
+      "thaiPhonetic": "วี-โฮลด์-เดอะ-โรพ-เด็น-วี-พูล-อิน-ทัก-อัฟ-วอร์",
       "acceptedAnswers": [
         "we pull in tug-of-war",
         "pull in tug-of-war"
@@ -69,7 +69,7 @@
       "id": "turn-7",
       "text": "We got the most points! What do we get?",
       "thai": "เราได้แต้มเยอะที่สุด เราได้อะไรนะ",
-      "thaiPhonetic": "วี ก็อท เดอะ โมสท์ พอยท์ส วัท ดู วี เก็ท"
+      "thaiPhonetic": "วี กาท เดอะ โมสท์ พอยท์ส วัท ดู วี เก็ท"
     },
     {
       "kind": "learner",

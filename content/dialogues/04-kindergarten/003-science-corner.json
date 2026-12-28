@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I feed the goldfish and watch it swim.",
       "thai": "ฉันให้อาหารปลาทองแล้วดูมันว่าย",
-      "thaiPhonetic": "ไอ-ฟีด-เดอะ-โกลด์-ฟิช-แอนด์-วอทช์-อิท-สวิม",
+      "thaiPhonetic": "ไอ-ฟีด-เดอะ-โกลด์-ฟิช-แอนด์-วาช-อิท-สวิม",
       "acceptedAnswers": [
         "i feed the goldfish",
         "feed the goldfish",
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Look, it's Coco the guinea pig! Do you want to hold her?",
       "thai": "ดูสิ หนูตะเภาโคโค่ เธออยากอุ้มไหม",
-      "thaiPhonetic": "ลุค อิทส์ โค-โค่ เดอะ กิ-นี่-พิก ดู ยู วอนท์ ทู โฮลด์ เฮอร์"
+      "thaiPhonetic": "ลุค อิทส์ โค-โค่ เดอะ กิ-นี่-พิก ดู ยู วานท์ ทู โฮลด์ เฮอร์"
     },
     {
       "kind": "learner",
@@ -53,14 +53,14 @@
       "id": "turn-5",
       "text": "Shh, listen! Crack, crack! What is happening to the egg?",
       "thai": "ชู่ว์ ฟังสิ แกร๊ก แกร๊ก ไข่เป็นอะไรเอ่ย",
-      "thaiPhonetic": "ชู่ว์ ลิส-เซ่น แคร็ค แคร็ค วัท อิซ แฮพ-เพ่น-นิ่ง ทู เดอะ เอ้ก"
+      "thaiPhonetic": "ชู่ว ลิ-เซิ่น แคร็ค แคร็ค วัท อิซ แฮพ-เพ่น-นิ่ง ทู เดอะ เอ็ก"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "The egg cracks, and the chick starts to hatch.",
       "thai": "ไข่ร้าว แล้วลูกเจี๊ยบก็เริ่มฟักออกมา",
-      "thaiPhonetic": "ดิ-เอ้ก-แครคส์-แอนด์-เดอะ-ชิค-สตาร์ทส์-ทู-แฮทช์",
+      "thaiPhonetic": "ดิ-เอ็ก-แครคส์-แอนด์-เดอะ-ชิค-สตาร์ทส์-ทู-แฮทช์",
       "acceptedAnswers": [
         "the chick starts to hatch",
         "it starts to hatch",
@@ -76,14 +76,14 @@
       "id": "turn-7",
       "text": "Hello, little chick! Look, there's a bug on the leaf, too. What will you do?",
       "thai": "สวัสดีลูกเจี๊ยบน้อย ดูสิ บนใบไม้มีแมลงด้วย หนูจะทำอะไรจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ลิท-เทิ่ล ชิค ลุค แดร์ส อะ บัก ออน เดอะ ลีฟ ทู วัท วิล ยู ดู"
+      "thaiPhonetic": "เฮล-โล่ว ลิ-เดิ้ล ชิค ลุค แดร์ส อะ บัก อาน เดอะ ลีฟ ทู วัท วิล ยู ดู"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "I watch the bug and draw it in my journal.",
       "thai": "ฉันดูแมลงแล้ววาดลงในสมุดบันทึก",
-      "thaiPhonetic": "ไอ-วอทช์-เดอะ-บัก-แอนด์-ดรอว์-อิท-อิน-มาย-เจอร์-เนิ่ล",
+      "thaiPhonetic": "ไอ-วาช-เดอะ-บัก-แอนด์-ดรอ-อิท-อิน-มาย-เจอร์-เนิ่ล",
       "acceptedAnswers": [
         "i draw it in my journal",
         "draw it in my journal",

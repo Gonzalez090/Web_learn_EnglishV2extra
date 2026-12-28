@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Bedtime! First, what do we do in the bathroom?",
       "thai": "ได้เวลานอนแล้ว อย่างแรก เราทำอะไรในห้องน้ำ",
-      "thaiPhonetic": "เบด-ไทม์ เฟิร์สท์ วัท ดู วี ดู อิน เดอะ แบธ-รูม",
+      "thaiPhonetic": "เบ็ด-ไทม์ เฟิร์สท์ วัท ดู วี ดู อิน เดอะ แบธ-รูม",
       "audio": "audio/dialogues/02-toddler/029-bedtime-routine/turn-1.mp3"
     },
     {
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Good job! Now get in bed. What do you want?",
       "thai": "เก่งมาก ทีนี้ขึ้นเตียงเลย อยากได้อะไรจ๊ะ",
-      "thaiPhonetic": "กู๊ด จ็อบ นาว เก็ท อิน เบด วัท ดู ยู วานท์",
+      "thaiPhonetic": "กู๊ด จาบ นาว เก็ท อิน เบ็ด วัท ดู ยู วานท์",
       "audio": "audio/dialogues/02-toddler/029-bedtime-routine/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "Bedtime story!",
       "thai": "นิทานก่อนนอน",
-      "thaiPhonetic": "เบด-ไทม์ สตอ-รี่",
+      "thaiPhonetic": "เบ็ด-ไทม์ สตอ-รี่",
       "acceptedAnswers": [
         "a bedtime story",
         "read story"

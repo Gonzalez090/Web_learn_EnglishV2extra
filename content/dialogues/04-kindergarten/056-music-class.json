@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "There are many colors on our xylophone, and they ring.",
       "thai": "ระนาดของเรามีหลายสี และมันส่งเสียงกังวาน",
-      "thaiPhonetic": "แดร์-อาร์-เม-นี่-คัล-เล่อร์ส-ออน-อาว-เออร์-ไซ-โล-โฟน-แอนด์-เดย์-ริง",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-คัล-เล่อร์ส-อาน-อาวร์-ไซ-โล-โฟน-แอนด์-เดย์-ริง",
       "acceptedAnswers": [
         "xylophone",
         "it is a xylophone",
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "I want to make music too! What can I play?",
       "thai": "เราก็อยากเล่นดนตรีด้วย เราเล่นอะไรได้บ้าง",
-      "thaiPhonetic": "ไอ วอนท์ ทู เมค มิว-สิค ทู วัท แคน ไอ เพลย์"
+      "thaiPhonetic": "ไอ วานท์ ทู เมค มิว-สิค ทู วัท แคน ไอ เพลย์"
     },
     {
       "kind": "learner",
@@ -75,14 +75,14 @@
       "id": "turn-7",
       "text": "Listen to the big kids! Is that instrument hard to play?",
       "thai": "ฟังพี่ๆ สิ เครื่องดนตรีนั่นเล่นยากไหม",
-      "thaiPhonetic": "ลิส-เซ่น ทู เดอะ บิ๊ก คิดส์ อิซ แดท อิน-สตรู-เมินท์ ฮาร์ด ทู เพลย์"
+      "thaiPhonetic": "ลิ-เซิ่น ทู เดอะ บิ๊ก คิดส์ อิซ แดท อิน-สตรู-เมินท์ ฮาร์ด ทู เพลย์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "They said the violin was hard, but I can play.",
       "thai": "พวกเขาบอกว่าไวโอลินยาก แต่ฉันเล่นได้",
-      "thaiPhonetic": "เดย์-เซด-เดอะ-ไว-โอ-ลิน-วอซ-ฮาร์ด-บัท-ไอ-แคน-เพลย์",
+      "thaiPhonetic": "เดย์-เซด-เดอะ-ไว-โอ-ลิน-วัซ-ฮาร์ด-บัท-ไอ-แคน-เพลย์",
       "acceptedAnswers": [
         "violin",
         "i can play the violin",
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "What a happy music class! Let's play together.",
       "thai": "คาบดนตรีสนุกจังเลย มาเล่นด้วยกันนะจ๊ะ",
-      "thaiPhonetic": "วัท อะ แฮป-ปี้ มิว-สิค คลาส เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "วัท อะ แฮป-ปี้ มิว-สิค แคลส เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์"
     }
   ]
 }

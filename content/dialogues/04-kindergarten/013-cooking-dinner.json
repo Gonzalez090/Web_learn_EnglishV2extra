@@ -30,7 +30,7 @@
       "id": "turn-3",
       "text": "I'm cooking salmon. Do you like it?",
       "thai": "พ่อกำลังทำแซลมอน หนูชอบไหม",
-      "thaiPhonetic": "แอม คุก-กิ้ง แซม-มั่น ดู ยู ไลค์ อิท"
+      "thaiPhonetic": "ไอม์ คุก-กิ้ง แซม-มั่น ดู ยู ไลค์ อิท"
     },
     {
       "kind": "learner",
@@ -52,14 +52,14 @@
       "id": "turn-5",
       "text": "Why did Mom buy this big cabbage?",
       "thai": "ทำไมแม่ซื้อกะหล่ำปลีหัวใหญ่ขนาดนี้นะ",
-      "thaiPhonetic": "วาย ดิด มัม บาย ดิส บิ๊ก แค-บิจ"
+      "thaiPhonetic": "วาย ดิด มาม บาย ดิส บิ๊ก แค-บิจ"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "Mom buys cabbage because we make soup.",
       "thai": "แม่ซื้อกะหล่ำปลี เพราะเราจะทำซุป",
-      "thaiPhonetic": "มัม-ไบส์-แค-บิจ-บี-คอส-วี-เมค-ซุพ",
+      "thaiPhonetic": "มาม-ไบส์-แค-บิจ-บี-คอส-วี-เมค-ซูพ",
       "acceptedAnswers": [
         "mom buys cabbage",
         "we make cabbage soup",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Dinner is ready! Let's call Mom.",
       "thai": "อาหารเย็นเสร็จแล้ว ไปเรียกแม่กันเถอะ",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ เล็ทส์ คอล มัม"
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ เล็ทส์ คอล มาม"
     }
   ]
 }

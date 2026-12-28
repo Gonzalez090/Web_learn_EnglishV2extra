@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Hurry, hurry! Put on your shoes!",
       "thai": "เร็วเข้า เร็วเข้า ใส่รองเท้าเลย",
-      "thaiPhonetic": "เฮอ-รี่ เฮอ-รี่ พุท-ออน ยัวร์ ชูส์",
+      "thaiPhonetic": "เฮอ-รี่ เฮอ-รี่ พุท-อาน ยัวร์ ชูส์",
       "audio": "audio/dialogues/03-preschool/004-off-to-preschool/turn-1.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Look at the clock! It's eight already.",
       "thai": "ดูนาฬิกาสิ แปดโมงแล้ว",
-      "thaiPhonetic": "ลุค แอท เดอะ คล็อก อิทส์ เอท ออล-เร-ดี้",
+      "thaiPhonetic": "ลุค แอท เดอะ คลาก อิทส์ เอท ออล-เร-ดี้",
       "audio": "audio/dialogues/03-preschool/004-off-to-preschool/turn-3.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "We wait at the bus stop.",
       "thai": "เรารอที่ป้ายรถเมล์",
-      "thaiPhonetic": "วี-เวท-แอท-เดอะ-บัส-สต็อป",
+      "thaiPhonetic": "วี-เวท-แอท-เดอะ-บัส-สตาพ",
       "acceptedAnswers": [
         "at the bus stop",
         "the bus stop"
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Good morning! Don't worry, you're right on time. Come in!",
       "thai": "อรุณสวัสดิ์จ้ะ ไม่ต้องห่วงนะ มาทันเวลาพอดีเลย เข้ามาสิ",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง โดนท์ เวอ-รี่ ยัวร์ ไรท์ ออน ไทม์ คัม-อิน",
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง โดนท์ เวอ-รี่ ยัวร์ ไรท์ อาน ไทม์ คัม-อิน",
       "audio": "audio/dialogues/03-preschool/004-off-to-preschool/turn-7.mp3"
     }
   ]

@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "I have a riddle for you. What animal am I thinking of?",
       "thai": "ปู่มีปริศนาให้ทาย ปู่กำลังคิดถึงสัตว์อะไรอยู่",
-      "thaiPhonetic": "ไอ แฮฟ อะ ริด-เดิ้ล ฟอร์ ยู วัท แอ-นิ-เมิ่ล แอม ไอ ธิง-กิ้ง อ็อฟ",
+      "thaiPhonetic": "ไอ แฮฟ อะ ริด-เดิ้ล ฟอร์ ยู วัท แอ-นิ-เมิ่ล แอม ไอ ธิง-กิ้ง อัฟ",
       "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-1.mp3"
     },
     {
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "It has four legs and soft fur.",
       "thai": "มันมีสี่ขาและมีขนนุ่ม",
-      "thaiPhonetic": "อิท แฮส ฟอร์ เลกส์ แอนด์ ซอฟท์ เฟอร์",
+      "thaiPhonetic": "อิท แฮส ฟอร์ เล็กส์ แอนด์ ซอฟท์ เฟอร์",
       "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-3.mp3"
     },
     {
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "No, it's not a cat. It says woof, woof!",
       "thai": "ไม่ใช่แมวจ้ะ มันร้องโฮ่ง โฮ่ง",
-      "thaiPhonetic": "โน อิทส์ น็อท อะ แคท อิท เซซ วูฟ วูฟ",
+      "thaiPhonetic": "โน อิทส์ นาท อะ แคท อิท เซส วูฟ วูฟ",
       "audio": "audio/dialogues/03-preschool/084-guessing-games/turn-5.mp3"
     },
     {

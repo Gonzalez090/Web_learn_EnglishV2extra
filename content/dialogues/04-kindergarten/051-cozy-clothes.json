@@ -11,14 +11,14 @@
       "id": "turn-1",
       "text": "Let's watch the weather on TV. Do you need a raincoat tomorrow?",
       "thai": "มาดูพยากรณ์อากาศในทีวีกัน พรุ่งนี้หนูต้องใช้เสื้อกันฝนไหมจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ ว็อช เดอะ เว็ด-เธ่อร์ ออน ที-วี ดู ยู นีด อะ เรน-โคท ทู-มอ-โร่ว"
+      "thaiPhonetic": "เล็ทส์ วาช เดอะ เว็ด-เธ่อร์ อาน ที-วี ดู ยู นีด อะ เรน-โค้ท ทู-มา-โร่ว"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "The forecast says rain, so I take a raincoat.",
       "thai": "พยากรณ์บอกว่าฝนจะตก ฉันเลยเอาเสื้อกันฝนไป",
-      "thaiPhonetic": "เดอะ-ฟอร์-แคสท์-เซส-เรน-โซ-ไอ-เทค-อะ-เรน-โคท",
+      "thaiPhonetic": "เดอะ-ฟอร์-แคสท์-เซส-เรน-โซ-ไอ-เทค-อะ-เรน-โค้ท",
       "acceptedAnswers": [
         "the forecast says rain",
         "yes the forecast says rain",
@@ -53,14 +53,14 @@
       "id": "turn-5",
       "text": "What if it snows? What do you put on?",
       "thai": "ถ้าหิมะตกล่ะ หนูใส่อะไร",
-      "thaiPhonetic": "วัท อิฟ อิท สโนวส์ วัท ดู ยู พุท ออน"
+      "thaiPhonetic": "วัท อิฟ อิท สโนวส์ วัท ดู ยู พุท อาน"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "It is snowing, so I put on my parka.",
       "thai": "หิมะตก ฉันเลยใส่เสื้อพาร์กา",
-      "thaiPhonetic": "อิท-อิซ-สโนว์-อิ้ง-โซ-ไอ-พุท-ออน-มาย-พาร์-ก้า",
+      "thaiPhonetic": "อิท-อิซ-สโนว์-อิ้ง-โซ-ไอ-พุท-อาน-มาย-พาร์-ก้า",
       "acceptedAnswers": [
         "parka",
         "i put on my parka",
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Touch the hood of your parka. How does it feel?",
       "thai": "ลองจับฮู้ดเสื้อพาร์กาสิ รู้สึกยังไงจ๊ะ",
-      "thaiPhonetic": "ทัช เดอะ ฮุด อ็อฟ ยัวร์ พาร์-ก้า ฮาว ดัส อิท ฟีล"
+      "thaiPhonetic": "ทัช เดอะ ฮุด อัฟ ยัวร์ พาร์-ก้า ฮาว ดัส อิท ฟีล"
     },
     {
       "kind": "learner",

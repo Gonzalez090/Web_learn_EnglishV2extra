@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Look what I found! Your teddy bear.",
       "thai": "ดูสิแม่เจออะไร ตุ๊กตาหมีของหนู",
-      "thaiPhonetic": "ลุค วัท อาย ฟาวนด์ ยัวร์ เท็ด-ดี้-แบร์",
+      "thaiPhonetic": "ลุค วัท ไอ ฟาวนด์ ยัวร์ เท็ด-ดี้-แบร์",
       "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-1.mp3"
     },
     {
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "Heavy box!",
       "thai": "กล่องหนัก",
-      "thaiPhonetic": "เฮ-วี่ บากซ์",
+      "thaiPhonetic": "เฮฟ-วี่ บากซ์",
       "acceptedAnswers": [
         "it's heavy",
         "too heavy"
@@ -73,7 +73,7 @@
       "id": "turn-7",
       "text": "Okay, I'll carry it.",
       "thai": "โอเค เดี๋ยวแม่ยกเอง",
-      "thaiPhonetic": "โอ-เค อายล์ แค-รี่ อิท",
+      "thaiPhonetic": "โอ-เค ไอล์ แค-รี่ อิท",
       "audio": "audio/dialogues/02-toddler/017-what-is-it-like/turn-7.mp3"
     }
   ]

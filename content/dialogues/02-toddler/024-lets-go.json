@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Shoes on? Okay, everybody in the car!",
       "thai": "ใส่รองเท้าแล้วนะ โอเค ทุกคนขึ้นรถ",
-      "thaiPhonetic": "ชูส์ อาน โอ-เค เอฟ-รี่-บา-ดี้ อิน เดอะ คาร์",
+      "thaiPhonetic": "ชูส์ อาน โอ-เค เอฟ-วรี-บา-ดี้ อิน เดอะ คาร์",
       "audio": "audio/dialogues/02-toddler/024-lets-go/turn-1.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Next, whose books are these?",
       "thai": "ต่อไป หนังสือพวกนี้ของใครนะ",
-      "thaiPhonetic": "เน็กซ์ ฮูซ บุ๊คส์ อาร์ ดีส",
+      "thaiPhonetic": "เน็กซ์ ฮูซ บุคส์ อาร์ ดีส",
       "audio": "audio/dialogues/02-toddler/024-lets-go/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "Library books!",
       "thai": "หนังสือห้องสมุด",
-      "thaiPhonetic": "ไล-เบร-รี่ บุ๊คส์",
+      "thaiPhonetic": "ไล-เบร-รี่ บุคส์",
       "acceptedAnswers": [
         "the library books",
         "library"

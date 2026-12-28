@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Let's build a little house! Listen, what happens when I bend this?",
       "thai": "มาสร้างบ้านหลังเล็กกัน ฟังนะ ถ้าเราหักอันนี้จะเป็นยังไง",
-      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ลิท-เทิ่ล เฮาส์ ลิส-เซ่น วัท แฮพ-เพ่นส์ เว็น ไอ เบนด์ ดิส"
+      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ลิ-เดิ้ล เฮาส์ ลิ-เซิ่น วัท แฮพ-เพ่นส์ เว็น ไอ เบนด์ ดิส"
     },
     {
       "kind": "learner",
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "The plank is narrow, so I walk slowly.",
       "thai": "แผ่นไม้แคบ ฉันเลยเดินช้าๆ",
-      "thaiPhonetic": "เดอะ-แพลงค์-อิซ-แนร์-โร-โซ-ไอ-วอล์ค-สโล-ลี่",
+      "thaiPhonetic": "เดอะ-แพลงค์-อิซ-แนร์-โร-โซ-ไอ-วอล์ค-สโลว์-ลี่",
       "acceptedAnswers": [
         "plank",
         "i walk on the plank",
@@ -54,14 +54,14 @@
       "id": "turn-5",
       "text": "Phew! I'm tired. Where can we sit?",
       "thai": "เฮ้อ เหนื่อยจัง เรานั่งตรงไหนได้บ้าง",
-      "thaiPhonetic": "ฟิ้ว แอม ไท-เอิร์ด แวร์ แคน วี ซิท"
+      "thaiPhonetic": "ฟิว ไอม์ ไท-เอิร์ด แวร์ แคน วี ซิท"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "My legs are tired, so I sit on the stump.",
       "thai": "ขาฉันเมื่อย เลยนั่งบนตอไม้",
-      "thaiPhonetic": "มาย-เล็กส์-อาร์-ไทร์ด-โซ-ไอ-ซิท-ออน-เดอะ-สตัมพ์",
+      "thaiPhonetic": "มาย-เล็กส์-อาร์-ไท-เอิร์ด-โซ-ไอ-ซิท-อาน-เดอะ-สตัมพ์",
       "acceptedAnswers": [
         "stump",
         "on the stump",
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "The crow is clever, so it finds food.",
       "thai": "อีกาฉลาด มันเลยหาอาหารเจอ",
-      "thaiPhonetic": "เดอะ-โคร-อิซ-เคล-เว่อร์-โซ-อิท-ไฟนด์ส-ฟู้ด",
+      "thaiPhonetic": "เดอะ-โคร-อิซ-เคล-เว่อร์-โซ-อิท-ไฟนด์ส-ฟูด",
       "acceptedAnswers": [
         "crow",
         "it is a crow",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Ha ha, it took a crumb! Let's play here again tomorrow.",
       "thai": "ฮ่าๆ มันคาบเศษขนมไปด้วย พรุ่งนี้มาเล่นที่นี่อีกนะ",
-      "thaiPhonetic": "ฮ่า ฮ่า อิท ทุค อะ ครัม เล็ทส์ เพลย์ เฮียร์ อะ-เกน ทู-มอ-โร่ว"
+      "thaiPhonetic": "ฮา ฮา อิท ทุค อะ ครัม เล็ทส์ เพลย์ เฮียร์ อะ-เกน ทู-มา-โร่ว"
     }
   ]
 }

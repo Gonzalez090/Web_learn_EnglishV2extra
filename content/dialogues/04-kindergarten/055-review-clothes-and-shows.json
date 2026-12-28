@@ -11,14 +11,14 @@
       "id": "turn-1",
       "text": "Look, a ball of soft wool in the closet! What can Grandma make?",
       "thai": "ดูสิ มีไหมพรมนุ่มๆ หนึ่งม้วนในตู้ ยายทำอะไรได้บ้างนะ",
-      "thaiPhonetic": "ลุค อะ บอล อ็อฟ ซอฟท์ วูล อิน เดอะ คลอ-เซ็ท วัท แคน แกรน-ม่า เมค"
+      "thaiPhonetic": "ลุค อะ บอล อัฟ ซอฟท์ วูล อิน เดอะ คลา-เซ็ท วัท แคน แกรน-ม่า เมค"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "Grandma has yarn, so she knits a hat.",
       "thai": "ยายมีไหมพรม เลยถักหมวก",
-      "thaiPhonetic": "แกรนด์-มา-แฮส-ยาร์น-โซ-ชี-นิทส์-อะ-แฮท",
+      "thaiPhonetic": "แกรน-ม่า-แฮส-ยาร์น-โซ-ชี-นิทส์-อะ-แฮท",
       "acceptedAnswers": [
         "yarn",
         "it is yarn",
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Here is your necklace box. Which one do you pick?",
       "thai": "นี่กล่องสร้อยของหนู หนูเลือกอันไหนจ๊ะ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ เน็ค-เลซ บ็อกซ์ วิช วัน ดู ยู พิค"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ เน็ค-เลซ บากซ์ วิช วัน ดู ยู พิค"
     },
     {
       "kind": "learner",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "My hood is loose, so I pull the cord.",
       "thai": "ฮู้ดฉันหลวม ฉันเลยดึงเชือก",
-      "thaiPhonetic": "มาย-ฮูด-อิซ-ลูส-โซ-ไอ-พูล-เดอะ-คอร์ด",
+      "thaiPhonetic": "มาย-ฮุด-อิซ-ลูส-โซ-ไอ-พูล-เดอะ-คอร์ด",
       "acceptedAnswers": [
         "cord",
         "pull the cord",
@@ -74,14 +74,14 @@
       "id": "turn-7",
       "text": "Tell me about the school show. Why do you practice so much?",
       "thai": "เล่าเรื่องการแสดงของโรงเรียนให้แม่ฟังหน่อย ทำไมหนูซ้อมเยอะจัง",
-      "thaiPhonetic": "เทล มี อะ-เบาท์ เดอะ สกูล โชว์ วาย ดู ยู แพร็ค-ทิส โซ มัช"
+      "thaiPhonetic": "เทล มี อะ-เบาท์ เดอะ สคูล โชว์ วาย ดู ยู แพร็ค-ทิส โซ มัช"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "We have a concert, so we practice a lot.",
       "thai": "เรามีคอนเสิร์ต เลยซ้อมกันเยอะ",
-      "thaiPhonetic": "วี-แฮฟ-อะ-คอน-เซิร์ต-โซ-วี-แพร็ค-ทิส-อะ-ล็อท",
+      "thaiPhonetic": "วี-แฮฟ-อะ-คาน-เซิร์ท-โซ-วี-แพร็ค-ทิส-อะ-ลาท",
       "acceptedAnswers": [
         "concert",
         "we have a concert",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "I can't wait to see your concert! Our closet is tidy now.",
       "thai": "แม่อยากดูคอนเสิร์ตของหนูจังเลย ตู้เสื้อผ้าเราเรียบร้อยแล้ว",
-      "thaiPhonetic": "ไอ แคนท์ เวท ทู ซี ยัวร์ คอน-เซิร์ต อาวร์ คลอ-เซ็ท อิซ ไท-ดี้ นาว"
+      "thaiPhonetic": "ไอ แคนท์ เวท ทู ซี ยัวร์ คาน-เซิร์ท อาวร์ คลา-เซ็ท อิซ ไท-ดี้ นาว"
     }
   ]
 }

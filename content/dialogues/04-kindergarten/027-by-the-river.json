@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Look at that blue bird on the branch. What is it waiting for?",
       "thai": "ดูนกสีฟ้าบนกิ่งไม้นั่นสิ มันรออะไรอยู่นะ",
-      "thaiPhonetic": "ลุค แอท แดท บลู เบิร์ด ออน เดอะ แบรนช์ วัท อิซ อิท เว-ทิ่ง ฟอร์"
+      "thaiPhonetic": "ลุค แอท แดท บลู เบิร์ด อาน เดอะ แบรนช์ วัท อิซ อิท เว-ทิ่ง ฟอร์"
     },
     {
       "kind": "learner",
@@ -73,14 +73,14 @@
       "id": "turn-7",
       "text": "Do you want to put your feet in the river?",
       "thai": "อยากเอาเท้าจุ่มแม่น้ำไหม",
-      "thaiPhonetic": "ดู ยู วอนท์ ทู พุท ยัวร์ ฟีท อิน เดอะ ริฟ-เว่อร์"
+      "thaiPhonetic": "ดู ยู วานท์ ทู พุท ยัวร์ ฟีท อิน เดอะ ริฟ-เว่อร์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "I touch the chilly water, and then I jump back.",
       "thai": "ฉันแตะน้ำเย็นเฉียบ แล้วก็สะดุ้งถอยหลัง",
-      "thaiPhonetic": "ไอ-ทัช-เดอะ-ชิล-ลี่-วอ-เท่อร์-แอนด์-เด็น-ไอ-จัมพ์-แบ็ค",
+      "thaiPhonetic": "ไอ-ทัช-เดอะ-ชิล-ลี่-วอ-เด้อร์-แอนด์-เด็น-ไอ-จัมพ์-แบ็ค",
       "acceptedAnswers": [
         "the water is chilly",
         "it is chilly",
@@ -94,7 +94,7 @@
       "id": "turn-9",
       "text": "Ha ha! The river is cold in the morning. Let's catch a fish!",
       "thai": "ฮ่าๆ แม่น้ำเย็นตอนเช้า มาตกปลากันเถอะ",
-      "thaiPhonetic": "ฮ่า ฮ่า เดอะ ริฟ-เว่อร์ อิซ โคลด์ อิน เดอะ มอร์-นิ่ง เล็ทส์ แคช อะ ฟิช"
+      "thaiPhonetic": "ฮา ฮา เดอะ ริฟ-เว่อร์ อิซ โคลด์ อิน เดอะ มอร์-นิ่ง เล็ทส์ แคช อะ ฟิช"
     }
   ]
 }

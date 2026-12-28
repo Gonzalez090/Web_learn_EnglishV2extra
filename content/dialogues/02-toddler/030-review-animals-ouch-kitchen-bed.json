@@ -13,7 +13,7 @@
       "id": "turn-1",
       "text": "Listen! Quack, quack! What's that?",
       "thai": "ฟังสิ ก๊าบ ก๊าบ นั่นอะไร",
-      "thaiPhonetic": "ลิ-เซิ่น แควก แควก วัทส์ แด็ท",
+      "thaiPhonetic": "ลิ-เซิ่น แควก แควก วัทส์ แดท",
       "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-1.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Achoo! Wow, that was so loud!",
       "thai": "ฮัดชิ่ว ว้าว เสียงดังจัง",
-      "thaiPhonetic": "อะ-ชู ว้าว แด็ท วัซ โซ เลาด์",
+      "thaiPhonetic": "อะ-ชู ว้าว แดท วัซ โซ เลาด์",
       "audio": "audio/dialogues/02-toddler/030-review-animals-ouch-kitchen-bed/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "Big sneeze!",
       "thai": "จามแรงจัง",
-      "thaiPhonetic": "บิก สนีซ",
+      "thaiPhonetic": "บิ๊ก สนีซ",
       "acceptedAnswers": [
         "a big sneeze"
       ],

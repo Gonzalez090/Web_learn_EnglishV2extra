@@ -43,7 +43,7 @@
       "id": "turn-4",
       "text": "My toys are on the floor.",
       "thai": "ของเล่นของฉันอยู่บนพื้น",
-      "thaiPhonetic": "มาย-ทอยส์-อาร์-ออน-เดอะ-ฟลอร์",
+      "thaiPhonetic": "มาย-ทอยส์-อาร์-อาน-เดอะ-ฟลอร์",
       "acceptedAnswers": [
         "on the floor",
         "the floor",
@@ -57,7 +57,7 @@
       "id": "turn-5",
       "text": "Oops! Let's pick them up. And where's your bag?",
       "thai": "อุ๊ย มาเก็บกันเถอะ แล้วกระเป๋าของหนูอยู่ไหน",
-      "thaiPhonetic": "อุ๊พส์ เล็ทส์ พิค เดม อัพ แอนด์ แวร์ส ยัวร์ แบ็ก",
+      "thaiPhonetic": "อุ๊พส์ เล็ทส์ พิค เด็ม อัพ แอนด์ แวร์ส ยัวร์ แบ็ก",
       "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-5.mp3"
     },
     {
@@ -65,7 +65,7 @@
       "id": "turn-6",
       "text": "My bag is on the hook.",
       "thai": "กระเป๋าของฉันแขวนอยู่ที่ตะขอ",
-      "thaiPhonetic": "มาย-แบ็ก-อิซ-ออน-เดอะ-ฮุค",
+      "thaiPhonetic": "มาย-แบ็ก-อิซ-อาน-เดอะ-ฮุค",
       "acceptedAnswers": [
         "on the hook",
         "the hook",
@@ -100,7 +100,7 @@
       "id": "turn-9",
       "text": "Wow, the house is so clean! Good job, everyone!",
       "thai": "ว้าว บ้านสะอาดมากเลย ทุกคนเก่งมาก",
-      "thaiPhonetic": "ว้าว เดอะ เฮาส์ อิซ โซ คลีน กู๊ด จ็อบ เอฟ-วรี-วัน",
+      "thaiPhonetic": "ว้าว เดอะ เฮาส์ อิซ โซ คลีน กู๊ด จาบ เอฟ-วรี-วัน",
       "audio": "audio/dialogues/03-preschool/030-review-around-the-house/turn-9.mp3"
     }
   ]

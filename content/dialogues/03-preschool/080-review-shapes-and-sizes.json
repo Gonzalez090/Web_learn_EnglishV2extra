@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "I found the next clue under a big picture of a whale!",
       "thai": "เราเจอคำใบ้ต่อไปใต้รูปปลาวาฬตัวใหญ่",
-      "thaiPhonetic": "ไอ ฟาวนด์ เดอะ เน็กซ์ คลู อัน-เด้อร์ อะ บิ๊ก พิค-เช่อร์ อ็อฟ อะ เวล",
+      "thaiPhonetic": "ไอ ฟาวนด์ เดอะ เน็กซ์ คลู อัน-เด้อร์ อะ บิ๊ก พิค-เช่อร์ อัฟ อะ เวล",
       "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "The next clue is in a jar of green slime. Squeeze it!",
       "thai": "คำใบ้ต่อไปอยู่ในขวดสไลม์สีเขียว บีบดูสิ",
-      "thaiPhonetic": "เดอะ เน็กซ์ คลู อิซ อิน อะ จาร์ อ็อฟ กรีน สไลม์ สควีซ อิท",
+      "thaiPhonetic": "เดอะ เน็กซ์ คลู อิซ อิน อะ จาร์ อัฟ กรีน สไลม์ สควีซ อิท",
       "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-5.mp3"
     },
     {
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Here's the treasure box! There are two socks inside, one red and one blue.",
       "thai": "นี่กล่องสมบัติ ข้างในมีถุงเท้าสองข้าง ข้างนึงสีแดง อีกข้างสีฟ้า",
-      "thaiPhonetic": "เฮียร์ส เดอะ เทร-เชอร์ บ็อกซ์ แดร์ อาร์ ทู ซ็อคส์ อิน-ไซด์ วัน เร็ด แอนด์ วัน บลู",
+      "thaiPhonetic": "เฮียร์ส เดอะ เทร-เชอร์ บากซ์ แดร์ อาร์ ทู ซากส์ อิน-ไซด์ วัน เร็ด แอนด์ วัน บลู",
       "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-7.mp3"
     },
     {
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "These socks are different.",
       "thai": "ถุงเท้าคู่นี้ไม่เหมือนกัน",
-      "thaiPhonetic": "ดีส-ซ็อคส์-อาร์-ดิฟ-เฟอ-เร้นท์",
+      "thaiPhonetic": "ดีส-ซากส์-อาร์-ดิฟ-เฟอ-เร้นท์",
       "acceptedAnswers": [
         "they're different",
         "different"
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "Ha ha! Great job, treasure hunters!",
       "thai": "ฮ่าๆ เก่งมากจ้ะ นักล่าสมบัติ",
-      "thaiPhonetic": "ฮา ฮา เกรท จ็อบ เทร-เชอร์ ฮัน-เท่อร์ส",
+      "thaiPhonetic": "ฮา ฮา เกรท จาบ เทร-เชอร์ ฮัน-เท่อร์ส",
       "audio": "audio/dialogues/03-preschool/080-review-shapes-and-sizes/turn-9.mp3"
     }
   ]

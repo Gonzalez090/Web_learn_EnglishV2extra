@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "I'm last in line.",
       "thai": "ฉันอยู่ท้ายแถว",
-      "thaiPhonetic": "แอม-ลาสท์-อิน-ไลน์",
+      "thaiPhonetic": "ไอม์-แลสท์-อิน-ไลน์",
       "acceptedAnswers": [
         "last in line",
         "i'm last"
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "Whose turn is it?",
       "thai": "ถึงตาใคร",
-      "thaiPhonetic": "ฮูส-เทิร์น-อิซ-อิท",
+      "thaiPhonetic": "ฮูซ-เทิร์น-อิซ-อิท",
       "acceptedAnswers": [
         "whose turn",
         "whose turn is it now"
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "Can we swap toys?",
       "thai": "เราแลกของเล่นกันได้ไหม",
-      "thaiPhonetic": "แคน-วี-สว็อพ-ทอยส์",
+      "thaiPhonetic": "แคน-วี-สวาพ-ทอยส์",
       "acceptedAnswers": [
         "swap toys",
         "swap"

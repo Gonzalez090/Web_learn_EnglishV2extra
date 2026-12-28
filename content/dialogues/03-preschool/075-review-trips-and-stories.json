@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "What a nice picture book! What's on the first page?",
       "thai": "สมุดภาพสวยจัง หน้าแรกเป็นรูปอะไร",
-      "thaiPhonetic": "วัท อะ ไนซ์ พิค-เช่อร์ บุค วัทส์ ออน เดอะ เฟิร์สท์ เพจ",
+      "thaiPhonetic": "วัท อะ ไนซ์ พิค-เช่อร์ บุค วัทส์ อาน เดอะ เฟิร์สท์ เพจ",
       "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-1.mp3"
     },
     {
@@ -55,7 +55,7 @@
       "id": "turn-5",
       "text": "And here's a little light in the dark tent.",
       "thai": "แล้วนี่มีแสงเล็กๆ ในเต็นท์มืดๆ",
-      "thaiPhonetic": "แอนด์ เฮียร์ส อะ ลิท-เทิ่ล ไลท์ อิน เดอะ ดาร์ค เท้นท์",
+      "thaiPhonetic": "แอนด์ เฮียร์ส อะ ลิ-เดิ้ล ไลท์ อิน เดอะ ดาร์ค เท้นท์",
       "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-5.mp3"
     },
     {
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "And on the last page, there's a red sign. It says STOP.",
       "thai": "แล้วหน้าสุดท้ายมีป้ายสีแดง เขียนว่า STOP",
-      "thaiPhonetic": "แอนด์ ออน เดอะ ลาสท์ เพจ แดร์ส อะ เร็ด ไซน์ อิท เซซ สต็อป",
+      "thaiPhonetic": "แอนด์ อาน เดอะ แลสท์ เพจ แดร์ส อะ เร็ด ไซน์ อิท เซส สตาพ",
       "audio": "audio/dialogues/03-preschool/075-review-trips-and-stories/turn-7.mp3"
     },
     {
@@ -85,7 +85,7 @@
       "id": "turn-8",
       "text": "I saw a red stop sign.",
       "thai": "ฉันเห็นป้ายหยุดสีแดง",
-      "thaiPhonetic": "ไอ-ซอ-อะ-เร็ด-สต็อป-ไซน์",
+      "thaiPhonetic": "ไอ-ซอ-อะ-เร็ด-สตาพ-ไซน์",
       "acceptedAnswers": [
         "a red stop sign",
         "i saw a stop sign",

@@ -18,7 +18,7 @@
       "id": "turn-2",
       "text": "I open the mailbox and find a letter.",
       "thai": "ฉันเปิดตู้จดหมายแล้วเจอจดหมาย",
-      "thaiPhonetic": "ไอ-โอ-เพ่น-เดอะ-เมล-บ็อกซ์-แอนด์-ไฟนด์-อะ-เล็ท-เท่อร์",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-เดอะ-เมล-บากซ์-แอนด์-ไฟนด์-อะ-เล็ท-เท่อร์",
       "acceptedAnswers": [
         "mailbox",
         "i open the mailbox",
@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "Look at this shop window! What do you see?",
       "thai": "ดูหน้าร้านนี้สิ หนูเห็นอะไรบ้าง",
-      "thaiPhonetic": "ลุค แอท ดิส ช็อป วิน-โดว์ วัท ดู ยู ซี"
+      "thaiPhonetic": "ลุค แอท ดิส ชาพ วิน-โดว์ วัท ดู ยู ซี"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I look at the display and point at a robot.",
       "thai": "ฉันดูตู้โชว์แล้วชี้ไปที่หุ่นยนต์",
-      "thaiPhonetic": "ไอ-ลุค-แอท-เดอะ-ดิส-เพล-แอนด์-พอยท์-แอท-อะ-โร-บ็อท",
+      "thaiPhonetic": "ไอ-ลุค-แอท-เดอะ-ดิส-เพล-แอนด์-พอยท์-แอท-อะ-โร-บาท",
       "acceptedAnswers": [
         "display",
         "i look at the display",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "We see a stray dog and give it water.",
       "thai": "เราเห็นหมาจรแล้วเอาน้ำให้มันกิน",
-      "thaiPhonetic": "วี-ซี-อะ-สเตรย์-ด็อก-แอนด์-กิฟ-อิท-วอ-เท่อร์",
+      "thaiPhonetic": "วี-ซี-อะ-สเตรย์-ด็อก-แอนด์-กิฟ-อิท-วอ-เด้อร์",
       "acceptedAnswers": [
         "a stray dog",
         "it is a stray dog",
@@ -74,14 +74,14 @@
       "id": "turn-7",
       "text": "Look at that big truck on the highway. What is behind it?",
       "thai": "ดูรถบรรทุกคันใหญ่บนทางหลวงสิ ข้างหลังมีอะไร",
-      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ทรัค ออน เดอะ ไฮ-เวย์ วัท อิซ บิ-ไฮนด์ อิท"
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ทรัค อาน เดอะ ไฮ-เวย์ วัท อิซ บิ-ไฮนด์ อิท"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "The truck has a trailer and it carries hay.",
       "thai": "รถบรรทุกมีรถพ่วง และขนหญ้าแห้ง",
-      "thaiPhonetic": "เดอะ-ทรัค-แฮส-อะ-เทร-เล่อร์-แอนด์-อิท-แคร์-รี่ส์-เฮย์",
+      "thaiPhonetic": "เดอะ-ทรัค-แฮส-อะ-เทร-เล่อร์-แอนด์-อิท-แค-รี่ส์-เฮย์",
       "acceptedAnswers": [
         "trailer",
         "it has a trailer",

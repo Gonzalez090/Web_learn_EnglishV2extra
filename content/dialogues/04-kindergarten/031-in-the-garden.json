@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "This little purple flower comes up first in spring. What is it?",
       "thai": "ดอกไม้สีม่วงเล็กๆ นี้ขึ้นก่อนเพื่อนในฤดูใบไม้ผลิ มันคือดอกอะไรจ๊ะ",
-      "thaiPhonetic": "ดิส ลิท-เทิ่ล เพอร์-เพิ้ล ฟลาว-เวอร์ คัมส์ อัพ เฟิร์สท์ อิน สปริง วัท อิซ อิท"
+      "thaiPhonetic": "ดิส ลิ-เดิ้ล เพอร์-เพิ้ล ฟลาว-เวอร์ คัมส์ อัพ เฟิร์สท์ อิน สปริง วัท อิซ อิท"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "Spring is here, so the crocus opens.",
       "thai": "ฤดูใบไม้ผลิมาแล้ว ดอกโครคัสเลยบาน",
-      "thaiPhonetic": "สปริง-อิซ-เฮียร์-โซ-เดอะ-โคร-คัส-โอ-เพ่นส์",
+      "thaiPhonetic": "สปริง-อิซ-เฮียร์-โซ-เดอะ-โคร-คัส-โอ-เพิ่นส์",
       "acceptedAnswers": [
         "crocus",
         "it is a crocus",
@@ -59,7 +59,7 @@
       "id": "turn-6",
       "text": "I water the seed, so a sprout grows.",
       "thai": "ฉันรดน้ำเมล็ด ต้นอ่อนเลยงอกขึ้นมา",
-      "thaiPhonetic": "ไอ-วอ-เท่อร์-เดอะ-ซีด-โซ-อะ-สเปราท์-โกรวส์",
+      "thaiPhonetic": "ไอ-วอ-เด้อร์-เดอะ-ซีด-โซ-อะ-สเปราท์-โกรวส์",
       "acceptedAnswers": [
         "sprout",
         "it is a sprout",
@@ -73,7 +73,7 @@
       "id": "turn-7",
       "text": "Now let's pick some green leaves for dinner. Do you like them?",
       "thai": "ทีนี้มาเด็ดผักใบเขียวไปทำมื้อเย็นกัน หนูชอบไหมจ๊ะ",
-      "thaiPhonetic": "นาว เล็ทส์ พิค ซัม กรีน ลีฟส์ ฟอร์ ดิน-เน่อร์ ดู ยู ไลค์ เดม"
+      "thaiPhonetic": "นาว เล็ทส์ พิค ซัม กรีน ลีฟส์ ฟอร์ ดิน-เน่อร์ ดู ยู ไลค์ เด็ม"
     },
     {
       "kind": "learner",

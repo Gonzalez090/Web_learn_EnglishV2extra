@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Welcome to the teddy bear tea party! I'm the waiter today. What would you like to drink?",
       "thai": "ยินดีต้อนรับสู่งานเลี้ยงน้ำชาของน้องหมี วันนี้พี่เป็นพนักงานเสิร์ฟ หนูอยากดื่มอะไร",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ เท็ด-ดี้-แบร์ ที ปาร์-ตี้ แอม เดอะ เว-เท่อร์ ทู-เดย์ วัท วูด ยู ไลค์ ทู ดริงค์",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ เท็ด-ดี้-แบร์ ที พาร์-ตี้ ไอม์ เดอะ เว-เท่อร์ ทู-เดย์ วัท วูด ยู ไลค์ ทู ดริงค์",
       "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-1.mp3"
     },
     {
@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I'd like hot chocolate, please.",
       "thai": "ขอช็อกโกแลตร้อนหน่อย",
-      "thaiPhonetic": "อายด์-ไลค์-ฮ็อท-ช็อค-โก-แล็ท-พลีส",
+      "thaiPhonetic": "อายด์-ไลค์-ฮาท-ชาค-เลิท-พลีส",
       "acceptedAnswers": [
         "hot chocolate please",
         "i'd like hot chocolate",
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Here you go. Careful, it's very hot! Teddy wants some, too.",
       "thai": "นี่จ้ะ ระวังนะ ร้อนมาก น้องหมีก็อยากดื่มด้วย",
-      "thaiPhonetic": "เฮียร์ ยู โก แคร์-ฟุล อิทส์ เว-รี่ ฮ็อท เท็ด-ดี้ วอนท์ส ซัม ทู",
+      "thaiPhonetic": "เฮียร์ ยู โก แคร์-ฟุล อิทส์ เว-รี่ ฮาท เท็ด-ดี้ วานท์ส ซัม ทู",
       "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-3.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "Take a little sip.",
       "thai": "จิบนิดเดียวนะ",
-      "thaiPhonetic": "เทค-อะ-ลิท-เทิ่ล-ซิพ",
+      "thaiPhonetic": "เทค-อะ-ลิ-เดิ้ล-ซิพ",
       "acceptedAnswers": [
         "a little sip",
         "take a sip",
@@ -78,7 +78,7 @@
       "id": "turn-7",
       "text": "Wow, you ate it so fast!",
       "thai": "ว้าว หนูกินหมดเร็วจัง",
-      "thaiPhonetic": "ว้าว ยู เอท อิท โซ ฟาสท์",
+      "thaiPhonetic": "ว้าว ยู เอท อิท โซ แฟสท์",
       "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-7.mp3"
     },
     {
@@ -100,7 +100,7 @@
       "id": "turn-9",
       "text": "Of course! This is the best tea party.",
       "thai": "ได้สิ งานเลี้ยงน้ำชานี้ดีที่สุดเลย",
-      "thaiPhonetic": "อ็อฟ คอร์ส ดิส อิซ เดอะ เบสท์ ที ปาร์-ตี้",
+      "thaiPhonetic": "อัฟ คอร์ส ดิส อิซ เดอะ เบสท์ ที พาร์-ตี้",
       "audio": "audio/dialogues/03-preschool/090-review-treats-and-manners/turn-9.mp3"
     }
   ]

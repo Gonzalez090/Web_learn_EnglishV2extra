@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Hello, buddy! Give me five!",
       "thai": "สวัสดีเจ้าหนู ไฮไฟว์หน่อย",
-      "thaiPhonetic": "เฮล-โล่ว บัด-ดี้ กิฟว์ มี ไฟว์",
+      "thaiPhonetic": "เฮล-โล่ว บัด-ดี้ กิฟ มี ไฟว์",
       "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-3.mp3"
     },
     {
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Lunch is ready. What do you want to drink?",
       "thai": "ข้าวเที่ยงพร้อมแล้ว อยากดื่มอะไรจ๊ะ",
-      "thaiPhonetic": "ลันช์ อิซ เร-ดี้ วัท ดู ยู วานท์ ทู ดริงค์",
+      "thaiPhonetic": "ลันช์ อิซ เร็ด-ดี้ วัท ดู ยู วานท์ ทู ดริงค์",
       "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "I want juice.",
       "thai": "หนูอยากได้น้ำผลไม้",
-      "thaiPhonetic": "อาย วานท์ จูส",
+      "thaiPhonetic": "ไอ วานท์ จูส",
       "acceptedAnswers": [
         "i want juice please",
         "juice please"
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "After lunch, let's play outside. Ready?",
       "thai": "กินข้าวเสร็จไปเล่นข้างนอกกัน พร้อมไหม",
-      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ เล็ทส์ เพลย์ เอาท์-ไซด์ เร-ดี้",
+      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ เล็ทส์ เพลย์ เอาท์-ไซด์ เร็ด-ดี้",
       "audio": "audio/dialogues/02-toddler/025-review-play-want-hi-go/turn-7.mp3"
     },
     {

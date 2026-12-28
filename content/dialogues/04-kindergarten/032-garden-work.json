@@ -38,7 +38,7 @@
       "id": "turn-4",
       "text": "This plot is sunny, so the beans grow fast.",
       "thai": "แปลงนี้แดดดี ถั่วเลยโตเร็ว",
-      "thaiPhonetic": "ดิส-พล็อท-อิซ-ซัน-นี่-โซ-เดอะ-บีนส์-โกรว์-ฟาสท์",
+      "thaiPhonetic": "ดิส-พลาท-อิซ-ซัน-นี่-โซ-เดอะ-บีนส์-โกรว์-แฟสท์",
       "acceptedAnswers": [
         "this plot",
         "in this plot",
@@ -52,7 +52,7 @@
       "id": "turn-5",
       "text": "Oh no, the birds want to eat our seeds! What can we do?",
       "thai": "แย่แล้ว นกจะมากินเมล็ดของเรา เราทำยังไงดี",
-      "thaiPhonetic": "โอ โน เดอะ เบิร์ดส์ วอนท์ ทู อีท อาวร์ ซีดส์ วัท แคน วี ดู"
+      "thaiPhonetic": "โอ โน เดอะ เบิร์ดส์ วานท์ ทู อีท อาวร์ ซีดส์ วัท แคน วี ดู"
     },
     {
       "kind": "learner",
@@ -73,14 +73,14 @@
       "id": "turn-7",
       "text": "Look at this bush. It is so messy!",
       "thai": "ดูพุ่มไม้นี้สิ รกมากเลย",
-      "thaiPhonetic": "ลุค แอท ดิส บุช อิท อิซ โซ เมส-ซี่"
+      "thaiPhonetic": "ลุค แอท ดิส บุช อิท อิซ โซ เม็ส-ซี่"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "The bush is messy, so we trim it.",
       "thai": "พุ่มไม้รก เราเลยตัดแต่ง",
-      "thaiPhonetic": "เดอะ-บุช-อิซ-เมส-ซี่-โซ-วี-ทริม-อิท",
+      "thaiPhonetic": "เดอะ-บุช-อิซ-เม็ส-ซี่-โซ-วี-ทริม-อิท",
       "acceptedAnswers": [
         "we trim it",
         "trim the bush",

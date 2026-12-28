@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Listen! Beep beep! What's that?",
       "thai": "ฟังสิ ปี๊น ปี๊น นั่นอะไรเอ่ย",
-      "thaiPhonetic": "ลิ-เซิ่น บีพ บีพ วัทส์ แด็ท",
+      "thaiPhonetic": "ลิ-เซิ่น บีพ บีพ วัทส์ แดท",
       "audio": "audio/dialogues/02-toddler/003-things-that-go/turn-1.mp3"
     },
     {
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "A big truck! Look up in the sky. What's that?",
       "thai": "รถบรรทุกคันใหญ่ ดูบนฟ้าสิ นั่นอะไรเอ่ย",
-      "thaiPhonetic": "อะ บิก ทรัค ลุค อัพ อิน เดอะ สกาย วัทส์ แด็ท",
+      "thaiPhonetic": "อะ บิ๊ก ทรัค ลุค อัพ อิน เดอะ สกาย วัทส์ แดท",
       "audio": "audio/dialogues/02-toddler/003-things-that-go/turn-3.mp3"
     },
     {
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Good job! Bye-bye, boat!",
       "thai": "เก่งมาก บ๊ายบาย เรือ",
-      "thaiPhonetic": "กู๊ด จ็อบ บาย-บาย โบท",
+      "thaiPhonetic": "กู๊ด จาบ บาย-บาย โบท",
       "audio": "audio/dialogues/02-toddler/003-things-that-go/turn-7.mp3"
     }
   ]

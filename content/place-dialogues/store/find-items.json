@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Ding-dong! Welcome! Can I help you?",
       "thai": "ติ๊งต่อง ยินดีต้อนรับครับ ให้ช่วยอะไรไหมครับ",
-      "thaiPhonetic": "ดิง-ดอง เวล-เคิ่ม แคน ไอ เฮลพ์ ยู",
+      "thaiPhonetic": "ดิง-ดาง เวล-เคิ่ม แคน ไอ เฮลพ์ ยู",
       "audio": "audio/places/store/find-items/turn-1.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "Look, it's on sale!",
       "thai": "ดูสิ ลดราคาด้วย",
-      "thaiPhonetic": "ลุค-อิทส์-ออน-เซล",
+      "thaiPhonetic": "ลุค-อิทส์-อาน-เซล",
       "acceptedAnswers": [
         "it's on sale",
         "on sale"
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Yes! It's only two dollars today.",
       "thai": "ใช่ครับ วันนี้แค่สองดอลลาร์เอง",
-      "thaiPhonetic": "เยส อิทส์ โอน-ลี่ ทู ดอล-ล่าร์ส ทู-เดย์",
+      "thaiPhonetic": "เยส อิทส์ โอน-ลี่ ทู ดา-เล่อร์ส ทู-เดย์",
       "audio": "audio/places/store/find-items/turn-5.mp3"
     },
     {
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Of course! Please come to the counter.",
       "thai": "ได้เลยครับ เชิญที่เคาน์เตอร์ครับ",
-      "thaiPhonetic": "อ็อฟ คอร์ส พลีส คัม ทู เดอะ เคาน์-เท่อร์",
+      "thaiPhonetic": "อัฟ คอร์ส พลีส คัม ทู เดอะ เคาน์-เท่อร์",
       "audio": "audio/places/store/find-items/turn-7.mp3"
     }
   ]

@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Kick the ball! Where does it go?",
       "thai": "เตะบอลเลย มันไปไหนน่ะ",
-      "thaiPhonetic": "คิก เดอะ บอล แวร์ ดัส อิท โก"
+      "thaiPhonetic": "คิค เดอะ บอล แวร์ ดัส อิท โก"
     },
     {
       "kind": "learner",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "I see a toad and it hops away.",
       "thai": "ฉันเห็นคางคก แล้วมันก็กระโดดหนีไป",
-      "thaiPhonetic": "ไอ-ซี-อะ-โทด-แอนด์-อิท-ฮอพส์-อะ-เวย์",
+      "thaiPhonetic": "ไอ-ซี-อะ-โทด-แอนด์-อิท-ฮาพส์-อะ-เวย์",
       "acceptedAnswers": [
         "toad",
         "it is a toad",
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Ouch! Little balls of ice are falling. What is it?",
       "thai": "โอ๊ย ก้อนน้ำแข็งเล็กๆ ตกลงมา มันคืออะไรน่ะ",
-      "thaiPhonetic": "เอาช์ ลิท-เทิ่ล บอลส์ อ็อฟ ไอซ์ อาร์ ฟอล-ลิ่ง วัท อิซ อิท"
+      "thaiPhonetic": "เอาช์ ลิ-เดิ้ล บอลส์ อัฟ ไอซ์ อาร์ ฟอล-ลิ่ง วัท อิซ อิท"
     },
     {
       "kind": "learner",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Run, run! We can play more when it stops.",
       "thai": "วิ่งเร็ว หยุดตกแล้วค่อยมาเล่นกันต่อนะ",
-      "thaiPhonetic": "รัน รัน วี แคน เพลย์ มอร์ เว็น อิท สต็อพส์"
+      "thaiPhonetic": "รัน รัน วี แคน เพลย์ มอร์ เว็น อิท สตาพส์"
     }
   ]
 }

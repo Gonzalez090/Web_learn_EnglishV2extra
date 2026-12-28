@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "You feel hot. What's wrong, sweetie?",
       "thai": "ตัวหนูร้อนจัง เป็นอะไรจ๊ะลูก",
-      "thaiPhonetic": "ยู ฟีล ฮ็อท วัทส์ รอง สวี-ที่",
+      "thaiPhonetic": "ยู ฟีล ฮาท วัทส์ รอง สวี-ดี้",
       "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-1.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Hello! I'm Dr. Lee. Let's give you a little shot. One, two, three, all done!",
       "thai": "สวัสดีจ้ะ หมอชื่อลี มาฉีดยานิดเดียวนะ หนึ่ง สอง สาม เสร็จแล้ว",
-      "thaiPhonetic": "เฮล-โล่ว แอม ด็อก-เท่อร์ ลี เล็ทส์ กิฟ ยู อะ ลิท-เทิ่ล ช็อท วัน ทู ธรี ออล-ดัน",
+      "thaiPhonetic": "เฮล-โล่ว ไอม์ ดาก-เท่อร์ ลี เล็ทส์ กิฟ ยู อะ ลิ-เดิ้ล ชาท วัน ทู ธรี ออล-ดัน",
       "audio": "audio/dialogues/03-preschool/018-at-the-doctor/turn-3.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "I was very brave!",
       "thai": "ฉันกล้าหาญมาก",
-      "thaiPhonetic": "ไอ-วอซ-เว-รี่-เบรฟ",
+      "thaiPhonetic": "ไอ-วัซ-เว-รี่-เบรฟ",
       "acceptedAnswers": [
         "very brave",
         "i was brave"
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "My arm hurts from the shot.",
       "thai": "แขนฉันเจ็บเพราะฉีดยา",
-      "thaiPhonetic": "มาย-อาร์ม-เฮิร์ทส์-ฟรอม-เดอะ-ช็อท",
+      "thaiPhonetic": "มาย-อาร์ม-เฮิร์ทส์-ฟรัม-เดอะ-ชาท",
       "acceptedAnswers": [
         "from the shot",
         "the shot"

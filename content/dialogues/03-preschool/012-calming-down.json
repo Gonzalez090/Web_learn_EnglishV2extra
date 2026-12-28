@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I feel frustrated because it's hard.",
       "thai": "ฉันหงุดหงิดเพราะมันยาก",
-      "thaiPhonetic": "ไอ-ฟีล-ฟรัส-เทร-ทิด-บิ-คอส-อิทส์-ฮาร์ด",
+      "thaiPhonetic": "ไอ-ฟีล-ฟรัส-เทร-ทิด-บี-คอส-อิทส์-ฮาร์ด",
       "acceptedAnswers": [
         "i feel frustrated",
         "i'm frustrated",
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "I know. Hey, no stomping, please. How do you feel?",
       "thai": "แม่เข้าใจจ้ะ นี่ อย่ากระทืบเท้านะ หนูรู้สึกยังไง",
-      "thaiPhonetic": "ไอ โน เฮ โน สตอมพ์-ปิ้ง พลีส ฮาว ดู ยู ฟีล",
+      "thaiPhonetic": "ไอ โน เฮ โน สตามพ์-ปิ้ง พลีส ฮาว ดู ยู ฟีล",
       "audio": "audio/dialogues/03-preschool/012-calming-down/turn-3.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "I stomp because I feel mad.",
       "thai": "ฉันกระทืบเท้าเพราะโมโห",
-      "thaiPhonetic": "ไอ-สตอมพ์-บิ-คอส-ไอ-ฟีล-แมด",
+      "thaiPhonetic": "ไอ-สตามพ์-บี-คอส-ไอ-ฟีล-แมด",
       "acceptedAnswers": [
         "i stomp"
       ],

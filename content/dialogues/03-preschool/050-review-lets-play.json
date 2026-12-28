@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Oh no, it's raining. We can't play outside. But my sister has a little house with tiny chairs!",
       "thai": "แย่จัง ฝนตก ออกไปเล่นข้างนอกไม่ได้ แต่พี่สาวเรามีบ้านหลังเล็กๆ ที่มีเก้าอี้จิ๋วด้วย",
-      "thaiPhonetic": "โอ โน อิทส์ เรน-นิ่ง วี แคนท์ เพลย์ เอาท์-ไซด์ บัท มาย ซิส-เติ่ร์ แฮส อะ ลิท-เทิ่ล เฮาส์ วิธ ไท-นี่ แชร์ส",
+      "thaiPhonetic": "โอ โน อิทส์ เรน-นิ่ง วี แคนท์ เพลย์ เอาท์-ไซด์ บัท มาย ซิส-เติ่ร์ แฮส อะ ลิ-เดิ้ล เฮาส์ วิธ ไท-นี่ แชร์ส",
       "audio": "audio/dialogues/03-preschool/050-review-lets-play/turn-1.mp3"
     },
     {
@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "Let's play with the dollhouse.",
       "thai": "มาเล่นบ้านตุ๊กตากัน",
-      "thaiPhonetic": "เล็ทส์-เพลย์-วิธ-เดอะ-ดอล-เฮาส์",
+      "thaiPhonetic": "เล็ทส์-เพลย์-วิธ-เดอะ-ดาล-เฮาส์",
       "acceptedAnswers": [
         "the dollhouse",
         "dollhouse"
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Look, my cat is sleeping on the sofa. Meow!",
       "thai": "ดูสิ แมวเรานอนอยู่บนโซฟา เมี้ยว",
-      "thaiPhonetic": "ลุค มาย แคท อิซ สลี-ปิ้ง ออน เดอะ โซ-ฟา มี-เอา",
+      "thaiPhonetic": "ลุค มาย แคท อิซ สลี-ปิ้ง อาน เดอะ โซ-ฟา มี-เอา",
       "audio": "audio/dialogues/03-preschool/050-review-lets-play/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Meow, meow! I'm hungry. Oh, here are some paper cups.",
       "thai": "เมี้ยว เมี้ยว หิวจัง อ้าว นี่มีถ้วยกระดาษด้วย",
-      "thaiPhonetic": "มี-เอา มี-เอา แอม ฮัง-กรี้ โอ เฮียร์ อาร์ ซัม เพ-เพ่อร์ คัพส์",
+      "thaiPhonetic": "มี-เอา มี-เอา ไอม์ ฮัง-กรี้ โอ เฮียร์ อาร์ ซัม เพ-เพ่อร์ คัพส์",
       "audio": "audio/dialogues/03-preschool/050-review-lets-play/turn-5.mp3"
     },
     {
@@ -76,7 +76,7 @@
       "id": "turn-7",
       "text": "So high! Look, the rain stopped. Let's push my toy truck outside!",
       "thai": "สูงจัง ดูสิ ฝนหยุดแล้ว ไปเข็นรถบรรทุกของเล่นข้างนอกกัน",
-      "thaiPhonetic": "โซ ไฮ ลุค เดอะ เรน สต็อพท์ เล็ทส์ พุช มาย ทอย ทรัค เอาท์-ไซด์",
+      "thaiPhonetic": "โซ ไฮ ลุค เดอะ เรน สตาพท์ เล็ทส์ พุช มาย ทอย ทรัค เอาท์-ไซด์",
       "audio": "audio/dialogues/03-preschool/050-review-lets-play/turn-7.mp3"
     },
     {

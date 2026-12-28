@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Look at this fuzzy bee on the flower! Can I touch it?",
       "thai": "ดูผึ้งขนฟูบนดอกไม้นี่สิ พี่จับได้ไหมนะ",
-      "thaiPhonetic": "ลุค แอท ดิส ฟัซ-ซี่ บี ออน เดอะ ฟลาว-เวอร์ แคน ไอ ทัช อิท"
+      "thaiPhonetic": "ลุค แอท ดิส ฟัซ-ซี่ บี อาน เดอะ ฟลาว-เวอร์ แคน ไอ ทัช อิท"
     },
     {
       "kind": "learner",
@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "What is the yellow dust on its legs?",
       "thai": "ผงสีเหลืองที่ขามันคืออะไรเหรอ",
-      "thaiPhonetic": "วัท อิซ เดอะ เย-โล่ว ดัสท์ ออน อิทส์ เลกส์"
+      "thaiPhonetic": "วัท อิซ เดอะ เย-โล่ว ดัสท์ อาน อิทส์ เล็กส์"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "Pollen is tiny, but bees love it.",
       "thai": "เกสรเล็กนิดเดียว แต่ผึ้งชอบมาก",
-      "thaiPhonetic": "พอล-เล่น-อิซ-ไท-นี่-บัท-บีส์-เลิฟ-อิท",
+      "thaiPhonetic": "พาล-เล่น-อิซ-ไท-นี่-บัท-บีส์-เลิฟ-อิท",
       "acceptedAnswers": [
         "pollen",
         "it is pollen",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "The hummingbird is tiny, but its wings are fast.",
       "thai": "นกฮัมมิงเบิร์ดตัวจิ๋ว แต่กระพือปีกเร็วมาก",
-      "thaiPhonetic": "เดอะ-ฮัม-มิง-เบิร์ด-อิซ-ไท-นี่-บัท-อิทส์-วิงส์-อาร์-ฟาสท์",
+      "thaiPhonetic": "เดอะ-ฮัม-มิง-เบิร์ด-อิซ-ไท-นี่-บัท-อิทส์-วิงส์-อาร์-แฟสท์",
       "acceptedAnswers": [
         "hummingbird",
         "it is a hummingbird",
@@ -73,14 +73,14 @@
       "id": "turn-7",
       "text": "Eww, something slimy is on this leaf. It is so slow!",
       "thai": "อี๋ มีอะไรลื่นๆ อยู่บนใบไม้นี้ ช้าจังเลย",
-      "thaiPhonetic": "อี๋ ซัม-ธิง สไล-มี่ อิซ ออน ดิส ลีฟ อิท อิซ โซ สโลว์"
+      "thaiPhonetic": "อี๋ ซัม-ธิง สไล-มี่ อิซ อาน ดิส ลีฟ อิท อิซ โซ สโลว์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "The slug is slow, but it never stops.",
       "thai": "ทากคลานช้า แต่ไม่เคยหยุด",
-      "thaiPhonetic": "เดอะ-สลัก-อิซ-สโล-บัท-อิท-เน-เว่อร์-สต็อพส์",
+      "thaiPhonetic": "เดอะ-สลัก-อิซ-สโลว์-บัท-อิท-เน-เว่อร์-สตาพส์",
       "acceptedAnswers": [
         "slug",
         "it is a slug",
@@ -94,7 +94,7 @@
       "id": "turn-9",
       "text": "Our backyard is full of little friends!",
       "thai": "สวนหลังบ้านเรามีเพื่อนตัวเล็กๆ เต็มเลย",
-      "thaiPhonetic": "อาวร์ แบ็ค-ยาร์ด อิซ ฟูล อ็อฟ ลิท-เทิ่ล เฟรนด์ส"
+      "thaiPhonetic": "อาวร์ แบ็ค-ยาร์ด อิซ ฟูล อัฟ ลิ-เดิ้ล เฟรนด์ส"
     }
   ]
 }

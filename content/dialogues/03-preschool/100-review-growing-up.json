@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "I can unpack the groceries.",
       "thai": "ฉันเอาของออกจากถุงได้",
-      "thaiPhonetic": "ไอ-แคน-อัน-แพ็ค-เดอะ-โกร-เซอ-รี่ส์",
+      "thaiPhonetic": "ไอ-แคน-อัน-แพ็ค-เดอะ-โกร-เซอะ-รี่ส์",
       "acceptedAnswers": [
         "unpack the groceries",
         "unpack"
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "I can learn new things.",
       "thai": "ฉันเรียนรู้สิ่งใหม่ๆ ได้",
-      "thaiPhonetic": "ไอ-แคน-เลิร์น-นิว-ธิงส์",
+      "thaiPhonetic": "ไอ-แคน-เลิร์น-นู-ธิงส์",
       "acceptedAnswers": [
         "learn new things",
         "i can learn"

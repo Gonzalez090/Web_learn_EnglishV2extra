@@ -13,7 +13,7 @@
       "id": "turn-1",
       "text": "Ding-dong! Who's at the door?",
       "thai": "ติ๊งต่อง ใครมาที่ประตูน่ะ",
-      "thaiPhonetic": "ดิง-ดอง ฮูส์ แอท เดอะ ดอร์",
+      "thaiPhonetic": "ดิง-ดาง ฮูส์ แอท เดอะ ดอร์",
       "audio": "audio/dialogues/02-toddler/037-birthday-party/turn-1.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Happy birthday! This is for you.",
       "thai": "สุขสันต์วันเกิด นี่ของขวัญให้เธอ",
-      "thaiPhonetic": "แฮพ-พี่ เบิร์ธ-เดย์ ดิส อิซ ฟอร์ ยู",
+      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ดิส อิซ ฟอร์ ยู",
       "audio": "audio/dialogues/02-toddler/037-birthday-party/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Here comes the cake! What do you do first?",
       "thai": "เค้กมาแล้ว อย่างแรกต้องทำอะไร",
-      "thaiPhonetic": "เฮียร์ คัมส์ เดอะ เคค วัท ดู ยู ดู เฟิร์สท์",
+      "thaiPhonetic": "เฮียร์ คัมส์ เดอะ เค้ก วัท ดู ยู ดู เฟิร์สท์",
       "audio": "audio/dialogues/02-toddler/037-birthday-party/turn-5.mp3"
     },
     {
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Hooray! Happy birthday, sweetie!",
       "thai": "เย้ สุขสันต์วันเกิดนะลูก",
-      "thaiPhonetic": "ฮู-เร แฮพ-พี่ เบิร์ธ-เดย์ สวี-ดี้",
+      "thaiPhonetic": "ฮู-เร แฮป-ปี้ เบิร์ธ-เดย์ สวี-ดี้",
       "audio": "audio/dialogues/02-toddler/037-birthday-party/turn-9.mp3"
     }
   ]

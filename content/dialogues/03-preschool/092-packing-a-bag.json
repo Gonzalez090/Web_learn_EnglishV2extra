@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "We're going on a beach trip tomorrow! How do we get there?",
       "thai": "พรุ่งนี้เราจะไปเที่ยวทะเลกัน เราจะไปยังไงนะ",
-      "thaiPhonetic": "เวียร์ โก-อิ้ง ออน อะ บีช ทริป ทู-มอ-โร่ว ฮาว ดู วี เก็ท แดร์",
+      "thaiPhonetic": "เวียร์ โก-อิ้ง อาน อะ บีช ทริป ทู-มา-โร่ว ฮาว ดู วี เก็ท แดร์",
       "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-1.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "I'm going to pack my bag.",
       "thai": "ฉันจะจัดกระเป๋า",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-แพ็ค-มาย-แบ็ก",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แพ็ค-มาย-แบ็ก",
       "acceptedAnswers": [
         "pack my bag",
         "pack"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Good! It's going to be sunny and hot there.",
       "thai": "ดีมาก ที่นั่นแดดจัดและร้อนนะ",
-      "thaiPhonetic": "กู๊ด อิทส์ โก-อิ้ง ทู บี ซัน-นี่ แอนด์ ฮ็อท แดร์",
+      "thaiPhonetic": "กู๊ด อิทส์ โก-อิ้ง ทู บี ซัน-นี่ แอนด์ ฮาท แดร์",
       "audio": "audio/dialogues/03-preschool/092-packing-a-bag/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "I'm going to bring my water bottle.",
       "thai": "ฉันจะเอาขวดน้ำไปด้วย",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-บริง-มาย-วอ-เท่อร์-บ็อท-เทิ่ล",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-บริง-มาย-วอ-เด้อร์-บา-เดิ้ล",
       "acceptedAnswers": [
         "bring my water bottle",
         "my water bottle",
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "I'm going to wear my goggles.",
       "thai": "ฉันจะใส่แว่นตาว่ายน้ำ",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-แวร์-มาย-ก็อก-เกิ้ลส์",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-มาย-กาก-เกิ้ลส์",
       "acceptedAnswers": [
         "wear my goggles",
         "my goggles",

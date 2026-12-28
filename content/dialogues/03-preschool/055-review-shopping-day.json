@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Let's play shop! You're the shopkeeper. I'm coming in. Ding-dong!",
       "thai": "มาเล่นขายของกัน เธอเป็นคนขายนะ เราเดินเข้าไปละ ติ๊งต่อง",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ช็อป ยัวร์ เดอะ ช็อป-คี-เป้อร์ แอม คัม-มิ่ง อิน ดิง-ดอง",
+      "thaiPhonetic": "เล็ทส์ เพลย์ ชาพ ยัวร์ เดอะ ชาพ-คี-เป้อร์ ไอม์ คัม-มิ่ง อิน ดิง-ดาง",
       "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-1.mp3"
     },
     {
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Ha ha! Now let's switch. I'm the shopkeeper. Welcome to my shop!",
       "thai": "ฮ่าๆ ทีนี้สลับกัน เราเป็นคนขาย ยินดีต้อนรับสู่ร้านของเรา",
-      "thaiPhonetic": "ฮา ฮา นาว เล็ทส์ สวิช แอม เดอะ ช็อป-คี-เป้อร์ เวล-เคิ่ม ทู มาย ช็อป",
+      "thaiPhonetic": "ฮา ฮา นาว เล็ทส์ สวิช ไอม์ เดอะ ชาพ-คี-เป้อร์ เวล-เคิ่ม ทู มาย ชาพ",
       "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-3.mp3"
     },
     {
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Yes, you can! It's four dollars.",
       "thai": "ได้สิ สี่ดอลลาร์",
-      "thaiPhonetic": "เยส ยู แคน อิทส์ ฟอร์ ดอล-ล่าร์ส",
+      "thaiPhonetic": "เยส ยู แคน อิทส์ ฟอร์ ดา-เล่อร์ส",
       "audio": "audio/dialogues/03-preschool/055-review-shopping-day/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "I have a five dollar bill.",
       "thai": "ฉันมีธนบัตรห้าดอลลาร์",
-      "thaiPhonetic": "ไอ-แฮฟ-อะ-ไฟฟ์-ดอล-ล่าร์-บิล",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ไฟว์-ดา-เล่อร์-บิล",
       "acceptedAnswers": [
         "a five dollar bill",
         "five dollar bill",
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "My coin is in my pocket.",
       "thai": "เหรียญของฉันอยู่ในกระเป๋า",
-      "thaiPhonetic": "มาย-คอยน์-อิซ-อิน-มาย-พ็อค-เก็ท",
+      "thaiPhonetic": "มาย-คอยน์-อิซ-อิน-มาย-พา-เคิท",
       "acceptedAnswers": [
         "in my pocket",
         "it's in my pocket",

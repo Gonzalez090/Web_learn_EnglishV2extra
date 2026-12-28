@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Welcome to the art corner! What do you do with the paintbrush?",
       "thai": "ยินดีต้อนรับสู่มุมศิลปะจ้ะ หนูทำอะไรกับพู่กันจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ต คอร์-เน่อร์ วัท ดู ยู ดู วิธ เดอะ เพนท์-บรัช"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ท คอร์-เน่อร์ วัท ดู ยู ดู วิธ เดอะ เพนท์-บรัช"
     },
     {
       "kind": "learner",
@@ -31,14 +31,14 @@
       "id": "turn-3",
       "text": "Your sky looks great! I have feathers. Do you want one?",
       "thai": "ท้องฟ้าของเธอสวยมาก เรามีขนนก เอาสักอันไหม",
-      "thaiPhonetic": "ยัวร์ สกาย ลุคส์ เกรท ไอ แฮฟ เฟ-เธ่อร์ส ดู ยู วอนท์ วัน"
+      "thaiPhonetic": "ยัวร์ สกาย ลุคส์ เกรท ไอ แฮฟ เฟ-เธ่อร์ส ดู ยู วานท์ วัน"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I pick a feather and glue it on.",
       "thai": "ฉันหยิบขนนกแล้วติดกาว",
-      "thaiPhonetic": "ไอ-พิค-อะ-เฟ-เธ่อร์-แอนด์-กลู-อิท-ออน",
+      "thaiPhonetic": "ไอ-พิค-อะ-เฟ-เธ่อร์-แอนด์-กลู-อิท-อาน",
       "acceptedAnswers": [
         "i pick a feather",
         "glue the feather on",
@@ -72,14 +72,14 @@
       "id": "turn-7",
       "text": "It's a gift for Mom! Here is a card for her, too.",
       "thai": "เป็นของขวัญให้แม่ นี่การ์ดสำหรับแม่ด้วยจ้ะ",
-      "thaiPhonetic": "อิทส์ อะ กิฟท์ ฟอร์ มัม เฮียร์ อิซ อะ คาร์ด ฟอร์ เฮอร์ ทู"
+      "thaiPhonetic": "อิทส์ อะ กิฟท์ ฟอร์ มาม เฮียร์ อิซ อะ คาร์ด ฟอร์ เฮอร์ ทู"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "I fold my card and put it in the envelope.",
       "thai": "ฉันพับการ์ดแล้วใส่ลงในซอง",
-      "thaiPhonetic": "ไอ-โฟลด์-มาย-การ์ด-แอนด์-พุท-อิท-อิน-ดิ-เอ็น-เว-โลพ",
+      "thaiPhonetic": "ไอ-โฟลด์-มาย-คาร์ด-แอนด์-พุท-อิท-อิน-ดิ-เอ็น-เว-โลพ",
       "acceptedAnswers": [
         "put it in the envelope",
         "in the envelope",
@@ -93,7 +93,7 @@
       "id": "turn-9",
       "text": "Mom is going to love it!",
       "thai": "แม่ต้องชอบมากแน่ๆ เลยจ้ะ",
-      "thaiPhonetic": "มัม อิซ โก-อิ้ง ทู เลิฟ อิท"
+      "thaiPhonetic": "มาม อิซ โก-อิ้ง ทู เลิฟ อิท"
     }
   ]
 }

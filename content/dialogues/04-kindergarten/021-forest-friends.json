@@ -11,14 +11,14 @@
       "id": "turn-1",
       "text": "Shh, look! Something red runs past the tree. What is it?",
       "thai": "ชู่ว ดูสิ มีอะไรสีแดงวิ่งผ่านต้นไม้ ตัวอะไรน่ะลูก",
-      "thaiPhonetic": "ชู่ว ลุค ซัม-ธิง เร็ด รันส์ พาสท์ เดอะ ทรี วัท อิซ อิท"
+      "thaiPhonetic": "ชู่ว ลุค ซัม-ธิง เร็ด รันส์ แพสท์ เดอะ ทรี วัท อิซ อิท"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "The fox is small, but it is very fast.",
       "thai": "สุนัขจิ้งจอกตัวเล็ก แต่วิ่งเร็วมาก",
-      "thaiPhonetic": "เดอะ-ฟ็อกซ์-อิซ-สมอล-บัท-อิท-อิซ-เว-รี่-ฟาสท์",
+      "thaiPhonetic": "เดอะ-ฟากซ์-อิซ-สมอล-บัท-อิท-อิซ-เว-รี่-แฟสท์",
       "acceptedAnswers": [
         "fox",
         "it is a fox",
@@ -33,14 +33,14 @@
       "id": "turn-3",
       "text": "Wow, look at that big rock! Can you get on top?",
       "thai": "ว้าว ดูก้อนหินใหญ่นั่นสิ หนูขึ้นไปข้างบนได้ไหม",
-      "thaiPhonetic": "ว้าว ลุค แอท แดท บิ๊ก ร็อค แคน ยู เก็ท ออน ท็อป"
+      "thaiPhonetic": "ว้าว ลุค แอท แดท บิ๊ก ราค แคน ยู เก็ท อาน ทาพ"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "The rock is big, but I can climb it.",
       "thai": "ก้อนหินใหญ่ แต่ฉันปีนได้",
-      "thaiPhonetic": "เดอะ-ร็อค-อิซ-บิก-บัท-ไอ-แคน-ไคลม์-อิท",
+      "thaiPhonetic": "เดอะ-ราค-อิซ-บิ๊ก-บัท-ไอ-แคน-ไคลมบ์-อิท",
       "acceptedAnswers": [
         "rock",
         "i can climb the rock",
@@ -55,14 +55,14 @@
       "id": "turn-5",
       "text": "Look at that little animal on the log. Its cheeks are so round!",
       "thai": "ดูสัตว์ตัวเล็กบนท่อนไม้นั่นสิ แก้มกลมเชียว",
-      "thaiPhonetic": "ลุค แอท แดท ลิท-เทิ่ล แอ-นิ-เมิ่ล ออน เดอะ ล็อก อิทส์ ชีคส์ อาร์ โซ ราวนด์"
+      "thaiPhonetic": "ลุค แอท แดท ลิ-เดิ้ล แอ-นิ-เมิ่ล อาน เดอะ ลาก อิทส์ ชีคส์ อาร์ โซ ราวนด์"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "The chipmunk is little, but its cheeks are full.",
       "thai": "ชิปมังก์ตัวเล็ก แต่แก้มตุ่ยเต็มเลย",
-      "thaiPhonetic": "เดอะ-ชิพ-มังค์-อิซ-ลิท-เทิ่ล-บัท-อิทส์-ชีคส์-อาร์-ฟูล",
+      "thaiPhonetic": "เดอะ-ชิพ-มังค์-อิซ-ลิ-เดิ้ล-บัท-อิทส์-ชีคส์-อาร์-ฟูล",
       "acceptedAnswers": [
         "chipmunk",
         "it is a chipmunk",
@@ -75,14 +75,14 @@
       "id": "turn-7",
       "text": "Listen! A little bird is singing in the tree. Do you know its name?",
       "thai": "ฟังสิ นกตัวเล็กกำลังร้องเพลงบนต้นไม้ หนูรู้ไหมว่ามันชื่ออะไร",
-      "thaiPhonetic": "ลิส-เซ่น อะ ลิท-เทิ่ล เบิร์ด อิซ ซิง-กิ้ง อิน เดอะ ทรี ดู ยู โน อิทส์ เนม"
+      "thaiPhonetic": "ลิ-เซิ่น อะ ลิ-เดิ้ล เบิร์ด อิซ ซิง-กิ้ง อิน เดอะ ทรี ดู ยู โน อิทส์ เนม"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "The robin is tiny, but it sings loudly.",
       "thai": "นกโรบินตัวเล็กนิดเดียว แต่ร้องเสียงดัง",
-      "thaiPhonetic": "เดอะ-รอ-บิน-อิซ-ไท-นี่-บัท-อิท-ซิงส์-ลาวด์-ลี่",
+      "thaiPhonetic": "เดอะ-รา-บิน-อิซ-ไท-นี่-บัท-อิท-ซิงส์-เลาด์-ลี่",
       "acceptedAnswers": [
         "robin",
         "it is a robin",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "What a fun walk! Let's go home and tell Mom.",
       "thai": "เดินเล่นสนุกจัง กลับบ้านไปเล่าให้แม่ฟังกันเถอะ",
-      "thaiPhonetic": "วัท อะ ฟัน วอล์ค เล็ทส์ โก โฮม แอนด์ เทล มัม"
+      "thaiPhonetic": "วัท อะ ฟัน วอล์ค เล็ทส์ โก โฮม แอนด์ เทล มาม"
     }
   ]
 }

@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "It's dark in here. Can you turn on the light?",
       "thai": "ในนี้มืดจัง หนูเปิดไฟให้หน่อยได้ไหม",
-      "thaiPhonetic": "อิทส์ ดาร์ค อิน เฮียร์ แคน ยู เทิร์น-ออน เดอะ ไลท์",
+      "thaiPhonetic": "อิทส์ ดาร์ค อิน เฮียร์ แคน ยู เทิร์น-อาน เดอะ ไลท์",
       "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-1.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "The toy needs a new battery.",
       "thai": "ของเล่นต้องใส่ถ่านก้อนใหม่",
-      "thaiPhonetic": "เดอะ-ทอย-นีดส์-อะ-นิว-แบท-เทอ-รี่",
+      "thaiPhonetic": "เดอะ-ทอย-นีดส์-อะ-นู-แบท-เทอ-รี่",
       "acceptedAnswers": [
         "a new battery",
         "it needs a new battery",
@@ -56,7 +56,7 @@
       "id": "turn-5",
       "text": "Here's one. Now let's watch TV. Hmm, I can't find it.",
       "thai": "นี่จ้ะ ทีนี้ไปดูทีวีกัน อืม แม่หาไม่เจอ",
-      "thaiPhonetic": "เฮียร์ส วัน นาว เล็ทส์ ว็อช ที-วี อืมม์ ไอ แคนท์ ไฟนด์ อิท",
+      "thaiPhonetic": "เฮียร์ส วัน นาว เล็ทส์ วาช ที-วี อืมม์ ไอ แคนท์ ไฟนด์ อิท",
       "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-5.mp3"
     },
     {
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Found it! It was under the sofa. Oh, look! Kitty is playing near the wall.",
       "thai": "เจอแล้ว อยู่ใต้โซฟา อ้าว ดูสิ คิตตี้กำลังเล่นอยู่ข้างผนัง",
-      "thaiPhonetic": "ฟาวนด์ อิท อิท วอซ อัน-เด้อร์ เดอะ โซ-ฟา โอ ลุค คิท-ตี้ อิซ เพลย์-อิ้ง เนียร์ เดอะ วอลล์",
+      "thaiPhonetic": "ฟาวนด์ อิท อิท วัซ อัน-เด้อร์ เดอะ โซ-ฟา โอ ลุค คิ-ดี้ อิซ เพลย์-อิ้ง เนียร์ เดอะ วอลล์",
       "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-7.mp3"
     },
     {
@@ -98,7 +98,7 @@
       "id": "turn-9",
       "text": "Good job keeping Kitty safe!",
       "thai": "เก่งมากที่ช่วยให้คิตตี้ปลอดภัย",
-      "thaiPhonetic": "กู๊ด จ็อบ คีป-ปิ้ง คิท-ตี้ เซฟ",
+      "thaiPhonetic": "กู๊ด จาบ คีป-ปิ้ง คิ-ดี้ เซฟ",
       "audio": "audio/dialogues/03-preschool/083-how-does-it-work/turn-9.mp3"
     }
   ]

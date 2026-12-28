@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "Here is a mangosteen. Do you want some?",
       "thai": "นี่มังคุดจ้ะ อยากกินไหม",
-      "thaiPhonetic": "เฮียร์ อิซ อะ แมง-โก-สตีน ดู ยู วอนท์ ซัม"
+      "thaiPhonetic": "เฮียร์ อิซ อะ แมง-โก-สตีน ดู ยู วานท์ ซัม"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I open the mangosteen because I want a bite.",
       "thai": "ฉันแกะมังคุด เพราะอยากกินสักคำ",
-      "thaiPhonetic": "ไอ-โอ-เพ่น-เดอะ-แมง-โก-สตีน-บี-คอส-ไอ-วอนท์-อะ-ไบท์",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-เดอะ-แมง-โก-สตีน-บี-คอส-ไอ-วานท์-อะ-ไบท์",
       "acceptedAnswers": [
         "i open the mangosteen",
         "open the mangosteen",
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "And these red ones are hairy! Do you like them?",
       "thai": "แล้วลูกสีแดงขนเยอะพวกนี้ล่ะ หนูชอบไหม",
-      "thaiPhonetic": "แอนด์ ดีส เร็ด วันส์ อาร์ แฮร์-รี่ ดู ยู ไลค์ เดม"
+      "thaiPhonetic": "แอนด์ ดีส เร็ด วันส์ อาร์ แฮร์-รี่ ดู ยู ไลค์ เด็ม"
     },
     {
       "kind": "learner",
@@ -79,7 +79,7 @@
       "id": "turn-8",
       "text": "I pick the dragon fruit because it is pink.",
       "thai": "ฉันเลือกแก้วมังกร เพราะมันสีชมพู",
-      "thaiPhonetic": "ไอ-พิค-เดอะ-แดร-กอน-ฟรุท-บี-คอส-อิท-อิซ-พิงค์",
+      "thaiPhonetic": "ไอ-พิค-เดอะ-แดร็ก-เกิ่น-ฟรูท-บี-คอส-อิท-อิซ-พิงค์",
       "acceptedAnswers": [
         "i pick the dragon fruit",
         "the dragon fruit",
@@ -93,7 +93,7 @@
       "id": "turn-9",
       "text": "What a pretty fruit bowl!",
       "thai": "ชามผลไม้สวยจังเลย",
-      "thaiPhonetic": "วัท อะ พริท-ตี้ ฟรูท โบวล์"
+      "thaiPhonetic": "วัท อะ พริ-ดี้ ฟรูท โบวล์"
     }
   ]
 }

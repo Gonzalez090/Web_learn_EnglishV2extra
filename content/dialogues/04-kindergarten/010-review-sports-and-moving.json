@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Hello, sweetie! Tell me about sports day!",
       "thai": "สวัสดีจ้ะหลาน เล่าเรื่องวันกีฬาสีให้ยายฟังหน่อย",
-      "thaiPhonetic": "เฮล-โล่ว สวี-ที่ เทล มี อะ-เบาท์ สปอร์ทส์ เดย์"
+      "thaiPhonetic": "เฮล-โล่ว สวี-ดี้ เทล มี อะ-เบาท์ สปอร์ทส์ เดย์"
     },
     {
       "kind": "learner",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "We play tennis, then we drink cold water.",
       "thai": "เราเล่นเทนนิส แล้วก็ดื่มน้ำเย็น",
-      "thaiPhonetic": "วี-เพลย์-เท็น-นิส-เด็น-วี-ดริงค์-โคลด์-วอ-เท่อร์",
+      "thaiPhonetic": "วี-เพลย์-เท็น-นิส-เด็น-วี-ดริงค์-โคลด์-วอ-เด้อร์",
       "acceptedAnswers": [
         "we play tennis",
         "play tennis",
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "You ran so fast! Are you the winner?",
       "thai": "หนูวิ่งเร็วมาก หนูเป็นผู้ชนะหรือเปล่าจ๊ะ",
-      "thaiPhonetic": "ยู แรน โซ ฟาสท์ อาร์ ยู เดอะ วิน-เน่อร์"
+      "thaiPhonetic": "ยู แรน โซ แฟสท์ อาร์ ยู เดอะ วิน-เน่อร์"
     },
     {
       "kind": "learner",
@@ -94,7 +94,7 @@
       "id": "turn-9",
       "text": "Hooray! I'm so proud of you!",
       "thai": "ไชโย ยายภูมิใจในตัวหนูมากเลย",
-      "thaiPhonetic": "ฮู-เร แอม โซ พราวด์ อ็อฟ ยู"
+      "thaiPhonetic": "ฮู-เร ไอม์ โซ พราวด์ อัฟ ยู"
     }
   ]
 }

@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Leo is coming soon. Let's clean up! Where do these bottles go?",
       "thai": "เดี๋ยวลีโอจะมาแล้ว มาเก็บกวาดกัน ขวดพวกนี้เอาไปไว้ไหนดี",
-      "thaiPhonetic": "ลี-โอ อิซ คัม-มิ่ง ซูน เล็ทส์ คลีน อัพ แวร์ ดู ดีส บ็อท-เทิ่ลส์ โก",
+      "thaiPhonetic": "ลี-โอ อิซ คัม-มิ่ง ซูน เล็ทส์ คลีน อัพ แวร์ ดู ดีส บา-เดิ้ลส์ โก",
       "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "We recycle the bottles.",
       "thai": "เราเอาขวดไปรีไซเคิล",
-      "thaiPhonetic": "วี-รี-ไซ-เคิ่ล-เดอะ-บ็อท-เทิ่ลส์",
+      "thaiPhonetic": "วี-รี-ไซ-เคิ่ล-เดอะ-บา-เดิ้ลส์",
       "acceptedAnswers": [
         "recycle the bottles",
         "we recycle"
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Here it is. Now, what about these blocks?",
       "thai": "อยู่นี่ไง ทีนี้บล็อกพวกนี้ล่ะ",
-      "thaiPhonetic": "เฮียร์ อิท อิซ นาว วัท อะ-เบาท์ ดีส บล็อกส์",
+      "thaiPhonetic": "เฮียร์ อิท อิซ นาว วัท อะ-เบาท์ ดีส บลากส์",
       "audio": "audio/dialogues/03-preschool/029-cleaning-up/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "Sort the blocks by color.",
       "thai": "แยกบล็อกตามสีนะ",
-      "thaiPhonetic": "ซอร์ท-เดอะ-บล็อกส์-บาย-คัล-เล่อร์",
+      "thaiPhonetic": "ซอร์ท-เดอะ-บลากส์-บาย-คัล-เล่อร์",
       "acceptedAnswers": [
         "sort the blocks"
       ],

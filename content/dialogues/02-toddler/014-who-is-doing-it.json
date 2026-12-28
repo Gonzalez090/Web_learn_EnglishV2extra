@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Where is everybody? What's Mommy doing?",
       "thai": "ทุกคนอยู่ไหนกันนะ แม่ทำอะไรอยู่",
-      "thaiPhonetic": "แวร์ อิซ เอฟ-รี่-บา-ดี้ วัทส์ มา-มี่ ดู-อิ้ง",
+      "thaiPhonetic": "แวร์ อิซ เอฟ-วรี-บา-ดี้ วัทส์ มา-มี่ ดู-อิ้ง",
       "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-1.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "I draw!",
       "thai": "หนูวาดรูป",
-      "thaiPhonetic": "อาย ดรอ",
+      "thaiPhonetic": "ไอ ดรอ",
       "acceptedAnswers": [
         "i want to draw",
         "draw"
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Let's draw together!",
       "thai": "มาวาดรูปด้วยกันนะ",
-      "thaiPhonetic": "เล็ทส์ ดรอ ทู-เก-เธ่อร์",
+      "thaiPhonetic": "เล็ทส์ ดรอ ทู-เก็ด-เธ่อร์",
       "audio": "audio/dialogues/02-toddler/014-who-is-doing-it/turn-7.mp3"
     }
   ]

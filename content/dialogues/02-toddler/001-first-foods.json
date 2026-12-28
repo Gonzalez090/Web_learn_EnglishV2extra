@@ -39,7 +39,7 @@
       "id": "turn-4",
       "text": "Egg!",
       "thai": "ไข่",
-      "thaiPhonetic": "เอ้ก",
+      "thaiPhonetic": "เอ็ก",
       "acceptedAnswers": [
         "an egg",
         "it's an egg"
@@ -52,7 +52,7 @@
       "id": "turn-5",
       "text": "Yes, an egg! Do you want bread or cereal?",
       "thai": "ใช่แล้ว ไข่ หนูอยากกินขนมปังหรือซีเรียลจ๊ะ",
-      "thaiPhonetic": "เยส แอน เอ้ก ดู ยู วานท์ เบรด ออร์ เซีย-เรียล",
+      "thaiPhonetic": "เยส แอน เอ็ก ดู ยู วานท์ เบรด ออร์ เซีย-เรียล",
       "audio": "audio/dialogues/02-toddler/001-first-foods/turn-5.mp3"
     },
     {

@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Wow! And tomorrow is a big day, right?",
       "thai": "ว้าว แล้วพรุ่งนี้เป็นวันสำคัญใช่ไหม",
-      "thaiPhonetic": "ว้าว แอนด์ ทู-มอ-โร่ว อิซ อะ บิ๊ก เดย์ ไรท์",
+      "thaiPhonetic": "ว้าว แอนด์ ทู-มา-โร่ว อิซ อะ บิ๊ก เดย์ ไรท์",
       "audio": "audio/dialogues/03-preschool/068-yesterday-and-tomorrow/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "Tomorrow is my birthday!",
       "thai": "พรุ่งนี้วันเกิดฉัน",
-      "thaiPhonetic": "ทู-มอ-โร่ว-อิซ-มาย-เบิร์ธ-เดย์",
+      "thaiPhonetic": "ทู-มา-โร่ว-อิซ-มาย-เบิร์ธ-เดย์",
       "acceptedAnswers": [
         "my birthday is tomorrow",
         "tomorrow"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Yay! Oh, you want to play with your robot? It's too late now.",
       "thai": "เย้ อ้าว อยากเล่นหุ่นยนต์เหรอ ตอนนี้ดึกเกินไปแล้วนะ",
-      "thaiPhonetic": "เย โอ ยู วอนท์ ทู เพลย์ วิธ ยัวร์ โร-บาท อิทส์ ทู เลท นาว",
+      "thaiPhonetic": "เย โอ ยู วานท์ ทู เพลย์ วิธ ยัวร์ โร-บาท อิทส์ ทู เลท นาว",
       "audio": "audio/dialogues/03-preschool/068-yesterday-and-tomorrow/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "Let's play later.",
       "thai": "ค่อยเล่นกันทีหลังนะ",
-      "thaiPhonetic": "เล็ทส์-เพลย์-เล-เท่อร์",
+      "thaiPhonetic": "เล็ทส์-เพลย์-เล-เด้อร์",
       "acceptedAnswers": [
         "play later",
         "later"
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Good job! Sweet dreams.",
       "thai": "เก่งมาก ฝันดีนะ",
-      "thaiPhonetic": "กู๊ด จ็อบ สวีท ดรีมส์",
+      "thaiPhonetic": "กู๊ด จาบ สวีท ดรีมส์",
       "audio": "audio/dialogues/03-preschool/068-yesterday-and-tomorrow/turn-9.mp3"
     }
   ]

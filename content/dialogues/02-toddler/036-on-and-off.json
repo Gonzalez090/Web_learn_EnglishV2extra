@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Ha ha, so big! Now what are these?",
       "thai": "ฮ่า ฮ่า ใหญ่จัง ทีนี้นี่อะไรน่ะ",
-      "thaiPhonetic": "ฮา ฮา โซ บิก นาว วัท อาร์ ดีส",
+      "thaiPhonetic": "ฮา ฮา โซ บิ๊ก นาว วัท อาร์ ดีส",
       "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "Grandpa's glasses!",
       "thai": "แว่นของคุณตา",
-      "thaiPhonetic": "แกรน-ป้าส์ แกล-ซิส",
+      "thaiPhonetic": "แกรน-ป้าส์ แกลส-ซิส",
       "acceptedAnswers": [
         "glasses"
       ],
@@ -73,7 +73,7 @@
       "id": "turn-7",
       "text": "Good idea! You look so cool!",
       "thai": "ความคิดดี หนูดูเท่มากเลย",
-      "thaiPhonetic": "กู๊ด ไอ-ดี-อะ ยู ลุค โซ คูล",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ยู ลุค โซ คูล",
       "audio": "audio/dialogues/02-toddler/036-on-and-off/turn-7.mp3"
     }
   ]

@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Look what I found! A big box of dress-up clothes.",
       "thai": "ดูสิพี่เจออะไร กล่องเสื้อผ้าแต่งตัวใบใหญ่",
-      "thaiPhonetic": "ลุค วัท ไอ ฟาวนด์ อะ บิ๊ก บ็อกซ์ อ็อฟ เดรส-อัพ โคลธส์",
+      "thaiPhonetic": "ลุค วัท ไอ ฟาวนด์ อะ บิ๊ก บากซ์ อัฟ เดรส-อัพ โคลธส์",
       "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "Let's put on our costumes.",
       "thai": "มาใส่ชุดแฟนซีกัน",
-      "thaiPhonetic": "เล็ทส์-พุท-ออน-อาวร์-คอส-ทูมส์",
+      "thaiPhonetic": "เล็ทส์-พุท-อาน-อาวร์-คาส-ทูมส์",
       "acceptedAnswers": [
         "put on our costumes",
         "our costumes",
@@ -55,7 +55,7 @@
       "id": "turn-5",
       "text": "And I'm a princess! Where does a princess live?",
       "thai": "ส่วนพี่เป็นเจ้าหญิง เจ้าหญิงอยู่ที่ไหนนะ",
-      "thaiPhonetic": "แอนด์ แอม อะ พริน-เซส แวร์ ดัส อะ พริน-เซส ลิฟ",
+      "thaiPhonetic": "แอนด์ ไอม์ อะ พริน-เซส แวร์ ดัส อะ พริน-เซส ลิฟ",
       "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-5.mp3"
     },
     {
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Roar! Oh no, a dragon is coming to the castle!",
       "thai": "โฮก แย่แล้ว มังกรกำลังมาที่ปราสาท",
-      "thaiPhonetic": "รอร์ โอ โน อะ แดร็ก-กอน อิซ คัม-มิ่ง ทู เดอะ แคส-เซิ่ล",
+      "thaiPhonetic": "รอร์ โอ โน อะ แดร็ก-เกิ่น อิซ คัม-มิ่ง ทู เดอะ แคส-เซิ่ล",
       "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-7.mp3"
     },
     {
@@ -85,7 +85,7 @@
       "id": "turn-8",
       "text": "Wave your magic wand!",
       "thai": "โบกไม้กายสิทธิ์ของเธอสิ",
-      "thaiPhonetic": "เวฟ-ยัวร์-แม็จ-จิค-วอนด์",
+      "thaiPhonetic": "เวฟ-ยัวร์-แมจ-จิค-วานด์",
       "acceptedAnswers": [
         "your magic wand",
         "magic wand",
@@ -99,7 +99,7 @@
       "id": "turn-9",
       "text": "Zap! Now the dragon is a little kitten. Meow!",
       "thai": "เปรี้ยง ตอนนี้มังกรกลายเป็นลูกแมวตัวน้อยแล้ว เมี้ยว",
-      "thaiPhonetic": "แซพ นาว เดอะ แดร็ก-กอน อิซ อะ ลิท-เทิ่ล คิท-เทิ่น มี-เอา",
+      "thaiPhonetic": "แซพ นาว เดอะ แดร็ก-เกิ่น อิซ อะ ลิ-เดิ้ล คิท-เทิ่น มี-เอา",
       "audio": "audio/dialogues/03-preschool/047-pretend-play/turn-9.mp3"
     }
   ]

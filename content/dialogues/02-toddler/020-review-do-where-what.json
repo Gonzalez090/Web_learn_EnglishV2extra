@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Look at the farm puppy! Do you want to pet it?",
       "thai": "ดูลูกหมาที่ฟาร์มสิ อยากลูบมันไหม",
-      "thaiPhonetic": "ลุค แอท เดอะ ฟาร์ม พัพ-พี่ ดู ยู วานท์ ทู เพ็ท อิท",
+      "thaiPhonetic": "ลุค แอท เดอะ ฟาร์ม พัพ-ปี้ ดู ยู วานท์ ทู เพ็ท อิท",
       "audio": "audio/dialogues/02-toddler/020-review-do-where-what/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "Touch puppy!",
       "thai": "จับลูกหมา",
-      "thaiPhonetic": "ทัช พัพ-พี่",
+      "thaiPhonetic": "ทัช พัพ-ปี้",
       "acceptedAnswers": [
         "touch the puppy",
         "i touch puppy"
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Here's an apple from the farm. What do you want to do with it?",
       "thai": "นี่แอปเปิ้ลจากฟาร์ม หนูจะทำอะไรกับมันดี",
-      "thaiPhonetic": "เฮียร์ส แอน แอป-เปิ้ล ฟรอม เดอะ ฟาร์ม วัท ดู ยู วานท์ ทู ดู วิธ อิท",
+      "thaiPhonetic": "เฮียร์ส แอน แอป-เปิ้ล ฟรัม เดอะ ฟาร์ม วัท ดู ยู วานท์ ทู ดู วิธ อิท",
       "audio": "audio/dialogues/02-toddler/020-review-do-where-what/turn-7.mp3"
     },
     {

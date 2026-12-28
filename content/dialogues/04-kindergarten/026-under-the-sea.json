@@ -53,14 +53,14 @@
       "id": "turn-5",
       "text": "Oh! Why is the water going round and round?",
       "thai": "อ้าว ทำไมน้ำหมุนวนไปรอบๆ ล่ะ",
-      "thaiPhonetic": "โอ วาย อิซ เดอะ วอ-เท่อร์ โก-อิ้ง ราวนด์ แอนด์ ราวนด์"
+      "thaiPhonetic": "โอ วาย อิซ เดอะ วอ-เด้อร์ โก-อิ้ง ราวนด์ แอนด์ ราวนด์"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "The water spins fast, and then it makes a whirlpool.",
       "thai": "น้ำหมุนเร็ว แล้วก็กลายเป็นน้ำวน",
-      "thaiPhonetic": "เดอะ-วอ-เท่อร์-สปินส์-ฟาสท์-แอนด์-เด็น-อิท-เมคส์-อะ-เวิร์ล-พูล",
+      "thaiPhonetic": "เดอะ-วอ-เด้อร์-สปินส์-แฟสท์-แอนด์-เด็น-อิท-เมคส์-อะ-เวิร์ล-พูล",
       "acceptedAnswers": [
         "whirlpool",
         "it is a whirlpool",
@@ -81,7 +81,7 @@
       "id": "turn-8",
       "text": "I take a big bite, and then I chomp.",
       "thai": "ฉันกัดคำใหญ่ แล้วก็เคี้ยวงับๆ",
-      "thaiPhonetic": "ไอ-เทค-อะ-บิก-ไบท์-แอนด์-เด็น-ไอ-ชอมพ์",
+      "thaiPhonetic": "ไอ-เทค-อะ-บิ๊ก-ไบท์-แอนด์-เด็น-ไอ-ชามพ์",
       "acceptedAnswers": [
         "chomp chomp",
         "i chomp",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Ha ha! You are a hungry little shark.",
       "thai": "ฮ่าๆ หนูเป็นฉลามน้อยหิวโซเลย",
-      "thaiPhonetic": "ฮ่า ฮ่า ยู อาร์ อะ ฮัง-กรี้ ลิท-เทิ่ล ชาร์ค"
+      "thaiPhonetic": "ฮา ฮา ยู อาร์ อะ ฮัง-กรี้ ลิ-เดิ้ล ชาร์ค"
     }
   ]
 }

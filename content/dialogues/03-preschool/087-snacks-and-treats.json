@@ -34,7 +34,7 @@
       "id": "turn-3",
       "text": "Okay! Let's get something for Grandma, too. She loves apples.",
       "thai": "ได้จ้ะ ซื้อให้คุณยายด้วย คุณยายชอบแอปเปิ้ล",
-      "thaiPhonetic": "โอ-เค เล็ทส์ เก็ท ซัม-ธิง ฟอร์ แกรนด์-มา ทู ชี ลัฟส์ แอป-เปิ้ลส์",
+      "thaiPhonetic": "โอ-เค เล็ทส์ เก็ท ซัม-ธิง ฟอร์ แกรน-ม่า ทู ชี เลิฟส์ แอป-เปิ้ลส์",
       "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-3.mp3"
     },
     {
@@ -102,7 +102,7 @@
       "id": "turn-9",
       "text": "Just a little! Let's pay.",
       "thai": "นิดเดียวนะ ไปจ่ายเงินกัน",
-      "thaiPhonetic": "จัสท์ อะ ลิท-เทิ่ล เล็ทส์ เพย์",
+      "thaiPhonetic": "จัสท์ อะ ลิ-เดิ้ล เล็ทส์ เพย์",
       "audio": "audio/dialogues/03-preschool/087-snacks-and-treats/turn-9.mp3"
     }
   ]

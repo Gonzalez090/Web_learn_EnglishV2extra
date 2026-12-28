@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Welcome to my birthday party!",
       "thai": "ยินดีต้อนรับสู่งานวันเกิดของเรา",
-      "thaiPhonetic": "เวล-เคิ่ม ทู มาย เบิร์ธ-เดย์ ปาร์-ตี้",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย เบิร์ธ-เดย์ พาร์-ตี้",
       "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "I feel happy because you invited me.",
       "thai": "ฉันดีใจเพราะเธอชวนฉัน",
-      "thaiPhonetic": "ไอ-ฟีล-แฮป-ปี้-บิ-คอส-ยู-อิน-ไว-ทิด-มี",
+      "thaiPhonetic": "ไอ-ฟีล-แฮป-ปี้-บี-คอส-ยู-อิน-ไว-ทิด-มี",
       "acceptedAnswers": [
         "you invited me"
       ],
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Oh no, my balloon popped!",
       "thai": "แย่แล้ว ลูกโป่งของเราแตก",
-      "thaiPhonetic": "โอ โน มาย บะ-ลูน พ็อพท์",
+      "thaiPhonetic": "โอ โน มาย บะ-ลูน พาพท์",
       "audio": "audio/dialogues/03-preschool/015-review-feelings-and-friends/turn-3.mp3"
     },
     {

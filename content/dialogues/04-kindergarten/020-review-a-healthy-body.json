@@ -11,14 +11,14 @@
       "id": "turn-1",
       "text": "Welcome to the toy hospital! Achoo! Oops, sorry!",
       "thai": "ยินดีต้อนรับสู่โรงพยาบาลของเล่น ฮัดชิ่ว อุ๊ย ขอโทษนะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ทอย ฮอส-พิ-เทิ่ล อะ-ชู อุ๊พส์ ซา-รี่"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ทอย ฮาส-พิ-เทิ่ล อะ-ชู อุ๊พส์ ซา-รี่"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "You sneezed, so I say bless you.",
       "thai": "เธอจาม ฉันเลยพูดว่า ขอให้หายนะ",
-      "thaiPhonetic": "ยู-สนีซด์-โซ-ไอ-เซ-เบลส-ยู",
+      "thaiPhonetic": "ยู-สนีซด์-โซ-ไอ-เซย์-เบลส-ยู",
       "acceptedAnswers": [
         "bless you",
         "i say bless you",
@@ -52,14 +52,14 @@
       "id": "turn-5",
       "text": "Let me check. Say ah! Oh, your lips look dry.",
       "thai": "ขอตรวจหน่อย อ้าปากว่า อา โอ้ ปากแห้งนะเนี่ย",
-      "thaiPhonetic": "เล็ท มี เช็ค เซ อา โอ ยัวร์ ลิพส์ ลุค ดราย"
+      "thaiPhonetic": "เล็ท มี เช็ค เซย์ อา โอ ยัวร์ ลิพส์ ลุค ดราย"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "My lips are dry, so I drink water.",
       "thai": "ริมฝีปากฉันแห้ง ฉันเลยดื่มน้ำ",
-      "thaiPhonetic": "มาย-ลิพส์-อาร์-ดราย-โซ-ไอ-ดริงค์-วอ-เท่อร์",
+      "thaiPhonetic": "มาย-ลิพส์-อาร์-ดราย-โซ-ไอ-ดริงค์-วอ-เด้อร์",
       "acceptedAnswers": [
         "my lips are dry",
         "my lips are dry so i drink water"
@@ -71,14 +71,14 @@
       "id": "turn-7",
       "text": "Good! Drink lots of water. How do you feel now?",
       "thai": "ดีมาก ดื่มน้ำเยอะๆ นะ ตอนนี้รู้สึกยังไงบ้าง",
-      "thaiPhonetic": "กู๊ด ดริงค์ ลาทส์ อ็อฟ วอ-เท่อร์ ฮาว ดู ยู ฟีล นาว"
+      "thaiPhonetic": "กู๊ด ดริงค์ ลาทส์ อัฟ วอ-เด้อร์ ฮาว ดู ยู ฟีล นาว"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "I feel well, so I can go to school.",
       "thai": "ฉันหายดีแล้ว เลยไปโรงเรียนได้",
-      "thaiPhonetic": "ไอ-ฟีล-เวล-โซ-ไอ-แคน-โก-ทู-สกูล",
+      "thaiPhonetic": "ไอ-ฟีล-เวล-โซ-ไอ-แคน-โก-ทู-สคูล",
       "acceptedAnswers": [
         "i feel well",
         "i feel well now",

@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Wow! Now let's see the penguins. Look at them in the water!",
       "thai": "ว้าว ทีนี้ไปดูเพนกวินกัน ดูพวกมันในน้ำสิ",
-      "thaiPhonetic": "ว้าว นาว เล็ทส์ ซี เดอะ เพ็ง-กวินส์ ลุค แอท เดม อิน เดอะ วอ-เท่อร์",
+      "thaiPhonetic": "ว้าว นาว เล็ทส์ ซี เดอะ เพ็ง-กวินส์ ลุค แอท เด็ม อิน เดอะ วอ-เด้อร์",
       "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "A penguin can swim fast.",
       "thai": "เพนกวินว่ายน้ำได้เร็ว",
-      "thaiPhonetic": "อะ-เพ็ง-กวิน-แคน-สวิม-ฟาสท์",
+      "thaiPhonetic": "อะ-เพ็ง-กวิน-แคน-สวิม-แฟสท์",
       "acceptedAnswers": [
         "a penguin",
         "penguin"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "So fast! Oh, this bird is opening its big, pretty tail.",
       "thai": "เร็วจัง โอ้ นกตัวนี้กำลังรำแพนหางสวยๆ",
-      "thaiPhonetic": "โซ ฟาสท์ โอ ดิส เบิร์ด อิซ โอ-เพ่น-นิ่ง อิทส์ บิ๊ก พริท-ตี้ เทล",
+      "thaiPhonetic": "โซ แฟสท์ โอ ดิส เบิร์ด อิซ โอ-เพิ่น-นิ่ง อิทส์ บิ๊ก พริ-ดี้ เทล",
       "audio": "audio/dialogues/03-preschool/032-zoo-animals/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "A peacock can open its tail.",
       "thai": "นกยูงรำแพนหางได้",
-      "thaiPhonetic": "อะ-พี-ค็อก-แคน-โอ-เพ่น-อิทส์-เทล",
+      "thaiPhonetic": "อะ-พี-คาค-แคน-โอ-เพิ่น-อิทส์-เทล",
       "acceptedAnswers": [
         "a peacock",
         "peacock"
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "A hippo can open its mouth wide.",
       "thai": "ฮิปโปอ้าปากได้กว้าง",
-      "thaiPhonetic": "อะ-ฮิพ-โพ-แคน-โอ-เพ่น-อิทส์-เมาธ์-ไวด์",
+      "thaiPhonetic": "อะ-ฮิพ-โพ-แคน-โอ-เพิ่น-อิทส์-เมาธ์-ไวด์",
       "acceptedAnswers": [
         "a hippo",
         "hippo"

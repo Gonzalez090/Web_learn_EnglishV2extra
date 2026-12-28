@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I'm going to kindergarten!",
       "thai": "ฉันจะไปโรงเรียนอนุบาล",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-คิน-เด้อร์-การ์-เดิ่น",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-คิน-เด้อร์-การ์-เดิ่น",
       "acceptedAnswers": [
         "going to kindergarten",
         "kindergarten"
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Yes! Here's a new notebook. What can you write?",
       "thai": "ใช่แล้ว นี่สมุดเล่มใหม่ หนูเขียนอะไรได้บ้าง",
-      "thaiPhonetic": "เยส เฮียร์ส อะ นิว โน้ต-บุ๊ค วัท แคน ยู ไรท์",
+      "thaiPhonetic": "เยส เฮียร์ส อะ นู โนท-บุค วัท แคน ยู ไรท์",
       "audio": "audio/dialogues/03-preschool/099-ready-for-kindergarten/turn-3.mp3"
     },
     {

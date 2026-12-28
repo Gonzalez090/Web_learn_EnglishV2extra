@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Breakfast is ready! What do you want to eat?",
       "thai": "อาหารเช้าพร้อมแล้ว อยากกินอะไรจ๊ะ",
-      "thaiPhonetic": "เบร็ค-ฟัสท์ อิซ เร็ด-ดี้ วัท ดู ยู วอนท์ ทู อีท",
+      "thaiPhonetic": "เบร็ค-ฟัสท์ อิซ เร็ด-ดี้ วัท ดู ยู วานท์ ทู อีท",
       "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-1.mp3"
     },
     {
@@ -34,7 +34,7 @@
       "id": "turn-3",
       "text": "Here's your toast. Do you want honey or jam?",
       "thai": "นี่ขนมปังปิ้งจ้ะ อยากได้น้ำผึ้งหรือแยมดี",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ โทสท์ ดู ยู วอนท์ ฮั-นี่ ออร์ แจม",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ โทสท์ ดู ยู วานท์ ฮั-นี่ ออร์ แจม",
       "audio": "audio/dialogues/03-preschool/003-breakfast-time/turn-3.mp3"
     },
     {
@@ -42,7 +42,7 @@
       "id": "turn-4",
       "text": "I like strawberry jam.",
       "thai": "ฉันชอบแยมสตรอว์เบอร์รี",
-      "thaiPhonetic": "ไอ-ไลค์-สตรอ-เบอร์-รี่-แจม",
+      "thaiPhonetic": "ไอ-ไลค์-สตรอ-เบ-รี่-แจม",
       "acceptedAnswers": [
         "jam",
         "strawberry jam",
@@ -64,7 +64,7 @@
       "id": "turn-6",
       "text": "I want one more sausage.",
       "thai": "ฉันอยากได้ไส้กรอกอีกชิ้น",
-      "thaiPhonetic": "ไอ-วอนท์-วัน-มอร์-ซอ-ซิจ",
+      "thaiPhonetic": "ไอ-วานท์-วัน-มอร์-ซอ-ซิจ",
       "acceptedAnswers": [
         "one more sausage",
         "more sausage"

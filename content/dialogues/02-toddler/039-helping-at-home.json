@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "Wash dishes!",
       "thai": "ล้างจาน",
-      "thaiPhonetic": "วอช ดิช-ชิส",
+      "thaiPhonetic": "วาช ดิช-ชิส",
       "acceptedAnswers": [
         "wash the dishes",
         "i wash dishes"
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Last job! Look at the fish tank. What do they need?",
       "thai": "งานสุดท้าย ดูตู้ปลาสิ ปลาต้องการอะไร",
-      "thaiPhonetic": "แลสท์ จ็อบ ลุค แอท เดอะ ฟิช แทงค์ วัท ดู เด นีด",
+      "thaiPhonetic": "แลสท์ จาบ ลุค แอท เดอะ ฟิช แทงค์ วัท ดู เดย์ นีด",
       "audio": "audio/dialogues/02-toddler/039-helping-at-home/turn-5.mp3"
     },
     {

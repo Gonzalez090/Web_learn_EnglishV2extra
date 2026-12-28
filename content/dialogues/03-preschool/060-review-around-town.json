@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Teddy wants to ride a train under the ground today. How do we go?",
       "thai": "วันนี้เท็ดดี้อยากนั่งรถไฟใต้ดิน เราจะไปยังไงดี",
-      "thaiPhonetic": "เท็ด-ดี้ วอนท์ส ทู ไรด์ อะ เทรน อัน-เด้อร์ เดอะ กราวด์ ทู-เดย์ ฮาว ดู วี โก",
+      "thaiPhonetic": "เท็ด-ดี้ วานท์ส ทู ไรด์ อะ เทรน อัน-เด้อร์ เดอะ กราวด์ ทู-เดย์ ฮาว ดู วี โก",
       "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-1.mp3"
     },
     {
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Thank you! Now let's ride bikes in the park. Teddy wants to ride, too.",
       "thai": "ขอบใจจ้ะ ทีนี้ไปปั่นจักรยานในสวนกัน เท็ดดี้ก็อยากปั่นด้วย",
-      "thaiPhonetic": "แธงค์-ยู นาว เล็ทส์ ไรด์ ไบคส์ อิน เดอะ พาร์ค เท็ด-ดี้ วอนท์ส ทู ไรด์ ทู",
+      "thaiPhonetic": "แธงค์-ยู นาว เล็ทส์ ไรด์ ไบคส์ อิน เดอะ พาร์ค เท็ด-ดี้ วานท์ส ทู ไรด์ ทู",
       "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "Put on your helmet.",
       "thai": "ใส่หมวกกันน็อกด้วยนะ",
-      "thaiPhonetic": "พุท-ออน-ยัวร์-เฮล-เม็ท",
+      "thaiPhonetic": "พุท-อาน-ยัวร์-เฮล-เม็ท",
       "acceptedAnswers": [
         "your helmet",
         "helmet"
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Good! Teddy is safe now. Oh, listen to the cars on the street.",
       "thai": "ดีมาก ตอนนี้เท็ดดี้ปลอดภัยแล้ว อ้าว ฟังเสียงรถบนถนนสิ",
-      "thaiPhonetic": "กู๊ด เท็ด-ดี้ อิซ เซฟ นาว โอ ลิส-เซ่น ทู เดอะ คาร์ส ออน เดอะ สตรีท",
+      "thaiPhonetic": "กู๊ด เท็ด-ดี้ อิซ เซฟ นาว โอ ลิ-เซิ่น ทู เดอะ คาร์ส อาน เดอะ สตรีท",
       "audio": "audio/dialogues/03-preschool/060-review-around-town/turn-7.mp3"
     },
     {
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "The cars honk, beep beep!",
       "thai": "รถบีบแตร ปี๊นๆ",
-      "thaiPhonetic": "เดอะ-คาร์ส-ฮองค์-บีพ-บีพ",
+      "thaiPhonetic": "เดอะ-คาร์ส-ฮางค์-บีพ-บีพ",
       "acceptedAnswers": [
         "the cars honk",
         "honk"

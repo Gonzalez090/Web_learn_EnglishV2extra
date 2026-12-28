@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Let's make a card for Mom today!",
       "thai": "วันนี้มาทำการ์ดให้แม่กันนะ",
-      "thaiPhonetic": "เล็ทส์ เมค อะ คาร์ด ฟอร์ มัม ทู-เดย์",
+      "thaiPhonetic": "เล็ทส์ เมค อะ คาร์ด ฟอร์ มาม ทู-เดย์",
       "audio": "audio/dialogues/03-preschool/006-classroom-things/turn-1.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Here you go. Now cut it in half.",
       "thai": "นี่จ้ะ ทีนี้ตัดครึ่งนะ",
-      "thaiPhonetic": "เฮียร์ ยู โก นาว คัท อิท อิน ฮาล์ฟ",
+      "thaiPhonetic": "เฮียร์ ยู โก นาว คัท อิท อิน แฮฟ",
       "audio": "audio/dialogues/03-preschool/006-classroom-things/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "I'm done with the glue. Do you want it?",
       "thai": "เราใช้กาวเสร็จแล้ว เธออยากใช้ไหม",
-      "thaiPhonetic": "แอม ดัน วิธ เดอะ กลู ดู ยู วอนท์ อิท",
+      "thaiPhonetic": "ไอม์ ดัน วิธ เดอะ กลู ดู ยู วานท์ อิท",
       "audio": "audio/dialogues/03-preschool/006-classroom-things/turn-5.mp3"
     },
     {
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Now write your name on the card.",
       "thai": "ทีนี้เขียนชื่อตัวเองบนการ์ดนะ",
-      "thaiPhonetic": "นาว ไรท์ ยัวร์ เนม ออน เดอะ คาร์ด",
+      "thaiPhonetic": "นาว ไรท์ ยัวร์ เนม อาน เดอะ คาร์ด",
       "audio": "audio/dialogues/03-preschool/006-classroom-things/turn-7.mp3"
     },
     {
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "Can I borrow a pencil?",
       "thai": "ขอยืมดินสอหน่อยได้ไหม",
-      "thaiPhonetic": "แคน-ไอ-บอ-โร่ว-อะ-เพ็น-ซิล",
+      "thaiPhonetic": "แคน-ไอ-บา-โร่ว-อะ-เพ็น-ซิล",
       "acceptedAnswers": [
         "a pencil",
         "pencil please"
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "Here's my pencil. Your card is so pretty!",
       "thai": "นี่ดินสอของเรา การ์ดของเธอสวยมากเลย",
-      "thaiPhonetic": "เฮียร์ส มาย เพ็น-ซิล ยัวร์ คาร์ด อิซ โซ พริท-ตี้",
+      "thaiPhonetic": "เฮียร์ส มาย เพ็น-ซิล ยัวร์ คาร์ด อิซ โซ พริ-ดี้",
       "audio": "audio/dialogues/03-preschool/006-classroom-things/turn-9.mp3"
     }
   ]

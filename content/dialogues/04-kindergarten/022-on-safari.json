@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "The ostrich has wings, but it cannot fly.",
       "thai": "นกกระจอกเทศมีปีก แต่บินไม่ได้",
-      "thaiPhonetic": "ดิ-ออส-ทริช-แฮส-วิงส์-บัท-อิท-แคน-น็อท-ฟลาย",
+      "thaiPhonetic": "ดิ-อาส-ทริช-แฮส-วิงส์-บัท-อิท-แคน-นาท-ฟลาย",
       "acceptedAnswers": [
         "ostrich",
         "the ostrich cannot fly",
@@ -34,14 +34,14 @@
       "id": "turn-3",
       "text": "Shh, a baby lion is resting under the tree. Listen!",
       "thai": "ชู่ว ลูกสิงโตนอนพักอยู่ใต้ต้นไม้ ฟังสิจ๊ะ",
-      "thaiPhonetic": "ชู่ว อะ เบ-บี้ ไล-เอิ่น อิซ เรส-ติ้ง อัน-เด้อร์ เดอะ ทรี ลิส-เซ่น"
+      "thaiPhonetic": "ชู่ว อะ เบ-บี้ ไล-เอิ่น อิซ เรส-ติ้ง อัน-เด้อร์ เดอะ ทรี ลิ-เซิ่น"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "The cub is small, but it roars loudly.",
       "thai": "ลูกสิงโตตัวเล็ก แต่คำรามเสียงดัง",
-      "thaiPhonetic": "เดอะ-คับ-อิซ-สมอล-บัท-อิท-รอร์ส-ลาวด์-ลี่",
+      "thaiPhonetic": "เดอะ-คับ-อิซ-สมอล-บัท-อิท-รอร์ส-เลาด์-ลี่",
       "acceptedAnswers": [
         "cub",
         "the cub roars",
@@ -56,7 +56,7 @@
       "id": "turn-5",
       "text": "Now look at the elephant by the water. What does it use to drink?",
       "thai": "ทีนี้ดูช้างที่ริมน้ำสิ มันใช้อะไรดื่มน้ำ",
-      "thaiPhonetic": "นาว ลุค แอท เดอะ เอ-ละ-เฟิ่นท์ บาย เดอะ วอ-เท่อร์ วัท ดัส อิท ยูส ทู ดริงค์"
+      "thaiPhonetic": "นาว ลุค แอท เดอะ เอ-ละ-เฟิ่นท์ บาย เดอะ วอ-เด้อร์ วัท ดัส อิท ยูส ทู ดริงค์"
     },
     {
       "kind": "learner",
@@ -84,7 +84,7 @@
       "id": "turn-8",
       "text": "The buffalo is big, but it is gentle.",
       "thai": "ควายตัวใหญ่ แต่มันใจดี",
-      "thaiPhonetic": "เดอะ-บัฟ-ฟะ-โล-อิซ-บิก-บัท-อิท-อิซ-เจ็น-เทิ่ล",
+      "thaiPhonetic": "เดอะ-บัฟ-ฟะ-โล-อิซ-บิ๊ก-บัท-อิท-อิซ-เจ็น-เทิ่ล",
       "acceptedAnswers": [
         "buffalo",
         "they are buffalo",

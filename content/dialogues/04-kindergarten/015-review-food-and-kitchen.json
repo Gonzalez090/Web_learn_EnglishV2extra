@@ -30,14 +30,14 @@
       "id": "turn-3",
       "text": "Pizza! What do you want on top?",
       "thai": "พิซซ่า อยากใส่อะไรข้างบนดี",
-      "thaiPhonetic": "พีท-ซ่า วัท ดู ยู วอนท์ ออน ท็อป"
+      "thaiPhonetic": "พีท-ซ่า วัท ดู ยู วานท์ อาน ทาพ"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I want ham because it is salty and good.",
       "thai": "ฉันอยากกินแฮม เพราะมันเค็มอร่อย",
-      "thaiPhonetic": "ไอ-วอนท์-แฮม-บี-คอส-อิท-อิซ-ซอล-ตี้-แอนด์-กู๊ด",
+      "thaiPhonetic": "ไอ-วานท์-แฮม-บี-คอส-อิท-อิซ-ซอล-ตี้-แอนด์-กู๊ด",
       "acceptedAnswers": [
         "i want ham",
         "ham please",

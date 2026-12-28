@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "Under bed!",
       "thai": "ใต้เตียง",
-      "thaiPhonetic": "อัน-เด้อร์ เบด",
+      "thaiPhonetic": "อัน-เด้อร์ เบ็ด",
       "acceptedAnswers": [
         "under the bed",
         "it's under the bed"
@@ -73,7 +73,7 @@
       "id": "turn-7",
       "text": "We found everything! Good job!",
       "thai": "เราหาเจอครบแล้ว เก่งมาก",
-      "thaiPhonetic": "วี ฟาวนด์ เอฟ-รี่-ธิง กู๊ด จ็อบ",
+      "thaiPhonetic": "วี ฟาวนด์ เอฟ-วรี-ธิง กู๊ด จาบ",
       "audio": "audio/dialogues/02-toddler/018-where-is-it/turn-7.mp3"
     }
   ]

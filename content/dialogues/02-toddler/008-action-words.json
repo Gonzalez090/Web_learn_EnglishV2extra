@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "I have the ball. What should I do?",
       "thai": "พี่มีลูกบอล พี่ควรทำอะไรดี",
-      "thaiPhonetic": "อาย แฮฟว์ เดอะ บอล วัท ชู้ด อาย ดู",
+      "thaiPhonetic": "ไอ แฮฟ เดอะ บอล วัท ชูด ไอ ดู",
       "audio": "audio/dialogues/02-toddler/008-action-words/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "Kick!",
       "thai": "เตะ",
-      "thaiPhonetic": "คิก",
+      "thaiPhonetic": "คิค",
       "acceptedAnswers": [
         "kick it",
         "throw",
@@ -34,7 +34,7 @@
       "id": "turn-3",
       "text": "This box is heavy. Push or pull?",
       "thai": "กล่องนี้หนัก ดันหรือดึงดี",
-      "thaiPhonetic": "ดิส บากซ์ อิซ เฮ-วี่ พุช ออร์ พูล",
+      "thaiPhonetic": "ดิส บากซ์ อิซ เฮฟ-วี่ พุช ออร์ พูล",
       "audio": "audio/dialogues/02-toddler/008-action-words/turn-3.mp3"
     },
     {
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Good job!",
       "thai": "เก่งมาก",
-      "thaiPhonetic": "กู๊ด จ็อบ",
+      "thaiPhonetic": "กู๊ด จาบ",
       "audio": "audio/dialogues/02-toddler/008-action-words/turn-7.mp3"
     }
   ]

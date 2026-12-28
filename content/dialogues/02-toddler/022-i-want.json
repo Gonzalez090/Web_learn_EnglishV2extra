@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Snack time! What would you like?",
       "thai": "ได้เวลากินขนมแล้ว อยากได้อะไรจ๊ะ",
-      "thaiPhonetic": "สแน็ก ไทม์ วัท วู้ด ยู ไลค์",
+      "thaiPhonetic": "สแน็ค ไทม์ วัท วูด ยู ไลค์",
       "audio": "audio/dialogues/02-toddler/022-i-want/turn-1.mp3"
     },
     {
@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I want juice.",
       "thai": "หนูอยากได้น้ำผลไม้",
-      "thaiPhonetic": "อาย วานท์ จูส",
+      "thaiPhonetic": "ไอ วานท์ จูส",
       "acceptedAnswers": [
         "i want juice please",
         "juice please"
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "Red crayon!",
       "thai": "สีเทียนสีแดง",
-      "thaiPhonetic": "เร้ด เคร-ยาน",
+      "thaiPhonetic": "เร็ด เคร-ยาน",
       "acceptedAnswers": [
         "the red crayon",
         "crayon"
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Here's your red crayon. Have fun!",
       "thai": "นี่สีเทียนสีแดงจ้ะ สนุกนะ",
-      "thaiPhonetic": "เฮียร์ส ยัวร์ เร้ด เคร-ยาน แฮฟว์ ฟัน",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ เร็ด เคร-ยาน แฮฟ ฟัน",
       "audio": "audio/dialogues/02-toddler/022-i-want/turn-7.mp3"
     }
   ]

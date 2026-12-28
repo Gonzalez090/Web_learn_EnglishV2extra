@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "The robe is long, but it is not heavy.",
       "thai": "เสื้อคลุมยาว แต่ไม่หนัก",
-      "thaiPhonetic": "เดอะ-โรบ-อิซ-ลอง-บัท-อิท-อิซ-น็อท-เฮฟ-วี่",
+      "thaiPhonetic": "เดอะ-โรบ-อิซ-ลอง-บัท-อิท-อิซ-นาท-เฮฟ-วี่",
       "acceptedAnswers": [
         "robe",
         "the robe is not heavy",
@@ -75,14 +75,14 @@
       "id": "turn-7",
       "text": "The duke gives you a tiny bottle. Smell it!",
       "thai": "ท่านดยุกให้ขวดเล็กๆ กับหนู ลองดมสิจ๊ะ",
-      "thaiPhonetic": "เดอะ ดูค กิฟว์ส ยู อะ ไท-นี่ บ็อท-เทิ่ล สเมล อิท"
+      "thaiPhonetic": "เดอะ ดูค กิฟส์ ยู อะ ไท-นี่ บา-เดิ้ล สเมล อิท"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "The bottle is tiny, but the perfume smells strong.",
       "thai": "ขวดเล็กนิดเดียว แต่น้ำหอมกลิ่นแรง",
-      "thaiPhonetic": "เดอะ-บ็อท-เทิ่ล-อิซ-ไท-นี่-บัท-เดอะ-เพอร์-ฟิวม์-สเมลส์-สตรอง",
+      "thaiPhonetic": "เดอะ-บา-เดิ้ล-อิซ-ไท-นี่-บัท-เดอะ-เพอร์-ฟิวม์-สเมลส์-สตรอง",
       "acceptedAnswers": [
         "perfume",
         "it is perfume",

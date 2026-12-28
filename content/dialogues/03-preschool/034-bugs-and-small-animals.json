@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "An ant can carry food.",
       "thai": "มดแบกอาหารได้",
-      "thaiPhonetic": "แอน-แอนท์-แคน-แคร์-รี่-ฟูด",
+      "thaiPhonetic": "แอน-แอนท์-แคน-แค-รี่-ฟูด",
       "acceptedAnswers": [
         "an ant",
         "ants can carry food",
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "A grasshopper can jump far.",
       "thai": "ตั๊กแตนกระโดดได้ไกล",
-      "thaiPhonetic": "อะ-กราส-ฮ็อพ-เพ่อร์-แคน-จัมพ์-ฟาร์",
+      "thaiPhonetic": "อะ-แกรส-ฮาพ-เพ่อร์-แคน-จัมพ์-ฟาร์",
       "acceptedAnswers": [
         "a grasshopper",
         "grasshopper"
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "A mosquito can bite you.",
       "thai": "ยุงกัดเราได้",
-      "thaiPhonetic": "อะ-มอส-กี-โต้-แคน-ไบท์-ยู",
+      "thaiPhonetic": "อะ-เมอะ-สกี-โต้-แคน-ไบท์-ยู",
       "acceptedAnswers": [
         "a mosquito",
         "mosquito"

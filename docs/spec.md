@@ -186,7 +186,8 @@ Spec หลักของโปรเจกต์ — แก้ไขได้�
 - ความคืบหน้าของผู้ใช้เดิมต้องย้ายตามให้ครบ (ทำ migration script และทดสอบก่อนใช้จริง)
 
 ## ข้อมูลคำศัพท์ (ต่อคำ)
-id, word, partOfSpeech, thaiMeaning, thaiPhonetic (คำอ่านภาษาไทย), ipa,
+id, word, partOfSpeech, thaiMeaning, thaiPhonetic (คำอ่านภาษาไทย — ตามเสียงอเมริกันที่เว็บพูด/IPA ของการ์ด: hot ฮาท · mom มาม · on อาน · new นู ·
+  คำเดียวกันเขียนแบบเดียวทั้งเว็บ (การ์ด ประโยค บทสนทนา) · คำที่อ่านตามบริบทดูจากประโยค เช่น the ดิ/เดอะ · read · bow), ipa,
 exampleSentence (ประโยคยาวที่มีบริบท) + คำแปล, substitutes (คำที่ใช้แทนได้ในบริบทนั้น),
 usage ("active" | "passive"),
 voice ("male" | "female") — เสียงที่ตรงกับความหมายของคำหรือภาพ,

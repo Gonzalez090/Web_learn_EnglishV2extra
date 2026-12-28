@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Get your socks, please. Where are they?",
       "thai": "ไปหยิบถุงเท้ามานะ อยู่ไหนจ๊ะ",
-      "thaiPhonetic": "เก็ท ยัวร์ ซ็อคส์ พลีส แวร์ อาร์ เดย์",
+      "thaiPhonetic": "เก็ท ยัวร์ ซากส์ พลีส แวร์ อาร์ เดย์",
       "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-1.mp3"
     },
     {
@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "Where are my socks? In the drawer.",
       "thai": "ถุงเท้าฉันอยู่ไหน อยู่ในลิ้นชัก",
-      "thaiPhonetic": "แวร์-อาร์-มาย-ซ็อคส์-อิน-เดอะ-ดรอว์-เออร์",
+      "thaiPhonetic": "แวร์-อาร์-มาย-ซากส์-อิน-เดอะ-ดรอว์-เออร์",
       "acceptedAnswers": [
         "in the drawer",
         "the drawer",
@@ -55,7 +55,7 @@
       "id": "turn-5",
       "text": "Silly kitty! And where's your ball?",
       "thai": "เหมียวขี้เล่นจัง แล้วบอลของหนูอยู่ไหน",
-      "thaiPhonetic": "ซิล-ลี่ คิท-ตี้ แอนด์ แวร์ส ยัวร์ บอล",
+      "thaiPhonetic": "ซิล-ลี่ คิ-ดี้ แอนด์ แวร์ส ยัวร์ บอล",
       "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-5.mp3"
     },
     {
@@ -63,7 +63,7 @@
       "id": "turn-6",
       "text": "My ball is in the toy box.",
       "thai": "บอลของฉันอยู่ในกล่องของเล่น",
-      "thaiPhonetic": "มาย-บอล-อิซ-อิน-เดอะ-ทอย-บ็อกซ์",
+      "thaiPhonetic": "มาย-บอล-อิซ-อิน-เดอะ-ทอย-บากซ์",
       "acceptedAnswers": [
         "in the toy box",
         "the toy box",
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Great. It's getting dark. Is your nightlight on?",
       "thai": "เยี่ยม เริ่มมืดแล้ว ไฟกลางคืนเปิดหรือยัง",
-      "thaiPhonetic": "เกรท อิทส์ เก็ท-ทิ่ง ดาร์ค อิซ ยัวร์ ไนท์-ไลท์ ออน",
+      "thaiPhonetic": "เกรท อิทส์ เก็ท-ทิ่ง ดาร์ค อิซ ยัวร์ ไนท์-ไลท์ อาน",
       "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-7.mp3"
     },
     {
@@ -85,7 +85,7 @@
       "id": "turn-8",
       "text": "The nightlight is on.",
       "thai": "ไฟกลางคืนเปิดอยู่",
-      "thaiPhonetic": "เดอะ-ไนท์-ไลท์-อิซ-ออน",
+      "thaiPhonetic": "เดอะ-ไนท์-ไลท์-อิซ-อาน",
       "acceptedAnswers": [
         "the nightlight",
         "nightlight is on"
@@ -98,7 +98,7 @@
       "id": "turn-9",
       "text": "Good night, sweetie!",
       "thai": "ฝันดีนะลูก",
-      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ที่",
+      "thaiPhonetic": "กู๊ด-ไนท์ สวี-ดี้",
       "audio": "audio/dialogues/03-preschool/027-in-my-bedroom/turn-9.mp3"
     }
   ]

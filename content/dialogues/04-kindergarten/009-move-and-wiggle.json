@@ -38,7 +38,7 @@
       "id": "turn-4",
       "text": "I do yoga, then I feel calm.",
       "thai": "ฉันเล่นโยคะ แล้วก็รู้สึกสงบ",
-      "thaiPhonetic": "ไอ-ดู-โย-ก้า-เด็น-ไอ-ฟีล-คาล์ม",
+      "thaiPhonetic": "ไอ-ดู-โย-ก้า-เด็น-ไอ-ฟีล-คาม",
       "acceptedAnswers": [
         "i do yoga",
         "we do yoga",
@@ -58,7 +58,7 @@
       "id": "turn-6",
       "text": "I zigzag around the cones, then I stop.",
       "thai": "ฉันวิ่งซิกแซกรอบกรวย แล้วก็หยุด",
-      "thaiPhonetic": "ไอ-ซิก-แซก-อะ-ราวด์-เดอะ-โคนส์-เด็น-ไอ-สต็อพ",
+      "thaiPhonetic": "ไอ-ซิก-แซก-อะ-ราวนด์-เดอะ-โคนส์-เด็น-ไอ-สตาพ",
       "acceptedAnswers": [
         "i zigzag around the cones",
         "zigzag around the cones",
@@ -72,14 +72,14 @@
       "id": "turn-7",
       "text": "Wow, there's a zip line on the hill!",
       "thai": "ว้าว บนเนินมีซิปไลน์ด้วย",
-      "thaiPhonetic": "ว้าว แดร์ส อะ ซิพ-ไลน์ ออน เดอะ ฮิลล์"
+      "thaiPhonetic": "ว้าว แดร์ส อะ ซิพ-ไลน์ อาน เดอะ ฮิลล์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "I hold on tight, then I ride the zip line.",
       "thai": "ฉันจับแน่นๆ แล้วก็เล่นซิปไลน์",
-      "thaiPhonetic": "ไอ-โฮลด์-ออน-ไทท์-เด็น-ไอ-ไรด์-เดอะ-ซิพ-ไลน์",
+      "thaiPhonetic": "ไอ-โฮลด์-อาน-ไทท์-เด็น-ไอ-ไรด์-เดอะ-ซิพ-ไลน์",
       "acceptedAnswers": [
         "i ride the zip line",
         "ride the zip line"

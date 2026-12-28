@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Welcome! Do you want to see my pets? This is my hamster. Look, he's running!",
       "thai": "ยินดีต้อนรับ อยากดูสัตว์เลี้ยงของเราไหม นี่หนูแฮมสเตอร์ของเรา ดูสิ มันกำลังวิ่ง",
-      "thaiPhonetic": "เวล-เคิ่ม ดู ยู วอนท์ ทู ซี มาย เพ็ทส์ ดิส อิซ มาย แฮม-สเต้อร์ ลุค ฮีส์ รัน-นิ่ง",
+      "thaiPhonetic": "เวล-เคิ่ม ดู ยู วานท์ ทู ซี มาย เพ็ทส์ ดิส อิซ มาย แฮม-สเต้อร์ ลุค ฮีส์ รัน-นิ่ง",
       "audio": "audio/dialogues/03-preschool/033-pets/turn-1.mp3"
     },
     {
@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "A hamster can run on a wheel.",
       "thai": "หนูแฮมสเตอร์วิ่งบนวงล้อได้",
-      "thaiPhonetic": "อะ-แฮม-สเต้อร์-แคน-รัน-ออน-อะ-วีล",
+      "thaiPhonetic": "อะ-แฮม-สเต้อร์-แคน-รัน-อาน-อะ-วีล",
       "acceptedAnswers": [
         "a hamster",
         "hamster"
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "And this is my parrot, Kiwi. Say hello, Kiwi!",
       "thai": "แล้วนี่นกแก้วของเรา ชื่อกีวี่ ทักทายสิ กีวี่",
-      "thaiPhonetic": "แอนด์ ดิส อิซ มาย แพร์-ร็อท กี-วี่ เซย์ เฮล-โล่ว กี-วี่",
+      "thaiPhonetic": "แอนด์ ดิส อิซ มาย แพร์-เริท คี-วี่ เซย์ เฮล-โล่ว คี-วี่",
       "audio": "audio/dialogues/03-preschool/033-pets/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "A parrot can talk.",
       "thai": "นกแก้วพูดได้",
-      "thaiPhonetic": "อะ-แพร์-ร็อท-แคน-ทอล์ค",
+      "thaiPhonetic": "อะ-แพร์-เริท-แคน-ทอล์ค",
       "acceptedAnswers": [
         "a parrot",
         "parrot"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Ha ha! Where should Kiwi go now?",
       "thai": "ฮ่าๆ ทีนี้กีวี่ควรไปอยู่ไหนดี",
-      "thaiPhonetic": "ฮา ฮา แวร์ ชูด กี-วี่ โก นาว",
+      "thaiPhonetic": "ฮา ฮา แวร์ ชูด คี-วี่ โก นาว",
       "audio": "audio/dialogues/03-preschool/033-pets/turn-5.mp3"
     },
     {

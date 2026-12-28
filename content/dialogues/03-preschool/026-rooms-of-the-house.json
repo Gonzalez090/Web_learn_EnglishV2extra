@@ -35,7 +35,7 @@
       "id": "turn-3",
       "text": "You found me! Max is not in the house. Let's check where the car is.",
       "thai": "เจอพ่อแล้ว แม็กซ์ไม่ได้อยู่ในบ้าน ไปดูที่ที่รถจอดอยู่กัน",
-      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ น็อท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ",
+      "thaiPhonetic": "ยู ฟาวนด์ มี แม็กซ์ อิซ นาท อิน เดอะ เฮาส์ เล็ทส์ เช็ค แวร์ เดอะ คาร์ อิซ",
       "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-3.mp3"
     },
     {
@@ -87,7 +87,7 @@
       "id": "turn-8",
       "text": "The cat is on the roof!",
       "thai": "แมวอยู่บนหลังคา",
-      "thaiPhonetic": "เดอะ-แคท-อิซ-ออน-เดอะ-รูฟ",
+      "thaiPhonetic": "เดอะ-แคท-อิซ-อาน-เดอะ-รูฟ",
       "acceptedAnswers": [
         "on the roof",
         "the roof",
@@ -101,7 +101,7 @@
       "id": "turn-9",
       "text": "Silly cat! Come down, kitty!",
       "thai": "แมวขี้เล่นจัง ลงมาเร็ว เหมียว",
-      "thaiPhonetic": "ซิล-ลี่ แคท คัม ดาวน์ คิท-ตี้",
+      "thaiPhonetic": "ซิล-ลี่ แคท คัม ดาวน์ คิ-ดี้",
       "audio": "audio/dialogues/03-preschool/026-rooms-of-the-house/turn-9.mp3"
     }
   ]

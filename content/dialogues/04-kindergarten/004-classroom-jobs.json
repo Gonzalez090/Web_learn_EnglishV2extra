@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Let's look at the job chart. What is your job today?",
       "thai": "มาดูตารางหน้าที่กัน วันนี้หนูมีหน้าที่อะไรจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ จ็อบ ชาร์ท วัท อิซ ยัวร์ จ็อบ ทู-เดย์"
+      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ จาบ ชาร์ท วัท อิซ ยัวร์ จาบ ทู-เดย์"
     },
     {
       "kind": "learner",
@@ -31,7 +31,7 @@
       "id": "turn-3",
       "text": "Amy doesn't have any glue. Can you help her?",
       "thai": "เอมี่ไม่มีกาว หนูช่วยเธอได้ไหมจ๊ะ",
-      "thaiPhonetic": "เอ-มี่ ดัซ-เซินท์ แฮฟ เอ-นี่ กลู แคน ยู เฮลพ์ เฮอร์"
+      "thaiPhonetic": "เอ-มี่ ดัส-เซินท์ แฮฟ เอ-นี่ กลู แคน ยู เฮลพ์ เฮอร์"
     },
     {
       "kind": "learner",
@@ -80,7 +80,7 @@
       "id": "turn-8",
       "text": "I read the label and put the blocks away.",
       "thai": "ฉันอ่านป้ายแล้วเก็บบล็อกเข้าที่",
-      "thaiPhonetic": "ไอ-รีด-เดอะ-เล-เบิ้ล-แอนด์-พุท-เดอะ-บล็อคส์-อะ-เวย์",
+      "thaiPhonetic": "ไอ-รีด-เดอะ-เล-เบิ้ล-แอนด์-พุท-เดอะ-บลากส์-อะ-เวย์",
       "acceptedAnswers": [
         "i read the label",
         "read the label",

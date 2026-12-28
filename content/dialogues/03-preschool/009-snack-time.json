@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "Can you open the lid?",
       "thai": "ช่วยเปิดฝาให้หน่อยได้ไหม",
-      "thaiPhonetic": "แคน-ยู-โอ-เพ่น-เดอะ-ลิด",
+      "thaiPhonetic": "แคน-ยู-โอ-เพิ่น-เดอะ-ลิด",
       "acceptedAnswers": [
         "open the lid",
         "the lid please"
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "There you go! Do you want something to drink?",
       "thai": "เปิดแล้วจ้ะ อยากดื่มอะไรไหม",
-      "thaiPhonetic": "แดร์ ยู โก ดู ยู วอนท์ ซัม-ธิง ทู ดริงค์",
+      "thaiPhonetic": "แดร์ ยู โก ดู ยู วานท์ ซัม-ธิง ทู ดริงค์",
       "audio": "audio/dialogues/03-preschool/009-snack-time/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "Can you pass the cup?",
       "thai": "ช่วยส่งแก้วให้หน่อยได้ไหม",
-      "thaiPhonetic": "แคน-ยู-พาส-เดอะ-คัพ",
+      "thaiPhonetic": "แคน-ยู-แพส-เดอะ-คัพ",
       "acceptedAnswers": [
         "pass the cup"
       ],

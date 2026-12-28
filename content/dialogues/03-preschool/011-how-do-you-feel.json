@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Hi, sweetie! You look sad. What's wrong?",
       "thai": "สวัสดีจ้ะลูก ดูเศร้าจัง เป็นอะไรไปจ๊ะ",
-      "thaiPhonetic": "ไฮ สวี-ที่ ยู ลุค แซด วัทส์ รอง",
+      "thaiPhonetic": "ไฮ สวี-ดี้ ยู ลุค แซด วัทส์ รอง",
       "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "I feel upset because it broke.",
       "thai": "ฉันเสียใจเพราะมันพัง",
-      "thaiPhonetic": "ไอ-ฟีล-อัพ-เซ็ท-บิ-คอส-อิท-โบรค",
+      "thaiPhonetic": "ไอ-ฟีล-อัพ-เซ็ท-บี-คอส-อิท-โบรค",
       "acceptedAnswers": [
         "i feel upset",
         "i'm upset",
@@ -34,7 +34,7 @@
       "id": "turn-3",
       "text": "Oh no, your toy car broke? We can fix it later. Look, it's raining all day.",
       "thai": "แย่จัง รถของเล่นพังเหรอ เดี๋ยวเราซ่อมกันนะ ดูสิ ฝนตกทั้งวันเลย",
-      "thaiPhonetic": "โอ โน ยัวร์ ทอย คาร์ โบรค วี แคน ฟิกซ์ อิท เล-เท่อร์ ลุค อิทส์ เรน-นิ่ง ออล เดย์",
+      "thaiPhonetic": "โอ โน ยัวร์ ทอย คาร์ โบรค วี แคน ฟิกซ์ อิท เล-เด้อร์ ลุค อิทส์ เรน-นิ่ง ออล เดย์",
       "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-3.mp3"
     },
     {
@@ -42,7 +42,7 @@
       "id": "turn-4",
       "text": "I feel bored because it's raining.",
       "thai": "ฉันเบื่อเพราะฝนตก",
-      "thaiPhonetic": "ไอ-ฟีล-บอร์ด-บิ-คอส-อิทส์-เรน-นิ่ง",
+      "thaiPhonetic": "ไอ-ฟีล-บอร์ด-บี-คอส-อิทส์-เรน-นิ่ง",
       "acceptedAnswers": [
         "i feel bored",
         "i'm bored",
@@ -56,7 +56,7 @@
       "id": "turn-5",
       "text": "I know. Listen, the doorbell!",
       "thai": "แม่รู้จ้ะ ฟังสิ กริ่งดัง",
-      "thaiPhonetic": "ไอ โน ลิส-เซ่น เดอะ ดอร์-เบล",
+      "thaiPhonetic": "ไอ โน ลิ-เซิ่น เดอะ ดอร์-เบลล์",
       "audio": "audio/dialogues/03-preschool/011-how-do-you-feel/turn-5.mp3"
     },
     {
@@ -73,7 +73,7 @@
       "id": "turn-7",
       "text": "I'm glad you came.",
       "thai": "ดีใจจังที่เธอมา",
-      "thaiPhonetic": "แอม-แกลด-ยู-เคม",
+      "thaiPhonetic": "ไอม์-แกลด-ยู-เคม",
       "acceptedAnswers": [
         "i'm glad",
         "glad you came",

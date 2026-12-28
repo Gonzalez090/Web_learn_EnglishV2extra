@@ -33,14 +33,14 @@
       "id": "turn-3",
       "text": "This hill is hard to climb. Why do you walk so slowly?",
       "thai": "เนินนี้ปีนยากจัง ทำไมหนูเดินช้าจังจ๊ะ",
-      "thaiPhonetic": "ดิส ฮิลล์ อิซ ฮาร์ด ทู ไคลม์ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
+      "thaiPhonetic": "ดิส ฮิลล์ อิซ ฮาร์ด ทู ไคลมบ์ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I walk slowly because the hill is steep.",
       "thai": "ฉันเดินช้าๆ เพราะเนินชัน",
-      "thaiPhonetic": "ไอ-วอล์ค-สโล-ลี่-บี-คอส-เดอะ-ฮิล-อิซ-สตีพ",
+      "thaiPhonetic": "ไอ-วอล์ค-สโลว์-ลี่-บี-คอส-เดอะ-ฮิลล์-อิซ-สตีพ",
       "acceptedAnswers": [
         "steep",
         "it is steep",

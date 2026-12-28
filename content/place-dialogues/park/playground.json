@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Hi! Do you want to play with me?",
       "thai": "หวัดดี มาเล่นด้วยกันไหม",
-      "thaiPhonetic": "ไฮ ดู ยู วอนท์ ทู เพลย์ วิธ มี",
+      "thaiPhonetic": "ไฮ ดู ยู วานท์ ทู เพลย์ วิธ มี",
       "audio": "audio/places/park/playground/turn-1.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Okay, you're it! Phew, I'm tired now. What's next?",
       "thai": "ได้เลย เธอเป็นคนไล่นะ เฮ้อ เหนื่อยแล้ว ทำอะไรต่อดี",
-      "thaiPhonetic": "โอ-เค ยัวร์ อิท ฟิว แอม ไท-เอิร์ด นาว วัทส์ เน็กซ์",
+      "thaiPhonetic": "โอ-เค ยัวร์ อิท ฟิว ไอม์ ไท-เอิร์ด นาว วัทส์ เน็กซ์",
       "audio": "audio/places/park/playground/turn-3.mp3"
     },
     {
@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "I'm going to climb the jungle gym.",
       "thai": "ฉันจะปีนเครื่องเล่นปีนป่าย",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-จัง-เกิ้ล-จิม",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-จัง-เกิ้ล-จิม",
       "acceptedAnswers": [
         "climb the jungle gym",
         "the jungle gym",
@@ -55,7 +55,7 @@
       "id": "turn-5",
       "text": "Me too! Look, I have a bubble wand.",
       "thai": "ฉันด้วย ดูสิ ฉันมีที่เป่าฟองด้วย",
-      "thaiPhonetic": "มี ทู ลุค ไอ แฮฟ อะ บับ-เบิ้ล วอนด์",
+      "thaiPhonetic": "มี ทู ลุค ไอ แฮฟ อะ บับ-เบิ้ล วานด์",
       "audio": "audio/places/park/playground/turn-5.mp3"
     },
     {
@@ -76,7 +76,7 @@
       "id": "turn-7",
       "text": "Pop, pop! Now let's race to the slide. Ready, go! Oh, you got there first!",
       "thai": "ป๊อป ป๊อป ทีนี้มาวิ่งแข่งไปที่สไลเดอร์กัน พร้อม ไป อ้าว เธอถึงก่อน",
-      "thaiPhonetic": "ป็อป ป็อป นาว เล็ทส์ เรซ ทู เดอะ สไลด์ เร็ด-ดี้ โก โอ ยู ก็อท แดร์ เฟิร์สท์",
+      "thaiPhonetic": "พาพ พาพ นาว เล็ทส์ เรซ ทู เดอะ สไลด์ เร็ด-ดี้ โก โอ ยู กาท แดร์ เฟิร์สท์",
       "audio": "audio/places/park/playground/turn-7.mp3"
     },
     {

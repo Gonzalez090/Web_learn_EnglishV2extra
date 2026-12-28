@@ -18,7 +18,7 @@
       "id": "turn-2",
       "text": "It is freezing, so frost covers the grass.",
       "thai": "อากาศหนาวจัด น้ำค้างแข็งเลยเกาะหญ้า",
-      "thaiPhonetic": "อิท-อิซ-ฟรีซ-ซิ่ง-โซ-ฟรอสท์-คัฟ-เว่อร์ส-เดอะ-กราส",
+      "thaiPhonetic": "อิท-อิซ-ฟรีซ-ซิ่ง-โซ-ฟรอสท์-คัฟ-เว่อร์ส-เดอะ-แกรส",
       "acceptedAnswers": [
         "frost",
         "it is frost",
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Now it is raining a little. Do we have to go inside?",
       "thai": "ทีนี้ฝนตกนิดหน่อยแล้ว เราต้องเข้าบ้านไหม",
-      "thaiPhonetic": "นาว อิท อิซ เรน-นิ่ง อะ ลิท-เทิ่ล ดู วี แฮฟ ทู โก อิน-ไซด์"
+      "thaiPhonetic": "นาว อิท อิซ เรน-นิ่ง อะ ลิ-เดิ้ล ดู วี แฮฟ ทู โก อิน-ไซด์"
     },
     {
       "kind": "learner",
@@ -54,14 +54,14 @@
       "id": "turn-5",
       "text": "Careful on the path! Why do you walk so slowly?",
       "thai": "ระวังทางเดินนะ ทำไมเดินช้าจังล่ะ",
-      "thaiPhonetic": "แคร์-ฟุล ออน เดอะ พาธ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
+      "thaiPhonetic": "แคร์-ฟุล อาน เดอะ แพธ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "The path is slippery, so I walk carefully.",
       "thai": "ทางเดินลื่น ฉันเลยเดินระวังๆ",
-      "thaiPhonetic": "เดอะ-พาธ-อิซ-สลิพ-เพอะ-รี่-โซ-ไอ-วอล์ค-แคร์-ฟุล-ลี่",
+      "thaiPhonetic": "เดอะ-แพธ-อิซ-สลิพ-เพอะ-รี่-โซ-ไอ-วอล์ค-แคร์-ฟุล-ลี่",
       "acceptedAnswers": [
         "the path is slippery",
         "it is slippery",
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Look at the trees moving. What makes them move?",
       "thai": "ดูต้นไม้ขยับไปมาสิ อะไรทำให้มันขยับ",
-      "thaiPhonetic": "ลุค แอท เดอะ ทรีส์ มู-วิ่ง วัท เมคส์ เดม มูฟ"
+      "thaiPhonetic": "ลุค แอท เดอะ ทรีส์ มู-วิ่ง วัท เมคส์ เด็ม มูฟ"
     },
     {
       "kind": "learner",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "That's right! Every day the garden has new weather.",
       "thai": "ถูกต้อง สวนของเรามีอากาศเปลี่ยนไปทุกวันเลย",
-      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี เดย์ เดอะ การ์-เดิ่น แฮส นิว เว็ด-เธ่อร์"
+      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี เดย์ เดอะ การ์-เดิ่น แฮส นู เว็ด-เธ่อร์"
     }
   ]
 }

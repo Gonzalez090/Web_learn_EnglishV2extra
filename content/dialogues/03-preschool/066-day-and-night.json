@@ -55,7 +55,7 @@
       "id": "turn-5",
       "text": "After lunch you get so sleepy!",
       "thai": "หลังกินข้าวกลางวันหนูง่วงมากเลย",
-      "thaiPhonetic": "อาฟ-เท่อร์ ลันช์ ยู เก็ท โซ สลี-ปี้",
+      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ยู เก็ท โซ สลี-ปี้",
       "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-5.mp3"
     },
     {
@@ -63,7 +63,7 @@
       "id": "turn-6",
       "text": "I nap in the afternoon.",
       "thai": "ฉันงีบตอนบ่าย",
-      "thaiPhonetic": "ไอ-แน็พ-อิน-ดิ-อาฟ-เท่อร์-นูน",
+      "thaiPhonetic": "ไอ-แนพ-อิน-ดิ-แอฟ-เท่อร์-นูน",
       "acceptedAnswers": [
         "nap in the afternoon",
         "in the afternoon",
@@ -98,7 +98,7 @@
       "id": "turn-9",
       "text": "Yes, it is. Good night, sweetie!",
       "thai": "ใช่จ้ะ ฝันดีนะลูก",
-      "thaiPhonetic": "เยส อิท อิซ กู๊ด-ไนท์ สวี-ที่",
+      "thaiPhonetic": "เยส อิท อิซ กู๊ด-ไนท์ สวี-ดี้",
       "audio": "audio/dialogues/03-preschool/066-day-and-night/turn-9.mp3"
     }
   ]

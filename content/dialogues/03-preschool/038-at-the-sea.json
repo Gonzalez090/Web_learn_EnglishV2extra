@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "Look! There is a pretty shell.",
       "thai": "ดูสิ มีเปลือกหอยสวยๆ",
-      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พริท-ตี้-เชลล์",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พริ-ดี้-เชลล์",
       "acceptedAnswers": [
         "a pretty shell",
         "a shell",
@@ -97,7 +97,7 @@
       "id": "turn-9",
       "text": "It's so big! Great job!",
       "thai": "ใหญ่มากเลย เก่งมาก",
-      "thaiPhonetic": "อิทส์ โซ บิ๊ก เกรท จ็อบ",
+      "thaiPhonetic": "อิทส์ โซ บิ๊ก เกรท จาบ",
       "audio": "audio/dialogues/03-preschool/038-at-the-sea/turn-9.mp3"
     }
   ]

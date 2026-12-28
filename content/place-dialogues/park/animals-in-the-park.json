@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Hi there! I'm Olivia. I run in this park every morning.",
       "thai": "สวัสดีจ้ะ พี่ชื่อโอลิเวีย พี่วิ่งในสวนนี้ทุกเช้า",
-      "thaiPhonetic": "ไฮ แดร์ แอม โอ-ลิ-เวีย ไอ รัน อิน ดิส พาร์ค เอฟ-วรี มอร์-นิ่ง",
+      "thaiPhonetic": "ไฮ แดร์ ไอม์ โอ-ลิ-เวีย ไอ รัน อิน ดิส พาร์ค เอฟ-วรี มอร์-นิ่ง",
       "audio": "audio/places/park/animals-in-the-park/turn-1.mp3"
     },
     {
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Yes, it's so fast! Now let's walk to the water.",
       "thai": "ใช่ มันเร็วมาก ทีนี้เดินไปที่น้ำกัน",
-      "thaiPhonetic": "เยส อิทส์ โซ ฟาสท์ นาว เล็ทส์ วอล์ค ทู เดอะ วอ-เท่อร์",
+      "thaiPhonetic": "เยส อิทส์ โซ แฟสท์ นาว เล็ทส์ วอล์ค ทู เดอะ วอ-เด้อร์",
       "audio": "audio/places/park/animals-in-the-park/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "Look! There is a pond.",
       "thai": "ดูสิ มีสระน้ำด้วย",
-      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พอนด์",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-พานด์",
       "acceptedAnswers": [
         "a pond",
         "pond"
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Do you see the ducks? And look, a green bug is jumping on the grass!",
       "thai": "เห็นเป็ดไหม แล้วดูสิ มีแมลงสีเขียวกระโดดอยู่บนหญ้า",
-      "thaiPhonetic": "ดู ยู ซี เดอะ ดั๊คส์ แอนด์ ลุค อะ กรีน บัก อิซ จัมพ์-ปิ้ง ออน เดอะ กราส",
+      "thaiPhonetic": "ดู ยู ซี เดอะ ดั๊คส์ แอนด์ ลุค อะ กรีน บัก อิซ จัมพ์-ปิ้ง อาน เดอะ แกรส",
       "audio": "audio/places/park/animals-in-the-park/turn-7.mp3"
     },
     {
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "A grasshopper can jump far.",
       "thai": "ตั๊กแตนกระโดดได้ไกล",
-      "thaiPhonetic": "อะ-กราส-ฮ็อพ-เพ่อร์-แคน-จัมพ์-ฟาร์",
+      "thaiPhonetic": "อะ-แกรส-ฮาพ-เพ่อร์-แคน-จัมพ์-ฟาร์",
       "acceptedAnswers": [
         "a grasshopper",
         "grasshopper"

@@ -76,14 +76,14 @@
       "id": "turn-7",
       "text": "Brr, it's cold by the water. What did we bring to drink?",
       "thai": "บรื๋อ ริมน้ำหนาวจัง เราเอาอะไรมาดื่มนะ",
-      "thaiPhonetic": "บรื๋อ อิทส์ โคลด์ บาย เดอะ วอ-เท่อร์ วัท ดิด วี บริง ทู ดริงค์"
+      "thaiPhonetic": "บรื๋อ อิทส์ โคลด์ บาย เดอะ วอ-เด้อร์ วัท ดิด วี บริง ทู ดริงค์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "I open the thermos, and then I drink hot cocoa.",
       "thai": "ฉันเปิดกระติก แล้วก็ดื่มโกโก้ร้อน",
-      "thaiPhonetic": "ไอ-โอ-เพ่น-เดอะ-เธอร์-มัส-แอนด์-เด็น-ไอ-ดริงค์-ฮอท-โค-โค่",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-เดอะ-เธอร์-มัส-แอนด์-เด็น-ไอ-ดริงค์-ฮาท-โค-โค่",
       "acceptedAnswers": [
         "thermos",
         "i open the thermos",
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "Yum, warm cocoa! Now let's watch the little boats go by.",
       "thai": "อร่อย โกโก้อุ่นๆ ทีนี้มาดูเรือเล็กแล่นผ่านกัน",
-      "thaiPhonetic": "ยัม วอร์ม โค-โค่ นาว เล็ทส์ ว็อช เดอะ ลิท-เทิ่ล โบทส์ โก บาย"
+      "thaiPhonetic": "ยัม วอร์ม โค-โค่ นาว เล็ทส์ วาช เดอะ ลิ-เดิ้ล โบทส์ โก บาย"
     }
   ]
 }

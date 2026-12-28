@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Look! Who's in the red truck?",
       "thai": "ดูสิ ใครอยู่ในรถสีแดงคันนั้น",
-      "thaiPhonetic": "ลุค ฮูส์ อิน เดอะ เร้ด ทรัค",
+      "thaiPhonetic": "ลุค ฮูส์ อิน เดอะ เร็ด ทรัค",
       "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-1.mp3"
     },
     {
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Right. Oh, look! Who's coming to say hi?",
       "thai": "ถูกต้อง โอ้ ดูสิ ใครมาทักทายเรา",
-      "thaiPhonetic": "ไรท์ โอ ลุค ฮูส์ คัม-มิ่ง ทู เซ ไฮ",
+      "thaiPhonetic": "ไรท์ โอ ลุค ฮูส์ คัม-มิ่ง ทู เซย์ ไฮ",
       "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-5.mp3"
     },
     {
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Say hi to your aunt!",
       "thai": "ทักทายคุณป้าสิลูก",
-      "thaiPhonetic": "เซ ไฮ ทู ยัวร์ แอนท์",
+      "thaiPhonetic": "เซย์ ไฮ ทู ยัวร์ แอนท์",
       "audio": "audio/dialogues/02-toddler/009-people-around-me/turn-7.mp3"
     }
   ]

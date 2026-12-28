@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Dinner is ready! Max, you're so noisy with your soup.",
       "thai": "ข้าวเย็นพร้อมแล้ว แม็กซ์ กินซุปเสียงดังจัง",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ แม็กซ์ ยัวร์ โซ นอย-ซี่ วิธ ยัวร์ ซุป",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ แม็กซ์ ยัวร์ โซ นอย-ซี่ วิธ ยัวร์ ซูพ",
       "audio": "audio/dialogues/03-preschool/089-table-manners/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "Please don't slurp your soup.",
       "thai": "อย่าซดซุปเสียงดังนะ",
-      "thaiPhonetic": "พลีส-โดนท์-สเลิร์พ-ยัวร์-ซุป",
+      "thaiPhonetic": "พลีส-โดนท์-สเลิร์พ-ยัวร์-ซูพ",
       "acceptedAnswers": [
         "don't slurp your soup",
         "please don't slurp",
@@ -35,7 +35,7 @@
       "id": "turn-3",
       "text": "Oops, sorry! Oh, my spoon is so full. The soup is going to fall!",
       "thai": "อุ๊บส์ ขอโทษ อ้าว ช้อนฉันเต็มเลย ซุปกำลังจะหกแล้ว",
-      "thaiPhonetic": "อุ๊พส์ ซา-รี่ โอ มาย สปูน อิซ โซ ฟูล เดอะ ซุป อิซ โก-อิ้ง ทู ฟอล",
+      "thaiPhonetic": "อุ๊พส์ ซา-รี่ โอ มาย สปูน อิซ โซ ฟูล เดอะ ซูพ อิซ โก-อิ้ง ทู ฟอล",
       "audio": "audio/dialogues/03-preschool/089-table-manners/turn-3.mp3"
     },
     {
@@ -56,7 +56,7 @@
       "id": "turn-5",
       "text": "Good job! Are you thirsty?",
       "thai": "เก่งมาก หิวน้ำไหมจ๊ะ",
-      "thaiPhonetic": "กู๊ด จ็อบ อาร์ ยู เธิร์ส-ตี้",
+      "thaiPhonetic": "กู๊ด จาบ อาร์ ยู เธิร์ส-ตี้",
       "audio": "audio/dialogues/03-preschool/089-table-manners/turn-5.mp3"
     },
     {
@@ -64,7 +64,7 @@
       "id": "turn-6",
       "text": "Excuse me, can I have water?",
       "thai": "ขอโทษนะ ขอน้ำหน่อยได้ไหม",
-      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-แคน-ไอ-แฮฟ-วอ-เท่อร์",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-แคน-ไอ-แฮฟ-วอ-เด้อร์",
       "acceptedAnswers": [
         "excuse me",
         "excuse me please"
@@ -98,7 +98,7 @@
       "id": "turn-9",
       "text": "Great job! You have good manners.",
       "thai": "เก่งมาก หนูมีมารยาทดีจังเลย",
-      "thaiPhonetic": "เกรท จ็อบ ยู แฮฟ กู๊ด แมน-เน่อร์ส",
+      "thaiPhonetic": "เกรท จาบ ยู แฮฟ กู๊ด แมน-เน่อร์ส",
       "audio": "audio/dialogues/03-preschool/089-table-manners/turn-9.mp3"
     }
   ]

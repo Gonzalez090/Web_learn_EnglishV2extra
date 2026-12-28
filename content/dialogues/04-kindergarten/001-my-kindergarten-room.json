@@ -12,14 +12,14 @@
       "id": "turn-1",
       "text": "Good morning! Welcome to your new classroom. Where does your bag go?",
       "thai": "อรุณสวัสดิ์จ้ะ ยินดีต้อนรับสู่ห้องเรียนใหม่ กระเป๋าของหนูเก็บไว้ที่ไหนจ๊ะ",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เวล-เคิ่ม ทู ยัวร์ นิว คลาส-รูม แวร์ ดัส ยัวร์ แบ็ก โก"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เวล-เคิ่ม ทู ยัวร์ นู แคลส-รูม แวร์ ดัส ยัวร์ แบ็ก โก"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "I open my cubby and put my bag in.",
       "thai": "ฉันเปิดช่องเก็บของแล้วใส่กระเป๋าเข้าไป",
-      "thaiPhonetic": "ไอ-โอ-เพ่น-มาย-คับ-บี้-แอนด์-พุท-มาย-แบ็ก-อิน",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-คับ-บี้-แอนด์-พุท-มาย-แบ็ก-อิน",
       "acceptedAnswers": [
         "i open my cubby",
         "put my bag in my cubby",
@@ -34,14 +34,14 @@
       "id": "turn-3",
       "text": "Good job! And what do you wear on your shirt?",
       "thai": "เก่งมากจ้ะ แล้วหนูติดอะไรไว้ที่เสื้อจ๊ะ",
-      "thaiPhonetic": "กู๊ด จ็อบ แอนด์ วัท ดู ยู แวร์ ออน ยัวร์ เชิ้ร์ต"
+      "thaiPhonetic": "กู๊ด จาบ แอนด์ วัท ดู ยู แวร์ อาน ยัวร์ เชิ้ร์ท"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "I wear my badge and say my name.",
       "thai": "ฉันติดป้ายชื่อแล้วบอกชื่อตัวเอง",
-      "thaiPhonetic": "ไอ-แวร์-มาย-แบดจ์-แอนด์-เซ-มาย-เนม",
+      "thaiPhonetic": "ไอ-แวร์-มาย-แบดจ์-แอนด์-เซย์-มาย-เนม",
       "acceptedAnswers": [
         "i wear my badge",
         "my badge",
@@ -55,14 +55,14 @@
       "id": "turn-5",
       "text": "Hi! We're in the same class again! Who is your buddy?",
       "thai": "หวัดดี เราได้อยู่ห้องเดียวกันอีกแล้ว บัดดี้ของเธอคือใครเหรอ",
-      "thaiPhonetic": "ไฮ เวียร์ อิน เดอะ เซม คลาส อะ-เกน ฮู อิซ ยัวร์ บั-ดี้"
+      "thaiPhonetic": "ไฮ เวียร์ อิน เดอะ เซม แคลส อะ-เกน ฮู อิซ ยัวร์ บัด-ดี้"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "Ben is my buddy, and we sit together.",
       "thai": "เบนเป็นบัดดี้ของฉัน และเรานั่งด้วยกัน",
-      "thaiPhonetic": "เบน-อิซ-มาย-บั-ดี้-แอนด์-วี-ซิท-ทู-เก็ด-เธ่อร์",
+      "thaiPhonetic": "เบน-อิซ-มาย-บัด-ดี้-แอนด์-วี-ซิท-ทู-เก็ด-เธ่อร์",
       "acceptedAnswers": [
         "ben is my buddy",
         "my buddy is ben"
@@ -81,7 +81,7 @@
       "id": "turn-8",
       "text": "I move the beads on the abacus and count.",
       "thai": "ฉันเลื่อนลูกปัดบนลูกคิดแล้วนับ",
-      "thaiPhonetic": "ไอ-มูฟ-เดอะ-บีดส์-ออน-ดิ-แอ-บะ-คัส-แอนด์-เคาท์",
+      "thaiPhonetic": "ไอ-มูฟ-เดอะ-บีดส์-อาน-ดิ-แอ-บะ-คัส-แอนด์-เคานท์",
       "acceptedAnswers": [
         "i move the beads on the abacus",
         "move the beads on the abacus",

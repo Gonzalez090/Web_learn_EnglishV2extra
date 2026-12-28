@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "I have a letter for Grandma. Where can we send it?",
       "thai": "แม่มีจดหมายถึงคุณยาย เราจะส่งที่ไหนได้",
-      "thaiPhonetic": "ไอ แฮฟ อะ เล็ท-เท่อร์ ฟอร์ แกรนด์-มา แวร์ แคน วี เซนด์ อิท",
+      "thaiPhonetic": "ไอ แฮฟ อะ เล็ท-เท่อร์ ฟอร์ แกรน-ม่า แวร์ แคน วี เซนด์ อิท",
       "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Now I'm hungry. I want some fresh bread.",
       "thai": "ตอนนี้พ่อหิวแล้ว อยากกินขนมปังสดๆ",
-      "thaiPhonetic": "นาว แอม ฮัง-กรี้ ไอ วอนท์ ซัม เฟรช เบรด",
+      "thaiPhonetic": "นาว ไอม์ ฮัง-กรี้ ไอ วานท์ ซัม เฟรช เบรด",
       "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-5.mp3"
     },
     {
@@ -75,7 +75,7 @@
       "id": "turn-7",
       "text": "Yum! What should we do now? Let's watch a movie!",
       "thai": "อร่อยจัง ทีนี้ทำอะไรดี ไปดูหนังกันเถอะ",
-      "thaiPhonetic": "ยัม วัท ชูด วี ดู นาว เล็ทส์ ว็อช อะ มู-วี่",
+      "thaiPhonetic": "ยัม วัท ชูด วี ดู นาว เล็ทส์ วาช อะ มู-วี่",
       "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-7.mp3"
     },
     {
@@ -96,7 +96,7 @@
       "id": "turn-9",
       "text": "Popcorn time!",
       "thai": "ได้เวลาป๊อปคอร์นแล้ว",
-      "thaiPhonetic": "ป๊อป-คอร์น ไทม์",
+      "thaiPhonetic": "พาพ-คอร์น ไทม์",
       "audio": "audio/dialogues/03-preschool/059-places-in-town/turn-9.mp3"
     }
   ]

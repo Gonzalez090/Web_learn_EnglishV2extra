@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "We're at the park! What do you want to do first?",
       "thai": "ถึงสวนแล้ว หนูอยากทำอะไรก่อนจ๊ะ",
-      "thaiPhonetic": "เวียร์ แอท เดอะ พาร์ค วัท ดู ยู วอนท์ ทู ดู เฟิร์สท์",
+      "thaiPhonetic": "เวียร์ แอท เดอะ พาร์ค วัท ดู ยู วานท์ ทู ดู เฟิร์สท์",
       "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-1.mp3"
     },
     {
@@ -20,7 +20,7 @@
       "id": "turn-2",
       "text": "I'm going to climb the monkey bars.",
       "thai": "ฉันจะปีนราวโหน",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-มัง-กี้-บาร์ส",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-ไคลมบ์-เดอะ-มัง-กี้-บาร์ส",
       "acceptedAnswers": [
         "climb the monkey bars",
         "the monkey bars",
@@ -34,7 +34,7 @@
       "id": "turn-3",
       "text": "Hold on tight! Oh, look. Leo is drawing squares with chalk.",
       "thai": "จับแน่นๆ นะ อ้าว ดูสิ ลีโอกำลังวาดช่องสี่เหลี่ยมด้วยชอล์ก",
-      "thaiPhonetic": "โฮลด์ ออน ไทท์ โอ ลุค ลี-โอ อิซ ดรอว์-อิ้ง สแควร์ส วิธ ชอค",
+      "thaiPhonetic": "โฮลด์ อาน ไทท์ โอ ลุค ลี-โอ อิซ ดรอ-อิ้ง สแควร์ส วิธ ชอค",
       "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-3.mp3"
     },
     {
@@ -42,7 +42,7 @@
       "id": "turn-4",
       "text": "I'm going to play hopscotch.",
       "thai": "ฉันจะเล่นกระโดดตาราง",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-เพลย์-ฮ็อพ-สก็อช",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-เพลย์-ฮาพ-สกาช",
       "acceptedAnswers": [
         "play hopscotch",
         "hopscotch"
@@ -55,7 +55,7 @@
       "id": "turn-5",
       "text": "Hop, hop, hop! Phew, I'm so hot now.",
       "thai": "กระโดด กระโดด กระโดด เฮ้อ ร้อนจังเลย",
-      "thaiPhonetic": "ฮ็อพ ฮ็อพ ฮ็อพ ฟิว แอม โซ ฮ็อท นาว",
+      "thaiPhonetic": "ฮาพ ฮาพ ฮาพ ฟิว ไอม์ โซ ฮาท นาว",
       "audio": "audio/dialogues/03-preschool/093-fun-at-the-park/turn-5.mp3"
     },
     {
@@ -63,7 +63,7 @@
       "id": "turn-6",
       "text": "I'm going to run through the sprinkler.",
       "thai": "ฉันจะวิ่งผ่านสปริงเกลอร์",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-รัน-ธรู-เดอะ-สปริง-เคล่อร์",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-รัน-ธรู-เดอะ-สปริง-เคล่อร์",
       "acceptedAnswers": [
         "run through the sprinkler",
         "the sprinkler",
@@ -85,7 +85,7 @@
       "id": "turn-8",
       "text": "I'm going to throw the frisbee.",
       "thai": "ฉันจะโยนจานร่อน",
-      "thaiPhonetic": "แอม-โก-อิ้ง-ทู-โธรว์-เดอะ-ฟริส-บี",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-โธรว์-เดอะ-ฟริส-บี",
       "acceptedAnswers": [
         "throw the frisbee",
         "the frisbee",

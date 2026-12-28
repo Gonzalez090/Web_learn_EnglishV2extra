@@ -21,7 +21,7 @@
       "id": "turn-2",
       "text": "I'm hungry!",
       "thai": "หนูหิว",
-      "thaiPhonetic": "อายม์ ฮัง-กรี้",
+      "thaiPhonetic": "ไอม์ ฮัง-กรี้",
       "acceptedAnswers": [
         "i am hungry",
         "hungry"
@@ -106,7 +106,7 @@
       "id": "turn-10",
       "text": "Good job! Let's clean up.",
       "thai": "เก่งมาก มาเก็บกวาดกันเถอะ",
-      "thaiPhonetic": "กู๊ด จ็อบ เล็ทส์ คลีน อัพ",
+      "thaiPhonetic": "กู๊ด จาบ เล็ทส์ คลีน อัพ",
       "audio": "audio/places/home/meal-time/turn-10.mp3"
     }
   ]

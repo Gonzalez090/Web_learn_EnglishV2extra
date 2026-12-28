@@ -31,7 +31,7 @@
       "id": "turn-3",
       "text": "Uh-oh! What happened to your hands?",
       "thai": "อุ๊ย มือหนูเป็นอะไรน่ะ",
-      "thaiPhonetic": "อะ-โอ วัท แฮพ-เพ่นด์ ทู ยัวร์ แฮนด์ส์",
+      "thaiPhonetic": "อะ-โอ วัท แฮพ-เพ่นด์ ทู ยัวร์ แฮนด์ส",
       "audio": "audio/dialogues/02-toddler/012-all-gone/turn-3.mp3"
     },
     {
@@ -39,7 +39,7 @@
       "id": "turn-4",
       "text": "Sticky hands!",
       "thai": "มือเหนียว",
-      "thaiPhonetic": "สติ-กี้ แฮนด์ส์",
+      "thaiPhonetic": "สติ-กี้ แฮนด์ส",
       "acceptedAnswers": [
         "my hands are sticky"
       ],
@@ -51,7 +51,7 @@
       "id": "turn-5",
       "text": "Let's wash them. Now look at your hands!",
       "thai": "ไปล้างกันเถอะ ทีนี้ดูมือหนูสิ",
-      "thaiPhonetic": "เล็ทส์ วอช เดม นาว ลุค แอท ยัวร์ แฮนด์ส์",
+      "thaiPhonetic": "เล็ทส์ วาช เด็ม นาว ลุค แอท ยัวร์ แฮนด์ส",
       "audio": "audio/dialogues/02-toddler/012-all-gone/turn-5.mp3"
     },
     {
@@ -59,7 +59,7 @@
       "id": "turn-6",
       "text": "Clean hands!",
       "thai": "มือสะอาด",
-      "thaiPhonetic": "คลีน แฮนด์ส์",
+      "thaiPhonetic": "คลีน แฮนด์ส",
       "acceptedAnswers": [
         "my hands are clean",
         "clean"
@@ -72,7 +72,7 @@
       "id": "turn-7",
       "text": "Good job! Now help me wipe the table.",
       "thai": "เก่งมาก ทีนี้ช่วยแม่เช็ดโต๊ะหน่อย",
-      "thaiPhonetic": "กู๊ด จ็อบ นาว เฮลพ์ มี ไวพ์ เดอะ เท-เบิ้ล",
+      "thaiPhonetic": "กู๊ด จาบ นาว เฮลพ์ มี ไวพ์ เดอะ เท-เบิ้ล",
       "audio": "audio/dialogues/02-toddler/012-all-gone/turn-7.mp3"
     }
   ]

@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "Walk on the sidewalk.",
       "thai": "เดินบนทางเท้านะ",
-      "thaiPhonetic": "วอล์ค-ออน-เดอะ-ไซด์-วอล์ค",
+      "thaiPhonetic": "วอล์ค-อาน-เดอะ-ไซด์-วอล์ค",
       "acceptedAnswers": [
         "on the sidewalk",
         "the sidewalk",
@@ -76,7 +76,7 @@
       "id": "turn-7",
       "text": "Good job! Look, there are lots of cars here.",
       "thai": "เก่งมาก ดูสิ ตรงนี้มีรถเยอะเลย",
-      "thaiPhonetic": "กู๊ด จ็อบ ลุค แดร์ อาร์ ล็อทส์ อ็อฟ คาร์ส เฮียร์",
+      "thaiPhonetic": "กู๊ด จาบ ลุค แดร์ อาร์ ลาทส์ อัฟ คาร์ส เฮียร์",
       "audio": "audio/dialogues/03-preschool/058-road-safety/turn-7.mp3"
     },
     {

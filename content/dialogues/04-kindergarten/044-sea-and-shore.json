@@ -12,14 +12,14 @@
       "id": "turn-1",
       "text": "Welcome aboard! Later we can swim. Where do you want to go?",
       "thai": "ยินดีต้อนรับขึ้นเรือครับ เดี๋ยวเราลงว่ายน้ำได้ หนูอยากไปที่ไหนครับ",
-      "thaiPhonetic": "เวล-เคิ่ม อะ-บอร์ด เล-เท่อร์ วี แคน สวิม แวร์ ดู ยู วอนท์ ทู โก"
+      "thaiPhonetic": "เวล-เคิ่ม อะ-บอร์ด เล-เด้อร์ วี แคน สวิม แวร์ ดู ยู วานท์ ทู โก"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "We swim to the reef because the fish are pretty.",
       "thai": "เราว่ายไปที่แนวปะการัง เพราะปลาสวย",
-      "thaiPhonetic": "วี-สวิม-ทู-เดอะ-รีฟ-บี-คอส-เดอะ-ฟิช-อาร์-พริท-ตี้",
+      "thaiPhonetic": "วี-สวิม-ทู-เดอะ-รีฟ-บี-คอส-เดอะ-ฟิช-อาร์-พริ-ดี้",
       "acceptedAnswers": [
         "reef",
         "to the reef",
@@ -33,7 +33,7 @@
       "id": "turn-3",
       "text": "Look at that long fish in the rocks. Do you want to touch it?",
       "thai": "ดูปลาตัวยาวๆ ในซอกหินนั่นสิ อยากจับไหมจ๊ะ",
-      "thaiPhonetic": "ลุค แอท แดท ลอง ฟิช อิน เดอะ ร็อคส์ ดู ยู วอนท์ ทู ทัช อิท"
+      "thaiPhonetic": "ลุค แอท แดท ลอง ฟิช อิน เดอะ ราคส์ ดู ยู วานท์ ทู ทัช อิท"
     },
     {
       "kind": "learner",
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Look down through the glass. Where are the fish hiding?",
       "thai": "มองลงไปผ่านกระจกสิครับ ปลาซ่อนอยู่ที่ไหน",
-      "thaiPhonetic": "ลุค ดาวน์ ธรู เดอะ กลาส แวร์ อาร์ เดอะ ฟิช ไฮ-ดิ้ง"
+      "thaiPhonetic": "ลุค ดาวน์ ธรู เดอะ แกลส แวร์ อาร์ เดอะ ฟิช ไฮ-ดิ้ง"
     },
     {
       "kind": "learner",
@@ -75,14 +75,14 @@
       "id": "turn-7",
       "text": "Lunch on the deck! Why is there so much food today?",
       "thai": "กินข้าวเที่ยงบนดาดฟ้าเรือ ทำไมวันนี้อาหารเยอะจังจ๊ะ",
-      "thaiPhonetic": "ลันช์ ออน เดอะ เด็ค วาย อิซ แดร์ โซ มัช ฟูด ทู-เดย์"
+      "thaiPhonetic": "ลันช์ อาน เดอะ เด็ค วาย อิซ แดร์ โซ มัช ฟูด ทู-เดย์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "We have a feast because it is Grandma's birthday.",
       "thai": "เรามีงานเลี้ยง เพราะเป็นวันเกิดยาย",
-      "thaiPhonetic": "วี-แฮฟ-อะ-ฟีสท์-บี-คอส-อิท-อิซ-แกรนด์-มาส์-เบิร์ธ-เดย์",
+      "thaiPhonetic": "วี-แฮฟ-อะ-ฟีสท์-บี-คอส-อิท-อิซ-แกรน-ม่าส์-เบิร์ธ-เดย์",
       "acceptedAnswers": [
         "feast",
         "it is a feast",

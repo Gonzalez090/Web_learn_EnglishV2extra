@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Look at this big fruit! It's green outside and red inside.",
       "thai": "ดูผลไม้ลูกใหญ่นี่สิ ข้างนอกสีเขียว ข้างในสีแดง",
-      "thaiPhonetic": "ลุค แอท ดิส บิก ฟรูท อิทส์ กรีน เอาท์-ไซด์ แอนด์ เร้ด อิน-ไซด์",
+      "thaiPhonetic": "ลุค แอท ดิส บิ๊ก ฟรูท อิทส์ กรีน เอาท์-ไซด์ แอนด์ เร็ด อิน-ไซด์",
       "audio": "audio/dialogues/02-toddler/034-fruits-and-veggies/turn-1.mp3"
     },
     {
@@ -39,7 +39,7 @@
       "id": "turn-4",
       "text": "Sour lemon!",
       "thai": "มะนาวเปรี้ยว",
-      "thaiPhonetic": "ซาว-เว่อร์ เล-เมิ่น",
+      "thaiPhonetic": "ซาว-เออร์ เล-เมิ่น",
       "acceptedAnswers": [
         "a sour lemon",
         "lemon"

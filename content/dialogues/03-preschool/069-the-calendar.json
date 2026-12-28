@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "Tomorrow is a holiday!",
       "thai": "พรุ่งนี้เป็นวันหยุด",
-      "thaiPhonetic": "ทู-มอ-โร่ว-อิซ-อะ-ฮอล-ลิ-เดย์",
+      "thaiPhonetic": "ทู-มา-โร่ว-อิซ-อะ-ฮาล-ลิ-เดย์",
       "acceptedAnswers": [
         "a holiday",
         "holiday"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Yes! And look what I have for you. Put it on your wrist.",
       "thai": "ใช่แล้ว แล้วดูสิพ่อมีอะไรให้ ใส่ที่ข้อมือนะ",
-      "thaiPhonetic": "เยส แอนด์ ลุค วัท ไอ แฮฟ ฟอร์ ยู พุท อิท ออน ยัวร์ ริสท์",
+      "thaiPhonetic": "เยส แอนด์ ลุค วัท ไอ แฮฟ ฟอร์ ยู พุท อิท อาน ยัวร์ ริสท์",
       "audio": "audio/dialogues/03-preschool/069-the-calendar/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "Look at my new watch!",
       "thai": "ดูนาฬิกาเรือนใหม่ของฉันสิ",
-      "thaiPhonetic": "ลุค-แอท-มาย-นิว-ว็อช",
+      "thaiPhonetic": "ลุค-แอท-มาย-นู-วาช",
       "acceptedAnswers": [
         "my new watch",
         "new watch",

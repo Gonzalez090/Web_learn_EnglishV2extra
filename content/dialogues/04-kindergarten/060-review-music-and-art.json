@@ -11,14 +11,14 @@
       "id": "turn-1",
       "text": "Let's make our scrapbook! Here is a photo of the big kids. What do they have?",
       "thai": "มาทำสมุดภาพกัน นี่รูปพี่ๆ พวกเขามีอะไรอยู่",
-      "thaiPhonetic": "เล็ทส์ เมค อาวร์ สแครพ-บุค เฮียร์ อิซ อะ โฟ-โต้ อ็อฟ เดอะ บิ๊ก คิดส์ วัท ดู เดย์ แฮฟ"
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ สแครพ-บุค เฮียร์ อิซ อะ โฟ-โต้ อัฟ เดอะ บิ๊ก คิดส์ วัท ดู เดย์ แฮฟ"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "They have a trumpet, and it is very loud.",
       "thai": "พวกเขามีทรัมเป็ต และมันเสียงดังมาก",
-      "thaiPhonetic": "เดย์-แฮฟ-อะ-ทรัม-เพ็ท-แอนด์-อิท-อิซ-เว-รี่-ลาวด์",
+      "thaiPhonetic": "เดย์-แฮฟ-อะ-ทรัม-เพ็ท-แอนด์-อิท-อิซ-เว-รี่-เลาด์",
       "acceptedAnswers": [
         "trumpet",
         "they have a trumpet",
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "This photo is of the kids who play music on Fridays. What is the group called?",
       "thai": "รูปนี้เป็นพี่ๆ ที่เล่นดนตรีทุกวันศุกร์ กลุ่มนี้เรียกว่าอะไร",
-      "thaiPhonetic": "ดิส โฟ-โต้ อิซ อ็อฟ เดอะ คิดส์ ฮู เพลย์ มิว-สิค ออน ไฟร-เดย์ส วัท อิซ เดอะ กรุ๊พ คอลด์"
+      "thaiPhonetic": "ดิส โฟ-โต้ อิซ อัฟ เดอะ คิดส์ ฮู เพลย์ มิว-สิค อาน ไฟร-เดย์ส วัท อิซ เดอะ กรุ๊ป คอลด์"
     },
     {
       "kind": "learner",
@@ -53,14 +53,14 @@
       "id": "turn-5",
       "text": "Look, our clay sculpture! Was it easy?",
       "thai": "ดูสิ รูปปั้นดินเหนียวของเรา ทำง่ายไหม",
-      "thaiPhonetic": "ลุค อาวร์ เคลย์ สกัลพ์-เช่อร์ วอซ อิท อี-ซี่"
+      "thaiPhonetic": "ลุค อาวร์ เคลย์ สกัลพ์-เช่อร์ วัซ อิท อี-ซี่"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "Our sculpture was hard, but we finished it.",
       "thai": "รูปปั้นของเรายาก แต่เราก็ทำเสร็จ",
-      "thaiPhonetic": "อาว-เออร์-สกัลพ์-เช่อร์-วอซ-ฮาร์ด-บัท-วี-ฟิน-นิชท์-อิท",
+      "thaiPhonetic": "อาวร์-สกัลพ์-เช่อร์-วัซ-ฮาร์ด-บัท-วี-ฟิน-นิชท์-อิท",
       "acceptedAnswers": [
         "our sculpture was hard",
         "the sculpture was hard",
@@ -74,14 +74,14 @@
       "id": "turn-7",
       "text": "And here is your picture. What did your mom say?",
       "thai": "แล้วนี่ภาพของเธอ แม่เธอว่ายังไงบ้าง",
-      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ พิค-เช่อร์ วัท ดิด ยัวร์ มัม เซ"
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ พิค-เช่อร์ วัท ดิด ยัวร์ มาม เซย์"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "Mom said my picture was a masterpiece, so I smiled.",
       "thai": "แม่บอกว่าภาพของฉันคือผลงานชิ้นเอก ฉันเลยยิ้ม",
-      "thaiPhonetic": "มัม-เซด-มาย-พิค-เช่อร์-วอซ-อะ-มาส-เต้อร์-พีซ-โซ-ไอ-สไมล์ด์",
+      "thaiPhonetic": "มาม-เซด-มาย-พิค-เช่อร์-วัซ-อะ-แมส-เต้อร์-พีซ-โซ-ไอ-สไมล์ด์",
       "acceptedAnswers": [
         "masterpiece",
         "it is a masterpiece",

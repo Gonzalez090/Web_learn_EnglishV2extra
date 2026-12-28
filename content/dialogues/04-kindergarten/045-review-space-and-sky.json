@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Whoa, a line of light just flew across the sky! What do you see?",
       "thai": "โอ้โฮ แสงเป็นทางพุ่งผ่านฟ้าไปเมื่อกี้ หนูเห็นอะไร",
-      "thaiPhonetic": "โว้ว อะ ไลน์ อ็อฟ ไลท์ จัสท์ ฟลู อะ-ครอส เดอะ สกาย วัท ดู ยู ซี"
+      "thaiPhonetic": "โว้ว อะ ไลน์ อัฟ ไลท์ จัสท์ ฟลู อะ-ครอส เดอะ สกาย วัท ดู ยู ซี"
     },
     {
       "kind": "learner",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "I kneel down because I want to see the cat.",
       "thai": "ฉันคุกเข่าลง เพราะอยากดูแมว",
-      "thaiPhonetic": "ไอ-นีล-ดาวน์-บี-คอส-ไอ-วอนท์-ทู-ซี-เดอะ-แคท",
+      "thaiPhonetic": "ไอ-นีล-ดาวน์-บี-คอส-ไอ-วานท์-ทู-ซี-เดอะ-แคท",
       "acceptedAnswers": [
         "i kneel down",
         "kneel down",
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Are you hungry? I have a little snack in my pocket.",
       "thai": "หิวไหม พ่อมีของว่างนิดหน่อยในกระเป๋า",
-      "thaiPhonetic": "อาร์ ยู ฮัง-กรี้ ไอ แฮฟ อะ ลิท-เทิ่ล สแน็ค อิน มาย พ็อค-เก็ท"
+      "thaiPhonetic": "อาร์ ยู ฮัง-กรี้ ไอ แฮฟ อะ ลิ-เดิ้ล สแน็ค อิน มาย พา-เคิท"
     },
     {
       "kind": "learner",

@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "There are many people, but I go on the stage.",
       "thai": "มีคนเยอะมาก แต่ฉันก็ขึ้นเวที",
-      "thaiPhonetic": "แดร์-อาร์-เม-นี่-พี-เพิ่ล-บัท-ไอ-โก-ออน-เดอะ-สเตจ",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-พี-เพิ่ล-บัท-ไอ-โก-อาน-เดอะ-สเตจ",
       "acceptedAnswers": [
         "stage",
         "i go on the stage",
@@ -33,14 +33,14 @@
       "id": "turn-3",
       "text": "Can you give Leo something to sing into?",
       "thai": "ส่งของที่ใช้ร้องเพลงให้ลีโอหน่อยได้ไหมจ๊ะ",
-      "thaiPhonetic": "แคน ยู กิฟว์ ลี-โอ ซัม-ธิง ทู ซิง อิน-ทู"
+      "thaiPhonetic": "แคน ยู กิฟ ลี-โอ ซัม-ธิง ทู ซิง อิน-ทู"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "Here is your microphone, so say something.",
       "thai": "นี่ไมโครโฟนของเธอ พูดอะไรสักหน่อยสิ",
-      "thaiPhonetic": "เฮียร์-อิซ-ยัวร์-ไม-โคร-โฟน-โซ-เซ-ซัม-ธิง",
+      "thaiPhonetic": "เฮียร์-อิซ-ยัวร์-ไม-โคร-โฟน-โซ-เซย์-ซัม-ธิง",
       "acceptedAnswers": [
         "microphone",
         "here is the microphone",
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "Clap your hands to the rhythm, and do it again.",
       "thai": "ปรบมือตามจังหวะ แล้วทำอีกครั้งนะ",
-      "thaiPhonetic": "แคลพ-ยัวร์-แฮนด์ส-ทู-เดอะ-ริ-ทึ่ม-แอนด์-ดู-อิท-อะ-เก็น",
+      "thaiPhonetic": "แคลพ-ยัวร์-แฮนด์ส-ทู-เดอะ-ริ-ทึ่ม-แอนด์-ดู-อิท-อะ-เกน",
       "acceptedAnswers": [
         "rhythm",
         "to the rhythm",

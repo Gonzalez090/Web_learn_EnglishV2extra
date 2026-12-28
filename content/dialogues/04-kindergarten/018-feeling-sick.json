@@ -12,14 +12,14 @@
       "id": "turn-1",
       "text": "Are you okay, sweetie? You sound funny.",
       "thai": "เป็นอะไรหรือเปล่าจ๊ะลูก เสียงแปลกๆ นะ",
-      "thaiPhonetic": "อาร์ ยู โอ-เค สวี-ที่ ยู ซาวนด์ ฟัน-นี่"
+      "thaiPhonetic": "อาร์ ยู โอ-เค สวี-ดี้ ยู ซาวนด์ ฟัน-นี่"
     },
     {
       "kind": "learner",
       "id": "turn-2",
       "text": "I have a hiccup, so I drink water.",
       "thai": "ฉันสะอึก เลยดื่มน้ำ",
-      "thaiPhonetic": "ไอ-แฮฟ-อะ-ฮิค-คัพ-โซ-ไอ-ดริงค์-วอ-เท่อร์",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ฮิค-คัพ-โซ-ไอ-ดริงค์-วอ-เด้อร์",
       "acceptedAnswers": [
         "i have a hiccup",
         "i have the hiccups"
@@ -71,14 +71,14 @@
       "id": "turn-7",
       "text": "Look, the doctor wants to hear your heart. What does she have?",
       "thai": "ดูสิ คุณหมอจะฟังเสียงหัวใจหนู คุณหมอมีอะไรเอ่ย",
-      "thaiPhonetic": "ลุค เดอะ ดาก-เท่อร์ วอนท์ส ทู เฮียร์ ยัวร์ ฮาร์ท วัท ดัส ชี แฮฟ"
+      "thaiPhonetic": "ลุค เดอะ ดาก-เท่อร์ วานท์ส ทู เฮียร์ ยัวร์ ฮาร์ท วัท ดัส ชี แฮฟ"
     },
     {
       "kind": "learner",
       "id": "turn-8",
       "text": "The doctor has a stethoscope, so she hears my heart.",
       "thai": "หมอมีหูฟัง เลยได้ยินเสียงหัวใจฉัน",
-      "thaiPhonetic": "เดอะ-ด็อก-เท่อร์-แฮส-อะ-สเต็ธ-โธะ-สโคพ-โซ-ชี-เฮียร์ส-มาย-ฮาร์ท",
+      "thaiPhonetic": "เดอะ-ดาก-เท่อร์-แฮส-อะ-สเต็ธ-โธะ-สโคพ-โซ-ชี-เฮียร์ส-มาย-ฮาร์ท",
       "acceptedAnswers": [
         "the doctor has a stethoscope",
         "you have a stethoscope",
@@ -94,7 +94,7 @@
       "id": "turn-9",
       "text": "Your heart is strong. Rest and drink water, okay?",
       "thai": "หัวใจแข็งแรงดีจ้ะ พักผ่อนแล้วดื่มน้ำเยอะๆ นะ",
-      "thaiPhonetic": "ยัวร์ ฮาร์ท อิซ สตรอง เรสท์ แอนด์ ดริงค์ วอ-เท่อร์ โอ-เค"
+      "thaiPhonetic": "ยัวร์ ฮาร์ท อิซ สตรอง เรสท์ แอนด์ ดริงค์ วอ-เด้อร์ โอ-เค"
     }
   ]
 }

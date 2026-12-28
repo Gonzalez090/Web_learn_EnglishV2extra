@@ -12,7 +12,7 @@
       "id": "turn-1",
       "text": "Hi, sweetie! Come sit with me. How was your day?",
       "thai": "สวัสดีจ้ะหลาน มานั่งกับยายสิ วันนี้เป็นยังไงบ้าง",
-      "thaiPhonetic": "ไฮ สวี-ที่ คัม ซิท วิธ มี ฮาว วอซ ยัวร์ เดย์",
+      "thaiPhonetic": "ไฮ สวี-ดี้ คัม ซิท วิธ มี ฮาว วัซ ยัวร์ เดย์",
       "audio": "audio/dialogues/03-preschool/074-what-happened/turn-1.mp3"
     },
     {
@@ -42,7 +42,7 @@
       "id": "turn-4",
       "text": "I took a photo of a bird.",
       "thai": "ฉันถ่ายรูปนก",
-      "thaiPhonetic": "ไอ-ทุค-อะ-โฟ-โต้-อ็อฟ-อะ-เบิร์ด",
+      "thaiPhonetic": "ไอ-ทุค-อะ-โฟ-โต้-อัฟ-อะ-เบิร์ด",
       "acceptedAnswers": [
         "a photo of a bird",
         "i took a photo",
@@ -65,7 +65,7 @@
       "id": "turn-6",
       "text": "I want to show you this.",
       "thai": "ฉันอยากให้เธอดูอันนี้",
-      "thaiPhonetic": "ไอ-วอนท์-ทู-โชว์-ยู-ดิส",
+      "thaiPhonetic": "ไอ-วานท์-ทู-โชว์-ยู-ดิส",
       "acceptedAnswers": [
         "show you this",
         "show you"
@@ -78,7 +78,7 @@
       "id": "turn-7",
       "text": "Oh, what a pretty blue bird! Grandma, look!",
       "thai": "โอ้ นกสีฟ้าสวยจังเลย ยายดูสิ",
-      "thaiPhonetic": "โอ วัท อะ พริท-ตี้ บลู เบิร์ด แกรนด์-มา ลุค",
+      "thaiPhonetic": "โอ วัท อะ พริ-ดี้ บลู เบิร์ด แกรน-ม่า ลุค",
       "audio": "audio/dialogues/03-preschool/074-what-happened/turn-7.mp3"
     },
     {
@@ -86,7 +86,7 @@
       "id": "turn-8",
       "text": "Today was a special day.",
       "thai": "วันนี้เป็นวันพิเศษ",
-      "thaiPhonetic": "ทู-เดย์-วอซ-อะ-สเปช-เชิ่ล-เดย์",
+      "thaiPhonetic": "ทู-เดย์-วัซ-อะ-สเปช-เชิ่ล-เดย์",
       "acceptedAnswers": [
         "a special day",
         "today was special",
@@ -101,7 +101,7 @@
       "id": "turn-9",
       "text": "It sure was! I'm so happy for you.",
       "thai": "ใช่เลยจ้ะ ยายดีใจด้วยนะ",
-      "thaiPhonetic": "อิท ชัวร์ วอซ แอม โซ แฮป-ปี้ ฟอร์ ยู",
+      "thaiPhonetic": "อิท ชัวร์ วัซ ไอม์ โซ แฮป-ปี้ ฟอร์ ยู",
       "audio": "audio/dialogues/03-preschool/074-what-happened/turn-9.mp3"
     }
   ]

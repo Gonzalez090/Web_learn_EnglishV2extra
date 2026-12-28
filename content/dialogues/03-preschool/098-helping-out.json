@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "It's Saturday! Can you help me after lunch?",
       "thai": "วันเสาร์แล้ว หลังกินข้าวกลางวันช่วยแม่หน่อยได้ไหม",
-      "thaiPhonetic": "อิทส์ แซท-เท่อร์-เดย์ แคน ยู เฮลพ์ มี อาฟ-เท่อร์ ลันช์",
+      "thaiPhonetic": "อิทส์ แซท-เท่อร์-เดย์ แคน ยู เฮลพ์ มี แอฟ-เท่อร์ ลันช์",
       "audio": "audio/dialogues/03-preschool/098-helping-out/turn-1.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "I can load the dishwasher.",
       "thai": "ฉันใส่จานในเครื่องล้างจานได้",
-      "thaiPhonetic": "ไอ-แคน-โลด-เดอะ-ดิช-วอช-เช่อร์",
+      "thaiPhonetic": "ไอ-แคน-โลด-เดอะ-ดิช-วาช-เช่อร์",
       "acceptedAnswers": [
         "load the dishwasher",
         "the dishwasher",
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Great! Now let's go outside. Look at all the leaves on the grass!",
       "thai": "เยี่ยม ทีนี้ไปข้างนอกกัน ดูใบไม้บนสนามหญ้าสิ",
-      "thaiPhonetic": "เกรท นาว เล็ทส์ โก เอาท์-ไซด์ ลุค แอท ออล เดอะ ลีฟส์ ออน เดอะ กราส",
+      "thaiPhonetic": "เกรท นาว เล็ทส์ โก เอาท์-ไซด์ ลุค แอท ออล เดอะ ลีฟส์ อาน เดอะ แกรส",
       "audio": "audio/dialogues/03-preschool/098-helping-out/turn-5.mp3"
     },
     {
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "I'm a good helper!",
       "thai": "ฉันเป็นผู้ช่วยที่ดี",
-      "thaiPhonetic": "แอม-อะ-กู๊ด-เฮล-เพ่อร์",
+      "thaiPhonetic": "ไอม์-อะ-กู๊ด-เฮล-เพ่อร์",
       "acceptedAnswers": [
         "a good helper",
         "good helper",

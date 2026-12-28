@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Oh no, Auntie's plane can't go yet. What does the board say?",
       "thai": "แย่จัง เครื่องบินของน้ายังไปไม่ได้ ป้ายบอกว่าอะไรจ๊ะ",
-      "thaiPhonetic": "โอ โน อาน-ตี้ส์ เพลน แคนท์ โก เย็ท วัท ดัส เดอะ บอร์ด เซ"
+      "thaiPhonetic": "โอ โน แอน-ตี้ส์ เพลน แคนท์ โก เย็ท วัท ดัส เดอะ บอร์ด เซย์"
     },
     {
       "kind": "learner",
@@ -39,7 +39,7 @@
       "id": "turn-4",
       "text": "The wind pushes the sailboat and it goes fast.",
       "thai": "ลมดันเรือใบ แล้วมันก็แล่นเร็ว",
-      "thaiPhonetic": "เดอะ-วินด์-พุช-เชส-เดอะ-เซล-โบท-แอนด์-อิท-โกส์-ฟาสท์",
+      "thaiPhonetic": "เดอะ-วินด์-พุช-ชิซ-เดอะ-เซล-โบท-แอนด์-อิท-โกส์-แฟสท์",
       "acceptedAnswers": [
         "sailboat",
         "it is a sailboat",
@@ -53,14 +53,14 @@
       "id": "turn-5",
       "text": "Look, that little boat is pulling a huge ship! What is it?",
       "thai": "ดูสิ เรือลำเล็กนั่นลากเรือลำใหญ่มาก มันคือเรืออะไรจ๊ะ",
-      "thaiPhonetic": "ลุค แดท ลิท-เทิ่ล โบท อิซ พูล-ลิ่ง อะ ฮิวจ์ ชิพ วัท อิซ อิท"
+      "thaiPhonetic": "ลุค แดท ลิ-เดิ้ล โบท อิซ พูล-ลิ่ง อะ ฮิวจ์ ชิพ วัท อิซ อิท"
     },
     {
       "kind": "learner",
       "id": "turn-6",
       "text": "The tugboat is small and it pulls a big ship.",
       "thai": "เรือลากจูงลำเล็ก และลากเรือใหญ่ได้",
-      "thaiPhonetic": "เดอะ-ทัก-โบท-อิซ-สมอล-แอนด์-อิท-พูลส์-อะ-บิก-ชิพ",
+      "thaiPhonetic": "เดอะ-ทัก-โบท-อิซ-สมอล-แอนด์-อิท-พูลส์-อะ-บิ๊ก-ชิพ",
       "acceptedAnswers": [
         "tugboat",
         "it is a tugboat",
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Look, Auntie's plane is going down the runway. Wave goodbye!",
       "thai": "ดูสิ เครื่องบินของน้ากำลังวิ่งไปตามรันเวย์ โบกมือลากันเถอะ",
-      "thaiPhonetic": "ลุค อาน-ตี้ส์ เพลน อิซ โก-อิ้ง ดาวน์ เดอะ รัน-เวย์ เวฟ กู๊ด-บาย"
+      "thaiPhonetic": "ลุค แอน-ตี้ส์ เพลน อิซ โก-อิ้ง ดาวน์ เดอะ รัน-เวย์ เวฟ กู๊ด-บาย"
     }
   ]
 }

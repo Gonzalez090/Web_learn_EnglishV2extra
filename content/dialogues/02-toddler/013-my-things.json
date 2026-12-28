@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "That's mine!",
       "thai": "นั่นของหนู",
-      "thaiPhonetic": "แด็ทส์ ไมน์",
+      "thaiPhonetic": "แดทส์ ไมน์",
       "acceptedAnswers": [
         "it's mine",
         "mine"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Oops, sorry! I love going to school.",
       "thai": "อุ๊ย ขอโทษนะ พี่ชอบไปโรงเรียนมากเลย",
-      "thaiPhonetic": "อุ๊ปส์ ซา-รี่ อาย เลิฟ โก-อิ้ง ทู สกูล",
+      "thaiPhonetic": "อุ๊พส์ ซา-รี่ ไอ เลิฟ โก-อิ้ง ทู สคูล",
       "audio": "audio/dialogues/02-toddler/013-my-things/turn-5.mp3"
     },
     {

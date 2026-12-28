@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "Let's get on the bus.",
       "thai": "ขึ้นรถเมล์กันเถอะ",
-      "thaiPhonetic": "เล็ทส์-เก็ท-ออน-เดอะ-บัส",
+      "thaiPhonetic": "เล็ทส์-เก็ท-อาน-เดอะ-บัส",
       "acceptedAnswers": [
         "get on the bus",
         "get on"
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Here's our ticket. Do you want it?",
       "thai": "นี่ตั๋วของเรา หนูอยากถือไหม",
-      "thaiPhonetic": "เฮียร์ส อาวร์ ทิค-เก็ท ดู ยู วอนท์ อิท",
+      "thaiPhonetic": "เฮียร์ส อาวร์ ทิค-เก็ท ดู ยู วานท์ อิท",
       "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Of course. Oh my, there are so many people!",
       "thai": "ได้สิจ๊ะ ตายจริง คนเยอะมากเลย",
-      "thaiPhonetic": "อ็อฟ คอร์ส โอ มาย แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล",
+      "thaiPhonetic": "อัฟ คอร์ส โอ มาย แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล",
       "audio": "audio/dialogues/03-preschool/057-on-the-bus/turn-5.mp3"
     },
     {

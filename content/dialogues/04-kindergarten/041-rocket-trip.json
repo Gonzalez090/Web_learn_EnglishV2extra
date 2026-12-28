@@ -19,7 +19,7 @@
       "id": "turn-2",
       "text": "I stay in my seat because the rocket shakes.",
       "thai": "ฉันนั่งอยู่กับที่ เพราะจรวดสั่น",
-      "thaiPhonetic": "ไอ-สเตย์-อิน-มาย-ซีท-บี-คอส-เดอะ-ร็อค-เก็ท-เชคส์",
+      "thaiPhonetic": "ไอ-สเตย์-อิน-มาย-ซีท-บี-คอส-เดอะ-รา-เคิท-เชคส์",
       "acceptedAnswers": [
         "seat",
         "in my seat",
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "I see steam because the water is hot.",
       "thai": "ฉันเห็นไอน้ำ เพราะน้ำร้อน",
-      "thaiPhonetic": "ไอ-ซี-สตีม-บี-คอส-เดอะ-วอ-เท่อร์-อิซ-ฮอท",
+      "thaiPhonetic": "ไอ-ซี-สตีม-บี-คอส-เดอะ-วอ-เด้อร์-อิซ-ฮาท",
       "acceptedAnswers": [
         "steam",
         "it is steam",
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "I peek outside because I want to see Earth.",
       "thai": "ฉันแอบมองออกไป เพราะอยากเห็นโลก",
-      "thaiPhonetic": "ไอ-พีค-เอาท์-ไซด์-บี-คอส-ไอ-วอนท์-ทู-ซี-เอิร์ธ",
+      "thaiPhonetic": "ไอ-พีค-เอาท์-ไซด์-บี-คอส-ไอ-วานท์-ทู-ซี-เอิร์ธ",
       "acceptedAnswers": [
         "i peek outside",
         "peek outside",
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "I wave to greet you because I am happy.",
       "thai": "ฉันโบกมือทักทายเธอ เพราะฉันดีใจ",
-      "thaiPhonetic": "ไอ-เวฟ-ทู-กรีท-ยู-บี-คอส-ไอ-แอม-แฮพ-พี่",
+      "thaiPhonetic": "ไอ-เวฟ-ทู-กรีท-ยู-บี-คอส-ไอ-แอม-แฮป-ปี้",
       "acceptedAnswers": [
         "i greet the alien",
         "greet the alien",

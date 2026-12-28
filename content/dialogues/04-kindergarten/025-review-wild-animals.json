@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "The next page is the desert. Which animal has a big bump on its back?",
       "thai": "หน้าต่อไปเป็นทะเลทราย สัตว์ตัวไหนมีโหนกใหญ่บนหลัง",
-      "thaiPhonetic": "เดอะ เน็กซ์ เพจ อิซ เดอะ เด-เซิร์ท วิช แอ-นิ-เมิ่ล แฮส อะ บิ๊ก บัมพ์ ออน อิทส์ แบ็ค"
+      "thaiPhonetic": "เดอะ เน็กซ์ เพจ อิซ เดอะ เด-เซิร์ท วิช แอ-นิ-เมิ่ล แฮส อะ บิ๊ก บัมพ์ อาน อิทส์ แบ็ค"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "The camel has a hump, but the horse does not.",
       "thai": "อูฐมีโหนก แต่ม้าไม่มี",
-      "thaiPhonetic": "เดอะ-แค-เมิ่ล-แฮส-อะ-ฮัมพ์-บัท-เดอะ-ฮอร์ส-ดัส-น็อท",
+      "thaiPhonetic": "เดอะ-แค-เมิ่ล-แฮส-อะ-ฮัมพ์-บัท-เดอะ-ฮอร์ส-ดัส-นาท",
       "acceptedAnswers": [
         "hump",
         "the camel has a hump",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "The moth is brown, but the butterfly is blue.",
       "thai": "ผีเสื้อกลางคืนสีน้ำตาล แต่ผีเสื้อสีฟ้า",
-      "thaiPhonetic": "เดอะ-มอธ-อิซ-บราวน์-บัท-เดอะ-บัท-เทอร์-ฟลาย-อิซ-บลู",
+      "thaiPhonetic": "เดอะ-มอธ-อิซ-บราวน์-บัท-เดอะ-บัด-เด้อร์-ฟลาย-อิซ-บลู",
       "acceptedAnswers": [
         "moth",
         "it is a moth",
@@ -74,7 +74,7 @@
       "id": "turn-7",
       "text": "Last one! This bird can swim. What is it?",
       "thai": "ตัวสุดท้าย นกตัวนี้ว่ายน้ำได้ มันคือตัวอะไร",
-      "thaiPhonetic": "ลาสท์ วัน ดิส เบิร์ด แคน สวิม วัท อิซ อิท"
+      "thaiPhonetic": "แลสท์ วัน ดิส เบิร์ด แคน สวิม วัท อิซ อิท"
     },
     {
       "kind": "learner",
@@ -94,7 +94,7 @@
       "id": "turn-9",
       "text": "Our animal book is done! Let's show Mom.",
       "thai": "สมุดภาพสัตว์ของเราเสร็จแล้ว ไปอวดแม่กัน",
-      "thaiPhonetic": "อาวร์ แอ-นิ-เมิ่ล บุค อิซ ดัน เล็ทส์ โชว์ มัม"
+      "thaiPhonetic": "อาวร์ แอ-นิ-เมิ่ล บุค อิซ ดัน เล็ทส์ โชว์ มาม"
     }
   ]
 }

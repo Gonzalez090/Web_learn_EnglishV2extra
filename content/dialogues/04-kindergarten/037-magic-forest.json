@@ -41,7 +41,7 @@
       "id": "turn-4",
       "text": "The owl does not flap, but it can glide.",
       "thai": "นกฮูกไม่กระพือปีก แต่มันร่อนได้",
-      "thaiPhonetic": "ดิ-อาวล์-ดัส-น็อท-แฟลพ-บัท-อิท-แคน-ไกลด์",
+      "thaiPhonetic": "ดิ-อาวล์-ดัส-นาท-แฟลพ-บัท-อิท-แคน-ไกลด์",
       "acceptedAnswers": [
         "glide",
         "it can glide",
@@ -56,7 +56,7 @@
       "id": "turn-5",
       "text": "A little fairy swings from tree to tree. What does she hold?",
       "thai": "นางฟ้าตัวน้อยโหนจากต้นไม้ต้นหนึ่งไปอีกต้น เธอจับอะไรไว้จ๊ะ",
-      "thaiPhonetic": "อะ ลิท-เทิ่ล แฟร์-รี่ สวิงส์ ฟรอม ทรี ทู ทรี วัท ดัส ชี โฮลด์"
+      "thaiPhonetic": "อะ ลิ-เดิ้ล แฟร์-รี่ สวิงส์ ฟรัม ทรี ทู ทรี วัท ดัส ชี โฮลด์"
     },
     {
       "kind": "learner",
@@ -83,7 +83,7 @@
       "id": "turn-8",
       "text": "The water is cold, but I dive in.",
       "thai": "น้ำเย็น แต่ฉันก็กระโดดลงไป",
-      "thaiPhonetic": "เดอะ-วอ-เท่อร์-อิซ-โคลด์-บัท-ไอ-ไดฟว์-อิน",
+      "thaiPhonetic": "เดอะ-วอ-เด้อร์-อิซ-โคลด์-บัท-ไอ-ไดฟว์-อิน",
       "acceptedAnswers": [
         "i dive in",
         "yes i dive in",
@@ -97,7 +97,7 @@
       "id": "turn-9",
       "text": "Splash! What a brave little tiger you are.",
       "thai": "ตูม หนูเป็นเสือน้อยที่กล้าหาญจริงๆ",
-      "thaiPhonetic": "สแปลช วัท อะ เบรฟ ลิท-เทิ่ล ไท-เก้อร์ ยู อาร์"
+      "thaiPhonetic": "สแปลช วัท อะ เบรฟ ลิ-เดิ้ล ไท-เก้อร์ ยู อาร์"
     }
   ]
 }

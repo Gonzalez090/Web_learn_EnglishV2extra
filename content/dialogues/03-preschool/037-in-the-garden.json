@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Let's plant some sunflowers! What's in my hand?",
       "thai": "มาปลูกทานตะวันกัน ในมือยายมีอะไร",
-      "thaiPhonetic": "เล็ทส์ แพลนท์ ซัม ซัน-ฟลาว-เว่อร์ส วัทส์ อิน มาย แฮนด์",
+      "thaiPhonetic": "เล็ทส์ แพลนท์ ซัม ซัน-ฟลาว-เวอร์ส วัทส์ อิน มาย แฮนด์",
       "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-1.mp3"
     },
     {
@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "Yes! Now we water them. What do we need?",
       "thai": "ใช่แล้ว ทีนี้เรารดน้ำ ต้องใช้อะไรนะ",
-      "thaiPhonetic": "เยส นาว วี วอ-เท่อร์ เดม วัท ดู วี นีด",
+      "thaiPhonetic": "เยส นาว วี วอ-เด้อร์ เด็ม วัท ดู วี นีด",
       "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-3.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "id": "turn-4",
       "text": "Look! There is a watering can.",
       "thai": "ดูสิ มีบัวรดน้ำด้วย",
-      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-วอ-เท่อร์-ริ่ง-แคน",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-วอ-เด้อร์-ริ่ง-แคน",
       "acceptedAnswers": [
         "a watering can",
         "watering can"
@@ -53,7 +53,7 @@
       "id": "turn-5",
       "text": "Good job! Oh, look at your boots!",
       "thai": "เก่งมาก อ้าว ดูรองเท้าบูทของหนูสิ",
-      "thaiPhonetic": "กู๊ด จ็อบ โอ ลุค แอท ยัวร์ บูทส์",
+      "thaiPhonetic": "กู๊ด จาบ โอ ลุค แอท ยัวร์ บูทส์",
       "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-5.mp3"
     },
     {
@@ -61,7 +61,7 @@
       "id": "turn-6",
       "text": "Look! There is mud on my boots.",
       "thai": "ดูสิ รองเท้าบูทฉันมีโคลน",
-      "thaiPhonetic": "ลุค-แดร์-อิซ-มัด-ออน-มาย-บูทส์",
+      "thaiPhonetic": "ลุค-แดร์-อิซ-มัด-อาน-มาย-บูทส์",
       "acceptedAnswers": [
         "mud on my boots",
         "mud"
@@ -82,7 +82,7 @@
       "id": "turn-8",
       "text": "Look! The flowers grow so fast.",
       "thai": "ดูสิ ดอกไม้โตเร็วมาก",
-      "thaiPhonetic": "ลุค-เดอะ-ฟลาว-เว่อร์ส-โกรว์-โซ-ฟาสท์",
+      "thaiPhonetic": "ลุค-เดอะ-ฟลาว-เวอร์ส-โกรว์-โซ-แฟสท์",
       "acceptedAnswers": [
         "they grow so fast",
         "grow so fast"
@@ -95,7 +95,7 @@
       "id": "turn-9",
       "text": "Yes, they do! Our garden is so pretty.",
       "thai": "ใช่แล้ว สวนของเราสวยจังเลย",
-      "thaiPhonetic": "เยส เดย์ ดู อาวร์ การ์-เดิ่น อิซ โซ พริท-ตี้",
+      "thaiPhonetic": "เยส เดย์ ดู อาวร์ การ์-เดิ่น อิซ โซ พริ-ดี้",
       "audio": "audio/dialogues/03-preschool/037-in-the-garden/turn-9.mp3"
     }
   ]

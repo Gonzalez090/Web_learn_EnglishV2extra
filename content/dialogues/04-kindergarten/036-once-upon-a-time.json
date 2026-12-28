@@ -11,7 +11,7 @@
       "id": "turn-1",
       "text": "Time for bed! Do you want a story tonight?",
       "thai": "ได้เวลานอนแล้ว คืนนี้อยากฟังนิทานไหมจ๊ะ",
-      "thaiPhonetic": "ไทม์ ฟอร์ เบ็ด ดู ยู วอนท์ อะ สตอ-รี่ ทู-ไนท์"
+      "thaiPhonetic": "ไทม์ ฟอร์ เบ็ด ดู ยู วานท์ อะ สตอ-รี่ ทู-ไนท์"
     },
     {
       "kind": "learner",
@@ -32,14 +32,14 @@
       "id": "turn-3",
       "text": "The dragon breathes fire. What comes out of its mouth?",
       "thai": "มังกรพ่นไฟ อะไรพุ่งออกมาจากปากมันจ๊ะ",
-      "thaiPhonetic": "เดอะ แดร็ก-กอน บรีธส์ ไฟร์ วัท คัมส์ เอาท์ อ็อฟ อิทส์ เมาธ์"
+      "thaiPhonetic": "เดอะ แดร็ก-เกิ่น บรีธส์ ไฟร์ วัท คัมส์ เอาท์ อัฟ อิทส์ เมาธ์"
     },
     {
       "kind": "learner",
       "id": "turn-4",
       "text": "The flame is pretty, but it is very hot.",
       "thai": "เปลวไฟสวย แต่มันร้อนมาก",
-      "thaiPhonetic": "เดอะ-เฟลม-อิซ-พริท-ตี้-บัท-อิท-อิซ-เว-รี่-ฮอท",
+      "thaiPhonetic": "เดอะ-เฟลม-อิซ-พริ-ดี้-บัท-อิท-อิซ-เว-รี่-ฮาท",
       "acceptedAnswers": [
         "flame",
         "flames",
@@ -60,7 +60,7 @@
       "id": "turn-6",
       "text": "The cave is dark, but I am not scared.",
       "thai": "ถ้ำมืด แต่ฉันไม่กลัว",
-      "thaiPhonetic": "เดอะ-เคฟว์-อิซ-ดาร์ค-บัท-ไอ-แอม-น็อท-สแกร์ด",
+      "thaiPhonetic": "เดอะ-เคฟว์-อิซ-ดาร์ค-บัท-ไอ-แอม-นาท-สแกร์ด",
       "acceptedAnswers": [
         "the cave is dark",
         "i am not scared of the cave",
@@ -94,7 +94,7 @@
       "id": "turn-9",
       "text": "The prince finds his way home. The end! Good night, sweetie.",
       "thai": "เจ้าชายหาทางกลับบ้านเจอ จบแล้วจ้ะ ฝันดีนะลูก",
-      "thaiPhonetic": "เดอะ พรินซ์ ไฟนด์ส ฮิส เวย์ โฮม เดอะ เอนด์ กู๊ด ไนท์ สวี-ที่"
+      "thaiPhonetic": "เดอะ พรินซ์ ไฟนด์ส ฮิส เวย์ โฮม เดอะ เอนด์ กู๊ด ไนท์ สวี-ดี้"
     }
   ]
 }

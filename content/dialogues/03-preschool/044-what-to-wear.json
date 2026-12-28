@@ -32,7 +32,7 @@
       "id": "turn-3",
       "text": "It's very cold outside. Your warm clothes are on the bed.",
       "thai": "ข้างนอกหนาวมาก เสื้อผ้าอุ่นๆ ของหนูอยู่บนเตียง",
-      "thaiPhonetic": "อิทส์ เว-รี่ โคลด์ เอาท์-ไซด์ ยัวร์ วอร์ม โคลธส์ อาร์ ออน เดอะ เบ็ด",
+      "thaiPhonetic": "อิทส์ เว-รี่ โคลด์ เอาท์-ไซด์ ยัวร์ วอร์ม โคลธส์ อาร์ อาน เดอะ เบ็ด",
       "audio": "audio/dialogues/03-preschool/044-what-to-wear/turn-3.mp3"
     },
     {
@@ -54,7 +54,7 @@
       "id": "turn-5",
       "text": "Good! I'm ready too. Oh, my hands are so cold.",
       "thai": "ดีมาก แม่ก็พร้อมแล้ว อุ๊ย มือแม่เย็นมากเลย",
-      "thaiPhonetic": "กู๊ด แอม เร็ด-ดี้ ทู โอ มาย แฮนด์ส อาร์ โซ โคลด์",
+      "thaiPhonetic": "กู๊ด ไอม์ เร็ด-ดี้ ทู โอ มาย แฮนด์ส อาร์ โซ โคลด์",
       "audio": "audio/dialogues/03-preschool/044-what-to-wear/turn-5.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "id": "turn-6",
       "text": "It's cold. Put on your gloves.",
       "thai": "หนาวนะ ใส่ถุงมือด้วย",
-      "thaiPhonetic": "อิทส์-โคลด์-พุท-ออน-ยัวร์-กลัฟส์",
+      "thaiPhonetic": "อิทส์-โคลด์-พุท-อาน-ยัวร์-กลัฟส์",
       "acceptedAnswers": [
         "put on your gloves",
         "put your gloves on",
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Thank you, sweetie! Oh no, now the snow is turning into rain.",
       "thai": "ขอบใจจ้ะลูก แย่แล้ว ตอนนี้หิมะกลายเป็นฝนแล้ว",
-      "thaiPhonetic": "แธงค์-ยู สวี-ที่ โอ โน นาว เดอะ สโนว์ อิซ เทิร์น-นิ่ง อิน-ทู เรน",
+      "thaiPhonetic": "แธงค์-ยู สวี-ดี้ โอ โน นาว เดอะ สโนว์ อิซ เทิร์น-นิ่ง อิน-ทู เรน",
       "audio": "audio/dialogues/03-preschool/044-what-to-wear/turn-7.mp3"
     },
     {
