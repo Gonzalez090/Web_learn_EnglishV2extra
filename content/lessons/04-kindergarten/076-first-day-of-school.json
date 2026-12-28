@@ -1,0 +1,12 @@
+{
+  "slug": "076-first-day-of-school",
+  "stage": 4,
+  "number": 76,
+  "kind": "lesson",
+  "title": {"th": "วันแรกที่โรงเรียนประถม", "en": "First day at primary school"},
+  "situation": {"th": "วันแรกที่โรงเรียนประถม ลูกนั่งรถโรงเรียนมา เจอเจ้าหน้าที่ดูแลทางข้ามและครูใหญ่ที่เสาธง แล้วไปดูห้องเรียน ล็อกเกอร์ และโรงอาหาร", "en": "On the first day at primary school, the child rides the school bus, meets the crossing guard and the principal at the flagpole, then sees the classroom, lockers and cafeteria."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["classroom", "playground", "principal", "locker", "cafeteria", "recess", "school-bus", "flagpole", "crossing-guard", "exit"],
+  "games": ["phonics-sound", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "word-builder", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "061-kitchen-science",
+  "stage": 4,
+  "number": 61,
+  "kind": "lesson",
+  "title": {"th": "วิทยาศาสตร์ในครัว", "en": "Kitchen science"},
+  "situation": {"th": "ทดลองในครัวกับแม่ ต้มน้ำให้เดือด ดูเม็ดฟู่ละลายจนน้ำซ่า ละลายน้ำตาลในน้ำ และบดขนมปังกรอบ", "en": "Doing experiments in the kitchen with Mom, the child boils water, watches a tablet fizz, dissolves sugar in water and crushes crackers."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["boil", "fizz", "dissolve", "shrink", "bounce", "spin", "pop", "squash", "crush", "split"],
+  "games": ["phonics-sound", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

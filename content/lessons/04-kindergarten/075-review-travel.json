@@ -1,0 +1,13 @@
+{
+  "slug": "075-review-travel",
+  "stage": 4,
+  "number": 75,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เดินทางท่องเที่ยว", "en": "Review: travel"},
+  "situation": {"th": "ทบทวนคำจากบท 71–74 ตอนดูรูปทริปเที่ยวกับครอบครัวและเขียนสมุดบันทึกการเดินทาง", "en": "Review words from lessons 71–74 while looking at family trip photos and writing a travel diary."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["passport", "checklist", "laptop", "headband", "pillowcase", "keychain", "padlock", "bathrobe", "earplugs", "doorknob", "airport", "cockpit", "skyline", "hot-air-balloon", "seaplane", "spaceship", "airship", "skydiver", "hang-glider", "jetpack", "windshield", "headlight", "sunroof", "car-wash", "motorhome", "signpost", "milkshake", "windmill", "farmhouse", "haystack", "lighthouse", "seahorse", "surfboard", "lifeguard", "sunburn", "beach-ball", "life-jacket", "speedboat", "pineapple", "postcard"],
+  "reviewOf": ["071-packing-for-a-trip", "072-up-in-the-air", "073-road-trip", "074-seaside-holiday"],
+  "games": ["word-builder", "phonics-sound", "say-the-sentence", "read-and-pick-picture", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "memory-cards", "type-the-word", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "074-seaside-holiday",
+  "stage": 4,
+  "number": 74,
+  "kind": "lesson",
+  "title": {"th": "เที่ยวทะเลช่วงปิดเทอม", "en": "A seaside holiday"},
+  "situation": {"th": "เที่ยวทะเลช่วงปิดเทอม ใส่เสื้อชูชีพนั่งเรือเร็วไปดูประภาคาร เล่นลูกบอลชายหาด กินสับปะรด และส่งโปสการ์ดถึงยาย", "en": "On a seaside holiday, the family wears life jackets on a speedboat to the lighthouse, plays with a beach ball, eats pineapple and sends Grandma a postcard."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["lighthouse", "seahorse", "surfboard", "lifeguard", "sunburn", "beach-ball", "life-jacket", "speedboat", "pineapple", "postcard"],
+  "games": ["word-builder", "phonics-sound", "type-the-word", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"]
+}

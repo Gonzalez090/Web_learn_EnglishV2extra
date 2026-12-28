@@ -1,0 +1,12 @@
+{
+  "slug": "069-autumn-and-winter",
+  "stage": 4,
+  "number": 69,
+  "kind": "lesson",
+  "title": {"th": "ฤดูใบไม้ร่วงและฤดูหนาว", "en": "Autumn and winter"},
+  "situation": {"th": "ฤดูใบไม้ร่วงเก็บลูกโอ๊กกับลูกสนใต้ต้นเมเปิล แต่งเป็นผีในวันฮาโลวีน พอฤดูหนาวก็ปั้นก้อนหิมะ และคั่วเกาลัดข้างเตาผิง", "en": "In autumn, the child collects acorns and pinecones under a maple tree and dresses as a ghost for Halloween; in winter, the child makes snowballs and roasts chestnuts by the fireplace."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["acorn", "ghost", "patch", "cobweb", "pinecone", "snowball", "fireplace", "igloo", "chestnut", "maple"],
+  "games": ["word-builder", "phonics-sound", "say-the-sentence", "type-the-word", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

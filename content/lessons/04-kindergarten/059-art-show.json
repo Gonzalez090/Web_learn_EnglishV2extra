@@ -1,0 +1,12 @@
+{
+  "slug": "059-art-show",
+  "stage": 4,
+  "number": 59,
+  "kind": "lesson",
+  "title": {"th": "นิทรรศการศิลปะ", "en": "The art show"},
+  "situation": {"th": "ไปงานแสดงศิลปะที่หอศิลป์ ชมภาพสีน้ำลวดลายสวย แล้วดูบัลเลต์ใต้ไฟสปอตไลต์ ผู้ชมปรบมือดังลั่น", "en": "At the art show in the gallery, the family looks at watercolor paintings with pretty patterns, then watches a ballet under the spotlight while the audience gives loud applause."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["gallery", "masterpiece", "smudge", "outline", "pattern", "ballet", "audience", "watercolor", "spotlight", "applause"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

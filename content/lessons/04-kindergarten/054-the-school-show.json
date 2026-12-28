@@ -1,0 +1,12 @@
+{
+  "slug": "054-the-school-show",
+  "stage": 4,
+  "number": 54,
+  "kind": "lesson",
+  "title": {"th": "การแสดงของโรงเรียน", "en": "The school show"},
+  "situation": {"th": "เตรียมคอนเสิร์ตของโรงเรียน วงออร์เคสตราของพี่ๆ เล่นกีตาร์ พิณ และแตร ส่วนห้องของเราเป่าขลุ่ยรีคอร์เดอร์ขึ้นแสดง", "en": "Getting ready for the school concert, the older kids' orchestra plays guitar, harp and horn, while our class performs with recorders."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["guitar", "harp", "horn", "recorder", "organ", "orchestra", "concert", "harmonica", "perform", "drummer"],
+  "games": ["phonics-sound", "read-and-pick-picture", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "memory-cards"]
+}

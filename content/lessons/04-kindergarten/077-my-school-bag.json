@@ -1,0 +1,12 @@
+{
+  "slug": "077-my-school-bag",
+  "stage": 4,
+  "number": 77,
+  "kind": "lesson",
+  "title": {"th": "กระเป๋านักเรียนของฉัน", "en": "My school bag"},
+  "situation": {"th": "จัดกระเป๋านักเรียนใบใหม่ ใส่สมุด ไม้บรรทัด กล่องดินสอ กบเหลาดินสอ แฟ้ม และบัตรคำ แล้วเขียนชื่อติดทุกชิ้น", "en": "Packing the new school bag, the child puts in a notebook, a ruler, a pencil case, a sharpener, a folder and flashcards, then writes a name on everything."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["notebook", "ruler", "sharpener", "folder", "stapler", "paper-clip", "pencil-case", "highlighter", "flashcard", "calculator"],
+  "games": ["word-builder", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "phonics-sound"]
+}

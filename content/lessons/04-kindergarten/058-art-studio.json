@@ -1,0 +1,12 @@
+{
+  "slug": "058-art-studio",
+  "stage": 4,
+  "number": 58,
+  "kind": "lesson",
+  "title": {"th": "สตูดิโอศิลปะ", "en": "The art studio"},
+  "situation": {"th": "ที่สตูดิโอศิลปะ ลูกผสมสีบนจานสีวาดภาพเหมือนแม่ลงผ้าใบ ทำภาพปะติด และพับกระดาษโอริกามิเป็นนก", "en": "At the art studio, the child mixes colors on a palette to paint Mom's portrait on canvas, makes a collage and folds an origami bird."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["palette", "canvas", "sketch", "stencil", "collage", "sculpture", "portrait", "mosaic", "origami", "pastel"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

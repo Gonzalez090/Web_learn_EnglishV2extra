@@ -1,0 +1,12 @@
+{
+  "slug": "064-fun-experiments",
+  "stage": 4,
+  "number": 64,
+  "kind": "lesson",
+  "title": {"th": "การทดลองสนุกๆ", "en": "Fun experiments"},
+  "situation": {"th": "ทำการทดลองสนุกๆ ทายก่อนว่าจะเกิดอะไร สูบลมใส่ขวด ฉีดน้ำใส่สี ทำซ้ำอีกรอบ แล้วต่อสายไฟให้หลอดไฟสว่างวาบ", "en": "During fun experiments, the children predict what will happen, pump air into a bottle, squirt water at paint, repeat each test and connect wires to make a bulb flash."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["smash", "squirt", "flip", "flash", "pump", "predict", "repeat", "crumble", "trace", "connect"],
+  "games": ["word-builder", "phonics-sound", "type-the-word", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"]
+}

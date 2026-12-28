@@ -1,0 +1,13 @@
+{
+  "slug": "060-review-music-and-art",
+  "stage": 4,
+  "number": 60,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ดนตรีและศิลปะ", "en": "Review: music and art"},
+  "situation": {"th": "ทบทวนคำจากบท 56–59 ตอนทำสมุดภาพเรื่องวันดนตรีและศิลปะของโรงเรียน", "en": "Review words from lessons 56–59 while making a scrapbook about the school's music and art day."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["violin", "trumpet", "xylophone", "maracas", "tambourine", "cello", "trombone", "accordion", "banjo", "ukulele", "band", "stage", "headphones", "melody", "rhythm", "chime", "harmony", "solo", "duet", "microphone", "palette", "canvas", "sketch", "stencil", "collage", "sculpture", "portrait", "mosaic", "origami", "pastel", "gallery", "masterpiece", "smudge", "outline", "pattern", "ballet", "audience", "watercolor", "spotlight", "applause"],
+  "reviewOf": ["056-music-class", "057-the-band", "058-art-studio", "059-art-show"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "phonics-sound", "tap-the-picture", "say-it"]
+}

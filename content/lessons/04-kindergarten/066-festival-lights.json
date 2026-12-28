@@ -1,0 +1,12 @@
+{
+  "slug": "066-festival-lights",
+  "stage": 4,
+  "number": 66,
+  "kind": "lesson",
+  "title": {"th": "แสงไฟงานเทศกาล", "en": "Festival lights"},
+  "situation": {"th": "ไปงานเทศกาล ดูขบวนพาเหรดกับโคมไฟ จุดไฟเย็น ลอยกระทงดอกบัว ชมพลุ และกินขนมไหว้พระจันทร์กับเกี๊ยว", "en": "At the festival, the family watches the parade and the lanterns, waves sparklers, floats a lotus on the water, sees fireworks and eats mooncakes and dumplings."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["lantern", "firework", "sparkler", "lotus", "parade", "festival", "dumpling", "mooncake", "sash", "water-gun"],
+  "games": ["phonics-sound", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "word-builder"]
+}

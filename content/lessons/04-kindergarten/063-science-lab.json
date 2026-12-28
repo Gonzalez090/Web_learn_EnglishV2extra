@@ -1,0 +1,12 @@
+{
+  "slug": "063-science-lab",
+  "stage": 4,
+  "number": 63,
+  "kind": "lesson",
+  "title": {"th": "ห้องแล็บวิทยาศาสตร์", "en": "The science lab"},
+  "situation": {"th": "ในห้องแล็บ เด็กๆ ใช้แว่นขยายส่องใบไม้ สังเกตและเปรียบเทียบก้อนหิน ทดสอบว่าแม่เหล็กดึงดูดอะไรได้บ้าง และร่อนทรายจนค้นพบเปลือกหอยเล็กๆ", "en": "In the science lab, the children magnify a leaf, observe and compare rocks, test what a magnet attracts and sift sand to discover tiny shells."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["test", "notice", "discover", "explore", "magnify", "compare", "observe", "attract", "balance", "sift"],
+  "games": ["word-builder", "phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "type-the-word", "sound-memory", "tap-the-picture", "say-it"]
+}

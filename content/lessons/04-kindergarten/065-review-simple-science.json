@@ -1,0 +1,13 @@
+{
+  "slug": "065-review-simple-science",
+  "stage": 4,
+  "number": 65,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วิทยาศาสตร์ง่ายๆ", "en": "Review: simple science"},
+  "situation": {"th": "ทบทวนคำจากบท 61–64 ตอนเล่าการทดลองให้คุณตาฟังและเขียนคำลงสมุดบันทึกวิทยาศาสตร์", "en": "Review words from lessons 61–64 while telling Grandpa about the experiments and writing words in a science notebook."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["boil", "fizz", "dissolve", "shrink", "bounce", "spin", "pop", "squash", "crush", "split", "tilt", "wilt", "rot", "rust", "fade", "drift", "shed", "weigh", "collect", "blend", "test", "notice", "discover", "explore", "magnify", "compare", "observe", "attract", "balance", "sift", "smash", "squirt", "flip", "flash", "pump", "predict", "repeat", "crumble", "trace", "connect"],
+  "reviewOf": ["061-kitchen-science", "062-nature-changes", "063-science-lab", "064-fun-experiments"],
+  "games": ["word-builder", "phonics-sound", "say-the-sentence", "read-and-pick-picture", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "memory-cards", "type-the-word"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "068-spring-and-summer",
+  "stage": 4,
+  "number": 68,
+  "kind": "lesson",
+  "title": {"th": "ฤดูใบไม้ผลิและฤดูร้อน", "en": "Spring and summer"},
+  "situation": {"th": "ฤดูใบไม้ผลิ ดอกทิวลิปกับแดฟโฟดิลเริ่มตูม นกทำรังบนต้นไม้ พอถึงฤดูร้อนลูกใส่รองเท้าแตะ กินลูกพีชกับกีวีเย็นๆ", "en": "In spring, tulips and daffodils start as buds and a bird builds a nest; in summer, the child wears flip-flops and eats cold peaches and kiwi."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["tulip", "daffodil", "dandelion", "bud", "raindrop", "peach", "kiwi", "flip-flop", "nest", "bunch"],
+  "games": ["word-builder", "type-the-word", "phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

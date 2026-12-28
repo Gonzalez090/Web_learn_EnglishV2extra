@@ -1,0 +1,12 @@
+{
+  "slug": "052-dress-up-party",
+  "stage": 4,
+  "number": 52,
+  "kind": "lesson",
+  "title": {"th": "งานแฟนซี", "en": "The dress-up party"},
+  "situation": {"th": "งานคาร์นิวัลแต่งแฟนซี ลูกแต่งเป็นนางเงือกชุดระยิบระยับ เพื่อนใส่ชุดเกราะ ทุกคนคล้องพวงมาลัยแล้วหมุนตัวเต้นรำ", "en": "At the dress-up carnival, the child is a mermaid in a sparkly costume, a friend wears armor, and everyone puts on a garland and twirls to the music."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["carnival", "mermaid", "armor", "charm", "sparkle", "garland", "twirl", "curl", "formal", "smart"],
+  "games": ["phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "read-and-pick-picture", "tap-the-picture", "say-it"]
+}

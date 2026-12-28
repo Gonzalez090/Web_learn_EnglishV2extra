@@ -1,0 +1,12 @@
+{
+  "slug": "079-ready-for-grade-one",
+  "stage": 4,
+  "number": 79,
+  "kind": "lesson",
+  "title": {"th": "เด็ก ป.1 คนเก่ง", "en": "A great first grader"},
+  "situation": {"th": "จบสัปดาห์แรกของชั้น ป.1 ครูชมว่าลูกมั่นใจ ซื่อสัตย์ มีน้ำใจ และทำงานเป็นทีมได้ยอดเยี่ยม ลูกสัญญาว่าจะตั้งใจเรียนต่อไป", "en": "At the end of the first week in grade one, the teacher says the child is confident, honest, helpful and excellent at teamwork, and the child promises to stay focused."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["grown-up", "confident", "promise", "honest", "helpful", "excellent", "focus", "teamwork", "volunteer", "follow"],
+  "games": ["word-builder", "say-the-sentence", "phonics-sound", "type-the-word", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

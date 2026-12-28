@@ -1,0 +1,12 @@
+{
+  "slug": "051-cozy-clothes",
+  "stage": 4,
+  "number": 51,
+  "kind": "lesson",
+  "title": {"th": "เสื้อผ้าอุ่นๆ", "en": "Cozy clothes"},
+  "situation": {"th": "พยากรณ์อากาศบอกว่าพรุ่งนี้หนาว แม่หยิบเสื้อคาร์ดิแกน เสื้อคอเต่า และเสื้อพาร์กาที่มีฮู้ดขนนุ่มๆ ออกมาให้ลองใส่", "en": "The forecast says tomorrow will be cold, so Mom takes out a cardigan, a turtleneck and a parka with a soft fur hood for the child to try on."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["cardigan", "parka", "corduroy", "turtleneck", "fur", "yarn", "jersey", "forecast", "armband", "hard-hat"],
+  "games": ["read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "phonics-sound", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "055-review-clothes-and-shows",
+  "stage": 4,
+  "number": 55,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เสื้อผ้าและการแสดง", "en": "Review: clothes and shows"},
+  "situation": {"th": "ทบทวนคำจากบท 51–54 ตอนช่วยแม่จัดตู้เสื้อผ้าแล้วเล่าเรื่องการแสดงของโรงเรียน", "en": "Review words from lessons 51–54 while helping Mom tidy the closet and telling her about the school show."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["cardigan", "parka", "corduroy", "turtleneck", "fur", "yarn", "jersey", "forecast", "armband", "hard-hat", "carnival", "mermaid", "armor", "charm", "sparkle", "garland", "twirl", "curl", "formal", "smart", "torn", "thorn", "dirt", "cord", "border", "clerk", "perfect", "sport", "mark", "barber", "guitar", "harp", "horn", "recorder", "organ", "orchestra", "concert", "harmonica", "perform", "drummer"],
+  "reviewOf": ["051-cozy-clothes", "052-dress-up-party", "053-fixing-clothes", "054-the-school-show"],
+  "games": ["listen-and-pick-scene", "phonics-sound", "read-and-pick-picture", "say-the-sentence", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

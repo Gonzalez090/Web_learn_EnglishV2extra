@@ -1,0 +1,12 @@
+{
+  "slug": "071-packing-for-a-trip",
+  "stage": 4,
+  "number": 71,
+  "kind": "lesson",
+  "title": {"th": "เตรียมของก่อนบินไกล", "en": "Ready to fly"},
+  "situation": {"th": "ก่อนเดินทาง ลูกช่วยแม่ดูรายการตรวจเช็ก หยิบหนังสือเดินทาง โน้ตบุ๊ก ที่อุดหู และเสื้อคลุมอาบน้ำใส่กระเป๋า แล้วล็อกด้วยแม่กุญแจ", "en": "Before the trip, the child helps Mom go through the checklist, packing the passports, the laptop, earplugs and a bathrobe, then locking the bag with a padlock."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["passport", "checklist", "laptop", "headband", "pillowcase", "keychain", "padlock", "bathrobe", "earplugs", "doorknob"],
+  "games": ["phonics-sound", "type-the-word", "say-the-sentence", "read-and-pick-picture", "word-builder", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

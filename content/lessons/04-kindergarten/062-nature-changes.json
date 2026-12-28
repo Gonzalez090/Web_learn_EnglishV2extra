@@ -1,0 +1,12 @@
+{
+  "slug": "062-nature-changes",
+  "stage": 4,
+  "number": 62,
+  "kind": "lesson",
+  "title": {"th": "ธรรมชาติเปลี่ยนไป", "en": "Nature changes"},
+  "situation": {"th": "ดูสิ่งต่างๆ รอบบ้านเปลี่ยนไป ดอกไม้เหี่ยว กล้วยเน่า ประตูเหล็กขึ้นสนิม เสื้อที่ตากแดดสีซีด และงูลอกคราบ", "en": "Looking around the house, the child sees how things change: a flower wilts, a banana rots, the iron gate rusts, a shirt in the sun fades and a snake sheds its skin."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["tilt", "wilt", "rot", "rust", "fade", "drift", "shed", "weigh", "collect", "blend"],
+  "games": ["word-builder", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "phonics-sound", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

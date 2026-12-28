@@ -1,0 +1,12 @@
+{
+  "slug": "078-school-day",
+  "stage": 4,
+  "number": 78,
+  "kind": "lesson",
+  "title": {"th": "หนึ่งวันที่โรงเรียน", "en": "A school day"},
+  "situation": {"th": "ดูตารางเรียนของวันนี้ ทำใบงาน สอบสะกดคำ ทำการทดลอง เล่นที่โรงยิม และกลับบ้านพร้อมการบ้าน", "en": "Checking today's timetable, the child does a worksheet, takes a spelling quiz, tries an experiment, plays in the gym and goes home with homework."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["homework", "spell", "quiz", "gym", "field-trip", "timetable", "worksheet", "report-card", "experiment", "graduate"],
+  "games": ["type-the-word", "word-builder", "phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "072-up-in-the-air",
+  "stage": 4,
+  "number": 72,
+  "kind": "lesson",
+  "title": {"th": "ขึ้นไปบนฟ้า", "en": "Up in the air"},
+  "situation": {"th": "ที่สนามบิน นักบินพาดูห้องนักบิน ระหว่างบินลูกเห็นแนวตึกสูงของเมือง บอลลูนลมร้อน และนักกระโดดร่มลอยอยู่บนฟ้า", "en": "At the airport, the pilot shows the child the cockpit; during the flight, the child sees the city skyline, a hot-air balloon and skydivers floating in the sky."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["airport", "cockpit", "skyline", "hot-air-balloon", "seaplane", "spaceship", "airship", "skydiver", "hang-glider", "jetpack"],
+  "games": ["word-builder", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "phonics-sound", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

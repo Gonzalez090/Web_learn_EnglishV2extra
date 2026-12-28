@@ -1,0 +1,12 @@
+{
+  "slug": "057-the-band",
+  "stage": 4,
+  "number": 57,
+  "kind": "lesson",
+  "title": {"th": "วงดนตรีของเรา", "en": "Our band"},
+  "situation": {"th": "ตั้งวงดนตรีกับเพื่อน ขึ้นเวที ร้องเดี่ยวผ่านไมโครโฟน ร้องคู่กับเพื่อน แล้วร้องประสานเสียงให้ตรงจังหวะ", "en": "The children start a band with friends: they go on stage, sing a solo into the microphone, sing a duet together and keep the harmony in rhythm."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["band", "stage", "headphones", "melody", "rhythm", "chime", "harmony", "solo", "duet", "microphone"],
+  "games": ["phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

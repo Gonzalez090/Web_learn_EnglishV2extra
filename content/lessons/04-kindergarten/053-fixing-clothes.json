@@ -1,0 +1,12 @@
+{
+  "slug": "053-fixing-clothes",
+  "stage": 4,
+  "number": 53,
+  "kind": "lesson",
+  "title": {"th": "เสื้อผ้าขาดต้องซ่อม", "en": "Torn clothes"},
+  "situation": {"th": "กางเกงขาดเพราะเกี่ยวหนาม แถมเปื้อนดินเป็นรอย แม่พาไปร้าน พนักงานขายช่วยหาตัวใหม่ที่ใส่พอดีเป๊ะ แล้วแวะร้านช่างตัดผมกับพ่อ", "en": "The child's pants are torn on a thorn and have a dirt mark, so Mom takes the child to the shop, where a clerk finds a new pair that fits perfectly, and then they visit the barber with Dad."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["torn", "thorn", "dirt", "cord", "border", "clerk", "perfect", "sport", "mark", "barber"],
+  "games": ["phonics-sound", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-the-sentence", "say-it"]
+}

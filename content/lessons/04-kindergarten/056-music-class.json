@@ -1,0 +1,12 @@
+{
+  "slug": "056-music-class",
+  "stage": 4,
+  "number": 56,
+  "kind": "lesson",
+  "title": {"th": "คาบดนตรี", "en": "Music class"},
+  "situation": {"th": "ในคาบดนตรี ครูให้ลองเครื่องดนตรีหลายชิ้น ตีระนาดฝรั่ง เขย่าลูกแซก ตีแทมบูรีน และฟังพี่ๆ สีไวโอลินกับเชลโล", "en": "In music class, the teacher lets everyone try many instruments: they play the xylophone, shake maracas, tap a tambourine and listen to older kids play the violin and cello."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["violin", "trumpet", "xylophone", "maracas", "tambourine", "cello", "trombone", "accordion", "banjo", "ukulele"],
+  "games": ["read-and-pick-picture", "phonics-sound", "say-the-sentence", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

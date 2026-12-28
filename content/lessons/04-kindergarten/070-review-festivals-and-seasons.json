@@ -1,0 +1,13 @@
+{
+  "slug": "070-review-festivals-and-seasons",
+  "stage": 4,
+  "number": 70,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เทศกาลและฤดูกาล", "en": "Review: festivals and seasons"},
+  "situation": {"th": "ทบทวนคำจากบท 66–69 ตอนทำปฏิทินภาพเทศกาลทั้งปีติดห้องเรียน", "en": "Review words from lessons 66–69 while making a picture calendar of the year's festivals for the classroom."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["lantern", "firework", "sparkler", "lotus", "parade", "festival", "dumpling", "mooncake", "sash", "water-gun", "ornament", "wreath", "stocking", "chimney", "angel", "sleigh", "elf", "carol", "streamer", "ribbon", "tulip", "daffodil", "dandelion", "bud", "raindrop", "peach", "kiwi", "flip-flop", "nest", "bunch", "acorn", "ghost", "patch", "cobweb", "pinecone", "snowball", "fireplace", "igloo", "chestnut", "maple"],
+  "reviewOf": ["066-festival-lights", "067-holiday-time", "068-spring-and-summer", "069-autumn-and-winter"],
+  "games": ["word-builder", "phonics-sound", "say-the-sentence", "memory-cards", "type-the-word", "read-and-pick-picture", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

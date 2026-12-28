@@ -1,0 +1,12 @@
+{
+  "slug": "067-holiday-time",
+  "stage": 4,
+  "number": 67,
+  "kind": "lesson",
+  "title": {"th": "ฉลองวันหยุดปลายปี", "en": "Holiday time"},
+  "situation": {"th": "ปลายปีช่วยแม่แต่งบ้าน แขวนพวงมาลัยที่ประตู ห้อยถุงเท้ายาวข้างปล่องไฟ ติดของประดับรูปนางฟ้า แล้วร้องเพลงแครอล", "en": "At the end of the year, the child helps Mom decorate the house, hanging a wreath on the door, a stocking by the chimney and an angel ornament, then singing carols."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ornament", "wreath", "stocking", "chimney", "angel", "sleigh", "elf", "carol", "streamer", "ribbon"],
+  "games": ["phonics-sound", "word-builder", "type-the-word", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

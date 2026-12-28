@@ -1,0 +1,12 @@
+{
+  "slug": "073-road-trip",
+  "stage": 4,
+  "number": 73,
+  "kind": "lesson",
+  "title": {"th": "ขับรถเที่ยว", "en": "A road trip"},
+  "situation": {"th": "ขับรถบ้านไปเที่ยวต่างจังหวัด เปิดซันรูฟชมกังหันลม แวะล้างรถ ดื่มมิลค์เชค แล้วถ่ายรูปกับกองฟางหน้าบ้านไร่", "en": "On a road trip in the motorhome, the family opens the sunroof to see the windmills, stops at a car wash, drinks milkshakes and takes photos by a haystack at a farmhouse."},
+  "minutes": 7,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["windshield", "headlight", "sunroof", "car-wash", "motorhome", "signpost", "milkshake", "windmill", "farmhouse", "haystack"],
+  "games": ["word-builder", "phonics-sound", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "type-the-word", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
