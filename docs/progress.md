@@ -3072,6 +3072,32 @@
           voice race → female · relay → male · edge +look-alike-knife (ชน scissors/cut) ·
           ข้อเสนอ: yell.v2 เด็กชายตะโกน (v1 ดูหัวเราะ) · skip ไม่เปลี่ยน (หาภาพกระโดดสลับเท้าไม่มีเชือกไม่ได้ · มี look-alike-jump แล้ว) ·
           ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · media:check ผิดพลาด 0
+  - [x] 13.4.4b ภาพบท 011–014 + 016–019 (75/80 คำ · grab, belly-button, tickle, hiccup, lift = needsAi) — แชททดสอบผ่าน 2026-12-28 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 011: saucepan หม้อด้ามบนเตาแก๊ส · pantry โหลอาหารบนชั้น · cabinet ตู้แขวนสูงในครัว · tin-can กระป๋องถั่วเปิดฝา · mash กล้วยบดในชามสำหรับเด็กเล็ก ·
+          snap มือหักถั่วฝักยาว · flatten มือเด็กกดแป้งพิซซ่า · scramble ไข่คนในกระทะ · batter ตะกร้อในชามแป้ง
+        · 012: mango มะม่วงแดงผ่าครึ่ง · mangosteen มังคุดผ่า · rambutan เงาะแกะ · jackfruit ขนุนบนต้น · dragon-fruit แก้วมังกรผ่า · passion-fruit เสาวรสผ่า ·
+          tangerine ส้มแกะเปลือก · cantaloupe แคนตาลูปกับชิ้นฝาน · cranberry แครนเบอร์รี่ · tamarind ฝักมะขาม
+        · 013: ham แฮมบนขนมปัง (+look-alike-bread) · salmon เนื้อแซลมอน · clam หอยลาย · catfish ปลาดุกใต้น้ำ · macaroni มักกะโรนีชีส · cabbage กะหล่ำปลีในแปลง ·
+          radish แรดิชแดง · asparagus หน่อไม้ฝรั่งมัด · yam มันเทศม่วง-ขาว · jasmine-rice ข้าวสวยในชาม
+        · 014: hash-brown แฮชบราวน์ · half ขนมช็อกโกแลตหักครึ่ง · pad-thai ผัดไทย · cashew เม็ดมะม่วงหิมพานต์ · fancy โต๊ะอาหารเย็นจุดเทียน ·
+          thankful เด็กหญิงกอดแม่ · chat ชาย-หญิงคุยกันที่โต๊ะอาหาร · lap พ่ออุ้มลูกนั่งตัก · tablet เด็กชายเล่นแท็บเล็ต (+look-alike-computer · computer +look-alike-phone) · bland ซุปใสในชาม
+        · 016: chest ภาพวาดเด็กชายเอามือแตะอก · skeleton โครงกระดูกจำลองในห้องเรียน · freckles เด็กหญิงผมแดงมีกระ · lips ลิปบาล์มทาริมฝีปาก · hip เด็กหญิงเท้าสะเอว ·
+          skin ครีมกันแดดรูปหัวใจบนผิว · fist กำปั้นชนกัน · pinky มือเกี่ยวก้อยสัญญา · dimple เด็กหญิงยิ้มมีลักยิ้ม
+        · 017: sense ภาพวาดตา หู จมูก ปาก มือ · smell เด็กหญิงดมดอกไม้ · fresh ขนมปังอบใหม่ผ่าครึ่ง · blink เด็กชายหยีตาแดดจ้า (voice female → male) ·
+          wink เด็กชายขยิบตา · whisper เด็กหญิงกระซิบ · sniff สุนัขดมดอกแดนดิไลออน · itchy เด็กหญิงเกาแขน · eyelid หลับตาข้างเดียว (ขาวดำ)
+        · 018: dizzy ภาพวาดผู้หญิงเวียนหัว · shiver ภาพวาดเด็กชายหนาวสั่น · pill ยาเม็ดขาว · clinic คลินิกเด็กสดใส · bless-you เด็กหญิงจามใส่ทิชชู ·
+          well เด็กหญิงชูนิ้วโป้ง · temperature แม่ดูลูกป่วยบนเตียง · stethoscope หูฟังแพทย์ · inhaler ยาพ่นสีฟ้า
+        · 019: fingernail มือเด็กทาเล็บบนทราย · clippers กรรไกรตัดเล็บ · fit.v2 เด็กวิ่งเล่น-ขี่จักรยานยามเย็น (v1 เสื้อมีชื่อยี่ห้อ · +look-alike-run) ·
+          chin-up ผู้ชายบนบาร์ (ใกล้สุด · +look-alike-strong) · bend เด็กหญิงก้มเก็บของในหญ้า · flex ผู้ชายเบ่งกล้าม (ขาวดำ) · step ผู้หญิงเดินขึ้นบันได ·
+          energy ผู้หญิงกระโดดริมทะเล · grin เด็กชายยิ้มกว้าง
+        · needsAi (หาครบ 2–3 คำค้นแล้วไม่ตรง): grab · belly-button (ได้แต่ภาพท้องผู้ใหญ่/คนท้อง) · tickle · hiccup · lift
+        · check-vocab-04 ALL PASS 8,899 · media:check ผิดพลาด 0 (needsAi รวม 11) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-b1, c-b2 แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน 8 คำ (67 ใช้ได้ · ไม่มีภาพซ้ำ · บัญชีจริงไม่ได้เขียน) → แก้: freckles.v2 ใกล้หน้าเห็นกระชัด (v1 มองไม่เห็นกระ) ·
+          flatten.v2 ไม้นวดแป้งกับก้อนแป้ง (v1 มือในแป้งผง) · dragon-fruit.v2 เนื้อขาวเมล็ดดำ (ตรงประโยคตัวอย่าง) ·
+          tag: snap +look-alike-knife · thankful +look-alike-affection · half +cake +chocolate (ถอด apple) · pantry +look-alike-bottle · step +look-alike-stairs ·
+          ข้อเสนอ: yam.v2 มันเทศเนื้อส้มในกระทะ · energy.v2 เงาคนกระโดดยามเย็น (v1 เสื้อมีตัวอักษร) · chest voice → female ·
+          ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · check-vocab-04 ALL PASS 8,904 · media:check ผิดพลาด 0
+        · แชททดสอบรอบ 2: ผ่าน + tag ก่อน commit: eye, nose (S1) +look-alike-face (ชน freckles.v2) · energy +look-alike-sunset · yam +look-alike-carrot · flatten.v2 รับเป็นภาพใกล้สุด
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

@@ -238,7 +238,7 @@
       "audioSentenceSlow": "audio/sentences/slow/eye.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-face"]
     },
     {
       "id": "nose",
@@ -258,7 +258,7 @@
       "audioSentenceSlow": "audio/sentences/slow/nose.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-face"]
     },
     {
       "id": "mouth",

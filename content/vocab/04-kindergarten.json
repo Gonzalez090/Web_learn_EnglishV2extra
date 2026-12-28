@@ -161,7 +161,7 @@
       "searchQuery": "child using computer",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-phone"]
     },
     {
       "id": "copy",
@@ -1475,7 +1475,7 @@
       "searchQuery": "kitchen pantry shelves food",
       "stage": 4,
       "lesson": "011-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-shelf"]
+      "tags": ["kitchen", "look-alike-shelf", "look-alike-bottle"]
     },
     {
       "id": "cabinet",
@@ -1547,7 +1547,7 @@
       "searchQuery": "hands snapping long beans",
       "stage": 4,
       "lesson": "011-in-the-kitchen",
-      "tags": ["kitchen"]
+      "tags": ["kitchen", "look-alike-knife"]
     },
     {
       "id": "grab",
@@ -1817,7 +1817,7 @@
       "searchQuery": "sliced ham",
       "stage": 4,
       "lesson": "013-cooking-dinner",
-      "tags": ["food", "look-alike-sausage"]
+      "tags": ["food", "look-alike-sausage", "look-alike-bread"]
     },
     {
       "id": "salmon",
@@ -1961,7 +1961,7 @@
       "searchQuery": "sweet potato yam",
       "stage": 4,
       "lesson": "013-cooking-dinner",
-      "tags": ["fruits-veggies", "look-alike-onion-potato"]
+      "tags": ["fruits-veggies", "look-alike-onion-potato", "look-alike-carrot"]
     },
     {
       "id": "jasmine-rice",
@@ -2015,7 +2015,7 @@
       "searchQuery": "apple cut in half",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["food", "look-alike-apple"]
+      "tags": ["food", "look-alike-cake", "look-alike-chocolate"]
     },
     {
       "id": "pad-thai",
@@ -2087,7 +2087,7 @@
       "searchQuery": "family holding hands before dinner",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["family", "look-alike-holding-hands", "look-alike-dinner"]
+      "tags": ["family", "look-alike-holding-hands", "look-alike-dinner", "look-alike-affection"]
     },
     {
       "id": "chat",
@@ -2141,7 +2141,7 @@
       "searchQuery": "tablet computer",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["home", "look-alike-phone"]
+      "tags": ["home", "look-alike-phone", "look-alike-computer"]
     },
     {
       "id": "bland",
@@ -2173,7 +2173,7 @@
       "phrase": {"en": "I run fast, so my chest goes up and down.", "th": "ฉันวิ่งเร็ว หน้าอกเลยขยับขึ้นลง", "thaiPhonetic": "ไอ-รัน-แฟสท์-โซ-มาย-เชสท์-โกส์-อัพ-แอนด์-ดาวน์"},
       "phonicsFocus": "e",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child hand on chest",
       "stage": 4,
       "lesson": "016-body-parts",
@@ -2407,7 +2407,7 @@
       "phrase": {"en": "The light is bright, so I blink.", "th": "แสงจ้า ฉันเลยกะพริบตา", "thaiPhonetic": "เดอะ-ไลท์-อิซ-ไบรท์-โซ-ไอ-บลิงค์"},
       "phonicsFocus": "i",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child eyes blinking close up",
       "stage": 4,
       "lesson": "017-five-senses",
@@ -2753,7 +2753,7 @@
       "searchQuery": "fit kids exercising outdoors",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-strong"]
+      "tags": ["self-care", "look-alike-strong", "look-alike-run"]
     },
     {
       "id": "lift",
@@ -2789,7 +2789,7 @@
       "searchQuery": "child doing chin up bar",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-workout"]
+      "tags": ["self-care", "look-alike-workout", "look-alike-strong"]
     },
     {
       "id": "bend",
@@ -2843,7 +2843,7 @@
       "searchQuery": "child feet walking steps",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-walk"]
+      "tags": ["self-care", "look-alike-walk", "look-alike-stairs"]
     },
     {
       "id": "energy",
@@ -2861,7 +2861,7 @@
       "searchQuery": "energetic kids jumping happy",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-jump", "look-alike-strong"]
+      "tags": ["self-care", "look-alike-jump", "look-alike-strong", "look-alike-sunset"]
     },
     {
       "id": "grin",
