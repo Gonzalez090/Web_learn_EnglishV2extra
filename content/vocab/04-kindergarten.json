@@ -4769,7 +4769,7 @@
       "searchQuery": "bramble thorny bush berries",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["nature", "look-alike-berries"]
+      "tags": ["nature", "look-alike-berries", "look-alike-thorn"]
     },
     {
       "id": "brick",
@@ -7267,7 +7267,7 @@
       "phrase": {"en": "My neck is cold, so I wear a turtleneck.", "th": "คอฉันหนาว ฉันเลยใส่เสื้อคอเต่า", "thaiPhonetic": "มาย-เน็ค-อิซ-โคลด์-โซ-ไอ-แวร์-อะ-เทอร์-เทิ่ล-เน็ค"},
       "phonicsFocus": "ur",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "turtleneck sweater",
       "stage": 4,
       "lesson": "051-cozy-clothes",
@@ -7289,7 +7289,7 @@
       "searchQuery": "soft fluffy fur",
       "stage": 4,
       "lesson": "051-cozy-clothes",
-      "tags": ["clothes", "look-alike-soft"]
+      "tags": ["clothes", "look-alike-soft", "look-alike-coat", "look-alike-cold", "look-alike-hood"]
     },
     {
       "id": "yarn",
@@ -7325,7 +7325,7 @@
       "searchQuery": "kids soccer jersey",
       "stage": 4,
       "lesson": "051-cozy-clothes",
-      "tags": ["clothes", "look-alike-team"]
+      "tags": ["clothes", "look-alike-team", "look-alike-ball"]
     },
     {
       "id": "forecast",
@@ -7541,7 +7541,7 @@
       "searchQuery": "boy formal suit tie",
       "stage": 4,
       "lesson": "052-dress-up-party",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-suit"]
     },
     {
       "id": "smart",
@@ -7559,7 +7559,7 @@
       "searchQuery": "boy smart outfit mirror",
       "stage": 4,
       "lesson": "052-dress-up-party",
-      "tags": ["clothes", "look-alike-mirror"]
+      "tags": ["clothes", "look-alike-mirror", "look-alike-suit"]
     },
     {
       "id": "torn",
@@ -7595,7 +7595,7 @@
       "searchQuery": "rose stem thorn",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["garden", "look-alike-flower"]
+      "tags": ["garden", "look-alike-flower", "look-alike-thorn"]
     },
     {
       "id": "dirt",
@@ -7847,7 +7847,7 @@
       "searchQuery": "children orchestra violins",
       "stage": 4,
       "lesson": "054-the-school-show",
-      "tags": ["music", "look-alike-concert"]
+      "tags": ["music", "look-alike-concert", "look-alike-strings"]
     },
     {
       "id": "concert",
@@ -7901,7 +7901,7 @@
       "searchQuery": "kids performing on stage",
       "stage": 4,
       "lesson": "054-the-school-show",
-      "tags": ["music", "look-alike-concert"]
+      "tags": ["music", "look-alike-concert", "look-alike-costume"]
     },
     {
       "id": "drummer",
@@ -8369,7 +8369,7 @@
       "searchQuery": "kids paper collage",
       "stage": 4,
       "lesson": "058-art-studio",
-      "tags": ["art", "look-alike-paper"]
+      "tags": ["art", "look-alike-paper", "look-alike-elephant", "look-alike-mosaic"]
     },
     {
       "id": "sculpture",
@@ -8387,7 +8387,7 @@
       "searchQuery": "kids clay sculpture",
       "stage": 4,
       "lesson": "058-art-studio",
-      "tags": ["art", "look-alike-statue", "look-alike-clay"]
+      "tags": ["art", "look-alike-statue", "look-alike-clay", "look-alike-horse"]
     },
     {
       "id": "portrait",
@@ -8423,7 +8423,7 @@
       "searchQuery": "colorful tile mosaic",
       "stage": 4,
       "lesson": "058-art-studio",
-      "tags": ["art"]
+      "tags": ["art", "look-alike-mosaic"]
     },
     {
       "id": "origami",
@@ -8491,11 +8491,11 @@
       "phrase": {"en": "Mom said my picture was a masterpiece, so I smiled.", "th": "แม่บอกว่าภาพของฉันคือผลงานชิ้นเอก ฉันเลยยิ้ม", "thaiPhonetic": "มาม-เซด-มาย-พิค-เช่อร์-วัซ-อะ-แมส-เต้อร์-พีซ-โซ-ไอ-สไมล์ด์"},
       "phonicsFocus": "a",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "proud child holding painting",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["art", "look-alike-proud"]
+      "tags": ["art", "look-alike-proud", "look-alike-art"]
     },
     {
       "id": "smudge",

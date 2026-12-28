@@ -3177,6 +3177,33 @@
           ข้อเสนอ: runway.v2 รันเวย์มุมสูง · kneel.v2 เด็กหญิงคุกเข่าบนหญ้ากับแพะ (ชุดปกติ · ไม่มีการ์ด goat) ·
           ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · check-vocab-04 ALL PASS 8,941 · media:check ผิดพลาด 0
         · แชททดสอบรอบ 2: ผ่าน + tag ก่อน commit: kneel +look-alike-sheep (มีการ์ด goat S3 · ตัวตรวจของผมค้น goat พลาด) · cloak +look-alike-dress
+  - [x] 13.4.4f ภาพบท 051–054 + 056–059 (74/80 คำ · forecast, border, clerk, mark, duet, stencil = needsAi) — แชททดสอบผ่าน 2026-12-28 (รอบ 1 + แก้ tag/เบลอ ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 051: cardigan ผู้หญิงกอดตัวในคาร์ดิแกนกลางทุ่ง · parka เด็กชายฮู้ดขนเฟอร์ · corduroy กางเกงลูกฟูกสีอิฐ · turtleneck ผู้หญิงดึงคอเต่าถึงคาง (voice m → f) ·
+          fur เด็กหญิงฮู้ดขนขาวกลางหิมะ (+look-alike-coat +cold +hood) · yarn ไหมพรมแดง · jersey เด็กชายสามคนเสื้อเบอร์ (+look-alike-ball) ·
+          armband เด็กหญิงห่วงยางแขนในคลื่น · hard-hat ภาพ 3D คนหมวกนิรภัยเหลืองถือพลั่ว
+        · 052: carnival ผู้หญิงชุดขนนกคาร์นิวัล · mermaid ผู้หญิงหางนางเงือกในน้ำ · armor ชุดเกราะอัศวินเงิน · charm สร้อยข้อมือจี้หัวใจ ·
+          sparkle เด็กหญิงชุดเลื่อมชมพู · garland พวงมาลัยดาวเรือง-มะลิแขวน · twirl เด็กหญิงหมุนตัวในทุ่ง · curl เด็กหญิงผมลอน ·
+          formal ผู้ชายสูทหูกระต่ายงานแต่ง · smart เด็กชายสูทพิงกำแพง (formal/smart +look-alike-suit)
+        · 053: torn ยีนส์ขาดที่เข่า · thorn หนามบนกิ่ง · dirt มือและเข่าเปื้อนดิน · cord เด็กดึงเชือกฮู้ด (เบลอตัวหนังสือบนเสื้อ) ·
+          perfect เด็กหญิงส่องกระจก · sport เด็กชายเล่นฟุตบอล · barber ช่างตัดผมเด็กชาย
+        · 054: guitar เด็กชายกับผู้ใหญ่เล่นกีตาร์ · harp พิณ · horn แตรฮอร์นสองตัว · recorder มือเป่ารีคอร์เดอร์ · organ ออร์แกนท่อในโบสถ์ ·
+          orchestra นักไวโอลินในวง · concert ฝูงคนดูกลางแจ้ง · harmonica ฮาร์โมนิกา (เบลอยี่ห้อ) · perform เด็กแสดงบนเวทีชุดสีสด (+look-alike-costume) · drummer เด็กชายตีกลอง
+        · 056: violin เด็กหญิงสีไวโอลิน · trumpet เด็กชายเป่าทรัมเป็ต (เบลอตัวหนังสือบนเสื้อ) · xylophone ไซโลโฟนไม้หลากสี · maracas มาราคัสกองหลากสี ·
+          tambourine แทมบูรีน · cello เชลโล · trombone มือเล่นทรอมโบน · accordion คุณตาเล่นแอคคอร์เดียน (เบลอยี่ห้อ) · banjo ผู้ชายเล่นแบนโจ · ukulele เด็กหญิงเล่นอูคูเลเล่
+        · 057: band เงาวงดนตรีบนเนิน · stage เวทีม่านแดง · headphones เด็กชายฟังหูฟัง (เบลอลายบนเสื้อ) · melody เด็กหญิงร้องเพลงมีตัวโน้ต ·
+          rhythm เด็กชายตัวเล็กปรบมือ · chime กระดิ่งลม · harmony เด็กหญิงร้องเพลงด้วยกัน · solo เด็กหญิงร้องไมค์ · microphone ไมค์วินเทจ
+        · 058: palette จานสีน้ำมัน · canvas ผ้าใบบนขาตั้งเล็ก · sketch มือร่างรูปแมว · collage ภาพปะติดช้าง (+look-alike-elephant) · sculpture รูปปั้นม้าหิน (+look-alike-horse) ·
+          portrait ภาพสีน้ำหน้าคน · mosaic กระเบื้องโมเสก · origami นกกระเรียนกระดาษ · pastel สีชอล์กน้ำมันกับรูปหัวใจ
+        · 059: gallery ผู้ชายดูภาพในหอศิลป์ · masterpiece เด็กชายยิ้มข้างภาพที่วาด (voice f → m · +look-alike-art) · smudge มือป้ายชอล์ก ·
+          outline ภาพโครงร่างกวาง (เลี่ยงบอลลูน ชน hot-air-balloon) · pattern ผ้าลายทาง · ballet เด็กหญิงชุดบัลเลต์ผูกรองเท้า · audience ผู้ชมในโรงละคร ·
+          watercolor ชุดสีน้ำ · spotlight แสงไฟส่องคนบนเวทีมืด · applause มือปรบ
+        · needsAi (หา 2–4 คำค้นแล้วไม่ตรง): forecast (ผู้ประกาศอากาศ) · border (กระโปรงขอบลายดอกไม้) · clerk (พนักงานช่วยเลือกรองเท้า) ·
+          mark (รอยปากกาบนเสื้อขาว) · duet (แม่ลูกร้องคู่) · stencil (แผ่นฉลุดาว · ภาพที่เจอมีตัวอักษร/กราฟฟิตี)
+        · check-vocab-04 ALL PASS 8,953 · tsc ผ่าน · media:check ผิดพลาด 0 (needsAi รวม 23) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-f1, c-f2 แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน 2 จุด → แก้: armband เบลอตัวหนังสือบนห่วงยางทั้งสองข้าง · orchestra +look-alike-strings (ชน violin/cello) ·
+          ข้อเสนอที่ทำ: เบลอ barber (คำบนผ้าคลุม) · jersey (ตัว k ใต้เลข) · sketch (ป้ายแขนเสื้อ + ตัวหนังสือบนการ์ด) ·
+          tag thorn, bramble +look-alike-thorn · mosaic, collage +look-alike-mosaic · check-vocab-04 ALL PASS 8,958 · media:check ผิดพลาด 0
+        · ข้อเสนอที่เก็บไว้ทำพร้อมรอบภาพ AI: ภาพความหมายอ่อน spotlight, smudge, palette, perfect
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
