@@ -3401,7 +3401,7 @@
       "searchQuery": "boot stuck in mud",
       "stage": 4,
       "lesson": "023-little-creatures",
-      "tags": ["actions", "look-alike-puddle-boots"]
+      "tags": ["actions", "look-alike-cold", "look-alike-car"]
     },
     {
       "id": "jungle",
@@ -3761,7 +3761,7 @@
       "searchQuery": "kid taking big bite sandwich",
       "stage": 4,
       "lesson": "026-under-the-sea",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-bite"]
     },
     {
       "id": "breath",
@@ -3995,7 +3995,7 @@
       "searchQuery": "sandy shore beach",
       "stage": 4,
       "lesson": "028-boats-and-docks",
-      "tags": ["sea", "look-alike-sand"]
+      "tags": ["sea", "look-alike-sand", "look-alike-boat"]
     },
     {
       "id": "wharf",
@@ -4103,7 +4103,7 @@
       "searchQuery": "marsh wetland reeds",
       "stage": 4,
       "lesson": "028-boats-and-docks",
-      "tags": ["nature", "look-alike-river", "look-alike-pond"]
+      "tags": ["nature", "look-alike-river", "look-alike-pond", "look-alike-sunset"]
     },
     {
       "id": "crash",
@@ -4171,7 +4171,7 @@
       "phrase": {"en": "I pick up my chopsticks, and then I eat noodles.", "th": "ฉันหยิบตะเกียบ แล้วก็กินก๋วยเตี๋ยว", "thaiPhonetic": "ไอ-พิค-อัพ-มาย-ชาพ-สติคส์-แอนด์-เด็น-ไอ-อีท-นู-เดิ้ลส์"},
       "phonicsFocus": "ch",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "chopsticks",
       "stage": 4,
       "lesson": "029-seaside-fun",
@@ -4229,7 +4229,7 @@
       "searchQuery": "child biting apple crunch",
       "stage": 4,
       "lesson": "029-seaside-fun",
-      "tags": ["snacks", "look-alike-apple"]
+      "tags": ["snacks", "look-alike-apple", "look-alike-bite"]
     },
     {
       "id": "pinch",
