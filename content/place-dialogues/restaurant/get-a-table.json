@@ -1,0 +1,102 @@
+{
+  "place": "restaurant",
+  "topic": "get-a-table",
+  "residentId": "waiter-carlos",
+  "characters": [
+    "waiter-carlos"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Good evening! Welcome to our restaurant. Oh, you all look so nice tonight!",
+      "thai": "สวัสดีตอนเย็นครับ ยินดีต้อนรับสู่ร้านของเราครับ ว้าว วันนี้ทุกคนแต่งตัวดูดีจังเลยครับ",
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ เรส-เตอะ-รานท์ โอ ยู ออล ลุค โซ ไนซ์ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We dress up because it is a fancy dinner.",
+      "thai": "เราแต่งตัวสวย เพราะเป็นมื้อเย็นหรูหรา",
+      "thaiPhonetic": "วี-เดรส-อัพ-บี-คอส-อิท-อิซ-อะ-แฟน-ซี่-ดิน-เน่อร์",
+      "acceptedAnswers": [
+        "a fancy dinner",
+        "fancy dinner",
+        "it is a fancy dinner",
+        "it's a fancy dinner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "How nice! A table for four, by the window. Do you want a big chair, little one?",
+      "thai": "ดีจังครับ โต๊ะสี่ท่านริมหน้าต่างครับ หนูอยากได้เก้าอี้ตัวใหญ่ไหมครับ",
+      "thaiPhonetic": "ฮาว ไนซ์ อะ เท-เบิ้ล ฟอร์ ฟอร์ บาย เดอะ วิน-โดว์ ดู ยู วานท์ อะ บิ๊ก แชร์ ลิ-เดิ้ล วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I sit on Dad's lap because I am sleepy.",
+      "thai": "ฉันนั่งบนตักพ่อ เพราะฉันง่วง",
+      "thaiPhonetic": "ไอ-ซิท-อาน-แดดส์-แลป-บี-คอส-ไอ-แอม-สลี-ปี้",
+      "acceptedAnswers": [
+        "dad's lap",
+        "on dad's lap",
+        "i sit on dad's lap",
+        "daddy's lap"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "Ha ha, okay! Dad's lap is the best seat. I am Carlos. Can I get you anything?",
+      "thai": "ฮ่าๆ ได้เลยครับ ตักคุณพ่อที่นั่งดีที่สุด ผมชื่อคาร์ลอสครับ รับอะไรก่อนไหมครับ",
+      "thaiPhonetic": "ฮา ฮา โอ-เค แดดส์ แลป อิซ เดอะ เบสท์ ซีท ไอ แอม คาร์-โลส แคน ไอ เก็ท ยู เอ-นี่-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Excuse me, can I have water?",
+      "thai": "ขอโทษนะ ขอน้ำหน่อยได้ไหม",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-แคน-ไอ-แฮฟ-วอ-เด้อร์",
+      "acceptedAnswers": [
+        "excuse me",
+        "excuse me water please",
+        "excuse me can i have some water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-7",
+      "text": "Of course. Here is some cold water.",
+      "thai": "ได้เลยครับ นี่น้ำเย็นครับ",
+      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิซ ซัม โคลด์ วอ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Where is the toilet?",
+      "thai": "ห้องน้ำอยู่ไหน",
+      "thaiPhonetic": "แวร์-อิซ-เดอะ-ทอย-เล็ท",
+      "acceptedAnswers": [
+        "the toilet",
+        "toilet",
+        "where's the toilet",
+        "where is the bathroom",
+        "where is the restroom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-9",
+      "text": "It is over there, next to the big plant. Wash your hands before dinner!",
+      "thai": "อยู่ตรงโน้นครับ ข้างต้นไม้ใหญ่ ล้างมือก่อนกินข้าวนะครับ",
+      "thaiPhonetic": "อิท อิซ โอ-เว่อร์ แดร์ เน็กซ์ ทู เดอะ บิ๊ก แพลนท์ วาช ยัวร์ แฮนด์ส บิ-ฟอร์ ดิน-เน่อร์"
+    }
+  ]
+}

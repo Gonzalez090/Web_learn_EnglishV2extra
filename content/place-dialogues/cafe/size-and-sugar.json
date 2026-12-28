@@ -1,0 +1,121 @@
+{
+  "place": "cafe",
+  "topic": "size-and-sugar",
+  "residentId": "barista-chloe",
+  "characters": [
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hi! Welcome back. What would you like today?",
+      "thai": "สวัสดีค่ะ ยินดีต้อนรับกลับมานะคะ วันนี้รับอะไรดีคะ",
+      "thaiPhonetic": "ไฮ เวล-เคิ่ม แบ็ค วัท วูด ยู ไลค์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'd like lemonade, please.",
+      "thai": "ขอน้ำมะนาวหน่อย",
+      "thaiPhonetic": "อายด์-ไลค์-เล็ม-เมอะ-เนด-พลีส",
+      "acceptedAnswers": [
+        "lemonade",
+        "lemonade please",
+        "i'd like lemonade"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "I make it fresh! Do you want a medium cup?",
+      "thai": "ทำสดๆ ให้เลยค่ะ รับแก้วขนาดกลางไหมคะ",
+      "thaiPhonetic": "ไอ เมค อิท เฟรช ดู ยู วานท์ อะ มี-เดียม คัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I want a medium cup.",
+      "thai": "ฉันอยากได้แก้วขนาดกลาง",
+      "thaiPhonetic": "ไอ-วานท์-อะ-มี-เดียม-คัพ",
+      "acceptedAnswers": [
+        "medium",
+        "a medium cup",
+        "medium please",
+        "a medium"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "Now I put sugar in the water and stir. Look!",
+      "thai": "ทีนี้ใส่น้ำตาลลงในน้ำแล้วคนนะคะ ดูสิคะ",
+      "thaiPhonetic": "นาว ไอ พุท ชู-เก้อร์ อิน เดอะ วอ-เด้อร์ แอนด์ สเตอร์ ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The sugar is dissolving, and the water tastes sweet.",
+      "thai": "น้ำตาลกำลังละลาย และน้ำก็มีรสหวาน",
+      "thaiPhonetic": "เดอะ-ชู-เก้อร์-อิซ-ดิ-ซาล-วิ่ง-แอนด์-เดอะ-วอ-เด้อร์-เทสท์ส-สวีท",
+      "acceptedAnswers": [
+        "it is dissolving",
+        "the sugar is dissolving",
+        "it dissolves",
+        "the sugar dissolves"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "Yes! Do you want more sugar?",
+      "thai": "ใช่เลยค่ะ เอาน้ำตาลเพิ่มไหมคะ",
+      "thaiPhonetic": "เยส ดู ยู วานท์ มอร์ ชู-เก้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Too much sugar is bad.",
+      "thai": "น้ำตาลเยอะเกินไปไม่ดี",
+      "thaiPhonetic": "ทู-มัช-ชู-เก้อร์-อิซ-แบด",
+      "acceptedAnswers": [
+        "too much sugar",
+        "that is too much sugar",
+        "too much sugar is bad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "You are right! We have mango slices, too. Do you want some?",
+      "thai": "ถูกต้องค่ะ ร้านเรามีมะม่วงหั่นชิ้นด้วยนะคะ รับไหมคะ",
+      "thaiPhonetic": "ยู อาร์ ไรท์ วี แฮฟ แมง-โก สไล-ซิซ ทู ดู ยู วานท์ ซัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-10",
+      "text": "I love mango because it is sweet.",
+      "thai": "ฉันชอบมะม่วง เพราะมันหวาน",
+      "thaiPhonetic": "ไอ-เลิฟ-แมง-โก-บี-คอส-อิท-อิซ-สวีท",
+      "acceptedAnswers": [
+        "mango",
+        "i love mango",
+        "mango please",
+        "some mango"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-11",
+      "text": "Here you go! One medium lemonade with a little sugar, and some mango.",
+      "thai": "ได้แล้วค่ะ น้ำมะนาวแก้วกลางหวานน้อย กับมะม่วงค่ะ",
+      "thaiPhonetic": "เฮียร์ ยู โก วัน มี-เดียม เล็ม-เมอะ-เนด วิธ อะ ลิ-เดิ้ล ชู-เก้อร์ แอนด์ ซัม แมง-โก"
+    }
+  ]
+}

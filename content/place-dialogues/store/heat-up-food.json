@@ -1,0 +1,101 @@
+{
+  "place": "store",
+  "topic": "heat-up-food",
+  "residentId": "clerk-jake",
+  "characters": [
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Hi again! Are you hungry? What do you want for lunch?",
+      "thai": "สวัสดีอีกครั้งครับ หิวไหมครับ อยากกินอะไรเป็นมื้อกลางวันครับ",
+      "thaiPhonetic": "ไฮ อะ-เกน อาร์ ยู ฮัง-กรี้ วัท ดู ยู วานท์ ฟอร์ ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I like macaroni because it is cheesy.",
+      "thai": "ฉันชอบมักกะโรนี เพราะมีชีสเยอะ",
+      "thaiPhonetic": "ไอ-ไลค์-แม-คะ-โร-นี่-บี-คอส-อิท-อิซ-ชี-ซี่",
+      "acceptedAnswers": [
+        "macaroni",
+        "the macaroni",
+        "i like macaroni",
+        "macaroni please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "Good choice! It is cold from the fridge, so I can heat it up. We have hash browns, too.",
+      "thai": "เลือกดีครับ มันเย็นเพราะเพิ่งออกจากตู้เย็น ผมอุ่นให้ได้ครับ ร้านเรามีแฮชบราวน์ด้วยนะครับ",
+      "thaiPhonetic": "กู๊ด ชอยส์ อิท อิซ โคลด์ ฟรัม เดอะ ฟริจ โซ ไอ แคน ฮีท อิท อัพ วี แฮฟ แฮช บราวน์ส ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I want a hash brown because it is crispy.",
+      "thai": "ฉันอยากกินแฮชบราวน์ เพราะมันกรอบ",
+      "thaiPhonetic": "ไอ-วานท์-อะ-แฮช-บราวน์-บี-คอส-อิท-อิซ-คริส-ปี้",
+      "acceptedAnswers": [
+        "a hash brown",
+        "hash brown",
+        "i want a hash brown",
+        "one hash brown"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Okay! Both go in the microwave for two minutes. Do you want a drink, too?",
+      "thai": "ได้ครับ ใส่ไมโครเวฟทั้งสองอย่างสองนาทีนะครับ รับเครื่องดื่มด้วยไหมครับ",
+      "thaiPhonetic": "โอ-เค โบธ โก อิน เดอะ ไม-โคร-เวฟ ฟอร์ ทู มิ-นิทส์ ดู ยู วานท์ อะ ดริงค์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want cranberry juice because I am thirsty.",
+      "thai": "ฉันอยากได้น้ำแครนเบอร์รี่ เพราะฉันหิวน้ำ",
+      "thaiPhonetic": "ไอ-วานท์-แครน-เบอร์-รี่-จูส-บี-คอส-ไอ-แอม-เธิร์ส-ตี้",
+      "acceptedAnswers": [
+        "cranberry juice",
+        "i want cranberry juice",
+        "cranberry juice please",
+        "cranberry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Beep! Your food is ready. Careful, it is very hot!",
+      "thai": "ปิ๊บ อาหารเสร็จแล้วครับ ระวังนะครับ ร้อนมาก",
+      "thaiPhonetic": "บีพ ยัวร์ ฟูด อิซ เร็ด-ดี้ แคร์-ฟุล อิท อิซ เว-รี่ ฮาท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Napkin, please.",
+      "thai": "ขอกระดาษเช็ดปากหน่อย",
+      "thaiPhonetic": "แนพ-คิน-พลีส",
+      "acceptedAnswers": [
+        "a napkin",
+        "napkin",
+        "can i have a napkin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-9",
+      "text": "Here is a napkin and a fork. Enjoy your lunch!",
+      "thai": "นี่กระดาษเช็ดปากกับส้อมครับ ทานให้อร่อยนะครับ",
+      "thaiPhonetic": "เฮียร์ อิซ อะ แนพ-คิน แอนด์ อะ ฟอร์ค เอ็น-จอย ยัวร์ ลันช์"
+    }
+  ]
+}

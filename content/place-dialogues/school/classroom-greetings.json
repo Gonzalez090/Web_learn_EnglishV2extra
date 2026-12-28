@@ -1,0 +1,111 @@
+{
+  "place": "school",
+  "topic": "classroom-greetings",
+  "residentId": "teacher-anna",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning! Welcome to our class. Put your bag away first, okay?",
+      "thai": "อรุณสวัสดิ์จ้ะ ยินดีต้อนรับสู่ห้องเรียนของเรานะ เก็บกระเป๋าก่อนนะจ๊ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เวล-เคิ่ม ทู อาวร์ แคลส พุท ยัวร์ แบ็ก อะ-เวย์ เฟิร์สท์ โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I open my cubby and put my bag in.",
+      "thai": "ฉันเปิดช่องเก็บของแล้วใส่กระเป๋าเข้าไป",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-คับ-บี้-แอนด์-พุท-มาย-แบ็ก-อิน",
+      "acceptedAnswers": [
+        "my cubby",
+        "i open my cubby",
+        "in my cubby",
+        "put my bag in my cubby"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Good job! This is Noah. He sits next to you.",
+      "thai": "เก่งมากจ้ะ นี่โนอาห์นะ เขานั่งข้างหนู",
+      "thaiPhonetic": "กู๊ด จาบ ดิส อิซ โน-อาห์ ฮี ซิทส์ เน็กซ์ ทู ยู"
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-4",
+      "text": "Hi, I am Noah! I like your name badge.",
+      "thai": "หวัดดี เราชื่อโนอาห์ ป้ายชื่อเธอสวยจัง",
+      "thaiPhonetic": "ไฮ ไอ แอม โน-อาห์ ไอ ไลค์ ยัวร์ เนม แบดจ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "I wear my badge and say my name.",
+      "thai": "ฉันติดป้ายชื่อแล้วบอกชื่อตัวเอง",
+      "thaiPhonetic": "ไอ-แวร์-มาย-แบดจ์-แอนด์-เซย์-มาย-เนม",
+      "acceptedAnswers": [
+        "my badge",
+        "my name badge",
+        "i wear my badge",
+        "thank you i wear my badge"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-6",
+      "text": "Now look at the board. What do we do in the morning?",
+      "thai": "ทีนี้ดูกระดานนะ ตอนเช้าเราทำอะไรกันจ๊ะ",
+      "thaiPhonetic": "นาว ลุค แอท เดอะ บอร์ด วัท ดู วี ดู อิน เดอะ มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I look at the board and copy the letters.",
+      "thai": "ฉันดูกระดานแล้วเขียนตัวอักษรตาม",
+      "thaiPhonetic": "ไอ-ลุค-แอท-เดอะ-บอร์ด-แอนด์-คา-ปี้-เดอะ-เล็ท-เท่อร์ส",
+      "acceptedAnswers": [
+        "copy the letters",
+        "i copy the letters",
+        "we copy the letters",
+        "copy them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-8",
+      "text": "Next, we line up. Today you can walk first!",
+      "thai": "ต่อไปเราเข้าแถวกัน วันนี้เธอเดินหน้าได้เลยนะ",
+      "thaiPhonetic": "เน็กซ์ วี ไลน์ อัพ ทู-เดย์ ยู แคน วอล์ค เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I am the line leader, and I walk first.",
+      "thai": "ฉันเป็นหัวแถว และได้เดินก่อน",
+      "thaiPhonetic": "ไอ-แอม-เดอะ-ไลน์-ลี-เด้อร์-แอนด์-ไอ-วอล์ค-เฟิร์สท์",
+      "acceptedAnswers": [
+        "the line leader",
+        "i am the line leader",
+        "line leader",
+        "i'm the line leader"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "Wonderful! I think you will love our class.",
+      "thai": "เยี่ยมมากจ้ะ ครูว่าหนูต้องชอบห้องเรียนของเราแน่ๆ",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ไอ ธิงค์ ยู วิล เลิฟ อาวร์ แคลส"
+    }
+  ]
+}

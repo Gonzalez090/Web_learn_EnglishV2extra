@@ -3024,6 +3024,21 @@
         · ตัวตรวจคำอ่านพบ 3 คำใหม่เขียนต่างจากเดิม (those โดส · packed แพ็คท์ · saw ซอ) → เพิ่มในตาราง แก้ phrase/rolePlay S3–S4 3 จุด
         · check-dialogues-04 เพิ่มรูปคำ y → ied (magnify → magnified) ตาม fuzzy-match ของเว็บ → บท 001–080 10,819 ข้อผ่าน ·
           check-phonetics 0 · media:check ผิดพลาด 0 · ui-preview 061/070/074/080 + หน้าบท 080 → 200
+  - [x] 13.4.3e บทสนทนาสถานที่ที่เปิดใน Stage 4 (เนื้อหา · 6 หัวข้อ) — แชททดสอบผ่าน 2026-12-28 (รอบ 1 · อ่านครบ 6 บท ·
+        เล่น order-food 5/5 · heat-up-food 4/4 (จำลองผลถอดเสียง) · cross-pass 0–25% · บัญชีจริง: เวลาเรียน 2026-12-28 เพิ่ม ~16–42 วิ
+        จากการเปิด /th/place/restaurant (หน้าสถานที่นับเวลาเรียน) · ไม่มีผลบทสนทนา/XP · ข้อเสนอข้อความ แก้แล้ว commit ไม่ต้องรอบ 2:
+        order-food เทิร์น 7 "Do you want chopsticks?" (เดิมถามส้อม/ตะเกียบ แต่ตอบ fork ไม่ได้) · size-and-sugar เทิร์น 3 "Do you want a medium cup?" ·
+        ask-the-teacher เทิร์น 6 +"my eraser is gone" · get-a-table เทิร์น 8 +"where is the bathroom/restroom" (ตัวตรวจยกเว้นคำการ์ดเฉพาะ 3 คำตอบนี้))
+        · store/heat-up-food (Jake · พูดได้ S4) · cafe/size-and-sugar (Chloe · ฟังได้ · minStage 4 — เพิ่มจากแผนเดิม) ·
+          school/classroom-greetings + school/ask-the-teacher (ครู Anna + Noah · ฟังได้) · restaurant/get-a-table + restaurant/order-food (Carlos · ฟังได้)
+        · เทิร์นผู้เรียน = ประโยคการ์ดที่เรียนแล้ว: S4 อย่างน้อย 2 ใบต่อหัวข้อ (รวม 18 ใบ) · ใช้ S3 (7) / S2 napkin (1) เมื่อประโยค S4 ไม่เข้าฉาก
+          (ประโยค S4 เป็นแบบเล่าเรื่อง because/so/and) · คำตอบอื่นมีคำการ์ด · 3–5 เทิร์นผู้เรียน · ยังไม่มีเสียง (13.4.5)
+        · ไม่ทำ: cafe/the-usual (ต้องความสนิท) · หัวข้อ minStage 5+ ทำพร้อม Stage นั้น
+        · เครื่องมือ: scratchpad 111291936818/place4 — places-04e.mjs (ข้อมูล) · gen-places-04.mjs (คำอ่านใช้ตาราง 13.4.3p ก่อน) ·
+          check-place-04.ts (ทุกไฟล์สถานที่: schema · คนประจำที่ · ตรงการ์ด · คำการ์ดใน accepted · self-match 100 · cross-pass < 80 ·
+          หัวข้อที่เปิดถึง S4 ต้องมีบทครบ) → 14 ไฟล์ 1,441 เคส ไม่ผ่าน 0
+        · check-phonetics 0 (แก้ให้ตรงของเดิม: noah โน-อาห์ · restaurant เรส-เตอะ-รานท์) · tsc ผ่าน · media:check ผิดพลาด 0 ·
+          ui-preview ?dialogue=place/<สถานที่>/<หัวข้อ> 6 หัวข้อ → 200 (แสดงบทจริง)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

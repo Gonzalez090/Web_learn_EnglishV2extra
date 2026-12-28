@@ -1,0 +1,111 @@
+{
+  "place": "school",
+  "topic": "ask-the-teacher",
+  "residentId": "teacher-anna",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Okay, everyone. Open your notebooks and start your worksheet.",
+      "thai": "เอาล่ะทุกคน เปิดสมุดแล้วเริ่มทำใบงานได้เลยจ้ะ",
+      "thaiPhonetic": "โอ-เค เอฟ-วรี-วัน โอ-เพิ่น ยัวร์ โนท-บุคส์ แอนด์ สตาร์ท ยัวร์ เวิร์ค-ชีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have a question!",
+      "thai": "ฉันมีคำถาม",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-เควส-ชั่น",
+      "acceptedAnswers": [
+        "a question",
+        "question",
+        "i have a question",
+        "i've got a question"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Yes? What do you need?",
+      "thai": "จ้ะ ต้องการอะไรจ๊ะ",
+      "thaiPhonetic": "เยส วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My pencil breaks, so I need a sharpener.",
+      "thai": "ดินสอของฉันหัก ฉันเลยต้องใช้กบเหลาดินสอ",
+      "thaiPhonetic": "มาย-เพ็น-ซิ่ล-เบรคส์-โซ-ไอ-นีด-อะ-ชาร์พ-เพ็น-เน่อร์",
+      "acceptedAnswers": [
+        "a sharpener",
+        "sharpener",
+        "i need a sharpener",
+        "can i have a sharpener"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Here you go. Is everything okay now?",
+      "thai": "นี่จ้ะ ตอนนี้เรียบร้อยดีไหมจ๊ะ",
+      "thaiPhonetic": "เฮียร์ ยู โก อิซ เอฟ-วรี-ธิง โอ-เค นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I open my pencil case, but my eraser is gone.",
+      "thai": "ฉันเปิดกล่องดินสอ แต่ยางลบหายไป",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-เพ็น-ซิ่ล-เคส-บัท-มาย-อี-เร-เซอร์-อิซ-กอน",
+      "acceptedAnswers": [
+        "my pencil case",
+        "i open my pencil case",
+        "i opened my pencil case",
+        "my eraser is gone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Oh no! You can use my eraser.",
+      "thai": "แย่จัง ใช้ยางลบของเราก็ได้นะ",
+      "thaiPhonetic": "โอ โน ยู แคน ยูส มาย อี-เร-เซ่อร์"
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-8",
+      "text": "Thank you, Noah. Now, who can help me with the paper?",
+      "thai": "ขอบใจจ้ะโนอาห์ ทีนี้ใครช่วยครูแจกกระดาษได้บ้าง",
+      "thaiPhonetic": "แธงค์ ยู โน-อาห์ นาว ฮู แคน เฮลพ์ มี วิธ เดอะ เพ-เพ่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I raise my hand because I want to volunteer.",
+      "thai": "ฉันยกมือ เพราะอยากอาสา",
+      "thaiPhonetic": "ไอ-เรซ-มาย-แฮนด์-บี-คอส-ไอ-วานท์-ทู-วาล-ลัน-เทียร์",
+      "acceptedAnswers": [
+        "i want to volunteer",
+        "volunteer",
+        "i volunteer",
+        "i can volunteer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "Thank you! You are so helpful.",
+      "thai": "ขอบใจจ้ะ หนูมีน้ำใจมากเลย",
+      "thaiPhonetic": "แธงค์ ยู ยู อาร์ โซ เฮลพ์-ฟุล"
+    }
+  ]
+}
