@@ -287,7 +287,7 @@
       "searchQuery": "cutting paper edge with scissors",
       "stage": 4,
       "lesson": "002-art-corner",
-      "tags": ["art", "look-alike-paper"]
+      "tags": ["art", "look-alike-paper", "look-alike-knife"]
     },
     {
       "id": "feather",
@@ -661,7 +661,7 @@
       "phrase": {"en": "I roll out my mat and lie down.", "th": "ฉันปูเสื่อแล้วนอนลง", "thaiPhonetic": "ไอ-โรล-เอาท์-มาย-แมท-แอนด์-ไล-ดาวน์"},
       "phonicsFocus": "m",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "kids nap mat floor",
       "stage": 4,
       "lesson": "004-classroom-jobs",
@@ -913,7 +913,7 @@
       "phrase": {"en": "I take a quick drink, then I run back.", "th": "ฉันดื่มน้ำเร็วๆ แล้ววิ่งกลับไป", "thaiPhonetic": "ไอ-เทค-อะ-ควิค-ดริงค์-เด็น-ไอ-รัน-แบ็ค"},
       "phonicsFocus": "q",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child running fast",
       "stage": 4,
       "lesson": "007-on-your-marks",
@@ -931,7 +931,7 @@
       "phrase": {"en": "We run a race, then we get a drink.", "th": "เราแข่งวิ่ง แล้วก็ไปดื่มน้ำ", "thaiPhonetic": "วี-รัน-อะ-เรซ-เด็น-วี-เก็ท-อะ-ดริงค์"},
       "phonicsFocus": "r",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "kids running race",
       "stage": 4,
       "lesson": "007-on-your-marks",
@@ -985,7 +985,7 @@
       "phrase": {"en": "I run the relay, then I pass the stick.", "th": "ฉันวิ่งผลัด แล้วส่งไม้ต่อ", "thaiPhonetic": "ไอ-รัน-เดอะ-รี-เล-เด็น-ไอ-แพส-เดอะ-สติค"},
       "phonicsFocus": "r",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "relay race baton handoff",
       "stage": 4,
       "lesson": "007-on-your-marks",
@@ -1075,7 +1075,7 @@
       "phrase": {"en": "Coach clicks the stopwatch, then I run.", "th": "โค้ชกดนาฬิกาจับเวลา แล้วฉันก็วิ่ง", "thaiPhonetic": "โค้ช-คลิคส์-เดอะ-สตาพ-วาช-เด็น-ไอ-รัน"},
       "phonicsFocus": "s",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "stopwatch",
       "stage": 4,
       "lesson": "007-on-your-marks",
@@ -1169,7 +1169,7 @@
       "searchQuery": "kids team high five sports",
       "stage": 4,
       "lesson": "008-team-games",
-      "tags": ["sports", "look-alike-team"]
+      "tags": ["sports", "look-alike-team", "look-alike-ball"]
     },
     {
       "id": "target",
@@ -1273,7 +1273,7 @@
       "phrase": {"en": "We do a warm-up, then we play.", "th": "เราวอร์มอัพ แล้วก็เล่น", "thaiPhonetic": "วี-ดู-อะ-วอร์ม-อัพ-เด็น-วี-เพลย์"},
       "phonicsFocus": "w",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "kids warming up stretching sport",
       "stage": 4,
       "lesson": "009-move-and-wiggle",
