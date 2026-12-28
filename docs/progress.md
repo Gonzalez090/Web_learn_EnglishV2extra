@@ -3204,6 +3204,29 @@
           ข้อเสนอที่ทำ: เบลอ barber (คำบนผ้าคลุม) · jersey (ตัว k ใต้เลข) · sketch (ป้ายแขนเสื้อ + ตัวหนังสือบนการ์ด) ·
           tag thorn, bramble +look-alike-thorn · mosaic, collage +look-alike-mosaic · check-vocab-04 ALL PASS 8,958 · media:check ผิดพลาด 0
         · ข้อเสนอที่เก็บไว้ทำพร้อมรอบภาพ AI: ภาพความหมายอ่อน spotlight, smudge, palette, perfect
+  - [x] 13.4.4g ภาพบท 061–064 + 066–069 (72/80 คำ · shrink, fade, magnify, compare, squirt, trace, connect, test = needsAi) — แชททดสอบผ่าน 2026-12-28 (รอบ 1 + แก้ tag ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 061: boil หม้อน้ำเดือด · fizz เด็กหญิงทำภูเขาไฟจำลอง (voice m → f) · dissolve เม็ดฟู่ละลายในแก้ว · bounce ลูกบาสบนพื้นสนาม · spin ลูกข่างบนพื้นไม้ ·
+          pop ลูกโป่งน้ำแตก · squash มือเด็กกดแป้งให้แบน · crush ขนมปังกรอบแตกเป็นเศษ (+look-alike-cookie) · split ผู้ชายผ่าฟืนด้วยขวาน (voice f → m · +look-alike-tools)
+        · 062: tilt แก้วมัคเอียง · wilt ดอกไม้เหี่ยว · rot แอปเปิลเน่า (+look-alike-apple) · rust จักรยานเก่าขึ้นสนิม (+look-alike-bike) · drift ใบไม้เหลืองลอยในลำธาร ·
+          shed คราบงู · weigh แอปเปิลบนตาชั่ง (+look-alike-apple) · collect เด็กหญิงเก็บเปลือกหอยริมทะเล · blend เครื่องปั่นผลไม้
+        · 063: notice เด็กหญิงดูโลมาในตู้ (+look-alike-fish) · discover กบใต้ใบไม้ (+look-alike-frog) · explore เด็กเดินป่า · observe หนอนผีเสื้อ (+look-alike-worm) ·
+          attract แม่เหล็กดูดน็อต · balance เด็กหญิงกางแขนทรงตัว (ใกล้สุด · voice m → f) · sift เด็กร่อนทรายด้วยตะแกรง
+        · 064: smash ค้อนทุบมะพร้าว (+look-alike-drink) · flip ผู้หญิงโยนแพนเค้ก (+look-alike-pancake-waffle) · flash ฟ้าแลบ · pump ที่สูบลมยางจักรยาน ·
+          predict เด็กชายนิ้วแตะคางคิด (voice f → m) · repeat ครูชี้กระดานให้เด็ก · crumble คุกกี้ร่วนในมือ
+        · 066: lantern โคมหลากสี · firework พลุเหนือเมือง · sparkler ผู้หญิงถือไฟเย็น · lotus ดอกบัวชมพู · parade ขบวนตีกลอง (+look-alike-drum) ·
+          festival ปล่อยโคมลอย · dumpling เกี๊ยวบนเขียง · mooncake ขนมไหว้พระจันทร์ · sash เด็กหญิงชุดม่วงคาดเอว · water-gun เด็กชายถือปืนฉีดน้ำ
+        · 067: ornament ลูกบอลประดับต้นสน · wreath พวงหรีดบนประตู · stocking ถุงเท้าแดงข้างเตาผิง (+look-alike-fire) · chimney ปล่องไฟมีควัน ·
+          angel เด็กหญิงปีกนางฟ้า · sleigh ภาพเงาเลื่อนซานต้าผ่านดวงจันทร์ · elf เด็กเล็กชุดเอลฟ์ · carol ภาพวาดครอบครัวร้องเพลงในหิมะ · streamer สายรุ้งกระดาษ · ribbon กล่องของขวัญผูกริบบิ้นแดง
+        · 068: tulip ทิวลิปแดงเหลือง · daffodil แดฟโฟดิลเหลือง · dandelion เด็กหญิงเป่าแดนดิไลออน · bud ดอกกุหลาบตูม · raindrop หยดน้ำบนกระจก ·
+          peach พีชในชาม · kiwi กีวีผ่า · flip-flop รองเท้าแตะชมพูบนทราย · nest รังนกมีไข่ · bunch เด็กหญิงถือช่อดอกไม้ (+look-alike-flower)
+        · 069: acorn กระรอกกินลูกโอ๊ก (+look-alike-mouse ร่วม squirrel) · ghost คนคลุมผ้าขาวเป็นผีในป่า · patch เด็กเล็กในไร่ฟักทอง · cobweb ใยแมงมุม · pinecone ลูกสนบนกิ่ง ·
+          snowball มือถือก้อนหิมะ · fireplace เตาผิงกับโกโก้และป๊อปคอร์น · igloo อิกลู · chestnut เกาลัดคั่ว · maple ใบเมเปิลแดง
+        · needsAi (หา 2–4 คำค้นแล้วไม่ตรง): shrink · fade · magnify (แว่นขยายส่องมด) · compare (เทียบใบไม้สองใบ) · squirt (บีบขวดน้ำพุ่ง) ·
+          trace (วาดตามรอบมือ) · connect (ลากเส้นต่อจุด) · test (ทดลองลูกบอลเด้ง)
+        · check-vocab-04 ALL PASS 8,972 · tsc ผ่าน · media:check ผิดพลาด 0 (needsAi รวม 31) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-g1, c-g2 แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน (ขาด tag 2 คู่ · ภาพใช้ได้ทั้งหมด) → แก้: flatten +look-alike-clay (ชน squash) · mango +look-alike-apple (มะม่วงแดงคล้าย peach) ·
+          ข้อเสนอที่ทำ: เบลอยี่ห้อบนลูกบาส bounce · check-vocab-04 ALL PASS 8,974 · media:check ผิดพลาด 0
+        · ข้อเสนอที่เก็บไว้ทำพร้อมรอบภาพ AI: ภาพความหมายอ่อน crush (เศษน้อย) · bounce (ลูกนิ่ง) · sleigh (เลื่อนเล็ก) · acorn (กระรอกเด่นกว่า)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

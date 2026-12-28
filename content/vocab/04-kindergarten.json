@@ -1583,7 +1583,7 @@
       "searchQuery": "child rolling dough rolling pin",
       "stage": 4,
       "lesson": "011-in-the-kitchen",
-      "tags": ["kitchen"]
+      "tags": ["kitchen", "look-alike-clay"]
     },
     {
       "id": "scramble",
@@ -1637,7 +1637,7 @@
       "searchQuery": "ripe mango fruit",
       "stage": 4,
       "lesson": "012-fruit-bowl",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-apple"]
     },
     {
       "id": "mangosteen",
@@ -8671,7 +8671,7 @@
       "phrase": {"en": "The soda is fizzing, and the bubbles tickle my nose.", "th": "โซดากำลังซ่า และฟองก็จั๊กจี้จมูกฉัน", "thaiPhonetic": "เดอะ-โซ-ด้า-อิซ-ฟิซ-ซิ่ง-แอนด์-เดอะ-บับ-เบิ้ลส์-ทิค-เคิ่ล-มาย-โนส"},
       "phonicsFocus": "i",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "fizzing baking soda volcano experiment",
       "stage": 4,
       "lesson": "061-kitchen-science",
@@ -8801,7 +8801,7 @@
       "searchQuery": "crushing leaves in hands",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-leaf"]
+      "tags": ["science", "look-alike-leaf", "look-alike-cookie"]
     },
     {
       "id": "split",
@@ -8815,11 +8815,11 @@
       "phrase": {"en": "We are splitting the cookie, so we both get half.", "th": "เรากำลังแบ่งคุกกี้ เราจะได้คนละครึ่ง", "thaiPhonetic": "วี-อาร์-สปลิท-ทิ่ง-เดอะ-คุก-กี้-โซ-วี-โบธ-เก็ท-แฮฟ"},
       "phonicsFocus": "sp",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "splitting cookie in half",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-cookie"]
+      "tags": ["science", "look-alike-cookie", "look-alike-tools"]
     },
     {
       "id": "tilt",
@@ -8873,7 +8873,7 @@
       "searchQuery": "rotten banana brown",
       "stage": 4,
       "lesson": "062-nature-changes",
-      "tags": ["science", "look-alike-banana"]
+      "tags": ["science", "look-alike-banana", "look-alike-apple"]
     },
     {
       "id": "rust",
@@ -8891,7 +8891,7 @@
       "searchQuery": "rusty old metal",
       "stage": 4,
       "lesson": "062-nature-changes",
-      "tags": ["science"]
+      "tags": ["science", "look-alike-bike"]
     },
     {
       "id": "fade",
@@ -8963,7 +8963,7 @@
       "searchQuery": "weighing fruit on scale",
       "stage": 4,
       "lesson": "062-nature-changes",
-      "tags": ["science", "look-alike-scale"]
+      "tags": ["science", "look-alike-scale", "look-alike-apple"]
     },
     {
       "id": "collect",
@@ -9035,7 +9035,7 @@
       "searchQuery": "child noticing bug magnifying glass",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-magnifier"]
+      "tags": ["science", "look-alike-magnifier", "look-alike-fish"]
     },
     {
       "id": "discover",
@@ -9053,7 +9053,7 @@
       "searchQuery": "kids discovering bird nest",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-bird"]
+      "tags": ["science", "look-alike-bird", "look-alike-frog"]
     },
     {
       "id": "explore",
@@ -9125,7 +9125,7 @@
       "searchQuery": "child observing plant growth",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-magnifier"]
+      "tags": ["science", "look-alike-magnifier", "look-alike-worm"]
     },
     {
       "id": "attract",
@@ -9157,7 +9157,7 @@
       "phrase": {"en": "I balanced on one foot, and I did not fall.", "th": "ฉันยืนทรงตัวขาเดียว และไม่ล้ม", "thaiPhonetic": "ไอ-แบ-เลินซ์ท์-อาน-วัน-ฟุต-แอนด์-ไอ-ดิด-นาท-ฟอล"},
       "phonicsFocus": "a",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child balancing book on head",
       "stage": 4,
       "lesson": "063-science-lab",
@@ -9197,7 +9197,7 @@
       "searchQuery": "smashing ice hammer",
       "stage": 4,
       "lesson": "064-fun-experiments",
-      "tags": ["science", "look-alike-ice", "look-alike-tools"]
+      "tags": ["science", "look-alike-ice", "look-alike-tools", "look-alike-drink"]
     },
     {
       "id": "squirt",
@@ -9233,7 +9233,7 @@
       "searchQuery": "flipping coin",
       "stage": 4,
       "lesson": "064-fun-experiments",
-      "tags": ["science", "look-alike-money"]
+      "tags": ["science", "look-alike-money", "look-alike-pancake-waffle"]
     },
     {
       "id": "flash",
@@ -9283,7 +9283,7 @@
       "phrase": {"en": "I predicted rain, and it rained.", "th": "ฉันทายว่าฝนจะตก แล้วฝนก็ตกจริงๆ", "thaiPhonetic": "ไอ-พรี-ดิค-ทิด-เรน-แอนด์-อิท-เรนด์"},
       "phonicsFocus": "i",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child thinking looking at sky",
       "stage": 4,
       "lesson": "064-fun-experiments",
@@ -9449,7 +9449,7 @@
       "searchQuery": "colorful street parade",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["party", "look-alike-costume"]
+      "tags": ["party", "look-alike-costume", "look-alike-drum"]
     },
     {
       "id": "festival",
@@ -9593,7 +9593,7 @@
       "searchQuery": "holiday stockings hanging",
       "stage": 4,
       "lesson": "067-holiday-time",
-      "tags": ["party", "look-alike-socks"]
+      "tags": ["party", "look-alike-socks", "look-alike-fire"]
     },
     {
       "id": "chimney",
@@ -9899,7 +9899,7 @@
       "searchQuery": "bunch of grapes",
       "stage": 4,
       "lesson": "068-spring-and-summer",
-      "tags": ["fruits-veggies", "look-alike-berries"]
+      "tags": ["fruits-veggies", "look-alike-berries", "look-alike-flower"]
     },
     {
       "id": "acorn",
@@ -9917,7 +9917,7 @@
       "searchQuery": "acorns",
       "stage": 4,
       "lesson": "069-autumn-and-winter",
-      "tags": ["nature", "look-alike-nut"]
+      "tags": ["nature", "look-alike-nut", "look-alike-mouse"]
     },
     {
       "id": "ghost",
