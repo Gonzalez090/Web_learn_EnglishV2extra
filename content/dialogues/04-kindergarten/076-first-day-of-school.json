@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "076-first-day-of-school",
+  "characters": [
+    "mom-emma",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "It's your first day at your new school! How do you get there?",
+      "thai": "วันแรกที่โรงเรียนประถมแล้ว หนูไปโรงเรียนยังไงจ๊ะ",
+      "thaiPhonetic": "อิทส์ ยัวร์ เฟิร์สท์ เดย์ แอท ยัวร์ นู สคูล ฮาว ดู ยู เก็ท แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I ride the school bus, and my friend waves.",
+      "thai": "ฉันนั่งรถโรงเรียน แล้วเพื่อนก็โบกมือ",
+      "thaiPhonetic": "ไอ-ไรด์-เดอะ-สคูล-บัส-แอนด์-มาย-เฟรนด์-เวฟส์",
+      "acceptedAnswers": [
+        "school bus",
+        "on the school bus",
+        "i ride the school bus",
+        "by school bus"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Who is that lady at the flagpole? She looks kind.",
+      "thai": "ผู้หญิงที่เสาธงคนนั้นคือใคร ดูใจดีจัง",
+      "thaiPhonetic": "ฮู อิซ แดท เล-ดี้ แอท เดอะ แฟลก-โพล ชี ลุคส์ ไคนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The principal smiles, and she shakes my hand.",
+      "thai": "ครูใหญ่ยิ้ม แล้วจับมือฉัน",
+      "thaiPhonetic": "เดอะ-พริน-ซิ-เพิ่ล-สไมล์ส-แอนด์-ชี-เชคส์-มาย-แฮนด์",
+      "acceptedAnswers": [
+        "principal",
+        "she is the principal",
+        "it is the principal"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "This is our room! What do you say when you walk in?",
+      "thai": "นี่ห้องของเรา เดินเข้าไปแล้วเธอพูดว่าอะไร",
+      "thaiPhonetic": "ดิส อิซ อาวร์ รูม วัท ดู ยู เซย์ เว็น ยู วอล์ค อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I walk into my classroom, and I say hello.",
+      "thai": "ฉันเดินเข้าห้องเรียน แล้วพูดว่าสวัสดี",
+      "thaiPhonetic": "ไอ-วอล์ค-อิน-ทู-มาย-แคลส-รูม-แอนด์-ไอ-เซย์-เฮล-โล่ว",
+      "acceptedAnswers": [
+        "hello classroom",
+        "my classroom",
+        "hello my new classroom",
+        "i walk into my classroom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Ring, ring! There is the bell! Where do we go now?",
+      "thai": "กริ๊งๆ ระฆังดังแล้ว ตอนนี้เราไปไหนกัน",
+      "thaiPhonetic": "ริง ริง แดร์ อิซ เดอะ เบลล์ แวร์ ดู วี โก นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The bell rings, so we go out for recess.",
+      "thai": "กริ่งดัง เราเลยออกไปพัก",
+      "thaiPhonetic": "เดอะ-เบลล์-ริงส์-โซ-วี-โก-เอาท์-ฟอร์-รี-เซส",
+      "acceptedAnswers": [
+        "recess",
+        "out for recess",
+        "we go out for recess",
+        "it is recess"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Let's play together at recess every day!",
+      "thai": "มาเล่นด้วยกันตอนพักทุกวันนะ",
+      "thaiPhonetic": "เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์ แอท รี-เซส เอฟ-วรี เดย์"
+    }
+  ]
+}

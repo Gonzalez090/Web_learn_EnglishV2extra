@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "068-spring-and-summer",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Spring is here! What pretty flowers are we planting?",
+      "thai": "ฤดูใบไม้ผลิมาแล้ว เราปลูกดอกไม้สวยๆ อะไรกันจ๊ะ",
+      "thaiPhonetic": "สปริง อิซ เฮียร์ วัท พริ-ดี้ ฟลาว-เวอร์ส อาร์ วี แพลน-ทิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We plant tulips, and they bloom in spring.",
+      "thai": "เราปลูกทิวลิป แล้วมันก็บานในฤดูใบไม้ผลิ",
+      "thaiPhonetic": "วี-แพลนท์-ทู-ลิพส์-แอนด์-เดย์-บลูม-อิน-สปริง",
+      "acceptedAnswers": [
+        "tulip",
+        "we plant tulips",
+        "red tulips",
+        "pink tulips"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Look at this little green ball on the plant. Is it a flower yet?",
+      "thai": "ดูลูกกลมเขียวเล็กๆ บนต้นนี้สิ มันเป็นดอกหรือยังจ๊ะ",
+      "thaiPhonetic": "ลุค แอท ดิส ลิ-เดิ้ล กรีน บอล อาน เดอะ แพลนท์ อิซ อิท อะ ฟลาว-เวอร์ เย็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The buds are closed, but soon they will open.",
+      "thai": "ดอกยังตูมอยู่ แต่อีกไม่นานก็จะบาน",
+      "thaiPhonetic": "เดอะ-บัดส์-อาร์-โคลสด์-บัท-ซูน-เดย์-วิล-โอ-เพิ่น",
+      "acceptedAnswers": [
+        "bud",
+        "it is a bud",
+        "the bud will open",
+        "the buds are closed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Shh, look up in the tree! What do we find?",
+      "thai": "ชู่ว มองขึ้นไปบนต้นไม้สิ เราเจออะไรจ๊ะ",
+      "thaiPhonetic": "ชู่ว ลุค อัพ อิน เดอะ ทรี วัท ดู วี ไฟนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We find two nests, and there are eggs inside.",
+      "thai": "เราเจอรังนกสองรัง และมีไข่อยู่ข้างใน",
+      "thaiPhonetic": "วี-ไฟนด์-ทู-เนสท์ส-แอนด์-แดร์-อาร์-เอ็กส์-อิน-ไซด์",
+      "acceptedAnswers": [
+        "nest",
+        "we find a nest",
+        "a bird nest",
+        "there are eggs in the nest"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Now it is summer! What do you wear on the beach?",
+      "thai": "ทีนี้เป็นหน้าร้อนแล้ว หนูใส่อะไรเดินชายหาดจ๊ะ",
+      "thaiPhonetic": "นาว อิท อิซ ซัม-เม่อร์ วัท ดู ยู แวร์ อาน เดอะ บีช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I wear flip-flops, and the sand is hot.",
+      "thai": "ฉันใส่รองเท้าแตะ แล้วทรายก็ร้อน",
+      "thaiPhonetic": "ไอ-แวร์-ฟลิพ-ฟลาพส์-แอนด์-เดอะ-แซนด์-อิซ-ฮาท",
+      "acceptedAnswers": [
+        "flip-flops",
+        "i wear flip-flops",
+        "my flip-flops",
+        "pink flip-flops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "The sand is so hot! Let's eat some cold peaches.",
+      "thai": "ทรายร้อนจัง มากินลูกพีชเย็นๆ กันจ้ะ",
+      "thaiPhonetic": "เดอะ แซนด์ อิซ โซ ฮาท เล็ทส์ อีท ซัม โคลด์ พี-ชิซ"
+    }
+  ]
+}

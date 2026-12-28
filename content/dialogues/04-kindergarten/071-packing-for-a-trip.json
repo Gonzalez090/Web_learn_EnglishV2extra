@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "071-packing-for-a-trip",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We fly today! How do we remember everything?",
+      "thai": "วันนี้เราจะบินแล้ว เราจะจำของให้ครบยังไงดีจ๊ะ",
+      "thaiPhonetic": "วี ฟลาย ทู-เดย์ ฮาว ดู วี รี-เมม-เบ้อร์ เอฟ-วรี-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We read the checklist, so we don't forget anything.",
+      "thai": "เราอ่านรายการตรวจเช็ก จะได้ไม่ลืมอะไร",
+      "thaiPhonetic": "วี-รีด-เดอะ-เช็ค-ลิสท์-โซ-วี-โดนท์-เฟอร์-เก็ท-เอ็น-นี่-ธิง",
+      "acceptedAnswers": [
+        "checklist",
+        "we read the checklist",
+        "we use a checklist",
+        "read the checklist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "What do we need to get on the plane?",
+      "thai": "เราต้องใช้อะไรขึ้นเครื่องบินจ๊ะ",
+      "thaiPhonetic": "วัท ดู วี นีด ทู เก็ท อาน เดอะ เพลน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I need my passport because we are flying today.",
+      "thai": "ฉันต้องใช้หนังสือเดินทาง เพราะวันนี้เราจะบิน",
+      "thaiPhonetic": "ไอ-นีด-มาย-แพส-พอร์ท-บี-คอส-วี-อาร์-ฟลาย-อิ้ง-ทู-เดย์",
+      "acceptedAnswers": [
+        "passport",
+        "i need my passport",
+        "our passports"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The bag is packed. How do we keep it safe?",
+      "thai": "จัดกระเป๋าเสร็จแล้ว เราทำให้มันปลอดภัยยังไงดี",
+      "thaiPhonetic": "เดอะ แบ็ก อิซ แพ็คท์ ฮาว ดู วี คีพ อิท เซฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The padlock is closed, so my bag is safe.",
+      "thai": "แม่กุญแจล็อกอยู่ กระเป๋าของฉันเลยปลอดภัย",
+      "thaiPhonetic": "เดอะ-แพด-ลาค-อิซ-โคลสด์-โซ-มาย-แบ็ก-อิซ-เซฟ",
+      "acceptedAnswers": [
+        "padlock",
+        "with a padlock",
+        "lock it with a padlock",
+        "the padlock is closed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "The plane is very loud. What can you put in your ears?",
+      "thai": "บนเครื่องบินเสียงดังมาก หนูใส่อะไรในหูได้บ้างจ๊ะ",
+      "thaiPhonetic": "เดอะ เพลน อิซ เว-รี่ เลาด์ วัท แคน ยู พุท อิน ยัวร์ เอียร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I use earplugs because the plane is loud.",
+      "thai": "ฉันใช้ที่อุดหู เพราะเครื่องบินเสียงดัง",
+      "thaiPhonetic": "ไอ-ยูส-เอียร์-พลักส์-บี-คอส-เดอะ-เพลน-อิซ-เลาด์",
+      "acceptedAnswers": [
+        "earplugs",
+        "i use earplugs",
+        "my earplugs",
+        "i put in earplugs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Great packing! Let's go to the airport.",
+      "thai": "จัดของเก่งมาก ไปสนามบินกันเถอะ",
+      "thaiPhonetic": "เกรท แพ็ค-กิ้ง เล็ทส์ โก ทู เดอะ แอร์-พอร์ท"
+    }
+  ]
+}

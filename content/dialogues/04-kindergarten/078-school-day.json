@@ -1,0 +1,99 @@
+{
+  "stage": 4,
+  "lesson": "078-school-day",
+  "characters": [
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "What do we have today? Where can we check?",
+      "thai": "วันนี้เรามีเรียนอะไรบ้าง ดูได้ที่ไหนนะ",
+      "thaiPhonetic": "วัท ดู วี แฮฟ ทู-เดย์ แวร์ แคน วี เช็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I check the timetable because I love art class.",
+      "thai": "ฉันดูตารางเรียน เพราะชอบวิชาศิลปะ",
+      "thaiPhonetic": "ไอ-เช็ค-เดอะ-ไทม์-เท-เบิ้ล-บี-คอส-ไอ-เลิฟ-อาร์ท-แคลส",
+      "acceptedAnswers": [
+        "timetable",
+        "check the timetable",
+        "i check the timetable",
+        "on the timetable"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "We have a spelling quiz! Is it hard?",
+      "thai": "เรามีสอบสะกดคำด้วย ยากไหม",
+      "thaiPhonetic": "วี แฮฟ อะ สเปล-ลิ่ง ควิซ อิซ อิท ฮาร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The quiz is easy because I practice every day.",
+      "thai": "แบบทดสอบง่าย เพราะฉันฝึกทุกวัน",
+      "thaiPhonetic": "เดอะ-ควิซ-อิซ-อี-ซี่-บี-คอส-ไอ-แพร็ค-ทิส-เอฟ-วรี-เดย์",
+      "acceptedAnswers": [
+        "the quiz is easy",
+        "the quiz is easy for me",
+        "an easy quiz"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Oh no, it is raining. Where do we play?",
+      "thai": "แย่จัง ฝนตก เราจะเล่นที่ไหนกัน",
+      "thaiPhonetic": "โอ โน อิท อิซ เรน-นิ่ง แวร์ ดู วี เพลย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It is raining, so we play in the gym.",
+      "thai": "ฝนตก เราเลยเล่นในโรงยิม",
+      "thaiPhonetic": "อิท-อิซ-เรน-นิ่ง-โซ-วี-เพลย์-อิน-เดอะ-จิม",
+      "acceptedAnswers": [
+        "gym",
+        "in the gym",
+        "we play in the gym"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "School is over. Can you play now?",
+      "thai": "เลิกเรียนแล้ว เธอเล่นได้หรือยัง",
+      "thaiPhonetic": "สคูล อิซ โอ-เว่อร์ แคน ยู เพลย์ นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I finish my homework, then I can play.",
+      "thai": "ฉันทำการบ้านเสร็จ แล้วก็ได้เล่น",
+      "thaiPhonetic": "ไอ-ฟิน-นิช-มาย-โฮม-เวิร์ค-เด็น-ไอ-แคน-เพลย์",
+      "acceptedAnswers": [
+        "homework first",
+        "my homework first",
+        "after my homework",
+        "i finish my homework"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Okay! I will do my homework too. See you tomorrow!",
+      "thai": "โอเค เราก็จะทำการบ้านเหมือนกัน เจอกันพรุ่งนี้นะ",
+      "thaiPhonetic": "โอ-เค ไอ วิล ดู มาย โฮม-เวิร์ค ทู ซี ยู ทู-มา-โร่ว"
+    }
+  ]
+}

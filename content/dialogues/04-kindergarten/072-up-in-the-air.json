@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "072-up-in-the-air",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "The pilot says we can visit the front of the plane. Where do you sit?",
+      "thai": "นักบินบอกว่าเราไปดูด้านหน้าเครื่องบินได้ หนูนั่งตรงไหนจ๊ะ",
+      "thaiPhonetic": "เดอะ ไพ-เล็ท เซส วี แคน วิซ-ซิท เดอะ ฟรันท์ อัฟ เดอะ เพลน แวร์ ดู ยู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I sit in the cockpit, so I feel brave.",
+      "thai": "ฉันได้นั่งในห้องนักบิน เลยรู้สึกกล้าหาญ",
+      "thaiPhonetic": "ไอ-ซิท-อิน-เดอะ-คาค-พิท-โซ-ไอ-ฟีล-เบรฟ",
+      "acceptedAnswers": [
+        "cockpit",
+        "in the cockpit",
+        "i sit in the cockpit"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Now look out the window. What do you see in the city?",
+      "thai": "ทีนี้มองออกไปนอกหน้าต่าง หนูเห็นอะไรในเมือง",
+      "thaiPhonetic": "นาว ลุค เอาท์ เดอะ วิน-โดว์ วัท ดู ยู ซี อิน เดอะ ซิท-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I look at the skyline because the lights are pretty.",
+      "thai": "ฉันมองแนวตึกของเมือง เพราะไฟสวยมาก",
+      "thaiPhonetic": "ไอ-ลุค-แอท-เดอะ-สกาย-ไลน์-บี-คอส-เดอะ-ไลท์ส-อาร์-พริ-ดี้",
+      "acceptedAnswers": [
+        "skyline",
+        "the city skyline",
+        "i look at the skyline",
+        "the skyline is pretty"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "What is that big, round and colorful thing in the sky?",
+      "thai": "อะไรกลมๆ ใหญ่ๆ สีสวยๆ บนฟ้านั่นน่ะ",
+      "thaiPhonetic": "วัท อิซ แดท บิ๊ก ราวนด์ แอนด์ คัล-เลอร์-ฟูล ธิง อิน เดอะ สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We ride a hot-air balloon, so we can see far.",
+      "thai": "เรานั่งบอลลูนลมร้อน เลยมองเห็นได้ไกล",
+      "thaiPhonetic": "วี-ไรด์-อะ-ฮาท-แอร์-บะ-ลูน-โซ-วี-แคน-ซี-ฟาร์",
+      "acceptedAnswers": [
+        "hot-air balloon",
+        "it is a hot-air balloon",
+        "a big hot-air balloon",
+        "we ride a hot-air balloon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Wow, a person is coming down with a parachute! Who is it?",
+      "thai": "ว้าว มีคนลอยลงมาพร้อมร่มชูชีพ เป็นใครน่ะ",
+      "thaiPhonetic": "ว้าว อะ เพอร์-เซิ่น อิซ คัม-มิ่ง ดาวน์ วิธ อะ แพ-ระ-ชูท ฮู อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The skydiver opens a parachute, so she lands softly.",
+      "thai": "นักกระโดดร่มกางร่ม เธอเลยลงพื้นอย่างนุ่มนวล",
+      "thaiPhonetic": "เดอะ-สกาย-ได-เว่อร์-โอ-เพ่นส์-อะ-แพ-ระ-ชูท-โซ-ชี-แลนด์ส-ซอฟท์-ลี่",
+      "acceptedAnswers": [
+        "skydiver",
+        "it is a skydiver",
+        "she is a skydiver",
+        "a brave skydiver"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "What an exciting flight! We will land soon.",
+      "thai": "บินสนุกมากเลย อีกเดี๋ยวเราจะลงจอดแล้ว",
+      "thaiPhonetic": "วัท แอน เอ็ก-ไซ-ทิ่ง ไฟลท์ วี วิล แลนด์ ซูน"
+    }
+  ]
+}

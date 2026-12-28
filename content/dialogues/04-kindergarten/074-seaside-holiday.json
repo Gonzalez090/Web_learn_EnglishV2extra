@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "074-seaside-holiday",
+  "characters": [
+    "staff-ken",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Welcome to my speedboat! What do you wear first?",
+      "thai": "ยินดีต้อนรับสู่เรือเร็วของผมครับ หนูต้องใส่อะไรก่อน",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย สปีด-โบท วัท ดู ยู แวร์ เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I wear a life jacket, so I am safe.",
+      "thai": "ฉันใส่เสื้อชูชีพ เลยปลอดภัย",
+      "thaiPhonetic": "ไอ-แวร์-อะ-ไลฟ์-แจ็ค-เก็ท-โซ-ไอ-แอม-เซฟ",
+      "acceptedAnswers": [
+        "life jacket",
+        "i wear a life jacket",
+        "an orange life jacket"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look at that tall white tower by the sea! What is it?",
+      "thai": "ดูหอสูงสีขาวริมทะเลนั่นสิ มันคืออะไรจ๊ะ",
+      "thaiPhonetic": "ลุค แอท แดท ทอล ไวท์ ทาว-เว่อร์ บาย เดอะ ซี วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The lighthouse shines, so the boats stay safe.",
+      "thai": "ประภาคารส่องแสง เรือเลยปลอดภัย",
+      "thaiPhonetic": "เดอะ-ไลท์-เฮาส์-ไชนส์-โซ-เดอะ-โบทส์-สเตย์-เซฟ",
+      "acceptedAnswers": [
+        "lighthouse",
+        "it is a lighthouse",
+        "a tall lighthouse",
+        "the lighthouse shines"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Here is the beach! What can you throw and catch in the water?",
+      "thai": "ถึงชายหาดแล้วครับ อะไรที่หนูโยนแล้วรับในน้ำได้",
+      "thaiPhonetic": "เฮียร์ อิซ เดอะ บีช วัท แคน ยู โธรว์ แอนด์ แคช อิน เดอะ วอ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The beach ball is light, so it floats.",
+      "thai": "ลูกบอลชายหาดเบา เลยลอยน้ำได้",
+      "thaiPhonetic": "เดอะ-บีช-บอล-อิซ-ไลท์-โซ-อิท-โฟลทส์",
+      "acceptedAnswers": [
+        "beach ball",
+        "the beach ball floats",
+        "a big beach ball"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "What can you send to your friends at home?",
+      "thai": "หนูส่งอะไรไปให้เพื่อนๆ ที่บ้านได้บ้างจ๊ะ",
+      "thaiPhonetic": "วัท แคน ยู เซนด์ ทู ยัวร์ เฟรนด์ส แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I send a postcard because I miss my friends.",
+      "thai": "ฉันส่งโปสการ์ด เพราะคิดถึงเพื่อนๆ",
+      "thaiPhonetic": "ไอ-เซนด์-อะ-โพสท์-คาร์ด-บี-คอส-ไอ-มิส-มาย-เฟรนดส์",
+      "acceptedAnswers": [
+        "postcard",
+        "i send a postcard",
+        "send a postcard",
+        "a postcard from the beach"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "Your friends will love it! Enjoy your holiday.",
+      "thai": "เพื่อนๆ ต้องชอบแน่เลยครับ เที่ยวให้สนุกนะครับ",
+      "thaiPhonetic": "ยัวร์ เฟรนด์ส วิล เลิฟ อิท เอ็น-จอย ยัวร์ ฮาล-ลิ-เดย์"
+    }
+  ]
+}

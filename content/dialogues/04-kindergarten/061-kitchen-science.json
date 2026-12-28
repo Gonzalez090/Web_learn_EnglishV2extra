@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "061-kitchen-science",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Science time in the kitchen! Look at the pot. Big bubbles are coming up!",
+      "thai": "ได้เวลาวิทยาศาสตร์ในครัวแล้ว ดูหม้อสิ มีฟองใหญ่ผุดขึ้นมาด้วย",
+      "thaiPhonetic": "ไซ-เอินส์ ไทม์ อิน เดอะ คิ-เชิ่น ลุค แอท เดอะ พาท บิ๊ก บับ-เบิ้ลส์ อาร์ คัม-มิ่ง อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The water is boiling, so don't touch the pot.",
+      "thai": "น้ำกำลังเดือด อย่าจับหม้อนะ",
+      "thaiPhonetic": "เดอะ-วอ-เด้อร์-อิซ-บอยล์-ลิ่ง-โซ-โดนท์-ทัช-เดอะ-พาท",
+      "acceptedAnswers": [
+        "boiling",
+        "the water is boiling",
+        "it is boiling",
+        "the water boils"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Now drop this tablet in the soda. Listen! What is it doing?",
+      "thai": "ทีนี้หย่อนเม็ดนี้ลงในโซดา ฟังสิ มันทำอะไรอยู่จ๊ะ",
+      "thaiPhonetic": "นาว ดราพ ดิส แท็บ-เล็ท อิน เดอะ โซ-ด้า ลิ-เซิ่น วัท อิซ อิท ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The soda is fizzing, and the bubbles tickle my nose.",
+      "thai": "โซดากำลังซ่า และฟองก็จั๊กจี้จมูกฉัน",
+      "thaiPhonetic": "เดอะ-โซ-ด้า-อิซ-ฟิซ-ซิ่ง-แอนด์-เดอะ-บับ-เบิ้ลส์-ทิค-เคิ่ล-มาย-โนส",
+      "acceptedAnswers": [
+        "fizzing",
+        "it is fizzing",
+        "the soda is fizzing",
+        "it fizzes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Put some sugar in the water and stir. Where did the sugar go?",
+      "thai": "ใส่น้ำตาลลงในน้ำแล้วคน น้ำตาลหายไปไหนจ๊ะ",
+      "thaiPhonetic": "พุท ซัม ชู-เก้อร์ อิน เดอะ วอ-เด้อร์ แอนด์ สเตอร์ แวร์ ดิด เดอะ ชู-เก้อร์ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The sugar is dissolving, and the water tastes sweet.",
+      "thai": "น้ำตาลกำลังละลาย และน้ำก็มีรสหวาน",
+      "thaiPhonetic": "เดอะ-ชู-เก้อร์-อิซ-ดิ-ซาล-วิ่ง-แอนด์-เดอะ-วอ-เด้อร์-เทสท์ส-สวีท",
+      "acceptedAnswers": [
+        "it is dissolving",
+        "the sugar is dissolving",
+        "it dissolves",
+        "the sugar dissolves"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Pop, pop, pop! What is that noise in the pan?",
+      "thai": "ป๊อก ป๊อก ป๊อก เสียงอะไรในกระทะจ๊ะ",
+      "thaiPhonetic": "พาพ พาพ พาพ วัท อิซ แดท นอยซ์ อิน เดอะ แพน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The corn is popping, and the kitchen smells good.",
+      "thai": "ข้าวโพดกำลังแตกป๊อป และครัวก็หอม",
+      "thaiPhonetic": "เดอะ-คอร์น-อิซ-พาพ-ปิ้ง-แอนด์-เดอะ-คิ-เชิ่น-สเมลส์-กู๊ด",
+      "acceptedAnswers": [
+        "popping",
+        "the corn is popping",
+        "it is popping",
+        "the corn pops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yum, popcorn! You are a great kitchen scientist.",
+      "thai": "อร่อยจัง ป๊อปคอร์น หนูเป็นนักวิทยาศาสตร์ในครัวที่เก่งมาก",
+      "thaiPhonetic": "ยัม พาพ-คอร์น ยู อาร์ อะ เกรท คิ-เชิ่น ไซ-เอ็น-ทิสท์"
+    }
+  ]
+}

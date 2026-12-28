@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "066-festival-lights",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "The street is so bright tonight! What are those paper lights?",
+      "thai": "ถนนสว่างจังคืนนี้ ไฟกระดาษพวกนั้นคืออะไรนะ",
+      "thaiPhonetic": "เดอะ สตรีท อิซ โซ ไบรท์ ทู-ไนท์ วัท อาร์ โดส เพ-เพ่อร์ ไลท์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We light the lanterns, and the street glows.",
+      "thai": "เราจุดโคมไฟ แล้วถนนก็สว่างไสว",
+      "thaiPhonetic": "วี-ไลท์-เดอะ-แลน-เทิร์นส์-แอนด์-เดอะ-สตรีท-โกลวส์",
+      "acceptedAnswers": [
+        "lantern",
+        "they are lanterns",
+        "paper lanterns",
+        "we light the lanterns"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Listen to the drums! What is coming down the street?",
+      "thai": "ฟังเสียงกลองสิ อะไรกำลังมาตามถนนจ๊ะ",
+      "thaiPhonetic": "ลิ-เซิ่น ทู เดอะ ดรัมส์ วัท อิซ คัม-มิ่ง ดาวน์ เดอะ สตรีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Two parades go by, and we wave our flags.",
+      "thai": "ขบวนพาเหรดสองขบวนผ่านไป และเราโบกธง",
+      "thaiPhonetic": "ทู-พะ-เรดส์-โก-บาย-แอนด์-วี-เวฟ-อาวร์-แฟล็กส์",
+      "acceptedAnswers": [
+        "parade",
+        "it is a parade",
+        "a big parade",
+        "we wave at the parade"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Boom! Look up at the colorful sky!",
+      "thai": "ตูม มองขึ้นไปบนฟ้าสีสวยสิ",
+      "thaiPhonetic": "บูม ลุค อัพ แอท เดอะ คัล-เลอร์-ฟูล สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We watch the fireworks, and they are so loud.",
+      "thai": "เราดูพลุ และมันเสียงดังมาก",
+      "thaiPhonetic": "วี-วาช-เดอะ-ไฟร์-เวิร์คส์-แอนด์-เดย์-อาร์-โซ-เลาด์",
+      "acceptedAnswers": [
+        "firework",
+        "i see fireworks",
+        "the fireworks are loud",
+        "wow fireworks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Here is a round cake for the festival. Do you want some?",
+      "thai": "นี่ขนมกลมๆ ของเทศกาล อยากกินไหมจ๊ะ",
+      "thaiPhonetic": "เฮียร์ อิซ อะ ราวนด์ เค้ก ฟอร์ เดอะ เฟส-ติ-เวิ่ล ดู ยู วานท์ ซัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We buy two mooncakes, and we share them.",
+      "thai": "เราซื้อขนมไหว้พระจันทร์สองชิ้น และแบ่งกันกิน",
+      "thaiPhonetic": "วี-ไบ-ทู-มูน-เคคส์-แอนด์-วี-แชร์-เด็ม",
+      "acceptedAnswers": [
+        "mooncake",
+        "yes a mooncake please",
+        "i love mooncakes",
+        "let's share the mooncake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Happy festival! What a beautiful night.",
+      "thai": "สุขสันต์วันเทศกาล คืนนี้สวยจังเลย",
+      "thaiPhonetic": "แฮป-ปี้ เฟส-ติ-เวิ่ล วัท อะ บิว-ที-ฟูล ไนท์"
+    }
+  ]
+}

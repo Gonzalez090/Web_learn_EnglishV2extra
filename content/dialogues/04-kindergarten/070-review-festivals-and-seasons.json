@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "070-review-festivals-and-seasons",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's make a calendar of the year! At the festival, what do we hold that fizzes with light?",
+      "thai": "มาทำปฏิทินของปีกันจ้ะ วันเทศกาลเราถืออะไรที่มีแสงพุ่งฟู่ๆ จ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เมค อะ แคล-เล็น-เด้อร์ อัฟ เดอะ เยียร์ แอท เดอะ เฟส-ติ-เวิ่ล วัท ดู วี โฮลด์ แดท ฟิซ-ซิซ วิธ ไลท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We hold sparklers, and they fizz with light.",
+      "thai": "เราถือไฟเย็น แล้วมันก็ส่องแสงฟู่ฟ่า",
+      "thaiPhonetic": "วี-โฮลด์-สปาร์ค-เล่อร์ส-แอนด์-เดย์-ฟิซ-วิธ-ไลท์",
+      "acceptedAnswers": [
+        "sparkler",
+        "we hold sparklers",
+        "bright sparklers",
+        "i hold a sparkler"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "December! Who makes toys in the holiday stories?",
+      "thai": "เดือนธันวาคม ใครทำของเล่นในนิทานวันหยุดจ๊ะ",
+      "thaiPhonetic": "ดี-เซม-เบอร์ ฮู เมคส์ ทอยส์ อิน เดอะ ฮาล-ลิ-เดย์ สตอ-รี่ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "One elf makes toys, and two elves sing.",
+      "thai": "เอลฟ์ตัวหนึ่งทำของเล่น และอีกสองตัวร้องเพลง",
+      "thaiPhonetic": "วัน-เอลฟ์-เมคส์-ทอยส์-แอนด์-ทู-เอลฟส์-ซิง",
+      "acceptedAnswers": [
+        "elf",
+        "it is an elf",
+        "an elf makes toys",
+        "one elf makes toys"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "April is rainy. What falls from the sky?",
+      "thai": "เดือนเมษายนฝนตกบ่อย อะไรตกลงมาจากฟ้าจ๊ะ",
+      "thaiPhonetic": "เอ-พริล อิซ เรน-นี่ วัท ฟอลส์ ฟรัม เดอะ สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Raindrops fall, and I catch them on my tongue.",
+      "thai": "หยดฝนตกลงมา แล้วฉันก็เอาลิ้นรับ",
+      "thaiPhonetic": "เรน-ดราพส์-ฟอล-แอนด์-ไอ-แคช-เด็ม-อาน-มาย-ทัง",
+      "acceptedAnswers": [
+        "raindrop",
+        "raindrops fall",
+        "i catch raindrops",
+        "little raindrops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "October! What white and spooky thing do we make?",
+      "thai": "เดือนตุลาคม เราทำอะไรสีขาวน่ากลัวๆ กันจ๊ะ",
+      "thaiPhonetic": "อาค-โท-เบอร์ วัท ไวท์ แอนด์ สปู-กี้ ธิง ดู วี เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We make paper ghosts, and we hang them up.",
+      "thai": "เราทำผีกระดาษ แล้วก็แขวนขึ้นไป",
+      "thaiPhonetic": "วี-เมค-เพ-เพ่อร์-โกสท์ส-แอนด์-วี-แฮง-เด็ม-อัพ",
+      "acceptedAnswers": [
+        "ghost",
+        "paper ghosts",
+        "we make paper ghosts",
+        "a spooky ghost"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Our festival calendar is ready! Let's hang it in the classroom.",
+      "thai": "ปฏิทินเทศกาลของเราเสร็จแล้ว ไปแขวนในห้องเรียนกันจ้ะ",
+      "thaiPhonetic": "อาวร์ เฟส-ติ-เวิ่ล แคล-เล็น-เด้อร์ อิซ เร็ด-ดี้ เล็ทส์ แฮง อิท อิน เดอะ แคลส-รูม"
+    }
+  ]
+}

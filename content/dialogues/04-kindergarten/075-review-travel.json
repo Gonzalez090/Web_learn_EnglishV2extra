@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "075-review-travel",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look at this photo! Your hair looks so neat. Why?",
+      "thai": "ดูรูปนี้สิ ผมหนูดูเรียบร้อยจัง ทำไมล่ะ",
+      "thaiPhonetic": "ลุค แอท ดิส โฟ-โต้ ยัวร์ แฮร์ ลุคส์ โซ นีท วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I wear a headband, so my hair stays neat.",
+      "thai": "ฉันใส่ที่คาดผม ผมเลยเป็นระเบียบ",
+      "thaiPhonetic": "ไอ-แวร์-อะ-เฮด-แบนด์-โซ-มาย-แฮร์-สเตย์ส-นีท",
+      "acceptedAnswers": [
+        "headband",
+        "i wear a headband",
+        "a pink headband"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "And what is this long, slow thing in the sky?",
+      "thai": "แล้วนี่อะไรยาวๆ ลอยช้าๆ บนฟ้า",
+      "thaiPhonetic": "แอนด์ วัท อิซ ดิส ลอง สโลว์ ธิง อิน เดอะ สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The airship flies slowly because it is so big.",
+      "thai": "เรือเหาะบินช้าๆ เพราะมันใหญ่มาก",
+      "thaiPhonetic": "ดิ-แอร์-ชิพ-ฟลายส์-สโลว์-ลี่-บี-คอส-อิท-อิซ-โซ-บิ๊ก",
+      "acceptedAnswers": [
+        "airship",
+        "it is an airship",
+        "a big airship",
+        "the airship flies slowly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Where are you in this farm photo? I can't see you!",
+      "thai": "หนูอยู่ตรงไหนในรูปที่ไร่นี้ พ่อมองไม่เห็นเลย",
+      "thaiPhonetic": "แวร์ อาร์ ยู อิน ดิส ฟาร์ม โฟ-โต้ ไอ แคนท์ ซี ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I hide behind the haystack because we play hide-and-seek.",
+      "thai": "ฉันซ่อนหลังกองฟาง เพราะเราเล่นซ่อนหา",
+      "thaiPhonetic": "ไอ-ไฮด์-บิ-ไฮนด์-เดอะ-เฮ-สแต็ค-บี-คอส-วี-เพลย์-ไฮด์-แอนด์-ซีค",
+      "acceptedAnswers": [
+        "haystack",
+        "behind the haystack",
+        "i hide behind the haystack",
+        "in the haystack"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Oh, your nose is red in this beach photo. What happened?",
+      "thai": "อ้าว รูปที่ทะเลนี้จมูกหนูแดงเลย เกิดอะไรขึ้น",
+      "thaiPhonetic": "โอ ยัวร์ โนส อิซ เร็ด อิน ดิส บีช โฟ-โต้ วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I have a sunburn because I forgot my hat.",
+      "thai": "ผิวฉันไหม้แดด เพราะลืมใส่หมวก",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ซัน-เบิร์น-บี-คอส-ไอ-เฟอร์-กาท-มาย-แฮท",
+      "acceptedAnswers": [
+        "sunburn",
+        "i have a sunburn",
+        "i got a sunburn",
+        "i forgot my hat and got a sunburn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "What a great trip! Let's write it in your travel diary.",
+      "thai": "เที่ยวสนุกมาก มาเขียนลงสมุดบันทึกการเดินทางกัน",
+      "thaiPhonetic": "วัท อะ เกรท ทริป เล็ทส์ ไรท์ อิท อิน ยัวร์ แทร็ฟ-เวิ่ล ได-อะ-รี่"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "067-holiday-time",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's decorate the house! What do we hang on the front door?",
+      "thai": "มาตกแต่งบ้านกัน เราแขวนอะไรไว้ที่ประตูหน้าบ้านดีจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เด็ค-คะ-เรท เดอะ เฮาส์ วัท ดู วี แฮง อาน เดอะ ฟรันท์ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We make two wreaths, and we hang them up.",
+      "thai": "เราทำพวงมาลัยประดับสองพวง แล้วแขวนขึ้นไป",
+      "thaiPhonetic": "วี-เมค-ทู-รีธส์-แอนด์-วี-แฮง-เด็ม-อัพ",
+      "acceptedAnswers": [
+        "wreath",
+        "we hang a wreath",
+        "a green wreath",
+        "two wreaths"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look at the chimney. What do we hang there?",
+      "thai": "ดูปล่องไฟสิ เราแขวนอะไรไว้ตรงนั้น",
+      "thaiPhonetic": "ลุค แอท เดอะ ชิม-นี่ วัท ดู วี แฮง แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We hang the stockings, and we wait for gifts.",
+      "thai": "เราแขวนถุงเท้ายาว แล้วรอของขวัญ",
+      "thaiPhonetic": "วี-แฮง-เดอะ-สตาค-กิ้งส์-แอนด์-วี-เวท-ฟอร์-กิฟท์ส",
+      "acceptedAnswers": [
+        "stocking",
+        "we hang the stockings",
+        "our stockings",
+        "red stockings"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Now the tree. What makes it sparkle?",
+      "thai": "ทีนี้ต้นไม้ อะไรทำให้มันวิบวับจ๊ะ",
+      "thaiPhonetic": "นาว เดอะ ทรี วัท เมคส์ อิท สปาร์-เคิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We hang the ornaments, and the tree sparkles.",
+      "thai": "เราแขวนของประดับ แล้วต้นไม้ก็เป็นประกาย",
+      "thaiPhonetic": "วี-แฮง-ดิ-ออร์-นะ-เม้นท์ส-แอนด์-เดอะ-ทรี-สปาร์-เคิ่ลส์",
+      "acceptedAnswers": [
+        "ornament",
+        "shiny ornaments",
+        "we hang the ornaments",
+        "the ornaments sparkle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "All done! Let's sing together. What songs do we sing?",
+      "thai": "เสร็จแล้ว มาร้องเพลงด้วยกัน เราร้องเพลงอะไรกันดีจ๊ะ",
+      "thaiPhonetic": "ออล ดัน เล็ทส์ ซิง ทู-เก็ด-เธ่อร์ วัท ซองส์ ดู วี ซิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We sing carols, and our friends join in.",
+      "thai": "เราร้องเพลงแครอล แล้วเพื่อนๆ ก็มาร้องด้วย",
+      "thaiPhonetic": "วี-ซิง-แค-เริ่ลส์-แอนด์-อาวร์-เฟรนด์ส-จอยน์-อิน",
+      "acceptedAnswers": [
+        "carol",
+        "we sing carols",
+        "holiday carols",
+        "let's sing carols"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What a lovely holiday house! Let's call our friends.",
+      "thai": "บ้านน่ารักรับวันหยุดเลย ไปชวนเพื่อนๆ มากัน",
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ ฮาล-ลิ-เดย์ เฮาส์ เล็ทส์ คอล อาวร์ เฟรนด์ส"
+    }
+  ]
+}

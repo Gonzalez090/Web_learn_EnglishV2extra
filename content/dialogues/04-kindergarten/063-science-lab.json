@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "063-science-lab",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the science lab! This ant is so little. How did you see it so big?",
+      "thai": "ยินดีต้อนรับสู่ห้องแล็บวิทยาศาสตร์จ้ะ มดตัวนี้เล็กมาก หนูทำยังไงถึงเห็นมันตัวใหญ่",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไซ-เอินส์ แล็บ ดิส แอนท์ อิซ โซ ลิ-เดิ้ล ฮาว ดิด ยู ซี อิท โซ บิ๊ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We magnified the ant, and it looked huge.",
+      "thai": "เราส่องมดด้วยแว่นขยาย แล้วมันดูตัวใหญ่มาก",
+      "thaiPhonetic": "วี-แมก-นิ-ฟายด์-ดิ-แอนท์-แอนด์-อิท-ลุคท์-ฮิวจ์",
+      "acceptedAnswers": [
+        "magnified",
+        "we magnified the ant",
+        "we magnified it",
+        "with a magnifying glass"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I have two rocks. Which one is heavier?",
+      "thai": "เรามีหินสองก้อน ก้อนไหนหนักกว่ากันนะ",
+      "thaiPhonetic": "ไอ แฮฟ ทู ราคส์ วิช วัน อิซ เฮฟ-วี่-เออร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We compared the rocks, and one was heavier.",
+      "thai": "เราเปรียบเทียบก้อนหิน และก้อนหนึ่งหนักกว่า",
+      "thaiPhonetic": "วี-คัม-แพร์ด-เดอะ-ราคส์-แอนด์-วัน-วัซ-เฮฟ-วี่-เออร์",
+      "acceptedAnswers": [
+        "compare the rocks",
+        "let's compare the rocks",
+        "we compared the rocks",
+        "we compared them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Now hold the magnet near the pins. What happened?",
+      "thai": "ทีนี้ถือแม่เหล็กไว้ใกล้เข็มหมุด เกิดอะไรขึ้นจ๊ะ",
+      "thaiPhonetic": "นาว โฮลด์ เดอะ แม็ก-เน็ท เนียร์ เดอะ พินส์ วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The magnet attracted the pins, and they stuck.",
+      "thai": "แม่เหล็กดูดเข็มหมุด แล้วมันก็ติดแน่น",
+      "thaiPhonetic": "เดอะ-แม็ก-เน็ท-อะ-แทร็ค-ทิด-เดอะ-พินส์-แอนด์-เดย์-สตัค",
+      "acceptedAnswers": [
+        "attracted",
+        "it attracted the pins",
+        "the magnet attracted the pins",
+        "the magnet attracts the pins"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Remember our bean plant? What did we do every day?",
+      "thai": "จำต้นถั่วของเราได้ไหม เราทำอะไรกับมันทุกวัน",
+      "thaiPhonetic": "รี-เมม-เบ้อร์ อาวร์ บีน แพลนท์ วัท ดิด วี ดู เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We observed the plant, and it grew taller.",
+      "thai": "เราสังเกตต้นไม้ และมันโตขึ้น",
+      "thaiPhonetic": "วี-เอิ่บ-เซิร์ฟด์-เดอะ-แพลนท์-แอนด์-อิท-กรูว์-ทอล-เล่อร์",
+      "acceptedAnswers": [
+        "observed",
+        "we observed the plant",
+        "we observed it",
+        "observe the plant"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great work, scientists! Write it in your notebook.",
+      "thai": "เก่งมากจ้ะนักวิทยาศาสตร์ทุกคน จดลงสมุดไว้นะ",
+      "thaiPhonetic": "เกรท เวิร์ค ไซ-เอ็น-ทิสท์ส ไรท์ อิท อิน ยัวร์ โนท-บุค"
+    }
+  ]
+}

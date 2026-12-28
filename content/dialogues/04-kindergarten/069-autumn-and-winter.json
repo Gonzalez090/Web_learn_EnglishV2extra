@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "069-autumn-and-winter",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look, the squirrels are busy! What are they finding?",
+      "thai": "ดูสิ กระรอกยุ่งกันใหญ่เลย พวกมันหาอะไรกันอยู่",
+      "thaiPhonetic": "ลุค เดอะ สกเวอร์-เริ่ลส์ อาร์ บิ-ซี่ วัท อาร์ เดย์ ไฟน์-ดิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Squirrels find acorns, and they hide them.",
+      "thai": "กระรอกหาลูกโอ๊ก แล้วก็เอาไปซ่อน",
+      "thaiPhonetic": "สกเวอร์-เริ่ลส์-ไฟนด์-เอ-คอร์นส์-แอนด์-เดย์-ไฮด์-เด็ม",
+      "acceptedAnswers": [
+        "acorn",
+        "they find acorns",
+        "they hide acorns",
+        "lots of acorns"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "This big tree has red leaves now. What tree is it?",
+      "thai": "ต้นไม้ใหญ่ต้นนี้ใบเป็นสีแดงแล้ว ต้นอะไรนะ",
+      "thaiPhonetic": "ดิส บิ๊ก ทรี แฮส เร็ด ลีฟส์ นาว วัท ทรี อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The maples turn red, and the leaves fall.",
+      "thai": "ต้นเมเปิลเปลี่ยนเป็นสีแดง แล้วใบก็ร่วง",
+      "thaiPhonetic": "เดอะ-เม-เปิ้ลส์-เทิร์น-เร็ด-แอนด์-เดอะ-ลีฟส์-ฟอล",
+      "acceptedAnswers": [
+        "maple",
+        "it is a maple",
+        "a maple tree",
+        "it is a maple tree"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Brr, now it is winter! What can we make with the snow?",
+      "thai": "บรื๋อ ตอนนี้เป็นหน้าหนาวแล้ว เราเอาหิมะทำอะไรได้บ้าง",
+      "thaiPhonetic": "บรื๋อ นาว อิท อิซ วิน-เท่อร์ วัท แคน วี เมค วิธ เดอะ สโนว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We make snowballs, and then we throw them.",
+      "thai": "เราปั้นก้อนหิมะ แล้วก็ขว้างกัน",
+      "thaiPhonetic": "วี-เมค-สโนว์-บอลส์-แอนด์-เด็น-วี-โธรว์-เด็ม",
+      "acceptedAnswers": [
+        "snowball",
+        "we make snowballs",
+        "a snowball fight",
+        "let's make snowballs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Mmm, something smells good by the fire. What are we roasting?",
+      "thai": "หอมจัง มีอะไรหอมๆ ข้างเตาผิง เราย่างอะไรอยู่นะ",
+      "thaiPhonetic": "อึมม์ ซัม-ธิง สเมลส์ กู๊ด บาย เดอะ ไฟร์ วัท อาร์ วี โรส-ทิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We roast chestnuts, and they smell so good.",
+      "thai": "เราคั่วเกาลัด แล้วมันก็หอมมาก",
+      "thaiPhonetic": "วี-โรสท์-เชส-นัทส์-แอนด์-เดย์-สเมล-โซ-กู๊ด",
+      "acceptedAnswers": [
+        "chestnut",
+        "we roast chestnuts",
+        "roasted chestnuts",
+        "hot chestnuts"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Careful, they are hot! Every season is fun.",
+      "thai": "ระวังร้อนนะ ทุกฤดูสนุกหมดเลย",
+      "thaiPhonetic": "แคร์-ฟุล เดย์ อาร์ ฮาท เอฟ-วรี ซี-ซั่น อิซ ฟัน"
+    }
+  ]
+}

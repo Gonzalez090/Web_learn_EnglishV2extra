@@ -1,0 +1,97 @@
+{
+  "stage": 4,
+  "lesson": "077-my-school-bag",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's pack your new school bag. Where do you write the date?",
+      "thai": "มาจัดกระเป๋านักเรียนใบใหม่กัน หนูเขียนวันที่ไว้ที่ไหนจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ แพ็ค ยัวร์ นู สคูล แบ็ก แวร์ ดู ยู ไรท์ เดอะ เดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I open my notebook, and I write the date.",
+      "thai": "ฉันเปิดสมุด แล้วเขียนวันที่",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-โนท-บุค-แอนด์-ไอ-ไรท์-เดอะ-เดท",
+      "acceptedAnswers": [
+        "notebook",
+        "in my notebook",
+        "i open my notebook"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Your line is wobbly. What can help you?",
+      "thai": "เส้นของหนูเบี้ยวๆ อะไรช่วยได้นะ",
+      "thaiPhonetic": "ยัวร์ ไลน์ อิซ วาบ-บลี่ วัท แคน เฮลพ์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I use a ruler because my line is wobbly.",
+      "thai": "ฉันใช้ไม้บรรทัด เพราะเส้นของฉันเบี้ยว",
+      "thaiPhonetic": "ไอ-ยูส-อะ-รู-เล่อร์-บี-คอส-มาย-ไลน์-อิซ-วาบ-บลี่",
+      "acceptedAnswers": [
+        "ruler",
+        "i use a ruler",
+        "a long ruler"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Oh no, your pencil broke. What do you need?",
+      "thai": "แย่แล้ว ดินสอหนูหัก หนูต้องใช้อะไรจ๊ะ",
+      "thaiPhonetic": "โอ โน ยัวร์ เพ็น-ซิล โบรค วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My pencil breaks, so I need a sharpener.",
+      "thai": "ดินสอของฉันหัก ฉันเลยต้องใช้กบเหลาดินสอ",
+      "thaiPhonetic": "มาย-เพ็น-ซิ่ล-เบรคส์-โซ-ไอ-นีด-อะ-ชาร์พ-เพ็น-เน่อร์",
+      "acceptedAnswers": [
+        "sharpener",
+        "i need a sharpener",
+        "a pencil sharpener"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Where do your pencils and eraser go?",
+      "thai": "ดินสอกับยางลบของหนูเก็บไว้ไหนจ๊ะ",
+      "thaiPhonetic": "แวร์ ดู ยัวร์ เพ็น-ซิ่ลส์ แอนด์ อี-เร-เซ่อร์ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I open my pencil case, but my eraser is gone.",
+      "thai": "ฉันเปิดกล่องดินสอ แต่ยางลบหายไป",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-เพ็น-ซิ่ล-เคส-บัท-มาย-อี-เร-เซอร์-อิซ-กอน",
+      "acceptedAnswers": [
+        "pencil case",
+        "in my pencil case",
+        "in the pencil case"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Your bag is ready! Now write your name on everything.",
+      "thai": "กระเป๋าหนูพร้อมแล้ว ทีนี้เขียนชื่อไว้บนของทุกชิ้นนะ",
+      "thaiPhonetic": "ยัวร์ แบ็ก อิซ เร็ด-ดี้ นาว ไรท์ ยัวร์ เนม อาน เอฟ-วรี-ธิง"
+    }
+  ]
+}

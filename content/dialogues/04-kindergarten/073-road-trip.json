@@ -1,0 +1,102 @@
+{
+  "stage": 4,
+  "lesson": "073-road-trip",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Road trip! We can sleep and cook in our car. What is it called?",
+      "thai": "เที่ยวทางรถแล้ว เรานอนและทำอาหารในรถเราได้ รถแบบนี้เรียกว่าอะไรนะ",
+      "thaiPhonetic": "โรด ทริป วี แคน สลีพ แอนด์ คุก อิน อาวร์ คาร์ วัท อิซ อิท คอลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We travel in a motorhome, so we sleep anywhere.",
+      "thai": "เราเดินทางด้วยรถบ้าน เลยนอนที่ไหนก็ได้",
+      "thaiPhonetic": "วี-แทร-เวิ่ล-อิน-อะ-โม-เท่อร์-โฮม-โซ-วี-สลีพ-เอ็น-นี่-แวร์",
+      "acceptedAnswers": [
+        "motorhome",
+        "it is a motorhome",
+        "we travel in a motorhome",
+        "our motorhome"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "The sky is so blue! How can we see it from inside?",
+      "thai": "ฟ้าสีฟ้าสวยจัง เราจะดูจากในรถได้ยังไงจ๊ะ",
+      "thaiPhonetic": "เดอะ สกาย อิซ โซ บลู ฮาว แคน วี ซี อิท ฟรัม อิน-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Mom opens the sunroof because the sky is blue.",
+      "thai": "แม่เปิดซันรูฟ เพราะท้องฟ้าสีฟ้าใส",
+      "thaiPhonetic": "มาม-โอ-เพิ่นส์-เดอะ-ซัน-รูฟ-บี-คอส-เดอะ-สกาย-อิซ-บลู",
+      "acceptedAnswers": [
+        "sunroof",
+        "open the sunroof",
+        "you open the sunroof",
+        "mom opens the sunroof"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Look at those tall things on the hill. They are spinning!",
+      "thai": "ดูของสูงๆ บนเนินพวกนั้นสิ มันหมุนอยู่ด้วย",
+      "thaiPhonetic": "ลุค แอท โดส ทอล ธิงส์ อาน เดอะ ฮิลล์ เดย์ อาร์ สปิน-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The wind is strong, so the windmill spins fast.",
+      "thai": "ลมแรง กังหันลมเลยหมุนเร็ว",
+      "thaiPhonetic": "เดอะ-วินด์-อิซ-สตรอง-โซ-เดอะ-วินด์-มิล-สปินส์-แฟสท์",
+      "acceptedAnswers": [
+        "windmill",
+        "they are windmills",
+        "the windmill spins fast",
+        "big windmills"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "This drive is so long. What can we stop for?",
+      "thai": "ขับรถนานจัง เราแวะซื้ออะไรดีจ๊ะ",
+      "thaiPhonetic": "ดิส ไดรฟ์ อิซ โซ ลอง วัท แคน วี สตาพ ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We stop for milkshakes because the drive is long.",
+      "thai": "เราแวะกินมิลค์เชค เพราะขับรถนาน",
+      "thaiPhonetic": "วี-สตาพ-ฟอร์-มิลค์-เชคส์-บี-คอส-เดอะ-ไดรฟ์-อิซ-ลอง",
+      "acceptedAnswers": [
+        "milkshake",
+        "milkshakes please",
+        "a chocolate milkshake",
+        "we stop for milkshakes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Yum! Now let's drive to the farmhouse.",
+      "thai": "อร่อย ทีนี้ขับไปบ้านไร่กัน",
+      "thaiPhonetic": "ยัม นาว เล็ทส์ ไดรฟ์ ทู เดอะ ฟาร์ม-เฮาส์"
+    }
+  ]
+}

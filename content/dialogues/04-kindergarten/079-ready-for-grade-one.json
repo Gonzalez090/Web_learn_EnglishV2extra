@@ -1,0 +1,100 @@
+{
+  "stage": 4,
+  "lesson": "079-ready-for-grade-one",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "You read in front of the class today! How do you feel?",
+      "thai": "วันนี้หนูอ่านหน้าห้องด้วย รู้สึกยังไงบ้างจ๊ะ",
+      "thaiPhonetic": "ยู รีด อิน ฟรันท์ อัฟ เดอะ แคลส ทู-เดย์ ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I practice a lot, so I feel confident.",
+      "thai": "ฉันฝึกเยอะ เลยรู้สึกมั่นใจ",
+      "thaiPhonetic": "ไอ-แพร็ค-ทิส-อะ-ลาท-โซ-ไอ-ฟีล-คาน-ฟิ-เด้นท์",
+      "acceptedAnswers": [
+        "confident",
+        "i feel confident",
+        "i am confident",
+        "so confident"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Oh, the cup is broken. Can you tell me what happened?",
+      "thai": "อ้าว แก้วแตก บอกครูได้ไหมจ๊ะว่าเกิดอะไรขึ้น",
+      "thaiPhonetic": "โอ เดอะ คัพ อิซ โบร-เคิ่น แคน ยู เทล มี วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I broke the cup, but I am honest about it.",
+      "thai": "ฉันทำแก้วแตก แต่ฉันพูดความจริง",
+      "thaiPhonetic": "ไอ-โบรค-เดอะ-คัพ-บัท-ไอ-แอม-อาน-เน็สท์-อะ-เบาท์-อิท",
+      "acceptedAnswers": [
+        "honest",
+        "i am honest",
+        "i am honest about it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "This box is so heavy. Who can help me?",
+      "thai": "กล่องนี้หนักมาก ใครช่วยครูได้บ้างจ๊ะ",
+      "thaiPhonetic": "ดิส บากซ์ อิซ โซ เฮฟ-วี่ ฮู แคน เฮลพ์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I am helpful, so I carry the heavy box.",
+      "thai": "ฉันมีน้ำใจ เลยช่วยยกกล่องหนัก",
+      "thaiPhonetic": "ไอ-แอม-เฮลพ์-ฟุล-โซ-ไอ-แค-รี่-เดอะ-เฮฟ-วี่-บากซ์",
+      "acceptedAnswers": [
+        "helpful",
+        "i am helpful",
+        "i can be helpful",
+        "i am helpful i can carry it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Wow, your block tower is so tall! How did you build it?",
+      "thai": "ว้าว หอคอยตัวต่อของหนูสูงมาก สร้างยังไงจ๊ะ",
+      "thaiPhonetic": "ว้าว ยัวร์ บลาก ทาว-เว่อร์ อิซ โซ ทอล ฮาว ดิด ยู บิลด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We use teamwork, so the tower is tall.",
+      "thai": "เราช่วยกันเป็นทีม หอคอยเลยสูง",
+      "thaiPhonetic": "วี-ยูส-ทีม-เวิร์ค-โซ-เดอะ-ทาว-เว่อร์-อิซ-ทอล",
+      "acceptedAnswers": [
+        "teamwork",
+        "we use teamwork",
+        "with teamwork",
+        "good teamwork"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "You are an excellent first grader! I am so proud of you.",
+      "thai": "หนูเป็นเด็ก ป.1 ที่เก่งมากจ้ะ ครูภูมิใจในตัวหนูมาก",
+      "thaiPhonetic": "ยู อาร์ แอน เอ็ก-เซล-เล้นท์ เฟิร์สท์ เกร-เด้อร์ ไอ แอม โซ พราวด์ อัฟ ยู"
+    }
+  ]
+}

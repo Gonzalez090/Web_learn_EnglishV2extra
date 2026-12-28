@@ -1,0 +1,101 @@
+{
+  "stage": 4,
+  "lesson": "065-review-simple-science",
+  "characters": [
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Tell me about your science week! Why do you look so dizzy?",
+      "thai": "เล่าเรื่องสัปดาห์วิทยาศาสตร์ให้ตาฟังหน่อย ทำไมดูเวียนหัวจังล่ะ",
+      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ ไซ-เอินส์ วีค วาย ดู ยู ลุค โซ ดิซ-ซี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The wheel is spinning, so I feel dizzy.",
+      "thai": "วงล้อกำลังหมุน ฉันเลยเวียนหัว",
+      "thaiPhonetic": "เดอะ-วีล-อิซ-สปิน-นิ่ง-โซ-ไอ-ฟีล-ดิซ-ซี่",
+      "acceptedAnswers": [
+        "spinning",
+        "the wheel is spinning",
+        "it is spinning",
+        "i spin the wheel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Your old shirt looks so pale now. Why?",
+      "thai": "เสื้อตัวเก่าของหนูดูซีดจัง ทำไมล่ะ",
+      "thaiPhonetic": "ยัวร์ โอลด์ เชิ้ร์ท ลุคส์ โซ เพล นาว วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The color is fading, so the shirt looks pale.",
+      "thai": "สีกำลังซีด เสื้อเลยดูจาง",
+      "thaiPhonetic": "เดอะ-คัล-เล่อร์-อิซ-เฟด-ดิ้ง-โซ-เดอะ-เชิ้ร์ท-ลุคส์-เพล",
+      "acceptedAnswers": [
+        "fading",
+        "the color is fading",
+        "it is fading",
+        "the color fades"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Can you stand on one foot like a flamingo?",
+      "thai": "หนูยืนขาเดียวแบบนกฟลามิงโกได้ไหม",
+      "thaiPhonetic": "แคน ยู สแตนด์ อาน วัน ฟุต ไลค์ อะ ฟละ-มิง-โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I balanced on one foot, and I did not fall.",
+      "thai": "ฉันยืนทรงตัวขาเดียว และไม่ล้ม",
+      "thaiPhonetic": "ไอ-แบ-เลินซ์ท์-อาน-วัน-ฟุต-แอนด์-ไอ-ดิด-นาท-ฟอล",
+      "acceptedAnswers": [
+        "balance",
+        "i can balance",
+        "i balanced",
+        "i balance on one foot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "I gave you a cookie this morning. Where is it now?",
+      "thai": "เมื่อเช้าตาให้คุกกี้หนูไปชิ้นหนึ่ง ตอนนี้อยู่ไหนแล้ว",
+      "thaiPhonetic": "ไอ เกฟ ยู อะ คุก-กี้ ดิส มอร์-นิ่ง แวร์ อิซ อิท นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The cookie crumbled, and the birds ate the crumbs.",
+      "thai": "คุกกี้แตกร่วน แล้วนกก็กินเศษ",
+      "thaiPhonetic": "เดอะ-คุก-กี้-ครัม-เบิ้ลด์-แอนด์-เดอะ-เบิร์ดส์-เอท-เดอะ-ครัมส์",
+      "acceptedAnswers": [
+        "crumbled",
+        "it crumbled",
+        "the cookie crumbled",
+        "it crumbled into crumbs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Ha ha! Let's write it all in your science notebook.",
+      "thai": "ฮ่าๆ มาจดทั้งหมดลงสมุดวิทยาศาสตร์ของหนูกัน",
+      "thaiPhonetic": "ฮา ฮา เล็ทส์ ไรท์ อิท ออล อิน ยัวร์ ไซ-เอินส์ โนท-บุค"
+    }
+  ]
+}
