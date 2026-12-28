@@ -125,7 +125,7 @@
       "searchQuery": "two kindergarten kids friends smiling",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school", "look-alike-holding-hands"]
+      "tags": ["school", "look-alike-holding-hands", "look-alike-smiling"]
     },
     {
       "id": "cubby",
@@ -4031,7 +4031,7 @@
       "searchQuery": "metal chain",
       "stage": 4,
       "lesson": "028-boats-and-docks",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-rope"]
     },
     {
       "id": "chug",
@@ -4531,7 +4531,7 @@
       "phrase": {"en": "The bush is messy, so we trim it.", "th": "พุ่มไม้รก เราเลยตัดแต่ง", "thaiPhonetic": "เดอะ-บุช-อิซ-เม็ส-ซี่-โซ-วี-ทริม-อิท"},
       "phonicsFocus": "tr",
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "trimming hedge garden shears",
       "stage": 4,
       "lesson": "032-garden-work",
@@ -4625,7 +4625,7 @@
       "searchQuery": "vegetable garden plot rows",
       "stage": 4,
       "lesson": "032-garden-work",
-      "tags": ["garden", "look-alike-farm"]
+      "tags": ["garden", "look-alike-farm", "look-alike-greens"]
     },
     {
       "id": "gravel",
@@ -4751,7 +4751,7 @@
       "searchQuery": "wooden plank bridge stream",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-bridge"]
     },
     {
       "id": "bramble",
@@ -4805,7 +4805,7 @@
       "searchQuery": "apples on the ground grass",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["nature", "look-alike-apple"]
+      "tags": ["nature", "look-alike-apple", "look-alike-puddle-boots"]
     },
     {
       "id": "crow",
@@ -4859,7 +4859,7 @@
       "searchQuery": "butterfly fluttering",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["bugs", "look-alike-butterfly"]
+      "tags": ["bugs", "look-alike-leaf"]
     },
     {
       "id": "breeze",
@@ -4913,7 +4913,7 @@
       "searchQuery": "light drizzle rain drops leaves",
       "stage": 4,
       "lesson": "034-garden-weather",
-      "tags": ["weather", "look-alike-rain"]
+      "tags": ["weather", "look-alike-rain", "look-alike-leaf"]
     },
     {
       "id": "frost",
@@ -4931,7 +4931,7 @@
       "searchQuery": "frost on grass leaves",
       "stage": 4,
       "lesson": "034-garden-weather",
-      "tags": ["weather", "look-alike-ice", "look-alike-cold"]
+      "tags": ["weather", "look-alike-ice", "look-alike-cold", "look-alike-leaf"]
     },
     {
       "id": "glow",
@@ -4985,7 +4985,7 @@
       "searchQuery": "wet slippery path",
       "stage": 4,
       "lesson": "034-garden-weather",
-      "tags": ["weather", "look-alike-puddle-boots"]
+      "tags": ["weather", "look-alike-car", "look-alike-stop"]
     },
     {
       "id": "brook",
@@ -5057,7 +5057,7 @@
       "searchQuery": "grandmother reading fairy tale book to child",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-book"]
+      "tags": ["stories", "look-alike-book", "look-alike-grandma"]
     },
     {
       "id": "cave",
@@ -5075,7 +5075,7 @@
       "searchQuery": "dark cave entrance",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories"]
+      "tags": ["stories", "look-alike-tunnel"]
     },
     {
       "id": "cape",
@@ -5197,11 +5197,11 @@
       "phrase": {"en": "It is late, but I am still awake.", "th": "ดึกแล้ว แต่ฉันยังตื่นอยู่", "thaiPhonetic": "อิท-อิซ-เลท-บัท-ไอ-แอม-สติล-อะ-เวค"},
       "phonicsFocus": "a_e",
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child awake in bed at night eyes open",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-in-bed"]
+      "tags": ["stories", "look-alike-in-bed", "look-alike-lamp"]
     },
     {
       "id": "escape",
@@ -5219,7 +5219,7 @@
       "searchQuery": "mouse escaping cat",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-mouse"]
+      "tags": ["stories", "look-alike-mouse", "look-alike-cat"]
     },
     {
       "id": "bride",
@@ -5489,7 +5489,7 @@
       "searchQuery": "coiled rope",
       "stage": 4,
       "lesson": "038-in-the-castle",
-      "tags": ["stories"]
+      "tags": ["stories", "look-alike-rope"]
     },
     {
       "id": "bone",
@@ -5561,7 +5561,7 @@
       "searchQuery": "grandpa dozing in armchair",
       "stage": 4,
       "lesson": "038-in-the-castle",
-      "tags": ["stories", "look-alike-yawn", "look-alike-in-bed"]
+      "tags": ["stories", "look-alike-yawn", "look-alike-in-bed", "look-alike-baby", "look-alike-affection"]
     },
     {
       "id": "hope",
@@ -5579,7 +5579,7 @@
       "searchQuery": "child looking out rainy window",
       "stage": 4,
       "lesson": "038-in-the-castle",
-      "tags": ["feelings", "look-alike-window"]
+      "tags": ["feelings", "look-alike-window", "look-alike-rain"]
     },
     {
       "id": "flute",

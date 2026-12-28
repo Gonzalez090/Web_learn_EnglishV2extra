@@ -5674,7 +5674,7 @@
       "audioRolePlay": "audio/roleplay/bridge.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-bridge"]
     },
     {
       "id": "fountain",

@@ -3124,6 +3124,33 @@
           ข้อเสนอ: ship เบลอชื่อเรือที่หัวเรือ + โลโก้บนดาดฟ้า (แก้ไฟล์เดิม ขนาดเท่าเดิม) · breath ไม่เปลี่ยน (หาภาพสูดลมใต้น้ำไม่ได้) ·
           เก็บไว้ทำตอนภาพบท 036: cave +look-alike-tunnel ร่วมกับ through · check-vocab-04 ALL PASS 8,910 · media:check ผิดพลาด 0 (needsAi รวม 14)
         · แชททดสอบรอบ 2: ผ่าน + ก่อน commit: stuck.v2 เบลอตรารุ่นรถบนบังโคลน · ถอด look-alike-puddle-boots ของ stuck (ภาพใหม่ไม่มีโคลน/รองเท้า)
+  - [x] 13.4.4d ภาพบท 031–034 + 036–039 (80/80 คำ) — แชททดสอบผ่าน 2026-12-28 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 031: bloom ทุ่งดอกไม้กลางแดด · crocus โครคัสม่วง · clover ใบโคลเวอร์ 4 แฉก · snowdrop สโนว์ดรอปบนหิมะ · stem ดอกบานชื่นก้านยาว · stalk ต้นข้าวโพดสูงเป็นแถว ·
+          sprout มือรดน้ำต้นอ่อน · spinach ผักโขมในชาม · plum ลูกพลัมบนกิ่ง · blackberry แบล็กเบอร์รี่บนต้น
+        · 032: trowel พลั่วมือสีฟ้า · trim ผู้ชายเล็มพุ่มไม้ · snip กรรไกรกับกุหลาบที่ตัด · cluck หัวไก่อ้าปาก · pluck พ่ออุ้มลูกเก็บแอปเปิล · plow รถแทรกเตอร์ไถดิน ·
+          plot แปลงผักกาดเป็นแถว · gravel กรวด · greenhouse ภาพวาดเรือนกระจก · scarecrow หุ่นไล่กาในทุ่ง
+        · 033: twig กิ่งแห้ง · stick สุนัขคาบไม้ · stump ตอไม้เห็นวงปี · plank สะพานไม้กระดาน (+look-alike-bridge · bridge S3 ด้วย) · bramble กิ่งหนาม (เลี่ยงภาพมีลูก ชน blackberry) ·
+          brick กำแพงอิฐแดง · ground รองเท้าบนดินโคลน (+look-alike-puddle-boots) · crow อีกา · swoop เหยี่ยวโฉบลงน้ำ · flutter ใบไม้ปลิวรอบผู้หญิงในป่า
+        · 034: breeze ผมผู้หญิงปลิวลม · sway ต้นปาล์มเอนลม · drizzle หยดฝนบนใบไม้ · frost ใบไม้มีน้ำค้างแข็ง · glow หิ่งห้อยในป่ามืด · crisp ใบไม้แห้งกองกรอบ ·
+          slippery คนเดินบนทางหิมะ (+look-alike-cold) · brook ลำธารเล็กมีหินมอส · swarm ฝูงผึ้งบิน · trickle น้ำหยดจากก๊อก
+        · 036: tale ยายอ่านนิทานให้เด็กสองคน · cave ปากถ้ำ (+look-alike-tunnel ร่วม through ตามข้อเสนอ 13.4.4c) · cape เด็กหญิงคลุมผ้าคลุมแดง (เลี่ยงชุดซูเปอร์ฮีโร่มีโลโก้) ·
+          flame เปลวเทียน · maze เขาวงกตพุ่มไม้มุมสูง · mane สิงโตแผงคอ · spade พลั่วปักดิน · blade ดาบ (เลี่ยงดาบเลเซอร์/เลโก้) ·
+          awake เด็กชายตื่นใต้ผ้าห่มกับไฟฉาย (voice female → male · +look-alike-lamp) · escape หนูหน้าแมว
+        · 037: bride เจ้าสาวชุดแดง · wise หน้านกฮูก · vine เถาวัลย์บนกำแพงหิน · glide หงส์ร่อนเหนือน้ำ · dive เด็กชายดำน้ำในสระ · lime มะนาวผ่าครึ่ง ·
+          spike หนามกระบองเพชร · ripe กล้วยเขียว-เหลือง · pine ใบสนเขียว · stripe ลายทางแดงขาว
+        · 038: throne บัลลังก์ทอง · robe.v2 เสื้อคลุมขนเออร์มินของกษัตริย์ (v1 เสื้อคลุมอาบน้ำ ชน bathrobe) · joke เด็กชายสองคนหัวเราะ (คนเดียวกับภาพ buddy → buddy +look-alike-smiling) ·
+          stove หม้อมีไอบนเตา (มี look-alike-pot-pan ร่วม saucepan) · rope เชือกขด (+look-alike-rope ร่วม chain) · bone ปั๊กคาบกระดูก · hole รูบนดิน · mole ตุ่น ·
+          doze เด็กชายนั่งเคลิ้มบนเก้าอี้ · hope เด็กหญิงมองฝนนอกหน้าต่าง (+look-alike-rain ร่วม wonder S3)
+        · 039: flute มือเป่าฟลุต · tune ตัวโน้ตดนตรี · cute ลูกหมาขาวฟู · mule ล่อบรรทุกของบนทางหิน · prune ลูกพรุนแห้ง · dune เนินทราย · cube ก้อนน้ำแข็ง ·
+          duke ภาพวาดขุนนางโบราณคอระบาย · tube ภาพวาดหลอดสีไม่มีฉลาก · perfume ขวดน้ำหอมวินเทจ
+        · check-vocab-04 ALL PASS · media:check ผิดพลาด 0 (needsAi รวม 14) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-d1, c-d2 แล้ว
+        · แชททดสอบรอบ 1: ไม่ผ่าน 11 คำ (69 ใช้ได้ · ไม่มีภาพซ้ำ · บัญชีจริงไม่ได้เขียน) → แก้: doze.v2 พ่อหลับกับลูกน้อย (v1 ลืมตา + เสื้อมีตัวหนังสือ + ขวด) ·
+          ripe.v2 กล้วยเหลืองทั้งหวี · bride.v2 เจ้าสาวชุดขาวมีผ้าคลุม (ตรงประโยคตัวอย่าง) · tune เติมพื้นขาว (เดิมโปร่งใส กลืนพื้นการ์ดโหมดมืด) ·
+          joke, tale เบลอตัวหนังสือบนเสื้อเด็ก (แก้ไฟล์เดิม) · voice trim → female ·
+          tag: flutter +look-alike-leaf (ถอด butterfly) · drizzle, frost +look-alike-leaf · escape +look-alike-cat · tale +look-alike-grandma ·
+          ข้อเสนอ: pluck.v2 มือเด็ดแอปเปิลจากต้น · plot +look-alike-greens · slippery.v2 ป้ายถนนลื่นไม่มีตัวหนังสือ (+look-alike-car) ·
+          ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · check-vocab-04 ALL PASS 8,926 · media:check ผิดพลาด 0
+        · แชททดสอบรอบ 2: ผ่าน + tag ก่อน commit: slippery +look-alike-stop (ถอด puddle-boots, cold) · doze +look-alike-baby +look-alike-affection
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
