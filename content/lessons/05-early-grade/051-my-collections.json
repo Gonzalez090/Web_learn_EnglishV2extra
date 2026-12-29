@@ -16,13 +16,13 @@
       {"en": "Noah is adding a new shell to his collection.", "th": "โนอาห์กำลังเพิ่มเปลือกหอยอันใหม่ลงในของสะสม", "thaiPhonetic": "โน-อาห์ อิซ แอด-ดิ้ง อะ นู เชลล์ ทู ฮิส เคอะ-เล็ค-ชั่น"},
       {"en": "Leo and Max are swapping trading cards on the floor.", "th": "ลีโอกับแม็กซ์กำลังแลกการ์ดสะสมกันอยู่บนพื้น", "thaiPhonetic": "ลี-โอ แอนด์ แม็กซ์ อาร์ สวาพ-ปิ้ง เทร-ดิ้ง คาร์ดส์ อาน เดอะ ฟลอร์"},
       {"en": "Noah's little sister is playing with her action figures.", "th": "น้องสาวของโนอาห์กำลังเล่นฟิกเกอร์ของเธอ", "thaiPhonetic": "โน-อาห์ส ลิ-เดิ้ล ซิส-เติ่ร์ อิซ เพลย์-อิ้ง วิธ เฮอร์ แอค-ชั่น ฟิก-เกียร์ส"},
-      {"en": "Grandpa is painting a tiny red model car.", "th": "คุณตากำลังทาสีรถจำลองสีแดงคันจิ๋ว", "thaiPhonetic": "แกรน-ป้า อิซ เพน-ติ้ง อะ ไท-นี่ เร็ด มา-เดิ้ล คาร์"},
+      {"en": "Grandpa is painting a tiny yellow model car.", "th": "คุณตากำลังทาสีรถจำลองสีเหลืองคันจิ๋ว", "thaiPhonetic": "แกรน-ป้า อิซ เพน-ติ้ง อะ ไท-นี่ เย-โล่ว มา-เดิ้ล คาร์"},
       {"en": "Listen! Noah's music box is playing a sweet song.", "th": "ฟังสิ กล่องดนตรีของโนอาห์กำลังเล่นเพลงเพราะๆ", "thaiPhonetic": "ลิ-เซิ่น โน-อาห์ส มิว-สิค บากซ์ อิซ เพลย์-อิ้ง อะ สวีท ซอง"}
     ],
     "questions": [
       {"word": "collection", "question": {"th": "โนอาห์กำลังเพิ่มอะไรลงในของสะสม", "en": "What is Noah adding to his collection?"}, "options": ["A new shell", "A stamp", "A crystal"], "answer": 0, "evidence": 1},
       {"word": "trading-card", "question": {"th": "ลีโอกับแม็กซ์กำลังแลกอะไรกัน", "en": "What are Leo and Max swapping?"}, "options": ["Stickers", "Trading cards", "Model cars"], "answer": 1, "evidence": 2},
-      {"word": "model-car", "question": {"th": "รถจำลองของคุณตาสีอะไร", "en": "What color is Grandpa's model car?"}, "options": ["Blue", "Green", "Red"], "answer": 2, "evidence": 4}
+      {"word": "model-car", "question": {"th": "รถจำลองของคุณตาสีอะไร", "en": "What color is Grandpa's model car?"}, "options": ["Blue", "Green", "Yellow"], "answer": 2, "evidence": 4}
     ]
   }
 }

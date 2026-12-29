@@ -7264,8 +7264,8 @@
       "ipa": "/ˈmɑːdəl kɑːr/",
       "exampleSentence": {"en": "Grandpa builds model cars as a hobby.", "th": "คุณตาประกอบรถจำลองเป็นงานอดิเรก"},
       "substitutes": [],
-      "phrase": {"en": "Grandpa is painting a tiny red model car.", "th": "คุณตากำลังทาสีรถจำลองคันจิ๋วสีแดง", "thaiPhonetic": "แกรน-ป้า-อิซ-เพน-ติ้ง-อะ-ไท-นี่-เร็ด-มา-เดิ้ล-คาร์"},
-      "rolePlay": {"characterId": "grandma-rose", "en": "What is Grandpa painting at his desk?", "th": "คุณตากำลังทาสีอะไรที่โต๊ะ", "thaiPhonetic": "วัท อิซ แกรน-ป้า เพน-ติ้ง แอท ฮิส เดสก์", "acceptedAnswers": ["a tiny red model car", "he is painting a model car", "a model car"]},
+      "phrase": {"en": "Grandpa is painting a tiny yellow model car.", "th": "คุณตากำลังทาสีรถจำลองคันจิ๋วสีเหลือง", "thaiPhonetic": "แกรน-ป้า-อิซ-เพน-ติ้ง-อะ-ไท-นี่-เย-โล่ว-มา-เดิ้ล-คาร์"},
+      "rolePlay": {"characterId": "grandma-rose", "en": "What is Grandpa painting at his desk?", "th": "คุณตากำลังทาสีอะไรที่โต๊ะ", "thaiPhonetic": "วัท อิซ แกรน-ป้า เพน-ติ้ง แอท ฮิส เดสก์", "acceptedAnswers": ["a tiny yellow model car", "he is painting a model car", "a model car"]},
       "usage": "active",
       "voice": "male",
       "searchQuery": "grandpa painting model car",
@@ -7609,7 +7609,7 @@
       "phrase": {"en": "I'm looking at a leaf under my microscope.", "th": "ฉันกำลังส่องใบไม้ด้วยกล้องจุลทรรศน์", "thaiPhonetic": "ไอม์-ลุค-กิ้ง-แอท-อะ-ลีฟ-อัน-เด้อร์-มาย-ไม-เครอะ-สโคพ"},
       "rolePlay": {"characterId": "dad-tom", "en": "What are you looking at so closely?", "th": "ลูกกำลังดูอะไรใกล้ๆ", "thaiPhonetic": "วัท อาร์ ยู ลุค-กิ้ง แอท โซ โคลส-ลี่", "acceptedAnswers": ["a leaf under my microscope", "I'm looking at a leaf under my microscope", "under my microscope"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "girl looking into microscope",
       "stage": 5,
       "lesson": "053-hobbies-at-home",
@@ -7757,7 +7757,7 @@
       "searchQuery": "grandpa and child bird watching binoculars",
       "stage": 5,
       "lesson": "054-outdoor-hobbies",
-      "tags": ["nature", "look-alike-bird"]
+      "tags": ["nature", "look-alike-bird", "look-alike-binoculars"]
     },
     {
       "id": "fishing-rod",
@@ -7811,7 +7811,7 @@
       "searchQuery": "girl with binoculars",
       "stage": 5,
       "lesson": "054-outdoor-hobbies",
-      "tags": ["outings", "look-alike-glasses"]
+      "tags": ["outings", "look-alike-glasses", "look-alike-binoculars"]
     },
     {
       "id": "butterfly-net",
@@ -7937,7 +7937,7 @@
       "searchQuery": "mother and father with child",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-family"]
     },
     {
       "id": "husband",
@@ -8009,7 +8009,7 @@
       "searchQuery": "big family reunion picnic",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-family"]
     },
     {
       "id": "grandson",
@@ -8027,7 +8027,7 @@
       "searchQuery": "grandma waving to grandson on bike",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-grandpa"]
+      "tags": ["family", "look-alike-grandpa", "look-alike-grandma"]
     },
     {
       "id": "granddaughter",
@@ -8081,7 +8081,7 @@
       "searchQuery": "many shoes by front door",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-shoes"]
+      "tags": ["family", "look-alike-shoes", "look-alike-family"]
     },
     {
       "id": "groom",
@@ -8135,7 +8135,7 @@
       "searchQuery": "package on doorstep",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["house", "look-alike-door"]
+      "tags": ["house", "look-alike-door", "look-alike-box"]
     },
     {
       "id": "front-yard",
@@ -8146,11 +8146,11 @@
       "ipa": "/ˌfrʌnt ˈjɑːrd/",
       "exampleSentence": {"en": "Kids play soccer in the front yard.", "th": "เด็กๆ เล่นฟุตบอลที่สนามหน้าบ้าน"},
       "substitutes": [],
-      "phrase": {"en": "The front yard with the red swing is theirs.", "th": "สนามหน้าบ้านที่มีชิงช้าสีแดงเป็นของพวกเขา", "thaiPhonetic": "เดอะ-ฟรันท์-ยาร์ด-วิธ-เดอะ-เร็ด-สวิง-อิซ-แดร์ส"},
-      "rolePlay": {"characterId": "sister-lily", "en": "Which house do the twins live in?", "th": "ฝาแฝดอยู่บ้านหลังไหน", "thaiPhonetic": "วิช เฮาส์ ดู เดอะ ทวินซ์ ลิฟ อิน", "acceptedAnswers": ["the front yard with the red swing", "their front yard has a red swing", "the front yard with the red swing is theirs"]},
+      "phrase": {"en": "The front yard with the tire swing is theirs.", "th": "สนามหน้าบ้านที่มีชิงช้ายางรถเป็นของพวกเขา", "thaiPhonetic": "เดอะ-ฟรันท์-ยาร์ด-วิธ-เดอะ-ไท-เอ้อร์-สวิง-อิซ-แดร์ส"},
+      "rolePlay": {"characterId": "sister-lily", "en": "Which house do the twins live in?", "th": "ฝาแฝดอยู่บ้านหลังไหน", "thaiPhonetic": "วิช เฮาส์ ดู เดอะ ทวินซ์ ลิฟ อิน", "acceptedAnswers": ["the front yard with the tire swing", "their front yard has a tire swing", "the front yard with the tire swing is theirs"]},
       "usage": "active",
       "voice": "male",
-      "searchQuery": "front yard red swing",
+      "searchQuery": "front yard tire swing",
       "stage": 5,
       "lesson": "057-my-neighbors",
       "tags": ["house", "look-alike-grass"]
@@ -8185,7 +8185,7 @@
       "phrase": {"en": "Our neighbor's gardener waters the roses every morning.", "th": "คนสวนของเพื่อนบ้านรดน้ำกุหลาบทุกเช้า", "thaiPhonetic": "อาวร์-เน-เบ้อร์ส-การ์ด-เน่อร์-วอ-เด้อร์ส-เดอะ-โร-ซิซ-เอฟ-วรี-มอร์-นิ่ง"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Who waters those roses every morning?", "th": "ใครรดน้ำกุหลาบพวกนั้นทุกเช้า", "thaiPhonetic": "ฮู วอ-เด้อร์ส โดส โร-ซิซ เอฟ-วรี มอร์-นิ่ง", "acceptedAnswers": ["our neighbor's gardener", "the gardener", "their gardener"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "gardener watering roses",
       "stage": 5,
       "lesson": "057-my-neighbors",
@@ -8279,7 +8279,7 @@
       "searchQuery": "boy holding heavy package box",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-box"]
     },
     {
       "id": "earrings",
@@ -8297,7 +8297,7 @@
       "searchQuery": "shiny earrings",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-ring"]
+      "tags": ["clothes", "look-alike-ring", "look-alike-jewelry"]
     },
     {
       "id": "necklace",
@@ -8315,7 +8315,7 @@
       "searchQuery": "pearl necklace",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-ring"]
+      "tags": ["clothes", "look-alike-ring", "look-alike-jewelry"]
     },
     {
       "id": "bracelet",
@@ -8333,7 +8333,7 @@
       "searchQuery": "pink and blue bead bracelets",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-beads"]
+      "tags": ["clothes", "look-alike-beads", "look-alike-jewelry"]
     },
     {
       "id": "handbag",
@@ -8398,8 +8398,8 @@
       "ipa": "/ˈher klɪp/",
       "exampleSentence": {"en": "A butterfly hair clip holds my hair.", "th": "กิ๊บรูปผีเสื้อติดผมฉันไว้"},
       "substitutes": [],
-      "phrase": {"en": "Which hair clip is yours, the star or the moon?", "th": "กิ๊บอันไหนของเธอ รูปดาวหรือรูปพระจันทร์", "thaiPhonetic": "วิช-แฮร์-คลิพ-อิซ-ยัวร์ส-เดอะ-สตาร์-ออร์-เดอะ-มูน"},
-      "rolePlay": {"characterId": "sister-lily", "en": "These hair clips look the same!", "th": "กิ๊บพวกนี้เหมือนกันเลย", "thaiPhonetic": "ดีส แฮร์ คลิพส์ ลุค เดอะ เซม", "acceptedAnswers": ["which hair clip is yours", "which hair clip is yours the star or the moon", "which one is your hair clip"]},
+      "phrase": {"en": "Which hair clip is yours, the apple or the flower?", "th": "กิ๊บอันไหนของเธอ รูปแอปเปิ้ลหรือรูปดอกไม้", "thaiPhonetic": "วิช-แฮร์-คลิพ-อิซ-ยัวร์ส-ดิ-แอป-เปิ้ล-ออร์-เดอะ-ฟลาว-เวอร์"},
+      "rolePlay": {"characterId": "sister-lily", "en": "I found two hair clips!", "th": "เจอกิ๊บสองอันแน่ะ", "thaiPhonetic": "ไอ ฟาวนด์ ทู แฮร์ คลิพส์", "acceptedAnswers": ["which hair clip is yours", "which hair clip is yours the apple or the flower", "which one is your hair clip"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "star and moon hair clips",
@@ -8416,11 +8416,11 @@
       "ipa": "/ˈfoʊn keɪs/",
       "exampleSentence": {"en": "My phone case has cats on it.", "th": "เคสโทรศัพท์ของฉันมีลายแมว"},
       "substitutes": [],
-      "phrase": {"en": "The phone case with the cats is my sister's.", "th": "เคสโทรศัพท์ลายแมวเป็นของพี่สาว", "thaiPhonetic": "เดอะ-โฟน-เคส-วิธ-เดอะ-แคทส์-อิซ-มาย-ซิส-เติ่ร์ส"},
-      "rolePlay": {"characterId": "dad-tom", "en": "Whose phone case has cats on it?", "th": "เคสโทรศัพท์ลายแมวของใคร", "thaiPhonetic": "ฮูซ โฟน เคส แฮส แคทส์ อาน อิท", "acceptedAnswers": ["it's my sister's phone case", "my sister's phone case", "the phone case is my sister's"]},
+      "phrase": {"en": "The phone case with the fruit is my sister's.", "th": "เคสโทรศัพท์ลายผลไม้เป็นของพี่สาว", "thaiPhonetic": "เดอะ-โฟน-เคส-วิธ-เดอะ-ฟรูท-อิซ-มาย-ซิส-เติ่ร์ส"},
+      "rolePlay": {"characterId": "dad-tom", "en": "Whose phone case has fruit on it?", "th": "เคสโทรศัพท์ลายผลไม้ของใคร", "thaiPhonetic": "ฮูซ โฟน เคส แฮส ฟรูท อาน อิท", "acceptedAnswers": ["it's my sister's phone case", "my sister's phone case", "the phone case is my sister's"]},
       "usage": "active",
       "voice": "female",
-      "searchQuery": "phone case with cat pattern",
+      "searchQuery": "phone case with fruit pattern",
       "stage": 5,
       "lesson": "058-whose-is-this",
       "tags": ["my-things", "look-alike-phone"]
@@ -8560,14 +8560,14 @@
       "ipa": "/ˈkɑːlər/",
       "exampleSentence": {"en": "My dog has a red collar with a bell.", "th": "หมาของฉันมีปลอกคอสีแดงมีกระดิ่ง"},
       "substitutes": [],
-      "phrase": {"en": "My cat's collar has a little silver bell.", "th": "ปลอกคอของแมวฉันมีกระดิ่งเงินเล็กๆ", "thaiPhonetic": "มาย-แคทส์-คา-เล่อร์-แฮส-อะ-ลิ-เดิ้ล-ซิล-เว่อร์-เบลล์"},
+      "phrase": {"en": "My cat's collar has a little blue bell.", "th": "ปลอกคอของแมวฉันมีกระดิ่งสีฟ้าเล็กๆ", "thaiPhonetic": "มาย-แคทส์-คา-เล่อร์-แฮส-อะ-ลิ-เดิ้ล-บลู-เบลล์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "What is that ringing sound?", "th": "เสียงกรุ๊งกริ๊งนั่นคืออะไร", "thaiPhonetic": "วัท อิซ แดท ริง-กิ้ง ซาวนด์", "acceptedAnswers": ["the bell on my cat's collar", "my cat's collar", "my cat's collar has a bell"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "cat wearing collar with bell",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets", "look-alike-bell"]
+      "tags": ["pets", "look-alike-bell", "look-alike-cat"]
     },
     {
       "id": "doghouse",
@@ -8621,7 +8621,7 @@
       "searchQuery": "cat litter box",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets"]
+      "tags": ["pets", "look-alike-cat"]
     },
     {
       "id": "scratching-post",
@@ -8639,7 +8639,7 @@
       "searchQuery": "kitten on scratching post",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets"]
+      "tags": ["pets", "look-alike-cat"]
     },
     {
       "id": "waterfall",

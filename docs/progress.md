@@ -3751,6 +3751,28 @@
           · ข้อเสนอที่ทำ: takeout-box.v2 กล่องกระดาษใส่อาหาร · ไม่ทำ: hockey (ภาพเล่นจริงเป็นผู้ชาย แต่ประโยค "the girls") · kickoff (ไม่เจอภาพเขี่ยลูกกลางสนามที่ชัด)
           · ลบไฟล์ v1/v2 ที่ไม่ใช้ (ยังไม่เคย commit) · ALL PASS 114,541 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 69) · ภาพบันทึก 62/80
           · รอบ 2 ผ่าน · ข้อเสนอที่ทำ: ครอป volley.v2 เหลือช่วงบน (มือ ลูกบอล ตาข่าย) · ครอป teaspoon.v2 เหลือช้อน · เก็บไว้ทำตอนภาพ AI: tip (เงินวางบนโต๊ะ/ถาดบิล)
+  - [x] 13.5.4f ภาพบท 051–054 + 056–059 (62/80 คำ · needsAi 18) — แชททดสอบผ่าน 2026-12-29 (รอบ 2 + แก้ข้อความ ไม่ต้องรอบ 3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 051: collection เปลือกหอยในชาม · model-car รถเหลือง · bottle-cap ฝาขวดหลากสี · stamp-album สมุดแสตมป์ · crystal อเมทิสต์ม่วง · snow-globe · music-box ตุ๊กตาบัลเลต์ · toy-train รถไฟของเล่นใต้ต้นคริสต์มาส
+        · 052: weave ผู้หญิงสานเสื่อ · design วาดแบบชุดกับแถบสี · film มือถือถ่ายคอนเสิร์ต · record เด็กหญิงร้องเพลงหน้าไมค์ · code เด็กชายเขียนโปรแกรม · juggle ผู้ชายโยนลูกบอล · mold มือปั้นดิน
+        · 053: jigsaw-puzzle หลายมือต่อจิ๊กซอว์ · bird-feeder นกกินอาหารในถาด · microscope เด็กชายส่องกล้อง (voice → male · เบลอตัวหนังสือ) · sewing-machine ผู้หญิงเย็บจักร (เบลอยี่ห้อ) ·
+          pottery แป้นหมุนปั้นแจกัน · calligraphy คุณตาเขียนพู่กัน (ตัวจีน) · houseplant ต้นไม้ในกระถาง · crossword มือเขียนอักษรไขว้ (ภาษากรีก) · drum-set ชุดกลอง
+        · 054: bird-watching กล้องส่องทางไกลบนหนังสือนก (เบลอยี่ห้อ) · fishing-rod เด็กชายถือคันเบ็ด · rock-climbing ผู้หญิงปีนผนัง · binoculars มือถือกล้องส่องทางไกล · butterfly-net เด็กหญิงถือสวิง ·
+          photography ผู้ชายถ่ายภาพ · drone โดรนเหนือชายหาด · metal-detector ผู้ชายเดินหาบนหาด · tree-house บ้านต้นไม้
+        · 056: parents พ่อแม่อุ้มลูก · newborn ทารกยิ้ม · family-reunion ครอบครัวกินข้าวรอบโต๊ะ · grandson ยายกับหลานชาย · granddaughter ยายกับหลานสาว · great-grandma คุณยายสูงวัย · relatives ญาติหลายรุ่น · groom เจ้าบ่าว
+        · 057: balcony ระเบียงดอกไม้ · doorstep กล่องพัสดุหน้าประตู · front-yard ชิงช้ายางในสนาม · gardener ผู้หญิงรดน้ำกุหลาบ (voice → female) · plumber ช่างซ่อมก๊อก · electrician ช่างปีนบันไดเสาไฟ · package กล่องบนพาเลต (เบลอฉลาก)
+        · 058: earrings ต่างหู · necklace สร้อยมุก · bracelet มือใส่สร้อยข้อมือ · handbag ร้านกระเป๋า · baseball-cap หมวกแดง · hair-clip กิ๊บหลากสี · phone-case เคสหลากสี · hoodie ผู้ชายใส่ฮู้ดเทา
+        · 059: tortoise เต่ายักษ์ · pony ม้าแคระขาว · ferret · hedgehog · collar แมวใส่ปลอกคอกระดิ่ง · doghouse หมาในบ้านหมา · birdcage กรงนกริมหน้าต่าง · litter-box แมวข้างกระบะทราย · scratching-post แมวบนคอนโด
+        · needsAi: trading-card · action-figure (เป็นตัวละครมีลิขสิทธิ์) · carve · invent · assemble · ant-farm · scavenger-hunt · husband · wife · security-guard (ตัวหนังสือบนเสื้อ) · babysitter · dog-walker · briefcase · wristband · fish-tank
+        · tag ภาพคล้าย: mold/pottery +clay · bird-watching/binoculars +binoculars · doorstep/package +box · newborn +baby · parents/family-reunion/relatives +family · grandson/granddaughter/great-grandma +grandma ·
+          necklace/earrings/bracelet +jewelry · collar/litter-box/scratching-post +cat
+        · ALL PASS 114,555 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 84) · lint + tsc ผ่าน · ตรวจด้วยแผ่นรวม c-f1, c-f2 · ตรวจ slug ที่มาทุกภาพแล้ว
+        · แชททดสอบรอบ 1 ไม่ผ่าน → แก้: weave.v2 มือกำลังสานตะกร้า · phone-case.v2 เคสลายต่างๆ เรียงแถว (v1 มี iPhone/โลโก้) + ประโยค cats → fruit (คำศัพท์ + บทสนทนา 058 turn-7/8) ·
+          bird-watching, hoodie, groom → needsAi (ภาพกล้องซ้ำกับ binoculars / คนคลุมฮู้ดน่ากลัว / เจ้าบ่าวไม่เด่น สีไม่ตรง) ·
+          แก้ประโยคให้ตรงภาพ (en/th/คำอ่าน/คำตอบ): model-car red → yellow (คำศัพท์ + บทสนทนา 051 + เรื่องสั้น 051 ตัวเลือก Red → Yellow) · front-yard red swing → tire swing ·
+          hair-clip star/moon → apple/flower · collar silver bell → blue bell (คำศัพท์ + เรื่องสั้น 059 ตัวเลือก)
+          · ข้อเสนอที่ทำ: newborn.v2 ทารกแรกเกิดนอนหลับ · ไม่ทำ: package, litter-box, bird-feeder, stamp-album (ยังสื่อคำได้)
+          · ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · ALL PASS 114,555 · check-dialogues-05 ผิด 0 · check-lessons-05 ไม่ผ่าน 0 · media:check ผิดพลาด 0 (needsAi 87) · ภาพบันทึก 62/80
+          · รอบ 2 ผ่าน · ข้อเสนอที่ทำ: hair-clip rolePlay "These hair clips look the same!" → "I found two hair clips!" (ตรงตัวเลือก apple/flower ที่หน้าตาต่างกัน)
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

@@ -78,16 +78,16 @@
       "kind": "character",
       "characterId": "mom-emma",
       "id": "turn-7",
-      "text": "Whose phone case has cats on it?",
-      "thai": "เคสโทรศัพท์ลายแมวเป็นของใคร",
-      "thaiPhonetic": "ฮูซ โฟน เคส แฮส แคทส์ อาน อิท"
+      "text": "Whose phone case has fruit on it?",
+      "thai": "เคสโทรศัพท์ลายผลไม้เป็นของใคร",
+      "thaiPhonetic": "ฮูซ โฟน เคส แฮส ฟรูท อาน อิท"
     },
     {
       "kind": "learner",
       "id": "turn-8",
-      "text": "The phone case with the cats is my sister's.",
-      "thai": "เคสโทรศัพท์ลายแมวเป็นของพี่สาว",
-      "thaiPhonetic": "เดอะ-โฟน-เคส-วิธ-เดอะ-แคทส์-อิซ-มาย-ซิส-เติ่ร์ส",
+      "text": "The phone case with the fruit is my sister's.",
+      "thai": "เคสโทรศัพท์ลายผลไม้เป็นของพี่สาว",
+      "thaiPhonetic": "เดอะ-โฟน-เคส-วิธ-เดอะ-ฟรูท-อิซ-มาย-ซิส-เติ่ร์ส",
       "acceptedAnswers": [
         "it's lily's phone case",
         "my sister's phone case",

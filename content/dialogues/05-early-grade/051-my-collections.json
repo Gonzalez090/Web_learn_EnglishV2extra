@@ -37,13 +37,13 @@
     {
       "kind": "learner",
       "id": "turn-4",
-      "text": "Grandpa is painting a tiny red model car.",
-      "thai": "คุณตากำลังทาสีรถจำลองคันจิ๋วสีแดง",
-      "thaiPhonetic": "แกรน-ป้า-อิซ-เพน-ติ้ง-อะ-ไท-นี่-เร็ด-มา-เดิ้ล-คาร์",
+      "text": "Grandpa is painting a tiny yellow model car.",
+      "thai": "คุณตากำลังทาสีรถจำลองคันจิ๋วสีเหลือง",
+      "thaiPhonetic": "แกรน-ป้า-อิซ-เพน-ติ้ง-อะ-ไท-นี่-เย-โล่ว-มา-เดิ้ล-คาร์",
       "acceptedAnswers": [
         "model car",
         "a model car",
-        "a tiny red model car",
+        "a tiny yellow model car",
         "he is painting a model car"
       ]
     },
