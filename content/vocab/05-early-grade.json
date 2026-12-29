@@ -1471,7 +1471,7 @@
       "phrase": {"en": "Dad bought two tickets from the ticket machine.", "th": "พ่อซื้อตั๋วสองใบจากตู้ขายตั๋ว", "thaiPhonetic": "แดด-บอท-ทู-ทิค-เก็ทส์-ฟรัม-เดอะ-ทิค-เก็ท-มะ-ชีน"},
       "rolePlay": {"characterId": "mom-emma", "en": "Where did Dad buy the tickets?", "th": "พ่อซื้อตั๋วที่ไหน", "thaiPhonetic": "แวร์ ดิด แดด บาย เดอะ ทิค-เก็ทส์", "acceptedAnswers": ["from the ticket machine", "the ticket machine", "at the ticket machine"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "man buying ticket at ticket machine station",
       "stage": 5,
       "lesson": "011-at-the-train-station",
@@ -1543,7 +1543,7 @@
       "phrase": {"en": "Dad put our heavy luggage on the high shelf.", "th": "พ่อวางสัมภาระหนักๆ ของเราไว้บนชั้นสูง", "thaiPhonetic": "แดด-พุท-อาวร์-เฮฟ-วี่-ลัก-กิจ-อาน-เดอะ-ไฮ-เชลฟ์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Where did Dad put our luggage?", "th": "พ่อวางสัมภาระไว้ที่ไหน", "thaiPhonetic": "แวร์ ดิด แดด พุท อาวร์ ลัก-กิจ", "acceptedAnswers": ["he put our luggage on the shelf", "our heavy luggage", "the luggage on the shelf"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "man lifting luggage onto train rack",
       "stage": 5,
       "lesson": "011-at-the-train-station",
@@ -1655,7 +1655,7 @@
       "searchQuery": "small village houses by river",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["places", "look-alike-house-outside"]
+      "tags": ["places", "look-alike-house-outside", "look-alike-river"]
     },
     {
       "id": "dining-car",
@@ -1817,7 +1817,7 @@
       "searchQuery": "golden thai temple",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-thai-roof"]
     },
     {
       "id": "palace",
@@ -1835,7 +1835,7 @@
       "searchQuery": "palace with gold roof",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places", "look-alike-castle"]
+      "tags": ["places", "look-alike-castle", "look-alike-thai-roof"]
     },
     {
       "id": "tram",
@@ -1921,7 +1921,7 @@
       "phrase": {"en": "A tourist took a photo of my family.", "th": "นักท่องเที่ยวคนหนึ่งถ่ายรูปครอบครัวฉัน", "thaiPhonetic": "อะ-ทัว-ริสท์-ทุค-อะ-โฟ-โต้-อัฟ-มาย-แฟม-มะ-ลี่"},
       "rolePlay": {"characterId": "dad-tom", "en": "Who took a photo of our family?", "th": "ใครถ่ายรูปครอบครัวเรา", "thaiPhonetic": "ฮู ทุค อะ โฟ-โต้ อัฟ อาวร์ แฟม-มะ-ลี่", "acceptedAnswers": ["a tourist", "a tourist took it", "a tourist took a photo"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "tourist with camera and map",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
@@ -2281,7 +2281,7 @@
       "phrase": {"en": "The monsoon is going to start next week, so buy umbrellas.", "th": "มรสุมจะเริ่มสัปดาห์หน้า ซื้อร่มไว้นะ", "thaiPhonetic": "เดอะ-มาน-ซูน-อิซ-โก-อิ้ง-ทู-สตาร์ท-เน็กซ์-วีค-โซ-บาย-อัม-เบรล-ล่าส์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "When is the monsoon going to start?", "th": "มรสุมจะเริ่มเมื่อไร", "thaiPhonetic": "เว็น อิซ เดอะ มาน-ซูน โก-อิ้ง ทู สตาร์ท", "acceptedAnswers": ["the monsoon is going to start next week", "the monsoon starts next week", "next week the monsoon starts"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "monsoon heavy rain street umbrellas",
       "stage": 5,
       "lesson": "016-weather-report",
@@ -2350,11 +2350,11 @@
       "ipa": "/ˈflɪpərz/",
       "exampleSentence": {"en": "Flippers help you swim fast.", "th": "ตีนกบช่วยให้ว่ายน้ำเร็ว"},
       "substitutes": ["fins"],
-      "phrase": {"en": "I'm going to wear my blue flippers in the sea.", "th": "ฉันจะใส่ตีนกบสีฟ้าลงทะเล", "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-มาย-บลู-ฟลิพ-เพอร์ส-อิน-เดอะ-ซี"},
-      "rolePlay": {"characterId": "dad-tom", "en": "What are you going to wear in the sea?", "th": "ลูกจะใส่อะไรลงทะเล", "thaiPhonetic": "วัท อาร์ ยู โก-อิ้ง ทู แวร์ อิน เดอะ ซี", "acceptedAnswers": ["my blue flippers", "I'm going to wear flippers", "flippers"]},
+      "phrase": {"en": "I'm going to wear my green flippers in the sea.", "th": "ฉันจะใส่ตีนกบสีเขียวลงทะเล", "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-มาย-กรีน-ฟลิพ-เพอร์ส-อิน-เดอะ-ซี"},
+      "rolePlay": {"characterId": "dad-tom", "en": "What are you going to wear in the sea?", "th": "ลูกจะใส่อะไรลงทะเล", "thaiPhonetic": "วัท อาร์ ยู โก-อิ้ง ทู แวร์ อิน เดอะ ซี", "acceptedAnswers": ["my green flippers", "I'm going to wear flippers", "flippers"]},
       "usage": "active",
       "voice": "male",
-      "searchQuery": "boy wearing blue swim flippers",
+      "searchQuery": "diver wearing green swim flippers",
       "stage": 5,
       "lesson": "017-beach-plans",
       "tags": ["sea", "look-alike-swim"]
@@ -2519,7 +2519,7 @@
       "searchQuery": "girl wearing pink swim cap",
       "stage": 5,
       "lesson": "017-beach-plans",
-      "tags": ["sea", "look-alike-hat"]
+      "tags": ["sea", "look-alike-hat", "look-alike-swim"]
     },
     {
       "id": "party",
@@ -2537,7 +2537,7 @@
       "searchQuery": "children birthday party",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["party"]
+      "tags": ["party", "look-alike-party"]
     },
     {
       "id": "banner",
@@ -2573,7 +2573,7 @@
       "searchQuery": "girl wearing shiny party hat",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["party", "look-alike-hat"]
+      "tags": ["party", "look-alike-hat", "look-alike-party"]
     },
     {
       "id": "pinata",
@@ -2699,7 +2699,7 @@
       "searchQuery": "boy with tiger face paint",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["party", "look-alike-face"]
+      "tags": ["party", "look-alike-face", "look-alike-party"]
     },
     {
       "id": "sports-day",
@@ -2782,14 +2782,14 @@
       "ipa": "/ˈtʊrnəmənt/",
       "exampleSentence": {"en": "Our team won the soccer tournament.", "th": "ทีมเราชนะการแข่งขันฟุตบอล"},
       "substitutes": [],
-      "phrase": {"en": "Our team will play in a chess tournament next week.", "th": "ทีมเราจะแข่งในการแข่งขันหมากรุกสัปดาห์หน้า", "thaiPhonetic": "อาวร์-ทีม-วิล-เพลย์-อิน-อะ-เช็ส-เทอร์-เนอะ-เมินท์-เน็กซ์-วีค"},
-      "rolePlay": {"characterId": "classmate-noah", "en": "What will our team play in next week?", "th": "สัปดาห์หน้าทีมเราจะแข่งอะไร", "thaiPhonetic": "วัท วิล อาวร์ ทีม เพลย์ อิน เน็กซ์ วีค", "acceptedAnswers": ["a chess tournament", "the tournament", "a tournament"]},
+      "phrase": {"en": "Our team will play in a soccer tournament next week.", "th": "ทีมเราจะแข่งในการแข่งขันฟุตบอลสัปดาห์หน้า", "thaiPhonetic": "อาวร์-ทีม-วิล-เพลย์-อิน-อะ-ซาค-เก้อร์-เทอร์-เนอะ-เมินท์-เน็กซ์-วีค"},
+      "rolePlay": {"characterId": "classmate-noah", "en": "What will our team play in next week?", "th": "สัปดาห์หน้าทีมเราจะแข่งอะไร", "thaiPhonetic": "วัท วิล อาวร์ ทีม เพลย์ อิน เน็กซ์ วีค", "acceptedAnswers": ["a soccer tournament", "the tournament", "a tournament"]},
       "usage": "active",
       "voice": "male",
-      "searchQuery": "kids chess tournament",
+      "searchQuery": "team holding up trophy",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["sports", "look-alike-boardgame"]
+      "tags": ["sports", "look-alike-team"]
     },
     {
       "id": "planner",
@@ -2807,7 +2807,7 @@
       "searchQuery": "girl writing in weekly planner",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["plans", "look-alike-calendar"]
+      "tags": ["plans", "look-alike-calendar", "look-alike-writing"]
     },
     {
       "id": "audition",
@@ -2875,7 +2875,7 @@
       "phrase": {"en": "Dad and I are going to join a fun run.", "th": "พ่อกับฉันจะไปร่วมงานวิ่งสนุก", "thaiPhonetic": "แดด-แอนด์-ไอ-อาร์-โก-อิ้ง-ทู-จอยน์-อะ-ฟัน-รัน"},
       "rolePlay": {"characterId": "mom-emma", "en": "What are you and Dad going to join?", "th": "ลูกกับพ่อจะไปร่วมอะไร", "thaiPhonetic": "วัท อาร์ ยู แอนด์ แดด โก-อิ้ง ทู จอยน์", "acceptedAnswers": ["a fun run", "we are going to join a fun run", "the fun run"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "father and child running fun run",
       "stage": 5,
       "lesson": "019-next-week-plans",

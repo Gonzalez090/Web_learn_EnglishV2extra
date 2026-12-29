@@ -3654,6 +3654,32 @@
             ไม่ทำ: solve (ยังไม่เจอภาพกระดานมีตัวเลขที่ไม่มีตัวหนังสืออังกฤษ) · dictionary/organize รอ AI
           · ลบไฟล์ v1 ที่ไม่ใช้ 6 ไฟล์ (ยังไม่เคย commit) · ALL PASS 114,492 · media:check ผิดพลาด 0 (needsAi 13) · แผ่นรวมภาพที่แก้ c-a3
           · รอบ 2 ผ่าน · ข้อเสนอ (ทำแล้ว): เบลอเศษตัวหนังสือ printer.v2 ชื่อรุ่น · projector.v2 ยี่ห้อกลับหัว · kayak ใบพาย
+  - [x] 13.5.4b ภาพบท 011–014 + 016–019 (72/80 คำ · needsAi 8) — แชททดสอบผ่าน 2026-12-29 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 011: platform คนรอรถไฟสีน้ำเงินบนชานชาลา · ticket-machine ผู้หญิงกดตู้ตั๋ว (เบลอ Tickets · voice → female) · conductor นายตรวจตั๋วยกป้าย (ขาวดำ) ·
+          waiting-room เก้าอี้ฟ้าห้องพัก · announcement ลำโพงฮอร์นใต้หลังคา · luggage ครอบครัวลากกระเป๋าเดินทาง (voice → female) · turnstile แถวประตูตรวจตั๋ว ·
+          locomotive หัวรถจักรไอน้ำสีดำเก่า · train-car ที่นั่งแดงในตู้รถไฟ · vending-machine ตู้กดน้ำแดง (ญี่ปุ่น)
+        · 012: window-seat เด็กหญิงยิ้มริมหน้าต่างรถไฟ · village หมู่บ้านริมแม่น้ำ · dining-car ตู้เสบียงโต๊ะแดง · snack-cart รถเข็นขายข้าวโพด (เบลอป้าย) ·
+          countryside รถไฟผ่านทุ่งเขียว · rice-field ชาวนาในนาขั้นบันได · view เด็กหญิงยืนบนยอดเขา · bunk-bed เตียงสองชั้นไม้ · water-buffalo ควายนอนในโคลน
+        · 013: temple เจดีย์ทองวัดพระแก้ว · palace พระที่นั่งจักรีฯ · tram รถรางเหลือง (เบลอ WI-FI) · street-food ผู้ชายผัดกระทะริมทาง · night-market ร้านในตลาดกลางคืน ·
+          souvenir ช้างแกะสลักบนมือ · tourist ผู้หญิงหมวกถ่ายรูป (voice → female) · guidebook มือถือหนังสือนำเที่ยว (ตัวหนังสือฝรั่งเศส) · canal คลองมีเรือ · hotel ตึกโรงแรมมีระเบียง
+        · 014: road-trip มือโบกหมวกจากรถบนถนนชนบท · traffic-jam รถติดยาวมีรถบรรทุก (เบลอโลโก้/ทะเบียน) · toll-booth ด่านเก็บเงิน · rest-stop โต๊ะม้านั่งจุดพักรถ ·
+          road-sign ป้ายกวางข้ามถนน · diary มือเขียนสมุดแดง · selfie ผู้หญิงสองคนเซลฟี่ริมทะเล · flat-tire ยางแบน
+        · 016: thunderstorm ฟ้าแลบเหนือเขา · tornado ทอร์นาโดหลังโรงนา · hurricane ต้นปาล์มลู่ลม · heatwave เทอร์โมมิเตอร์สูงหน้าเมือง · flood บ้านและรถจมน้ำ ·
+          monsoon แม่ลูกกางร่มเดินกลางฝน (voice → female) · drought ดินแตกกับต้นไม้ตาย · blizzard หิมะตกหนักในเมืองกลางคืน
+        · 017: flippers นักดำน้ำใส่ตีนกบเขียว · beach-hut กระท่อมสีสด (เบลอชื่อ) · coral แนวปะการังกับฝูงปลา · sea-urchin เม่นทะเลบนมือ · jet-ski สองคนบนเจ็ตสกี (เบลอโลโก้) ·
+          banana-boat บานาน่าโบ๊ทเขียว (เบลอตัวหนังสือ) · beach-chair ผู้หญิงอ่านหนังสือบนเก้าอี้ชายหาด · bodyboard เด็กชายเกาะบอร์ดในคลื่น · boardwalk ทางเดินไม้ผ่านเนินทราย · swim-cap ผู้หญิงหมวกว่ายน้ำชมพู (เบลอยี่ห้อ)
+        · 018: party เด็กๆ เป่าเทียนเค้ก · banner ธงราวผ้า · party-hat เด็กหญิงสวมหมวกเสือ · pinata ปิญาต้าใส่หมวกปีก · goodie-bag ถุงของขวัญสีม่วง ·
+          magician นักมายากลลอยตัวผ่านห่วง (เบลอป้ายฉากหลัง) · clown ตัวตลกสองคนกับลูกโป่งสัตว์ · bounce-house บ้านลม · face-paint เด็กชายเพ้นท์หน้าเสือ
+        · 019: sports-day เด็กชายวิ่งลอดอุโมงค์ผ้า · haircut ช่างตัดผมให้เด็กชาย (ภาพซีเปีย) · swimming-lesson เด็กหญิงเกาะโฟมเตะขา · recital เด็กหญิงสีไวโอลิน ·
+          tournament มือหลายมือชูถ้วยรางวัล · planner สมุดแพลนเนอร์ห่วงบนโต๊ะ · audition เด็กหญิงร้องเพลงหน้าเด็กๆ · fun-run ครอบครัวในงานวิ่งสี (voice → female)
+        · needsAi (ไม่มีภาพตรง/มีตัวหนังสืออังกฤษมาก): tray-table · carsick · neck-pillow · humid · weather-map · musical-chairs · science-fair · bake-sale
+        · tag ภาพคล้าย: party/party-hat/face-paint +look-alike-party · temple/palace +look-alike-thai-roof · swim-cap +look-alike-swim · village +look-alike-river · planner +look-alike-writing
+        · check-vocab-05 ALL PASS 114,500 · media:check ผิดพลาด 0 (needsAi 21) · lint + tsc ผ่าน · ตรวจด้วยแผ่นรวม c-b1, c-b2 แล้ว
+        · แชททดสอบรอบ 1 ไม่ผ่าน → แก้: bunk-bed.v2 ห้องเด็กมีเตียงสองชั้น (v1 มาจากค่ายกักกัน — ห้ามใช้ภาพจากสถานที่โศกนาฏกรรม/สงคราม) ·
+          party.v2 ห้องจัดงานวันเกิดมีเค้กและลูกโป่ง ไม่มีคน (เบลอชื่อบนโต๊ะ · v1 มืด เห็นแต่เด็กชาย)
+          · ข้อเสนอที่ทำ: flippers ประโยค/คำตอบ blue → green (คำศัพท์ + บทสนทนา 017 turn-2) · tournament ประโยค/คำตอบ chess → soccer (ตรงภาพชูถ้วย · tag boardgame → team) ·
+            view.v2 ผู้หญิงมองวิวภูเขา · boardwalk.v2 ทางเดินไม้ริมทะเลยามพระอาทิตย์ตก · beach-hut.v2 เบลอเฉพาะป้ายชื่อ (ไม่ทับหลังคา) · night-market เบลอป้ายราคา
+          · ลบไฟล์ v1 ที่ไม่ใช้ 5 ไฟล์ (ยังไม่เคย commit) · ALL PASS 114,500 · check-dialogues-05 ผ่าน 10,984 ผิด 0 · media:check ผิดพลาด 0 (needsAi 21)
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

@@ -17,12 +17,12 @@
     {
       "kind": "learner",
       "id": "turn-2",
-      "text": "I'm going to wear my blue flippers in the sea.",
-      "thai": "ฉันจะใส่ตีนกบสีฟ้าลงทะเล",
-      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-มาย-บลู-ฟลิพ-เพอร์ส-อิน-เดอะ-ซี",
+      "text": "I'm going to wear my green flippers in the sea.",
+      "thai": "ฉันจะใส่ตีนกบสีเขียวลงทะเล",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-มาย-กรีน-ฟลิพ-เพอร์ส-อิน-เดอะ-ซี",
       "acceptedAnswers": [
         "flippers",
-        "my blue flippers",
+        "my green flippers",
         "my flippers",
         "i'm going to wear flippers"
       ]
