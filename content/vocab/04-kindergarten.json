@@ -791,7 +791,7 @@
       "audioPhraseSlow": "audio/phrases/slow/keep.mp3",
       "stage": 4,
       "lesson": "004-classroom-jobs",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-crayon", "look-alike-plastic-box"]
     },
     {
       "id": "label",
@@ -815,7 +815,7 @@
       "audioPhraseSlow": "audio/phrases/slow/label.mp3",
       "stage": 4,
       "lesson": "004-classroom-jobs",
-      "tags": ["school", "look-alike-shelf"]
+      "tags": ["school", "look-alike-shelf", "look-alike-block", "look-alike-toy", "look-alike-plastic-box"]
     },
     {
       "id": "lend",
@@ -839,7 +839,7 @@
       "audioPhraseSlow": "audio/phrases/slow/lend.mp3",
       "stage": 4,
       "lesson": "004-classroom-jobs",
-      "tags": ["school", "look-alike-give-help"]
+      "tags": ["school", "look-alike-give-help", "look-alike-crayon"]
     },
     {
       "id": "line-leader",
@@ -1007,7 +1007,7 @@
       "audioPhraseSlow": "audio/phrases/slow/nod.mp3",
       "stage": 4,
       "lesson": "006-sports-day",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-smiling"]
     },
     {
       "id": "obstacle-course",
@@ -1367,7 +1367,7 @@
       "audioPhraseSlow": "audio/phrases/slow/somersault.mp3",
       "stage": 4,
       "lesson": "007-on-your-marks",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-mat"]
     },
     {
       "id": "sit-up",
@@ -3383,7 +3383,7 @@
       "audioPhraseSlow": "audio/phrases/slow/hiccup.mp3",
       "stage": 4,
       "lesson": "018-feeling-sick",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-drink", "look-alike-torso"]
     },
     {
       "id": "dizzy",
@@ -3695,7 +3695,7 @@
       "audioPhraseSlow": "audio/phrases/slow/lift.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-box", "look-alike-lift"]
+      "tags": ["self-care", "look-alike-box", "look-alike-lift", "look-alike-bend"]
     },
     {
       "id": "chin-up",
@@ -3743,7 +3743,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bend.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care"]
+      "tags": ["self-care", "look-alike-bend"]
     },
     {
       "id": "flex",
@@ -4511,7 +4511,7 @@
       "audioPhraseSlow": "audio/phrases/slow/hum.mp3",
       "stage": 4,
       "lesson": "023-little-creatures",
-      "tags": ["actions", "look-alike-singing"]
+      "tags": ["actions", "look-alike-singing", "look-alike-crayon"]
     },
     {
       "id": "stuck",
@@ -5279,7 +5279,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chilly.mp3",
       "stage": 4,
       "lesson": "027-by-the-river",
-      "tags": ["nature", "look-alike-cold"]
+      "tags": ["nature", "look-alike-cold", "look-alike-river"]
     },
     {
       "id": "ship",
