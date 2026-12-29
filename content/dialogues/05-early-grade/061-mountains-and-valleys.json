@@ -1,0 +1,104 @@
+{
+  "stage": 5,
+  "lesson": "061-mountains-and-valleys",
+  "characters": [
+    "grandma-rose",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Welcome home from the mountains! I love this photo with the water. When did you take it?",
+      "thai": "ยินดีต้อนรับกลับจากภูเขาจ้ะ ยายชอบรูปที่มีน้ำนี้มาก หลานถ่ายตอนไหนจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม โฮม ฟรัม เดอะ เมาน์-เทิ่นส์ ไอ เลิฟ ดิส โฟ-โต้ วิธ เดอะ วอ-เด้อร์ เว็น ดิด ยู เทค อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We took photos when we reached the waterfall.",
+      "thai": "เราถ่ายรูปกันตอนไปถึงน้ำตก",
+      "thaiPhonetic": "วี-ทุค-โฟ-โต้ส์-เว็น-วี-รีชท์-เดอะ-วอ-เด้อร์-ฟอล",
+      "acceptedAnswers": [
+        "when we reached the waterfall",
+        "at the waterfall",
+        "we took photos at the waterfall"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Lily says you were very loud between the high rocks. Why did you shout?",
+      "thai": "ลิลลี่บอกว่าหลานเสียงดังมากตอนอยู่ระหว่างหินสูงๆ ทำไมหลานตะโกนล่ะ",
+      "thaiPhonetic": "ลิล-ลี่ เซส ยู เวอร์ เว-รี่ เลาด์ บี-ทวีน เดอะ ไฮ ราคส์ วาย ดิด ยู ชาวท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I shouted in the canyon because I liked the echo.",
+      "thai": "ฉันตะโกนในหุบผาเพราะชอบเสียงก้อง",
+      "thaiPhonetic": "ไอ-ชาว-ทิด-อิน-เดอะ-แคน-เยิ่น-บี-คอส-ไอ-ไลค์ท์-ดิ-เอ็ค-โค่",
+      "acceptedAnswers": [
+        "i liked the echo in the canyon",
+        "because of the echo in the canyon",
+        "the canyon has a great echo",
+        "because i liked the echo",
+        "i liked the echo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Remember the top of the mountain? How did we feel when we got there?",
+      "thai": "จำยอดภูเขาได้ไหม ตอนเราไปถึงเรารู้สึกยังไง",
+      "thaiPhonetic": "รี-เมม-เบ้อร์ เดอะ ทาพ อัฟ เดอะ เมาน์-เทิ่น ฮาว ดิด วี ฟีล เว็น วี กาท แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We were tired when we got to the summit.",
+      "thai": "พอถึงยอดเขาเราก็เหนื่อยกันแล้ว",
+      "thaiPhonetic": "วี-เวอร์-ไท-เอิร์ด-เว็น-วี-กาท-ทู-เดอะ-ซัม-มิท",
+      "acceptedAnswers": [
+        "we were tired at the summit",
+        "tired at the summit",
+        "we were very tired at the summit",
+        "we were tired",
+        "very tired"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "What is in your pocket? Why do you keep that little stone?",
+      "thai": "ในกระเป๋ามีอะไรจ๊ะ ทำไมหลานเก็บหินก้อนเล็กนั่นไว้",
+      "thaiPhonetic": "วัท อิซ อิน ยัวร์ พา-เคิท วาย ดู ยู คีพ แดท ลิ-เดิ้ล สโตน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I keep this pebble because it looks like a heart.",
+      "thai": "ฉันเก็บกรวดก้อนนี้ไว้เพราะมันเหมือนรูปหัวใจ",
+      "thaiPhonetic": "ไอ-คีพ-ดิส-เพ็บ-เบิ้ล-บี-คอส-อิท-ลุคส์-ไลค์-อะ-ฮาร์ท",
+      "acceptedAnswers": [
+        "this pebble looks like a heart",
+        "because the pebble looks like a heart",
+        "a heart pebble",
+        "because it looks like a heart",
+        "it looks like a heart"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "How lovely! Let's put it next to my plants. What a wonderful trip!",
+      "thai": "น่ารักจัง เอาไปวางข้างต้นไม้ของยายกันนะ ทริปนี้วิเศษจริงๆ",
+      "thaiPhonetic": "ฮาว เลิฟ-ลี่ เล็ทส์ พุท อิท เน็กซ์ ทู มาย แพลนท์ส วัท อะ วัน-เดอร์-ฟุล ทริป"
+    }
+  ]
+}

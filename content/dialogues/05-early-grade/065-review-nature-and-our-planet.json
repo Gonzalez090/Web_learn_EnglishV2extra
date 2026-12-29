@@ -1,0 +1,104 @@
+{
+  "stage": 5,
+  "lesson": "065-review-nature-and-our-planet",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's make our nature book! This picture shows green land between two mountains. Why was it so green?",
+      "thai": "มาทำสมุดภาพธรรมชาติกัน รูปนี้เป็นพื้นที่สีเขียวระหว่างภูเขาสองลูก ทำไมมันเขียวขนาดนี้จ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ เน-เชอร์ บุค ดิส พิค-เช่อร์ โชว์ส กรีน แลนด์ บี-ทวีน ทู เมาน์-เทิ่นส์ วาย วัซ อิท โซ กรีน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The valley was green because it rained a lot.",
+      "thai": "หุบเขาเขียวขจีเพราะฝนตกเยอะ",
+      "thaiPhonetic": "เดอะ-แวล-ลี่-วัซ-กรีน-บี-คอส-อิท-เรนด์-อะ-ลาท",
+      "acceptedAnswers": [
+        "the valley was green because it rained a lot",
+        "it rained a lot in the valley",
+        "lots of rain in the valley",
+        "because it rained a lot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I drew an animal with a black mask on its face. When did it come out?",
+      "thai": "ฉันวาดสัตว์ที่มีหน้ากากสีดำบนหน้า มันออกมาตอนไหน",
+      "thaiPhonetic": "ไอ ดรู แอน แอ-นิ-เมิ่ล วิธ อะ แบล็ก แมสก์ อาน อิทส์ เฟส เว็น ดิด อิท คัม เอาท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The raccoon came out when it got dark.",
+      "thai": "แรคคูนออกมาตอนฟ้ามืด",
+      "thaiPhonetic": "เดอะ-แรค-คูน-เคม-เอาท์-เว็น-อิท-กาท-ดาร์ค",
+      "acceptedAnswers": [
+        "the raccoon came out at night",
+        "at night the raccoon came out",
+        "a raccoon",
+        "when it got dark",
+        "at night"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "This page is about the sea. How can we keep it clean?",
+      "thai": "หน้านี้เกี่ยวกับทะเล เราจะช่วยให้ทะเลสะอาดได้ยังไงจ๊ะ",
+      "thaiPhonetic": "ดิส เพจ อิซ อะ-เบาท์ เดอะ ซี ฮาว แคน วี คีพ อิท คลีน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We don't use plastic bags, so the sea stays clean.",
+      "thai": "เราไม่ใช้ถุงพลาสติก ทะเลจะได้สะอาด",
+      "thaiPhonetic": "วี-โดนท์-ยูส-แพลส-ทิค-แบ็กส์-โซ-เดอะ-ซี-สเตย์ส-คลีน",
+      "acceptedAnswers": [
+        "don't use plastic bags",
+        "no plastic bags",
+        "we don't use plastic bags"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "This is your photo from the beach trip! Why did you all sit under that tall tree?",
+      "thai": "นี่รูปจากทริปทะเลของเธอ ทำไมทุกคนนั่งใต้ต้นไม้สูงต้นนั้นล่ะ",
+      "thaiPhonetic": "ดิส อิซ ยัวร์ โฟ-โต้ ฟรัม เดอะ บีช ทริป วาย ดิด ยู ออล ซิท อัน-เด้อร์ แดท ทอล ทรี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We sat under the palm tree because it was so hot.",
+      "thai": "เรานั่งใต้ต้นปาล์มเพราะอากาศร้อนมาก",
+      "thaiPhonetic": "วี-แซท-อัน-เด้อร์-เดอะ-พาล์ม-ทรี-บี-คอส-อิท-วัซ-โซ-ฮาท",
+      "acceptedAnswers": [
+        "under the palm tree",
+        "it was hot so we sat under the palm tree",
+        "the palm tree gave us shade",
+        "because it was so hot",
+        "because it was hot",
+        "it was so hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a beautiful book! Let's show it to the other classes.",
+      "thai": "สมุดภาพสวยมากจ้ะ เอาไปให้ห้องอื่นดูกันเถอะ",
+      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล บุค เล็ทส์ โชว์ อิท ทู ดิ อัด-เธ่อร์ แคลส-ซิส"
+    }
+  ]
+}

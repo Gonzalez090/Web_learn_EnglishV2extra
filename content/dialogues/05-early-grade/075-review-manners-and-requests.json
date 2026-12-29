@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "075-review-manners-and-requests",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's practice asking politely! It's story time, and I'm holding a book with lots of pictures. What do you say?",
+      "thai": "มาฝึกขอร้องอย่างสุภาพกัน ถึงเวลาเล่านิทานแล้ว ครูถือหนังสือที่มีรูปเยอะๆ อยู่ หนูจะพูดว่าอะไรจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ แพร็ค-ทิส แอส-คิ่ง เพอะ-ไลท์-ลี่ อิทส์ สตอ-รี่ ไทม์ แอนด์ ไอม์ โฮล-ดิ้ง อะ บุค วิธ ลาทส์ อัฟ พิค-เช่อร์ส วัท ดู ยู เซย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Could you read this picture book to us, please?",
+      "thai": "ช่วยอ่านหนังสือภาพเล่มนี้ให้พวกเราฟังหน่อยได้ไหมคะ",
+      "thaiPhonetic": "คูด-ยู-รีด-ดิส-พิค-เช่อร์-บุค-ทู-อัส-พลีส",
+      "acceptedAnswers": [
+        "can you read this picture book to us",
+        "please read the picture book",
+        "read us the picture book please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "My cousin can't hear, so she talks with her hands. I can teach you! What do you ask me?",
+      "thai": "ลูกพี่ลูกน้องของฉันหูไม่ได้ยิน เธอเลยพูดด้วยมือ ฉันสอนเธอได้นะ เธอจะขอฉันว่าอะไร",
+      "thaiPhonetic": "มาย คัซ-เซิ่น แคนท์ เฮียร์ โซ ชี ทอล์คส์ วิธ เฮอร์ แฮนด์ส ไอ แคน ทีช ยู วัท ดู ยู แอสก์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Could you teach me some sign language, please?",
+      "thai": "ช่วยสอนภาษามือให้ฉันหน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-ทีช-มี-ซัม-ไซน์-แลง-กวิจ-พลีส",
+      "acceptedAnswers": [
+        "can you teach me sign language",
+        "teach me some sign language please",
+        "i want to learn sign language"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Now, pretend I'm your mom. You want to play outside with your friends. What do you ask?",
+      "thai": "ทีนี้สมมติว่าครูเป็นแม่ของหนู หนูอยากออกไปเล่นข้างนอกกับเพื่อน หนูจะขอว่าอะไรจ๊ะ",
+      "thaiPhonetic": "นาว พรี-เทนด์ ไอม์ ยัวร์ มาม ยู วานท์ ทู เพลย์ เอาท์-ไซด์ วิธ ยัวร์ เฟรนด์ส วัท ดู ยู แอสก์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "May I have permission to go to the park?",
+      "thai": "ขออนุญาตไปสวนสาธารณะได้ไหม",
+      "thaiPhonetic": "เม-ไอ-แฮฟ-เพอร์-มิ-ชั่น-ทู-โก-ทู-เดอะ-พาร์ค",
+      "acceptedAnswers": [
+        "can i have permission to go to the park",
+        "may i have permission to go out",
+        "permission to go to the park please",
+        "may i go to the park",
+        "can i go to the park"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Pretend we're at the mall. You're buying the drinks, and I'm going to the tables first. What do you ask me?",
+      "thai": "สมมติว่าเราอยู่ที่ห้าง เธอไปซื้อเครื่องดื่ม ส่วนฉันไปที่โต๊ะก่อน เธอจะขอฉันว่าอะไร",
+      "thaiPhonetic": "พรี-เทนด์ เวียร์ แอท เดอะ มอล ยัวร์ บาย-อิ้ง เดอะ ดริงค์ส แอนด์ ไอม์ โก-อิ้ง ทู เดอะ เท-เบิ้ลส์ เฟิร์สท์ วัท ดู ยู แอสก์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Could you save a table for us at the food court?",
+      "thai": "ช่วยจองโต๊ะให้เราที่ศูนย์อาหารหน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-เซฟ-อะ-เท-เบิ้ล-ฟอร์-อัส-แอท-เดอะ-ฟูด-คอร์ท",
+      "acceptedAnswers": [
+        "can you save a table at the food court",
+        "save us a table at the food court please",
+        "please save a table for us at the food court",
+        "can you save a table for us"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Wonderful! You all sound very polite.",
+      "thai": "ยอดเยี่ยมจ้ะ ทุกคนพูดสุภาพมาก",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ยู ออล ซาวนด์ เว-รี่ โพ-ไลท์"
+    }
+  ]
+}

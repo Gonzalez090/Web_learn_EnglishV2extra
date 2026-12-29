@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "063-saving-our-planet",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Here's your orange juice. Do you want a straw with it?",
+      "thai": "นี่น้ำส้มของลูกจ้ะ เอาหลอดด้วยไหม",
+      "thaiPhonetic": "เฮียร์ส ยัวร์ ออ-ริ้นจ์ จูส ดู ยู วานท์ อะ สตรอ วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I don't use plastic straws because they hurt sea turtles.",
+      "thai": "ฉันไม่ใช้หลอดพลาสติกเพราะมันทำร้ายเต่าทะเล",
+      "thaiPhonetic": "ไอ-โดนท์-ยูส-แพลส-ทิค-สตรอส์-บี-คอส-เดย์-เฮิร์ท-ซี-เทอร์-เทิ่ลส์",
+      "acceptedAnswers": [
+        "no plastic straws please",
+        "no plastic straw",
+        "plastic straws hurt sea turtles",
+        "no thank you",
+        "no thanks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "We're going to the supermarket now. What do you always bring?",
+      "thai": "เราจะไปซูเปอร์มาร์เก็ตกันแล้ว ลูกพกอะไรไปทุกครั้ง",
+      "thaiPhonetic": "เวียร์ โก-อิ้ง ทู เดอะ ซู-เพ่อร์-มาร์-เก็ท นาว วัท ดู ยู ออล-เวย์ส บริง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I bring a reusable bag when I go shopping.",
+      "thai": "ฉันพกถุงผ้าไปด้วยเวลาไปซื้อของ",
+      "thaiPhonetic": "ไอ-บริง-อะ-รี-ยู-ซะ-เบิ้ล-แบ็ก-เว็น-ไอ-โก-ชาพ-ปิ้ง",
+      "acceptedAnswers": [
+        "a reusable bag",
+        "i bring a reusable bag",
+        "my reusable bag"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "You finished your water. Where are you putting the bottle? Why?",
+      "thai": "ลูกดื่มน้ำหมดแล้ว จะเอาขวดไปทิ้งที่ไหนจ๊ะ ทำไมล่ะ",
+      "thaiPhonetic": "ยู ฟิน-นิชท์ ยัวร์ วอ-เด้อร์ แวร์ อาร์ ยู พุท-ทิ่ง เดอะ บา-เดิ้ล วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I use the recycling bin because I love our planet.",
+      "thai": "ฉันใช้ถังรีไซเคิลเพราะรักโลกของเรา",
+      "thaiPhonetic": "ไอ-ยูส-เดอะ-รี-ไซ-คลิ่ง-บิน-บี-คอส-ไอ-เลิฟ-อาวร์-แพลน-เน็ท",
+      "acceptedAnswers": [
+        "in the recycling bin",
+        "the recycling bin",
+        "i put it in the recycling bin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Look at the roof of our building! Those blue things are working hard today. Why?",
+      "thai": "ดูหลังคาตึกเราสิ ของสีฟ้าพวกนั้นทำงานหนักเลยวันนี้ ทำไมล่ะ",
+      "thaiPhonetic": "ลุค แอท เดอะ รูฟ อัฟ อาวร์ บิล-ดิ้ง โดส บลู ธิงส์ อาร์ เวิร์-คิ่ง ฮาร์ด ทู-เดย์ วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The solar panels work well when it is sunny.",
+      "thai": "แผงโซลาร์เซลล์ทำงานได้ดีเวลาแดดออก",
+      "thaiPhonetic": "เดอะ-โซ-เล่อร์-แพ-เนิ่ลส์-เวิร์ค-เวล-เว็น-อิท-อิซ-ซัน-นี่",
+      "acceptedAnswers": [
+        "it is sunny so the solar panels work well",
+        "the solar panels like the sun",
+        "solar panels work well in the sun",
+        "because it is sunny",
+        "because it's sunny",
+        "it's sunny"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Great job! Our family helps the planet every day.",
+      "thai": "เก่งมาก ครอบครัวเราช่วยโลกทุกวันเลย",
+      "thaiPhonetic": "เกรท จาบ อาวร์ แฟม-มะ-ลี่ เฮลพ์ส เดอะ แพลน-เน็ท เอฟ-วรี เดย์"
+    }
+  ]
+}

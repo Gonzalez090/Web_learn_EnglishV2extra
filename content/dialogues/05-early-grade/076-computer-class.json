@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "076-computer-class",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Can you tell me your secret word for the computer? I forgot mine.",
+      "thai": "บอกคำลับสำหรับเข้าคอมของเธอหน่อยได้ไหม ฉันลืมของฉัน",
+      "thaiPhonetic": "แคน ยู เทล มี ยัวร์ ซี-เคร็ท เวิร์ด ฟอร์ เดอะ คัม-พิว-เด้อร์ ไอ เฟอร์-กาท ไมน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You must not share your password with anyone.",
+      "thai": "เธอต้องไม่บอกรหัสผ่านให้ใครรู้",
+      "thaiPhonetic": "ยู-มัสท์-นาท-แชร์-ยัวร์-แพส-เวิร์ด-วิธ-เอ็น-นี่-วัน",
+      "acceptedAnswers": [
+        "no i must not share my password",
+        "you must not share your password",
+        "sorry i can't share my password",
+        "i can't share my password"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Good answer! Now, why is the page on your screen moving? What are you doing?",
+      "thai": "ตอบดีมากจ้ะ ทีนี้ทำไมหน้าบนจอของหนูเลื่อนไปเรื่อยๆ หนูกำลังทำอะไรอยู่",
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ นาว วาย อิซ เดอะ เพจ อาน ยัวร์ สกรีน มู-วิ่ง วัท อาร์ ยู ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm scrolling down to find the funny video.",
+      "thai": "ฉันกำลังเลื่อนหน้าจอลงไปหาคลิปตลก",
+      "thaiPhonetic": "ไอม์-สโคร-ลิ่ง-ดาวน์-ทู-ไฟนด์-เดอะ-ฟัน-นี่-วิ-ดี-โอ",
+      "acceptedAnswers": [
+        "i'm scrolling down",
+        "scrolling down",
+        "i am scrolling down the page"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Look, it's my best score ever! What did you do when you got your best score?",
+      "thai": "ดูสิ นี่คะแนนดีที่สุดของฉันเลย ตอนเธอได้คะแนนดีที่สุด เธอทำอะไร",
+      "thaiPhonetic": "ลุค อิทส์ มาย เบสท์ สกอร์ เอฟ-เว่อร์ วัท ดิด ยู ดู เว็น ยู กาท ยัวร์ เบสท์ สกอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I took a screenshot when I got my best score.",
+      "thai": "ฉันแคปหน้าจอไว้ตอนได้คะแนนดีที่สุด",
+      "thaiPhonetic": "ไอ-ทุค-อะ-สกรีน-ชาท-เว็น-ไอ-กาท-มาย-เบสท์-สกอร์",
+      "acceptedAnswers": [
+        "i took a screenshot",
+        "a screenshot",
+        "i took a screenshot of my score",
+        "screenshot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Do you want to learn English at home, too? What can you use on a tablet?",
+      "thai": "หนูอยากเรียนภาษาอังกฤษที่บ้านด้วยไหม หนูใช้อะไรบนแท็บเล็ตได้บ้างจ๊ะ",
+      "thaiPhonetic": "ดู ยู วานท์ ทู เลิร์น อิง-กลิช แอท โฮม ทู วัท แคน ยู ยูส อาน อะ แท็บ-เล็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a fun app for learning English.",
+      "thai": "มีแอปสนุกๆ สำหรับเรียนภาษาอังกฤษ",
+      "thaiPhonetic": "แดร์-อิซ-อะ-ฟัน-แอพ-ฟอร์-เลิร์น-นิ่ง-อิง-กลิช",
+      "acceptedAnswers": [
+        "a fun app",
+        "an app for learning english",
+        "i can use an english app"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great! Now please turn off your computers. See you next week.",
+      "thai": "เยี่ยมมากจ้ะ ทีนี้ปิดคอมพิวเตอร์ได้แล้ว แล้วเจอกันสัปดาห์หน้า",
+      "thaiPhonetic": "เกรท นาว พลีส เทิร์น ออฟ ยัวร์ คัม-พิว-เด้อร์ส ซี ยู เน็กซ์ วีค"
+    }
+  ]
+}

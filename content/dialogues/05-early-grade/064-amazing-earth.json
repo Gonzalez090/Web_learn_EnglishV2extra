@@ -1,0 +1,106 @@
+{
+  "stage": 5,
+  "lesson": "064-amazing-earth",
+  "characters": [
+    "sister-lily",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "This TV show is about deserts. How can that green plant with spikes live with no rain?",
+      "thai": "รายการทีวีนี้เกี่ยวกับทะเลทราย ต้นไม้สีเขียวมีหนามนั่นอยู่ได้ยังไงทั้งที่ไม่มีฝน",
+      "thaiPhonetic": "ดิส ที-วี โชว์ อิซ อะ-เบาท์ เด-เซิร์ทส์ ฮาว แคน แดท กรีน แพลนท์ วิธ สไปคส์ ลิฟ วิธ โน เรน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A cactus can live in the desert because it stores water.",
+      "thai": "กระบองเพชรอยู่ในทะเลทรายได้เพราะมันเก็บน้ำไว้",
+      "thaiPhonetic": "อะ-แคค-ทัส-แคน-ลิฟ-อิน-เดอะ-เด-เซิร์ท-บี-คอส-อิท-สตอร์ส-วอ-เด้อร์",
+      "acceptedAnswers": [
+        "the cactus stores water",
+        "a cactus stores water",
+        "because a cactus stores water",
+        "because it stores water",
+        "it stores water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Look at the camels! Why did they stop at that little lake with palm trees?",
+      "thai": "ดูอูฐสิ ทำไมพวกมันแวะที่ทะเลสาบเล็กๆ ที่มีต้นปาล์มนั่น",
+      "thaiPhonetic": "ลุค แอท เดอะ แค-เมิ่ลส์ วาย ดิด เดย์ สตาพ แอท แดท ลิ-เดิ้ล เลค วิธ พาล์ม ทรีส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The camels stopped at the oasis because they were thirsty.",
+      "thai": "อูฐแวะที่โอเอซิสเพราะหิวน้ำ",
+      "thaiPhonetic": "เดอะ-แค-เมิ่ลส์-สตาพท์-แอท-ดิ-โอ-เอ-ซิส-บี-คอส-เดย์-เวอร์-เธิร์ส-ตี้",
+      "acceptedAnswers": [
+        "they were thirsty so they stopped at the oasis",
+        "the oasis has water",
+        "to drink water at the oasis",
+        "because they were thirsty",
+        "they were thirsty"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "On the show, people are sitting in warm water in the snow. You loved that on our trip. Why?",
+      "thai": "ในรายการ คนนั่งแช่น้ำอุ่นกลางหิมะ ตอนไปเที่ยวลูกชอบแบบนั้นมาก ทำไมล่ะ",
+      "thaiPhonetic": "อาน เดอะ โชว์ พี-เพิ่ล อาร์ ซิท-ทิ่ง อิน วอร์ม วอ-เด้อร์ อิน เดอะ สโนว์ ยู เลิฟด์ แดท อาน อาวร์ ทริป วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I love the hot spring because the water is warm.",
+      "thai": "ฉันชอบน้ำพุร้อนเพราะน้ำอุ่น",
+      "thaiPhonetic": "ไอ-เลิฟ-เดอะ-ฮาท-สปริง-บี-คอส-เดอะ-วอ-เด้อร์-อิซ-วอร์ม",
+      "acceptedAnswers": [
+        "i love the hot spring",
+        "the hot spring is warm",
+        "because the hot spring is warm",
+        "because the water is warm",
+        "the water is warm"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Now the show is about the ground shaking. What should you do then?",
+      "thai": "ตอนนี้รายการพูดถึงพื้นดินสั่นไหว ตอนนั้นลูกควรทำยังไง",
+      "thaiPhonetic": "นาว เดอะ โชว์ อิซ อะ-เบาท์ เดอะ กราวด์ เช-คิ่ง วัท ชูด ยู ดู เด็น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Get under a table when there is an earthquake.",
+      "thai": "มุดลงใต้โต๊ะเวลามีแผ่นดินไหว",
+      "thaiPhonetic": "เก็ท-อัน-เด้อร์-อะ-เท-เบิ้ล-เว็น-แดร์-อิซ-แอน-เอิร์ธ-เควค",
+      "acceptedAnswers": [
+        "get under a table in an earthquake",
+        "in an earthquake get under a table",
+        "hide under a table in an earthquake",
+        "get under a table",
+        "under a table"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "That's right! You learned a lot from this show today.",
+      "thai": "ถูกต้อง วันนี้น้องได้เรียนรู้จากรายการนี้เยอะเลย",
+      "thaiPhonetic": "แดทส์ ไรท์ ยู เลิร์นด์ อะ ลาท ฟรัม ดิส โชว์ ทู-เดย์"
+    }
+  ]
+}

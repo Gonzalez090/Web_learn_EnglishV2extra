@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "068-pirate-treasure",
+  "characters": [
+    "brother-max",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Ahoy! I'm the pirate captain today. Our ship stopped. What were we reading?",
+      "thai": "อาฮอย วันนี้พี่เป็นกัปตันโจรสลัด เรือเราหยุดแล้ว เมื่อกี้เรากำลังอ่านอะไรกันอยู่",
+      "thaiPhonetic": "อะ-ฮอย ไอม์ เดอะ ไพ-เร็ท แคพ-เทิ่น ทู-เดย์ อาวร์ ชิพ สตาพท์ วัท เวอร์ วี รี-ดิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We were reading the treasure map when the ship stopped.",
+      "thai": "เรากำลังอ่านแผนที่สมบัติตอนเรือหยุด",
+      "thaiPhonetic": "วี-เวอร์-รี-ดิ้ง-เดอะ-เทร-เชอร์-แม็พ-เว็น-เดอะ-ชิพ-สตาพท์",
+      "acceptedAnswers": [
+        "the treasure map",
+        "we were reading the treasure map",
+        "a treasure map"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Wow, you found a big box! What were you doing when you found it?",
+      "thai": "ว้าว ลูกเจอกล่องใบใหญ่ ตอนเจอลูกกำลังทำอะไรอยู่",
+      "thaiPhonetic": "ว้าว ยู ฟาวนด์ อะ บิ๊ก บากซ์ วัท เวอร์ ยู ดู-อิ้ง เว็น ยู ฟาวนด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We were digging in the sand when we found a treasure chest.",
+      "thai": "เรากำลังขุดทรายตอนเจอหีบสมบัติ",
+      "thaiPhonetic": "วี-เวอร์-ดิก-กิ้ง-อิน-เดอะ-แซนด์-เว็น-วี-ฟาวนด์-อะ-เทร-เชอร์-เชสท์",
+      "acceptedAnswers": [
+        "digging for a treasure chest",
+        "we found a treasure chest",
+        "a treasure chest in the sand",
+        "we were digging in the sand",
+        "digging in the sand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Hey! Those coins are mine! What were you doing when I came back?",
+      "thai": "เฮ้ เหรียญพวกนั้นของพี่นะ ตอนพี่กลับมาน้องกำลังทำอะไรอยู่",
+      "thaiPhonetic": "เฮ โดส คอยนส์ อาร์ ไมน์ วัท เวอร์ ยู ดู-อิ้ง เว็น ไอ เคม แบ็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I was counting the gold coins when the pirate came back.",
+      "thai": "ฉันกำลังนับเหรียญทองตอนโจรสลัดกลับมา",
+      "thaiPhonetic": "ไอ-วัซ-เคาน์-ทิ่ง-เดอะ-โกลด์-คอยนส์-เว็น-เดอะ-ไพ-เร็ท-เคม-แบ็ค",
+      "acceptedAnswers": [
+        "counting the gold coins",
+        "i was counting the gold coins",
+        "counting gold coins"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Oh, you're all wet! Where were you sitting when it started to rain?",
+      "thai": "ตายจริง ลูกเปียกไปหมดเลย ตอนฝนเริ่มตกลูกนั่งอยู่ที่ไหน",
+      "thaiPhonetic": "โอ ยัวร์ ออล เว็ท แวร์ เวอร์ ยู ซิท-ทิ่ง เว็น อิท สตาร์-ทิด ทู เรน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We were sitting in the rowboat when it started to rain.",
+      "thai": "เรากำลังนั่งอยู่ในเรือพายตอนฝนเริ่มตก",
+      "thaiPhonetic": "วี-เวอร์-ซิท-ทิ่ง-อิน-เดอะ-โร-โบท-เว็น-อิท-สตาร์-ทิด-ทู-เรน",
+      "acceptedAnswers": [
+        "in the rowboat",
+        "in a rowboat",
+        "we were sitting in the rowboat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Come inside and dry off. Then you can eat your chocolate coins!",
+      "thai": "เข้ามาข้างในแล้วเช็ดตัวให้แห้ง แล้วค่อยกินเหรียญช็อกโกแลตนะ",
+      "thaiPhonetic": "คัม อิน-ไซด์ แอนด์ ดราย ออฟ เด็น ยู แคน อีท ยัวร์ ชาค-เลิท คอยนส์"
+    }
+  ]
+}

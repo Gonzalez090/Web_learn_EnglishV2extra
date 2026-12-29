@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "071-at-the-library",
+  "characters": [
+    "sister-lily",
+    "clerk-walter"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "This is the town library! You need a card to borrow books. Ask Walter to help you.",
+      "thai": "นี่คือห้องสมุดของเมือง ต้องมีบัตรถึงจะยืมหนังสือได้ ขอให้คุณวอลเตอร์ช่วยสิ",
+      "thaiPhonetic": "ดิส อิซ เดอะ ทาวน์ ไล-เบร-รี่ ยู นีด อะ คาร์ด ทู บา-โร่ว บุคส์ แอสก์ วอล-เท่อร์ ทู เฮลพ์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Could you help me make a library card?",
+      "thai": "ช่วยฉันทำบัตรห้องสมุดหน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-เฮลพ์-มี-เมค-อะ-ไล-เบร-รี่-คาร์ด",
+      "acceptedAnswers": [
+        "can you help me make a library card",
+        "i need a library card",
+        "a library card please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-3",
+      "text": "Here is your new card! Now you can borrow books. Do you have any questions?",
+      "thai": "นี่บัตรใหม่ของหนูครับ ตอนนี้ยืมหนังสือได้แล้ว มีคำถามอะไรไหมครับ",
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ นู คาร์ด นาว ยู แคน บา-โร่ว บุคส์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Excuse me, could you tell me the due date?",
+      "thai": "ขอโทษค่ะ ช่วยบอกวันกำหนดคืนหน่อยได้ไหม",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-คูด-ยู-เทล-มี-เดอะ-ดู-เดท",
+      "acceptedAnswers": [
+        "what is the due date",
+        "when is the due date",
+        "can you tell me the due date"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "We're going to Grandma's by car tomorrow. You can listen to a story on the way! Ask Walter.",
+      "thai": "พรุ่งนี้เราจะนั่งรถไปบ้านยาย ฟังนิทานระหว่างทางได้นะ ถามคุณวอลเตอร์สิ",
+      "thaiPhonetic": "เวียร์ โก-อิ้ง ทู แกรน-ม่าส์ บาย คาร์ ทู-มา-โร่ว ยู แคน ลิ-เซิ่น ทู อะ สตอ-รี่ อาน เดอะ เวย์ แอสก์ วอล-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "May I borrow this audiobook for my trip?",
+      "thai": "ขอยืมหนังสือเสียงเล่มนี้ไปฟังตอนเดินทางได้ไหม",
+      "thaiPhonetic": "เม-ไอ-บา-โร่ว-ดิส-ออ-ดี-โอ-บุค-ฟอร์-มาย-ทริป",
+      "acceptedAnswers": [
+        "can i borrow this audiobook",
+        "may i borrow an audiobook",
+        "an audiobook for my trip please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-7",
+      "text": "Shh! You are talking very loudly. Please look at the sign on the wall.",
+      "thai": "ชู่ว หนูพูดเสียงดังมากครับ ดูป้ายบนผนังหน่อยนะครับ",
+      "thaiPhonetic": "ชู่ว ยู อาร์ ทอล์ค-กิ้ง เว-รี่ เลาด์-ลี่ พลีส ลุค แอท เดอะ ไซน์ อาน เดอะ วอลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm sorry, I forgot this is a quiet zone.",
+      "thai": "ขอโทษครับ ผมลืมไปว่าตรงนี้เป็นเขตห้ามส่งเสียง",
+      "thaiPhonetic": "ไอม์-ซา-รี่-ไอ-เฟอร์-กาท-ดิส-อิซ-อะ-ไคว-เอ็ท-โซน",
+      "acceptedAnswers": [
+        "sorry this is a quiet zone",
+        "i'm sorry it's a quiet zone",
+        "i forgot this is a quiet zone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-9",
+      "text": "That's OK. Enjoy your books, and see you next week!",
+      "thai": "ไม่เป็นไรครับ ขอให้สนุกกับหนังสือนะครับ แล้วพบกันสัปดาห์หน้า",
+      "thaiPhonetic": "แดทส์ โอ-เค เอ็น-จอย ยัวร์ บุคส์ แอนด์ ซี ยู เน็กซ์ วีค"
+    }
+  ]
+}

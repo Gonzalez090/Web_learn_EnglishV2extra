@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "073-good-manners",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Hey! You broke my red crayon! I'm so upset.",
+      "thai": "เฮ้ น้องทำดินสอสีแดงของพี่หัก พี่โกรธมากเลยนะ",
+      "thaiPhonetic": "เฮ ยู โบรค มาย เร็ด เคร-ยาน ไอม์ โซ อัพ-เซ็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm sorry. Could you please forgive me?",
+      "thai": "ขอโทษนะ ยกโทษให้ฉันได้ไหม",
+      "thaiPhonetic": "ไอม์-ซา-รี่-คูด-ยู-พลีส-เฟอร์-กิฟ-มี",
+      "acceptedAnswers": [
+        "i'm sorry please forgive me",
+        "please forgive me",
+        "can you forgive me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Mom is talking to Grandma, but you have a question. What do you say first?",
+      "thai": "แม่กำลังคุยกับยายอยู่ แต่น้องมีคำถาม น้องจะพูดอะไรก่อน",
+      "thaiPhonetic": "มาม อิซ ทอล์ค-กิ้ง ทู แกรน-ม่า บัท ยู แฮฟ อะ เควส-ชั่น วัท ดู ยู เซย์ เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm sorry to interrupt, but may I ask something?",
+      "thai": "ขอโทษที่ขัดจังหวะนะคะ ขอถามอะไรหน่อยได้ไหม",
+      "thaiPhonetic": "ไอม์-ซา-รี่-ทู-อิน-เทอะ-รัพท์-บัท-เม-ไอ-แอสก์-ซัม-ธิง",
+      "acceptedAnswers": [
+        "sorry to interrupt",
+        "sorry to interrupt can i ask something",
+        "excuse me sorry to interrupt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Look, we both want the new robot toy! What can we do?",
+      "thai": "ดูสิ เราสองคนอยากเล่นหุ่นยนต์ตัวใหม่ทั้งคู่ เราจะทำยังไงดี",
+      "thaiPhonetic": "ลุค วี โบธ วานท์ เดอะ นู โร-บาท ทอย วัท แคน วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Could we take turns with the new toy?",
+      "thai": "เราผลัดกันเล่นของเล่นใหม่ได้ไหม",
+      "thaiPhonetic": "คูด-วี-เทค-เทิร์นส์-วิธ-เดอะ-นู-ทอย",
+      "acceptedAnswers": [
+        "let's take turns",
+        "we can take turns",
+        "can we take turns"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Grandma's present is in a box, but it needs pretty paper. I have it. Ask me!",
+      "thai": "ของขวัญของยายอยู่ในกล่อง แต่ต้องห่อกระดาษสวยๆ พี่มีอยู่ ขอพี่สิ",
+      "thaiPhonetic": "แกรน-ม่าส์ เพร-เซิ่นท์ อิซ อิน อะ บากซ์ บัท อิท นีดส์ พริ-ดี้ เพ-เพ่อร์ ไอ แฮฟ อิท แอสก์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Could you pass me the gift wrap, please?",
+      "thai": "ช่วยส่งกระดาษห่อของขวัญให้หน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-แพส-มี-เดอะ-กิฟท์-แรพ-พลีส",
+      "acceptedAnswers": [
+        "can you pass me the gift wrap",
+        "the gift wrap please",
+        "pass me the gift wrap please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Here you go! You have such good manners today.",
+      "thai": "นี่จ้ะ วันนี้น้องมีมารยาทดีมากเลย",
+      "thaiPhonetic": "เฮียร์ ยู โก ยู แฮฟ ซัช กู๊ด แมน-เน่อร์ส ทู-เดย์"
+    }
+  ]
+}

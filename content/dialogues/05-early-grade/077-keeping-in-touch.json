@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "077-keeping-in-touch",
+  "characters": [
+    "mom-emma",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Leo sent you a text. He wants to play a game online now. Tell him what we are doing.",
+      "thai": "ลีโอส่งข้อความมา เขาอยากเล่นเกมออนไลน์ตอนนี้ บอกเขาสิว่าเรากำลังทำอะไรอยู่",
+      "thaiPhonetic": "ลี-โอ เซนท์ ยู อะ เท็กซ์ ฮี วานท์ส ทู เพลย์ อะ เกม อาน-ไลน์ นาว เทล ฮิม วัท วี อาร์ ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We are having a video call with our cousins.",
+      "thai": "เรากำลังวิดีโอคอลกับลูกพี่ลูกน้อง",
+      "thaiPhonetic": "วี-อาร์-แฮฟ-วิ่ง-อะ-วิ-ดี-โอ-คอล-วิธ-อาวร์-คัซ-เซิ่นส์",
+      "acceptedAnswers": [
+        "a video call with our cousins",
+        "we are having a video call",
+        "video call with the cousins"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Hmm, the screen is black. We can only hear our cousins. What do you tell them?",
+      "thai": "อืม จอดำเลย เราได้ยินแค่เสียงลูกพี่ลูกน้อง น้องจะบอกพวกเขาว่าอะไร",
+      "thaiPhonetic": "อืมม์ เดอะ สกรีน อิซ แบล็ก วี แคน โอน-ลี่ เฮียร์ อาวร์ คัซ-เซิ่นส์ วัท ดู ยู เทล เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The webcam isn't working, so we can't see you.",
+      "thai": "เว็บแคมเสีย เราเลยมองไม่เห็นเธอ",
+      "thaiPhonetic": "เดอะ-เว็บ-แคม-อิซ-เซินท์-เวิร์-คิ่ง-โซ-วี-แคนท์-ซี-ยู",
+      "acceptedAnswers": [
+        "your webcam isn't working",
+        "the webcam is broken",
+        "we can't see you the webcam isn't working"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Grandma sent you a message with a little smiley face. You want to send one back. What do you ask me?",
+      "thai": "คุณยายส่งข้อความมีหน้ายิ้มเล็กๆ มาให้ลูก ลูกอยากส่งกลับ ลูกจะถามแม่ว่าอะไร",
+      "thaiPhonetic": "แกรน-ม่า เซนท์ ยู อะ เม-ซิจ วิธ อะ ลิ-เดิ้ล สไม-ลี่ เฟส ยู วานท์ ทู เซนด์ วัน แบ็ค วัท ดู ยู แอสก์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Which emoji should I send to Grandma?",
+      "thai": "ฉันควรส่งอีโมจิตัวไหนให้คุณยายดี",
+      "thaiPhonetic": "วิช-อิ-โม-จี้-ชูด-ไอ-เซนด์-ทู-แกรน-ม่า",
+      "acceptedAnswers": [
+        "which emoji should i send",
+        "what emoji should i send to grandma",
+        "can i send grandma an emoji"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Grandpa can't read small letters. Tonight, how will you talk to him?",
+      "thai": "คุณตาอ่านตัวหนังสือเล็กๆ ไม่ได้ คืนนี้น้องจะคุยกับคุณตายังไง",
+      "thaiPhonetic": "แกรน-ป้า แคนท์ รีด สมอล เล็ท-เท่อร์ส ทู-ไนท์ ฮาว วิล ยู ทอล์ค ทู ฮิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I will send Grandpa a voice message tonight.",
+      "thai": "คืนนี้ฉันจะส่งข้อความเสียงหาคุณตา",
+      "thaiPhonetic": "ไอ-วิล-เซนด์-แกรน-ป้า-อะ-วอยซ์-เม-ซิจ-ทู-ไนท์",
+      "acceptedAnswers": [
+        "a voice message",
+        "i will send him a voice message",
+        "send grandpa a voice message"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Good idea! Grandpa will love that. Now say goodbye to your cousins.",
+      "thai": "ความคิดดีจ้ะ คุณตาต้องชอบแน่ ทีนี้บอกลาลูกพี่ลูกน้องได้แล้ว",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แกรน-ป้า วิล เลิฟ แดท นาว เซย์ กู๊ด-บาย ทู ยัวร์ คัซ-เซิ่นส์"
+    }
+  ]
+}

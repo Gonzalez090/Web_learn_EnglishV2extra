@@ -1,0 +1,107 @@
+{
+  "stage": 5,
+  "lesson": "067-into-the-jungle",
+  "characters": [
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Welcome back from the jungle park! Did you see the big spotted cat? What was it doing?",
+      "thai": "กลับมาจากสวนป่าแล้ว ลูกเห็นแมวใหญ่ลายจุดไหม มันกำลังทำอะไรอยู่",
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ฟรัม เดอะ จัง-เกิ้ล พาร์ค ดิด ยู ซี เดอะ บิ๊ก สปา-ทิด แคท วัท วัซ อิท ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A jaguar was sleeping in a tree when we saw it.",
+      "thai": "เสือจากัวร์กำลังนอนอยู่บนต้นไม้ตอนเราเห็นมัน",
+      "thaiPhonetic": "อะ-แจ็ก-วาร์-วัซ-สลี-ปิ้ง-อิน-อะ-ทรี-เว็น-วี-ซอ-อิท",
+      "acceptedAnswers": [
+        "the jaguar was sleeping in a tree",
+        "a jaguar was sleeping",
+        "a jaguar",
+        "jaguar",
+        "it was sleeping in a tree",
+        "sleeping in a tree"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "What colorful bird with a big beak did we see when we walked by?",
+      "thai": "ตอนเราเดินผ่าน เราเห็นนกสีสันสดใสปากใหญ่ตัวไหนนะ",
+      "thaiPhonetic": "วัท คัล-เลอร์-ฟูล เบิร์ด วิธ อะ บิ๊ก บีค ดิด วี ซี เว็น วี วอล์คท์ บาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A toucan was eating fruit when we walked by.",
+      "thai": "นกทูแคนกำลังกินผลไม้ตอนเราเดินผ่าน",
+      "thaiPhonetic": "อะ-ทู-แคน-วัซ-อี-ทิ่ง-ฟรูท-เว็น-วี-วอล์คท์-บาย",
+      "acceptedAnswers": [
+        "a toucan",
+        "a toucan was eating fruit",
+        "it was a toucan",
+        "toucan"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "And what was that slow, sleepy animal doing up there?",
+      "thai": "แล้วสัตว์เชื่องช้าขี้เซาบนนั้นกำลังทำอะไรอยู่",
+      "thaiPhonetic": "แอนด์ วัท วัซ แดท สโลว์ สลี-ปี้ แอ-นิ-เมิ่ล ดู-อิ้ง อัพ แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A sloth was hanging from a branch when we looked up.",
+      "thai": "สลอธกำลังห้อยอยู่บนกิ่งไม้ตอนเรามองขึ้นไป",
+      "thaiPhonetic": "อะ-สลอธ-วัซ-แฮง-กิ้ง-ฟรัม-อะ-แบรนช์-เว็น-วี-ลุคท์-อัพ",
+      "acceptedAnswers": [
+        "a sloth",
+        "the sloth was hanging from a branch",
+        "a sloth was hanging",
+        "sloth",
+        "it was hanging from a branch",
+        "hanging from a branch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "You held my hand very tightly high up in the trees. Why?",
+      "thai": "น้องจับมือพี่แน่นมากตอนอยู่สูงบนต้นไม้ ทำไมล่ะ",
+      "thaiPhonetic": "ยู เฮลด์ มาย แฮนด์ เว-รี่ ไทท์-ลี่ ไฮ อัพ อิน เดอะ ทรีส์ วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The rope bridge was shaking when we walked across it.",
+      "thai": "สะพานเชือกสั่นตอนเราเดินข้าม",
+      "thaiPhonetic": "เดอะ-โรพ-บริดจ์-วัซ-เช-คิ่ง-เว็น-วี-วอล์คท์-อะ-ครอส-อิท",
+      "acceptedAnswers": [
+        "the rope bridge was shaking",
+        "because the rope bridge was shaking",
+        "the rope bridge was moving",
+        "it was shaking",
+        "because it was shaking"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Wow, what an adventure! You can be a jungle explorer one day.",
+      "thai": "ว้าว ผจญภัยสุดๆ เลย สักวันลูกเป็นนักสำรวจป่าได้แน่",
+      "thaiPhonetic": "ว้าว วัท แอน แอด-เวน-เชอร์ ยู แคน บี อะ จัง-เกิ้ล เอ็กซ์-พลอ-เร่อร์ วัน เดย์"
+    }
+  ]
+}

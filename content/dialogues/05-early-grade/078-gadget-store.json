@@ -1,0 +1,102 @@
+{
+  "stage": 5,
+  "lesson": "078-gadget-store",
+  "characters": [
+    "dad-tom",
+    "classmate-noah",
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Mom wants a new camera for her birthday. Jake showed us three. Which one is the best?",
+      "thai": "แม่อยากได้กล้องใหม่เป็นของขวัญวันเกิด คุณเจคให้ดูมาสามตัว ตัวไหนดีที่สุด",
+      "thaiPhonetic": "มาม วานท์ส อะ นู แคม-เมอ-ร่า ฟอร์ เฮอร์ เบิร์ธ-เดย์ เจค โชว์ด์ อัส ธรี วิช วัน อิซ เดอะ เบสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "This digital camera is the best in the store.",
+      "thai": "กล้องดิจิทัลตัวนี้ดีที่สุดในร้าน",
+      "thaiPhonetic": "ดิส-ดิ-จิ-เทิ่ล-แคม-เมอ-ร่า-อิซ-เดอะ-เบสท์-อิน-เดอะ-สตอร์",
+      "acceptedAnswers": [
+        "this digital camera",
+        "this digital camera is the best",
+        "the black digital camera",
+        "this one is the best"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "My family is driving to Chiang Mai next week. My tablet always dies on long trips. What should I bring?",
+      "thai": "สัปดาห์หน้าครอบครัวฉันจะขับรถไปเชียงใหม่ แท็บเล็ตฉันแบตหมดตลอดเวลาเดินทางไกล ฉันควรพกอะไรไปดี",
+      "thaiPhonetic": "มาย แฟม-มะ-ลี่ อิซ ไดร-วิ่ง ทู เชียง ใหม่ เน็กซ์ วีค มาย แท็บ-เล็ท ออล-เวย์ส ไดส์ อาน ลอง ทริปส์ วัท ชูด ไอ บริง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "You should bring a power bank on long trips.",
+      "thai": "เธอควรพกแบตสำรองไปเวลาเดินทางไกล",
+      "thaiPhonetic": "ยู-ชูด-บริง-อะ-พาว-เว่อร์-แบงค์-อาน-ลอง-ทริปส์",
+      "acceptedAnswers": [
+        "a power bank",
+        "you should bring a power bank",
+        "bring a power bank"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Someone left a watch on the table. Look, it counts your steps!",
+      "thai": "มีคนลืมนาฬิกาไว้บนโต๊ะครับ ดูสิ มันนับก้าวเดินได้ด้วย",
+      "thaiPhonetic": "ซัม-วัน เล็ฟท์ อะ วาช อาน เดอะ เท-เบิ้ล ลุค อิท เคานท์ส ยัวร์ สเต็พส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Whose smartwatch is this on the table?",
+      "thai": "สมาร์ตวอทช์บนโต๊ะนี้เป็นของใคร",
+      "thaiPhonetic": "ฮูซ-สมาร์ท-วาช-อิซ-ดิส-อาน-เดอะ-เท-เบิ้ล",
+      "acceptedAnswers": [
+        "whose smartwatch is this",
+        "is this your smartwatch",
+        "whose smartwatch is it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "We bought the radio set! I'm going to the next room. Talk to me with it.",
+      "thai": "เราซื้อชุดวิทยุแล้ว พ่อจะไปห้องข้างๆ ลองพูดกับพ่อผ่านมันสิ",
+      "thaiPhonetic": "วี บอท เดอะ เร-ดี-โอ เซ็ท ไอม์ โก-อิ้ง ทู เดอะ เน็กซ์ รูม ทอล์ค ทู มี วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can you hear me on the walkie-talkie?",
+      "thai": "ได้ยินฉันทางวิทยุสื่อสารไหม",
+      "thaiPhonetic": "แคน-ยู-เฮียร์-มี-อาน-เดอะ-วอ-กี้-ทอ-กี้",
+      "acceptedAnswers": [
+        "can you hear me on the walkie-talkie",
+        "hello on the walkie-talkie",
+        "dad can you hear me on the walkie-talkie",
+        "can you hear me",
+        "dad can you hear me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-9",
+      "text": "Ha ha! Your dad can hear you very well. Have fun with your new toys!",
+      "thai": "ฮ่าๆ พ่อของหนูได้ยินชัดมากเลยครับ ขอให้สนุกกับของเล่นใหม่นะครับ",
+      "thaiPhonetic": "ฮา ฮา ยัวร์ แดด แคน เฮียร์ ยู เว-รี่ เวล แฮฟ ฟัน วิธ ยัวร์ นู ทอยส์"
+    }
+  ]
+}

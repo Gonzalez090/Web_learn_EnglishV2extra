@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "072-helping-others",
+  "characters": [
+    "mom-emma",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Your old toys are in this box. You don't play with them now. What do you want to do?",
+      "thai": "ของเล่นเก่าของลูกอยู่ในกล่องนี้ ตอนนี้ลูกไม่เล่นแล้ว ลูกอยากทำอะไรกับมันจ๊ะ",
+      "thaiPhonetic": "ยัวร์ โอลด์ ทอยส์ อาร์ อิน ดิส บากซ์ ยู โดนท์ เพลย์ วิธ เด็ม นาว วัท ดู ยู วานท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Could you help me donate these old toys?",
+      "thai": "ช่วยฉันบริจาคของเล่นเก่าพวกนี้หน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-เฮลพ์-มี-โด-เนท-ดีส-โอลด์-ทอยส์",
+      "acceptedAnswers": [
+        "let's donate the old toys",
+        "i want to donate these toys",
+        "can you help me donate them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Let's take the box on the bus. Oh my, these steps are so high!",
+      "thai": "เอากล่องขึ้นรถเมล์กัน ตายแล้ว บันไดสูงจัง",
+      "thaiPhonetic": "เล็ทส์ เทค เดอะ บากซ์ อาน เดอะ บัส โอ มาย ดีส สเต็พส์ อาร์ โซ ไฮ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Could you hold the handrail, Grandma?",
+      "thai": "คุณยายช่วยจับราวไว้ด้วยได้ไหมคะ",
+      "thaiPhonetic": "คูด-ยู-โฮลด์-เดอะ-แฮนด์-เรล-แกรน-ม่า",
+      "acceptedAnswers": [
+        "grandma please hold the handrail",
+        "hold the handrail grandma",
+        "please hold the handrail"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The bus is full. An old man is standing next to you, and you are in the special blue seat. What do you say?",
+      "thai": "รถเมล์คนเต็ม มีคุณตาคนหนึ่งยืนอยู่ข้างลูก และลูกนั่งที่นั่งสีฟ้าพิเศษอยู่ ลูกจะพูดว่าอะไร",
+      "thaiPhonetic": "เดอะ บัส อิซ ฟูล แอน โอลด์ แมน อิซ สแตน-ดิ้ง เน็กซ์ ทู ยู แอนด์ ยู อาร์ อิน เดอะ สเปช-เชิ่ล บลู ซีท วัท ดู ยู เซย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Excuse me, would you like this priority seat?",
+      "thai": "ขอโทษครับ คุณอยากนั่งที่นั่งสำรองนี้ไหมครับ",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-วูด-ยู-ไลค์-ดิส-ไพร-ออ-ริ-ตี้-ซีท",
+      "acceptedAnswers": [
+        "would you like this priority seat",
+        "please take this priority seat",
+        "do you want this priority seat",
+        "would you like my seat",
+        "please sit here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Look, that lady's dog wears a special harness. It helps her walk. What do you want to ask her?",
+      "thai": "ดูสิ หมาของคุณผู้หญิงคนนั้นใส่สายรัดตัวพิเศษ มันช่วยพาเธอเดิน หลานอยากถามเธอว่าอะไร",
+      "thaiPhonetic": "ลุค แดท เล-ดี้ส์ ด็อก แวร์ส อะ สเปช-เชิ่ล ฮาร์-เนิส อิท เฮลพ์ส เฮอร์ วอล์ค วัท ดู ยู วานท์ ทู แอสก์ เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "May I pet your guide dog, please?",
+      "thai": "ขอลูบสุนัขนำทางของคุณได้ไหมคะ",
+      "thaiPhonetic": "เม-ไอ-เพ็ท-ยัวร์-ไกด์-ด็อก-พลีส",
+      "acceptedAnswers": [
+        "can i pet your guide dog",
+        "may i pet your guide dog",
+        "can i touch your guide dog"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "She said, \"Not now, he's working.\" That's OK. You asked very politely!",
+      "thai": "เธอบอกว่า \"ตอนนี้ยังไม่ได้นะ เขากำลังทำงานอยู่\" ไม่เป็นไรจ้ะ ลูกถามสุภาพมากเลย",
+      "thaiPhonetic": "ชี เซด นาท นาว ฮีส์ เวิร์-คิ่ง แดทส์ โอ-เค ยู แอสก์ท เว-รี่ เพอะ-ไลท์-ลี่"
+    }
+  ]
+}

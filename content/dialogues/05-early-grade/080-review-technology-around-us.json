@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "080-review-technology-around-us",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's take photos for our future technology poster. Oh, why isn't your camera working?",
+      "thai": "มาถ่ายรูปทำโปสเตอร์เทคโนโลยีแห่งอนาคตกัน อ้าว ทำไมกล้องของหนูใช้ไม่ได้ล่ะ",
+      "thaiPhonetic": "เล็ทส์ เทค โฟ-โต้ส์ ฟอร์ อาวร์ ฟิว-เช่อร์ เทค-นา-เลอะ-จี้ โพส-เต้อร์ โอ วาย อิซ-เซินท์ ยัวร์ แคม-เมอ-ร่า เวิร์-คิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The memory card is full, so I can't take photos.",
+      "thai": "เมมโมรีการ์ดเต็ม ฉันเลยถ่ายรูปไม่ได้",
+      "thaiPhonetic": "เดอะ-เม็ม-เมอ-รี่-คาร์ด-อิซ-ฟูล-โซ-ไอ-แคนท์-เทค-โฟ-โต้ส์",
+      "acceptedAnswers": [
+        "the memory card is full",
+        "my memory card is full",
+        "because the memory card is full"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Look at this thing in space. It goes around the Earth. What does it do?",
+      "thai": "ดูของในอวกาศชิ้นนี้สิ มันโคจรรอบโลก มันทำอะไร",
+      "thaiPhonetic": "ลุค แอท ดิส ธิง อิน สเปซ อิท โกส์ อะ-ราวนด์ ดิ เอิร์ธ วัท ดัส อิท ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The satellite sends pictures of the clouds to Earth.",
+      "thai": "ดาวเทียมส่งภาพเมฆกลับมายังโลก",
+      "thaiPhonetic": "เดอะ-แซ-เทิ่ล-ไลท์-เซนด์ส-พิค-เช่อร์ส-อัฟ-เดอะ-คลาวด์ส-ทู-เอิร์ธ",
+      "acceptedAnswers": [
+        "it is a satellite",
+        "the satellite sends pictures",
+        "a satellite sends pictures of the clouds",
+        "a satellite",
+        "it sends pictures of the clouds"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "On this screen, which little picture is the biggest one?",
+      "thai": "บนจอนี้ รูปเล็กๆ อันไหนใหญ่ที่สุดจ๊ะ",
+      "thaiPhonetic": "อาน ดิส สกรีน วิช ลิ-เดิ้ล พิค-เช่อร์ อิซ เดอะ บิ๊ก-เกสท์ วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The game icon is bigger than the other icons.",
+      "thai": "ไอคอนเกมใหญ่กว่าไอคอนอื่นๆ",
+      "thaiPhonetic": "เดอะ-เกม-ไอ-คาน-อิซ-บิ๊ก-เก้อร์-แดน-ดิ-อัด-เธ่อร์-ไอ-คานส์",
+      "acceptedAnswers": [
+        "the game icon",
+        "the game icon is the biggest",
+        "the game icon is bigger"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "You have new little things in your ears. Why do you like them?",
+      "thai": "เธอมีของชิ้นเล็กใหม่ใส่ในหู ทำไมเธอชอบมัน",
+      "thaiPhonetic": "ยู แฮฟ นู ลิ-เดิ้ล ธิงส์ อิน ยัวร์ เอียร์ส วาย ดู ยู ไลค์ เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "These earbuds are smaller than my old headphones.",
+      "thai": "หูฟังคู่นี้เล็กกว่าหูฟังอันเก่าของฉัน",
+      "thaiPhonetic": "ดีส-เอียร์-บัดส์-อาร์-สมอล-เล่อร์-แดน-มาย-โอลด์-เฮด-โฟนส์",
+      "acceptedAnswers": [
+        "these earbuds are small",
+        "the earbuds are smaller",
+        "my new earbuds are smaller",
+        "they are smaller than my old headphones",
+        "because they are smaller",
+        "they are smaller"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Wonderful work, everyone! Let's put our poster on the wall.",
+      "thai": "ทุกคนทำได้ยอดเยี่ยมจ้ะ เอาโปสเตอร์ไปติดผนังกันเถอะ",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล เวิร์ค เอฟ-วรี-วัน เล็ทส์ พุท อาวร์ โพส-เต้อร์ อาน เดอะ วอลล์"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "stage": 5,
+  "lesson": "062-in-the-forest",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to our forest walk, class! Look at these green plants under the big trees. Why do they grow so well here?",
+      "thai": "ยินดีต้อนรับสู่การเดินชมป่าจ้ะนักเรียน ดูต้นไม้สีเขียวใต้ต้นไม้ใหญ่พวกนี้สิ ทำไมมันขึ้นดีที่นี่จ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟอ-เร็สท์ วอล์ค แคลส ลุค แอท ดีส กรีน แพลนท์ส อัน-เด้อร์ เดอะ บิ๊ก ทรีส์ วาย ดู เดย์ โกรว์ โซ เวล เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Ferns grow well here because it is shady.",
+      "thai": "เฟิร์นขึ้นดีที่นี่เพราะมีร่มเงา",
+      "thaiPhonetic": "เฟิร์นส์-โกรว์-เวล-เฮียร์-บี-คอส-อิท-อิซ-เช-ดี้",
+      "acceptedAnswers": [
+        "ferns like the shade",
+        "the ferns grow well because it is shady",
+        "ferns grow well in the shade",
+        "because it is shady",
+        "because it's shady"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "What's that brown thing in your hand? Why did you pick it up?",
+      "thai": "ของสีน้ำตาลในมือเธอคืออะไร ทำไมเธอเก็บมันขึ้นมา",
+      "thaiPhonetic": "วัทส์ แดท บราวน์ ธิง อิน ยัวร์ แฮนด์ วาย ดิด ยู พิค อิท อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I picked up a pine cone because it smelled nice.",
+      "thai": "ฉันเก็บลูกสนขึ้นมาเพราะมันหอม",
+      "thaiPhonetic": "ไอ-พิคท์-อัพ-อะ-ไพน์-โคน-บี-คอส-อิท-สเมลด์-ไนซ์",
+      "acceptedAnswers": [
+        "a pine cone",
+        "it's a pine cone",
+        "because the pine cone smelled nice",
+        "because it smelled nice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Tap, tap, tap! Did you hear that? What was it?",
+      "thai": "ก๊อก ก๊อก ก๊อก ได้ยินไหมจ๊ะ นั่นเสียงอะไร",
+      "thaiPhonetic": "แทพ แทพ แทพ ดิด ยู เฮียร์ แดท วัท วัซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I looked up when I heard the woodpecker.",
+      "thai": "ฉันมองขึ้นไปตอนได้ยินเสียงนกหัวขวาน",
+      "thaiPhonetic": "ไอ-ลุคท์-อัพ-เว็น-ไอ-เฮิร์ด-เดอะ-วูด-เพ็ค-เก้อร์",
+      "acceptedAnswers": [
+        "a woodpecker",
+        "it was a woodpecker",
+        "i looked up at the woodpecker",
+        "woodpecker",
+        "i looked up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "These flowers are so pretty. Let's pick some for Ms. Anna!",
+      "thai": "ดอกไม้พวกนี้สวยจัง เด็ดไปให้ครูแอนนาสักหน่อยกันเถอะ",
+      "thaiPhonetic": "ดีส ฟลาว-เวอร์ส อาร์ โซ พริ-ดี้ เล็ทส์ พิค ซัม ฟอร์ มิซ แอน-นา"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We leave the wildflowers because bees need them.",
+      "thai": "เราไม่เด็ดดอกไม้ป่าเพราะผึ้งต้องใช้มัน",
+      "thaiPhonetic": "วี-ลีฟ-เดอะ-ไวลด์-ฟลาว-เวอร์ส-บี-คอส-บีส์-นีด-เด็ม",
+      "acceptedAnswers": [
+        "bees need the wildflowers",
+        "we leave the wildflowers for the bees",
+        "the wildflowers are for the bees",
+        "because bees need them",
+        "bees need them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Well done! The forest is a home for many animals, so we must take care of it.",
+      "thai": "เก่งมากจ้ะ ป่าเป็นบ้านของสัตว์หลายชนิด เราจึงต้องช่วยกันดูแลรักษา",
+      "thaiPhonetic": "เวล ดัน เดอะ ฟอ-เร็สท์ อิซ อะ โฮม ฟอร์ เม-นี่ แอ-นิ-เมิ่ลส์ โซ วี มัสท์ เทค แคร์ อัฟ อิท"
+    }
+  ]
+}
