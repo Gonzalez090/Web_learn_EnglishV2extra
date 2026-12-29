@@ -1,0 +1,13 @@
+{
+  "slug": "020-review-plans-and-weather",
+  "stage": 5,
+  "number": 20,
+  "kind": "review",
+  "title": {"th": "ทบทวน: แผนการและสภาพอากาศ", "en": "Review: plans and weather"},
+  "situation": {"th": "ทบทวนคำจากบท 16–19 ตอนทำปฏิทินแผนของเดือนหน้าติดผนังห้อง", "en": "Review words from lessons 16–19 while making a wall calendar of next month's plans."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["thunderstorm", "tornado", "hurricane", "heatwave", "flood", "humid", "monsoon", "weather-map", "drought", "blizzard", "flippers", "beach-hut", "coral", "sea-urchin", "jet-ski", "banana-boat", "beach-chair", "bodyboard", "boardwalk", "swim-cap", "party", "banner", "party-hat", "pinata", "goodie-bag", "magician", "clown", "bounce-house", "musical-chairs", "face-paint", "sports-day", "haircut", "swimming-lesson", "recital", "tournament", "planner", "audition", "science-fair", "bake-sale", "fun-run"],
+  "reviewOf": ["016-weather-report", "017-beach-plans", "018-planning-a-party", "019-next-week-plans"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "fill-in-the-blank", "sentence-order", "sound-memory", "tap-the-picture", "say-it"]
+}

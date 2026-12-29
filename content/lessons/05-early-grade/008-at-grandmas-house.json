@@ -1,0 +1,28 @@
+{
+  "slug": "008-at-grandmas-house",
+  "stage": 5,
+  "number": 8,
+  "kind": "lesson",
+  "title": {"th": "บ้านคุณยาย", "en": "At Grandma's house"},
+  "situation": {"th": "สุดสัปดาห์ที่แล้วลิลลี่กับลูกพี่ลูกน้องค้างบ้านคุณยาย เล่นที่สนามหลังบ้าน กินบาร์บีคิว นอนเปลญวน และดูอัลบั้มรูปเก่า", "en": "Last weekend Lily and her cousin stayed at Grandma's house, played in the backyard, ate barbecue, rested in the hammock and looked at an old photo album."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["cousin", "twins", "family-tree", "photo-album", "barbecue", "hammock", "porch", "backyard", "rocking-chair", "quilt"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "mini-role-play", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "สุดสัปดาห์ที่บ้านคุณยาย", "en": "A Weekend at Grandma's"},
+    "sentences": [
+      {"en": "Last weekend, Lily and her cousin stayed at Grandma's house.", "th": "สุดสัปดาห์ที่แล้ว ลิลลี่กับลูกพี่ลูกน้องไปค้างที่บ้านคุณยาย", "thaiPhonetic": "แลสท์ วีค-เอ็นด์ ลิล-ลี่ แอนด์ เฮอร์ คัซ-เซิ่น สเตย์ด์ แอท แกรน-ม่าส์ เฮาส์"},
+      {"en": "They played tag in the backyard all morning.", "th": "พวกเขาเล่นไล่จับที่สนามหลังบ้านทั้งเช้า", "thaiPhonetic": "เดย์ เพลย์ด์ แท็ก อิน เดอะ แบ็ค-ยาร์ด ออล มอร์-นิ่ง"},
+      {"en": "At noon, Grandpa cooked chicken on the barbecue.", "th": "ตอนเที่ยง คุณตาย่างไก่บนเตาบาร์บีคิว", "thaiPhonetic": "แอท นูน แกรน-ป้า คุกท์ ชิก-เค่น อาน เดอะ บาร์-บิ-คิว"},
+      {"en": "After lunch, Lily relaxed in the hammock.", "th": "หลังอาหารกลางวัน ลิลลี่นอนพักบนเปลญวน", "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ลิล-ลี่ รี-แล็กซ์ท์ อิน เดอะ แฮม-เมิค"},
+      {"en": "In the evening, Grandma opened her photo album on the porch.", "th": "ตอนเย็น คุณยายเปิดอัลบั้มรูปที่ระเบียงหน้าบ้าน", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง แกรน-ม่า โอ-เพิ่นด์ เฮอร์ โฟ-โต้ แอล-เบิ่ม อาน เดอะ พอร์ช"},
+      {"en": "She showed them old photos of Mom as a little girl.", "th": "คุณยายให้ดูรูปเก่าๆ ของแม่ตอนเป็นเด็กผู้หญิงตัวเล็กๆ", "thaiPhonetic": "ชี โชว์ด์ เด็ม โอลด์ โฟ-โต้ส์ อัฟ มาม แอซ อะ ลิ-เดิ้ล เกิร์ล"}
+    ],
+    "questions": [
+      {"word": "backyard", "question": {"th": "ลิลลี่กับลูกพี่ลูกน้องเล่นไล่จับที่ไหน", "en": "Where did Lily and her cousin play tag?"}, "options": ["In the backyard", "On the porch", "In the kitchen"], "answer": 0, "evidence": 1},
+      {"word": "barbecue", "question": {"th": "คุณตาย่างอะไรบนเตาบาร์บีคิว", "en": "What did Grandpa cook on the barbecue?"}, "options": ["Fish", "Chicken", "Sausages"], "answer": 1, "evidence": 2},
+      {"word": "photo-album", "question": {"th": "คุณยายเปิดอะไรที่ระเบียงหน้าบ้าน", "en": "What did Grandma open on the porch?"}, "options": ["A cookie box", "A quilt", "Her photo album"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

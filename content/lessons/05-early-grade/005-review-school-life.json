@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-school-life",
+  "stage": 5,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ชีวิตในโรงเรียนประถม", "en": "Review: life at primary school"},
+  "situation": {"th": "ทบทวนคำจากบท 1–4 ตอนเล่าเรื่องโรงเรียนให้ญาติๆ ฟังในงานเลี้ยงวันหยุด", "en": "Review words from lessons 1–4 while telling relatives about school at a holiday dinner."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["pen", "textbook", "dictionary", "binder", "sticky-note", "name-tag", "chalkboard", "projector", "printer", "bulletin-board", "teach", "study", "solve", "underline", "memorize", "pronounce", "subtract", "multiply", "giggle", "frown", "auditorium", "science-lab", "music-room", "art-room", "nurses-office", "soccer-field", "bleachers", "teachers-lounge", "parking-lot", "bike-rack", "club", "chess", "choir", "karate", "badminton", "ping-pong", "checkers", "magic-trick", "cartwheel", "board-game"],
+  "reviewOf": ["001-my-school-things", "002-busy-in-class", "003-around-the-school", "004-after-school-clubs"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "fill-in-the-blank", "sentence-order", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

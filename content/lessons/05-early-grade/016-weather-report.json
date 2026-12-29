@@ -1,0 +1,28 @@
+{
+  "slug": "016-weather-report",
+  "stage": 5,
+  "number": 16,
+  "kind": "lesson",
+  "title": {"th": "ข่าวพยากรณ์อากาศ", "en": "The weather report"},
+  "situation": {"th": "แม็กซ์กับพ่อดูแผนที่อากาศทางทีวี พรุ่งนี้อากาศจะร้อนชื้น มีพายุฝนฟ้าคะนอง มรสุมกำลังจะมา และบางเมืองจะน้ำท่วม", "en": "Max and Dad look at the weather map on TV: tomorrow will be hot and humid with a thunderstorm, the monsoon is coming, and some towns will flood."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["thunderstorm", "tornado", "hurricane", "heatwave", "flood", "humid", "monsoon", "weather-map", "drought", "blizzard"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "fill-in-the-blank", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "อากาศวันพรุ่งนี้", "en": "Tomorrow's Weather"},
+    "sentences": [
+      {"en": "Max and Dad look at the weather map on TV.", "th": "แม็กซ์กับพ่อดูแผนที่อากาศทางทีวี", "thaiPhonetic": "แม็กซ์ แอนด์ แดด ลุค แอท เดอะ เว็ด-เธ่อร์ แม็พ อาน ที-วี"},
+      {"en": "Tomorrow morning will be hot and humid.", "th": "พรุ่งนี้เช้าอากาศจะร้อนและชื้น", "thaiPhonetic": "ทู-มา-โร่ว มอร์-นิ่ง วิล บี ฮาท แอนด์ ฮิว-มิด"},
+      {"en": "There will be a big thunderstorm in the afternoon.", "th": "ตอนบ่ายจะมีพายุฝนฟ้าคะนองลูกใหญ่", "thaiPhonetic": "แดร์ วิล บี อะ บิ๊ก ธัน-เด้อร์-สตอร์ม อิน ดิ แอฟ-เท่อร์-นูน"},
+      {"en": "The monsoon is going to start next week.", "th": "มรสุมกำลังจะเริ่มสัปดาห์หน้า", "thaiPhonetic": "เดอะ มาน-ซูน อิซ โก-อิ้ง ทู สตาร์ท เน็กซ์ วีค"},
+      {"en": "Some towns near the river will have a flood.", "th": "บางเมืองที่อยู่ใกล้แม่น้ำจะเกิดน้ำท่วม", "thaiPhonetic": "ซัม ทาวน์ซ เนียร์ เดอะ ริฟ-เว่อร์ วิล แฮฟ อะ ฟลัด"},
+      {"en": "So Max is going to take his umbrella to school.", "th": "แม็กซ์จึงจะเอาร่มไปโรงเรียน", "thaiPhonetic": "โซ แม็กซ์ อิซ โก-อิ้ง ทู เทค ฮิส อัม-เบรล-ล่า ทู สคูล"}
+    ],
+    "questions": [
+      {"word": "humid", "question": {"th": "พรุ่งนี้เช้าอากาศจะเป็นอย่างไร", "en": "What will tomorrow morning be like?"}, "options": ["Cold and windy", "Hot and humid", "Snowy"], "answer": 1, "evidence": 1},
+      {"word": "thunderstorm", "question": {"th": "พายุฝนฟ้าคะนองจะมาตอนไหน", "en": "When will the thunderstorm come?"}, "options": ["In the afternoon", "In the morning", "At midnight"], "answer": 0, "evidence": 2},
+      {"word": "monsoon", "question": {"th": "มรสุมจะเริ่มเมื่อไร", "en": "When is the monsoon going to start?"}, "options": ["Tomorrow", "Next year", "Next week"], "answer": 2, "evidence": 3}
+    ]
+  }
+}

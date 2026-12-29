@@ -1,0 +1,28 @@
+{
+  "slug": "018-planning-a-party",
+  "stage": 5,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "วางแผนงานวันเกิด", "en": "Planning a party"},
+  "situation": {"th": "แม็กซ์จะจัดงานวันเกิด พ่อจะแขวนป้ายผ้า มีนักมายากล บ้านลม เล่นเก้าอี้ดนตรี และมีถุงของขวัญให้เพื่อนทุกคน", "en": "Max is going to have a birthday party with a banner, a magician, a bounce house, musical chairs and a goodie bag for every friend."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["party", "banner", "party-hat", "pinata", "goodie-bag", "magician", "clown", "bounce-house", "musical-chairs", "face-paint"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "mini-role-play", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "งานวันเกิดของแม็กซ์", "en": "Max's Birthday Party"},
+    "sentences": [
+      {"en": "Max is going to have a birthday party on Sunday.", "th": "แม็กซ์จะจัดงานวันเกิดในวันอาทิตย์", "thaiPhonetic": "แม็กซ์ อิซ โก-อิ้ง ทู แฮฟ อะ เบิร์ธ-เดย์ พาร์-ตี้ อาน ซัน-เดย์"},
+      {"en": "Dad will hang a long banner over the door.", "th": "พ่อจะแขวนป้ายผ้ายาวๆ เหนือประตู", "thaiPhonetic": "แดด วิล แฮง อะ ลอง แบน-เน่อร์ โอ-เว่อร์ เดอะ ดอร์"},
+      {"en": "A magician is going to make a coin disappear.", "th": "นักมายากลจะเสกเหรียญให้หายไป", "thaiPhonetic": "อะ เมอะ-จิ-เชิ่น อิซ โก-อิ้ง ทู เมค อะ คอยน์ ดิส-อะ-เพียร์"},
+      {"en": "The children will jump in a big bounce house.", "th": "เด็กๆ จะกระโดดเล่นในบ้านลมหลังใหญ่", "thaiPhonetic": "เดอะ ชิล-เดร็น วิล จัมพ์ อิน อะ บิ๊ก บาวน์ซ์ เฮาส์"},
+      {"en": "After the cake, they are going to play musical chairs.", "th": "หลังกินเค้ก พวกเขาจะเล่นเก้าอี้ดนตรี", "thaiPhonetic": "แอฟ-เท่อร์ เดอะ เค้ก เดย์ อาร์ โก-อิ้ง ทู เพลย์ มิว-ซิ-เคิ่ล แชร์ส"},
+      {"en": "Mom will put stickers in every goodie bag.", "th": "แม่จะใส่สติกเกอร์ไว้ในถุงของขวัญทุกถุง", "thaiPhonetic": "มาม วิล พุท สติ-เก้อร์ส อิน เอฟ-วรี กู-ดี้ แบ็ก"}
+    ],
+    "questions": [
+      {"word": "banner", "question": {"th": "พ่อจะแขวนอะไรเหนือประตู", "en": "What will Dad hang over the door?"}, "options": ["Some balloons", "A long banner", "A pinata"], "answer": 1, "evidence": 1},
+      {"word": "magician", "question": {"th": "นักมายากลจะทำอะไร", "en": "What is the magician going to do?"}, "options": ["Make balloon animals", "Paint faces", "Make a coin disappear"], "answer": 2, "evidence": 2},
+      {"word": "musical-chairs", "question": {"th": "หลังกินเค้กพวกเขาจะเล่นอะไร", "en": "What will they play after the cake?"}, "options": ["Musical chairs", "Hide-and-seek", "Board games"], "answer": 0, "evidence": 4}
+    ]
+  }
+}

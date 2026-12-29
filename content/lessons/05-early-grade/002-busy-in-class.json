@@ -1,0 +1,28 @@
+{
+  "slug": "002-busy-in-class",
+  "stage": 5,
+  "number": 2,
+  "kind": "lesson",
+  "title": {"th": "ห้องเรียนแสนวุ่น", "en": "Busy in class"},
+  "situation": {"th": "ในคาบคณิต ลิลลี่แก้โจทย์ลบเลข โนอาห์คูณเลขจนขมวดคิ้ว แล้วทุกคนก็หัวเราะคิกคักกับท่าเต้นตลกของครู", "en": "In math class, Lily solves a subtraction problem, Noah frowns as he multiplies, and everyone giggles at the teacher's funny dance."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["teach", "study", "solve", "underline", "memorize", "pronounce", "subtract", "multiply", "giggle", "frown"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "คาบคณิตแสนวุ่น", "en": "A Busy Math Class"},
+    "sentences": [
+      {"en": "Ms. Anna teaches math to Lily's class on Monday.", "th": "ครูแอนนาสอนคณิตศาสตร์ห้องของลิลลี่ในวันจันทร์", "thaiPhonetic": "มิซ แอน-นา ที-ชิซ แมธ ทู ลิล-ลี่ส์ แคลส อาน มัน-เดย์"},
+      {"en": "First, Lily solves a problem on the board.", "th": "อย่างแรก ลิลลี่แก้โจทย์บนกระดาน", "thaiPhonetic": "เฟิร์สท์ ลิล-ลี่ ซาลฟ์ซ อะ พรา-เบลิ่ม อาน เดอะ บอร์ด"},
+      {"en": "She subtracts four from nine and gets five.", "th": "เธอเอาเก้าลบสี่ได้ห้า", "thaiPhonetic": "ชี เซิบ-แทร็คท์ส ฟอร์ ฟรัม ไนน์ แอนด์ เก็ทส์ ไฟว์"},
+      {"en": "Then Ms. Anna asks Noah to multiply two by five.", "th": "จากนั้นครูแอนนาให้โนอาห์เอาสองคูณห้า", "thaiPhonetic": "เด็น มิซ แอน-นา แอสก์ส โน-อาห์ ทู มัล-ทิ-ไพล ทู บาย ไฟว์"},
+      {"en": "Noah frowns, but he finds the answer.", "th": "โนอาห์ขมวดคิ้ว แต่เขาก็หาคำตอบเจอ", "thaiPhonetic": "โน-อาห์ ฟราวน์ซ บัท ฮี ไฟนด์ส ดิ แอน-เซ่อร์"},
+      {"en": "Everyone giggles when Ms. Anna does a funny dance.", "th": "ทุกคนหัวเราะคิกคักตอนครูแอนนาเต้นท่าตลก", "thaiPhonetic": "เอฟ-วรี-วัน กิก-เกิ้ลส์ เว็น มิซ แอน-นา ดัส อะ ฟัน-นี่ แดนซ์"}
+    ],
+    "questions": [
+      {"word": "subtract", "question": {"th": "ลิลลี่เอาเก้าลบด้วยเลขอะไร", "en": "What does Lily subtract from nine?"}, "options": ["Two", "Four", "Six"], "answer": 1, "evidence": 2},
+      {"word": "multiply", "question": {"th": "ครูแอนนาให้โนอาห์ทำอะไร", "en": "What does Ms. Anna ask Noah to do?"}, "options": ["Multiply two by five", "Read a poem", "Draw a circle"], "answer": 0, "evidence": 3},
+      {"word": "giggle", "question": {"th": "ทำไมทุกคนหัวเราะคิกคัก", "en": "Why does everyone giggle?"}, "options": ["Noah finds the answer", "Ms. Anna does a funny dance", "Lily drops her pen"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

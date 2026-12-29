@@ -1,0 +1,28 @@
+{
+  "slug": "019-next-week-plans",
+  "stage": 5,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "แผนสัปดาห์หน้า", "en": "Plans for next week"},
+  "situation": {"th": "ลิลลี่เขียนแผนลงสมุดวางแผน วันจันทร์ตัดผม วันอังคารเรียนว่ายน้ำ วันพุธไปออดิชั่น วันพฤหัสฯ มีงานขายขนม และวันศุกร์เป็นวันกีฬาสี", "en": "Lily writes her plans in her planner: a haircut on Monday, a swimming lesson on Tuesday, an audition on Wednesday, the bake sale on Thursday and sports day on Friday."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["sports-day", "haircut", "swimming-lesson", "recital", "tournament", "planner", "audition", "science-fair", "bake-sale", "fun-run"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "แผนสัปดาห์หน้าของลิลลี่", "en": "Lily's Plans for Next Week"},
+    "sentences": [
+      {"en": "Lily writes her plans for next week in her planner.", "th": "ลิลลี่เขียนแผนของสัปดาห์หน้าลงในสมุดวางแผน", "thaiPhonetic": "ลิล-ลี่ ไรท์ส เฮอร์ แพลนส์ ฟอร์ เน็กซ์ วีค อิน เฮอร์ แพลน-เน่อร์"},
+      {"en": "On Monday, she is going to get a short haircut.", "th": "วันจันทร์ เธอจะไปตัดผมสั้น", "thaiPhonetic": "อาน มัน-เดย์ ชี อิซ โก-อิ้ง ทู เก็ท อะ ชอร์ท แฮร์-คัท"},
+      {"en": "On Tuesday, she will have her first swimming lesson.", "th": "วันอังคาร เธอจะได้เรียนว่ายน้ำครั้งแรก", "thaiPhonetic": "อาน ทิวส์-เดย์ ชี วิล แฮฟ เฮอร์ เฟิร์สท์ สวิม-มิ่ง เล็ส-เซิ่น"},
+      {"en": "On Wednesday, she is going to sing at the school play audition.", "th": "วันพุธ เธอจะไปร้องเพลงในการคัดตัวละครของโรงเรียน", "thaiPhonetic": "อาน เว้นส์-เดย์ ชี อิซ โก-อิ้ง ทู ซิง แอท เดอะ สคูล เพลย์ ออ-ดิ-เชิ่น"},
+      {"en": "On Thursday, Mom will bake brownies for the bake sale.", "th": "วันพฤหัสบดี แม่จะอบบราวนี่ไปขายในงานขายขนมอบ", "thaiPhonetic": "อาน เธิร์ส-เดย์ มาม วิล เบค บราว-นี่ส์ ฟอร์ เดอะ เบค เซล"},
+      {"en": "On Friday, the school will have sports day.", "th": "วันศุกร์ โรงเรียนจะจัดวันกีฬาสี", "thaiPhonetic": "อาน ฟราย-เดย์ เดอะ สคูล วิล แฮฟ สปอร์ทส์ เดย์"}
+    ],
+    "questions": [
+      {"word": "haircut", "question": {"th": "ลิลลี่จะไปตัดผมวันไหน", "en": "When is Lily going to get a haircut?"}, "options": ["On Tuesday", "On Monday", "On Friday"], "answer": 1, "evidence": 1},
+      {"word": "audition", "question": {"th": "ลิลลี่จะทำอะไรในการคัดตัว", "en": "What is Lily going to do at the audition?"}, "options": ["Dance", "Play the violin", "Sing"], "answer": 2, "evidence": 3},
+      {"word": "bake-sale", "question": {"th": "แม่จะอบอะไรไปงานขายขนม", "en": "What will Mom bake for the bake sale?"}, "options": ["Brownies", "Cookies", "A cake"], "answer": 0, "evidence": 4}
+    ]
+  }
+}

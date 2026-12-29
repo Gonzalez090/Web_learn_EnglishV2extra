@@ -1,0 +1,28 @@
+{
+  "slug": "014-road-trip-home",
+  "stage": 5,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "ขับรถกลับบ้าน", "en": "The drive home"},
+  "situation": {"th": "ขากลับบ้าน ครอบครัวลิลลี่เจอรถติด ลิลลี่เมารถ แวะจุดพักรถ ยางแบน แล้วลิลลี่ก็เขียนเล่าทุกอย่างในไดอารี่", "en": "On the drive home, Lily's family sat in a traffic jam, Lily felt carsick, they stopped at a rest stop, got a flat tire, and Lily wrote it all in her diary."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["road-trip", "traffic-jam", "toll-booth", "rest-stop", "road-sign", "carsick", "neck-pillow", "diary", "selfie", "flat-tire"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ทางกลับบ้านแสนไกล", "en": "The Long Drive Home"},
+    "sentences": [
+      {"en": "After the holiday, Lily's family drove home.", "th": "หลังวันหยุด ครอบครัวของลิลลี่ขับรถกลับบ้าน", "thaiPhonetic": "แอฟ-เท่อร์ เดอะ ฮาล-ลิ-เดย์ ลิล-ลี่ส์ แฟม-มะ-ลี่ โดรฟ โฮม"},
+      {"en": "They sat in a long traffic jam for two hours.", "th": "พวกเขาเจอรถติดยาวเหยียดอยู่สองชั่วโมง", "thaiPhonetic": "เดย์ แซท อิน อะ ลอง แทร็ฟ-ฟิค แจม ฟอร์ ทู อาว-เวอร์ส"},
+      {"en": "Lily felt carsick, so Mom opened the window.", "th": "ลิลลี่รู้สึกเมารถ แม่จึงเปิดหน้าต่าง", "thaiPhonetic": "ลิล-ลี่ เฟลท์ คาร์-ซิค โซ มาม โอ-เพิ่นด์ เดอะ วิน-โดว์"},
+      {"en": "They ate noodles at a busy rest stop.", "th": "พวกเขากินก๋วยเตี๋ยวที่จุดพักรถที่คนเยอะ", "thaiPhonetic": "เดย์ เอท นู-เดิ้ลส์ แอท อะ บิ-ซี่ เรสท์ สตาพ"},
+      {"en": "Then the car got a flat tire, and Dad changed it.", "th": "แล้วรถก็ยางแบน พ่อจึงเปลี่ยนยาง", "thaiPhonetic": "เด็น เดอะ คาร์ กาท อะ แฟลท ไท-เอ้อร์ แอนด์ แดด เชนจ์ด์ อิท"},
+      {"en": "At home, Lily wrote about the trip in her diary.", "th": "พอถึงบ้าน ลิลลี่เขียนเรื่องการเดินทางลงในไดอารี่", "thaiPhonetic": "แอท โฮม ลิล-ลี่ โรท อะ-เบาท์ เดอะ ทริป อิน เฮอร์ ได-อะ-รี่"}
+    ],
+    "questions": [
+      {"word": "traffic-jam", "question": {"th": "รถติดอยู่นานเท่าไร", "en": "How long did they sit in the traffic jam?"}, "options": ["Ten minutes", "All day", "Two hours"], "answer": 2, "evidence": 1},
+      {"word": "carsick", "question": {"th": "แม่ทำอะไรตอนลิลลี่เมารถ", "en": "What did Mom do when Lily felt carsick?"}, "options": ["She opened the window", "She stopped the car", "She gave Lily some candy"], "answer": 0, "evidence": 2},
+      {"word": "flat-tire", "question": {"th": "ใครเปลี่ยนยางที่แบน", "en": "Who changed the flat tire?"}, "options": ["Mom", "Dad", "Lily"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

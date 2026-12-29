@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-weekend-fun",
+  "stage": 5,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วันหยุดสุดสนุก", "en": "Review: weekend fun"},
+  "situation": {"th": "ทบทวนคำจากบท 6–9 ตอนเขียนเล่าเรื่องวันหยุดลงสมุดภาพสะสมของห้องเรียน", "en": "Review words from lessons 6–9 while writing about the weekend in the class scrapbook."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["iron", "mow", "repair", "knit", "organize", "toolbox", "screwdriver", "wrench", "lawn", "needle", "bowling-alley", "mini-golf", "arcade", "water-park", "circus", "bumper-cars", "go-kart", "kayak", "ice-rink", "planetarium", "cousin", "twins", "family-tree", "photo-album", "barbecue", "hammock", "porch", "backyard", "rocking-chair", "quilt", "video-game", "cartoon", "pillow-fight", "karaoke", "craft", "scrapbook", "comic-book", "magazine", "dominoes", "cookie-cutter"],
+  "reviewOf": ["006-helping-at-home", "007-fun-places", "008-at-grandmas-house", "009-rainy-day-fun"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "fill-in-the-blank", "sentence-order", "say-it"]
+}

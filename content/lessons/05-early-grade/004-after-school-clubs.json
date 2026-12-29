@@ -1,0 +1,28 @@
+{
+  "slug": "004-after-school-clubs",
+  "stage": 5,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "ชมรมหลังเลิกเรียน", "en": "After-school clubs"},
+  "situation": {"th": "ลิลลี่ไปชมรมทุกวันหลังเลิกเรียน ร้องประสานเสียง ตีแบดมินตัน ฝึกคาราเต้ ฝึกมายากล และเล่นหมากรุกกับคุณตา", "en": "Lily goes to a club every day after school: she sings in the choir, plays badminton, practices karate, learns a magic trick and plays chess with Grandpa."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["club", "chess", "choir", "karate", "badminton", "ping-pong", "checkers", "magic-trick", "cartwheel", "board-game"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ชมรมหลังเลิกเรียนของลิลลี่", "en": "Lily's After-School Clubs"},
+    "sentences": [
+      {"en": "Lily goes to a different club every day after school.", "th": "ลิลลี่ไปชมรมที่ต่างกันทุกวันหลังเลิกเรียน", "thaiPhonetic": "ลิล-ลี่ โกส์ ทู อะ ดิฟ-เฟอ-เร้นท์ คลับ เอฟ-วรี เดย์ แอฟ-เท่อร์ สคูล"},
+      {"en": "On Monday, she sings in the school choir.", "th": "วันจันทร์ เธอร้องเพลงในคณะนักร้องประสานเสียงของโรงเรียน", "thaiPhonetic": "อาน มัน-เดย์ ชี ซิงส์ อิน เดอะ สคูล ไคว-เอ้อร์"},
+      {"en": "On Tuesday, she plays badminton with her best friend.", "th": "วันอังคาร เธอตีแบดมินตันกับเพื่อนสนิท", "thaiPhonetic": "อาน ทิวส์-เดย์ ชี เพลย์ส แบด-มิน-เทิ่น วิธ เฮอร์ เบสท์ เฟรนด์"},
+      {"en": "On Wednesday, she practices karate in a white uniform.", "th": "วันพุธ เธอฝึกคาราเต้ในชุดสีขาว", "thaiPhonetic": "อาน เว้นส์-เดย์ ชี แพร็ค-ทิ-ซิซ เคอะ-รา-ที่ อิน อะ ไวท์ ยู-นิ-ฟอร์ม"},
+      {"en": "On Thursday, her brother Max teaches her a magic trick.", "th": "วันพฤหัสบดี แม็กซ์สอนมายากลให้เธอ", "thaiPhonetic": "อาน เธิร์ส-เดย์ เฮอร์ บรา-เธ่อร์ แม็กซ์ ที-ชิซ เฮอร์ อะ แมจ-จิค ทริค"},
+      {"en": "On Friday, she plays chess with Grandpa.", "th": "วันศุกร์ เธอเล่นหมากรุกกับคุณตา", "thaiPhonetic": "อาน ฟราย-เดย์ ชี เพลย์ส เช็ส วิธ แกรน-ป้า"}
+    ],
+    "questions": [
+      {"word": "choir", "question": {"th": "ลิลลี่ทำอะไรในวันจันทร์", "en": "What does Lily do on Monday?"}, "options": ["She plays chess", "She sings in the choir", "She does karate"], "answer": 1, "evidence": 1},
+      {"word": "karate", "question": {"th": "ลิลลี่ฝึกคาราเต้วันไหน", "en": "When does Lily practice karate?"}, "options": ["On Wednesday", "On Tuesday", "On Friday"], "answer": 0, "evidence": 3},
+      {"word": "chess", "question": {"th": "ใครเล่นหมากรุกกับลิลลี่", "en": "Who plays chess with Lily?"}, "options": ["Her best friend", "Max", "Grandpa"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

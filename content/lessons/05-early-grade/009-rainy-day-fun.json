@@ -1,0 +1,28 @@
+{
+  "slug": "009-rainy-day-fun",
+  "stage": 5,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "วันฝนตกก็สนุกได้", "en": "Rainy day fun"},
+  "situation": {"th": "วันอาทิตย์ฝนตกทั้งวัน ลิลลี่กับแม็กซ์ดูการ์ตูน ต่อโดมิโน ทำสมุดภาพ กดแม่พิมพ์คุกกี้ และเต้นตามเพลงคาราโอเกะ", "en": "On a rainy Sunday, Lily and Max watched cartoons, lined up dominoes, made a scrapbook, used a cookie cutter and danced to karaoke."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["video-game", "cartoon", "pillow-fight", "karaoke", "craft", "scrapbook", "comic-book", "magazine", "dominoes", "cookie-cutter"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "วันอาทิตย์ฝนตก", "en": "A Rainy Sunday"},
+    "sentences": [
+      {"en": "It rained all day last Sunday, so Lily stayed home.", "th": "วันอาทิตย์ที่แล้วฝนตกทั้งวัน ลิลลี่จึงอยู่บ้าน", "thaiPhonetic": "อิท เรนด์ ออล เดย์ แลสท์ ซัน-เดย์ โซ ลิล-ลี่ สเตย์ด์ โฮม"},
+      {"en": "In the morning, she watched a funny cartoon with Max.", "th": "ตอนเช้า เธอดูการ์ตูนตลกๆ กับแม็กซ์", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง ชี วาชท์ อะ ฟัน-นี่ คาร์-ทูน วิธ แม็กซ์"},
+      {"en": "Then they lined up the dominoes and pushed the first one.", "th": "จากนั้นพวกเขาตั้งโดมิโนเป็นแถวแล้วผลักตัวแรก", "thaiPhonetic": "เด็น เดย์ ไลน์ด์ อัพ เดอะ ดา-เมอะ-โนซ แอนด์ พุชท์ เดอะ เฟิร์สท์ วัน"},
+      {"en": "After lunch, Lily glued beach photos in her scrapbook.", "th": "หลังอาหารกลางวัน ลิลลี่แปะรูปเที่ยวทะเลลงในสมุดภาพสะสม", "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ลิล-ลี่ กลูด์ บีช โฟ-โต้ส์ อิน เฮอร์ สแครพ-บุค"},
+      {"en": "Mom pressed a star cookie cutter into the dough.", "th": "แม่กดแม่พิมพ์คุกกี้รูปดาวลงบนแป้ง", "thaiPhonetic": "มาม เพรสท์ อะ สตาร์ คุก-กี้ คัท-เท่อร์ อิน-ทู เดอะ โด"},
+      {"en": "In the evening, the whole family danced to karaoke songs.", "th": "ตอนค่ำ ทั้งครอบครัวเต้นตามเพลงคาราโอเกะ", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง เดอะ โฮล แฟม-มะ-ลี่ แดนซ์ท์ ทู แค-รี-โอ-กี้ ซองส์"}
+    ],
+    "questions": [
+      {"word": "cartoon", "question": {"th": "ลิลลี่ดูอะไรกับแม็กซ์", "en": "What did Lily watch with Max?"}, "options": ["A funny cartoon", "A cooking show", "A soccer game"], "answer": 0, "evidence": 1},
+      {"word": "scrapbook", "question": {"th": "ลิลลี่แปะอะไรในสมุดภาพสะสม", "en": "What did Lily glue in her scrapbook?"}, "options": ["Stickers", "Leaves", "Beach photos"], "answer": 2, "evidence": 3},
+      {"word": "cookie-cutter", "question": {"th": "แม่พิมพ์คุกกี้ของแม่เป็นรูปอะไร", "en": "What shape was Mom's cookie cutter?"}, "options": ["A heart", "A star", "A circle"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

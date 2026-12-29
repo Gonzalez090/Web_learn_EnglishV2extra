@@ -1,0 +1,28 @@
+{
+  "slug": "003-around-the-school",
+  "stage": 5,
+  "number": 3,
+  "kind": "lesson",
+  "title": {"th": "รอบๆ โรงเรียน", "en": "Around the school"},
+  "situation": {"th": "หนึ่งวันของโนอาห์ จอดจักรยานที่ที่จอด เข้าหอประชุม ทดลองในห้องวิทยาศาสตร์ เตะบอลที่สนาม แล้วไปพักที่ห้องพยาบาล", "en": "Noah's school day: parking his bike at the bike rack, sitting in the auditorium, mixing water in the science lab, playing on the soccer field and resting in the nurse's office."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["auditorium", "science-lab", "music-room", "art-room", "nurses-office", "soccer-field", "bleachers", "teachers-lounge", "parking-lot", "bike-rack"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "หนึ่งวันที่โรงเรียนของโนอาห์", "en": "Noah's Day at School"},
+    "sentences": [
+      {"en": "Every morning, Noah locks his bike at the bike rack.", "th": "ทุกเช้าโนอาห์ล็อกจักรยานไว้ที่ที่จอดจักรยาน", "thaiPhonetic": "เอฟ-วรี มอร์-นิ่ง โน-อาห์ ลาคส์ ฮิส ไบค์ แอท เดอะ ไบค์ แร็ค"},
+      {"en": "At eight, he sits in the auditorium with his class.", "th": "ตอนแปดโมง เขานั่งในหอประชุมกับเพื่อนร่วมห้อง", "thaiPhonetic": "แอท เอท ฮี ซิทส์ อิน ดิ ออ-ดิ-ทอ-รี่-เอิ่ม วิธ ฮิส แคลส"},
+      {"en": "After that, he mixes blue water in the science lab.", "th": "หลังจากนั้น เขาผสมน้ำสีฟ้าในห้องวิทยาศาสตร์", "thaiPhonetic": "แอฟ-เท่อร์ แดท ฮี มิก-ซิซ บลู วอ-เด้อร์ อิน เดอะ ไซ-เอินส์ แล็บ"},
+      {"en": "At lunch, he plays soccer on the soccer field.", "th": "ตอนพักกลางวัน เขาเตะฟุตบอลที่สนามฟุตบอล", "thaiPhonetic": "แอท ลันช์ ฮี เพลย์ส ซาค-เก้อร์ อาน เดอะ ซาค-เก้อร์ ฟีลด์"},
+      {"en": "His friend Lily watches from the bleachers.", "th": "ลิลลี่เพื่อนของเขานั่งดูอยู่บนอัฒจันทร์", "thaiPhonetic": "ฮิส เฟรนด์ ลิล-ลี่ วา-ชิซ ฟรัม เดอะ บลี-เช่อร์ซ"},
+      {"en": "Noah hurts his knee, so he rests in the nurse's office.", "th": "โนอาห์เข่าเจ็บ เขาจึงไปพักที่ห้องพยาบาล", "thaiPhonetic": "โน-อาห์ เฮิร์ทส์ ฮิส นี โซ ฮี เรสท์ส อิน เดอะ เนิร์ส-ซิซ ออฟ-ฟิส"}
+    ],
+    "questions": [
+      {"word": "bike-rack", "question": {"th": "โนอาห์ล็อกจักรยานไว้ที่ไหน", "en": "Where does Noah lock his bike?"}, "options": ["In the parking lot", "At the bike rack", "Near the music room"], "answer": 1, "evidence": 0},
+      {"word": "science-lab", "question": {"th": "โนอาห์ทำอะไรในห้องวิทยาศาสตร์", "en": "What does Noah do in the science lab?"}, "options": ["He paints a tree", "He sings a song", "He mixes blue water"], "answer": 2, "evidence": 2},
+      {"word": "nurses-office", "question": {"th": "โนอาห์ไปพักที่ไหน", "en": "Where does Noah rest?"}, "options": ["In the nurse's office", "In the teachers' lounge", "In the art room"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

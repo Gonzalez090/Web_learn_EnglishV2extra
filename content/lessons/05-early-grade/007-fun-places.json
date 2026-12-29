@@ -1,0 +1,28 @@
+{
+  "slug": "007-fun-places",
+  "stage": 5,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "สถานที่แสนสนุก", "en": "Fun places"},
+  "situation": {"th": "สัปดาห์ที่แล้วลิลลี่ไปเที่ยวทุกวัน ตีมินิกอล์ฟ เล่นสวนน้ำ เล่นสเก็ตน้ำแข็ง ขับรถบั๊มพ์ และดูดาวที่ท้องฟ้าจำลอง", "en": "Last week Lily visited a fun place every day: mini golf, the water park, the ice rink, the bumper cars and the planetarium."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["bowling-alley", "mini-golf", "arcade", "water-park", "circus", "bumper-cars", "go-kart", "kayak", "ice-rink", "planetarium"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "สัปดาห์วันหยุดของลิลลี่", "en": "Lily's Holiday Week"},
+    "sentences": [
+      {"en": "Lily's family visited a fun place every day last week.", "th": "สัปดาห์ที่แล้ว ครอบครัวของลิลลี่ไปเที่ยวที่สนุกๆ ทุกวัน", "thaiPhonetic": "ลิล-ลี่ส์ แฟม-มะ-ลี่ วิซ-ซิ-ทิด อะ ฟัน เพลส เอฟ-วรี เดย์ แลสท์ วีค"},
+      {"en": "On Monday, they played mini golf in the park.", "th": "วันจันทร์ พวกเขาตีมินิกอล์ฟในสวนสาธารณะ", "thaiPhonetic": "อาน มัน-เดย์ เดย์ เพลย์ด์ มิ-นี่ กาลฟ์ อิน เดอะ พาร์ค"},
+      {"en": "On Tuesday, Lily splashed down the slides at the water park.", "th": "วันอังคาร ลิลลี่ไถลลงสไลเดอร์ตกน้ำดังซ่าที่สวนน้ำ", "thaiPhonetic": "อาน ทิวส์-เดย์ ลิล-ลี่ สแปลชท์ ดาวน์ เดอะ สไลด์ส แอท เดอะ วอ-เด้อร์ พาร์ค"},
+      {"en": "On Wednesday, she skated slowly at the ice rink.", "th": "วันพุธ เธอเล่นสเก็ตช้าๆ ที่ลานสเก็ตน้ำแข็ง", "thaiPhonetic": "อาน เว้นส์-เดย์ ชี สเก-ทิด สโลว์-ลี่ แอท ดิ ไอซ์ ริงค์"},
+      {"en": "On Thursday, Dad crashed into her on the bumper cars.", "th": "วันพฤหัสบดี พ่อขับรถบั๊มพ์ชนเธอ", "thaiPhonetic": "อาน เธิร์ส-เดย์ แดด แครชท์ อิน-ทู เฮอร์ อาน เดอะ บัม-เพ่อร์ คาร์ส"},
+      {"en": "On Friday, they looked at the stars at the planetarium.", "th": "วันศุกร์ พวกเขาดูดาวที่ท้องฟ้าจำลอง", "thaiPhonetic": "อาน ฟราย-เดย์ เดย์ ลุคท์ แอท เดอะ สตาร์ส แอท เดอะ แพล-นิ-แท-รี่-เอิ่ม"}
+    ],
+    "questions": [
+      {"word": "water-park", "question": {"th": "ลิลลี่ไถลลงสไลเดอร์ที่ไหน", "en": "Where did Lily splash down the slides?"}, "options": ["At the ice rink", "At the circus", "At the water park"], "answer": 2, "evidence": 2},
+      {"word": "ice-rink", "question": {"th": "ลิลลี่ทำอะไรที่ลานสเก็ตน้ำแข็ง", "en": "What did Lily do at the ice rink?"}, "options": ["She skated slowly", "She played games", "She watched a show"], "answer": 0, "evidence": 3},
+      {"word": "planetarium", "question": {"th": "พวกเขาดูอะไรที่ท้องฟ้าจำลอง", "en": "What did they look at in the planetarium?"}, "options": ["The fish", "The stars", "The animals"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

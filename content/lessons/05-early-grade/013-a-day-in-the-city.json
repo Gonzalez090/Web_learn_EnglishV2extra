@@ -1,0 +1,28 @@
+{
+  "slug": "013-a-day-in-the-city",
+  "stage": 5,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "เที่ยวในเมืองหนึ่งวัน", "en": "A day in the city"},
+  "situation": {"th": "ครอบครัวของโนอาห์เที่ยวเมืองใหญ่หนึ่งวัน ไปวัด นั่งเรือในคลอง กินอาหารริมทางที่ตลาดกลางคืน และซื้อของที่ระลึก", "en": "Noah's family spent a day in the big city: they visited a temple, took a boat on the canal, ate street food at the night market and bought a souvenir."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["temple", "palace", "tram", "street-food", "night-market", "souvenir", "tourist", "guidebook", "canal", "hotel"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "หนึ่งวันในเมืองใหญ่", "en": "A Day in the Big City"},
+    "sentences": [
+      {"en": "Noah's family spent a day in the big city.", "th": "ครอบครัวของโนอาห์ใช้เวลาหนึ่งวันในเมืองใหญ่", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ สเปนท์ อะ เดย์ อิน เดอะ บิ๊ก ซิท-ตี้"},
+      {"en": "First, they went to a golden temple and took off their shoes.", "th": "อย่างแรก พวกเขาไปวัดสีทองแล้วถอดรองเท้า", "thaiPhonetic": "เฟิร์สท์ เดย์ เว็นท์ ทู อะ โกล-เดิ่น เท็ม-เพิ่ล แอนด์ ทุค ออฟ แดร์ ชูส์"},
+      {"en": "Then they rode a long-tail boat along the canal.", "th": "จากนั้นพวกเขานั่งเรือหางยาวไปตามคลอง", "thaiPhonetic": "เด็น เดย์ โรด อะ ลอง-เทล โบท อะ-ลอง เดอะ เคอะ-แนล"},
+      {"en": "A tourist took a photo of Noah's family.", "th": "นักท่องเที่ยวคนหนึ่งถ่ายรูปให้ครอบครัวของโนอาห์", "thaiPhonetic": "อะ ทัว-ริสท์ ทุค อะ โฟ-โต้ อัฟ โน-อาห์ส แฟม-มะ-ลี่"},
+      {"en": "At night, they ate street food at the night market.", "th": "ตอนกลางคืน พวกเขากินอาหารริมทางที่ตลาดกลางคืน", "thaiPhonetic": "แอท ไนท์ เดย์ เอท สตรีท ฟูด แอท เดอะ ไนท์ มาร์-เก็ท"},
+      {"en": "Noah bought a wooden elephant as a souvenir for Grandma.", "th": "โนอาห์ซื้อช้างไม้เป็นของที่ระลึกให้คุณยาย", "thaiPhonetic": "โน-อาห์ บอท อะ วู-เดิ่น เอ-ละ-เฟิ่นท์ แอซ อะ ซู-เวอะ-เนียร์ ฟอร์ แกรน-ม่า"}
+    ],
+    "questions": [
+      {"word": "temple", "question": {"th": "พวกเขาถอดอะไรที่วัด", "en": "What did they take off at the temple?"}, "options": ["Their hats", "Their shoes", "Their bags"], "answer": 1, "evidence": 1},
+      {"word": "canal", "question": {"th": "พวกเขาไปตามคลองด้วยอะไร", "en": "How did they go along the canal?"}, "options": ["By boat", "By tram", "By bike"], "answer": 0, "evidence": 2},
+      {"word": "souvenir", "question": {"th": "โนอาห์ซื้อของที่ระลึกอะไรให้คุณยาย", "en": "What souvenir did Noah buy for Grandma?"}, "options": ["A gold cup", "A small bag", "A wooden elephant"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

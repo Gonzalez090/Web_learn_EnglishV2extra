@@ -1,0 +1,28 @@
+{
+  "slug": "001-my-school-things",
+  "stage": 5,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "ของใช้ในห้องเรียน", "en": "My school things"},
+  "situation": {"th": "โนอาห์ติดป้ายชื่อและเก็บใบงานในแฟ้มห่วง ส่วนครูแอนนาเขียนบนกระดานดำแล้วเปิดเครื่องฉายภาพ", "en": "Noah wears a name tag and keeps his worksheets in a binder, while Ms. Anna writes on the chalkboard and turns on the projector."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["pen", "textbook", "dictionary", "binder", "sticky-note", "name-tag", "chalkboard", "projector", "printer", "bulletin-board"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "เช้าวันเรียนของโนอาห์", "en": "Noah's School Morning"},
+    "sentences": [
+      {"en": "Noah wears a name tag on his shirt every Monday.", "th": "โนอาห์ติดป้ายชื่อบนเสื้อทุกวันจันทร์", "thaiPhonetic": "โน-อาห์ แวร์ส อะ เนม แท็ก อาน ฮิส เชิ้ร์ท เอฟ-วรี มัน-เดย์"},
+      {"en": "He keeps his worksheets in a red binder.", "th": "เขาเก็บใบงานไว้ในแฟ้มห่วงสีแดง", "thaiPhonetic": "ฮี คีพส์ ฮิส เวิร์ค-ชีทส์ อิน อะ เร็ด ไบน์-เด้อร์"},
+      {"en": "Ms. Anna writes the date on the chalkboard.", "th": "ครูแอนนาเขียนวันที่บนกระดานดำ", "thaiPhonetic": "มิซ แอน-นา ไรท์ส เดอะ เดท อาน เดอะ ชอล์ค-บอร์ด"},
+      {"en": "Then she turns on the projector and shows a map.", "th": "จากนั้นครูก็เปิดเครื่องฉายภาพแล้วให้ดูแผนที่", "thaiPhonetic": "เด็น ชี เทิร์นส์ อาน เดอะ เพรอะ-เจ็ค-เท่อร์ แอนด์ โชว์ส อะ แม็พ"},
+      {"en": "Noah looks up a new word in his dictionary.", "th": "โนอาห์เปิดหาคำใหม่ในพจนานุกรมของเขา", "thaiPhonetic": "โน-อาห์ ลุคส์ อัพ อะ นู เวิร์ด อิน ฮิส ดิค-ชั่น-แน-รี่"},
+      {"en": "He writes it on a yellow sticky note.", "th": "เขาเขียนคำนั้นลงบนกระดาษโน้ตกาวสีเหลือง", "thaiPhonetic": "ฮี ไรท์ส อิท อาน อะ เย-โล่ว สติ-กี้ โนท"}
+    ],
+    "questions": [
+      {"word": "binder", "question": {"th": "แฟ้มห่วงของโนอาห์สีอะไร", "en": "What color is Noah's binder?"}, "options": ["Blue", "Red", "Green"], "answer": 1, "evidence": 1},
+      {"word": "projector", "question": {"th": "ครูแอนนาเปิดอะไร", "en": "What does Ms. Anna turn on?"}, "options": ["The printer", "The computer", "The projector"], "answer": 2, "evidence": 3},
+      {"word": "sticky-note", "question": {"th": "โนอาห์เขียนคำใหม่ไว้ที่ไหน", "en": "Where does Noah write the new word?"}, "options": ["On a sticky note", "On the chalkboard", "On his name tag"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

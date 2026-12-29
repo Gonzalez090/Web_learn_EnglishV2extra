@@ -1,0 +1,28 @@
+{
+  "slug": "017-beach-plans",
+  "stage": 5,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "แผนเที่ยวทะเล", "en": "Beach plans"},
+  "situation": {"th": "เสาร์หน้าครอบครัวลิลลี่จะไปทะเล ลิลลี่จะใส่ตีนกบดูปะการัง ระวังเม่นทะเล นั่งบานาน่าโบ๊ท และเดินบนทางเดินไม้ริมหาด", "en": "Next Saturday Lily's family is going to the beach: Lily will wear flippers to see the coral, watch out for sea urchins, ride a banana boat and walk on the boardwalk."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["flippers", "beach-hut", "coral", "sea-urchin", "jet-ski", "banana-boat", "beach-chair", "bodyboard", "boardwalk", "swim-cap"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "sentence-order", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "แผนเที่ยวทะเล", "en": "Plans for the Beach"},
+    "sentences": [
+      {"en": "Next Saturday, Lily's family is going to go to the beach.", "th": "เสาร์หน้า ครอบครัวของลิลลี่จะไปเที่ยวทะเล", "thaiPhonetic": "เน็กซ์ แซท-เท่อร์-เดย์ ลิล-ลี่ส์ แฟม-มะ-ลี่ อิซ โก-อิ้ง ทู โก ทู เดอะ บีช"},
+      {"en": "Lily will put on her flippers and look at the coral.", "th": "ลิลลี่จะใส่ตีนกบแล้วดูปะการัง", "thaiPhonetic": "ลิล-ลี่ วิล พุท อาน เฮอร์ ฟลิพ-เพอร์ส แอนด์ ลุค แอท เดอะ คอ-เริ่ล"},
+      {"en": "She won't step on the spiky sea urchins.", "th": "เธอจะไม่เหยียบเม่นทะเลที่มีหนามแหลม", "thaiPhonetic": "ชี โวนท์ สเต็พ อาน เดอะ สไป-กี้ ซี เออร์-ชินซ์"},
+      {"en": "Her uncle is going to ride a banana boat with her.", "th": "คุณน้าจะนั่งบานาน่าโบ๊ทกับเธอ", "thaiPhonetic": "เฮอร์ อัง-เคิ่ล อิซ โก-อิ้ง ทู ไรด์ อะ บะ-แนน-น่า โบท วิธ เฮอร์"},
+      {"en": "Grandma will read a book on a beach chair.", "th": "คุณยายจะนั่งอ่านหนังสือบนเก้าอี้ชายหาด", "thaiPhonetic": "แกรน-ม่า วิล รีด อะ บุค อาน อะ บีช แชร์"},
+      {"en": "In the evening, they are going to walk on the boardwalk.", "th": "ตอนเย็น พวกเขาจะเดินเล่นบนทางเดินไม้ริมหาด", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง เดย์ อาร์ โก-อิ้ง ทู วอล์ค อาน เดอะ บอร์ด-วอล์ค"}
+    ],
+    "questions": [
+      {"word": "coral", "question": {"th": "ลิลลี่จะดูอะไรในทะเล", "en": "What is Lily going to look at in the sea?"}, "options": ["The coral", "The boats", "The dolphins"], "answer": 0, "evidence": 1},
+      {"word": "banana-boat", "question": {"th": "ใครจะนั่งบานาน่าโบ๊ทกับลิลลี่", "en": "Who is going to ride the banana boat with Lily?"}, "options": ["Grandma", "Her uncle", "Max"], "answer": 1, "evidence": 3},
+      {"word": "beach-chair", "question": {"th": "คุณยายจะอ่านหนังสือที่ไหน", "en": "Where will Grandma read a book?"}, "options": ["In the beach hut", "On the boardwalk", "On a beach chair"], "answer": 2, "evidence": 4}
+    ]
+  }
+}
