@@ -5424,7 +5424,7 @@
       "audioRolePlay": "audio/roleplay/ant.mp3",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs", "look-alike-bug"]
+      "tags": ["bugs", "look-alike-bug", "look-alike-ant"]
     },
     {
       "id": "caterpillar",

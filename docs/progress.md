@@ -3285,6 +3285,21 @@
         · แชททดสอบรอบ 1: ภาพผ่าน 14 คำ (จำลองเกมเลือกรูป 84,000 ข้อ ไม่ชน) · แก้ tag: keep/label +look-alike-plastic-box ใหม่ (กล่องใสของสีๆ บทเดียวกัน) · nod +look-alike-smiling (ชน grin) ·
           ข้อเสนอที่ทำ: hiccup +look-alike-torso (มือแตะอกเหมือน chest) · lift/bend +look-alike-bend ใหม่ · check-vocab-04 ALL PASS 9,004
         · เก็บไว้ทำชุด l: nod ทำใหม่ (ก้มคาง + เส้นโค้งขยับหัว) · belly-button ครอปขาผู้ใหญ่ขอบขวาออกหรือทำใหม่
+  - [x] 13.4.4j ภาพ AI ชุด 2 บท 043–064 (17/17 คำ · Gemini) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ tag ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · sneak เด็กหญิงชุดนอนย่องในครัวกลางคืน นิ้วแตะปาก · greedy นกนางนวลแย่งแซนด์วิชจากมือเด็กชายบนหาด · squeal เด็ก 3 คนชุดว่ายน้ำชูแขนร้องตอนคลื่นซัด ·
+          forecast เด็กชายถือเสื้อกันฝนดูพยากรณ์อากาศในทีวี (แผนที่มีแต่ไอคอนเมฆฝน · เบลอโลโก้ขอบทีวี) · border กระโปรงขาวขอบลายดอกไม้แดง นิ้วชี้ขอบ ·
+          clerk พนักงานหญิงคุกเข่าใส่รองเท้าชมพูให้เด็กหญิง (เบลอป้ายบนกล่องรองเท้า) · mark เด็กชายชี้รอยปากกาบนเสื้อนักเรียน · duet แม่ลูกสาวร้องเพลงคู่ในงานสวน ·
+          stencil มือเด็กใช้ฟองน้ำแต้มสีเหลืองผ่านแผ่นฉลุรูปดาว · shrink เด็กชายใส่เสื้อไหมพรมแดงที่หดจนสั้น · fade เด็กหญิงถือเสื้อแดงใหม่กับเสื้อซีดเทียบกัน ·
+          test เด็กชาย 2 คนปล่อยลูกบอล 3 ลูกข้างไม้วัดสี · magnify เด็กชายส่องมดผ่านแว่นขยาย · compare เด็กหญิงถือใบไม้ใหญ่กับเล็กเทียบกัน ·
+          squirt เด็กชายบีบขวดฉีดน้ำใส่น้องชาย · trace มือเด็กหญิงวาดตามรอบมือด้วยสีเทียนน้ำตาล · connect มือเด็กชายลากเส้นต่อจุดเป็นรูปปลา
+        · เพศตรง voice เดิมทุกคำ · 600×450 12–49 KB · ซูมตรวจปากกา/ทีวี/ร้านรองเท้า/ขวดน้ำยา/ประตูอาคาร/เตา (ตัวเลขนาฬิกาเตา = อนุญาต)
+        · tag: sneak +look-alike-cookie (โหลคุกกี้เหมือน grab) · greedy +yell +sand · squeal +sand · forecast +look-alike-raincoat-jacket (ร่วม raincoat S2) · border +dress ·
+          mark +sweater-shirt · duet +party · stencil +star · shrink +torso +laundry · fade +laundry · test +ball · magnify, ant (S3) +look-alike-ant ใหม่ · connect +fish
+        · check-vocab-04 ALL PASS 9,019 · media:check ผิดพลาด 0 (needsAi เหลือ 16)
+        · แชททดสอบรอบ 1: ภาพผ่าน 17 คำ (จำลองเลือกรูป 68,000 ข้อ ไม่ชน · คู่ชุด 1 กันครบ) · แก้ tag: squeal +look-alike-swim (ชน shallow) · sneak/creep +look-alike-sneak ใหม่ ·
+          trace +look-alike-writing (ชน copy) · connect +look-alike-star (ประโยคพูดถึงดาว ชน stencil/gleam/streak) · check-vocab-04 ALL PASS 9,024
+        · เก็บไว้ทำทีหลัง: connect ประโยค "…to make a star" แต่ภาพเป็นปลา → รอบแก้เนื้อหาเปลี่ยนเป็น fish + สร้างเสียงประโยคใหม่ ·
+          border ทำใหม่เป็นกระโปรงวางราบ (ภาพตัวไม่เห็นหน้า) · squeal ถ้าทำใหม่ใส่ชุดว่ายน้ำแขนยาว
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

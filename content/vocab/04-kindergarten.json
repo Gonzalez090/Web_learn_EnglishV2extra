@@ -8327,7 +8327,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sneak.mp3",
       "stage": 4,
       "lesson": "043-at-night",
-      "tags": ["bedtime", "look-alike-walk"]
+      "tags": ["bedtime", "look-alike-walk", "look-alike-cookie", "look-alike-sneak"]
     },
     {
       "id": "kneel",
@@ -8375,7 +8375,7 @@
       "audioPhraseSlow": "audio/phrases/slow/creep.mp3",
       "stage": 4,
       "lesson": "043-at-night",
-      "tags": ["animals", "look-alike-cat"]
+      "tags": ["animals", "look-alike-cat", "look-alike-sneak"]
     },
     {
       "id": "queen",
@@ -8519,7 +8519,7 @@
       "audioPhraseSlow": "audio/phrases/slow/greedy.mp3",
       "stage": 4,
       "lesson": "044-sea-and-shore",
-      "tags": ["sea", "look-alike-bird"]
+      "tags": ["sea", "look-alike-bird", "look-alike-yell", "look-alike-sand"]
     },
     {
       "id": "feast",
@@ -8567,7 +8567,7 @@
       "audioPhraseSlow": "audio/phrases/slow/squeal.mp3",
       "stage": 4,
       "lesson": "044-sea-and-shore",
-      "tags": ["sea", "look-alike-yell"]
+      "tags": ["sea", "look-alike-yell", "look-alike-sand", "look-alike-swim"]
     },
     {
       "id": "leak",
@@ -9791,7 +9791,7 @@
       "audioPhraseSlow": "audio/phrases/slow/forecast.mp3",
       "stage": 4,
       "lesson": "051-cozy-clothes",
-      "tags": ["weather", "look-alike-tv", "look-alike-sky"]
+      "tags": ["weather", "look-alike-tv", "look-alike-sky", "look-alike-raincoat-jacket"]
     },
     {
       "id": "armband",
@@ -10199,7 +10199,7 @@
       "audioPhraseSlow": "audio/phrases/slow/border.mp3",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-dress"]
     },
     {
       "id": "clerk",
@@ -10295,7 +10295,7 @@
       "audioPhraseSlow": "audio/phrases/slow/mark.mp3",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["chores", "look-alike-clean-dirty"]
+      "tags": ["chores", "look-alike-clean-dirty", "look-alike-sweater-shirt"]
     },
     {
       "id": "barber",
@@ -11015,7 +11015,7 @@
       "audioPhraseSlow": "audio/phrases/slow/duet.mp3",
       "stage": 4,
       "lesson": "057-the-band",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "look-alike-party"]
     },
     {
       "id": "microphone",
@@ -11135,7 +11135,7 @@
       "audioPhraseSlow": "audio/phrases/slow/stencil.mp3",
       "stage": 4,
       "lesson": "058-art-studio",
-      "tags": ["art", "look-alike-art"]
+      "tags": ["art", "look-alike-art", "look-alike-star"]
     },
     {
       "id": "collage",
@@ -11615,7 +11615,7 @@
       "audioPhraseSlow": "audio/phrases/slow/shrink.mp3",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-sweater-shirt"]
+      "tags": ["science", "look-alike-sweater-shirt", "look-alike-torso", "look-alike-laundry"]
     },
     {
       "id": "bounce",
@@ -11879,7 +11879,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fade.mp3",
       "stage": 4,
       "lesson": "062-nature-changes",
-      "tags": ["science", "look-alike-sweater-shirt"]
+      "tags": ["science", "look-alike-sweater-shirt", "look-alike-laundry"]
     },
     {
       "id": "drift",
@@ -12023,7 +12023,7 @@
       "audioPhraseSlow": "audio/phrases/slow/test.mp3",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-science-test"]
+      "tags": ["science", "look-alike-science-test", "look-alike-ball"]
     },
     {
       "id": "notice",
@@ -12119,7 +12119,7 @@
       "audioPhraseSlow": "audio/phrases/slow/magnify.mp3",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-magnifier"]
+      "tags": ["science", "look-alike-magnifier", "look-alike-ant"]
     },
     {
       "id": "compare",
@@ -12455,7 +12455,7 @@
       "audioPhraseSlow": "audio/phrases/slow/trace.mp3",
       "stage": 4,
       "lesson": "064-fun-experiments",
-      "tags": ["art", "look-alike-crayon", "look-alike-hand"]
+      "tags": ["art", "look-alike-crayon", "look-alike-hand", "look-alike-writing"]
     },
     {
       "id": "connect",
@@ -12479,7 +12479,7 @@
       "audioPhraseSlow": "audio/phrases/slow/connect.mp3",
       "stage": 4,
       "lesson": "064-fun-experiments",
-      "tags": ["school", "look-alike-crayon", "look-alike-dots"]
+      "tags": ["school", "look-alike-crayon", "look-alike-dots", "look-alike-fish", "look-alike-star"]
     },
     {
       "id": "lantern",
