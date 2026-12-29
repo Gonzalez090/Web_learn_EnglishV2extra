@@ -3300,6 +3300,22 @@
           trace +look-alike-writing (ชน copy) · connect +look-alike-star (ประโยคพูดถึงดาว ชน stencil/gleam/streak) · check-vocab-04 ALL PASS 9,024
         · เก็บไว้ทำทีหลัง: connect ประโยค "…to make a star" แต่ภาพเป็นปลา → รอบแก้เนื้อหาเปลี่ยนเป็น fish + สร้างเสียงประโยคใหม่ ·
           border ทำใหม่เป็นกระโปรงวางราบ (ภาพตัวไม่เห็นหน้า) · squeal ถ้าทำใหม่ใส่ชุดว่ายน้ำแขนยาว
+  - [x] 13.4.4k ภาพ AI ชุด 3 บท 071–079 (16/16 คำ · Gemini) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ tag ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน) · needsAi Stage 4 = 0
+        · passport แม่ยื่นเล่มแดงรูปลูกโลกให้ลูกสาวที่เคาน์เตอร์สนามบิน (เบลอป้ายเคาน์เตอร์/รถเข็น) · jetpack เด็กชายชุดเงินบินด้วยเป้จรวด ·
+          sunburn เด็กหญิงไหล่แดงแตะไหล่ แม่ถือขวดโลชันขาว · postcard เด็กชายบนผ้าเช็ดตัวชูโปสการ์ดรูปต้นมะพร้าว แสตมป์หอย ·
+          principal ครูใหญ่หญิงชุดสูทจับมือเด็กหญิงหน้าโรงเรียน · flagpole เด็กนักเรียนเข้าแถวที่เสาธงฟ้าดาวขาว ·
+          crossing-guard เจ้าหน้าที่หญิงเสื้อสะท้อนแสงชูป้ายรูปมือ เด็กข้ามทางม้าลาย (เบลอโลโก้รถ) · folder เด็กชายใส่ภาพวาดบ้านลงแฟ้มฟ้า ·
+          flashcard ครูชูบัตรรูปแอปเปิล เด็กหญิงชี้ (เบลอแผ่นตัวอักษรบนผนัง) · spell เด็กชายนับนิ้วสะกดคำ ครูถือบัตรรูปแมว ·
+          quiz เด็กหญิงวงคำตอบบนแบบทดสอบรูปล้วน มีนาฬิกาทราย · gym เด็กเล่นร่มสีรุ้งในโรงยิม · field-trip ครูพาเด็กหมวกเหลืองดูยีราฟ ·
+          timetable เด็กชายชี้ตารางสีมีแต่ไอคอน · report-card เด็กชายโชว์การ์ดสติกเกอร์ดาวให้แม่ · honest เด็กชายถือแก้วแตก มือแตะอก บอกแม่
+        · เพศตรง voice เดิมทุกคำ · 600×450 16–56 KB · ซูมตรวจโปสเตอร์ห้องเรียน/สนามบิน/ทางเข้าโรงเรียน/อาคาร (ปฏิทินมีแต่ตัวเลข = อนุญาต)
+        · tag: honest +torso · report-card +star · field-trip +giraffe +zoo +line · gym +ball · quiz +writing +school · spell/flashcard +look-alike-flashcard ใหม่ +teacher ·
+          spell +school · flashcard +apple · folder +crayon · crossing-guard +street · flagpole +line +school · principal +school · postcard, sunburn +sand ·
+          passport +airplane +bag · jetpack +sky
+        · check-vocab-04 ALL PASS 9,048 · media:check ผิดพลาด 0 (ไม่มี needsAi แล้ว)
+        · แชททดสอบรอบ 1: ภาพผ่าน 16 คำ (จำลองเลือกรูป 38,400 ข้อ ไม่ชน · คู่ชุด 2 กันครบ) · แก้ tag: grown-up +look-alike-street (ประโยคข้ามถนน ชน crossing-guard) ·
+          ข้อเสนอที่ทำ: skydiver, hang-glider +look-alike-sky (ลอยกลางฟ้าเหมือน jetpack) · check-vocab-04 ALL PASS 9,051
+        · เก็บไว้ทำชุด l: flagpole ธงฟ้าดาวขาวคล้ายธงโซมาเลีย → เปลี่ยนลายธง · spell สื่ออ่อน (ดูเหมือนนับนิ้ว) → ทำใหม่
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
