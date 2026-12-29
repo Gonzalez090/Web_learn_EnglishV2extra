@@ -1,0 +1,28 @@
+{
+  "slug": "064-amazing-earth",
+  "stage": 5,
+  "number": 64,
+  "kind": "lesson",
+  "title": {"th": "โลกมหัศจรรย์", "en": "Amazing Earth"},
+  "situation": {"th": "ลิลลี่ดูสารคดีเรื่องโลก กระบองเพชรเก็บน้ำได้ อูฐแวะโอเอซิส เด็กๆ ไถลเนินทราย คนแช่น้ำพุร้อน และต้องหลบใต้โต๊ะเวลาแผ่นดินไหว", "en": "Lily watches a show about Earth: a cactus stores water, camels stop at an oasis, kids slide down a sand dune, people relax in a hot spring, and you get under a table in an earthquake."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["earthquake", "wildfire", "sand-dune", "oasis", "hot-spring", "swamp", "cactus", "bamboo", "palm-tree", "orchid"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "สถานที่มหัศจรรย์บนโลก", "en": "Amazing Places on Earth"},
+    "sentences": [
+      {"en": "Lily watched a show about amazing places on Earth.", "th": "ลิลลี่ดูสารคดีเกี่ยวกับสถานที่มหัศจรรย์บนโลก", "thaiPhonetic": "ลิล-ลี่ วาชท์ อะ โชว์ อะ-เบาท์ อะ-เม-ซิ่ง เพล-ซิซ อาน เอิร์ธ"},
+      {"en": "In the desert, a cactus can live because it stores water.", "th": "ในทะเลทราย กระบองเพชรอยู่ได้เพราะมันเก็บน้ำไว้", "thaiPhonetic": "อิน เดอะ เด-เซิร์ท อะ แคค-ทัส แคน ลิฟ บี-คอส อิท สตอร์ส วอ-เด้อร์"},
+      {"en": "The camels stopped at an oasis because they were thirsty.", "th": "อูฐแวะที่โอเอซิสเพราะพวกมันกระหายน้ำ", "thaiPhonetic": "เดอะ แค-เมิ่ลส์ สตาพท์ แอท แอน โอ-เอ-ซิส บี-คอส เดย์ เวอร์ เธิร์ส-ตี้"},
+      {"en": "Children slid down a sand dune because it was fun.", "th": "เด็กๆ ไถลลงเนินทรายเพราะมันสนุก", "thaiPhonetic": "ชิล-เดร็น สลิด ดาวน์ อะ แซนด์ ดูน บี-คอส อิท วัซ ฟัน"},
+      {"en": "In the mountains, a hot spring is warm, so people relax there.", "th": "บนภูเขา น้ำพุร้อนอุ่นสบาย ผู้คนจึงไปพักผ่อนที่นั่น", "thaiPhonetic": "อิน เดอะ เมาน์-เทิ่นส์ อะ ฮาท สปริง อิซ วอร์ม โซ พี-เพิ่ล รี-แล็กซ์ แดร์"},
+      {"en": "When there is an earthquake, you should get under a table.", "th": "เวลาเกิดแผ่นดินไหว เราควรมุดเข้าไปใต้โต๊ะ", "thaiPhonetic": "เว็น แดร์ อิซ แอน เอิร์ธ-เควค ยู ชูด เก็ท อัน-เด้อร์ อะ เท-เบิ้ล"}
+    ],
+    "questions": [
+      {"word": "cactus", "question": {"th": "ทำไมกระบองเพชรอยู่ในทะเลทรายได้", "en": "Why can a cactus live in the desert?"}, "options": ["It stores water", "It is very tall", "It has big leaves"], "answer": 0, "evidence": 1},
+      {"word": "oasis", "question": {"th": "ทำไมอูฐแวะที่โอเอซิส", "en": "Why did the camels stop at the oasis?"}, "options": ["They were tired", "They were thirsty", "They were cold"], "answer": 1, "evidence": 2},
+      {"word": "earthquake", "question": {"th": "เราควรทำอย่างไรเวลาเกิดแผ่นดินไหว", "en": "What should you do when there is an earthquake?"}, "options": ["Run to the window", "Take a bath", "Get under a table"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

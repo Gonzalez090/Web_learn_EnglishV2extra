@@ -1,0 +1,13 @@
+{
+  "slug": "075-review-manners-and-requests",
+  "stage": 5,
+  "number": 75,
+  "kind": "review",
+  "title": {"th": "ทบทวน: มารยาทและการขอร้อง", "en": "Review: manners and requests"},
+  "situation": {"th": "ทบทวนคำจากบท 71–74 ตอนเล่นบทบาทสมมติขอความช่วยเหลืออย่างสุภาพ", "en": "Review words from lessons 71–74 while role-playing polite requests for help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["library-card", "due-date", "audiobook", "encyclopedia", "atlas", "novel", "picture-book", "quiet-zone", "book-cart", "bean-bag", "donate", "charity", "food-bank", "community-garden", "lemonade-stand", "guide-dog", "sign-language", "handrail", "nursing-home", "priority-seat", "apologize", "forgive", "interrupt", "permission", "favor", "compliment", "handshake", "take-turns", "thank-you-card", "gift-wrap", "lost-and-found", "information-desk", "wet-floor-sign", "water-fountain", "ticket-counter", "revolving-door", "food-court", "fitting-room", "emergency-exit", "mall-map"],
+  "reviewOf": ["071-at-the-library", "072-helping-others", "073-good-manners", "074-out-and-about"],
+  "games": ["mini-role-play", "say-the-sentence", "fill-in-the-blank", "sentence-order", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

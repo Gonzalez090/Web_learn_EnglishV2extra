@@ -1,0 +1,28 @@
+{
+  "slug": "079-robots-and-the-future",
+  "stage": 5,
+  "number": 79,
+  "kind": "lesson",
+  "title": {"th": "หุ่นยนต์และโลกอนาคต", "en": "Robots and the future"},
+  "situation": {"th": "น้าของโนอาห์เป็นวิศวกร ให้ดูแขนกลกับหุ่นยนต์ดูดฝุ่น จะซื้อรถยนต์ไฟฟ้า คิดว่าในอนาคตคนจะขับรถบินได้ และโนอาห์ก็อยากเป็นวิศวกร", "en": "Noah's aunt, an engineer, shows him a robot arm and a robot vacuum, plans to buy an electric car, thinks people will drive flying cars, and Noah wants to be an engineer."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["robot-arm", "robot-vacuum", "electric-car", "charging-station", "electric-scooter", "engineer", "satellite", "smart-glasses", "flying-car", "hologram"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "say-the-sentence", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "น้าของโนอาห์ผู้เป็นวิศวกร", "en": "Noah's Aunt the Engineer"},
+    "sentences": [
+      {"en": "Noah's aunt works as an engineer at a robot company.", "th": "น้าของโนอาห์ทำงานเป็นวิศวกรที่บริษัทหุ่นยนต์", "thaiPhonetic": "โน-อาห์ส แอนท์ เวิร์คส์ แอซ แอน เอ็น-จิ-เนียร์ แอท อะ โร-บาท คัม-พะ-นี"},
+      {"en": "She shows Noah a robot arm that moves faster than a person.", "th": "น้าให้โนอาห์ดูแขนกลที่ขยับได้เร็วกว่าคน", "thaiPhonetic": "ชี โชว์ส โน-อาห์ อะ โร-บาท อาร์ม แดท มูฟส์ แฟส-เท่อร์ แดน อะ เพอร์-เซิ่น"},
+      {"en": "\"Our robot vacuum cleans the floor every morning,\" she says.", "th": "น้าบอกว่า \"หุ่นยนต์ดูดฝุ่นของเราทำความสะอาดพื้นทุกเช้า\"", "thaiPhonetic": "อาวร์ โร-บาท แวค-คิวม คลีนส์ เดอะ ฟลอร์ เอฟ-วรี มอร์-นิ่ง ชี เซส"},
+      {"en": "Next year, she is going to buy an electric car.", "th": "ปีหน้า น้าจะซื้อรถยนต์ไฟฟ้า", "thaiPhonetic": "เน็กซ์ เยียร์ ชี อิซ โก-อิ้ง ทู บาย แอน อิ-เล็ค-ทริค คาร์"},
+      {"en": "She thinks people will drive flying cars in the future.", "th": "น้าคิดว่าในอนาคตผู้คนจะขับรถบินได้", "thaiPhonetic": "ชี ธิงค์ส พี-เพิ่ล วิล ไดรฟ์ ฟลาย-อิ้ง คาร์ส อิน เดอะ ฟิว-เช่อร์"},
+      {"en": "Noah wants to be an engineer when he grows up.", "th": "โนอาห์อยากเป็นวิศวกรตอนโตขึ้น", "thaiPhonetic": "โน-อาห์ วานท์ส ทู บี แอน เอ็น-จิ-เนียร์ เว็น ฮี โกรวส์ อัพ"}
+    ],
+    "questions": [
+      {"word": "robot-arm", "question": {"th": "แขนกลทำอะไรได้", "en": "What can the robot arm do?"}, "options": ["It moves faster than a person", "It sings songs", "It cooks dinner"], "answer": 0, "evidence": 1},
+      {"word": "electric-car", "question": {"th": "ปีหน้าน้าของโนอาห์จะซื้ออะไร", "en": "What is Noah's aunt going to buy next year?"}, "options": ["A flying car", "An electric car", "A robot vacuum"], "answer": 1, "evidence": 3},
+      {"word": "flying-car", "question": {"th": "น้าคิดว่าในอนาคตผู้คนจะขับอะไร", "en": "What does she think people will drive in the future?"}, "options": ["Old cars", "Buses", "Flying cars"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "070-review-adventure-stories",
+  "stage": 5,
+  "number": 70,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เรื่องผจญภัย", "en": "Review: adventure stories"},
+  "situation": {"th": "ทบทวนคำจากบท 66–69 ตอนแต่งนิทานผจญภัยกับเพื่อนในห้อง", "en": "Review words from lessons 66–69 while making up adventure stories with classmates."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["campsite", "cabin", "canteen", "hiking-boots", "walking-stick", "firewood", "headlamp", "bug-spray", "footprint", "ghost-story", "explorer", "jaguar", "toucan", "python", "tarantula", "sloth", "rope-bridge", "quicksand", "ruins", "tree-frog", "treasure-map", "treasure-chest", "shipwreck", "anchor", "gold-coin", "jewel", "spyglass", "submarine", "sea-monster", "rowboat", "alien", "comet", "meteor", "crater", "space-station", "spacesuit", "galaxy", "mars", "launch-pad", "moon-rover"],
+  "reviewOf": ["066-camping-trip", "067-into-the-jungle", "068-pirate-treasure", "069-space-adventure"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "fill-in-the-blank", "sentence-order", "say-it"]
+}

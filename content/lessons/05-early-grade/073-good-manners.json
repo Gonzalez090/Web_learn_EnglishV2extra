@@ -1,0 +1,28 @@
+{
+  "slug": "073-good-manners",
+  "stage": 5,
+  "number": 73,
+  "kind": "lesson",
+  "title": {"th": "มารยาทดี", "en": "Good manners"},
+  "situation": {"th": "แม็กซ์ทำดินสอสีของลิลลี่หัก เขาขอโทษและขอให้ลิลลี่ให้อภัย ทั้งคู่จับมือกัน แม็กซ์เขียนการ์ดขอบคุณ และลิลลี่ชมรูปวาดของแม็กซ์", "en": "Max breaks Lily's crayon, apologizes and asks her to forgive him; they shake hands, Max writes a thank-you card and Lily compliments his drawing."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["apologize", "forgive", "interrupt", "permission", "favor", "compliment", "handshake", "take-turns", "thank-you-card", "gift-wrap"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "แม็กซ์ขอโทษ", "en": "Max Says Sorry"},
+    "sentences": [
+      {"en": "Max broke Lily's crayon, and she was very upset.", "th": "แม็กซ์ทำดินสอสีของลิลลี่หัก เธอเลยเสียใจมาก", "thaiPhonetic": "แม็กซ์ โบรค ลิล-ลี่ส์ เคร-ยาน แอนด์ ชี วัซ เว-รี่ อัพ-เซ็ท"},
+      {"en": "\"I'm sorry. I want to apologize,\" Max says.", "th": "แม็กซ์พูดว่า \"ขอโทษนะ ฉันอยากขอโทษเธอจริงๆ\"", "thaiPhonetic": "ไอม์ ซา-รี่ ไอ วานท์ ทู อะ-พา-ละ-ไจซ์ แม็กซ์ เซส"},
+      {"en": "\"Could you please forgive me?\" he asks.", "th": "เขาถามว่า \"ยกโทษให้ฉันได้ไหม\"", "thaiPhonetic": "คูด ยู พลีส เฟอร์-กิฟ มี ฮี แอสก์ส"},
+      {"en": "Lily smiles and gives him a handshake.", "th": "ลิลลี่ยิ้มแล้วจับมือกับเขา", "thaiPhonetic": "ลิล-ลี่ สไมล์ส แอนด์ กิฟส์ ฮิม อะ แฮนด์-เชค"},
+      {"en": "Later, Max writes Lily a thank-you card for being kind.", "th": "ต่อมา แม็กซ์เขียนการ์ดขอบคุณลิลลี่ที่ใจดีกับเขา", "thaiPhonetic": "เล-เด้อร์ แม็กซ์ ไรท์ส ลิล-ลี่ อะ แธงค์-ยู คาร์ด ฟอร์ บี-อิ้ง ไคนด์"},
+      {"en": "\"May I give you a compliment? Your drawing is great!\" says Lily.", "th": "ลิลลี่พูดว่า \"ขอชมหน่อยได้ไหม รูปที่เธอวาดสวยมากเลย\"", "thaiPhonetic": "เม ไอ กิฟ ยู อะ คาม-พลิ-เมินท์ ยัวร์ ดรอ-อิ้ง อิซ เกรท เซส ลิล-ลี่"}
+    ],
+    "questions": [
+      {"word": "forgive", "question": {"th": "แม็กซ์ขอให้ลิลลี่ทำอะไร", "en": "What does Max ask Lily to do?"}, "options": ["Forgive him", "Draw a picture", "Buy a crayon"], "answer": 0, "evidence": 2},
+      {"word": "handshake", "question": {"th": "ลิลลี่ให้อะไรแม็กซ์", "en": "What does Lily give Max?"}, "options": ["A crayon", "A handshake", "A hug"], "answer": 1, "evidence": 3},
+      {"word": "compliment", "question": {"th": "ลิลลี่พูดถึงรูปวาดของแม็กซ์ว่าอย่างไร", "en": "What does Lily say about Max's drawing?"}, "options": ["It is ugly", "It is too small", "It is great"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "076-computer-class",
+  "stage": 5,
+  "number": 76,
+  "kind": "lesson",
+  "title": {"th": "คาบคอมพิวเตอร์", "en": "Computer class"},
+  "situation": {"th": "คาบคอมพิวเตอร์ โนอาห์พิมพ์รหัสผ่านและไม่บอกใคร ลิลลี่คลิกไอคอนเกม แม็กซ์เลื่อนหาแอปภาษาอังกฤษ โนอาห์ถ่ายภาพหน้าจอ และครูจะลบไฟล์เก่า", "en": "In computer class, Noah keeps his password secret, Lily clicks the game icon, Max scrolls for an English app, Noah takes a screenshot and Ms. Anna will delete old files."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["password", "website", "app", "download", "click", "scroll", "delete", "cursor", "icon", "screenshot"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "fill-in-the-blank", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "วันเรียนคอมพิวเตอร์", "en": "Computer Class Day"},
+    "sentences": [
+      {"en": "Ms. Anna's class has computer class on Wednesday.", "th": "ห้องของครูแอนนามีคาบคอมพิวเตอร์ทุกวันพุธ", "thaiPhonetic": "มิซ แอน-นาส์ แคลส แฮส คัม-พิว-เด้อร์ แคลส อาน เว้นส์-เดย์"},
+      {"en": "First, Noah types his password, but he must not share it.", "th": "อย่างแรก โนอาห์พิมพ์รหัสผ่าน แต่เขาต้องไม่บอกใคร", "thaiPhonetic": "เฟิร์สท์ โน-อาห์ ไทพ์ส ฮิส แพส-เวิร์ด บัท ฮี มัสท์ นาท แชร์ อิท"},
+      {"en": "Lily clicks the game icon because it is bigger than the others.", "th": "ลิลลี่คลิกไอคอนเกมเพราะมันใหญ่กว่าไอคอนอื่น", "thaiPhonetic": "ลิล-ลี่ คลิคส์ เดอะ เกม ไอ-คาน บี-คอส อิท อิซ บิ๊ก-เก้อร์ แดน ดิ อัด-เธ่อร์ส"},
+      {"en": "Max is scrolling down to find a fun English app.", "th": "แม็กซ์กำลังเลื่อนหน้าจอหาแอปภาษาอังกฤษสนุกๆ", "thaiPhonetic": "แม็กซ์ อิซ สโคร-ลิ่ง ดาวน์ ทู ไฟนด์ อะ ฟัน อิง-กลิช แอพ"},
+      {"en": "Noah took a screenshot when he got his best score.", "th": "โนอาห์ถ่ายภาพหน้าจอตอนที่ได้คะแนนสูงสุด", "thaiPhonetic": "โน-อาห์ ทุค อะ สกรีน-ชาท เว็น ฮี กาท ฮิส เบสท์ สกอร์"},
+      {"en": "At the end, Ms. Anna will delete the old files.", "th": "ตอนท้ายคาบ ครูแอนนาจะลบไฟล์เก่าๆ", "thaiPhonetic": "แอท ดิ เอนด์ มิซ แอน-นา วิล ดิ-ลีท ดิ โอลด์ ไฟล์ส"}
+    ],
+    "questions": [
+      {"word": "password", "question": {"th": "โนอาห์ต้องไม่ทำอะไรกับรหัสผ่าน", "en": "What mustn't Noah do with his password?"}, "options": ["Change it", "Share it", "Remember it"], "answer": 1, "evidence": 1},
+      {"word": "icon", "question": {"th": "ทำไมลิลลี่คลิกไอคอนเกม", "en": "Why does Lily click the game icon?"}, "options": ["It is bigger than the others", "It is red", "It is new"], "answer": 0, "evidence": 2},
+      {"word": "screenshot", "question": {"th": "โนอาห์ถ่ายภาพหน้าจอตอนไหน", "en": "When did Noah take a screenshot?"}, "options": ["When he lost", "When class ended", "When he got his best score"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

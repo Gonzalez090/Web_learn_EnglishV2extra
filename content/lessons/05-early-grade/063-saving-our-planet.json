@@ -1,0 +1,28 @@
+{
+  "slug": "063-saving-our-planet",
+  "stage": 5,
+  "number": 63,
+  "kind": "lesson",
+  "title": {"th": "ช่วยกันรักษ์โลก", "en": "Saving our planet"},
+  "situation": {"th": "บ้านของโนอาห์ช่วยโลก ปั่นจักรยานลดมลพิษ ไม่ใช้หลอดพลาสติก แม่ใช้ถุงผ้า ทำปุ๋ยหมัก และใช้แผงโซลาร์เซลล์", "en": "Noah's family helps the planet: they ride bikes to cut pollution, skip plastic straws, use reusable bags, make compost and use solar panels."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["pollution", "plastic-straw", "recycling-bin", "compost", "plastic-bag", "reusable-bag", "glass-jar", "solar-panel", "wind-turbine", "seedling"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ครอบครัวรักษ์โลกของโนอาห์", "en": "Noah's Green Family"},
+    "sentences": [
+      {"en": "Noah's family helps the planet in many ways.", "th": "ครอบครัวของโนอาห์ช่วยโลกได้หลายวิธี", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ เฮลพ์ส เดอะ แพลน-เน็ท อิน เม-นี่ เวย์ส"},
+      {"en": "They ride bikes to school, so there is less pollution.", "th": "พวกเขาปั่นจักรยานไปโรงเรียน มลพิษจึงลดลง", "thaiPhonetic": "เดย์ ไรด์ ไบคส์ ทู สคูล โซ แดร์ อิซ เลส เพอะ-ลู-ชั่น"},
+      {"en": "Noah doesn't use plastic straws because they hurt sea turtles.", "th": "โนอาห์ไม่ใช้หลอดพลาสติกเพราะมันทำร้ายเต่าทะเล", "thaiPhonetic": "โน-อาห์ ดัส-เซินท์ ยูส แพลส-ทิค สตรอส บี-คอส เดย์ เฮิร์ท ซี เทอร์-เทิ่ลส์"},
+      {"en": "Mom brings a reusable bag when she goes shopping.", "th": "แม่พกถุงผ้าไปด้วยเวลาไปซื้อของ", "thaiPhonetic": "มาม บริงส์ อะ รี-ยู-ซะ-เบิ้ล แบ็ก เว็น ชี โกส์ ชาพ-ปิ้ง"},
+      {"en": "They make compost so their garden grows well.", "th": "พวกเขาทำปุ๋ยหมักเพื่อให้สวนงอกงาม", "thaiPhonetic": "เดย์ เมค คาม-โพสท์ โซ แดร์ การ์-เดิ่น โกรวส์ เวล"},
+      {"en": "On the roof, the solar panels work well when it is sunny.", "th": "บนหลังคา แผงโซลาร์เซลล์ทำงานได้ดีตอนแดดจัด", "thaiPhonetic": "อาน เดอะ รูฟ เดอะ โซ-เล่อร์ แพ-เนิ่ลส์ เวิร์ค เวล เว็น อิท อิซ ซัน-นี่"}
+    ],
+    "questions": [
+      {"word": "plastic-straw", "question": {"th": "ทำไมโนอาห์ไม่ใช้หลอดพลาสติก", "en": "Why doesn't Noah use plastic straws?"}, "options": ["They are too long", "They hurt sea turtles", "They cost a lot"], "answer": 1, "evidence": 2},
+      {"word": "reusable-bag", "question": {"th": "แม่พกอะไรไปด้วยเวลาไปซื้อของ", "en": "What does Mom bring when she goes shopping?"}, "options": ["A reusable bag", "A plastic bag", "A glass jar"], "answer": 0, "evidence": 3},
+      {"word": "solar-panel", "question": {"th": "แผงโซลาร์เซลล์ทำงานได้ดีตอนไหน", "en": "When do the solar panels work well?"}, "options": ["At night", "When it rains", "When it is sunny"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

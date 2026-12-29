@@ -1,0 +1,28 @@
+{
+  "slug": "066-camping-trip",
+  "stage": 5,
+  "number": 66,
+  "kind": "lesson",
+  "title": {"th": "ไปตั้งแคมป์ริมทะเลสาบ", "en": "Camping by the lake"},
+  "situation": {"th": "ครอบครัวโนอาห์ไปแคมป์ริมทะเลสาบ ฝนตกตอนไปถึง ไฟดับตอนเล่นไพ่ในกระท่อม เห็นกวางตอนดื่มน้ำ เจอรอยเท้าใหญ่ และนกฮูกร้องตอนคุณตาเล่าเรื่องผี", "en": "Camping by the lake, it rains at the campsite, the lights go out in the cabin, Noah sees a deer, they find big footprints, and an owl hoots during Grandpa's ghost story."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["campsite", "cabin", "canteen", "hiking-boots", "walking-stick", "firewood", "headlamp", "bug-spray", "footprint", "ghost-story"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "fill-in-the-blank", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ไปตั้งแคมป์", "en": "A Camping Trip"},
+    "sentences": [
+      {"en": "Last weekend, Noah's family went camping by a lake.", "th": "สุดสัปดาห์ที่แล้ว ครอบครัวของโนอาห์ไปตั้งแคมป์ริมทะเลสาบ", "thaiPhonetic": "แลสท์ วีค-เอ็นด์ โน-อาห์ส แฟม-มะ-ลี่ เว็นท์ แคม-ปิ้ง บาย อะ เลค"},
+      {"en": "It was raining when they got to the campsite.", "th": "ฝนกำลังตกตอนพวกเขาไปถึงที่ตั้งแคมป์", "thaiPhonetic": "อิท วัซ เรน-นิ่ง เว็น เดย์ กาท ทู เดอะ แคมพ์-ไซท์"},
+      {"en": "They were playing cards in the cabin when the lights went out.", "th": "พวกเขากำลังเล่นไพ่ในกระท่อมตอนที่ไฟดับ", "thaiPhonetic": "เดย์ เวอร์ เพลย์-อิ้ง คาร์ดส์ อิน เดอะ แค-บิน เว็น เดอะ ไลท์ส เว็นท์ เอาท์"},
+      {"en": "Noah was drinking from his canteen when he saw a deer.", "th": "โนอาห์กำลังดื่มน้ำจากกระติกตอนที่เห็นกวาง", "thaiPhonetic": "โน-อาห์ วัซ ดริง-คิ่ง ฟรัม ฮิส แคน-ทีน เว็น ฮี ซอ อะ เดียร์"},
+      {"en": "They were walking by the lake when they saw big footprints.", "th": "พวกเขากำลังเดินริมทะเลสาบตอนที่เห็นรอยเท้าใหญ่", "thaiPhonetic": "เดย์ เวอร์ วอล์ค-กิ้ง บาย เดอะ เลค เว็น เดย์ ซอ บิ๊ก ฟุต-พรินท์ส"},
+      {"en": "At night, Grandpa was telling a ghost story when an owl hooted.", "th": "ตอนกลางคืน คุณตากำลังเล่าเรื่องผีตอนที่นกฮูกร้อง", "thaiPhonetic": "แอท ไนท์ แกรน-ป้า วัซ เทล-ลิ่ง อะ โกสท์ สตอ-รี่ เว็น แอน อาวล์ ฮู-ทิด"}
+    ],
+    "questions": [
+      {"word": "campsite", "question": {"th": "อากาศเป็นอย่างไรตอนพวกเขาไปถึงที่ตั้งแคมป์", "en": "What was the weather when they got to the campsite?"}, "options": ["It was raining", "It was snowing", "It was sunny"], "answer": 0, "evidence": 1},
+      {"word": "cabin", "question": {"th": "เกิดอะไรขึ้นตอนพวกเขากำลังเล่นไพ่ในกระท่อม", "en": "What happened when they were playing cards in the cabin?"}, "options": ["It started to snow", "The lights went out", "A bear came in"], "answer": 1, "evidence": 2},
+      {"word": "ghost-story", "question": {"th": "เกิดอะไรขึ้นตอนคุณตากำลังเล่าเรื่องผี", "en": "What happened when Grandpa was telling a ghost story?"}, "options": ["Noah fell asleep", "It rained", "An owl hooted"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

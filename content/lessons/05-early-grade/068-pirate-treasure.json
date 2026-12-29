@@ -1,0 +1,28 @@
+{
+  "slug": "068-pirate-treasure",
+  "stage": 5,
+  "number": 68,
+  "kind": "lesson",
+  "title": {"th": "ล่าสมบัติโจรสลัด", "en": "Pirate treasure"},
+  "situation": {"th": "แม็กซ์กับลิลลี่เล่นโจรสลัดที่ชายหาด อ่านแผนที่สมบัติ ขุดเจอหีบสมบัติ นับเหรียญทอง นั่งเรือพาย และเหรียญทองกลายเป็นช็อกโกแลต", "en": "Playing pirates on the beach, Max and Lily read a treasure map, dig up a treasure chest, count gold coins, sit in a rowboat and find out the coins are chocolate."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["treasure-map", "treasure-chest", "shipwreck", "anchor", "gold-coin", "jewel", "spyglass", "submarine", "sea-monster", "rowboat"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "mini-role-play", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "โจรสลัดที่ชายหาด", "en": "Pirates on the Beach"},
+    "sentences": [
+      {"en": "Max and Lily played pirates at the beach with a spyglass.", "th": "แม็กซ์กับลิลลี่เล่นเป็นโจรสลัดที่ชายหาดพร้อมกล้องส่องทางไกล", "thaiPhonetic": "แม็กซ์ แอนด์ ลิล-ลี่ เพลย์ด์ ไพ-เร็ทส์ แอท เดอะ บีช วิธ อะ สปาย-แกลส"},
+      {"en": "They were reading a treasure map when a big wave came.", "th": "พวกเขากำลังอ่านแผนที่สมบัติตอนที่คลื่นใหญ่ซัดมา", "thaiPhonetic": "เดย์ เวอร์ รี-ดิ้ง อะ เทร-เชอร์ แม็พ เว็น อะ บิ๊ก เวฟ เคม"},
+      {"en": "Max was digging in the sand when he found a treasure chest.", "th": "แม็กซ์กำลังขุดทรายตอนที่เจอหีบสมบัติ", "thaiPhonetic": "แม็กซ์ วัซ ดิก-กิ้ง อิน เดอะ แซนด์ เว็น ฮี ฟาวนด์ อะ เทร-เชอร์ เชสท์"},
+      {"en": "Lily was counting the gold coins when Dad shouted, \"Lunch!\"", "th": "ลิลลี่กำลังนับเหรียญทองตอนที่พ่อตะโกนว่า \"กินข้าวกลางวัน!\"", "thaiPhonetic": "ลิล-ลี่ วัซ เคาน์-ทิ่ง เดอะ โกลด์ คอยนส์ เว็น แดด ชาว-ทิด ลันช์"},
+      {"en": "They were sitting in a rowboat when it started to rain.", "th": "พวกเขากำลังนั่งอยู่ในเรือพายตอนที่ฝนเริ่มตก", "thaiPhonetic": "เดย์ เวอร์ ซิท-ทิ่ง อิน อะ โร-โบท เว็น อิท สตาร์-ทิด ทู เรน"},
+      {"en": "The gold coins were chocolate, so they ate them all!", "th": "เหรียญทองเป็นช็อกโกแลต พวกเขาเลยกินหมดเลย", "thaiPhonetic": "เดอะ โกลด์ คอยนส์ เวอร์ ชาค-เลิท โซ เดย์ เอท เด็ม ออล"}
+    ],
+    "questions": [
+      {"word": "treasure-map", "question": {"th": "เกิดอะไรขึ้นตอนพวกเขากำลังอ่านแผนที่สมบัติ", "en": "What happened when they were reading the treasure map?"}, "options": ["A big wave came", "Dad shouted", "It started to rain"], "answer": 0, "evidence": 1},
+      {"word": "treasure-chest", "question": {"th": "แม็กซ์เจออะไรในทราย", "en": "What did Max find in the sand?"}, "options": ["A shell", "A treasure chest", "A crab"], "answer": 1, "evidence": 2},
+      {"word": "gold-coin", "question": {"th": "เหรียญทองทำมาจากอะไร", "en": "What were the gold coins made of?"}, "options": ["Silver", "Plastic", "Chocolate"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

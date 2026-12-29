@@ -1,0 +1,28 @@
+{
+  "slug": "069-space-adventure",
+  "stage": 5,
+  "number": 69,
+  "kind": "lesson",
+  "title": {"th": "ผจญภัยในอวกาศ", "en": "A space adventure"},
+  "situation": {"th": "โนอาห์ดูดาวกับพ่อ เห็นดาวหาง อธิษฐานตอนดาวตก อ่านเรื่องกาแล็กซีจนหลับ แล้วฝันว่าใส่ชุดอวกาศขับรถสำรวจดวงจันทร์ไปเจอหลุมอุกกาบาต", "en": "Stargazing with Dad, Noah sees a comet and a meteor, falls asleep reading about the galaxy, and dreams of driving a moon rover in a spacesuit to a crater."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["alien", "comet", "meteor", "crater", "space-station", "spacesuit", "galaxy", "mars", "launch-pad", "moon-rover"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "say-the-sentence", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ความฝันในอวกาศของโนอาห์", "en": "Noah's Space Dream"},
+    "sentences": [
+      {"en": "Last night, Noah was looking at the stars with Dad.", "th": "เมื่อคืน โนอาห์กำลังดูดาวกับพ่อ", "thaiPhonetic": "แลสท์ ไนท์ โน-อาห์ วัซ ลุค-กิ้ง แอท เดอะ สตาร์ส วิธ แดด"},
+      {"en": "They were camping in the backyard when they saw a comet.", "th": "พวกเขากำลังตั้งแคมป์ที่สนามหลังบ้านตอนที่เห็นดาวหาง", "thaiPhonetic": "เดย์ เวอร์ แคม-ปิ้ง อิน เดอะ แบ็ค-ยาร์ด เว็น เดย์ ซอ อะ คา-มิท"},
+      {"en": "Noah was making a wish when a meteor flew across the sky.", "th": "โนอาห์กำลังอธิษฐานตอนที่ดาวตกพุ่งผ่านท้องฟ้า", "thaiPhonetic": "โน-อาห์ วัซ เม-คิ่ง อะ วิช เว็น อะ มี-เที-เอ้อร์ ฟลู อะ-ครอส เดอะ สกาย"},
+      {"en": "Then he was reading about the galaxy when he fell asleep.", "th": "จากนั้นเขากำลังอ่านเรื่องกาแล็กซีอยู่แล้วก็หลับไป", "thaiPhonetic": "เด็น ฮี วัซ รี-ดิ้ง อะ-เบาท์ เดอะ แกล-เลิก-ซี่ เว็น ฮี เฟล อะ-สลีพ"},
+      {"en": "In his dream, he was walking on the moon in a spacesuit.", "th": "ในความฝัน เขากำลังเดินบนดวงจันทร์ในชุดอวกาศ", "thaiPhonetic": "อิน ฮิส ดรีม ฮี วัซ วอล์ค-กิ้ง อาน เดอะ มูน อิน อะ สเปซ-ซูท"},
+      {"en": "He was driving a moon rover when he found a big crater.", "th": "เขากำลังขับรถสำรวจดวงจันทร์ตอนที่เจอหลุมอุกกาบาตใหญ่", "thaiPhonetic": "ฮี วัซ ไดร-วิ่ง อะ มูน โร-เว่อร์ เว็น ฮี ฟาวนด์ อะ บิ๊ก เคร-เท่อร์"}
+    ],
+    "questions": [
+      {"word": "comet", "question": {"th": "พวกเขาเห็นอะไรตอนกำลังตั้งแคมป์", "en": "What did they see when they were camping?"}, "options": ["A comet", "An alien", "A plane"], "answer": 0, "evidence": 1},
+      {"word": "meteor", "question": {"th": "โนอาห์กำลังทำอะไรตอนที่ดาวตกพุ่งผ่านท้องฟ้า", "en": "What was Noah doing when the meteor flew across the sky?"}, "options": ["Eating", "Making a wish", "Sleeping"], "answer": 1, "evidence": 2},
+      {"word": "crater", "question": {"th": "โนอาห์เจออะไรในความฝัน", "en": "What did Noah find in his dream?"}, "options": ["An alien", "A space station", "A big crater"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

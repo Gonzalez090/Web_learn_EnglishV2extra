@@ -1,0 +1,28 @@
+{
+  "slug": "061-mountains-and-valleys",
+  "stage": 5,
+  "number": 61,
+  "kind": "lesson",
+  "title": {"th": "ภูเขาและหุบเขา", "en": "Mountains and valleys"},
+  "situation": {"th": "ครอบครัวโนอาห์ไปเดินเขา ถ่ายรูปที่น้ำตก ตะโกนในหุบผาเพราะชอบเสียงก้อง เดินอ้อมก้อนหินใหญ่ ขึ้นถึงยอดเขา และเก็บก้อนกรวดรูปหัวใจ", "en": "Hiking in the mountains, Noah's family takes photos at a waterfall, shouts in a canyon, walks around a boulder, reaches the summit and keeps a heart-shaped pebble."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["waterfall", "canyon", "cliff", "valley", "volcano", "glacier", "iceberg", "summit", "boulder", "pebble"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "เดินเขา", "en": "Hiking in the Mountains"},
+    "sentences": [
+      {"en": "Noah's family went hiking in the mountains last summer.", "th": "หน้าร้อนที่แล้ว ครอบครัวของโนอาห์ไปเดินเขา", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ เว็นท์ ไฮ-คิ้ง อิน เดอะ เมาน์-เทิ่นส์ แลสท์ ซัม-เม่อร์"},
+      {"en": "They took photos when they reached a big waterfall.", "th": "พวกเขาถ่ายรูปตอนเดินมาถึงน้ำตกใหญ่", "thaiPhonetic": "เดย์ ทุค โฟ-โต้ส์ เว็น เดย์ รีชท์ อะ บิ๊ก วอ-เด้อร์-ฟอล"},
+      {"en": "Noah shouted in the canyon because he liked the echo.", "th": "โนอาห์ตะโกนในหุบผาเพราะชอบเสียงก้อง", "thaiPhonetic": "โน-อาห์ ชาว-ทิด อิน เดอะ แคน-เยิ่น บี-คอส ฮี ไลค์ท์ ดิ เอ็ค-โค่"},
+      {"en": "They walked around a boulder because it was too big.", "th": "พวกเขาเดินอ้อมก้อนหินใหญ่เพราะมันใหญ่เกินไป", "thaiPhonetic": "เดย์ วอล์คท์ อะ-ราวนด์ อะ โบล-เด้อร์ บี-คอส อิท วัซ ทู บิ๊ก"},
+      {"en": "Everyone was tired when they got to the summit.", "th": "ทุกคนเหนื่อยตอนขึ้นไปถึงยอดเขา", "thaiPhonetic": "เอฟ-วรี-วัน วัซ ไท-เอิร์ด เว็น เดย์ กาท ทู เดอะ ซัม-มิท"},
+      {"en": "Noah kept a pebble because it looked like a heart.", "th": "โนอาห์เก็บก้อนกรวดไว้เพราะมันมีรูปร่างเหมือนหัวใจ", "thaiPhonetic": "โน-อาห์ เค็พท์ อะ เพ็บ-เบิ้ล บี-คอส อิท ลุคท์ ไลค์ อะ ฮาร์ท"}
+    ],
+    "questions": [
+      {"word": "canyon", "question": {"th": "ทำไมโนอาห์ตะโกนในหุบผา", "en": "Why did Noah shout in the canyon?"}, "options": ["He was scared", "He liked the echo", "He saw a bear"], "answer": 1, "evidence": 2},
+      {"word": "summit", "question": {"th": "ทุกคนรู้สึกอย่างไรตอนถึงยอดเขา", "en": "How did everyone feel at the summit?"}, "options": ["Tired", "Hungry", "Cold"], "answer": 0, "evidence": 4},
+      {"word": "pebble", "question": {"th": "ทำไมโนอาห์เก็บก้อนกรวดไว้", "en": "Why did Noah keep the pebble?"}, "options": ["It was gold", "It was very big", "It looked like a heart"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

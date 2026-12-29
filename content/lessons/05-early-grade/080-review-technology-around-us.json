@@ -1,0 +1,13 @@
+{
+  "slug": "080-review-technology-around-us",
+  "stage": 5,
+  "number": 80,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เทคโนโลยีรอบตัว", "en": "Review: technology around us"},
+  "situation": {"th": "ทบทวนคำจากบท 76–79 ตอนทำโปสเตอร์เทคโนโลยีแห่งอนาคตติดห้องเรียน", "en": "Review words from lessons 76–79 while making a poster about future technology for the classroom."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["password", "website", "app", "download", "click", "scroll", "delete", "cursor", "icon", "screenshot", "smartphone", "video-call", "text-message", "emoji", "notification", "voice-message", "earbuds", "selfie-stick", "tripod", "webcam", "smartwatch", "remote-control", "game-console", "controller", "smart-speaker", "power-bank", "flash-drive", "digital-camera", "memory-card", "walkie-talkie", "robot-arm", "robot-vacuum", "electric-car", "charging-station", "electric-scooter", "engineer", "satellite", "smart-glasses", "flying-car", "hologram"],
+  "reviewOf": ["076-computer-class", "077-keeping-in-touch", "078-gadget-store", "079-robots-and-the-future"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "fill-in-the-blank", "sentence-order", "sound-memory", "tap-the-picture", "say-it"]
+}

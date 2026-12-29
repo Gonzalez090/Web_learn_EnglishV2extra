@@ -1,0 +1,28 @@
+{
+  "slug": "067-into-the-jungle",
+  "stage": 5,
+  "number": 67,
+  "kind": "lesson",
+  "title": {"th": "ผจญภัยในป่าดิบ", "en": "Into the jungle"},
+  "situation": {"th": "ลิลลี่อ่านหนังสือนักสำรวจในป่า เห็นจระเข้ตอนข้ามแม่น้ำ เสือจากัวร์นอนบนต้นไม้ นกทูแคนกินผลไม้ สะพานเชือกโยกเยก และตกทรายดูด", "en": "Lily reads about an explorer in the jungle who sees a crocodile, a sleeping jaguar and a toucan, crosses a shaky rope bridge and falls into quicksand."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["explorer", "jaguar", "toucan", "python", "tarantula", "sloth", "rope-bridge", "quicksand", "ruins", "tree-frog"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "นักสำรวจผู้กล้าหาญ", "en": "The Brave Explorer"},
+    "sentences": [
+      {"en": "Lily read a book about an explorer in the jungle.", "th": "ลิลลี่อ่านหนังสือเกี่ยวกับนักสำรวจในป่าดิบ", "thaiPhonetic": "ลิล-ลี่ รีด อะ บุค อะ-เบาท์ แอน เอ็กซ์-พลอ-เร่อร์ อิน เดอะ จัง-เกิ้ล"},
+      {"en": "The explorer was crossing a river when he saw a crocodile.", "th": "นักสำรวจกำลังข้ามแม่น้ำตอนที่เห็นจระเข้", "thaiPhonetic": "ดิ เอ็กซ์-พลอ-เร่อร์ วัซ ครอส-ซิ่ง อะ ริฟ-เว่อร์ เว็น ฮี ซอ อะ คราค-โค-ไดล์"},
+      {"en": "A jaguar was sleeping in a tree when he walked by.", "th": "เสือจากัวร์กำลังนอนอยู่บนต้นไม้ตอนที่เขาเดินผ่าน", "thaiPhonetic": "อะ แจ็ก-วาร์ วัซ สลี-ปิ้ง อิน อะ ทรี เว็น ฮี วอล์คท์ บาย"},
+      {"en": "A toucan was eating fruit when he looked up.", "th": "นกทูแคนกำลังกินผลไม้ตอนที่เขาเงยหน้าขึ้น", "thaiPhonetic": "อะ ทู-แคน วัซ อี-ทิ่ง ฟรูท เว็น ฮี ลุคท์ อัพ"},
+      {"en": "The rope bridge was shaking when he walked across it.", "th": "สะพานเชือกกำลังโยกเยกตอนที่เขาเดินข้าม", "thaiPhonetic": "เดอะ โรพ บริดจ์ วัซ เช-คิ่ง เว็น ฮี วอล์คท์ อะ-ครอส อิท"},
+      {"en": "He was running when he fell into quicksand, but he got out!", "th": "เขากำลังวิ่งตอนที่ตกลงไปในทรายดูด แต่เขาก็ขึ้นมาได้", "thaiPhonetic": "ฮี วัซ รัน-นิ่ง เว็น ฮี เฟล อิน-ทู ควิค-แซนด์ บัท ฮี กาท เอาท์"}
+    ],
+    "questions": [
+      {"word": "explorer", "question": {"th": "นักสำรวจเห็นอะไรตอนกำลังข้ามแม่น้ำ", "en": "What did the explorer see when he was crossing a river?"}, "options": ["A crocodile", "A jaguar", "A snake"], "answer": 0, "evidence": 1},
+      {"word": "toucan", "question": {"th": "นกทูแคนกำลังกินอะไร", "en": "What was the toucan eating?"}, "options": ["Fish", "Fruit", "Leaves"], "answer": 1, "evidence": 3},
+      {"word": "quicksand", "question": {"th": "เกิดอะไรขึ้นตอนนักสำรวจกำลังวิ่ง", "en": "What happened when the explorer was running?"}, "options": ["He found gold", "He saw a sloth", "He fell into quicksand"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

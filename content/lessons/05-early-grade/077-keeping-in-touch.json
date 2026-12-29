@@ -1,0 +1,28 @@
+{
+  "slug": "077-keeping-in-touch",
+  "stage": 5,
+  "number": 77,
+  "kind": "lesson",
+  "title": {"th": "ติดต่อกันเสมอ", "en": "Keeping in touch"},
+  "situation": {"th": "ทุกวันอาทิตย์ครอบครัวลิลลี่วิดีโอคอลกับญาติ คุณยายใช้สมาร์ตโฟนตัวหนังสือใหญ่ ลิลลี่ส่งข้อความกับอีโมจิ แม็กซ์จะส่งข้อความเสียง และวันนี้เว็บแคมเสีย", "en": "Every Sunday Lily's family has a video call with the cousins: Grandma's phone has big letters, Lily sends an emoji, Max sends a voice message, and today the webcam is broken."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["smartphone", "video-call", "text-message", "emoji", "notification", "voice-message", "earbuds", "selfie-stick", "tripod", "webcam"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "sentence-order", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "วิดีโอคอลวันอาทิตย์", "en": "Sunday Video Calls"},
+    "sentences": [
+      {"en": "Lily's cousins live far away in Chiang Mai.", "th": "ลูกพี่ลูกน้องของลิลลี่อยู่ไกลถึงเชียงใหม่", "thaiPhonetic": "ลิล-ลี่ส์ คัซ-เซิ่นส์ ลิฟ ฟาร์ อะ-เวย์ อิน เชียง ใหม่"},
+      {"en": "Every Sunday, the family has a video call with them.", "th": "ทุกวันอาทิตย์ ครอบครัววิดีโอคอลคุยกับพวกเขา", "thaiPhonetic": "เอฟ-วรี ซัน-เดย์ เดอะ แฟม-มะ-ลี่ แฮส อะ วิ-ดี-โอ คอล วิธ เด็ม"},
+      {"en": "Grandma's smartphone has very big letters.", "th": "สมาร์ตโฟนของคุณยายมีตัวหนังสือใหญ่มาก", "thaiPhonetic": "แกรน-ม่าส์ สมาร์ท-โฟน แฮส เว-รี่ บิ๊ก เล็ท-เท่อร์ส"},
+      {"en": "Lily sends her cousin a text message with a heart emoji.", "th": "ลิลลี่ส่งข้อความหาลูกพี่ลูกน้องพร้อมอีโมจิรูปหัวใจ", "thaiPhonetic": "ลิล-ลี่ เซนด์ส เฮอร์ คัซ-เซิ่น อะ เท็กซ์ เม-ซิจ วิธ อะ ฮาร์ท อิ-โม-จี้"},
+      {"en": "Max will send Grandpa a voice message tonight.", "th": "คืนนี้แม็กซ์จะส่งข้อความเสียงหาคุณตา", "thaiPhonetic": "แม็กซ์ วิล เซนด์ แกรน-ป้า อะ วอยซ์ เม-ซิจ ทู-ไนท์"},
+      {"en": "Today the webcam isn't working, so they can only hear the cousins.", "th": "วันนี้เว็บแคมเสีย พวกเขาจึงได้ยินแค่เสียงของลูกพี่ลูกน้อง", "thaiPhonetic": "ทู-เดย์ เดอะ เว็บ-แคม อิซ-เซินท์ เวิร์-คิ่ง โซ เดย์ แคน โอน-ลี่ เฮียร์ เดอะ คัซ-เซิ่นส์"}
+    ],
+    "questions": [
+      {"word": "video-call", "question": {"th": "ครอบครัววิดีโอคอลเมื่อไร", "en": "When does the family have a video call?"}, "options": ["Every morning", "Every Sunday", "On Fridays"], "answer": 1, "evidence": 1},
+      {"word": "emoji", "question": {"th": "ลิลลี่ส่งอีโมจิรูปอะไร", "en": "What emoji does Lily send?"}, "options": ["A heart", "A smile", "A cat"], "answer": 0, "evidence": 3},
+      {"word": "webcam", "question": {"th": "ทำไมวันนี้พวกเขาได้ยินแค่เสียงของลูกพี่ลูกน้อง", "en": "Why can they only hear the cousins today?"}, "options": ["Grandma is sleeping", "The phone is lost", "The webcam isn't working"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

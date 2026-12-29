@@ -1,0 +1,28 @@
+{
+  "slug": "071-at-the-library",
+  "stage": 5,
+  "number": 71,
+  "kind": "lesson",
+  "title": {"th": "ที่ห้องสมุด", "en": "At the library"},
+  "situation": {"th": "ลิลลี่กับแม็กซ์ไปห้องสมุด ขอให้คุณวอลเตอร์ช่วยทำบัตรห้องสมุด ถามวันกำหนดคืน ขอยืมหนังสือเสียง หยิบหนังสือแผนที่ และขอโทษที่ส่งเสียงในเขตเงียบ", "en": "At the library, Lily asks Walter for a library card and the due date, Max borrows an audiobook, Lily asks for the atlas, and says sorry in the quiet zone."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["library-card", "due-date", "audiobook", "encyclopedia", "atlas", "novel", "picture-book", "quiet-zone", "book-cart", "bean-bag"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "fill-in-the-blank", "say-it"],
+  "story": {
+    "title": {"th": "วันเสาร์ที่ห้องสมุด", "en": "A Saturday at the Library"},
+    "sentences": [
+      {"en": "Lily goes to the library with Max on Saturday.", "th": "ลิลลี่ไปห้องสมุดกับแม็กซ์ในวันเสาร์", "thaiPhonetic": "ลิล-ลี่ โกส์ ทู เดอะ ไล-เบร-รี่ วิธ แม็กซ์ อาน แซท-เท่อร์-เดย์"},
+      {"en": "\"Could you help me make a library card?\" Lily asks Walter.", "th": "ลิลลี่ถามคุณวอลเตอร์ว่า \"ช่วยทำบัตรห้องสมุดให้หนูได้ไหมคะ\"", "thaiPhonetic": "คูด ยู เฮลพ์ มี เมค อะ ไล-เบร-รี่ คาร์ด ลิล-ลี่ แอสก์ส วอล-เท่อร์"},
+      {"en": "Walter makes the card and says the due date is Friday.", "th": "คุณวอลเตอร์ทำบัตรให้ แล้วบอกว่าวันกำหนดคืนคือวันศุกร์", "thaiPhonetic": "วอล-เท่อร์ เมคส์ เดอะ คาร์ด แอนด์ เซส เดอะ ดู เดท อิซ ฟราย-เดย์"},
+      {"en": "Max asks, \"May I borrow this audiobook for our trip?\"", "th": "แม็กซ์ถามว่า \"ผมขอยืมหนังสือเสียงเล่มนี้ไปฟังตอนเดินทางได้ไหมครับ\"", "thaiPhonetic": "แม็กซ์ แอสก์ส เม ไอ บา-โร่ว ดิส ออ-ดี-โอ-บุค ฟอร์ อาวร์ ทริป"},
+      {"en": "\"Could you reach the atlas on the top shelf, please?\" asks Lily.", "th": "ลิลลี่ถามว่า \"ช่วยหยิบหนังสือแผนที่บนชั้นบนสุดให้หน่อยได้ไหมคะ\"", "thaiPhonetic": "คูด ยู รีช ดิ แอท-เลิส อาน เดอะ ทาพ เชลฟ์ พลีส แอสก์ส ลิล-ลี่"},
+      {"en": "Lily laughs loudly and says, \"I'm sorry! This is a quiet zone.\"", "th": "ลิลลี่หัวเราะเสียงดัง แล้วพูดว่า \"ขอโทษค่ะ ตรงนี้เป็นเขตห้ามส่งเสียง\"", "thaiPhonetic": "ลิล-ลี่ ลาฟส์ เลาด์-ลี่ แอนด์ เซส ไอม์ ซา-รี่ ดิส อิซ อะ ไคว-เอ็ท โซน"}
+    ],
+    "questions": [
+      {"word": "library-card", "question": {"th": "ลิลลี่ขอให้คุณวอลเตอร์ช่วยทำอะไร", "en": "What does Lily ask Walter to help her make?"}, "options": ["A bookmark", "A library card", "A map"], "answer": 1, "evidence": 1},
+      {"word": "due-date", "question": {"th": "วันกำหนดคืนคือวันไหน", "en": "When is the due date?"}, "options": ["Friday", "Monday", "Sunday"], "answer": 0, "evidence": 2},
+      {"word": "atlas", "question": {"th": "หนังสือแผนที่อยู่ที่ไหน", "en": "Where is the atlas?"}, "options": ["On the table", "In Max's bag", "On the top shelf"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

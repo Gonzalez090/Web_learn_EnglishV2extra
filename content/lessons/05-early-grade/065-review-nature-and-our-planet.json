@@ -1,0 +1,13 @@
+{
+  "slug": "065-review-nature-and-our-planet",
+  "stage": 5,
+  "number": 65,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ธรรมชาติและโลกของเรา", "en": "Review: nature and our planet"},
+  "situation": {"th": "ทบทวนคำจากบท 61–64 ตอนทำสมุดภาพเรื่องธรรมชาติและวิธีรักษ์โลก", "en": "Review words from lessons 61–64 while making a book about nature and saving the planet."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["waterfall", "canyon", "cliff", "valley", "volcano", "glacier", "iceberg", "summit", "boulder", "pebble", "rainforest", "mangrove", "moss", "fern", "pine-cone", "wildflower", "woodpecker", "wolf", "raccoon", "wild-boar", "pollution", "plastic-straw", "recycling-bin", "compost", "plastic-bag", "reusable-bag", "glass-jar", "solar-panel", "wind-turbine", "seedling", "earthquake", "wildfire", "sand-dune", "oasis", "hot-spring", "swamp", "cactus", "bamboo", "palm-tree", "orchid"],
+  "reviewOf": ["061-mountains-and-valleys", "062-in-the-forest", "063-saving-our-planet", "064-amazing-earth"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "fill-in-the-blank", "sentence-order", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "074-out-and-about",
+  "stage": 5,
+  "number": 74,
+  "kind": "lesson",
+  "title": {"th": "เที่ยวห้างอย่างสุภาพ", "en": "Polite at the mall"},
+  "situation": {"th": "ลิลลี่กับแม่ไปห้าง ขอให้ช่วยอ่านแผนผังห้าง คุณเคนที่จุดประชาสัมพันธ์บอกทาง ลิลลี่ไม่เห็นป้ายพื้นเปียก ถามหาที่กดน้ำ และกินข้าวที่ศูนย์อาหาร", "en": "At the mall, Mom asks for help with the mall map, Ken at the information desk shows the way, Lily misses a wet floor sign, asks for a water fountain and eats at the food court."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["lost-and-found", "information-desk", "wet-floor-sign", "water-fountain", "ticket-counter", "revolving-door", "food-court", "fitting-room", "emergency-exit", "mall-map"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "หนึ่งวันที่ห้าง", "en": "A Day at the Mall"},
+    "sentences": [
+      {"en": "Lily and Mom go to the big shopping mall.", "th": "ลิลลี่กับแม่ไปห้างสรรพสินค้าใหญ่", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม โก ทู เดอะ บิ๊ก ชาพ-ปิ้ง มอล"},
+      {"en": "\"Excuse me, could you help us read this mall map?\" Mom asks.", "th": "แม่ถามว่า \"ขอโทษค่ะ ช่วยอ่านแผนผังห้างนี้ให้หน่อยได้ไหมคะ\"", "thaiPhonetic": "เอ็กซ์-คิวส์ มี คูด ยู เฮลพ์ อัส รีด ดิส มอล แม็พ มาม แอสก์ส"},
+      {"en": "Ken at the information desk shows them the way.", "th": "คุณเคนที่จุดประชาสัมพันธ์บอกทางให้", "thaiPhonetic": "เค็น แอท ดิ อิน-เฟอร์-เม-ชั่น เดสก์ โชว์ส เด็ม เดอะ เวย์"},
+      {"en": "\"I'm sorry, I didn't see the wet floor sign,\" says Lily.", "th": "ลิลลี่พูดว่า \"ขอโทษค่ะ หนูไม่เห็นป้ายระวังพื้นเปียก\"", "thaiPhonetic": "ไอม์ ซา-รี่ ไอ ดิด-เดินท์ ซี เดอะ เว็ท ฟลอร์ ไซน์ เซส ลิล-ลี่"},
+      {"en": "\"Excuse me, is there a water fountain near here?\" she asks.", "th": "เธอถามว่า \"ขอโทษค่ะ แถวนี้มีที่กดน้ำดื่มไหมคะ\"", "thaiPhonetic": "เอ็กซ์-คิวส์ มี อิซ แดร์ อะ วอ-เด้อร์ ฟาวน์-เทิ่น เนียร์ เฮียร์ ชี แอสก์ส"},
+      {"en": "After that, they eat noodles at the food court.", "th": "หลังจากนั้น พวกเขากินก๋วยเตี๋ยวที่ศูนย์อาหาร", "thaiPhonetic": "แอฟ-เท่อร์ แดท เดย์ อีท นู-เดิ้ลส์ แอท เดอะ ฟูด คอร์ท"}
+    ],
+    "questions": [
+      {"word": "information-desk", "question": {"th": "ใครบอกทางให้พวกเขา", "en": "Who shows them the way?"}, "options": ["Ken at the information desk", "A police officer", "Lily"], "answer": 0, "evidence": 2},
+      {"word": "wet-floor-sign", "question": {"th": "ลิลลี่ไม่เห็นอะไร", "en": "What didn't Lily see?"}, "options": ["The exit", "The wet floor sign", "The mall map"], "answer": 1, "evidence": 3},
+      {"word": "food-court", "question": {"th": "พวกเขากินก๋วยเตี๋ยวที่ไหน", "en": "Where do they eat noodles?"}, "options": ["At home", "At a cafe", "At the food court"], "answer": 2, "evidence": 5}
+    ]
+  }
+}
