@@ -42,6 +42,7 @@ import { cn } from "@/lib/utils";
 
 import type { Skill } from "./content.schema";
 import { LessonFinish } from "./lesson-finish";
+import type { LessonStory } from "./lesson.schema";
 import {
   buildLessonSteps,
   lessonSectionsOf,
@@ -87,6 +88,8 @@ export type LessonPlayerProps = {
   lessonNumber?: number;
   /** คำของบทนี้และบทก่อนหน้า (ตัวหลอกของเกมรูป) */
   gamePool?: VocabCardData[];
+  /** เรื่องสั้นของบท (lesson.story · Stage 5+) → Story Quiz เล่นท้ายเกมของบท (13.5.0b) · ไม่ใส่ = ไม่มี */
+  story?: LessonStory;
   /** บทสนทนาของบท (content/dialogues — 8.3) · ไม่ใส่/ว่าง = ไม่มี (ข้ามไปเกม) */
   dialogue?: DialogueTurnView[];
   /** ล็อก stage/บท (13.3.2b) — ไม่ใส่ = ไม่ตรวจ (หน้า /dev/ui-preview) · บทที่ล็อก: ไม่มีปุ่มเริ่มเรียน */
@@ -136,7 +139,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** ผลเทิร์นผู้เรียนในบทสนทนารอบนี้ — ref (บทไม่มีเกมบันทึกทันทีหลังบทสนทนา ก่อน state อัปเดต) · ส่งไปทบทวนตอนบันทึกผลบท (10.1.2) */
   const dialogueResults = useRef<DialogueLearnerResult[]>([]);
   const hasDialogue = (props.dialogue?.length ?? 0) > 0;
-  const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview });
+  const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview }, props.story);
   const gamePool = props.gamePool ?? cards;
 
   // บทนี้จบแล้วหรือยัง (บัญชี + ในเครื่อง) → หน้าแนะนำบทแสดงปุ่ม "เล่นเกมของบทนี้"

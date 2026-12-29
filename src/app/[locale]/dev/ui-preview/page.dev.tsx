@@ -28,6 +28,7 @@ import { PlaceStatusPreview } from "./place-status-preview";
 import { type PreviewLesson, RealGamePreview } from "./real-game-preview";
 import { RealLessonSection } from "./real-lesson-section";
 import { sampleDialogueTurns } from "./sample-dialogue";
+import { SAMPLE_STORY } from "./sample-story";
 import { StopAllButton } from "./stop-all-button";
 import { TokensPreview } from "./tokens-preview";
 
@@ -214,6 +215,8 @@ export default async function UiPreviewPage({ params, searchParams }: DevPagePro
           games={["listen-and-pick-picture"]}
           lessonNumber={1}
           gamePool={stageOneCards}
+          // 13.5.0b: บทมีเรื่องสั้น → Story Quiz เป็นเกมสุดท้าย (เกม 2/2) แล้วหน้าสรุปรวมคำตอบทุกเกม
+          story={SAMPLE_STORY}
         />
       </section>
 

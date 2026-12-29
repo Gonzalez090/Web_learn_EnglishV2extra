@@ -10,7 +10,7 @@ import { stopAllAudio } from "@/features/audio/audio-player";
 import type { LessonStory } from "@/features/curriculum/lesson.schema";
 import { cn } from "@/lib/utils";
 
-import type { GameAnswer } from "../shared/game-scoring";
+import { type GameAnswer, STORY_QUIZ_GAME_ID } from "../shared/game-scoring";
 import { AUTO_ADVANCE_MS, type GameFeedback, GameShell } from "../shared/game-shell";
 import { shuffle } from "../shared/picture-rounds";
 
@@ -21,7 +21,7 @@ import { shuffle } from "../shared/picture-rounds";
  * ถูก → ไปข้อถัดไปเอง · itemId = question.word (คำของบท — ผิดแล้วคำนั้นเข้าทบทวน)
  */
 
-const GAME_ID = "story-quiz";
+const GAME_ID = STORY_QUIZ_GAME_ID;
 const ADVANCE_MS = AUTO_ADVANCE_MS.correct;
 
 type Option = { index: number; text: string };
@@ -118,9 +118,15 @@ export function StoryQuiz({
             </h3>
             {showTranslation && <p className="text-base text-muted-foreground">{story.title.th}</p>}
           </div>
-          <Button variant="outline" size="sm" aria-pressed={showTranslation} onClick={() => setShowTranslation((value) => !value)}>
+          {/* ปุ่มสลับ: ข้อความคงที่ บอกสถานะด้วย aria-pressed + สีปุ่ม (ข้อเสนอแชททดสอบ 13.5.0a — เดิมเปลี่ยนทั้งข้อความและ aria-pressed) */}
+          <Button
+            variant={showTranslation ? "secondary" : "outline"}
+            size="sm"
+            aria-pressed={showTranslation}
+            onClick={() => setShowTranslation((value) => !value)}
+          >
             <LanguagesIcon aria-hidden />
-            {showTranslation ? t("storyHideTranslation") : t("storyShowTranslation")}
+            {t("storyShowTranslation")}
           </Button>
         </div>
         <ol className="flex flex-col gap-2">
@@ -161,10 +167,18 @@ export function StoryQuiz({
         <p className="text-base text-muted-foreground">{question.question.th}</p>
       </div>
 
-      {/* role=status อยู่ในหน้าตลอด → screen reader อ่านตัวช่วยเองเมื่อผิด (แบบเดียวกับเติมคำในช่องว่าง) */}
-      <p role="status" className={cn(wrong.length > 0 && !done ? "rounded-xl bg-muted px-4 py-2 text-center text-base" : "sr-only")}>
-        {wrong.length > 0 && !done ? t("storyHint") : ""}
-      </p>
+      {/* role=status อยู่ในหน้าตลอด → screen reader อ่านตัวช่วยเองเมื่อผิด (แบบเดียวกับเติมคำในช่องว่าง)
+          แสดงประโยคที่มีคำตอบซ้ำในกล่องนี้ — จอมือถือประโยคที่ไฮไลต์อาจอยู่เหนือจอ (ข้อเสนอแชททดสอบ 13.5.0a) */}
+      <div role="status" className={cn(evidence !== null && !done ? "flex flex-col gap-1 rounded-xl border-2 border-warning bg-warning-soft px-4 py-2 text-base" : "sr-only")}>
+        {evidence !== null && !done && (
+          <>
+            <p>{t("storyHint")}</p>
+            <p lang="en" className="text-lg font-semibold">
+              {story.sentences[evidence]?.en}
+            </p>
+          </>
+        )}
+      </div>
 
       <ul aria-label={t("storyOptionsLabel")} className="grid grid-cols-1 gap-3 sm:grid-cols-2" lang="en">
         {round.options.map((option) => {

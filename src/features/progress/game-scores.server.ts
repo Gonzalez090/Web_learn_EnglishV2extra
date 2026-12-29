@@ -2,7 +2,7 @@ import "server-only";
 
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
-import { planGameWords, playableGameWords, summarizeAnswers } from "@/features/games/shared/game-scoring";
+import { planGameWords, playableGameWords, STORY_QUIZ_GAME_ID, storyQuizItemIds, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import { answerItemTypeForGame, recordAnswers, utcDateKey } from "@/features/daily-review/answer-log.server";
 import { applyQuestEvent } from "@/features/daily-quests/quests.server";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
@@ -22,18 +22,13 @@ import type { RecordGameResultInput } from "./progress.schema";
  * XP: ตามคะแนนดีที่สุดต่อบทต่อเกม (ผู้ใช้สั่ง 2026-12-10 — เดิมได้ครั้งแรกครั้งเดียว): ได้เฉพาะส่วนต่างเมื่อทำ XP ได้มากกว่าที่เคยได้
  *   (รวม XP เกมนี้ของบทนี้ที่เคยได้ จาก sourceRef) · เล่นซ้ำได้เท่าเดิม/น้อยกว่า = 0 · advisory lock ต่อ ผู้ใช้+บท+เกม กันส่งพร้อมกันแล้วได้ส่วนต่างซ้ำ
  * ข้อที่ผิดเข้าทบทวนประจำวัน (AnswerLog/ReviewItem) — เฟส 10.1
+ * Story Quiz (13.5.0b): บทต้องมี story · itemId = คำของคำถาม 3 ข้อครบพอดี (storyQuizItemIds) · XP/คะแนนกติกาเดียวกัน (sourceRef "<บท>:story-quiz")
  */
 export async function recordGameResult(userId: string, input: RecordGameResultInput): Promise<{ xpAwarded: number } | null> {
   const stageSlug = STAGE_SLUGS[input.stage - 1];
   const lesson = stageSlug ? loadLesson(stageSlug, input.lessonSlug)?.lesson : undefined;
-  if (!lesson) return null;
-  const range = planGameWords(lesson.games, lesson.vocab, { number: lesson.number, isReview: lesson.kind === "review" }).find(
-    (game) => game.gameId === input.gameId,
-  )?.words;
-  if (!range) return null;
-  // คำที่เกมเล่นได้จริง (มีภาพ/เสียงที่เกมต้องใช้ — กติกาเดียวกับหน้าบท · 13.2.4b) · ไม่เหลือ = เกมนี้ไม่ได้เล่น
-  const cards = new Map(loadVocabCards(stageSlug, range).map((card) => [card.id, card]));
-  const expected = playableGameWords(input.gameId, range.flatMap((id) => cards.get(id) ?? [])).map((card) => card.id);
+  if (!lesson || !stageSlug) return null;
+  const expected = expectedItemIds(stageSlug, lesson, input.gameId);
   if (expected.length === 0) return null;
 
   const itemIds = input.answers.map((answer) => answer.itemId);
@@ -84,4 +79,23 @@ export async function recordGameResult(userId: string, input: RecordGameResultIn
     });
     return { xpAwarded: created.count > 0 ? delta : 0 };
   });
+}
+
+/**
+ * itemId ที่เกมนี้ของบทต้องได้คำตอบครบพอดี · [] = เกมนี้ไม่อยู่ในบท/ไม่ได้เล่น (→ 400)
+ * เกมคำ: ช่วงคำของเกมในแผน (planGameWords) ที่เล่นได้จริง (มีภาพ/เสียงที่เกมต้องใช้ — กติกาเดียวกับหน้าบท · 13.2.4b)
+ * Story Quiz: คำของคำถามใน lesson.story (บทไม่มี story = [])
+ */
+function expectedItemIds(
+  stageSlug: string,
+  lesson: NonNullable<ReturnType<typeof loadLesson>>["lesson"],
+  gameId: string,
+): string[] {
+  if (gameId === STORY_QUIZ_GAME_ID) return lesson.story ? storyQuizItemIds(lesson.story) : [];
+  const range = planGameWords(lesson.games, lesson.vocab, { number: lesson.number, isReview: lesson.kind === "review" }).find(
+    (game) => game.gameId === gameId,
+  )?.words;
+  if (!range) return [];
+  const cards = new Map(loadVocabCards(stageSlug, range).map((card) => [card.id, card]));
+  return playableGameWords(gameId, range.flatMap((id) => cards.get(id) ?? [])).map((card) => card.id);
 }

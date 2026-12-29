@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 
+import type { LessonStory } from "@/features/curriculum/lesson.schema";
 import type { LessonGameResult } from "@/features/progress/save-game-results";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
@@ -17,8 +18,9 @@ import { SayIt } from "./say-it/say-it";
 import { SayTheSentence } from "./say-the-sentence/say-the-sentence";
 import { SentenceOrder } from "./sentence-order/sentence-order";
 import type { PlayableGameId } from "./registry";
-import { type GameAnswer, planGameWords, playableGameWords } from "./shared/game-scoring";
+import { type GameAnswer, planGameWords, playableGameWords, STORY_QUIZ_GAME_ID } from "./shared/game-scoring";
 import { SoundMemory } from "./sound-memory/sound-memory";
+import { StoryQuiz } from "./story-quiz/story-quiz";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
 import { TwoWordTalk } from "./two-word-talk/two-word-talk";
 import { TypeTheWord } from "./type-the-word/type-the-word";
@@ -29,6 +31,7 @@ import { WordBuilder } from "./word-builder/word-builder";
  * คำของบทแบ่งให้เกมตามลำดับ (splitWordsForGames — ทุกคำ 1 ครั้ง · 10 คำ = 4/3/3) · ช่วงว่าง/เกมที่ยังไม่ทำ (เกมพูด 7.2.5) ถูกข้าม
  * ตัวหลอกของเกมรูป = คำของบทนี้และบทก่อนหน้าใน stage (pool) · ครบทุกเกม → onFinish(ผลแยกต่อเกม — บันทึกทีละเกม 7.2.4.2)
  * mount ฝั่ง browser หลังผู้ใช้กดเล่นเท่านั้น (เกมสุ่มข้อตอน mount) · เล่นใหม่ = ผู้เรียกเปลี่ยน key
+ * บทที่มี story (Stage 5+ · 13.5.0b): Story Quiz เป็นเกมสุดท้ายต่อจากเกมคำ (นับใน "เกมที่ n/ทั้งหมด") · ผลบันทึกเป็นเกม story-quiz แยก
  */
 
 type GameProps = {
@@ -70,18 +73,26 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   "two-word-talk": (props) => <TwoWordTalk {...props} />,
 };
 
-export type LessonGamePlan = { gameId: PlayableGameId; words: VocabCardData[] }[];
+export type LessonGamePlan = ({ gameId: PlayableGameId; words: VocabCardData[] } | { gameId: typeof STORY_QUIZ_GAME_ID; story: LessonStory })[];
 
-/** เกมที่เล่นได้จริงในบทนี้ (มี component แล้ว + ได้คำอย่างน้อย 1 คำ) — ไม่มีเลย = บทนี้จบได้โดยไม่ต้องเล่นเกม */
-export function planLessonGames(games: readonly string[], words: readonly VocabCardData[], lesson: { number: number; isReview: boolean }): LessonGamePlan {
+/**
+ * เกมที่เล่นได้จริงในบทนี้ (มี component แล้ว + ได้คำอย่างน้อย 1 คำ) + Story Quiz ท้ายสุดถ้าบทมี story — ไม่มีเลย = บทนี้จบได้โดยไม่ต้องเล่นเกม
+ */
+export function planLessonGames(
+  games: readonly string[],
+  words: readonly VocabCardData[],
+  lesson: { number: number; isReview: boolean },
+  story?: LessonStory,
+): LessonGamePlan {
   // เกมรูปที่คำในช่วงของมันไม่มีภาพเลย → ตัดออก (เกมกรองเฉพาะคำที่มีภาพ → ไม่มีข้อ → ค้างหน้าว่างไม่บันทึกผล · แชททดสอบ 13.2.2a)
   // แผนว่าง = บทจบได้โดยไม่ต้องเล่นเกม · ไม่เปลี่ยนการแบ่งคำ (server ใช้ planGameWords ชุดเดียวกันตรวจคำตอบ)
   // เกมรูป: ช่วงคำไม่มีภาพเลย = ข้าม · เกมที่ต้องฟังก่อนตอบ: ช่วงคำไม่มีไฟล์เสียงเลย = ข้าม (ต้องเดา — แชททดสอบ 13.2.4a)
   // ทุกเกม: เหลือเฉพาะคำที่มีภาพ/เสียงที่เกมต้องใช้ (playableGameWords — server ใช้กติกาเดียวกัน) · ไม่เหลือคำ = ข้ามเกม
-  return planGameWords(games, words, lesson).flatMap(({ gameId, words: gameWords }) => {
+  const wordGames: LessonGamePlan = planGameWords(games, words, lesson).flatMap(({ gameId, words: gameWords }) => {
     const playable = playableGameWords(gameId, gameWords);
     return playable.length > 0 ? [{ gameId, words: playable }] : [];
   });
+  return story ? [...wordGames, { gameId: STORY_QUIZ_GAME_ID, story }] : wordGames;
 }
 
 export function LessonGames({
@@ -101,27 +112,25 @@ export function LessonGames({
   const [results, setResults] = useState<LessonGameResult[]>([]);
   const item = plan[current];
   if (!item) return null;
-  const renderGame = GAME_COMPONENTS[item.gameId];
+  const game = { current: current + 1, total: plan.length };
+  const finishGame = (answers: GameAnswer[]) => {
+    const all = [...results, { gameId: item.gameId, answers }];
+    if (current === plan.length - 1) {
+      onFinish(all);
+      return;
+    }
+    setResults(all);
+    setCurrent((value) => value + 1);
+  };
 
   return (
     // key = เกมที่เท่าไร → เกมถัดไป mount ใหม่ (สุ่มข้อใหม่ · focus หัวข้อ)
     <div key={current}>
-      {renderGame({
-        words: item.words,
-        pool,
-        textMode,
-        game: { current: current + 1, total: plan.length },
-        exitHref,
-        onFinish: (answers) => {
-          const all = [...results, { gameId: item.gameId, answers }];
-          if (current === plan.length - 1) {
-            onFinish(all);
-            return;
-          }
-          setResults(all);
-          setCurrent((value) => value + 1);
-        },
-      })}
+      {item.gameId === STORY_QUIZ_GAME_ID ? (
+        <StoryQuiz story={item.story} game={game} exitHref={exitHref} onFinish={finishGame} />
+      ) : (
+        GAME_COMPONENTS[item.gameId]({ words: item.words, pool, textMode, game, exitHref, onFinish: finishGame })
+      )}
     </div>
   );
 }

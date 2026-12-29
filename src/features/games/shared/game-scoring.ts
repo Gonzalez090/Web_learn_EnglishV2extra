@@ -68,6 +68,14 @@ export function splitWordsForGames<T>(items: readonly T[], gameCount: number): T
   return chunks;
 }
 
+/** Story Quiz (13.5.0) — ไม่อยู่ใน PLAYABLE_GAME_IDS (ข้อมาจาก lesson.story ไม่ใช่จากคำ) · เล่นท้ายเกมของบทเมื่อบทมี story */
+export const STORY_QUIZ_GAME_ID = "story-quiz";
+
+/** itemId ที่ Story Quiz ต้องตอบครบพอดี = คำของคำถามตามลำดับ (schema บังคับไม่ซ้ำ + อยู่ใน vocab ของบท) — server ใช้ตรวจ (13.5.0b) */
+export function storyQuizItemIds(story: { questions: readonly { word: string }[] }): string[] {
+  return story.questions.map((question) => question.word);
+}
+
 /** จำนวนเกมที่เล่นต่อบท (ผู้ใช้เลือก 2026-12-08 — เดิม 3 เกมต่อบท): บทปกติ 1 เกม · บททบทวน 2 เกม (คำเยอะ — 40 คำ = 20/20) */
 export const GAMES_PER_LESSON = { lesson: 1, review: 2 } as const;
 

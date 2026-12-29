@@ -24,8 +24,9 @@ import { TwoWordTalk } from "@/features/games/two-word-talk/two-word-talk";
 import { TypeTheWord } from "@/features/games/type-the-word/type-the-word";
 import { WordBuilder } from "@/features/games/word-builder/word-builder";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
-import type { LessonStory } from "@/features/curriculum/lesson.schema";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
+
+import { SAMPLE_STORY } from "./sample-story";
 
 /**
  * ลองเกมจริง (7.2) ด้วยคำของ Stage 1 — เลือกบท → เริ่ม → เล่นครบทุกคำของบท → หน้าผล (ไม่บันทึกผล)
@@ -40,23 +41,6 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 // ฟังเสียงแล้วเลือกตัวอักษร (13.4.0) ยังไม่มีคำ Stage 4 → การ์ดของบทที่เลือก + phonicsFocus ตัวอย่าง = ตัวอักษรแรกของคำ
 const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "phonics-sound", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation", "story-quiz"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
-
-// อ่านเรื่องแล้วตอบ (13.5.0) ยังไม่มีบท Stage 5 → เรื่องตัวอย่างจากประโยคตัวอย่าง Stage 1 (มีเสียงจริง 4 ประโยค · ประโยคสุดท้ายไม่มีเสียง) ไม่ขึ้นกับบทที่เลือก
-const SAMPLE_STORY: LessonStory = {
-  title: { en: "A Busy Day at Home", th: "วันวุ่นๆ ที่บ้าน" },
-  sentences: [
-    { en: "The baby drinks warm milk from a bottle.", th: "ลูกดื่มนมอุ่นๆ จากขวด", thaiPhonetic: "เดอะ เบ-บี้ ดริงค์ส วอร์ม มิลค์ ฟรัม อะ บา-เทิ่ล", audio: "audio/sentences/normal/milk.mp3" },
-    { en: "Roll the ball to Dad.", th: "กลิ้งลูกบอลไปหาพ่อสิ", thaiPhonetic: "โรล เดอะ บอล ทู แดด", audio: "audio/sentences/normal/ball.mp3" },
-    { en: "The dog says woof and wags its tail.", th: "หมาเห่าโฮ่งๆ แล้วกระดิกหาง", thaiPhonetic: "เดอะ ดอก เซส วูฟ แอนด์ แว็กส์ อิทส์ เทล", audio: "audio/sentences/normal/dog.mp3" },
-    { en: "The cat says meow and sleeps in the sun.", th: "แมวร้องเหมียวแล้วนอนอาบแดด", thaiPhonetic: "เดอะ แคท เซส มี-แอว แอนด์ สลีพส์ อิน เดอะ ซัน", audio: "audio/sentences/normal/cat.mp3" },
-    { en: "Then everyone takes a warm bath.", th: "แล้วทุกคนก็อาบน้ำอุ่น", thaiPhonetic: "เธน เอฟ-วรี-วัน เทคส์ อะ วอร์ม แบธ" },
-  ],
-  questions: [
-    { word: "milk", question: { en: "What does the baby drink?", th: "ลูกดื่มอะไร" }, options: ["Milk", "Juice", "Water"], answer: 0, evidence: 0 },
-    { word: "dog", question: { en: "What does the dog say?", th: "หมาร้องว่าอะไร" }, options: ["Meow", "Woof", "Quack", "Moo"], answer: 1, evidence: 2 },
-    { word: "cat", question: { en: "Where does the cat sleep?", th: "แมวนอนที่ไหน" }, options: ["In the bath", "Under the bed", "In the sun"], answer: 2, evidence: 3 },
-  ],
-};
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
   const t = useTranslations("devUiPreview");

@@ -96,6 +96,7 @@ export async function RealLessonSection({
           games={loaded.lesson.games}
           lessonNumber={loaded.lesson.number}
           gamePool={loadVocabCards(stageSlug, listVocabUpToLesson(stageSlug, lessonSlug))}
+          story={loaded.lesson.story}
           dialogue={loadLessonDialogue(stageSlug, lessonSlug) ?? undefined}
           mapHref={stageHref(stageSlug)}
           exitHref={stageHref(stageSlug)}

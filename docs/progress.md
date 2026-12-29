@@ -3369,7 +3369,7 @@
   13.5.2 บทเรียน + เรื่องสั้น → 13.5.3 บทสนทนา + สถานที่ (station, hospital ฟัง · cafe, school พูด · หัวข้อ minStage 5) →
   13.5.4 ภาพ → 13.5.5 เสียง (คำ ประโยค phrase rolePlay เรื่อง บทสนทนา) → ปิด stage (predeploy)
   เกม S5 ที่มีแล้ว: fill-in-the-blank · sentence-order · mini-role-play · say-the-sentence + เกม S4 · ขาด story-quiz
-  - [ ] 13.5.0 field story + เกม Story Quiz (ขั้นเสี่ยง schema — ผู้ใช้ tag before-13.5.0 แล้ว) — แบ่ง 2 ขั้นย่อย
+  - [x] 13.5.0 field story + เกม Story Quiz (ขั้นเสี่ยง schema — ผู้ใช้ tag before-13.5.0 แล้ว) — แบ่ง 2 ขั้นย่อย
     - [x] 13.5.0a schema story + component เกม + ลองใน /dev/ui-preview — แชททดสอบผ่าน 2026-12-29 (รอบ 1 · บัญชีจริงไม่ได้เขียน)
         · lesson.schema.ts: story (ไม่บังคับ) = title + sentences 4–6 {en, th, thaiPhonetic, audio?} + questions 3 {word, question, options 3–4, answer, evidence}
           ตรวจ: เฉพาะบทสอน · Stage ≥ 5 (STORY_MIN_STAGE) · word อยู่ใน vocab ของบท ไม่ซ้ำ · answer/evidence ไม่เกิน · ตัวเลือกไม่ซ้ำ (ไม่สนตัวพิมพ์)
@@ -3383,7 +3383,15 @@
           375px + ตัวใหญ่ 1 คอลัมน์ไม่ล้น · โหมดมืดอ่านชัด · console ไม่มี error)
         · ข้อเสนอ → ทำใน 13.5.0b: (1) จอมือถือ ประโยคที่ไฮไลต์อาจอยู่เหนือจอ → แสดงประโยคนั้นซ้ำในกล่องตัวช่วย ·
           (2) ปุ่มดูคำแปลเปลี่ยนทั้งข้อความและ aria-pressed (อ่านว่า "ซ่อนคำแปล กดอยู่") → ใช้อย่างเดียว
-    - [ ] 13.5.0b ต่อ Story Quiz เข้าหน้าบท (เล่นต่อจากเกมของบทเมื่อบทมี story) + server ตรวจคำตอบ = คำของคำถาม — ทำก่อน 13.5.2 (ทดสอบกับบท S5 จริง)
+    - [x] 13.5.0b ต่อ Story Quiz เข้าหน้าบท (เล่นต่อจากเกมของบทเมื่อบทมี story) + server ตรวจคำตอบ = คำของคำถาม — แชททดสอบผ่าน 2026-12-29 (รอบ 1 · บัญชีจริงไม่ได้เขียน)
+        · lesson-games.tsx: planLessonGames(…, story) — บทมี story → Story Quiz ต่อท้ายแผนเกม (นับใน "เกม n/ทั้งหมด") · ผลส่งเป็นเกม story-quiz แยก
+        · LessonPlayer prop story · หน้าบทจริง + บทจริงใน /dev/ui-preview ส่ง lesson.story · บทจำลองใน /dev/ui-preview ใส่เรื่องตัวอย่าง (sample-story.ts ใช้ร่วมกับ "ลองเกมจริง")
+        · server (game-scores.server.ts expectedItemIds): story-quiz → บทต้องมี story · itemId = คำของคำถาม 3 ข้อครบพอดี (storyQuizItemIds ใน game-scoring.ts) ·
+          บทไม่มี story = 400 · XP ตามคะแนนดีสุด sourceRef "<บท>:story-quiz" · ข้อผิดเข้าทบทวนแบบ WORD
+        · ข้อเสนอ 13.5.0a: ตอบผิด → กล่องตัวช่วย (ขอบเหลือง) แสดงประโยคที่มีคำตอบซ้ำ · ปุ่ม "ดูคำแปล" ข้อความคงที่ + aria-pressed + สีปุ่ม (ลบ key storyHideTranslation)
+        · tsc + eslint ผ่าน · /th/dev/ui-preview, /th, บท S4 → 200 · ยังไม่มีบท S5 → ทดสอบบันทึกผล story-quiz ของจริงใน 13.5.2
+        · แชททดสอบรอบ 1: ผ่านครบ 9 ข้อ (เกม 1/2 → Story Quiz 2/2 · กล่องตัวช่วยแสดงประโยคตรงข้อ · ปุ่มคำแปล aria-pressed · หน้าสรุปรวม · บท S1 ไม่มี Story Quiz · story-quiz บท S1 → 400)
+          ข้อเสนอ (ไม่บังคับ → ทำในขั้นภาพ 13.5.4): จอ 375px กล่องตัวช่วยดันตัวเลือกลง ~144px (ตัวเลือกท้ายหลุดจอ/อยู่ใต้แถบผล) → ย้ายกล่องไว้ใต้ตัวเลือก หรือเลื่อนให้เอง
   - [x] 13.5.1a คำศัพท์บท 001–020 (content/vocab/05-early-grade.json ใหม่ 160 คำ = บทสอน 16 × 10) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ข้อความ ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
         · บท: 001-my-school-things · 002-busy-in-class · 003-around-the-school · 004-after-school-clubs (ปัจจุบันกาล He/She ___s) ·
           006-helping-at-home · 007-fun-places · 008-at-grandmas-house · 009-rainy-day-fun (อดีต -ed) ·
@@ -3449,6 +3457,9 @@
         · check-vocab-05 เพิ่มกฎหน่วย 13–16 → ALL PASS 114,480 (cross 99,840 คู่) · รอบแรกเจอ 4: คำตอบขึ้นต้น "no" ได้ 70 (cliff, wildflower, reusable bag → ตัด no) ·
           walkie talkie ไม่มีขีดหาคำการ์ดไม่เจอ (ตัวตรวจลองแบบเว้นวรรคให้อยู่แล้ว → ใช้แบบมีขีด)
         · check-phonetics: เขียนหลายแบบ 0 · æ/ɑ 0 · media:check ผิดพลาด 0 (เตือน ภาพ 640 · เสียง 4,480) · lint + typecheck ผ่าน · /th, /th/games, /th/dev/image-picker → 200
+        · แชททดสอบรอบ 1: ตัวตรวจผ่าน · สุ่มอ่าน 48/160 ไม่พบจุดผิด · ค่ะ/ครับ ตรง voice ครบ 160
+          ข้อเสนอ (ไม่บังคับ → ทำในขั้นภาพ 13.5.4 ก่อนสร้างเสียง): smart speaker rolePlay → "What do you think this speaker does?" ·
+          launch pad "when the rocket flew up" → "took off" (phrase + rolePlay + คำอ่าน)
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
