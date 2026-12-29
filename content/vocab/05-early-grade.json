@@ -89,7 +89,7 @@
       "searchQuery": "girl writing on yellow sticky note",
       "stage": 5,
       "lesson": "001-my-school-things",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-writing"]
     },
     {
       "id": "name-tag",
@@ -215,7 +215,7 @@
       "searchQuery": "boy studying at desk",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-writing"]
+      "tags": ["school", "look-alike-writing", "look-alike-homework"]
     },
     {
       "id": "solve",
@@ -233,7 +233,7 @@
       "searchQuery": "girl solving math problem on board",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-numbers"]
+      "tags": ["school", "look-alike-numbers", "look-alike-chalk"]
     },
     {
       "id": "underline",
@@ -359,7 +359,7 @@
       "searchQuery": "boy frowning at homework",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["feelings", "look-alike-thinking"]
+      "tags": ["feelings", "look-alike-thinking", "look-alike-homework"]
     },
     {
       "id": "auditorium",
@@ -377,7 +377,7 @@
       "searchQuery": "school auditorium stage seats",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-seats"]
     },
     {
       "id": "science-lab",
@@ -485,7 +485,7 @@
       "searchQuery": "grandpa sitting on bleachers cheering",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school", "look-alike-cheer"]
+      "tags": ["school", "look-alike-cheer", "look-alike-seats"]
     },
     {
       "id": "teachers-lounge",
@@ -953,7 +953,7 @@
       "searchQuery": "kids playing arcade games",
       "stage": 5,
       "lesson": "007-fun-places",
-      "tags": ["outings"]
+      "tags": ["outings", "look-alike-racing"]
     },
     {
       "id": "water-park",
@@ -1097,7 +1097,7 @@
       "searchQuery": "two cousins playing tag in backyard",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["family", "look-alike-chase"]
+      "tags": ["family", "look-alike-chase", "look-alike-two-girls"]
     },
     {
       "id": "twins",
@@ -1115,7 +1115,7 @@
       "searchQuery": "twin girls baking with grandma",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["family", "look-alike-same"]
+      "tags": ["family", "look-alike-same", "look-alike-two-girls"]
     },
     {
       "id": "family-tree",
@@ -1205,7 +1205,7 @@
       "searchQuery": "family sitting on front porch rain",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["house", "look-alike-house-outside"]
+      "tags": ["house", "look-alike-house-outside", "look-alike-porch"]
     },
     {
       "id": "backyard",
@@ -1241,7 +1241,7 @@
       "searchQuery": "grandma rocking chair holding baby",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["home", "look-alike-chair"]
+      "tags": ["home", "look-alike-chair", "look-alike-porch"]
     },
     {
       "id": "quilt",
@@ -1277,7 +1277,7 @@
       "searchQuery": "brothers playing video game controller",
       "stage": 5,
       "lesson": "009-rainy-day-fun",
-      "tags": ["play", "look-alike-tv"]
+      "tags": ["play", "look-alike-tv", "look-alike-racing"]
     },
     {
       "id": "cartoon",
@@ -1291,7 +1291,7 @@
       "phrase": {"en": "We watched a funny cartoon and laughed together.", "th": "เราดูการ์ตูนตลกแล้วหัวเราะด้วยกัน", "thaiPhonetic": "วี-วาชท์-อะ-ฟัน-นี่-คาร์-ทูน-แอนด์-แลฟท์-ทู-เก็ด-เธ่อร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "What did you watch on the rainy day?", "th": "วันฝนตกเธอดูอะไร", "thaiPhonetic": "วัท ดิด ยู วาช อาน เดอะ เรน-นี่ เดย์", "acceptedAnswers": ["a funny cartoon", "we watched a cartoon", "a cartoon"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "kids watching cartoon on tv laughing",
       "stage": 5,
       "lesson": "009-rainy-day-fun",
@@ -10054,8 +10054,8 @@
       "ipa": "/ˈlɔːntʃ pæd/",
       "exampleSentence": {"en": "The rocket waits on the launch pad.", "th": "จรวดรออยู่บนฐานปล่อย"},
       "substitutes": [],
-      "phrase": {"en": "We were watching the launch pad when the rocket flew up.", "th": "เรากำลังดูฐานปล่อยจรวดตอนจรวดพุ่งขึ้นไป", "thaiPhonetic": "วี-เวอร์-วา-ชิ่ง-เดอะ-ลอนช์-แพด-เว็น-เดอะ-รา-เคิท-ฟลู-อัพ"},
-      "rolePlay": {"characterId": "friend-leo", "en": "Where were you when the rocket flew up?", "th": "ตอนจรวดพุ่งขึ้นไป เธออยู่ที่ไหน", "thaiPhonetic": "แวร์ เวอร์ ยู เว็น เดอะ รา-เคิท ฟลู อัพ", "acceptedAnswers": ["we were watching the launch pad", "near the launch pad", "we were near the launch pad"]},
+      "phrase": {"en": "We were watching the launch pad when the rocket took off.", "th": "เรากำลังดูฐานปล่อยจรวดตอนจรวดพุ่งขึ้นไป", "thaiPhonetic": "วี-เวอร์-วา-ชิ่ง-เดอะ-ลอนช์-แพด-เว็น-เดอะ-รา-เคิท-ทุค-ออฟ"},
+      "rolePlay": {"characterId": "friend-leo", "en": "Where were you when the rocket took off?", "th": "ตอนจรวดพุ่งขึ้นไป เธออยู่ที่ไหน", "thaiPhonetic": "แวร์ เวอร์ ยู เว็น เดอะ รา-เคิท ทุค ออฟ", "acceptedAnswers": ["we were watching the launch pad", "near the launch pad", "we were near the launch pad"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "rocket on launch pad",
@@ -11243,7 +11243,7 @@
       "exampleSentence": {"en": "The smart speaker plays songs for us.", "th": "ลำโพงอัจฉริยะเปิดเพลงให้เราฟัง"},
       "substitutes": [],
       "phrase": {"en": "The smart speaker will play music when you ask.", "th": "ลำโพงอัจฉริยะจะเปิดเพลงเมื่อเธอสั่ง", "thaiPhonetic": "เดอะ-สมาร์ท-สปี-เก้อร์-วิล-เพลย์-มิว-สิค-เว็น-ยู-แอสก์"},
-      "rolePlay": {"characterId": "clerk-jake", "en": "What does this speaker do, do you think?", "th": "คิดว่าลำโพงตัวนี้ทำอะไรได้", "thaiPhonetic": "วัท ดัส ดิส สปี-เก้อร์ ดู ดู ยู ธิงค์", "acceptedAnswers": ["the smart speaker will play music", "the smart speaker plays music", "the smart speaker will play music when you ask"]},
+      "rolePlay": {"characterId": "clerk-jake", "en": "What do you think this speaker does?", "th": "คิดว่าลำโพงตัวนี้ทำอะไรได้", "thaiPhonetic": "วัท ดู ยู ธิงค์ ดิส สปี-เก้อร์ ดัส", "acceptedAnswers": ["the smart speaker will play music", "the smart speaker plays music", "the smart speaker will play music when you ask"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "smart speaker on table",

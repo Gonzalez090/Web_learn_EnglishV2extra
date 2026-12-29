@@ -3617,6 +3617,43 @@
         · ข้อเสนอแชททดสอบ (ทำแล้ว · fix-05e.cjs): ลีโอ "I'm visiting my grandma here this week" (อยู่เชียงใหม่) · เภสัชกรไม่ชวนลองยา + ยาอมเรียก honey drops ·
           คำถาม yes/no → What/Where (describe-symptoms t6 · weekend-plans t6 · find-the-platform t8) · แม่เป็นคนเซ็นบิล · คำตอบธรรมชาติ +9 แบบ → 2,355 เคส ไม่ผ่าน 0
           · ข้อเสนอค้าง → 13.5.4: คำลงท้ายผู้เรียนสลับเพศใน find-the-platform (คะ/ครับ/ค่ะ — มาจากคำแปลการ์ด) รวมกับของ 13.5.3d
+  - 13.5.4 ภาพคำศัพท์ Stage 5 (640 คำ) — Claude เลือกจาก Pixabay (หลักเดียวกับ 13.4.4: ภาพดีที่สุด/ใกล้สุด · ไม่มีตัวหนังสืออังกฤษ (เบลอได้) ·
+        เลี่ยงภาพคล้าย (+look-alike tag) · เพศคนในภาพตรงเสียง · ภาพเดียวห้ามใช้ซ้ำ) ขั้นละ 2 หน่วย (บทสอน 8 บท = 80 คำ) · a–h → ภาพ AI ชุดต่อๆ ไป
+        · เครื่องมือ scratchpad 321109576320/img5 (คัดจาก 13.4.4 · ชี้ 05-early-grade): pixm.mjs · st.mjs · ai.mjs · contact.mjs · zoom.mjs · grid.cjs + blur.mjs · apply-meta.cjs
+        · ข้อเสนอค้างที่รวมไว้ทำในช่วง 13.5.4 (ก่อนเสียง 13.5.5): (โค้ด) กล่องตัวช่วย Story Quiz จอ 375px · ตัวหลอกเกมเติมคำจากบท/หมวดเดียวกัน ·
+          (เนื้อหา) คำลงท้ายผู้เรียนสลับเพศในบทสนทนา (071 072 074 + find-the-platform) → แยกเป็นขั้นย่อยหลังภาพ Pixabay ครบ
+  - [x] 13.5.4a ภาพบท 001–004 + 006–009 (67/80 คำ · needsAi 13) — แชททดสอบผ่าน 2026-12-29 (รอบ 2 + เบลอเพิ่ม ไม่ต้องรอบ 3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 001: pen เด็กหญิงเขียนหนังสือบนโซฟา · textbook เด็กชายสะพายเป้กอดหนังสือ (ปกอักษรรัสเซีย) · binder แฟ้มแดง/เขียวบนชั้น · sticky-note กระดาษโน้ตเหลืองกับปากกา ·
+          chalkboard เด็กหญิงวาดบนกระดานดำ · projector ห้องเรียนมีโปรเจกเตอร์บนเพดาน · printer กระดาษออกจากเครื่องพิมพ์ (ไม่มียี่ห้อ) · bulletin-board รูปปักหมุดบนบอร์ดไม้ก๊อก
+        · 002: teach ภาพวาดครูเล่นกีตาร์ เด็กร้องเพลง · study เด็กชายทำการบ้านใต้โคมไฟกลางคืน · solve เด็กหญิงเขียนบนกระดานดำ (อักษรอาหรับ) ·
+          giggle เด็กสามคนหัวเราะกับหนังสือ · frown เด็กชายหน้าบึ้งกับการบ้าน
+        · 003: auditorium หอประชุมมีเวที · science-lab ขวดทดลองน้ำหลากสี · art-room เด็กชายระบายสีต้นไม้ · nurses-office เด็กชายป่วยนอนพัก ·
+          soccer-field เด็กหญิงวิ่งเลี้ยงบอลในสนาม · bleachers อัฒจันทร์ · parking-lot รถโรงเรียนจอดเรียง (เบลอป้าย SCHOOL BUS 4 จุด) · bike-rack จักรยานจอดที่ราว
+        · 004: club เด็กหญิงปลูกต้นกล้า · chess เด็กชายสองคนเล่นหมากรุก · choir คณะนักร้องเด็กบนเวที · karate เด็กชายชุดคาราเต้ขาว · badminton เด็กหญิงถือแร็กเก็ต ·
+          ping-pong ผู้ชายตีปิงปอง (เบลอตัวหนังสือบนเสื้อ) · cartwheel เด็กหญิงตีลังกาบนหญ้า · board-game กระดานลูโด้กับลูกเต๋า
+        · 006: iron ผู้ชายรีดผ้า · mow เครื่องตัดหญ้าแบบเข็น · repair ช่างซ่อมเก้าอี้ · knit มือถักไหมพรมแดง · toolbox กล่องเครื่องมือแดง · screwdriver มือขันไขควง ·
+          wrench ประแจจับท่อ · lawn สปริงเกอร์รดสนามหญ้า · needle ด้ายร้อยรูเข็ม
+        · 007: bowling-alley ลานโบว์ลิ่ง · mini-golf ด่านมินิกอล์ฟ · arcade ตู้เกมแข่งรถ · water-park สไลเดอร์สวนน้ำ · circus ตัวตลก (เต็นท์มีตัวหนังสือฝรั่งเศส ไม่ใช้) ·
+          bumper-cars ครอบครัวเล่นรถบั๊มพ์ · go-kart เด็กชายบนโกคาร์ทแดง · kayak เด็กหญิงพายคายัคเหลือง
+        · 008: cousin เด็กหญิงสองคนวิ่งในป่า · twins แฝดหญิงกอดตุ๊กตา · family-tree ภาพวาดต้นไม้มีหน้าคน · photo-album ยายเปิดอัลบั้ม · barbecue ไส้กรอกบนเตาย่าง ·
+          hammock เด็กหญิงนอนเปลญวน · porch บ้านไม้มีระเบียงยาว · backyard เด็กชายปลูกผักในสวน · rocking-chair เก้าอี้โยกในห้องเด็ก · quilt ผ้าห่มปะติด
+        · 009: video-game มือถือจอยเล่นเกมแข่งรถ · cartoon เด็กชายดูการ์ตูนทางทีวี (voice female → male) · karaoke ผู้หญิงร้องคาราโอเกะ · craft ตุ๊กตากระดาษจูงมือ ·
+          comic-book เด็กสองคนอ่านการ์ตูน (เบลอปก) · magazine ผู้หญิงอ่านนิตยสาร · dominoes โดมิโนล้ม · cookie-cutter มือกดพิมพ์คุกกี้หัวใจ
+        · needsAi (ค้นหลายคำแล้วไม่ตรงประโยค/มีตัวหนังสืออังกฤษ): dictionary · name-tag · underline · memorize · pronounce · subtract · multiply · music-room ·
+          teachers-lounge · checkers · magic-trick · organize · ice-rink · planetarium · pillow-fight · scrapbook
+        · tag ภาพคล้าย: solve +look-alike-chalk (คู่ chalkboard) · cousin/twins +look-alike-two-girls · study/frown +look-alike-homework · arcade/video-game +look-alike-racing
+        · ข้อเสนอค้าง 13.5.1d (ทำแล้ว): smart-speaker rolePlay "What do you think this speaker does?" · launch-pad phrase/rolePlay "when the rocket took off" (+คำอ่าน ทุค-ออฟ)
+        · check-vocab-05 ALL PASS 114,487 · check-phonetics 0 · media:check ผิดพลาด 0 (needsAi 16) · ตรวจภาพที่บันทึกด้วยแผ่นรวม c-a1, c-a2 แล้ว
+        · แชททดสอบรอบ 1 ไม่ผ่าน (ไม่มีภาพซ้ำ · image-picker ปกติ · บัญชีจริงไม่ได้เขียน) → แก้:
+          projector.v2 โปรเจกเตอร์บนเพดานฉายแสง (v1 เห็น iMac เด่น) · printer.v2 เครื่องพิมพ์ตั้งโต๊ะ เบลอยี่ห้อ (v1 เครื่องพิมพ์โรงงาน) ·
+          giggle.v2 เด็กหญิงหัวเราะคิกปิดปาก (v1 คนหัวเราะเด่นเป็นเด็กชาย) · pen.v2 มือเขียนด้วยปากกาสีน้ำเงิน (v1 ด้ามแดง) ·
+          เบลอตัวหนังสือ: twins กระดานชื่อเด็ก · chess เสื้อ/ป้าย · backyard เสื้อ · iron JACK · wrench RIDGID · kayak ไม้พาย/ตัวเรือ
+          · ข้อเสนอที่ทำ: rocking-chair.v2 เก้าอี้โยกไม้บนระเบียง · circus.v2 เต็นท์ละครสัตว์ · Pixabay ได้อีก 3 คำ (needsAi 16 → 13):
+            checkers มือเดินหมากฮอส · ice-rink ลานสเก็ตกลางเมือง · music-room ห้องดนตรีมีคีย์บอร์ด ·
+            tag: sticky-note +look-alike-writing (คู่ pen) · auditorium/bleachers +look-alike-seats · rocking-chair/porch +look-alike-porch ·
+            ไม่ทำ: solve (ยังไม่เจอภาพกระดานมีตัวเลขที่ไม่มีตัวหนังสืออังกฤษ) · dictionary/organize รอ AI
+          · ลบไฟล์ v1 ที่ไม่ใช้ 6 ไฟล์ (ยังไม่เคย commit) · ALL PASS 114,492 · media:check ผิดพลาด 0 (needsAi 13) · แผ่นรวมภาพที่แก้ c-a3
+          · รอบ 2 ผ่าน · ข้อเสนอ (ทำแล้ว): เบลอเศษตัวหนังสือ printer.v2 ชื่อรุ่น · projector.v2 ยี่ห้อกลับหัว · kayak ใบพาย
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
