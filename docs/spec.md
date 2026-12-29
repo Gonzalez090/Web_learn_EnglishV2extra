@@ -197,6 +197,7 @@ phrase (ไม่บังคับ — วลีสองคำแบบเด�
   · Stage 3 (ผู้ใช้เลือก 2026-12-16): phrase = ประโยคสั้น 2–7 คำตามรูปประโยคของหน่วย เช่น swing → "Can I play on the swing?" (บทละ 8 คำ)
   · Stage 4 (13.4.1): phrase = ประโยคต่อเนื่อง 5–10 คำ มีคำเชื่อม (and / but / because / so / then) เช่น boil → "The water is boiling, so don't touch the pot." (บทละ 10 คำ) ·
     Stage 3+ เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้ phrase แทนประโยคตัวอย่าง (13.4.2a)
+  · Stage 5 (ผู้ใช้เลือก 2026-12-29): phrase = ประโยคสมบูรณ์ 6–12 คำ ใช้รูปไวยากรณ์ของหน่วย เช่น ticket → "We bought two tickets at the station yesterday." + rolePlay ทุกคำ (บทละ 10 คำ)
 rolePlay (ไม่บังคับ · ต้องมี phrase — Mini Role-play Stage 3 · ผู้ใช้เลือก 2026-12-17): ประโยคที่ตัวละครพูดก่อน แล้วผู้เรียนตอบด้วย phrase
   { characterId (characters.json), en, th, thaiPhonetic, acceptedAnswers[] (มีคำการ์ด) } เช่น lemonade → Chloe "What would you like?"
 phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอักษร/กลุ่มเสียงที่เกม Phonics Sound ถาม เช่น b, sh, ee, igh, a_e (สระยาว e ท้าย) · ต้องอยู่ในคำ
@@ -323,6 +324,8 @@ phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอ�
   Type the Word (ดูรูปแล้วพิมพ์คำ — เฉพาะ 20 บทท้าย)
 - Stage 5 Early Grade – อ่านและเขียนประโยค:
   Fill in the Blank, Sentence Order, Story Quiz (อ่านเรื่องสั้นแล้วตอบ), Mini Role-play
+  · Story Quiz (ผู้ใช้เลือก 2026-12-29): บทสอนทุกบทมี story ในไฟล์บท = เรื่องสั้น 4–6 ประโยค (en + th + คำอ่านไทย) ใช้คำของบท ≥ 5 คำ +
+    คำถามเลือกตอบ 3 ข้อ (ตัวเลือก 3–4 · คำตอบหาได้จากเรื่อง) · ฟังเรื่องทีละประโยคได้ · เสียง audio/stories/<stage-slug>/<lesson-slug>/<n>.mp3
 - Stage 6 Grade School – สนทนาชีวิตจริง:
   Role-play Dialogue, Dictation (ฟังแล้วพิมพ์ประโยค), Answer the Question (พูดหรือพิมพ์ตอบคำถาม),
   Read the Situation (อ่านป้าย/เมนู/ข้อความแล้วเลือกคำตอบ)
@@ -535,6 +538,7 @@ public/media/           ← ไฟล์ภาพ/เสียง ขึ้น G
     sentences/slow/<sentence-id>.mp3
     dialogues/<stage-slug>/<lesson-slug>/<turn-id>.mp3
     places/<place-slug>/<topic-slug>/<turn-id>.mp3
+    stories/<stage-slug>/<lesson-slug>/<n>.mp3   ← เรื่องสั้น Story Quiz ทีละประโยค (13.5)
 public/
   ui/                   ← ไอคอน พื้นหลัง badge
   sfx/                  ← เสียงถูก/ผิด/ปลดล็อก/ไมค์พร้อม

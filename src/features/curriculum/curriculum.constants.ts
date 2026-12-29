@@ -21,6 +21,9 @@ export const COMMUNICATE_LAST_STAGE = 6;
 /** ทุก 5 บทมีบททบทวน 1 บท (บทที่ 5, 10, 15, …) */
 export const REVIEW_LESSON_INTERVAL = 5;
 
+/** เรื่องสั้น + Story Quiz ในบทสอน เริ่ม Stage 5 (spec "เกม" · 13.5.0) */
+export const STORY_MIN_STAGE = 5;
+
 /** ความยาวบทเรียน (นาที) */
 export const LESSON_MINUTES_MIN = 5;
 export const LESSON_MINUTES_MAX = 8;

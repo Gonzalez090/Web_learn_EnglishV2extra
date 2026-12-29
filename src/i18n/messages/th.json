@@ -433,6 +433,15 @@
     "blank": "ช่องว่าง",
     "blankPicture": "รูปของคำที่หายไป",
     "blankHint": "ตัวช่วย: {th}",
+    "storyLabel": "เรื่องสั้น",
+    "storyShowTranslation": "ดูคำแปล",
+    "storyHideTranslation": "ซ่อนคำแปล",
+    "storySentence": "ประโยคที่ {n}",
+    "storyQuestion": "คำถามข้อ {n}",
+    "storyHint": "ตัวช่วย: อ่านประโยคที่มีแถบสีเหลืองในเรื่องอีกครั้ง แล้วเลือกใหม่",
+    "storyOptionsLabel": "คำตอบให้เลือก",
+    "storyChoiceWrong": "{option} — ยังไม่ใช่",
+    "storyEvidence": "ประโยคที่มีคำตอบ",
     "wordChoicesLabel": "คำให้เลือก",
     "wordChoiceWrong": "{word} — ไม่ใช่คำนี้",
     "typeWordLabel": "พิมพ์คำของรูปนี้ (ข้อ {current} จาก {total})",
@@ -493,7 +502,8 @@
       "type-the-word": "พิมพ์คำ",
       "fill-in-the-blank": "เติมคำในช่องว่าง",
       "sentence-order": "เรียงประโยค",
-      "dictation": "ฟังแล้วพิมพ์ประโยค"
+      "dictation": "ฟังแล้วพิมพ์ประโยค",
+      "story-quiz": "อ่านเรื่องแล้วตอบ"
     },
     "phonicsOption": "ตัวอักษร {letters}",
     "phonicsWrong": "ตัวอักษร {letters} — ยังไม่ใช่",
@@ -516,6 +526,7 @@
       "fill-in-the-blank": "อ่านประโยค แล้วแตะคำที่เติมในช่องว่างได้ถูก",
       "sentence-order": "แตะคำเรียงให้เป็นประโยคตามความหมาย",
       "dictation": "ฟังประโยค แล้วพิมพ์ให้ครบทุกคำ",
+      "story-quiz": "อ่านเรื่องสั้น แล้วแตะคำตอบที่ถูก",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {
