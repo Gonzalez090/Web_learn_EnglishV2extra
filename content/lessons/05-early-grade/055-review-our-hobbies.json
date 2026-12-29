@@ -1,0 +1,13 @@
+{
+  "slug": "055-review-our-hobbies",
+  "stage": 5,
+  "number": 55,
+  "kind": "review",
+  "title": {"th": "ทบทวน: งานอดิเรกของเรา", "en": "Review: our hobbies"},
+  "situation": {"th": "ทบทวนคำจากบท 51–54 ตอนนำของสะสมและเล่างานอดิเรกให้เพื่อนในห้องฟัง", "en": "Review words from lessons 51–54 while sharing collections and hobbies with the class."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["collection", "trading-card", "action-figure", "model-car", "bottle-cap", "stamp-album", "crystal", "snow-globe", "music-box", "toy-train", "carve", "weave", "invent", "design", "film", "record", "code", "juggle", "assemble", "mold", "jigsaw-puzzle", "bird-feeder", "microscope", "sewing-machine", "pottery", "calligraphy", "houseplant", "crossword", "ant-farm", "drum-set", "bird-watching", "fishing-rod", "rock-climbing", "binoculars", "butterfly-net", "photography", "drone", "metal-detector", "tree-house", "scavenger-hunt"],
+  "reviewOf": ["051-my-collections", "052-making-things", "053-hobbies-at-home", "054-outdoor-hobbies"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "fill-in-the-blank", "sentence-order", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

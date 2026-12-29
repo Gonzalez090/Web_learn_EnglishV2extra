@@ -1,0 +1,13 @@
+{
+  "slug": "045-review-food-and-restaurants",
+  "stage": 5,
+  "number": 45,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อาหารและร้านอาหาร", "en": "Review: food and restaurants"},
+  "situation": {"th": "ทบทวนคำจากบท 41–44 ตอนเล่นร้านอาหารจำลองกับเพื่อนในห้อง", "en": "Review words from lessons 41–44 while playing restaurant with classmates."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["reservation", "buffet", "salad-bar", "soy-sauce", "fish-sauce", "pitcher", "toothpick", "ladle", "steak", "side-dish", "curry", "omelet", "spring-roll", "satay", "papaya-salad", "sticky-rice", "coconut-milk", "porridge", "fried-chicken", "noodle-soup", "credit-card", "discount", "total", "leftovers", "takeout-box", "price-tag", "banknote", "signature", "cash-register", "tip", "spoonful", "slice", "kilo", "handful", "carton", "teaspoon", "tablespoon", "liter", "chocolate-bar", "plenty"],
+  "reviewOf": ["041-ordering-food", "042-thai-dishes", "043-paying-the-bill", "044-how-much-how-many"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "sentence-order", "tap-the-picture", "say-it"]
+}

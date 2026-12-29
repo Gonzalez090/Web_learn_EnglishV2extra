@@ -1,0 +1,28 @@
+{
+  "slug": "041-ordering-food",
+  "stage": 5,
+  "number": 41,
+  "kind": "lesson",
+  "title": {"th": "สั่งอาหารที่ร้าน", "en": "Ordering food"},
+  "situation": {"th": "ครอบครัวโนอาห์จองโต๊ะไว้ บุฟเฟต์มีอาหารเยอะ โนอาห์ขอน้ำปลา คาร์ลอสเอาน้ำมาเป็นเหยือก และพ่อสั่งสเต๊กกับเครื่องเคียง", "en": "Noah's family has a reservation: there is lots of food at the buffet, Noah asks for fish sauce, Carlos brings a pitcher of water and Dad orders steaks."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["reservation", "buffet", "salad-bar", "soy-sauce", "fish-sauce", "pitcher", "toothpick", "ladle", "steak", "side-dish"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "fill-in-the-blank", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "มื้อเย็นที่ร้านอาหาร", "en": "Dinner at the Restaurant"},
+    "sentences": [
+      {"en": "Noah's family has a reservation at a busy restaurant.", "th": "ครอบครัวของโนอาห์จองโต๊ะไว้ที่ร้านอาหารที่คนเยอะ", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ แฮส อะ เร-เซอร์-เว-ชั่น แอท อะ บิ-ซี่ เรส-เตอะ-รานท์"},
+      {"en": "There is so much food at the buffet tonight.", "th": "คืนนี้บุฟเฟต์มีอาหารเยอะมาก", "thaiPhonetic": "แดร์ อิซ โซ มัช ฟูด แอท เดอะ เบอะ-เฟ ทู-ไนท์"},
+      {"en": "Noah asks Carlos, \"Is there any fish sauce for my rice?\"", "th": "โนอาห์ถามคาร์ลอสว่า \"มีน้ำปลาให้ใส่ข้าวไหมครับ\"", "thaiPhonetic": "โน-อาห์ แอสก์ส คาร์-โลส อิซ แดร์ เอ-นี่ ฟิช ซอส ฟอร์ มาย ไร้ซ์"},
+      {"en": "Carlos brings some fish sauce and a pitcher of water.", "th": "คาร์ลอสเอาน้ำปลากับน้ำเปล่าหนึ่งเหยือกมาให้", "thaiPhonetic": "คาร์-โลส บริงส์ ซัม ฟิช ซอส แอนด์ อะ พิช-เช่อร์ อัฟ วอ-เด้อร์"},
+      {"en": "Dad orders two steaks and some corn as a side dish.", "th": "พ่อสั่งสเต๊กสองจานกับข้าวโพดเป็นเครื่องเคียง", "thaiPhonetic": "แดด ออร์-เด้อร์ส ทู สเต๊กส์ แอนด์ ซัม คอร์น แอซ อะ ไซด์ ดิช"},
+      {"en": "After dinner, there aren't any toothpicks on the table.", "th": "หลังมื้อเย็น บนโต๊ะไม่มีไม้จิ้มฟันเลยสักอัน", "thaiPhonetic": "แอฟ-เท่อร์ ดิน-เน่อร์ แดร์ อาร์นท์ เอ-นี่ ทูธ-พิคส์ อาน เดอะ เท-เบิ้ล"}
+    ],
+    "questions": [
+      {"word": "fish-sauce", "question": {"th": "โนอาห์ขออะไรจากคาร์ลอส", "en": "What does Noah ask Carlos for?"}, "options": ["Soy sauce", "Fish sauce", "Ice"], "answer": 1, "evidence": 2},
+      {"word": "pitcher", "question": {"th": "คาร์ลอสเอาอะไรใส่เหยือกมาให้", "en": "What does Carlos bring in a pitcher?"}, "options": ["Water", "Juice", "Milk"], "answer": 0, "evidence": 3},
+      {"word": "steak", "question": {"th": "พ่อสั่งสเต๊กกี่จาน", "en": "How many steaks does Dad order?"}, "options": ["One", "Three", "Two"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

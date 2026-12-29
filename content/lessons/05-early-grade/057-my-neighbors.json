@@ -1,0 +1,28 @@
+{
+  "slug": "057-my-neighbors",
+  "stage": 5,
+  "number": 57,
+  "kind": "lesson",
+  "title": {"th": "เพื่อนบ้านของฉัน", "en": "My neighbors"},
+  "situation": {"th": "ระเบียงที่มีดอกไม้เป็นของบ้านลิลลี่ มีพัสดุของแม็กซ์อยู่หน้าประตู ยามชื่อคุณสมชาย และคนสวนของเพื่อนบ้านรดน้ำกุหลาบทุกเช้า", "en": "The balcony with flowers is Lily's family's, Max's package is on the doorstep, the security guard is Mr. Somchai, and the neighbor's gardener waters the roses."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["balcony", "doorstep", "front-yard", "security-guard", "gardener", "babysitter", "plumber", "electrician", "dog-walker", "package"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sentence-order", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ชีวิตบนถนนกรีน", "en": "Life on Green Street"},
+    "sentences": [
+      {"en": "Lily lives in a small apartment on Green Street.", "th": "ลิลลี่อยู่ในอพาร์ตเมนต์เล็กๆ บนถนนกรีน", "thaiPhonetic": "ลิล-ลี่ ลิฟว์ส อิน อะ สมอล อะ-พาร์ท-เม้นท์ อาน กรีน สตรีท"},
+      {"en": "\"The balcony with the flowers is ours,\" says Lily.", "th": "ลิลลี่บอกว่า \"ระเบียงที่มีดอกไม้เป็นของบ้านเราค่ะ\"", "thaiPhonetic": "เดอะ แบล-เคอะ-นี่ วิธ เดอะ ฟลาว-เวอร์ส อิซ อาวร์ส เซส ลิล-ลี่"},
+      {"en": "\"Whose package is on our doorstep?\" Mom asks.", "th": "แม่ถามว่า \"พัสดุหน้าประตูบ้านเราเป็นของใคร\"", "thaiPhonetic": "ฮูซ แพ็ค-คิจ อิซ อาน อาวร์ ดอร์-สเต็พ มาม แอสก์ส"},
+      {"en": "\"This package isn't mine; it's Max's,\" says Lily.", "th": "ลิลลี่ตอบว่า \"พัสดุนี้ไม่ใช่ของหนู เป็นของแม็กซ์ค่ะ\"", "thaiPhonetic": "ดิส แพ็ค-คิจ อิซ-เซินท์ ไมน์ อิทส์ แม็กซ์-ซิซ เซส ลิล-ลี่"},
+      {"en": "The security guard's name is Mr. Somchai.", "th": "ยามของที่นี่ชื่อคุณสมชาย", "thaiPhonetic": "เดอะ ซิ-เคียว-ริ-ตี้ การ์ดส์ เนม อิซ มิส-เท่อร์ สม-ชาย"},
+      {"en": "Lily's neighbor's gardener waters the roses every morning.", "th": "คนสวนของเพื่อนบ้านลิลลี่รดน้ำต้นกุหลาบทุกเช้า", "thaiPhonetic": "ลิล-ลี่ส์ เน-เบ้อร์ส การ์ด-เน่อร์ วอ-เด้อร์ส เดอะ โร-ซิซ เอฟ-วรี มอร์-นิ่ง"}
+    ],
+    "questions": [
+      {"word": "balcony", "question": {"th": "ระเบียงไหนเป็นของบ้านลิลลี่", "en": "Which balcony is Lily's family's?"}, "options": ["The balcony with the flowers", "The balcony with the bikes", "The balcony with the cat"], "answer": 0, "evidence": 1},
+      {"word": "package", "question": {"th": "พัสดุเป็นของใคร", "en": "Whose package is it?"}, "options": ["Mom's", "Max's", "Dad's"], "answer": 1, "evidence": 3},
+      {"word": "gardener", "question": {"th": "คนสวนรดน้ำอะไรทุกเช้า", "en": "What does the gardener water every morning?"}, "options": ["The trees", "The grass", "The roses"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

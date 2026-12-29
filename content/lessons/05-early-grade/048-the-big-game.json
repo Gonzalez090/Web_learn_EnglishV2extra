@@ -1,0 +1,28 @@
+{
+  "slug": "048-the-big-game",
+  "stage": 5,
+  "number": 48,
+  "kind": "lesson",
+  "title": {"th": "นัดชิงชนะเลิศ", "en": "The big game"},
+  "situation": {"th": "แฟนบอลรอคิกออฟ มาสคอตเต้น ผู้รักษาประตูกระโดดรับลูก พักครึ่ง แล้วกัปตันยิงจุดโทษจนทีมเราได้แชมป์", "en": "The fans wait for kickoff, the mascot dances, the goalkeeper makes a save, and after halftime our captain scores a penalty to make us champions."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["cheerleader", "mascot", "goalkeeper", "captain", "champion", "halftime", "penalty", "kickoff", "opponent", "substitute"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"],
+  "story": {
+    "title": {"th": "เราคือแชมป์", "en": "We Are the Champions"},
+    "sentences": [
+      {"en": "The fans wait excitedly for the kickoff.", "th": "แฟนบอลรอคิกออฟอย่างตื่นเต้น", "thaiPhonetic": "เดอะ แฟนส์ เวท อิก-ไซ-ดิด-ลี่ ฟอร์ เดอะ คิค-ออฟ"},
+      {"en": "The funny mascot dances happily on the field.", "th": "มาสคอตตลกๆ เต้นอย่างมีความสุขอยู่ในสนาม", "thaiPhonetic": "เดอะ ฟัน-นี่ แมส-คาท แดน-ซิส แฮป-ปิ-ลี่ อาน เดอะ ฟีลด์"},
+      {"en": "Our goalkeeper jumps bravely and stops the ball.", "th": "ผู้รักษาประตูของเรากระโดดอย่างกล้าหาญแล้วรับลูกไว้ได้", "thaiPhonetic": "อาวร์ โกล-คี-เพ่อร์ จัมพ์ส เบรฟ-ลี่ แอนด์ สตาพส์ เดอะ บอล"},
+      {"en": "At halftime, the players rest quietly.", "th": "ตอนพักครึ่ง นักฟุตบอลพักกันเงียบๆ", "thaiPhonetic": "แอท แฮฟ-ไทม์ เดอะ เพลย์-เย่อร์ส เรสท์ ไคว-เอ็ท-ลี่"},
+      {"en": "Then our captain kicks the penalty perfectly into the corner.", "th": "จากนั้นกัปตันของเราเตะจุดโทษเข้ามุมประตูได้อย่างสมบูรณ์แบบ", "thaiPhonetic": "เด็น อาวร์ แคพ-เทิ่น คิคส์ เดอะ เพ็น-เนิ่ล-ตี้ เพอร์-เฟ็คท์-ลี่ อิน-ทู เดอะ คอร์-เน่อร์"},
+      {"en": "We are the champions, and everyone cheers loudly!", "th": "เราได้แชมป์ และทุกคนก็ส่งเสียงเชียร์ดังลั่น", "thaiPhonetic": "วี อาร์ เดอะ แชม-เพียนส์ แอนด์ เอฟ-วรี-วัน เชียร์ส เลาด์-ลี่"}
+    ],
+    "questions": [
+      {"word": "mascot", "question": {"th": "มาสคอตทำอะไร", "en": "What does the mascot do?"}, "options": ["It dances happily", "It sings loudly", "It sleeps"], "answer": 0, "evidence": 1},
+      {"word": "halftime", "question": {"th": "ตอนพักครึ่งนักฟุตบอลทำอะไร", "en": "What do the players do at halftime?"}, "options": ["They eat cake", "They rest quietly", "They sing"], "answer": 1, "evidence": 3},
+      {"word": "penalty", "question": {"th": "ใครเตะจุดโทษ", "en": "Who kicks the penalty?"}, "options": ["The goalkeeper", "The mascot", "Our captain"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

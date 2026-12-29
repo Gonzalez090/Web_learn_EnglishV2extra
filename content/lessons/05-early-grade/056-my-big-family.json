@@ -1,0 +1,28 @@
+{
+  "slug": "056-my-big-family",
+  "stage": 5,
+  "number": 56,
+  "kind": "lesson",
+  "title": {"th": "ครอบครัวใหญ่ของฉัน", "en": "My big family"},
+  "situation": {"th": "งานรวมญาติที่บ้านคุณยาย ลิลลี่อุ้มทารกแรกเกิดของน้า สามีของน้าเล่นกีตาร์ ลิลลี่ดูรูปแต่งงานของยายทวด และรองเท้าญาติๆ เต็มหน้าประตู", "en": "At the family reunion, Lily holds her aunt's newborn, her aunt's husband plays the guitar, she sees her great-grandma's wedding photo, and relatives' shoes fill the doorway."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["parents", "husband", "wife", "newborn", "family-reunion", "grandson", "granddaughter", "great-grandma", "relatives", "groom"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "งานรวมญาติ", "en": "The Family Reunion"},
+    "sentences": [
+      {"en": "Today is Lily's family reunion at Grandma's house.", "th": "วันนี้เป็นงานรวมญาติของครอบครัวลิลลี่ที่บ้านคุณยาย", "thaiPhonetic": "ทู-เดย์ อิซ ลิล-ลี่ส์ แฟม-มะ-ลี่ รี-ยูน-เยิ่น แอท แกรน-ม่าส์ เฮาส์"},
+      {"en": "Lily holds her aunt's tiny newborn for the first time.", "th": "ลิลลี่ได้อุ้มทารกแรกเกิดตัวเล็กๆ ของน้าเป็นครั้งแรก", "thaiPhonetic": "ลิล-ลี่ โฮลด์ส เฮอร์ แอนท์ส ไท-นี่ นู-บอร์น ฟอร์ เดอะ เฟิร์สท์ ไทม์"},
+      {"en": "Her aunt's husband plays the guitar for everyone.", "th": "สามีของน้าเล่นกีตาร์ให้ทุกคนฟัง", "thaiPhonetic": "เฮอร์ แอนท์ส ฮัซ-เบินด์ เพลย์ส เดอะ กี-ตาร์ ฟอร์ เอฟ-วรี-วัน"},
+      {"en": "Lily looks at her great-grandma's wedding photo.", "th": "ลิลลี่ดูรูปแต่งงานของยายทวด", "thaiPhonetic": "ลิล-ลี่ ลุคส์ แอท เฮอร์ เกรท-แกรน-ม่าส์ เว็ด-ดิ้ง โฟ-โต้"},
+      {"en": "\"Whose shoes are those by the door?\" Mom asks.", "th": "แม่ถามว่า \"รองเท้าตรงประตูนั่นของใครจ๊ะ\"", "thaiPhonetic": "ฮูซ ชูส์ อาร์ โดส บาย เดอะ ดอร์ มาม แอสก์ส"},
+      {"en": "\"They're our relatives' shoes,\" Lily says with a smile.", "th": "ลิลลี่ยิ้มแล้วตอบว่า \"เป็นรองเท้าของญาติๆ เราค่ะ\"", "thaiPhonetic": "เดย์ร์ อาวร์ เร-เลอะ-ทิฟวซ์ ชูส์ ลิล-ลี่ เซส วิธ อะ สไมล์"}
+    ],
+    "questions": [
+      {"word": "newborn", "question": {"th": "ลิลลี่อุ้มทารกแรกเกิดของใคร", "en": "Whose newborn does Lily hold?"}, "options": ["Her aunt's", "Her mom's", "Her cousin's"], "answer": 0, "evidence": 1},
+      {"word": "husband", "question": {"th": "สามีของน้าเล่นอะไร", "en": "What does her aunt's husband play?"}, "options": ["The piano", "The guitar", "The drums"], "answer": 1, "evidence": 2},
+      {"word": "relatives", "question": {"th": "รองเท้าตรงประตูเป็นของใคร", "en": "Whose shoes are by the door?"}, "options": ["Mom's", "Grandma's", "Our relatives'"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

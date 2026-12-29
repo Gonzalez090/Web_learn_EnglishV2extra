@@ -1,0 +1,28 @@
+{
+  "slug": "058-whose-is-this",
+  "stage": 5,
+  "number": 58,
+  "kind": "lesson",
+  "title": {"th": "ของใครเอ่ย", "en": "Whose is this?"},
+  "situation": {"th": "แม่ทำความสะอาดบ้านแล้วเจอของหลายอย่าง ต่างหูเป็นของแม่ กระเป๋าเอกสารเป็นของพ่อ หมวกแก๊ปเป็นของแม็กซ์ และกิ๊บติดผมเป็นของลิลลี่", "en": "While cleaning, Mom finds many things: the earrings are hers, the briefcase is Dad's, the baseball cap is Max's and the hair clip is Lily's."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["earrings", "necklace", "bracelet", "handbag", "briefcase", "baseball-cap", "hair-clip", "phone-case", "hoodie", "wristband"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "mini-role-play", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "แม่ทำความสะอาดบ้าน", "en": "Mom Cleans the House"},
+    "sentences": [
+      {"en": "Mom is cleaning the house and finds many things.", "th": "แม่กำลังทำความสะอาดบ้านแล้วเจอของหลายอย่าง", "thaiPhonetic": "มาม อิซ คลี-นิ่ง เดอะ เฮาส์ แอนด์ ไฟนด์ส เม-นี่ ธิงส์"},
+      {"en": "\"These shiny earrings are mine,\" says Mom.", "th": "แม่บอกว่า \"ต่างหูวิบวับคู่นี้เป็นของแม่เอง\"", "thaiPhonetic": "ดีส ไช-นี่ เอียร์-ริ่งส์ อาร์ ไมน์ เซส มาม"},
+      {"en": "\"Whose handbag is on the kitchen chair?\" she asks.", "th": "แม่ถามว่า \"กระเป๋าถือบนเก้าอี้ในครัวเป็นของใคร\"", "thaiPhonetic": "ฮูซ แฮนด์-แบ็ก อิซ อาน เดอะ คิ-เชิ่น แชร์ ชี แอสก์ส"},
+      {"en": "The black briefcase by the door is Dad's.", "th": "กระเป๋าเอกสารสีดำข้างประตูเป็นของพ่อ", "thaiPhonetic": "เดอะ แบล็ก บรีฟ-เคส บาย เดอะ ดอร์ อิซ แดดส์"},
+      {"en": "\"This red baseball cap is Max's,\" says Lily.", "th": "ลิลลี่บอกว่า \"หมวกแก๊ปสีแดงใบนี้เป็นของแม็กซ์ค่ะ\"", "thaiPhonetic": "ดิส เร็ด เบส-บอล แค็พ อิซ แม็กซ์-ซิซ เซส ลิล-ลี่"},
+      {"en": "The pink hair clip on the sofa is Lily's.", "th": "กิ๊บติดผมสีชมพูบนโซฟาเป็นของลิลลี่", "thaiPhonetic": "เดอะ พิงค์ แฮร์ คลิพ อาน เดอะ โซ-ฟา อิซ ลิล-ลี่ส์"}
+    ],
+    "questions": [
+      {"word": "earrings", "question": {"th": "ต่างหูเป็นของใคร", "en": "Whose earrings are they?"}, "options": ["Mom's", "Lily's", "Grandma's"], "answer": 0, "evidence": 1},
+      {"word": "briefcase", "question": {"th": "กระเป๋าเอกสารข้างประตูเป็นของใคร", "en": "Whose briefcase is by the door?"}, "options": ["Max's", "Dad's", "Mom's"], "answer": 1, "evidence": 3},
+      {"word": "baseball-cap", "question": {"th": "หมวกแก๊ปของแม็กซ์สีอะไร", "en": "What color is Max's baseball cap?"}, "options": ["Black", "Pink", "Red"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

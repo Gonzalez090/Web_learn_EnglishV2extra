@@ -1,0 +1,28 @@
+{
+  "slug": "046-sports-gear",
+  "stage": 5,
+  "number": 46,
+  "kind": "lesson",
+  "title": {"th": "อุปกรณ์กีฬา", "en": "Sports gear"},
+  "situation": {"th": "วันกีฬาของโรงเรียน ลิลลี่กระโดดข้ามรั้วได้ง่ายๆ โนอาห์ยิงธนูอย่างระมัดระวัง แม็กซ์ขว้างเบสบอลเร็วๆ และลิลลี่ได้เหรียญทอง", "en": "On sports day, Lily jumps easily over the hurdles, Noah aims carefully in archery, Max throws a baseball quickly, and Lily wins a gold medal."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["baseball", "hockey", "hoop", "shuttlecock", "hurdle", "archery", "dartboard", "medal", "scoreboard", "finish-line"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "เหรียญทองของลิลลี่", "en": "Lily's Gold Medal"},
+    "sentences": [
+      {"en": "Today is sports day at Lily's school.", "th": "วันนี้เป็นวันกีฬาของโรงเรียนลิลลี่", "thaiPhonetic": "ทู-เดย์ อิซ สปอร์ทส์ เดย์ แอท ลิล-ลี่ส์ สคูล"},
+      {"en": "Lily jumps easily over every hurdle in the race.", "th": "ลิลลี่กระโดดข้ามรั้วทุกอันในการแข่งได้อย่างง่ายดาย", "thaiPhonetic": "ลิล-ลี่ จัมพ์ส อี-ซิ-ลี่ โอ-เว่อร์ เอฟ-วรี เฮอร์-เดิ้ล อิน เดอะ เรซ"},
+      {"en": "Noah aims slowly and carefully at the archery target.", "th": "โนอาห์เล็งเป้ายิงธนูช้าๆ อย่างระมัดระวัง", "thaiPhonetic": "โน-อาห์ เอมส์ สโลว์-ลี่ แอนด์ แคร์-ฟุล-ลี่ แอท ดิ อาร์-เชอะ-รี่ ทาร์-เก็ท"},
+      {"en": "Max throws the baseball very quickly to his friend.", "th": "แม็กซ์ขว้างลูกเบสบอลไปให้เพื่อนเร็วมาก", "thaiPhonetic": "แม็กซ์ โธรว์ส เดอะ เบส-บอล เว-รี่ ควิค-ลี่ ทู ฮิส เฟรนด์"},
+      {"en": "Lily runs happily across the finish line first.", "th": "ลิลลี่วิ่งเข้าเส้นชัยเป็นคนแรกอย่างมีความสุข", "thaiPhonetic": "ลิล-ลี่ รันส์ แฮป-ปิ-ลี่ อะ-ครอส เดอะ ฟิน-นิช ไลน์ เฟิร์สท์"},
+      {"en": "Ms. Anna proudly gives her a shiny gold medal.", "th": "ครูแอนนามอบเหรียญทองเงาวับให้เธออย่างภูมิใจ", "thaiPhonetic": "มิซ แอน-นา พราวด์-ลี่ กิฟส์ เฮอร์ อะ ไช-นี่ โกลด์ เม-เดิ้ล"}
+    ],
+    "questions": [
+      {"word": "hurdle", "question": {"th": "ลิลลี่กระโดดข้ามรั้วอย่างไร", "en": "How does Lily jump over the hurdles?"}, "options": ["Easily", "Slowly", "Badly"], "answer": 0, "evidence": 1},
+      {"word": "archery", "question": {"th": "โนอาห์เล็งธนูอย่างไร", "en": "How does Noah aim in archery?"}, "options": ["Quickly", "Slowly and carefully", "Angrily"], "answer": 1, "evidence": 2},
+      {"word": "medal", "question": {"th": "ครูแอนนาให้อะไรลิลลี่", "en": "What does Ms. Anna give Lily?"}, "options": ["A trophy", "A baseball", "A gold medal"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

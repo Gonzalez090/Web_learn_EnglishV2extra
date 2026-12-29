@@ -1,0 +1,28 @@
+{
+  "slug": "043-paying-the-bill",
+  "stage": 5,
+  "number": 43,
+  "kind": "lesson",
+  "title": {"th": "จ่ายเงินค่าอาหาร", "en": "Paying the bill"},
+  "situation": {"th": "พ่อถามยอดรวม เด็กได้ส่วนลด พ่อจ่ายด้วยบัตรเครดิต คาร์ลอสเอากล่องมาใส่อาหารที่เหลือ และพ่อทิ้งเหรียญไว้เป็นทิป", "en": "Dad asks for the total, children get a discount, Dad pays by credit card, Carlos brings takeout boxes for the leftovers, and Dad leaves a tip."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["credit-card", "discount", "total", "leftovers", "takeout-box", "price-tag", "banknote", "signature", "cash-register", "tip"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "mini-role-play", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ได้เวลาจ่ายเงิน", "en": "Time to Pay"},
+    "sentences": [
+      {"en": "After dinner, Dad asks Carlos, \"How much is the total?\"", "th": "หลังมื้อเย็น พ่อถามคาร์ลอสว่า \"ทั้งหมดเท่าไรครับ\"", "thaiPhonetic": "แอฟ-เท่อร์ ดิน-เน่อร์ แดด แอสก์ส คาร์-โลส ฮาว มัช อิซ เดอะ โท-เทิ่ล"},
+      {"en": "Carlos says there is a small discount for children.", "th": "คาร์ลอสบอกว่าเด็กได้ส่วนลดนิดหน่อย", "thaiPhonetic": "คาร์-โลส เซส แดร์ อิซ อะ สมอล ดิส-เคานท์ ฟอร์ ชิล-เดร็น"},
+      {"en": "Dad doesn't have any cash, so he uses his credit card.", "th": "พ่อไม่มีเงินสดเลย จึงจ่ายด้วยบัตรเครดิต", "thaiPhonetic": "แดด ดัส-เซินท์ แฮฟ เอ-นี่ แคช โซ ฮี ยู-ซิซ ฮิส เคร-ดิท คาร์ด"},
+      {"en": "There are many leftovers on the table.", "th": "บนโต๊ะมีอาหารเหลืออยู่เยอะ", "thaiPhonetic": "แดร์ อาร์ เม-นี่ เล็ฟท์-โอ-เว่อร์ส อาน เดอะ เท-เบิ้ล"},
+      {"en": "So Carlos brings some takeout boxes for the leftovers.", "th": "คาร์ลอสจึงเอากล่องใส่อาหารกลับบ้านมาให้ใส่ของที่เหลือ", "thaiPhonetic": "โซ คาร์-โลส บริงส์ ซัม เทค-เอาท์ บาก-ซิซ ฟอร์ เดอะ เล็ฟท์-โอ-เว่อร์ส"},
+      {"en": "Before they leave, Dad leaves some coins as a tip.", "th": "ก่อนกลับ พ่อวางเหรียญไว้ให้เป็นทิป", "thaiPhonetic": "บิ-ฟอร์ เดย์ ลีฟ แดด ลีฟส์ ซัม คอยนส์ แอซ อะ ทิพ"}
+    ],
+    "questions": [
+      {"word": "discount", "question": {"th": "วันนี้ใครได้ส่วนลด", "en": "Who gets a discount today?"}, "options": ["Children", "Dad", "Grandma"], "answer": 0, "evidence": 1},
+      {"word": "credit-card", "question": {"th": "ทำไมพ่อจ่ายด้วยบัตรเครดิต", "en": "Why does Dad use his credit card?"}, "options": ["The card is new", "He doesn't have any cash", "Carlos asks for it"], "answer": 1, "evidence": 2},
+      {"word": "takeout-box", "question": {"th": "คาร์ลอสเอาอะไรมาใส่อาหารที่เหลือ", "en": "What does Carlos bring for the leftovers?"}, "options": ["The menu", "More water", "Some takeout boxes"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

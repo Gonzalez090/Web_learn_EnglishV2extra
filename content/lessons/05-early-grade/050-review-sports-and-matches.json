@@ -1,0 +1,13 @@
+{
+  "slug": "050-review-sports-and-matches",
+  "stage": 5,
+  "number": 50,
+  "kind": "review",
+  "title": {"th": "ทบทวน: กีฬาและการแข่งขัน", "en": "Review: sports and matches"},
+  "situation": {"th": "ทบทวนคำจากบท 46–49 ตอนเล่นเป็นนักพากย์กีฬาจำลองในห้องเรียน", "en": "Review words from lessons 46–49 while acting as sports reporters in class."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["baseball", "hockey", "hoop", "shuttlecock", "hurdle", "archery", "dartboard", "medal", "scoreboard", "finish-line", "sprint", "dribble", "dodge", "shoot", "pitch", "row", "tumble", "tackle", "volley", "wrestle", "cheerleader", "mascot", "goalkeeper", "captain", "champion", "halftime", "penalty", "kickoff", "opponent", "substitute", "diving-board", "water-polo", "canoe", "raft", "snowboard", "sled", "snowshoes", "wetsuit", "scuba-diver", "skiing"],
+  "reviewOf": ["046-sports-gear", "047-moves-in-sports", "048-the-big-game", "049-water-and-snow-sports"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

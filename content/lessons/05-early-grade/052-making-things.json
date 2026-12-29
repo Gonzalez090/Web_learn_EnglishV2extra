@@ -1,0 +1,28 @@
+{
+  "slug": "052-making-things",
+  "stage": 5,
+  "number": 52,
+  "kind": "lesson",
+  "title": {"th": "วันงานประดิษฐ์", "en": "Craft day"},
+  "situation": {"th": "วันงานประดิษฐ์ที่โรงเรียน ลิลลี่ออกแบบชุดตุ๊กตา โนอาห์กับเบนประดิษฐ์หุ่นยนต์ ครูถ่ายวิดีโอ แม็กซ์แกะสลักสบู่ และคุณยายสอนสานตะกร้า", "en": "On craft day, Lily designs a doll's dress, Noah and Ben invent a robot, Ms. Anna films the class, Max carves soap and Grandma shows how to weave a basket."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["carve", "weave", "invent", "design", "film", "record", "code", "juggle", "assemble", "mold"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "sentence-order", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "มือไม่ว่างในวันงานประดิษฐ์", "en": "Busy Hands on Craft Day"},
+    "sentences": [
+      {"en": "It's craft day at Lily's school.", "th": "วันนี้เป็นวันงานประดิษฐ์ที่โรงเรียนของลิลลี่", "thaiPhonetic": "อิทส์ แครฟท์ เดย์ แอท ลิล-ลี่ส์ สคูล"},
+      {"en": "Lily is designing a new dress for her doll.", "th": "ลิลลี่กำลังออกแบบชุดใหม่ให้ตุ๊กตาของเธอ", "thaiPhonetic": "ลิล-ลี่ อิซ ดิ-ไซ-นิ่ง อะ นู เดรส ฟอร์ เฮอร์ ดาล"},
+      {"en": "Noah and Ben are inventing a robot that cleans the room.", "th": "โนอาห์กับเบนกำลังประดิษฐ์หุ่นยนต์ทำความสะอาดห้อง", "thaiPhonetic": "โน-อาห์ แอนด์ เบน อาร์ อิน-เว็น-ทิ่ง อะ โร-บาท แดท คลีนส์ เดอะ รูม"},
+      {"en": "Ms. Anna is filming the class with her phone.", "th": "ครูแอนนากำลังถ่ายวิดีโอนักเรียนด้วยโทรศัพท์", "thaiPhonetic": "มิซ แอน-นา อิซ ฟิล-มิ่ง เดอะ แคลส วิธ เฮอร์ โฟน"},
+      {"en": "Max is carving a duck out of soap.", "th": "แม็กซ์กำลังแกะสลักสบู่เป็นรูปเป็ด", "thaiPhonetic": "แม็กซ์ อิซ คาร์-ฟวิ่ง อะ ดั๊ค เอาท์ อัฟ โซพ"},
+      {"en": "Lily's grandma is showing the class how to weave a basket.", "th": "คุณยายของลิลลี่กำลังสอนนักเรียนสานตะกร้า", "thaiPhonetic": "ลิล-ลี่ส์ แกรน-ม่า อิซ โชว์-อิ้ง เดอะ แคลส ฮาว ทู วีฟ อะ แบส-คิท"}
+    ],
+    "questions": [
+      {"word": "design", "question": {"th": "ลิลลี่กำลังออกแบบอะไร", "en": "What is Lily designing?"}, "options": ["A dress for her doll", "A robot", "A basket"], "answer": 0, "evidence": 1},
+      {"word": "invent", "question": {"th": "โนอาห์กับเบนกำลังประดิษฐ์อะไร", "en": "What are Noah and Ben inventing?"}, "options": ["A game", "A robot", "A bike"], "answer": 1, "evidence": 2},
+      {"word": "carve", "question": {"th": "แม็กซ์กำลังแกะสลักเป็ดจากอะไร", "en": "What is Max carving the duck out of?"}, "options": ["Wood", "Clay", "Soap"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

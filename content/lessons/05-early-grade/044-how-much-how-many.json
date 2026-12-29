@@ -1,0 +1,28 @@
+{
+  "slug": "044-how-much-how-many",
+  "stage": 5,
+  "number": 44,
+  "kind": "lesson",
+  "title": {"th": "เท่าไรดีนะ", "en": "How much and how many"},
+  "situation": {"th": "ลิลลี่กับพ่ออบเค้กกล้วย ตวงน้ำตาลเป็นช้อนโต๊ะ ใช้นมหนึ่งกล่อง เกลือหนึ่งช้อนชา ถั่วหนึ่งกำมือ และเค้กเหลือเยอะจนแบ่งให้เพื่อนบ้าน", "en": "Lily and Dad bake a banana cake with tablespoons of sugar, a carton of milk, a teaspoon of salt and a handful of nuts, with plenty to share."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["spoonful", "slice", "kilo", "handful", "carton", "teaspoon", "tablespoon", "liter", "chocolate-bar", "plenty"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "say-the-sentence", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "อบเค้กกล้วย", "en": "Baking a Banana Cake"},
+    "sentences": [
+      {"en": "Lily and Dad make a banana cake on Saturday.", "th": "ลิลลี่กับพ่อทำเค้กกล้วยในวันเสาร์", "thaiPhonetic": "ลิล-ลี่ แอนด์ แดด เมค อะ บะ-แนน-น่า เค้ก อาน แซท-เท่อร์-เดย์"},
+      {"en": "\"How many tablespoons of sugar does the cake need?\" Lily asks.", "th": "ลิลลี่ถามว่า \"เค้กต้องใส่น้ำตาลกี่ช้อนโต๊ะคะ\"", "thaiPhonetic": "ฮาว เม-นี่ เท-เบิ้ล-สปูนส์ อัฟ ชู-เก้อร์ ดัส เดอะ เค้ก นีด ลิล-ลี่ แอสก์ส"},
+      {"en": "Dad says, \"Two tablespoons, but don't add too much.\"", "th": "พ่อบอกว่า \"สองช้อนโต๊ะ แต่อย่าใส่เยอะเกินนะ\"", "thaiPhonetic": "แดด เซส ทู เท-เบิ้ล-สปูนส์ บัท โดนท์ แอด ทู มัช"},
+      {"en": "They need a carton of milk and a teaspoon of salt.", "th": "พวกเขาต้องใช้นมหนึ่งกล่องกับเกลือหนึ่งช้อนชา", "thaiPhonetic": "เดย์ นีด อะ คาร์-เทิ่น อัฟ มิลค์ แอนด์ อะ ที-สปูน อัฟ ซอลท์"},
+      {"en": "Lily adds a handful of nuts, but not too many.", "th": "ลิลลี่ใส่ถั่วหนึ่งกำมือ แต่ไม่ใส่เยอะเกินไป", "thaiPhonetic": "ลิล-ลี่ แอดส์ อะ แฮนด์-ฟุล อัฟ นัทส์ บัท นาท ทู เม-นี่"},
+      {"en": "There is plenty of cake, so they give some to the neighbors.", "th": "เค้กมีเยอะมาก พวกเขาจึงแบ่งให้เพื่อนบ้านด้วย", "thaiPhonetic": "แดร์ อิซ เพล็น-ตี้ อัฟ เค้ก โซ เดย์ กิฟ ซัม ทู เดอะ เน-เบ้อร์ส"}
+    ],
+    "questions": [
+      {"word": "tablespoon", "question": {"th": "เค้กต้องใส่น้ำตาลกี่ช้อนโต๊ะ", "en": "How many tablespoons of sugar does the cake need?"}, "options": ["One", "Two", "Five"], "answer": 1, "evidence": 2},
+      {"word": "carton", "question": {"th": "พวกเขาต้องใช้อะไรหนึ่งกล่อง", "en": "What do they need a carton of?"}, "options": ["Milk", "Juice", "Eggs"], "answer": 0, "evidence": 3},
+      {"word": "handful", "question": {"th": "ลิลลี่ใส่อะไรหนึ่งกำมือ", "en": "What does Lily add a handful of?"}, "options": ["Raisins", "Chocolate", "Nuts"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

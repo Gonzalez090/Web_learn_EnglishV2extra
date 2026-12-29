@@ -1,0 +1,28 @@
+{
+  "slug": "047-moves-in-sports",
+  "stage": 5,
+  "number": 47,
+  "kind": "lesson",
+  "title": {"th": "ท่าเท่ๆ ในกีฬา", "en": "Moves in sports"},
+  "situation": {"th": "แม็กซ์เตะฟุตบอลหลังเลิกเรียน เลี้ยงลูกผ่านคู่แข่ง ยิงประตูแรงๆ หลบลูก แล้ววิ่งสุดแรงไปขึ้นรถเมล์", "en": "Max plays soccer after school: he dribbles past players, shoots powerfully, dodges the ball and sprints to catch the bus."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["sprint", "dribble", "dodge", "shoot", "pitch", "row", "tumble", "tackle", "volley", "wrestle"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "sentence-order", "say-it"],
+  "story": {
+    "title": {"th": "เกมฟุตบอลของแม็กซ์", "en": "Max's Soccer Game"},
+    "sentences": [
+      {"en": "Max plays soccer with his team after school.", "th": "แม็กซ์เตะฟุตบอลกับทีมหลังเลิกเรียน", "thaiPhonetic": "แม็กซ์ เพลย์ส ซาค-เก้อร์ วิธ ฮิส ทีม แอฟ-เท่อร์ สคูล"},
+      {"en": "He dribbles the ball skillfully past two players.", "th": "เขาเลี้ยงลูกผ่านผู้เล่นสองคนอย่างคล่องแคล่ว", "thaiPhonetic": "ฮี ดริบ-เบิ้ลส์ เดอะ บอล สกิล-ฟุล-ลี่ แพสท์ ทู เพลย์-เย่อร์ส"},
+      {"en": "Then he shoots the ball powerfully into the goal.", "th": "แล้วเขาก็ยิงลูกเข้าประตูอย่างแรง", "thaiPhonetic": "เด็น ฮี ชูทส์ เดอะ บอล พาว-เวอร์-ฟุล-ลี่ อิน-ทู เดอะ โกล"},
+      {"en": "An older boy tackles him fairly and says sorry.", "th": "เด็กผู้ชายที่โตกว่าเข้าแย่งบอลอย่างยุติธรรมแล้วขอโทษ", "thaiPhonetic": "แอน โอล-เด้อร์ บอย แทค-เคิ่ลส์ ฮิม แฟร์-ลี่ แอนด์ เซส ซา-รี่"},
+      {"en": "Max dodges the next ball quickly and laughs loudly.", "th": "แม็กซ์หลบลูกต่อไปอย่างรวดเร็วแล้วหัวเราะเสียงดัง", "thaiPhonetic": "แม็กซ์ ดา-จิซ เดอะ เน็กซ์ บอล ควิค-ลี่ แอนด์ ลาฟส์ เลาด์-ลี่"},
+      {"en": "After the game, Max sprints off happily to catch the bus.", "th": "หลังเกม แม็กซ์วิ่งสุดแรงอย่างอารมณ์ดีไปขึ้นรถเมล์ให้ทัน", "thaiPhonetic": "แอฟ-เท่อร์ เดอะ เกม แม็กซ์ สปรินท์ส ออฟ แฮป-ปิ-ลี่ ทู แคช เดอะ บัส"}
+    ],
+    "questions": [
+      {"word": "dribble", "question": {"th": "แม็กซ์เลี้ยงลูกผ่านผู้เล่นกี่คน", "en": "How many players does Max dribble past?"}, "options": ["Two", "Three", "Five"], "answer": 0, "evidence": 1},
+      {"word": "shoot", "question": {"th": "แม็กซ์ยิงลูกไปที่ไหน", "en": "Where does Max shoot the ball?"}, "options": ["Over the fence", "Into the goal", "To his friend"], "answer": 1, "evidence": 2},
+      {"word": "sprint", "question": {"th": "ทำไมแม็กซ์วิ่งสุดแรงหลังเกม", "en": "Why does Max sprint after the game?"}, "options": ["To get water", "To find Dad", "To catch the bus"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

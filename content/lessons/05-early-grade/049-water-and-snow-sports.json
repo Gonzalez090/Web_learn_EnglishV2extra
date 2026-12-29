@@ -1,0 +1,28 @@
+{
+  "slug": "049-water-and-snow-sports",
+  "stage": 5,
+  "number": 49,
+  "kind": "lesson",
+  "title": {"th": "กีฬาทางน้ำและบนหิมะ", "en": "Water and snow sports"},
+  "situation": {"th": "ครอบครัวลิลลี่เที่ยวภูเขาหิมะ เล่นสโนว์บอร์ด นั่งเลื่อน ใส่รองเท้าเดินหิมะ ส่วนหน้าร้อนก็พายเรือแคนูและกระโดดจากกระดานกระโดดน้ำ", "en": "Lily's family rides a snowboard and a sled and walks in snowshoes on a snowy mountain, and in summer they paddle a canoe and jump off a diving board."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["diving-board", "water-polo", "canoe", "raft", "snowboard", "sled", "snowshoes", "wetsuit", "scuba-diver", "skiing"],
+  "games": ["say-the-sentence", "fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "สนุกกับหิมะและน้ำ", "en": "Snow and Water Fun"},
+    "sentences": [
+      {"en": "Lily's family visits a snowy mountain in winter.", "th": "ครอบครัวของลิลลี่ไปเที่ยวภูเขาหิมะในฤดูหนาว", "thaiPhonetic": "ลิล-ลี่ส์ แฟม-มะ-ลี่ วิซ-ซิทส์ อะ สโน-วี่ เมาน์-เทิ่น อิน วิน-เท่อร์"},
+      {"en": "Max rides his snowboard smoothly down the hill.", "th": "แม็กซ์เล่นสโนว์บอร์ดลงเนินได้อย่างลื่นไหล", "thaiPhonetic": "แม็กซ์ ไรด์ส ฮิส สโนว์-บอร์ด สมูธ-ลี่ ดาวน์ เดอะ ฮิลล์"},
+      {"en": "Lily and Mom slide quickly down the hill on a sled.", "th": "ลิลลี่กับแม่นั่งเลื่อนไถลลงเนินอย่างรวดเร็ว", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม สไลด์ ควิค-ลี่ ดาวน์ เดอะ ฮิลล์ อาน อะ สเล็ด"},
+      {"en": "Grandpa walks slowly in his big snowshoes.", "th": "คุณตาเดินช้าๆ ด้วยรองเท้าเดินหิมะคู่ใหญ่", "thaiPhonetic": "แกรน-ป้า วอล์คส์ สโลว์-ลี่ อิน ฮิส บิ๊ก สโนว์-ชูส์"},
+      {"en": "In summer, they paddle a red canoe slowly down a river.", "th": "พอถึงหน้าร้อน พวกเขาพายเรือแคนูสีแดงไปตามแม่น้ำช้าๆ", "thaiPhonetic": "อิน ซัม-เม่อร์ เดย์ แพด-เดิ้ล อะ เร็ด เคอะ-นู สโลว์-ลี่ ดาวน์ อะ ริฟ-เว่อร์"},
+      {"en": "Lily jumps bravely off the high diving board at the pool.", "th": "ลิลลี่กระโดดจากกระดานกระโดดน้ำสูงที่สระอย่างกล้าหาญ", "thaiPhonetic": "ลิล-ลี่ จัมพ์ส เบรฟ-ลี่ ออฟ เดอะ ไฮ ได-วิ่ง บอร์ด แอท เดอะ พูล"}
+    ],
+    "questions": [
+      {"word": "snowboard", "question": {"th": "แม็กซ์เล่นสโนว์บอร์ดอย่างไร", "en": "How does Max ride his snowboard?"}, "options": ["Smoothly", "Badly", "Slowly"], "answer": 0, "evidence": 1},
+      {"word": "snowshoes", "question": {"th": "ใครเดินด้วยรองเท้าเดินหิมะคู่ใหญ่", "en": "Who walks in big snowshoes?"}, "options": ["Max", "Grandpa", "Mom"], "answer": 1, "evidence": 3},
+      {"word": "diving-board", "question": {"th": "ลิลลี่กระโดดจากอะไร", "en": "What does Lily jump off?"}, "options": ["A big rock", "A boat", "The high diving board"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

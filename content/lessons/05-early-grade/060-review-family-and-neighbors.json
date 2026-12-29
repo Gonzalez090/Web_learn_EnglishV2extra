@@ -1,0 +1,13 @@
+{
+  "slug": "060-review-family-and-neighbors",
+  "stage": 5,
+  "number": 60,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ครอบครัวและเพื่อนบ้าน", "en": "Review: family and neighbors"},
+  "situation": {"th": "ทบทวนคำจากบท 56–59 ตอนทำแผนผังครอบครัวและวาดรูปเพื่อนบ้าน", "en": "Review words from lessons 56–59 while making a family chart and drawing the neighbors."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["parents", "husband", "wife", "newborn", "family-reunion", "grandson", "granddaughter", "great-grandma", "relatives", "groom", "balcony", "doorstep", "front-yard", "security-guard", "gardener", "babysitter", "plumber", "electrician", "dog-walker", "package", "earrings", "necklace", "bracelet", "handbag", "briefcase", "baseball-cap", "hair-clip", "phone-case", "hoodie", "wristband", "tortoise", "pony", "ferret", "hedgehog", "fish-tank", "collar", "doghouse", "birdcage", "litter-box", "scratching-post"],
+  "reviewOf": ["056-my-big-family", "057-my-neighbors", "058-whose-is-this", "059-family-pets"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "fill-in-the-blank"]
+}

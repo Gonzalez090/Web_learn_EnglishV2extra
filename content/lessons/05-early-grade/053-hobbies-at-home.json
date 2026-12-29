@@ -1,0 +1,28 @@
+{
+  "slug": "053-hobbies-at-home",
+  "stage": 5,
+  "number": 53,
+  "kind": "lesson",
+  "title": {"th": "งานอดิเรกในบ้าน", "en": "Hobbies at home"},
+  "situation": {"th": "วันอาทิตย์ทุกคนในบ้านลิลลี่ไม่ว่าง แม่เย็บผ้าม่าน พ่อเล่นปริศนาอักษรไขว้ ลิลลี่ส่องกล้องจุลทรรศน์ คุณตาฝึกเขียนตัวอักษร และนกมากินอาหาร", "en": "On Sunday everyone at Lily's house is busy: Mom sews curtains, Dad does a crossword, Lily uses a microscope, Grandpa does calligraphy and birds visit the feeder."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["jigsaw-puzzle", "bird-feeder", "microscope", "sewing-machine", "pottery", "calligraphy", "houseplant", "crossword", "ant-farm", "drum-set"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "mini-role-play", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "วันอาทิตย์ที่บ้านแสนยุ่ง", "en": "A Busy Sunday at Home"},
+    "sentences": [
+      {"en": "It's Sunday, and everyone in Lily's house is busy.", "th": "วันนี้วันอาทิตย์ และทุกคนในบ้านของลิลลี่ก็ไม่ว่าง", "thaiPhonetic": "อิทส์ ซัน-เดย์ แอนด์ เอฟ-วรี-วัน อิน ลิล-ลี่ส์ เฮาส์ อิซ บิ-ซี่"},
+      {"en": "Mom is making curtains on her sewing machine.", "th": "แม่กำลังเย็บผ้าม่านด้วยจักรเย็บผ้า", "thaiPhonetic": "มาม อิซ เม-คิ่ง เคอร์-เทิ่นส์ อาน เฮอร์ โซ-อิ้ง มะ-ชีน"},
+      {"en": "Dad is doing a crossword, and Max is helping him.", "th": "พ่อกำลังเล่นปริศนาอักษรไขว้ โดยมีแม็กซ์ช่วย", "thaiPhonetic": "แดด อิซ ดู-อิ้ง อะ ครอส-เวิร์ด แอนด์ แม็กซ์ อิซ เฮล-ปิ้ง ฮิม"},
+      {"en": "Lily is looking at a leaf under her microscope.", "th": "ลิลลี่กำลังส่องใบไม้ด้วยกล้องจุลทรรศน์", "thaiPhonetic": "ลิล-ลี่ อิซ ลุค-กิ้ง แอท อะ ลีฟ อัน-เด้อร์ เฮอร์ ไม-เครอะ-สโคพ"},
+      {"en": "Grandpa is practicing calligraphy with black ink.", "th": "คุณตากำลังฝึกเขียนตัวอักษรศิลป์ด้วยหมึกสีดำ", "thaiPhonetic": "แกรน-ป้า อิซ แพร็ค-ทิ-ซิ่ง เคอะ-ลิก-เกรอะ-ฟี่ วิธ แบล็ก อิงค์"},
+      {"en": "Outside, two little birds are eating from the bird feeder.", "th": "ข้างนอก นกตัวเล็กสองตัวกำลังกินอาหารจากที่ให้อาหารนก", "thaiPhonetic": "เอาท์-ไซด์ ทู ลิ-เดิ้ล เบิร์ดส์ อาร์ อี-ทิ่ง ฟรัม เดอะ เบิร์ด ฟี-เด้อร์"}
+    ],
+    "questions": [
+      {"word": "sewing-machine", "question": {"th": "แม่กำลังเย็บอะไรด้วยจักรเย็บผ้า", "en": "What is Mom making on her sewing machine?"}, "options": ["Curtains", "A dress", "A bag"], "answer": 0, "evidence": 1},
+      {"word": "microscope", "question": {"th": "ลิลลี่กำลังส่องอะไรด้วยกล้องจุลทรรศน์", "en": "What is Lily looking at under her microscope?"}, "options": ["A bug", "A leaf", "A hair"], "answer": 1, "evidence": 3},
+      {"word": "bird-feeder", "question": {"th": "มีนกกี่ตัวกำลังกินอาหารจากที่ให้อาหารนก", "en": "How many birds are eating from the bird feeder?"}, "options": ["One", "Three", "Two"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

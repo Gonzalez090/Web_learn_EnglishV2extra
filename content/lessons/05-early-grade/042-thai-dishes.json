@@ -1,0 +1,28 @@
+{
+  "slug": "042-thai-dishes",
+  "stage": 5,
+  "number": 42,
+  "kind": "lesson",
+  "title": {"th": "อาหารไทยแสนอร่อย", "en": "Thai dishes"},
+  "situation": {"th": "ลิลลี่กับแม่ไปตลาดอาหารไทย ซื้อข้าวเหนียว กินส้มตำไม่ใส่พริก กินสะเต๊ะ แล้วลิลลี่วิ่งไปซื้อกะทิมาทำแกง", "en": "At a Thai food market, Lily and Mom buy sticky rice, eat papaya salad and satay, and then Lily runs out for more coconut milk for the curry."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["curry", "omelet", "spring-roll", "satay", "papaya-salad", "sticky-rice", "coconut-milk", "porridge", "fried-chicken", "noodle-soup"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "sentence-order", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ลิลลี่ที่ตลาดอาหาร", "en": "Lily at the Food Market"},
+    "sentences": [
+      {"en": "Lily and Mom go to a Thai food market on Sunday.", "th": "ลิลลี่กับแม่ไปตลาดอาหารไทยในวันอาทิตย์", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม โก ทู อะ ไท ฟูด มาร์-เก็ท อาน ซัน-เดย์"},
+      {"en": "Mom buys some sticky rice and grilled chicken.", "th": "แม่ซื้อข้าวเหนียวกับไก่ย่าง", "thaiPhonetic": "มาม ไบส์ ซัม สติ-กี้ ไร้ซ์ แอนด์ กริลด์ ชิก-เค่น"},
+      {"en": "Lily wants papaya salad, but she doesn't want any chili.", "th": "ลิลลี่อยากกินส้มตำ แต่ไม่อยากให้ใส่พริกเลย", "thaiPhonetic": "ลิล-ลี่ วานท์ส เพอะ-พาย-ย่า แซ-ลัด บัท ชี ดัส-เซินท์ วานท์ เอ-นี่ ชิล-ลี่"},
+      {"en": "Then she eats too many satay sticks!", "th": "แล้วเธอก็กินสะเต๊ะไปหลายไม้เกินไป", "thaiPhonetic": "เด็น ชี อีทส์ ทู เม-นี่ ซา-เต สติคส์"},
+      {"en": "At home, there isn't much coconut milk for the curry.", "th": "พอถึงบ้าน กะทิสำหรับทำแกงมีไม่ค่อยพอ", "thaiPhonetic": "แอท โฮม แดร์ อิซ-เซินท์ มัช โค-โค-นัท มิลค์ ฟอร์ เดอะ เคอร์-รี่"},
+      {"en": "So Lily runs to the shop for more coconut milk.", "th": "ลิลลี่จึงวิ่งไปซื้อกะทิเพิ่มที่ร้าน", "thaiPhonetic": "โซ ลิล-ลี่ รันส์ ทู เดอะ ชาพ ฟอร์ มอร์ โค-โค-นัท มิลค์"}
+    ],
+    "questions": [
+      {"word": "sticky-rice", "question": {"th": "แม่ซื้ออะไรมากินกับไก่ย่าง", "en": "What does Mom buy with the grilled chicken?"}, "options": ["Sticky rice", "Noodle soup", "Spring rolls"], "answer": 0, "evidence": 1},
+      {"word": "papaya-salad", "question": {"th": "ลิลลี่ไม่อยากให้ใส่อะไรในส้มตำ", "en": "What doesn't Lily want in her papaya salad?"}, "options": ["Sugar", "Chili", "Peanuts"], "answer": 1, "evidence": 2},
+      {"word": "coconut-milk", "question": {"th": "ทำไมลิลลี่วิ่งไปที่ร้าน", "en": "Why does Lily run to the shop?"}, "options": ["For some ice cream", "For more chili", "For more coconut milk"], "answer": 2, "evidence": 5}
+    ]
+  }
+}
