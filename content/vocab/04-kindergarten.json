@@ -1007,7 +1007,7 @@
       "audioPhraseSlow": "audio/phrases/slow/nod.mp3",
       "stage": 4,
       "lesson": "006-sports-day",
-      "tags": ["actions", "look-alike-smiling"]
+      "tags": ["actions", "look-alike-ball"]
     },
     {
       "id": "obstacle-course",
@@ -10247,7 +10247,7 @@
       "audioPhraseSlow": "audio/phrases/slow/perfect.mp3",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["clothes", "look-alike-smiling", "look-alike-dress", "look-alike-mirror"]
+      "tags": ["clothes", "look-alike-smiling", "look-alike-dress", "look-alike-mirror", "look-alike-thumbs"]
     },
     {
       "id": "sport",
@@ -11351,7 +11351,7 @@
       "audioPhraseSlow": "audio/phrases/slow/smudge.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["art", "look-alike-clean-dirty", "look-alike-chalk"]
+      "tags": ["art", "look-alike-clean-dirty", "look-alike-chalk", "look-alike-sun"]
     },
     {
       "id": "outline",
@@ -11495,7 +11495,7 @@
       "audioPhraseSlow": "audio/phrases/slow/spotlight.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-lamp", "look-alike-concert"]
+      "tags": ["music", "look-alike-lamp", "look-alike-concert", "look-alike-singing"]
     },
     {
       "id": "applause",
@@ -11567,7 +11567,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fizz.mp3",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-bubble"]
+      "tags": ["science", "look-alike-bubble", "look-alike-science-test"]
     },
     {
       "id": "dissolve",
@@ -11735,7 +11735,7 @@
       "audioPhraseSlow": "audio/phrases/slow/crush.mp3",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-leaf", "look-alike-cookie"]
+      "tags": ["science", "look-alike-cookie", "look-alike-clay"]
     },
     {
       "id": "split",
@@ -13223,7 +13223,7 @@
       "audioPhraseSlow": "audio/phrases/slow/acorn.mp3",
       "stage": 4,
       "lesson": "069-autumn-and-winter",
-      "tags": ["nature", "look-alike-nut", "look-alike-mouse"]
+      "tags": ["nature", "look-alike-nut", "look-alike-hand"]
     },
     {
       "id": "ghost",
@@ -15263,7 +15263,7 @@
       "audioPhraseSlow": "audio/phrases/slow/excellent.mp3",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["describing", "look-alike-thumbs"]
+      "tags": ["describing", "look-alike-thumbs", "look-alike-star", "look-alike-teacher"]
     },
     {
       "id": "focus",
