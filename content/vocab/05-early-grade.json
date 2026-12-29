@@ -6137,7 +6137,7 @@
       "searchQuery": "paying with credit card",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-pay"]
     },
     {
       "id": "discount",
@@ -6245,7 +6245,7 @@
       "searchQuery": "paper banknotes money",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-pay"]
     },
     {
       "id": "signature",
@@ -6281,7 +6281,7 @@
       "searchQuery": "cash register drawer open",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-pay"]
     },
     {
       "id": "tip",
@@ -6299,7 +6299,7 @@
       "searchQuery": "leaving tip money on table",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-pay"]
     },
     {
       "id": "spoonful",
@@ -6317,7 +6317,7 @@
       "searchQuery": "spoonful of rice",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["food", "look-alike-cutlery"]
+      "tags": ["food", "look-alike-cutlery", "look-alike-rice"]
     },
     {
       "id": "slice",
@@ -6497,7 +6497,7 @@
       "searchQuery": "boy throwing baseball",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-ball"]
+      "tags": ["sports", "look-alike-ball", "look-alike-throw"]
     },
     {
       "id": "hockey",
@@ -6515,7 +6515,7 @@
       "searchQuery": "girls playing ice hockey",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-team"]
     },
     {
       "id": "hoop",
@@ -6587,7 +6587,7 @@
       "searchQuery": "boy archery bow target",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-arrow"]
+      "tags": ["sports", "look-alike-arrow", "look-alike-target"]
     },
     {
       "id": "dartboard",
@@ -6605,7 +6605,7 @@
       "searchQuery": "grandpa throwing darts dartboard",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-arrow"]
+      "tags": ["sports", "look-alike-arrow", "look-alike-target"]
     },
     {
       "id": "medal",
@@ -6767,7 +6767,7 @@
       "searchQuery": "rowing team long boat",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-boat"]
+      "tags": ["sports", "look-alike-boat", "look-alike-paddle"]
     },
     {
       "id": "tumble",
@@ -6857,7 +6857,7 @@
       "searchQuery": "cheerleaders with pom poms",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-cheer"]
+      "tags": ["sports", "look-alike-cheer", "look-alike-team"]
     },
     {
       "id": "mascot",
@@ -6893,7 +6893,7 @@
       "searchQuery": "goalkeeper diving to save ball",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-goal"]
     },
     {
       "id": "captain",
@@ -6965,7 +6965,7 @@
       "searchQuery": "penalty kick soccer",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-score"]
+      "tags": ["sports", "look-alike-score", "look-alike-goal"]
     },
     {
       "id": "kickoff",
@@ -6983,7 +6983,7 @@
       "searchQuery": "soccer kickoff center circle",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-goal"]
     },
     {
       "id": "opponent",
@@ -7069,11 +7069,11 @@
       "phrase": {"en": "We paddle our red canoe slowly down the river.", "th": "เราพายแคนูสีแดงช้าๆ ไปตามแม่น้ำ", "thaiPhonetic": "วี-แพด-เดิ้ล-อาวร์-เร็ด-เคอะ-นู-สโลว์-ลี่-ดาวน์-เดอะ-ริฟ-เว่อร์"},
       "rolePlay": {"characterId": "dad-tom", "en": "How do we go down the river?", "th": "เราล่องแม่น้ำยังไง", "thaiPhonetic": "ฮาว ดู วี โก ดาวน์ เดอะ ริฟ-เว่อร์", "acceptedAnswers": ["we paddle our canoe slowly", "in our red canoe", "we paddle the canoe slowly"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "family paddling red canoe river",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports", "look-alike-boat"]
+      "tags": ["sports", "look-alike-boat", "look-alike-paddle"]
     },
     {
       "id": "raft",
@@ -7091,7 +7091,7 @@
       "searchQuery": "river rafting waves",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports", "look-alike-boat"]
+      "tags": ["sports", "look-alike-boat", "look-alike-paddle"]
     },
     {
       "id": "snowboard",
@@ -7109,7 +7109,7 @@
       "searchQuery": "boy snowboarding",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-snow"]
     },
     {
       "id": "sled",
@@ -7127,7 +7127,7 @@
       "searchQuery": "kids on sled snowy hill",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-snow"]
     },
     {
       "id": "snowshoes",
@@ -7145,7 +7145,7 @@
       "searchQuery": "man walking in snowshoes",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports", "look-alike-shoes"]
+      "tags": ["sports", "look-alike-shoes", "look-alike-snow"]
     },
     {
       "id": "wetsuit",
@@ -7195,11 +7195,11 @@
       "phrase": {"en": "We go skiing carefully down the small hill.", "th": "เราเล่นสกีลงเนินเล็กๆ อย่างระมัดระวัง", "thaiPhonetic": "วี-โก-สกี-อิ้ง-แคร์-ฟุล-ลี่-ดาวน์-เดอะ-สมอล-ฮิลล์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "What do you do on the small snowy hill?", "th": "หนูทำอะไรบนเนินหิมะเล็กๆ", "thaiPhonetic": "วัท ดู ยู ดู อาน เดอะ สมอล สโน-วี่ ฮิลล์", "acceptedAnswers": ["we go skiing carefully", "we go skiing down the hill", "skiing carefully"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "kids skiing down small hill",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-snow"]
     },
     {
       "id": "collection",

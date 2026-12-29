@@ -3725,6 +3725,32 @@
             เบลอ intersection ป้าย ONE WAY · harbor ชื่อเรือ · ลบไฟล์ v1 ที่ไม่ใช้ 5 ไฟล์ (ยังไม่เคย commit)
           · รอบ 2 ผ่าน · ข้อเสนอที่ทำ: orchard ประโยค/คำตอบ mango → apple (ตรงภาพ · คำอ่าน แอป-เปิ้ล) · harbor เบลอป้ายโรงแรม
           · ALL PASS 114,521 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 51) · ภาพบันทึก 62/80
+  - [x] 13.5.4e ภาพบท 041–044 + 046–049 (62/80 คำ · needsAi 18) — แชททดสอบผ่าน 2026-12-29 (รอบ 2 + ครอปภาพ ไม่ต้องรอบ 3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 041: buffet เคาน์เตอร์บุฟเฟต์ · salad-bar ถาดผักหลากชนิด · soy-sauce ขวดซีอิ๊วบนโต๊ะ (เบลอฉลาก) · pitcher รินน้ำจากเหยือก · toothpick ไม้จิ้มฟันในถ้วยเหลือง ·
+          ladle ทัพพีตักซุป · steak สเต๊กกับมันฝรั่ง · side-dish ข้าวโพดเนย
+        · 042: curry แกงเขียวหวาน · omelet ไข่เจียว · spring-roll ปอเปี๊ยะทอด · satay สะเต๊ะไก่กับน้ำจิ้ม · papaya-salad ส้มตำ · sticky-rice ข้าวเหนียวมะม่วง ·
+          coconut-milk กะทิกระเซ็นจากมะพร้าว · porridge โจ๊กไข่ · fried-chicken ไก่ทอดในตะกร้า · noodle-soup ก๋วยเตี๋ยวไก่กับถั่วงอก
+        · 043: credit-card เสียบบัตรที่เครื่องรูด · leftovers พิซซ่าเหลือในกล่อง · takeout-box กล่องอาหาร · price-tag ป้ายราคาเปล่า · banknote ธนบัตรยูโร · signature มือเซ็นเอกสาร ·
+          cash-register ลิ้นชักเงินมีธนบัตร · tip มือยื่นธนบัตร (เบลอตัวหนังสือบนธนบัตร)
+        · 044: spoonful ข้าวสารในช้อนไม้ · slice ยกพิซซ่าหนึ่งชิ้น · kilo ลูกตุ้ม 1 kg · handful อัลมอนด์บนมือ · carton รินนมจากกล่อง · teaspoon เกลือชมพูในช้อน · liter ถังน้ำ 5 ลิตร · chocolate-bar ช็อกโกแลตแท่ง
+        · 046: baseball เด็กชายขว้างลูกเบสบอล · hockey เด็กหญิงชุดฮอกกี้ 3 คน (เบลอตัวหนังสือ) · hoop ห่วงบาส · shuttlecock ลูกขนไก่กับไม้แบด · hurdle ผู้หญิงกระโดดข้ามรั้ว (เบลอตัวหนังสือบนรั้ว) ·
+          archery เงาคนยิงธนู · dartboard ลูกดอกปักเป้า · medal เหรียญทอง · finish-line นักวิ่งเข้าเส้นชัย (เบลอเบอร์/ป้าย)
+        · 047: sprint ผู้หญิงวิ่งในสนาม (voice → female) · dribble เท้าเหยียบลูกบอล · pitch ผู้ชายขว้างเบสบอล · row เรือพายแข่ง · tackle รักบี้เข้าแย่ง · volley ตบ/บล็อกวอลเลย์บอลชายหาด (voice → male)
+        · 048: cheerleader กลุ่มเชียร์ลีดเดอร์ต่อตัว · mascot มาสคอตชุดหมี (เบลอเสื้อ) · goalkeeper ผู้รักษาประตูกระโดดรับ · penalty ยิงจุดโทษ · kickoff ลูกบอลที่จุดกลางสนาม
+        · 049: diving-board กระดานกระโดดน้ำ · water-polo ผู้ชายถือลูกโปโลน้ำ · canoe ผู้ชายพายเรือแคนูแดง (voice → male) · raft ล่องแพยาง · snowboard · sled เด็กหญิงไถเลื่อนหิมะ ·
+          snowshoes รองเท้าเดินหิมะแดง · wetsuit ผู้หญิงชุดเว็ทสูทเดินลงทะเล · scuba-diver นักดำน้ำใกล้ปะการัง · skiing ผู้ชายเล่นสกี (voice → male)
+        · needsAi: reservation · fish-sauce · discount · total · tablespoon · plenty (ตัวหนังสือ/ภาพไม่ตรง/นามธรรม) · scoreboard · dodge · shoot · tumble · wrestle ·
+          captain · champion · halftime · opponent · substitute (ไม่มีภาพที่สื่อท่า/บทบาทนั้นชัด หรือเต็มไปด้วยโลโก้)
+        · tag ภาพคล้าย: baseball +look-alike-throw (คู่ pitch) · spoonful +look-alike-rice · banknote/tip/cash-register/credit-card +look-alike-pay · hockey/cheerleader +look-alike-team ·
+          dartboard/archery +look-alike-target · canoe/raft/row +look-alike-paddle · snowboard/skiing/sled/snowshoes +look-alike-snow · penalty/goalkeeper/kickoff +look-alike-goal
+        · ALL PASS 114,541 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 67) · lint + tsc ผ่าน · ตรวจด้วยแผ่นรวม c-e1, c-e2 · ตรวจ slug ที่มาทุกภาพแล้ว
+        · แชททดสอบรอบ 1 ไม่ผ่าน (8 คำ) → แก้: tip.v2 ธนบัตรในกระเป๋าระหว่างส้อม-มีด (v1 ธนบัตรเบลอจนดูไม่ออก) · teaspoon.v2 ช้อนชาข้างแก้วกาแฟ ·
+          hurdle.v3 ภาพเดิมแต่เบลอเฉพาะตัวหนังสือบนคานรั้ว (v1 แถบเบลอทับคานทั้งเส้น · ลองภาพใหม่แล้วต้องเบลอป้ายบนตัวนักกีฬาดูไม่ดี) ·
+          sprint.v2 ผู้ชายออกตัววิ่ง (voice คืนเป็น male ตรง "my brother") · volley.v2 ผู้หญิงกระโดดตีวอลเลย์บอลชายหาด (voice คืนเป็น female ตรง "she") ·
+          baseball.v2 ลูกเบสบอลในถุงมือบนหญ้า (v1 เสื้อมีตัวหนังสือ · แยกจาก pitch ชัดขึ้น) · carton, dribble → needsAi (ไม่มีภาพกล่องนมทั้งกล่อง / ผู้หญิงเลี้ยงลูก)
+          · ข้อเสนอที่ทำ: takeout-box.v2 กล่องกระดาษใส่อาหาร · ไม่ทำ: hockey (ภาพเล่นจริงเป็นผู้ชาย แต่ประโยค "the girls") · kickoff (ไม่เจอภาพเขี่ยลูกกลางสนามที่ชัด)
+          · ลบไฟล์ v1/v2 ที่ไม่ใช้ (ยังไม่เคย commit) · ALL PASS 114,541 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 69) · ภาพบันทึก 62/80
+          · รอบ 2 ผ่าน · ข้อเสนอที่ทำ: ครอป volley.v2 เหลือช่วงบน (มือ ลูกบอล ตาข่าย) · ครอป teaspoon.v2 เหลือช้อน · เก็บไว้ทำตอนภาพ AI: tip (เงินวางบนโต๊ะ/ถาดบิล)
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
