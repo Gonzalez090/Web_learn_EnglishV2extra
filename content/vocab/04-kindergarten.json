@@ -4823,7 +4823,7 @@
       "audioPhraseSlow": "audio/phrases/slow/shark.mp3",
       "stage": 4,
       "lesson": "026-under-the-sea",
-      "tags": ["sea", "look-alike-shark"]
+      "tags": ["sea", "look-alike-shark", "look-alike-fish"]
     },
     {
       "id": "shrimp",
@@ -4895,7 +4895,7 @@
       "audioPhraseSlow": "audio/phrases/slow/swordfish.mp3",
       "stage": 4,
       "lesson": "026-under-the-sea",
-      "tags": ["sea", "look-alike-shark"]
+      "tags": ["sea", "look-alike-shark", "look-alike-fish"]
     },
     {
       "id": "sharp",
@@ -12464,7 +12464,7 @@
       "thaiMeaning": "เชื่อมต่อ, ลากเส้นต่อ",
       "thaiPhonetic": "คะ-เน็คท์",
       "ipa": "/kəˈnekt/",
-      "exampleSentence": {"en": "Connect the dots to make a star.", "th": "ลากเส้นต่อจุดให้เป็นรูปดาว"},
+      "exampleSentence": {"en": "Connect the dots to make a fish.", "th": "ลากเส้นต่อจุดให้เป็นรูปปลา"},
       "substitutes": [],
       "phrase": {"en": "I connected the dots, and I saw a fish.", "th": "ฉันลากเส้นต่อจุด แล้วก็เห็นรูปปลา", "thaiPhonetic": "ไอ-คะ-เน็ค-ทิด-เดอะ-ดาทส์-แอนด์-ไอ-ซอ-อะ-ฟิช"},
       "phonicsFocus": "c",
@@ -12473,13 +12473,13 @@
       "searchQuery": "connect the dots worksheet",
       "audioWord": "audio/words/normal/connect.mp3",
       "audioWordSlow": "audio/words/slow/connect.mp3",
-      "audioSentence": "audio/sentences/normal/connect.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/connect.mp3",
+      "audioSentence": "audio/sentences/normal/connect.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/connect.v2.mp3",
       "audioPhrase": "audio/phrases/normal/connect.mp3",
       "audioPhraseSlow": "audio/phrases/slow/connect.mp3",
       "stage": 4,
       "lesson": "064-fun-experiments",
-      "tags": ["school", "look-alike-crayon", "look-alike-dots", "look-alike-fish", "look-alike-star"]
+      "tags": ["school", "look-alike-crayon", "look-alike-dots", "look-alike-fish"]
     },
     {
       "id": "lantern",
@@ -12848,7 +12848,7 @@
       "thaiMeaning": "เลื่อนหิมะ (มีสัตว์ลาก)",
       "thaiPhonetic": "สเล",
       "ipa": "/sleɪ/",
-      "exampleSentence": {"en": "Santa rides a sleigh across the snowy sky.", "th": "ซานต้านั่งเลื่อนหิมะข้ามท้องฟ้าที่มีหิมะ"},
+      "exampleSentence": {"en": "Reindeer pull the sleigh through the snowy woods.", "th": "กวางเรนเดียร์ลากเลื่อนหิมะผ่านป่าที่มีหิมะ"},
       "substitutes": [],
       "phrase": {"en": "Two sleighs race, and the bells ring.", "th": "เลื่อนหิมะสองคันแข่งกัน แล้วกระดิ่งก็ดัง", "thaiPhonetic": "ทู-สเลส์-เรซ-แอนด์-เดอะ-เบลส์-ริง"},
       "phonicsFocus": "sl",
@@ -12857,13 +12857,13 @@
       "searchQuery": "horse sleigh snow",
       "audioWord": "audio/words/normal/sleigh.mp3",
       "audioWordSlow": "audio/words/slow/sleigh.mp3",
-      "audioSentence": "audio/sentences/normal/sleigh.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/sleigh.mp3",
+      "audioSentence": "audio/sentences/normal/sleigh.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/sleigh.v2.mp3",
       "audioPhrase": "audio/phrases/normal/sleigh.mp3",
       "audioPhraseSlow": "audio/phrases/slow/sleigh.mp3",
       "stage": 4,
       "lesson": "067-holiday-time",
-      "tags": ["vehicles", "look-alike-cold"]
+      "tags": ["vehicles", "look-alike-cold", "look-alike-tree"]
     },
     {
       "id": "elf",

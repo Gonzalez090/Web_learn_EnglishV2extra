@@ -3330,6 +3330,16 @@
           fizz +look-alike-science-test (แว่นนิรภัยเหมือน experiment) · ข้อเสนอ: excellent +look-alike-teacher · เอา tag ภาพเก่าออก: crush -leaf · acorn -mouse · nod -smiling ·
           check-vocab-04 ALL PASS 9,057
         · เก็บไว้รอบแก้เนื้อหา: sleigh ประโยคพูดถึงซานต้าบนฟ้า แต่ภาพเป็นเลื่อนในป่าหิมะ · connect ประโยค star → fish (จาก 13.4.4j)
+  - [x] 13.4.6 แก้ประโยคตัวอย่างให้ตรงภาพ AI (connect · sleigh) + สร้างเสียงใหม่ — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ tag ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · connect: "Connect the dots to make a fish." / ลากเส้นต่อจุดให้เป็นรูปปลา (เดิม star) · เอา look-alike-star ออก (ภาพปลา มี look-alike-fish แล้ว)
+        · sleigh: "Reindeer pull the sleigh through the snowy woods." / กวางเรนเดียร์ลากเลื่อนหิมะผ่านป่าที่มีหิมะ (เดิมซานต้าบนฟ้า) · +look-alike-tree (ภาพป่าหิมะ)
+          · คำการ์ดที่ประโยคพูดถึง (pull, through) ถูกตัดจากตัวหลอกอัตโนมัติ (sentenceMentions)
+        · audio:generate --stage 4 สร้าง 4 ไฟล์ sentences/{normal,slow}/{connect,sleigh}.v2.mp3 · git rm ไฟล์เดิม 4 · phrase/คำไม่เปลี่ยน
+        · ปรับเสียงแบบ 13.4.5: ตัด priming 1,105 samples + ส่งออกแบบ pipe + volume +0.8 dB (เข้ารหัสใหม่เบาลง ~0.5) → -16.1 ถึง -16.3 LUFS (ประโยค S4 -16.3) · peak ≤ -1.1 dBFS
+        · ตรวจ: check-vocab-04 ALL PASS 9,057 · media:check ผิดพลาด 0 (ไฟล์ 14,523 = อ้างถึง 14,523) · tsc + lint ผ่าน · ui-preview ?lesson=04-kindergarten/064-fun-experiments, 067-holiday-time → 200
+        · แชททดสอบรอบ 1: ผ่าน (เสียง 4 ไฟล์เทียบ Kokoro สร้างสด ตรงประโยคใหม่ · ไฟล์เดิม 404 · sleigh จำลอง 20,000 ข้อไม่ชน) · แก้ tag: swordfish, shark +look-alike-fish
+          (จำลอง connect 20,000 ข้อ ออกเป็นตัวหลอก ~47 ครั้งต่อคำ) · check-vocab-04 ALL PASS 9,059
+        · ยังไม่ทำ (ถามผู้ใช้): คำอ่านไทยท้าย /ɪt/ สองแบบ (rocket รา-เคิท · jacket แจ็ค-เก็ท) จาก 13.4.3p · ถัดไป: ปิด Stage 4 (predeploy)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
