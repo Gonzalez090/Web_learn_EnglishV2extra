@@ -3680,6 +3680,24 @@
           · ข้อเสนอที่ทำ: flippers ประโยค/คำตอบ blue → green (คำศัพท์ + บทสนทนา 017 turn-2) · tournament ประโยค/คำตอบ chess → soccer (ตรงภาพชูถ้วย · tag boardgame → team) ·
             view.v2 ผู้หญิงมองวิวภูเขา · boardwalk.v2 ทางเดินไม้ริมทะเลยามพระอาทิตย์ตก · beach-hut.v2 เบลอเฉพาะป้ายชื่อ (ไม่ทับหลังคา) · night-market เบลอป้ายราคา
           · ลบไฟล์ v1 ที่ไม่ใช้ 5 ไฟล์ (ยังไม่เคย commit) · ALL PASS 114,500 · check-dialogues-05 ผ่าน 10,984 ผิด 0 · media:check ผิดพลาด 0 (needsAi 21)
+  - [x] 13.5.4c ภาพบท 021–024 + 026–029 (68/80 คำ · needsAi 12) — แชททดสอบผ่าน 2026-12-29 (รอบ 2 + เบลอเพิ่ม pharmacist ไม่ต้องรอบ 3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 021–024 สัตว์ 40/40 (ภาพจริงทั้งหมด ยกเว้น narwhal ภาพวาดเสมือนจริง): cheetah ลูกเสือชีตาห์เดิน · leopard นอนบนกิ่งไม้ · meerkat ยืนบนหิน · tapir สมเสร็จมลายู ·
+          gibbon ชะนีมือขาว · gecko ตุ๊กแกบนผนัง · squid ปลาหมึกในน้ำใส · sea-lion สิงโตทะเลบนหาด · beluga ฯลฯ (ดูแผ่นรวม c-c1)
+        · 026: sore-throat ผู้หญิงจับคอ · runny-nose เด็กชายสั่งน้ำมูก (เบลอตัวหนังสือบนเสื้อ) · stomachache ผู้ชายกุมท้อง · toothache ผู้หญิงประคบแก้ม · headache ผู้ชายจับหน้าผาก · rash ผื่นแดงที่แขน
+        · 027: appointment หมอคุยกับคนไข้ · receptionist ผู้หญิงรับโทรศัพท์หน้าคอม · wheelchair คุณตาบนรถเข็นกับหมอพยาบาล · crutches ผู้ชายเดินไม้ค้ำ · cast มือใส่เฝือก ·
+          vaccine เข็มฉีดยาที่ต้นแขน · eye-chart แผ่นวัดสายตาบนแท็บเล็ต+แว่น · stretcher เปลหามในรถพยาบาล (เบลอทะเบียน) · sling ตุ๊กตาหมีคล้องแขน · prescription หมอเขียนใบสั่งยา
+        · 028: pharmacist เภสัชกรหยิบยาจากชั้น · cough-syrup รินยาน้ำใส่ช้อน · capsule ยาแคปซูลบนมือ · first-aid-kit.v2 กระเป๋าปฐมพยาบาลแดง (v1 กล่องมียี่ห้อ เบลอแล้วดูไม่ดี) ·
+          vitamins เม็ดเหลืองจากขวด · lozenge ยาอมเหลือง
+        · 029: junk-food เบอร์เกอร์+เฟรนช์ฟรายส์ · soda น้ำโซดามะนาว · jog พ่อลูกวิ่ง · hand-sanitizer เด็กบีบเจลล้างมือ · knee-pads ผู้ชายเล่นสเกตบอร์ดใส่สนับเข่า ·
+          brown-rice ข้าวกล้องในช้อนไม้ · fresh-air เด็กชายสองคนเล่นริมน้ำในสวน · dumbbell แขนผู้ชายยกดัมเบล (voice → male)
+        · needsAi: earache · bruise · blister · nosebleed (ไม่มีภาพตรง/ภาพแรงไป) · pharmacy · ointment · mouthwash (ตัวหนังสือ/ยี่ห้อเต็มภาพ) · eye-drops · ice-pack (ภาพเดียวกับ toothache) · screen-time
+        · tag ภาพคล้าย: appointment/prescription +look-alike-doctor · dugong +look-alike-seal · moose/reindeer/antelope +look-alike-deer · orca/beluga/narwhal +look-alike-whale
+        · ALL PASS 114,509 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 31) · lint + tsc ผ่าน · ตรวจด้วยแผ่นรวม c-c1, c-c2 · ตรวจ slug ที่มาของภาพทุกภาพแล้ว
+        · แชททดสอบรอบ 1 ไม่ผ่าน → แก้: hornbill.v2 นกเงือกใหญ่ปากเหลือง (v1 นกเงือกดินแอฟริกาปากดำ) ·
+          cast, sore-throat → needsAi (v1 ผ้าพันมือไม่ใช่เฝือก / หมอใส่หูฟังหน้าแล็ปท็อป · ค้นซ้ำแล้วไม่มีภาพตรง · ลบออกจาก manifest + ลบไฟล์)
+          · ข้อเสนอที่ทำ: เบลอตัวหนังสือ pharmacist (กล่องยา) · vitamins (คำนูนบนเม็ดยา) · ลบไฟล์ v1 ที่ไม่ใช้ (hornbill, first-aid-kit, cast, sore-throat — ยังไม่เคย commit)
+          · ข้อเสนอเก็บไว้ทำตอนภาพ AI: narwhal (ภาพวาดแบน ต่างจากภาพอื่น) · sling (ภาพคนใส่ผ้าคล้องแขนจะตรงประโยคกว่าตุ๊กตาหมี)
+          · ALL PASS 114,509 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 33) · ภาพบันทึก 68/80
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

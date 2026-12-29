@@ -3005,7 +3005,7 @@
       "searchQuery": "antelope leaping",
       "stage": 5,
       "lesson": "021-animals-of-africa",
-      "tags": ["animals", "look-alike-horse"]
+      "tags": ["animals", "look-alike-horse", "look-alike-deer"]
     },
     {
       "id": "camel",
@@ -3131,7 +3131,7 @@
       "searchQuery": "reindeer herd with antlers",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-deer"]
     },
     {
       "id": "moose",
@@ -3149,7 +3149,7 @@
       "searchQuery": "moose standing in forest",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-deer"]
     },
     {
       "id": "husky",
@@ -3185,7 +3185,7 @@
       "searchQuery": "orca whale jumping",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-whale"]
     },
     {
       "id": "narwhal",
@@ -3203,7 +3203,7 @@
       "searchQuery": "narwhal with long tusk",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-whale"]
     },
     {
       "id": "yak",
@@ -3527,7 +3527,7 @@
       "searchQuery": "dugong eating sea grass",
       "stage": 5,
       "lesson": "024-sea-and-river-animals",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-seal"]
     },
     {
       "id": "sea-lion",
@@ -3599,7 +3599,7 @@
       "searchQuery": "white beluga whale",
       "stage": 5,
       "lesson": "024-sea-and-river-animals",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-whale"]
     },
     {
       "id": "sore-throat",
@@ -3797,7 +3797,7 @@
       "searchQuery": "calendar doctor appointment",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health", "look-alike-calendar"]
+      "tags": ["health", "look-alike-calendar", "look-alike-doctor"]
     },
     {
       "id": "receptionist",
@@ -3959,7 +3959,7 @@
       "searchQuery": "doctor handing prescription paper",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health", "look-alike-paper"]
+      "tags": ["health", "look-alike-paper", "look-alike-doctor"]
     },
     {
       "id": "pharmacy",
@@ -4315,7 +4315,7 @@
       "phrase": {"en": "You mustn't lift Dad's heavy dumbbell by yourself.", "th": "ห้ามยกดัมเบลหนักของพ่อคนเดียว", "thaiPhonetic": "ยู-มัส-เซินท์-ลิฟท์-แดดส์-เฮฟ-วี่-ดัม-เบล-บาย-ยัวร์-เซลฟ์"},
       "rolePlay": {"characterId": "mom-emma", "en": "What mustn't you lift by yourself?", "th": "ห้ามยกอะไรคนเดียว", "thaiPhonetic": "วัท มัส-เซินท์ ยู ลิฟท์ บาย ยัวร์-เซลฟ์", "acceptedAnswers": ["dad's heavy dumbbell", "the heavy dumbbell", "the dumbbell"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "heavy dumbbell",
       "stage": 5,
       "lesson": "029-healthy-choices",
