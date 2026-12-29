@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "024-sea-and-river-animals",
+  "characters": [
+    "sister-lily",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Look at this tank! There is an octopus and a squid. Which one swims faster?",
+      "thai": "ดูตู้นี้สิ มีปลาหมึกยักษ์กับปลาหมึกกล้วย ตัวไหนว่ายเร็วกว่า",
+      "thaiPhonetic": "ลุค แอท ดิส แทงค์ แดร์ อิซ แอน อาค-ทะ-พัส แอนด์ อะ สควิด วิช วัน สวิมส์ แฟส-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A squid swims faster than an octopus.",
+      "thai": "ปลาหมึกกล้วยว่ายเร็วกว่าปลาหมึกยักษ์",
+      "thaiPhonetic": "อะ-สควิด-สวิมส์-แฟส-เท่อร์-แดน-แอน-อาค-ทะ-พัส",
+      "acceptedAnswers": [
+        "squid",
+        "the squid",
+        "a squid",
+        "the squid is faster"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Oh, that little fish is scared. It's getting bigger and bigger! What is it?",
+      "thai": "โอ้ ปลาตัวเล็กนั่นตกใจ มันพองใหญ่ขึ้นเรื่อยๆ มันคือปลาอะไร",
+      "thaiPhonetic": "โอ แดท ลิ-เดิ้ล ฟิช อิซ สแกร์ด อิทส์ เก็ท-ทิ่ง บิ๊ก-เก้อร์ แอนด์ บิ๊ก-เก้อร์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A pufferfish gets rounder than a ball when it is scared.",
+      "thai": "ปลาปักเป้าพองกลมกว่าลูกบอลเวลากลัว",
+      "thaiPhonetic": "อะ-พัฟ-เฟ่อร์-ฟิช-เก็ทส์-ราวน์-เด้อร์-แดน-อะ-บอล-เว็น-อิท-อิซ-สแกร์ด",
+      "acceptedAnswers": [
+        "pufferfish",
+        "a pufferfish",
+        "it is a pufferfish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Now look up. A huge flat fish is flying in the water. It is wider than a door! What is it?",
+      "thai": "ทีนี้มองข้างบนสิ ปลาตัวแบนใหญ่มากกำลังบินอยู่ในน้ำ กว้างกว่าประตูอีก มันคือตัวอะไร",
+      "thaiPhonetic": "นาว ลุค อัพ อะ ฮิวจ์ แฟลท ฟิช อิซ ฟลาย-อิ้ง อิน เดอะ วอ-เด้อร์ อิท อิซ ไว-เด้อร์ แดน อะ ดอร์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A manta ray is wider than our classroom door.",
+      "thai": "ปลากระเบนราหูกว้างกว่าประตูห้องเรียนเรา",
+      "thaiPhonetic": "อะ-แมน-ต้า-เรย์-อิซ-ไว-เด้อร์-แดน-อาวร์-แคลส-รูม-ดอร์",
+      "acceptedAnswers": [
+        "manta ray",
+        "a manta ray",
+        "it is a manta ray"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "And over there is a white whale. Which whale is whiter than the snow?",
+      "thai": "แล้วตรงโน้นมีวาฬสีขาว วาฬตัวไหนขาวกว่าหิมะ",
+      "thaiPhonetic": "แอนด์ โอ-เว่อร์ แดร์ อิซ อะ ไวท์ เวล วิช เวล อิซ ไว-เท่อร์ แดน เดอะ สโนว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A beluga is whiter than the snow.",
+      "thai": "วาฬเบลูกาขาวกว่าหิมะ",
+      "thaiPhonetic": "อะ-เบอะ-ลู-ก้า-อิซ-ไว-เท่อร์-แดน-เดอะ-สโนว์",
+      "acceptedAnswers": [
+        "beluga",
+        "a beluga",
+        "the beluga"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "I love the aquarium. Let's come back next month!",
+      "thai": "พี่ชอบพิพิธภัณฑ์สัตว์น้ำมาก เดือนหน้ามาอีกนะ",
+      "thaiPhonetic": "ไอ เลิฟ ดิ อะ-ควา-เรียม เล็ทส์ คัม แบ็ค เน็กซ์ มันธ์"
+    }
+  ]
+}

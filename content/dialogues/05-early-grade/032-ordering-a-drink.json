@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "032-ordering-a-drink",
+  "characters": [
+    "barista-chloe",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hello! You can add toppings to your frozen yogurt.",
+      "thai": "สวัสดีจ้ะ โยเกิร์ตเย็นของหนูใส่ท็อปปิ้งเพิ่มได้นะ",
+      "thaiPhonetic": "เฮล-โล่ว ยู แคน แอด ทาพ-พิ่งส์ ทู ยัวร์ โฟร-เซิ่น โย-เกิร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What toppings can I add to my frozen yogurt?",
+      "thai": "ฉันใส่ท็อปปิ้งอะไรในโยเกิร์ตเย็นได้บ้าง",
+      "thaiPhonetic": "วัท-ทาพ-พิ่งส์-แคน-ไอ-แอด-ทู-มาย-โฟร-เซิ่น-โย-เกิร์ท",
+      "acceptedAnswers": [
+        "what toppings can i add",
+        "what toppings do you have",
+        "which toppings can i have"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "Please take this buzzer and sit at a table.",
+      "thai": "รับเครื่องเรียกคิวนี้ไว้แล้วไปนั่งที่โต๊ะนะจ๊ะ",
+      "thaiPhonetic": "พลีส เทค ดิส บัซ-เซ่อร์ แอนด์ ซิท แอท อะ เท-เบิ้ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "What should I do when the buzzer beeps?",
+      "thai": "ฉันต้องทำยังไงเมื่อเครื่องเรียกคิวดัง",
+      "thaiPhonetic": "วัท-ชูด-ไอ-ดู-เว็น-เดอะ-บัซ-เซ่อร์-บีพส์",
+      "acceptedAnswers": [
+        "what do i do when the buzzer beeps",
+        "what happens when the buzzer beeps",
+        "when will the buzzer beep"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Look, Chloe gave us a coupon for our next visit!",
+      "thai": "ดูสิ โคลอี้ให้คูปองสำหรับครั้งหน้าด้วย",
+      "thaiPhonetic": "ลุค โคล-อี้ เกฟ อัส อะ คู-พาน ฟอร์ อาวร์ เน็กซ์ วิซ-ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "When can I use this coupon for a free cookie?",
+      "thai": "ฉันใช้คูปองนี้แลกคุกกี้ฟรีได้เมื่อไร",
+      "thaiPhonetic": "เว็น-แคน-ไอ-ยูส-ดิส-คู-พาน-ฟอร์-อะ-ฟรี-คุก-กี้",
+      "acceptedAnswers": [
+        "when can i use it",
+        "when can i use the coupon",
+        "when can we use this coupon",
+        "can i use the coupon today"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Here is a coin. Put it in the big jar by the counter.",
+      "thai": "นี่เหรียญ เอาไปใส่โหลใหญ่ข้างเคาน์เตอร์สิ",
+      "thaiPhonetic": "เฮียร์ อิซ อะ คอยน์ พุท อิท อิน เดอะ บิ๊ก จาร์ บาย เดอะ เคาน์-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Whose money is in the big tip jar?",
+      "thai": "เงินในกระปุกทิปใหญ่เป็นของใคร",
+      "thaiPhonetic": "ฮูซ-มัน-นี่-อิซ-อิน-เดอะ-บิ๊ก-ทิพ-จาร์",
+      "acceptedAnswers": [
+        "whose money is in the tip jar",
+        "who gets the money in the tip jar",
+        "what is the tip jar for"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "It's for all of us baristas. Thank you so much!",
+      "thai": "เป็นของพนักงานทุกคนในร้านจ้ะ ขอบคุณมากนะ",
+      "thaiPhonetic": "อิทส์ ฟอร์ ออล อัฟ อัส บะ-ริส-ต้าส์ แธงค์ ยู โซ มัช"
+    }
+  ]
+}

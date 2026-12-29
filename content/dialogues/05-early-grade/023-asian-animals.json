@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "023-asian-animals",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the zoo, class! Look at the orange ape in the tree. Its arms are so long! What is it?",
+      "thai": "ยินดีต้อนรับสู่สวนสัตว์จ้ะนักเรียน ดูลิงสีส้มบนต้นไม้สิ แขนยาวมากเลย มันคือตัวอะไรจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ซู แคลส ลุค แอท ดิ ออ-ริ้นจ์ เอพ อิน เดอะ ทรี อิทส์ อาร์มส์ อาร์ โซ ลอง วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "An orangutan has longer arms than a person.",
+      "thai": "ลิงอุรังอุตังแขนยาวกว่าคน",
+      "thaiPhonetic": "แอน-อะ-แรง-เงอะ-แทน-แฮส-ลอง-เก้อร์-อาร์มส์-แดน-อะ-เพอร์-เซิ่น",
+      "acceptedAnswers": [
+        "orangutan",
+        "an orangutan",
+        "it is an orangutan"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Wow, listen to that loud song! Who sings louder than all the birds?",
+      "thai": "ว้าว ฟังเสียงร้องดังๆ นั่นสิ ใครร้องเพลงดังกว่านกทุกตัว",
+      "thaiPhonetic": "ว้าว ลิ-เซิ่น ทู แดท เลาด์ ซอง ฮู ซิงส์ เลาด์-เด้อร์ แดน ออล เดอะ เบิร์ดส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A gibbon sings louder than all the birds.",
+      "thai": "ชะนีร้องเสียงดังกว่านกทุกตัว",
+      "thaiPhonetic": "อะ-กิบ-เบิ่น-ซิงส์-เลาด์-เด้อร์-แดน-ออล-เดอะ-เบิร์ดส์",
+      "acceptedAnswers": [
+        "gibbon",
+        "a gibbon",
+        "the gibbon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "This little black bear has a yellow mark on its chest. It is very small! Which bear is it?",
+      "thai": "หมีดำตัวเล็กตัวนี้มีรอยสีเหลืองที่หน้าอก ตัวเล็กมากเลย หมีอะไรจ๊ะ",
+      "thaiPhonetic": "ดิส ลิ-เดิ้ล แบล็ก แบร์ แฮส อะ เย-โล่ว มาร์ค อาน อิทส์ เชสท์ อิท อิซ เว-รี่ สมอล วิช แบร์ อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A sun bear is the smallest bear in the world.",
+      "thai": "หมีหมาเป็นหมีที่ตัวเล็กที่สุดในโลก",
+      "thaiPhonetic": "อะ-ซัน-แบร์-อิซ-เดอะ-สมอล-เลสท์-แบร์-อิน-เดอะ-เวิร์ลด์",
+      "acceptedAnswers": [
+        "sun bear",
+        "a sun bear",
+        "it is a sun bear"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Look up! That bird has a huge yellow beak. What bird is it?",
+      "thai": "มองข้างบนสิ นกตัวนั้นมีจะงอยปากสีเหลืองใหญ่มาก นกอะไร",
+      "thaiPhonetic": "ลุค อัพ แดท เบิร์ด แฮส อะ ฮิวจ์ เย-โล่ว บีค วัท เบิร์ด อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A hornbill has the biggest beak in the forest.",
+      "thai": "นกเงือกมีจะงอยปากใหญ่ที่สุดในป่า",
+      "thaiPhonetic": "อะ-ฮอร์น-บิล-แฮส-เดอะ-บิ๊ก-เกสท์-บีค-อิน-เดอะ-ฟอ-เร็สท์",
+      "acceptedAnswers": [
+        "hornbill",
+        "a hornbill",
+        "it is a hornbill"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Well done, everyone! You know so many Asian animals.",
+      "thai": "เก่งมากทุกคน หนูรู้จักสัตว์เอเชียเยอะมากเลยจ้ะ",
+      "thaiPhonetic": "เวล ดัน เอฟ-วรี-วัน ยู โน โซ เม-นี่ เอ-เชิ่น แอ-นิ-เมิ่ลส์"
+    }
+  ]
+}

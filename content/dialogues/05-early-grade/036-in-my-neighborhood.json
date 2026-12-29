@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "036-in-my-neighborhood",
+  "characters": [
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Let's take a walk around our neighborhood. What is next to your school?",
+      "thai": "ไปเดินเล่นรอบละแวกบ้านกัน ข้างโรงเรียนของหนูมีอะไรจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เทค อะ วอล์ค อะ-ราวนด์ อาวร์ เน-เบอร์-ฮุด วัท อิซ เน็กซ์ ทู ยัวร์ สคูล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There is a police station next to the school.",
+      "thai": "มีสถานีตำรวจอยู่ข้างโรงเรียน",
+      "thaiPhonetic": "แดร์-อิซ-อะ-พะ-ลีส-สเต-ชั่น-เน็กซ์-ทู-เดอะ-สคูล",
+      "acceptedAnswers": [
+        "police station",
+        "a police station",
+        "the police station",
+        "there is a police station"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "I want to buy some roses for Grandpa. Where can I buy them?",
+      "thai": "ยายอยากซื้อกุหลาบให้ตา ซื้อได้ที่ไหนจ๊ะ",
+      "thaiPhonetic": "ไอ วานท์ ทู บาย ซัม โร-ซิซ ฟอร์ แกรน-ป้า แวร์ แคน ไอ บาย เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "There is a small flower shop next to the bakery.",
+      "thai": "มีร้านดอกไม้เล็กๆ ข้างร้านเบเกอรี่",
+      "thaiPhonetic": "แดร์-อิซ-อะ-สมอล-ฟลาว-เวอร์-ชาพ-เน็กซ์-ทู-เดอะ-เบ-เค่อ-รี่",
+      "acceptedAnswers": [
+        "flower shop",
+        "next to the bakery",
+        "at the flower shop",
+        "a flower shop",
+        "there is a flower shop",
+        "the flower shop is next to the bakery"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Look at that shop with the puppies! What kind of shop is it?",
+      "thai": "ดูร้านที่มีลูกหมานั่นสิ เป็นร้านอะไรจ๊ะ",
+      "thaiPhonetic": "ลุค แอท แดท ชาพ วิธ เดอะ พัพ-ปี้ส์ วัท ไคนด์ อัฟ ชาพ อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There are little puppies in the pet shop window.",
+      "thai": "มีลูกหมาตัวเล็กๆ อยู่ที่หน้าต่างร้านสัตว์เลี้ยง",
+      "thaiPhonetic": "แดร์-อาร์-ลิ-เดิ้ล-พัพ-ปี้ส์-อิน-เดอะ-เพ็ท-ชาพ-วิน-โดว์",
+      "acceptedAnswers": [
+        "pet shop",
+        "a pet shop",
+        "it is a pet shop",
+        "there are puppies in the pet shop"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "And what is that new shop on the corner? It has lots of dolls and cars.",
+      "thai": "แล้วร้านใหม่ตรงหัวมุมนั่นร้านอะไร มีตุ๊กตากับรถของเล่นเยอะเลย",
+      "thaiPhonetic": "แอนด์ วัท อิซ แดท นู ชาพ อาน เดอะ คอร์-เน่อร์ อิท แฮส ลาทส์ อัฟ ดาลส์ แอนด์ คาร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a new toy store on the corner.",
+      "thai": "มีร้านของเล่นเปิดใหม่ตรงหัวมุม",
+      "thaiPhonetic": "แดร์-อิซ-อะ-นู-ทอย-สตอร์-อาน-เดอะ-คอร์-เน่อร์",
+      "acceptedAnswers": [
+        "toy store",
+        "a toy store",
+        "a new toy store",
+        "it is a toy store"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Our neighborhood has everything! Let's go in and look around.",
+      "thai": "ละแวกบ้านเรามีครบทุกอย่างเลย เข้าไปดูกันเถอะ",
+      "thaiPhonetic": "อาวร์ เน-เบอร์-ฮุด แฮส เอฟ-วรี-ธิง เล็ทส์ โก อิน แอนด์ ลุค อะ-ราวนด์"
+    }
+  ]
+}

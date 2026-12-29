@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "037-on-the-street",
+  "characters": [
+    "dad-tom",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's walk to the park. Our street is so dark at night. Do you know why?",
+      "thai": "เดินไปสวนกันเถอะ ถนนบ้านเรามืดมากตอนกลางคืน ลูกรู้ไหมว่าทำไม",
+      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค อาวร์ สตรีท อิซ โซ ดาร์ค แอท ไนท์ ดู ยู โน วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There is a broken streetlight on our street.",
+      "thai": "มีไฟถนนเสียอยู่บนถนนบ้านเรา",
+      "thaiPhonetic": "แดร์-อิซ-อะ-โบร-เคิ่น-สตรีท-ไลท์-อาน-อาวร์-สตรีท",
+      "acceptedAnswers": [
+        "a broken streetlight",
+        "the streetlight is broken",
+        "there is a broken streetlight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "If there is a fire, where can the firefighters get water?",
+      "thai": "ถ้าเกิดไฟไหม้ นักดับเพลิงจะเอาน้ำจากไหน",
+      "thaiPhonetic": "อิฟ แดร์ อิซ อะ ไฟร์ แวร์ แคน เดอะ ไฟ-เออร์-ไฟ-เด้อร์ส เก็ท วอ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "There is a red fire hydrant on the corner.",
+      "thai": "มีหัวดับเพลิงสีแดงตรงหัวมุม",
+      "thaiPhonetic": "แดร์-อิซ-อะ-เร็ด-ไฟร์-ไฮ-เดรินท์-อาน-เดอะ-คอร์-เน่อร์",
+      "acceptedAnswers": [
+        "fire hydrant",
+        "the fire hydrant",
+        "a fire hydrant",
+        "from the fire hydrant"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Careful! Why do we have to walk around here?",
+      "thai": "ระวังนะ ทำไมเราต้องเดินอ้อมตรงนี้",
+      "thaiPhonetic": "แคร์-ฟุล วาย ดู วี แฮฟ ทู วอล์ค อะ-ราวนด์ เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There is an open manhole, so walk around it.",
+      "thai": "มีท่อเปิดอยู่ เดินอ้อมไปนะ",
+      "thaiPhonetic": "แดร์-อิซ-แอน-โอ-เพิ่น-แมน-โฮล-โซ-วอล์ค-อะ-ราวนด์-อิท",
+      "acceptedAnswers": [
+        "an open manhole",
+        "the manhole is open",
+        "there is an open manhole"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Look up! What is that big picture above the shoe store?",
+      "thai": "มองข้างบนสิ รูปใหญ่ๆ เหนือร้านรองเท้านั่นคืออะไร",
+      "thaiPhonetic": "ลุค อัพ วัท อิซ แดท บิ๊ก พิค-เช่อร์ อะ-บัฟ เดอะ ชู สตอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a giant billboard above the shoe store.",
+      "thai": "มีป้ายโฆษณายักษ์อยู่เหนือร้านรองเท้า",
+      "thaiPhonetic": "แดร์-อิซ-อะ-ไจ-เอิ่นท์-บิล-บอร์ด-อะ-บัฟ-เดอะ-ชู-สตอร์",
+      "acceptedAnswers": [
+        "billboard",
+        "a billboard",
+        "a giant billboard",
+        "it is a billboard"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "It's a new ad for sneakers. Come on, the park is just across the road.",
+      "thai": "โฆษณารองเท้าผ้าใบรุ่นใหม่น่ะ มาเถอะ สวนอยู่ฝั่งตรงข้ามถนนนี่เอง",
+      "thaiPhonetic": "อิทส์ อะ นู แอด ฟอร์ สนี-เก้อร์ส คัม อาน เดอะ พาร์ค อิซ จัสท์ อะ-ครอส เดอะ โรด"
+    }
+  ]
+}

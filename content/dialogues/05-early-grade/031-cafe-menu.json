@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "031-cafe-menu",
+  "characters": [
+    "barista-chloe",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hi there! Welcome to my cafe. Our bubble tea is very popular.",
+      "thai": "สวัสดีจ้ะ ยินดีต้อนรับสู่ร้านของพี่ ชานมไข่มุกของร้านขายดีมากนะ",
+      "thaiPhonetic": "ไฮ แดร์ เวล-เคิ่ม ทู มาย แค-เฟ อาวร์ บับ-เบิ้ล ที อิซ เว-รี่ พา-พิว-เล่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What flavors of bubble tea do you have today?",
+      "thai": "วันนี้มีชานมไข่มุกรสอะไรบ้าง",
+      "thaiPhonetic": "วัท-เฟล-เว่อร์ส-อัฟ-บับ-เบิ้ล-ที-ดู-ยู-แฮฟ-ทู-เดย์",
+      "acceptedAnswers": [
+        "what flavors do you have",
+        "what bubble tea do you have",
+        "bubble tea please",
+        "what flavors of bubble tea"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Mmm, look at the fresh scones. Ask Chloe what is on top!",
+      "thai": "อืม ดูสโคนสดๆ นั่นสิ ลองถามพี่โคลอี้ว่าข้างบนใส่อะไร",
+      "thaiPhonetic": "อึมม์ ลุค แอท เดอะ เฟรช สโคนส์ แอสก์ โคล-อี้ วัท อิซ อาน ทาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "What do you put on top of the scone?",
+      "thai": "คุณใส่อะไรบนสโคน",
+      "thaiPhonetic": "วัท-ดู-ยู-พุท-อาน-ทาพ-อัฟ-เดอะ-สโคน",
+      "acceptedAnswers": [
+        "what is on top of the scone",
+        "what is on the scone",
+        "what do you put on the scone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "Our honey toast is very big. It's good for sharing!",
+      "thai": "ฮันนี่โทสต์ของร้านชิ้นใหญ่มาก เหมาะกับการแบ่งกันกินจ้ะ",
+      "thaiPhonetic": "อาวร์ ฮั-นี่ โทสท์ อิซ เว-รี่ บิ๊ก อิทส์ กู๊ด ฟอร์ แชร์-ริ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "How many people can share one honey toast?",
+      "thai": "ฮันนี่โทสต์หนึ่งชิ้นกินได้กี่คน",
+      "thaiPhonetic": "ฮาว-เม-นี่-พี-เพิ่ล-แคน-แชร์-วัน-ฮั-นี่-โทสท์",
+      "acceptedAnswers": [
+        "how many people can share it",
+        "how many people can share the honey toast",
+        "can we share a honey toast",
+        "one honey toast for how many people"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "And we have three kinds of cheesecake today.",
+      "thai": "แล้ววันนี้ร้านมีชีสเค้กสามแบบด้วยนะจ๊ะ",
+      "thaiPhonetic": "แอนด์ วี แฮฟ ธรี ไคนด์ส อัฟ ชีส-เค้ก ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Which cheesecake is the most popular here?",
+      "thai": "ชีสเค้กแบบไหนขายดีที่สุดที่นี่",
+      "thaiPhonetic": "วิช-ชีส-เค้ก-อิซ-เดอะ-โมสท์-พา-พิว-เล่อร์-เฮียร์",
+      "acceptedAnswers": [
+        "which cheesecake is popular",
+        "which cheesecake is the best",
+        "the most popular cheesecake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "The blueberry one! Please sit down, and I'll bring everything to your table.",
+      "thai": "แบบบลูเบอร์รี่จ้ะ นั่งก่อนนะ เดี๋ยวพี่ยกไปเสิร์ฟที่โต๊ะ",
+      "thaiPhonetic": "เดอะ บลู-เบอร์-รี่ วัน พลีส ซิท ดาวน์ แอนด์ ไอล์ บริง เอฟ-วรี-ธิง ทู ยัวร์ เท-เบิ้ล"
+    }
+  ]
+}

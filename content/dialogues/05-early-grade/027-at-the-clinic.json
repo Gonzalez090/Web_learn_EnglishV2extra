@@ -1,0 +1,104 @@
+{
+  "stage": 5,
+  "lesson": "027-at-the-clinic",
+  "characters": [
+    "mom-emma",
+    "doctor-lee",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We are at the clinic. Who should we give Max's card to first?",
+      "thai": "เรามาถึงคลินิกแล้ว เราควรยื่นบัตรของแม็กซ์ให้ใครก่อนจ๊ะ",
+      "thaiPhonetic": "วี อาร์ แอท เดอะ คลิ-นิค ฮู ชูด วี กิฟ แม็กซ์-ซิซ คาร์ด ทู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You should give your card to the receptionist first.",
+      "thai": "ควรยื่นบัตรให้พนักงานต้อนรับก่อน",
+      "thaiPhonetic": "ยู-ชูด-กิฟ-ยัวร์-คาร์ด-ทู-เดอะ-ริ-เซ็พ-เชอะ-นิสท์-เฟิร์สท์",
+      "acceptedAnswers": [
+        "receptionist",
+        "the receptionist",
+        "to the receptionist",
+        "give it to the receptionist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Max's arm is broken, so I put on a cast. Can you help your brother? What mustn't he get wet?",
+      "thai": "แขนของแม็กซ์หัก หมอเลยใส่เฝือกให้ ช่วยเตือนพี่ชายหน่อยได้ไหม อะไรที่ห้ามโดนน้ำ",
+      "thaiPhonetic": "แม็กซ์-ซิซ อาร์ม อิซ โบร-เคิ่น โซ ไอ พุท อาน อะ แคสท์ แคน ยู เฮลพ์ ยัวร์ บรา-เธ่อร์ วัท มัส-เซินท์ ฮี เก็ท เว็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "You mustn't get your cast wet in the shower.",
+      "thai": "ห้ามทำเฝือกเปียกตอนอาบน้ำ",
+      "thaiPhonetic": "ยู-มัส-เซินท์-เก็ท-ยัวร์-แคสท์-เว็ท-อิน-เดอะ-ชาว-เว่อร์",
+      "acceptedAnswers": [
+        "cast",
+        "the cast",
+        "his cast",
+        "don't get your cast wet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Ouch, my arm is tired. Where should I keep it?",
+      "thai": "โอ๊ย แขนพี่เมื่อยจัง พี่ควรวางแขนไว้ตรงไหน",
+      "thaiPhonetic": "เอาช์ มาย อาร์ม อิซ ไท-เอิร์ด แวร์ ชูด ไอ คีพ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You should keep your arm in the sling for a week.",
+      "thai": "ควรคล้องแขนไว้ในผ้าคล้องแขนหนึ่งสัปดาห์",
+      "thaiPhonetic": "ยู-ชูด-คีพ-ยัวร์-อาร์ม-อิน-เดอะ-สลิง-ฟอร์-อะ-วีค",
+      "acceptedAnswers": [
+        "sling",
+        "a sling",
+        "in the sling",
+        "the sling",
+        "keep your arm in the sling"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "The doctor gave me this paper. What must I take to the pharmacy?",
+      "thai": "หมอให้กระดาษนี้มา พี่ต้องเอาอะไรไปที่ร้านขายยา",
+      "thaiPhonetic": "เดอะ ดาก-เท่อร์ เกฟ มี ดิส เพ-เพ่อร์ วัท มัสท์ ไอ เทค ทู เดอะ ฟาร์-เมอะ-ซี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You must take the prescription to the pharmacy.",
+      "thai": "ต้องเอาใบสั่งยาไปที่ร้านขายยา",
+      "thaiPhonetic": "ยู-มัสท์-เทค-เดอะ-พริ-สคริพ-ชั่น-ทู-เดอะ-ฟาร์-เมอะ-ซี่",
+      "acceptedAnswers": [
+        "prescription",
+        "you must take the prescription",
+        "the prescription",
+        "we must take the prescription"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-9",
+      "text": "Good job. Max, you should rest, and come back in two weeks.",
+      "thai": "เก่งมาก แม็กซ์ควรพักผ่อน แล้วกลับมาอีกสองสัปดาห์นะ",
+      "thaiPhonetic": "กู๊ด จาบ แม็กซ์ ยู ชูด เรสท์ แอนด์ คัม แบ็ค อิน ทู วีคส์"
+    }
+  ]
+}

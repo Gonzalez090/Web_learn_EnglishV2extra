@@ -1,0 +1,105 @@
+{
+  "stage": 5,
+  "lesson": "026-feeling-unwell",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "You don't sound well, dear. What's wrong, and what should you do?",
+      "thai": "เสียงลูกไม่ค่อยดีเลย เป็นอะไรจ๊ะ แล้วลูกควรทำยังไง",
+      "thaiPhonetic": "ยู โดนท์ ซาวนด์ เวล เดียร์ วัทส์ รอง แอนด์ วัท ชูด ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I should drink warm water for my sore throat.",
+      "thai": "ฉันควรดื่มน้ำอุ่นเวลาเจ็บคอ",
+      "thaiPhonetic": "ไอ-ชูด-ดริงค์-วอร์ม-วอ-เด้อร์-ฟอร์-มาย-ซอร์-โธรท",
+      "acceptedAnswers": [
+        "sore throat",
+        "i should drink warm water",
+        "a sore throat",
+        "i have a sore throat",
+        "warm water for my sore throat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Your friends are going to the pool today. Why mustn't you swim?",
+      "thai": "วันนี้เพื่อนๆ จะไปสระว่ายน้ำ ทำไมลูกห้ามว่ายน้ำจ๊ะ",
+      "thaiPhonetic": "ยัวร์ เฟรนด์ส อาร์ โก-อิ้ง ทู เดอะ พูล ทู-เดย์ วาย มัส-เซินท์ ยู สวิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I have an earache, so I mustn't swim today.",
+      "thai": "ฉันปวดหู เลยห้ามว่ายน้ำวันนี้",
+      "thaiPhonetic": "ไอ-แฮฟ-แอน-เอียร์-เอค-โซ-ไอ-มัส-เซินท์-สวิม-ทู-เดย์",
+      "acceptedAnswers": [
+        "earache",
+        "an earache",
+        "i have an earache",
+        "because i have an earache"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Ouch, my head hurts too. What should I do?",
+      "thai": "โอ๊ย พ่อปวดหัวด้วย พ่อควรทำยังไงดี",
+      "thaiPhonetic": "เอาช์ มาย เฮด เฮิร์ทส์ ทู วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You should rest in a quiet room when you have a headache.",
+      "thai": "ตอนปวดหัวควรพักในห้องเงียบๆ",
+      "thaiPhonetic": "ยู-ชูด-เรสท์-อิน-อะ-ไคว-เอ็ท-รูม-เว็น-ยู-แฮฟ-อะ-เฮด-เอค",
+      "acceptedAnswers": [
+        "you should rest",
+        "you should rest in a quiet room",
+        "you have a headache",
+        "rest when you have a headache",
+        "you should rest for your headache"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "And I hit my leg on the table. Look at this purple mark! What should I do?",
+      "thai": "แล้วพ่อยังขาชนโต๊ะอีก ดูรอยม่วงนี่สิ พ่อควรทำยังไง",
+      "thaiPhonetic": "แอนด์ ไอ ฮิท มาย เลก อาน เดอะ เท-เบิ้ล ลุค แอท ดิส เพอร์-เพิ้ล มาร์ค วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You should put ice on a big bruise.",
+      "thai": "ควรประคบน้ำแข็งที่รอยช้ำใหญ่",
+      "thaiPhonetic": "ยู-ชูด-พุท-ไอซ์-อาน-อะ-บิ๊ก-บรูซ",
+      "acceptedAnswers": [
+        "put ice on it",
+        "put ice on the bruise",
+        "put ice on your bruise",
+        "it is a bruise",
+        "a big bruise"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What a family! Everyone must rest today. I'll make some soup.",
+      "thai": "ครอบครัวเราเป็นอะไรกันนี่ วันนี้ทุกคนต้องพักผ่อน แม่จะทำซุปให้นะ",
+      "thaiPhonetic": "วัท อะ แฟม-มะ-ลี่ เอฟ-วรี-วัน มัสท์ เรสท์ ทู-เดย์ ไอล์ เมค ซัม ซูพ"
+    }
+  ]
+}

@@ -561,7 +561,7 @@
       "exampleSentence": {"en": "Mom cooks two small sausages in the pan for breakfast.", "th": "แม่ทอดไส้กรอกเล็กๆ สองชิ้นในกระทะเป็นอาหารเช้า"},
       "substitutes": [],
       "phrase": {"en": "I want one more sausage.", "th": "ฉันอยากได้ไส้กรอกอีกชิ้น", "thaiPhonetic": "ไอ-วานท์-วัน-มอร์-ซอ-ซิจ"},
-      "rolePlay": {"characterId": "dad-tom", "en": "You finished your sausage. Do you want another one?", "th": "กินไส้กรอกหมดแล้ว เอาอีกชิ้นไหม", "thaiPhonetic": "ยู ฟิน-นิชท์ ยัวร์ ซอ-ซิจ ดู ยู วานท์ อะ-นัธ-เธ่อร์ วัน", "acceptedAnswers": ["one more sausage", "more sausage"]},
+      "rolePlay": {"characterId": "dad-tom", "en": "You finished your sausage. Do you want another one?", "th": "กินไส้กรอกหมดแล้ว เอาอีกชิ้นไหม", "thaiPhonetic": "ยู ฟิน-นิชท์ ยัวร์ ซอ-ซิจ ดู ยู วานท์ อะ-นะ-เธ่อร์ วัน", "acceptedAnswers": ["one more sausage", "more sausage"]},
       "usage": "active",
       "voice": "male",
       "searchQuery": "sausages on plate",

@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "039-a-map-of-my-town",
+  "characters": [
+    "sister-lily",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "I'm drawing a map of our town. Where is the big clock?",
+      "thai": "พี่กำลังวาดแผนที่เมืองเรา นาฬิกาใหญ่อยู่ตรงไหนนะ",
+      "thaiPhonetic": "ไอม์ ดรอ-อิ้ง อะ แม็พ อัฟ อาวร์ ทาวน์ แวร์ อิซ เดอะ บิ๊ก คลาก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There is a big clock on top of the town hall.",
+      "thai": "มีนาฬิกาใหญ่อยู่บนยอดศาลากลาง",
+      "thaiPhonetic": "แดร์-อิซ-อะ-บิ๊ก-คลาก-อาน-ทาพ-อัฟ-เดอะ-ทาวน์-ฮอล",
+      "acceptedAnswers": [
+        "town hall",
+        "on the town hall",
+        "on top of the town hall",
+        "the town hall"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Don't forget the boats. Where do the fishermen keep their boats?",
+      "thai": "อย่าลืมเรือนะ ชาวประมงจอดเรือไว้ที่ไหนนะ",
+      "thaiPhonetic": "โดนท์ ฟอร์-เก็ท เดอะ โบทส์ แวร์ ดู เดอะ ฟิช-เช่อร์-เม็น คีพ แดร์ โบทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "There are many fishing boats in the harbor.",
+      "thai": "มีเรือประมงหลายลำในท่าเรือ",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-ฟิช-ชิ่ง-โบทส์-อิน-เดอะ-ฮาร์-เบอร์",
+      "acceptedAnswers": [
+        "harbor",
+        "in the harbor",
+        "the harbor",
+        "there are boats in the harbor"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "I want to draw the white swans, too. Where are they?",
+      "thai": "พี่อยากวาดหงส์ขาวด้วย พวกมันอยู่ที่ไหนนะ",
+      "thaiPhonetic": "ไอ วานท์ ทู ดรอ เดอะ ไวท์ สวานส์ ทู แวร์ อาร์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There are white swans on the lake in the park.",
+      "thai": "มีหงส์ขาวบนทะเลสาบในสวน",
+      "thaiPhonetic": "แดร์-อาร์-ไวท์-สวานส์-อาน-เดอะ-เลค-อิน-เดอะ-พาร์ค",
+      "acceptedAnswers": [
+        "on the lake",
+        "on the lake in the park",
+        "there are swans on the lake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "My street always smells so sweet. Do you know why?",
+      "thai": "ถนนบ้านตาหอมหวานตลอดเลย หลานรู้ไหมว่าทำไม",
+      "thaiPhonetic": "มาย สตรีท ออล-เวย์ส สเมลส์ โซ สวีท ดู ยู โน วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a chocolate factory near my grandpa's house.",
+      "thai": "มีโรงงานช็อกโกแลตใกล้บ้านคุณตา",
+      "thaiPhonetic": "แดร์-อิซ-อะ-ชาค-เลิท-แฟค-เทอะ-รี่-เนียร์-มาย-แกรน-ป้าส์-เฮาส์",
+      "acceptedAnswers": [
+        "a chocolate factory",
+        "the chocolate factory",
+        "there is a chocolate factory"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "I'll draw the chocolate factory, too. Our map is almost done!",
+      "thai": "พี่จะวาดโรงงานช็อกโกแลตด้วย แผนที่ของเราใกล้เสร็จแล้ว",
+      "thaiPhonetic": "ไอล์ ดรอ เดอะ ชาค-เลิท แฟค-เทอะ-รี่ ทู อาวร์ แม็พ อิซ ออล-โมสท์ ดัน"
+    }
+  ]
+}

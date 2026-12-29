@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "025-review-animals-around-the-world",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's make an animal poster for our wall. This ape from Africa is very clever. It uses sticks as tools! What is it?",
+      "thai": "มาทำโปสเตอร์สัตว์ติดผนังห้องกัน ลิงจากแอฟริกาตัวนี้ฉลาดมาก ใช้กิ่งไม้เป็นเครื่องมือได้ด้วย มันคือตัวอะไรจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เมค แอน แอ-นิ-เมิ่ล โพส-เต้อร์ ฟอร์ อาวร์ วอลล์ ดิส เอพ ฟรัม แอฟ-ริ-เคอะ อิซ เว-รี่ เคล-เว่อร์ อิท ยู-ซิซ สติคส์ แอซ ทูลส์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A chimpanzee is smarter than most other animals.",
+      "thai": "ลิงชิมแปนซีฉลาดกว่าสัตว์อื่นส่วนใหญ่",
+      "thaiPhonetic": "อะ-ชิม-แพน-ซี-อิซ-สมาร์-เท่อร์-แดน-โมสท์-อัด-เธ่อร์-แอ-นิ-เมิ่ลส์",
+      "acceptedAnswers": [
+        "chimpanzee",
+        "a chimpanzee",
+        "the chimpanzee is smart"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "This animal lives in cold forests. It has big flat antlers, and it is taller than a horse! What is it?",
+      "thai": "สัตว์ตัวนี้อยู่ในป่าที่หนาวเย็น มีเขาแบนใหญ่ และตัวสูงกว่าม้าอีก มันคือตัวอะไร",
+      "thaiPhonetic": "ดิส แอ-นิ-เมิ่ล ลิฟว์ส อิน โคลด์ ฟอ-เร็สทส์ อิท แฮส บิ๊ก แฟลท แอนท์-เลอร์ซ แอนด์ อิท อิซ ทอล-เล่อร์ แดน อะ ฮอร์ส วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A moose is taller than a horse.",
+      "thai": "กวางมูสตัวสูงกว่าม้า",
+      "thaiPhonetic": "อะ-มูส-อิซ-ทอล-เล่อร์-แดน-อะ-ฮอร์ส",
+      "acceptedAnswers": [
+        "moose",
+        "a moose",
+        "the moose is taller"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Be careful! This snake can stand up and open a wide hood. Which snake is it?",
+      "thai": "ระวังนะ งูตัวนี้ชูคอแล้วแผ่แม่เบี้ยได้ด้วย งูอะไรจ๊ะ",
+      "thaiPhonetic": "บี แคร์-ฟุล ดิส สเนค แคน สแตนด์ อัพ แอนด์ โอ-เพิ่น อะ ไวด์ ฮุด วิช สเนค อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A cobra is more dangerous than a garden snake.",
+      "thai": "งูเห่าอันตรายกว่างูในสวน",
+      "thaiPhonetic": "อะ-โค-บร้า-อิซ-มอร์-เดน-เจอ-เริส-แดน-อะ-การ์-เดิ่น-สเนค",
+      "acceptedAnswers": [
+        "cobra",
+        "a cobra",
+        "the cobra"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "This sea animal is fat and gray, and it swims very slowly. What is it?",
+      "thai": "สัตว์ทะเลตัวนี้อ้วนสีเทา ว่ายน้ำช้ามาก มันคือตัวอะไร",
+      "thaiPhonetic": "ดิส ซี แอ-นิ-เมิ่ล อิซ แฟท แอนด์ เกรย์ แอนด์ อิท สวิมส์ เว-รี่ สโลว์-ลี่ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A dugong is slower than a dolphin.",
+      "thai": "พะยูนว่ายช้ากว่าโลมา",
+      "thaiPhonetic": "อะ-ดู-กาง-อิซ-สโลว์-เว่อร์-แดน-อะ-ดาล-ฟิน",
+      "acceptedAnswers": [
+        "dugong",
+        "a dugong",
+        "it is a dugong"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Our poster is finished. It is the best poster in the school!",
+      "thai": "โปสเตอร์ของเราเสร็จแล้ว เป็นโปสเตอร์ที่ดีที่สุดในโรงเรียนเลยจ้ะ",
+      "thaiPhonetic": "อาวร์ โพส-เต้อร์ อิซ ฟิน-นิชท์ อิท อิซ เดอะ เบสท์ โพส-เต้อร์ อิน เดอะ สคูล"
+    }
+  ]
+}

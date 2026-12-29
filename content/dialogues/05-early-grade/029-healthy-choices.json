@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "029-healthy-choices",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Today we are learning rules for a healthy life. Look at these chips and burgers. What shouldn't we eat every day?",
+      "thai": "วันนี้เราจะเรียนกฎเพื่อสุขภาพที่ดี ดูมันฝรั่งทอดกับเบอร์เกอร์พวกนี้สิ อะไรที่เราไม่ควรกินทุกวันจ๊ะ",
+      "thaiPhonetic": "ทู-เดย์ วี อาร์ เลิร์น-นิ่ง รูลส์ ฟอร์ อะ เฮล-ธี่ ไลฟ์ ลุค แอท ดีส ชิพส์ แอนด์ เบอร์-เก้อร์ส วัท ชุด-เดินท์ วี อีท เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We shouldn't eat junk food every day.",
+      "thai": "เราไม่ควรกินอาหารขยะทุกวัน",
+      "thaiPhonetic": "วี-ชุด-เดินท์-อีท-จังค์-ฟูด-เอฟ-วรี-เดย์",
+      "acceptedAnswers": [
+        "junk food",
+        "we shouldn't eat junk food",
+        "junk food every day"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I'm thirsty. Can I have a sweet soda?",
+      "thai": "ฉันหิวน้ำ กินน้ำอัดลมหวานๆ ได้ไหม",
+      "thaiPhonetic": "ไอม์ เธิร์ส-ตี้ แคน ไอ แฮฟ อะ สวีท โซ-ด้า"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "You should drink water instead of sweet soda.",
+      "thai": "ควรดื่มน้ำเปล่าแทนน้ำอัดลมหวานๆ",
+      "thaiPhonetic": "ยู-ชูด-ดริงค์-วอ-เด้อร์-อิน-สเต็ด-อัฟ-สวีท-โซ-ด้า",
+      "acceptedAnswers": [
+        "you should drink water",
+        "drink water instead of soda",
+        "water instead of soda",
+        "i should drink water instead of soda"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I'm going to ride my skateboard after school. What must I wear?",
+      "thai": "เลิกเรียนฉันจะเล่นสเก็ตบอร์ด ฉันต้องใส่อะไร",
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู ไรด์ มาย สเกท-บอร์ด แอฟ-เท่อร์ สคูล วัท มัสท์ ไอ แวร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You must wear knee pads when you skateboard.",
+      "thai": "ต้องใส่สนับเข่าตอนเล่นสเก็ตบอร์ด",
+      "thaiPhonetic": "ยู-มัสท์-แวร์-นี-แพดส์-เว็น-ยู-สเกท-บอร์ด",
+      "acceptedAnswers": [
+        "knee pads",
+        "wear knee pads",
+        "you must wear knee pads"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "You all look tired. Too many games on the phone! What shouldn't kids have too much of at night?",
+      "thai": "ทุกคนดูเหนื่อยๆ เล่นเกมในโทรศัพท์มากไป เด็กๆ ไม่ควรมีอะไรมากเกินไปตอนกลางคืนจ๊ะ",
+      "thaiPhonetic": "ยู ออล ลุค ไท-เอิร์ด ทู เม-นี่ เกมส์ อาน เดอะ โฟน วัท ชุด-เดินท์ คิดส์ แฮฟ ทู มัช อัฟ แอท ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Kids shouldn't have too much screen time at night.",
+      "thai": "เด็กไม่ควรดูจอนานเกินไปตอนกลางคืน",
+      "thaiPhonetic": "คิดส์-ชุด-เดินท์-แฮฟ-ทู-มัช-สกรีน-ไทม์-แอท-ไนท์",
+      "acceptedAnswers": [
+        "screen time",
+        "too much screen time",
+        "kids shouldn't have too much screen time"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great! Now let's go outside and get some fresh air.",
+      "thai": "เยี่ยมมาก ทีนี้ออกไปสูดอากาศบริสุทธิ์ข้างนอกกันจ้ะ",
+      "thaiPhonetic": "เกรท นาว เล็ทส์ โก เอาท์-ไซด์ แอนด์ เก็ท ซัม เฟรช แอร์"
+    }
+  ]
+}

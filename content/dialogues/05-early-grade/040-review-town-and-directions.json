@@ -1,0 +1,106 @@
+{
+  "stage": 5,
+  "lesson": "040-review-town-and-directions",
+  "characters": [
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "This is Mia. She is new in our class. Mia needs to buy milk. Where can she buy it?",
+      "thai": "นี่มีอา เธอเพิ่งย้ายมาห้องเรา มีอาต้องซื้อนม ซื้อได้ที่ไหน",
+      "thaiPhonetic": "ดิส อิซ มี-อา ชี อิซ นู อิน อาวร์ แคลส มี-อา นีดส์ ทู บาย มิลค์ แวร์ แคน ชี บาย อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There is a supermarket between the bank and the park.",
+      "thai": "มีซูเปอร์มาร์เก็ตอยู่ระหว่างธนาคารกับสวนสาธารณะ",
+      "thaiPhonetic": "แดร์-อิซ-อะ-ซู-เพ่อร์-มาร์-เก็ท-บี-ทวีน-เดอะ-แบงค์-แอนด์-เดอะ-พาร์ค",
+      "acceptedAnswers": [
+        "supermarket",
+        "at the supermarket",
+        "a supermarket",
+        "there is a supermarket",
+        "the supermarket is near the park"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Mia loves riding her bike. Where can she ride safely?",
+      "thai": "มีอาชอบปั่นจักรยาน เธอปั่นได้อย่างปลอดภัยที่ไหน",
+      "thaiPhonetic": "มี-อา เลิฟส์ ไร-ดิ้ง เฮอร์ ไบค์ แวร์ แคน ชี ไรด์ เซฟ-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "There is a safe bike lane in the park.",
+      "thai": "มีทางจักรยานที่ปลอดภัยในสวน",
+      "thaiPhonetic": "แดร์-อิซ-อะ-เซฟ-ไบค์-เลน-อิน-เดอะ-พาร์ค",
+      "acceptedAnswers": [
+        "bike lane",
+        "in the park",
+        "a bike lane",
+        "in the bike lane",
+        "the bike lane in the park",
+        "there is a bike lane in the park"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "The river path is so shady and cool. Why?",
+      "thai": "ทางเดินริมแม่น้ำร่มรื่นและเย็นสบาย ทำไมล่ะ",
+      "thaiPhonetic": "เดอะ ริฟ-เว่อร์ แพธ อิซ โซ เช-ดี้ แอนด์ คูล วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There are tall trees along the river path.",
+      "thai": "มีต้นไม้สูงเรียงไปตามทางเดินริมแม่น้ำ",
+      "thaiPhonetic": "แดร์-อาร์-ทอล-ทรีส์-อะ-ลอง-เดอะ-ริฟ-เว่อร์-แพธ",
+      "acceptedAnswers": [
+        "because there are tall trees",
+        "tall trees along the path",
+        "trees along the river path",
+        "there are trees along the river"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Why are there so many cars on the road tonight?",
+      "thai": "ทำไมคืนนี้รถบนถนนเยอะจัง",
+      "thaiPhonetic": "วาย อาร์ แดร์ โซ เม-นี่ คาร์ส อาน เดอะ โรด ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a soccer game at the stadium tonight.",
+      "thai": "คืนนี้มีการแข่งฟุตบอลที่สนามกีฬา",
+      "thaiPhonetic": "แดร์-อิซ-อะ-ซาค-เก้อร์-เกม-แอท-เดอะ-สเต-ดี้-เอิ่ม-ทู-ไนท์",
+      "acceptedAnswers": [
+        "stadium",
+        "there is a soccer game",
+        "at the stadium",
+        "a soccer game at the stadium",
+        "there is a game at the stadium",
+        "the stadium"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Let's all go and watch it! Welcome to our town, Mia.",
+      "thai": "ไปดูกันเถอะ ยินดีต้อนรับสู่เมืองของเรานะมีอา",
+      "thaiPhonetic": "เล็ทส์ ออล โก แอนด์ วาช อิท เวล-เคิ่ม ทู อาวร์ ทาวน์ มี-อา"
+    }
+  ]
+}

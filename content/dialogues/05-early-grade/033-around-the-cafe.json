@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "033-around-the-cafe",
+  "characters": [
+    "barista-chloe",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Welcome! Oh, your umbrella is dripping on the floor.",
+      "thai": "ยินดีต้อนรับจ้ะ อุ๊ย ร่มของหนูน้ำหยดลงพื้นแล้ว",
+      "thaiPhonetic": "เวล-เคิ่ม โอ ยัวร์ อัม-เบรล-ล่า อิซ ดริพ-พิ่ง อาน เดอะ ฟลอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Where is the umbrella stand for wet umbrellas?",
+      "thai": "ที่เสียบร่มสำหรับร่มเปียกอยู่ไหน",
+      "thaiPhonetic": "แวร์-อิซ-ดิ-อัม-เบรล-ล่า-สแตนด์-ฟอร์-เว็ท-อัม-เบรล-ล่าส์",
+      "acceptedAnswers": [
+        "where is the umbrella stand",
+        "is there an umbrella stand",
+        "the umbrella stand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "Please take a seat by the window.",
+      "thai": "เชิญนั่งที่ริมหน้าต่างนะจ๊ะ",
+      "thaiPhonetic": "พลีส เทค อะ ซีท บาย เดอะ วิน-โดว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Which stool by the window is free?",
+      "thai": "เก้าอี้สตูลตัวไหนริมหน้าต่างว่าง",
+      "thaiPhonetic": "วิช-สตูล-บาย-เดอะ-วิน-โดว์-อิซ-ฟรี",
+      "acceptedAnswers": [
+        "which stool is free",
+        "is this stool free",
+        "which stool can i sit on"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "Are you doing homework on your laptop? The battery looks low.",
+      "thai": "ทำการบ้านในแล็ปท็อปเหรอจ๊ะ แบตดูเหลือน้อยแล้วนะ",
+      "thaiPhonetic": "อาร์ ยู ดู-อิ้ง โฮม-เวิร์ค อาน ยัวร์ แลพ-ทาพ เดอะ แบท-เทอ-รี่ ลุคส์ โลว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Where is the outlet for my laptop?",
+      "thai": "ปลั๊กสำหรับโน้ตบุ๊กของฉันอยู่ที่ไหน",
+      "thaiPhonetic": "แวร์-อิซ-ดิ-เอาท์-เล็ท-ฟอร์-มาย-แลพ-ทาพ",
+      "acceptedAnswers": [
+        "where is the outlet",
+        "is there an outlet",
+        "where can i find an outlet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Phew, it's very hot in here today. The fan on the ceiling isn't moving.",
+      "thai": "ฟู่ วันนี้ในร้านร้อนมาก พัดลมบนเพดานไม่หมุนเลย",
+      "thaiPhonetic": "ฟิว อิทส์ เว-รี่ ฮาท อิน เฮียร์ ทู-เดย์ เดอะ แฟน อาน เดอะ ซี-ลิ่ง อิซ-เซินท์ มู-วิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Why is the ceiling fan turned off today?",
+      "thai": "ทำไมวันนี้ปิดพัดลมเพดาน",
+      "thaiPhonetic": "วาย-อิซ-เดอะ-ซี-ลิ่ง-แฟน-เทิร์นด์-ออฟ-ทู-เดย์",
+      "acceptedAnswers": [
+        "why is the fan off",
+        "why is the ceiling fan off",
+        "why is the ceiling fan off today",
+        "is the ceiling fan broken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "Sorry, it's broken! I'll open the window for you.",
+      "thai": "ขอโทษนะจ๊ะ มันเสีย เดี๋ยวพี่เปิดหน้าต่างให้นะ",
+      "thaiPhonetic": "ซา-รี่ อิทส์ โบร-เคิ่น ไอล์ โอ-เพิ่น เดอะ วิน-โดว์ ฟอร์ ยู"
+    }
+  ]
+}

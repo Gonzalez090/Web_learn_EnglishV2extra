@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "038-giving-directions",
+  "characters": [
+    "jogger-olivia",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "Excuse me, I'm meeting a friend at the fountain. Where is the fountain?",
+      "thai": "ขอโทษนะจ๊ะ ฉันนัดเพื่อนไว้ที่น้ำพุ น้ำพุอยู่ที่ไหน",
+      "thaiPhonetic": "เอ็กซ์-คิวส์ มี ไอม์ มี-ทิ่ง อะ เฟรนด์ แอท เดอะ ฟาวน์-เทิ่น แวร์ อิซ เดอะ ฟาวน์-เทิ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There is a fountain in front of the museum.",
+      "thai": "มีน้ำพุอยู่หน้าพิพิธภัณฑ์",
+      "thaiPhonetic": "แดร์-อิซ-อะ-ฟาวน์-เทิ่น-อิน-ฟรันท์-อัฟ-เดอะ-มิว-เซียม",
+      "acceptedAnswers": [
+        "in front of the museum",
+        "it is in front of the museum",
+        "the fountain is in front of the museum"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "Thank you! Later I need a bus near the hospital. Where is the bus stop?",
+      "thai": "ขอบใจจ้ะ เดี๋ยวฉันต้องขึ้นรถเมล์แถวโรงพยาบาล ป้ายรถเมล์อยู่ที่ไหน",
+      "thaiPhonetic": "แธงค์ ยู เล-เด้อร์ ไอ นีด อะ บัส เนียร์ เดอะ ฮาส-พิ-เทิ่ล แวร์ อิซ เดอะ บัส สตาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "There is a bus stop opposite the hospital.",
+      "thai": "มีป้ายรถเมล์ตรงข้ามโรงพยาบาล",
+      "thaiPhonetic": "แดร์-อิซ-อะ-บัส-สตาพ-อา-เพอะ-ซิท-เดอะ-ฮาส-พิ-เทิ่ล",
+      "acceptedAnswers": [
+        "opposite the hospital",
+        "it is opposite the hospital",
+        "the bus stop is opposite the hospital"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "I'm hungry, too. Where can I buy some bread?",
+      "thai": "ฉันหิวด้วย ซื้อขนมปังได้ที่ไหนจ๊ะ",
+      "thaiPhonetic": "ไอม์ ฮัง-กรี้ ทู แวร์ แคน ไอ บาย ซัม เบรด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There is a bakery across the street from my school.",
+      "thai": "มีร้านเบเกอรี่อยู่ฝั่งตรงข้ามโรงเรียนฉัน",
+      "thaiPhonetic": "แดร์-อิซ-อะ-เบ-เค่อ-รี่-อะ-ครอส-เดอะ-สตรีท-ฟรัม-มาย-สคูล",
+      "acceptedAnswers": [
+        "a bakery",
+        "at the bakery",
+        "across the street from my school",
+        "a bakery across the street",
+        "there is a bakery across the street"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "You are so helpful. What is special about your town?",
+      "thai": "เธอช่วยได้มากเลย เมืองของเธอมีอะไรพิเศษบ้าง",
+      "thaiPhonetic": "ยู อาร์ โซ เฮลพ์-ฟุล วัท อิซ สเปช-เชิ่ล อะ-เบาท์ ยัวร์ ทาวน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "There is a famous landmark in the middle of our town.",
+      "thai": "มีสถานที่สำคัญที่มีชื่อเสียงอยู่กลางเมืองเรา",
+      "thaiPhonetic": "แดร์-อิซ-อะ-เฟ-เมิส-แลนด์-มาร์ค-อิน-เดอะ-มิด-เดิ้ล-อัฟ-อาวร์-ทาวน์",
+      "acceptedAnswers": [
+        "a famous landmark",
+        "there is a famous landmark",
+        "a landmark in the middle of our town"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "It's the old clock tower. You can see it from the museum!",
+      "thai": "หอนาฬิกาเก่าไงครับ มองเห็นได้จากพิพิธภัณฑ์เลย",
+      "thaiPhonetic": "อิทส์ ดิ โอลด์ คลาก ทาว-เว่อร์ ยู แคน ซี อิท ฟรัม เดอะ มิว-เซียม"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "021-animals-of-africa",
+  "characters": [
+    "brother-max",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "I'm reading a book about Africa. Look at this spotted cat! It is so fast. What is it?",
+      "thai": "พี่กำลังอ่านหนังสือเรื่องแอฟริกา ดูแมวลายจุดตัวนี้สิ มันเร็วมาก มันคือตัวอะไร",
+      "thaiPhonetic": "ไอม์ รี-ดิ้ง อะ บุค อะ-เบาท์ แอฟ-ริ-เคอะ ลุค แอท ดิส สปา-ทิด แคท อิท อิซ โซ แฟสท์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A cheetah runs faster than a car in the city.",
+      "thai": "เสือชีตาห์วิ่งเร็วกว่ารถในเมือง",
+      "thaiPhonetic": "อะ-ชี-ต้า-รันส์-แฟส-เท่อร์-แดน-อะ-คาร์-อิน-เดอะ-ซิท-ตี้",
+      "acceptedAnswers": [
+        "cheetah",
+        "a cheetah",
+        "it is a cheetah",
+        "the cheetah is very fast"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "This big gray animal has a horn on its nose. What is it?",
+      "thai": "สัตว์ตัวใหญ่สีเทาตัวนี้มีนอบนจมูก มันคือตัวอะไร",
+      "thaiPhonetic": "ดิส บิ๊ก เกรย์ แอ-นิ-เมิ่ล แฮส อะ ฮอร์น อาน อิทส์ โนส วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "A rhino is heavier than a car.",
+      "thai": "แรดหนักกว่ารถยนต์",
+      "thaiPhonetic": "อะ-ไร-โน-อิซ-เฮฟ-วี่-เออร์-แดน-อะ-คาร์",
+      "acceptedAnswers": [
+        "rhino",
+        "a rhino",
+        "it is a rhino",
+        "the rhino is very heavy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "And this animal has thin legs and long horns. It can jump very high! What is it?",
+      "thai": "แล้วตัวนี้ขาเรียวเขายาว กระโดดได้สูงมาก ตัวอะไร",
+      "thaiPhonetic": "แอนด์ ดิส แอ-นิ-เมิ่ล แฮส ธิน เล็กส์ แอนด์ ลอง ฮอร์นส์ อิท แคน จัมพ์ เว-รี่ ไฮ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "An antelope jumps higher than a horse.",
+      "thai": "แอนทิโลปกระโดดได้สูงกว่าม้า",
+      "thaiPhonetic": "แอน-แอน-เทอะ-โลพ-จัมพ์ส-ไฮ-เอ้อร์-แดน-อะ-ฮอร์ส",
+      "acceptedAnswers": [
+        "antelope",
+        "an antelope",
+        "it is an antelope"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Look at the little animals on the rocks. Which one stands on the highest rock?",
+      "thai": "ดูสัตว์ตัวเล็กๆ บนก้อนหินสิ ตัวไหนยืนบนก้อนหินที่สูงที่สุด",
+      "thaiPhonetic": "ลุค แอท เดอะ ลิ-เดิ้ล แอ-นิ-เมิ่ลส์ อาน เดอะ ราคส์ วิช วัน สแตนด์ส อาน เดอะ ไฮ-เอสท์ ราค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The smallest meerkat stands on the highest rock.",
+      "thai": "เมียร์แคตตัวเล็กที่สุดยืนบนก้อนหินที่สูงที่สุด",
+      "thaiPhonetic": "เดอะ-สมอล-เลสท์-เมียร์-แคท-สแตนด์ส-อาน-เดอะ-ไฮ-เอสท์-ราค",
+      "acceptedAnswers": [
+        "meerkat",
+        "the meerkat",
+        "the smallest meerkat",
+        "a meerkat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "Meerkats are the cutest animals in Africa. I love this book!",
+      "thai": "เมียร์แคตน่ารักที่สุดในแอฟริกาเลย พี่ชอบหนังสือเล่มนี้มาก",
+      "thaiPhonetic": "เมียร์-แคทส์ อาร์ เดอะ คิว-ทิสท์ แอ-นิ-เมิ่ลส์ อิน แอฟ-ริ-เคอะ ไอ เลิฟ ดิส บุค"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "028-at-the-pharmacy",
+  "characters": [
+    "dad-tom",
+    "pharmacist-dan"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Lily has a bad cough. Where should we buy medicine?",
+      "thai": "ลิลลี่ไอหนักมาก เราควรซื้อยาที่ไหนดี",
+      "thaiPhonetic": "ลิล-ลี่ แฮส อะ แบด คอฟ แวร์ ชูด วี บาย เม-ดิ-ซิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We should buy medicine at the pharmacy on the corner.",
+      "thai": "เราควรซื้อยาที่ร้านขายยาตรงหัวมุม",
+      "thaiPhonetic": "วี-ชูด-บาย-เม-ดิ-ซิน-แอท-เดอะ-ฟาร์-เมอะ-ซี่-อาน-เดอะ-คอร์-เน่อร์",
+      "acceptedAnswers": [
+        "pharmacy",
+        "the pharmacy",
+        "at the pharmacy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "There are so many medicines here. Who should we ask about them?",
+      "thai": "ที่นี่มียาเยอะมาก เราควรถามใครดี",
+      "thaiPhonetic": "แดร์ อาร์ โซ เม-นี่ เม-ดิ-ซินส์ เฮียร์ ฮู ชูด วี แอสก์ อะ-เบาท์ เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "You should ask the pharmacist about the medicine.",
+      "thai": "ควรถามเภสัชกรเรื่องยา",
+      "thaiPhonetic": "ยู-ชูด-แอสก์-เดอะ-ฟาร์-เมอะ-ซิสท์-อะ-เบาท์-เดอะ-เม-ดิ-ซิน",
+      "acceptedAnswers": [
+        "pharmacist",
+        "you should ask the pharmacist",
+        "the pharmacist",
+        "ask the pharmacist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Mr. Dan gave us this little tube for your rash. What should I do with it?",
+      "thai": "คุณแดนให้หลอดเล็กๆ นี้มาสำหรับผื่นของลูก พ่อควรทำยังไงกับมัน",
+      "thaiPhonetic": "มิส-เท่อร์ แดน เกฟ อัส ดิส ลิ-เดิ้ล ทูบ ฟอร์ ยัวร์ แรช วัท ชูด ไอ ดู วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You should rub the ointment on the rash.",
+      "thai": "ควรทายาบนผื่น",
+      "thaiPhonetic": "ยู-ชูด-รับ-ดิ-ออยนท์-เมินท์-อาน-เดอะ-แรช",
+      "acceptedAnswers": [
+        "ointment",
+        "rub it on the rash",
+        "the ointment",
+        "rub the ointment on the rash",
+        "rub the ointment on it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-7",
+      "text": "These vitamins taste sweet, like candy. But what mustn't children do?",
+      "thai": "วิตามินพวกนี้รสหวานเหมือนลูกอม แต่เด็กๆ ห้ามทำอะไรครับ",
+      "thaiPhonetic": "ดีส ไว-เทอะ-มินส์ เทสท์ สวีท ไลค์ แคน-ดี้ บัท วัท มัส-เซินท์ ชิล-เดร็น ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Children mustn't eat vitamins like candy.",
+      "thai": "เด็กห้ามกินวิตามินเหมือนกินขนม",
+      "thaiPhonetic": "ชิล-เดร็น-มัส-เซินท์-อีท-ไว-เทอะ-มินส์-ไลค์-แคน-ดี้",
+      "acceptedAnswers": [
+        "eat vitamins like candy",
+        "don't eat vitamins like candy",
+        "children mustn't eat vitamins"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Thank you, Mr. Dan. Now let's go home and make Lily some warm tea.",
+      "thai": "ขอบคุณครับคุณแดน ทีนี้กลับบ้านไปชงชาอุ่นๆ ให้ลิลลี่กัน",
+      "thaiPhonetic": "แธงค์ ยู มิส-เท่อร์ แดน นาว เล็ทส์ โก โฮม แอนด์ เมค ลิล-ลี่ ซัม วอร์ม ที"
+    }
+  ]
+}
