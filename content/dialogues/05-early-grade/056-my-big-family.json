@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "056-my-big-family",
+  "characters": [
+    "grandma-rose",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Our family reunion is so big this year! Let's see if you know everyone. Who is that tiny baby?",
+      "thai": "งานรวมญาติปีนี้คนเยอะมาก มาดูซิว่าหลานรู้จักทุกคนไหม เด็กทารกตัวน้อยนั่นคือใครจ๊ะ",
+      "thaiPhonetic": "อาวร์ แฟม-มะ-ลี่ รี-ยูน-เยิ่น อิซ โซ บิ๊ก ดิส เยียร์ เล็ทส์ ซี อิฟ ยู โน เอฟ-วรี-วัน ฮู อิซ แดท ไท-นี่ เบ-บี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "This tiny newborn is my aunt's new baby.",
+      "thai": "ทารกตัวน้อยนี้คือลูกคนใหม่ของป้า",
+      "thaiPhonetic": "ดิส-ไท-นี่-นู-บอร์น-อิซ-มาย-แอนท์ส-นู-เบ-บี้",
+      "acceptedAnswers": [
+        "my aunt's newborn",
+        "the newborn is my aunt's baby",
+        "a newborn",
+        "it's my cousin",
+        "my aunt's baby",
+        "it's my aunt's baby"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "And who is playing the guitar?",
+      "thai": "แล้วใครเล่นกีตาร์อยู่จ๊ะ",
+      "thaiPhonetic": "แอนด์ ฮู อิซ เพลย์-อิ้ง เดอะ กี-ตาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My aunt's husband plays the guitar at every party.",
+      "thai": "สามีของป้าเล่นกีตาร์ทุกงานปาร์ตี้",
+      "thaiPhonetic": "มาย-แอนท์ส-ฮัซ-เบินด์-เพลย์ส-เดอะ-กี-ตาร์-แอท-เอฟ-วรี-พาร์-ตี้",
+      "acceptedAnswers": [
+        "my aunt's husband",
+        "it's my aunt's husband",
+        "her husband",
+        "my uncle",
+        "it's my uncle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Look at this old photo on the wall. Whose is it?",
+      "thai": "ดูรูปเก่าบนผนังนี่สิ รูปของใคร",
+      "thaiPhonetic": "ลุค แอท ดิส โอลด์ โฟ-โต้ อาน เดอะ วอลล์ ฮูซ อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "This old photo is my great-grandma's wedding photo.",
+      "thai": "รูปเก่านี้คือรูปงานแต่งงานของยายทวด",
+      "thaiPhonetic": "ดิส-โอลด์-โฟ-โต้-อิซ-มาย-เกรท-แกรน-ม่าส์-เว็ด-ดิ้ง-โฟ-โต้",
+      "acceptedAnswers": [
+        "my great-grandma's",
+        "great-grandma's wedding photo",
+        "it's my great-grandma's photo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Why are there so many shoes by the door?",
+      "thai": "ทำไมมีรองเท้าเยอะแยะที่หน้าประตู",
+      "thaiPhonetic": "วาย อาร์ แดร์ โซ เม-นี่ ชูส์ บาย เดอะ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Those shoes by the door are our relatives' shoes.",
+      "thai": "รองเท้าข้างประตูเป็นของญาติๆ เรา",
+      "thaiPhonetic": "โดส-ชูส์-บาย-เดอะ-ดอร์-อาร์-อาวร์-เร-เลอะ-ทิฟวซ์-ชูส์",
+      "acceptedAnswers": [
+        "they are our relatives' shoes",
+        "our relatives' shoes",
+        "the relatives are here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "That's right! Now let's take a big family photo together.",
+      "thai": "ถูกต้อง ทีนี้มาถ่ายรูปครอบครัวรวมกันเถอะ",
+      "thaiPhonetic": "แดทส์ ไรท์ นาว เล็ทส์ เทค อะ บิ๊ก แฟม-มะ-ลี่ โฟ-โต้ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

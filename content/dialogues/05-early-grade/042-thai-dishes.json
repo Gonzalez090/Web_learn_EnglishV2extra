@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "042-thai-dishes",
+  "characters": [
+    "mom-emma",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Welcome to the Thai food market! The papaya salad lady wants to know how spicy you like it.",
+      "thai": "ยินดีต้อนรับสู่ตลาดอาหารไทย ป้าขายส้มตำอยากรู้ว่าหนูชอบเผ็ดแค่ไหน",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไท ฟูด มาร์-เก็ท เดอะ เพอะ-พาย-ย่า แซ-ลัด เล-ดี้ วานท์ส ทู โน ฮาว สไป-ซี่ ยู ไลค์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Please don't put any chili in my papaya salad.",
+      "thai": "อย่าใส่พริกในส้มตำของฉันนะ",
+      "thaiPhonetic": "พลีส-โดนท์-พุท-เอ-นี่-ชิล-ลี่-อิน-มาย-เพอะ-พาย-ย่า-แซ-ลัด",
+      "acceptedAnswers": [
+        "no chili in my papaya salad please",
+        "papaya salad with no chili",
+        "not spicy papaya salad",
+        "no chili please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "The grilled chicken is ready! What do we need with it?",
+      "thai": "ไก่ย่างเสร็จแล้ว เราต้องมีอะไรกินคู่กันจ๊ะ",
+      "thaiPhonetic": "เดอะ กริลด์ ชิก-เค่น อิซ เร็ด-ดี้ วัท ดู วี นีด วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We need some sticky rice for the grilled chicken.",
+      "thai": "เราต้องการข้าวเหนียวกินกับไก่ย่าง",
+      "thaiPhonetic": "วี-นีด-ซัม-สติ-กี้-ไร้ซ์-ฟอร์-เดอะ-กริลด์-ชิก-เค่น",
+      "acceptedAnswers": [
+        "sticky rice",
+        "some sticky rice",
+        "we need sticky rice",
+        "we need rice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Oh my, you look so full! What did you eat?",
+      "thai": "ตายแล้ว หลานดูอิ่มมากเลย กินอะไรไปจ๊ะ",
+      "thaiPhonetic": "โอ มาย ยู ลุค โซ ฟูล วัท ดิด ยู อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I ate so many satay sticks at the market.",
+      "thai": "ฉันกินสะเต๊ะไปเยอะมากที่ตลาด",
+      "thaiPhonetic": "ไอ-เอท-โซ-เม-นี่-ซา-เต-สติคส์-แอท-เดอะ-มาร์-เก็ท",
+      "acceptedAnswers": [
+        "satay",
+        "i ate satay",
+        "so many satay sticks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Tonight, let's cook coconut soup together. We need coconut milk from the shop.",
+      "thai": "คืนนี้มาทำต้มข่ากัน เราต้องซื้อกะทิจากร้าน",
+      "thaiPhonetic": "ทู-ไนท์ เล็ทส์ คุก โค-โค-นัท ซูพ ทู-เก็ด-เธ่อร์ วี นีด โค-โค-นัท มิลค์ ฟรัม เดอะ ชาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "How much coconut milk do we need for this soup?",
+      "thai": "ซุปนี้ต้องใช้กะทิเท่าไร",
+      "thaiPhonetic": "ฮาว-มัช-โค-โค-นัท-มิลค์-ดู-วี-นีด-ฟอร์-ดิส-ซูพ",
+      "acceptedAnswers": [
+        "how much coconut milk do we need",
+        "how much coconut milk",
+        "we need coconut milk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Two cans, please. Here is some money. Run, little one!",
+      "thai": "สองกระป๋องจ้ะ นี่เงิน วิ่งไปเลยหลาน",
+      "thaiPhonetic": "ทู แคนส์ พลีส เฮียร์ อิซ ซัม มัน-นี่ รัน ลิ-เดิ้ล วัน"
+    }
+  ]
+}

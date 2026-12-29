@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "043-paying-the-bill",
+  "characters": [
+    "waiter-carlos",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Here is your bill. Do you have any questions?",
+      "thai": "นี่บิลครับ มีคำถามอะไรไหมครับ",
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ บิล ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "How much is the total for our dinner?",
+      "thai": "ยอดรวมค่าอาหารเย็นของเราเท่าไร",
+      "thaiPhonetic": "ฮาว-มัช-อิซ-เดอะ-โท-เทิ่ล-ฟอร์-อาวร์-ดิน-เน่อร์",
+      "acceptedAnswers": [
+        "how much is the total",
+        "what is the total",
+        "the total please",
+        "how much is it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look, it's Kids' Day today. Ask Carlos about the price for children!",
+      "thai": "ดูสิ วันนี้เป็นวันเด็ก ลองถามคาร์ลอสเรื่องราคาสำหรับเด็กสิ",
+      "thaiPhonetic": "ลุค อิทส์ คิดส์ เดย์ ทู-เดย์ แอสก์ คาร์-โลส อะ-เบาท์ เดอะ ไพรซ์ ฟอร์ ชิล-เดร็น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Is there any discount for children today?",
+      "thai": "วันนี้มีส่วนลดสำหรับเด็กไหม",
+      "thaiPhonetic": "อิซ-แดร์-เอ-นี่-ดิส-เคานท์-ฟอร์-ชิล-เดร็น-ทู-เดย์",
+      "acceptedAnswers": [
+        "is there a discount",
+        "is there a discount for children",
+        "a discount for children",
+        "any discount today"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Oh no, we can't eat all this food! What should we do?",
+      "thai": "ตายจริง เรากินอาหารทั้งหมดนี่ไม่หมดแน่ เราควรทำยังไงดี",
+      "thaiPhonetic": "โอ โน วี แคนท์ อีท ออล ดิส ฟูด วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There are many leftovers, so let's take them home.",
+      "thai": "มีอาหารเหลือเยอะ ห่อกลับบ้านกันเถอะ",
+      "thaiPhonetic": "แดร์-อาร์-เม-นี่-เล็ฟท์-โอ-เว่อร์ส-โซ-เล็ทส์-เทค-เด็ม-โฮม",
+      "acceptedAnswers": [
+        "take the leftovers home",
+        "let's take the leftovers home",
+        "we can take the leftovers",
+        "let's take it home"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Carlos was very kind to us. Let's leave him some money.",
+      "thai": "คาร์ลอสใจดีกับเรามาก ทิ้งเงินไว้ให้เขาหน่อยเถอะ",
+      "thaiPhonetic": "คาร์-โลส วัซ เว-รี่ ไคนด์ ทู อัส เล็ทส์ ลีฟ ฮิม ซัม มัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "How much tip should we leave for the waiter?",
+      "thai": "เราควรให้ทิปพนักงานเท่าไร",
+      "thaiPhonetic": "ฮาว-มัช-ทิพ-ชูด-วี-ลีฟ-ฟอร์-เดอะ-เว-เท่อร์",
+      "acceptedAnswers": [
+        "how much tip should we leave",
+        "how much tip",
+        "a big tip"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-9",
+      "text": "Thank you so much! Here are some boxes for your food. Have a nice night!",
+      "thai": "ขอบคุณมากครับ นี่กล่องใส่อาหารครับ ขอให้เป็นคืนที่ดีครับ",
+      "thaiPhonetic": "แธงค์ ยู โซ มัช เฮียร์ อาร์ ซัม บาก-ซิซ ฟอร์ ยัวร์ ฟูด แฮฟ อะ ไนซ์ ไนท์"
+    }
+  ]
+}

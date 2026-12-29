@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "046-sports-gear",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's sports day! Look at Lily in the race. How does she jump over the hurdles?",
+      "thai": "วันกีฬาแล้ว ดูลิลลี่ในการแข่งสิ เธอกระโดดข้ามรั้วยังไงจ๊ะ",
+      "thaiPhonetic": "อิทส์ สปอร์ทส์ เดย์ ลุค แอท ลิล-ลี่ อิน เดอะ เรซ ฮาว ดัส ชี จัมพ์ โอ-เว่อร์ เดอะ เฮอร์-เดิ้ลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She jumps easily over every hurdle in the race.",
+      "thai": "เธอกระโดดข้ามรั้วทุกอันในการแข่งได้อย่างง่ายดาย",
+      "thaiPhonetic": "ชี-จัมพ์ส-อี-ซิ-ลี่-โอ-เว่อร์-เอฟ-วรี-เฮอร์-เดิ้ล-อิน-เดอะ-เรซ",
+      "acceptedAnswers": [
+        "she jumps easily over the hurdles",
+        "easily over every hurdle",
+        "she jumps over every hurdle",
+        "easily"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Now look at Noah with his bow. How does he aim?",
+      "thai": "ทีนี้ดูโนอาห์ถือคันธนูสิ เขาเล็งยังไงจ๊ะ",
+      "thaiPhonetic": "นาว ลุค แอท โน-อาห์ วิธ ฮิส เบา ฮาว ดัส ฮี เอม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He aims slowly and carefully in archery class.",
+      "thai": "เขาเล็งช้าๆ และระมัดระวังในชั้นเรียนยิงธนู",
+      "thaiPhonetic": "ฮี-เอมส์-สโลว์-ลี่-แอนด์-แคร์-ฟุล-ลี่-อิน-อาร์-เชอะ-รี่-แคลส",
+      "acceptedAnswers": [
+        "slowly and carefully",
+        "he aims carefully in archery",
+        "carefully in archery class",
+        "carefully"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I hit the middle! Look, Max is playing baseball now. How does he throw?",
+      "thai": "ฉันยิงโดนตรงกลางเลย ดูสิ แม็กซ์กำลังเล่นเบสบอล เขาขว้างยังไง",
+      "thaiPhonetic": "ไอ ฮิท เดอะ มิด-เดิ้ล ลุค แม็กซ์ อิซ เพลย์-อิ้ง เบส-บอล นาว ฮาว ดัส ฮี โธรว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "He throws the baseball very quickly to his friend.",
+      "thai": "เขาขว้างลูกเบสบอลไปหาเพื่อนอย่างรวดเร็ว",
+      "thaiPhonetic": "ฮี-โธรว์ส-เดอะ-เบส-บอล-เว-รี่-ควิค-ลี่-ทู-ฮิส-เฟรนด์",
+      "acceptedAnswers": [
+        "very quickly",
+        "he throws it very quickly",
+        "he throws the baseball quickly",
+        "quickly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Lily won the race! Look at her. How does she show us her medal?",
+      "thai": "ลิลลี่ชนะการแข่งขัน ดูเธอสิ เธออวดเหรียญยังไงจ๊ะ",
+      "thaiPhonetic": "ลิล-ลี่ วัน เดอะ เรซ ลุค แอท เฮอร์ ฮาว ดัส ชี โชว์ อัส เฮอร์ เม-เดิ้ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "She proudly shows her shiny gold medal to us.",
+      "thai": "เธอโชว์เหรียญทองแวววาวให้เราดูอย่างภูมิใจ",
+      "thaiPhonetic": "ชี-พราวด์-ลี่-โชว์ส-เฮอร์-ไช-นี่-โกลด์-เม-เดิ้ล-ทู-อัส",
+      "acceptedAnswers": [
+        "proudly",
+        "she shows her medal proudly",
+        "she proudly shows her gold medal"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "She is so happy! Well done, everyone. Sports day was great.",
+      "thai": "เธอดีใจมาก เก่งมากทุกคน วันกีฬาสนุกมากจ้ะ",
+      "thaiPhonetic": "ชี อิซ โซ แฮป-ปี้ เวล ดัน เอฟ-วรี-วัน สปอร์ทส์ เดย์ วัซ เกรท"
+    }
+  ]
+}

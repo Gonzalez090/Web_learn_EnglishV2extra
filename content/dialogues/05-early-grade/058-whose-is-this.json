@@ -1,0 +1,109 @@
+{
+  "stage": 5,
+  "lesson": "058-whose-is-this",
+  "characters": [
+    "mom-emma",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "I'm cleaning the house. Whose black briefcase is by the door?",
+      "thai": "แม่กำลังทำความสะอาดบ้าน กระเป๋าเอกสารสีดำข้างประตูเป็นของใคร",
+      "thaiPhonetic": "ไอม์ คลี-นิ่ง เดอะ เฮาส์ ฮูซ แบล็ก บรีฟ-เคส อิซ บาย เดอะ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The black briefcase by the door is Dad's.",
+      "thai": "กระเป๋าเอกสารสีดำข้างประตูเป็นของพ่อ",
+      "thaiPhonetic": "เดอะ-แบล็ก-บรีฟ-เคส-บาย-เดอะ-ดอร์-อิซ-แดดส์",
+      "acceptedAnswers": [
+        "it's dad's briefcase",
+        "dad's briefcase",
+        "the briefcase is dad's",
+        "dad's",
+        "it's dad's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "And this red baseball cap? Is it yours?",
+      "thai": "แล้วหมวกแก๊ปสีแดงใบนี้ล่ะ ของลูกหรือเปล่า",
+      "thaiPhonetic": "แอนด์ ดิส เร็ด เบส-บอล แค็พ อิซ อิท ยัวร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "This red baseball cap is my brother's.",
+      "thai": "หมวกแก๊ปสีแดงใบนี้เป็นของพี่ชาย",
+      "thaiPhonetic": "ดิส-เร็ด-เบส-บอล-แค็พ-อิซ-มาย-บรา-เด้อร์ส",
+      "acceptedAnswers": [
+        "it's max's baseball cap",
+        "my brother's baseball cap",
+        "this baseball cap is max's",
+        "my brother's",
+        "it's max's",
+        "it's my brother's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Look, I found shiny earrings under the sofa. Whose are they?",
+      "thai": "ดูสิ พี่เจอต่างหูวิบวับใต้โซฟา ของใครนะ",
+      "thaiPhonetic": "ลุค ไอ ฟาวนด์ ไช-นี่ เอียร์-ริ่งส์ อัน-เด้อร์ เดอะ โซ-ฟา ฮูซ อาร์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "These shiny earrings are my mom's.",
+      "thai": "ต่างหูแวววาวคู่นี้เป็นของแม่",
+      "thaiPhonetic": "ดีส-ไช-นี่-เอียร์-ริ่งส์-อาร์-มาย-มามส์",
+      "acceptedAnswers": [
+        "they are mom's earrings",
+        "mom's earrings",
+        "the earrings are mom's",
+        "mom's",
+        "they are mom's",
+        "they're mom's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Whose phone case has cats on it?",
+      "thai": "เคสโทรศัพท์ลายแมวเป็นของใคร",
+      "thaiPhonetic": "ฮูซ โฟน เคส แฮส แคทส์ อาน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The phone case with the cats is my sister's.",
+      "thai": "เคสโทรศัพท์ลายแมวเป็นของพี่สาว",
+      "thaiPhonetic": "เดอะ-โฟน-เคส-วิธ-เดอะ-แคทส์-อิซ-มาย-ซิส-เติ่ร์ส",
+      "acceptedAnswers": [
+        "it's lily's phone case",
+        "my sister's phone case",
+        "the phone case is lily's",
+        "lily's",
+        "it's lily's",
+        "it's my sister's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Oh, that's mine! Thank you. I looked for it all morning.",
+      "thai": "อ้าว ของพี่เอง ขอบใจนะ พี่หามันทั้งเช้าเลย",
+      "thaiPhonetic": "โอ แดทส์ ไมน์ แธงค์ ยู ไอ ลุคท์ ฟอร์ อิท ออล มอร์-นิ่ง"
+    }
+  ]
+}

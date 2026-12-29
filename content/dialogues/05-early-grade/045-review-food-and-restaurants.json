@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "045-review-food-and-restaurants",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Welcome to our pretend restaurant! Your chicken comes with a side dish.",
+      "thai": "ยินดีต้อนรับสู่ร้านอาหารสมมติของเรา ไก่ของคุณมีเครื่องเคียงด้วยครับ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ พรี-เทนด์ เรส-เตอะ-รานท์ ยัวร์ ชิก-เค่น คัมส์ วิธ อะ ไซด์ ดิช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I have some corn as a side dish?",
+      "thai": "ขอข้าวโพดเป็นเครื่องเคียงได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-ซัม-คอร์น-แอซ-อะ-ไซด์-ดิช",
+      "acceptedAnswers": [
+        "corn as a side dish",
+        "can i have corn as a side dish",
+        "a side dish of corn",
+        "can i have some corn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Here are your spring rolls. Do you want anything else?",
+      "thai": "นี่ปอเปี๊ยะครับ รับอะไรเพิ่มไหมครับ",
+      "thaiPhonetic": "เฮียร์ อาร์ ยัวร์ สปริง โรลส์ ดู ยู วานท์ เอ-นี่-ธิง เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can we have a few more spring rolls, please?",
+      "thai": "ขอปอเปี๊ยะเพิ่มอีกสองสามชิ้นได้ไหม",
+      "thaiPhonetic": "แคน-วี-แฮฟ-อะ-ฟิว-มอร์-สปริง-โรลส์-พลีส",
+      "acceptedAnswers": [
+        "can i have more spring rolls",
+        "more spring rolls please",
+        "a few more spring rolls",
+        "can we have more spring rolls"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "These paper cakes look yummy! How much are they?",
+      "thai": "เค้กกระดาษพวกนี้น่ากินจัง ราคาเท่าไรจ๊ะ",
+      "thaiPhonetic": "ดีส เพ-เพ่อร์ เค้กส์ ลุค ยัม-มี่ ฮาว มัช อาร์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There aren't any price tags on these cakes.",
+      "thai": "เค้กพวกนี้ไม่มีป้ายราคาเลย",
+      "thaiPhonetic": "แดร์-อาร์นท์-เอ-นี่-ไพรซ์-แท็กส์-อาน-ดีส-เค้กส์",
+      "acceptedAnswers": [
+        "there are no price tags",
+        "no price tags",
+        "there aren't any price tags"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Our pretend pizza is almost gone. Are you still hungry?",
+      "thai": "พิซซ่าสมมติของเราใกล้หมดแล้ว ยังหิวอยู่ไหมครับ",
+      "thaiPhonetic": "อาวร์ พรี-เทนด์ พีท-ซ่า อิซ ออล-โมสท์ กอน อาร์ ยู สติล ฮัง-กรี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I have some more slices of pizza?",
+      "thai": "ขอพิซซ่าอีกสองสามชิ้นได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-ซัม-มอร์-สไล-ซิซ-อัฟ-พีท-ซ่า",
+      "acceptedAnswers": [
+        "more slices please",
+        "can i have another slice",
+        "some more slices of pizza",
+        "can i have more pizza"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a busy restaurant! Now let's pay with our pretend money.",
+      "thai": "ร้านอาหารคึกคักจริงๆ ทีนี้มาจ่ายเงินด้วยเงินสมมติกันจ้ะ",
+      "thaiPhonetic": "วัท อะ บิ-ซี่ เรส-เตอะ-รานท์ นาว เล็ทส์ เพย์ วิธ อาวร์ พรี-เทนด์ มัน-นี่"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "050-review-sports-and-matches",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Today you are sports reporters! Watch this basketball game. What is changing so quickly?",
+      "thai": "วันนี้หนูเป็นนักข่าวกีฬา ดูการแข่งบาสเกตบอลนี้สิ อะไรเปลี่ยนเร็วมาก",
+      "thaiPhonetic": "ทู-เดย์ ยู อาร์ สปอร์ทส์ รี-พอร์-เท่อร์ส วาช ดิส แบส-คิท-บอล เกม วัท อิซ เชน-จิ้ง โซ ควิค-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The numbers on the scoreboard change quickly.",
+      "thai": "ตัวเลขบนป้ายคะแนนเปลี่ยนเร็ว",
+      "thaiPhonetic": "เดอะ-นัม-เบ้อร์ส-อาน-เดอะ-สกอร์-บอร์ด-เชนจ์-ควิค-ลี่",
+      "acceptedAnswers": [
+        "scoreboard",
+        "the scoreboard",
+        "the numbers on the scoreboard",
+        "the score"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Now it's volleyball. How does she hit the ball back?",
+      "thai": "ทีนี้เป็นวอลเลย์บอล เธอตีลูกกลับไปยังไง",
+      "thaiPhonetic": "นาว อิทส์ วาล-ลี่-บอล ฮาว ดัส ชี ฮิท เดอะ บอล แบ็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She volleys the ball softly back over the net.",
+      "thai": "เธอตีลูกกลางอากาศกลับข้ามเน็ตเบาๆ",
+      "thaiPhonetic": "ชี-วา-ลี่ส์-เดอะ-บอล-ซอฟท์-ลี่-แบ็ค-โอ-เว่อร์-เดอะ-เน็ท",
+      "acceptedAnswers": [
+        "she volleys it softly",
+        "she volleys the ball back",
+        "she volleys it back over the net",
+        "she hits it softly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Who is that player sitting on the bench?",
+      "thai": "นักกีฬาที่นั่งอยู่บนม้านั่งคนนั้นคือใครจ๊ะ",
+      "thaiPhonetic": "ฮู อิซ แดท เพลย์-เย่อร์ ซิท-ทิ่ง อาน เดอะ เบ็นช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The substitute waits patiently on the bench.",
+      "thai": "ผู้เล่นสำรองนั่งรออย่างอดทนบนม้านั่ง",
+      "thaiPhonetic": "เดอะ-ซับ-สติ-ทูท-เวทส์-เพ-เชิ่นท์-ลี่-อาน-เดอะ-เบ็นช์",
+      "acceptedAnswers": [
+        "substitute",
+        "the substitute",
+        "a substitute"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "The last video is under the sea! Who swims silently near the coral?",
+      "thai": "วิดีโอสุดท้ายอยู่ใต้ทะเล ใครว่ายน้ำเงียบๆ ใกล้ปะการัง",
+      "thaiPhonetic": "เดอะ แลสท์ วิ-ดี-โอ อิซ อัน-เด้อร์ เดอะ ซี ฮู สวิมส์ ไซ-เลินท์-ลี่ เนียร์ เดอะ คอ-เริ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The scuba diver swims silently near the coral.",
+      "thai": "นักดำน้ำว่ายเงียบๆ ใกล้ปะการัง",
+      "thaiPhonetic": "เดอะ-สคู-บ้า-ได-เว่อร์-สวิมส์-ไซ-เลินท์-ลี่-เนียร์-เดอะ-คอ-เริ่ล",
+      "acceptedAnswers": [
+        "scuba diver",
+        "the scuba diver",
+        "a scuba diver"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great reporting, everyone! You used so many good words.",
+      "thai": "รายงานข่าวเก่งมากทุกคน ใช้คำดีๆ เยอะมากเลยจ้ะ",
+      "thaiPhonetic": "เกรท รี-พอร์-ทิ่ง เอฟ-วรี-วัน ยู ยูสด์ โซ เม-นี่ กู๊ด เวิร์ดส์"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "stage": 5,
+  "lesson": "048-the-big-game",
+  "characters": [
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We're at the stadium! The fans are so excited. What are they waiting for?",
+      "thai": "เรามาถึงสนามแล้ว แฟนบอลตื่นเต้นกันมาก พวกเขารออะไรกันอยู่",
+      "thaiPhonetic": "เวียร์ แอท เดอะ สเต-ดี้-เอิ่ม เดอะ แฟนส์ อาร์ โซ อิก-ไซ-ดิด วัท อาร์ เดย์ เว-ทิ่ง ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The fans wait excitedly for the kickoff.",
+      "thai": "แฟนบอลรอเริ่มเตะอย่างตื่นเต้น",
+      "thaiPhonetic": "เดอะ-แฟนส์-เวท-อิก-ไซ-ดิด-ลี่-ฟอร์-เดอะ-คิค-ออฟ",
+      "acceptedAnswers": [
+        "kickoff",
+        "the kickoff",
+        "they wait for the kickoff"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Look at that big funny bird! Who is dancing on the field?",
+      "thai": "ดูนกตัวใหญ่ตลกๆ นั่นสิ ใครเต้นอยู่บนสนาม",
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ฟัน-นี่ เบิร์ด ฮู อิซ แดน-ซิ่ง อาน เดอะ ฟีลด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The funny mascot dances happily on the field.",
+      "thai": "มาสคอตตลกเต้นอย่างมีความสุขในสนาม",
+      "thaiPhonetic": "เดอะ-ฟัน-นี่-แมส-คาท-แดน-ซิส-แฮป-ปิ-ลี่-อาน-เดอะ-ฟีลด์",
+      "acceptedAnswers": [
+        "mascot",
+        "the mascot",
+        "the funny mascot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Wow, what a jump! Who stops the ball so bravely?",
+      "thai": "ว้าว กระโดดสุดยอด ใครกันที่รับลูกได้อย่างกล้าหาญ",
+      "thaiPhonetic": "ว้าว วัท อะ จัมพ์ ฮู สตาพส์ เดอะ บอล โซ เบรฟ-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Our goalkeeper jumps bravely and stops the ball.",
+      "thai": "ผู้รักษาประตูของเรากระโดดอย่างกล้าหาญและเซฟลูกไว้",
+      "thaiPhonetic": "อาวร์-โกล-คี-เพ่อร์-จัมพ์ส-เบรฟ-ลี่-แอนด์-สตาพส์-เดอะ-บอล",
+      "acceptedAnswers": [
+        "goalkeeper",
+        "the goalkeeper",
+        "our goalkeeper"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "The players are sitting down and drinking water now. When do they rest?",
+      "thai": "ตอนนี้นักฟุตบอลนั่งพักดื่มน้ำกัน พวกเขาพักตอนไหน",
+      "thaiPhonetic": "เดอะ เพลย์-เย่อร์ส อาร์ ซิท-ทิ่ง ดาวน์ แอนด์ ดริง-คิ่ง วอ-เด้อร์ นาว เว็น ดู เดย์ เรสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The players rest quietly at halftime.",
+      "thai": "ผู้เล่นพักเงียบๆ ตอนพักครึ่ง",
+      "thaiPhonetic": "เดอะ-เพลย์-เย่อร์ส-เรสท์-ไคว-เอ็ท-ลี่-แอท-แฮฟ-ไทม์",
+      "acceptedAnswers": [
+        "halftime",
+        "at halftime",
+        "they rest at halftime"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Right! After halftime, our team scores again. We are the champions!",
+      "thai": "ถูกต้อง หลังพักครึ่ง ทีมเรายิงได้อีก เราเป็นแชมป์แล้ว",
+      "thaiPhonetic": "ไรท์ แอฟ-เท่อร์ แฮฟ-ไทม์ อาวร์ ทีม สกอร์ส อะ-เกน วี อาร์ เดอะ แชม-เพียนส์"
+    }
+  ]
+}

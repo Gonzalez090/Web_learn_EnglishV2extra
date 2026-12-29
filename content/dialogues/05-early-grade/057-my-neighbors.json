@@ -1,0 +1,106 @@
+{
+  "stage": 5,
+  "lesson": "057-my-neighbors",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Someone left a package outside. Can you go and look?",
+      "thai": "มีคนวางพัสดุไว้ข้างนอก ไปดูหน่อยได้ไหม",
+      "thaiPhonetic": "ซัม-วัน เล็ฟท์ อะ แพ็ค-คิจ เอาท์-ไซด์ แคน ยู โก แอนด์ ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Whose package is on our doorstep?",
+      "thai": "พัสดุบนหน้าประตูบ้านเราเป็นของใคร",
+      "thaiPhonetic": "ฮูซ-แพ็ค-คิจ-อิซ-อาน-อาวร์-ดอร์-สเต็พ",
+      "acceptedAnswers": [
+        "whose package is on the doorstep",
+        "there is a package on our doorstep",
+        "a package on the doorstep"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "It's very heavy. Is this package yours?",
+      "thai": "หนักมากเลย พัสดุนี้ของลูกหรือเปล่า",
+      "thaiPhonetic": "อิทส์ เว-รี่ เฮฟ-วี่ อิซ ดิส แพ็ค-คิจ ยัวร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "This heavy package isn't mine. It's my brother's.",
+      "thai": "พัสดุหนักนี้ไม่ใช่ของฉัน เป็นของพี่ชาย",
+      "thaiPhonetic": "ดิส-เฮฟ-วี่-แพ็ค-คิจ-อิซ-เซินท์-ไมน์-อิทส์-มาย-บรา-เด้อร์ส",
+      "acceptedAnswers": [
+        "it's my brother's package",
+        "no it's max's package",
+        "this package isn't mine",
+        "it's max's",
+        "no it's max's",
+        "it's my brother's",
+        "no it's my brother's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Who is that man at the gate? He waves to us every day.",
+      "thai": "ผู้ชายที่ประตูทางเข้าคนนั้นคือใคร เขาโบกมือให้เราทุกวัน",
+      "thaiPhonetic": "ฮู อิซ แดท แมน แอท เดอะ เกท ฮี เวฟส์ ทู อัส เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The security guard's name is Mr. Somchai.",
+      "thai": "ยามชื่อคุณสมชาย",
+      "thaiPhonetic": "เดอะ-ซิ-เคียว-ริ-ตี้-การ์ดส์-เนม-อิซ-มิส-เท่อร์-สม-ชาย",
+      "acceptedAnswers": [
+        "security guard",
+        "the security guard",
+        "he is the security guard",
+        "mr somchai the security guard",
+        "mr somchai",
+        "his name is mr somchai"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "From the street, all the balconies look the same. Which balcony is ours?",
+      "thai": "มองจากถนน ระเบียงทุกห้องดูเหมือนกันหมด ระเบียงไหนของเรา",
+      "thaiPhonetic": "ฟรัม เดอะ สตรีท ออล เดอะ แบล-เคอะ-นี่ส์ ลุค เดอะ เซม วิช แบล-เคอะ-นี่ อิซ อาวร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The balcony with the flowers is ours.",
+      "thai": "ระเบียงที่มีดอกไม้เป็นของเรา",
+      "thaiPhonetic": "เดอะ-แบล-เคอะ-นี่-วิธ-เดอะ-ฟลาว-เวอร์ส-อิซ-อาวร์ส",
+      "acceptedAnswers": [
+        "the balcony with the flowers",
+        "the balcony with flowers",
+        "our balcony has flowers",
+        "the one with the flowers"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Of course! Mom's flowers are the prettiest in the building.",
+      "thai": "ใช่เลย ดอกไม้ของแม่สวยที่สุดในตึกเลย",
+      "thaiPhonetic": "อัฟ คอร์ส มามส์ ฟลาว-เวอร์ส อาร์ เดอะ พริ-ดี้-เอสท์ อิน เดอะ บิล-ดิ้ง"
+    }
+  ]
+}

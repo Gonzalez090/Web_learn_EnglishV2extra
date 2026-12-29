@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "041-ordering-food",
+  "characters": [
+    "waiter-carlos",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Good evening, and welcome! Do you have a reservation?",
+      "thai": "สวัสดีตอนเย็นครับ ยินดีต้อนรับครับ จองโต๊ะไว้หรือเปล่าครับ",
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง แอนด์ เวล-เคิ่ม ดู ยู แฮฟ อะ เร-เซอร์-เว-ชั่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We have a reservation, but we need some more chairs.",
+      "thai": "เราจองโต๊ะไว้ แต่ต้องการเก้าอี้เพิ่มอีก",
+      "thaiPhonetic": "วี-แฮฟ-อะ-เร-เซอร์-เว-ชั่น-บัท-วี-นีด-ซัม-มอร์-แชร์ส",
+      "acceptedAnswers": [
+        "yes we have a reservation",
+        "we have a reservation",
+        "a reservation for four"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "No problem, I'll bring two more chairs. Please help yourself at the salad bar.",
+      "thai": "ไม่มีปัญหาครับ เดี๋ยวผมยกเก้าอี้มาเพิ่มอีกสองตัว เชิญตักสลัดที่บาร์สลัดได้เลยครับ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ บริง ทู มอร์ แชร์ส พลีส เฮลพ์ ยัวร์-เซลฟ์ แอท เดอะ แซ-ลัด บาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Are there any tomatoes left at the salad bar?",
+      "thai": "ที่บาร์สลัดยังมีมะเขือเทศเหลือไหม",
+      "thaiPhonetic": "อาร์-แดร์-เอ-นี่-ทะ-เม-โด่วส์-เล็ฟท์-แอท-เดอะ-แซ-ลัด-บาร์",
+      "acceptedAnswers": [
+        "are there tomatoes at the salad bar",
+        "any tomatoes at the salad bar",
+        "where is the salad bar"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "Here is your fried rice. Do you need anything?",
+      "thai": "นี่ข้าวผัดของหนูครับ ต้องการอะไรเพิ่มไหมครับ",
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ ฟรายด์ ไร้ซ์ ดู ยู นีด เอ-นี่-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Is there any fish sauce for my fried rice?",
+      "thai": "มีน้ำปลาสำหรับข้าวผัดของฉันไหม",
+      "thaiPhonetic": "อิซ-แดร์-เอ-นี่-ฟิช-ซอส-ฟอร์-มาย-ฟรายด์-ไร้ซ์",
+      "acceptedAnswers": [
+        "can i have some fish sauce",
+        "fish sauce please",
+        "some fish sauce please",
+        "is there any fish sauce"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "This water is so good, but our jug is empty. Can you ask Carlos?",
+      "thai": "น้ำอร่อยมาก แต่เหยือกเราหมดแล้ว ช่วยบอกคาร์ลอสหน่อยได้ไหม",
+      "thaiPhonetic": "ดิส วอ-เด้อร์ อิซ โซ กู๊ด บัท อาวร์ จัก อิซ เอ็มพ์-ตี้ แคน ยู แอสก์ คาร์-โลส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We need some more water in the pitcher, please.",
+      "thai": "ขอน้ำเพิ่มในเหยือกหน่อยค่ะ",
+      "thaiPhonetic": "วี-นีด-ซัม-มอร์-วอ-เด้อร์-อิน-เดอะ-พิช-เช่อร์-พลีส",
+      "acceptedAnswers": [
+        "more water in the pitcher please",
+        "can we have more water in the pitcher",
+        "the pitcher is empty"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-9",
+      "text": "Of course! I'll fill the pitcher right away. Your steaks are coming, too.",
+      "thai": "ได้เลยครับ ผมจะเติมน้ำให้เดี๋ยวนี้เลย สเต๊กของทุกคนกำลังมาครับ",
+      "thaiPhonetic": "อัฟ คอร์ส ไอล์ ฟิล เดอะ พิช-เช่อร์ ไรท์ อะ-เวย์ ยัวร์ สเต๊กส์ อาร์ คัม-มิ่ง ทู"
+    }
+  ]
+}

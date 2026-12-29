@@ -1,0 +1,102 @@
+{
+  "stage": 5,
+  "lesson": "047-moves-in-sports",
+  "characters": [
+    "mom-emma",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Look at the girl with the ball. How does she get past two players?",
+      "thai": "ดูเด็กผู้หญิงที่เลี้ยงลูกบอลสิ เธอผ่านผู้เล่นสองคนไปได้ยังไง",
+      "thaiPhonetic": "ลุค แอท เดอะ เกิร์ล วิธ เดอะ บอล ฮาว ดัส ชี เก็ท แพสท์ ทู เพลย์-เย่อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She dribbles the ball skillfully past two players.",
+      "thai": "เธอเลี้ยงลูกผ่านผู้เล่นสองคนอย่างชำนาญ",
+      "thaiPhonetic": "ชี-ดริบ-เบิ้ลส์-เดอะ-บอล-สกิล-ฟุล-ลี่-แพสท์-ทู-เพลย์-เย่อร์ส",
+      "acceptedAnswers": [
+        "she dribbles past them",
+        "she dribbles the ball skillfully",
+        "skillfully she dribbles",
+        "skillfully"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Wow, now she kicks very hard! How does she score so many goals?",
+      "thai": "ว้าว ทีนี้เธอเตะแรงมาก เธอยิงประตูได้เยอะขนาดนี้ได้ยังไง",
+      "thaiPhonetic": "ว้าว นาว ชี คิคส์ เว-รี่ ฮาร์ด ฮาว ดัส ชี สกอร์ โซ เม-นี่ โกลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She shoots the ball powerfully into the goal.",
+      "thai": "เธอยิงลูกเข้าประตูอย่างแรง",
+      "thaiPhonetic": "ชี-ชูทส์-เดอะ-บอล-พาว-เว่อร์-ฟุล-ลี่-อิน-ทู-เดอะ-โกล",
+      "acceptedAnswers": [
+        "she shoots powerfully",
+        "she shoots the ball into the goal",
+        "she shoots the ball powerfully",
+        "powerfully"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The game is over. Oh no, Max's bus is leaving! How does your brother get to the bus?",
+      "thai": "เกมจบแล้ว แย่แล้ว รถบัสของแม็กซ์กำลังจะออก พี่ชายของลูกไปขึ้นรถบัสยังไง",
+      "thaiPhonetic": "เดอะ เกม อิซ โอ-เว่อร์ โอ โน แม็กซ์-ซิซ บัส อิซ ลีฟ-วิ่ง ฮาว ดัส ยัวร์ บรา-เธ่อร์ เก็ท ทู เดอะ บัส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My brother sprints quickly to catch the bus.",
+      "thai": "พี่ชายวิ่งสุดแรงไปขึ้นรถเมล์",
+      "thaiPhonetic": "มาย-บรา-เธ่อร์-สปรินท์ส-ควิค-ลี่-ทู-แคช-เดอะ-บัส",
+      "acceptedAnswers": [
+        "he sprints quickly",
+        "he sprints to the bus",
+        "he sprints to catch the bus",
+        "quickly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Let's play baseball in the park. How does Dad pitch the ball to you?",
+      "thai": "ไปเล่นเบสบอลในสวนกัน พ่อขว้างลูกให้หลานยังไง",
+      "thaiPhonetic": "เล็ทส์ เพลย์ เบส-บอล อิน เดอะ พาร์ค ฮาว ดัส แดด พิช เดอะ บอล ทู ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Dad pitches the ball slowly so I can hit it.",
+      "thai": "พ่อขว้างลูกช้าๆ ให้ฉันตีได้",
+      "thaiPhonetic": "แดด-พิช-ชิซ-เดอะ-บอล-สโลว์-ลี่-โซ-ไอ-แคน-ฮิท-อิท",
+      "acceptedAnswers": [
+        "he pitches slowly",
+        "dad pitches the ball slowly",
+        "he pitches it slowly",
+        "slowly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Good! Then today I'll pitch slowly, too. Get ready to hit!",
+      "thai": "ดีมาก งั้นวันนี้ตาจะขว้างช้าๆ เหมือนกัน เตรียมตีนะ",
+      "thaiPhonetic": "กู๊ด เด็น ทู-เดย์ ไอล์ พิช สโลว์-ลี่ ทู เก็ท เร็ด-ดี้ ทู ฮิท"
+    }
+  ]
+}

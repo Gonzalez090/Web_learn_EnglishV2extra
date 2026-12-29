@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "051-my-collections",
+  "characters": [
+    "grandma-rose",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "What a rainy afternoon! What are you doing with that shell?",
+      "thai": "บ่ายนี้ฝนตกจริงๆ หลานทำอะไรกับเปลือกหอยนั่นจ๊ะ",
+      "thaiPhonetic": "วัท อะ เรน-นี่ แอฟ-เท่อร์-นูน วัท อาร์ ยู ดู-อิ้ง วิธ แดท เชลล์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm adding a new shell to my collection today.",
+      "thai": "วันนี้ฉันกำลังเพิ่มเปลือกหอยใหม่ในคอลเลกชัน",
+      "thaiPhonetic": "ไอม์-แอด-ดิ้ง-อะ-นู-เชลล์-ทู-มาย-เคอะ-เล็ค-ชั่น-ทู-เดย์",
+      "acceptedAnswers": [
+        "i'm adding it to my collection",
+        "my collection",
+        "adding a shell to my collection"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Where is Grandpa? What is he painting at his desk?",
+      "thai": "คุณตาอยู่ไหนนะ ตากำลังทาสีอะไรอยู่ที่โต๊ะ",
+      "thaiPhonetic": "แวร์ อิซ แกรน-ป้า วัท อิซ ฮี เพน-ติ้ง แอท ฮิส เดสก์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Grandpa is painting a tiny red model car.",
+      "thai": "คุณตากำลังทาสีรถจำลองคันจิ๋วสีแดง",
+      "thaiPhonetic": "แกรน-ป้า-อิซ-เพน-ติ้ง-อะ-ไท-นี่-เร็ด-มา-เดิ้ล-คาร์",
+      "acceptedAnswers": [
+        "model car",
+        "a model car",
+        "a tiny red model car",
+        "he is painting a model car"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Listen! Where is that sweet song coming from?",
+      "thai": "ฟังสิ เพลงเพราะๆ นั่นดังมาจากไหน",
+      "thaiPhonetic": "ลิ-เซิ่น แวร์ อิซ แดท สวีท ซอง คัม-มิ่ง ฟรัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Listen! My music box is playing a sweet song.",
+      "thai": "ฟังสิ กล่องดนตรีของฉันกำลังเล่นเพลงเพราะ",
+      "thaiPhonetic": "ลิ-เซิ่น-มาย-มิว-สิค-บากซ์-อิซ-เพลย์-อิ้ง-อะ-สวีท-ซอง",
+      "acceptedAnswers": [
+        "my music box",
+        "it's my music box",
+        "the music box"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Look at Grandma with those stamps. What is she doing?",
+      "thai": "ดูคุณยายกับแสตมป์พวกนั้นสิ ยายทำอะไรอยู่",
+      "thaiPhonetic": "ลุค แอท แกรน-ม่า วิธ โดส สแตมพ์ส วัท อิซ ชี ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Grandma is putting new stamps in my stamp album.",
+      "thai": "คุณยายกำลังใส่แสตมป์ใหม่ในสมุดสะสมแสตมป์ของฉัน",
+      "thaiPhonetic": "แกรน-ม่า-อิซ-พุท-ทิ่ง-นู-สแตมพ์ส-อิน-มาย-สแตมป์-แอล-เบิ่ม",
+      "acceptedAnswers": [
+        "she is putting stamps in my stamp album",
+        "my stamp album",
+        "stamps in my stamp album"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Your stamp album is almost full! You have wonderful collections.",
+      "thai": "สมุดสะสมแสตมป์ของหลานใกล้เต็มแล้ว หลานมีของสะสมที่ยอดเยี่ยมจริงๆ",
+      "thaiPhonetic": "ยัวร์ สแตมป์ แอล-เบิ่ม อิซ ออล-โมสท์ ฟูล ยู แฮฟ วัน-เดอร์-ฟุล เคอะ-เล็ค-ชั่นส์"
+    }
+  ]
+}

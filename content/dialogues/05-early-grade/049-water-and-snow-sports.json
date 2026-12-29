@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "049-water-and-snow-sports",
+  "characters": [
+    "dad-tom",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look at the photos from our trip! In this one, we are on the snowy hill. How do we go down?",
+      "thai": "ดูรูปจากทริปของเราสิ รูปนี้เราอยู่บนเนินหิมะ เราลงเนินกันยังไง",
+      "thaiPhonetic": "ลุค แอท เดอะ โฟ-โต้ส์ ฟรัม อาวร์ ทริป อิน ดิส วัน วี อาร์ อาน เดอะ สโน-วี่ ฮิลล์ ฮาว ดู วี โก ดาวน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We slide quickly down the snowy hill on our sled.",
+      "thai": "เราไถลลงเนินหิมะอย่างเร็วด้วยเลื่อน",
+      "thaiPhonetic": "วี-สไลด์-ควิค-ลี่-ดาวน์-เดอะ-สโน-วี่-ฮิลล์-อาน-อาวร์-สเล็ด",
+      "acceptedAnswers": [
+        "sled",
+        "on our sled",
+        "on a sled",
+        "we slide down on our sled"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "And here is Grandpa in the deep snow. How does he walk?",
+      "thai": "แล้วนี่คุณตาในหิมะลึก ตาเดินยังไงจ๊ะ",
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ แกรน-ป้า อิน เดอะ ดีพ สโนว์ ฮาว ดัส ฮี วอล์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Grandpa walks slowly in his big snowshoes.",
+      "thai": "คุณตาเดินช้าๆ ด้วยรองเท้าเดินหิมะคู่ใหญ่",
+      "thaiPhonetic": "แกรน-ป้า-วอล์คส์-สโลว์-ลี่-อิน-ฮิส-บิ๊ก-สโนว์-ชูส์",
+      "acceptedAnswers": [
+        "slowly in his snowshoes",
+        "in his big snowshoes",
+        "he walks in snowshoes",
+        "slowly",
+        "he walks slowly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "This one is from the summer. How do we go down the river?",
+      "thai": "รูปนี้ถ่ายตอนหน้าร้อน เราล่องแม่น้ำกันยังไง",
+      "thaiPhonetic": "ดิส วัน อิซ ฟรัม เดอะ ซัม-เม่อร์ ฮาว ดู วี โก ดาวน์ เดอะ ริฟ-เว่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We paddle our red canoe slowly down the river.",
+      "thai": "เราพายแคนูสีแดงช้าๆ ไปตามแม่น้ำ",
+      "thaiPhonetic": "วี-แพด-เดิ้ล-อาวร์-เร็ด-เคอะ-นู-สโลว์-ลี่-ดาวน์-เดอะ-ริฟ-เว่อร์",
+      "acceptedAnswers": [
+        "in our red canoe",
+        "in a canoe",
+        "we paddle our canoe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Look at Lily at the pool! Where does she jump from so bravely?",
+      "thai": "ดูลิลลี่ที่สระว่ายน้ำสิ เธอกระโดดลงมาจากไหนอย่างกล้าหาญ",
+      "thaiPhonetic": "ลุค แอท ลิล-ลี่ แอท เดอะ พูล แวร์ ดัส ชี จัมพ์ ฟรัม โซ เบรฟ-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "She jumps bravely off the high diving board.",
+      "thai": "เธอกระโดดจากกระดานสูงอย่างกล้าหาญ",
+      "thaiPhonetic": "ชี-จัมพ์ส-เบรฟ-ลี่-ออฟ-เดอะ-ไฮ-ได-วิ่ง-บอร์ด",
+      "acceptedAnswers": [
+        "the high diving board",
+        "off the diving board",
+        "from the diving board"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "What a brave girl! Your family loves sports all year.",
+      "thai": "เด็กกล้าหาญจริงๆ ครอบครัวหลานชอบกีฬาทั้งปีเลยนะ",
+      "thaiPhonetic": "วัท อะ เบรฟ เกิร์ล ยัวร์ แฟม-มะ-ลี่ เลิฟส์ สปอร์ทส์ ออล เยียร์"
+    }
+  ]
+}

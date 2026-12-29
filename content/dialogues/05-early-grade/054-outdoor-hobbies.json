@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "054-outdoor-hobbies",
+  "characters": [
+    "grandpa-joe",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Shh! Is a fish coming? What are you doing?",
+      "thai": "ชู่ว ปลามาหรือเปล่า หลานทำอะไรอยู่",
+      "thaiPhonetic": "ชู่ว อิซ อะ ฟิช คัม-มิ่ง วัท อาร์ ยู ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm holding my fishing rod very still.",
+      "thai": "ฉันกำลังถือคันเบ็ดนิ่งๆ",
+      "thaiPhonetic": "ไอม์-โฮล-ดิ้ง-มาย-ฟิช-ชิ่ง-ราด-เว-รี่-สติล",
+      "acceptedAnswers": [
+        "holding my fishing rod",
+        "i'm holding my fishing rod still",
+        "my fishing rod",
+        "i'm fishing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Now you're looking at the sky. What are you looking at up there?",
+      "thai": "ตอนนี้หลานมองท้องฟ้าอยู่ มองอะไรอยู่ข้างบนนั้น",
+      "thaiPhonetic": "นาว ยัวร์ ลุค-กิ้ง แอท เดอะ สกาย วัท อาร์ ยู ลุค-กิ้ง แอท อัพ แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm looking at an eagle through my binoculars.",
+      "thai": "ฉันกำลังดูนกอินทรีผ่านกล้องส่องทางไกล",
+      "thaiPhonetic": "ไอม์-ลุค-กิ้ง-แอท-แอน-อี-เกิ้ล-ธรู-มาย-บิ-นา-เคียว-เล่อร์ซ",
+      "acceptedAnswers": [
+        "an eagle through my binoculars",
+        "i'm using my binoculars",
+        "with my binoculars",
+        "an eagle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Why is your sister running in the grass?",
+      "thai": "ทำไมพี่สาวของลูกวิ่งอยู่บนหญ้าล่ะ",
+      "thaiPhonetic": "วาย อิซ ยัวร์ ซิส-เติ่ร์ รัน-นิ่ง อิน เดอะ แกรส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My sister is running with her butterfly net.",
+      "thai": "พี่สาวกำลังวิ่งพร้อมสวิงจับผีเสื้อ",
+      "thaiPhonetic": "มาย-ซิส-เติ่ร์-อิซ-รัน-นิ่ง-วิธ-เฮอร์-บัด-เด้อร์-ฟลาย-เน็ท",
+      "acceptedAnswers": [
+        "she is running with her butterfly net",
+        "she has a butterfly net",
+        "with her butterfly net",
+        "she is catching butterflies"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "What is that noisy thing in the sky?",
+      "thai": "สิ่งที่ส่งเสียงดังบนฟ้านั่นคืออะไรจ๊ะ",
+      "thaiPhonetic": "วัท อิซ แดท นอย-ซี่ ธิง อิน เดอะ สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Dad is flying a small drone over the beach.",
+      "thai": "พ่อกำลังบังคับโดรนลำเล็กบินเหนือชายหาด",
+      "thaiPhonetic": "แดด-อิซ-ฟลาย-อิ้ง-อะ-สมอล-โดรน-โอ-เว่อร์-เดอะ-บีช",
+      "acceptedAnswers": [
+        "drone",
+        "it's a drone",
+        "a drone",
+        "dad's drone",
+        "dad is flying a drone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Ha ha, your dad loves his new toy! Let's all go and see it.",
+      "thai": "ฮ่าๆ พ่อของหลานชอบของเล่นใหม่มาก ไปดูกันเถอะ",
+      "thaiPhonetic": "ฮา ฮา ยัวร์ แดด เลิฟส์ ฮิส นู ทอย เล็ทส์ ออล โก แอนด์ ซี อิท"
+    }
+  ]
+}

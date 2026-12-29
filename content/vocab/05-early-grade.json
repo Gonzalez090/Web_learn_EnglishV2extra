@@ -7625,7 +7625,7 @@
       "exampleSentence": {"en": "Mom fixes my pants with the sewing machine.", "th": "แม่ซ่อมกางเกงฉันด้วยจักรเย็บผ้า"},
       "substitutes": [],
       "phrase": {"en": "Mom is making curtains on her sewing machine.", "th": "แม่กำลังเย็บผ้าม่านด้วยจักรเย็บผ้า", "thaiPhonetic": "มาม-อิซ-เม-คิ่ง-เคอร์-เทิ่นส์-อาน-เฮอร์-โซ-อิ้ง-มะ-ชีน"},
-      "rolePlay": {"characterId": "grandpa-joe", "en": "What is that buzzing sound upstairs?", "th": "เสียงหึ่งๆ ข้างบนคืออะไร", "thaiPhonetic": "วัท อิซ แดท บัซ-ซิ่ง ซาวนด์ อัพ-สแตร์ส", "acceptedAnswers": ["mom is using her sewing machine", "her sewing machine", "the sewing machine"]},
+      "rolePlay": {"characterId": "grandpa-joe", "en": "What is that buzzing sound in the bedroom?", "th": "เสียงหึ่งๆ ในห้องนอนคืออะไร", "thaiPhonetic": "วัท อิซ แดท บัซ-ซิ่ง ซาวนด์ อิน เดอะ เบ็ด-รูม", "acceptedAnswers": ["mom is using her sewing machine", "her sewing machine", "the sewing machine"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "woman using sewing machine",

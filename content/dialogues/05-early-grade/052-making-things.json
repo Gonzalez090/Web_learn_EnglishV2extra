@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "052-making-things",
+  "characters": [
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's craft day! You and Noah have lots of wires and boxes. What are you two working on?",
+      "thai": "วันนี้วันงานประดิษฐ์ หนูกับโนอาห์มีสายไฟกับกล่องเยอะเลย ทำอะไรกันอยู่จ๊ะ",
+      "thaiPhonetic": "อิทส์ แครฟท์ เดย์ ยู แอนด์ โน-อาห์ แฮฟ ลาทส์ อัฟ ไว-เอิร์ส แอนด์ บาก-ซิซ วัท อาร์ ยู ทู เวิร์-คิ่ง อาน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We are inventing a robot that cleans our room.",
+      "thai": "เรากำลังประดิษฐ์หุ่นยนต์ที่ทำความสะอาดห้อง",
+      "thaiPhonetic": "วี-อาร์-อิน-เว็น-ทิ่ง-อะ-โร-บาท-แดท-คลีนส์-อาวร์-รูม",
+      "acceptedAnswers": [
+        "we are inventing a robot",
+        "inventing a robot",
+        "we're inventing a cleaning robot",
+        "a robot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Your brother Max is here, too. What is he making with the soap?",
+      "thai": "แม็กซ์พี่ชายของหนูก็มาด้วย เขาทำอะไรด้วยสบู่จ๊ะ",
+      "thaiPhonetic": "ยัวร์ บรา-เธ่อร์ แม็กซ์ อิซ เฮียร์ ทู วัท อิซ ฮี เม-คิ่ง วิธ เดอะ โซพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My brother is carving a duck out of soap.",
+      "thai": "พี่ชายกำลังแกะสบู่เป็นรูปเป็ด",
+      "thaiPhonetic": "มาย-บรา-เธ่อร์-อิซ-คาร์-ฟวิ่ง-อะ-ดั๊ค-เอาท์-อัฟ-โซพ",
+      "acceptedAnswers": [
+        "he is carving a duck",
+        "carving a duck",
+        "he carves a duck out of soap",
+        "a duck"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "And look, your grandma is our helper today! What is she making with bamboo?",
+      "thai": "แล้วดูสิ วันนี้คุณยายของหนูมาเป็นผู้ช่วยด้วย คุณยายทำอะไรด้วยไม้ไผ่จ๊ะ",
+      "thaiPhonetic": "แอนด์ ลุค ยัวร์ แกรน-ม่า อิซ อาวร์ เฮล-เพ่อร์ ทู-เดย์ วัท อิซ ชี เม-คิ่ง วิธ แบม-บู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Grandma is weaving a small basket from bamboo.",
+      "thai": "คุณยายกำลังสานตะกร้าใบเล็กจากไม้ไผ่",
+      "thaiPhonetic": "แกรน-ม่า-อิซ-วี-วิ่ง-อะ-สมอล-แบส-คิท-ฟรัม-แบม-บู",
+      "acceptedAnswers": [
+        "she is weaving a basket",
+        "weaving a small basket",
+        "she weaves a basket",
+        "a basket"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Now let's draw. What are you drawing so carefully?",
+      "thai": "ทีนี้มาวาดรูปกัน หนูวาดอะไรอย่างตั้งใจจ๊ะ",
+      "thaiPhonetic": "นาว เล็ทส์ ดรอ วัท อาร์ ยู ดรอ-อิ้ง โซ แคร์-ฟุล-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm designing a new dress for my doll.",
+      "thai": "ฉันกำลังออกแบบชุดใหม่ให้ตุ๊กตา",
+      "thaiPhonetic": "ไอม์-ดิ-ไซ-นิ่ง-อะ-นู-เดรส-ฟอร์-มาย-ดาล",
+      "acceptedAnswers": [
+        "i'm designing a dress",
+        "i'm designing a dress for my doll",
+        "designing a new dress",
+        "a dress for my doll"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a beautiful dress! Everyone is so creative today.",
+      "thai": "ชุดสวยมาก วันนี้ทุกคนมีความคิดสร้างสรรค์มากจ้ะ",
+      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล เดรส เอฟ-วรี-วัน อิซ โซ ครี-เอ-ทิฟ ทู-เดย์"
+    }
+  ]
+}

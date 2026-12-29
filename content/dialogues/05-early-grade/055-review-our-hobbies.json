@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "055-review-our-hobbies",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's share our hobbies today! Does anyone in your family collect things?",
+      "thai": "วันนี้มาเล่าเรื่องงานอดิเรกกัน มีใครในบ้านหนูสะสมของบ้างไหมจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ แชร์ อาวร์ ฮา-บี้ส์ ทู-เดย์ ดัส เอ็น-นี่-วัน อิน ยัวร์ แฟม-มะ-ลี่ คะ-เล็คท์ ธิงส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My cousin is collecting colorful bottle caps this year.",
+      "thai": "ปีนี้ลูกพี่ลูกน้องกำลังสะสมฝาขวดหลากสี",
+      "thaiPhonetic": "มาย-คัซ-เซิ่น-อิซ-คะ-เล็ค-ทิ่ง-คัล-เลอร์-ฟูล-บา-เดิ้ล-แค็พส์-ดิส-เยียร์",
+      "acceptedAnswers": [
+        "my cousin collects bottle caps",
+        "bottle caps",
+        "my cousin is collecting bottle caps"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I see you at the computer every lunchtime. What are you doing?",
+      "thai": "ฉันเห็นเธอนั่งหน้าคอมทุกพักกลางวัน เธอทำอะไรอยู่",
+      "thaiPhonetic": "ไอ ซี ยู แอท เดอะ คัม-พิว-เด้อร์ เอฟ-วรี ลันช์-ไทม์ วัท อาร์ ยู ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm coding a simple game on the computer.",
+      "thai": "ฉันกำลังเขียนโค้ดเกมง่ายๆ ในคอมพิวเตอร์",
+      "thaiPhonetic": "ไอม์-โค-ดิ้ง-อะ-ซิม-เพิ่ล-เกม-อาน-เดอะ-คัม-พิว-เด้อร์",
+      "acceptedAnswers": [
+        "i'm coding a game",
+        "coding a simple game",
+        "i am coding"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "In your photo, you and Lily are on the floor with lots of small pieces. What are you doing?",
+      "thai": "ในรูปของหนู หนูกับลิลลี่นั่งบนพื้นกับชิ้นเล็กๆ เยอะเลย กำลังทำอะไรกันจ๊ะ",
+      "thaiPhonetic": "อิน ยัวร์ โฟ-โต้ ยู แอนด์ ลิล-ลี่ อาร์ อาน เดอะ ฟลอร์ วิธ ลาทส์ อัฟ สมอล พี-เซส วัท อาร์ ยู ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We are finishing a big jigsaw puzzle of a castle.",
+      "thai": "เรากำลังต่อจิ๊กซอว์รูปปราสาทชิ้นใหญ่ใกล้เสร็จ",
+      "thaiPhonetic": "วี-อาร์-ฟิน-นิ-ชิ่ง-อะ-บิ๊ก-จิก-ซอ-พัซ-เซิ่ล-อัฟ-อะ-แคส-เซิ่ล",
+      "acceptedAnswers": [
+        "jigsaw puzzle",
+        "we are doing a jigsaw puzzle",
+        "a jigsaw puzzle",
+        "we are finishing a jigsaw puzzle",
+        "a big jigsaw puzzle of a castle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Who took these beautiful photos? Your uncle?",
+      "thai": "ใครถ่ายรูปสวยๆ พวกนี้ ลุงของเธอเหรอ",
+      "thaiPhonetic": "ฮู ทุค ดีส บิว-ที-ฟูล โฟ-โต้ส์ ยัวร์ อัง-เคิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My uncle is learning photography with a new camera.",
+      "thai": "ลุงกำลังเรียนถ่ายภาพด้วยกล้องใหม่",
+      "thaiPhonetic": "มาย-อัง-เคิ่ล-อิซ-เลิร์น-นิ่ง-เฟอะ-ทา-เกรอะ-ฟี่-วิธ-อะ-นู-แคม-เมอ-ร่า",
+      "acceptedAnswers": [
+        "yes he is learning photography",
+        "my uncle is learning photography",
+        "photography",
+        "yes my uncle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What wonderful hobbies! Your family is very creative.",
+      "thai": "งานอดิเรกยอดเยี่ยมมาก ครอบครัวของหนูมีความคิดสร้างสรรค์มากจ้ะ",
+      "thaiPhonetic": "วัท วัน-เดอร์-ฟุล ฮา-บี้ส์ ยัวร์ แฟม-มะ-ลี่ อิซ เว-รี่ ครี-เอ-ทิฟ"
+    }
+  ]
+}

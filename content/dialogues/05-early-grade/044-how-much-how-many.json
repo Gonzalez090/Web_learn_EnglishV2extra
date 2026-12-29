@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "044-how-much-how-many",
+  "characters": [
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's bake a banana cake! First, the sugar. Ask Lily how much we need.",
+      "thai": "มาอบเค้กกล้วยกัน อย่างแรกน้ำตาล ถามลิลลี่สิว่าต้องใช้เท่าไร",
+      "thaiPhonetic": "เล็ทส์ เบค อะ บะ-แนน-น่า เค้ก เฟิร์สท์ เดอะ ชู-เก้อร์ แอสก์ ลิล-ลี่ ฮาว มัช วี นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "How many tablespoons of sugar does the cake need?",
+      "thai": "เค้กต้องใช้น้ำตาลกี่ช้อนโต๊ะ",
+      "thaiPhonetic": "ฮาว-เม-นี่-เท-เบิ้ล-สปูนส์-อัฟ-ชู-เก้อร์-ดัส-เดอะ-เค้ก-นีด",
+      "acceptedAnswers": [
+        "how many tablespoons of sugar",
+        "how many tablespoons",
+        "how many tablespoons do we need",
+        "how much sugar do we need"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Three. And now the salt. How much salt goes in?",
+      "thai": "สามช้อนโต๊ะ แล้วก็เกลือ ใส่เกลือเท่าไรนะ",
+      "thaiPhonetic": "ธรี แอนด์ นาว เดอะ ซอลท์ ฮาว มัช ซอลท์ โกส์ อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Add a teaspoon of salt, but not too much.",
+      "thai": "ใส่เกลือหนึ่งช้อนชา แต่อย่าเยอะ",
+      "thaiPhonetic": "แอด-อะ-ที-สปูน-อัฟ-ซอลท์-บัท-นาท-ทู-มัช",
+      "acceptedAnswers": [
+        "teaspoon",
+        "a teaspoon",
+        "a teaspoon of salt",
+        "one teaspoon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Hmm, we need milk, too. I'm checking the fridge.",
+      "thai": "อืม เราต้องใช้นมด้วย พ่อจะดูในตู้เย็น",
+      "thaiPhonetic": "อืมม์ วี นีด มิลค์ ทู ไอม์ เช็ค-คิ่ง เดอะ ฟริจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "How many cartons of milk are in the fridge?",
+      "thai": "ในตู้เย็นมีนมกี่กล่อง",
+      "thaiPhonetic": "ฮาว-เม-นี่-คาร์-เทิ่นส์-อัฟ-มิลค์-อาร์-อิน-เดอะ-ฟริจ",
+      "acceptedAnswers": [
+        "how many cartons of milk",
+        "how many cartons are there",
+        "is there a carton of milk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "The nuts are gone! Did you eat all the nuts?",
+      "thai": "ถั่วหายหมดเลย น้องกินถั่วหมดเลยเหรอ",
+      "thaiPhonetic": "เดอะ นัทส์ อาร์ กอน ดิด ยู อีท ออล เดอะ นัทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I took a handful of nuts, but not too many.",
+      "thai": "ฉันหยิบถั่วหนึ่งกำมือ แต่ไม่เยอะเกินไป",
+      "thaiPhonetic": "ไอ-ทุค-อะ-แฮนด์-ฟุล-อัฟ-นัทส์-บัท-นาท-ทู-เม-นี่",
+      "acceptedAnswers": [
+        "just a handful",
+        "only a handful",
+        "i took a handful"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Ha ha! That's OK. Now let's put the cake in the oven.",
+      "thai": "ฮ่าๆ ไม่เป็นไร ทีนี้เอาเค้กเข้าเตาอบกัน",
+      "thaiPhonetic": "ฮา ฮา แดทส์ โอ-เค นาว เล็ทส์ พุท เดอะ เค้ก อิน ดิ อะ-เวิ่น"
+    }
+  ]
+}

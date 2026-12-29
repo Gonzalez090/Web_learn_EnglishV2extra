@@ -1,0 +1,104 @@
+{
+  "stage": 5,
+  "lesson": "060-review-family-and-neighbors",
+  "characters": [
+    "sister-lily",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Let's make our family chart! This photo is from our cousin's wedding. What color is the groom's suit?",
+      "thai": "มาทำแผนผังครอบครัวกัน รูปนี้จากงานแต่งของลูกพี่ลูกน้องเรา ชุดสูทของเจ้าบ่าวสีอะไร",
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ แฟม-มะ-ลี่ ชาร์ท ดิส โฟ-โต้ อิซ ฟรัม อาวร์ คัซ-เซิ่นส์ เว็ด-ดิ้ง วัท คัล-เล่อร์ อิซ เดอะ กรูมส์ ซูท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The groom's suit is black, and his tie is red.",
+      "thai": "ชุดสูทของเจ้าบ่าวสีดำ และเนกไทสีแดง",
+      "thaiPhonetic": "เดอะ-กรูมส์-ซูท-อิซ-แบล็ก-แอนด์-ฮิส-ไท-อิซ-เร็ด",
+      "acceptedAnswers": [
+        "the groom's suit is black",
+        "the groom wears a black suit",
+        "the groom's tie is red",
+        "it's black",
+        "black"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Now let's draw our neighbors. Who takes those dogs to the park?",
+      "thai": "ทีนี้มาวาดรูปเพื่อนบ้านกัน ใครพาหมาพวกนั้นไปสวน",
+      "thaiPhonetic": "นาว เล็ทส์ ดรอ อาวร์ เน-เบ้อร์ส ฮู เทคส์ โดส ด็อกส์ ทู เดอะ พาร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The dog walker takes our neighbor's dogs to the park.",
+      "thai": "คนพาหมาเดินเล่นพาหมาของเพื่อนบ้านไปสวน",
+      "thaiPhonetic": "เดอะ-ด็อก-วอ-เก้อร์-เทคส์-อาวร์-เน-เบ้อร์ส-ด็อกส์-ทู-เดอะ-พาร์ค",
+      "acceptedAnswers": [
+        "dog walker",
+        "the dog walker",
+        "a dog walker"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "This photo is from the family party. Whose birdcage is that by the window?",
+      "thai": "รูปนี้จากงานเลี้ยงครอบครัว กรงนกข้างหน้าต่างนั่นของใคร",
+      "thaiPhonetic": "ดิส โฟ-โต้ อิซ ฟรัม เดอะ แฟม-มะ-ลี่ พาร์-ตี้ ฮูซ เบิร์ด-เคจ อิซ แดท บาย เดอะ วิน-โดว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The birdcage by the window is my aunt's.",
+      "thai": "กรงนกข้างหน้าต่างเป็นของป้า",
+      "thaiPhonetic": "เดอะ-เบิร์ด-เคจ-บาย-เดอะ-วิน-โดว์-อิซ-มาย-แอนท์ส",
+      "acceptedAnswers": [
+        "it's my aunt's birdcage",
+        "my aunt's birdcage",
+        "the birdcage is my aunt's",
+        "my aunt's",
+        "it's my aunt's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "In this park photo, Grandma is sitting near a bench. Whose yellow wristband is on the bench?",
+      "thai": "ในรูปที่สวนนี้ ยายนั่งอยู่ใกล้ม้านั่ง สายรัดข้อมือสีเหลืองบนม้านั่งเป็นของใคร",
+      "thaiPhonetic": "อิน ดิส พาร์ค โฟ-โต้ แกรน-ม่า อิซ ซิท-ทิ่ง เนียร์ อะ เบ็นช์ ฮูซ เย-โล่ว ริสท์-แบนด์ อิซ อาน เดอะ เบ็นช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The yellow wristband on the bench is hers.",
+      "thai": "สายรัดข้อมือสีเหลืองบนม้านั่งเป็นของเธอ",
+      "thaiPhonetic": "เดอะ-เย-โล่ว-ริสท์-แบนด์-อาน-เดอะ-เบ็นช์-อิซ-เฮอร์ส",
+      "acceptedAnswers": [
+        "the wristband is hers",
+        "grandma's wristband",
+        "the yellow wristband is grandma's",
+        "it's hers",
+        "it's grandma's"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Yes, Grandma wears it on her morning walks. Our family chart looks great!",
+      "thai": "ใช่ ยายใส่ตอนเดินออกกำลังตอนเช้า แผนผังครอบครัวของเราดูดีมาก",
+      "thaiPhonetic": "เยส แกรน-ม่า แวร์ส อิท อาน เฮอร์ มอร์-นิ่ง วอล์คส์ อาวร์ แฟม-มะ-ลี่ ชาร์ท ลุคส์ เกรท"
+    }
+  ]
+}
