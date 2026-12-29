@@ -1,0 +1,105 @@
+{
+  "place": "hospital",
+  "topic": "describe-symptoms",
+  "residentId": "doctor-lee",
+  "characters": [
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-1",
+      "text": "Hello! Come in and sit down. How are you feeling today?",
+      "thai": "สวัสดีจ้ะ เข้ามานั่งก่อน วันนี้รู้สึกยังไงบ้างจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว คัม อิน แอนด์ ซิท ดาวน์ ฮาว อาร์ ยู ฟี-ลิ่ง ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have a fever.",
+      "thai": "ฉันเป็นไข้",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ฟี-เว่อร์",
+      "acceptedAnswers": [
+        "fever",
+        "a fever",
+        "i have a high fever"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Let me check. Yes, you are hot. Now open your mouth and say \"ahh.\" Your throat is very red. What should you drink?",
+      "thai": "ขอหมอตรวจก่อนนะ ใช่ ตัวร้อนจริงๆ ทีนี้อ้าปากแล้วพูดว่า \"อา\" คอแดงมากเลย หนูควรดื่มอะไรจ๊ะ",
+      "thaiPhonetic": "เล็ท มี เช็ค เยส ยู อาร์ ฮาท นาว โอ-เพิ่น ยัวร์ เมาธ์ แอนด์ เซย์ อา ยัวร์ โธรท อิซ เว-รี่ เร็ด วัท ชูด ยู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I should drink warm water for my sore throat.",
+      "thai": "ฉันควรดื่มน้ำอุ่นเวลาเจ็บคอ",
+      "thaiPhonetic": "ไอ-ชูด-ดริงค์-วอร์ม-วอ-เด้อร์-ฟอร์-มาย-ซอร์-โธรท",
+      "acceptedAnswers": [
+        "warm water for my sore throat",
+        "i have a sore throat",
+        "drink warm water for my sore throat",
+        "warm water",
+        "i should drink warm water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-5",
+      "text": "Very good. What else hurts?",
+      "thai": "เก่งมากจ้ะ แล้วเจ็บตรงไหนอีก",
+      "thaiPhonetic": "เว-รี่ กู๊ด วัท เอลส์ เฮิร์ทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I have a stomachache, so I shouldn't eat spicy food.",
+      "thai": "ฉันปวดท้อง เลยไม่ควรกินของเผ็ด",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-สตัม-เมิค-เอค-โซ-ไอ-ชุด-เดินท์-อีท-สไป-ซี่-ฟูด",
+      "acceptedAnswers": [
+        "yes i have a stomachache",
+        "a stomachache",
+        "i have a little stomachache",
+        "my stomach hurts",
+        "my tummy hurts"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "OK, eat rice soup today. Now let me look in your ear. It's red inside, too. Your mom says you have a swimming class today.",
+      "thai": "โอเค วันนี้กินข้าวต้มนะ ทีนี้ขอดูในหูหน่อย ข้างในแดงด้วย คุณแม่บอกว่าวันนี้หนูมีเรียนว่ายน้ำ",
+      "thaiPhonetic": "โอ-เค อีท ไร้ซ์ ซูพ ทู-เดย์ นาว เล็ท มี ลุค อิน ยัวร์ เอียร์ อิทส์ เร็ด อิน-ไซด์ ทู ยัวร์ มาม เซส ยู แฮฟ อะ สวิม-มิ่ง แคลส ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I have an earache, so I mustn't swim today.",
+      "thai": "ฉันปวดหู เลยห้ามว่ายน้ำวันนี้",
+      "thaiPhonetic": "ไอ-แฮฟ-แอน-เอียร์-เอค-โซ-ไอ-มัส-เซินท์-สวิม-ทู-เดย์",
+      "acceptedAnswers": [
+        "i have an earache so i can't swim",
+        "no swimming with an earache",
+        "i mustn't swim with an earache",
+        "i mustn't swim today",
+        "i can't swim today",
+        "i shouldn't swim today"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-9",
+      "text": "That's right. Rest at home and drink lots of water. Take this paper to Dan at the pharmacy. Feel better soon!",
+      "thai": "ถูกต้องจ้ะ พักผ่อนที่บ้านแล้วดื่มน้ำเยอะๆ เอากระดาษนี้ไปให้คุณแดนที่ร้านขายยานะ หายเร็วๆ นะจ๊ะ",
+      "thaiPhonetic": "แดทส์ ไรท์ เรสท์ แอท โฮม แอนด์ ดริงค์ ลาทส์ อัฟ วอ-เด้อร์ เทค ดิส เพ-เพ่อร์ ทู แดน แอท เดอะ ฟาร์-เมอะ-ซี่ ฟีล เบ-เด้อร์ ซูน"
+    }
+  ]
+}

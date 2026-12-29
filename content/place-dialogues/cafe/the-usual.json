@@ -1,0 +1,99 @@
+{
+  "place": "cafe",
+  "topic": "the-usual",
+  "residentId": "barista-chloe",
+  "characters": [
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hi again! Your usual chocolate milk? Or do you want something new today?",
+      "thai": "สวัสดีอีกแล้วค่ะ นมช็อกโกแลตแก้วเดิมไหมคะ หรือวันนี้อยากลองอะไรใหม่คะ",
+      "thaiPhonetic": "ไฮ อะ-เกน ยัวร์ ยู-ชวล ชาค-เลิท มิลค์ ออร์ ดู ยู วานท์ ซัม-ธิง นู ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What flavors of bubble tea do you have today?",
+      "thai": "วันนี้มีชานมไข่มุกรสอะไรบ้าง",
+      "thaiPhonetic": "วัท-เฟล-เว่อร์ส-อัฟ-บับ-เบิ้ล-ที-ดู-ยู-แฮฟ-ทู-เดย์",
+      "acceptedAnswers": [
+        "what flavors of bubble tea do you have",
+        "bubble tea please",
+        "i want bubble tea"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "We have taro, mango and brown sugar. Brown sugar? I know you love sweet things! Do you want anything to eat?",
+      "thai": "มีเผือก มะม่วง แล้วก็บราวน์ชูการ์ค่ะ บราวน์ชูการ์ใช่ไหม รู้อยู่แล้วว่าชอบของหวาน รับอะไรทานด้วยไหมคะ",
+      "thaiPhonetic": "วี แฮฟ ทา-โร่ แมง-โก แอนด์ บราวน์ ชู-เก้อร์ บราวน์ ชู-เก้อร์ ไอ โน ยู เลิฟ สวีท ธิงส์ ดู ยู วานท์ เอ-นี่-ธิง ทู อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "When will the cinnamon rolls come out of the oven?",
+      "thai": "ซินนามอนโรลจะออกจากเตาเมื่อไร",
+      "thaiPhonetic": "เว็น-วิล-เดอะ-ซิน-นะ-เมิ่น-โรลส์-คัม-เอาท์-อัฟ-ดิ-อะ-เวิ่น",
+      "acceptedAnswers": [
+        "are the cinnamon rolls ready",
+        "when are the cinnamon rolls ready",
+        "a cinnamon roll please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-5",
+      "text": "In five minutes! Take this. It will beep when your cinnamon roll is ready.",
+      "thai": "อีกห้านาทีค่ะ รับนี่ไปนะคะ มันจะดังเมื่อซินนามอนโรลพร้อม",
+      "thaiPhonetic": "อิน ไฟว์ มิ-นิทส์ เทค ดิส อิท วิล บีพ เว็น ยัวร์ ซิน-นะ-เมิ่น โรล อิซ เร็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "What should I do when the buzzer beeps?",
+      "thai": "ฉันต้องทำยังไงเมื่อเครื่องเรียกคิวดัง",
+      "thaiPhonetic": "วัท-ชูด-ไอ-ดู-เว็น-เดอะ-บัซ-เซ่อร์-บีพส์",
+      "acceptedAnswers": [
+        "what do i do when the buzzer beeps",
+        "and when the buzzer beeps",
+        "do i come back when the buzzer beeps",
+        "what do i do when it beeps"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "Just bring it back to me. And look, here is something for you, because you come here every week!",
+      "thai": "แค่ถือมันกลับมาหาพี่ค่ะ แล้วก็ดูสิ นี่ของให้หนูค่ะ เพราะหนูมาที่นี่ทุกสัปดาห์",
+      "thaiPhonetic": "จัสท์ บริง อิท แบ็ค ทู มี แอนด์ ลุค เฮียร์ อิซ ซัม-ธิง ฟอร์ ยู บี-คอส ยู คัม เฮียร์ เอฟ-วรี วีค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "When can I use this coupon for a free cookie?",
+      "thai": "ฉันใช้คูปองนี้แลกคุกกี้ฟรีได้เมื่อไร",
+      "thaiPhonetic": "เว็น-แคน-ไอ-ยูส-ดิส-คู-พาน-ฟอร์-อะ-ฟรี-คุก-กี้",
+      "acceptedAnswers": [
+        "can i use this coupon today",
+        "when can i use the coupon",
+        "a coupon for a free cookie"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "Right now! Here is your free cookie. See you next week, as usual!",
+      "thai": "ตอนนี้เลยค่ะ นี่คุกกี้ฟรีของหนู เจอกันสัปดาห์หน้าเหมือนเดิมนะคะ",
+      "thaiPhonetic": "ไรท์ นาว เฮียร์ อิซ ยัวร์ ฟรี คุก-กี้ ซี ยู เน็กซ์ วีค แอซ ยู-ชวล"
+    }
+  ]
+}

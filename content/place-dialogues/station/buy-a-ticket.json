@@ -1,0 +1,99 @@
+{
+  "place": "station",
+  "topic": "buy-a-ticket",
+  "residentId": "staff-ken",
+  "characters": [
+    "staff-ken"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Good morning! Welcome to the station. Can I help you?",
+      "thai": "สวัสดีตอนเช้าครับ ยินดีต้อนรับสู่สถานีครับ มีอะไรให้ช่วยไหมครับ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เวล-เคิ่ม ทู เดอะ สเต-ชั่น แคน ไอ เฮลพ์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Could you show me the way to the ticket counter?",
+      "thai": "ช่วยบอกทางไปช่องขายตั๋วหน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-โชว์-มี-เดอะ-เวย์-ทู-เดอะ-ทิค-เก็ท-เคาน์-เท่อร์",
+      "acceptedAnswers": [
+        "where is the ticket counter",
+        "the ticket counter please",
+        "can you show me the ticket counter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "Sure! I work at the ticket counter. Come with me. Two tickets to Chiang Mai for you and your mom? Here is the price.",
+      "thai": "ได้เลยครับ ผมทำงานที่ช่องขายตั๋วเอง ตามมาเลยครับ ตั๋วไปเชียงใหม่สองใบสำหรับหนูกับคุณแม่ใช่ไหมครับ นี่ราคาครับ",
+      "thaiPhonetic": "ชัวร์ ไอ เวิร์ค แอท เดอะ ทิค-เก็ท เคาน์-เท่อร์ คัม วิธ มี ทู ทิค-เก็ทส์ ทู เชียง ใหม่ ฟอร์ ยู แอนด์ ยัวร์ มาม เฮียร์ อิซ เดอะ ไพรซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I pay with cash?",
+      "thai": "ขอจ่ายเงินสดได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เพย์-วิธ-แคช",
+      "acceptedAnswers": [
+        "cash please",
+        "i want to pay with cash",
+        "can we pay with cash",
+        "i'll pay with cash"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Yes, of course. Here is your change and your tickets.",
+      "thai": "ได้แน่นอนครับ นี่เงินทอนกับตั๋วครับ",
+      "thaiPhonetic": "เยส อัฟ คอร์ส เฮียร์ อิซ ยัวร์ เชนจ์ แอนด์ ยัวร์ ทิค-เก็ทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I hold the ticket?",
+      "thai": "ขอถือตั๋วได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-โฮลด์-เดอะ-ทิค-เก็ท",
+      "acceptedAnswers": [
+        "can i hold the tickets",
+        "i want to hold the ticket",
+        "let me hold the ticket"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "Sure, but don't lose it! Your train leaves in thirty minutes. Oh, you have a cold juice now! Where did you get it?",
+      "thai": "ได้ครับ แต่อย่าทำหายนะครับ รถไฟออกในอีกสามสิบนาที อ้าว หนูได้น้ำผลไม้เย็นๆ มาแล้ว ได้มาจากไหนครับ",
+      "thaiPhonetic": "ชัวร์ บัท โดนท์ ลูซ อิท ยัวร์ เทรน ลีฟส์ อิน เธอร์-ตี้ มิ-นิทส์ โอ ยู แฮฟ อะ โคลด์ จูส นาว แวร์ ดิด ยู เก็ท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I got a cold juice from the vending machine.",
+      "thai": "ฉันกดน้ำผลไม้เย็นๆ จากตู้กดน้ำ",
+      "thaiPhonetic": "ไอ-กาท-อะ-โคลด์-จูส-ฟรัม-เดอะ-เวน-ดิ้ง-มะ-ชีน",
+      "acceptedAnswers": [
+        "from the vending machine",
+        "the vending machine",
+        "i got it from the vending machine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "Good idea! Now go to platform two and wait for your train. Have a nice trip!",
+      "thai": "ความคิดดีครับ ทีนี้ไปรอรถไฟที่ชานชาลาที่สองนะครับ เดินทางให้สนุกนะครับ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย นาว โก ทู แพลท-ฟอร์ม ทู แอนด์ เวท ฟอร์ ยัวร์ เทรน แฮฟ อะ ไนซ์ ทริป"
+    }
+  ]
+}

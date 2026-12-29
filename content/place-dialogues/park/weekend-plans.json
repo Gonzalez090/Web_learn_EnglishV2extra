@@ -1,0 +1,99 @@
+{
+  "place": "park",
+  "topic": "weekend-plans",
+  "residentId": "friend-leo",
+  "characters": [
+    "friend-leo",
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Hi! I'm visiting my grandma here this week. It's Friday! What are you going to do this weekend?",
+      "thai": "หวัดดี สัปดาห์นี้ฉันมาเยี่ยมยายที่นี่ วันนี้วันศุกร์แล้ว สุดสัปดาห์นี้เธอจะทำอะไร",
+      "thaiPhonetic": "ไฮ ไอม์ วิซ-ซิ-ทิ่ง มาย แกรน-ม่า เฮียร์ ดิส วีค อิทส์ ฟราย-เดย์ วัท อาร์ ยู โก-อิ้ง ทู ดู ดิส วีค-เอ็นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We are going to have a party on Saturday.",
+      "thai": "เราจะจัดงานปาร์ตี้วันเสาร์",
+      "thaiPhonetic": "วี-อาร์-โก-อิ้ง-ทู-แฮฟ-อะ-พาร์-ตี้-อาน-แซท-เท่อร์-เดย์",
+      "acceptedAnswers": [
+        "a party on saturday",
+        "we will have a party",
+        "we are having a party on saturday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Cool! I love parties. What will you look like at the party?",
+      "thai": "เจ๋ง ฉันชอบปาร์ตี้ เธอจะแต่งตัวเป็นอะไรในปาร์ตี้",
+      "thaiPhonetic": "คูล ไอ เลิฟ พาร์-ตี้ส์ วัท วิล ยู ลุค ไลค์ แอท เดอะ พาร์-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to wear tiger face paint at the party.",
+      "thai": "ฉันจะเพ้นท์หน้าลายเสือไปงานปาร์ตี้",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-ไท-เก้อร์-เฟส-เพนท์-แอท-เดอะ-พาร์-ตี้",
+      "acceptedAnswers": [
+        "tiger face paint",
+        "i will wear tiger face paint",
+        "face paint"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Hi, kids! I'm going to run in the park on Sunday. What about you?",
+      "thai": "สวัสดีจ้ะเด็กๆ วันอาทิตย์น้าจะมาวิ่งที่สวน แล้วหนูล่ะ",
+      "thaiPhonetic": "ไฮ คิดส์ ไอม์ โก-อิ้ง ทู รัน อิน เดอะ พาร์ค อาน ซัน-เดย์ วัท อะ-เบาท์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Dad and I are going to join a fun run.",
+      "thai": "พ่อกับฉันจะไปร่วมงานวิ่งสนุก",
+      "thaiPhonetic": "แดด-แอนด์-ไอ-อาร์-โก-อิ้ง-ทู-จอยน์-อะ-ฟัน-รัน",
+      "acceptedAnswers": [
+        "yes dad and i are going to the fun run",
+        "yes i will join the fun run with dad",
+        "the fun run with my dad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "Wonderful! Don't forget your water. Do you have any other plans for next week?",
+      "thai": "ดีมากจ้ะ อย่าลืมเอาน้ำไปด้วยนะ สัปดาห์หน้ามีแผนอะไรอีกไหม",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล โดนท์ ฟอร์-เก็ท ยัวร์ วอ-เด้อร์ ดู ยู แฮฟ เอ-นี่ อัด-เธ่อร์ แพลนส์ ฟอร์ เน็กซ์ วีค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I will have my first swimming lesson on Tuesday.",
+      "thai": "ฉันจะเรียนว่ายน้ำครั้งแรกวันอังคาร",
+      "thaiPhonetic": "ไอ-วิล-แฮฟ-มาย-เฟิร์สท์-สวิม-มิ่ง-เล็ส-เซิ่น-อาน-ทิวส์-เดย์",
+      "acceptedAnswers": [
+        "my first swimming lesson",
+        "a swimming lesson on tuesday",
+        "i have a swimming lesson"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "What a busy week! See you at your party on Saturday!",
+      "thai": "สัปดาห์นี้ยุ่งสุดๆ เลย เจอกันที่ปาร์ตี้ของเธอวันเสาร์นะ",
+      "thaiPhonetic": "วัท อะ บิ-ซี่ วีค ซี ยู แอท ยัวร์ พาร์-ตี้ อาน แซท-เท่อร์-เดย์"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "place": "station",
+  "topic": "find-the-platform",
+  "residentId": "staff-ken",
+  "characters": [
+    "staff-ken"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "And the bus to the airport leaves at nine, sir. Oh, hello there!",
+      "thai": "แล้วรถบัสไปสนามบินออกเก้าโมงนะครับคุณ อ้าว สวัสดีครับหนู",
+      "thaiPhonetic": "แอนด์ เดอะ บัส ทู ดิ แอร์-พอร์ท ลีฟส์ แอท ไนน์ เซอร์ โอ เฮล-โล่ว แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm sorry to interrupt, but may I ask something?",
+      "thai": "ขอโทษที่ขัดจังหวะนะคะ ขอถามอะไรหน่อยได้ไหม",
+      "thaiPhonetic": "ไอม์-ซา-รี่-ทู-อิน-เทอะ-รัพท์-บัท-เม-ไอ-แอสก์-ซัม-ธิง",
+      "acceptedAnswers": [
+        "sorry to interrupt",
+        "sorry to interrupt can i ask something",
+        "excuse me sorry to interrupt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "That's OK! Let me see your ticket. Your train is on platform five, up the stairs. Hurry! Whoa, careful! The floor is wet here.",
+      "thai": "ไม่เป็นไรครับ ขอดูตั๋วหน่อยครับ รถไฟของหนูอยู่ชานชาลาที่ห้า ขึ้นบันไดไปครับ รีบหน่อยนะ โอ๊ะ ระวังครับ ตรงนี้พื้นเปียก",
+      "thaiPhonetic": "แดทส์ โอ-เค เล็ท มี ซี ยัวร์ ทิค-เก็ท ยัวร์ เทรน อิซ อาน แพลท-ฟอร์ม ไฟว์ อัพ เดอะ สแตร์ส เฮอ-รี่ โว้ว แคร์-ฟุล เดอะ ฟลอร์ อิซ เว็ท เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm sorry, I didn't see the wet floor sign.",
+      "thai": "ขอโทษครับ ผมไม่เห็นป้ายระวังพื้นเปียก",
+      "thaiPhonetic": "ไอม์-ซา-รี่-ไอ-ดิด-เดินท์-ซี-เดอะ-เว็ท-ฟลอร์-ไซน์",
+      "acceptedAnswers": [
+        "sorry i didn't see the wet floor sign",
+        "i'm sorry i missed the wet floor sign",
+        "oops a wet floor sign",
+        "sorry i didn't see it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "That's OK. You are almost there. Do you need anything else?",
+      "thai": "ไม่เป็นไรครับ ใกล้ถึงแล้วครับ ต้องการอะไรอีกไหมครับ",
+      "thaiPhonetic": "แดทส์ โอ-เค ยู อาร์ ออล-โมสท์ แดร์ ดู ยู นีด เอ-นี่-ธิง เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Excuse me, is there a water fountain near here?",
+      "thai": "ขอโทษค่ะ แถวนี้มีที่กดน้ำดื่มไหมคะ",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-อิซ-แดร์-อะ-วอ-เด้อร์-ฟาวน์-เทิ่น-เนียร์-เฮียร์",
+      "acceptedAnswers": [
+        "is there a water fountain",
+        "where is the water fountain",
+        "a water fountain please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "Yes, next to the stairs. Look, your train is here! Where are your seats?",
+      "thai": "มีครับ อยู่ข้างบันได ดูสิครับ รถไฟมาแล้ว ที่นั่งของหนูอยู่ตรงไหนครับ",
+      "thaiPhonetic": "เยส เน็กซ์ ทู เดอะ สแตร์ส ลุค ยัวร์ เทรน อิซ เฮียร์ แวร์ อาร์ ยัวร์ ซีทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We found our seats in the last train car.",
+      "thai": "เราเจอที่นั่งของเราในตู้สุดท้าย",
+      "thaiPhonetic": "วี-ฟาวนด์-อาวร์-ซีทส์-อิน-เดอะ-แลสท์-เทรน-คาร์",
+      "acceptedAnswers": [
+        "yes in the last train car",
+        "in the last train car",
+        "the last train car"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "Great! The train leaves in two minutes. Have a safe trip!",
+      "thai": "เยี่ยมครับ รถไฟจะออกในสองนาที เดินทางปลอดภัยนะครับ",
+      "thaiPhonetic": "เกรท เดอะ เทรน ลีฟส์ อิน ทู มิ-นิทส์ แฮฟ อะ เซฟ ทริป"
+    }
+  ]
+}

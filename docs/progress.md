@@ -3603,6 +3603,20 @@
           · ข้อเสนอค้าง → ทำในขั้นภาพ 13.5.4: คำลงท้ายผู้เรียนสลับเพศในบทเดียว (071 ค่ะ/ครับ · 072 คะ/ครับ · 074 ครับ/ค่ะ) มาจากคำแปล phrase การ์ด
             → ให้เหมือนกันทั้งบทหรือตัดคำลงท้าย (แก้ 05-early-grade.json แล้วรัน generator บทสนทนาใหม่)
           · หมายเหตุลิงก์ ui-preview ต้องใช้ slug เต็ม (?dialogue=05-early-grade/061-mountains-and-valleys)
+  - [x] 13.5.3e บทสนทนาสถานที่ที่เปิดใน Stage 5 (เนื้อหา · 7 หัวข้อ) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ข้อความ ไม่ต้องรอบ 2 · เล่น buy-a-ticket/buy-medicine/weekend-plans/the-usual จบ (จำลองผลถอดเสียง) · บัญชีจริง: เปิดหน้าสถานที่ 3 ครั้ง เวลาเรียนวันนี้อาจเพิ่มเล็กน้อย)
+        · station/buy-a-ticket + station/find-the-platform (Ken) · hospital/describe-symptoms (หมอลี) + hospital/buy-medicine (เภสัชกรแดน) — เปิด S5 ฟังได้ ·
+          หัวข้อ minStage 5: park/weekend-plans (ลีโอ + โอลิเวีย · ต้องเป็น FRIEND) · restaurant/ask-for-the-bill (คาร์ลอส) ·
+          cafe/the-usual (โคลอี้ · ต้อง ACQUAINTANCE — ร้านกาแฟพูดได้ตั้งแต่ S5 จึงสนิทได้ครั้งแรกใน S5 · Claude เลือกทำใน S5)
+        · เทิร์นผู้เรียน = ประโยคการ์ดที่เรียนแล้ว 4 เทิร์นต่อหัวข้อ: S5 22 ใบ (อย่างน้อย 2 ต่อหัวข้อ) + S3 6 ใบ (cash · ticket · fever · bitter · card) ·
+          ประโยค S5 หมวดสถานีเป็นแบบเล่าอดีต → ใช้การ์ดขอร้องสุภาพ (interrupt · wet-floor-sign · water-fountain · ticket-counter) + vending-machine/train-car ("หาที่นั่งเจอไหม")
+        · เครื่องมือ: scratchpad 321109576320/place5 — places-05e.mjs (ข้อมูล · free = คำตอบไม่มีคำการ์ดต่อเทิร์น) · gen-places-05.mjs (คำอ่านใช้ตาราง 13.5.3) ·
+          check-place-05.ts (check-place-04 + หัวข้อใหม่ + free + หัวข้อที่เปิดถึง S5 รวมที่ต้องสนิท (นับจาก speakStage) ต้องมีบทครบ)
+          → 21 ไฟล์ 2,313 เคส ไม่ผ่าน 0 · check-phonetics 0
+        · tsc + lint ผ่าน · media:check ผิดพลาด 0 (คำเตือน +7 = บทใหม่ยังไม่มีเสียง → 13.5.5) · ui-preview ?dialogue=place/<สถานที่>/<หัวข้อ> 7 หัวข้อ → 200 ·
+          /th/place/station, /th/place/hospital → 200
+        · ข้อเสนอแชททดสอบ (ทำแล้ว · fix-05e.cjs): ลีโอ "I'm visiting my grandma here this week" (อยู่เชียงใหม่) · เภสัชกรไม่ชวนลองยา + ยาอมเรียก honey drops ·
+          คำถาม yes/no → What/Where (describe-symptoms t6 · weekend-plans t6 · find-the-platform t8) · แม่เป็นคนเซ็นบิล · คำตอบธรรมชาติ +9 แบบ → 2,355 เคส ไม่ผ่าน 0
+          · ข้อเสนอค้าง → 13.5.4: คำลงท้ายผู้เรียนสลับเพศใน find-the-platform (คะ/ครับ/ค่ะ — มาจากคำแปลการ์ด) รวมกับของ 13.5.3d
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
