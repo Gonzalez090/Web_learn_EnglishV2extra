@@ -549,7 +549,7 @@
       "audioRolePlay": "audio/roleplay/oatmeal.mp3",
       "stage": 3,
       "lesson": "003-breakfast-time",
-      "tags": ["food", "look-alike-banana"]
+      "tags": ["food", "look-alike-banana", "look-alike-porridge"]
     },
     {
       "id": "sausage",
@@ -5349,7 +5349,7 @@
       "audioRolePlay": "audio/roleplay/turtle.mp3",
       "stage": 3,
       "lesson": "033-pets",
-      "tags": ["pets"]
+      "tags": ["pets", "look-alike-turtle"]
     },
     {
       "id": "leash",

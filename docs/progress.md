@@ -3421,6 +3421,21 @@
           reindeer ข้อเท็จจริง → "bigger antlers than a small deer" · moose → "taller than a horse" · gecko (เป็น lizard เอง) → "climbs walls better than a cat" ·
           ข้อเสนอที่ทำ: iced tea ชาดำเย็น (ไอซ์ที) · knee pads "when you skateboard" · brown rice "instead of white rice" · operation → surgery · cinema → movie theater ·
           ยาไม่บอกปริมาณกับเด็ก: cough syrup "ask a grown-up before …" · eye drops "ask Mom to help you …" → check-vocab-05 ALL PASS 57,238 · check-phonetics 0 · media:check ผิดพลาด 0
+  - [x] 13.5.1c คำศัพท์บท 041–060 (+160 คำ → 05-early-grade.json รวม 480) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ข้อความ ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · บท: 041-ordering-food · 042-thai-dishes · 043-paying-the-bill · 044-how-much-how-many (some / any / much / many · ตัวละคร Carlos 18) ·
+          046-sports-gear · 047-moves-in-sports · 048-the-big-game · 049-water-and-snow-sports (กริยาวิเศษณ์ -ly) ·
+          051-my-collections · 052-making-things · 053-hobbies-at-home · 054-outdoor-hobbies (กำลังทำ am/is/are + -ing) ·
+          056-my-big-family · 057-my-neighbors · 058-whose-is-this · 059-family-pets (ของใคร mine/yours/hers/ours/theirs/whose/ชื่อ's) · 045/050/055/060 บททบทวน
+        · voice หญิง 236 ชาย 244 (รวม 480) · อาหารไทย: แกง ไข่เจียว ปอเปี๊ยะ สะเต๊ะ ส้มตำ ข้าวเหนียว กะทิ โจ๊ก น้ำปลา
+        · เลี่ยง: niece (knees/nice) · piece (peace) · pitcher (ใกล้ pitch → jug) · coin (มีแล้ว → price tag)
+        · แก้ของเดิม (tag เท่านั้น): S3 oatmeal +look-alike-porridge · S3 turtle +look-alike-turtle (คำแทน porridge / tortoise ต้องมี look-alike ร่วม)
+        · check-vocab-05 เพิ่มกฎหน่วย 9–12 · rolePlay: ผู้เรียนพูดบอกเล่า → ตัวละครต้องถาม/อุทาน (!) · ผู้เรียนถาม → ตัวละครพูดนำได้ (แทนกฎ Wh- เดิม)
+          → ALL PASS 85,860 · รอบแรกเจอ 35: rolePlay บอกเล่า 26 (กฎใหม่) · coin ซ้ำ · คำแทน 3 · regex -ing มีขีด/2 คำ 2 · คำตอบได้ 70 2 · accepted ไม่มีคำการ์ด 1
+        · check-phonetics 0 · media:check ผิดพลาด 0 (เตือน ภาพ 480 · เสียง 3,360) · /th, /games, image-picker → 200
+        · แชททดสอบรอบ 1: ตัวตรวจผ่าน (อ่านการ์ดเต็ม 48 ใบ + อังกฤษครบ 160) · แก้ 3 จุด: trading card (ประโยคใช้ trading เป็นกริยา) → "swapping trading cards" ·
+          steak "did we order" · scoreboard rolePlay "What is changing so quickly?" · ข้อเสนอที่ทำ: kennel → doghouse · jug → pitcher (คำแทน jug) · drum kit → drum set ·
+          parcel → package · skiing "We go skiing carefully down the small hill." · price tag พหูพจน์ "There aren't any price tags on these cakes." · ferret เฟ-ริท
+          → check-vocab-05 ALL PASS 85,860 · check-phonetics 0 · media:check ผิดพลาด 0
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
