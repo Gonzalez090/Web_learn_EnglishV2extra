@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "012-on-the-train",
+  "characters": [
+    "grandpa-joe",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "You took the night train with Mom and Lily! Where did you sit?",
+      "thai": "หลานนั่งรถไฟกลางคืนกับแม่และลิลลี่มา หลานนั่งตรงไหน",
+      "thaiPhonetic": "ยู ทุค เดอะ ไนท์ เทรน วิธ มาม แอนด์ ลิล-ลี่ แวร์ ดิด ยู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I sat in the window seat and watched the trees.",
+      "thai": "ฉันนั่งริมหน้าต่างและดูต้นไม้",
+      "thaiPhonetic": "ไอ-แซท-อิน-เดอะ-วิน-โดว์-ซีท-แอนด์-วาชท์-เดอะ-ทรีส์",
+      "acceptedAnswers": [
+        "in the window seat",
+        "the window seat",
+        "i sat in the window seat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Remember lunch? We ate fried rice. Where did we eat it?",
+      "thai": "จำมื้อกลางวันได้ไหม เรากินข้าวผัดกัน เรากินที่ไหนนะ",
+      "thaiPhonetic": "รี-เมม-เบ้อร์ ลันช์ วี เอท ฟรายด์ ไร้ซ์ แวร์ ดิด วี อีท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We ate fried rice in the dining car at noon.",
+      "thai": "เรากินข้าวผัดในตู้เสบียงตอนเที่ยง",
+      "thaiPhonetic": "วี-เอท-ฟรายด์-ไร้ซ์-อิน-เดอะ-ได-นิ้ง-คาร์-แอท-นูน",
+      "acceptedAnswers": [
+        "in the dining car",
+        "the dining car",
+        "we ate in the dining car"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Did you see any farmers? Where did you see one?",
+      "thai": "หลานเห็นชาวนาบ้างไหม เห็นที่ไหน",
+      "thaiPhonetic": "ดิด ยู ซี เอ-นี่ ฟาร์-เม่อร์ส แวร์ ดิด ยู ซี วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I saw a farmer in a wide rice field.",
+      "thai": "ฉันเห็นชาวนาในทุ่งนากว้าง",
+      "thaiPhonetic": "ไอ-ซอ-อะ-ฟาร์-เม่อร์-อิน-อะ-ไวด์-ไร้ซ์-ฟีลด์",
+      "acceptedAnswers": [
+        "rice field",
+        "in a rice field",
+        "in the rice field",
+        "a wide rice field"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "And at night, where did you sleep?",
+      "thai": "แล้วตอนกลางคืน หลานนอนตรงไหน",
+      "thaiPhonetic": "แอนด์ แอท ไนท์ แวร์ ดิด ยู สลีพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I slept on the top bunk bed on the night train.",
+      "thai": "ฉันนอนเตียงชั้นบนบนรถไฟกลางคืน",
+      "thaiPhonetic": "ไอ-สเล็พท์-อาน-เดอะ-ทาพ-บังค์-เบ็ด-อาน-เดอะ-ไนท์-เทรน",
+      "acceptedAnswers": [
+        "on the top bunk",
+        "on the top bunk bed",
+        "the bunk bed",
+        "i slept on the bunk bed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "And I slept on the bottom one. The train was like a moving hotel!",
+      "thai": "ส่วนพี่นอนเตียงล่าง รถไฟเหมือนโรงแรมที่วิ่งได้เลย",
+      "thaiPhonetic": "แอนด์ ไอ สเล็พท์ อาน เดอะ บา-เดิ่ม วัน เดอะ เทรน วัซ ไลค์ อะ มู-วิ่ง โฮ-เท็ล"
+    }
+  ]
+}

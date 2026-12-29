@@ -13,10 +13,10 @@
     "title": {"th": "คาบคณิตแสนวุ่น", "en": "A Busy Math Class"},
     "sentences": [
       {"en": "Ms. Anna teaches math to Lily's class on Monday.", "th": "ครูแอนนาสอนคณิตศาสตร์ห้องของลิลลี่ในวันจันทร์", "thaiPhonetic": "มิซ แอน-นา ที-ชิซ แมธ ทู ลิล-ลี่ส์ แคลส อาน มัน-เดย์"},
-      {"en": "First, Lily solves a problem on the board.", "th": "อย่างแรก ลิลลี่แก้โจทย์บนกระดาน", "thaiPhonetic": "เฟิร์สท์ ลิล-ลี่ ซาลฟ์ซ อะ พรา-เบลิ่ม อาน เดอะ บอร์ด"},
+      {"en": "First, Lily solves a problem on the board.", "th": "อย่างแรก ลิลลี่แก้โจทย์บนกระดาน", "thaiPhonetic": "เฟิร์สท์ ลิล-ลี่ ซาลฟ์ส อะ พรา-เบลิ่ม อาน เดอะ บอร์ด"},
       {"en": "She subtracts four from nine and gets five.", "th": "เธอเอาเก้าลบสี่ได้ห้า", "thaiPhonetic": "ชี เซิบ-แทร็คท์ส ฟอร์ ฟรัม ไนน์ แอนด์ เก็ทส์ ไฟว์"},
       {"en": "Then Ms. Anna asks Noah to multiply two by five.", "th": "จากนั้นครูแอนนาให้โนอาห์เอาสองคูณห้า", "thaiPhonetic": "เด็น มิซ แอน-นา แอสก์ส โน-อาห์ ทู มัล-ทิ-ไพล ทู บาย ไฟว์"},
-      {"en": "Noah frowns, but he finds the answer.", "th": "โนอาห์ขมวดคิ้ว แต่เขาก็หาคำตอบเจอ", "thaiPhonetic": "โน-อาห์ ฟราวน์ซ บัท ฮี ไฟนด์ส ดิ แอน-เซ่อร์"},
+      {"en": "Noah frowns, but he finds the answer.", "th": "โนอาห์ขมวดคิ้ว แต่เขาก็หาคำตอบเจอ", "thaiPhonetic": "โน-อาห์ ฟราวน์ส บัท ฮี ไฟนด์ส ดิ แอน-เซ่อร์"},
       {"en": "Everyone giggles when Ms. Anna does a funny dance.", "th": "ทุกคนหัวเราะคิกคักตอนครูแอนนาเต้นท่าตลก", "thaiPhonetic": "เอฟ-วรี-วัน กิก-เกิ้ลส์ เว็น มิซ แอน-นา ดัส อะ ฟัน-นี่ แดนซ์"}
     ],
     "questions": [

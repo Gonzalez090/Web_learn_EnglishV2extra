@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "020-review-plans-and-weather",
+  "characters": [
+    "sister-lily",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Let's make a calendar for next month! The news says heavy rain is coming. What will happen after the heavy rain?",
+      "thai": "มาทำปฏิทินของเดือนหน้ากัน ข่าวบอกว่าฝนจะตกหนัก หลังฝนตกหนักจะเกิดอะไรขึ้น",
+      "thaiPhonetic": "เล็ทส์ เมค อะ แคล-เล็น-เด้อร์ ฟอร์ เน็กซ์ มันธ์ เดอะ นูซ เซส เฮฟ-วี่ เรน อิซ คัม-มิ่ง วัท วิล แฮพ-เพ่น แอฟ-เท่อร์ เดอะ เฮฟ-วี่ เรน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "After the heavy rain, there will be a flood in town.",
+      "thai": "หลังฝนตกหนักจะมีน้ำท่วมในเมือง",
+      "thaiPhonetic": "แอฟ-เท่อร์-เดอะ-เฮฟ-วี่-เรน-แดร์-วิล-บี-อะ-ฟลัด-อิน-ทาวน์",
+      "acceptedAnswers": [
+        "flood",
+        "a flood",
+        "there will be a flood",
+        "a flood in town"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "On the twelfth, we are going to the beach again. How are you going to ride the waves?",
+      "thai": "วันที่สิบสองเราจะไปทะเลกันอีก ลูกจะเล่นคลื่นยังไง",
+      "thaiPhonetic": "อาน เดอะ ทเวลฟ์ธ วี อาร์ โก-อิ้ง ทู เดอะ บีช อะ-เกน ฮาว อาร์ ยู โก-อิ้ง ทู ไรด์ เดอะ เวฟส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going to ride the waves on my bodyboard.",
+      "thai": "ฉันจะเล่นคลื่นด้วยบอดี้บอร์ด",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-ไรด์-เดอะ-เวฟส์-อาน-มาย-บา-ดี้-บอร์ด",
+      "acceptedAnswers": [
+        "bodyboard",
+        "on my bodyboard",
+        "with my bodyboard",
+        "my bodyboard"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "The twentieth is our cousin's birthday party. What will we hit with a stick?",
+      "thai": "วันที่ยี่สิบเป็นปาร์ตี้วันเกิดของลูกพี่ลูกน้องเรา เราจะตีอะไรด้วยไม้",
+      "thaiPhonetic": "เดอะ ทเวน-ตี้-เอิธ อิซ อาวร์ คัซ-เซิ่นส์ เบิร์ธ-เดย์ พาร์-ตี้ วัท วิล วี ฮิท วิธ อะ สติค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We will hit the pinata with a stick.",
+      "thai": "เราจะตีปิญาต้าด้วยไม้",
+      "thaiPhonetic": "วี-วิล-ฮิท-เดอะ-พิน-ยา-เถอะ-วิธ-อะ-สติค",
+      "acceptedAnswers": [
+        "pinata",
+        "the pinata",
+        "we will hit the pinata",
+        "a pinata"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Look, Mom wrote something on the last Friday. What will she bake brownies for?",
+      "thai": "ดูสิ แม่เขียนอะไรไว้ที่วันศุกร์สุดท้าย แม่จะอบบราวนี่ไปงานอะไร",
+      "thaiPhonetic": "ลุค มาม โรท ซัม-ธิง อาน เดอะ แลสท์ ฟราย-เดย์ วัท วิล ชี เบค บราว-นี่ส์ ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Mom will bake brownies for the school bake sale.",
+      "thai": "แม่จะอบบราวนี่ไปขายที่งานขายขนมของโรงเรียน",
+      "thaiPhonetic": "มาม-วิล-เบค-บราว-นี่ส์-ฟอร์-เดอะ-สคูล-เบค-เซล",
+      "acceptedAnswers": [
+        "for the bake sale",
+        "the school bake sale",
+        "the bake sale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That's right! Our calendar is full. Let's hang it on the wall.",
+      "thai": "ถูกต้อง ปฏิทินของเราเต็มแล้ว เอาไปแขวนที่ผนังกันเถอะ",
+      "thaiPhonetic": "แดทส์ ไรท์ อาวร์ แคล-เล็น-เด้อร์ อิซ ฟูล เล็ทส์ แฮง อิท อาน เดอะ วอลล์"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "019-next-week-plans",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Let's look at your new planner for next week. What are you going to get on Monday?",
+      "thai": "มาดูสมุดวางแผนเล่มใหม่ของลูกสำหรับสัปดาห์หน้ากัน วันจันทร์ลูกจะไปทำอะไร",
+      "thaiPhonetic": "เล็ทส์ ลุค แอท ยัวร์ นู แพลน-เน่อร์ ฟอร์ เน็กซ์ วีค วัท อาร์ ยู โก-อิ้ง ทู เก็ท อาน มัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going to get a short haircut on Monday.",
+      "thai": "ฉันจะไปตัดผมสั้นวันจันทร์",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-เก็ท-อะ-ชอร์ท-แฮร์-คัท-อาน-มัน-เดย์",
+      "acceptedAnswers": [
+        "haircut",
+        "a short haircut",
+        "a haircut",
+        "i'm going to get a haircut"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Your swimsuit is in the bag. What will you have on Tuesday?",
+      "thai": "ชุดว่ายน้ำอยู่ในกระเป๋าแล้ว วันอังคารลูกจะมีอะไร",
+      "thaiPhonetic": "ยัวร์ สวิม-ซูท อิซ อิน เดอะ แบ็ก วัท วิล ยู แฮฟ อาน ทิวส์-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I will have my first swimming lesson on Tuesday.",
+      "thai": "ฉันจะเรียนว่ายน้ำครั้งแรกวันอังคาร",
+      "thaiPhonetic": "ไอ-วิล-แฮฟ-มาย-เฟิร์สท์-สวิม-มิ่ง-เล็ส-เซิ่น-อาน-ทิวส์-เดย์",
+      "acceptedAnswers": [
+        "my first swimming lesson",
+        "a swimming lesson",
+        "i will have a swimming lesson"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "You practice a song every day. Where will you sing it?",
+      "thai": "ลูกซ้อมร้องเพลงทุกวันเลย ลูกจะไปร้องที่ไหน",
+      "thaiPhonetic": "ยู แพร็ค-ทิส อะ ซอง เอฟ-วรี เดย์ แวร์ วิล ยู ซิง อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I will sing a song at the school play audition.",
+      "thai": "ฉันจะร้องเพลงในการคัดตัวละครเวทีของโรงเรียน",
+      "thaiPhonetic": "ไอ-วิล-ซิง-อะ-ซอง-แอท-เดอะ-สคูล-เพลย์-ออ-ดิ-เชิ่น",
+      "acceptedAnswers": [
+        "audition",
+        "at the audition",
+        "the school play audition",
+        "at the school play audition"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "And your robot is ready! Where are you going to show it?",
+      "thai": "แล้วหุ่นยนต์ของลูกก็เสร็จแล้ว ลูกจะเอาไปโชว์ที่ไหน",
+      "thaiPhonetic": "แอนด์ ยัวร์ โร-บาท อิซ เร็ด-ดี้ แวร์ อาร์ ยู โก-อิ้ง ทู โชว์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We are going to show our robot at the science fair.",
+      "thai": "เราจะโชว์หุ่นยนต์ของเราในงานวิทยาศาสตร์",
+      "thaiPhonetic": "วี-อาร์-โก-อิ้ง-ทู-โชว์-อาวร์-โร-บาท-แอท-เดอะ-ไซ-เอินส์-แฟร์",
+      "acceptedAnswers": [
+        "we are going to show it at the science fair",
+        "at the science fair",
+        "the science fair",
+        "we will show it at the science fair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "What a busy week! I'm going to come and watch you.",
+      "thai": "สัปดาห์ที่ยุ่งจริงๆ แม่จะไปดูลูกนะ",
+      "thaiPhonetic": "วัท อะ บิ-ซี่ วีค ไอม์ โก-อิ้ง ทู คัม แอนด์ วาช ยู"
+    }
+  ]
+}

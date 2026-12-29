@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "008-at-grandmas-house",
+  "characters": [
+    "grandma-rose",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Did you have fun at our house last weekend? Who did you play tag with?",
+      "thai": "สุดสัปดาห์ที่แล้วที่บ้านยายสนุกไหมจ๊ะ หนูเล่นไล่จับกับใคร",
+      "thaiPhonetic": "ดิด ยู แฮฟ ฟัน แอท อาวร์ เฮาส์ แลสท์ วีค-เอ็นด์ ฮู ดิด ยู เพลย์ แท็ก วิธ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I played tag with my cousin in the backyard.",
+      "thai": "ฉันเล่นไล่จับกับลูกพี่ลูกน้องที่สนามหลังบ้าน",
+      "thaiPhonetic": "ไอ-เพลย์ด์-แท็ก-วิธ-มาย-คัซ-เซิ่น-อิน-เดอะ-แบ็ค-ยาร์ด",
+      "acceptedAnswers": [
+        "cousin",
+        "my cousin",
+        "with my cousin",
+        "i played with my cousin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "And what about lunch? Where did Grandpa cook the sausages?",
+      "thai": "แล้วมื้อกลางวันล่ะ ตาย่างไส้กรอกที่ไหนจ๊ะ",
+      "thaiPhonetic": "แอนด์ วัท อะ-เบาท์ ลันช์ แวร์ ดิด แกรน-ป้า คุก เดอะ ซอ-ซิ-จิซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Grandpa cooked sausages on the barbecue in the garden.",
+      "thai": "คุณตาย่างไส้กรอกบนเตาบาร์บีคิวในสวน",
+      "thaiPhonetic": "แกรน-ป้า-คุกท์-ซอ-ซิ-จิซ-อาน-เดอะ-บาร์-บิ-คิว-อิน-เดอะ-การ์-เดิ่น",
+      "acceptedAnswers": [
+        "barbecue",
+        "on the barbecue",
+        "the barbecue",
+        "he cooked them on the barbecue"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "After lunch, you were very quiet. Where did you relax?",
+      "thai": "หลังกินข้าว หนูเงียบมากเลย หนูไปนอนพักที่ไหน",
+      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ยู เวอร์ เว-รี่ ไคว-เอ็ท แวร์ ดิด ยู รี-แล็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I relaxed in the hammock and listened to the birds.",
+      "thai": "ฉันนอนเล่นในเปลญวนและฟังเสียงนก",
+      "thaiPhonetic": "ไอ-รี-แล็กซ์ท์-อิน-เดอะ-แฮม-เมิค-แอนด์-ลิ-เซิ่นด์-ทู-เดอะ-เบิร์ดส์",
+      "acceptedAnswers": [
+        "hammock",
+        "in the hammock",
+        "the hammock",
+        "i relaxed in the hammock"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Then it rained, and we went inside. What did Grandma open?",
+      "thai": "จากนั้นฝนก็ตก เราเลยเข้าบ้าน ยายเปิดอะไรนะ",
+      "thaiPhonetic": "เด็น อิท เรนด์ แอนด์ วี เว็นท์ อิน-ไซด์ วัท ดิด แกรน-ม่า โอ-เพิ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Grandma opened her photo album and showed me old photos.",
+      "thai": "คุณยายเปิดอัลบั้มรูปแล้วให้ฉันดูรูปเก่าๆ",
+      "thaiPhonetic": "แกรน-ม่า-โอ-เพิ่นด์-เฮอร์-โฟ-โต้-แอล-เบิ่ม-แอนด์-โชว์ด์-มี-โอลด์-โฟ-โต้ส์",
+      "acceptedAnswers": [
+        "her photo album",
+        "the photo album",
+        "she opened her photo album"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Yes! You laughed at the old photo of your mom. Come again soon!",
+      "thai": "ใช่แล้ว หนูหัวเราะรูปเก่าของแม่ด้วย มาอีกเร็วๆ นะจ๊ะ",
+      "thaiPhonetic": "เยส ยู แลฟท์ แอท ดิ โอลด์ โฟ-โต้ อัฟ ยัวร์ มาม คัม อะ-เกน ซูน"
+    }
+  ]
+}

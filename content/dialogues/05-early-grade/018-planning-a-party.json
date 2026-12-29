@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "018-planning-a-party",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "My birthday party is on Saturday! Do you know what Dad will hang over the door?",
+      "thai": "ปาร์ตี้วันเกิดพี่วันเสาร์นี้นะ รู้ไหมว่าพ่อจะแขวนอะไรไว้เหนือประตู",
+      "thaiPhonetic": "มาย เบิร์ธ-เดย์ พาร์-ตี้ อิซ อาน แซท-เท่อร์-เดย์ ดู ยู โน วัท แดด วิล แฮง โอ-เว่อร์ เดอะ ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Dad will hang a long banner over the door.",
+      "thai": "พ่อจะแขวนป้ายผ้ายาวๆ เหนือประตู",
+      "thaiPhonetic": "แดด-วิล-แฮง-อะ-ลอง-แบน-เน่อร์-โอ-เว่อร์-เดอะ-ดอร์",
+      "acceptedAnswers": [
+        "banner",
+        "a long banner",
+        "a banner",
+        "dad will hang a banner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Mom bought lots of stickers. What is she going to fill with them?",
+      "thai": "แม่ซื้อสติกเกอร์มาเยอะเลย แม่จะใส่สติกเกอร์ลงในอะไร",
+      "thaiPhonetic": "มาม บอท ลาทส์ อัฟ สติ-เก้อร์ส วัท อิซ ชี โก-อิ้ง ทู ฟิล วิธ เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Mom is going to fill each goodie bag with stickers.",
+      "thai": "แม่จะใส่สติกเกอร์ลงในถุงของขวัญทุกใบ",
+      "thaiPhonetic": "มาม-อิซ-โก-อิ้ง-ทู-ฟิล-อีช-กู-ดี้-แบ็ก-วิธ-สติ-เก้อร์ส",
+      "acceptedAnswers": [
+        "the goodie bags",
+        "each goodie bag",
+        "she will fill the goodie bags"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Someone funny is coming to make balloon animals. Who is it?",
+      "thai": "จะมีคนตลกๆ มาทำลูกโป่งรูปสัตว์ด้วย ใครเอ่ย",
+      "thaiPhonetic": "ซัม-วัน ฟัน-นี่ อิซ คัม-มิ่ง ทู เมค บะ-ลูน แอ-นิ-เมิ่ลส์ ฮู อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A funny clown is going to make balloon animals.",
+      "thai": "ตัวตลกจะทำสัตว์จากลูกโป่ง",
+      "thaiPhonetic": "อะ-ฟัน-นี่-คลาวน์-อิซ-โก-อิ้ง-ทู-เมค-บะ-ลูน-แอ-นิ-เมิ่ลส์",
+      "acceptedAnswers": [
+        "clown",
+        "it's a clown",
+        "a funny clown",
+        "a clown",
+        "a clown is coming"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "I'm going to be a cat at the party. What are you going to wear on your face?",
+      "thai": "พี่จะแต่งเป็นแมวในปาร์ตี้ แล้วน้องจะทาอะไรบนหน้า",
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู บี อะ แคท แอท เดอะ พาร์-ตี้ วัท อาร์ ยู โก-อิ้ง ทู แวร์ อาน ยัวร์ เฟส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm going to wear tiger face paint at the party.",
+      "thai": "ฉันจะเพ้นท์หน้าลายเสือไปงานปาร์ตี้",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-ไท-เก้อร์-เฟส-เพนท์-แอท-เดอะ-พาร์-ตี้",
+      "acceptedAnswers": [
+        "tiger face paint",
+        "face paint",
+        "i'm going to wear face paint"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "A tiger! Grrr! This is going to be the best party ever.",
+      "thai": "เสือ แฮ่ ปาร์ตี้นี้จะต้องสนุกที่สุดแน่ๆ",
+      "thaiPhonetic": "อะ ไท-เก้อร์ เกรอะ ดิส อิซ โก-อิ้ง ทู บี เดอะ เบสท์ พาร์-ตี้ เอฟ-เว่อร์"
+    }
+  ]
+}

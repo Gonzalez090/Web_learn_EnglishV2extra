@@ -1,0 +1,102 @@
+{
+  "stage": 5,
+  "lesson": "013-a-day-in-the-city",
+  "characters": [
+    "grandma-rose",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "You went to the big city! Where did you go first?",
+      "thai": "หลานไปเมืองใหญ่มา ไปที่ไหนก่อนจ๊ะ",
+      "thaiPhonetic": "ยู เว็นท์ ทู เดอะ บิ๊ก ซิท-ตี้ แวร์ ดิด ยู โก เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We went to a golden temple and took off our shoes.",
+      "thai": "เราไปวัดสีทองและถอดรองเท้า",
+      "thaiPhonetic": "วี-เว็นท์-ทู-อะ-โกล-เดิ่น-เท็ม-เพิ่ล-แอนด์-ทุค-ออฟ-อาวร์-ชูส์",
+      "acceptedAnswers": [
+        "temple",
+        "a golden temple",
+        "the temple",
+        "we went to a temple"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Did you ride a boat? Where did you take a boat ride?",
+      "thai": "หลานได้นั่งเรือไหม นั่งเรือที่ไหนจ๊ะ",
+      "thaiPhonetic": "ดิด ยู ไรด์ อะ โบท แวร์ ดิด ยู เทค อะ โบท ไรด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We took a long boat ride along the canal.",
+      "thai": "เรานั่งเรือไปตามคลองเป็นทางยาว",
+      "thaiPhonetic": "วี-ทุค-อะ-ลอง-โบท-ไรด์-อะ-ลอง-เดอะ-เคอะ-แนล",
+      "acceptedAnswers": [
+        "canal",
+        "along the canal",
+        "on the canal",
+        "the canal"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "In the evening, we ate grilled corn. Where did we eat it?",
+      "thai": "ตอนเย็นเรากินข้าวโพดปิ้งกัน เรากินที่ไหนนะ",
+      "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง วี เอท กริลด์ คอร์น แวร์ ดิด วี อีท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We walked around the night market and ate grilled corn.",
+      "thai": "เราเดินเล่นตลาดกลางคืนและกินข้าวโพดย่าง",
+      "thaiPhonetic": "วี-วอล์คท์-อะ-ราวนด์-เดอะ-ไนท์-มาร์-เก็ท-แอนด์-เอท-กริลด์-คอร์น",
+      "acceptedAnswers": [
+        "at the night market",
+        "the night market",
+        "we went to the night market"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Now show Grandma your little present. What did you choose for her?",
+      "thai": "ทีนี้เอาของขวัญชิ้นเล็กให้ยายดูสิ ลูกเลือกอะไรให้ยาย",
+      "thaiPhonetic": "นาว โชว์ แกรน-ม่า ยัวร์ ลิ-เดิ้ล เพร-เซิ่นท์ วัท ดิด ยู ชูส ฟอร์ เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I chose a wooden elephant as a souvenir for Grandma.",
+      "thai": "ฉันเลือกช้างไม้เป็นของที่ระลึกให้คุณยาย",
+      "thaiPhonetic": "ไอ-โชซ-อะ-วู-เดิ่น-เอ-ละ-เฟิ่นท์-แอซ-อะ-ซู-เวอะ-เนียร์-ฟอร์-แกรน-ม่า",
+      "acceptedAnswers": [
+        "a wooden elephant",
+        "souvenir",
+        "a souvenir",
+        "a wooden elephant souvenir",
+        "i chose a souvenir for you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "A wooden elephant! Thank you, dear. I love it.",
+      "thai": "ช้างไม้ ขอบใจนะจ๊ะหลาน ยายชอบมาก",
+      "thaiPhonetic": "อะ วู-เดิ่น เอ-ละ-เฟิ่นท์ แธงค์ ยู เดียร์ ไอ เลิฟ อิท"
+    }
+  ]
+}

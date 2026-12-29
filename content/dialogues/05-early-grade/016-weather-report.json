@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "016-weather-report",
+  "characters": [
+    "dad-tom",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Let's watch the weather report. Look at the dark clouds on the map! What will the weather be like tonight?",
+      "thai": "มาดูพยากรณ์อากาศกัน ดูเมฆดำบนแผนที่สิ คืนนี้อากาศจะเป็นยังไง",
+      "thaiPhonetic": "เล็ทส์ วาช เดอะ เว็ด-เธ่อร์ รี-พอร์ท ลุค แอท เดอะ ดาร์ค คลาวด์ส อาน เดอะ แม็พ วัท วิล เดอะ เว็ด-เธ่อร์ บี ไลค์ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "There will be a big thunderstorm tonight, so stay inside.",
+      "thai": "คืนนี้จะมีพายุฝนฟ้าคะนองใหญ่ อยู่ในบ้านนะ",
+      "thaiPhonetic": "แดร์-วิล-บี-อะ-บิ๊ก-ธัน-เด้อร์-สตอร์ม-ทู-ไนท์-โซ-สเตย์-อิน-ไซด์",
+      "acceptedAnswers": [
+        "thunderstorm",
+        "a big thunderstorm",
+        "there will be a thunderstorm",
+        "a thunderstorm"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "And tomorrow? How will the weather feel?",
+      "thai": "แล้วพรุ่งนี้ล่ะ อากาศจะเป็นยังไง",
+      "thaiPhonetic": "แอนด์ ทู-มา-โร่ว ฮาว วิล เดอะ เว็ด-เธ่อร์ ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Tomorrow will be hot and humid, so bring a towel.",
+      "thai": "พรุ่งนี้จะร้อนและชื้น เอาผ้าขนหนูไปด้วย",
+      "thaiPhonetic": "ทู-มา-โร่ว-วิล-บี-ฮาท-แอนด์-ฮิว-มิด-โซ-บริง-อะ-ทาว-เอิ่ล",
+      "acceptedAnswers": [
+        "humid",
+        "hot and humid",
+        "it will be humid",
+        "it will be hot and humid"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "I can't see the TV well. How do you know it will rain in the north?",
+      "thai": "ตามองทีวีไม่ค่อยชัด หลานรู้ได้ยังไงว่าทางเหนือฝนจะตก",
+      "thaiPhonetic": "ไอ แคนท์ ซี เดอะ ที-วี เวล ฮาว ดู ยู โน อิท วิล เรน อิน เดอะ นอร์ธ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The weather map says it will rain in the north.",
+      "thai": "แผนที่อากาศบอกว่าทางเหนือจะมีฝน",
+      "thaiPhonetic": "เดอะ-เว็ด-เธ่อร์-แม็พ-เซส-อิท-วิล-เรน-อิน-เดอะ-นอร์ธ",
+      "acceptedAnswers": [
+        "the weather map says so",
+        "the weather map",
+        "from the weather map"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "The rainy season begins soon. What is going to start next week?",
+      "thai": "อีกไม่นานหน้าฝนจะมาแล้ว อะไรจะเริ่มสัปดาห์หน้า",
+      "thaiPhonetic": "เดอะ เรน-นี่ ซี-ซั่น บิ-กินส์ ซูน วัท อิซ โก-อิ้ง ทู สตาร์ท เน็กซ์ วีค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The monsoon is going to start next week, so buy umbrellas.",
+      "thai": "มรสุมจะเริ่มสัปดาห์หน้า ซื้อร่มไว้นะ",
+      "thaiPhonetic": "เดอะ-มาน-ซูน-อิซ-โก-อิ้ง-ทู-สตาร์ท-เน็กซ์-วีค-โซ-บาย-อัม-เบรล-ล่าส์",
+      "acceptedAnswers": [
+        "the monsoon",
+        "monsoon",
+        "the monsoon is going to start",
+        "the monsoon starts next week",
+        "next week the monsoon will start",
+        "the monsoon is going to start next week"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "Then we are going to need new umbrellas. Let's go shopping tomorrow.",
+      "thai": "งั้นเราต้องซื้อร่มใหม่ พรุ่งนี้ไปซื้อกันเถอะ",
+      "thaiPhonetic": "เด็น วี อาร์ โก-อิ้ง ทู นีด นู อัม-เบรล-ล่าส์ เล็ทส์ โก ชาพ-ปิ้ง ทู-มา-โร่ว"
+    }
+  ]
+}

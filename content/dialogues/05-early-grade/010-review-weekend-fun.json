@@ -1,0 +1,101 @@
+{
+  "stage": 5,
+  "lesson": "010-review-weekend-fun",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's write about our weekends in the class scrapbook. The red scarf in your photo is lovely! Tell me about it.",
+      "thai": "มาเขียนเรื่องวันหยุดลงสมุดภาพของห้องกัน ผ้าพันคอสีแดงในรูปของหนูสวยจัง เล่าให้ครูฟังหน่อยสิ",
+      "thaiPhonetic": "เล็ทส์ ไรท์ อะ-เบาท์ อาวร์ วีค-เอ็นดส์ อิน เดอะ แคลส สแครพ-บุค เดอะ เร็ด สการ์ฟ อิน ยัวร์ โฟ-โต้ อิซ เลิฟ-ลี่ เทล มี อะ-เบาท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Grandma knitted a red scarf for my birthday.",
+      "thai": "คุณยายถักผ้าพันคอสีแดงให้เป็นของขวัญวันเกิด",
+      "thaiPhonetic": "แกรน-ม่า-นิท-ทิด-อะ-เร็ด-สการ์ฟ-ฟอร์-มาย-เบิร์ธ-เดย์",
+      "acceptedAnswers": [
+        "grandma knitted it for my birthday",
+        "grandma knitted it",
+        "my grandma knitted it",
+        "grandma knitted a scarf"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Cool photo! You and Max are playing racing games. Where were you?",
+      "thai": "รูปเท่จัง เธอกับแม็กซ์กำลังเล่นเกมแข่งรถ เธออยู่ที่ไหน",
+      "thaiPhonetic": "คูล โฟ-โต้ ยู แอนด์ แม็กซ์ อาร์ เพลย์-อิ้ง เร-ซิ่ง เกมส์ แวร์ เวอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My brother and I played racing games at the arcade.",
+      "thai": "ฉันกับพี่ชายเล่นเกมแข่งรถที่ร้านเกมตู้",
+      "thaiPhonetic": "มาย-บรา-เธ่อร์-แอนด์-ไอ-เพลย์ด์-เร-ซิ่ง-เกมส์-แอท-ดิ-อาร์-เคด",
+      "acceptedAnswers": [
+        "arcade",
+        "we were at the arcade",
+        "at the arcade",
+        "the arcade",
+        "we played at the arcade"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Here is your grandma with a baby. Where did she rock the baby?",
+      "thai": "นี่คุณยายของหนูกับเด็กทารก คุณยายกล่อมเด็กที่ไหนจ๊ะ",
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ แกรน-ม่า วิธ อะ เบ-บี้ แวร์ ดิด ชี ราค เดอะ เบ-บี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Grandma rocked the baby in her old rocking chair.",
+      "thai": "คุณยายไกวน้องบนเก้าอี้โยกตัวเก่า",
+      "thaiPhonetic": "แกรน-ม่า-ราคท์-เดอะ-เบ-บี้-อิน-เฮอร์-โอลด์-รา-คิ้ง-แชร์",
+      "acceptedAnswers": [
+        "in her rocking chair",
+        "the rocking chair",
+        "in the old rocking chair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Why do you look angry in the last photo? Did Max take something?",
+      "thai": "ทำไมรูปสุดท้ายเธอดูโกรธล่ะ แม็กซ์เอาอะไรไปหรือเปล่า",
+      "thaiPhonetic": "วาย ดู ยู ลุค แอง-กรี้ อิน เดอะ แลสท์ โฟ-โต้ ดิด แม็กซ์ เทค ซัม-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My brother borrowed my comic book and returned it late.",
+      "thai": "พี่ชายยืมหนังสือการ์ตูนของฉันแล้วคืนช้า",
+      "thaiPhonetic": "มาย-บรา-เธ่อร์-บา-โร่วด์-มาย-คา-มิค-บุค-แอนด์-รี-เทิร์นด์-อิท-เลท",
+      "acceptedAnswers": [
+        "my comic book",
+        "he borrowed my comic book",
+        "he took my comic book"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Oh no! Well, your scrapbook page looks great. Good job!",
+      "thai": "โธ่ แต่หน้าสมุดภาพของหนูดูดีมาก เก่งมากจ้ะ",
+      "thaiPhonetic": "โอ โน เวล ยัวร์ สแครพ-บุค เพจ ลุคส์ เกรท กู๊ด จาบ"
+    }
+  ]
+}

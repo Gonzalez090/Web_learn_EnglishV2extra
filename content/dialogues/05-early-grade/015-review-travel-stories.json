@@ -1,0 +1,102 @@
+{
+  "stage": 5,
+  "lesson": "015-review-travel-stories",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome back, class! Tell us about your school break. You took a train, right? Why did you run to it?",
+      "thai": "ยินดีต้อนรับกลับจ้ะนักเรียน เล่าเรื่องช่วงปิดเทอมให้ฟังหน่อย หนูนั่งรถไฟใช่ไหม ทำไมหนูต้องวิ่งไปขึ้นรถไฟ",
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค แคลส เทล อัส อะ-เบาท์ ยัวร์ สคูล เบรค ยู ทุค อะ เทรน ไรท์ วาย ดิด ยู รัน ทู อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We heard an announcement, so we ran to the train.",
+      "thai": "เราได้ยินประกาศ เลยวิ่งไปที่รถไฟ",
+      "thaiPhonetic": "วี-เฮิร์ด-แอน-อะ-นาวน์ซ-เมินท์-โซ-วี-แรน-ทู-เดอะ-เทรน",
+      "acceptedAnswers": [
+        "because we heard an announcement",
+        "announcement",
+        "we heard an announcement",
+        "an announcement",
+        "because of the announcement"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Did you eat on the train? Where did your mom buy snacks?",
+      "thai": "เธอกินอะไรบนรถไฟไหม แม่เธอซื้อขนมที่ไหน",
+      "thaiPhonetic": "ดิด ยู อีท อาน เดอะ เทรน แวร์ ดิด ยัวร์ มาม บาย สแน็คส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Mom bought peanuts and water from the snack cart.",
+      "thai": "แม่ซื้อถั่วกับน้ำจากรถเข็นขายขนม",
+      "thaiPhonetic": "มาม-บอท-พี-นัทส์-แอนด์-วอ-เด้อร์-ฟรัม-เดอะ-สแน็ค-คาร์ท",
+      "acceptedAnswers": [
+        "from the snack cart",
+        "the snack cart",
+        "at the snack cart"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "This is a nice photo of your whole family in the city. Who took it?",
+      "thai": "รูปครอบครัวของหนูในเมืองรูปนี้สวยจัง ใครถ่ายให้จ๊ะ",
+      "thaiPhonetic": "ดิส อิซ อะ ไนซ์ โฟ-โต้ อัฟ ยัวร์ โฮล แฟม-มะ-ลี่ อิน เดอะ ซิท-ตี้ ฮู ทุค อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A tourist took a photo of my family.",
+      "thai": "นักท่องเที่ยวคนหนึ่งถ่ายรูปครอบครัวฉัน",
+      "thaiPhonetic": "อะ-ทัว-ริสท์-ทุค-อะ-โฟ-โต้-อัฟ-มาย-แฟม-มะ-ลี่",
+      "acceptedAnswers": [
+        "tourist",
+        "a tourist",
+        "a tourist took it",
+        "a tourist took the photo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Ha ha, you all look so funny in this one by the lake! What is it?",
+      "thai": "ฮ่าๆ รูปริมทะเลสาบรูปนี้ทุกคนดูตลกมาก นี่รูปอะไร",
+      "thaiPhonetic": "ฮา ฮา ยู ออล ลุค โซ ฟัน-นี่ อิน ดิส วัน บาย เดอะ เลค วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We took a funny selfie in front of the big lake.",
+      "thai": "เราถ่ายเซลฟี่ตลกๆ หน้าทะเลสาบใหญ่",
+      "thaiPhonetic": "วี-ทุค-อะ-ฟัน-นี่-เซล-ฟี่-อิน-ฟรันท์-อัฟ-เดอะ-บิ๊ก-เลค",
+      "acceptedAnswers": [
+        "selfie",
+        "a funny selfie",
+        "it is a selfie",
+        "we took a selfie"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What wonderful trips! Now let's write about them in our diaries.",
+      "thai": "การเดินทางที่ยอดเยี่ยมจริงๆ ทีนี้มาเขียนเล่าลงในสมุดบันทึกกันจ้ะ",
+      "thaiPhonetic": "วัท วัน-เดอร์-ฟุล ทริปส์ นาว เล็ทส์ ไรท์ อะ-เบาท์ เด็ม อิน อาวร์ ได-อะ-รี่ส์"
+    }
+  ]
+}

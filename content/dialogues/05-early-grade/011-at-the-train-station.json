@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "011-at-the-train-station",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Welcome back from Chiang Mai! Tell me about the train. Where did Dad buy the tickets?",
+      "thai": "ยินดีต้อนรับกลับจากเชียงใหม่ เล่าเรื่องรถไฟให้แม่ฟังหน่อย พ่อซื้อตั๋วที่ไหนจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ฟรัม เชียง ใหม่ เทล มี อะ-เบาท์ เดอะ เทรน แวร์ ดิด แดด บาย เดอะ ทิค-เก็ทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Dad bought two tickets from the ticket machine.",
+      "thai": "พ่อซื้อตั๋วสองใบจากตู้ขายตั๋ว",
+      "thaiPhonetic": "แดด-บอท-ทู-ทิค-เก็ทส์-ฟรัม-เดอะ-ทิค-เก็ท-มะ-ชีน",
+      "acceptedAnswers": [
+        "from the ticket machine",
+        "the ticket machine",
+        "at the ticket machine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Were you hungry before the train came? Where did you sit and eat?",
+      "thai": "ก่อนรถไฟมาลูกหิวไหม ลูกนั่งกินที่ไหน",
+      "thaiPhonetic": "เวอร์ ยู ฮัง-กรี้ บิ-ฟอร์ เดอะ เทรน เคม แวร์ ดิด ยู ซิท แอนด์ อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We sat in the waiting room and ate some bread.",
+      "thai": "เรานั่งกินขนมปังในห้องพักผู้โดยสาร",
+      "thaiPhonetic": "วี-แซท-อิน-เดอะ-เว-ทิ่ง-รูม-แอนด์-เอท-ซัม-เบรด",
+      "acceptedAnswers": [
+        "in the waiting room",
+        "the waiting room",
+        "we ate bread in the waiting room"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "It was hot in the station, too. Where did you get your cold juice?",
+      "thai": "ในสถานีร้อนด้วยนะ ลูกได้น้ำผลไม้เย็นๆ มาจากไหน",
+      "thaiPhonetic": "อิท วัซ ฮาท อิน เดอะ สเต-ชั่น ทู แวร์ ดิด ยู เก็ท ยัวร์ โคลด์ จูส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I got a cold juice from the vending machine.",
+      "thai": "ฉันกดน้ำผลไม้เย็นๆ จากตู้กดน้ำ",
+      "thaiPhonetic": "ไอ-กาท-อะ-โคลด์-จูส-ฟรัม-เดอะ-เวน-ดิ้ง-มะ-ชีน",
+      "acceptedAnswers": [
+        "from the vending machine",
+        "the vending machine",
+        "a vending machine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "And on the train, a man in a hat came by. Who took your ticket?",
+      "thai": "แล้วบนรถไฟ มีผู้ชายใส่หมวกเดินมา ใครเก็บตั๋วของลูก",
+      "thaiPhonetic": "แอนด์ อาน เดอะ เทรน อะ แมน อิน อะ แฮท เคม บาย ฮู ทุค ยัวร์ ทิค-เก็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The conductor took my ticket and gave me a smile.",
+      "thai": "พนักงานรับตั๋วของฉันไปแล้วยิ้มให้",
+      "thaiPhonetic": "เดอะ-เคิน-ดัค-เท่อร์-ทุค-มาย-ทิค-เก็ท-แอนด์-เกฟ-มี-อะ-สไมล์",
+      "acceptedAnswers": [
+        "conductor",
+        "the conductor",
+        "a conductor",
+        "the conductor took it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "He was very kind. I think we all loved our train ride.",
+      "thai": "เขาใจดีมาก พ่อว่าเราทุกคนชอบนั่งรถไฟนะ",
+      "thaiPhonetic": "ฮี วัซ เว-รี่ ไคนด์ ไอ ธิงค์ วี ออล เลิฟด์ อาวร์ เทรน ไรด์"
+    }
+  ]
+}

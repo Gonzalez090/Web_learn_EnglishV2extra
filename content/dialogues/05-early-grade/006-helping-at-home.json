@@ -1,0 +1,104 @@
+{
+  "stage": 5,
+  "lesson": "006-helping-at-home",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "What a busy Saturday! Your white shirt looks so neat now. What did Dad do?",
+      "thai": "วันเสาร์ที่ยุ่งจริงๆ เสื้อเชิ้ตขาวของลูกดูเรียบร้อยมากเลย พ่อทำอะไรให้จ๊ะ",
+      "thaiPhonetic": "วัท อะ บิ-ซี่ แซท-เท่อร์-เดย์ ยัวร์ ไวท์ เชิ้ร์ท ลุคส์ โซ นีท นาว วัท ดิด แดด ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Dad ironed my white shirt for the school photo.",
+      "thai": "พ่อรีดเสื้อสีขาวให้ฉันสำหรับถ่ายรูปที่โรงเรียน",
+      "thaiPhonetic": "แดด-ไอ-เอิร์นด์-มาย-ไวท์-เชิ้ร์ท-ฟอร์-เดอะ-สคูล-โฟ-โต้",
+      "acceptedAnswers": [
+        "dad ironed it",
+        "he ironed it",
+        "he ironed my shirt",
+        "dad ironed my white shirt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Your chair was broken this morning. Look at it now! What did Dad do?",
+      "thai": "เก้าอี้ของลูกพังเมื่อเช้านี้ ดูตอนนี้สิ พ่อทำอะไรไปจ๊ะ",
+      "thaiPhonetic": "ยัวร์ แชร์ วัซ โบร-เคิ่น ดิส มอร์-นิ่ง ลุค แอท อิท นาว วัท ดิด แดด ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Dad repaired my broken chair with some glue.",
+      "thai": "พ่อซ่อมเก้าอี้ที่หักของฉันด้วยกาว",
+      "thaiPhonetic": "แดด-ริ-แพร์ด์-มาย-โบร-เคิ่น-แชร์-วิธ-ซัม-กลู",
+      "acceptedAnswers": [
+        "he repaired it",
+        "dad repaired it",
+        "he repaired my chair",
+        "dad repaired my chair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "You helped me too! What did you use to turn the little screw?",
+      "thai": "ลูกก็ช่วยพ่อด้วยนะ ลูกใช้อะไรหมุนสกรูตัวเล็กนั้น",
+      "thaiPhonetic": "ยู เฮลพ์ท์ มี ทู วัท ดิด ยู ยูส ทู เทิร์น เดอะ ลิ-เดิ้ล สครู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I turned the little screw with a screwdriver.",
+      "thai": "ฉันหมุนน็อตตัวเล็กด้วยไขควง",
+      "thaiPhonetic": "ไอ-เทิร์นด์-เดอะ-ลิ-เดิ้ล-สครู-วิธ-อะ-สครู-ไดร-เว่อร์",
+      "acceptedAnswers": [
+        "screwdriver",
+        "a screwdriver",
+        "with a screwdriver",
+        "i used a screwdriver"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Everything outside is green again. What did you water?",
+      "thai": "ข้างนอกกลับมาเขียวอีกแล้ว ลูกรดน้ำอะไรจ๊ะ",
+      "thaiPhonetic": "เอฟ-วรี-ธิง เอาท์-ไซด์ อิซ กรีน อะ-เกน วัท ดิด ยู วอ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We watered the lawn because it looked so dry.",
+      "thai": "เรารดน้ำสนามหญ้าเพราะมันดูแห้งมาก",
+      "thaiPhonetic": "วี-วอ-เด้อร์ด์-เดอะ-ลอน-บี-คอส-อิท-ลุคท์-โซ-ดราย",
+      "acceptedAnswers": [
+        "the lawn",
+        "lawn",
+        "i watered the lawn",
+        "the lawn looked dry",
+        "because the lawn was dry",
+        "we watered the lawn"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Thank you for your help. Let's have some cold juice together.",
+      "thai": "ขอบใจที่ช่วยนะลูก มาดื่มน้ำผลไม้เย็นๆ ด้วยกันเถอะ",
+      "thaiPhonetic": "แธงค์ ยู ฟอร์ ยัวร์ เฮลพ์ เล็ทส์ แฮฟ ซัม โคลด์ จูส ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

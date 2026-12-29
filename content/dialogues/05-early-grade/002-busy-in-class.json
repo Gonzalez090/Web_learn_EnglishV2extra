@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "002-busy-in-class",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "It's math time. Look, Ploy is at the board! What does she do?",
+      "thai": "ได้เวลาคณิตศาสตร์แล้ว ดูสิ พลอยอยู่ที่กระดาน เธอทำอะไรน่ะ",
+      "thaiPhonetic": "อิทส์ แมธ ไทม์ ลุค พลอย อิซ แอท เดอะ บอร์ด วัท ดัส ชี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She solves the math problem on the board.",
+      "thai": "เธอแก้โจทย์เลขบนกระดาน",
+      "thaiPhonetic": "ชี-ซาลฟ์ส-เดอะ-แมธ-พรา-เบลิ่ม-อาน-เดอะ-บอร์ด",
+      "acceptedAnswers": [
+        "she solves it",
+        "she solves the problem",
+        "she solves the math problem",
+        "solve the math problem"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Look at Ben. The math problem is very hard for him. What does he do?",
+      "thai": "ดูเบนสิ โจทย์คณิตศาสตร์ยากมากสำหรับเขา เขาทำหน้ายังไงจ๊ะ",
+      "thaiPhonetic": "ลุค แอท เบน เดอะ แมธ พรา-เบลิ่ม อิซ เว-รี่ ฮาร์ด ฟอร์ ฮิม วัท ดัส ฮี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He frowns because the math problem is very hard.",
+      "thai": "เขาขมวดคิ้วเพราะโจทย์เลขยากมาก",
+      "thaiPhonetic": "ฮี-ฟราวน์ส-บี-คอส-เดอะ-แมธ-พรา-เบลิ่ม-อิซ-เว-รี่-ฮาร์ด",
+      "acceptedAnswers": [
+        "he frowns",
+        "he frowns because it is hard",
+        "because the problem is hard he frowns"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Now Ploy is looking at her book. She covers her mouth. What does she do?",
+      "thai": "ตอนนี้พลอยดูหนังสืออยู่ เธอเอามือปิดปาก เธอทำอะไร",
+      "thaiPhonetic": "นาว พลอย อิซ ลุค-กิ้ง แอท เฮอร์ บุค ชี คัฟ-เว่อร์ส เฮอร์ เมาธ์ วัท ดัส ชี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "She giggles at the funny picture in her book.",
+      "thai": "เธอหัวเราะคิกคักกับรูปตลกในหนังสือ",
+      "thaiPhonetic": "ชี-กิก-เกิ้ลส์-แอท-เดอะ-ฟัน-นี่-พิค-เช่อร์-อิน-เฮอร์-บุค",
+      "acceptedAnswers": [
+        "she giggles",
+        "she giggles at the picture",
+        "giggle at the funny picture"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I love music class. What does Ms. Anna do every Friday?",
+      "thai": "ฉันชอบคาบดนตรีมาก ทุกวันศุกร์ครูแอนนาทำอะไร",
+      "thaiPhonetic": "ไอ เลิฟ มิว-สิค แคลส วัท ดัส มิซ แอน-นา ดู เอฟ-วรี ฟราย-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Ms. Anna teaches us a new song every Friday.",
+      "thai": "ครูแอนนาสอนเพลงใหม่ให้เราทุกวันศุกร์",
+      "thaiPhonetic": "มิซ-แอน-นา-ที-ชิซ-อัส-อะ-นู-ซอง-เอฟ-วรี-ฟราย-เดย์",
+      "acceptedAnswers": [
+        "she teaches us a song",
+        "she teaches us a new song",
+        "ms anna teaches us a song"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Yes! And this Friday we have a new song about numbers.",
+      "thai": "ใช่แล้ว และศุกร์นี้เรามีเพลงใหม่เกี่ยวกับตัวเลขด้วยจ้ะ",
+      "thaiPhonetic": "เยส แอนด์ ดิส ฟราย-เดย์ วี แฮฟ อะ นู ซอง อะ-เบาท์ นัม-เบ้อร์ส"
+    }
+  ]
+}

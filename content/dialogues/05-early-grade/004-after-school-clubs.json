@@ -1,0 +1,99 @@
+{
+  "stage": 5,
+  "lesson": "004-after-school-clubs",
+  "characters": [
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "School is over, but lots of kids stay for clubs. Listen! Lily is singing. What does she do on Thursdays?",
+      "thai": "เลิกเรียนแล้ว แต่เด็กหลายคนอยู่ทำชมรม ฟังสิ ลิลลี่ร้องเพลงอยู่ เธอทำอะไรทุกวันพฤหัส",
+      "thaiPhonetic": "สคูล อิซ โอ-เว่อร์ บัท ลาทส์ อัฟ คิดส์ สเตย์ ฟอร์ คลับส์ ลิ-เซิ่น ลิล-ลี่ อิซ ซิง-กิ้ง วัท ดัส ชี ดู อาน เธิร์ส-เดย์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She sings in the school choir on Thursdays.",
+      "thai": "เธอร้องเพลงในคณะประสานเสียงของโรงเรียนทุกวันพฤหัส",
+      "thaiPhonetic": "ชี-ซิงส์-อิน-เดอะ-สคูล-ไคว-เอ้อร์-อาน-เธิร์ส-เดย์ส",
+      "acceptedAnswers": [
+        "choir",
+        "she sings in the choir",
+        "the school choir",
+        "the choir"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Who is that boy in the white uniform? Oh, it's Ben! What does he practice?",
+      "thai": "เด็กผู้ชายในชุดขาวนั่นใคร อ้อ เบนนี่เอง เขาฝึกอะไร",
+      "thaiPhonetic": "ฮู อิซ แดท บอย อิน เดอะ ไวท์ ยู-นิ-ฟอร์ม โอ อิทส์ เบน วัท ดัส ฮี แพร็ค-ทิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He practices karate in a white uniform.",
+      "thai": "เขาฝึกคาราเต้ในชุดสีขาว",
+      "thaiPhonetic": "ฮี-แพร็ค-ทิ-ซิซ-เคอะ-รา-ที่-อิน-อะ-ไวท์-ยู-นิ-ฟอร์ม",
+      "acceptedAnswers": [
+        "karate",
+        "he practices karate",
+        "he does karate"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Look in the gym. A girl is upside down! What does she do?",
+      "thai": "ดูในโรงยิมสิ มีเด็กผู้หญิงกลับหัวอยู่ เธอทำอะไร",
+      "thaiPhonetic": "ลุค อิน เดอะ จิม อะ เกิร์ล อิซ อัพ-ไซด์ ดาวน์ วัท ดัส ชี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "She does a cartwheel in the gym after school.",
+      "thai": "เธอตีลังกาข้างในโรงยิมหลังเลิกเรียน",
+      "thaiPhonetic": "ชี-ดัส-อะ-คาร์ท-วีล-อิน-เดอะ-จิม-แอฟ-เท่อร์-สคูล",
+      "acceptedAnswers": [
+        "cartwheel",
+        "a cartwheel",
+        "she does a cartwheel",
+        "she does cartwheels"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "And there is my friend Sam with a red scarf. What does he show us?",
+      "thai": "แล้วนั่นแซมเพื่อนฉันถือผ้าพันคอสีแดง เขาโชว์อะไรให้เราดู",
+      "thaiPhonetic": "แอนด์ แดร์ อิซ มาย เฟรนด์ แซม วิธ อะ เร็ด สการ์ฟ วัท ดัส ฮี โชว์ อัส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "He shows us a magic trick with a red scarf.",
+      "thai": "เขาแสดงมายากลด้วยผ้าพันคอสีแดงให้เราดู",
+      "thaiPhonetic": "ฮี-โชว์ส-อัส-อะ-แมจ-จิค-ทริค-วิธ-อะ-เร็ด-สการ์ฟ",
+      "acceptedAnswers": [
+        "a magic trick",
+        "he shows us a magic trick",
+        "a magic trick with a scarf"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Wow, the scarf is gone! I want to join the magic club too.",
+      "thai": "ว้าว ผ้าพันคอหายไปแล้ว ฉันอยากเข้าชมรมมายากลด้วย",
+      "thaiPhonetic": "ว้าว เดอะ สการ์ฟ อิซ กอน ไอ วานท์ ทู จอยน์ เดอะ แมจ-จิค คลับ ทู"
+    }
+  ]
+}

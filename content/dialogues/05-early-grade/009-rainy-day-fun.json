@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "009-rainy-day-fun",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "I was at work all day on this rainy Sunday. What did you play with Max after lunch?",
+      "thai": "พ่อทำงานทั้งวันเลยในวันอาทิตย์ฝนตกนี้ หลังกินข้าวกลางวันลูกเล่นอะไรกับแม็กซ์",
+      "thaiPhonetic": "ไอ วัซ แอท เวิร์ค ออล เดย์ อาน ดิส เรน-นี่ ซัน-เดย์ วัท ดิด ยู เพลย์ วิธ แม็กซ์ แอฟ-เท่อร์ ลันช์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I played a video game with my brother after lunch.",
+      "thai": "ฉันเล่นวิดีโอเกมกับพี่ชายหลังมื้อกลางวัน",
+      "thaiPhonetic": "ไอ-เพลย์ด์-อะ-วิ-ดี-โอ-เกม-วิธ-มาย-บรา-เธ่อร์-แอฟ-เท่อร์-ลันช์",
+      "acceptedAnswers": [
+        "a video game",
+        "we played a video game",
+        "i played a video game"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Wow, there are little blocks in a long line on the floor. What did you line up?",
+      "thai": "ว้าว มีชิ้นเล็กๆ เรียงยาวบนพื้นเลย ลูกเรียงอะไร",
+      "thaiPhonetic": "ว้าว แดร์ อาร์ ลิ-เดิ้ล บลากส์ อิน อะ ลอง ไลน์ อาน เดอะ ฟลอร์ วัท ดิด ยู ไลน์ อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We lined up the dominoes and pushed the first one.",
+      "thai": "เราเรียงโดมิโนแล้วผลักตัวแรก",
+      "thaiPhonetic": "วี-ไลน์ด์-อัพ-เดอะ-ดา-เมอะ-โนซ-แอนด์-พุชท์-เดอะ-เฟิร์สท์-วัน",
+      "acceptedAnswers": [
+        "the dominoes",
+        "dominoes",
+        "we lined up the dominoes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The cookies are shaped like hearts! What did you press into the dough?",
+      "thai": "คุกกี้เป็นรูปหัวใจด้วย ลูกกดอะไรลงในแป้ง",
+      "thaiPhonetic": "เดอะ คุก-กี้ส์ อาร์ เชพท์ ไลค์ ฮาร์ทส์ วัท ดิด ยู เพรส อิน-ทู เดอะ โด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I pressed a heart cookie cutter into the soft dough.",
+      "thai": "ฉันกดแม่พิมพ์รูปหัวใจลงบนแป้งนุ่ม",
+      "thaiPhonetic": "ไอ-เพรสท์-อะ-ฮาร์ท-คุก-กี้-คัท-เท่อร์-อิน-ทู-เดอะ-ซอฟท์-โด",
+      "acceptedAnswers": [
+        "a cookie cutter",
+        "a heart cookie cutter",
+        "i used a cookie cutter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "The neighbors said our house was very loud. What did you all sing?",
+      "thai": "เพื่อนบ้านบอกว่าบ้านเราเสียงดังมาก ทุกคนร้องอะไรกัน",
+      "thaiPhonetic": "เดอะ เน-เบ้อร์ส เซด อาวร์ เฮาส์ วัซ เว-รี่ เลาด์ วัท ดิด ยู ออล ซิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We sang karaoke, and Mom danced in the living room.",
+      "thai": "เราร้องคาราโอเกะ และแม่เต้นในห้องนั่งเล่น",
+      "thaiPhonetic": "วี-แซง-แค-รี-โอ-กี้-แอนด์-มาม-แดนซ์ท์-อิน-เดอะ-ลิฟ-วิ่ง-รูม",
+      "acceptedAnswers": [
+        "karaoke",
+        "we sang karaoke",
+        "mom danced to karaoke"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Yes, and I danced too! Rainy days can be really fun.",
+      "thai": "ใช่ แล้วแม่ก็เต้นด้วย วันฝนตกก็สนุกได้จริงๆ นะ",
+      "thaiPhonetic": "เยส แอนด์ ไอ แดนซ์ท์ ทู เรน-นี่ เดย์ส แคน บี เรีย-ลี่ ฟัน"
+    }
+  ]
+}

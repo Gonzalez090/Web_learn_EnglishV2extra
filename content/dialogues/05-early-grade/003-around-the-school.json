@@ -1,0 +1,98 @@
+{
+  "stage": 5,
+  "lesson": "003-around-the-school",
+  "characters": [
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "How was school? Tell me about it. Where does the principal talk to everyone on Monday?",
+      "thai": "ที่โรงเรียนเป็นยังไงบ้าง เล่าให้แม่ฟังหน่อย วันจันทร์ครูใหญ่พูดกับทุกคนที่ไหนจ๊ะ",
+      "thaiPhonetic": "ฮาว วัซ สคูล เทล มี อะ-เบาท์ อิท แวร์ ดัส เดอะ พริน-ซิ-เพิ่ล ทอล์ค ทู เอฟ-วรี-วัน อาน มัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The principal gives a speech in the auditorium every Monday.",
+      "thai": "ครูใหญ่กล่าวสุนทรพจน์ในหอประชุมทุกวันจันทร์",
+      "thaiPhonetic": "เดอะ-พริน-ซิ-เพิ่ล-กิฟส์-อะ-สปีช-อิน-ดิ-ออ-ดิ-ทอ-รี่-เอิ่ม-เอฟ-วรี-มัน-เดย์",
+      "acceptedAnswers": [
+        "auditorium",
+        "in the auditorium",
+        "the auditorium",
+        "in the big auditorium"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "And Lily loves science class. Where does she do her experiments?",
+      "thai": "แล้วลิลลี่ชอบวิชาวิทยาศาสตร์มาก เธอทำการทดลองที่ไหนจ๊ะ",
+      "thaiPhonetic": "แอนด์ ลิล-ลี่ เลิฟส์ ไซ-เอินส์ แคลส แวร์ ดัส ชี ดู เฮอร์ เอ็กซ์-เพ-ริ-เมินทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She mixes colorful water in the science lab.",
+      "thai": "เธอผสมน้ำสีต่างๆ ในห้องวิทยาศาสตร์",
+      "thaiPhonetic": "ชี-มิก-ซิซ-คัล-เลอร์-ฟูล-วอ-เด้อร์-อิน-เดอะ-ไซ-เอินส์-แล็บ",
+      "acceptedAnswers": [
+        "in the science lab",
+        "the science lab",
+        "she mixes water in the science lab"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Poor Noah often gets a tummy ache. Where does he rest when he feels sick?",
+      "thai": "น่าสงสารโนอาห์ ปวดท้องบ่อยๆ เวลาไม่สบายเขาไปพักที่ไหนจ๊ะ",
+      "thaiPhonetic": "พัวร์ โน-อาห์ ออฟ-เฟิ่น เก็ทส์ อะ ทัม-มี่ เอค แวร์ ดัส ฮี เรสท์ เว็น ฮี ฟีลส์ ซิค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "He rests in the nurse's office when he feels sick.",
+      "thai": "เขานอนพักในห้องพยาบาลเวลารู้สึกไม่สบาย",
+      "thaiPhonetic": "ฮี-เรสท์ส-อิน-เดอะ-เนิร์ส-ซิซ-ออฟ-ฟิส-เว็น-ฮี-ฟีลส์-ซิค",
+      "acceptedAnswers": [
+        "in the nurse's office",
+        "the nurse's office",
+        "he rests in the nurse's office"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Noah rides his bike to school, right? Where does he lock it?",
+      "thai": "โนอาห์ปั่นจักรยานไปโรงเรียนใช่ไหม เขาล็อกจักรยานไว้ที่ไหน",
+      "thaiPhonetic": "โน-อาห์ ไรด์ส ฮิส ไบค์ ทู สคูล ไรท์ แวร์ ดัส ฮี ลาค อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "He locks his bike at the bike rack every morning.",
+      "thai": "เขาล็อกจักรยานไว้ที่ที่จอดจักรยานทุกเช้า",
+      "thaiPhonetic": "ฮี-ลาคส์-ฮิส-ไบค์-แอท-เดอะ-ไบค์-แร็ค-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "at the bike rack",
+        "the bike rack",
+        "he locks it at the bike rack"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Your school sounds great! Now wash your hands for dinner.",
+      "thai": "โรงเรียนของลูกฟังดูดีมากเลย ทีนี้ไปล้างมือกินข้าวเย็นนะจ๊ะ",
+      "thaiPhonetic": "ยัวร์ สคูล ซาวนด์ส เกรท นาว วาช ยัวร์ แฮนด์ส ฟอร์ ดิน-เน่อร์"
+    }
+  ]
+}

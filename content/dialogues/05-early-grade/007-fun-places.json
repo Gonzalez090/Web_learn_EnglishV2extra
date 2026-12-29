@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "007-fun-places",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Hi, it's Leo! I saw your photos. There is a big water slide in the first one. Where was it?",
+      "thai": "หวัดดี ลีโอเองนะ ฉันเห็นรูปของเธอแล้ว รูปแรกมีสไลเดอร์น้ำใหญ่ ที่นั่นที่ไหน",
+      "thaiPhonetic": "ไฮ อิทส์ ลี-โอ ไอ ซอ ยัวร์ โฟ-โต้ส์ แดร์ อิซ อะ บิ๊ก วอ-เด้อร์ สไลด์ อิน เดอะ เฟิร์สท์ วัน แวร์ วัซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We splashed and screamed on the slides at the water park.",
+      "thai": "เราสาดน้ำและกรี๊ดบนสไลเดอร์ที่สวนน้ำ",
+      "thaiPhonetic": "วี-สแปลชท์-แอนด์-สกรีมด์-อาน-เดอะ-สไลด์ส-แอท-เดอะ-วอ-เด้อร์-พาร์ค",
+      "acceptedAnswers": [
+        "the water park",
+        "at the water park",
+        "we went to the water park"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "In the next photo, you and Lily are in little cars. Where were you?",
+      "thai": "รูปต่อมา เธอกับลิลลี่อยู่ในรถคันเล็กๆ เธออยู่ที่ไหน",
+      "thaiPhonetic": "อิน เดอะ เน็กซ์ โฟ-โต้ ยู แอนด์ ลิล-ลี่ อาร์ อิน ลิ-เดิ้ล คาร์ส แวร์ เวอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I crashed into my sister on the bumper cars.",
+      "thai": "ฉันขับชนพี่สาวตอนเล่นรถบั๊มพ์",
+      "thaiPhonetic": "ไอ-แครชท์-อิน-ทู-มาย-ซิส-เติ่ร์-อาน-เดอะ-บัม-เพ่อร์-คาร์ส",
+      "acceptedAnswers": [
+        "we were on the bumper cars",
+        "on the bumper cars",
+        "the bumper cars",
+        "we played bumper cars"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Brrr, this photo looks cold! You are holding your mom's hand. Where were you?",
+      "thai": "บรื๋อ รูปนี้ดูหนาวจัง เธอจับมือแม่อยู่ เธออยู่ที่ไหน",
+      "thaiPhonetic": "บรื๋อ ดิส โฟ-โต้ ลุคส์ โคลด์ ยู อาร์ โฮล-ดิ้ง ยัวร์ มามส์ แฮนด์ แวร์ เวอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I skated slowly and held Mom's hand at the ice rink.",
+      "thai": "ฉันสเก็ตช้าๆ และจับมือแม่ที่ลานสเก็ตน้ำแข็ง",
+      "thaiPhonetic": "ไอ-สเก-ทิด-สโลว์-ลี่-แอนด์-เฮลด์-มามส์-แฮนด์-แอท-ดิ-ไอซ์-ริงค์",
+      "acceptedAnswers": [
+        "i was at the ice rink",
+        "at the ice rink",
+        "the ice rink",
+        "i skated at the ice rink"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "And the last photo is dark, with lots of stars. Where did you see them?",
+      "thai": "แล้วรูปสุดท้ายมืดๆ มีดาวเต็มไปหมด เธอเห็นดาวที่ไหน",
+      "thaiPhonetic": "แอนด์ เดอะ แลสท์ โฟ-โต้ อิซ ดาร์ค วิธ ลาทส์ อัฟ สตาร์ส แวร์ ดิด ยู ซี เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We looked at the stars and planets at the planetarium.",
+      "thai": "เราดูดาวและดาวเคราะห์ที่ท้องฟ้าจำลอง",
+      "thaiPhonetic": "วี-ลุคท์-แอท-เดอะ-สตาร์ส-แอนด์-แพลน-เน็ทส์-แอท-เดอะ-แพล-นิ-แท-รี่-เอิ่ม",
+      "acceptedAnswers": [
+        "planetarium",
+        "at the planetarium",
+        "the planetarium",
+        "we went to the planetarium"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "What a fun week! Next time, please visit me in Chiang Mai.",
+      "thai": "สัปดาห์ที่สนุกจริงๆ คราวหน้ามาเที่ยวหาฉันที่เชียงใหม่นะ",
+      "thaiPhonetic": "วัท อะ ฟัน วีค เน็กซ์ ไทม์ พลีส วิซ-ซิท มี อิน เชียง ใหม่"
+    }
+  ]
+}

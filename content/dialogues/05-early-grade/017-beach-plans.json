@@ -1,0 +1,100 @@
+{
+  "stage": 5,
+  "lesson": "017-beach-plans",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We are going to the beach next Saturday! Let's pack. What are you going to wear in the sea?",
+      "thai": "เสาร์หน้าเราจะไปทะเลกัน มาจัดกระเป๋ากัน ลูกจะใส่อะไรลงทะเล",
+      "thaiPhonetic": "วี อาร์ โก-อิ้ง ทู เดอะ บีช เน็กซ์ แซท-เท่อร์-เดย์ เล็ทส์ แพ็ค วัท อาร์ ยู โก-อิ้ง ทู แวร์ อิน เดอะ ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going to wear my blue flippers in the sea.",
+      "thai": "ฉันจะใส่ตีนกบสีฟ้าลงทะเล",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-แวร์-มาย-บลู-ฟลิพ-เพอร์ส-อิน-เดอะ-ซี",
+      "acceptedAnswers": [
+        "flippers",
+        "my blue flippers",
+        "my flippers",
+        "i'm going to wear flippers"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "I'm going to take a snorkel for you. What are we going to see under the water?",
+      "thai": "พ่อจะเอาท่อหายใจไปให้ลูก เราจะได้เห็นอะไรใต้น้ำ",
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู เทค อะ สนอร์-เคิ่ล ฟอร์ ยู วัท อาร์ วี โก-อิ้ง ทู ซี อัน-เด้อร์ เดอะ วอ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We are going to see colorful coral with a snorkel.",
+      "thai": "เราจะไปดูปะการังหลากสีด้วยท่อหายใจ",
+      "thaiPhonetic": "วี-อาร์-โก-อิ้ง-ทู-ซี-คัล-เลอร์-ฟูล-คอ-เริ่ล-วิธ-อะ-สนอร์-เคิ่ล",
+      "acceptedAnswers": [
+        "coral",
+        "colorful coral",
+        "we will see coral",
+        "we are going to see coral"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Be careful on the rocks. What won't you step on?",
+      "thai": "ระวังบนโขดหินด้วยนะ ลูกจะไม่เหยียบอะไร",
+      "thaiPhonetic": "บี แคร์-ฟุล อาน เดอะ ราคส์ วัท โวนท์ ยู สเต็พ อาน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I won't step on the spiky sea urchin.",
+      "thai": "ฉันจะไม่เหยียบเม่นทะเลหนามแหลม",
+      "thaiPhonetic": "ไอ-โวนท์-สเต็พ-อาน-เดอะ-สไป-กี้-ซี-เออร์-ชิน",
+      "acceptedAnswers": [
+        "a sea urchin",
+        "the spiky sea urchin",
+        "i won't step on a sea urchin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Your sister wants a fast and fun ride. Where will we hold on tight?",
+      "thai": "พี่สาวของลูกอยากนั่งอะไรเร็วๆ สนุกๆ เราจะต้องจับแน่นๆ บนอะไร",
+      "thaiPhonetic": "ยัวร์ ซิส-เติ่ร์ วานท์ส อะ แฟสท์ แอนด์ ฟัน ไรด์ แวร์ วิล วี โฮลด์ อาน ไทท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We will hold on tight on the banana boat.",
+      "thai": "เราจะจับแน่นๆ บนบานาน่าโบ๊ท",
+      "thaiPhonetic": "วี-วิล-โฮลด์-อาน-ไทท์-อาน-เดอะ-บะ-แนน-น่า-โบท",
+      "acceptedAnswers": [
+        "on the banana boat",
+        "the banana boat",
+        "we will ride the banana boat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That sounds exciting! I'm going to take lots of photos.",
+      "thai": "ฟังดูน่าตื่นเต้นจัง แม่จะถ่ายรูปเยอะๆ เลย",
+      "thaiPhonetic": "แดท ซาวนด์ส เอ็ก-ไซ-ทิ่ง ไอม์ โก-อิ้ง ทู เทค ลาทส์ อัฟ โฟ-โต้ส์"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "stage": 5,
+  "lesson": "001-my-school-things",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning, class! Look at Ploy. What does she write her name with?",
+      "thai": "อรุณสวัสดิ์จ้ะนักเรียน ดูพลอยสิ เธอเขียนชื่อด้วยอะไรจ๊ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส ลุค แอท พลอย วัท ดัส ชี ไรท์ เฮอร์ เนม วิธ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She writes her name with a blue pen.",
+      "thai": "เธอเขียนชื่อตัวเองด้วยปากกาสีน้ำเงิน",
+      "thaiPhonetic": "ชี-ไรท์ส-เฮอร์-เนม-วิธ-อะ-บลู-เพ็น",
+      "acceptedAnswers": [
+        "pen",
+        "a blue pen",
+        "with a blue pen",
+        "she uses a pen",
+        "a pen"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Ms. Anna has a new word for us. Where does she find it?",
+      "thai": "ครูแอนนามีคำใหม่มาสอนเรา ครูหาคำนั้นเจอที่ไหน",
+      "thaiPhonetic": "มิซ แอน-นา แฮส อะ นู เวิร์ด ฟอร์ อัส แวร์ ดัส ชี ไฟนด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She looks up a new word in the dictionary.",
+      "thai": "เธอเปิดหาคำใหม่ในพจนานุกรม",
+      "thaiPhonetic": "ชี-ลุคส์-อัพ-อะ-นู-เวิร์ด-อิน-เดอะ-ดิค-ชั่น-แน-รี่",
+      "acceptedAnswers": [
+        "dictionary",
+        "in the dictionary",
+        "the dictionary",
+        "a dictionary"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Ben is our helper today. What does he do before the lesson starts?",
+      "thai": "วันนี้เบนเป็นผู้ช่วยของเรา เขาทำอะไรก่อนเริ่มเรียนจ๊ะ",
+      "thaiPhonetic": "เบน อิซ อาวร์ เฮล-เพ่อร์ ทู-เดย์ วัท ดัส ฮี ดู บิ-ฟอร์ เดอะ เล็ส-เซิ่น สตาร์ทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "He turns on the projector before the lesson starts.",
+      "thai": "เขาเปิดเครื่องฉายภาพก่อนเริ่มบทเรียน",
+      "thaiPhonetic": "ฮี-เทิร์นส์-อาน-เดอะ-เพรอะ-เจ็ค-เท่อร์-บิ-ฟอร์-เดอะ-เล็ส-เซิ่น-สตาร์ทส์",
+      "acceptedAnswers": [
+        "projector",
+        "he turns on the projector",
+        "the projector",
+        "turn on the projector"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Look! Ploy is at the front with a big smile. Where does she draw?",
+      "thai": "ดูสิ พลอยยิ้มกว้างอยู่ที่หน้าห้อง เธอวาดที่ไหน",
+      "thaiPhonetic": "ลุค พลอย อิซ แอท เดอะ ฟรันท์ วิธ อะ บิ๊ก สไมล์ แวร์ ดัส ชี ดรอ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "She draws a big circle on the chalkboard.",
+      "thai": "เธอวาดวงกลมใหญ่บนกระดานดำ",
+      "thaiPhonetic": "ชี-ดรอซ-อะ-บิ๊ก-เซอร์-เคิ่ล-อาน-เดอะ-ชอล์ค-บอร์ด",
+      "acceptedAnswers": [
+        "chalkboard",
+        "on the chalkboard",
+        "the chalkboard",
+        "a big circle on the chalkboard"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Great job, everyone. Now open your textbooks to page ten.",
+      "thai": "เก่งมากทุกคน ทีนี้เปิดหนังสือเรียนหน้าสิบจ้ะ",
+      "thaiPhonetic": "เกรท จาบ เอฟ-วรี-วัน นาว โอ-เพิ่น ยัวร์ เท็กซ์-บุคส์ ทู เพจ เท็น"
+    }
+  ]
+}
