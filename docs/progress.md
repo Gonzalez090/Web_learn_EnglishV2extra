@@ -3384,6 +3384,27 @@
         · ข้อเสนอ → ทำใน 13.5.0b: (1) จอมือถือ ประโยคที่ไฮไลต์อาจอยู่เหนือจอ → แสดงประโยคนั้นซ้ำในกล่องตัวช่วย ·
           (2) ปุ่มดูคำแปลเปลี่ยนทั้งข้อความและ aria-pressed (อ่านว่า "ซ่อนคำแปล กดอยู่") → ใช้อย่างเดียว
     - [ ] 13.5.0b ต่อ Story Quiz เข้าหน้าบท (เล่นต่อจากเกมของบทเมื่อบทมี story) + server ตรวจคำตอบ = คำของคำถาม — ทำก่อน 13.5.2 (ทดสอบกับบท S5 จริง)
+  - [x] 13.5.1a คำศัพท์บท 001–020 (content/vocab/05-early-grade.json ใหม่ 160 คำ = บทสอน 16 × 10) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ข้อความ ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · บท: 001-my-school-things · 002-busy-in-class · 003-around-the-school · 004-after-school-clubs (ปัจจุบันกาล He/She ___s) ·
+          006-helping-at-home · 007-fun-places · 008-at-grandmas-house · 009-rainy-day-fun (อดีต -ed) ·
+          011-at-the-train-station · 012-on-the-train · 013-a-day-in-the-city · 014-road-trip-home (อดีตรูปพิเศษ went/saw/took …) ·
+          016-weather-report · 017-beach-plans · 018-planning-a-party · 019-next-week-plans (will / going to) · 005/010/015/020 บททบทวน
+        · การ์ด: phrase = ประโยค 6–12 คำ (≤ 60 ตัวอักษรตาม schema) ตามรูปไวยากรณ์ของหน่วย · rolePlay ทุกคำ (ตัวละครเดิม 9 ตัว: Emma 36 · Tom 22 · Anna 21 · Leo 21 · Noah 20 ·
+          Joe 16 · Rose 12 · Lily 10 · Max 2) · ไม่มี phonicsFocus · usage active · voice หญิง 81 ชาย 79
+        · หน่วย 3 การ์ดเป็นคำนาม (สถานี รถไฟ เมือง) — รูปอดีตพิเศษอยู่ในประโยค (ระบบตรวจการพูดยอมรูป s/ed/ing ของคำการ์ด ไม่ยอม leave → left)
+        · เลี่ยงคำพ้องเสียง/ฟังผิดง่าย: sew (so) · aisle (I'll) · pier (peer) · tide (tied) · vane (vain) · tuk-tuk (took) · ตัวเลข (degree) · cooler (เปรียบเทียบ หน่วย 021–025)
+        · เครื่องมือ (scratchpad 744408066097/s5): gen-vocab-05.cjs + gen-vocab-05a-data.cjs — คำอ่านไทยสร้างจากพจนานุกรมคำอ่านของเว็บ (phon/occ-all.json แบบที่ใช้มากที่สุด ·
+          ตาราง 13.4.3p) + คำใหม่ 239 คำ (PH) · the → ดิ ก่อนเสียงสระ · คำที่ไม่มีคำอ่าน = หยุด ไม่เดา
+        · check-vocab-05.ts: schema · ไม่ซ้ำ S1–4/ใน S5 (id + รูปคำ) · คำแทนมี look-alike ร่วม · คำพ้องเสียง · บทละ 10 ไม่ลงบททบทวน · รูปไวยากรณ์ 4 หน่วย ·
+          phrase มีคำการ์ด 6–12 คำ · พูดตรง = 100 / ขีดเป็นเว้นวรรคผ่าน / ขาดคำการ์ดไม่ผ่าน · exampleSentence หาคำการ์ดเจอ (เติมคำในช่องว่าง) ·
+          rolePlay: ตัวละครมีจริง · เป็นคำถาม · accepted มีคำการ์ด · พูดคำตอบเองผ่าน · คำตอบการ์ดอื่นในช่วงทบทวนเดียวกันไม่ผ่าน (24,960 คู่) · look-alike มีคำอื่นร่วม → ALL PASS 28,492
+          (รอบแรกเจอ 7: bowling ชน bowl → bowling alley · giggle/repair เป็นคำแทนของ laugh/fix → +look-alike-smiling/robot · hand out ผันแล้วหาไม่เจอ → multiply)
+        · check-phonetics (13.4.3p) ทั้งเว็บ: เขียนหลายแบบ 0 · æ/ɑ ไม่ตรง IPA 0 · media:check ผิดพลาด 0 (เตือนเพิ่ม: ภาพ 160 · เสียง 1,120) · /th, /games, image-picker → 200
+        · แชททดสอบรอบ 1: ตัวตรวจผ่าน (อ่านการ์ดเต็ม 64 ใบ + คำแปล/คำอ่าน/phrase ครบ 160) · แก้ 4 จุด: heatwave "There will be a heatwave, so …" ·
+          porch "We waited on the porch for the rain to stop." · face paint ประโยค/rolePlay ใหม่ (tiger face paint at the party · butterfly face paint) ·
+          bounce คำอ่าน เบาซ์ → บาวน์ซ์ (การ์ด S4 + bounce house) · ข้อเสนอที่ทำ: choir ไคว-เอ้อร์ · carriage → train car · staff room → teachers' lounge (grades) ·
+          deck chair → beach chair · barbecue "on the barbecue" · lawn ตัดคำตอบที่ไม่ตอบคำถาม · ice rink ถามโดย Tom · bumper cars ถามโดย Emma
+          → check-vocab-05 ALL PASS 28,492 · check-phonetics 0 · media:check ผิดพลาด 0
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
