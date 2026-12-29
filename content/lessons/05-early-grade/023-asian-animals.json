@@ -1,0 +1,28 @@
+{
+  "slug": "023-asian-animals",
+  "stage": 5,
+  "number": 23,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ป่าเอเชีย", "en": "Asian animals"},
+  "situation": {"th": "ห้องของลิลลี่ไปสวนสัตว์ อุรังอุตังแขนยาวกว่าครู ชะนีร้องเสียงดังกว่านก หมีหมาตัวเล็กที่สุด และนกเงือกมีปากใหญ่ที่สุดในป่า", "en": "Lily's class visits the zoo: an orangutan has longer arms than the teacher, a gibbon sings louder than the birds, the sun bear is the smallest bear, and a hornbill has the biggest beak."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["orangutan", "tapir", "gibbon", "sun-bear", "mongoose", "pangolin", "hornbill", "cobra", "gecko", "monitor-lizard"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "mini-role-play", "say-it"],
+  "story": {
+    "title": {"th": "ไปเที่ยวสวนสัตว์", "en": "A Trip to the Zoo"},
+    "sentences": [
+      {"en": "Lily's class visits a big zoo in Thailand.", "th": "ห้องของลิลลี่ไปเที่ยวสวนสัตว์ใหญ่ในประเทศไทย", "thaiPhonetic": "ลิล-ลี่ส์ แคลส วิซ-ซิทส์ อะ บิ๊ก ซู อิน ไท-แลนด์"},
+      {"en": "An orangutan has longer arms than Ms. Anna.", "th": "อุรังอุตังมีแขนยาวกว่าครูแอนนา", "thaiPhonetic": "แอน อะ-แรง-เงอะ-แทน แฮส ลอง-เก้อร์ อาร์มส์ แดน มิซ แอน-นา"},
+      {"en": "A gibbon sings louder than all the birds.", "th": "ชะนีร้องเสียงดังกว่านกทุกตัว", "thaiPhonetic": "อะ กิบ-เบิ่น ซิงส์ เลาด์-เด้อร์ แดน ออล เดอะ เบิร์ดส์"},
+      {"en": "The sun bear is the smallest bear in the world.", "th": "หมีหมาเป็นหมีที่ตัวเล็กที่สุดในโลก", "thaiPhonetic": "เดอะ ซัน แบร์ อิซ เดอะ สมอล-เลสท์ แบร์ อิน เดอะ เวิร์ลด์"},
+      {"en": "A hornbill has the biggest beak in the forest.", "th": "นกเงือกมีจะงอยปากใหญ่ที่สุดในป่า", "thaiPhonetic": "อะ ฮอร์น-บิล แฮส เดอะ บิ๊ก-เกสท์ บีค อิน เดอะ ฟอ-เร็สท์"},
+      {"en": "A cobra is more dangerous than a garden snake.", "th": "งูเห่าอันตรายกว่างูในสวน", "thaiPhonetic": "อะ โค-บร้า อิซ มอร์ เดน-เจอ-เริส แดน อะ การ์-เดิ่น สเนค"}
+    ],
+    "questions": [
+      {"word": "orangutan", "question": {"th": "ใครมีแขนยาวกว่าครูแอนนา", "en": "Who has longer arms than Ms. Anna?"}, "options": ["A gibbon", "An orangutan", "A sun bear"], "answer": 1, "evidence": 1},
+      {"word": "sun-bear", "question": {"th": "หมีชนิดไหนตัวเล็กที่สุดในโลก", "en": "Which bear is the smallest in the world?"}, "options": ["The sun bear", "The polar bear", "The brown bear"], "answer": 0, "evidence": 3},
+      {"word": "cobra", "question": {"th": "อะไรอันตรายกว่างูในสวน", "en": "What is more dangerous than a garden snake?"}, "options": ["A gecko", "A tapir", "A cobra"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

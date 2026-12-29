@@ -1,0 +1,13 @@
+{
+  "slug": "040-review-town-and-directions",
+  "stage": 5,
+  "number": 40,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ชุมชนและการบอกทาง", "en": "Review: town and directions"},
+  "situation": {"th": "ทบทวนคำจากบท 36–39 ตอนพาเพื่อนใหม่ในห้องเดินชมละแวกโรงเรียน", "en": "Review words from lessons 36–39 while showing a new classmate around the neighborhood."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["police-station", "laundromat", "hardware-store", "flower-shop", "bookstore", "pet-shop", "toy-store", "supermarket", "shopping-mall", "community-center", "streetlight", "fire-hydrant", "manhole", "curb", "bike-lane", "overpass", "parking-meter", "billboard", "roundabout", "intersection", "in-front-of", "opposite", "around", "across", "along", "compass", "landmark", "north", "south", "west", "town-hall", "stadium", "harbor", "factory", "lake", "train-station", "university", "water-tower", "riverbank", "orchard"],
+  "reviewOf": ["036-in-my-neighborhood", "037-on-the-street", "038-giving-directions", "039-a-map-of-my-town"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "fill-in-the-blank", "sentence-order", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

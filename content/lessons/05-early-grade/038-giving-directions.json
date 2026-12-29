@@ -1,0 +1,28 @@
+{
+  "slug": "038-giving-directions",
+  "stage": 5,
+  "number": 38,
+  "kind": "lesson",
+  "title": {"th": "บอกทางนักท่องเที่ยว", "en": "Giving directions"},
+  "situation": {"th": "นักท่องเที่ยวถามทางไปพิพิธภัณฑ์ โนอาห์บอกให้เดินเลียบแม่น้ำแล้วข้ามสะพาน มีน้ำพุอยู่หน้าพิพิธภัณฑ์ และป้ายรถเมล์อยู่ตรงข้าม", "en": "A tourist asks Noah the way to the museum: walk along the river, go across the bridge, and look for the fountain in front of it and the bus stop opposite."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["in-front-of", "opposite", "around", "across", "along", "compass", "landmark", "north", "south", "west"],
+  "games": ["fill-in-the-blank", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ทางไปพิพิธภัณฑ์", "en": "The Way to the Museum"},
+    "sentences": [
+      {"en": "There is a tourist with a big map near Noah's house.", "th": "มีนักท่องเที่ยวถือแผนที่ใหญ่อยู่ใกล้บ้านของโนอาห์", "thaiPhonetic": "แดร์ อิซ อะ ทัว-ริสท์ วิธ อะ บิ๊ก แม็พ เนียร์ โน-อาห์ส เฮาส์"},
+      {"en": "She asks Noah, \"Where is the city museum?\"", "th": "เธอถามโนอาห์ว่า \"พิพิธภัณฑ์ของเมืองอยู่ที่ไหนจ๊ะ\"", "thaiPhonetic": "ชี แอสก์ส โน-อาห์ แวร์ อิซ เดอะ ซิท-ตี้ มิว-เซียม"},
+      {"en": "\"Walk along the river and go across the bridge,\" says Noah.", "th": "โนอาห์บอกว่า \"เดินเลียบแม่น้ำไปแล้วข้ามสะพานครับ\"", "thaiPhonetic": "วอล์ค อะ-ลอง เดอะ ริฟ-เว่อร์ แอนด์ โก อะ-ครอส เดอะ บริดจ์ เซส โน-อาห์"},
+      {"en": "\"There is a big fountain in front of the museum.\"", "th": "\"มีน้ำพุใหญ่อยู่หน้าพิพิธภัณฑ์\"", "thaiPhonetic": "แดร์ อิซ อะ บิ๊ก ฟาวน์-เทิ่น อิน ฟรันท์ อัฟ เดอะ มิว-เซียม"},
+      {"en": "\"There is a bus stop opposite it, too.\"", "th": "\"แล้วก็มีป้ายรถเมล์อยู่ตรงข้ามด้วยครับ\"", "thaiPhonetic": "แดร์ อิซ อะ บัส สตาพ อา-เพอะ-ซิท อิท ทู"},
+      {"en": "There is a compass on her map, so she finds north.", "th": "แผนที่ของเธอมีเข็มทิศ เธอจึงหาทิศเหนือเจอ", "thaiPhonetic": "แดร์ อิซ อะ คัม-เพิส อาน เฮอร์ แม็พ โซ ชี ไฟนด์ส นอร์ธ"}
+    ],
+    "questions": [
+      {"word": "along", "question": {"th": "นักท่องเที่ยวควรเดินไปทางไหน", "en": "Where should the tourist walk?"}, "options": ["Along the river", "Along the road", "Around the park"], "answer": 0, "evidence": 2},
+      {"word": "in-front-of", "question": {"th": "อะไรอยู่หน้าพิพิธภัณฑ์", "en": "What is in front of the museum?"}, "options": ["A bus stop", "A big fountain", "A bridge"], "answer": 1, "evidence": 3},
+      {"word": "opposite", "question": {"th": "อะไรอยู่ตรงข้ามพิพิธภัณฑ์", "en": "What is opposite the museum?"}, "options": ["A fountain", "A bakery", "A bus stop"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

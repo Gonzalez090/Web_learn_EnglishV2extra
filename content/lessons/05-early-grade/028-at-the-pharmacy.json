@@ -1,0 +1,28 @@
+{
+  "slug": "028-at-the-pharmacy",
+  "stage": 5,
+  "number": 28,
+  "kind": "lesson",
+  "title": {"th": "ที่ร้านขายยา", "en": "At the pharmacy"},
+  "situation": {"th": "ลิลลี่ไอ พ่อพาไปร้านขายยา เภสัชกรแดนแนะนำยาแก้ไอ ยาทา ชุดปฐมพยาบาล และบอกว่าห้ามกินวิตามินเหมือนกินขนม", "en": "Lily has a cough, so Dad takes her to the pharmacy, where Dan the pharmacist talks about cough syrup, ointment, a first aid kit and vitamins."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["pharmacy", "pharmacist", "cough-syrup", "capsule", "ointment", "eye-drops", "ice-pack", "first-aid-kit", "vitamins", "lozenge"],
+  "games": ["fill-in-the-blank", "sentence-order", "say-the-sentence", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ลิลลี่ไอ", "en": "Lily Has a Cough"},
+    "sentences": [
+      {"en": "Lily has a cough, so Dad takes her to the pharmacy.", "th": "ลิลลี่ไอ พ่อจึงพาเธอไปร้านขายยา", "thaiPhonetic": "ลิล-ลี่ แฮส อะ คอฟ โซ แดด เทคส์ เฮอร์ ทู เดอะ ฟาร์-เมอะ-ซี่"},
+      {"en": "Dan, the pharmacist, gives them some cough syrup.", "th": "แดนซึ่งเป็นเภสัชกรให้ยาแก้ไอน้ำมา", "thaiPhonetic": "แดน เดอะ ฟาร์-เมอะ-ซิสท์ กิฟส์ เด็ม ซัม คอฟ เซอร์-เริพ"},
+      {"en": "Lily mustn't take cough syrup without a grown-up.", "th": "ลิลลี่ห้ามกินยาแก้ไอเองโดยไม่มีผู้ใหญ่ดูแล", "thaiPhonetic": "ลิล-ลี่ มัส-เซินท์ เทค คอฟ เซอร์-เริพ วิ-เดาท์ อะ โกรน-อัพ"},
+      {"en": "Dad should rub ointment on the rash on his hand.", "th": "พ่อควรทายาที่ผื่นบนมือ", "thaiPhonetic": "แดด ชูด รับ ออยนท์-เมินท์ อาน เดอะ แรช อาน ฮิส แฮนด์"},
+      {"en": "Dan says every family should keep a first aid kit.", "th": "แดนบอกว่าทุกบ้านควรมีชุดปฐมพยาบาลไว้", "thaiPhonetic": "แดน เซส เอฟ-วรี แฟม-มะ-ลี่ ชูด คีพ อะ เฟิร์สท์ เอด คิท"},
+      {"en": "And Lily mustn't eat her vitamins like candy.", "th": "และลิลลี่ห้ามกินวิตามินเหมือนกินลูกอม", "thaiPhonetic": "แอนด์ ลิล-ลี่ มัส-เซินท์ อีท เฮอร์ ไว-เทอะ-มินส์ ไลค์ แคน-ดี้"}
+    ],
+    "questions": [
+      {"word": "pharmacist", "question": {"th": "แดนเป็นใคร", "en": "Who is Dan?"}, "options": ["The pharmacist", "The doctor", "Lily's uncle"], "answer": 0, "evidence": 1},
+      {"word": "ointment", "question": {"th": "พ่อควรทายาที่ไหน", "en": "Where should Dad rub the ointment?"}, "options": ["On his knee", "On the rash on his hand", "On Lily's arm"], "answer": 1, "evidence": 3},
+      {"word": "vitamins", "question": {"th": "ลิลลี่ห้ามกินอะไรเหมือนกินลูกอม", "en": "What mustn't Lily eat like candy?"}, "options": ["Cough syrup", "Ointment", "Her vitamins"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

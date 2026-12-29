@@ -1,0 +1,28 @@
+{
+  "slug": "021-animals-of-africa",
+  "stage": 5,
+  "number": 21,
+  "kind": "lesson",
+  "title": {"th": "สัตว์แอฟริกา", "en": "Animals of Africa"},
+  "situation": {"th": "แม็กซ์อ่านหนังสือสัตว์แอฟริกา เสือชีตาห์วิ่งเร็วกว่ารถ แรดหนักกว่ารถ แอนทิโลปกระโดดสูงกว่าม้า และเมียร์แคตตัวเล็กน่ารักที่สุด", "en": "Max reads about the animals of Africa: a cheetah runs faster than a car, a rhino is heavier than a car, an antelope jumps higher than a horse, and the meerkat is the cutest."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["cheetah", "rhino", "leopard", "hyena", "meerkat", "flamingo", "antelope", "camel", "vulture", "chimpanzee"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "fill-in-the-blank", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "หนังสือสัตว์ของแม็กซ์", "en": "Max's Animal Book"},
+    "sentences": [
+      {"en": "Max reads a book about the animals of Africa.", "th": "แม็กซ์อ่านหนังสือเกี่ยวกับสัตว์ในแอฟริกา", "thaiPhonetic": "แม็กซ์ รีดส์ อะ บุค อะ-เบาท์ ดิ แอ-นิ-เมิ่ลส์ อัฟ แอฟ-ริ-เคอะ"},
+      {"en": "A cheetah runs faster than a car in the city.", "th": "เสือชีตาห์วิ่งเร็วกว่ารถยนต์ในเมือง", "thaiPhonetic": "อะ ชี-ต้า รันส์ แฟส-เท่อร์ แดน อะ คาร์ อิน เดอะ ซิท-ตี้"},
+      {"en": "A rhino is heavier than a small car.", "th": "แรดหนักกว่ารถยนต์คันเล็ก", "thaiPhonetic": "อะ ไร-โน อิซ เฮฟ-วี่-เออร์ แดน อะ สมอล คาร์"},
+      {"en": "An antelope jumps higher than a horse.", "th": "แอนทิโลปกระโดดได้สูงกว่าม้า", "thaiPhonetic": "แอน แอน-เทอะ-โลพ จัมพ์ส ไฮ-เอ้อร์ แดน อะ ฮอร์ส"},
+      {"en": "A flamingo has longer legs than a duck.", "th": "นกฟลามิงโกขายาวกว่าเป็ด", "thaiPhonetic": "อะ ฟละ-มิง-โก แฮส ลอง-เก้อร์ เล็กส์ แดน อะ ดั๊ค"},
+      {"en": "Max likes the little meerkat the most.", "th": "แม็กซ์ชอบเมียร์แคตตัวเล็กมากที่สุด", "thaiPhonetic": "แม็กซ์ ไลคส์ เดอะ ลิ-เดิ้ล เมียร์-แคท เดอะ โมสท์"}
+    ],
+    "questions": [
+      {"word": "cheetah", "question": {"th": "เสือชีตาห์วิ่งเร็วกว่าอะไร", "en": "What does a cheetah run faster than?"}, "options": ["A train", "A car", "A plane"], "answer": 1, "evidence": 1},
+      {"word": "antelope", "question": {"th": "สัตว์ตัวไหนกระโดดได้สูงกว่าม้า", "en": "Which animal jumps higher than a horse?"}, "options": ["An antelope", "A rhino", "A cheetah"], "answer": 0, "evidence": 3},
+      {"word": "meerkat", "question": {"th": "แม็กซ์ชอบสัตว์ตัวไหนมากที่สุด", "en": "Which animal does Max like the most?"}, "options": ["The flamingo", "The rhino", "The meerkat"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "029-healthy-choices",
+  "stage": 5,
+  "number": 29,
+  "kind": "lesson",
+  "title": {"th": "เลือกให้ดีต่อสุขภาพ", "en": "Healthy choices"},
+  "situation": {"th": "ครูแอนนาสอนกฎสุขภาพห้าข้อ ไม่กินอาหารขยะทุกวัน ดื่มน้ำแทนน้ำอัดลม วิ่งเหยาะๆ ทุกเช้า ใส่สนับเข่า และไม่ดูจอนานเกินไป", "en": "Ms. Anna teaches five rules for a healthy life: no junk food every day, water instead of soda, a morning jog, knee pads, and not too much screen time."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["junk-food", "soda", "jog", "screen-time", "hand-sanitizer", "mouthwash", "knee-pads", "brown-rice", "fresh-air", "dumbbell"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "say-the-sentence", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "กฎสุขภาพห้าข้อ", "en": "Five Healthy Rules"},
+    "sentences": [
+      {"en": "Ms. Anna gives the class five rules for a healthy life.", "th": "ครูแอนนาให้กฎห้าข้อเพื่อสุขภาพที่ดีกับนักเรียน", "thaiPhonetic": "มิซ แอน-นา กิฟส์ เดอะ แคลส ไฟว์ รูลส์ ฟอร์ อะ เฮล-ธี่ ไลฟ์"},
+      {"en": "First, we shouldn't eat junk food every day.", "th": "ข้อแรก เราไม่ควรกินอาหารขยะทุกวัน", "thaiPhonetic": "เฟิร์สท์ วี ชุด-เดินท์ อีท จังค์ ฟูด เอฟ-วรี เดย์"},
+      {"en": "Second, we should drink water, not sweet soda.", "th": "ข้อสอง เราควรดื่มน้ำเปล่า ไม่ใช่น้ำอัดลมหวานๆ", "thaiPhonetic": "เซ็ค-เคิ่นด์ วี ชูด ดริงค์ วอ-เด้อร์ นาท สวีท โซ-ด้า"},
+      {"en": "Third, we should jog for ten minutes every morning.", "th": "ข้อสาม เราควรวิ่งเหยาะๆ สิบนาทีทุกเช้า", "thaiPhonetic": "เธิร์ด วี ชูด จาก ฟอร์ เท็น มิ-นิทส์ เอฟ-วรี มอร์-นิ่ง"},
+      {"en": "Fourth, we must wear knee pads when we skateboard.", "th": "ข้อสี่ เราต้องใส่สนับเข่าเวลาเล่นสเก็ตบอร์ด", "thaiPhonetic": "ฟอร์ธ วี มัสท์ แวร์ นี แพดส์ เว็น วี สเกท-บอร์ด"},
+      {"en": "Last, kids shouldn't have too much screen time at night.", "th": "ข้อสุดท้าย เด็กๆ ไม่ควรดูจอนานเกินไปตอนกลางคืน", "thaiPhonetic": "แลสท์ คิดส์ ชุด-เดินท์ แฮฟ ทู มัช สกรีน ไทม์ แอท ไนท์"}
+    ],
+    "questions": [
+      {"word": "soda", "question": {"th": "เราควรดื่มอะไรแทนน้ำอัดลม", "en": "What should we drink instead of soda?"}, "options": ["Water", "Milk", "Juice"], "answer": 0, "evidence": 2},
+      {"word": "jog", "question": {"th": "เราควรวิ่งเหยาะๆ ทุกเช้านานเท่าไร", "en": "How long should we jog every morning?"}, "options": ["One hour", "Ten minutes", "Five minutes"], "answer": 1, "evidence": 3},
+      {"word": "knee-pads", "question": {"th": "เราต้องใส่สนับเข่าเมื่อไร", "en": "When must we wear knee pads?"}, "options": ["When we swim", "When we read", "When we skateboard"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

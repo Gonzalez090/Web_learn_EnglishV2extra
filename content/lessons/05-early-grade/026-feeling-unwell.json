@@ -1,0 +1,28 @@
+{
+  "slug": "026-feeling-unwell",
+  "stage": 5,
+  "number": 26,
+  "kind": "lesson",
+  "title": {"th": "ไม่สบายตัว", "en": "Feeling unwell"},
+  "situation": {"th": "โนอาห์เจ็บคอและน้ำมูกไหลจนต้องอยู่บ้าน พ่อปวดหัว และแม่บอกว่าควรทำอย่างไรกับรอยช้ำและผื่น", "en": "Noah has a sore throat and a runny nose and must stay home, Dad has a headache, and Mom says what to do about a bruise and a rash."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["sore-throat", "runny-nose", "stomachache", "toothache", "earache", "headache", "rash", "bruise", "blister", "nosebleed"],
+  "games": ["sentence-order", "fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "โนอาห์ต้องอยู่บ้าน", "en": "Noah Stays Home"},
+    "sentences": [
+      {"en": "Noah has a sore throat, so he should drink warm water.", "th": "โนอาห์เจ็บคอ เขาจึงควรดื่มน้ำอุ่น", "thaiPhonetic": "โน-อาห์ แฮส อะ ซอร์ โธรท โซ ฮี ชูด ดริงค์ วอร์ม วอ-เด้อร์"},
+      {"en": "He has a runny nose too, so he must stay home.", "th": "เขาน้ำมูกไหลด้วย เขาจึงต้องอยู่บ้าน", "thaiPhonetic": "ฮี แฮส อะ รัน-นี่ โนส ทู โซ ฮี มัสท์ สเตย์ โฮม"},
+      {"en": "Dad has a headache, so he should rest in a quiet room.", "th": "พ่อปวดหัว พ่อจึงควรพักในห้องที่เงียบ", "thaiPhonetic": "แดด แฮส อะ เฮด-เอค โซ ฮี ชูด เรสท์ อิน อะ ไคว-เอ็ท รูม"},
+      {"en": "Noah should put ice on the bruise on his knee.", "th": "โนอาห์ควรเอาน้ำแข็งประคบรอยช้ำที่เข่า", "thaiPhonetic": "โน-อาห์ ชูด พุท ไอซ์ อาน เดอะ บรูซ อาน ฮิส นี"},
+      {"en": "He mustn't scratch the red rash on his arm.", "th": "เขาห้ามเกาผื่นแดงที่แขน", "thaiPhonetic": "ฮี มัส-เซินท์ สแครทช์ เดอะ เร็ด แรช อาน ฮิส อาร์ม"},
+      {"en": "By Friday, Noah feels better and goes back to school.", "th": "พอถึงวันศุกร์ โนอาห์ก็อาการดีขึ้นและกลับไปโรงเรียน", "thaiPhonetic": "บาย ฟราย-เดย์ โน-อาห์ ฟีลส์ เบ-เด้อร์ แอนด์ โกส์ แบ็ค ทู สคูล"}
+    ],
+    "questions": [
+      {"word": "sore-throat", "question": {"th": "โนอาห์ควรดื่มอะไรตอนเจ็บคอ", "en": "What should Noah drink for his sore throat?"}, "options": ["Warm water", "Cold soda", "Iced tea"], "answer": 0, "evidence": 0},
+      {"word": "headache", "question": {"th": "ใครปวดหัว", "en": "Who has a headache?"}, "options": ["Mom", "Dad", "Noah"], "answer": 1, "evidence": 2},
+      {"word": "rash", "question": {"th": "โนอาห์ห้ามทำอะไรกับผื่น", "en": "What mustn't Noah do to the rash?"}, "options": ["Wash it", "Show it", "Scratch it"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "022-cold-places",
+  "stage": 5,
+  "number": 22,
+  "kind": "lesson",
+  "title": {"th": "สัตว์เมืองหนาว", "en": "Animals of cold places"},
+  "situation": {"th": "โนอาห์กับพ่อดูสารคดีเมืองหนาว หมีขั้วโลกตัวใหญ่กว่าหมีสีน้ำตาล วอลรัสอ้วนกว่าแมวน้ำ และวาฬนาร์วาลมีฟันยาวที่สุดในทะเล", "en": "Noah and Dad watch a show about cold places: a polar bear is bigger than a brown bear, a walrus is fatter than a seal, and a narwhal has the longest tooth in the sea."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["polar-bear", "walrus", "arctic-fox", "reindeer", "moose", "husky", "orca", "narwhal", "yak", "beaver"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "sentence-order", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "สัตว์ในหิมะ", "en": "Animals in the Snow"},
+    "sentences": [
+      {"en": "Noah and Dad watch a show about cold places.", "th": "โนอาห์กับพ่อดูสารคดีเกี่ยวกับดินแดนที่หนาวเย็น", "thaiPhonetic": "โน-อาห์ แอนด์ แดด วาช อะ โชว์ อะ-เบาท์ โคลด์ เพล-ซิซ"},
+      {"en": "A polar bear is bigger than a brown bear.", "th": "หมีขั้วโลกตัวใหญ่กว่าหมีสีน้ำตาล", "thaiPhonetic": "อะ โพ-เล่อร์ แบร์ อิซ บิ๊ก-เก้อร์ แดน อะ บราวน์ แบร์"},
+      {"en": "A walrus is fatter than a seal.", "th": "วอลรัสอ้วนกว่าแมวน้ำ", "thaiPhonetic": "อะ วอล-เริส อิซ แฟท-เท่อร์ แดน อะ ซีล"},
+      {"en": "The arctic fox has the softest white fur.", "th": "สุนัขจิ้งจอกขั้วโลกมีขนสีขาวที่นุ่มที่สุด", "thaiPhonetic": "ดิ อาร์ค-ทิค ฟากซ์ แฮส เดอะ ซอฟ-เทสท์ ไวท์ เฟอร์"},
+      {"en": "A husky can run longer in the snow than Noah's dog.", "th": "สุนัขฮัสกี้วิ่งบนหิมะได้นานกว่าหมาของโนอาห์", "thaiPhonetic": "อะ ฮัส-กี้ แคน รัน ลอง-เก้อร์ อิน เดอะ สโนว์ แดน โน-อาห์ส ด็อก"},
+      {"en": "A narwhal has the longest tooth in the sea.", "th": "วาฬนาร์วาลมีฟันยาวที่สุดในทะเล", "thaiPhonetic": "อะ นาร์-วาล แฮส เดอะ ลอง-เกสท์ ทูธ อิน เดอะ ซี"}
+    ],
+    "questions": [
+      {"word": "walrus", "question": {"th": "สัตว์ตัวไหนอ้วนกว่าแมวน้ำ", "en": "Which animal is fatter than a seal?"}, "options": ["An arctic fox", "A walrus", "A husky"], "answer": 1, "evidence": 2},
+      {"word": "arctic-fox", "question": {"th": "สุนัขจิ้งจอกขั้วโลกมีอะไร", "en": "What does the arctic fox have?"}, "options": ["The softest white fur", "The longest tooth", "Big antlers"], "answer": 0, "evidence": 3},
+      {"word": "narwhal", "question": {"th": "สัตว์ตัวไหนมีฟันยาวที่สุดในทะเล", "en": "Which animal has the longest tooth in the sea?"}, "options": ["A husky", "A walrus", "A narwhal"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "025-review-animals-around-the-world",
+  "stage": 5,
+  "number": 25,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สัตว์รอบโลก", "en": "Review: animals around the world"},
+  "situation": {"th": "ทบทวนคำจากบท 21–24 ตอนทำโปสเตอร์เปรียบเทียบสัตว์ติดผนังห้องเรียน", "en": "Review words from lessons 21–24 while making a poster that compares animals for the classroom wall."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["cheetah", "rhino", "leopard", "hyena", "meerkat", "flamingo", "antelope", "camel", "vulture", "chimpanzee", "polar-bear", "walrus", "arctic-fox", "reindeer", "moose", "husky", "orca", "narwhal", "yak", "beaver", "orangutan", "tapir", "gibbon", "sun-bear", "mongoose", "pangolin", "hornbill", "cobra", "gecko", "monitor-lizard", "squid", "piranha", "pufferfish", "clownfish", "manta-ray", "dugong", "sea-lion", "platypus", "hermit-crab", "beluga"],
+  "reviewOf": ["021-animals-of-africa", "022-cold-places", "023-asian-animals", "024-sea-and-river-animals"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

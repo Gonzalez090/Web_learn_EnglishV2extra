@@ -1,0 +1,28 @@
+{
+  "slug": "034-friends-at-the-cafe",
+  "stage": 5,
+  "number": 34,
+  "kind": "lesson",
+  "title": {"th": "เพื่อนที่ร้านกาแฟ", "en": "Friends at the cafe"},
+  "situation": {"th": "ลีโอเพื่อนทางจดหมายมาจากบ้านเกิดที่เชียงใหม่ โนอาห์ถามเรื่องงานอดิเรก ลีโอถามเรื่องชื่อเล่น แล้วทั้งคู่จดอีเมลให้กัน", "en": "Noah's pen pal Leo visits from his hometown, Chiang Mai, and they ask about hobbies and nicknames, then swap emails."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["hobby", "nickname", "pen-pal", "address", "hometown", "study-group", "group-project", "phone-number", "email", "age"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "say-the-sentence", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "เพื่อนทางจดหมายของโนอาห์", "en": "Noah's Pen Pal"},
+    "sentences": [
+      {"en": "Noah's pen pal, Leo, visits from his hometown, Chiang Mai.", "th": "ลีโอเพื่อนทางจดหมายของโนอาห์มาเยี่ยมจากบ้านเกิดที่เชียงใหม่", "thaiPhonetic": "โน-อาห์ส เพ็น แพล ลี-โอ วิซ-ซิทส์ ฟรัม ฮิส โฮม-ทาวน์ เชียง ใหม่"},
+      {"en": "At the cafe, Noah asks, \"What is your favorite hobby?\"", "th": "ที่ร้านกาแฟ โนอาห์ถามว่า \"งานอดิเรกที่ชอบที่สุดของนายคืออะไร\"", "thaiPhonetic": "แอท เดอะ แค-เฟ โน-อาห์ แอสก์ส วัท อิซ ยัวร์ เฟ-เว่อ-ริท ฮา-บี้"},
+      {"en": "Leo says his hobby is drawing comics.", "th": "ลีโอบอกว่างานอดิเรกของเขาคือวาดการ์ตูน", "thaiPhonetic": "ลี-โอ เซส ฮิส ฮา-บี้ อิซ ดรอ-อิ้ง คา-มิคส์"},
+      {"en": "Then Leo asks, \"Why is your nickname Tiger?\"", "th": "แล้วลีโอก็ถามว่า \"ทำไมชื่อเล่นของนายถึงเป็นไทเกอร์\"", "thaiPhonetic": "เด็น ลี-โอ แอสก์ส วาย อิซ ยัวร์ นิค-เนม ไท-เก้อร์"},
+      {"en": "Noah laughs and says, \"Because I run very fast!\"", "th": "โนอาห์หัวเราะแล้วตอบว่า \"เพราะฉันวิ่งเร็วมากไง\"", "thaiPhonetic": "โน-อาห์ ลาฟส์ แอนด์ เซส บี-คอส ไอ รัน เว-รี่ แฟสท์"},
+      {"en": "Before Leo goes home, they write down each other's email.", "th": "ก่อนลีโอกลับบ้าน ทั้งคู่จดอีเมลของกันและกันไว้", "thaiPhonetic": "บิ-ฟอร์ ลี-โอ โกส์ โฮม เดย์ ไรท์ ดาวน์ อีช อัด-เธ่อร์ส อี-เมล"}
+    ],
+    "questions": [
+      {"word": "hometown", "question": {"th": "บ้านเกิดของลีโออยู่ที่ไหน", "en": "What is Leo's hometown?"}, "options": ["Chiang Mai", "Bangkok", "Phuket"], "answer": 0, "evidence": 0},
+      {"word": "hobby", "question": {"th": "งานอดิเรกของลีโอคืออะไร", "en": "What is Leo's hobby?"}, "options": ["Playing chess", "Drawing comics", "Singing"], "answer": 1, "evidence": 2},
+      {"word": "email", "question": {"th": "ก่อนลีโอกลับบ้าน ทั้งคู่จดอะไรไว้", "en": "What do they write down before Leo goes home?"}, "options": ["Their phone numbers", "Their addresses", "Each other's email"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

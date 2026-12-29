@@ -1,0 +1,28 @@
+{
+  "slug": "024-sea-and-river-animals",
+  "stage": 5,
+  "number": 24,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ทะเลและแม่น้ำ", "en": "Sea and river animals"},
+  "situation": {"th": "แม็กซ์กับลิลลี่ไปพิพิธภัณฑ์สัตว์น้ำ ปลาหมึกกล้วยว่ายเร็วกว่าปลาหมึกยักษ์ ปิรันย่าฟันคมกว่าปลาทอง และพะยูนช้ากว่าโลมา", "en": "At the aquarium, Max and Lily see that a squid is faster than an octopus, a piranha has sharper teeth than a goldfish, and a dugong is slower than a dolphin."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["squid", "piranha", "pufferfish", "clownfish", "manta-ray", "dugong", "sea-lion", "platypus", "hermit-crab", "beluga"],
+  "games": ["fill-in-the-blank", "sentence-order", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "say-the-sentence"],
+  "story": {
+    "title": {"th": "ที่พิพิธภัณฑ์สัตว์น้ำ", "en": "At the Aquarium"},
+    "sentences": [
+      {"en": "Max and Lily visit a big aquarium with Mom.", "th": "แม็กซ์กับลิลลี่ไปพิพิธภัณฑ์สัตว์น้ำแห่งใหญ่กับแม่", "thaiPhonetic": "แม็กซ์ แอนด์ ลิล-ลี่ วิซ-ซิท อะ บิ๊ก อะ-ควา-เรียม วิธ มาม"},
+      {"en": "A squid swims faster than an octopus.", "th": "ปลาหมึกกล้วยว่ายน้ำเร็วกว่าปลาหมึกยักษ์", "thaiPhonetic": "อะ สควิด สวิมส์ แฟส-เท่อร์ แดน แอน อาค-ทะ-พัส"},
+      {"en": "A piranha has sharper teeth than a goldfish.", "th": "ปลาปิรันย่ามีฟันคมกว่าปลาทอง", "thaiPhonetic": "อะ พิ-รา-น่า แฮส ชาร์-เพ่อร์ ทีธ แดน อะ โกลด์-ฟิช"},
+      {"en": "A clownfish is more colorful than a catfish.", "th": "ปลาการ์ตูนมีสีสันสดใสกว่าปลาดุก", "thaiPhonetic": "อะ คลาวน์-ฟิช อิซ มอร์ คัล-เลอร์-ฟูล แดน อะ แคท-ฟิช"},
+      {"en": "A dugong is slower than a dolphin.", "th": "พะยูนว่ายช้ากว่าโลมา", "thaiPhonetic": "อะ ดู-กาง อิซ สโลว์-เว่อร์ แดน อะ ดาล-ฟิน"},
+      {"en": "Max thinks the platypus is the strangest animal of all.", "th": "แม็กซ์คิดว่าตุ่นปากเป็ดเป็นสัตว์ที่แปลกที่สุด", "thaiPhonetic": "แม็กซ์ ธิงค์ส เดอะ แพลท-ทิ-เพิส อิซ เดอะ สเตรน-เจสท์ แอ-นิ-เมิ่ล อัฟ ออล"}
+    ],
+    "questions": [
+      {"word": "piranha", "question": {"th": "ปลาตัวไหนมีฟันคมกว่าปลาทอง", "en": "Which fish has sharper teeth than a goldfish?"}, "options": ["A clownfish", "A piranha", "A catfish"], "answer": 1, "evidence": 2},
+      {"word": "clownfish", "question": {"th": "ปลาการ์ตูนมีสีสันสดใสกว่าอะไร", "en": "What is a clownfish more colorful than?"}, "options": ["A catfish", "A peacock", "A parrot"], "answer": 0, "evidence": 3},
+      {"word": "dugong", "question": {"th": "พะยูนว่ายช้ากว่าอะไร", "en": "What is a dugong slower than?"}, "options": ["A snail", "A sea star", "A dolphin"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

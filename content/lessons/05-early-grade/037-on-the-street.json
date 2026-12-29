@@ -1,0 +1,28 @@
+{
+  "slug": "037-on-the-street",
+  "stage": 5,
+  "number": 37,
+  "kind": "lesson",
+  "title": {"th": "สิ่งต่างๆ ริมถนน", "en": "On the street"},
+  "situation": {"th": "แม็กซ์กับพ่อเดินไปสวนสาธารณะ ผ่านหัวดับเพลิง ท่อระบายน้ำที่เปิดอยู่ ลูกหมาบนขอบทางเท้า ป้ายโฆษณายักษ์ และทางจักรยาน", "en": "Walking to the park, Max and Dad pass a fire hydrant, an open manhole, a puppy on the curb, a giant billboard and a bike lane."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["streetlight", "fire-hydrant", "manhole", "curb", "bike-lane", "overpass", "parking-meter", "billboard", "roundabout", "intersection"],
+  "games": ["sentence-order", "fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "เดินไปสวนสาธารณะ", "en": "The Walk to the Park"},
+    "sentences": [
+      {"en": "Max and Dad walk to the park on Sunday.", "th": "แม็กซ์กับพ่อเดินไปสวนสาธารณะในวันอาทิตย์", "thaiPhonetic": "แม็กซ์ แอนด์ แดด วอล์ค ทู เดอะ พาร์ค อาน ซัน-เดย์"},
+      {"en": "There is a red fire hydrant on the corner.", "th": "มีหัวดับเพลิงสีแดงอยู่ตรงหัวมุม", "thaiPhonetic": "แดร์ อิซ อะ เร็ด ไฟร์ ไฮ-เดรินท์ อาน เดอะ คอร์-เน่อร์"},
+      {"en": "There is an open manhole, so they walk around it.", "th": "มีท่อระบายน้ำที่เปิดอยู่ พวกเขาจึงเดินอ้อม", "thaiPhonetic": "แดร์ อิซ แอน โอ-เพิ่น แมน-โฮล โซ เดย์ วอล์ค อะ-ราวนด์ อิท"},
+      {"en": "There is a puppy sitting on the curb.", "th": "มีลูกหมานั่งอยู่บนขอบทางเท้า", "thaiPhonetic": "แดร์ อิซ อะ พัพ-ปี้ ซิท-ทิ่ง อาน เดอะ เคิร์บ"},
+      {"en": "There is a giant billboard above the shoe store.", "th": "มีป้ายโฆษณายักษ์อยู่เหนือร้านรองเท้า", "thaiPhonetic": "แดร์ อิซ อะ ไจ-เอิ่นท์ บิล-บอร์ด อะ-บัฟ เดอะ ชู สตอร์"},
+      {"en": "At the park, there is a safe bike lane for Max.", "th": "ที่สวนสาธารณะมีทางจักรยานที่ปลอดภัยให้แม็กซ์ปั่น", "thaiPhonetic": "แอท เดอะ พาร์ค แดร์ อิซ อะ เซฟ ไบค์ เลน ฟอร์ แม็กซ์"}
+    ],
+    "questions": [
+      {"word": "fire-hydrant", "question": {"th": "หัวดับเพลิงสีอะไร", "en": "What color is the fire hydrant?"}, "options": ["Yellow", "Red", "Blue"], "answer": 1, "evidence": 1},
+      {"word": "manhole", "question": {"th": "ทำไมพวกเขาเดินอ้อมท่อระบายน้ำ", "en": "Why do they walk around the manhole?"}, "options": ["It is open", "It is hot", "It is dirty"], "answer": 0, "evidence": 2},
+      {"word": "billboard", "question": {"th": "ป้ายโฆษณายักษ์อยู่ที่ไหน", "en": "Where is the giant billboard?"}, "options": ["Next to the bank", "On the bike lane", "Above the shoe store"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "027-at-the-clinic",
+  "stage": 5,
+  "number": 27,
+  "kind": "lesson",
+  "title": {"th": "ไปหาหมอที่คลินิกใกล้บ้าน", "en": "Max at the clinic"},
+  "situation": {"th": "แม็กซ์แขนเจ็บ แม่ยื่นบัตรให้พนักงานต้อนรับ หมอลีใส่เฝือก ให้คล้องแขนไว้ และเขียนใบสั่งยา", "en": "Max hurts his arm: Mom gives a card to the receptionist, Dr. Lee puts on a cast and a sling, and writes a prescription."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["appointment", "receptionist", "wheelchair", "crutches", "cast", "vaccine", "eye-chart", "stretcher", "sling", "prescription"],
+  "games": ["fill-in-the-blank", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "แม็กซ์แขนเจ็บ", "en": "Max Hurts His Arm"},
+    "sentences": [
+      {"en": "Max hurts his arm, so he has an appointment at the clinic.", "th": "แม็กซ์แขนเจ็บ เขาจึงมีนัดที่คลินิก", "thaiPhonetic": "แม็กซ์ เฮิร์ทส์ ฮิส อาร์ม โซ ฮี แฮส แอน อะ-พอยนท์-เมินท์ แอท เดอะ คลิ-นิค"},
+      {"en": "First, Mom must give a card to the receptionist.", "th": "อย่างแรก แม่ต้องยื่นบัตรให้พนักงานต้อนรับ", "thaiPhonetic": "เฟิร์สท์ มาม มัสท์ กิฟ อะ คาร์ด ทู เดอะ ริ-เซ็พ-เชอะ-นิสท์"},
+      {"en": "Dr. Lee puts Max's arm in a cast.", "th": "หมอลีใส่เฝือกที่แขนของแม็กซ์", "thaiPhonetic": "ดาก-เท่อร์ ลี พุทส์ แม็กซ์-ซิซ อาร์ม อิน อะ แคสท์"},
+      {"en": "Max mustn't get the cast wet for four weeks.", "th": "แม็กซ์ห้ามให้เฝือกเปียกน้ำเป็นเวลาสี่สัปดาห์", "thaiPhonetic": "แม็กซ์ มัส-เซินท์ เก็ท เดอะ แคสท์ เว็ท ฟอร์ ฟอร์ วีคส์"},
+      {"en": "He should keep his arm in a sling at school.", "th": "ที่โรงเรียน เขาควรคล้องแขนไว้ในผ้าคล้องแขน", "thaiPhonetic": "ฮี ชูด คีพ ฮิส อาร์ม อิน อะ สลิง แอท สคูล"},
+      {"en": "Then they must take the prescription to the pharmacy.", "th": "จากนั้นพวกเขาต้องเอาใบสั่งยาไปที่ร้านขายยา", "thaiPhonetic": "เด็น เดย์ มัสท์ เทค เดอะ พริ-สคริพ-ชั่น ทู เดอะ ฟาร์-เมอะ-ซี่"}
+    ],
+    "questions": [
+      {"word": "receptionist", "question": {"th": "แม่ต้องยื่นบัตรให้ใคร", "en": "Who must Mom give a card to?"}, "options": ["The receptionist", "Dr. Lee", "The pharmacist"], "answer": 0, "evidence": 1},
+      {"word": "cast", "question": {"th": "แม็กซ์ต้องไม่ให้เฝือกเปียกนานเท่าไร", "en": "How long must Max keep the cast dry?"}, "options": ["Two days", "Four weeks", "One year"], "answer": 1, "evidence": 3},
+      {"word": "prescription", "question": {"th": "พวกเขาต้องเอาใบสั่งยาไปที่ไหน", "en": "Where must they take the prescription?"}, "options": ["To school", "To the receptionist", "To the pharmacy"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

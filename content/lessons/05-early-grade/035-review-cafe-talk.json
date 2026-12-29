@@ -1,0 +1,13 @@
+{
+  "slug": "035-review-cafe-talk",
+  "stage": 5,
+  "number": 35,
+  "kind": "review",
+  "title": {"th": "ทบทวน: คุยกันที่ร้านกาแฟ", "en": "Review: cafe talk"},
+  "situation": {"th": "ทบทวนคำจากบท 31–34 ตอนเล่นเปิดร้านกาแฟจำลองในห้องเรียน", "en": "Review words from lessons 31–34 while running a pretend cafe in the classroom."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["bubble-tea", "iced-tea", "scone", "cinnamon-roll", "cheesecake", "panini", "eclair", "honey-toast", "latte", "fruit-tart", "topping", "refill", "coupon", "barista", "sugar-packet", "paper-cup", "tip-jar", "cup-sleeve", "ice-cube", "buzzer", "stool", "tablecloth", "outlet", "charger", "newspaper", "coat-rack", "umbrella-stand", "patio", "ceiling-fan", "armchair", "hobby", "nickname", "pen-pal", "address", "hometown", "study-group", "group-project", "phone-number", "email", "age"],
+  "reviewOf": ["031-cafe-menu", "032-ordering-a-drink", "033-around-the-cafe", "034-friends-at-the-cafe"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "fill-in-the-blank", "sentence-order"]
+}

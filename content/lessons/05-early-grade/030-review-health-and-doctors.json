@@ -1,0 +1,13 @@
+{
+  "slug": "030-review-health-and-doctors",
+  "stage": 5,
+  "number": 30,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สุขภาพและการไปหาหมอ", "en": "Review: health and doctors"},
+  "situation": {"th": "ทบทวนคำจากบท 26–29 ตอนเล่นบทบาทสมมติเป็นหมอกับคนไข้ในห้องเรียน", "en": "Review words from lessons 26–29 while playing doctor and patient in the classroom."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["sore-throat", "runny-nose", "stomachache", "toothache", "earache", "headache", "rash", "bruise", "blister", "nosebleed", "appointment", "receptionist", "wheelchair", "crutches", "cast", "vaccine", "eye-chart", "stretcher", "sling", "prescription", "pharmacy", "pharmacist", "cough-syrup", "capsule", "ointment", "eye-drops", "ice-pack", "first-aid-kit", "vitamins", "lozenge", "junk-food", "soda", "jog", "screen-time", "hand-sanitizer", "mouthwash", "knee-pads", "brown-rice", "fresh-air", "dumbbell"],
+  "reviewOf": ["026-feeling-unwell", "027-at-the-clinic", "028-at-the-pharmacy", "029-healthy-choices"],
+  "games": ["mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "fill-in-the-blank", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

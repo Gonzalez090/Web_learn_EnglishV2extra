@@ -1,0 +1,28 @@
+{
+  "slug": "031-cafe-menu",
+  "stage": 5,
+  "number": 31,
+  "kind": "lesson",
+  "title": {"th": "เมนูร้านกาแฟ", "en": "The cafe menu"},
+  "situation": {"th": "ลิลลี่กับแม่ไปร้านของโคลอี้ ถามรสชานมไข่มุก ถามว่าซินนามอนโรลจะออกจากเตาเมื่อไร แล้วสั่งลาเต้ สโคน และชีสเค้ก", "en": "At Chloe's cafe, Lily and Mom ask about the bubble tea flavors and the cinnamon rolls, then order a latte, a scone and cheesecake."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["bubble-tea", "iced-tea", "scone", "cinnamon-roll", "cheesecake", "panini", "eclair", "honey-toast", "latte", "fruit-tart"],
+  "games": ["sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "fill-in-the-blank", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "story": {
+    "title": {"th": "ที่ร้านกาแฟของโคลอี้", "en": "At Chloe's Cafe"},
+    "sentences": [
+      {"en": "Lily asks Chloe, \"What flavors of bubble tea do you have?\"", "th": "ลิลลี่ถามโคลอี้ว่า \"มีชานมไข่มุกรสอะไรบ้างคะ\"", "thaiPhonetic": "ลิล-ลี่ แอสก์ส โคล-อี้ วัท เฟล-เว่อร์ส อัฟ บับ-เบิ้ล ที ดู ยู แฮฟ"},
+      {"en": "Chloe says the bubble tea comes in mango and taro.", "th": "โคลอี้บอกว่าชานมไข่มุกมีรสมะม่วงกับรสเผือก", "thaiPhonetic": "โคล-อี้ เซส เดอะ บับ-เบิ้ล ที คัมส์ อิน แมง-โก แอนด์ ทา-โร่"},
+      {"en": "Mom asks, \"When will the cinnamon rolls come out of the oven?\"", "th": "แม่ถามว่า \"ซินนามอนโรลจะออกจากเตาเมื่อไรคะ\"", "thaiPhonetic": "มาม แอสก์ส เว็น วิล เดอะ ซิน-นะ-เมิ่น โรลส์ คัม เอาท์ อัฟ ดิ อะ-เวิ่น"},
+      {"en": "Chloe says the cinnamon rolls will be ready in ten minutes.", "th": "โคลอี้บอกว่าซินนามอนโรลจะเสร็จในอีกสิบนาที", "thaiPhonetic": "โคล-อี้ เซส เดอะ ซิน-นะ-เมิ่น โรลส์ วิล บี เร็ด-ดี้ อิน เท็น มิ-นิทส์"},
+      {"en": "\"Which cheesecake is the most popular?\" Lily asks.", "th": "ลิลลี่ถามว่า \"ชีสเค้กอันไหนขายดีที่สุดคะ\"", "thaiPhonetic": "วิช ชีส-เค้ก อิซ เดอะ โมสท์ พา-พิว-เล่อร์ ลิล-ลี่ แอสก์ส"},
+      {"en": "Mom gets a latte and a scone, and Lily gets cheesecake.", "th": "แม่สั่งลาเต้กับสโคน ส่วนลิลลี่สั่งชีสเค้ก", "thaiPhonetic": "มาม เก็ทส์ อะ ลา-เต้ แอนด์ อะ สโคน แอนด์ ลิล-ลี่ เก็ทส์ ชีส-เค้ก"}
+    ],
+    "questions": [
+      {"word": "bubble-tea", "question": {"th": "ชานมไข่มุกมีรสอะไรบ้าง", "en": "What flavors does the bubble tea come in?"}, "options": ["Mango and taro", "Lemon and lime", "Chocolate and banana"], "answer": 0, "evidence": 1},
+      {"word": "cinnamon-roll", "question": {"th": "ซินนามอนโรลจะเสร็จเมื่อไร", "en": "When will the cinnamon rolls be ready?"}, "options": ["In one hour", "In ten minutes", "Tomorrow"], "answer": 1, "evidence": 3},
+      {"word": "latte", "question": {"th": "แม่สั่งอะไร", "en": "What does Mom get?"}, "options": ["An iced tea", "A fruit tart", "A latte and a scone"], "answer": 2, "evidence": 5}
+    ]
+  }
+}
