@@ -3698,6 +3698,33 @@
           · ข้อเสนอที่ทำ: เบลอตัวหนังสือ pharmacist (กล่องยา) · vitamins (คำนูนบนเม็ดยา) · ลบไฟล์ v1 ที่ไม่ใช้ (hornbill, first-aid-kit, cast, sore-throat — ยังไม่เคย commit)
           · ข้อเสนอเก็บไว้ทำตอนภาพ AI: narwhal (ภาพวาดแบน ต่างจากภาพอื่น) · sling (ภาพคนใส่ผ้าคล้องแขนจะตรงประโยคกว่าตุ๊กตาหมี)
           · ALL PASS 114,509 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 33) · ภาพบันทึก 68/80
+  - [x] 13.5.4d ภาพบท 031–034 + 036–039 (62/80 คำ · needsAi 18) — แชททดสอบผ่าน 2026-12-29 (รอบ 2 + แก้ข้อความ orchard/เบลอ harbor ไม่ต้องรอบ 3 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 031: bubble-tea ชานมไข่มุกชั้นแดงขาว · iced-tea ชาเย็นใส่น้ำแข็งมะนาว · scone สโคนกับครีมและแยม · cinnamon-roll · cheesecake ชีสเค้กโรยอบเชย · panini แซนด์วิชปิ้ง ·
+          eclair เอแคลร์ช็อกโกแลต · honey-toast ฮันนี่โทสต์กับผลไม้ไอศกรีม · latte ลาเต้อาร์ตรูปหัวใจ · fruit-tart ทาร์ตสตรอว์เบอร์รี
+        · 032: topping โยเกิร์ตกับบลูเบอร์รี · refill รินน้ำใส่แก้ว · barista หนุ่มสาวผ้ากันเปื้อนในร้านกาแฟ · paper-cup แก้วกระดาษลายตาราง · tip-jar โถเหรียญ ·
+          cup-sleeve แก้วกาแฟมีปลอก · ice-cube ก้อนน้ำแข็ง
+        · 033: stool เก้าอี้สตูลริมหน้าต่าง · tablecloth โต๊ะปูผ้าขาว · outlet ปลั๊กไฟผนัง · charger มือถือเสียบที่ชาร์จ · newspaper หนังสือพิมพ์กับแก้วกาแฟ · coat-rack ราวแขวนหมวก/เสื้อ ·
+          umbrella-stand ร่มในที่เสียบร่ม · patio โต๊ะเก้าอี้นอกร้าน (เบลอรถบัส) · ceiling-fan พัดลมเพดาน · armchair เก้าอี้นวมแดง
+        · 034: hobby เด็กระบายสี · pen-pal จดหมายกับแสตมป์และดอกไม้ · hometown ถนนเชียงใหม่ · study-group นักเรียนไทยดูหนังสือในห้องสมุด · group-project กลุ่มทำงานบนกระดาษ ·
+          email ซองจดหมายบินออกจากแล็ปท็อป · age เทียนเลข 5
+        · 036: laundromat ร้านซักผ้า (ขาวดำ) · flower-shop ผู้หญิงจัดช่อดอกไม้ · bookstore กองหนังสือในร้าน · toy-store เด็กชายถือกล่องของเล่น (ตัวหนังสือรัสเซีย) ·
+          supermarket ทางเดินระหว่างชั้นสินค้า · shopping-mall ทางเดินในห้างมีบันไดเลื่อน (เบลอป้าย)
+        · 037: streetlight ไฟทางในสวนตอนกลางคืน · fire-hydrant หัวดับเพลิงแดง · manhole ฝาท่อบนทางเท้า · curb ลูกหมานอนข้างขอบทางเท้า · bike-lane สัญลักษณ์จักรยานบนทาง ·
+          overpass สะพานข้ามถนน · parking-meter มิเตอร์จอดรถ (ตัวหนังสือเยอรมัน) · billboard ป้ายโฆษณาว่าง · roundabout วงเวียนมุมสูง · intersection สี่แยกมีไฟจราจร (เบลอป้ายถนน)
+        · 038: in-front-of น้ำพุหน้าอาคารโดมใหญ่ · along ทางเดินเลียบคลอง · compass เข็มทิศบนแผนที่ · landmark ประตูชัยปารีส
+        · 039: town-hall หอนาฬิกาศาลากลาง · stadium สนามฟุตบอล · harbor ท่าเรือมีเรือประมง · factory อาคารโรงงานอิฐแดง · lake หงส์ขาวบนทะเลสาบ · train-station รถไฟเข้าสถานี ·
+          university อาคารมหาวิทยาลัยกับภูเขา · water-tower หอเก็บน้ำอิฐ · riverbank ผู้ชายตกปลาริมฝั่ง (voice → male) · orchard ต้นมะม่วงมีผล
+        · needsAi: coupon · buzzer · sugar-packet (ตัวหนังสือ/ภาพไม่ตรง) · nickname · address · phone-number (คำนามธรรม) · police-station · hardware-store (ป้าย/ยี่ห้อเต็มภาพ) ·
+          community-center · pet-shop (ไม่มีลูกหมาในร้าน · ภาพแมวในร้านเบลอแล้วดูไม่ดี) · opposite · around · across · north · south · west (คำบอกตำแหน่ง/ทิศ ต้องวาด)
+        · tag ภาพคล้าย: stool/patio/barista +look-alike-cafe · latte/cup-sleeve/paper-cup +look-alike-coffee · study-group/bookstore +look-alike-book ·
+          overpass/intersection/roundabout +look-alike-road · along/riverbank +look-alike-river · town-hall/water-tower +look-alike-tower
+        · ALL PASS 114,521 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 49) · lint + tsc ผ่าน · ตรวจด้วยแผ่นรวม c-d1, c-d2 · ตรวจ slug ที่มาทุกภาพแล้ว
+        · แชททดสอบรอบ 1 ไม่ผ่าน → แก้: umbrella-stand → needsAi (v1 ในถังเป็นไม้เท้า ไม่มีภาพร่มในที่เสียบ) ·
+          manhole → needsAi (ภาพฝาปิด ขัดกับประโยค open manhole ที่ใช้ทั้งคำศัพท์ บทสนทนา และเรื่องสั้นบท 037 → ให้ AI วาดท่อเปิดมีกรวยแทนการแก้ประโยค)
+          · ข้อเสนอที่ทำ: newspaper.v2 กองหนังสือพิมพ์มัดเชือก · orchard.v2 แถวต้นแอปเปิลในสวน · streetlight.v2 เสาไฟถนนริมราว ·
+            เบลอ intersection ป้าย ONE WAY · harbor ชื่อเรือ · ลบไฟล์ v1 ที่ไม่ใช้ 5 ไฟล์ (ยังไม่เคย commit)
+          · รอบ 2 ผ่าน · ข้อเสนอที่ทำ: orchard ประโยค/คำตอบ mango → apple (ตรงภาพ · คำอ่าน แอป-เปิ้ล) · harbor เบลอป้ายโรงแรม
+          · ALL PASS 114,521 · check-dialogues-05 ผิด 0 · media:check ผิดพลาด 0 (needsAi 51) · ภาพบันทึก 62/80
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

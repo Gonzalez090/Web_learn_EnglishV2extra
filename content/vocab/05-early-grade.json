@@ -4481,7 +4481,7 @@
       "searchQuery": "latte art heart",
       "stage": 5,
       "lesson": "031-cafe-menu",
-      "tags": ["cafe", "look-alike-drink"]
+      "tags": ["cafe", "look-alike-drink", "look-alike-coffee"]
     },
     {
       "id": "fruit-tart",
@@ -4607,7 +4607,7 @@
       "searchQuery": "paper coffee cup",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["cafe", "look-alike-paper"]
+      "tags": ["cafe", "look-alike-paper", "look-alike-coffee"]
     },
     {
       "id": "tip-jar",
@@ -4643,7 +4643,7 @@
       "searchQuery": "coffee cup with cardboard sleeve",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["cafe"]
+      "tags": ["cafe", "look-alike-coffee"]
     },
     {
       "id": "ice-cube",
@@ -4697,7 +4697,7 @@
       "searchQuery": "tall stools at cafe window",
       "stage": 5,
       "lesson": "033-around-the-cafe",
-      "tags": ["cafe", "look-alike-chair"]
+      "tags": ["cafe", "look-alike-chair", "look-alike-cafe"]
     },
     {
       "id": "tablecloth",
@@ -4823,7 +4823,7 @@
       "searchQuery": "cafe patio tables outside",
       "stage": 5,
       "lesson": "033-around-the-cafe",
-      "tags": ["cafe"]
+      "tags": ["cafe", "look-alike-cafe"]
     },
     {
       "id": "ceiling-fan",
@@ -4967,7 +4967,7 @@
       "searchQuery": "children study group at library table",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["school", "look-alike-team"]
+      "tags": ["school", "look-alike-team", "look-alike-book"]
     },
     {
       "id": "group-project",
@@ -5327,7 +5327,7 @@
       "searchQuery": "pedestrian overpass bridge",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["places", "look-alike-bridge"]
+      "tags": ["places", "look-alike-bridge", "look-alike-road"]
     },
     {
       "id": "parking-meter",
@@ -5381,7 +5381,7 @@
       "searchQuery": "roundabout with statue",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["vehicles", "look-alike-car"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-road"]
     },
     {
       "id": "intersection",
@@ -5399,7 +5399,7 @@
       "searchQuery": "busy intersection traffic lights",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["vehicles", "look-alike-car"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-road"]
     },
     {
       "id": "in-front-of",
@@ -5489,7 +5489,7 @@
       "searchQuery": "trees along river path",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words", "look-alike-tree"]
+      "tags": ["location-words", "look-alike-tree", "look-alike-river"]
     },
     {
       "id": "compass",
@@ -5597,7 +5597,7 @@
       "searchQuery": "town hall building clock",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-tower"]
     },
     {
       "id": "stadium",
@@ -5723,7 +5723,7 @@
       "searchQuery": "water tower",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-tower"]
     },
     {
       "id": "riverbank",
@@ -5737,7 +5737,7 @@
       "phrase": {"en": "There are fishermen on the riverbank every morning.", "th": "ทุกเช้ามีชาวประมงอยู่ริมฝั่งแม่น้ำ", "thaiPhonetic": "แดร์-อาร์-ฟิช-เช่อร์-เม็น-อาน-เดอะ-ริฟ-เว่อร์-แบงค์-เอฟ-วรี-มอร์-นิ่ง"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Who sits by the river every morning?", "th": "ใครนั่งริมแม่น้ำทุกเช้า", "thaiPhonetic": "ฮู ซิทส์ บาย เดอะ ริฟ-เว่อร์ เอฟ-วรี มอร์-นิ่ง", "acceptedAnswers": ["there are fishermen on the riverbank", "fishermen on the riverbank", "on the riverbank"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "fishermen on riverbank",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
@@ -5752,11 +5752,11 @@
       "ipa": "/ˈɔːrtʃərd/",
       "exampleSentence": {"en": "We pick apples in the orchard.", "th": "เราเก็บแอปเปิลในสวนผลไม้"},
       "substitutes": [],
-      "phrase": {"en": "There is a mango orchard behind my uncle's farm.", "th": "มีสวนมะม่วงอยู่หลังฟาร์มของลุง", "thaiPhonetic": "แดร์-อิซ-อะ-แมง-โก-ออร์-เชิร์ด-บิ-ไฮนด์-มาย-อัง-เคิ่ลส์-ฟาร์ม"},
-      "rolePlay": {"characterId": "dad-tom", "en": "Where do these sweet mangoes come from?", "th": "มะม่วงหวานพวกนี้มาจากไหน", "thaiPhonetic": "แวร์ ดู ดีส สวีท แมง-โกส์ คัม ฟรัม", "acceptedAnswers": ["there is a mango orchard", "a mango orchard behind the farm", "the orchard"]},
+      "phrase": {"en": "There is an apple orchard behind my uncle's farm.", "th": "มีสวนแอปเปิ้ลอยู่หลังฟาร์มของลุง", "thaiPhonetic": "แดร์-อิซ-แอน-แอป-เปิ้ล-ออร์-เชิร์ด-บิ-ไฮนด์-มาย-อัง-เคิ่ลส์-ฟาร์ม"},
+      "rolePlay": {"characterId": "dad-tom", "en": "Where do these sweet apples come from?", "th": "แอปเปิ้ลหวานพวกนี้มาจากไหน", "thaiPhonetic": "แวร์ ดู ดีส สวีท แอป-เปิ้ลส์ คัม ฟรัม", "acceptedAnswers": ["there is an apple orchard", "an apple orchard behind the farm", "the orchard"]},
       "usage": "active",
       "voice": "male",
-      "searchQuery": "mango orchard trees",
+      "searchQuery": "apple orchard trees",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
       "tags": ["garden", "look-alike-tree"]
