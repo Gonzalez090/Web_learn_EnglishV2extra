@@ -3436,6 +3436,19 @@
           steak "did we order" · scoreboard rolePlay "What is changing so quickly?" · ข้อเสนอที่ทำ: kennel → doghouse · jug → pitcher (คำแทน jug) · drum kit → drum set ·
           parcel → package · skiing "We go skiing carefully down the small hill." · price tag พหูพจน์ "There aren't any price tags on these cakes." · ferret เฟ-ริท
           → check-vocab-05 ALL PASS 85,860 · check-phonetics 0 · media:check ผิดพลาด 0
+  - [x] 13.5.1d คำศัพท์บท 061–080 (+160 คำ → 05-early-grade.json รวม 640 = บทสอน 64 × 10 · คำศัพท์ S5 ครบ) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 · บัญชีจริงไม่ได้เขียน)
+        · บท: 061-mountains-and-valleys · 062-in-the-forest · 063-saving-our-planet · 064-amazing-earth (when / because / so) ·
+          066-camping-trip · 067-into-the-jungle · 068-pirate-treasure · 069-space-adventure (was/were ___ing + when) ·
+          071-at-the-library · 072-helping-others · 073-good-manners · 074-out-and-about (Could you / May I / Would you / I'm sorry / Excuse me) ·
+          076-computer-class · 077-keeping-in-touch · 078-gadget-store · 079-robots-and-the-future (ทบทวน: phrase ใช้รูปไวยากรณ์ของหน่วยใดหน่วยหนึ่ง 1–15) ·
+          065/070/075/080 บททบทวน
+        · voice หญิง 318 ชาย 322 (รวม 640) · ตัวละครที่เพิ่งใช้ครั้งแรก: Walter (ห้องสมุด 5) · Ken (ห้าง/สวนสัตว์ 5) · Sophie 1 · Jake ร้านแก็ดเจ็ต · โฟลเดอร์ภาพเดิมทั้งหมด
+        · เลี่ยง: litter (ชน litter box) · tide pool (tide/tied) · knight (night) · deer (dear) · bow (โบว์/เบา) · wai (why) · VR headset / 3D printer / e-reader (ระบบฟังเขียนต่าง) ·
+          shopping cart / baby stroller (มี cart, stroller แล้ว) · coral reef (มี coral) · monitor (มี monitor lizard) · porcupine (ใกล้ hedgehog) · beach cleanup (ระบบฟังอาจแยก clean up)
+        · คำอ่านไทยใหม่ 194 คำ (PH ใน gen-vocab-05d-data.cjs) · คำ ɑ เขียนเสียงอา: volcano วาล-เค-โน · python ไพ-ธาน · tripod ไทร-พาด · icon ไอ-คาน · hologram ฮา-โล-แกรม · trips ทริปส์ (ตาม trip ทริป)
+        · check-vocab-05 เพิ่มกฎหน่วย 13–16 → ALL PASS 114,480 (cross 99,840 คู่) · รอบแรกเจอ 4: คำตอบขึ้นต้น "no" ได้ 70 (cliff, wildflower, reusable bag → ตัด no) ·
+          walkie talkie ไม่มีขีดหาคำการ์ดไม่เจอ (ตัวตรวจลองแบบเว้นวรรคให้อยู่แล้ว → ใช้แบบมีขีด)
+        · check-phonetics: เขียนหลายแบบ 0 · æ/ɑ 0 · media:check ผิดพลาด 0 (เตือน ภาพ 640 · เสียง 4,480) · lint + typecheck ผ่าน · /th, /th/games, /th/dev/image-picker → 200
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
