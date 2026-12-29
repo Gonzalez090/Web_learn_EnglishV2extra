@@ -3405,6 +3405,22 @@
           bounce คำอ่าน เบาซ์ → บาวน์ซ์ (การ์ด S4 + bounce house) · ข้อเสนอที่ทำ: choir ไคว-เอ้อร์ · carriage → train car · staff room → teachers' lounge (grades) ·
           deck chair → beach chair · barbecue "on the barbecue" · lawn ตัดคำตอบที่ไม่ตอบคำถาม · ice rink ถามโดย Tom · bumper cars ถามโดย Emma
           → check-vocab-05 ALL PASS 28,492 · check-phonetics 0 · media:check ผิดพลาด 0
+  - [x] 13.5.1b คำศัพท์บท 021–040 (+160 คำ → 05-early-grade.json รวม 320) — แชททดสอบผ่าน 2026-12-29 (รอบ 1 + แก้ข้อความ ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · บท: 021-animals-of-africa · 022-cold-places · 023-asian-animals · 024-sea-and-river-animals (เปรียบเทียบ -er than / the -est) ·
+          026-feeling-unwell · 027-at-the-clinic · 028-at-the-pharmacy · 029-healthy-choices (should / must · ตัวละคร Dr. Lee · Dan) ·
+          031-cafe-menu · 032-ordering-a-drink · 033-around-the-cafe · 034-friends-at-the-cafe (คำถาม Wh- — ผู้เรียนเป็นคนถาม · rolePlay = ตัวละครพูดนำ (Chloe 29) ไม่ต้องเป็นคำถาม) ·
+          036-in-my-neighborhood · 037-on-the-street · 038-giving-directions · 039-a-map-of-my-town (there is / there are + บุพบท) · 025/030/035/040 บททบทวน
+        · voice หญิง 159 ชาย 161 (รวม 320) · โฟลเดอร์ภาพเดิมทั้งหมด (ใหม่ในหน่วยนี้: ไม่มี — cafe, location-words, health มีอยู่แล้ว)
+        · เลี่ยง: koi (coy) · wifi / drive-through (ระบบฟังเขียนต่าง Wi-Fi, drive-thru) · macaron (ใกล้ macaroni) · manatee → dugong (พะยูน) · beside เป็นคำแทนของ next to → around ·
+          chills (ใกล้ chilly) → nosebleed
+        · check-vocab-05 เพิ่ม: รูปไวยากรณ์หน่วย 5–8 (เปรียบเทียบยอมคำนามคั่น "longer legs than") · rolePlay หน่วย Wh- ไม่ต้องเป็นคำถาม · ประโยค ≤ 60 ตัวอักษร
+          → ALL PASS 57,237 (cross 49,920 คู่) · รอบแรกเจอ 12: regex เปรียบเทียบ 9 · beside · ceiling fan คำตอบ "not on" ได้ 70 → "why did you turn off…" · flower shop rolePlay ไม่เป็นคำถาม
+        · check-phonetics: รอบแรกเจอ 2 — fence (คำใหม่ เขียน เฟนซ์ ต่างจากเดิม เฟ็นซ์ → แก้ PH) · stripes (S4 phrase leopard/zebra สไตรพส์ — ของเดิม เพิ่งตรวจเจอเพราะ leopard มีคำอ่านแล้ว → สไตรพ์ส) → 0
+        · media:check ผิดพลาด 0 (เตือน: ภาพ 320 · เสียง 2,240 = 320 × 7) · /th, /games, image-picker → 200
+        · แชททดสอบรอบ 1: ตัวตรวจผ่าน (อ่านการ์ดเต็ม 48 ใบ + อังกฤษครบ 160) · แก้ 4 จุด: antelope ตัด "(ละมั่ง)" (ละมั่งเป็นกวาง) ·
+          reindeer ข้อเท็จจริง → "bigger antlers than a small deer" · moose → "taller than a horse" · gecko (เป็น lizard เอง) → "climbs walls better than a cat" ·
+          ข้อเสนอที่ทำ: iced tea ชาดำเย็น (ไอซ์ที) · knee pads "when you skateboard" · brown rice "instead of white rice" · operation → surgery · cinema → movie theater ·
+          ยาไม่บอกปริมาณกับเด็ก: cough syrup "ask a grown-up before …" · eye drops "ask Mom to help you …" → check-vocab-05 ALL PASS 57,238 · check-phonetics 0 · media:check ผิดพลาด 0
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
