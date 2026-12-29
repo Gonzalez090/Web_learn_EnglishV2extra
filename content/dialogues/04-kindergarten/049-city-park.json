@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Kick the ball! Where does it go?",
       "thai": "เตะบอลเลย มันไปไหนน่ะ",
-      "thaiPhonetic": "คิค เดอะ บอล แวร์ ดัส อิท โก"
+      "thaiPhonetic": "คิค เดอะ บอล แวร์ ดัส อิท โก",
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "in the goal",
         "it goes in the goal",
         "it is a goal"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Yes! We win the game! What do we shout?",
       "thai": "เย้ เราชนะแล้ว เราตะโกนว่าอะไรดี",
-      "thaiPhonetic": "เยส วี วิน เดอะ เกม วัท ดู วี ชาวท์"
+      "thaiPhonetic": "เยส วี วิน เดอะ เกม วัท ดู วี ชาวท์",
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "we shout hooray",
         "hip hip hooray",
         "hooray we win"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Look under the big tree! Something brown and bumpy is there.",
       "thai": "ดูใต้ต้นไม้ใหญ่สิ มีอะไรสีน้ำตาลตะปุ่มตะป่ำอยู่",
-      "thaiPhonetic": "ลุค อัน-เด้อร์ เดอะ บิ๊ก ทรี ซัม-ธิง บราวน์ แอนด์ บัม-ปี้ อิซ แดร์"
+      "thaiPhonetic": "ลุค อัน-เด้อร์ เดอะ บิ๊ก ทรี ซัม-ธิง บราวน์ แอนด์ บัม-ปี้ อิซ แดร์",
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "it is a toad",
         "i see a toad",
         "a big toad"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Ouch! Little balls of ice are falling. What is it?",
       "thai": "โอ๊ย ก้อนน้ำแข็งเล็กๆ ตกลงมา มันคืออะไรน่ะ",
-      "thaiPhonetic": "เอาช์ ลิ-เดิ้ล บอลส์ อัฟ ไอซ์ อาร์ ฟอล-ลิ่ง วัท อิซ อิท"
+      "thaiPhonetic": "เอาช์ ลิ-เดิ้ล บอลส์ อัฟ ไอซ์ อาร์ ฟอล-ลิ่ง วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "it is hail",
         "it is hailing",
         "the hail falls"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Run, run! We can play more when it stops.",
       "thai": "วิ่งเร็ว หยุดตกแล้วค่อยมาเล่นกันต่อนะ",
-      "thaiPhonetic": "รัน รัน วี แคน เพลย์ มอร์ เว็น อิท สตาพส์"
+      "thaiPhonetic": "รัน รัน วี แคน เพลย์ มอร์ เว็น อิท สตาพส์",
+      "audio": "audio/dialogues/04-kindergarten/049-city-park/turn-9.mp3"
     }
   ]
 }

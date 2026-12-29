@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's play hide-and-seek! Shh, what is that noise at the old door?",
       "thai": "มาเล่นซ่อนหากัน ชู่ว เสียงอะไรที่ประตูเก่าน่ะ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค ชู่ว วัท อิซ แดท นอยซ์ แอท เดอะ โอลด์ ดอร์"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ไฮด์-แอนด์-ซีค ชู่ว วัท อิซ แดท นอยซ์ แอท เดอะ โอลด์ ดอร์",
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is a creak",
         "i hear a creak",
         "the door creaks"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Something small is in the corner. What do you hear?",
       "thai": "มีอะไรตัวเล็กๆ อยู่ตรงมุม หนูได้ยินเสียงอะไร",
-      "thaiPhonetic": "ซัม-ธิง สมอล อิซ อิน เดอะ คอร์-เน่อร์ วัท ดู ยู เฮียร์"
+      "thaiPhonetic": "ซัม-ธิง สมอล อิซ อิน เดอะ คอร์-เน่อร์ วัท ดู ยู เฮียร์",
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i hear a squeak",
         "it is a squeak",
         "the mouse squeaks"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Mom and Dad are asleep. How do you walk?",
       "thai": "แม่กับพ่อหลับอยู่ หนูเดินยังไง",
-      "thaiPhonetic": "มาม แอนด์ แดด อาร์ อะ-สลีพ ฮาว ดู ยู วอล์ค"
+      "thaiPhonetic": "มาม แอนด์ แดด อาร์ อะ-สลีพ ฮาว ดู ยู วอล์ค",
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "i sneak",
         "i sneak quietly",
         "sneak quietly"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Found you in bed! Why is your sheet up so high?",
       "thai": "เจอแล้ว อยู่บนเตียงนี่เอง ทำไมดึงผ้าปูขึ้นมาสูงจังล่ะ",
-      "thaiPhonetic": "ฟาวนด์ ยู อิน เบ็ด วาย อิซ ยัวร์ ชีท อัพ โซ ไฮ"
+      "thaiPhonetic": "ฟาวนด์ ยู อิน เบ็ด วาย อิซ ยัวร์ ชีท อัพ โซ ไฮ",
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "i pull up my sheet",
         "i pull up the sheet",
         "my sheet keeps me warm"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Brr, it is cold tonight. Now it is your turn to seek!",
       "thai": "บรื๋อ คืนนี้หนาวจริงๆ ทีนี้ตาหนูหาบ้างนะ",
-      "thaiPhonetic": "บรื๋อ อิท อิซ โคลด์ ทู-ไนท์ นาว อิท อิซ ยัวร์ เทิร์น ทู ซีค"
+      "thaiPhonetic": "บรื๋อ อิท อิซ โคลด์ ทู-ไนท์ นาว อิท อิซ ยัวร์ เทิร์น ทู ซีค",
+      "audio": "audio/dialogues/04-kindergarten/043-at-night/turn-9.mp3"
     }
   ]
 }

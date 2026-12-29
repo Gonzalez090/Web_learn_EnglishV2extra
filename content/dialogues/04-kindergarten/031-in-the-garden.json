@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "The sun is out today. Look at my flower bed!",
       "thai": "วันนี้แดดออก ดูแปลงดอกไม้ของยายสิจ๊ะ",
-      "thaiPhonetic": "เดอะ ซัน อิซ เอาท์ ทู-เดย์ ลุค แอท มาย ฟลาว-เวอร์ เบ็ด"
+      "thaiPhonetic": "เดอะ ซัน อิซ เอาท์ ทู-เดย์ ลุค แอท มาย ฟลาว-เวอร์ เบ็ด",
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "they bloom",
         "flowers bloom",
         "the flowers are blooming"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "This little purple flower comes up first in spring. What is it?",
       "thai": "ดอกไม้สีม่วงเล็กๆ นี้ขึ้นก่อนเพื่อนในฤดูใบไม้ผลิ มันคือดอกอะไรจ๊ะ",
-      "thaiPhonetic": "ดิส ลิ-เดิ้ล เพอร์-เพิ้ล ฟลาว-เวอร์ คัมส์ อัพ เฟิร์สท์ อิน สปริง วัท อิซ อิท"
+      "thaiPhonetic": "ดิส ลิ-เดิ้ล เพอร์-เพิ้ล ฟลาว-เวอร์ คัมส์ อัพ เฟิร์สท์ อิน สปริง วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "crocus",
         "it is a crocus",
         "the crocus opens"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Do you remember the seed we planted? Look at it now!",
       "thai": "จำเมล็ดที่เราปลูกไว้ได้ไหม ดูตอนนี้สิ",
-      "thaiPhonetic": "ดู ยู รี-เมม-เบ้อร์ เดอะ ซีด วี แพลน-ทิด ลุค แอท อิท นาว"
+      "thaiPhonetic": "ดู ยู รี-เมม-เบ้อร์ เดอะ ซีด วี แพลน-ทิด ลุค แอท อิท นาว",
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "it is a sprout",
         "a sprout grows",
         "the sprout is growing"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Now let's pick some green leaves for dinner. Do you like them?",
       "thai": "ทีนี้มาเด็ดผักใบเขียวไปทำมื้อเย็นกัน หนูชอบไหมจ๊ะ",
-      "thaiPhonetic": "นาว เล็ทส์ พิค ซัม กรีน ลีฟส์ ฟอร์ ดิน-เน่อร์ ดู ยู ไลค์ เด็ม"
+      "thaiPhonetic": "นาว เล็ทส์ พิค ซัม กรีน ลีฟส์ ฟอร์ ดิน-เน่อร์ ดู ยู ไลค์ เด็ม",
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "yes i like spinach",
         "spinach",
         "i eat spinach"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Good! We will cook spinach soup tonight.",
       "thai": "ดีจ้ะ คืนนี้เราจะทำซุปผักโขมกัน",
-      "thaiPhonetic": "กู๊ด วี วิล คุก สปิน-นิช ซูพ ทู-ไนท์"
+      "thaiPhonetic": "กู๊ด วี วิล คุก สปิน-นิช ซูพ ทู-ไนท์",
+      "audio": "audio/dialogues/04-kindergarten/031-in-the-garden/turn-9.mp3"
     }
   ]
 }

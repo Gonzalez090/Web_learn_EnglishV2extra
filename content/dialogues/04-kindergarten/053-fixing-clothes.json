@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Oh dear, look at your shirt! There is a hole.",
       "thai": "ตายจริง ดูเสื้อหนูสิ มีรูด้วย",
-      "thaiPhonetic": "โอ เดียร์ ลุค แอท ยัวร์ เชิ้ร์ท แดร์ อิซ อะ โฮล"
+      "thaiPhonetic": "โอ เดียร์ ลุค แอท ยัวร์ เชิ้ร์ท แดร์ อิซ อะ โฮล",
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "my shirt is torn",
         "it is torn",
         "it is torn here"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Did the rose do this? Roses can hurt you.",
       "thai": "ดอกกุหลาบทำหรือเปล่า กุหลาบทำให้เจ็บได้นะ",
-      "thaiPhonetic": "ดิด เดอะ โรส ดู ดิส โร-ซิซ แคน เฮิร์ท ยู"
+      "thaiPhonetic": "ดิด เดอะ โรส ดู ดิส โร-ซิซ แคน เฮิร์ท ยู",
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "the rose has a thorn",
         "it has a thorn",
         "a sharp thorn"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "And your pants are brown here. Why?",
       "thai": "แล้วกางเกงหนูเป็นสีน้ำตาลตรงนี้ ทำไมล่ะ",
-      "thaiPhonetic": "แอนด์ ยัวร์ แพนท์ส อาร์ บราวน์ เฮียร์ วาย"
+      "thaiPhonetic": "แอนด์ ยัวร์ แพนท์ส อาร์ บราวน์ เฮียร์ วาย",
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "it is dirt",
         "my pants have dirt",
         "there is dirt"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Your hair is so long now. Where do we go?",
       "thai": "ผมหนูยาวแล้ว เราไปไหนกันดี",
-      "thaiPhonetic": "ยัวร์ แฮร์ อิซ โซ ลอง นาว แวร์ ดู วี โก"
+      "thaiPhonetic": "ยัวร์ แฮร์ อิซ โซ ลอง นาว แวร์ ดู วี โก",
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "to the barber",
         "we go to the barber",
         "the barber shop"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Clean clothes and a new haircut! You look great.",
       "thai": "เสื้อผ้าสะอาดแล้วก็ผมทรงใหม่ หนูดูดีมากเลย",
-      "thaiPhonetic": "คลีน โคลธส์ แอนด์ อะ นู แฮร์-คัท ยู ลุค เกรท"
+      "thaiPhonetic": "คลีน โคลธส์ แอนด์ อะ นู แฮร์-คัท ยู ลุค เกรท",
+      "audio": "audio/dialogues/04-kindergarten/053-fixing-clothes/turn-9.mp3"
     }
   ]
 }

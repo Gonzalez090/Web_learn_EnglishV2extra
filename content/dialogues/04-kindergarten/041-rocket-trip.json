@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Ten, nine, eight... Our rocket is ready! Where do you stay?",
       "thai": "สิบ เก้า แปด... จรวดของเราพร้อมแล้ว หนูต้องอยู่ตรงไหนจ๊ะ",
-      "thaiPhonetic": "เท็น ไนน์ เอท อาวร์ รา-เคิท อิซ เร็ด-ดี้ แวร์ ดู ยู สเตย์"
+      "thaiPhonetic": "เท็น ไนน์ เอท อาวร์ รา-เคิท อิซ เร็ด-ดี้ แวร์ ดู ยู สเตย์",
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "in my seat",
         "i stay in my seat",
         "i sit in my seat"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Whoosh! What is that white cloud under the rocket?",
       "thai": "ฟิ้ว เมฆสีขาวใต้จรวดนั่นคืออะไรน่ะ",
-      "thaiPhonetic": "วูช วัท อิซ แดท ไวท์ คลาวด์ อัน-เด้อร์ เดอะ รา-เคิท"
+      "thaiPhonetic": "วูช วัท อิซ แดท ไวท์ คลาวด์ อัน-เด้อร์ เดอะ รา-เคิท",
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "it is steam",
         "i see steam",
         "that is steam"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "We are in space now. Can you look out the window?",
       "thai": "ตอนนี้เราอยู่ในอวกาศแล้ว หนูมองออกไปนอกหน้าต่างได้ไหมจ๊ะ",
-      "thaiPhonetic": "วี อาร์ อิน สเปซ นาว แคน ยู ลุค เอาท์ เดอะ วิน-โดว์"
+      "thaiPhonetic": "วี อาร์ อิน สเปซ นาว แคน ยู ลุค เอาท์ เดอะ วิน-โดว์",
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "peek outside",
         "i peek",
         "yes i peek outside"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Look, a friendly alien! What do you do?",
       "thai": "ดูสิ มนุษย์ต่างดาวใจดี เธอจะทำยังไง",
-      "thaiPhonetic": "ลุค อะ เฟรนด์-ลี่ เอ-เลี่ยน วัท ดู ยู ดู"
+      "thaiPhonetic": "ลุค อะ เฟรนด์-ลี่ เอ-เลี่ยน วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "greet the alien",
         "i wave to greet it",
         "i wave and greet it"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Hello, alien! Now let's fly back to Earth.",
       "thai": "สวัสดีจ้ะเจ้ามนุษย์ต่างดาว ทีนี้บินกลับโลกกันเถอะ",
-      "thaiPhonetic": "เฮล-โล่ว เอ-เลี่ยน นาว เล็ทส์ ฟลาย แบ็ค ทู เอิร์ธ"
+      "thaiPhonetic": "เฮล-โล่ว เอ-เลี่ยน นาว เล็ทส์ ฟลาย แบ็ค ทู เอิร์ธ",
+      "audio": "audio/dialogues/04-kindergarten/041-rocket-trip/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Wow, you look so pretty with that fish tail! What are you?",
       "thai": "ว้าว หางปลาสวยมาก หนูแต่งเป็นอะไรจ๊ะ",
-      "thaiPhonetic": "ว้าว ยู ลุค โซ พริ-ดี้ วิธ แดท ฟิช เทล วัท อาร์ ยู"
+      "thaiPhonetic": "ว้าว ยู ลุค โซ พริ-ดี้ วิธ แดท ฟิช เทล วัท อาร์ ยู",
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "i am a mermaid",
         "i am a little mermaid",
         "i love mermaids"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Let's swap! You can be the knight now. What do you wear?",
       "thai": "สลับกันนะ ทีนี้เธอเป็นอัศวิน ใส่อะไรดี",
-      "thaiPhonetic": "เล็ทส์ สวาพ ยู แคน บี เดอะ ไนท์ นาว วัท ดู ยู แวร์"
+      "thaiPhonetic": "เล็ทส์ สวาพ ยู แคน บี เดอะ ไนท์ นาว วัท ดู ยู แวร์",
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "i wear armor",
         "shiny armor",
         "knight armor"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "It is a party! What do we hang on the wall?",
       "thai": "งานปาร์ตี้แล้ว เราแขวนอะไรไว้บนผนังดีจ๊ะ",
-      "thaiPhonetic": "อิท อิซ อะ พาร์-ตี้ วัท ดู วี แฮง อาน เดอะ วอลล์"
+      "thaiPhonetic": "อิท อิซ อะ พาร์-ตี้ วัท ดู วี แฮง อาน เดอะ วอลล์",
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "we hang a garland",
         "hang a garland",
         "a flower garland"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "The music is on! You have your new dress. What do you do?",
       "thai": "เพลงมาแล้ว หนูมีชุดใหม่ด้วย หนูจะทำอะไรจ๊ะ",
-      "thaiPhonetic": "เดอะ มิว-สิค อิซ อาน ยู แฮฟ ยัวร์ นู เดรส วัท ดู ยู ดู"
+      "thaiPhonetic": "เดอะ มิว-สิค อิซ อาน ยู แฮฟ ยัวร์ นู เดรส วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "i twirl",
         "i can twirl",
         "i twirl around"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Ha ha, you twirl so fast! This carnival is fun.",
       "thai": "ฮ่าๆ เธอหมุนเร็วมาก งานคาร์นิวัลนี้สนุกจัง",
-      "thaiPhonetic": "ฮา ฮา ยู ทเวิร์ล โซ แฟสท์ ดิส คาร์-นิ-เวิ่ล อิซ ฟัน"
+      "thaiPhonetic": "ฮา ฮา ยู ทเวิร์ล โซ แฟสท์ ดิส คาร์-นิ-เวิ่ล อิซ ฟัน",
+      "audio": "audio/dialogues/04-kindergarten/052-dress-up-party/turn-9.mp3"
     }
   ]
 }

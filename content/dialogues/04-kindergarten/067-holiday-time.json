@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's decorate the house! What do we hang on the front door?",
       "thai": "มาตกแต่งบ้านกัน เราแขวนอะไรไว้ที่ประตูหน้าบ้านดีจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ เด็ค-คะ-เรท เดอะ เฮาส์ วัท ดู วี แฮง อาน เดอะ ฟรันท์ ดอร์"
+      "thaiPhonetic": "เล็ทส์ เด็ค-คะ-เรท เดอะ เฮาส์ วัท ดู วี แฮง อาน เดอะ ฟรันท์ ดอร์",
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "we hang a wreath",
         "a green wreath",
         "two wreaths"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look at the chimney. What do we hang there?",
       "thai": "ดูปล่องไฟสิ เราแขวนอะไรไว้ตรงนั้น",
-      "thaiPhonetic": "ลุค แอท เดอะ ชิม-นี่ วัท ดู วี แฮง แดร์"
+      "thaiPhonetic": "ลุค แอท เดอะ ชิม-นี่ วัท ดู วี แฮง แดร์",
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "we hang the stockings",
         "our stockings",
         "red stockings"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Now the tree. What makes it sparkle?",
       "thai": "ทีนี้ต้นไม้ อะไรทำให้มันวิบวับจ๊ะ",
-      "thaiPhonetic": "นาว เดอะ ทรี วัท เมคส์ อิท สปาร์-เคิ่ล"
+      "thaiPhonetic": "นาว เดอะ ทรี วัท เมคส์ อิท สปาร์-เคิ่ล",
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "shiny ornaments",
         "we hang the ornaments",
         "the ornaments sparkle"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "All done! Let's sing together. What songs do we sing?",
       "thai": "เสร็จแล้ว มาร้องเพลงด้วยกัน เราร้องเพลงอะไรกันดีจ๊ะ",
-      "thaiPhonetic": "ออล ดัน เล็ทส์ ซิง ทู-เก็ด-เธ่อร์ วัท ซองส์ ดู วี ซิง"
+      "thaiPhonetic": "ออล ดัน เล็ทส์ ซิง ทู-เก็ด-เธ่อร์ วัท ซองส์ ดู วี ซิง",
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "we sing carols",
         "holiday carols",
         "let's sing carols"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a lovely holiday house! Let's call our friends.",
       "thai": "บ้านน่ารักรับวันหยุดเลย ไปชวนเพื่อนๆ มากัน",
-      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ ฮาล-ลิ-เดย์ เฮาส์ เล็ทส์ คอล อาวร์ เฟรนด์ส"
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ ฮาล-ลิ-เดย์ เฮาส์ เล็ทส์ คอล อาวร์ เฟรนด์ส",
+      "audio": "audio/dialogues/04-kindergarten/067-holiday-time/turn-9.mp3"
     }
   ]
 }

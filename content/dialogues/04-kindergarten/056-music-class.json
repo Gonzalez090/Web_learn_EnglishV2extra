@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hit the colorful bars with this stick! What is it?",
       "thai": "ตีแท่งสีสวยๆ ด้วยไม้นี้สิจ๊ะ มันคืออะไรเอ่ย",
-      "thaiPhonetic": "ฮิท เดอะ คัล-เลอร์-ฟูล บาร์ส วิธ ดิส สติค วัท อิซ อิท"
+      "thaiPhonetic": "ฮิท เดอะ คัล-เลอร์-ฟูล บาร์ส วิธ ดิส สติค วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "it is a xylophone",
         "the xylophone rings",
         "a colorful xylophone"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "I want to make music too! What can I play?",
       "thai": "เราก็อยากเล่นดนตรีด้วย เราเล่นอะไรได้บ้าง",
-      "thaiPhonetic": "ไอ วานท์ ทู เมค มิว-สิค ทู วัท แคน ไอ เพลย์"
+      "thaiPhonetic": "ไอ วานท์ ทู เมค มิว-สิค ทู วัท แคน ไอ เพลย์",
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "shake the maracas",
         "play the maracas",
         "here are some maracas"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Can you tell Noah what to play next?",
       "thai": "บอกโนอาห์หน่อยได้ไหมจ๊ะว่าเล่นอะไรต่อดี",
-      "thaiPhonetic": "แคน ยู เทล โน-อาห์ วัท ทู เพลย์ เน็กซ์"
+      "thaiPhonetic": "แคน ยู เทล โน-อาห์ วัท ทู เพลย์ เน็กซ์",
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "shake the tambourine",
         "play the tambourine",
         "shake the tambourine with me"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Listen to the big kids! Is that instrument hard to play?",
       "thai": "ฟังพี่ๆ สิ เครื่องดนตรีนั่นเล่นยากไหม",
-      "thaiPhonetic": "ลิ-เซิ่น ทู เดอะ บิ๊ก คิดส์ อิซ แดท อิน-สตรู-เมินท์ ฮาร์ด ทู เพลย์"
+      "thaiPhonetic": "ลิ-เซิ่น ทู เดอะ บิ๊ก คิดส์ อิซ แดท อิน-สตรู-เมินท์ ฮาร์ด ทู เพลย์",
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "i can play the violin",
         "the violin is hard",
         "it is a violin"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "What a happy music class! Let's play together.",
       "thai": "คาบดนตรีสนุกจังเลย มาเล่นด้วยกันนะจ๊ะ",
-      "thaiPhonetic": "วัท อะ แฮป-ปี้ มิว-สิค แคลส เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "วัท อะ แฮป-ปี้ มิว-สิค แคลส เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/04-kindergarten/056-music-class/turn-9.mp3"
     }
   ]
 }

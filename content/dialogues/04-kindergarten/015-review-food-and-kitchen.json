@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's play restaurant! You're the chef. What are you making?",
       "thai": "มาเล่นร้านอาหารกัน เธอเป็นเชฟนะ ทำอะไรอยู่เหรอ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ เรส-เตอะ-รานท์ ยัวร์ เดอะ เชฟ วัท อาร์ ยู เม-คิ่ง"
+      "thaiPhonetic": "เล็ทส์ เพลย์ เรส-เตอะ-รานท์ ยัวร์ เดอะ เชฟ วัท อาร์ ยู เม-คิ่ง",
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "i flatten the dough",
         "flatten the dough"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "Pizza! What do you want on top?",
       "thai": "พิซซ่า อยากใส่อะไรข้างบนดี",
-      "thaiPhonetic": "พีท-ซ่า วัท ดู ยู วานท์ อาน ทาพ"
+      "thaiPhonetic": "พีท-ซ่า วัท ดู ยู วานท์ อาน ทาพ",
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "ham please",
         "ham",
         "i want ham on top"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Yum! And what fruit do we have for dessert?",
       "thai": "น่ากิน แล้วของหวานเรามีผลไม้อะไร",
-      "thaiPhonetic": "ยัม แอนด์ วัท ฟรูท ดู วี แฮฟ ฟอร์ ดิ-เซิร์ท"
+      "thaiPhonetic": "ยัม แอนด์ วัท ฟรูท ดู วี แฮฟ ฟอร์ ดิ-เซิร์ท",
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "i eat cantaloupe",
         "cantaloupe",
         "we have cantaloupe"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Oh no, there's only one pizza!",
       "thai": "แย่แล้ว เหลือพิซซ่าถาดเดียว",
-      "thaiPhonetic": "โอ โน แดร์ส โอน-ลี่ วัน พีท-ซ่า"
+      "thaiPhonetic": "โอ โน แดร์ส โอน-ลี่ วัน พีท-ซ่า",
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +89,8 @@
       "acceptedAnswers": [
         "i give you half",
         "you can have half"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +98,8 @@
       "id": "turn-9",
       "text": "Thanks! You're a great chef.",
       "thai": "ขอบใจนะ เธอเป็นเชฟที่เก่งมาก",
-      "thaiPhonetic": "แธงค์ส ยัวร์ อะ เกรท เชฟ"
+      "thaiPhonetic": "แธงค์ส ยัวร์ อะ เกรท เชฟ",
+      "audio": "audio/dialogues/04-kindergarten/015-review-food-and-kitchen/turn-9.mp3"
     }
   ]
 }

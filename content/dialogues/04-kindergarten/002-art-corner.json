@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to the art corner! What do you do with the paintbrush?",
       "thai": "ยินดีต้อนรับสู่มุมศิลปะจ้ะ หนูทำอะไรกับพู่กันจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ท คอร์-เน่อร์ วัท ดู ยู ดู วิธ เดอะ เพนท์-บรัช"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ท คอร์-เน่อร์ วัท ดู ยู ดู วิธ เดอะ เพนท์-บรัช",
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "i dip my brush",
         "dip my brush"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Your sky looks great! I have feathers. Do you want one?",
       "thai": "ท้องฟ้าของเธอสวยมาก เรามีขนนก เอาสักอันไหม",
-      "thaiPhonetic": "ยัวร์ สกาย ลุคส์ เกรท ไอ แฮฟ เฟ-เธ่อร์ส ดู ยู วานท์ วัน"
+      "thaiPhonetic": "ยัวร์ สกาย ลุคส์ เกรท ไอ แฮฟ เฟ-เธ่อร์ส ดู ยู วานท์ วัน",
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "glue the feather on",
         "yes i want a feather",
         "a feather"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Beautiful! Your picture is done. What will you do now?",
       "thai": "สวยมากจ้ะ รูปของหนูเสร็จแล้ว จะทำอะไรต่อจ๊ะ",
-      "thaiPhonetic": "บิว-ที-ฟูล ยัวร์ พิค-เช่อร์ อิซ ดัน วัท วิล ยู ดู นาว"
+      "thaiPhonetic": "บิว-ที-ฟูล ยัวร์ พิค-เช่อร์ อิซ ดัน วัท วิล ยู ดู นาว",
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "put it in a frame",
         "in a frame",
         "i put my picture in a frame"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "It's a gift for Mom! Here is a card for her, too.",
       "thai": "เป็นของขวัญให้แม่ นี่การ์ดสำหรับแม่ด้วยจ้ะ",
-      "thaiPhonetic": "อิทส์ อะ กิฟท์ ฟอร์ มาม เฮียร์ อิซ อะ คาร์ด ฟอร์ เฮอร์ ทู"
+      "thaiPhonetic": "อิทส์ อะ กิฟท์ ฟอร์ มาม เฮียร์ อิซ อะ คาร์ด ฟอร์ เฮอร์ ทู",
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "in the envelope",
         "i put the card in the envelope",
         "the envelope"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Mom is going to love it!",
       "thai": "แม่ต้องชอบมากแน่ๆ เลยจ้ะ",
-      "thaiPhonetic": "มาม อิซ โก-อิ้ง ทู เลิฟ อิท"
+      "thaiPhonetic": "มาม อิซ โก-อิ้ง ทู เลิฟ อิท",
+      "audio": "audio/dialogues/04-kindergarten/002-art-corner/turn-9.mp3"
     }
   ]
 }

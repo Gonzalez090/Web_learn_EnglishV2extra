@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's start a band! So many people are here. Are you scared?",
       "thai": "มาตั้งวงดนตรีกัน คนมาเยอะมาก เธอกลัวไหม",
-      "thaiPhonetic": "เล็ทส์ สตาร์ท อะ แบนด์ โซ เม-นี่ พี-เพิ่ล อาร์ เฮียร์ อาร์ ยู สแกร์ด"
+      "thaiPhonetic": "เล็ทส์ สตาร์ท อะ แบนด์ โซ เม-นี่ พี-เพิ่ล อาร์ เฮียร์ อาร์ ยู สแกร์ด",
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "i go on the stage",
         "on the stage",
         "i go on stage"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Can you give Leo something to sing into?",
       "thai": "ส่งของที่ใช้ร้องเพลงให้ลีโอหน่อยได้ไหมจ๊ะ",
-      "thaiPhonetic": "แคน ยู กิฟ ลี-โอ ซัม-ธิง ทู ซิง อิน-ทู"
+      "thaiPhonetic": "แคน ยู กิฟ ลี-โอ ซัม-ธิง ทู ซิง อิน-ทู",
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "here is the microphone",
         "a microphone for you",
         "the microphone is for you"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Let's sing together. What do we call it?",
       "thai": "มาร้องด้วยกันเถอะ เรียกว่าอะไรนะ",
-      "thaiPhonetic": "เล็ทส์ ซิง ทู-เก็ด-เธ่อร์ วัท ดู วี คอล อิท"
+      "thaiPhonetic": "เล็ทส์ ซิง ทู-เก็ด-เธ่อร์ วัท ดู วี คอล อิท",
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "we sing a duet",
         "it is a duet",
         "let's sing a duet"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Clap, clap, clap! What do you clap to?",
       "thai": "ปรบ ปรบ ปรบ หนูปรบมือตามอะไรจ๊ะ",
-      "thaiPhonetic": "แคลพ แคลพ แคลพ วัท ดู ยู แคลพ ทู"
+      "thaiPhonetic": "แคลพ แคลพ แคลพ วัท ดู ยู แคลพ ทู",
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "to the rhythm",
         "clap to the rhythm",
         "i clap to the rhythm"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Our band sounds great! Let's do one more song.",
       "thai": "วงของเราเสียงดีมาก มาเล่นอีกสักเพลงกัน",
-      "thaiPhonetic": "อาวร์ แบนด์ ซาวนด์ส เกรท เล็ทส์ ดู วัน มอร์ ซอง"
+      "thaiPhonetic": "อาวร์ แบนด์ ซาวนด์ส เกรท เล็ทส์ ดู วัน มอร์ ซอง",
+      "audio": "audio/dialogues/04-kindergarten/057-the-band/turn-9.mp3"
     }
   ]
 }

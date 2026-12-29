@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's make our scrapbook! Here is a photo of the big kids. What do they have?",
       "thai": "มาทำสมุดภาพกัน นี่รูปพี่ๆ พวกเขามีอะไรอยู่",
-      "thaiPhonetic": "เล็ทส์ เมค อาวร์ สแครพ-บุค เฮียร์ อิซ อะ โฟ-โต้ อัฟ เดอะ บิ๊ก คิดส์ วัท ดู เดย์ แฮฟ"
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ สแครพ-บุค เฮียร์ อิซ อะ โฟ-โต้ อัฟ เดอะ บิ๊ก คิดส์ วัท ดู เดย์ แฮฟ",
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "they have a trumpet",
         "it is a trumpet",
         "a loud trumpet"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "This photo is of the kids who play music on Fridays. What is the group called?",
       "thai": "รูปนี้เป็นพี่ๆ ที่เล่นดนตรีทุกวันศุกร์ กลุ่มนี้เรียกว่าอะไร",
-      "thaiPhonetic": "ดิส โฟ-โต้ อิซ อัฟ เดอะ คิดส์ ฮู เพลย์ มิว-สิค อาน ไฟร-เดย์ส วัท อิซ เดอะ กรุ๊ป คอลด์"
+      "thaiPhonetic": "ดิส โฟ-โต้ อิซ อัฟ เดอะ คิดส์ ฮู เพลย์ มิว-สิค อาน ไฟร-เดย์ส วัท อิซ เดอะ กรุ๊ป คอลด์",
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "they have a band",
         "it is a band",
         "a music band"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Look, our clay sculpture! Was it easy?",
       "thai": "ดูสิ รูปปั้นดินเหนียวของเรา ทำง่ายไหม",
-      "thaiPhonetic": "ลุค อาวร์ เคลย์ สกัลพ์-เช่อร์ วัซ อิท อี-ซี่"
+      "thaiPhonetic": "ลุค อาวร์ เคลย์ สกัลพ์-เช่อร์ วัซ อิท อี-ซี่",
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "the sculpture was hard",
         "we finished the sculpture",
         "the sculpture was hard but we finished it"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "And here is your picture. What did your mom say?",
       "thai": "แล้วนี่ภาพของเธอ แม่เธอว่ายังไงบ้าง",
-      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ พิค-เช่อร์ วัท ดิด ยัวร์ มาม เซย์"
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ พิค-เช่อร์ วัท ดิด ยัวร์ มาม เซย์",
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "it is a masterpiece",
         "she said it was a masterpiece",
         "my picture is a masterpiece"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Our scrapbook is done! Let's show the teacher.",
       "thai": "สมุดภาพของเราเสร็จแล้ว ไปอวดคุณครูกัน",
-      "thaiPhonetic": "อาวร์ สแครพ-บุค อิซ ดัน เล็ทส์ โชว์ เดอะ ที-เช่อร์"
+      "thaiPhonetic": "อาวร์ สแครพ-บุค อิซ ดัน เล็ทส์ โชว์ เดอะ ที-เช่อร์",
+      "audio": "audio/dialogues/04-kindergarten/060-review-music-and-art/turn-9.mp3"
     }
   ]
 }

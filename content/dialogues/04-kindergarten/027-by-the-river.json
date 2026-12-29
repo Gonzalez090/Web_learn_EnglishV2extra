@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "First we need some bait for the fish. Can you help me dig?",
       "thai": "ก่อนอื่นเราต้องหาเหยื่อตกปลา ช่วยตาขุดหน่อยได้ไหม",
-      "thaiPhonetic": "เฟิร์สท์ วี นีด ซัม เบท ฟอร์ เดอะ ฟิช แคน ยู เฮลพ์ มี ดิก"
+      "thaiPhonetic": "เฟิร์สท์ วี นีด ซัม เบท ฟอร์ เดอะ ฟิช แคน ยู เฮลพ์ มี ดิก",
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i find an earthworm",
         "i found an earthworm",
         "here is an earthworm"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look at that blue bird on the branch. What is it waiting for?",
       "thai": "ดูนกสีฟ้าบนกิ่งไม้นั่นสิ มันรออะไรอยู่นะ",
-      "thaiPhonetic": "ลุค แอท แดท บลู เบิร์ด อาน เดอะ แบรนช์ วัท อิซ อิท เว-ทิ่ง ฟอร์"
+      "thaiPhonetic": "ลุค แอท แดท บลู เบิร์ด อาน เดอะ แบรนช์ วัท อิซ อิท เว-ทิ่ง ฟอร์",
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is a kingfisher",
         "the kingfisher wants a fish",
         "the kingfisher waits for a fish"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Who is that man in the boat over there?",
       "thai": "ผู้ชายในเรือตรงโน้นคือใครนะ",
-      "thaiPhonetic": "ฮู อิซ แดท แมน อิน เดอะ โบท โอ-เว่อร์ แดร์"
+      "thaiPhonetic": "ฮู อิซ แดท แมน อิน เดอะ โบท โอ-เว่อร์ แดร์",
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "fisherman",
         "he is a fisherman",
         "it is a fisherman"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Do you want to put your feet in the river?",
       "thai": "อยากเอาเท้าจุ่มแม่น้ำไหม",
-      "thaiPhonetic": "ดู ยู วานท์ ทู พุท ยัวร์ ฟีท อิน เดอะ ริฟ-เว่อร์"
+      "thaiPhonetic": "ดู ยู วานท์ ทู พุท ยัวร์ ฟีท อิน เดอะ ริฟ-เว่อร์",
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "it is chilly",
         "it is too chilly",
         "chilly"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Ha ha! The river is cold in the morning. Let's catch a fish!",
       "thai": "ฮ่าๆ แม่น้ำเย็นตอนเช้า มาตกปลากันเถอะ",
-      "thaiPhonetic": "ฮา ฮา เดอะ ริฟ-เว่อร์ อิซ โคลด์ อิน เดอะ มอร์-นิ่ง เล็ทส์ แคช อะ ฟิช"
+      "thaiPhonetic": "ฮา ฮา เดอะ ริฟ-เว่อร์ อิซ โคลด์ อิน เดอะ มอร์-นิ่ง เล็ทส์ แคช อะ ฟิช",
+      "audio": "audio/dialogues/04-kindergarten/027-by-the-river/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Are you okay, sweetie? You sound funny.",
       "thai": "เป็นอะไรหรือเปล่าจ๊ะลูก เสียงแปลกๆ นะ",
-      "thaiPhonetic": "อาร์ ยู โอ-เค สวี-ดี้ ยู ซาวนด์ ฟัน-นี่"
+      "thaiPhonetic": "อาร์ ยู โอ-เค สวี-ดี้ ยู ซาวนด์ ฟัน-นี่",
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "i have a hiccup",
         "i have the hiccups"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Oh no, you look pale. How do you feel?",
       "thai": "แย่จัง หน้าซีดเลย รู้สึกยังไงบ้าง",
-      "thaiPhonetic": "โอ โน ยู ลุค เพล ฮาว ดู ยู ฟีล"
+      "thaiPhonetic": "โอ โน ยู ลุค เพล ฮาว ดู ยู ฟีล",
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "i feel dizzy",
         "i'm dizzy",
         "dizzy"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Hello! Let me check you. Hmm, you're warm.",
       "thai": "สวัสดีจ้ะ หมอขอตรวจหน่อยนะ อืม ตัวอุ่นๆ นะ",
-      "thaiPhonetic": "เฮล-โล่ว เล็ท มี เช็ค ยู อืมม์ ยัวร์ วอร์ม"
+      "thaiPhonetic": "เฮล-โล่ว เล็ท มี เช็ค ยู อืมม์ ยัวร์ วอร์ม",
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "my temperature is high",
         "i have a high temperature",
         "i have a temperature"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Look, the doctor wants to hear your heart. What does she have?",
       "thai": "ดูสิ คุณหมอจะฟังเสียงหัวใจหนู คุณหมอมีอะไรเอ่ย",
-      "thaiPhonetic": "ลุค เดอะ ดาก-เท่อร์ วานท์ส ทู เฮียร์ ยัวร์ ฮาร์ท วัท ดัส ชี แฮฟ"
+      "thaiPhonetic": "ลุค เดอะ ดาก-เท่อร์ วานท์ส ทู เฮียร์ ยัวร์ ฮาร์ท วัท ดัส ชี แฮฟ",
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "that is a stethoscope",
         "a stethoscope",
         "is that a stethoscope"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Your heart is strong. Rest and drink water, okay?",
       "thai": "หัวใจแข็งแรงดีจ้ะ พักผ่อนแล้วดื่มน้ำเยอะๆ นะ",
-      "thaiPhonetic": "ยัวร์ ฮาร์ท อิซ สตรอง เรสท์ แอนด์ ดริงค์ วอ-เด้อร์ โอ-เค"
+      "thaiPhonetic": "ยัวร์ ฮาร์ท อิซ สตรอง เรสท์ แอนด์ ดริงค์ วอ-เด้อร์ โอ-เค",
+      "audio": "audio/dialogues/04-kindergarten/018-feeling-sick/turn-9.mp3"
     }
   ]
 }

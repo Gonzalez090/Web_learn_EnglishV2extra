@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's cook dinner together! What rice do we cook?",
       "thai": "มาทำอาหารเย็นด้วยกันเถอะ เราจะหุงข้าวอะไรดี",
-      "thaiPhonetic": "เล็ทส์ คุก ดิน-เน่อร์ ทู-เก็ด-เธ่อร์ วัท ไร้ซ์ ดู วี คุก"
+      "thaiPhonetic": "เล็ทส์ คุก ดิน-เน่อร์ ทู-เก็ด-เธ่อร์ วัท ไร้ซ์ ดู วี คุก",
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -22,7 +23,8 @@
       "acceptedAnswers": [
         "we cook jasmine rice",
         "jasmine rice"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -30,7 +32,8 @@
       "id": "turn-3",
       "text": "I'm cooking salmon. Do you like it?",
       "thai": "พ่อกำลังทำแซลมอน หนูชอบไหม",
-      "thaiPhonetic": "ไอม์ คุก-กิ้ง แซม-มั่น ดู ยู ไลค์ อิท"
+      "thaiPhonetic": "ไอม์ คุก-กิ้ง แซม-มั่น ดู ยู ไลค์ อิท",
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "yes i like salmon",
         "i love salmon",
         "i like salmon"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Why did Mom buy this big cabbage?",
       "thai": "ทำไมแม่ซื้อกะหล่ำปลีหัวใหญ่ขนาดนี้นะ",
-      "thaiPhonetic": "วาย ดิด มาม บาย ดิส บิ๊ก แค-บิจ"
+      "thaiPhonetic": "วาย ดิด มาม บาย ดิส บิ๊ก แค-บิจ",
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "for cabbage soup",
         "to make cabbage soup",
         "because we make cabbage soup"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "The macaroni is ready! Do you like it?",
       "thai": "มักกะโรนีเสร็จแล้ว หนูชอบไหม",
-      "thaiPhonetic": "เดอะ แม-คะ-โร-นี่ อิซ เร็ด-ดี้ ดู ยู ไลค์ อิท"
+      "thaiPhonetic": "เดอะ แม-คะ-โร-นี่ อิซ เร็ด-ดี้ ดู ยู ไลค์ อิท",
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "macaroni is cheesy",
         "i love macaroni",
         "yes i like macaroni"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Dinner is ready! Let's call Mom.",
       "thai": "อาหารเย็นเสร็จแล้ว ไปเรียกแม่กันเถอะ",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ เล็ทส์ คอล มาม"
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ เล็ทส์ คอล มาม",
+      "audio": "audio/dialogues/04-kindergarten/013-cooking-dinner/turn-9.mp3"
     }
   ]
 }

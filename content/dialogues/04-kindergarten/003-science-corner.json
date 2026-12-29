@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "This is our science corner. Can you help me with the goldfish?",
       "thai": "นี่คือมุมวิทยาศาสตร์ของเรา ช่วยครูดูแลปลาทองหน่อยได้ไหมจ๊ะ",
-      "thaiPhonetic": "ดิส อิซ อาวร์ ไซ-เอินส์ คอร์-เน่อร์ แคน ยู เฮลพ์ มี วิธ เดอะ โกลด์-ฟิช"
+      "thaiPhonetic": "ดิส อิซ อาวร์ ไซ-เอินส์ คอร์-เน่อร์ แคน ยู เฮลพ์ มี วิธ เดอะ โกลด์-ฟิช",
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i feed the goldfish",
         "feed the goldfish",
         "i give the goldfish food"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look, it's Coco the guinea pig! Do you want to hold her?",
       "thai": "ดูสิ หนูตะเภาโคโค่ เธออยากอุ้มไหม",
-      "thaiPhonetic": "ลุค อิทส์ โค-โค่ เดอะ กิ-นี่-พิก ดู ยู วานท์ ทู โฮลด์ เฮอร์"
+      "thaiPhonetic": "ลุค อิทส์ โค-โค่ เดอะ กิ-นี่-พิก ดู ยู วานท์ ทู โฮลด์ เฮอร์",
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "hold the guinea pig",
         "yes i want to hold the guinea pig",
         "the guinea pig"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Shh, listen! Crack, crack! What is happening to the egg?",
       "thai": "ชู่ว์ ฟังสิ แกร๊ก แกร๊ก ไข่เป็นอะไรเอ่ย",
-      "thaiPhonetic": "ชู่ว ลิ-เซิ่น แคร็ค แคร็ค วัท อิซ แฮพ-เพ่น-นิ่ง ทู เดอะ เอ็ก"
+      "thaiPhonetic": "ชู่ว ลิ-เซิ่น แคร็ค แคร็ค วัท อิซ แฮพ-เพ่น-นิ่ง ทู เดอะ เอ็ก",
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "the chick is hatching",
         "it is going to hatch",
         "the egg is hatching"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "Hello, little chick! Look, there's a bug on the leaf, too. What will you do?",
       "thai": "สวัสดีลูกเจี๊ยบน้อย ดูสิ บนใบไม้มีแมลงด้วย หนูจะทำอะไรจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ลิ-เดิ้ล ชิค ลุค แดร์ส อะ บัก อาน เดอะ ลีฟ ทู วัท วิล ยู ดู"
+      "thaiPhonetic": "เฮล-โล่ว ลิ-เดิ้ล ชิค ลุค แดร์ส อะ บัก อาน เดอะ ลีฟ ทู วัท วิล ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "i draw it in my journal",
         "draw it in my journal",
         "i draw the bug in my journal"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "You are a great scientist!",
       "thai": "หนูเป็นนักวิทยาศาสตร์ที่เก่งมากจ้ะ",
-      "thaiPhonetic": "ยู อาร์ อะ เกรท ไซ-เอ็น-ทิสท์"
+      "thaiPhonetic": "ยู อาร์ อะ เกรท ไซ-เอ็น-ทิสท์",
+      "audio": "audio/dialogues/04-kindergarten/003-science-corner/turn-9.mp3"
     }
   ]
 }

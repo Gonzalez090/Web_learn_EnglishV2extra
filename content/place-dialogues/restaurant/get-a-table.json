@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good evening! Welcome to our restaurant. Oh, you all look so nice tonight!",
       "thai": "สวัสดีตอนเย็นครับ ยินดีต้อนรับสู่ร้านของเราครับ ว้าว วันนี้ทุกคนแต่งตัวดูดีจังเลยครับ",
-      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ เรส-เตอะ-รานท์ โอ ยู ออล ลุค โซ ไนซ์ ทู-ไนท์"
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ เรส-เตอะ-รานท์ โอ ยู ออล ลุค โซ ไนซ์ ทู-ไนท์",
+      "audio": "audio/places/restaurant/get-a-table/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "fancy dinner",
         "it is a fancy dinner",
         "it's a fancy dinner"
-      ]
+      ],
+      "audio": "audio/places/restaurant/get-a-table/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "How nice! A table for four, by the window. Do you want a big chair, little one?",
       "thai": "ดีจังครับ โต๊ะสี่ท่านริมหน้าต่างครับ หนูอยากได้เก้าอี้ตัวใหญ่ไหมครับ",
-      "thaiPhonetic": "ฮาว ไนซ์ อะ เท-เบิ้ล ฟอร์ ฟอร์ บาย เดอะ วิน-โดว์ ดู ยู วานท์ อะ บิ๊ก แชร์ ลิ-เดิ้ล วัน"
+      "thaiPhonetic": "ฮาว ไนซ์ อะ เท-เบิ้ล ฟอร์ ฟอร์ บาย เดอะ วิน-โดว์ ดู ยู วานท์ อะ บิ๊ก แชร์ ลิ-เดิ้ล วัน",
+      "audio": "audio/places/restaurant/get-a-table/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "on dad's lap",
         "i sit on dad's lap",
         "daddy's lap"
-      ]
+      ],
+      "audio": "audio/places/restaurant/get-a-table/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Ha ha, okay! Dad's lap is the best seat. I am Carlos. Can I get you anything?",
       "thai": "ฮ่าๆ ได้เลยครับ ตักคุณพ่อที่นั่งดีที่สุด ผมชื่อคาร์ลอสครับ รับอะไรก่อนไหมครับ",
-      "thaiPhonetic": "ฮา ฮา โอ-เค แดดส์ แลป อิซ เดอะ เบสท์ ซีท ไอ แอม คาร์-โลส แคน ไอ เก็ท ยู เอ-นี่-ธิง"
+      "thaiPhonetic": "ฮา ฮา โอ-เค แดดส์ แลป อิซ เดอะ เบสท์ ซีท ไอ แอม คาร์-โลส แคน ไอ เก็ท ยู เอ-นี่-ธิง",
+      "audio": "audio/places/restaurant/get-a-table/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "excuse me",
         "excuse me water please",
         "excuse me can i have some water"
-      ]
+      ],
+      "audio": "audio/places/restaurant/get-a-table/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Of course. Here is some cold water.",
       "thai": "ได้เลยครับ นี่น้ำเย็นครับ",
-      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิซ ซัม โคลด์ วอ-เด้อร์"
+      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิซ ซัม โคลด์ วอ-เด้อร์",
+      "audio": "audio/places/restaurant/get-a-table/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "where's the toilet",
         "where is the bathroom",
         "where is the restroom"
-      ]
+      ],
+      "audio": "audio/places/restaurant/get-a-table/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "It is over there, next to the big plant. Wash your hands before dinner!",
       "thai": "อยู่ตรงโน้นครับ ข้างต้นไม้ใหญ่ ล้างมือก่อนกินข้าวนะครับ",
-      "thaiPhonetic": "อิท อิซ โอ-เว่อร์ แดร์ เน็กซ์ ทู เดอะ บิ๊ก แพลนท์ วาช ยัวร์ แฮนด์ส บิ-ฟอร์ ดิน-เน่อร์"
+      "thaiPhonetic": "อิท อิซ โอ-เว่อร์ แดร์ เน็กซ์ ทู เดอะ บิ๊ก แพลนท์ วาช ยัวร์ แฮนด์ส บิ-ฟอร์ ดิน-เน่อร์",
+      "audio": "audio/places/restaurant/get-a-table/turn-9.mp3"
     }
   ]
 }

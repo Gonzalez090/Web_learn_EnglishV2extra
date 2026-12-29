@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look, the squirrels are busy! What are they finding?",
       "thai": "ดูสิ กระรอกยุ่งกันใหญ่เลย พวกมันหาอะไรกันอยู่",
-      "thaiPhonetic": "ลุค เดอะ สกเวอร์-เริ่ลส์ อาร์ บิ-ซี่ วัท อาร์ เดย์ ไฟน์-ดิ้ง"
+      "thaiPhonetic": "ลุค เดอะ สกเวอร์-เริ่ลส์ อาร์ บิ-ซี่ วัท อาร์ เดย์ ไฟน์-ดิ้ง",
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "they find acorns",
         "they hide acorns",
         "lots of acorns"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "This big tree has red leaves now. What tree is it?",
       "thai": "ต้นไม้ใหญ่ต้นนี้ใบเป็นสีแดงแล้ว ต้นอะไรนะ",
-      "thaiPhonetic": "ดิส บิ๊ก ทรี แฮส เร็ด ลีฟส์ นาว วัท ทรี อิซ อิท"
+      "thaiPhonetic": "ดิส บิ๊ก ทรี แฮส เร็ด ลีฟส์ นาว วัท ทรี อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is a maple",
         "a maple tree",
         "it is a maple tree"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Brr, now it is winter! What can we make with the snow?",
       "thai": "บรื๋อ ตอนนี้เป็นหน้าหนาวแล้ว เราเอาหิมะทำอะไรได้บ้าง",
-      "thaiPhonetic": "บรื๋อ นาว อิท อิซ วิน-เท่อร์ วัท แคน วี เมค วิธ เดอะ สโนว์"
+      "thaiPhonetic": "บรื๋อ นาว อิท อิซ วิน-เท่อร์ วัท แคน วี เมค วิธ เดอะ สโนว์",
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "we make snowballs",
         "a snowball fight",
         "let's make snowballs"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Mmm, something smells good by the fire. What are we roasting?",
       "thai": "หอมจัง มีอะไรหอมๆ ข้างเตาผิง เราย่างอะไรอยู่นะ",
-      "thaiPhonetic": "อึมม์ ซัม-ธิง สเมลส์ กู๊ด บาย เดอะ ไฟร์ วัท อาร์ วี โรส-ทิ่ง"
+      "thaiPhonetic": "อึมม์ ซัม-ธิง สเมลส์ กู๊ด บาย เดอะ ไฟร์ วัท อาร์ วี โรส-ทิ่ง",
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "we roast chestnuts",
         "roasted chestnuts",
         "hot chestnuts"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Careful, they are hot! Every season is fun.",
       "thai": "ระวังร้อนนะ ทุกฤดูสนุกหมดเลย",
-      "thaiPhonetic": "แคร์-ฟุล เดย์ อาร์ ฮาท เอฟ-วรี ซี-ซั่น อิซ ฟัน"
+      "thaiPhonetic": "แคร์-ฟุล เดย์ อาร์ ฮาท เอฟ-วรี ซี-ซั่น อิซ ฟัน",
+      "audio": "audio/dialogues/04-kindergarten/069-autumn-and-winter/turn-9.mp3"
     }
   ]
 }

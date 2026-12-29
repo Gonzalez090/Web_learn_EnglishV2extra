@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look, a ball of soft wool in the closet! What can Grandma make?",
       "thai": "ดูสิ มีไหมพรมนุ่มๆ หนึ่งม้วนในตู้ ยายทำอะไรได้บ้างนะ",
-      "thaiPhonetic": "ลุค อะ บอล อัฟ ซอฟท์ วูล อิน เดอะ คลา-เซ็ท วัท แคน แกรน-ม่า เมค"
+      "thaiPhonetic": "ลุค อะ บอล อัฟ ซอฟท์ วูล อิน เดอะ คลา-เซ็ท วัท แคน แกรน-ม่า เมค",
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is yarn",
         "grandma has yarn",
         "she knits a hat with yarn"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Here is your necklace box. Which one do you pick?",
       "thai": "นี่กล่องสร้อยของหนู หนูเลือกอันไหนจ๊ะ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ เน็ค-เลซ บากซ์ วิช วัน ดู ยู พิค"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ เน็ค-เลซ บากซ์ วิช วัน ดู ยู พิค",
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "a heart charm",
         "i pick a heart charm",
         "the heart charm"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Your hood is too big. How do you make it small?",
       "thai": "ฮู้ดหนูใหญ่ไป ทำให้เล็กลงยังไงจ๊ะ",
-      "thaiPhonetic": "ยัวร์ ฮุด อิซ ทู บิ๊ก ฮาว ดู ยู เมค อิท สมอล"
+      "thaiPhonetic": "ยัวร์ ฮุด อิซ ทู บิ๊ก ฮาว ดู ยู เมค อิท สมอล",
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "pull the cord",
         "i pull the cord",
         "i pull the cord tight"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Tell me about the school show. Why do you practice so much?",
       "thai": "เล่าเรื่องการแสดงของโรงเรียนให้แม่ฟังหน่อย ทำไมหนูซ้อมเยอะจัง",
-      "thaiPhonetic": "เทล มี อะ-เบาท์ เดอะ สคูล โชว์ วาย ดู ยู แพร็ค-ทิส โซ มัช"
+      "thaiPhonetic": "เทล มี อะ-เบาท์ เดอะ สคูล โชว์ วาย ดู ยู แพร็ค-ทิส โซ มัช",
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "we have a concert",
         "for the concert",
         "a big concert"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "I can't wait to see your concert! Our closet is tidy now.",
       "thai": "แม่อยากดูคอนเสิร์ตของหนูจังเลย ตู้เสื้อผ้าเราเรียบร้อยแล้ว",
-      "thaiPhonetic": "ไอ แคนท์ เวท ทู ซี ยัวร์ คาน-เซิร์ท อาวร์ คลา-เซ็ท อิซ ไท-ดี้ นาว"
+      "thaiPhonetic": "ไอ แคนท์ เวท ทู ซี ยัวร์ คาน-เซิร์ท อาวร์ คลา-เซ็ท อิซ ไท-ดี้ นาว",
+      "audio": "audio/dialogues/04-kindergarten/055-review-clothes-and-shows/turn-9.mp3"
     }
   ]
 }

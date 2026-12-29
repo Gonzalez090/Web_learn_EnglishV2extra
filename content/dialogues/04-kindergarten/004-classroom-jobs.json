@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's look at the job chart. What is your job today?",
       "thai": "มาดูตารางหน้าที่กัน วันนี้หนูมีหน้าที่อะไรจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ จาบ ชาร์ท วัท อิซ ยัวร์ จาบ ทู-เดย์"
+      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ จาบ ชาร์ท วัท อิซ ยัวร์ จาบ ทู-เดย์",
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "i am the line leader",
         "the line leader"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Amy doesn't have any glue. Can you help her?",
       "thai": "เอมี่ไม่มีกาว หนูช่วยเธอได้ไหมจ๊ะ",
-      "thaiPhonetic": "เอ-มี่ ดัส-เซินท์ แฮฟ เอ-นี่ กลู แคน ยู เฮลพ์ เฮอร์"
+      "thaiPhonetic": "เอ-มี่ ดัส-เซินท์ แฮฟ เอ-นี่ กลู แคน ยู เฮลพ์ เฮอร์",
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "lend amy my glue",
         "i can lend her my glue",
         "i lend her my glue"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "That's kind! Now it's nap time. What do you do?",
       "thai": "ใจดีมากจ้ะ ตอนนี้ได้เวลานอนกลางวันแล้ว หนูทำอะไรจ๊ะ",
-      "thaiPhonetic": "แดทส์ ไคนด์ นาว อิทส์ แนพ ไทม์ วัท ดู ยู ดู"
+      "thaiPhonetic": "แดทส์ ไคนด์ นาว อิทส์ แนพ ไทม์ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "roll out my mat",
         "i lie down on my mat",
         "i sleep on my mat"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Nap time is over. Where do the blocks go?",
       "thai": "หมดเวลานอนแล้ว บล็อกต้องเก็บไว้ที่ไหนนะ",
-      "thaiPhonetic": "แนพ ไทม์ อิซ โอ-เว่อร์ แวร์ ดู เดอะ บลากส์ โก"
+      "thaiPhonetic": "แนพ ไทม์ อิซ โอ-เว่อร์ แวร์ ดู เดอะ บลากส์ โก",
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "i read the label",
         "read the label",
         "i look at the label"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Thank you, helpers! Our room is so tidy.",
       "thai": "ขอบใจนะผู้ช่วยตัวน้อย ห้องของเราเรียบร้อยมากเลยจ้ะ",
-      "thaiPhonetic": "แธงค์-ยู เฮล-เพ่อร์ส อาวร์ รูม อิซ โซ ไท-ดี้"
+      "thaiPhonetic": "แธงค์-ยู เฮล-เพ่อร์ส อาวร์ รูม อิซ โซ ไท-ดี้",
+      "audio": "audio/dialogues/04-kindergarten/004-classroom-jobs/turn-9.mp3"
     }
   ]
 }

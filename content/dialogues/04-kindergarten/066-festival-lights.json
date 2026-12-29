@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "The street is so bright tonight! What are those paper lights?",
       "thai": "ถนนสว่างจังคืนนี้ ไฟกระดาษพวกนั้นคืออะไรนะ",
-      "thaiPhonetic": "เดอะ สตรีท อิซ โซ ไบรท์ ทู-ไนท์ วัท อาร์ โดส เพ-เพ่อร์ ไลท์ส"
+      "thaiPhonetic": "เดอะ สตรีท อิซ โซ ไบรท์ ทู-ไนท์ วัท อาร์ โดส เพ-เพ่อร์ ไลท์ส",
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "they are lanterns",
         "paper lanterns",
         "we light the lanterns"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Listen to the drums! What is coming down the street?",
       "thai": "ฟังเสียงกลองสิ อะไรกำลังมาตามถนนจ๊ะ",
-      "thaiPhonetic": "ลิ-เซิ่น ทู เดอะ ดรัมส์ วัท อิซ คัม-มิ่ง ดาวน์ เดอะ สตรีท"
+      "thaiPhonetic": "ลิ-เซิ่น ทู เดอะ ดรัมส์ วัท อิซ คัม-มิ่ง ดาวน์ เดอะ สตรีท",
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "it is a parade",
         "a big parade",
         "we wave at the parade"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Boom! Look up at the colorful sky!",
       "thai": "ตูม มองขึ้นไปบนฟ้าสีสวยสิ",
-      "thaiPhonetic": "บูม ลุค อัพ แอท เดอะ คัล-เลอร์-ฟูล สกาย"
+      "thaiPhonetic": "บูม ลุค อัพ แอท เดอะ คัล-เลอร์-ฟูล สกาย",
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "i see fireworks",
         "the fireworks are loud",
         "wow fireworks"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Here is a round cake for the festival. Do you want some?",
       "thai": "นี่ขนมกลมๆ ของเทศกาล อยากกินไหมจ๊ะ",
-      "thaiPhonetic": "เฮียร์ อิซ อะ ราวนด์ เค้ก ฟอร์ เดอะ เฟส-ติ-เวิ่ล ดู ยู วานท์ ซัม"
+      "thaiPhonetic": "เฮียร์ อิซ อะ ราวนด์ เค้ก ฟอร์ เดอะ เฟส-ติ-เวิ่ล ดู ยู วานท์ ซัม",
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "yes a mooncake please",
         "i love mooncakes",
         "let's share the mooncake"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Happy festival! What a beautiful night.",
       "thai": "สุขสันต์วันเทศกาล คืนนี้สวยจังเลย",
-      "thaiPhonetic": "แฮป-ปี้ เฟส-ติ-เวิ่ล วัท อะ บิว-ที-ฟูล ไนท์"
+      "thaiPhonetic": "แฮป-ปี้ เฟส-ติ-เวิ่ล วัท อะ บิว-ที-ฟูล ไนท์",
+      "audio": "audio/dialogues/04-kindergarten/066-festival-lights/turn-9.mp3"
     }
   ]
 }

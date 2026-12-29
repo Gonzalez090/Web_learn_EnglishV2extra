@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's play the senses game! Smell this bread.",
       "thai": "มาเล่นเกมประสาทสัมผัสกันจ้ะ ลองดมขนมปังนี้ดู",
-      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ เซ็น-ซิส เกม สเมล ดิส เบรด"
+      "thaiPhonetic": "เล็ทส์ เพลย์ เดอะ เซ็น-ซิส เกม สเมล ดิส เบรด",
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "the bread is fresh",
         "it is fresh"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Shh! The baby doll is sleeping. How do we talk?",
       "thai": "ชู่ว์ ตุ๊กตาเด็กกำลังหลับ เราต้องพูดยังไง",
-      "thaiPhonetic": "ชู่ว เดอะ เบ-บี้ ดาล อิซ สลี-ปิ้ง ฮาว ดู วี ทอล์ค"
+      "thaiPhonetic": "ชู่ว เดอะ เบ-บี้ ดาล อิซ สลี-ปิ้ง ฮาว ดู วี ทอล์ค",
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "we whisper",
         "whisper",
         "we have to whisper"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Now I turn on the flashlight. Oh, it's bright!",
       "thai": "ทีนี้ครูเปิดไฟฉายนะ โอ้ สว่างจัง",
-      "thaiPhonetic": "นาว ไอ เทิร์น-อาน เดอะ แฟลช-ไลท์ โอ อิทส์ ไบรท์"
+      "thaiPhonetic": "นาว ไอ เทิร์น-อาน เดอะ แฟลช-ไลท์ โอ อิทส์ ไบรท์",
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "i blink",
         "the light is bright so i blink",
         "i am blinking"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "What makes you giggle at home?",
       "thai": "ที่บ้านอะไรทำให้หนูหัวเราะคิกคักจ๊ะ",
-      "thaiPhonetic": "วัท เมคส์ ยู กิก-เกิ้ล แอท โฮม"
+      "thaiPhonetic": "วัท เมคส์ ยู กิก-เกิ้ล แอท โฮม",
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "mom likes to tickle me",
         "mom tickles me",
         "tickle"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Our senses are so much fun!",
       "thai": "ประสาทสัมผัสของเราสนุกมากเลยจ้ะ",
-      "thaiPhonetic": "อาวร์ เซ็น-ซิส อาร์ โซ มัช ฟัน"
+      "thaiPhonetic": "อาวร์ เซ็น-ซิส อาร์ โซ มัช ฟัน",
+      "audio": "audio/dialogues/04-kindergarten/017-five-senses/turn-9.mp3"
     }
   ]
 }

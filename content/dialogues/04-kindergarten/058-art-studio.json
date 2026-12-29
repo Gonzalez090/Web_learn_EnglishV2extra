@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Welcome to the art studio! I want to paint too. What do I do first?",
       "thai": "ยินดีต้อนรับสู่สตูดิโอศิลปะจ้ะ ครูอยากระบายสีด้วย ครูต้องทำอะไรก่อนจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ท สตู-ดิ-โอ ไอ วานท์ ทู เพนท์ ทู วัท ดู ไอ ดู เฟิร์สท์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อาร์ท สตู-ดิ-โอ ไอ วานท์ ทู เพนท์ ทู วัท ดู ไอ ดู เฟิร์สท์",
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "put paint on your palette",
         "mix it on your palette",
         "put some paint on the palette"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "What do you draw first, before the colors?",
       "thai": "หนูวาดอะไรก่อนลงสีจ๊ะ",
-      "thaiPhonetic": "วัท ดู ยู ดรอ เฟิร์สท์ บิ-ฟอร์ เดอะ คัล-เล่อร์ส"
+      "thaiPhonetic": "วัท ดู ยู ดรอ เฟิร์สท์ บิ-ฟอร์ เดอะ คัล-เล่อร์ส",
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i do a sketch",
         "i draw a sketch",
         "a quick sketch"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "We have lots of paper scraps. What can we make?",
       "thai": "เรามีเศษกระดาษเยอะเลย ทำอะไรได้บ้างจ๊ะ",
-      "thaiPhonetic": "วี แฮฟ ลาทส์ อัฟ เพ-เพ่อร์ สแครพส์ วัท แคน วี เมค"
+      "thaiPhonetic": "วี แฮฟ ลาทส์ อัฟ เพ-เพ่อร์ สแครพส์ วัท แคน วี เมค",
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "we make a collage",
         "a paper collage",
         "let's make a collage"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Look, I folded a paper bird! Do you want to try?",
       "thai": "ดูสิ ครูพับนกกระดาษ หนูอยากลองไหม",
-      "thaiPhonetic": "ลุค ไอ โฟล-ดิด อะ เพ-เพ่อร์ เบิร์ด ดู ยู วานท์ ทู ทราย"
+      "thaiPhonetic": "ลุค ไอ โฟล-ดิด อะ เพ-เพ่อร์ เบิร์ด ดู ยู วานท์ ทู ทราย",
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "yes origami",
         "show me origami",
         "i want to do origami"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Here you go. Fold it in half, then fold it again. Great job!",
       "thai": "นี่จ้ะ พับครึ่ง แล้วพับอีกที เก่งมากจ้ะ",
-      "thaiPhonetic": "เฮียร์ ยู โก โฟลด์ อิท อิน แฮฟ เด็น โฟลด์ อิท อะ-เกน เกรท จาบ"
+      "thaiPhonetic": "เฮียร์ ยู โก โฟลด์ อิท อิน แฮฟ เด็น โฟลด์ อิท อะ-เกน เกรท จาบ",
+      "audio": "audio/dialogues/04-kindergarten/058-art-studio/turn-9.mp3"
     }
   ]
 }

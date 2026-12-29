@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome! Here is your sushi. Do you know how to eat it?",
       "thai": "ยินดีต้อนรับครับ นี่ซูชิครับ รู้ไหมว่ากินยังไง",
-      "thaiPhonetic": "เวล-เคิ่ม เฮียร์ อิซ ยัวร์ ซู-ชิ ดู ยู โน ฮาว ทู อีท อิท"
+      "thaiPhonetic": "เวล-เคิ่ม เฮียร์ อิซ ยัวร์ ซู-ชิ ดู ยู โน ฮาว ทู อีท อิท",
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "dip the sushi",
         "i eat the sushi",
         "i like sushi"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Do you want a fork or something else?",
       "thai": "อยากได้ส้อมหรืออย่างอื่นจ๊ะ",
-      "thaiPhonetic": "ดู ยู วานท์ อะ ฟอร์ค ออร์ ซัม-ธิง เอลส์"
+      "thaiPhonetic": "ดู ยู วานท์ อะ ฟอร์ค ออร์ ซัม-ธิง เอลส์",
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "i want chopsticks",
         "chopsticks please",
         "my chopsticks"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "And here is your soup. Careful, it's hot!",
       "thai": "แล้วนี่ซุปครับ ระวังร้อนนะครับ",
-      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ ซูพ แคร์-ฟุล อิทส์ ฮาท"
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ ยัวร์ ซูพ แคร์-ฟุล อิทส์ ฮาท",
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "i blow on the chowder",
         "the chowder is hot",
         "i like chowder"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Look at that bird with a big beak! Where does it keep the fish?",
       "thai": "ดูนกปากใหญ่ตัวนั้นสิ มันเก็บปลาไว้ที่ไหน",
-      "thaiPhonetic": "ลุค แอท แดท เบิร์ด วิธ อะ บิ๊ก บีค แวร์ ดัส อิท คีพ เดอะ ฟิช"
+      "thaiPhonetic": "ลุค แอท แดท เบิร์ด วิธ อะ บิ๊ก บีค แวร์ ดัส อิท คีพ เดอะ ฟิช",
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "in its pouch",
         "in the pouch",
         "its pouch"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "That pelican is always hungry, just like you!",
       "thai": "นกกระทุงตัวนั้นหิวตลอดเลยครับ เหมือนหนูเลย",
-      "thaiPhonetic": "แดท เพ-ลิ-คั่น อิซ ออล-เวย์ส ฮัง-กรี้ จัสท์ ไลค์ ยู"
+      "thaiPhonetic": "แดท เพ-ลิ-คั่น อิซ ออล-เวย์ส ฮัง-กรี้ จัสท์ ไลค์ ยู",
+      "audio": "audio/dialogues/04-kindergarten/029-seaside-fun/turn-9.mp3"
     }
   ]
 }

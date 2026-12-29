@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "In the magic forest lives an old owl. He knows everything!",
       "thai": "ในป่าวิเศษมีนกฮูกแก่ตัวหนึ่ง มันรู้ทุกเรื่องเลยจ้ะ",
-      "thaiPhonetic": "อิน เดอะ แมจ-จิค ฟอ-เร็สท์ ลิฟว์ส แอน โอลด์ อาวล์ ฮี โนวส์ เอฟ-วรี-ธิง"
+      "thaiPhonetic": "อิน เดอะ แมจ-จิค ฟอ-เร็สท์ ลิฟว์ส แอน โอลด์ อาวล์ ฮี โนวส์ เอฟ-วรี-ธิง",
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "the owl is very wise",
         "it is wise",
         "a wise owl"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "The owl does not move its wings. How does it fly?",
       "thai": "นกฮูกไม่ขยับปีกเลย แล้วมันบินยังไงนะ",
-      "thaiPhonetic": "เดอะ อาวล์ ดัส นาท มูฟ อิทส์ วิงส์ ฮาว ดัส อิท ฟลาย"
+      "thaiPhonetic": "เดอะ อาวล์ ดัส นาท มูฟ อิทส์ วิงส์ ฮาว ดัส อิท ฟลาย",
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "it glides",
         "the owl can glide",
         "the owl glides"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "A little fairy swings from tree to tree. What does she hold?",
       "thai": "นางฟ้าตัวน้อยโหนจากต้นไม้ต้นหนึ่งไปอีกต้น เธอจับอะไรไว้จ๊ะ",
-      "thaiPhonetic": "อะ ลิ-เดิ้ล แฟร์-รี่ สวิงส์ ฟรัม ทรี ทู ทรี วัท ดัส ชี โฮลด์"
+      "thaiPhonetic": "อะ ลิ-เดิ้ล แฟร์-รี่ สวิงส์ ฟรัม ทรี ทู ทรี วัท ดัส ชี โฮลด์",
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "vine",
         "she holds a vine",
         "she holds the vine"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "Then the tiger jumps into the cold pool. Would you jump in too?",
       "thai": "แล้วเสือก็กระโดดลงสระน้ำเย็นเจี๊ยบ หนูจะกระโดดลงไปด้วยไหม",
-      "thaiPhonetic": "เด็น เดอะ ไท-เก้อร์ จัมพ์ส อิน-ทู เดอะ โคลด์ พูล วูด ยู จัมพ์ อิน ทู"
+      "thaiPhonetic": "เด็น เดอะ ไท-เก้อร์ จัมพ์ส อิน-ทู เดอะ โคลด์ พูล วูด ยู จัมพ์ อิน ทู",
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "yes i dive in",
         "i dive in too",
         "i can dive"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "Splash! What a brave little tiger you are.",
       "thai": "ตูม หนูเป็นเสือน้อยที่กล้าหาญจริงๆ",
-      "thaiPhonetic": "สแปลช วัท อะ เบรฟ ลิ-เดิ้ล ไท-เก้อร์ ยู อาร์"
+      "thaiPhonetic": "สแปลช วัท อะ เบรฟ ลิ-เดิ้ล ไท-เก้อร์ ยู อาร์",
+      "audio": "audio/dialogues/04-kindergarten/037-magic-forest/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Shh, look! Something red runs past the tree. What is it?",
       "thai": "ชู่ว ดูสิ มีอะไรสีแดงวิ่งผ่านต้นไม้ ตัวอะไรน่ะลูก",
-      "thaiPhonetic": "ชู่ว ลุค ซัม-ธิง เร็ด รันส์ แพสท์ เดอะ ทรี วัท อิซ อิท"
+      "thaiPhonetic": "ชู่ว ลุค ซัม-ธิง เร็ด รันส์ แพสท์ เดอะ ทรี วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "the fox is fast",
         "the fox is very fast",
         "a red fox"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Wow, look at that big rock! Can you get on top?",
       "thai": "ว้าว ดูก้อนหินใหญ่นั่นสิ หนูขึ้นไปข้างบนได้ไหม",
-      "thaiPhonetic": "ว้าว ลุค แอท แดท บิ๊ก ราค แคน ยู เก็ท อาน ทาพ"
+      "thaiPhonetic": "ว้าว ลุค แอท แดท บิ๊ก ราค แคน ยู เก็ท อาน ทาพ",
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "yes i can climb the rock",
         "the rock is big",
         "a big rock"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Look at that little animal on the log. Its cheeks are so round!",
       "thai": "ดูสัตว์ตัวเล็กบนท่อนไม้นั่นสิ แก้มกลมเชียว",
-      "thaiPhonetic": "ลุค แอท แดท ลิ-เดิ้ล แอ-นิ-เมิ่ล อาน เดอะ ลาก อิทส์ ชีคส์ อาร์ โซ ราวนด์"
+      "thaiPhonetic": "ลุค แอท แดท ลิ-เดิ้ล แอ-นิ-เมิ่ล อาน เดอะ ลาก อิทส์ ชีคส์ อาร์ โซ ราวนด์",
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "chipmunk",
         "it is a chipmunk",
         "a little chipmunk"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Listen! A little bird is singing in the tree. Do you know its name?",
       "thai": "ฟังสิ นกตัวเล็กกำลังร้องเพลงบนต้นไม้ หนูรู้ไหมว่ามันชื่ออะไร",
-      "thaiPhonetic": "ลิ-เซิ่น อะ ลิ-เดิ้ล เบิร์ด อิซ ซิง-กิ้ง อิน เดอะ ทรี ดู ยู โน อิทส์ เนม"
+      "thaiPhonetic": "ลิ-เซิ่น อะ ลิ-เดิ้ล เบิร์ด อิซ ซิง-กิ้ง อิน เดอะ ทรี ดู ยู โน อิทส์ เนม",
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "robin",
         "it is a robin",
         "it is a robin bird"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a fun walk! Let's go home and tell Mom.",
       "thai": "เดินเล่นสนุกจัง กลับบ้านไปเล่าให้แม่ฟังกันเถอะ",
-      "thaiPhonetic": "วัท อะ ฟัน วอล์ค เล็ทส์ โก โฮม แอนด์ เทล มาม"
+      "thaiPhonetic": "วัท อะ ฟัน วอล์ค เล็ทส์ โก โฮม แอนด์ เทล มาม",
+      "audio": "audio/dialogues/04-kindergarten/021-forest-friends/turn-9.mp3"
     }
   ]
 }

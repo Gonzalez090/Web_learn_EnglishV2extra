@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look at this model! Feel your arm. What's inside?",
       "thai": "ดูโมเดลนี้สิจ๊ะ ลองจับแขนตัวเองดู ข้างในมีอะไร",
-      "thaiPhonetic": "ลุค แอท ดิส มา-เดิ้ล ฟีล ยัวร์ อาร์ม วัทส์ อิน-ไซด์"
+      "thaiPhonetic": "ลุค แอท ดิส มา-เดิ้ล ฟีล ยัวร์ อาร์ม วัทส์ อิน-ไซด์",
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "so i have a skeleton",
         "a skeleton",
         "my skeleton"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Hey, your shirt is too short!",
       "thai": "เฮ้ เสื้อเธอสั้นไปนะ",
-      "thaiPhonetic": "เฮ ยัวร์ เชิ้ร์ท อิซ ทู ชอร์ท"
+      "thaiPhonetic": "เฮ ยัวร์ เชิ้ร์ท อิซ ทู ชอร์ท",
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "you see my belly button",
         "my belly button",
         "i see my belly button"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Everybody, smile big! What can we see?",
       "thai": "ทุกคนยิ้มกว้างๆ สิจ๊ะ เราเห็นอะไร",
-      "thaiPhonetic": "เอฟ-วรี-บา-ดี้ สไมล์ บิ๊ก วัท แคน วี ซี"
+      "thaiPhonetic": "เอฟ-วรี-บา-ดี้ สไมล์ บิ๊ก วัท แคน วี ซี",
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "a dimple",
         "i have a dimple",
         "your dimple"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Mia has little dots on her nose. Why?",
       "thai": "มีอามีจุดเล็กๆ บนจมูก ทำไมนะ",
-      "thaiPhonetic": "มี-อา แฮส ลิ-เดิ้ล ดาทส์ อาน เฮอร์ โนส วาย"
+      "thaiPhonetic": "มี-อา แฮส ลิ-เดิ้ล ดาทส์ อาน เฮอร์ โนส วาย",
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "she has freckles",
         "so she has freckles",
         "freckles"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Everybody is special!",
       "thai": "ทุกคนพิเศษหมดเลยจ้ะ",
-      "thaiPhonetic": "เอฟ-วรี-บา-ดี้ อิซ สเปช-เชิ่ล"
+      "thaiPhonetic": "เอฟ-วรี-บา-ดี้ อิซ สเปช-เชิ่ล",
+      "audio": "audio/dialogues/04-kindergarten/016-body-parts/turn-9.mp3"
     }
   ]
 }

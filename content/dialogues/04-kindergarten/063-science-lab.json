@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to the science lab! This ant is so little. How did you see it so big?",
       "thai": "ยินดีต้อนรับสู่ห้องแล็บวิทยาศาสตร์จ้ะ มดตัวนี้เล็กมาก หนูทำยังไงถึงเห็นมันตัวใหญ่",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไซ-เอินส์ แล็บ ดิส แอนท์ อิซ โซ ลิ-เดิ้ล ฮาว ดิด ยู ซี อิท โซ บิ๊ก"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไซ-เอินส์ แล็บ ดิส แอนท์ อิซ โซ ลิ-เดิ้ล ฮาว ดิด ยู ซี อิท โซ บิ๊ก",
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "we magnified the ant",
         "we magnified it",
         "with a magnifying glass"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "I have two rocks. Which one is heavier?",
       "thai": "เรามีหินสองก้อน ก้อนไหนหนักกว่ากันนะ",
-      "thaiPhonetic": "ไอ แฮฟ ทู ราคส์ วิช วัน อิซ เฮฟ-วี่-เออร์"
+      "thaiPhonetic": "ไอ แฮฟ ทู ราคส์ วิช วัน อิซ เฮฟ-วี่-เออร์",
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "let's compare the rocks",
         "we compared the rocks",
         "we compared them"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Now hold the magnet near the pins. What happened?",
       "thai": "ทีนี้ถือแม่เหล็กไว้ใกล้เข็มหมุด เกิดอะไรขึ้นจ๊ะ",
-      "thaiPhonetic": "นาว โฮลด์ เดอะ แม็ก-เน็ท เนียร์ เดอะ พินส์ วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "นาว โฮลด์ เดอะ แม็ก-เน็ท เนียร์ เดอะ พินส์ วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "it attracted the pins",
         "the magnet attracted the pins",
         "the magnet attracts the pins"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Remember our bean plant? What did we do every day?",
       "thai": "จำต้นถั่วของเราได้ไหม เราทำอะไรกับมันทุกวัน",
-      "thaiPhonetic": "รี-เมม-เบ้อร์ อาวร์ บีน แพลนท์ วัท ดิด วี ดู เอฟ-วรี เดย์"
+      "thaiPhonetic": "รี-เมม-เบ้อร์ อาวร์ บีน แพลนท์ วัท ดิด วี ดู เอฟ-วรี เดย์",
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "we observed the plant",
         "we observed it",
         "observe the plant"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Great work, scientists! Write it in your notebook.",
       "thai": "เก่งมากจ้ะนักวิทยาศาสตร์ทุกคน จดลงสมุดไว้นะ",
-      "thaiPhonetic": "เกรท เวิร์ค ไซ-เอ็น-ทิสท์ส ไรท์ อิท อิน ยัวร์ โนท-บุค"
+      "thaiPhonetic": "เกรท เวิร์ค ไซ-เอ็น-ทิสท์ส ไรท์ อิท อิน ยัวร์ โนท-บุค",
+      "audio": "audio/dialogues/04-kindergarten/063-science-lab/turn-9.mp3"
     }
   ]
 }

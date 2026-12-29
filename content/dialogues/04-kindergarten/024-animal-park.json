@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to the aquarium, class! Who has eight arms?",
       "thai": "ยินดีต้อนรับสู่ตู้ปลายักษ์จ้ะเด็กๆ ใครมีแปดแขนเอ่ย",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อะ-ควา-เรียม แคลส ฮู แฮส เอท อาร์มส์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ อะ-ควา-เรียม แคลส ฮู แฮส เอท อาร์มส์",
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "octopus",
         "it is an octopus",
         "the octopus has eight arms"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look, it jumps out of the water! Is it a fish?",
       "thai": "ดูสิ มันกระโดดขึ้นจากน้ำ มันเป็นปลาหรือเปล่า",
-      "thaiPhonetic": "ลุค อิท จัมพ์ส เอาท์ อัฟ เดอะ วอ-เด้อร์ อิซ อิท อะ ฟิช"
+      "thaiPhonetic": "ลุค อิท จัมพ์ส เอาท์ อัฟ เดอะ วอ-เด้อร์ อิซ อิท อะ ฟิช",
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "dolphin",
         "it is a dolphin",
         "the dolphin breathes air"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Now come and see these old dinosaur bones in the rock.",
       "thai": "ทีนี้มาดูกระดูกไดโนเสาร์เก่าแก่ในหินกันจ้ะ",
-      "thaiPhonetic": "นาว คัม แอนด์ ซี ดีส โอลด์ ได-เนอะ-ซอร์ โบนส์ อิน เดอะ ราค"
+      "thaiPhonetic": "นาว คัม แอนด์ ซี ดีส โอลด์ ได-เนอะ-ซอร์ โบนส์ อิน เดอะ ราค",
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "it is a fossil",
         "a dinosaur fossil",
         "we find a fossil"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "The petting corner! Which animal do you want to hold?",
       "thai": "มุมสัตว์เลี้ยงแล้ว เธออยากอุ้มตัวไหน",
-      "thaiPhonetic": "เดอะ เพ็ท-ทิ่ง คอร์-เน่อร์ วิช แอ-นิ-เมิ่ล ดู ยู วานท์ ทู โฮลด์"
+      "thaiPhonetic": "เดอะ เพ็ท-ทิ่ง คอร์-เน่อร์ วิช แอ-นิ-เมิ่ล ดู ยู วานท์ ทู โฮลด์",
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "i want the bunny",
         "i want to hold the bunny",
         "the bunny is soft"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Be gentle! What a great day at the animal park.",
       "thai": "ค่อยๆ นะจ๊ะ วันนี้เที่ยวสวนสัตว์สนุกมากเลย",
-      "thaiPhonetic": "บี เจ็น-เทิ่ล วัท อะ เกรท เดย์ แอท เดอะ แอ-นิ-เมิ่ล พาร์ค"
+      "thaiPhonetic": "บี เจ็น-เทิ่ล วัท อะ เกรท เดย์ แอท เดอะ แอ-นิ-เมิ่ล พาร์ค",
+      "audio": "audio/dialogues/04-kindergarten/024-animal-park/turn-9.mp3"
     }
   ]
 }

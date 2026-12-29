@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Can you help me in the kitchen? Are you hungry?",
       "thai": "มาช่วยแม่ในครัวหน่อยได้ไหมจ๊ะ หิวหรือยัง",
-      "thaiPhonetic": "แคน ยู เฮลพ์ มี อิน เดอะ คิ-เชิ่น อาร์ ยู ฮัง-กรี้"
+      "thaiPhonetic": "แคน ยู เฮลพ์ มี อิน เดอะ คิ-เชิ่น อาร์ ยู ฮัง-กรี้",
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "i go to the pantry",
         "go to the pantry",
         "i look in the pantry"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Look, a tin can of beans! What do you do?",
       "thai": "ดูสิ ถั่วกระป๋อง หนูจะทำยังไงจ๊ะ",
-      "thaiPhonetic": "ลุค อะ ทิน-แคน อัฟ บีนส์ วัท ดู ยู ดู"
+      "thaiPhonetic": "ลุค อะ ทิน-แคน อัฟ บีนส์ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "i open the tin can",
         "open the tin can"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Now the eggs. Why do you want eggs?",
       "thai": "ทีนี้ไข่ ทำไมหนูอยากกินไข่ล่ะจ๊ะ",
-      "thaiPhonetic": "นาว เดอะ เอ็กส์ วาย ดู ยู วานท์ เอ็กส์"
+      "thaiPhonetic": "นาว เดอะ เอ็กส์ วาย ดู ยู วานท์ เอ็กส์",
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "scramble the eggs",
         "i want scrambled eggs",
         "scrambled eggs"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Look at the pancake batter. It has lumps!",
       "thai": "ดูแป้งแพนเค้กสิ มีก้อนเต็มเลย",
-      "thaiPhonetic": "ลุค แอท เดอะ แพน-เค้ก แบท-เท่อร์ อิท แฮส ลัมพ์ส"
+      "thaiPhonetic": "ลุค แอท เดอะ แพน-เค้ก แบท-เท่อร์ อิท แฮส ลัมพ์ส",
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "i stir the batter",
         "stir the batter",
         "i mix the batter"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Thank you, my little chef!",
       "thai": "ขอบใจจ้ะ เชฟตัวน้อยของแม่",
-      "thaiPhonetic": "แธงค์-ยู มาย ลิ-เดิ้ล เชฟ"
+      "thaiPhonetic": "แธงค์-ยู มาย ลิ-เดิ้ล เชฟ",
+      "audio": "audio/dialogues/04-kindergarten/011-in-the-kitchen/turn-9.mp3"
     }
   ]
 }

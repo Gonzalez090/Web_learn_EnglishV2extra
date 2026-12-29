@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Science time in the kitchen! Look at the pot. Big bubbles are coming up!",
       "thai": "ได้เวลาวิทยาศาสตร์ในครัวแล้ว ดูหม้อสิ มีฟองใหญ่ผุดขึ้นมาด้วย",
-      "thaiPhonetic": "ไซ-เอินส์ ไทม์ อิน เดอะ คิ-เชิ่น ลุค แอท เดอะ พาท บิ๊ก บับ-เบิ้ลส์ อาร์ คัม-มิ่ง อัพ"
+      "thaiPhonetic": "ไซ-เอินส์ ไทม์ อิน เดอะ คิ-เชิ่น ลุค แอท เดอะ พาท บิ๊ก บับ-เบิ้ลส์ อาร์ คัม-มิ่ง อัพ",
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "the water is boiling",
         "it is boiling",
         "the water boils"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Now drop this tablet in the soda. Listen! What is it doing?",
       "thai": "ทีนี้หย่อนเม็ดนี้ลงในโซดา ฟังสิ มันทำอะไรอยู่จ๊ะ",
-      "thaiPhonetic": "นาว ดราพ ดิส แท็บ-เล็ท อิน เดอะ โซ-ด้า ลิ-เซิ่น วัท อิซ อิท ดู-อิ้ง"
+      "thaiPhonetic": "นาว ดราพ ดิส แท็บ-เล็ท อิน เดอะ โซ-ด้า ลิ-เซิ่น วัท อิซ อิท ดู-อิ้ง",
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is fizzing",
         "the soda is fizzing",
         "it fizzes"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Put some sugar in the water and stir. Where did the sugar go?",
       "thai": "ใส่น้ำตาลลงในน้ำแล้วคน น้ำตาลหายไปไหนจ๊ะ",
-      "thaiPhonetic": "พุท ซัม ชู-เก้อร์ อิน เดอะ วอ-เด้อร์ แอนด์ สเตอร์ แวร์ ดิด เดอะ ชู-เก้อร์ โก"
+      "thaiPhonetic": "พุท ซัม ชู-เก้อร์ อิน เดอะ วอ-เด้อร์ แอนด์ สเตอร์ แวร์ ดิด เดอะ ชู-เก้อร์ โก",
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "the sugar is dissolving",
         "it dissolves",
         "the sugar dissolves"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Pop, pop, pop! What is that noise in the pan?",
       "thai": "ป๊อก ป๊อก ป๊อก เสียงอะไรในกระทะจ๊ะ",
-      "thaiPhonetic": "พาพ พาพ พาพ วัท อิซ แดท นอยซ์ อิน เดอะ แพน"
+      "thaiPhonetic": "พาพ พาพ พาพ วัท อิซ แดท นอยซ์ อิน เดอะ แพน",
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "the corn is popping",
         "it is popping",
         "the corn pops"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Yum, popcorn! You are a great kitchen scientist.",
       "thai": "อร่อยจัง ป๊อปคอร์น หนูเป็นนักวิทยาศาสตร์ในครัวที่เก่งมาก",
-      "thaiPhonetic": "ยัม พาพ-คอร์น ยู อาร์ อะ เกรท คิ-เชิ่น ไซ-เอ็น-ทิสท์"
+      "thaiPhonetic": "ยัม พาพ-คอร์น ยู อาร์ อะ เกรท คิ-เชิ่น ไซ-เอ็น-ทิสท์",
+      "audio": "audio/dialogues/04-kindergarten/061-kitchen-science/turn-9.mp3"
     }
   ]
 }

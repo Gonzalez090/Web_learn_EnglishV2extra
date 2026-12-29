@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at the TV! A big fish with sharp teeth. What do you do?",
       "thai": "ดูทีวีสิ ปลาตัวใหญ่ฟันแหลมคม ถ้าเจอหนูจะทำยังไงจ๊ะ",
-      "thaiPhonetic": "ลุค แอท เดอะ ที-วี อะ บิ๊ก ฟิช วิธ ชาร์พ ทีธ วัท ดู ยู ดู"
+      "thaiPhonetic": "ลุค แอท เดอะ ที-วี อะ บิ๊ก ฟิช วิธ ชาร์พ ทีธ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is a shark",
         "i see a shark",
         "i swim away from the shark"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Now something soft is floating. It looks like a bell!",
       "thai": "ทีนี้มีอะไรนุ่มๆ ลอยอยู่ เหมือนระฆังเลย",
-      "thaiPhonetic": "นาว ซัม-ธิง ซอฟท์ อิซ โฟล-ทิ่ง อิท ลุคส์ ไลค์ อะ เบลล์"
+      "thaiPhonetic": "นาว ซัม-ธิง ซอฟท์ อิซ โฟล-ทิ่ง อิท ลุคส์ ไลค์ อะ เบลล์",
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is a jellyfish",
         "the jellyfish floats",
         "the jellyfish floats up"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Oh! Why is the water going round and round?",
       "thai": "อ้าว ทำไมน้ำหมุนวนไปรอบๆ ล่ะ",
-      "thaiPhonetic": "โอ วาย อิซ เดอะ วอ-เด้อร์ โก-อิ้ง ราวนด์ แอนด์ ราวนด์"
+      "thaiPhonetic": "โอ วาย อิซ เดอะ วอ-เด้อร์ โก-อิ้ง ราวนด์ แอนด์ ราวนด์",
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "it is a whirlpool",
         "it makes a whirlpool",
         "the water makes a whirlpool"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Snack time! Here is your apple. Can you eat like a shark?",
       "thai": "ได้เวลาของว่างแล้ว นี่แอปเปิลของหนู กินแบบฉลามได้ไหมจ๊ะ",
-      "thaiPhonetic": "สแน็ค ไทม์ เฮียร์ อิซ ยัวร์ แอป-เปิ้ล แคน ยู อีท ไลค์ อะ ชาร์ค"
+      "thaiPhonetic": "สแน็ค ไทม์ เฮียร์ อิซ ยัวร์ แอป-เปิ้ล แคน ยู อีท ไลค์ อะ ชาร์ค",
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "i chomp",
         "i can chomp",
         "i chomp like a shark"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Ha ha! You are a hungry little shark.",
       "thai": "ฮ่าๆ หนูเป็นฉลามน้อยหิวโซเลย",
-      "thaiPhonetic": "ฮา ฮา ยู อาร์ อะ ฮัง-กรี้ ลิ-เดิ้ล ชาร์ค"
+      "thaiPhonetic": "ฮา ฮา ยู อาร์ อะ ฮัง-กรี้ ลิ-เดิ้ล ชาร์ค",
+      "audio": "audio/dialogues/04-kindergarten/026-under-the-sea/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's make our animal book! I drew a black and white animal. Is it cute?",
       "thai": "มาทำสมุดภาพสัตว์กัน พี่วาดสัตว์สีดำขาว น่ารักไหม",
-      "thaiPhonetic": "เล็ทส์ เมค อาวร์ แอ-นิ-เมิ่ล บุค ไอ ดรู อะ แบล็ก แอนด์ ไวท์ แอ-นิ-เมิ่ล อิซ อิท คิวท์"
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ แอ-นิ-เมิ่ล บุค ไอ ดรู อะ แบล็ก แอนด์ ไวท์ แอ-นิ-เมิ่ล อิซ อิท คิวท์",
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is a skunk",
         "the skunk smells bad",
         "the skunk is cute"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "The next page is the desert. Which animal has a big bump on its back?",
       "thai": "หน้าต่อไปเป็นทะเลทราย สัตว์ตัวไหนมีโหนกใหญ่บนหลัง",
-      "thaiPhonetic": "เดอะ เน็กซ์ เพจ อิซ เดอะ เด-เซิร์ท วิช แอ-นิ-เมิ่ล แฮส อะ บิ๊ก บัมพ์ อาน อิทส์ แบ็ค"
+      "thaiPhonetic": "เดอะ เน็กซ์ เพจ อิซ เดอะ เด-เซิร์ท วิช แอ-นิ-เมิ่ล แฮส อะ บิ๊ก บัมพ์ อาน อิทส์ แบ็ค",
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "the camel has a hump",
         "a camel has a hump",
         "it has a hump"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Now draw a bug that flies at night. Is it a butterfly?",
       "thai": "ทีนี้วาดแมลงที่บินตอนกลางคืน มันคือผีเสื้อหรือเปล่า",
-      "thaiPhonetic": "นาว ดรอ อะ บัก แดท ฟลายส์ แอท ไนท์ อิซ อิท อะ บัด-เด้อร์-ฟลาย"
+      "thaiPhonetic": "นาว ดรอ อะ บัก แดท ฟลายส์ แอท ไนท์ อิซ อิท อะ บัด-เด้อร์-ฟลาย",
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "it is a moth",
         "it is a brown moth",
         "the moth is brown"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Last one! This bird can swim. What is it?",
       "thai": "ตัวสุดท้าย นกตัวนี้ว่ายน้ำได้ มันคือตัวอะไร",
-      "thaiPhonetic": "แลสท์ วัน ดิส เบิร์ด แคน สวิม วัท อิซ อิท"
+      "thaiPhonetic": "แลสท์ วัน ดิส เบิร์ด แคน สวิม วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "puffin",
         "it is a puffin",
         "the puffin can swim"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Our animal book is done! Let's show Mom.",
       "thai": "สมุดภาพสัตว์ของเราเสร็จแล้ว ไปอวดแม่กัน",
-      "thaiPhonetic": "อาวร์ แอ-นิ-เมิ่ล บุค อิซ ดัน เล็ทส์ โชว์ มาม"
+      "thaiPhonetic": "อาวร์ แอ-นิ-เมิ่ล บุค อิซ ดัน เล็ทส์ โชว์ มาม",
+      "audio": "audio/dialogues/04-kindergarten/025-review-wild-animals/turn-9.mp3"
     }
   ]
 }

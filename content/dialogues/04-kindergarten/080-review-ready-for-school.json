@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Tell me about your new school! Where do you put your coat?",
       "thai": "เล่าเรื่องโรงเรียนใหม่ให้ยายฟังหน่อย หนูเก็บเสื้อโค้ทไว้ที่ไหนจ๊ะ",
-      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ นู สคูล แวร์ ดู ยู พุท ยัวร์ โค้ท"
+      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ นู สคูล แวร์ ดู ยู พุท ยัวร์ โค้ท",
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "in my locker",
         "i open my locker",
         "my own locker"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Your book has yellow words. How did you do that?",
       "thai": "หนังสือของหนูมีคำสีเหลืองด้วย ทำยังไงจ๊ะ",
-      "thaiPhonetic": "ยัวร์ บุค แฮส เย-โล่ว เวิร์ดส์ ฮาว ดิด ยู ดู แดท"
+      "thaiPhonetic": "ยัวร์ บุค แฮส เย-โล่ว เวิร์ดส์ ฮาว ดิด ยู ดู แดท",
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "with a highlighter",
         "i use a highlighter",
         "a yellow highlighter"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Oh, a gold star sticker! Why did you get it?",
       "thai": "โอ้ สติกเกอร์ดาวสีทอง ได้มาเพราะอะไรจ๊ะ",
-      "thaiPhonetic": "โอ อะ โกลด์ สตาร์ สติ-เก้อร์ วาย ดิด ยู เก็ท อิท"
+      "thaiPhonetic": "โอ อะ โกลด์ สตาร์ สติ-เก้อร์ วาย ดิด ยู เก็ท อิท",
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "for my worksheet",
         "i finished the worksheet",
         "i finish the worksheet"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "The teacher needs a helper. What do you do?",
       "thai": "คุณครูอยากได้คนช่วย หนูทำยังไงจ๊ะ",
-      "thaiPhonetic": "เดอะ ที-เช่อร์ นีดส์ อะ เฮล-เพ่อร์ วัท ดู ยู ดู"
+      "thaiPhonetic": "เดอะ ที-เช่อร์ นีดส์ อะ เฮล-เพ่อร์ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "i volunteer",
         "i want to volunteer",
         "i raise my hand to volunteer"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "You love your new school! Grandma is so proud of you.",
       "thai": "หนูรักโรงเรียนใหม่มากเลย ยายภูมิใจในตัวหนูมากจ้ะ",
-      "thaiPhonetic": "ยู เลิฟ ยัวร์ นู สคูล แกรน-ม่า อิซ โซ พราวด์ อัฟ ยู"
+      "thaiPhonetic": "ยู เลิฟ ยัวร์ นู สคูล แกรน-ม่า อิซ โซ พราวด์ อัฟ ยู",
+      "audio": "audio/dialogues/04-kindergarten/080-review-ready-for-school/turn-9.mp3"
     }
   ]
 }

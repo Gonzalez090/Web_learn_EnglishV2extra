@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Our team is in the relay race! What do you do?",
       "thai": "ทีมเราแข่งวิ่งผลัด เธอต้องทำอะไร",
-      "thaiPhonetic": "อาวร์ ทีม อิซ อิน เดอะ รี-เล เรซ วัท ดู ยู ดู"
+      "thaiPhonetic": "อาวร์ ทีม อิซ อิน เดอะ รี-เล เรซ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i run the relay",
         "run the relay",
         "i run in the relay race"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Coach has a stopwatch. When do you start?",
       "thai": "โค้ชถือนาฬิกาจับเวลา หนูออกวิ่งตอนไหนจ๊ะ",
-      "thaiPhonetic": "โค้ช แฮส อะ สตาพ-วาช เว็น ดู ยู สตาร์ท"
+      "thaiPhonetic": "โค้ช แฮส อะ สตาพ-วาช เว็น ดู ยู สตาร์ท",
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "coach clicks the stopwatch",
         "when coach clicks the stopwatch",
         "when he clicks the stopwatch"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Tweet! Tweet! Who blows the whistle?",
       "thai": "ปรี๊ด ปรี๊ด ใครเป่านกหวีดนะ",
-      "thaiPhonetic": "ทวีท ทวีท ฮู โบลวส์ เดอะ วิ-เซิ่ล"
+      "thaiPhonetic": "ทวีท ทวีท ฮู โบลวส์ เดอะ วิ-เซิ่ล",
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "the referee blows the whistle",
         "it's the referee",
         "the referee"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Now it's soccer! Here's the ball. Go, go, go!",
       "thai": "ต่อไปเตะฟุตบอลจ้ะ นี่ลูกบอล ไปเลย ไปๆ",
-      "thaiPhonetic": "นาว อิทส์ ซาค-เก้อร์ เฮียร์ส เดอะ บอล โก โก โก"
+      "thaiPhonetic": "นาว อิทส์ ซาค-เก้อร์ เฮียร์ส เดอะ บอล โก โก โก",
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "then i score",
         "i score a goal",
         "i score"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Goal! We win!",
       "thai": "เข้าประตู เราชนะแล้ว",
-      "thaiPhonetic": "โกล วี วิน"
+      "thaiPhonetic": "โกล วี วิน",
+      "audio": "audio/dialogues/04-kindergarten/007-on-your-marks/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Show me your garden! What is this little white flower?",
       "thai": "พาครูดูสวนหน่อยสิจ๊ะ ดอกไม้สีขาวเล็กๆ นี้คือดอกอะไร",
-      "thaiPhonetic": "โชว์ มี ยัวร์ การ์-เดิ่น วัท อิซ ดิส ลิ-เดิ้ล ไวท์ ฟลาว-เวอร์"
+      "thaiPhonetic": "โชว์ มี ยัวร์ การ์-เดิ่น วัท อิซ ดิส ลิ-เดิ้ล ไวท์ ฟลาว-เวอร์",
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "snowdrop",
         "it is a snowdrop",
         "the snowdrop looks like snow"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Brr, it is cold today. Where do the baby plants stay?",
       "thai": "บรื๋อ วันนี้หนาวนะ ต้นไม้เล็กๆ อยู่ที่ไหนจ๊ะ",
-      "thaiPhonetic": "บรื๋อ อิท อิซ โคลด์ ทู-เดย์ แวร์ ดู เดอะ เบ-บี้ แพลนท์ส สเตย์"
+      "thaiPhonetic": "บรื๋อ อิท อิซ โคลด์ ทู-เดย์ แวร์ ดู เดอะ เบ-บี้ แพลนท์ส สเตย์",
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "in the greenhouse",
         "they stay in the greenhouse",
         "they live in the greenhouse"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Ouch! What is this bush with thorns?",
       "thai": "โอ๊ย พุ่มไม้มีหนามนี้คืออะไรจ๊ะ",
-      "thaiPhonetic": "เอาช์ วัท อิซ ดิส บุช วิธ ธอร์นส์"
+      "thaiPhonetic": "เอาช์ วัท อิซ ดิส บุช วิธ ธอร์นส์",
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "bramble",
         "it is a bramble",
         "the bramble is prickly"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "I can hear water. Is there a river here?",
       "thai": "ครูได้ยินเสียงน้ำ ที่นี่มีแม่น้ำด้วยเหรอ",
-      "thaiPhonetic": "ไอ แคน เฮียร์ วอ-เด้อร์ อิซ แดร์ อะ ริฟ-เว่อร์ เฮียร์"
+      "thaiPhonetic": "ไอ แคน เฮียร์ วอ-เด้อร์ อิซ แดร์ อะ ริฟ-เว่อร์ เฮียร์",
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "it is a brook",
         "there is a brook",
         "a little brook"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "What a lovely garden! You are great gardeners.",
       "thai": "สวนน่ารักมากจ้ะ พวกหนูเป็นนักทำสวนที่เก่งมาก",
-      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ การ์-เดิ่น ยู อาร์ เกรท การ์-เดิ่น-เน่อร์ส"
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ การ์-เดิ่น ยู อาร์ เกรท การ์-เดิ่น-เน่อร์ส",
+      "audio": "audio/dialogues/04-kindergarten/035-review-gardens-and-trees/turn-9.mp3"
     }
   ]
 }

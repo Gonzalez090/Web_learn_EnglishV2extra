@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's your first day at your new school! How do you get there?",
       "thai": "วันแรกที่โรงเรียนประถมแล้ว หนูไปโรงเรียนยังไงจ๊ะ",
-      "thaiPhonetic": "อิทส์ ยัวร์ เฟิร์สท์ เดย์ แอท ยัวร์ นู สคูล ฮาว ดู ยู เก็ท แดร์"
+      "thaiPhonetic": "อิทส์ ยัวร์ เฟิร์สท์ เดย์ แอท ยัวร์ นู สคูล ฮาว ดู ยู เก็ท แดร์",
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "on the school bus",
         "i ride the school bus",
         "by school bus"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Who is that lady at the flagpole? She looks kind.",
       "thai": "ผู้หญิงที่เสาธงคนนั้นคือใคร ดูใจดีจัง",
-      "thaiPhonetic": "ฮู อิซ แดท เล-ดี้ แอท เดอะ แฟลก-โพล ชี ลุคส์ ไคนด์"
+      "thaiPhonetic": "ฮู อิซ แดท เล-ดี้ แอท เดอะ แฟลก-โพล ชี ลุคส์ ไคนด์",
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "principal",
         "she is the principal",
         "it is the principal"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "This is our room! What do you say when you walk in?",
       "thai": "นี่ห้องของเรา เดินเข้าไปแล้วเธอพูดว่าอะไร",
-      "thaiPhonetic": "ดิส อิซ อาวร์ รูม วัท ดู ยู เซย์ เว็น ยู วอล์ค อิน"
+      "thaiPhonetic": "ดิส อิซ อาวร์ รูม วัท ดู ยู เซย์ เว็น ยู วอล์ค อิน",
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "my classroom",
         "hello my new classroom",
         "i walk into my classroom"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Ring, ring! There is the bell! Where do we go now?",
       "thai": "กริ๊งๆ ระฆังดังแล้ว ตอนนี้เราไปไหนกัน",
-      "thaiPhonetic": "ริง ริง แดร์ อิซ เดอะ เบลล์ แวร์ ดู วี โก นาว"
+      "thaiPhonetic": "ริง ริง แดร์ อิซ เดอะ เบลล์ แวร์ ดู วี โก นาว",
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "out for recess",
         "we go out for recess",
         "it is recess"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Let's play together at recess every day!",
       "thai": "มาเล่นด้วยกันตอนพักทุกวันนะ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์ แอท รี-เซส เอฟ-วรี เดย์"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ทู-เก็ด-เธ่อร์ แอท รี-เซส เอฟ-วรี เดย์",
+      "audio": "audio/dialogues/04-kindergarten/076-first-day-of-school/turn-9.mp3"
     }
   ]
 }

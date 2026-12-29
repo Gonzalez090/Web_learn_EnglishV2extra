@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to my speedboat! What do you wear first?",
       "thai": "ยินดีต้อนรับสู่เรือเร็วของผมครับ หนูต้องใส่อะไรก่อน",
-      "thaiPhonetic": "เวล-เคิ่ม ทู มาย สปีด-โบท วัท ดู ยู แวร์ เฟิร์สท์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย สปีด-โบท วัท ดู ยู แวร์ เฟิร์สท์",
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "life jacket",
         "i wear a life jacket",
         "an orange life jacket"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look at that tall white tower by the sea! What is it?",
       "thai": "ดูหอสูงสีขาวริมทะเลนั่นสิ มันคืออะไรจ๊ะ",
-      "thaiPhonetic": "ลุค แอท แดท ทอล ไวท์ ทาว-เว่อร์ บาย เดอะ ซี วัท อิซ อิท"
+      "thaiPhonetic": "ลุค แอท แดท ทอล ไวท์ ทาว-เว่อร์ บาย เดอะ ซี วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is a lighthouse",
         "a tall lighthouse",
         "the lighthouse shines"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Here is the beach! What can you throw and catch in the water?",
       "thai": "ถึงชายหาดแล้วครับ อะไรที่หนูโยนแล้วรับในน้ำได้",
-      "thaiPhonetic": "เฮียร์ อิซ เดอะ บีช วัท แคน ยู โธรว์ แอนด์ แคช อิน เดอะ วอ-เด้อร์"
+      "thaiPhonetic": "เฮียร์ อิซ เดอะ บีช วัท แคน ยู โธรว์ แอนด์ แคช อิน เดอะ วอ-เด้อร์",
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "beach ball",
         "the beach ball floats",
         "a big beach ball"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "What can you send to your friends at home?",
       "thai": "หนูส่งอะไรไปให้เพื่อนๆ ที่บ้านได้บ้างจ๊ะ",
-      "thaiPhonetic": "วัท แคน ยู เซนด์ ทู ยัวร์ เฟรนด์ส แอท โฮม"
+      "thaiPhonetic": "วัท แคน ยู เซนด์ ทู ยัวร์ เฟรนด์ส แอท โฮม",
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "i send a postcard",
         "send a postcard",
         "a postcard from the beach"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Your friends will love it! Enjoy your holiday.",
       "thai": "เพื่อนๆ ต้องชอบแน่เลยครับ เที่ยวให้สนุกนะครับ",
-      "thaiPhonetic": "ยัวร์ เฟรนด์ส วิล เลิฟ อิท เอ็น-จอย ยัวร์ ฮาล-ลิ-เดย์"
+      "thaiPhonetic": "ยัวร์ เฟรนด์ส วิล เลิฟ อิท เอ็น-จอย ยัวร์ ฮาล-ลิ-เดย์",
+      "audio": "audio/dialogues/04-kindergarten/074-seaside-holiday/turn-9.mp3"
     }
   ]
 }

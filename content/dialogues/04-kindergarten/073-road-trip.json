@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Road trip! We can sleep and cook in our car. What is it called?",
       "thai": "เที่ยวทางรถแล้ว เรานอนและทำอาหารในรถเราได้ รถแบบนี้เรียกว่าอะไรนะ",
-      "thaiPhonetic": "โรด ทริป วี แคน สลีพ แอนด์ คุก อิน อาวร์ คาร์ วัท อิซ อิท คอลด์"
+      "thaiPhonetic": "โรด ทริป วี แคน สลีพ แอนด์ คุก อิน อาวร์ คาร์ วัท อิซ อิท คอลด์",
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "it is a motorhome",
         "we travel in a motorhome",
         "our motorhome"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "The sky is so blue! How can we see it from inside?",
       "thai": "ฟ้าสีฟ้าสวยจัง เราจะดูจากในรถได้ยังไงจ๊ะ",
-      "thaiPhonetic": "เดอะ สกาย อิซ โซ บลู ฮาว แคน วี ซี อิท ฟรัม อิน-ไซด์"
+      "thaiPhonetic": "เดอะ สกาย อิซ โซ บลู ฮาว แคน วี ซี อิท ฟรัม อิน-ไซด์",
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "open the sunroof",
         "you open the sunroof",
         "mom opens the sunroof"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Look at those tall things on the hill. They are spinning!",
       "thai": "ดูของสูงๆ บนเนินพวกนั้นสิ มันหมุนอยู่ด้วย",
-      "thaiPhonetic": "ลุค แอท โดส ทอล ธิงส์ อาน เดอะ ฮิลล์ เดย์ อาร์ สปิน-นิ่ง"
+      "thaiPhonetic": "ลุค แอท โดส ทอล ธิงส์ อาน เดอะ ฮิลล์ เดย์ อาร์ สปิน-นิ่ง",
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "they are windmills",
         "the windmill spins fast",
         "big windmills"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "This drive is so long. What can we stop for?",
       "thai": "ขับรถนานจัง เราแวะซื้ออะไรดีจ๊ะ",
-      "thaiPhonetic": "ดิส ไดรฟ์ อิซ โซ ลอง วัท แคน วี สตาพ ฟอร์"
+      "thaiPhonetic": "ดิส ไดรฟ์ อิซ โซ ลอง วัท แคน วี สตาพ ฟอร์",
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "milkshakes please",
         "a chocolate milkshake",
         "we stop for milkshakes"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Yum! Now let's drive to the farmhouse.",
       "thai": "อร่อย ทีนี้ขับไปบ้านไร่กัน",
-      "thaiPhonetic": "ยัม นาว เล็ทส์ ไดรฟ์ ทู เดอะ ฟาร์ม-เฮาส์"
+      "thaiPhonetic": "ยัม นาว เล็ทส์ ไดรฟ์ ทู เดอะ ฟาร์ม-เฮาส์",
+      "audio": "audio/dialogues/04-kindergarten/073-road-trip/turn-9.mp3"
     }
   ]
 }

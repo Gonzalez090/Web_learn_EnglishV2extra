@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Are you ready to order? What would you like?",
       "thai": "พร้อมสั่งอาหารหรือยังครับ รับอะไรดีครับ",
-      "thaiPhonetic": "อาร์ ยู เร็ด-ดี้ ทู ออร์-เด้อร์ วัท วูด ยู ไลค์"
+      "thaiPhonetic": "อาร์ ยู เร็ด-ดี้ ทู ออร์-เด้อร์ วัท วูด ยู ไลค์",
+      "audio": "audio/places/restaurant/order-food/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "pad thai please",
         "we order pad thai",
         "we'd like pad thai"
-      ]
+      ],
+      "audio": "audio/places/restaurant/order-food/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Pad thai, great! Do you like it spicy?",
       "thai": "ผัดไทย ดีเลยครับ ชอบเผ็ดไหมครับ",
-      "thaiPhonetic": "แพด ไท เกรท ดู ยู ไลค์ อิท สไป-ซี่"
+      "thaiPhonetic": "แพด ไท เกรท ดู ยู ไลค์ อิท สไป-ซี่",
+      "audio": "audio/places/restaurant/order-food/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "no spicy food",
         "not spicy please",
         "i don't like spicy"
-      ]
+      ],
+      "audio": "audio/places/restaurant/order-food/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Okay, not spicy. Anything to drink? We have fresh pineapple juice.",
       "thai": "ได้ครับ ไม่เผ็ดนะครับ รับเครื่องดื่มอะไรดีครับ ร้านเรามีน้ำสับปะรดสดครับ",
-      "thaiPhonetic": "โอ-เค นาท สไป-ซี่ เอ-นี่-ธิง ทู ดริงค์ วี แฮฟ เฟรช ไพน์-แอป-เปิ้ล จูส"
+      "thaiPhonetic": "โอ-เค นาท สไป-ซี่ เอ-นี่-ธิง ทู ดริงค์ วี แฮฟ เฟรช ไพน์-แอป-เปิ้ล จูส",
+      "audio": "audio/places/restaurant/order-food/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "pineapple",
         "i love pineapple",
         "pineapple juice please"
-      ]
+      ],
+      "audio": "audio/places/restaurant/order-food/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Here is your food! Do you want chopsticks?",
       "thai": "อาหารมาแล้วครับ รับตะเกียบไหมครับ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ ฟูด ดู ยู วานท์ ชาพ-สติคส์"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ ฟูด ดู ยู วานท์ ชาพ-สติคส์",
+      "audio": "audio/places/restaurant/order-food/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "chopsticks please",
         "i pick up my chopsticks",
         "my chopsticks"
-      ]
+      ],
+      "audio": "audio/places/restaurant/order-food/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Wow, you are so good with chopsticks! And here is a little soup for you. How is it?",
       "thai": "ว้าว ใช้ตะเกียบเก่งจังครับ แล้วนี่ซุปถ้วยเล็กสำหรับหนูครับ อร่อยไหมครับ",
-      "thaiPhonetic": "ว้าว ยู อาร์ โซ กู๊ด วิธ ชาพ-สติคส์ แอนด์ เฮียร์ อิซ อะ ลิ-เดิ้ล ซูพ ฟอร์ ยู ฮาว อิซ อิท"
+      "thaiPhonetic": "ว้าว ยู อาร์ โซ กู๊ด วิธ ชาพ-สติคส์ แอนด์ เฮียร์ อิซ อะ ลิ-เดิ้ล ซูพ ฟอร์ ยู ฮาว อิซ อิท",
+      "audio": "audio/places/restaurant/order-food/turn-9.mp3"
     },
     {
       "kind": "learner",
@@ -109,7 +118,8 @@
         "the soup is bland",
         "bland",
         "it's bland"
-      ]
+      ],
+      "audio": "audio/places/restaurant/order-food/turn-10.mp3"
     },
     {
       "kind": "character",
@@ -117,7 +127,8 @@
       "id": "turn-11",
       "text": "Oh, sorry! The salt is right here. Enjoy your dinner!",
       "thai": "ขอโทษครับ เกลืออยู่ตรงนี้เลยครับ ทานให้อร่อยนะครับ",
-      "thaiPhonetic": "โอ ซา-รี่ เดอะ ซอลท์ อิซ ไรท์ เฮียร์ เอ็น-จอย ยัวร์ ดิน-เน่อร์"
+      "thaiPhonetic": "โอ ซา-รี่ เดอะ ซอลท์ อิซ ไรท์ เฮียร์ เอ็น-จอย ยัวร์ ดิน-เน่อร์",
+      "audio": "audio/places/restaurant/order-food/turn-11.mp3"
     }
   ]
 }

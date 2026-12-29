@@ -3255,6 +3255,20 @@
           check-vocab-04 ALL PASS 8,990 · media:check ผิดพลาด 0 (needsAi รวม 47)
         · แชททดสอบรอบ 2: ผ่าน (ภาพใหม่ 5 ภาพ + excellent ตรงคำ ไม่มีตัวหนังสืออ่านออก)
         · ข้อเสนอที่เก็บไว้ทำพร้อมรอบภาพ AI: experiment (เห็นแค่หยดน้ำมัน) · seaplane (รอยเบลอสี่เหลี่ยมที่หาง) · excellent (กรอบเบลอโดนมือเด็กชาย)
+  - [x] 13.4.5 สร้างเสียง Stage 4 ครบ (4,621 ไฟล์ · Kokoro CPU) — แชททดสอบผ่าน 2026-12-29 (รอบแรก · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · `npm run audio:generate -- --stage 4`: คำศัพท์ 640 คำ × 6 = 3,840 · บทสนทนาบทเรียน 80 บท 721 · สถานที่ 6 หัวข้อ 60 (cafe/size-and-sugar · restaurant/get-a-table, order-food ·
+          school/ask-the-teacher, classroom-greetings · store/heat-up-food) · S4 ไม่มี rolePlay → ไม่มีไฟล์ roleplay
+        · รอบแรกหยุดที่ ~2,800 ไฟล์ (ผู้ใช้ปิดคอม) → เปิด Kokoro ใหม่ รันซ้ำ สร้างที่เหลือ 1,814 + ใส่ path ลง vocab 640 คำ / บทสนทนา 86 ไฟล์
+        · ปรับเสียงรอบเดียวจากไฟล์ต้นฉบับ (แบบ 13.3.5): ตัด priming 1,105 samples · ส่งออกแบบ pipe (ไม่มี ID3/Xing · mono 48 kbps 24 kHz) ·
+          คำเดี่ยว 1,280 ไฟล์ volume -1.2 dB (เดิม -16.5 LUFS ดังกว่า S3 -18.2 · ใช้ -1.2 ไม่ใช่ -1.7 เพราะ encoder ตัดความถี่สูง เบาลงอีก ~0.5 dB) ·
+          ไฟล์อื่น 55 ไฟล์ peak > -1 dBFS (บางไฟล์ +0.5 = แตก) → alimiter 0.6 · toad, twig, trot (overshoot หลังเข้ารหัส) → คำเดี่ยว + alimiter 0.6
+        · ผลวัดทั้ง 4,621 ไฟล์: คำเดี่ยว ค่ากลาง -18.2 (= S3) · ประโยค/วลี/บทสนทนา/สถานที่ -16.2 ถึง -16.4 (S3 -16.3) · peak สูงสุด -1.0 dBFS · หัวไฟล์เงียบต่างจากเดิม ≤ 2 ms
+        · ตรวจ: dry-run ต้องสร้าง 0 (มีครบ 4,621) · การ์ด S4 640/640 มี audio ครบ 6 field · media:check ผิดพลาด 0 (ไม่มีคำเตือนเสียงขาด) · tsc + lint ผ่าน ·
+          dev บท 046 / 077 / ui-preview place/restaurant/order-food / mp3 → 200
+        · เครื่องมือ scratchpad 150416718142: measure-all.mjs (วัด LUFS/peak ขนาน 8) · adjust4.mjs (ปรับจากต้นฉบับใน orig4/ · รันซ้ำได้) · new4.tsv/final4.tsv (ผลวัดก่อน/หลัง)
+        · แชททดสอบรอบ 1: ผ่าน (4,621 ไฟล์ · manifest ข้อความ/ความเร็ว/เสียงตัวละครตรง · peak สูงสุด -1.0 · เล่นใน ui-preview บท 046 60 ครั้ง + order-food 22 ครั้ง ·
+          เทียบกับเสียงสร้างใหม่ 64 ไฟล์ตรงทุกไฟล์) · ข้อสังเกตไม่แก้: pump เบาสุด -20.1 (S3 echo -20.3) · words/slow/edge ช้ากว่าปกติแค่ 8%
+        · ถัดไป: ภาพ AI Stage 4 (needsAi 47 + ข้อเสนอภาพสื่ออ่อนที่เก็บไว้) → ปิด Stage 4 (predeploy)
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

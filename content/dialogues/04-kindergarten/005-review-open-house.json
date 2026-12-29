@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Welcome to open house! Please show Mom and Dad your classroom.",
       "thai": "ยินดีต้อนรับสู่วันเปิดบ้านจ้ะ พาพ่อกับแม่ดูห้องเรียนหน่อยนะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู โอ-เพิ่น เฮาส์ พลีส โชว์ มาม แอนด์ แดด ยัวร์ แคลส-รูม"
+      "thaiPhonetic": "เวล-เคิ่ม ทู โอ-เพิ่น เฮาส์ พลีส โชว์ มาม แอนด์ แดด ยัวร์ แคลส-รูม",
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-1.mp3"
     },
     {
       "kind": "character",
@@ -21,7 +22,8 @@
       "id": "turn-2",
       "text": "What a nice room! What do you do in the reading corner?",
       "thai": "ห้องสวยจัง ที่มุมอ่านหนังสือหนูทำอะไรจ๊ะ",
-      "thaiPhonetic": "วัท อะ ไนซ์ รูม วัท ดู ยู ดู อิน เดอะ รี-ดิ้ง คอร์-เน่อร์"
+      "thaiPhonetic": "วัท อะ ไนซ์ รูม วัท ดู ยู ดู อิน เดอะ รี-ดิ้ง คอร์-เน่อร์",
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-2.mp3"
     },
     {
       "kind": "learner",
@@ -33,7 +35,8 @@
         "i pick a book from the bookshelf",
         "a book from the bookshelf",
         "i take a book from the bookshelf"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -41,7 +44,8 @@
       "id": "turn-4",
       "text": "Wow, a computer! Do you use it?",
       "thai": "ว้าว คอมพิวเตอร์ หนูได้ใช้ด้วยเหรอ",
-      "thaiPhonetic": "ว้าว อะ คัม-พิว-เด้อร์ ดู ยู ยูส อิท"
+      "thaiPhonetic": "ว้าว อะ คัม-พิว-เด้อร์ ดู ยู ยูส อิท",
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +59,8 @@
         "i play a game on the computer",
         "i play games on the computer",
         "yes i play on the computer"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +68,8 @@
       "id": "turn-6",
       "text": "And what's this big round ball?",
       "thai": "แล้วลูกกลมๆ ใหญ่ๆ นี่คืออะไรจ๊ะ",
-      "thaiPhonetic": "แอนด์ วัทส์ ดิส บิ๊ก ราวนด์ บอล"
+      "thaiPhonetic": "แอนด์ วัทส์ ดิส บิ๊ก ราวนด์ บอล",
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +84,8 @@
         "a globe",
         "the globe",
         "that is the globe"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +93,8 @@
       "id": "turn-8",
       "text": "Your desk looks so neat!",
       "thai": "โต๊ะของหนูเรียบร้อยมากเลย",
-      "thaiPhonetic": "ยัวร์ เดสก์ ลุคส์ โซ นีท"
+      "thaiPhonetic": "ยัวร์ เดสก์ ลุคส์ โซ นีท",
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +105,8 @@
       "acceptedAnswers": [
         "i keep my desk clean",
         "keep my desk clean"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +114,8 @@
       "id": "turn-10",
       "text": "Yes, and that's a big help to the class!",
       "thai": "ใช่จ้ะ แบบนี้ช่วยเพื่อนในห้องได้มากเลย",
-      "thaiPhonetic": "เยส แอนด์ แดทส์ อะ บิ๊ก เฮลพ์ ทู เดอะ แคลส"
+      "thaiPhonetic": "เยส แอนด์ แดทส์ อะ บิ๊ก เฮลพ์ ทู เดอะ แคลส",
+      "audio": "audio/dialogues/04-kindergarten/005-review-open-house/turn-10.mp3"
     }
   ]
 }

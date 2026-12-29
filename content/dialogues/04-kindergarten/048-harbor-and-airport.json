@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Oh no, Auntie's plane can't go yet. What does the board say?",
       "thai": "แย่จัง เครื่องบินของน้ายังไปไม่ได้ ป้ายบอกว่าอะไรจ๊ะ",
-      "thaiPhonetic": "โอ โน แอน-ตี้ส์ เพลน แคนท์ โก เย็ท วัท ดัส เดอะ บอร์ด เซย์"
+      "thaiPhonetic": "โอ โน แอน-ตี้ส์ เพลน แคนท์ โก เย็ท วัท ดัส เดอะ บอร์ด เซย์",
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "there is a delay",
         "it says delay",
         "a long delay"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Let's look at the bay. A boat with a big white sail!",
       "thai": "ไปดูอ่าวกัน มีเรือใบสีขาวลำใหญ่ด้วย",
-      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ เบย์ อะ โบท วิธ อะ บิ๊ก ไวท์ เซล"
+      "thaiPhonetic": "เล็ทส์ ลุค แอท เดอะ เบย์ อะ โบท วิธ อะ บิ๊ก ไวท์ เซล",
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is a sailboat",
         "the sailboat goes fast",
         "a white sailboat"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Look, that little boat is pulling a huge ship! What is it?",
       "thai": "ดูสิ เรือลำเล็กนั่นลากเรือลำใหญ่มาก มันคือเรืออะไรจ๊ะ",
-      "thaiPhonetic": "ลุค แดท ลิ-เดิ้ล โบท อิซ พูล-ลิ่ง อะ ฮิวจ์ ชิพ วัท อิซ อิท"
+      "thaiPhonetic": "ลุค แดท ลิ-เดิ้ล โบท อิซ พูล-ลิ่ง อะ ฮิวจ์ ชิพ วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "it is a tugboat",
         "the tugboat pulls a big ship",
         "a little tugboat"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "What is that flat fish swimming by the sand?",
       "thai": "ปลาตัวแบนๆ ที่ว่ายอยู่ข้างพื้นทรายคือปลาอะไรจ๊ะ",
-      "thaiPhonetic": "วัท อิซ แดท แฟลท ฟิช สวิม-มิ่ง บาย เดอะ แซนด์"
+      "thaiPhonetic": "วัท อิซ แดท แฟลท ฟิช สวิม-มิ่ง บาย เดอะ แซนด์",
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "it is a stingray",
         "the stingray is flat",
         "a big stingray"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Look, Auntie's plane is going down the runway. Wave goodbye!",
       "thai": "ดูสิ เครื่องบินของน้ากำลังวิ่งไปตามรันเวย์ โบกมือลากันเถอะ",
-      "thaiPhonetic": "ลุค แอน-ตี้ส์ เพลน อิซ โก-อิ้ง ดาวน์ เดอะ รัน-เวย์ เวฟ กู๊ด-บาย"
+      "thaiPhonetic": "ลุค แอน-ตี้ส์ เพลน อิซ โก-อิ้ง ดาวน์ เดอะ รัน-เวย์ เวฟ กู๊ด-บาย",
+      "audio": "audio/dialogues/04-kindergarten/048-harbor-and-airport/turn-9.mp3"
     }
   ]
 }

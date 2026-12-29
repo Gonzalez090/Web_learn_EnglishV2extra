@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "You read in front of the class today! How do you feel?",
       "thai": "วันนี้หนูอ่านหน้าห้องด้วย รู้สึกยังไงบ้างจ๊ะ",
-      "thaiPhonetic": "ยู รีด อิน ฟรันท์ อัฟ เดอะ แคลส ทู-เดย์ ฮาว ดู ยู ฟีล"
+      "thaiPhonetic": "ยู รีด อิน ฟรันท์ อัฟ เดอะ แคลส ทู-เดย์ ฮาว ดู ยู ฟีล",
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i feel confident",
         "i am confident",
         "so confident"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Oh, the cup is broken. Can you tell me what happened?",
       "thai": "อ้าว แก้วแตก บอกครูได้ไหมจ๊ะว่าเกิดอะไรขึ้น",
-      "thaiPhonetic": "โอ เดอะ คัพ อิซ โบร-เคิ่น แคน ยู เทล มี วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "โอ เดอะ คัพ อิซ โบร-เคิ่น แคน ยู เทล มี วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "honest",
         "i am honest",
         "i am honest about it"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "This box is so heavy. Who can help me?",
       "thai": "กล่องนี้หนักมาก ใครช่วยครูได้บ้างจ๊ะ",
-      "thaiPhonetic": "ดิส บากซ์ อิซ โซ เฮฟ-วี่ ฮู แคน เฮลพ์ มี"
+      "thaiPhonetic": "ดิส บากซ์ อิซ โซ เฮฟ-วี่ ฮู แคน เฮลพ์ มี",
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "i am helpful",
         "i can be helpful",
         "i am helpful i can carry it"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Wow, your block tower is so tall! How did you build it?",
       "thai": "ว้าว หอคอยตัวต่อของหนูสูงมาก สร้างยังไงจ๊ะ",
-      "thaiPhonetic": "ว้าว ยัวร์ บลาก ทาว-เว่อร์ อิซ โซ ทอล ฮาว ดิด ยู บิลด์ อิท"
+      "thaiPhonetic": "ว้าว ยัวร์ บลาก ทาว-เว่อร์ อิซ โซ ทอล ฮาว ดิด ยู บิลด์ อิท",
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "we use teamwork",
         "with teamwork",
         "good teamwork"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "You are an excellent first grader! I am so proud of you.",
       "thai": "หนูเป็นเด็ก ป.1 ที่เก่งมากจ้ะ ครูภูมิใจในตัวหนูมาก",
-      "thaiPhonetic": "ยู อาร์ แอน เอ็ก-เซล-เล้นท์ เฟิร์สท์ เกร-เด้อร์ ไอ แอม โซ พราวด์ อัฟ ยู"
+      "thaiPhonetic": "ยู อาร์ แอน เอ็ก-เซล-เล้นท์ เฟิร์สท์ เกร-เด้อร์ ไอ แอม โซ พราวด์ อัฟ ยู",
+      "audio": "audio/dialogues/04-kindergarten/079-ready-for-grade-one/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at the sky tonight. Why do the stars shine so much?",
       "thai": "ดูท้องฟ้าคืนนี้สิ ทำไมดาวส่องแสงเยอะจัง",
-      "thaiPhonetic": "ลุค แอท เดอะ สกาย ทู-ไนท์ วาย ดู เดอะ สตาร์ส ไชน์ โซ มัช"
+      "thaiPhonetic": "ลุค แอท เดอะ สกาย ทู-ไนท์ วาย ดู เดอะ สตาร์ส ไชน์ โซ มัช",
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "the stars gleam",
         "they gleam",
         "the stars gleam in the dark"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Whoa, a line of light just flew across the sky! What do you see?",
       "thai": "โอ้โฮ แสงเป็นทางพุ่งผ่านฟ้าไปเมื่อกี้ หนูเห็นอะไร",
-      "thaiPhonetic": "โว้ว อะ ไลน์ อัฟ ไลท์ จัสท์ ฟลู อะ-ครอส เดอะ สกาย วัท ดู ยู ซี"
+      "thaiPhonetic": "โว้ว อะ ไลน์ อัฟ ไลท์ จัสท์ ฟลู อะ-ครอส เดอะ สกาย วัท ดู ยู ซี",
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i see a streak",
         "a streak of light",
         "i make a wish on the streak"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Meow! A cat is up here with us. How can you see it up close?",
       "thai": "เมี้ยว มีแมวขึ้นมาบนนี้กับเราด้วย หนูจะดูมันใกล้ๆ ยังไง",
-      "thaiPhonetic": "มี-เอา อะ แคท อิซ อัพ เฮียร์ วิธ อัส ฮาว แคน ยู ซี อิท อัพ โคลส"
+      "thaiPhonetic": "มี-เอา อะ แคท อิซ อัพ เฮียร์ วิธ อัส ฮาว แคน ยู ซี อิท อัพ โคลส",
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "kneel down",
         "i kneel",
         "i kneel to see the cat"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Are you hungry? I have a little snack in my pocket.",
       "thai": "หิวไหม พ่อมีของว่างนิดหน่อยในกระเป๋า",
-      "thaiPhonetic": "อาร์ ยู ฮัง-กรี้ ไอ แฮฟ อะ ลิ-เดิ้ล สแน็ค อิน มาย พา-เคิท"
+      "thaiPhonetic": "อาร์ ยู ฮัง-กรี้ ไอ แฮฟ อะ ลิ-เดิ้ล สแน็ค อิน มาย พา-เคิท",
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "peanuts please",
         "i eat a peanut",
         "yes a peanut please"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Here you go. Let's count the stars together.",
       "thai": "นี่จ้ะ มานับดาวด้วยกันเถอะ",
-      "thaiPhonetic": "เฮียร์ ยู โก เล็ทส์ เคานท์ เดอะ สตาร์ส ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "เฮียร์ ยู โก เล็ทส์ เคานท์ เดอะ สตาร์ส ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/04-kindergarten/045-review-space-and-sky/turn-9.mp3"
     }
   ]
 }

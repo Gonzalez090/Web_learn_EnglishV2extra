@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Here is the king in his castle. Where does he sit?",
       "thai": "นี่คือพระราชาในปราสาท พระราชานั่งที่ไหนนะ",
-      "thaiPhonetic": "เฮียร์ อิซ เดอะ คิง อิน ฮิส แคส-เซิ่ล แวร์ ดัส ฮี ซิท"
+      "thaiPhonetic": "เฮียร์ อิซ เดอะ คิง อิน ฮิส แคส-เซิ่ล แวร์ ดัส ฮี ซิท",
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "on the throne",
         "on his throne",
         "he sits on the throne"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "The king tells a joke. Is it funny?",
       "thai": "พระราชาเล่ามุกตลก ตลกไหมนะ",
-      "thaiPhonetic": "เดอะ คิง เทลส์ อะ โจ๊ค อิซ อิท ฟัน-นี่"
+      "thaiPhonetic": "เดอะ คิง เทลส์ อะ โจ๊ค อิซ อิท ฟัน-นี่",
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "a funny joke",
         "the joke is funny",
         "the joke is silly"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "The castle dog finds something under the table. What is it?",
       "thai": "หมาในปราสาทเจออะไรบางอย่างใต้โต๊ะ มันคืออะไรนะ",
-      "thaiPhonetic": "เดอะ แคส-เซิ่ล ด็อก ไฟนด์ส ซัม-ธิง อัน-เด้อร์ เดอะ เท-เบิ้ล วัท อิซ อิท"
+      "thaiPhonetic": "เดอะ แคส-เซิ่ล ด็อก ไฟนด์ส ซัม-ธิง อัน-เด้อร์ เดอะ เท-เบิ้ล วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "it is a bone",
         "an old bone",
         "the dog loves the bone"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "The dog digs a hole, and a little mouse runs inside! Is the hole big?",
       "thai": "หมาขุดดินจนเป็นรู แล้วหนูตัวเล็กก็วิ่งเข้าไปข้างใน รูใหญ่ไหม",
-      "thaiPhonetic": "เดอะ ด็อก ดิกส์ อะ โฮล แอนด์ อะ ลิ-เดิ้ล เมาส์ รันส์ อิน-ไซด์ อิซ เดอะ โฮล บิ๊ก"
+      "thaiPhonetic": "เดอะ ด็อก ดิกส์ อะ โฮล แอนด์ อะ ลิ-เดิ้ล เมาส์ รันส์ อิน-ไซด์ อิซ เดอะ โฮล บิ๊ก",
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "a small hole",
         "it is a small hole",
         "a little hole"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "The dog hides the bone in the hole. The end!",
       "thai": "หมาซ่อนกระดูกไว้ในรูนั้น จบแล้วจ้ะ",
-      "thaiPhonetic": "เดอะ ด็อก ไฮด์ส เดอะ โบน อิน เดอะ โฮล เดอะ เอนด์"
+      "thaiPhonetic": "เดอะ ด็อก ไฮด์ส เดอะ โบน อิน เดอะ โฮล เดอะ เอนด์",
+      "audio": "audio/dialogues/04-kindergarten/038-in-the-castle/turn-9.mp3"
     }
   ]
 }

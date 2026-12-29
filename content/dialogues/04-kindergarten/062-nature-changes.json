@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Oh dear, look at this flower. It is hanging down.",
       "thai": "ตายจริง ดูดอกไม้นี่สิ มันห้อยลงมาเลย",
-      "thaiPhonetic": "โอ เดียร์ ลุค แอท ดิส ฟลาว-เวอร์ อิท อิซ แฮง-กิ้ง ดาวน์"
+      "thaiPhonetic": "โอ เดียร์ ลุค แอท ดิส ฟลาว-เวอร์ อิท อิซ แฮง-กิ้ง ดาวน์",
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is wilting",
         "the flower is wilting",
         "it wilts"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "This banana is brown and soft. What do we do?",
       "thai": "กล้วยลูกนี้สีน้ำตาลแล้วก็นิ่ม เราทำยังไงดีจ๊ะ",
-      "thaiPhonetic": "ดิส บะ-แนน-น่า อิซ บราวน์ แอนด์ ซอฟท์ วัท ดู วี ดู"
+      "thaiPhonetic": "ดิส บะ-แนน-น่า อิซ บราวน์ แอนด์ ซอฟท์ วัท ดู วี ดู",
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is rotting",
         "the banana is rotting",
         "the banana rots"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Look at the old gate. Why is it orange?",
       "thai": "ดูประตูรั้วเก่าสิ ทำไมมันเป็นสีส้ม",
-      "thaiPhonetic": "ลุค แอท เดอะ โอลด์ เกท วาย อิซ อิท ออ-ริ้นจ์"
+      "thaiPhonetic": "ลุค แอท เดอะ โอลด์ เกท วาย อิซ อิท ออ-ริ้นจ์",
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "it is rusting",
         "the gate is rusting",
         "it has rust"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Oh my, there is a snake skin in the garden! What happened?",
       "thai": "โอ๊ะ มีคราบงูในสวนด้วย เกิดอะไรขึ้นนะ",
-      "thaiPhonetic": "โอ มาย แดร์ อิซ อะ สเนค สกิน อิน เดอะ การ์-เดิ่น วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "โอ มาย แดร์ อิซ อะ สเนค สกิน อิน เดอะ การ์-เดิ่น วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "the snake is shedding",
         "it is shedding",
         "the snake sheds its skin"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Everything changes. Now let's give the flower some water.",
       "thai": "ทุกอย่างเปลี่ยนไปได้ ทีนี้มารดน้ำดอกไม้กันเถอะ",
-      "thaiPhonetic": "เอฟ-วรี-ธิง เชน-จิซ นาว เล็ทส์ กิฟ เดอะ ฟลาว-เวอร์ ซัม วอ-เด้อร์"
+      "thaiPhonetic": "เอฟ-วรี-ธิง เชน-จิซ นาว เล็ทส์ กิฟ เดอะ ฟลาว-เวอร์ ซัม วอ-เด้อร์",
+      "audio": "audio/dialogues/04-kindergarten/062-nature-changes/turn-9.mp3"
     }
   ]
 }

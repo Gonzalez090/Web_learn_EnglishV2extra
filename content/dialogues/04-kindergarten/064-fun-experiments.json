@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look at the dark clouds. What did you think would happen today?",
       "thai": "ดูเมฆดำๆ สิ หนูคิดไว้ว่าวันนี้จะเกิดอะไรขึ้นจ๊ะ",
-      "thaiPhonetic": "ลุค แอท เดอะ ดาร์ค คลาวด์ส วัท ดิด ยู ธิงค์ วูด แฮพ-เพ่น ทู-เดย์"
+      "thaiPhonetic": "ลุค แอท เดอะ ดาร์ค คลาวด์ส วัท ดิด ยู ธิงค์ วูด แฮพ-เพ่น ทู-เดย์",
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "predicted rain",
         "i predicted it would rain",
         "i predicted it"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "This ball was flat. How did it get big?",
       "thai": "ลูกบอลนี้เคยแบน มันพองขึ้นมาได้ยังไง",
-      "thaiPhonetic": "ดิส บอล วัซ แฟลท ฮาว ดิด อิท เก็ท บิ๊ก"
+      "thaiPhonetic": "ดิส บอล วัซ แฟลท ฮาว ดิด อิท เก็ท บิ๊ก",
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "we pumped the ball",
         "pump it",
         "pump the ball"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Ha ha, your brother is all wet! What happened?",
       "thai": "ฮ่าๆ พี่ชายเธอเปียกหมดเลย เกิดอะไรขึ้น",
-      "thaiPhonetic": "ฮา ฮา ยัวร์ บรา-เธ่อร์ อิซ ออล เว็ท วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "ฮา ฮา ยัวร์ บรา-เธ่อร์ อิซ ออล เว็ท วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "i squirted the water",
         "i squirted water",
         "i squirted him"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "We connected the wires to the bulb. What did the light do?",
       "thai": "เราต่อสายไฟเข้ากับหลอดไฟแล้ว ไฟทำอะไรจ๊ะ",
-      "thaiPhonetic": "วี คะ-เน็ค-ทิด เดอะ ไว-เอิร์ส ทู เดอะ บัลบ์ วัท ดิด เดอะ ไลท์ ดู"
+      "thaiPhonetic": "วี คะ-เน็ค-ทิด เดอะ ไว-เอิร์ส ทู เดอะ บัลบ์ วัท ดิด เดอะ ไลท์ ดู",
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "it flashed",
         "the light flashed",
         "the light flashes"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "What fun experiments! Let's try them again tomorrow.",
       "thai": "การทดลองสนุกมากเลย พรุ่งนี้มาลองอีกนะจ๊ะ",
-      "thaiPhonetic": "วัท ฟัน เอ็กซ์-เพ-ริ-เมินทส์ เล็ทส์ ทราย เด็ม อะ-เกน ทู-มา-โร่ว"
+      "thaiPhonetic": "วัท ฟัน เอ็กซ์-เพ-ริ-เมินทส์ เล็ทส์ ทราย เด็ม อะ-เกน ทู-มา-โร่ว",
+      "audio": "audio/dialogues/04-kindergarten/064-fun-experiments/turn-9.mp3"
     }
   ]
 }

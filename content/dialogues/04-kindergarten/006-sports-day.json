@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's sports day! Our team is red. How do you cheer?",
       "thai": "วันนี้วันกีฬาสีจ้ะ ทีมเราสีแดง หนูเชียร์ยังไงจ๊ะ",
-      "thaiPhonetic": "อิทส์ สปอร์ทส์ เดย์ อาวร์ ทีม อิซ เร็ด ฮาว ดู ยู เชียร์"
+      "thaiPhonetic": "อิทส์ สปอร์ทส์ เดย์ อาวร์ ทีม อิซ เร็ด ฮาว ดู ยู เชียร์",
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "i shake my pom-poms",
         "shake my pom-poms"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Our first game is the obstacle course. Are you ready?",
       "thai": "เกมแรกคือวิ่งผ่านด่านอุปสรรค เธอพร้อมไหม",
-      "thaiPhonetic": "อาวร์ เฟิร์สท์ เกม อิซ เดอะ อาบ-สตะ-เคิ่ล-คอร์ส อาร์ ยู เร็ด-ดี้"
+      "thaiPhonetic": "อาวร์ เฟิร์สท์ เกม อิซ เดอะ อาบ-สตะ-เคิ่ล-คอร์ส อาร์ ยู เร็ด-ดี้",
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "i run the obstacle course",
         "run the obstacle course",
         "yes i am ready for the obstacle course"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Good job! Now show me how strong you are.",
       "thai": "เก่งมากจ้ะ ทีนี้โชว์ให้ครูดูหน่อยว่าหนูแข็งแรงแค่ไหน",
-      "thaiPhonetic": "กู๊ด จาบ นาว โชว์ มี ฮาว สตรอง ยู อาร์"
+      "thaiPhonetic": "กู๊ด จาบ นาว โชว์ มี ฮาว สตรอง ยู อาร์",
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -62,7 +67,8 @@
       "acceptedAnswers": [
         "i do a push-up",
         "do a push-up"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +76,8 @@
       "id": "turn-7",
       "text": "Next is the bike race! What do you do?",
       "thai": "ต่อไปแข่งปั่นจักรยาน เธอทำยังไง",
-      "thaiPhonetic": "เน็กซ์ อิซ เดอะ ไบค์ เรซ วัท ดู ยู ดู"
+      "thaiPhonetic": "เน็กซ์ อิซ เดอะ ไบค์ เรซ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "i pedal",
         "i pedal fast",
         "i pedal my bike"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Go, red team, go!",
       "thai": "สู้ๆ ทีมแดง สู้ๆ",
-      "thaiPhonetic": "โก เร็ด ทีม โก"
+      "thaiPhonetic": "โก เร็ด ทีม โก",
+      "audio": "audio/dialogues/04-kindergarten/006-sports-day/turn-9.mp3"
     }
   ]
 }

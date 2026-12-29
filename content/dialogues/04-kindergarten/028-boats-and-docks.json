@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Where do we go to see the boats?",
       "thai": "เราไปดูเรือที่ไหนกันนะ",
-      "thaiPhonetic": "แวร์ ดู วี โก ทู ซี เดอะ โบทส์"
+      "thaiPhonetic": "แวร์ ดู วี โก ทู ซี เดอะ โบทส์",
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "to the wharf",
         "we walk to the wharf",
         "we go to the wharf"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Toot! Did you hear that? What is the big boat doing?",
       "thai": "ปู๊น ได้ยินไหม เรือลำใหญ่กำลังทำอะไรน่ะ",
-      "thaiPhonetic": "ปู๊น ดิด ยู เฮียร์ แดท วัท อิซ เดอะ บิ๊ก โบท ดู-อิ้ง"
+      "thaiPhonetic": "ปู๊น ดิด ยู เฮียร์ แดท วัท อิซ เดอะ บิ๊ก โบท ดู-อิ้ง",
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "the ship is leaving",
         "the ship blows its horn",
         "a big ship"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Help me pull this up. How does the anchor come up?",
       "thai": "ช่วยพ่อดึงหน่อย สมอขึ้นมายังไงนะ",
-      "thaiPhonetic": "เฮลพ์ มี พูล ดิส อัพ ฮาว ดัส เดอะ แอง-เค่อร์ คัม อัพ"
+      "thaiPhonetic": "เฮลพ์ มี พูล ดิส อัพ ฮาว ดัส เดอะ แอง-เค่อร์ คัม อัพ",
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "you pull the chain",
         "with the chain",
         "dad pulls the chain"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "Brr, it's cold by the water. What did we bring to drink?",
       "thai": "บรื๋อ ริมน้ำหนาวจัง เราเอาอะไรมาดื่มนะ",
-      "thaiPhonetic": "บรื๋อ อิทส์ โคลด์ บาย เดอะ วอ-เด้อร์ วัท ดิด วี บริง ทู ดริงค์"
+      "thaiPhonetic": "บรื๋อ อิทส์ โคลด์ บาย เดอะ วอ-เด้อร์ วัท ดิด วี บริง ทู ดริงค์",
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "thermos",
         "i open the thermos",
         "hot cocoa in the thermos"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Yum, warm cocoa! Now let's watch the little boats go by.",
       "thai": "อร่อย โกโก้อุ่นๆ ทีนี้มาดูเรือเล็กแล่นผ่านกัน",
-      "thaiPhonetic": "ยัม วอร์ม โค-โค่ นาว เล็ทส์ วาช เดอะ ลิ-เดิ้ล โบทส์ โก บาย"
+      "thaiPhonetic": "ยัม วอร์ม โค-โค่ นาว เล็ทส์ วาช เดอะ ลิ-เดิ้ล โบทส์ โก บาย",
+      "audio": "audio/dialogues/04-kindergarten/028-boats-and-docks/turn-9.mp3"
     }
   ]
 }

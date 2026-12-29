@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Okay, everyone. Open your notebooks and start your worksheet.",
       "thai": "เอาล่ะทุกคน เปิดสมุดแล้วเริ่มทำใบงานได้เลยจ้ะ",
-      "thaiPhonetic": "โอ-เค เอฟ-วรี-วัน โอ-เพิ่น ยัวร์ โนท-บุคส์ แอนด์ สตาร์ท ยัวร์ เวิร์ค-ชีท"
+      "thaiPhonetic": "โอ-เค เอฟ-วรี-วัน โอ-เพิ่น ยัวร์ โนท-บุคส์ แอนด์ สตาร์ท ยัวร์ เวิร์ค-ชีท",
+      "audio": "audio/places/school/ask-the-teacher/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "question",
         "i have a question",
         "i've got a question"
-      ]
+      ],
+      "audio": "audio/places/school/ask-the-teacher/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Yes? What do you need?",
       "thai": "จ้ะ ต้องการอะไรจ๊ะ",
-      "thaiPhonetic": "เยส วัท ดู ยู นีด"
+      "thaiPhonetic": "เยส วัท ดู ยู นีด",
+      "audio": "audio/places/school/ask-the-teacher/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "sharpener",
         "i need a sharpener",
         "can i have a sharpener"
-      ]
+      ],
+      "audio": "audio/places/school/ask-the-teacher/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Here you go. Is everything okay now?",
       "thai": "นี่จ้ะ ตอนนี้เรียบร้อยดีไหมจ๊ะ",
-      "thaiPhonetic": "เฮียร์ ยู โก อิซ เอฟ-วรี-ธิง โอ-เค นาว"
+      "thaiPhonetic": "เฮียร์ ยู โก อิซ เอฟ-วรี-ธิง โอ-เค นาว",
+      "audio": "audio/places/school/ask-the-teacher/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "i open my pencil case",
         "i opened my pencil case",
         "my eraser is gone"
-      ]
+      ],
+      "audio": "audio/places/school/ask-the-teacher/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "Oh no! You can use my eraser.",
       "thai": "แย่จัง ใช้ยางลบของเราก็ได้นะ",
-      "thaiPhonetic": "โอ โน ยู แคน ยูส มาย อี-เร-เซ่อร์"
+      "thaiPhonetic": "โอ โน ยู แคน ยูส มาย อี-เร-เซ่อร์",
+      "audio": "audio/places/school/ask-the-teacher/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +91,8 @@
       "id": "turn-8",
       "text": "Thank you, Noah. Now, who can help me with the paper?",
       "thai": "ขอบใจจ้ะโนอาห์ ทีนี้ใครช่วยครูแจกกระดาษได้บ้าง",
-      "thaiPhonetic": "แธงค์ ยู โน-อาห์ นาว ฮู แคน เฮลพ์ มี วิธ เดอะ เพ-เพ่อร์"
+      "thaiPhonetic": "แธงค์ ยู โน-อาห์ นาว ฮู แคน เฮลพ์ มี วิธ เดอะ เพ-เพ่อร์",
+      "audio": "audio/places/school/ask-the-teacher/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +105,8 @@
         "volunteer",
         "i volunteer",
         "i can volunteer"
-      ]
+      ],
+      "audio": "audio/places/school/ask-the-teacher/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +114,8 @@
       "id": "turn-10",
       "text": "Thank you! You are so helpful.",
       "thai": "ขอบใจจ้ะ หนูมีน้ำใจมากเลย",
-      "thaiPhonetic": "แธงค์ ยู ยู อาร์ โซ เฮลพ์-ฟุล"
+      "thaiPhonetic": "แธงค์ ยู ยู อาร์ โซ เฮลพ์-ฟุล",
+      "audio": "audio/places/school/ask-the-teacher/turn-10.mp3"
     }
   ]
 }

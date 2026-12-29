@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's build a little house! Listen, what happens when I bend this?",
       "thai": "มาสร้างบ้านหลังเล็กกัน ฟังนะ ถ้าเราหักอันนี้จะเป็นยังไง",
-      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ลิ-เดิ้ล เฮาส์ ลิ-เซิ่น วัท แฮพ-เพ่นส์ เว็น ไอ เบนด์ ดิส"
+      "thaiPhonetic": "เล็ทส์ บิลด์ อะ ลิ-เดิ้ล เฮาส์ ลิ-เซิ่น วัท แฮพ-เพ่นส์ เว็น ไอ เบนด์ ดิส",
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "the twig is dry",
         "a dry twig",
         "it is a twig"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Now we need a bridge over the mud. I found a long board!",
       "thai": "ทีนี้เราต้องมีสะพานข้ามโคลน เราเจอไม้แผ่นยาวด้วย",
-      "thaiPhonetic": "นาว วี นีด อะ บริดจ์ โอ-เว่อร์ เดอะ มัด ไอ ฟาวนด์ อะ ลอง บอร์ด"
+      "thaiPhonetic": "นาว วี นีด อะ บริดจ์ โอ-เว่อร์ เดอะ มัด ไอ ฟาวนด์ อะ ลอง บอร์ด",
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "i walk on the plank",
         "walk on the plank",
         "the plank is narrow"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Phew! I'm tired. Where can we sit?",
       "thai": "เฮ้อ เหนื่อยจัง เรานั่งตรงไหนได้บ้าง",
-      "thaiPhonetic": "ฟิว ไอม์ ไท-เอิร์ด แวร์ แคน วี ซิท"
+      "thaiPhonetic": "ฟิว ไอม์ ไท-เอิร์ด แวร์ แคน วี ซิท",
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "on the stump",
         "sit on the stump",
         "let's sit on the stump"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Look up! A big black bird is coming down!",
       "thai": "มองขึ้นไปสิ นกตัวใหญ่สีดำบินลงมา",
-      "thaiPhonetic": "ลุค อัพ อะ บิ๊ก แบล็ก เบิร์ด อิซ คัม-มิ่ง ดาวน์"
+      "thaiPhonetic": "ลุค อัพ อะ บิ๊ก แบล็ก เบิร์ด อิซ คัม-มิ่ง ดาวน์",
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "crow",
         "it is a crow",
         "the crow finds food"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Ha ha, it took a crumb! Let's play here again tomorrow.",
       "thai": "ฮ่าๆ มันคาบเศษขนมไปด้วย พรุ่งนี้มาเล่นที่นี่อีกนะ",
-      "thaiPhonetic": "ฮา ฮา อิท ทุค อะ ครัม เล็ทส์ เพลย์ เฮียร์ อะ-เกน ทู-มา-โร่ว"
+      "thaiPhonetic": "ฮา ฮา อิท ทุค อะ ครัม เล็ทส์ เพลย์ เฮียร์ อะ-เกน ทู-มา-โร่ว",
+      "audio": "audio/dialogues/04-kindergarten/033-under-the-trees/turn-9.mp3"
     }
   ]
 }

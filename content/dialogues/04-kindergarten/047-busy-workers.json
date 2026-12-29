@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Our first stop is a clothes shop. Who makes the dresses here?",
       "thai": "ที่แรกที่เราไปคือร้านเสื้อผ้า ใครตัดชุดที่นี่จ๊ะ",
-      "thaiPhonetic": "อาวร์ เฟิร์สท์ สตาพ อิซ อะ โคลธส์ ชาพ ฮู เมคส์ เดอะ เดรส-สิส เฮียร์"
+      "thaiPhonetic": "อาวร์ เฟิร์สท์ สตาพ อิซ อะ โคลธส์ ชาพ ฮู เมคส์ เดอะ เดรส-สิส เฮียร์",
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "the tailor makes them",
         "it is a tailor",
         "the tailor sews a dress"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Look, a man is on a ladder with a brush! What is he doing?",
       "thai": "ดูสิ มีผู้ชายอยู่บนบันไดถือแปรงด้วย เขาทำอะไรอยู่",
-      "thaiPhonetic": "ลุค อะ แมน อิซ อาน อะ แล-เด้อร์ วิธ อะ บรัช วัท อิซ ฮี ดู-อิ้ง"
+      "thaiPhonetic": "ลุค อะ แมน อิซ อาน อะ แล-เด้อร์ วิธ อะ บรัช วัท อิซ ฮี ดู-อิ้ง",
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "he is a painter",
         "the painter paints the wall",
         "a painter on a ladder"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Mmm, I smell bread! What does the baker make?",
       "thai": "หอมขนมปังจัง คนทำขนมปังทำอะไรจ๊ะ",
-      "thaiPhonetic": "อึมม์ ไอ สเมล เบรด วัท ดัส เดอะ เบ-เก้อร์ เมค"
+      "thaiPhonetic": "อึมม์ ไอ สเมล เบรด วัท ดัส เดอะ เบ-เก้อร์ เมค",
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "a loaf of bread",
         "the baker bakes a loaf",
         "a big loaf"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Who is that man in the nice suit? Everyone is waving.",
       "thai": "ผู้ชายใส่สูทคนนั้นคือใคร ทุกคนโบกมือให้เลย",
-      "thaiPhonetic": "ฮู อิซ แดท แมน อิน เดอะ ไนซ์ ซูท เอฟ-วรี-วัน อิซ เว-วิ่ง"
+      "thaiPhonetic": "ฮู อิซ แดท แมน อิน เดอะ ไนซ์ ซูท เอฟ-วรี-วัน อิซ เว-วิ่ง",
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "he is the mayor",
         "it is the mayor",
         "the mayor shakes my hand"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Say thank you to all the workers, class!",
       "thai": "ขอบคุณคนทำงานทุกคนกันจ้ะเด็กๆ",
-      "thaiPhonetic": "เซย์ แธงค์ ยู ทู ออล เดอะ เวิร์ค-เค่อร์ส แคลส"
+      "thaiPhonetic": "เซย์ แธงค์ ยู ทู ออล เดอะ เวิร์ค-เค่อร์ส แคลส",
+      "audio": "audio/dialogues/04-kindergarten/047-busy-workers/turn-9.mp3"
     }
   ]
 }

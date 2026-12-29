@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Spring is here! What pretty flowers are we planting?",
       "thai": "ฤดูใบไม้ผลิมาแล้ว เราปลูกดอกไม้สวยๆ อะไรกันจ๊ะ",
-      "thaiPhonetic": "สปริง อิซ เฮียร์ วัท พริ-ดี้ ฟลาว-เวอร์ส อาร์ วี แพลน-ทิ่ง"
+      "thaiPhonetic": "สปริง อิซ เฮียร์ วัท พริ-ดี้ ฟลาว-เวอร์ส อาร์ วี แพลน-ทิ่ง",
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "we plant tulips",
         "red tulips",
         "pink tulips"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look at this little green ball on the plant. Is it a flower yet?",
       "thai": "ดูลูกกลมเขียวเล็กๆ บนต้นนี้สิ มันเป็นดอกหรือยังจ๊ะ",
-      "thaiPhonetic": "ลุค แอท ดิส ลิ-เดิ้ล กรีน บอล อาน เดอะ แพลนท์ อิซ อิท อะ ฟลาว-เวอร์ เย็ท"
+      "thaiPhonetic": "ลุค แอท ดิส ลิ-เดิ้ล กรีน บอล อาน เดอะ แพลนท์ อิซ อิท อะ ฟลาว-เวอร์ เย็ท",
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is a bud",
         "the bud will open",
         "the buds are closed"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Shh, look up in the tree! What do we find?",
       "thai": "ชู่ว มองขึ้นไปบนต้นไม้สิ เราเจออะไรจ๊ะ",
-      "thaiPhonetic": "ชู่ว ลุค อัพ อิน เดอะ ทรี วัท ดู วี ไฟนด์"
+      "thaiPhonetic": "ชู่ว ลุค อัพ อิน เดอะ ทรี วัท ดู วี ไฟนด์",
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "we find a nest",
         "a bird nest",
         "there are eggs in the nest"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Now it is summer! What do you wear on the beach?",
       "thai": "ทีนี้เป็นหน้าร้อนแล้ว หนูใส่อะไรเดินชายหาดจ๊ะ",
-      "thaiPhonetic": "นาว อิท อิซ ซัม-เม่อร์ วัท ดู ยู แวร์ อาน เดอะ บีช"
+      "thaiPhonetic": "นาว อิท อิซ ซัม-เม่อร์ วัท ดู ยู แวร์ อาน เดอะ บีช",
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "i wear flip-flops",
         "my flip-flops",
         "pink flip-flops"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "The sand is so hot! Let's eat some cold peaches.",
       "thai": "ทรายร้อนจัง มากินลูกพีชเย็นๆ กันจ้ะ",
-      "thaiPhonetic": "เดอะ แซนด์ อิซ โซ ฮาท เล็ทส์ อีท ซัม โคลด์ พี-ชิซ"
+      "thaiPhonetic": "เดอะ แซนด์ อิซ โซ ฮาท เล็ทส์ อีท ซัม โคลด์ พี-ชิซ",
+      "audio": "audio/dialogues/04-kindergarten/068-spring-and-summer/turn-9.mp3"
     }
   ]
 }

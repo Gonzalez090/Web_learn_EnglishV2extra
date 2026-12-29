@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's pack your new school bag. Where do you write the date?",
       "thai": "มาจัดกระเป๋านักเรียนใบใหม่กัน หนูเขียนวันที่ไว้ที่ไหนจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ แพ็ค ยัวร์ นู สคูล แบ็ก แวร์ ดู ยู ไรท์ เดอะ เดท"
+      "thaiPhonetic": "เล็ทส์ แพ็ค ยัวร์ นู สคูล แบ็ก แวร์ ดู ยู ไรท์ เดอะ เดท",
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "notebook",
         "in my notebook",
         "i open my notebook"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Your line is wobbly. What can help you?",
       "thai": "เส้นของหนูเบี้ยวๆ อะไรช่วยได้นะ",
-      "thaiPhonetic": "ยัวร์ ไลน์ อิซ วาบ-บลี่ วัท แคน เฮลพ์ ยู"
+      "thaiPhonetic": "ยัวร์ ไลน์ อิซ วาบ-บลี่ วัท แคน เฮลพ์ ยู",
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "ruler",
         "i use a ruler",
         "a long ruler"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Oh no, your pencil broke. What do you need?",
       "thai": "แย่แล้ว ดินสอหนูหัก หนูต้องใช้อะไรจ๊ะ",
-      "thaiPhonetic": "โอ โน ยัวร์ เพ็น-ซิล โบรค วัท ดู ยู นีด"
+      "thaiPhonetic": "โอ โน ยัวร์ เพ็น-ซิล โบรค วัท ดู ยู นีด",
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "sharpener",
         "i need a sharpener",
         "a pencil sharpener"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "Where do your pencils and eraser go?",
       "thai": "ดินสอกับยางลบของหนูเก็บไว้ไหนจ๊ะ",
-      "thaiPhonetic": "แวร์ ดู ยัวร์ เพ็น-ซิ่ลส์ แอนด์ อี-เร-เซ่อร์ โก"
+      "thaiPhonetic": "แวร์ ดู ยัวร์ เพ็น-ซิ่ลส์ แอนด์ อี-เร-เซ่อร์ โก",
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "pencil case",
         "in my pencil case",
         "in the pencil case"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Your bag is ready! Now write your name on everything.",
       "thai": "กระเป๋าหนูพร้อมแล้ว ทีนี้เขียนชื่อไว้บนของทุกชิ้นนะ",
-      "thaiPhonetic": "ยัวร์ แบ็ก อิซ เร็ด-ดี้ นาว ไรท์ ยัวร์ เนม อาน เอฟ-วรี-ธิง"
+      "thaiPhonetic": "ยัวร์ แบ็ก อิซ เร็ด-ดี้ นาว ไรท์ ยัวร์ เนม อาน เอฟ-วรี-ธิง",
+      "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-9.mp3"
     }
   ]
 }

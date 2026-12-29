@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "We fly today! How do we remember everything?",
       "thai": "วันนี้เราจะบินแล้ว เราจะจำของให้ครบยังไงดีจ๊ะ",
-      "thaiPhonetic": "วี ฟลาย ทู-เดย์ ฮาว ดู วี รี-เมม-เบ้อร์ เอฟ-วรี-ธิง"
+      "thaiPhonetic": "วี ฟลาย ทู-เดย์ ฮาว ดู วี รี-เมม-เบ้อร์ เอฟ-วรี-ธิง",
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "we read the checklist",
         "we use a checklist",
         "read the checklist"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "What do we need to get on the plane?",
       "thai": "เราต้องใช้อะไรขึ้นเครื่องบินจ๊ะ",
-      "thaiPhonetic": "วัท ดู วี นีด ทู เก็ท อาน เดอะ เพลน"
+      "thaiPhonetic": "วัท ดู วี นีด ทู เก็ท อาน เดอะ เพลน",
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "passport",
         "i need my passport",
         "our passports"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "The bag is packed. How do we keep it safe?",
       "thai": "จัดกระเป๋าเสร็จแล้ว เราทำให้มันปลอดภัยยังไงดี",
-      "thaiPhonetic": "เดอะ แบ็ก อิซ แพ็คท์ ฮาว ดู วี คีพ อิท เซฟ"
+      "thaiPhonetic": "เดอะ แบ็ก อิซ แพ็คท์ ฮาว ดู วี คีพ อิท เซฟ",
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "with a padlock",
         "lock it with a padlock",
         "the padlock is closed"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "The plane is very loud. What can you put in your ears?",
       "thai": "บนเครื่องบินเสียงดังมาก หนูใส่อะไรในหูได้บ้างจ๊ะ",
-      "thaiPhonetic": "เดอะ เพลน อิซ เว-รี่ เลาด์ วัท แคน ยู พุท อิน ยัวร์ เอียร์ส"
+      "thaiPhonetic": "เดอะ เพลน อิซ เว-รี่ เลาด์ วัท แคน ยู พุท อิน ยัวร์ เอียร์ส",
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "i use earplugs",
         "my earplugs",
         "i put in earplugs"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Great packing! Let's go to the airport.",
       "thai": "จัดของเก่งมาก ไปสนามบินกันเถอะ",
-      "thaiPhonetic": "เกรท แพ็ค-กิ้ง เล็ทส์ โก ทู เดอะ แอร์-พอร์ท"
+      "thaiPhonetic": "เกรท แพ็ค-กิ้ง เล็ทส์ โก ทู เดอะ แอร์-พอร์ท",
+      "audio": "audio/dialogues/04-kindergarten/071-packing-for-a-trip/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's make a calendar of the year! At the festival, what do we hold that fizzes with light?",
       "thai": "มาทำปฏิทินของปีกันจ้ะ วันเทศกาลเราถืออะไรที่มีแสงพุ่งฟู่ๆ จ๊ะ",
-      "thaiPhonetic": "เล็ทส์ เมค อะ แคล-เล็น-เด้อร์ อัฟ เดอะ เยียร์ แอท เดอะ เฟส-ติ-เวิ่ล วัท ดู วี โฮลด์ แดท ฟิซ-ซิซ วิธ ไลท์"
+      "thaiPhonetic": "เล็ทส์ เมค อะ แคล-เล็น-เด้อร์ อัฟ เดอะ เยียร์ แอท เดอะ เฟส-ติ-เวิ่ล วัท ดู วี โฮลด์ แดท ฟิซ-ซิซ วิธ ไลท์",
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "we hold sparklers",
         "bright sparklers",
         "i hold a sparkler"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "December! Who makes toys in the holiday stories?",
       "thai": "เดือนธันวาคม ใครทำของเล่นในนิทานวันหยุดจ๊ะ",
-      "thaiPhonetic": "ดี-เซม-เบอร์ ฮู เมคส์ ทอยส์ อิน เดอะ ฮาล-ลิ-เดย์ สตอ-รี่ส์"
+      "thaiPhonetic": "ดี-เซม-เบอร์ ฮู เมคส์ ทอยส์ อิน เดอะ ฮาล-ลิ-เดย์ สตอ-รี่ส์",
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is an elf",
         "an elf makes toys",
         "one elf makes toys"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "April is rainy. What falls from the sky?",
       "thai": "เดือนเมษายนฝนตกบ่อย อะไรตกลงมาจากฟ้าจ๊ะ",
-      "thaiPhonetic": "เอ-พริล อิซ เรน-นี่ วัท ฟอลส์ ฟรัม เดอะ สกาย"
+      "thaiPhonetic": "เอ-พริล อิซ เรน-นี่ วัท ฟอลส์ ฟรัม เดอะ สกาย",
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "raindrops fall",
         "i catch raindrops",
         "little raindrops"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "October! What white and spooky thing do we make?",
       "thai": "เดือนตุลาคม เราทำอะไรสีขาวน่ากลัวๆ กันจ๊ะ",
-      "thaiPhonetic": "อาค-โท-เบอร์ วัท ไวท์ แอนด์ สปู-กี้ ธิง ดู วี เมค"
+      "thaiPhonetic": "อาค-โท-เบอร์ วัท ไวท์ แอนด์ สปู-กี้ ธิง ดู วี เมค",
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "paper ghosts",
         "we make paper ghosts",
         "a spooky ghost"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Our festival calendar is ready! Let's hang it in the classroom.",
       "thai": "ปฏิทินเทศกาลของเราเสร็จแล้ว ไปแขวนในห้องเรียนกันจ้ะ",
-      "thaiPhonetic": "อาวร์ เฟส-ติ-เวิ่ล แคล-เล็น-เด้อร์ อิซ เร็ด-ดี้ เล็ทส์ แฮง อิท อิน เดอะ แคลส-รูม"
+      "thaiPhonetic": "อาวร์ เฟส-ติ-เวิ่ล แคล-เล็น-เด้อร์ อิซ เร็ด-ดี้ เล็ทส์ แฮง อิท อิน เดอะ แคลส-รูม",
+      "audio": "audio/dialogues/04-kindergarten/070-review-festivals-and-seasons/turn-9.mp3"
     }
   ]
 }

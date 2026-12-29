@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "What do we have today? Where can we check?",
       "thai": "วันนี้เรามีเรียนอะไรบ้าง ดูได้ที่ไหนนะ",
-      "thaiPhonetic": "วัท ดู วี แฮฟ ทู-เดย์ แวร์ แคน วี เช็ค"
+      "thaiPhonetic": "วัท ดู วี แฮฟ ทู-เดย์ แวร์ แคน วี เช็ค",
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "check the timetable",
         "i check the timetable",
         "on the timetable"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "We have a spelling quiz! Is it hard?",
       "thai": "เรามีสอบสะกดคำด้วย ยากไหม",
-      "thaiPhonetic": "วี แฮฟ อะ สเปล-ลิ่ง ควิซ อิซ อิท ฮาร์ด"
+      "thaiPhonetic": "วี แฮฟ อะ สเปล-ลิ่ง ควิซ อิซ อิท ฮาร์ด",
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "the quiz is easy",
         "the quiz is easy for me",
         "an easy quiz"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Oh no, it is raining. Where do we play?",
       "thai": "แย่จัง ฝนตก เราจะเล่นที่ไหนกัน",
-      "thaiPhonetic": "โอ โน อิท อิซ เรน-นิ่ง แวร์ ดู วี เพลย์"
+      "thaiPhonetic": "โอ โน อิท อิซ เรน-นิ่ง แวร์ ดู วี เพลย์",
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "gym",
         "in the gym",
         "we play in the gym"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "School is over. Can you play now?",
       "thai": "เลิกเรียนแล้ว เธอเล่นได้หรือยัง",
-      "thaiPhonetic": "สคูล อิซ โอ-เว่อร์ แคน ยู เพลย์ นาว"
+      "thaiPhonetic": "สคูล อิซ โอ-เว่อร์ แคน ยู เพลย์ นาว",
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "my homework first",
         "after my homework",
         "i finish my homework"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Okay! I will do my homework too. See you tomorrow!",
       "thai": "โอเค เราก็จะทำการบ้านเหมือนกัน เจอกันพรุ่งนี้นะ",
-      "thaiPhonetic": "โอ-เค ไอ วิล ดู มาย โฮม-เวิร์ค ทู ซี ยู ทู-มา-โร่ว"
+      "thaiPhonetic": "โอ-เค ไอ วิล ดู มาย โฮม-เวิร์ค ทู ซี ยู ทู-มา-โร่ว",
+      "audio": "audio/dialogues/04-kindergarten/078-school-day/turn-9.mp3"
     }
   ]
 }

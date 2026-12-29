@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello, sweetie! Tell me about sports day!",
       "thai": "สวัสดีจ้ะหลาน เล่าเรื่องวันกีฬาสีให้ยายฟังหน่อย",
-      "thaiPhonetic": "เฮล-โล่ว สวี-ดี้ เทล มี อะ-เบาท์ สปอร์ทส์ เดย์"
+      "thaiPhonetic": "เฮล-โล่ว สวี-ดี้ เทล มี อะ-เบาท์ สปอร์ทส์ เดย์",
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "run a race",
         "we ran a race",
         "i ran a race"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "How fun! Did you do any tricks?",
       "thai": "สนุกจัง แล้วหนูทำท่าอะไรด้วยหรือเปล่า",
-      "thaiPhonetic": "ฮาว ฟัน ดิด ยู ดู เอ-นี่ ทริคส์"
+      "thaiPhonetic": "ฮาว ฟัน ดิด ยู ดู เอ-นี่ ทริคส์",
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i do a somersault",
         "a somersault",
         "i did a somersault"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "And you played a game with rackets, too!",
       "thai": "แล้วหนูก็เล่นเกมที่ใช้ไม้ตีด้วยนี่นา",
-      "thaiPhonetic": "แอนด์ ยู เพลย์ด์ อะ เกม วิธ แร็ค-เก็ทส์ ทู"
+      "thaiPhonetic": "แอนด์ ยู เพลย์ด์ อะ เกม วิธ แร็ค-เก็ทส์ ทู",
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "play tennis",
         "i played tennis",
         "we played tennis"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "You ran so fast! Are you the winner?",
       "thai": "หนูวิ่งเร็วมาก หนูเป็นผู้ชนะหรือเปล่าจ๊ะ",
-      "thaiPhonetic": "ยู แรน โซ แฟสท์ อาร์ ยู เดอะ วิน-เน่อร์"
+      "thaiPhonetic": "ยู แรน โซ แฟสท์ อาร์ ยู เดอะ วิน-เน่อร์",
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "i am the winner",
         "i'm the winner",
         "yes i am the winner"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Hooray! I'm so proud of you!",
       "thai": "ไชโย ยายภูมิใจในตัวหนูมากเลย",
-      "thaiPhonetic": "ฮู-เร ไอม์ โซ พราวด์ อัฟ ยู"
+      "thaiPhonetic": "ฮู-เร ไอม์ โซ พราวด์ อัฟ ยู",
+      "audio": "audio/dialogues/04-kindergarten/010-review-sports-and-moving/turn-9.mp3"
     }
   ]
 }

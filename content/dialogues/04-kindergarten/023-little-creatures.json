@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at this fuzzy bee on the flower! Can I touch it?",
       "thai": "ดูผึ้งขนฟูบนดอกไม้นี่สิ พี่จับได้ไหมนะ",
-      "thaiPhonetic": "ลุค แอท ดิส ฟัซ-ซี่ บี อาน เดอะ ฟลาว-เวอร์ แคน ไอ ทัช อิท"
+      "thaiPhonetic": "ลุค แอท ดิส ฟัซ-ซี่ บี อาน เดอะ ฟลาว-เวอร์ แคน ไอ ทัช อิท",
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "the bumblebee can sting",
         "it is a bumblebee",
         "the bumblebee is fuzzy"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "What is the yellow dust on its legs?",
       "thai": "ผงสีเหลืองที่ขามันคืออะไรเหรอ",
-      "thaiPhonetic": "วัท อิซ เดอะ เย-โล่ว ดัสท์ อาน อิทส์ เล็กส์"
+      "thaiPhonetic": "วัท อิซ เดอะ เย-โล่ว ดัสท์ อาน อิทส์ เล็กส์",
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "it is pollen",
         "that is pollen",
         "bees love pollen"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Wow, a tiny bird is staying still in the air! What is it?",
       "thai": "ว้าว นกตัวจิ๋วบินอยู่กับที่กลางอากาศ ตัวอะไรน่ะ",
-      "thaiPhonetic": "ว้าว อะ ไท-นี่ เบิร์ด อิซ สเตย์-อิ้ง สติล อิน เดอะ แอร์ วัท อิซ อิท"
+      "thaiPhonetic": "ว้าว อะ ไท-นี่ เบิร์ด อิซ สเตย์-อิ้ง สติล อิน เดอะ แอร์ วัท อิซ อิท",
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "hummingbird",
         "it is a hummingbird",
         "that is a hummingbird"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Eww, something slimy is on this leaf. It is so slow!",
       "thai": "อี๋ มีอะไรลื่นๆ อยู่บนใบไม้นี้ ช้าจังเลย",
-      "thaiPhonetic": "อี๋ ซัม-ธิง สไล-มี่ อิซ อาน ดิส ลีฟ อิท อิซ โซ สโลว์"
+      "thaiPhonetic": "อี๋ ซัม-ธิง สไล-มี่ อิซ อาน ดิส ลีฟ อิท อิซ โซ สโลว์",
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "it is a slug",
         "the slug is slow",
         "the slug never stops"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Our backyard is full of little friends!",
       "thai": "สวนหลังบ้านเรามีเพื่อนตัวเล็กๆ เต็มเลย",
-      "thaiPhonetic": "อาวร์ แบ็ค-ยาร์ด อิซ ฟูล อัฟ ลิ-เดิ้ล เฟรนด์ส"
+      "thaiPhonetic": "อาวร์ แบ็ค-ยาร์ด อิซ ฟูล อัฟ ลิ-เดิ้ล เฟรนด์ส",
+      "audio": "audio/dialogues/04-kindergarten/023-little-creatures/turn-9.mp3"
     }
   ]
 }

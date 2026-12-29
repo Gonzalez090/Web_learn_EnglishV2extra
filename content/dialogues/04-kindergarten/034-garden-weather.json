@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Brr, good morning! Why is the grass white today?",
       "thai": "บรื๋อ อรุณสวัสดิ์ ทำไมหญ้าวันนี้เป็นสีขาวล่ะ",
-      "thaiPhonetic": "บรื๋อ กู๊ด มอร์-นิ่ง วาย อิซ เดอะ แกรส ไวท์ ทู-เดย์"
+      "thaiPhonetic": "บรื๋อ กู๊ด มอร์-นิ่ง วาย อิซ เดอะ แกรส ไวท์ ทู-เดย์",
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is frost",
         "frost covers the grass",
         "there is frost on the grass"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Now it is raining a little. Do we have to go inside?",
       "thai": "ทีนี้ฝนตกนิดหน่อยแล้ว เราต้องเข้าบ้านไหม",
-      "thaiPhonetic": "นาว อิท อิซ เรน-นิ่ง อะ ลิ-เดิ้ล ดู วี แฮฟ ทู โก อิน-ไซด์"
+      "thaiPhonetic": "นาว อิท อิซ เรน-นิ่ง อะ ลิ-เดิ้ล ดู วี แฮฟ ทู โก อิน-ไซด์",
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "just a drizzle",
         "it is a drizzle",
         "we can play in the drizzle"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Careful on the path! Why do you walk so slowly?",
       "thai": "ระวังทางเดินนะ ทำไมเดินช้าจังล่ะ",
-      "thaiPhonetic": "แคร์-ฟุล อาน เดอะ แพธ วาย ดู ยู วอล์ค โซ สโลว์-ลี่"
+      "thaiPhonetic": "แคร์-ฟุล อาน เดอะ แพธ วาย ดู ยู วอล์ค โซ สโลว์-ลี่",
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "it is slippery",
         "it is so slippery",
         "slippery"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Look at the trees moving. What makes them move?",
       "thai": "ดูต้นไม้ขยับไปมาสิ อะไรทำให้มันขยับ",
-      "thaiPhonetic": "ลุค แอท เดอะ ทรีส์ มู-วิ่ง วัท เมคส์ เด็ม มูฟ"
+      "thaiPhonetic": "ลุค แอท เดอะ ทรีส์ มู-วิ่ง วัท เมคส์ เด็ม มูฟ",
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "breeze",
         "there is a breeze",
         "the breeze makes them move"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "That's right! Every day the garden has new weather.",
       "thai": "ถูกต้อง สวนของเรามีอากาศเปลี่ยนไปทุกวันเลย",
-      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี เดย์ เดอะ การ์-เดิ่น แฮส นู เว็ด-เธ่อร์"
+      "thaiPhonetic": "แดทส์ ไรท์ เอฟ-วรี เดย์ เดอะ การ์-เดิ่น แฮส นู เว็ด-เธ่อร์",
+      "audio": "audio/dialogues/04-kindergarten/034-garden-weather/turn-9.mp3"
     }
   ]
 }

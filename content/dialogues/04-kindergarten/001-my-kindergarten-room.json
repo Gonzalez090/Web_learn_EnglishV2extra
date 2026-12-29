@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! Welcome to your new classroom. Where does your bag go?",
       "thai": "อรุณสวัสดิ์จ้ะ ยินดีต้อนรับสู่ห้องเรียนใหม่ กระเป๋าของหนูเก็บไว้ที่ไหนจ๊ะ",
-      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เวล-เคิ่ม ทู ยัวร์ นู แคลส-รูม แวร์ ดัส ยัวร์ แบ็ก โก"
+      "thaiPhonetic": "กู๊ด-มอร์-นิ่ง เวล-เคิ่ม ทู ยัวร์ นู แคลส-รูม แวร์ ดัส ยัวร์ แบ็ก โก",
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "my cubby",
         "in my cubby",
         "it goes in my cubby"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Good job! And what do you wear on your shirt?",
       "thai": "เก่งมากจ้ะ แล้วหนูติดอะไรไว้ที่เสื้อจ๊ะ",
-      "thaiPhonetic": "กู๊ด จาบ แอนด์ วัท ดู ยู แวร์ อาน ยัวร์ เชิ้ร์ท"
+      "thaiPhonetic": "กู๊ด จาบ แอนด์ วัท ดู ยู แวร์ อาน ยัวร์ เชิ้ร์ท",
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "my badge",
         "a badge",
         "my name badge"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Hi! We're in the same class again! Who is your buddy?",
       "thai": "หวัดดี เราได้อยู่ห้องเดียวกันอีกแล้ว บัดดี้ของเธอคือใครเหรอ",
-      "thaiPhonetic": "ไฮ เวียร์ อิน เดอะ เซม แคลส อะ-เกน ฮู อิซ ยัวร์ บัด-ดี้"
+      "thaiPhonetic": "ไฮ เวียร์ อิน เดอะ เซม แคลส อะ-เกน ฮู อิซ ยัวร์ บัด-ดี้",
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
       "acceptedAnswers": [
         "ben is my buddy",
         "my buddy is ben"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Now it's math time. What do you do with the abacus?",
       "thai": "ได้เวลาเรียนเลขแล้วจ้ะ หนูทำอะไรกับลูกคิดจ๊ะ",
-      "thaiPhonetic": "นาว อิทส์ แมธ ไทม์ วัท ดู ยู ดู วิธ เดอะ แอ-บะ-คัส"
+      "thaiPhonetic": "นาว อิทส์ แมธ ไทม์ วัท ดู ยู ดู วิธ เดอะ แอ-บะ-คัส",
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "i count with the abacus",
         "i count on the abacus",
         "the abacus"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Wonderful! You're ready for kindergarten.",
       "thai": "เยี่ยมมากจ้ะ หนูพร้อมเรียนอนุบาลแล้ว",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล ยัวร์ เร็ด-ดี้ ฟอร์ คิน-เด้อร์-การ์-เดิ่น"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ยัวร์ เร็ด-ดี้ ฟอร์ คิน-เด้อร์-การ์-เดิ่น",
+      "audio": "audio/dialogues/04-kindergarten/001-my-kindergarten-room/turn-9.mp3"
     }
   ]
 }

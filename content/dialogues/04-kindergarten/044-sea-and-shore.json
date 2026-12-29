@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome aboard! Later we can swim. Where do you want to go?",
       "thai": "ยินดีต้อนรับขึ้นเรือครับ เดี๋ยวเราลงว่ายน้ำได้ หนูอยากไปที่ไหนครับ",
-      "thaiPhonetic": "เวล-เคิ่ม อะ-บอร์ด เล-เด้อร์ วี แคน สวิม แวร์ ดู ยู วานท์ ทู โก"
+      "thaiPhonetic": "เวล-เคิ่ม อะ-บอร์ด เล-เด้อร์ วี แคน สวิม แวร์ ดู ยู วานท์ ทู โก",
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "to the reef",
         "we swim to the reef",
         "the coral reef"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Look at that long fish in the rocks. Do you want to touch it?",
       "thai": "ดูปลาตัวยาวๆ ในซอกหินนั่นสิ อยากจับไหมจ๊ะ",
-      "thaiPhonetic": "ลุค แอท แดท ลอง ฟิช อิน เดอะ ราคส์ ดู ยู วานท์ ทู ทัช อิท"
+      "thaiPhonetic": "ลุค แอท แดท ลอง ฟิช อิน เดอะ ราคส์ ดู ยู วานท์ ทู ทัช อิท",
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "it is an eel",
         "the eel is slippery",
         "i do not touch the eel"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Look down through the glass. Where are the fish hiding?",
       "thai": "มองลงไปผ่านกระจกสิครับ ปลาซ่อนอยู่ที่ไหน",
-      "thaiPhonetic": "ลุค ดาวน์ ธรู เดอะ แกลส แวร์ อาร์ เดอะ ฟิช ไฮ-ดิ้ง"
+      "thaiPhonetic": "ลุค ดาวน์ ธรู เดอะ แกลส แวร์ อาร์ เดอะ ฟิช ไฮ-ดิ้ง",
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "in the seaweed",
         "they hide in the seaweed",
         "the seaweed is safe"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Lunch on the deck! Why is there so much food today?",
       "thai": "กินข้าวเที่ยงบนดาดฟ้าเรือ ทำไมวันนี้อาหารเยอะจังจ๊ะ",
-      "thaiPhonetic": "ลันช์ อาน เดอะ เด็ค วาย อิซ แดร์ โซ มัช ฟูด ทู-เดย์"
+      "thaiPhonetic": "ลันช์ อาน เดอะ เด็ค วาย อิซ แดร์ โซ มัช ฟูด ทู-เดย์",
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "it is a feast",
         "we have a feast",
         "a birthday feast"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Happy birthday to your grandma! Enjoy the feast.",
       "thai": "สุขสันต์วันเกิดคุณยายด้วยนะครับ ทานให้อร่อยนะครับ",
-      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ทู ยัวร์ แกรน-ม่า เอ็น-จอย เดอะ ฟีสท์"
+      "thaiPhonetic": "แฮป-ปี้ เบิร์ธ-เดย์ ทู ยัวร์ แกรน-ม่า เอ็น-จอย เดอะ ฟีสท์",
+      "audio": "audio/dialogues/04-kindergarten/044-sea-and-shore/turn-9.mp3"
     }
   ]
 }

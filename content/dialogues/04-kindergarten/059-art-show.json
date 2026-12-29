@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We are here! What is this big room with paintings?",
       "thai": "ถึงแล้ว ห้องใหญ่ที่มีภาพวาดนี้คืออะไรนะ",
-      "thaiPhonetic": "วี อาร์ เฮียร์ วัท อิซ ดิส บิ๊ก รูม วิธ เพน-ทิ่งส์"
+      "thaiPhonetic": "วี อาร์ เฮียร์ วัท อิซ ดิส บิ๊ก รูม วิธ เพน-ทิ่งส์",
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "it is a gallery",
         "an art gallery",
         "the art gallery"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "These paintings are so soft and light. How do you paint like this?",
       "thai": "ภาพพวกนี้สีอ่อนนุ่มนวลจัง วาดแบบนี้ยังไงจ๊ะ",
-      "thaiPhonetic": "ดีส เพน-ทิ่งส์ อาร์ โซ ซอฟท์ แอนด์ ไลท์ ฮาว ดู ยู เพนท์ ไลค์ ดิส"
+      "thaiPhonetic": "ดีส เพน-ทิ่งส์ อาร์ โซ ซอฟท์ แอนด์ ไลท์ ฮาว ดู ยู เพนท์ ไลค์ ดิส",
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "with watercolor",
         "it is watercolor",
         "watercolor paint"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "This painting has circles and stars. Can you finish it?",
       "thai": "ภาพนี้มีวงกลมกับดาว หนูวาดต่อได้ไหมจ๊ะ",
-      "thaiPhonetic": "ดิส เพน-ติ้ง แฮส เซอร์-เคิ่ลส์ แอนด์ สตาร์ส แคน ยู ฟิน-นิช อิท"
+      "thaiPhonetic": "ดิส เพน-ติ้ง แฮส เซอร์-เคิ่ลส์ แอนด์ สตาร์ส แคน ยู ฟิน-นิช อิท",
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "look at the pattern",
         "it is a pattern",
         "i draw the pattern"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "The dancer is going on stage now. What do you say to her?",
       "thai": "นักเต้นกำลังจะขึ้นเวทีแล้ว หนูจะบอกอะไรเธอ",
-      "thaiPhonetic": "เดอะ แดน-เซ่อร์ อิซ โก-อิ้ง อาน สเตจ นาว วัท ดู ยู เซย์ ทู เฮอร์"
+      "thaiPhonetic": "เดอะ แดน-เซ่อร์ อิซ โก-อิ้ง อาน สเตจ นาว วัท ดู ยู เซย์ ทู เฮอร์",
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "here comes the spotlight",
         "the spotlight is on you",
         "a bright spotlight"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "Bravo! What a beautiful show. Let's clap!",
       "thai": "ยอดเยี่ยม การแสดงสวยมาก มาปรบมือกัน",
-      "thaiPhonetic": "บรา-โว่ วัท อะ บิว-ที-ฟูล โชว์ เล็ทส์ แคลพ"
+      "thaiPhonetic": "บรา-โว่ วัท อะ บิว-ที-ฟูล โชว์ เล็ทส์ แคลพ",
+      "audio": "audio/dialogues/04-kindergarten/059-art-show/turn-9.mp3"
     }
   ]
 }

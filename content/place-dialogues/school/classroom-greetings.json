@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Good morning! Welcome to our class. Put your bag away first, okay?",
       "thai": "อรุณสวัสดิ์จ้ะ ยินดีต้อนรับสู่ห้องเรียนของเรานะ เก็บกระเป๋าก่อนนะจ๊ะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เวล-เคิ่ม ทู อาวร์ แคลส พุท ยัวร์ แบ็ก อะ-เวย์ เฟิร์สท์ โอ-เค"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เวล-เคิ่ม ทู อาวร์ แคลส พุท ยัวร์ แบ็ก อะ-เวย์ เฟิร์สท์ โอ-เค",
+      "audio": "audio/places/school/classroom-greetings/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "i open my cubby",
         "in my cubby",
         "put my bag in my cubby"
-      ]
+      ],
+      "audio": "audio/places/school/classroom-greetings/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Good job! This is Noah. He sits next to you.",
       "thai": "เก่งมากจ้ะ นี่โนอาห์นะ เขานั่งข้างหนู",
-      "thaiPhonetic": "กู๊ด จาบ ดิส อิซ โน-อาห์ ฮี ซิทส์ เน็กซ์ ทู ยู"
+      "thaiPhonetic": "กู๊ด จาบ ดิส อิซ โน-อาห์ ฮี ซิทส์ เน็กซ์ ทู ยู",
+      "audio": "audio/places/school/classroom-greetings/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -42,7 +45,8 @@
       "id": "turn-4",
       "text": "Hi, I am Noah! I like your name badge.",
       "thai": "หวัดดี เราชื่อโนอาห์ ป้ายชื่อเธอสวยจัง",
-      "thaiPhonetic": "ไฮ ไอ แอม โน-อาห์ ไอ ไลค์ ยัวร์ เนม แบดจ์"
+      "thaiPhonetic": "ไฮ ไอ แอม โน-อาห์ ไอ ไลค์ ยัวร์ เนม แบดจ์",
+      "audio": "audio/places/school/classroom-greetings/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +59,8 @@
         "my name badge",
         "i wear my badge",
         "thank you i wear my badge"
-      ]
+      ],
+      "audio": "audio/places/school/classroom-greetings/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +68,8 @@
       "id": "turn-6",
       "text": "Now look at the board. What do we do in the morning?",
       "thai": "ทีนี้ดูกระดานนะ ตอนเช้าเราทำอะไรกันจ๊ะ",
-      "thaiPhonetic": "นาว ลุค แอท เดอะ บอร์ด วัท ดู วี ดู อิน เดอะ มอร์-นิ่ง"
+      "thaiPhonetic": "นาว ลุค แอท เดอะ บอร์ด วัท ดู วี ดู อิน เดอะ มอร์-นิ่ง",
+      "audio": "audio/places/school/classroom-greetings/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -76,7 +82,8 @@
         "i copy the letters",
         "we copy the letters",
         "copy them"
-      ]
+      ],
+      "audio": "audio/places/school/classroom-greetings/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +91,8 @@
       "id": "turn-8",
       "text": "Next, we line up. Today you can walk first!",
       "thai": "ต่อไปเราเข้าแถวกัน วันนี้เธอเดินหน้าได้เลยนะ",
-      "thaiPhonetic": "เน็กซ์ วี ไลน์ อัพ ทู-เดย์ ยู แคน วอล์ค เฟิร์สท์"
+      "thaiPhonetic": "เน็กซ์ วี ไลน์ อัพ ทู-เดย์ ยู แคน วอล์ค เฟิร์สท์",
+      "audio": "audio/places/school/classroom-greetings/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +105,8 @@
         "i am the line leader",
         "line leader",
         "i'm the line leader"
-      ]
+      ],
+      "audio": "audio/places/school/classroom-greetings/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +114,8 @@
       "id": "turn-10",
       "text": "Wonderful! I think you will love our class.",
       "thai": "เยี่ยมมากจ้ะ ครูว่าหนูต้องชอบห้องเรียนของเราแน่ๆ",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล ไอ ธิงค์ ยู วิล เลิฟ อาวร์ แคลส"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ไอ ธิงค์ ยู วิล เลิฟ อาวร์ แคลส",
+      "audio": "audio/places/school/classroom-greetings/turn-10.mp3"
     }
   ]
 }

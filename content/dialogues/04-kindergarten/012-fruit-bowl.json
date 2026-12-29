@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Look at all the fruit at the market! Which one do you like?",
       "thai": "ดูผลไม้ในตลาดสิ หนูชอบอันไหนจ๊ะ",
-      "thaiPhonetic": "ลุค แอท ออล เดอะ ฟรูท แอท เดอะ มาร์-เก็ท วิช วัน ดู ยู ไลค์"
+      "thaiPhonetic": "ลุค แอท ออล เดอะ ฟรูท แอท เดอะ มาร์-เก็ท วิช วัน ดู ยู ไลค์",
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "mango is sweet",
         "i like mango",
         "mango"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Here is a mangosteen. Do you want some?",
       "thai": "นี่มังคุดจ้ะ อยากกินไหม",
-      "thaiPhonetic": "เฮียร์ อิซ อะ แมง-โก-สตีน ดู ยู วานท์ ซัม"
+      "thaiPhonetic": "เฮียร์ อิซ อะ แมง-โก-สตีน ดู ยู วานท์ ซัม",
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "open the mangosteen",
         "yes i want mangosteen",
         "i want mangosteen"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "And these red ones are hairy! Do you like them?",
       "thai": "แล้วลูกสีแดงขนเยอะพวกนี้ล่ะ หนูชอบไหม",
-      "thaiPhonetic": "แอนด์ ดีส เร็ด วันส์ อาร์ แฮร์-รี่ ดู ยู ไลค์ เด็ม"
+      "thaiPhonetic": "แอนด์ ดีส เร็ด วันส์ อาร์ แฮร์-รี่ ดู ยู ไลค์ เด็ม",
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
       "acceptedAnswers": [
         "i like rambutan",
         "rambutan is juicy"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Now pick one more for our fruit bowl.",
       "thai": "ทีนี้เลือกอีกลูกใส่ชามผลไม้ของเราสิจ๊ะ",
-      "thaiPhonetic": "นาว พิค วัน มอร์ ฟอร์ อาวร์ ฟรูท โบวล์"
+      "thaiPhonetic": "นาว พิค วัน มอร์ ฟอร์ อาวร์ ฟรูท โบวล์",
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "the dragon fruit",
         "i want the dragon fruit",
         "dragon fruit"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "What a pretty fruit bowl!",
       "thai": "ชามผลไม้สวยจังเลย",
-      "thaiPhonetic": "วัท อะ พริ-ดี้ ฟรูท โบวล์"
+      "thaiPhonetic": "วัท อะ พริ-ดี้ ฟรูท โบวล์",
+      "audio": "audio/dialogues/04-kindergarten/012-fruit-bowl/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! Welcome back. What would you like today?",
       "thai": "สวัสดีค่ะ ยินดีต้อนรับกลับมานะคะ วันนี้รับอะไรดีคะ",
-      "thaiPhonetic": "ไฮ เวล-เคิ่ม แบ็ค วัท วูด ยู ไลค์ ทู-เดย์"
+      "thaiPhonetic": "ไฮ เวล-เคิ่ม แบ็ค วัท วูด ยู ไลค์ ทู-เดย์",
+      "audio": "audio/places/cafe/size-and-sugar/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "lemonade",
         "lemonade please",
         "i'd like lemonade"
-      ]
+      ],
+      "audio": "audio/places/cafe/size-and-sugar/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "I make it fresh! Do you want a medium cup?",
       "thai": "ทำสดๆ ให้เลยค่ะ รับแก้วขนาดกลางไหมคะ",
-      "thaiPhonetic": "ไอ เมค อิท เฟรช ดู ยู วานท์ อะ มี-เดียม คัพ"
+      "thaiPhonetic": "ไอ เมค อิท เฟรช ดู ยู วานท์ อะ มี-เดียม คัพ",
+      "audio": "audio/places/cafe/size-and-sugar/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "a medium cup",
         "medium please",
         "a medium"
-      ]
+      ],
+      "audio": "audio/places/cafe/size-and-sugar/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Now I put sugar in the water and stir. Look!",
       "thai": "ทีนี้ใส่น้ำตาลลงในน้ำแล้วคนนะคะ ดูสิคะ",
-      "thaiPhonetic": "นาว ไอ พุท ชู-เก้อร์ อิน เดอะ วอ-เด้อร์ แอนด์ สเตอร์ ลุค"
+      "thaiPhonetic": "นาว ไอ พุท ชู-เก้อร์ อิน เดอะ วอ-เด้อร์ แอนด์ สเตอร์ ลุค",
+      "audio": "audio/places/cafe/size-and-sugar/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "the sugar is dissolving",
         "it dissolves",
         "the sugar dissolves"
-      ]
+      ],
+      "audio": "audio/places/cafe/size-and-sugar/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Yes! Do you want more sugar?",
       "thai": "ใช่เลยค่ะ เอาน้ำตาลเพิ่มไหมคะ",
-      "thaiPhonetic": "เยส ดู ยู วานท์ มอร์ ชู-เก้อร์"
+      "thaiPhonetic": "เยส ดู ยู วานท์ มอร์ ชู-เก้อร์",
+      "audio": "audio/places/cafe/size-and-sugar/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "too much sugar",
         "that is too much sugar",
         "too much sugar is bad"
-      ]
+      ],
+      "audio": "audio/places/cafe/size-and-sugar/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "You are right! We have mango slices, too. Do you want some?",
       "thai": "ถูกต้องค่ะ ร้านเรามีมะม่วงหั่นชิ้นด้วยนะคะ รับไหมคะ",
-      "thaiPhonetic": "ยู อาร์ ไรท์ วี แฮฟ แมง-โก สไล-ซิซ ทู ดู ยู วานท์ ซัม"
+      "thaiPhonetic": "ยู อาร์ ไรท์ วี แฮฟ แมง-โก สไล-ซิซ ทู ดู ยู วานท์ ซัม",
+      "audio": "audio/places/cafe/size-and-sugar/turn-9.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +116,8 @@
         "i love mango",
         "mango please",
         "some mango"
-      ]
+      ],
+      "audio": "audio/places/cafe/size-and-sugar/turn-10.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +125,8 @@
       "id": "turn-11",
       "text": "Here you go! One medium lemonade with a little sugar, and some mango.",
       "thai": "ได้แล้วค่ะ น้ำมะนาวแก้วกลางหวานน้อย กับมะม่วงค่ะ",
-      "thaiPhonetic": "เฮียร์ ยู โก วัน มี-เดียม เล็ม-เมอะ-เนด วิธ อะ ลิ-เดิ้ล ชู-เก้อร์ แอนด์ ซัม แมง-โก"
+      "thaiPhonetic": "เฮียร์ ยู โก วัน มี-เดียม เล็ม-เมอะ-เนด วิธ อะ ลิ-เดิ้ล ชู-เก้อร์ แอนด์ ซัม แมง-โก",
+      "audio": "audio/places/cafe/size-and-sugar/turn-11.mp3"
     }
   ]
 }

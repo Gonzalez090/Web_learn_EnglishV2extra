@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's plant beans. The ground is so hard! What do you need?",
       "thai": "มาปลูกถั่วกัน ดินแข็งจัง หนูต้องใช้อะไร",
-      "thaiPhonetic": "เล็ทส์ แพลนท์ บีนส์ เดอะ กราวด์ อิซ โซ ฮาร์ด วัท ดู ยู นีด"
+      "thaiPhonetic": "เล็ทส์ แพลนท์ บีนส์ เดอะ กราวด์ อิซ โซ ฮาร์ด วัท ดู ยู นีด",
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "trowel",
         "i need a trowel",
         "i use a trowel"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Where should we plant the beans?",
       "thai": "เราควรปลูกถั่วตรงไหนดี",
-      "thaiPhonetic": "แวร์ ชูด วี แพลนท์ เดอะ บีนส์"
+      "thaiPhonetic": "แวร์ ชูด วี แพลนท์ เดอะ บีนส์",
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "in this plot",
         "this plot is sunny",
         "in the sunny plot"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Oh no, the birds want to eat our seeds! What can we do?",
       "thai": "แย่แล้ว นกจะมากินเมล็ดของเรา เราทำยังไงดี",
-      "thaiPhonetic": "โอ โน เดอะ เบิร์ดส์ วานท์ ทู อีท อาวร์ ซีดส์ วัท แคน วี ดู"
+      "thaiPhonetic": "โอ โน เดอะ เบิร์ดส์ วานท์ ทู อีท อาวร์ ซีดส์ วัท แคน วี ดู",
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "we have a scarecrow",
         "make a scarecrow",
         "we can make a scarecrow"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Look at this bush. It is so messy!",
       "thai": "ดูพุ่มไม้นี้สิ รกมากเลย",
-      "thaiPhonetic": "ลุค แอท ดิส บุช อิท อิซ โซ เม็ส-ซี่"
+      "thaiPhonetic": "ลุค แอท ดิส บุช อิท อิซ โซ เม็ส-ซี่",
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "trim the bush",
         "we trim the bush",
         "let's trim it"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Great work! Our garden looks so neat now.",
       "thai": "เก่งมาก สวนของเราดูเรียบร้อยแล้ว",
-      "thaiPhonetic": "เกรท เวิร์ค อาวร์ การ์-เดิ่น ลุคส์ โซ นีท นาว"
+      "thaiPhonetic": "เกรท เวิร์ค อาวร์ การ์-เดิ่น ลุคส์ โซ นีท นาว",
+      "audio": "audio/dialogues/04-kindergarten/032-garden-work/turn-9.mp3"
     }
   ]
 }

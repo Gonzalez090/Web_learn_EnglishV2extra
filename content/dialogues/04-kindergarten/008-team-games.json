@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Time for tug-of-war! Hold the rope, everyone.",
       "thai": "ได้เวลาชักเย่อแล้วจ้ะ ทุกคนจับเชือกนะ",
-      "thaiPhonetic": "ไทม์ ฟอร์ ทัก-อัฟ-วอร์ โฮลด์ เดอะ โรพ เอฟ-วรี-วัน"
+      "thaiPhonetic": "ไทม์ ฟอร์ ทัก-อัฟ-วอร์ โฮลด์ เดอะ โรพ เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "we pull in tug-of-war",
         "pull in tug-of-war"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Oh no! Mia fell down. What do you do?",
       "thai": "แย่แล้ว มีอาล้ม เธอทำยังไง",
-      "thaiPhonetic": "โอ โน มี-อา เฟล ดาวน์ วัท ดู ยู ดู"
+      "thaiPhonetic": "โอ โน มี-อา เฟล ดาวน์ วัท ดู ยู ดู",
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -42,7 +45,8 @@
       "acceptedAnswers": [
         "i help my teammate up",
         "my teammate falls"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -50,7 +54,8 @@
       "id": "turn-5",
       "text": "Next game! Throw the bean bag. Where do you look?",
       "thai": "เกมต่อไปจ้ะ โยนถุงถั่ว หนูมองตรงไหนจ๊ะ",
-      "thaiPhonetic": "เน็กซ์ เกม โธรว์ เดอะ บีน แบ็ก แวร์ ดู ยู ลุค"
+      "thaiPhonetic": "เน็กซ์ เกม โธรว์ เดอะ บีน แบ็ก แวร์ ดู ยู ลุค",
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -61,7 +66,8 @@
       "acceptedAnswers": [
         "i look at the target",
         "at the target"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -69,7 +75,8 @@
       "id": "turn-7",
       "text": "We got the most points! What do we get?",
       "thai": "เราได้แต้มเยอะที่สุด เราได้อะไรนะ",
-      "thaiPhonetic": "วี กาท เดอะ โมสท์ พอยท์ส วัท ดู วี เก็ท"
+      "thaiPhonetic": "วี กาท เดอะ โมสท์ พอยท์ส วัท ดู วี เก็ท",
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +87,8 @@
       "acceptedAnswers": [
         "we get a trophy",
         "a trophy"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +96,8 @@
       "id": "turn-9",
       "text": "Well done, team!",
       "thai": "เก่งมากทั้งทีมเลยจ้ะ",
-      "thaiPhonetic": "เวล ดัน ทีม"
+      "thaiPhonetic": "เวล ดัน ทีม",
+      "audio": "audio/dialogues/04-kindergarten/008-team-games/turn-9.mp3"
     }
   ]
 }

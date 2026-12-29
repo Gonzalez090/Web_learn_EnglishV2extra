@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Let's watch the weather on TV. Do you need a raincoat tomorrow?",
       "thai": "มาดูพยากรณ์อากาศในทีวีกัน พรุ่งนี้หนูต้องใช้เสื้อกันฝนไหมจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ วาช เดอะ เว็ด-เธ่อร์ อาน ที-วี ดู ยู นีด อะ เรน-โค้ท ทู-มา-โร่ว"
+      "thaiPhonetic": "เล็ทส์ วาช เดอะ เว็ด-เธ่อร์ อาน ที-วี ดู ยู นีด อะ เรน-โค้ท ทู-มา-โร่ว",
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "yes the forecast says rain",
         "forecast says rain",
         "the forecast says it will rain"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "And it will be cold too. Your neck gets cold. What do you wear?",
       "thai": "แล้วก็จะหนาวด้วย คอหนูจะหนาว หนูใส่อะไรดี",
-      "thaiPhonetic": "แอนด์ อิท วิล บี โคลด์ ทู ยัวร์ เน็ค เก็ทส์ โคลด์ วัท ดู ยู แวร์"
+      "thaiPhonetic": "แอนด์ อิท วิล บี โคลด์ ทู ยัวร์ เน็ค เก็ทส์ โคลด์ วัท ดู ยู แวร์",
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i wear a turtleneck",
         "it is a turtleneck",
         "a red turtleneck"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "What if it snows? What do you put on?",
       "thai": "ถ้าหิมะตกล่ะ หนูใส่อะไร",
-      "thaiPhonetic": "วัท อิฟ อิท สโนวส์ วัท ดู ยู พุท อาน"
+      "thaiPhonetic": "วัท อิฟ อิท สโนวส์ วัท ดู ยู พุท อาน",
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "i put on my parka",
         "i wear my parka",
         "a warm parka"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Touch the hood of your parka. How does it feel?",
       "thai": "ลองจับฮู้ดเสื้อพาร์กาสิ รู้สึกยังไงจ๊ะ",
-      "thaiPhonetic": "ทัช เดอะ ฮุด อัฟ ยัวร์ พาร์-ก้า ฮาว ดัส อิท ฟีล"
+      "thaiPhonetic": "ทัช เดอะ ฮุด อัฟ ยัวร์ พาร์-ก้า ฮาว ดัส อิท ฟีล",
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "the fur is soft",
         "soft fur",
         "it is soft fur"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "You are ready for the cold now!",
       "thai": "ทีนี้หนูพร้อมรับอากาศหนาวแล้วจ้ะ",
-      "thaiPhonetic": "ยู อาร์ เร็ด-ดี้ ฟอร์ เดอะ โคลด์ นาว"
+      "thaiPhonetic": "ยู อาร์ เร็ด-ดี้ ฟอร์ เดอะ โคลด์ นาว",
+      "audio": "audio/dialogues/04-kindergarten/051-cozy-clothes/turn-9.mp3"
     }
   ]
 }

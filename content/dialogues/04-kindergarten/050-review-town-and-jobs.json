@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "The bus stops by the train tracks. What is this place?",
       "thai": "รถบัสจอดข้างรางรถไฟ ที่นี่คือที่ไหนจ๊ะ",
-      "thaiPhonetic": "เดอะ บัส สตาพส์ บาย เดอะ เทรน แทร็คส์ วัท อิซ ดิส เพลส"
+      "thaiPhonetic": "เดอะ บัส สตาพส์ บาย เดอะ เทรน แทร็คส์ วัท อิซ ดิส เพลส",
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "it is the railway",
         "the railway station",
         "we wait by the railway"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Now we are at the harbor. Who is that man in the white hat on the ship?",
       "thai": "ตอนนี้มาถึงท่าเรือแล้ว ผู้ชายใส่หมวกขาวบนเรือคือใครจ๊ะ",
-      "thaiPhonetic": "นาว วี อาร์ แอท เดอะ ฮาร์-เบอร์ ฮู อิซ แดท แมน อิน เดอะ ไวท์ แฮท อาน เดอะ ชิพ"
+      "thaiPhonetic": "นาว วี อาร์ แอท เดอะ ฮาร์-เบอร์ ฮู อิซ แดท แมน อิน เดอะ ไวท์ แฮท อาน เดอะ ชิพ",
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "he is a sailor",
         "it is a sailor",
         "the sailor waves"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Look, the airport! Where do the planes go before they fly?",
       "thai": "ดูสิ สนามบิน เครื่องบินไปตรงไหนก่อนบินขึ้นจ๊ะ",
-      "thaiPhonetic": "ลุค เดอะ แอร์-พอร์ท แวร์ ดู เดอะ เพลนส์ โก บิ-ฟอร์ เดย์ ฟลาย"
+      "thaiPhonetic": "ลุค เดอะ แอร์-พอร์ท แวร์ ดู เดอะ เพลนส์ โก บิ-ฟอร์ เดย์ ฟลาย",
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "on the runway",
         "down the runway",
         "the plane goes down the runway"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Let's get off at the park. Where do we have our lunch?",
       "thai": "ลงที่สวนกันเถอะ เรากินข้าวเที่ยงที่ไหนดีจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ เก็ท ออฟ แอท เดอะ พาร์ค แวร์ ดู วี แฮฟ อาวร์ ลันช์"
+      "thaiPhonetic": "เล็ทส์ เก็ท ออฟ แอท เดอะ พาร์ค แวร์ ดู วี แฮฟ อาวร์ ลันช์",
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "under the oak",
         "under the oak tree",
         "we sit under the oak"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a lovely city tour! I had fun with you.",
       "thai": "นั่งรถชมเมืองสนุกจังเลย ยายสนุกมากที่ได้มากับหนู",
-      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ ซิท-ตี้ ทัวร์ ไอ แฮด ฟัน วิธ ยู"
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ ซิท-ตี้ ทัวร์ ไอ แฮด ฟัน วิธ ยู",
+      "audio": "audio/dialogues/04-kindergarten/050-review-town-and-jobs/turn-9.mp3"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Before we go, let's check for letters. What do you open?",
       "thai": "ก่อนออกไป มาดูจดหมายกันก่อน หนูเปิดอะไรจ๊ะ",
-      "thaiPhonetic": "บิ-ฟอร์ วี โก เล็ทส์ เช็ค ฟอร์ เล็ท-เท่อร์ส วัท ดู ยู โอ-เพิ่น"
+      "thaiPhonetic": "บิ-ฟอร์ วี โก เล็ทส์ เช็ค ฟอร์ เล็ท-เท่อร์ส วัท ดู ยู โอ-เพิ่น",
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i open the mailbox",
         "i find a letter in the mailbox",
         "our mailbox"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Look at this shop window! What do you see?",
       "thai": "ดูหน้าร้านนี้สิ หนูเห็นอะไรบ้าง",
-      "thaiPhonetic": "ลุค แอท ดิส ชาพ วิน-โดว์ วัท ดู ยู ซี"
+      "thaiPhonetic": "ลุค แอท ดิส ชาพ วิน-โดว์ วัท ดู ยู ซี",
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i look at the display",
         "a robot in the display",
         "the toy display"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Oh, that dog has no home. It looks thirsty.",
       "thai": "อ้าว หมาตัวนั้นไม่มีบ้าน ดูหิวน้ำนะ",
-      "thaiPhonetic": "โอ แดท ด็อก แฮส โน โฮม อิท ลุคส์ เธิร์ส-ตี้"
+      "thaiPhonetic": "โอ แดท ด็อก แฮส โน โฮม อิท ลุคส์ เธิร์ส-ตี้",
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "it is a stray dog",
         "give the stray dog water",
         "we see a stray dog"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Look at that big truck on the highway. What is behind it?",
       "thai": "ดูรถบรรทุกคันใหญ่บนทางหลวงสิ ข้างหลังมีอะไร",
-      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ทรัค อาน เดอะ ไฮ-เวย์ วัท อิซ บิ-ไฮนด์ อิท"
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ทรัค อาน เดอะ ไฮ-เวย์ วัท อิซ บิ-ไฮนด์ อิท",
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "it has a trailer",
         "a trailer with hay",
         "the truck has a trailer"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a busy town! Let's walk home now.",
       "thai": "เมืองนี้คึกคักจัง เดินกลับบ้านกันเถอะ",
-      "thaiPhonetic": "วัท อะ บิ-ซี่ ทาวน์ เล็ทส์ วอล์ค โฮม นาว"
+      "thaiPhonetic": "วัท อะ บิ-ซี่ ทาวน์ เล็ทส์ วอล์ค โฮม นาว",
+      "audio": "audio/dialogues/04-kindergarten/046-city-streets/turn-9.mp3"
     }
   ]
 }

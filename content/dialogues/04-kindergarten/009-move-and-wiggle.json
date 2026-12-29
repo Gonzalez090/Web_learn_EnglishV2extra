@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Before we play, what do we do first?",
       "thai": "ก่อนเล่น เราต้องทำอะไรก่อนจ๊ะ",
-      "thaiPhonetic": "บิ-ฟอร์ วี เพลย์ วัท ดู วี ดู เฟิร์สท์"
+      "thaiPhonetic": "บิ-ฟอร์ วี เพลย์ วัท ดู วี ดู เฟิร์สท์",
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
       "acceptedAnswers": [
         "we do a warm-up",
         "a warm-up"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Good! Now sit down and breathe slowly.",
       "thai": "ดีมากจ้ะ ทีนี้นั่งลงแล้วหายใจช้าๆ นะ",
-      "thaiPhonetic": "กู๊ด นาว ซิท ดาวน์ แอนด์ บรีธ สโลว์-ลี่"
+      "thaiPhonetic": "กู๊ด นาว ซิท ดาวน์ แอนด์ บรีธ สโลว์-ลี่",
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "i do yoga",
         "we do yoga",
         "yoga"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Look at the orange cones! Let's run!",
       "thai": "ดูกรวยสีส้มสิ วิ่งกันเถอะ",
-      "thaiPhonetic": "ลุค แอท เดอะ ออ-ริ้นจ์ โคนส์ เล็ทส์ รัน"
+      "thaiPhonetic": "ลุค แอท เดอะ ออ-ริ้นจ์ โคนส์ เล็ทส์ รัน",
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "zigzag around the cones",
         "i zigzag",
         "we zigzag"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Wow, there's a zip line on the hill!",
       "thai": "ว้าว บนเนินมีซิปไลน์ด้วย",
-      "thaiPhonetic": "ว้าว แดร์ส อะ ซิพ-ไลน์ อาน เดอะ ฮิลล์"
+      "thaiPhonetic": "ว้าว แดร์ส อะ ซิพ-ไลน์ อาน เดอะ ฮิลล์",
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
       "acceptedAnswers": [
         "i ride the zip line",
         "ride the zip line"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Wheee! You're so brave!",
       "thai": "วี้ หนูกล้ามากเลยจ้ะ",
-      "thaiPhonetic": "วี้ ยัวร์ โซ เบรฟ"
+      "thaiPhonetic": "วี้ ยัวร์ โซ เบรฟ",
+      "audio": "audio/dialogues/04-kindergarten/009-move-and-wiggle/turn-9.mp3"
     }
   ]
 }

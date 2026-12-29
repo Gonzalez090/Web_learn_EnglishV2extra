@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Tell me about your science week! Why do you look so dizzy?",
       "thai": "เล่าเรื่องสัปดาห์วิทยาศาสตร์ให้ตาฟังหน่อย ทำไมดูเวียนหัวจังล่ะ",
-      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ ไซ-เอินส์ วีค วาย ดู ยู ลุค โซ ดิซ-ซี่"
+      "thaiPhonetic": "เทล มี อะ-เบาท์ ยัวร์ ไซ-เอินส์ วีค วาย ดู ยู ลุค โซ ดิซ-ซี่",
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "the wheel is spinning",
         "it is spinning",
         "i spin the wheel"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Your old shirt looks so pale now. Why?",
       "thai": "เสื้อตัวเก่าของหนูดูซีดจัง ทำไมล่ะ",
-      "thaiPhonetic": "ยัวร์ โอลด์ เชิ้ร์ท ลุคส์ โซ เพล นาว วาย"
+      "thaiPhonetic": "ยัวร์ โอลด์ เชิ้ร์ท ลุคส์ โซ เพล นาว วาย",
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "the color is fading",
         "it is fading",
         "the color fades"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Can you stand on one foot like a flamingo?",
       "thai": "หนูยืนขาเดียวแบบนกฟลามิงโกได้ไหม",
-      "thaiPhonetic": "แคน ยู สแตนด์ อาน วัน ฟุต ไลค์ อะ ฟละ-มิง-โก"
+      "thaiPhonetic": "แคน ยู สแตนด์ อาน วัน ฟุต ไลค์ อะ ฟละ-มิง-โก",
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "i can balance",
         "i balanced",
         "i balance on one foot"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "I gave you a cookie this morning. Where is it now?",
       "thai": "เมื่อเช้าตาให้คุกกี้หนูไปชิ้นหนึ่ง ตอนนี้อยู่ไหนแล้ว",
-      "thaiPhonetic": "ไอ เกฟ ยู อะ คุก-กี้ ดิส มอร์-นิ่ง แวร์ อิซ อิท นาว"
+      "thaiPhonetic": "ไอ เกฟ ยู อะ คุก-กี้ ดิส มอร์-นิ่ง แวร์ อิซ อิท นาว",
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "it crumbled",
         "the cookie crumbled",
         "it crumbled into crumbs"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Ha ha! Let's write it all in your science notebook.",
       "thai": "ฮ่าๆ มาจดทั้งหมดลงสมุดวิทยาศาสตร์ของหนูกัน",
-      "thaiPhonetic": "ฮา ฮา เล็ทส์ ไรท์ อิท ออล อิน ยัวร์ ไซ-เอินส์ โนท-บุค"
+      "thaiPhonetic": "ฮา ฮา เล็ทส์ ไรท์ อิท ออล อิน ยัวร์ ไซ-เอินส์ โนท-บุค",
+      "audio": "audio/dialogues/04-kindergarten/065-review-simple-science/turn-9.mp3"
     }
   ]
 }

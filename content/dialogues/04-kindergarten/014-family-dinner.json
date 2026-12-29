@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "What should we eat tonight?",
       "thai": "คืนนี้เรากินอะไรกันดี",
-      "thaiPhonetic": "วัท ชูด วี อีท ทู-ไนท์"
+      "thaiPhonetic": "วัท ชูด วี อีท ทู-ไนท์",
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "i want pad thai",
         "let us eat pad thai",
         "let us order pad thai"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "Dinner is here! Please put that away.",
       "thai": "อาหารมาแล้ว เก็บนั่นก่อนนะจ๊ะ",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ เฮียร์ พลีส พุท แดท อะ-เวย์"
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เฮียร์ พลีส พุท แดท อะ-เวย์",
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "i put the tablet away",
         "put the tablet away",
         "i put away the tablet"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Dinner is my favorite time. Why do you like it?",
       "thai": "มื้อเย็นเป็นเวลาที่พี่ชอบที่สุด แล้วหนูชอบเพราะอะไร",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ มาย เฟ-เว่อ-ริท ไทม์ วาย ดู ยู ไลค์ อิท"
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ มาย เฟ-เว่อ-ริท ไทม์ วาย ดู ยู ไลค์ อิท",
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "we like to chat",
         "because we chat",
         "we chat"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "Thank you for helping me cook today.",
       "thai": "ขอบใจนะจ๊ะที่วันนี้ช่วยแม่ทำอาหาร",
-      "thaiPhonetic": "แธงค์-ยู ฟอร์ เฮล-ปิ้ง มี คุก ทู-เดย์"
+      "thaiPhonetic": "แธงค์-ยู ฟอร์ เฮล-ปิ้ง มี คุก ทู-เดย์",
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
       "acceptedAnswers": [
         "i am thankful",
         "i'm thankful"
-      ]
+      ],
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "We are a happy family!",
       "thai": "ครอบครัวเรามีความสุขจัง",
-      "thaiPhonetic": "วี อาร์ อะ แฮป-ปี้ แฟม-มะ-ลี่"
+      "thaiPhonetic": "วี อาร์ อะ แฮป-ปี้ แฟม-มะ-ลี่",
+      "audio": "audio/dialogues/04-kindergarten/014-family-dinner/turn-9.mp3"
     }
   ]
 }
