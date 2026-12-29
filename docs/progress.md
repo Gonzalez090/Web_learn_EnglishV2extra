@@ -2783,7 +2783,7 @@
         · หลังแก้: npm audit --omit=dev 0 · prisma validate / generate / migrate status (2 migrations up to date) ผ่าน · lockfile เปลี่ยนแค่ mysql2 + ตัด named-placeholders
         · predeploy รอบสอง ✅ 13 ❌ 0 "push ได้" (gitleaks · build · ไม่มีค่าลับ/map ใน .next/static · dev route 404 · audit · lint · typecheck · public/ · check-assets ผิดพลาด 0) ·
           รีสตาร์ท dev หลัง build · /th, บท 097, ui-preview → 200
-- [ ] 13.4 Stage 4 Kindergarten – เริ่มอ่าน (เริ่ม 2026-12-22 · ผู้ใช้เลือก: Phonics Sound ใช้เสียงคำ · บทละ 10 คำ)
+- [x] 13.4 Stage 4 Kindergarten – เริ่มอ่าน (เริ่ม 2026-12-22 · ผู้ใช้เลือก: Phonics Sound ใช้เสียงคำ · บทละ 10 คำ · จบ 2026-12-29: คำ 640 · บท 80 · บทสนทนา 80 + สถานที่ 6 · ภาพ 640/640 · เสียง 4,621 · predeploy ✅ — รอผู้ใช้ push)
   แนวสอน: 80 บท = 64 บทสอน × 10 คำ (640 คำ ≈ เป้า 650) + บททบทวน 16 (ทุก 5 บท) · 16 หน่วย หน่วยละ 1 phonics focus + 1 ธีม + 1 รูปประโยคต่อเนื่อง ·
   ตัวหนังสืออังกฤษแสดงเลย (READ · textMode always) · เขียนคำ (WRITE) ตั้งแต่บท 61 (stages.ts skillRules) → Word Builder / Type the Word เฉพาะ 061–080 ·
   การ์ด = คำ + ภาพ + phrase = ประโยคต่อเนื่อง 5–10 คำ มีคำเชื่อม (and / but / because / so / then) ตาม spec "พูดเป็นประโยคต่อเนื่อง" ·
@@ -3340,6 +3340,16 @@
         · แชททดสอบรอบ 1: ผ่าน (เสียง 4 ไฟล์เทียบ Kokoro สร้างสด ตรงประโยคใหม่ · ไฟล์เดิม 404 · sleigh จำลอง 20,000 ข้อไม่ชน) · แก้ tag: swordfish, shark +look-alike-fish
           (จำลอง connect 20,000 ข้อ ออกเป็นตัวหลอก ~47 ครั้งต่อคำ) · check-vocab-04 ALL PASS 9,059
         · ยังไม่ทำ (ถามผู้ใช้): คำอ่านไทยท้าย /ɪt/ สองแบบ (rocket รา-เคิท · jacket แจ็ค-เก็ท) จาก 13.4.3p · ถัดไป: ปิด Stage 4 (predeploy)
+          → ผู้ใช้ 2026-12-29: ไม่ใช่ปัญหา (คำเดียวกันเขียนแบบเดียวทั้งเว็บแล้ว) → เก็บไว้ ไปปิด Stage 4
+  - [x] 13.4.7 ปิด Stage 4: npm run predeploy + แก้ build หน้า stage เกิน 60 วิ — แชททดสอบผ่าน 2026-12-29 (รอบ 1 · บัญชีจริง: ไม่บันทึกผลบท/เกม · ตัวจับเวลาเรียนอาจนับเพิ่มเล็กน้อย)
+        · predeploy รอบแรก ❌ 3 build: "Failed to build /[locale]/(learn)/stage/[stageSlug]/page … took more than 60 seconds" (ทุก stage ทั้ง th/en + บท 080) → ❌ 5 ตามมา (next start ไม่ได้) ·
+          build เดี่ยวซ้ำ (เครื่องว่าง) ล้มเหมือนเดิม ~4 นาที
+        · สาเหตุ: loadVocabCards อ่าน + zod parse ไฟล์คำศัพท์ทั้ง stage + image-manifest ใหม่ทุกครั้ง · listLessonSummaries เรียก 240 บท ≈ 5 วิ/ครั้ง (Stage 4 ทำให้ไฟล์ใหญ่ขึ้น) × 11 worker แย่ง CPU
+        · แก้ vocab-cards.server.ts: readParsedOrNull เก็บผล parse ต่อโปรเซส key = path · ใช้ซ้ำเมื่อ mtime + ขนาดไฟล์ไม่เปลี่ยน (dev แก้ไฟล์แล้วอ่านใหม่) · ค่าใช้ร่วม ห้ามแก้ (toVocabCardData สร้าง object ใหม่)
+          → listLessonSummaries 5,063 ms → 153–261 ms · build 564 หน้า 44 วิ
+        · predeploy รอบสอง ✅ 13 ❌ 0 "push ได้" · npm audit เต็ม 0 · dev /th, /th/stage/04-kindergarten, ui-preview บท 067 → 200
+        · แชททดสอบรอบ 1: predeploy ✅ 13 ❌ 0 · หน้า stage S1–S4 th/en 200 (0.3–0.5 วิ) · cache: แก้ thaiMeaning ใน dev เห็นค่าใหม่ทันที แก้คืนแล้ว diff ว่าง ·
+          เล่นจบ 4 บท ui-preview (046 phonics-sound · 064 พูดประโยค · 080 จับคู่ + พิมพ์คำ 40 คำ · 002 อ่านแล้วเลือกรูป) ภาพ/เสียง/console ปกติ · /th/review, /th/games, /th → 200
 - [ ] 13.5 Stage 5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7

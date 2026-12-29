@@ -1,6 +1,6 @@
 import "server-only";
 
-import { readFileSync } from "node:fs";
+import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
 
 import { charactersFileSchema } from "@/features/dialogue/character.schema";
@@ -26,11 +26,36 @@ function readJsonOrNull(file: string): unknown {
   }
 }
 
+/**
+ * ผล parse + ตรวจ schema ของไฟล์ (ต่อโปรเซส) — key = path · ใช้ซ้ำเมื่อ mtime/ขนาดไฟล์ไม่เปลี่ยน (dev แก้ไฟล์แล้วอ่านใหม่เอง)
+ * 13.4.7: เดิม parse ไฟล์คำศัพท์ทั้ง stage + image-manifest ทุกครั้ง (listLessonSummaries 240 บท ≈ 5 วิ/ครั้ง) → build หน้า stage เกิน 60 วิ
+ * ค่าที่คืนใช้ร่วมกันทุกคนเรียก — ห้ามแก้ (toVocabCardData สร้าง object ใหม่)
+ */
+const parsedCache = new Map<string, { mtimeMs: number; size: number; value: unknown }>();
+
+function readParsedOrNull<T>(file: string, parse: (raw: unknown) => T): T | null {
+  let stat;
+  try {
+    stat = statSync(/*turbopackIgnore: true*/ file);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
+    throw error;
+  }
+  const hit = parsedCache.get(file);
+  if (hit && hit.mtimeMs === stat.mtimeMs && hit.size === stat.size) return hit.value as T;
+  const raw = readJsonOrNull(file);
+  if (raw === null) return null;
+  const value = parse(raw);
+  parsedCache.set(file, { mtimeMs: stat.mtimeMs, size: stat.size, value });
+  return value;
+}
+
+const EMPTY_MANIFEST = imageManifestSchema.parse({ images: [], words: {} });
+
 export function loadVocabCards(stageSlug: string, ids?: readonly string[]): VocabCardData[] {
-  const raw = readJsonOrNull(path.join(CONTENT_DIR, "vocab", `${path.basename(stageSlug)}.json`));
-  if (raw === null) return [];
-  const words = vocabFileSchema.parse(raw).words;
-  const manifest = imageManifestSchema.parse(readJsonOrNull(path.join(CONTENT_DIR, "image-manifest.json")) ?? { images: [], words: {} });
+  const words = readParsedOrNull(path.join(CONTENT_DIR, "vocab", `${path.basename(stageSlug)}.json`), (raw) => vocabFileSchema.parse(raw).words);
+  if (words === null) return [];
+  const manifest = readParsedOrNull(path.join(CONTENT_DIR, "image-manifest.json"), (raw) => imageManifestSchema.parse(raw)) ?? EMPTY_MANIFEST;
 
   const byId = new Map(words.map((word) => [word.id, word]));
   // id ซ้ำ → การ์ดเดียว (เก็บตำแหน่งแรก)
