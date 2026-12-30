@@ -11,6 +11,7 @@
  *   · เติม a/an/the เองหัก 0.05 · คำใน required (คำของการ์ดในวลี) นับเป็นคำเนื้อหาเสมอ
  *   · สลับเจ้าของ (my/your/his/her/our/their) → ไม่เกิน 70 (ไม่ผ่าน · 13.6.3c2–c3)
  *   · คำกลับความหมาย (on↔off, in↔out, up↔down, open↔close) หรือ not มี/ไม่มีไม่ตรงกัน → ไม่เกิน 70 (ไม่ผ่าน)
+ *   · สลับตำแหน่ง/ทิศทาง (on/in ↔ under/behind, with ↔ without, to ↔ from, before ↔ after) → ไม่เกิน 70 · never นับเป็นคำปฏิเสธเหมือน not (13.6.3d2)
  * - ก่อนเทียบ (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (I'm = I am, don't = do not, what's = what is) · คำพ้องเสียง → ตัวแทนเดียวกัน
  *   (high/hi, too/two/to, ya/you — 13.2.1f)
  * ผ่านเมื่อคะแนน ≥ SPEECH_PASS_THRESHOLD (ผู้ใช้กำหนดให้มีเกณฑ์เป็นเปอร์เซ็นต์ — 6.4 ใช้ 80)
@@ -287,7 +288,7 @@ function wordScore(heard: Normalized, target: Normalized, required: ReadonlySet<
 }
 function sentenceScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
   const score = wordScore(heard, target, required);
-  return missesRequired(heard, target, required) || flipsMeaning(heard, target) || swapsOwner(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+  return missesRequired(heard, target, required) || flipsMeaning(heard, target) || changesMeaning(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
 }
 
 /**
@@ -295,7 +296,8 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
  * → "Let's get off the bus." เคยได้ 92 ที่เทิร์น "Let's get on the bus." · ไม่ตรงกัน = ไม่ผ่าน
  */
 const OPPOSITES: [string, string][] = [["on", "off"], ["in", "out"], ["up", "down"], ["open", "close"]];
-const NEGATION = "not";
+/** never ปฏิเสธเหมือน not ("you will never succeed" ← "you will succeed" เคยได้ 83) */
+const NEGATIONS = ["not", "never"];
 /**
  * "no" ที่เติมเข้ามา = ปฏิเสธ ("I have no idea" ← "I have an idea!") (13.3.3j) · ตัด "no" ทิ้งไม่นับ ("Oh no, …" เป็นคำอุทาน)
  * · ดูคำที่ได้ยินจริง (spoken) เพราะ know → no ในคำพ้องเสียง ("I know the answer" ไม่ใช่ปฏิเสธ)
@@ -305,8 +307,8 @@ function flipsMeaning(heardText: Normalized, targetText: Normalized, { allowDrop
   const heard = heardText.words;
   const target = targetText.words;
   const count = (words: readonly string[], word: string) => words.filter((w) => w === word).length;
-  const heardNot = count(heard, NEGATION) > 0;
-  const targetNot = count(target, NEGATION) > 0;
+  const heardNot = NEGATIONS.some((word) => heard.includes(word));
+  const targetNot = NEGATIONS.some((word) => target.includes(word));
   if (heardNot !== targetNot && !(allowDroppedNot && targetNot)) return true;
   if (heardText.spoken.includes(NO) && !target.includes(NO) && !targetNot) return true;
   // นับจำนวน ("Breathe in and breathe out." ← "breathe out and breathe out" = in หาย out เกิน)
@@ -342,6 +344,21 @@ function swapsOwner(heardText: Normalized, targetText: Normalized): boolean {
   }
   return previous[target.length] < Math.min(heard.length, target.length);
 }
+
+/**
+ * คำบอกตำแหน่ง/ทิศทางที่สลับแล้วคนละความหมาย ("under the cutting board" ← "on the cutting board" เคยได้ 88) (13.6.3d2)
+ * · แยกจาก OPPOSITES เหมือนคำบอกเจ้าของ — เทียบทีละคำตอบ ไม่เทียบกับคำตอบหลัก · in/on/at แทนกันไม่นับ (เด็กสับสนกันง่าย และหลายวลีใช้ได้ทั้งคู่)
+ */
+const SWAPS: [string, string][] = [
+  ["on", "under"], ["in", "under"], ["on", "behind"], ["in", "behind"], ["with", "without"], ["to", "from"], ["before", "after"],
+];
+function swapsPlace({ spoken: heard }: Normalized, { spoken: target }: Normalized): boolean {
+  const lacks = (word: string) => heard.filter((w) => w === word).length < target.filter((w) => w === word).length;
+  const adds = (word: string) => heard.filter((w) => w === word).length > target.filter((w) => w === word).length;
+  return SWAPS.some(([a, b]) => (lacks(a) && adds(b)) || (lacks(b) && adds(a)));
+}
+/** พูดเป็นคนละเจ้าของ หรือคนละตำแหน่ง/ทิศทาง */
+const changesMeaning = (heard: Normalized, target: Normalized) => swapsOwner(heard, target) || swapsPlace(heard, target);
 
 /**
  * คำของการ์ดที่อยู่ในคำตอบ ต้องได้ยินครบ (ยอมรูปคำ s/ed/ing · คำประสมพูดติดกัน icecream) —
@@ -402,10 +419,10 @@ export function matchSpeech(
       const flipsMain =
         flipsTurn(variant.words) ||
         (!!main && main.words.length > 1 && flipsMeaning(variant, main, { allowDroppedNot: true }));
-      // คำตอบที่ใกล้ที่สุดเป็นคนละเจ้าของ = ไม่ผ่าน แม้ใกล้คำตอบสั้นที่ไม่บอกเจ้าของ ("your leg hurts" ← "my leg hurts" / "leg hurts")
+      // คำตอบที่ใกล้ที่สุดเป็นคนละเจ้าของ/ตำแหน่ง = ไม่ผ่าน แม้ใกล้คำตอบสั้นที่ไม่บอกเจ้าของ ("your leg hurts" ← "my leg hurts" / "leg hurts")
       const swappedScore = Math.max(
         -1,
-        ...targets.filter((target) => swapsOwner(variant, target.normalized)).map((target) => wordScore(variant, target.normalized, requiredWords)),
+        ...targets.filter((target) => changesMeaning(variant, target.normalized)).map((target) => wordScore(variant, target.normalized, requiredWords)),
       );
       for (const target of targets) {
         const pair = pairScore(variant, target.normalized, requiredWords);
