@@ -3815,7 +3815,7 @@
       "searchQuery": "clinic receptionist at desk",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-reception"]
     },
     {
       "id": "wheelchair",
@@ -10106,7 +10106,7 @@
       "thaiMeaning": "วันกำหนดคืน",
       "thaiPhonetic": "ดู-เดท",
       "ipa": "/ˈduː deɪt/",
-      "exampleSentence": {"en": "The due date is next Friday.", "th": "วันกำหนดคืนคือวันศุกร์หน้า"},
+      "exampleSentence": {"en": "The due date is June 30.", "th": "วันกำหนดคืนคือวันที่ 30 มิถุนายน"},
       "substitutes": [],
       "phrase": {"en": "Excuse me, could you tell me the due date?", "th": "ขอโทษค่ะ ช่วยบอกวันกำหนดคืนหน่อยได้ไหม", "thaiPhonetic": "เอ็กซ์-คิวส์-มี-คูด-ยู-เทล-มี-เดอะ-ดู-เดท"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Here are your books.", "th": "นี่หนังสือของหนูนะ", "thaiPhonetic": "เฮียร์ อาร์ ยัวร์ บุคส์", "acceptedAnswers": ["could you tell me the due date", "what is the due date", "when is the due date"]},
@@ -10331,7 +10331,7 @@
       "searchQuery": "kids in community garden",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["garden"]
+      "tags": ["garden", "look-alike-sprout"]
     },
     {
       "id": "lemonade-stand",
@@ -10363,7 +10363,7 @@
       "phrase": {"en": "May I pet your guide dog, please?", "th": "ขอลูบสุนัขนำทางของคุณได้ไหมคะ", "thaiPhonetic": "เม-ไอ-เพ็ท-ยัวร์-ไกด์-ด็อก-พลีส"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Hi there! Do you like dogs?", "th": "สวัสดีจ้ะ ชอบหมาไหม", "thaiPhonetic": "ไฮ แดร์ ดู ยู ไลค์ ด็อกส์", "acceptedAnswers": ["may i pet your guide dog", "can i pet your guide dog", "may i say hi to your guide dog"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "guide dog with harness",
       "stage": 5,
       "lesson": "072-helping-others",
@@ -10412,7 +10412,7 @@
       "thaiMeaning": "บ้านพักคนชรา",
       "thaiPhonetic": "เนอร์-ซิ่ง-โฮม",
       "ipa": "/ˈnɜːrsɪŋ hoʊm/",
-      "exampleSentence": {"en": "We visit Grandpa at the nursing home.", "th": "เราไปเยี่ยมคุณตาที่บ้านพักคนชรา"},
+      "exampleSentence": {"en": "We visit Grandma at the nursing home.", "th": "เราไปเยี่ยมคุณยายที่บ้านพักคนชรา"},
       "substitutes": [],
       "phrase": {"en": "May we sing songs at the nursing home?", "th": "พวกเราขอไปร้องเพลงที่บ้านพักคนชราได้ไหม", "thaiPhonetic": "เม-วี-ซิง-ซองส์-แอท-เดอะ-เนอร์-ซิ่ง-โฮม"},
       "rolePlay": {"characterId": "teacher-anna", "en": "How can we make the old people happy?", "th": "เราจะทำให้ผู้สูงอายุมีความสุขได้ยังไง", "thaiPhonetic": "ฮาว แคน วี เมค ดิ โอลด์ พี-เพิ่ล แฮป-ปี้", "acceptedAnswers": ["may we sing songs at the nursing home", "we can sing at the nursing home", "let's sing songs at the nursing home"]},
@@ -10421,7 +10421,7 @@
       "searchQuery": "kids visiting elderly at nursing home",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["places", "look-alike-grandma"]
+      "tags": ["places", "look-alike-grandma", "look-alike-affection"]
     },
     {
       "id": "priority-seat",
@@ -10601,7 +10601,7 @@
       "searchQuery": "child writing thank you card",
       "stage": 5,
       "lesson": "073-good-manners",
-      "tags": ["manners", "look-alike-card"]
+      "tags": ["manners", "look-alike-card", "look-alike-crayon"]
     },
     {
       "id": "gift-wrap",
@@ -10655,7 +10655,7 @@
       "searchQuery": "mall information desk",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-checkout"]
+      "tags": ["places", "look-alike-checkout", "look-alike-reception"]
     },
     {
       "id": "wet-floor-sign",
@@ -10691,7 +10691,7 @@
       "searchQuery": "child drinking from water fountain",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-drink"]
+      "tags": ["places", "look-alike-drink", "look-alike-sink"]
     },
     {
       "id": "ticket-counter",
@@ -10763,7 +10763,7 @@
       "searchQuery": "clothing store fitting room",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["shopping", "look-alike-mirror"]
+      "tags": ["shopping", "look-alike-mirror", "look-alike-door"]
     },
     {
       "id": "emergency-exit",
@@ -10781,7 +10781,7 @@
       "searchQuery": "green emergency exit sign",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["safety", "look-alike-emergency"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-door"]
     },
     {
       "id": "mall-map",
@@ -10817,7 +10817,7 @@
       "searchQuery": "child typing password on laptop",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-key"]
     },
     {
       "id": "website",
@@ -10853,7 +10853,7 @@
       "searchQuery": "child using learning app on tablet",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-computer"]
     },
     {
       "id": "download",
@@ -11105,7 +11105,7 @@
       "searchQuery": "wireless earbuds",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "look-alike-phone"]
     },
     {
       "id": "selfie-stick",
@@ -11159,7 +11159,7 @@
       "searchQuery": "webcam on laptop",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-camera"]
     },
     {
       "id": "smartwatch",
@@ -11177,7 +11177,7 @@
       "searchQuery": "smartwatch on wrist",
       "stage": 5,
       "lesson": "078-gadget-store",
-      "tags": ["my-things", "look-alike-clock"]
+      "tags": ["my-things", "look-alike-clock", "look-alike-phone"]
     },
     {
       "id": "remote-control",
@@ -11357,7 +11357,7 @@
       "searchQuery": "industrial robot arm",
       "stage": 5,
       "lesson": "079-robots-and-the-future",
-      "tags": ["science", "look-alike-robot"]
+      "tags": ["science", "look-alike-robot", "look-alike-tools"]
     },
     {
       "id": "robot-vacuum",
@@ -11411,7 +11411,7 @@
       "searchQuery": "electric car charging station",
       "stage": 5,
       "lesson": "079-robots-and-the-future",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-car"]
     },
     {
       "id": "electric-scooter",
@@ -11510,7 +11510,7 @@
       "thaiMeaning": "ภาพโฮโลแกรม",
       "thaiPhonetic": "ฮา-โล-แกรม",
       "ipa": "/ˈhɑːləɡræm/",
-      "exampleSentence": {"en": "The hologram looks like a real dinosaur.", "th": "ภาพโฮโลแกรมดูเหมือนไดโนเสาร์จริงๆ"},
+      "exampleSentence": {"en": "The hologram looks like a real deer.", "th": "ภาพโฮโลแกรมดูเหมือนกวางจริงๆ"},
       "substitutes": [],
       "phrase": {"en": "We saw a hologram of a whale at the museum.", "th": "เราเห็นภาพโฮโลแกรมรูปวาฬที่พิพิธภัณฑ์", "thaiPhonetic": "วี-ซอ-อะ-ฮา-โล-แกรม-อัฟ-อะ-เวล-แอท-เดอะ-มิว-เซียม"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "What was the best thing at the museum?", "th": "อะไรดีที่สุดในพิพิธภัณฑ์", "thaiPhonetic": "วัท วัซ เดอะ เบสท์ ธิง แอท เดอะ มิว-เซียม", "acceptedAnswers": ["we saw a hologram of a whale", "the hologram of a whale", "the whale hologram"]},

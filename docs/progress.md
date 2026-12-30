@@ -3787,6 +3787,22 @@
         · tag ภาพคล้าย: factory/pollution +factory · camel/sand-dune/oasis +desert · hiking-boots/walking-stick +hiking · octopus (S4)/sea-monster +octopus · moon-rover +space · gold-coin/treasure-chest +gold · volcano +fire · jewel/crystal +gem
         · ข้อเสนอที่ทำ: treasure-map "has red X marks" · alien ไทย "หัวสีเขียวขนาดใหญ่" · tag glass-jar +cookie · wildfire/firefighter +firefighter · hot-spring +monkey · plastic-bag/goldfish +fish
         · check-vocab-05 ALL PASS 114,569 · check-dialogues-05 ผิด 0 · check-lessons-05 ไม่ผ่าน 0 · media:check ผิดพลาด 0 · lint + tsc ผ่าน · ตรวจ slug ที่มาทุกภาพแล้ว
+  - [x] 13.5.4h ภาพบท 071–074 + 076–079 (60/80 คำ · needsAi 20) — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 071: due-date ปฏิทินวงวันที่ · encyclopedia ชุดหนังสือปกหนัง · atlas · novel · picture-book เด็กชี้ภาพในหนังสือ · bean-bag สีแดง
+        · 072: charity ภาพวาดมือหย่อนหัวใจลงโหล · community-garden · lemonade-stand (เบลอป้าย) · guide-dog ผู้ชายกับสุนัขนำทาง (voice → male) · sign-language · nursing-home ผู้ดูแลกอดคุณยาย
+        · 073: handshake · thank-you-card การ์ดวาดหัวใจกับสีเทียน · gift-wrap กระดาษลายหัวใจแดง (เบลอป้าย)
+        · 074: information-desk · wet-floor-sign (เบลอตัวหนังสือ เหลือรูปคนลื่น) · water-fountain · revolving-door · food-court (เบลอป้ายร้าน) · fitting-room · emergency-exit ป้ายเขียวคนวิ่ง
+        · 076: password แม่กุญแจบนแล็ปท็อป · website ภาพวาดหน้าเว็บบนหลายจอ · app เด็กหญิงสองคนเล่นแท็บเล็ต · download · click · scroll (เบลอชื่อ) · delete รูปถังขยะ · cursor · icon
+        · 077: smartphone · video-call · text-message · emoji · notification รูปกระดิ่ง · earbuds · selfie-stick · tripod · webcam (เบลอ)
+        · 078: smartwatch · remote-control · game-console (เบลอยี่ห้อ) · controller · smart-speaker · power-bank (เบลอยี่ห้อ) · flash-drive · digital-camera · memory-card · walkie-talkie
+        · 079: robot-arm · robot-vacuum · electric-car เสียบสายชาร์จ · charging-station (เบลอป้าย) · electric-scooter · engineer ผู้หญิงใส่หมวกนิรภัย (เบลอชื่อ) · satellite (เบลอ) · smart-glasses · flying-car · hologram กวางเรืองแสง
+        · needsAi: library-card · audiobook · quiet-zone · book-cart · donate · food-bank · handrail · priority-seat · apologize · forgive · interrupt · permission · favor · compliment · take-turns · lost-and-found · ticket-counter · mall-map · screenshot · voice-message
+        · แก้ประโยคให้ตรงภาพ: nursing-home Grandpa → Grandma · hologram dinosaur → deer
+        · tag ภาพคล้าย: charging-station +car · emergency-exit/fitting-room +door · information-desk/receptionist +reception · password +key · thank-you-card +crayon · nursing-home +affection · water-fountain +sink · app +computer · community-garden +sprout · webcam +camera · smartwatch/earbuds +phone · robot-arm +tools
+        · แชททดสอบรอบ 1 ไม่ผ่าน (โลโก้/ตัวหนังสือเหลือ) → เบลอเพิ่ม: game-console จอย · food-court ป้ายร้าน · remote-control MENU · digital-camera ยี่ห้อ
+          · ข้อเสนอที่ทำ: due-date ประโยค "The due date is June 30." ตรงวันที่วง + เบลอ August · text-message.v2 ภาพวาดจอมือถือมีกล่องข้อความ (v1 จอว่าง ลบแล้ว ยังไม่เคย commit) · ไม่ทำ: encyclopedia (ภาษาโปแลนด์)
+        · check-vocab-05 ALL PASS 114,588 · check-dialogues-05 ผิด 0 · check-lessons-05 ไม่ผ่าน 0 · media:check ผิดพลาด 0 (needsAi 109) · lint + tsc ผ่าน · ตรวจ slug ที่มาแล้ว
+        · ภาพ Pixabay ของ Stage 5 ครบทุกบทสอนแล้ว → ต่อไป: ภาพ AI ที่ค้าง + ข้อเสนอค้าง (โค้ด/คำลงท้าย) ก่อนเสียง 13.5.5
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
