@@ -1,0 +1,30 @@
+{
+  "slug": "033-problems-with-the-room",
+  "stage": 6,
+  "number": 33,
+  "kind": "lesson",
+  "title": {"th": "ห้องพักมีปัญหา", "en": "Problems with the room"},
+  "situation": {"th": "ห้องพักของพ่อทอมมีปัญหาหลายอย่าง เขาจึงแชทกับเคาน์เตอร์ต้อนรับให้ส่งช่างมาและขอเตียงเสริม", "en": "Tom's hotel room has problems, so he chats with the front desk to get someone to fix them and asks for one more bed."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["noisy", "clogged", "smelly", "out-of-order", "maintenance", "power-outage", "uncomfortable", "locked-out", "extra-bed", "dusty"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับเคาน์เตอร์ต้อนรับ", "en": "Chat with the Front Desk"},
+    "lines": [
+      {"en": "Hello, the toilet in room nine is clogged.", "th": "สวัสดีครับ ชักโครกห้องเก้าอุดตันครับ", "thaiPhonetic": "เฮล-โล่ว เดอะ ทอย-เล็ท อิน รูม ไนน์ อิซ คลากด์", "from": "Tom", "mine": true},
+      {"en": "I'm sorry. I'll send maintenance right now.", "th": "ขอโทษด้วยค่ะ จะส่งช่างไปเดี๋ยวนี้ค่ะ", "thaiPhonetic": "ไอม์ ซา-รี่ ไอล์ เซนด์ เมน-เทอะ-เนิ่นซ์ ไรท์ นาว", "from": "Front Desk"},
+      {"en": "Thanks. Is the elevator working?", "th": "ขอบคุณครับ ลิฟต์ใช้ได้ไหมครับ", "thaiPhonetic": "แธงค์ส อิซ ดิ เอล-ละ-เว-เท่อร์ เวิร์-คิ่ง", "from": "Tom", "mine": true},
+      {"en": "No, it's out of order until six o'clock.", "th": "ไม่ได้ค่ะ ลิฟต์เสียถึงหกโมงค่ะ", "thaiPhonetic": "โน อิทส์ เอาท์ อัฟ ออร์-เด้อร์ อัน-ทิล ซิกซ์ อะ-คลาค", "from": "Front Desk"},
+      {"en": "Okay. Can we get an extra bed for my son?", "th": "ครับ ขอเตียงเสริมให้ลูกชายผมได้ไหมครับ", "thaiPhonetic": "โอ-เค แคน วี เก็ท แอน เอ็กซ์-ทร่า เบ็ด ฟอร์ มาย ซัน", "from": "Tom", "mine": true},
+      {"en": "Of course! Anything else? Is it too noisy?", "th": "ได้เลยค่ะ มีอะไรอีกไหมคะ ห้องเสียงดังไปหรือเปล่าคะ", "thaiPhonetic": "อัฟ คอร์ส เอ-นี่-ธิง เอลส์ อิซ อิท ทู นอย-ซี่", "from": "Front Desk"},
+      {"en": "No, it's quiet, but the shelf is dusty.", "th": "ไม่ครับ เงียบดี แต่ชั้นวางของฝุ่นเยอะครับ", "thaiPhonetic": "โน อิทส์ ไคว-เอ็ท บัท เดอะ เชลฟ์ อิซ ดัส-ตี้", "from": "Tom", "mine": true}
+    ],
+    "questions": [
+      {"word": "clogged", "question": {"th": "อะไรอุดตัน", "en": "What is clogged?"}, "options": ["The sink", "The shower", "The toilet"], "answer": 2, "evidence": 0},
+      {"word": "out-of-order", "question": {"th": "ลิฟต์ใช้ไม่ได้ถึงเมื่อไร", "en": "How long is the elevator out of order?"}, "options": ["Until six o'clock", "Until nine o'clock", "Until tomorrow"], "answer": 0, "evidence": 3},
+      {"word": "extra-bed", "question": {"th": "เตียงเสริมสำหรับใคร", "en": "Who is the extra bed for?"}, "options": ["His mom", "His son", "His friend"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

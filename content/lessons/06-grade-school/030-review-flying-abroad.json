@@ -1,0 +1,13 @@
+{
+  "slug": "030-review-flying-abroad",
+  "stage": 6,
+  "number": 30,
+  "kind": "review",
+  "title": {"th": "ทบทวน: บินไปต่างประเทศ", "en": "Review: flying abroad"},
+  "situation": {"th": "ทบทวนคำจากบท 26–29 ในการบินไปต่างประเทศครั้งแรก เช็กอิน หาประตู นั่งเครื่อง และผ่านด่านตรวจคนเข้าเมือง", "en": "Review words from lessons 26–29 on a first flight to another country: check in, find the gate, fly and go through immigration."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["departure", "check-in", "boarding-pass", "carry-on", "checked-bag", "overweight", "aisle-seat", "round-trip", "luggage-tag", "airline", "security-check", "liquids", "boarding-gate", "connecting-flight", "duty-free", "departure-board", "moving-walkway", "on-time", "conveyor-belt", "passport-control", "flight-attendant", "overhead-bin", "turbulence", "land", "airsick", "armrest", "fasten", "legroom", "oxygen-mask", "recline", "arrival", "immigration", "baggage-claim", "customs", "visa", "fingerprint", "declare", "shuttle-bus", "jet-lag", "sim-card"],
+  "reviewOf": ["026-checking-in-to-fly", "027-finding-the-gate", "028-on-the-plane", "029-arriving-in-a-new-country"],
+  "games": ["mini-role-play", "answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

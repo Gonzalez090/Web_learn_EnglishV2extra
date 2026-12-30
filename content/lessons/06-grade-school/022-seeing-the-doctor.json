@@ -1,0 +1,29 @@
+{
+  "slug": "022-seeing-the-doctor",
+  "stage": 6,
+  "number": 22,
+  "kind": "lesson",
+  "title": {"th": "ให้หมอตรวจ", "en": "Seeing the doctor"},
+  "situation": {"th": "คุณปู่โจไปตรวจที่คลินิก พยาบาลกรอกแบบฟอร์มเรื่องความดันเลือด วันตรวจเลือด และหมอเฉพาะทางที่ต้องไปพบ", "en": "Grandpa Joe visits the clinic, and the nurse fills in a form about his blood pressure, his blood test and the specialist he needs."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["examine", "infection", "blood-test", "blood-pressure", "stitches", "deep-breath", "surgery", "specialist", "hospital-gown", "health-insurance"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "dictation", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "form",
+    "title": {"th": "แบบฟอร์มคลินิกของโจ", "en": "Joe's Clinic Form"},
+    "lines": [
+      {"en": "Blood pressure", "th": "ความดันเลือด", "thaiPhonetic": "บลัด เพร-เช่อร์", "detail": "High"},
+      {"en": "Next blood test", "th": "ตรวจเลือดครั้งต่อไป", "thaiPhonetic": "เน็กซ์ บลัด เทสท์", "detail": "Friday, 8:00"},
+      {"en": "Infection", "th": "การติดเชื้อ", "thaiPhonetic": "อิน-เฟ็ค-ชั่น", "detail": "Left ear"},
+      {"en": "Surgery", "th": "การผ่าตัด", "thaiPhonetic": "เซอร์-เจอะ-รี่", "detail": "Knee, last year"},
+      {"en": "Health insurance", "th": "ประกันสุขภาพ", "thaiPhonetic": "เฮลธ์ อิน-ชัว-เริ่นซ์", "detail": "Yes"},
+      {"en": "See a specialist for", "th": "ไปพบแพทย์เฉพาะทางเรื่อง", "thaiPhonetic": "ซี อะ สเปช-เชอะ-ลิสท์ ฟอร์", "detail": "Eyes"}
+    ],
+    "questions": [
+      {"word": "blood-test", "question": {"th": "โจต้องตรวจเลือดครั้งต่อไปวันไหน", "en": "When is Joe's next blood test?"}, "options": ["On Monday", "On Tuesday", "On Friday"], "answer": 2, "evidence": 1},
+      {"word": "infection", "question": {"th": "โจติดเชื้อที่ไหน", "en": "Where is the infection?"}, "options": ["In his left ear", "In his right ear", "In his knee"], "answer": 0, "evidence": 2},
+      {"word": "specialist", "question": {"th": "ทำไมโจต้องพบแพทย์เฉพาะทาง", "en": "Why does Joe need a specialist?"}, "options": ["For his heart", "For his eyes", "For his knee"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

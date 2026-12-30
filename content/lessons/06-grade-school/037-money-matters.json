@@ -1,0 +1,29 @@
+{
+  "slug": "037-money-matters",
+  "stage": 6,
+  "number": 37,
+  "kind": "lesson",
+  "title": {"th": "วางแผนใช้เงิน", "en": "Money matters"},
+  "situation": {"th": "ลิลลี่จะไปเที่ยวต่างประเทศ จึงจดงบ ค่าธรรมเนียมแลกเงิน เงินที่ติดพี่ชาย และวิธีเก็บเงินให้ปลอดภัย", "en": "Lily is going abroad, so she writes down her budget, the fee to change money, what she owes her brother and how to keep her cash safe."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["currency", "exchange-rate", "dollar", "fee", "small-bills", "budget", "allowance", "owe", "pickpocket", "money-belt"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "dictation", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "งบเที่ยวของลิลลี่", "en": "Lily's Trip Budget"},
+    "lines": [
+      {"en": "My budget for the trip", "th": "งบสำหรับทริปนี้", "thaiPhonetic": "มาย บัด-จิท ฟอร์ เดอะ ทริป", "detail": "$200"},
+      {"en": "Saved from my allowance", "th": "เก็บจากค่าขนม", "thaiPhonetic": "เซฟด์ ฟรัม มาย อะ-ลาว-เอิ้นซ์", "detail": "$50"},
+      {"en": "Fee to change money", "th": "ค่าธรรมเนียมแลกเงิน", "thaiPhonetic": "ฟี ทู เชนจ์ มัน-นี่", "detail": "$3"},
+      {"en": "I owe Max for lunch.", "th": "ติดเงินค่าข้าวเที่ยงแม็กซ์", "thaiPhonetic": "ไอ โอ แม็กซ์ ฟอร์ ลันช์", "detail": "$5"},
+      {"en": "Ask the bank for small bills.", "th": "ขอแบงก์ย่อยที่ธนาคาร", "thaiPhonetic": "แอสก์ เดอะ แบงค์ ฟอร์ สมอล บิลส์"},
+      {"en": "Keep my cash in a money belt. Watch out for pickpockets!", "th": "เก็บเงินไว้ในเข็มขัดเก็บเงิน ระวังนักล้วงกระเป๋า", "thaiPhonetic": "คีพ มาย แคช อิน อะ มัน-นี่ เบลท์ วาช เอาท์ ฟอร์ พิค-พา-เคิทส์"}
+    ],
+    "questions": [
+      {"word": "budget", "question": {"th": "ลิลลี่มีงบเท่าไร", "en": "How much is Lily's budget?"}, "options": ["$50", "$20", "$200"], "answer": 2, "evidence": 0},
+      {"word": "owe", "question": {"th": "ลิลลี่ติดเงินใคร", "en": "Who does Lily owe money to?"}, "options": ["Leo", "Max", "Mom"], "answer": 1, "evidence": 3},
+      {"word": "money-belt", "question": {"th": "ลิลลี่จะเก็บเงินไว้ที่ไหน", "en": "Where will Lily keep her cash?"}, "options": ["In a money belt", "In her shoe", "In her lunch box"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

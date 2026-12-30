@@ -10973,7 +10973,7 @@
       "exampleSentence": {"en": "You won't regret this trip.", "th": "คุณจะไม่เสียดายที่ได้มาเที่ยวครั้งนี้"},
       "substitutes": [],
       "phrase": {"en": "I regret shouting at my sister. I'll say sorry.", "th": "ฉันเสียใจที่ตะโกนใส่พี่สาว ฉันจะไปขอโทษ", "thaiPhonetic": "ไอ-ริ-เกร็ท-ชาว-ทิ่ง-แอท-มาย-ซิส-เติ่ร์-ไอล์-เซย์-ซา-รี่"},
-      "rolePlay": {"characterId": "mom-emma", "en": "You shouted at Lily. How do you feel about it now?", "th": "ลูกตะโกนใส่ลิลี่ ตอนนี้รู้สึกยังไงจ๊ะ", "thaiPhonetic": "ยู ชาว-ทิด แอท ลิล-ลี่ ฮาว ดู ยู ฟีล อะ-เบาท์ อิท นาว", "acceptedAnswers": ["i regret it", "i regret shouting at her", "i really regret it"]},
+      "rolePlay": {"characterId": "mom-emma", "en": "You shouted at Lily. How do you feel about it now?", "th": "ลูกตะโกนใส่ลิลลี่ ตอนนี้รู้สึกยังไงจ๊ะ", "thaiPhonetic": "ยู ชาว-ทิด แอท ลิล-ลี่ ฮาว ดู ยู ฟีล อะ-เบาท์ อิท นาว", "acceptedAnswers": ["i regret it", "i regret shouting at her", "i really regret it"]},
       "usage": "active",
       "voice": "male",
       "searchQuery": "sorry child looking down",

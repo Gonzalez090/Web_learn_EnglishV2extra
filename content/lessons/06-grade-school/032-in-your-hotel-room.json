@@ -1,0 +1,30 @@
+{
+  "slug": "032-in-your-hotel-room",
+  "stage": 6,
+  "number": 32,
+  "kind": "lesson",
+  "title": {"th": "ในห้องพักโรงแรม", "en": "In your hotel room"},
+  "situation": {"th": "ฝนตกหนัก พ่อทอมกับแม็กซ์ไม่อยากออกไปไหน จึงอ่านเมนูรูมเซอร์วิสว่ามีอะไรกินและอะไรใช้ฟรี", "en": "It's raining hard, so Tom and Max stay in and read the room service menu to see what they can eat and what is free."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["room-service", "minibar", "air-conditioner", "housekeeping", "wake-up-call", "ironing-board", "mattress", "kettle", "wi-fi", "do-not-disturb"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "dictation", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "menu",
+    "title": {"th": "เมนูบริการอาหารถึงห้อง", "en": "Room Service Menu"},
+    "lines": [
+      {"en": "Chicken with rice", "th": "ข้าวไก่", "thaiPhonetic": "ชิก-เค่น วิธ ไร้ซ์", "detail": "$9"},
+      {"en": "Vegetable soup", "th": "ซุปผัก", "thaiPhonetic": "เว็จ-ทะ-เบิ้ล ซูพ", "detail": "$6"},
+      {"en": "Minibar drinks", "th": "เครื่องดื่มในมินิบาร์", "thaiPhonetic": "มิ-นี่-บาร์ ดริงค์ส", "detail": "$3"},
+      {"en": "Tea bags next to the kettle", "th": "ถุงชาข้างกาต้มน้ำ", "thaiPhonetic": "ที แบ็กส์ เน็กซ์ ทู เดอะ เค-เดิ้ล", "detail": "Free"},
+      {"en": "Clean towels from housekeeping", "th": "ผ้าเช็ดตัวสะอาดจากแม่บ้าน", "thaiPhonetic": "คลีน ทาว-เอิ่ลส์ ฟรัม เฮาส์-คี-ปิ้ง", "detail": "Free"},
+      {"en": "Wake-up call", "th": "บริการโทรปลุก", "thaiPhonetic": "เวค-อัพ คอล", "detail": "Free"},
+      {"en": "For room service, call", "th": "สั่งอาหารถึงห้อง โทร", "thaiPhonetic": "ฟอร์ รูม เซอร์-วิส คอล", "detail": "8"}
+    ],
+    "questions": [
+      {"word": "minibar", "question": {"th": "เครื่องดื่มในมินิบาร์ราคาเท่าไร", "en": "How much is a drink from the minibar?"}, "options": ["$6", "$3", "$9"], "answer": 1, "evidence": 2},
+      {"word": "kettle", "question": {"th": "ข้างกาต้มน้ำมีอะไร", "en": "What is next to the kettle?"}, "options": ["Clean towels", "Cold drinks", "Tea bags"], "answer": 2, "evidence": 3},
+      {"word": "room-service", "question": {"th": "สั่งอาหารถึงห้องต้องโทรเบอร์อะไร", "en": "What number do you call for room service?"}, "options": ["8", "6", "9"], "answer": 0, "evidence": 6}
+    ]
+  }
+}

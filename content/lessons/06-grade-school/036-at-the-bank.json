@@ -1,0 +1,28 @@
+{
+  "slug": "036-at-the-bank",
+  "stage": 6,
+  "number": 36,
+  "kind": "lesson",
+  "title": {"th": "ไปธนาคาร", "en": "At the bank"},
+  "situation": {"th": "มาลีไปเปิดบัญชีธนาคารครั้งแรก เธออ่านป้ายตรงทางเข้าว่าต้องกดบัตรคิว กรอกแบบฟอร์ม และรักษารหัสอย่างไร", "en": "Mali opens her first bank account and reads the sign by the door about ticket numbers, forms and keeping her PIN safe."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["bank-account", "savings", "withdraw", "atm", "teller", "pin", "bankbook", "debit-card", "fill-out", "ticket-number"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "answer-the-question", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "ยินดีต้อนรับสู่ซิตี้แบงก์", "en": "Welcome to City Bank"},
+    "lines": [
+      {"en": "Take a ticket number first.", "th": "กดบัตรคิวก่อน", "thaiPhonetic": "เทค อะ ทิค-เก็ท นัม-เบ้อร์ เฟิร์สท์"},
+      {"en": "Fill out your form before you see the teller.", "th": "กรอกแบบฟอร์มก่อนพบพนักงานธนาคาร", "thaiPhonetic": "ฟิล เอาท์ ยัวร์ ฟอร์ม บิ-ฟอร์ ยู ซี เดอะ เทล-เล่อร์"},
+      {"en": "Bring your bankbook.", "th": "เตรียมสมุดบัญชีมาด้วย", "thaiPhonetic": "บริง ยัวร์ แบงค์-บุค"},
+      {"en": "You can withdraw money at the ATM outside.", "th": "ถอนเงินได้ที่ตู้เอทีเอ็มด้านนอก", "thaiPhonetic": "ยู แคน วิธ-ดรอ มัน-นี่ แอท ดิ เอ-ที-เอ็ม เอาท์-ไซด์"},
+      {"en": "Never tell anyone your PIN!", "th": "ห้ามบอกรหัสบัตรกับใครเด็ดขาด", "thaiPhonetic": "เน-เว่อร์ เทล เอ-นี่-วัน ยัวร์ พิน"}
+    ],
+    "questions": [
+      {"word": "ticket-number", "question": {"th": "ควรหยิบอะไรก่อน", "en": "What should you take first?"}, "options": ["A ticket number", "A free pen", "A gift card"], "answer": 0, "evidence": 0},
+      {"word": "atm", "question": {"th": "ตู้เอทีเอ็มอยู่ที่ไหน", "en": "Where is the ATM?"}, "options": ["Upstairs", "Outside", "Behind the teller"], "answer": 1, "evidence": 3},
+      {"word": "pin", "question": {"th": "อะไรที่ห้ามบอกใคร", "en": "What should you never tell anyone?"}, "options": ["Your name", "Your ticket number", "Your PIN"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

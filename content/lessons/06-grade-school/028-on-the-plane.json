@@ -1,0 +1,29 @@
+{
+  "slug": "028-on-the-plane",
+  "stage": 6,
+  "number": 28,
+  "kind": "lesson",
+  "title": {"th": "บนเครื่องบิน", "en": "On the plane"},
+  "situation": {"th": "เครื่องบินกำลังจะออก ลิลลี่อ่านป้ายตรงหน้าที่นั่งว่าต้องคาดเข็มขัด เก็บกระเป๋า และทำอย่างไรถ้าเมาเครื่องบิน", "en": "The plane is about to leave, and Lily reads the sign in front of her seat about seatbelts, bags and feeling airsick."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["flight-attendant", "overhead-bin", "turbulence", "land", "airsick", "armrest", "fasten", "legroom", "oxygen-mask", "recline"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "ก่อนเครื่องขึ้น", "en": "Before We Fly"},
+    "lines": [
+      {"en": "Fasten your seatbelt.", "th": "คาดเข็มขัดนิรภัย", "thaiPhonetic": "แฟส-เซิ่น ยัวร์ ซีท-เบลท์"},
+      {"en": "Put big bags in the overhead bin.", "th": "เก็บกระเป๋าใบใหญ่ในช่องเหนือที่นั่ง", "thaiPhonetic": "พุท บิ๊ก แบ็กส์ อิน ดิ โอ-เว่อร์-เฮด บิน"},
+      {"en": "Don't recline your seat yet.", "th": "อย่าเพิ่งเอนที่นั่ง", "thaiPhonetic": "โดนท์ ริ-ไคลน์ ยัวร์ ซีท เย็ท"},
+      {"en": "Put your armrest down.", "th": "เอาที่วางแขนลง", "thaiPhonetic": "พุท ยัวร์ อาร์ม-เรสท์ ดาวน์"},
+      {"en": "Airsick? Use the paper bag.", "th": "เมาเครื่องบินใช่ไหม ใช้ถุงกระดาษได้เลย", "thaiPhonetic": "แอร์-ซิค ยูส เดอะ เพ-เพ่อร์ แบ็ก"},
+      {"en": "Need help? Ask a flight attendant.", "th": "ต้องการความช่วยเหลือ บอกพนักงานต้อนรับบนเครื่องบินได้", "thaiPhonetic": "นีด เฮลพ์ แอสก์ อะ ไฟลท์ อะ-เท็น-เดิ้นท์"}
+    ],
+    "questions": [
+      {"word": "overhead-bin", "question": {"th": "อะไรต้องเก็บในช่องเหนือที่นั่ง", "en": "What goes in the overhead bin?"}, "options": ["Paper bags", "Seatbelts", "Big bags"], "answer": 2, "evidence": 1},
+      {"word": "airsick", "question": {"th": "ถ้าเมาเครื่องบินใช้อะไรได้", "en": "What can you use if you feel airsick?"}, "options": ["The armrest", "The paper bag", "The seatbelt"], "answer": 1, "evidence": 4},
+      {"word": "flight-attendant", "question": {"th": "ใครช่วยคุณได้", "en": "Who can help you?"}, "options": ["A flight attendant", "A bus driver", "A doctor"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

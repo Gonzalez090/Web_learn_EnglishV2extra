@@ -1,0 +1,29 @@
+{
+  "slug": "024-getting-better",
+  "stage": 6,
+  "number": 24,
+  "kind": "lesson",
+  "title": {"th": "อาการดีขึ้นแล้ว", "en": "Getting better"},
+  "situation": {"th": "ลิลลี่ไปเยี่ยมคุณยายที่โรงพยาบาล เธออ่านประกาศหน้าห้องเรื่องเวลาเยี่ยม หน้ากากอนามัย และที่ฝากการ์ด", "en": "Lily visits Grandma in the hospital and reads the notice about visiting hours, face masks and where to leave her card."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["recover", "contagious", "emergency-room", "visiting-hours", "hospital-bed", "sick-note", "get-well-card", "bed-rest", "herbal-tea", "face-mask"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "การเยี่ยมไข้ที่โรงพยาบาลของเรา", "en": "Visiting Our Hospital"},
+    "lines": [
+      {"en": "Visiting hours", "th": "เวลาเยี่ยม", "thaiPhonetic": "วิซ-ซิ-ทิ่ง อาว-เวอร์ส", "detail": "2:00–7:00"},
+      {"en": "All visitors must wear a face mask.", "th": "ผู้เยี่ยมทุกคนต้องใส่หน้ากากอนามัย", "thaiPhonetic": "ออล วิซ-ซิ-เท่อร์ส มัสท์ แวร์ อะ เฟส แมสก์"},
+      {"en": "Please don't visit if you are contagious.", "th": "ถ้าคุณป่วยเป็นโรคที่ติดต่อได้ กรุณางดเยี่ยม", "thaiPhonetic": "พลีส โดนท์ วิซ-ซิท อิฟ ยู อาร์ คัน-เท-เจิส"},
+      {"en": "Don't sit on the hospital bed.", "th": "ห้ามนั่งบนเตียงคนไข้", "thaiPhonetic": "โดนท์ ซิท อาน เดอะ ฮาส-พิ-เทิ่ล เบ็ด"},
+      {"en": "You can leave a get-well card at the desk.", "th": "ฝากการ์ดอวยพรให้หายป่วยไว้ที่เคาน์เตอร์ได้", "thaiPhonetic": "ยู แคน ลีฟ อะ เก็ท-เวล คาร์ด แอท เดอะ เดสก์"},
+      {"en": "Emergency room", "th": "ห้องฉุกเฉิน", "thaiPhonetic": "อิ-เมอร์-เจิ้น-ซี่ รูม", "detail": "Floor 1"}
+    ],
+    "questions": [
+      {"word": "face-mask", "question": {"th": "ผู้เยี่ยมต้องใส่อะไร", "en": "What must visitors wear?"}, "options": ["A hospital gown", "A name tag", "A face mask"], "answer": 2, "evidence": 1},
+      {"word": "get-well-card", "question": {"th": "ฝากการ์ดอวยพรได้ที่ไหน", "en": "Where can you leave a get-well card?"}, "options": ["On the bed", "At the desk", "By the door"], "answer": 1, "evidence": 4},
+      {"word": "emergency-room", "question": {"th": "ห้องฉุกเฉินอยู่ชั้นไหน", "en": "Which floor is the emergency room on?"}, "options": ["Floor 1", "Floor 2", "Floor 7"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

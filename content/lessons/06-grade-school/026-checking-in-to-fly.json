@@ -1,0 +1,29 @@
+{
+  "slug": "026-checking-in-to-fly",
+  "stage": 6,
+  "number": 26,
+  "kind": "lesson",
+  "title": {"th": "เช็กอินขึ้นเครื่อง", "en": "Checking in to fly"},
+  "situation": {"th": "มาลีเช็กอินที่สนามบินเสร็จแล้ว เธออ่านบัตรขึ้นเครื่องเพื่อดูเวลา ที่นั่ง และจำนวนกระเป๋า", "en": "Mali has just checked in at the airport and reads her boarding pass to find the time, her seat and her bags."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["departure", "check-in", "boarding-pass", "carry-on", "checked-bag", "overweight", "aisle-seat", "round-trip", "luggage-tag", "airline"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "answer-the-question", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "ticket",
+    "title": {"th": "บัตรขึ้นเครื่องไปโตเกียว", "en": "Boarding Pass to Tokyo"},
+    "lines": [
+      {"en": "Airline", "th": "สายการบิน", "thaiPhonetic": "แอร์-ไลน์", "detail": "Blue Sky"},
+      {"en": "Departure", "th": "ออกเดินทาง", "thaiPhonetic": "ดิ-พาร์-เช่อร์", "detail": "10:40"},
+      {"en": "Aisle seat", "th": "ที่นั่งริมทางเดิน", "thaiPhonetic": "ไอล์ ซีท", "detail": "14C"},
+      {"en": "Carry-on", "th": "กระเป๋าถือขึ้นเครื่อง", "thaiPhonetic": "แค-รี่-อาน", "detail": "1 small bag"},
+      {"en": "Checked bag", "th": "กระเป๋าโหลดใต้เครื่อง", "thaiPhonetic": "เช็คท์ แบ็ก", "detail": "1 big suitcase"},
+      {"en": "Keep this boarding pass with your passport.", "th": "เก็บบัตรขึ้นเครื่องนี้ไว้กับพาสปอร์ต", "thaiPhonetic": "คีพ ดิส บอร์-ดิ้ง แพส วิธ ยัวร์ แพส-พอร์ท"}
+    ],
+    "questions": [
+      {"word": "departure", "question": {"th": "เครื่องบินออกกี่โมง", "en": "What time does the plane leave?"}, "options": ["8:40", "10:40", "2:40"], "answer": 1, "evidence": 1},
+      {"word": "aisle-seat", "question": {"th": "มาลีได้ที่นั่งไหน", "en": "Which seat does Mali have?"}, "options": ["Seat 14C", "Seat 14A", "Seat 40C"], "answer": 0, "evidence": 2},
+      {"word": "checked-bag", "question": {"th": "กระเป๋าโหลดใต้เครื่องของมาลีเป็นแบบไหน", "en": "What is Mali's checked bag?"}, "options": ["A small backpack", "A long box", "A big suitcase"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

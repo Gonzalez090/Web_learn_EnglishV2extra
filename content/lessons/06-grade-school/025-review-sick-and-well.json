@@ -1,0 +1,13 @@
+{
+  "slug": "025-review-sick-and-well",
+  "stage": 6,
+  "number": 25,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ป่วยแล้วหายดี", "en": "Review: from sick to well"},
+  "situation": {"th": "ทบทวนคำจากบท 21–24 ตอนช่วยดูแลเพื่อนที่ป่วย บอกอาการ พาไปหาหมอ ซื้อยา และเขียนการ์ดให้หายไวๆ", "en": "Review words from lessons 21–24 while helping a sick friend: talk about symptoms, see the doctor, buy medicine and write a card."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["symptom", "swollen", "throw-up", "faint", "cramp", "numb", "exhausted", "dehydrated", "food-poisoning", "insect-bite", "examine", "infection", "blood-test", "blood-pressure", "stitches", "deep-breath", "surgery", "specialist", "hospital-gown", "health-insurance", "painkiller", "side-effect", "dose", "antibiotic", "expiration-date", "nasal-spray", "drowsy", "empty-stomach", "tweezers", "gauze", "recover", "contagious", "emergency-room", "visiting-hours", "hospital-bed", "sick-note", "get-well-card", "bed-rest", "herbal-tea", "face-mask"],
+  "reviewOf": ["021-what-are-your-symptoms", "022-seeing-the-doctor", "023-at-the-pharmacy", "024-getting-better"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "answer-the-question", "dictation", "tap-the-picture", "say-it"]
+}

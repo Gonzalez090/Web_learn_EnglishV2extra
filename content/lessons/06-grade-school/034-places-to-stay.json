@@ -1,0 +1,28 @@
+{
+  "slug": "034-places-to-stay",
+  "stage": 6,
+  "number": 34,
+  "kind": "lesson",
+  "title": {"th": "เลือกที่พัก", "en": "Places to stay"},
+  "situation": {"th": "ครอบครัวลีโอวางแผนไปทะเล อ่านประกาศที่พักเพื่อเทียบราคาโฮสเทล เกสต์เฮาส์ โฮมสเตย์ และรีสอร์ต", "en": "Leo's family plans a trip to the sea and reads a notice to compare a hostel, a guesthouse, a homestay and a resort."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["hostel", "guesthouse", "homestay", "resort", "rooftop", "fitness-center", "sauna", "infinity-pool", "massage", "roommate"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "sentence-order", "say-the-sentence", "fill-in-the-blank", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "ที่พักริมทะเล", "en": "Places to Stay by the Sea"},
+    "lines": [
+      {"en": "Happy Hostel: six people in one room", "th": "แฮปปี้โฮสเทล: ห้องละหกคน", "thaiPhonetic": "แฮป-ปี้ ฮาส-เติ้ล ซิกซ์ พี-เพิ่ล อิน วัน รูม", "detail": "$10"},
+      {"en": "Green Guesthouse: small and quiet", "th": "กรีนเกสต์เฮาส์: เล็กและเงียบสงบ", "thaiPhonetic": "กรีน เกสท์-เฮาส์ สมอล แอนด์ ไคว-เอ็ท", "detail": "$25"},
+      {"en": "Farm Homestay: eat dinner with the family", "th": "ฟาร์มโฮมสเตย์: กินมื้อเย็นกับครอบครัวเจ้าของบ้าน", "thaiPhonetic": "ฟาร์ม โฮม-สเตย์ อีท ดิน-เน่อร์ วิธ เดอะ แฟม-มะ-ลี่", "detail": "$30"},
+      {"en": "City Hotel: a rooftop cafe and a fitness center", "th": "ซิตี้โฮเทล: มีคาเฟ่บนดาดฟ้าและห้องออกกำลังกาย", "thaiPhonetic": "ซิท-ตี้ โฮ-เท็ล อะ รูฟ-ทาพ แค-เฟ แอนด์ อะ ฟิท-เนส เซ็น-เท่อร์", "detail": "$80"},
+      {"en": "Blue Resort: an infinity pool and a sauna", "th": "บลูรีสอร์ต: มีสระน้ำไร้ขอบและซาวน่า", "thaiPhonetic": "บลู ริ-ซอร์ท แอน อิน-ฟิ-นิ-ตี้ พูล แอนด์ อะ ซอ-น่า", "detail": "$120"}
+    ],
+    "questions": [
+      {"word": "hostel", "question": {"th": "โฮสเทลราคาเท่าไร", "en": "How much is the hostel?"}, "options": ["$25", "$10", "$30"], "answer": 1, "evidence": 0},
+      {"word": "homestay", "question": {"th": "ที่โฮมสเตย์ได้กินมื้อเย็นกับใคร", "en": "Who do you eat dinner with at the homestay?"}, "options": ["The family", "Your teacher", "Six new friends"], "answer": 0, "evidence": 2},
+      {"word": "rooftop", "question": {"th": "บนดาดฟ้ามีอะไร", "en": "What is on the rooftop?"}, "options": ["A sauna", "A pool", "A cafe"], "answer": 2, "evidence": 3}
+    ]
+  }
+}

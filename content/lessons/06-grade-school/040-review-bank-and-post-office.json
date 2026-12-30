@@ -1,0 +1,13 @@
+{
+  "slug": "040-review-bank-and-post-office",
+  "stage": 6,
+  "number": 40,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ธนาคารและไปรษณีย์", "en": "Review: bank and post office"},
+  "situation": {"th": "ทบทวนคำจากบท 36–39 ในวันที่ต้องทำธุระหลายอย่าง ถอนเงิน แลกเงิน ส่งพัสดุ และรอรับของที่บ้าน", "en": "Review words from lessons 36–39 on a busy day: take out cash, change money, send a parcel and wait for a package."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["bank-account", "savings", "withdraw", "atm", "teller", "pin", "bankbook", "debit-card", "fill-out", "ticket-number", "currency", "exchange-rate", "dollar", "fee", "small-bills", "budget", "allowance", "owe", "pickpocket", "money-belt", "parcel", "postage", "express-mail", "zip-code", "sender", "recipient", "bubble-wrap", "packing-tape", "return-address", "mail-slot", "delivery", "fragile", "courier", "damaged", "contents", "customs-form", "insurance", "delivery-truck", "valuable", "sign-for"],
+  "reviewOf": ["036-at-the-bank", "037-money-matters", "038-at-the-post-office", "039-a-package-for-you"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "answer-the-question", "dictation", "say-it"]
+}

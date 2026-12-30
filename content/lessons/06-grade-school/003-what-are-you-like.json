@@ -13,7 +13,7 @@
     "kind": "notice",
     "title": {"th": "ดาวเด่นประจำสัปดาห์", "en": "Stars of the Week"},
     "lines": [
-      {"en": "Lily is creative. She made a robot from old boxes.", "th": "ลิลี่มีความคิดสร้างสรรค์ เธอทำหุ่นยนต์จากกล่องเก่า", "thaiPhonetic": "ลิล-ลี่ อิซ ครี-เอ-ทิฟ ชี เมด อะ โร-บาท ฟรัม โอลด์ บาก-ซิซ"},
+      {"en": "Lily is creative. She made a robot from old boxes.", "th": "ลิลลี่มีความคิดสร้างสรรค์ เธอทำหุ่นยนต์จากกล่องเก่า", "thaiPhonetic": "ลิล-ลี่ อิซ ครี-เอ-ทิฟ ชี เมด อะ โร-บาท ฟรัม โอลด์ บาก-ซิซ"},
       {"en": "Noah is generous. He shares his snacks with everyone.", "th": "โนอาห์ใจกว้าง เขาแบ่งขนมให้ทุกคน", "thaiPhonetic": "โน-อาห์ อิซ เจ็น-เนอ-เริส ฮี แชร์ส ฮิส สแน็คส์ วิธ เอฟ-วรี-วัน"},
       {"en": "Leo is hardworking. He reads one book every week.", "th": "ลีโอขยัน เขาอ่านหนังสือสัปดาห์ละเล่ม", "thaiPhonetic": "ลี-โอ อิซ ฮาร์ด-เวิร์-คิ่ง ฮี รีดส์ วัน บุค เอฟ-วรี วีค"},
       {"en": "Mali is outgoing. She says hello to new students.", "th": "มาลีเข้ากับคนง่าย เธอทักทายนักเรียนใหม่", "thaiPhonetic": "มา-ลี อิซ เอาท์-โก-อิ้ง ชี เซส เฮล-โล่ว ทู นู สตู-เดิ้นท์ส"},
@@ -21,7 +21,7 @@
       {"en": "Who is always cheerful? Tell me your star for next week!", "th": "ใครร่าเริงอยู่เสมอ บอกครูหน่อยว่าสัปดาห์หน้าใครควรเป็นดาวเด่น", "thaiPhonetic": "ฮู อิซ ออล-เวย์ส เชียร์-ฟูล เทล มี ยัวร์ สตาร์ ฟอร์ เน็กซ์ วีค"}
     ],
     "questions": [
-      {"word": "creative", "question": {"th": "ลิลี่ทำอะไร", "en": "What did Lily make?"}, "options": ["A robot", "A kite", "A cake"], "answer": 0, "evidence": 0},
+      {"word": "creative", "question": {"th": "ลิลลี่ทำอะไร", "en": "What did Lily make?"}, "options": ["A robot", "A kite", "A cake"], "answer": 0, "evidence": 0},
       {"word": "generous", "question": {"th": "โนอาห์แบ่งอะไรให้เพื่อน", "en": "What does Noah share?"}, "options": ["His books", "His crayons", "His snacks"], "answer": 2, "evidence": 1},
       {"word": "responsible", "question": {"th": "แม็กซ์ทำอะไรให้ห้องเรียน", "en": "What does Max do for the class?"}, "options": ["He reads a book", "He feeds the fish", "He cleans the board"], "answer": 1, "evidence": 4}
     ]

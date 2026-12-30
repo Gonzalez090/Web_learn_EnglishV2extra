@@ -1,0 +1,29 @@
+{
+  "slug": "023-at-the-pharmacy",
+  "stage": 6,
+  "number": 23,
+  "kind": "lesson",
+  "title": {"th": "ซื้อยาที่ร้านขายยา", "en": "Buying medicine at the pharmacy"},
+  "situation": {"th": "แม่เอ็มม่าซื้อยาแก้ปวดที่ร้านขายยา และอ่านฉลากก่อนกินว่าต้องกินครั้งละกี่เม็ดและมีผลข้างเคียงอะไร", "en": "Emma buys a painkiller at the pharmacy and reads the label to learn how much to take and what side effects it has."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["painkiller", "side-effect", "dose", "antibiotic", "expiration-date", "nasal-spray", "drowsy", "empty-stomach", "tweezers", "gauze"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "mini-role-play", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "label",
+    "title": {"th": "ยาเม็ดแก้ปวดหัว", "en": "Headache Pills"},
+    "lines": [
+      {"en": "Painkiller for adults only", "th": "ยาแก้ปวดสำหรับผู้ใหญ่เท่านั้น", "thaiPhonetic": "เพน-คิล-เล่อร์ ฟอร์ อะ-ดัลท์ส โอน-ลี่"},
+      {"en": "One dose", "th": "ปริมาณต่อครั้ง", "thaiPhonetic": "วัน โดส", "detail": "2 pills"},
+      {"en": "Wait before the next dose", "th": "เว้นระยะก่อนกินครั้งต่อไป", "thaiPhonetic": "เวท บิ-ฟอร์ เดอะ เน็กซ์ โดส", "detail": "6 hours"},
+      {"en": "Eat something first. Do not take on an empty stomach.", "th": "กินอะไรรองท้องก่อน ห้ามกินยาตอนท้องว่าง", "thaiPhonetic": "อีท ซัม-ธิง เฟิร์สท์ ดู นาท เทค อาน แอน เอ็มพ์-ตี้ สตัม-เมิค"},
+      {"en": "Side effect: you may feel drowsy.", "th": "ผลข้างเคียง: อาจรู้สึกง่วงซึม", "thaiPhonetic": "ไซด์ อิ-เฟ็คท์ ยู เม ฟีล ดราว-ซี่"},
+      {"en": "Expiration date", "th": "วันหมดอายุ", "thaiPhonetic": "เอ็กซ์-เพอะ-เร-ชั่น เดท", "detail": "May 2028"}
+    ],
+    "questions": [
+      {"word": "dose", "question": {"th": "กินครั้งละกี่เม็ด", "en": "How many pills are in one dose?"}, "options": ["2 pills", "4 pills", "6 pills"], "answer": 0, "evidence": 1},
+      {"word": "empty-stomach", "question": {"th": "ก่อนกินยานี้ควรทำอะไร", "en": "What should you do before you take the pills?"}, "options": ["Go to sleep", "Eat something", "Take a bath"], "answer": 1, "evidence": 3},
+      {"word": "expiration-date", "question": {"th": "ยาหมดอายุเมื่อไร", "en": "When is the expiration date?"}, "options": ["May 2026", "June 2027", "May 2028"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

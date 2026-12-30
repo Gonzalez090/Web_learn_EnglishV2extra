@@ -4,7 +4,7 @@
   "number": 14,
   "kind": "lesson",
   "title": {"th": "ทัวร์รอบเมือง", "en": "A tour around town"},
-  "situation": {"th": "ครอบครัวลิลี่ซื้อตั๋วรถบัสทัวร์ในเมือง อ่านตั๋วเพื่อดูว่ารถจอดที่ไหนบ้างและกี่โมง", "en": "Lily's family buys tickets for a bus tour and reads where the bus stops and what time."},
+  "situation": {"th": "ครอบครัวลิลลี่ซื้อตั๋วรถบัสทัวร์ในเมือง อ่านตั๋วเพื่อดูว่ารถจอดที่ไหนบ้างและกี่โมง", "en": "Lily's family buys tickets for a bus tour and reads where the bus stops and what time."},
   "minutes": 8,
   "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
   "vocab": ["downtown", "convenience-store", "monument", "embassy", "construction-site", "office-building", "suburb", "hair-salon", "flea-market", "church"],

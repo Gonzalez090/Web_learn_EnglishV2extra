@@ -1,0 +1,29 @@
+{
+  "slug": "038-at-the-post-office",
+  "stage": 6,
+  "number": 38,
+  "kind": "lesson",
+  "title": {"th": "ส่งพัสดุ", "en": "At the post office"},
+  "situation": {"th": "แม็กซ์ส่งของขวัญวันเกิดให้คุณยาย เขาตรวจฉลากบนกล่องว่าชื่อผู้รับ รหัสไปรษณีย์ และค่าส่งถูกต้อง", "en": "Max sends Grandma a birthday gift and checks the label on the box: her name, the zip code and the postage."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["parcel", "postage", "express-mail", "zip-code", "sender", "recipient", "bubble-wrap", "packing-tape", "return-address", "mail-slot"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "mini-role-play", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "label",
+    "title": {"th": "พัสดุถึงคุณยาย", "en": "A Parcel for Grandma"},
+    "lines": [
+      {"en": "Sender", "th": "ผู้ส่ง", "thaiPhonetic": "เซ็น-เด้อร์", "detail": "Max"},
+      {"en": "Recipient", "th": "ผู้รับ", "thaiPhonetic": "ริ-ซิ-เพียนท์", "detail": "Grandma Rose"},
+      {"en": "Zip code", "th": "รหัสไปรษณีย์", "thaiPhonetic": "ซิพ โคด", "detail": "10200"},
+      {"en": "Express mail", "th": "ไปรษณีย์ด่วน", "thaiPhonetic": "อิกซ์-เพรส เมล", "detail": "2 days"},
+      {"en": "Postage", "th": "ค่าส่ง", "thaiPhonetic": "โพส-ทิจ", "detail": "$12"},
+      {"en": "Be careful! There is a cup in the bubble wrap.", "th": "ระวังด้วย มีถ้วยอยู่ในพลาสติกกันกระแทก", "thaiPhonetic": "บี แคร์-ฟุล แดร์ อิซ อะ คัพ อิน เดอะ บับ-เบิ้ล แรพ"}
+    ],
+    "questions": [
+      {"word": "recipient", "question": {"th": "ใครจะได้รับพัสดุนี้", "en": "Who will get this parcel?"}, "options": ["Max", "Grandma Rose", "Grandpa Joe"], "answer": 1, "evidence": 1},
+      {"word": "express-mail", "question": {"th": "ไปรษณีย์ด่วนใช้เวลากี่วัน", "en": "How long does express mail take?"}, "options": ["5 days", "12 days", "2 days"], "answer": 2, "evidence": 3},
+      {"word": "bubble-wrap", "question": {"th": "ในพลาสติกกันกระแทกมีอะไร", "en": "What is in the bubble wrap?"}, "options": ["A cup", "A ring", "A camera"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

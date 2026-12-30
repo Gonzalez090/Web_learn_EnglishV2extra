@@ -1,0 +1,29 @@
+{
+  "slug": "039-a-package-for-you",
+  "stage": 6,
+  "number": 39,
+  "kind": "lesson",
+  "title": {"th": "มีของมาส่ง", "en": "A package for you"},
+  "situation": {"th": "โนอาห์กลับถึงบ้านแล้วเจอใบแจ้งจากคนส่งพัสดุ บอกว่าทำไมไม่วางกล่องไว้และจะมาส่งอีกครั้งเมื่อไร", "en": "Noah comes home and finds a note from the courier about why the box isn't there and when the next delivery is."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["delivery", "fragile", "courier", "damaged", "contents", "customs-form", "insurance", "delivery-truck", "valuable", "sign-for"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sentence-order", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "ขออภัย เราไม่พบคุณที่บ้าน", "en": "Sorry We Missed You"},
+    "lines": [
+      {"en": "Our courier came to your house at ten o'clock.", "th": "คนส่งพัสดุของเราไปที่บ้านคุณตอนสิบโมง", "thaiPhonetic": "อาวร์ คู-เรีย-เอ้อร์ เคม ทู ยัวร์ เฮาส์ แอท เท็น อะ-คลาค"},
+      {"en": "Nobody was home to sign for your box.", "th": "ไม่มีใครอยู่บ้านเซ็นรับกล่อง", "thaiPhonetic": "โน-บา-ดี้ วัซ โฮม ทู ไซน์ ฟอร์ ยัวร์ บากซ์"},
+      {"en": "It is fragile, so we didn't leave it outside.", "th": "ของข้างในแตกง่าย เราจึงไม่ได้วางไว้ข้างนอก", "thaiPhonetic": "อิท อิซ แฟร-เจิ้ล โซ วี ดิด-เดินท์ ลีฟ อิท เอาท์-ไซด์"},
+      {"en": "Next delivery", "th": "ส่งครั้งต่อไป", "thaiPhonetic": "เน็กซ์ ดิ-ลิฟ-เวอ-รี่", "detail": "Tomorrow, 9:00"},
+      {"en": "Please check the contents when you open it.", "th": "กรุณาตรวจดูของข้างในตอนเปิดกล่อง", "thaiPhonetic": "พลีส เช็ค เดอะ คาน-เท็นท์ส เว็น ยู โอ-เพิ่น อิท"},
+      {"en": "If something is damaged, call us.", "th": "ถ้ามีอะไรเสียหาย โทรหาเรา", "thaiPhonetic": "อิฟ ซัม-ธิง อิซ แดม-มิจด์ คอล อัส"}
+    ],
+    "questions": [
+      {"word": "courier", "question": {"th": "คนส่งพัสดุมาตอนกี่โมง", "en": "What time did the courier come?"}, "options": ["At nine o'clock", "At noon", "At ten o'clock"], "answer": 2, "evidence": 0},
+      {"word": "fragile", "question": {"th": "ทำไมไม่วางกล่องไว้ข้างนอก", "en": "Why didn't they leave the box outside?"}, "options": ["It is fragile", "It is too heavy", "It is wet"], "answer": 0, "evidence": 2},
+      {"word": "delivery", "question": {"th": "จะมาส่งครั้งต่อไปเมื่อไร", "en": "When is the next delivery?"}, "options": ["Today", "Tomorrow", "On Friday"], "answer": 1, "evidence": 3}
+    ]
+  }
+}

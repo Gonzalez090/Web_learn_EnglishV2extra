@@ -1,0 +1,29 @@
+{
+  "slug": "029-arriving-in-a-new-country",
+  "stage": 6,
+  "number": 29,
+  "kind": "lesson",
+  "title": {"th": "ถึงประเทศใหม่แล้ว", "en": "Arriving in a new country"},
+  "situation": {"th": "เครื่องลงจอดแล้ว มาลีกรอกบัตรขาเข้าว่าอยู่ได้กี่วัน พักที่ไหน และมีอะไรต้องสำแดง", "en": "The plane has landed, and Mali fills in her arrival card: how long she can stay, where she will sleep and what she has to declare."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["arrival", "immigration", "baggage-claim", "customs", "visa", "fingerprint", "declare", "shuttle-bus", "jet-lag", "sim-card"],
+  "games": ["sentence-order", "answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "form",
+    "title": {"th": "บัตรขาเข้าของมาลี", "en": "Mali's Arrival Card"},
+    "lines": [
+      {"en": "Date of arrival", "th": "วันที่มาถึง", "thaiPhonetic": "เดท อัฟ อะ-ไร-เวิ่ล", "detail": "May 5"},
+      {"en": "My visa is for", "th": "วีซ่าของฉันอยู่ได้", "thaiPhonetic": "มาย วี-ซ่า อิซ ฟอร์", "detail": "30 days"},
+      {"en": "I will stay at", "th": "ฉันจะพักที่", "thaiPhonetic": "ไอ วิล สเตย์ แอท", "detail": "Rose Hotel"},
+      {"en": "Food to declare", "th": "อาหารที่ต้องสำแดง", "thaiPhonetic": "ฟูด ทู ดิ-แคลร์", "detail": "Dried mango"},
+      {"en": "Show this card at immigration.", "th": "แสดงบัตรนี้ที่ด่านตรวจคนเข้าเมือง", "thaiPhonetic": "โชว์ ดิส คาร์ด แอท อิม-มิ-เกร-ชั่น"},
+      {"en": "Next, go to baggage claim", "th": "จากนั้นไปที่จุดรับกระเป๋า", "thaiPhonetic": "เน็กซ์ โก ทู แบ็ก-กิจ เคลม", "detail": "Number 4"}
+    ],
+    "questions": [
+      {"word": "visa", "question": {"th": "วีซ่านี้ให้มาลีอยู่ได้นานเท่าไร", "en": "How long can Mali stay with this visa?"}, "options": ["5 days", "30 days", "90 days"], "answer": 1, "evidence": 1},
+      {"word": "declare", "question": {"th": "มาลีต้องสำแดงอะไร", "en": "What does Mali need to declare?"}, "options": ["Dried mango", "Fresh fish", "New clothes"], "answer": 0, "evidence": 3},
+      {"word": "baggage-claim", "question": {"th": "มาลีต้องไปจุดรับกระเป๋าไหน", "en": "Which baggage claim does Mali go to?"}, "options": ["Number 5", "Number 30", "Number 4"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

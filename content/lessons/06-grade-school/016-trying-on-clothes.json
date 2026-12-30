@@ -4,7 +4,7 @@
   "number": 16,
   "kind": "lesson",
   "title": {"th": "ลองเสื้อผ้า", "en": "Trying on clothes"},
-  "situation": {"th": "ลิลี่อยู่ในห้องลองเสื้อ แชทถามมาลีว่าจะใส่ชุดไหนไปงานแต่งงานของลูกพี่ลูกน้องดี", "en": "Lily is in the fitting room, asking Mali in a chat what to wear to her cousin's wedding."},
+  "situation": {"th": "ลิลลี่อยู่ในห้องลองเสื้อ แชทถามมาลีว่าจะใส่ชุดไหนไปงานแต่งงานของลูกพี่ลูกน้องดี", "en": "Lily is in the fitting room, asking Mali in a chat what to wear to her cousin's wedding."},
   "minutes": 8,
   "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
   "vocab": ["try-on", "stylish", "loose", "polka-dots", "cotton", "leather", "wool", "outfit", "blouse", "high-heels"],
@@ -22,9 +22,9 @@
       {"en": "No high heels, please. They hurt my feet.", "th": "ไม่เอาส้นสูงนะ ใส่แล้วเจ็บเท้า", "thaiPhonetic": "โน ไฮ ฮีลส์ พลีส เดย์ เฮิร์ท มาย ฟีท", "from": "Lily", "mine": true}
     ],
     "questions": [
-      {"word": "outfit", "question": {"th": "ทำไมลิลี่ต้องหาชุด", "en": "Why does Lily need an outfit?"}, "options": ["For a wedding", "For school", "For a trip"], "answer": 0, "evidence": 0},
+      {"word": "outfit", "question": {"th": "ทำไมลิลลี่ต้องหาชุด", "en": "Why does Lily need an outfit?"}, "options": ["For a wedding", "For school", "For a trip"], "answer": 0, "evidence": 0},
       {"word": "loose", "question": {"th": "ชุดกระโปรงมีปัญหาอะไร", "en": "What is wrong with the dress?"}, "options": ["It's too short", "It's too loose", "It's too old"], "answer": 1, "evidence": 2},
-      {"word": "high-heels", "question": {"th": "ทำไมลิลี่ไม่เอารองเท้าส้นสูง", "en": "Why doesn't Lily want high heels?"}, "options": ["They cost too much", "They are too big", "They hurt her feet"], "answer": 2, "evidence": 6}
+      {"word": "high-heels", "question": {"th": "ทำไมลิลลี่ไม่เอารองเท้าส้นสูง", "en": "Why doesn't Lily want high heels?"}, "options": ["They cost too much", "They are too big", "They hurt her feet"], "answer": 2, "evidence": 6}
     ]
   }
 }

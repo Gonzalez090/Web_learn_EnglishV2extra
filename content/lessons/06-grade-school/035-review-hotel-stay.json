@@ -1,0 +1,13 @@
+{
+  "slug": "035-review-hotel-stay",
+  "stage": 6,
+  "number": 35,
+  "kind": "review",
+  "title": {"th": "ทบทวน: พักโรงแรม", "en": "Review: a hotel stay"},
+  "situation": {"th": "ทบทวนคำจากบท 31–34 ในวันหยุดที่ต่างจังหวัด เลือกที่พัก เช็กอิน ใช้ของในห้อง และแจ้งปัญหา", "en": "Review words from lessons 31–34 on a family holiday: choose a place to stay, check in, use the room and ask for help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["check-out", "front-desk", "key-card", "lobby", "double-room", "single-room", "deposit", "bellhop", "vacancy", "room-number", "room-service", "minibar", "air-conditioner", "housekeeping", "wake-up-call", "ironing-board", "mattress", "kettle", "wi-fi", "do-not-disturb", "noisy", "clogged", "smelly", "out-of-order", "maintenance", "power-outage", "uncomfortable", "locked-out", "extra-bed", "dusty", "hostel", "guesthouse", "homestay", "resort", "rooftop", "fitness-center", "sauna", "infinity-pool", "massage", "roommate"],
+  "reviewOf": ["031-checking-in-at-the-hotel", "032-in-your-hotel-room", "033-problems-with-the-room", "034-places-to-stay"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "answer-the-question", "dictation", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

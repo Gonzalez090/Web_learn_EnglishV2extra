@@ -1,0 +1,29 @@
+{
+  "slug": "021-what-are-your-symptoms",
+  "stage": 6,
+  "number": 21,
+  "kind": "lesson",
+  "title": {"th": "มีอาการอะไรบ้าง", "en": "What are your symptoms?"},
+  "situation": {"th": "โนอาห์ไม่มาโรงเรียน ลีโอจึงแชทถามอาการ และเตือนให้ดื่มน้ำหลังเพื่อนอาหารเป็นพิษ", "en": "Noah isn't at school, so Leo chats with him to ask about his symptoms and tells him to drink water after food poisoning."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["symptom", "swollen", "throw-up", "faint", "cramp", "numb", "exhausted", "dehydrated", "food-poisoning", "insect-bite"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "answer-the-question", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับโนอาห์", "en": "Chat with Noah"},
+    "lines": [
+      {"en": "You are not at school today. Are you okay?", "th": "วันนี้เธอไม่มาโรงเรียน เป็นอะไรหรือเปล่า", "thaiPhonetic": "ยู อาร์ นาท แอท สคูล ทู-เดย์ อาร์ ยู โอ-เค", "from": "Leo", "mine": true},
+      {"en": "No. I got food poisoning from old shrimp.", "th": "ไม่ค่อยดีเลย ฉันกินกุ้งไม่สดแล้วอาหารเป็นพิษ", "thaiPhonetic": "โน ไอ กาท ฟูด พอย-เซิ่น-นิ่ง ฟรัม โอลด์ ชริมพ์", "from": "Noah"},
+      {"en": "Oh no! What are your symptoms?", "th": "แย่จัง มีอาการอะไรบ้าง", "thaiPhonetic": "โอ โน วัท อาร์ ยัวร์ ซิมพ์-เทิ่มส์", "from": "Leo", "mine": true},
+      {"en": "I felt dizzy this morning, and I almost fainted.", "th": "เมื่อเช้าเวียนหัวจนเกือบเป็นลม", "thaiPhonetic": "ไอ เฟลท์ ดิซ-ซี่ ดิส มอร์-นิ่ง แอนด์ ไอ ออล-โมสท์ เฟนท์-ทิด", "from": "Noah"},
+      {"en": "Drink some water, or you will get dehydrated.", "th": "ดื่มน้ำด้วยนะ เดี๋ยวร่างกายจะขาดน้ำ", "thaiPhonetic": "ดริงค์ ซัม วอ-เด้อร์ ออร์ ยู วิล เก็ท ดี-ไฮ-เดร-ทิด", "from": "Leo", "mine": true},
+      {"en": "I will. I'm exhausted, so I'm going to sleep now.", "th": "ได้เลย ฉันเหนื่อยหมดแรง เดี๋ยวจะนอนแล้ว", "thaiPhonetic": "ไอ วิล ไอม์ อิก-ซอส-ทิด โซ ไอม์ โก-อิ้ง ทู สลีพ นาว", "from": "Noah"}
+    ],
+    "questions": [
+      {"word": "food-poisoning", "question": {"th": "โนอาห์ป่วยเพราะอะไร", "en": "What made Noah sick?"}, "options": ["Cold milk", "Old shrimp", "Raw eggs"], "answer": 1, "evidence": 1},
+      {"word": "faint", "question": {"th": "ตอนเกือบเป็นลมโนอาห์รู้สึกอย่างไร", "en": "How did Noah feel when he almost fainted?"}, "options": ["Dizzy", "Hungry", "Cold"], "answer": 0, "evidence": 3},
+      {"word": "exhausted", "question": {"th": "ตอนนี้โนอาห์จะทำอะไร", "en": "What is Noah going to do now?"}, "options": ["Go to school", "Eat lunch", "Sleep"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

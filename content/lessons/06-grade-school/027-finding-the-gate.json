@@ -1,0 +1,29 @@
+{
+  "slug": "027-finding-the-gate",
+  "stage": 6,
+  "number": 27,
+  "kind": "lesson",
+  "title": {"th": "หาประตูขึ้นเครื่อง", "en": "Finding the gate"},
+  "situation": {"th": "พ่อทอมกับแม็กซ์อยู่ในสนามบิน อ่านจอแสดงเที่ยวบินเพื่อดูว่าเที่ยวบินตรงเวลาไหมและต้องไปประตูไหน", "en": "Tom and Max are at the airport, reading the big screen to see if their flight is on time and which gate to go to."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["security-check", "liquids", "boarding-gate", "connecting-flight", "duty-free", "departure-board", "moving-walkway", "on-time", "conveyor-belt", "passport-control"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "dictation", "say-it"],
+  "reading": {
+    "kind": "schedule",
+    "title": {"th": "จอแสดงเที่ยวบินขาออก", "en": "Departure Board"},
+    "lines": [
+      {"en": "Flight to London", "th": "เที่ยวบินไปลอนดอน", "thaiPhonetic": "ไฟลท์ ทู ลัน-เดิ้น", "detail": "On time"},
+      {"en": "Flight to Tokyo", "th": "เที่ยวบินไปโตเกียว", "thaiPhonetic": "ไฟลท์ ทู โท-คิ-โย", "detail": "Delayed"},
+      {"en": "Boarding gate for Tokyo", "th": "ประตูขึ้นเครื่องไปโตเกียว", "thaiPhonetic": "บอร์-ดิ้ง เกท ฟอร์ โท-คิ-โย", "detail": "Gate 9"},
+      {"en": "Connecting flight to Phuket", "th": "เที่ยวบินต่อไปภูเก็ต", "thaiPhonetic": "คะ-เน็ค-ทิ่ง ไฟลท์ ทู ภู-เก็ต", "detail": "11:20"},
+      {"en": "Wait at the security check", "th": "เวลารอที่จุดตรวจความปลอดภัย", "thaiPhonetic": "เวท แอท เดอะ ซิ-เคียว-ริ-ตี้ เช็ค", "detail": "15 minutes"},
+      {"en": "Passport control", "th": "จุดตรวจพาสปอร์ต", "thaiPhonetic": "แพส-พอร์ท เคิน-โทรล", "detail": "Floor 2"}
+    ],
+    "questions": [
+      {"word": "on-time", "question": {"th": "เที่ยวบินไหนตรงเวลา", "en": "Which flight is on time?"}, "options": ["The flight to London", "The flight to Tokyo", "The flight to Paris"], "answer": 0, "evidence": 0},
+      {"word": "boarding-gate", "question": {"th": "คนที่จะไปโตเกียวต้องขึ้นเครื่องที่ไหน", "en": "Where do people get on the plane to Tokyo?"}, "options": ["At Gate 2", "At Gate 15", "At Gate 9"], "answer": 2, "evidence": 2},
+      {"word": "security-check", "question": {"th": "ต้องรอที่จุดตรวจความปลอดภัยนานเท่าไร", "en": "How long is the wait at the security check?"}, "options": ["5 minutes", "15 minutes", "50 minutes"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

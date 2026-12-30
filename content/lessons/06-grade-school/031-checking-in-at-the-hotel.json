@@ -1,0 +1,29 @@
+{
+  "slug": "031-checking-in-at-the-hotel",
+  "stage": 6,
+  "number": 31,
+  "kind": "lesson",
+  "title": {"th": "เช็กอินโรงแรม", "en": "Checking in at the hotel"},
+  "situation": {"th": "ครอบครัวโนอาห์เพิ่งได้ห้องพัก และอ่านจดหมายต้อนรับของโรงแรมเรื่องเวลาเช็กเอาต์ คีย์การ์ด และเงินมัดจำ", "en": "Noah's family has just got their room and reads the hotel's welcome letter about check-out time, the key card and the deposit."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["check-out", "front-desk", "key-card", "lobby", "double-room", "single-room", "deposit", "bellhop", "vacancy", "room-number"],
+  "games": ["dictation", "mini-role-play", "answer-the-question", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "ยินดีต้อนรับสู่โรงแรมโรส", "en": "Welcome to Rose Hotel"},
+    "lines": [
+      {"en": "Dear guest, breakfast is next to the lobby.", "th": "เรียนแขกผู้เข้าพัก อาหารเช้าอยู่ข้างล็อบบี้", "thaiPhonetic": "เดียร์ เกสท์ เบร็ค-ฟัสท์ อิซ เน็กซ์ ทู เดอะ ลา-บี้"},
+      {"en": "You need your key card to use the elevator.", "th": "ต้องใช้คีย์การ์ดเพื่อขึ้นลิฟต์", "thaiPhonetic": "ยู นีด ยัวร์ คี คาร์ด ทู ยูส ดิ เอล-ละ-เว-เท่อร์"},
+      {"en": "Please check out before noon.", "th": "กรุณาเช็กเอาต์ก่อนเที่ยง", "thaiPhonetic": "พลีส เช็ค เอาท์ บิ-ฟอร์ นูน"},
+      {"en": "Give your key card to the front desk when you leave.", "th": "คืนคีย์การ์ดที่เคาน์เตอร์ต้อนรับตอนออก", "thaiPhonetic": "กิฟ ยัวร์ คี คาร์ด ทู เดอะ ฟรันท์ เดสก์ เว็น ยู ลีฟ"},
+      {"en": "Then we will give you back your deposit.", "th": "แล้วเราจะคืนเงินมัดจำให้คุณ", "thaiPhonetic": "เด็น วี วิล กิฟ ยู แบ็ค ยัวร์ ดิ-พา-ซิท"},
+      {"en": "Our bellhop can carry your bags to your taxi.", "th": "พนักงานยกกระเป๋าช่วยยกกระเป๋าไปที่แท็กซี่ได้", "thaiPhonetic": "อาวร์ เบล-ฮาพ แคน แค-รี่ ยัวร์ แบ็กส์ ทู ยัวร์ แท็ก-ซี่"}
+    ],
+    "questions": [
+      {"word": "check-out", "question": {"th": "แขกต้องเช็กเอาต์เมื่อไร", "en": "When do guests have to check out?"}, "options": ["Before noon", "Before breakfast", "After dinner"], "answer": 0, "evidence": 2},
+      {"word": "front-desk", "question": {"th": "แขกต้องคืนอะไรที่เคาน์เตอร์ต้อนรับ", "en": "What do guests give to the front desk?"}, "options": ["Their bags", "Their passport", "Their key card"], "answer": 2, "evidence": 3},
+      {"word": "bellhop", "question": {"th": "พนักงานยกกระเป๋าช่วยอะไรได้", "en": "What can the bellhop do?"}, "options": ["Cook breakfast", "Carry bags", "Drive a taxi"], "answer": 1, "evidence": 5}
+    ]
+  }
+}
