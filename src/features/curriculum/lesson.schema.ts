@@ -160,6 +160,7 @@ export const lessonSchema = z
       if (lesson.kind !== "lesson") issue("reading", "reading ใช้ได้เฉพาะบทสอน (kind = lesson)");
       if (lesson.stage < READING_MIN_STAGE) issue("reading", `reading ใช้ได้ตั้งแต่ Stage ${READING_MIN_STAGE}`);
       if (lesson.story) issue("reading", "บทเดียวมีได้อย่างเดียว: story หรือ reading");
+      if (reading.kind === "chat" && !reading.lines.some((line) => line.mine)) issue("reading", "chat ต้องมี mine อย่างน้อย 1 บรรทัด (ฟองฝั่งเจ้าของโทรศัพท์)");
       reading.lines.forEach((line, i) => {
         if (reading.kind === "chat") {
           if (!line.from) issue("reading", `บรรทัด ${i + 1}: chat ต้องมี from (ชื่อคนส่ง)`);

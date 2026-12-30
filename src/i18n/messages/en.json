@@ -422,6 +422,15 @@
     "dictationLabel": "Type the sentence you hear (question {current} of {total})",
     "dictationWrong": "Not quite — {matched} of {total} words right · it means \"{th}\". Listen slowly and fix it (try {tries} of {max})",
     "dictationRevealed": "Here is the right sentence — on to the next one",
+    "answerQuestion": "What the character says",
+    "answerUseWord": "Answer with the word",
+    "answerMode": "How to answer",
+    "answerSpeak": "Speak",
+    "answerType": "Type",
+    "answerMicUnavailable": "The mic can't be used — type your answer instead",
+    "answerLabel": "Type your answer in English (question {current} of {total})",
+    "answerWrong": "Not quite — try saying \"{th}\" in English (try {tries} of {max})",
+    "answerModel": "Good answer — the full sentence is",
     "sentenceOrderMeaning": "Meaning: {th}",
     "sentenceOrderAnswer": "Your sentence",
     "sentenceOrderPlaced": "{word} — tap to remove",
@@ -516,7 +525,8 @@
       "sentence-order": "Sentence Order",
       "dictation": "Dictation",
       "story-quiz": "Story Quiz",
-      "read-the-situation": "Read the Situation"
+      "read-the-situation": "Read the Situation",
+      "answer-the-question": "Answer the Question"
     },
     "phonicsOption": "Letters {letters}",
     "phonicsWrong": "Letters {letters} — not this one",
@@ -541,6 +551,7 @@
       "dictation": "Listen to the sentence, then type every word",
       "story-quiz": "Read the short story, then tap the right answer",
       "read-the-situation": "Read the sign, menu or message, then tap the right answer",
+      "answer-the-question": "Listen to or read what the character says, then speak or type your answer",
       "speakChoice": "Listen, then pick the right picture"
     },
     "result": {

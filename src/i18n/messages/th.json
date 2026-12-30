@@ -422,6 +422,15 @@
     "dictationLabel": "พิมพ์ประโยคที่ได้ยิน (ข้อ {current} จาก {total})",
     "dictationWrong": "ยังไม่ใช่ — ถูก {matched} จาก {total} คำ · แปลว่า \"{th}\" ฟังช้าแล้วแก้ดู (ผิดครั้งที่ {tries} จาก {max})",
     "dictationRevealed": "นี่คือประโยคที่ถูก — ไปข้อถัดไปกัน",
+    "answerQuestion": "สิ่งที่ตัวละครพูด",
+    "answerUseWord": "ตอบโดยใช้คำว่า",
+    "answerMode": "วิธีตอบ",
+    "answerSpeak": "พูดตอบ",
+    "answerType": "พิมพ์ตอบ",
+    "answerMicUnavailable": "ใช้ไมค์ไม่ได้ — พิมพ์คำตอบแทนได้เลย",
+    "answerLabel": "พิมพ์คำตอบเป็นภาษาอังกฤษ (ข้อ {current} จาก {total})",
+    "answerWrong": "ยังไม่ใช่ — ลองตอบว่า \"{th}\" เป็นภาษาอังกฤษ (ผิดครั้งที่ {tries} จาก {max})",
+    "answerModel": "ตอบได้แล้ว — ประโยคเต็มคือ",
     "sentenceOrderMeaning": "ความหมาย: {th}",
     "sentenceOrderAnswer": "ประโยคที่เรียง",
     "sentenceOrderPlaced": "{word} — แตะเพื่อเอาออก",
@@ -516,7 +525,8 @@
       "sentence-order": "เรียงประโยค",
       "dictation": "ฟังแล้วพิมพ์ประโยค",
       "story-quiz": "อ่านเรื่องแล้วตอบ",
-      "read-the-situation": "อ่านสถานการณ์"
+      "read-the-situation": "อ่านสถานการณ์",
+      "answer-the-question": "ตอบคำถาม"
     },
     "phonicsOption": "ตัวอักษร {letters}",
     "phonicsWrong": "ตัวอักษร {letters} — ยังไม่ใช่",
@@ -541,6 +551,7 @@
       "dictation": "ฟังประโยค แล้วพิมพ์ให้ครบทุกคำ",
       "story-quiz": "อ่านเรื่องสั้น แล้วแตะคำตอบที่ถูก",
       "read-the-situation": "อ่านป้าย เมนู หรือข้อความ แล้วแตะคำตอบที่ถูก",
+      "answer-the-question": "ฟังหรืออ่านที่ตัวละครพูด แล้วพูดหรือพิมพ์ตอบ",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {

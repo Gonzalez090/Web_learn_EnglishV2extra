@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { AnswerTheQuestion } from "@/features/games/answer-the-question/answer-the-question";
 import { Dictation } from "@/features/games/dictation/dictation";
 import { FillInTheBlank } from "@/features/games/fill-in-the-blank/fill-in-the-blank";
 import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/listen-and-pick-picture";
@@ -41,7 +42,7 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 // เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
 // บทบาทสมมติสั้น (13.3.6a) ใช้การ์ด Stage 1 + ประโยคตัวอย่าง 4 ใบ (milk ball dog cat) ไม่ขึ้นกับบทที่เลือก
 // ฟังเสียงแล้วเลือกตัวอักษร (13.4.0) ยังไม่มีคำ Stage 4 → การ์ดของบทที่เลือก + phonicsFocus ตัวอย่าง = ตัวอักษรแรกของคำ
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "phonics-sound", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation", "story-quiz", "read-the-situation"] as const;
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "phonics-sound", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation", "story-quiz", "read-the-situation", "answer-the-question"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -201,6 +202,8 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
           <SayIt key={`${gameId}-${lessonSlug}-${run}`} words={words} pool={pool} textMode="reveal" onFinish={finish} />
         ) : gameId === "mini-role-play" ? (
           <MiniRolePlay key={`${gameId}-${run}`} words={rolePlays} pool={rolePlays} textMode="reveal" onFinish={finish} />
+        ) : gameId === "answer-the-question" ? (
+          <AnswerTheQuestion key={`${gameId}-${run}`} words={rolePlays} textMode="always" onFinish={finish} />
         ) : gameId === "two-word-talk" ? (
           <TwoWordTalk key={`${gameId}-${run}`} words={phrases} pool={phrases} textMode="reveal" onFinish={finish} />
         ) : gameId === "tap-the-picture" ? (

@@ -52,6 +52,9 @@ const NO_APOSTROPHE: Record<string, string> = {
   arent: "are not", wasnt: "was not", havent: "have not", im: "i am", ive: "i have", youre: "you are",
   theyre: "they are", whats: "what is", wheres: "where is", thats: "that is", hes: "he is", shes: "she is",
   theres: "there is", heres: "here is",
+  // พิมพ์ตอบไม่ใส่ ' (เกมตอบคำถาม 13.6.0b) — เฉพาะรูปที่ไม่ใช่คำอื่น
+  shouldnt: "should not", couldnt: "could not", wouldnt: "would not", mustnt: "must not", werent: "were not", hasnt: "has not", hadnt: "had not",
+  youll: "you will", theyll: "they will", itll: "it will", youve: "you have", weve: "we have", theyve: "they have",
   // whos (ไม่มี ') = who is · ฝั่งที่ได้ยินยังลองแบบ whose ด้วย (HEARD_HOMOPHONE_CONTRACTIONS) → ใช้ความหมายที่ตรงกับประโยคที่ต้องพูด (ผู้ใช้ 2026-12-16)
   whos: "who is",
   // ระบบฟังเสียงถอดภาษาพูดแบบนี้ (13.3.1f — "I'm going to pack" → "I'm gonna pack")

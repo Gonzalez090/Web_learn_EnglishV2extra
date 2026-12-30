@@ -105,9 +105,9 @@ function ReadingLine({ line, chat, sign, marked, showTranslation }: { line: Line
           {line.from}
         </p>
       )}
-      <div lang="en" className={cn("flex flex-wrap items-baseline justify-between gap-x-4 text-lg leading-relaxed", sign && "justify-center font-heading font-bold")}>
+      <div lang="en" className={cn("flex items-baseline justify-between gap-x-4 text-lg leading-relaxed", sign && "flex-wrap justify-center font-heading font-bold")}>
         <p className="min-w-0 [overflow-wrap:anywhere]">{line.en}</p>
-        {line.detail && <p className={cn("font-bold tabular-nums", !sign && "ml-auto")}>{line.detail}</p>}
+        {line.detail && <p className={cn("font-bold tabular-nums", !sign && "ml-auto max-w-[60%] shrink-0 text-right")}>{line.detail}</p>}
       </div>
       {showTranslation && (
         <>

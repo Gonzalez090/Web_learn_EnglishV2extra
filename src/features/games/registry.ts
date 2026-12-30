@@ -69,6 +69,8 @@ export const GAMES = [
   { id: "read-the-situation", skills: ["READ"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
   // Stage 6 — Dictation: ฟังประโยคตัวอย่างแล้วพิมพ์ (7.4.3)
   { id: "dictation", skills: ["LISTEN", "WRITE"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
+  // Answer the Question (13.6.0b): ตัวละครพูด (rolePlay) → ผู้เรียนเลือกพูดหรือพิมพ์ตอบ · ภาพ = ใบ้เรื่องที่ตอบ
+  { id: "answer-the-question", skills: ["SPEAK", "WRITE"], minStage: 6, needsImages: true, needsRolePlay: true, timed: false, allowsPassiveWords: false },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];
@@ -94,6 +96,7 @@ export const PLAYABLE_GAME_IDS = [
   "fill-in-the-blank",
   "sentence-order",
   "dictation",
+  "answer-the-question",
 ] as const satisfies readonly GameId[];
 export type PlayableGameId = (typeof PLAYABLE_GAME_IDS)[number];
 

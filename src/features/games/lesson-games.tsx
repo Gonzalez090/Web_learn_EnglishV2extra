@@ -6,6 +6,7 @@ import type { LessonReading, LessonStory } from "@/features/curriculum/lesson.sc
 import type { LessonGameResult } from "@/features/progress/save-game-results";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
+import { AnswerTheQuestion } from "./answer-the-question/answer-the-question";
 import { Dictation } from "./dictation/dictation";
 import { FillInTheBlank } from "./fill-in-the-blank/fill-in-the-blank";
 import { ListenAndPickPicture } from "./listen-and-pick-picture/listen-and-pick-picture";
@@ -66,6 +67,9 @@ const GAME_COMPONENTS: Record<PlayableGameId, (props: GameProps) => React.ReactN
   "type-the-word": ({ words, game, exitHref, onFinish }) => <TypeTheWord words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   "sentence-order": ({ words, game, exitHref, onFinish }) => <SentenceOrder words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
   dictation: ({ words, game, exitHref, onFinish }) => <Dictation words={words} game={game} exitHref={exitHref} onFinish={onFinish} />,
+  "answer-the-question": ({ words, textMode, game, exitHref, onFinish }) => (
+    <AnswerTheQuestion words={words} textMode={textMode} game={game} exitHref={exitHref} onFinish={onFinish} />
+  ),
   "fill-in-the-blank": ({ words, pool, game, exitHref, onFinish }) => (
     <FillInTheBlank words={words} pool={pool} game={game} exitHref={exitHref} onFinish={onFinish} />
   ),

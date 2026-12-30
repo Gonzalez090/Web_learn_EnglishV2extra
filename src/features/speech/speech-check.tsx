@@ -33,6 +33,9 @@ export function SpeechCheck({
   mode = "check",
   revealAnswer = true,
   suggestNatural = false,
+  priorAttempts = 0,
+  onAttempt,
+  onSkip,
   onDone,
 }: {
   /** คำ/ประโยคที่ต้องพูด */
@@ -50,10 +53,16 @@ export function SpeechCheck({
   revealAnswer?: boolean;
   /** บทสนทนา (8.2): ผ่านด้วยคำตอบอื่นใน accepted (ไม่ใช่ expected) → แนะนำ expected ว่าเป็นแบบที่เจ้าของภาษาพูดบ่อยกว่า + ปุ่มฟัง */
   suggestNatural?: boolean;
+  /** ทุกครั้งที่พูดแล้วได้ผล (ไม่นับ error ของไมค์) — เกมที่สลับไปพิมพ์ได้ใช้นับครั้งที่ผิดรวมกัน (13.6.0b) */
+  onAttempt?: (passed: boolean) => void;
+  /** ครั้งที่ผิดมาก่อนด้วยวิธีอื่นในข้อเดียวกัน (อ่านครั้งเดียวตอน mount) — นับรวมในเพดาน 3 ครั้ง */
+  priorAttempts?: number;
+  /** กดข้ามหลังพูดแล้วอย่างน้อย 1 ครั้ง = ข้อนี้ตัดสินผลแล้ว (ไม่ผ่าน) */
+  onSkip?: () => void;
   onDone?: (result: { outcome: SpeechOutcome | "practiced"; attempts: number; score: number | null }) => void;
 }) {
   const t = useTranslations("speechCheck");
-  const [state, dispatch] = useReducer(speechCheckReducer, SPEECH_CHECK_INITIAL);
+  const [state, dispatch] = useReducer(speechCheckReducer, { ...SPEECH_CHECK_INITIAL, prior: priorAttempts });
   const [heard, setHeard] = useState<string | null>(null);
   const [showFeedback, setShowFeedback] = useState(false);
   const continueRef = useRef<HTMLButtonElement>(null);
@@ -106,13 +115,15 @@ export function SpeechCheck({
         showResult={false}
         onStart={() => setShowFeedback(false)}
         onResult={(result) => {
-          dispatch({ type: "ATTEMPT", match: matchSpeech([result.transcript, ...result.alternatives], [expected, ...accepted], { required }) });
+          const match = matchSpeech([result.transcript, ...result.alternatives], [expected, ...accepted], { required });
+          dispatch({ type: "ATTEMPT", match });
+          onAttempt?.(match.passed);
           setShowFeedback(true);
         }}
         onError={(error) => dispatch({ type: "MIC_ERROR", error })}
       />
 
-      <p className="text-sm text-muted-foreground">{t("attempts", { count: Math.min(state.attempts, MAX_SPEECH_ATTEMPTS), max: MAX_SPEECH_ATTEMPTS })}</p>
+      <p className="text-sm text-muted-foreground">{t("attempts", { count: Math.min(state.prior + state.attempts, MAX_SPEECH_ATTEMPTS), max: MAX_SPEECH_ATTEMPTS })}</p>
 
       {showFeedback && last && (
         <div
@@ -193,6 +204,7 @@ export function SpeechCheck({
             onClick={() => {
               // ไมค์ใช้ไม่ได้และยังไม่ได้พูด → จบข้อทันที (ผู้เรียกเปลี่ยนเป็นโหมดกดเลือก) ไม่ต้องกด "ไปต่อ" ซ้ำ
               if (state.attempts === 0) onDone?.({ outcome: "unavailable", attempts: 0, score: null });
+              else onSkip?.();
               dispatch({ type: "SKIP" });
             }}
           >

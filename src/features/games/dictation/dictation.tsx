@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 import type { GameAnswer } from "../shared/game-scoring";
 import { AUTO_ADVANCE_MS, type GameFeedback, GameShell } from "../shared/game-shell";
 import { shuffle } from "../shared/picture-rounds";
+import { SentenceInput } from "../shared/sentence-input";
 
 /**
  * เกม "ฟังแล้วพิมพ์ประโยค" (Stage 6 · spec "Dictation" · 7.4.3) — ไม่จับเวลา
@@ -181,44 +182,17 @@ export function Dictation({
         <p id={hintId} role="status" className={cn(lastWrong ? "rounded-xl border-2 border-destructive bg-card px-3 py-2 text-base font-semibold" : "sr-only")}>
           {hint}
         </p>
-        <textarea
+        <SentenceInput
           ref={inputRef}
           id={inputId}
-          lang="en"
-          rows={3}
+          hintId={hintId}
           value={value}
-          readOnly={done}
-          onChange={(event) => {
-            setValue(event.target.value.replace(/\n/g, " "));
+          status={status === "playing" ? (lastWrong ? "wrong" : "typing") : status}
+          onChange={(text) => {
+            setValue(text);
             setLastWrong(false);
           }}
-          onKeyDown={(event) => {
-            // Enter = ตรวจ (ประโยคบรรทัดเดียว — ไม่ขึ้นบรรทัดใหม่) · ไม่ตัดตอนพิมพ์ภาษาที่ใช้ IME ค้างอยู่
-            if (event.key === "Enter" && !event.nativeEvent.isComposing) {
-              event.preventDefault();
-              submit();
-            }
-          }}
-          autoComplete="off"
-          autoCorrect="off"
-          autoCapitalize="none"
-          spellCheck={false}
-          enterKeyHint="done"
-          maxLength={200}
-          aria-invalid={lastWrong || undefined}
-          aria-describedby={lastWrong ? hintId : undefined}
-          className={cn(
-            // สูงตามเนื้อหา (field-sizing) — เห็นทั้งประโยคขณะพิมพ์บนจอแคบ/ตัวใหญ่ (แชททดสอบ 7.4.3) · เบราว์เซอร์ที่ไม่รองรับใช้ rows 3 + เลื่อนได้
-            "min-h-24 w-full resize-none rounded-xl [field-sizing:content] border-2 bg-card px-4 py-3 font-heading text-xl leading-relaxed font-bold outline-none",
-            "focus-visible:ring-3 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-            status === "correct"
-              ? "border-success bg-success-soft"
-              : status === "revealed"
-                ? "border-warning bg-warning-soft"
-                : lastWrong
-                  ? "border-destructive"
-                  : "border-muted-foreground/75",
-          )}
+          onSubmit={submit}
         />
         <Button type="submit" size="lg" className="h-auto min-h-14 w-full whitespace-normal" aria-disabled={done || value.trim() === "" ? true : undefined}>
           <CheckIcon aria-hidden />

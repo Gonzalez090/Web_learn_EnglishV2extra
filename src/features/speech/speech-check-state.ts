@@ -16,6 +16,8 @@ export const MAX_SPEECH_ATTEMPTS = 3;
 export type SpeechOutcome = "passed" | "failed" | "unavailable";
 
 export type SpeechCheckState = {
+  /** ครั้งที่ผิดมาก่อนด้วยวิธีอื่นในข้อเดียวกัน (พิมพ์ผิด — เกมตอบคำถาม 13.6.0b) — นับรวมในเพดาน 3 ครั้ง · ปกติ 0 */
+  prior: number;
   /** จำนวนครั้งที่พูดแล้วได้ผล (ไม่นับ error) */
   attempts: number;
   /** ผลล่าสุด (ไว้แสดง feedback) */
@@ -37,6 +39,7 @@ export type SpeechCheckEvent =
   | { type: "RESET" };
 
 export const SPEECH_CHECK_INITIAL: SpeechCheckState = {
+  prior: 0,
   attempts: 0,
   last: null,
   bestScore: null,
@@ -56,7 +59,7 @@ export function speechCheckReducer(state: SpeechCheckState, event: SpeechCheckEv
     case "ATTEMPT": {
       const attempts = state.attempts + 1;
       if (state.outcome !== null) return { ...state, attempts, last: event.match }; // ฝึกต่อหลังจบ — ผลไม่เปลี่ยน
-      const outcome = event.match.passed ? "passed" : attempts >= MAX_SPEECH_ATTEMPTS ? "failed" : null;
+      const outcome = event.match.passed ? "passed" : state.prior + attempts >= MAX_SPEECH_ATTEMPTS ? "failed" : null;
       const bestScore = Math.max(state.bestScore ?? 0, event.match.score);
       return { ...state, attempts, last: event.match, bestScore, outcome, micUnavailable: false };
     }
@@ -66,6 +69,6 @@ export function speechCheckReducer(state: SpeechCheckState, event: SpeechCheckEv
       if (!canSkip(state)) return state;
       return { ...state, outcome: state.attempts >= 1 ? "failed" : "unavailable", skipped: true };
     case "RESET":
-      return SPEECH_CHECK_INITIAL;
+      return { ...SPEECH_CHECK_INITIAL, prior: state.prior };
   }
 }
