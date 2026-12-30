@@ -1,0 +1,116 @@
+{
+  "stage": 6,
+  "lesson": "026-checking-in-to-fly",
+  "characters": [
+    "mom-emma",
+    "staff-ken"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Our plane leaves at ten. When should we get to the airport?",
+      "thai": "เครื่องบินเราออกสิบโมง เราควรไปถึงสนามบินกี่โมงดีจ๊ะ",
+      "thaiPhonetic": "อาวร์ เพลน ลีฟส์ แอท เท็น เว็น ชูด วี เก็ท ทู ดิ แอร์-พอร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We should be there two hours before departure.",
+      "thai": "เราควรไปถึงก่อนเวลาออกสองชั่วโมง",
+      "thaiPhonetic": "วี-ชูด-บี-แดร์-ทู-อาว-เวอร์ส-บิ-ฟอร์-ดิ-พาร์-เช่อร์",
+      "acceptedAnswers": [
+        "two hours before departure",
+        "before departure",
+        "we should be there before departure",
+        "at eight",
+        "two hours before",
+        "two hours early",
+        "at eight o'clock"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "Good morning! What can I do for you?",
+      "thai": "อรุณสวัสดิ์ครับ มีอะไรให้ช่วยไหมครับ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท แคน ไอ ดู ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Hi, I'd like to check in for my flight to Tokyo.",
+      "thai": "สวัสดี ฉันขอเช็กอินเที่ยวบินไปโตเกียว",
+      "thaiPhonetic": "ไฮ-อายด์-ไลค์-ทู-เช็ค-อิน-ฟอร์-มาย-ไฟลท์-ทู-โท-คิ-โย",
+      "acceptedAnswers": [
+        "i want to check in",
+        "can i check in here",
+        "i'd like to check in please",
+        "check in please",
+        "i'm flying to tokyo",
+        "we are flying to tokyo",
+        "i have a flight to tokyo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Sure! Where would you like to sit?",
+      "thai": "ได้ครับ อยากนั่งตรงไหนครับ",
+      "thaiPhonetic": "ชัวร์ แวร์ วูด ยู ไลค์ ทู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I have an aisle seat, please?",
+      "thai": "ขอที่นั่งริมทางเดินได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-แอน-ไอล์-ซีท-พลีส",
+      "acceptedAnswers": [
+        "an aisle seat please",
+        "i want an aisle seat",
+        "i'd like an aisle seat",
+        "an aisle seat",
+        "next to the aisle",
+        "by the aisle please",
+        "on the aisle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "No problem. How many big bags do you want to send?",
+      "thai": "ไม่มีปัญหาครับ จะโหลดกระเป๋าใบใหญ่กี่ใบครับ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม ฮาว เม-นี่ บิ๊ก แบ็กส์ ดู ยู วานท์ ทู เซนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I have one checked bag, and it's very big.",
+      "thai": "ฉันมีกระเป๋าโหลดหนึ่งใบ ใบใหญ่มาก",
+      "thaiPhonetic": "ไอ-แฮฟ-วัน-เช็คท์-แบ็ก-แอนด์-อิทส์-เว-รี่-บิ๊ก",
+      "acceptedAnswers": [
+        "just one checked bag",
+        "i have one checked bag",
+        "one checked bag please",
+        "one checked bag",
+        "just one",
+        "one",
+        "one big bag",
+        "only one",
+        "one bag"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "All done! Here are your tickets. Have a nice flight!",
+      "thai": "เสร็จแล้วครับ นี่ตั๋วครับ เดินทางปลอดภัยนะครับ",
+      "thaiPhonetic": "ออล ดัน เฮียร์ อาร์ ยัวร์ ทิค-เก็ทส์ แฮฟ อะ ไนซ์ ไฟลท์"
+    }
+  ]
+}

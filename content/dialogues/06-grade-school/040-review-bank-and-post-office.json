@@ -1,0 +1,123 @@
+{
+  "stage": 6,
+  "lesson": "040-review-bank-and-post-office",
+  "characters": [
+    "receptionist-sophie",
+    "clerk-walter",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Welcome back to the bank! You look worried. What happened?",
+      "thai": "ยินดีต้อนรับกลับมาค่ะ ดูกังวลนะคะ เกิดอะไรขึ้นคะ",
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ทู เดอะ แบงค์ ยู ลุค เวอร์-รี่ด วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I lost my debit card. What should I do?",
+      "thai": "ฉันทำบัตรเดบิตหาย ต้องทำยังไง",
+      "thaiPhonetic": "ไอ-ลอสท์-มาย-เดบ-บิท-คาร์ด-วัท-ชูด-ไอ-ดู",
+      "acceptedAnswers": [
+        "i lost my debit card",
+        "i can't find my debit card",
+        "my debit card is lost",
+        "i lost my card",
+        "i lost my bank card",
+        "i can't find my card",
+        "what should i do"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Don't worry. I'll make a new one for you today.",
+      "thai": "ไม่ต้องกังวลค่ะ วันนี้จะทำใบใหม่ให้เลยค่ะ",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ ไอล์ เมค อะ นู วัน ฟอร์ ยู ทู-เดย์"
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-4",
+      "text": "Good afternoon! Who will get this box?",
+      "thai": "สวัสดีตอนบ่ายจ้ะ กล่องนี้ส่งให้ใคร",
+      "thaiPhonetic": "กู๊ด แอฟ-เท่อร์-นูน ฮู วิล เก็ท ดิส บากซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "My grandma is the recipient. This is her address.",
+      "thai": "ผู้รับคือคุณยายของฉัน นี่ที่อยู่ของท่าน",
+      "thaiPhonetic": "มาย-แกรน-ม่า-อิซ-เดอะ-ริ-ซิ-เพียนท์-ดิส-อิซ-เฮอร์-แอด-เดรส",
+      "acceptedAnswers": [
+        "my grandma is the recipient",
+        "the recipient is my grandma",
+        "my grandma",
+        "it's for my grandma",
+        "for my grandma",
+        "this is her address"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-6",
+      "text": "How sweet! There's a camera inside. Do you want to pay a little more to keep it safe?",
+      "thai": "น่ารักจัง ข้างในมีกล้องอยู่นะ อยากจ่ายเพิ่มอีกนิดเพื่อความปลอดภัยไหม",
+      "thaiPhonetic": "ฮาว สวีท แดร์ส อะ แคม-เมอ-ร่า อิน-ไซด์ ดู ยู วานท์ ทู เพย์ อะ ลิ-เดิ้ล มอร์ ทู คีพ อิท เซฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "This camera is expensive, so I want insurance.",
+      "thai": "กล้องตัวนี้แพง ฉันเลยอยากทำประกัน",
+      "thaiPhonetic": "ดิส-แคม-เมอ-ร่า-อิซ-เอ็กซ์-เพ็น-ซีฟ-โซ-ไอ-วานท์-อิน-ชัว-เริ่นซ์",
+      "acceptedAnswers": [
+        "yes i want insurance",
+        "yes insurance please",
+        "i want insurance",
+        "how much is the insurance",
+        "yes it's expensive",
+        "yes please it's expensive",
+        "yes the camera is expensive",
+        "yes please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-8",
+      "text": "You did so many things today! I paid for our lunch while you were busy.",
+      "thai": "วันนี้เธอทำธุระตั้งหลายอย่าง ตอนเธอยุ่งอยู่ฉันจ่ายค่าข้าวเที่ยงให้แล้วนะ",
+      "thaiPhonetic": "ยู ดิด โซ เม-นี่ ธิงส์ ทู-เดย์ ไอ เพด ฟอร์ อาวร์ ลันช์ ไวล์ ยู เวอร์ บิ-ซี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "You paid for my lunch. How much do I owe you?",
+      "thai": "เธอออกค่าข้าวให้ฉัน ฉันติดเงินเธอเท่าไร",
+      "thaiPhonetic": "ยู-เพด-ฟอร์-มาย-ลันช์-ฮาว-มัช-ดู-ไอ-โอ-ยู",
+      "acceptedAnswers": [
+        "how much do i owe you",
+        "thanks i owe you",
+        "what do i owe you",
+        "thanks how much do i owe you",
+        "how much was it",
+        "thanks how much was it",
+        "thank you how much was it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-10",
+      "text": "Nothing! You can buy lunch next time.",
+      "thai": "ไม่ต้องหรอก ไว้คราวหน้าเธอเลี้ยงก็แล้วกัน",
+      "thaiPhonetic": "นัธ-ธิง ยู แคน บาย ลันช์ เน็กซ์ ไทม์"
+    }
+  ]
+}

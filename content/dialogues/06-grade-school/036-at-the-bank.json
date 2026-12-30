@@ -1,0 +1,114 @@
+{
+  "stage": 6,
+  "lesson": "036-at-the-bank",
+  "characters": [
+    "receptionist-sophie",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Good morning! What number is on your little paper?",
+      "thai": "อรุณสวัสดิ์ค่ะ บนกระดาษใบเล็กเขียนเลขอะไรคะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท นัม-เบ้อร์ อิซ อาน ยัวร์ ลิ-เดิ้ล เพ-เพ่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My ticket number is fifty. How long is the wait?",
+      "thai": "คิวของฉันเลขห้าสิบ ต้องรอนานไหม",
+      "thaiPhonetic": "มาย-ทิค-เก็ท-นัม-เบ้อร์-อิซ-ฟิฟ-ตี้-ฮาว-ลอง-อิซ-เดอะ-เวท",
+      "acceptedAnswers": [
+        "my ticket number is fifty",
+        "ticket number fifty",
+        "fifty",
+        "number fifty",
+        "it's fifty",
+        "it's number fifty",
+        "how long is the wait"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "You're next! What can I do for you today?",
+      "thai": "ถึงคิวพอดีเลยค่ะ วันนี้ให้ช่วยอะไรดีคะ",
+      "thaiPhonetic": "ยัวร์ เน็กซ์ วัท แคน ไอ ดู ฟอร์ ยู ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'd like to open a bank account, please.",
+      "thai": "ฉันอยากเปิดบัญชีธนาคาร",
+      "thaiPhonetic": "อายด์-ไลค์-ทู-โอ-เพิ่น-อะ-แบงค์-อะ-เคานท์-พลีส",
+      "acceptedAnswers": [
+        "i want to open a bank account",
+        "can i open a bank account",
+        "i need a bank account",
+        "a new bank account please",
+        "i want to save my money",
+        "i want to save money",
+        "i want to open an account"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "Great! Here is some paper and a pen for you.",
+      "thai": "ได้เลยค่ะ นี่กระดาษกับปากกาค่ะ",
+      "thaiPhonetic": "เกรท เฮียร์ อิซ ซัม เพ-เพ่อร์ แอนด์ อะ เพ็น ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Do I need to fill out this form?",
+      "thai": "ฉันต้องกรอกแบบฟอร์มนี้ไหม",
+      "thaiPhonetic": "ดู-ไอ-นีด-ทู-ฟิล-เอาท์-ดิส-ฟอร์ม",
+      "acceptedAnswers": [
+        "should i fill out this form",
+        "do i fill out this form",
+        "how do i fill out this form",
+        "do i have to fill out this form",
+        "what do i write here",
+        "do i write my name here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Cool, you have a new bank card! What are your four secret numbers?",
+      "thai": "เจ๋ง มีบัตรธนาคารใบใหม่แล้ว เลขลับสี่ตัวของเธอคืออะไร",
+      "thaiPhonetic": "คูล ยู แฮฟ อะ นู แบงค์ คาร์ด วัท อาร์ ยัวร์ ฟอร์ ซี-เคร็ท นัม-เบ้อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I can't tell you my PIN. It's a secret.",
+      "thai": "ฉันบอกรหัสบัตรไม่ได้ มันเป็นความลับ",
+      "thaiPhonetic": "ไอ-แคนท์-เทล-ยู-มาย-พิน-อิทส์-อะ-ซี-เคร็ท",
+      "acceptedAnswers": [
+        "i can't tell you my pin",
+        "my pin is a secret",
+        "sorry my pin is a secret",
+        "no my pin is a secret",
+        "i can't tell you",
+        "it's a secret",
+        "sorry it's a secret",
+        "no it's a secret"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Good answer! I was only testing you.",
+      "thai": "ตอบดีมาก ฉันแค่ลองใจเธอเฉยๆ",
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ ไอ วัซ โอน-ลี่ เทส-ติ้ง ยู"
+    }
+  ]
+}

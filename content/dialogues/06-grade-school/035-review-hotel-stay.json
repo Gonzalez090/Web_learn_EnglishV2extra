@@ -1,0 +1,115 @@
+{
+  "stage": 6,
+  "lesson": "035-review-hotel-stay",
+  "characters": [
+    "receptionist-sophie",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Hello again! Is something wrong?",
+      "thai": "สวัสดีอีกครั้งค่ะ มีปัญหาอะไรหรือเปล่าคะ",
+      "thaiPhonetic": "เฮล-โล่ว อะ-เกน อิซ ซัม-ธิง รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My key card doesn't open the door.",
+      "thai": "คีย์การ์ดของฉันเปิดประตูไม่ได้",
+      "thaiPhonetic": "มาย-คี-คาร์ด-ดัส-เซินท์-โอ-เพิ่น-เดอะ-ดอร์",
+      "acceptedAnswers": [
+        "my key card doesn't work",
+        "the key card doesn't work",
+        "i lost my key card",
+        "can i have a new key card",
+        "i can't open the door",
+        "i can't open my door",
+        "yes i can't open the door",
+        "my key doesn't work"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Here is a new one. You have an early bus tomorrow, right? How can we help?",
+      "thai": "นี่ใบใหม่ค่ะ พรุ่งนี้ต้องขึ้นรถบัสแต่เช้าใช่ไหมคะ ให้เราช่วยอะไรดีคะ",
+      "thaiPhonetic": "เฮียร์ อิซ อะ นู วัน ยู แฮฟ แอน เออร์-ลี่ บัส ทู-มา-โร่ว ไรท์ ฮาว แคน วี เฮลพ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'd like a wake-up call at six, please.",
+      "thai": "ช่วยโทรปลุกตอนหกโมงหน่อย",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-เวค-อัพ-คอล-แอท-ซิกซ์-พลีส",
+      "acceptedAnswers": [
+        "i need a wake-up call",
+        "a wake-up call please",
+        "can i have a wake-up call",
+        "a wake-up call at six please",
+        "please call me at six",
+        "can you call me at six",
+        "please wake me up at six"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Hey! I can't see anything! Why did all the lights go off?",
+      "thai": "เฮ้ย มองไม่เห็นอะไรเลย ทำไมไฟดับหมด",
+      "thaiPhonetic": "เฮ ไอ แคนท์ ซี เอ-นี่-ธิง วาย ดิด ออล เดอะ ไลท์ส โก ออฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think it's a power outage. Where is the flashlight?",
+      "thai": "ฉันว่าไฟดับ ไฟฉายอยู่ไหน",
+      "thaiPhonetic": "ไอ-ธิงค์-อิทส์-อะ-พาว-เว่อร์-เอา-ทิจ-แวร์-อิซ-เดอะ-แฟลช-ไลท์",
+      "acceptedAnswers": [
+        "it's a power outage",
+        "i think it's a power outage",
+        "there is a power outage",
+        "maybe it's a power outage",
+        "where is the flashlight",
+        "i don't know where is the flashlight",
+        "there's no power"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "Sorry about that! The lights are back now. Where did you stay before you came here?",
+      "thai": "ขอโทษด้วยนะคะ ตอนนี้ไฟมาแล้วค่ะ ก่อนมาที่นี่พักที่ไหนกันมาคะ",
+      "thaiPhonetic": "ซา-รี่ อะ-เบาท์ แดท เดอะ ไลท์ส อาร์ แบ็ค นาว แวร์ ดิด ยู สเตย์ บิ-ฟอร์ ยู เคม เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We stayed in a cheap hostel and made new friends.",
+      "thai": "เราพักโฮสเทลราคาถูกและได้เพื่อนใหม่",
+      "thaiPhonetic": "วี-สเตย์ด์-อิน-อะ-ชีพ-ฮาส-เติ้ล-แอนด์-เมด-นู-เฟรนด์ส",
+      "acceptedAnswers": [
+        "we stayed in a hostel",
+        "in a hostel",
+        "in a cheap hostel",
+        "a hostel",
+        "at a hostel",
+        "we stayed in a cheap place",
+        "in a cheap place"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-9",
+      "text": "How fun! I hope you like our hotel, too.",
+      "thai": "สนุกจังเลยค่ะ หวังว่าจะชอบโรงแรมของเราด้วยนะคะ",
+      "thaiPhonetic": "ฮาว ฟัน ไอ โฮพ ยู ไลค์ อาวร์ โฮ-เท็ล ทู"
+    }
+  ]
+}

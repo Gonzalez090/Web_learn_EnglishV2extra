@@ -1,0 +1,122 @@
+{
+  "stage": 6,
+  "lesson": "022-seeing-the-doctor",
+  "characters": [
+    "receptionist-sophie",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Good morning! How will you pay for your visit today?",
+      "thai": "อรุณสวัสดิ์ค่ะ วันนี้จะชำระเงินแบบไหนคะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ฮาว วิล ยู เพย์ ฟอร์ ยัวร์ วิซ-ซิท ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have health insurance. Here is my card.",
+      "thai": "ฉันมีประกันสุขภาพ นี่บัตรของฉัน",
+      "thaiPhonetic": "ไอ-แฮฟ-เฮลธ์-อิน-ชัว-เริ่นซ์-เฮียร์-อิซ-มาย-คาร์ด",
+      "acceptedAnswers": [
+        "i have health insurance",
+        "with my health insurance",
+        "my health insurance will pay",
+        "health insurance",
+        "here is my card",
+        "with this card",
+        "i have insurance"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Thank you. The doctor is ready for you.",
+      "thai": "ขอบคุณค่ะ คุณหมอพร้อมตรวจแล้วค่ะ",
+      "thaiPhonetic": "แธงค์ ยู เดอะ ดาก-เท่อร์ อิซ เร็ด-ดี้ ฟอร์ ยู"
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-4",
+      "text": "Hello! What can I do for you today?",
+      "thai": "สวัสดีจ้ะ วันนี้ให้หมอช่วยอะไรดีจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว วัท แคน ไอ ดู ฟอร์ ยู ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Can you examine my knee? It still hurts.",
+      "thai": "ช่วยตรวจเข่าให้หน่อยได้ไหม ยังเจ็บอยู่เลย",
+      "thaiPhonetic": "แคน-ยู-อิก-แซม-มิน-มาย-นี-อิท-สติล-เฮิร์ทส์",
+      "acceptedAnswers": [
+        "can you examine my knee",
+        "please examine my knee",
+        "i want you to examine my knee",
+        "my knee still hurts",
+        "my knee hurts",
+        "can you look at my knee",
+        "please check my knee"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-6",
+      "text": "Your knee looks fine, but the nurse will take a little blood from your arm.",
+      "thai": "เข่าดูปกติดีจ้ะ แต่เดี๋ยวพยาบาลจะเจาะเลือดที่แขนนิดหน่อยนะ",
+      "thaiPhonetic": "ยัวร์ นี ลุคส์ ไฟน์ บัท เดอะ เนิร์ส วิล เทค อะ ลิ-เดิ้ล บลัด ฟรัม ยัวร์ อาร์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Will the blood test hurt? I'm a little scared.",
+      "thai": "ตรวจเลือดเจ็บไหม ฉันกลัวนิดหน่อย",
+      "thaiPhonetic": "วิล-เดอะ-บลัด-เทสท์-เฮิร์ท-ไอม์-อะ-ลิ-เดิ้ล-สแกร์ด",
+      "acceptedAnswers": [
+        "does a blood test hurt",
+        "will a blood test hurt",
+        "i'm scared of the blood test",
+        "will it hurt",
+        "does it hurt",
+        "i'm a little scared",
+        "i'm scared",
+        "i'm afraid"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-8",
+      "text": "It's very quick. What do you do when you feel nervous?",
+      "thai": "แป๊บเดียวเองจ้ะ เวลาตื่นเต้นหนูทำยังไง",
+      "thaiPhonetic": "อิทส์ เว-รี่ ควิค วัท ดู ยู ดู เว็น ยู ฟีล เนอร์-วัส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I take a deep breath when I feel nervous.",
+      "thai": "ฉันหายใจลึกๆ เวลารู้สึกตื่นเต้น",
+      "thaiPhonetic": "ไอ-เทค-อะ-ดีพ-เบรธ-เว็น-ไอ-ฟีล-เนอร์-วัส",
+      "acceptedAnswers": [
+        "i take a deep breath",
+        "take a deep breath",
+        "i take a deep breath and relax",
+        "a deep breath",
+        "i breathe slowly",
+        "i close my eyes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-10",
+      "text": "Perfect! Do that now. One, two, three. All done!",
+      "thai": "เยี่ยมเลย ทำตอนนี้เลยนะ หนึ่ง สอง สาม เสร็จแล้วจ้ะ",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ดู แดท นาว วัน ทู ธรี ออล ดัน"
+    }
+  ]
+}

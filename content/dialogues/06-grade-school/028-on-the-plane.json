@@ -1,0 +1,113 @@
+{
+  "stage": 6,
+  "lesson": "028-on-the-plane",
+  "characters": [
+    "staff-ken",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Welcome! That bag looks heavy. Can I help you with it?",
+      "thai": "ยินดีต้อนรับครับ กระเป๋าดูหนักนะครับ ให้ผมช่วยไหมครับ",
+      "thaiPhonetic": "เวล-เคิ่ม แดท แบ็ก ลุคส์ เฮฟ-วี่ แคน ไอ เฮลพ์ ยู วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Could you put my bag in the overhead bin?",
+      "thai": "ช่วยเอากระเป๋าฉันใส่ช่องด้านบนให้หน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-พุท-มาย-แบ็ก-อิน-ดิ-โอ-เว่อร์-เฮด-บิน",
+      "acceptedAnswers": [
+        "please put it in the overhead bin",
+        "yes i can't reach the overhead bin",
+        "i can't reach the overhead bin",
+        "in the overhead bin please",
+        "yes please",
+        "yes please put it up there",
+        "yes thank you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "There you go! We are leaving soon. Is your seatbelt on?",
+      "thai": "เรียบร้อยครับ เราใกล้จะออกแล้ว คาดเข็มขัดหรือยังครับ",
+      "thaiPhonetic": "แดร์ ยู โก วี อาร์ ลีฟ-วิ่ง ซูน อิซ ยัวร์ ซีท-เบลท์ อาน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can't fasten my seatbelt. Can you help me?",
+      "thai": "ฉันคาดเข็มขัดไม่ได้ ช่วยหน่อยได้ไหม",
+      "thaiPhonetic": "ไอ-แคนท์-แฟส-เซิ่น-มาย-ซีท-เบลท์-แคน-ยู-เฮลพ์-มี",
+      "acceptedAnswers": [
+        "i can't fasten it",
+        "how do i fasten it",
+        "please help me fasten it",
+        "no i can't fasten it",
+        "no can you help me",
+        "not yet can you help me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Whoa! Everything is moving! What's happening?",
+      "thai": "โอ๊ะ ทุกอย่างสั่นไปหมดเลย เกิดอะไรขึ้น",
+      "thaiPhonetic": "โว้ว เอฟ-วรี-ธิง อิซ มู-วิ่ง วัทส์ แฮพ-เพ่น-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's only turbulence. It will stop soon.",
+      "thai": "แค่เครื่องสั่นเพราะลม เดี๋ยวก็หยุด",
+      "thaiPhonetic": "อิทส์-โอน-ลี่-เทอร์-บิว-เลิ่นซ์-อิท-วิล-สตาพ-ซูน",
+      "acceptedAnswers": [
+        "it's just turbulence",
+        "it's only turbulence",
+        "don't worry it's just turbulence",
+        "turbulence",
+        "it will stop soon",
+        "don't worry it will stop soon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "Everything is fine. Oh, you look pale. Are you all right?",
+      "thai": "ไม่มีอะไรครับ อ้าว หน้าซีดจัง ไหวไหมครับ",
+      "thaiPhonetic": "เอฟ-วรี-ธิง อิซ ไฟน์ โอ ยู ลุค เพล อาร์ ยู ออล ไรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I feel airsick. Can I have a paper bag?",
+      "thai": "ฉันเมาเครื่องบิน ขอถุงกระดาษหน่อยได้ไหม",
+      "thaiPhonetic": "ไอ-ฟีล-แอร์-ซิค-แคน-ไอ-แฮฟ-อะ-เพ-เพ่อร์-แบ็ก",
+      "acceptedAnswers": [
+        "i feel airsick",
+        "i'm airsick",
+        "no i'm airsick",
+        "i'm a little airsick",
+        "can i have a paper bag",
+        "i feel sick",
+        "no i feel sick",
+        "i don't feel well"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "Here is a bag and some cold water. Close your eyes and rest.",
+      "thai": "นี่ถุงกับน้ำเย็นครับ หลับตาพักสักหน่อยนะครับ",
+      "thaiPhonetic": "เฮียร์ อิซ อะ แบ็ก แอนด์ ซัม โคลด์ วอ-เด้อร์ โคลส ยัวร์ อายส์ แอนด์ เรสท์"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "stage": 6,
+  "lesson": "027-finding-the-gate",
+  "characters": [
+    "sister-lily",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "This airport is so big! Which gate do we go to?",
+      "thai": "สนามบินนี้ใหญ่จัง เราต้องไปประตูไหน",
+      "thaiPhonetic": "ดิส แอร์-พอร์ท อิซ โซ บิ๊ก วิช เกท ดู วี โก ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The departure board says we go to gate nine.",
+      "thai": "จอขาออกบอกว่าให้ไปประตูเก้า",
+      "thaiPhonetic": "เดอะ-ดิ-พาร์-เช่อร์-บอร์ด-เซส-วี-โก-ทู-เกท-ไนน์",
+      "acceptedAnswers": [
+        "look at the departure board",
+        "let's check the departure board",
+        "the departure board says gate nine",
+        "gate nine",
+        "we go to gate nine",
+        "to gate nine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Gate nine is so far away! My feet hurt.",
+      "thai": "ประตูเก้าไกลมากเลย พี่เจ็บเท้าแล้ว",
+      "thaiPhonetic": "เกท ไนน์ อิซ โซ ฟาร์ อะ-เวย์ มาย ฟีท เฮิร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My legs are tired. Let's take the moving walkway.",
+      "thai": "ขาฉันล้าแล้ว ขึ้นทางเลื่อนกันเถอะ",
+      "thaiPhonetic": "มาย-เล็กส์-อาร์-ไท-เอิร์ด-เล็ทส์-เทค-เดอะ-มู-วิ่ง-วอล์ค-เวย์",
+      "acceptedAnswers": [
+        "let's take the moving walkway",
+        "we can use the moving walkway",
+        "let's use the moving walkway",
+        "the moving walkway",
+        "my legs are tired too",
+        "me too"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "I stopped to get some coffee. Is our plane late?",
+      "thai": "พ่อแวะซื้อกาแฟมา เครื่องบินเราดีเลย์ไหม",
+      "thaiPhonetic": "ไอ สตาพท์ ทู เก็ท ซัม คอฟ-ฟี่ อิซ อาวร์ เพลน เลท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Good news! Our flight is on time.",
+      "thai": "ข่าวดี เที่ยวบินของเราตรงเวลา",
+      "thaiPhonetic": "กู๊ด-นูซ-อาวร์-ไฟลท์-อิซ-อาน-ไทม์",
+      "acceptedAnswers": [
+        "our flight is on time",
+        "no it's on time",
+        "it's on time",
+        "it will leave on time",
+        "on time",
+        "no it isn't",
+        "no it's not late"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Great! We still have one hour. What do you want to do?",
+      "thai": "เยี่ยม ยังเหลืออีกหนึ่งชั่วโมง อยากทำอะไรล่ะ",
+      "thaiPhonetic": "เกรท วี สติล แฮฟ วัน อาว-เว่อร์ วัท ดู ยู วานท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's look around the duty-free shop first.",
+      "thai": "ไปเดินดูร้านปลอดภาษีกันก่อนเถอะ",
+      "thaiPhonetic": "เล็ทส์-ลุค-อะ-ราวนด์-เดอะ-ดู-ตี้-ฟรี-ชาพ-เฟิร์สท์",
+      "acceptedAnswers": [
+        "let's go to the duty-free shop",
+        "we can go to the duty-free shop",
+        "i want to see the duty-free shop",
+        "the duty-free shop",
+        "let's go shopping",
+        "let's look around the shops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "OK, but only for a few minutes. Let's buy a gift for Grandma.",
+      "thai": "ได้ แต่แค่ไม่กี่นาทีนะ ไปซื้อของฝากให้คุณยายกัน",
+      "thaiPhonetic": "โอ-เค บัท โอน-ลี่ ฟอร์ อะ ฟิว มิ-นิทส์ เล็ทส์ บาย อะ กิฟท์ ฟอร์ แกรน-ม่า"
+    }
+  ]
+}

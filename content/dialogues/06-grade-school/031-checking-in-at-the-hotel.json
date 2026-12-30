@@ -1,0 +1,121 @@
+{
+  "stage": 6,
+  "lesson": "031-checking-in-at-the-hotel",
+  "characters": [
+    "receptionist-sophie",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Good evening! Welcome to our hotel. How can I help you?",
+      "thai": "สวัสดีตอนเย็นค่ะ ยินดีต้อนรับสู่โรงแรมของเรา มีอะไรให้ช่วยไหมคะ",
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล ฮาว แคน ไอ เฮลพ์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Do you have a vacancy for tonight?",
+      "thai": "คืนนี้มีห้องว่างไหม",
+      "thaiPhonetic": "ดู-ยู-แฮฟ-อะ-เว-เคิ่น-ซี่-ฟอร์-ทู-ไนท์",
+      "acceptedAnswers": [
+        "do you have a vacancy",
+        "is there a vacancy tonight",
+        "is there a vacancy",
+        "do you have a room for tonight",
+        "do you have a free room",
+        "we need a room for tonight",
+        "do you have a room"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Yes, we do! What kind of room do you two need?",
+      "thai": "มีค่ะ สองท่านต้องการห้องแบบไหนคะ",
+      "thaiPhonetic": "เยส วี ดู วัท ไคนด์ อัฟ รูม ดู ยู ทู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We'd like a double room for two nights.",
+      "thai": "เราขอห้องพักคู่สองคืน",
+      "thaiPhonetic": "วีด-ไลค์-อะ-ดับ-เบิ้ล-รูม-ฟอร์-ทู-ไนท์ส",
+      "acceptedAnswers": [
+        "a double room please",
+        "we need a double room",
+        "we want a double room",
+        "a double room",
+        "a room for two",
+        "a room for two people",
+        "for two nights please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "Here is your key. What else would you like to know?",
+      "thai": "นี่กุญแจค่ะ อยากทราบอะไรเพิ่มอีกไหมคะ",
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ คี วัท เอลส์ วูด ยู ไลค์ ทู โน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "What time do we have to check out?",
+      "thai": "เราต้องเช็กเอาต์กี่โมง",
+      "thaiPhonetic": "วัท-ไทม์-ดู-วี-แฮฟ-ทู-เช็ค-เอาท์",
+      "acceptedAnswers": [
+        "when do we check out",
+        "what time do we check out",
+        "when must we check out",
+        "what time is check out",
+        "when do we have to leave",
+        "what time do we have to leave"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "Before noon. Have a good night!",
+      "thai": "ก่อนเที่ยงค่ะ ราตรีสวัสดิ์นะคะ",
+      "thaiPhonetic": "บิ-ฟอร์ นูน แฮฟ อะ กู๊ด ไนท์"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "I'm going for a run early tomorrow. Where should we meet after that?",
+      "thai": "พรุ่งนี้พ่อจะไปวิ่งแต่เช้า หลังจากนั้นเราเจอกันที่ไหนดี",
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ฟอร์ อะ รัน เออร์-ลี่ ทู-มา-โร่ว แวร์ ชูด วี มีท แอฟ-เท่อร์ แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Let's meet in the lobby at nine.",
+      "thai": "เจอกันที่ล็อบบี้ตอนเก้าโมงนะ",
+      "thaiPhonetic": "เล็ทส์-มีท-อิน-เดอะ-ลา-บี้-แอท-ไนน์",
+      "acceptedAnswers": [
+        "in the lobby",
+        "meet me in the lobby",
+        "we can meet in the lobby",
+        "at the lobby",
+        "at nine",
+        "downstairs",
+        "let's meet downstairs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "Good. Then we can have breakfast together.",
+      "thai": "ดีเลย แล้วเราค่อยไปกินมื้อเช้าด้วยกัน",
+      "thaiPhonetic": "กู๊ด เด็น วี แคน แฮฟ เบร็ค-ฟัสท์ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

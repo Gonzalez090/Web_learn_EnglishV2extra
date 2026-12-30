@@ -1,0 +1,117 @@
+{
+  "stage": 6,
+  "lesson": "021-what-are-your-symptoms",
+  "characters": [
+    "classmate-noah",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Hey, you were the fastest runner! Why did you stop?",
+      "thai": "นี่ เธอวิ่งเร็วที่สุดเลยนะ ทำไมหยุดล่ะ",
+      "thaiPhonetic": "เฮ ยู เวอร์ เดอะ แฟส-เทสท์ รัน-เน่อร์ วาย ดิด ยู สตาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Ouch! I have a cramp in my leg.",
+      "thai": "โอ๊ย ฉันเป็นตะคริวที่ขา",
+      "thaiPhonetic": "เอาช์-ไอ-แฮฟ-อะ-แครมพ์-อิน-มาย-เลก",
+      "acceptedAnswers": [
+        "i have a cramp",
+        "i got a cramp in my leg",
+        "because i have a cramp",
+        "a cramp",
+        "i have a leg cramp",
+        "my leg hurts",
+        "because my leg hurts",
+        "my leg hurts a lot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Hello! Please sit down. I heard you fell, too. What's wrong with your ankle?",
+      "thai": "สวัสดีจ้ะ นั่งก่อนนะ หมอได้ยินว่าหนูล้มด้วย ข้อเท้าเป็นอะไรจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว พลีส ซิท ดาวน์ ไอ เฮิร์ด ยู เฟล ทู วัทส์ รอง วิธ ยัวร์ แอง-เคิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My ankle is swollen, and I can't walk on it.",
+      "thai": "ข้อเท้าฉันบวม เดินลงน้ำหนักไม่ได้",
+      "thaiPhonetic": "มาย-แอง-เคิ่ล-อิซ-สโวล-เลิ่น-แอนด์-ไอ-แคนท์-วอล์ค-อาน-อิท",
+      "acceptedAnswers": [
+        "my ankle is swollen",
+        "it is swollen and it hurts",
+        "it's very swollen",
+        "it's swollen",
+        "i can't walk on it",
+        "it hurts a lot",
+        "it hurts"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-5",
+      "text": "I'll put some ice on it. You look very tired, too. Why is that?",
+      "thai": "เดี๋ยวหมอประคบน้ำแข็งให้นะ หนูดูเหนื่อยมากด้วย เป็นเพราะอะไรจ๊ะ",
+      "thaiPhonetic": "ไอล์ พุท ซัม ไอซ์ อาน อิท ยู ลุค เว-รี่ ไท-เอิร์ด ทู วาย อิซ แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm exhausted because I didn't sleep last night.",
+      "thai": "ฉันหมดแรง เพราะเมื่อคืนไม่ได้นอน",
+      "thaiPhonetic": "ไอม์-อิก-ซอส-ทิด-บี-คอส-ไอ-ดิด-เดินท์-สลีพ-แลสท์-ไนท์",
+      "acceptedAnswers": [
+        "i'm exhausted",
+        "i feel exhausted",
+        "because i'm exhausted",
+        "i didn't sleep last night",
+        "because i didn't sleep last night",
+        "i didn't sleep well",
+        "i couldn't sleep last night"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "You need a good night's sleep. And what is this red spot on your arm?",
+      "thai": "คืนนี้ต้องนอนให้เต็มที่นะ แล้วจุดแดงบนแขนนี้คืออะไรจ๊ะ",
+      "thaiPhonetic": "ยู นีด อะ กู๊ด ไนท์ส สลีพ แอนด์ วัท อิซ ดิส เร็ด สปาท อาน ยัวร์ อาร์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "This insect bite is red and really itchy.",
+      "thai": "รอยแมลงกัดนี้แดงและคันมาก",
+      "thaiPhonetic": "ดิส-อิน-เซ็คท์-ไบท์-อิซ-เร็ด-แอนด์-เรีย-ลี่-อิท-ชี่",
+      "acceptedAnswers": [
+        "it's an insect bite",
+        "an insect bite",
+        "i have an insect bite",
+        "it's an itchy insect bite",
+        "it's really itchy",
+        "something bit me",
+        "a mosquito bite",
+        "it's itchy",
+        "a bug bite"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-9",
+      "text": "Don't scratch it. This cream will help. Get well soon!",
+      "thai": "อย่าเกานะจ๊ะ ครีมนี้ช่วยได้ หายไวๆ นะ",
+      "thaiPhonetic": "โดนท์ สแครทช์ อิท ดิส ครีม วิล เฮลพ์ เก็ท เวล ซูน"
+    }
+  ]
+}

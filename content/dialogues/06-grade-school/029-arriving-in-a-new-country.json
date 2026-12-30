@@ -1,0 +1,122 @@
+{
+  "stage": 6,
+  "lesson": "029-arriving-in-a-new-country",
+  "characters": [
+    "staff-ken",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Welcome! Please put your hand on this glass.",
+      "thai": "ยินดีต้อนรับครับ วางมือบนกระจกนี้ครับ",
+      "thaiPhonetic": "เวล-เคิ่ม พลีส พุท ยัวร์ แฮนด์ อาน ดิส แกลส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Which finger do you need for my fingerprint?",
+      "thai": "ใช้นิ้วไหนสแกนลายนิ้วมือ",
+      "thaiPhonetic": "วิช-ฟิง-เกอร์-ดู-ยู-นีด-ฟอร์-มาย-ฟิง-เกอร์-พรินท์",
+      "acceptedAnswers": [
+        "is this for my fingerprint",
+        "do you need my fingerprint",
+        "which finger for my fingerprint",
+        "which finger",
+        "which finger do you need"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "All four fingers, please. Good! Do you have any food or plants with you?",
+      "thai": "สี่นิ้วเลยครับ ดีมาก มีอาหารหรือต้นไม้ติดตัวมาด้วยไหมครับ",
+      "thaiPhonetic": "ออล ฟอร์ ฟิง-เก้อร์ส พลีส กู๊ด ดู ยู แฮฟ เอ-นี่ ฟูด ออร์ แพลนท์ส วิธ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I have nothing to declare, only clothes.",
+      "thai": "ฉันไม่มีของต้องสำแดง มีแต่เสื้อผ้า",
+      "thaiPhonetic": "ไอ-แฮฟ-นัธ-ธิง-ทู-ดิ-แคลร์-โอน-ลี่-โคลธส์",
+      "acceptedAnswers": [
+        "i have nothing to declare",
+        "no i have nothing to declare",
+        "nothing to declare",
+        "no only clothes",
+        "only clothes",
+        "no i don't",
+        "no i only have clothes",
+        "no",
+        "no food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Thank you. You can go now. Enjoy your trip!",
+      "thai": "ขอบคุณครับ เชิญผ่านได้เลย เที่ยวให้สนุกนะครับ",
+      "thaiPhonetic": "แธงค์ ยู ยู แคน โก นาว เอ็น-จอย ยัวร์ ทริป"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-6",
+      "text": "We have our bags! Now, how can we get to the hotel?",
+      "thai": "ได้กระเป๋าครบแล้ว ทีนี้เราไปโรงแรมกันยังไงดีจ๊ะ",
+      "thaiPhonetic": "วี แฮฟ อาวร์ แบ็กส์ นาว ฮาว แคน วี เก็ท ทู เดอะ โฮ-เท็ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Let's take the free shuttle bus to our hotel.",
+      "thai": "นั่งรถรับส่งฟรีไปโรงแรมกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เทค-เดอะ-ฟรี-ชัด-เดิ้ล-บัส-ทู-อาวร์-โฮ-เท็ล",
+      "acceptedAnswers": [
+        "by shuttle bus",
+        "we can take the shuttle bus",
+        "let's take the shuttle bus",
+        "there is a free shuttle bus",
+        "by bus",
+        "let's take the bus",
+        "let's take the free bus",
+        "let's take a taxi"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "It's midnight now, and your eyes are still open! What's wrong?",
+      "thai": "เที่ยงคืนแล้วนะ ลูกยังตาสว่างอยู่เลย เป็นอะไรจ๊ะ",
+      "thaiPhonetic": "อิทส์ มิด-ไนท์ นาว แอนด์ ยัวร์ อายส์ อาร์ สติล โอ-เพิ่น วัทส์ รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "It's midnight, but I can't sleep. I have jet lag.",
+      "thai": "เที่ยงคืนแล้วแต่ฉันนอนไม่หลับ ยังปรับเวลาไม่ได้",
+      "thaiPhonetic": "อิทส์-มิด-ไนท์-บัท-ไอ-แคนท์-สลีพ-ไอ-แฮฟ-เจ็ท-แล็ก",
+      "acceptedAnswers": [
+        "i have jet lag",
+        "because of jet lag",
+        "it's my jet lag",
+        "jet lag",
+        "i can't sleep",
+        "i'm not sleepy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "Me too! Let's read a quiet story together.",
+      "thai": "แม่ก็เหมือนกัน มาอ่านนิทานเงียบๆ ด้วยกันเถอะ",
+      "thaiPhonetic": "มี ทู เล็ทส์ รีด อะ ไคว-เอ็ท สตอ-รี่ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

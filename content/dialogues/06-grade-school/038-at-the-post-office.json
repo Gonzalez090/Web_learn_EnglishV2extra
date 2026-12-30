@@ -1,0 +1,118 @@
+{
+  "stage": 6,
+  "lesson": "038-at-the-post-office",
+  "characters": [
+    "clerk-walter",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-1",
+      "text": "Good morning! What are you sending today?",
+      "thai": "อรุณสวัสดิ์จ้ะ วันนี้จะส่งอะไรดี",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท อาร์ ยู เซ็น-ดิ้ง ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'd like to send this parcel to Chiang Mai.",
+      "thai": "ฉันอยากส่งพัสดุนี้ไปเชียงใหม่",
+      "thaiPhonetic": "อายด์-ไลค์-ทู-เซนด์-ดิส-พาร์-เซิ่ล-ทู-เชียง-ใหม่",
+      "acceptedAnswers": [
+        "i want to send this parcel",
+        "this parcel please",
+        "a parcel to chiang mai",
+        "a parcel",
+        "this box",
+        "i want to send this box",
+        "a box to chiang mai",
+        "a gift"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Wait! There's a glass cup inside. How can we keep it safe?",
+      "thai": "เดี๋ยวก่อน ข้างในมีถ้วยแก้วอยู่ ทำยังไงไม่ให้แตกดี",
+      "thaiPhonetic": "เวท แดร์ส อะ แกลส คัพ อิน-ไซด์ ฮาว แคน วี คีพ อิท เซฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The cup may break. Let's use bubble wrap.",
+      "thai": "แก้วอาจแตกได้ ใช้พลาสติกกันกระแทกกันเถอะ",
+      "thaiPhonetic": "เดอะ-คัพ-เม-เบรค-เล็ทส์-ยูส-บับ-เบิ้ล-แรพ",
+      "acceptedAnswers": [
+        "use bubble wrap",
+        "let's use bubble wrap",
+        "put bubble wrap around it",
+        "we need bubble wrap",
+        "with bubble wrap",
+        "the cup may break",
+        "let's wrap it well"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-5",
+      "text": "Very good. Now it won't break. How fast do you want to send it?",
+      "thai": "ดีมาก ทีนี้ไม่แตกแล้ว อยากให้ส่งเร็วแค่ไหนล่ะ",
+      "thaiPhonetic": "เว-รี่ กู๊ด นาว อิท โวนท์ เบรค ฮาว แฟสท์ ดู ยู วานท์ ทู เซนด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Please send it by express mail. It's a birthday gift.",
+      "thai": "ช่วยส่งแบบด่วนหน่อย เป็นของขวัญวันเกิด",
+      "thaiPhonetic": "พลีส-เซนด์-อิท-บาย-อิกซ์-เพรส-เมล-อิทส์-อะ-เบิร์ธ-เดย์-กิฟท์",
+      "acceptedAnswers": [
+        "by express mail",
+        "express mail please",
+        "i want express mail",
+        "please use express mail",
+        "very fast",
+        "very fast please",
+        "it's a birthday gift",
+        "as fast as you can",
+        "as fast as possible"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-7",
+      "text": "No problem! Hmm, there is no number after the city name here.",
+      "thai": "ไม่มีปัญหา อืม ตรงนี้ไม่มีตัวเลขหลังชื่อเมืองนะ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม อืมม์ แดร์ อิซ โน นัม-เบ้อร์ แอฟ-เท่อร์ เดอะ ซิท-ตี้ เนม เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I don't know the zip code. Can you look it up?",
+      "thai": "ฉันไม่รู้รหัสไปรษณีย์ ช่วยหาให้หน่อยได้ไหม",
+      "thaiPhonetic": "ไอ-โดนท์-โน-เดอะ-ซิพ-โคด-แคน-ยู-ลุค-อิท-อัพ",
+      "acceptedAnswers": [
+        "i don't know the zip code",
+        "i forgot the zip code",
+        "what is the zip code",
+        "sorry i forgot the zip code",
+        "can you look it up",
+        "i don't know the number",
+        "sorry i don't know it",
+        "i don't remember"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-9",
+      "text": "I found it for you. Your gift will get there tomorrow!",
+      "thai": "ลุงหาให้แล้ว ของขวัญจะไปถึงพรุ่งนี้นะ",
+      "thaiPhonetic": "ไอ ฟาวนด์ อิท ฟอร์ ยู ยัวร์ กิฟท์ วิล เก็ท แดร์ ทู-มา-โร่ว"
+    }
+  ]
+}

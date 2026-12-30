@@ -1,0 +1,126 @@
+{
+  "stage": 6,
+  "lesson": "039-a-package-for-you",
+  "characters": [
+    "mom-emma",
+    "staff-ken"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "I can hear someone outside. Who is it?",
+      "thai": "แม่ได้ยินเสียงคนอยู่ข้างนอก ใครมาจ๊ะ",
+      "thaiPhonetic": "ไอ แคน เฮียร์ ซัม-วัน เอาท์-ไซด์ ฮู อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The courier is at our gate. I'll go get it.",
+      "thai": "คนส่งของอยู่หน้าประตูแล้ว เดี๋ยวฉันไปรับ",
+      "thaiPhonetic": "เดอะ-คู-เรีย-เอ้อร์-อิซ-แอท-อาวร์-เกท-ไอล์-โก-เก็ท-อิท",
+      "acceptedAnswers": [
+        "it's the courier",
+        "the courier is here",
+        "a courier with a box",
+        "the courier",
+        "i'll go get it",
+        "it's a man with a box",
+        "a man with a box",
+        "someone with a box"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "Hello! This box is for your mom. Can you take it for her?",
+      "thai": "สวัสดีครับ กล่องนี้ของคุณแม่ครับ รับแทนได้ไหมครับ",
+      "thaiPhonetic": "เฮล-โล่ว ดิส บากซ์ อิซ ฟอร์ ยัวร์ มาม แคน ยู เทค อิท ฟอร์ เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Where do I sign for this package?",
+      "thai": "เซ็นรับพัสดุตรงไหน",
+      "thaiPhonetic": "แวร์-ดู-ไอ-ไซน์-ฟอร์-ดิส-แพ็ค-คิจ",
+      "acceptedAnswers": [
+        "do i need to sign for it",
+        "where do i sign for it",
+        "can i sign for it",
+        "yes where do i sign for it",
+        "yes where do i write my name",
+        "where do i write my name",
+        "yes of course"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Right here, please. Thank you! Is everything OK with the box?",
+      "thai": "ตรงนี้ครับ ขอบคุณครับ กล่องเรียบร้อยดีไหมครับ",
+      "thaiPhonetic": "ไรท์ เฮียร์ พลีส แธงค์ ยู อิซ เอฟ-วรี-ธิง โอ-เค วิธ เดอะ บากซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The box is damaged. Can I send it back?",
+      "thai": "กล่องเสียหาย ขอส่งคืนได้ไหม",
+      "thaiPhonetic": "เดอะ-บากซ์-อิซ-แดม-มิจด์-แคน-ไอ-เซนด์-อิท-แบ็ค",
+      "acceptedAnswers": [
+        "the box is damaged",
+        "no the box is damaged",
+        "it is damaged",
+        "no it's damaged",
+        "can i send it back",
+        "no there is a hole in it",
+        "no it's broken",
+        "it's broken",
+        "the box is broken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "Oh, I'm sorry! I'll take it back to the shop for you.",
+      "thai": "โอ๊ะ ขอโทษครับ เดี๋ยวผมเอากลับไปคืนร้านให้ครับ",
+      "thaiPhonetic": "โอ ไอม์ ซา-รี่ ไอล์ เทค อิท แบ็ค ทู เดอะ ชาพ ฟอร์ ยู"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "Now I want to mail Grandma's old ring to your aunt. Why should we be careful?",
+      "thai": "ทีนี้แม่อยากส่งแหวนเก่าของคุณยายไปให้ป้า ทำไมเราต้องระวังล่ะจ๊ะ",
+      "thaiPhonetic": "นาว ไอ วานท์ ทู เมล แกรน-ม่าส์ โอลด์ ริง ทู ยัวร์ แอนท์ วาย ชูด วี บี แคร์-ฟุล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "My grandma's ring is old but valuable.",
+      "thai": "แหวนของคุณยายเก่าแต่มีค่ามาก",
+      "thaiPhonetic": "มาย-แกรน-ม่าส์-ริง-อิซ-โอลด์-บัท-แวล-เยอะ-เบิ้ล",
+      "acceptedAnswers": [
+        "it's very valuable",
+        "because it is valuable",
+        "the ring is valuable",
+        "it's old but valuable",
+        "because it's expensive",
+        "it's very expensive",
+        "it's old but special",
+        "because it's old"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "Exactly! Let's put it in a small, strong box.",
+      "thai": "ใช่เลยจ้ะ ใส่กล่องเล็กๆ ที่แข็งแรงกันนะ",
+      "thaiPhonetic": "อิก-แซ็คท์-ลี่ เล็ทส์ พุท อิท อิน อะ สมอล สตรอง บากซ์"
+    }
+  ]
+}

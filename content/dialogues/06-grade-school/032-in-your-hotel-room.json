@@ -1,0 +1,114 @@
+{
+  "stage": 6,
+  "lesson": "032-in-your-hotel-room",
+  "characters": [
+    "sister-lily",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Wow, I like this room! But I'm so hot. What about you?",
+      "thai": "โห พี่ชอบห้องนี้ แต่พี่ร้อนมากเลย แล้วน้องล่ะ",
+      "thaiPhonetic": "ว้าว ไอ ไลค์ ดิส รูม บัท ไอม์ โซ ฮาท วัท อะ-เบาท์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It's hot. Please turn on the air conditioner.",
+      "thai": "ร้อนจัง ช่วยเปิดแอร์หน่อย",
+      "thaiPhonetic": "อิทส์-ฮาท-พลีส-เทิร์น-อาน-ดิ-แอร์-คัน-ดิ-เชิ่น-เน่อร์",
+      "acceptedAnswers": [
+        "turn on the air conditioner",
+        "please turn on the air conditioner",
+        "let's turn on the air conditioner",
+        "we need the air conditioner",
+        "i'm hot too",
+        "me too",
+        "it's very hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "That's better! It was a long trip today. Where should we eat tonight?",
+      "thai": "ค่อยยังชั่ว วันนี้เดินทางมาไกล คืนนี้เรากินข้าวกันที่ไหนดี",
+      "thaiPhonetic": "แดทส์ เบ-เด้อร์ อิท วัซ อะ ลอง ทริป ทู-เดย์ แวร์ ชูด วี อีท ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm too tired to go out. Let's order room service.",
+      "thai": "ฉันเหนื่อยจนไม่อยากออกไป สั่งอาหารมาที่ห้องกันเถอะ",
+      "thaiPhonetic": "ไอม์-ทู-ไท-เอิร์ด-ทู-โก-เอาท์-เล็ทส์-ออร์-เด้อร์-รูม-เซอร์-วิส",
+      "acceptedAnswers": [
+        "let's order room service",
+        "let's get room service",
+        "can we order room service",
+        "room service",
+        "let's eat here",
+        "in our room",
+        "let's eat in the room",
+        "i'm too tired to go out",
+        "let's stay here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "OK, I'll call them. Do you want to watch a movie on your tablet while we wait?",
+      "thai": "ได้ เดี๋ยวพ่อโทรสั่ง ระหว่างรออยากดูหนังในแท็บเล็ตไหม",
+      "thaiPhonetic": "โอ-เค ไอล์ คอล เด็ม ดู ยู วานท์ ทู วาช อะ มู-วี่ อาน ยัวร์ แท็บ-เล็ท ไวล์ วี เวท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "What is the Wi-Fi password for this room?",
+      "thai": "รหัสไวไฟของห้องนี้คืออะไร",
+      "thaiPhonetic": "วัท-อิซ-เดอะ-ไว-ไฟ-แพส-เวิร์ด-ฟอร์-ดิส-รูม",
+      "acceptedAnswers": [
+        "what is the wi-fi password",
+        "yes what is the wi-fi password",
+        "is the wi-fi free",
+        "is there wi-fi here",
+        "yes what is the password",
+        "what is the password"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "It's on this little card. Oh, I want to sleep late tomorrow. What if someone knocks?",
+      "thai": "อยู่บนการ์ดใบเล็กนี้ อ้อ พรุ่งนี้พี่อยากตื่นสาย ถ้ามีคนมาเคาะประตูล่ะ",
+      "thaiPhonetic": "อิทส์ อาน ดิส ลิ-เดิ้ล คาร์ด โอ ไอ วานท์ ทู สลีพ เลท ทู-มา-โร่ว วัท อิฟ ซัม-วัน นาคส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I put the do not disturb sign on our door.",
+      "thai": "ฉันแขวนป้ายห้ามรบกวนไว้ที่ประตูแล้ว",
+      "thaiPhonetic": "ไอ-พุท-เดอะ-ดู-นาท-ดิ-สเตอร์บ-ไซน์-อาน-อาวร์-ดอร์",
+      "acceptedAnswers": [
+        "use the do not disturb sign",
+        "the sign says do not disturb",
+        "our sign says do not disturb",
+        "i put up the do not disturb sign",
+        "don't worry there is a sign on the door",
+        "there is a sign on our door"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Perfect! Now we can all sleep well.",
+      "thai": "เยี่ยมไปเลย ทีนี้ทุกคนจะได้หลับสบาย",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ นาว วี แคน ออล สลีพ เวล"
+    }
+  ]
+}

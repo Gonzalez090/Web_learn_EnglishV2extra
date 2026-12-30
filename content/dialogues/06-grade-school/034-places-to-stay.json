@@ -1,0 +1,116 @@
+{
+  "stage": 6,
+  "lesson": "034-places-to-stay",
+  "characters": [
+    "friend-leo",
+    "sister-lily",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "No more school for two weeks! Where is your family going?",
+      "thai": "ปิดเทอมสองสัปดาห์ ครอบครัวเธอจะไปไหนกัน",
+      "thaiPhonetic": "โน มอร์ สคูล ฟอร์ ทู วีคส์ แวร์ อิซ ยัวร์ แฟม-มะ-ลี่ โก-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We're going to a resort by the sea.",
+      "thai": "เราจะไปรีสอร์ตริมทะเล",
+      "thaiPhonetic": "เวียร์-โก-อิ้ง-ทู-อะ-ริ-ซอร์ท-บาย-เดอะ-ซี",
+      "acceptedAnswers": [
+        "to a resort",
+        "we're going to a resort",
+        "to a resort by the sea",
+        "a resort",
+        "to the beach",
+        "to the sea",
+        "we're going to the beach"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "We're finally here! It's so beautiful. Where should we take our first photo?",
+      "thai": "ถึงสักที สวยมากเลย ถ่ายรูปแรกตรงไหนดี",
+      "thaiPhonetic": "เวียร์ ไฟ-นะ-ลี่ เฮียร์ อิทส์ โซ บิว-ที-ฟูล แวร์ ชูด วี เทค อาวร์ เฟิร์สท์ โฟ-โต้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's take a photo at the infinity pool.",
+      "thai": "ไปถ่ายรูปที่สระไร้ขอบกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เทค-อะ-โฟ-โต้-แอท-ดิ-อิน-ฟิ-นิ-ตี้-พูล",
+      "acceptedAnswers": [
+        "at the infinity pool",
+        "by the infinity pool",
+        "the infinity pool",
+        "let's go to the infinity pool",
+        "by the pool",
+        "at the pool",
+        "next to the pool"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "We walked all morning! What would you like to do now, dear?",
+      "thai": "เราเดินกันทั้งเช้าเลย ทีนี้หลานอยากทำอะไรจ๊ะ",
+      "thaiPhonetic": "วี วอล์คท์ ออล มอร์-นิ่ง วัท วูด ยู ไลค์ ทู ดู นาว เดียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My back hurts, so I want a Thai massage.",
+      "thai": "ฉันปวดหลัง เลยอยากนวดไทย",
+      "thaiPhonetic": "มาย-แบ็ค-เฮิร์ทส์-โซ-ไอ-วานท์-อะ-ไท-มะ-ซาจ",
+      "acceptedAnswers": [
+        "i want a massage",
+        "let's get a massage",
+        "i want a thai massage",
+        "a massage",
+        "my back hurts",
+        "i want to rest",
+        "i want to relax"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "The sun is going down! Where can we see the whole city?",
+      "thai": "พระอาทิตย์กำลังตกแล้ว เราจะเห็นทั้งเมืองได้จากตรงไหน",
+      "thaiPhonetic": "เดอะ ซัน อิซ โก-อิ้ง ดาวน์ แวร์ แคน วี ซี เดอะ โฮล ซิท-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's go up to the rooftop and see the city.",
+      "thai": "ขึ้นไปดูวิวเมืองบนดาดฟ้ากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โก-อัพ-ทู-เดอะ-รูฟ-ทาพ-แอนด์-ซี-เดอะ-ซิท-ตี้",
+      "acceptedAnswers": [
+        "from the rooftop",
+        "let's go to the rooftop",
+        "on the rooftop",
+        "the rooftop",
+        "let's go up there",
+        "on the top floor",
+        "from the top floor",
+        "on the roof"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Wow, look at all the lights! This is my favorite place.",
+      "thai": "โห ดูแสงไฟพวกนั้นสิ พี่ชอบที่นี่ที่สุดเลย",
+      "thaiPhonetic": "ว้าว ลุค แอท ออล เดอะ ไลท์ส ดิส อิซ มาย เฟ-เว่อ-ริท เพลส"
+    }
+  ]
+}

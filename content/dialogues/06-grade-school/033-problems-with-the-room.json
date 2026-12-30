@@ -1,0 +1,125 @@
+{
+  "stage": 6,
+  "lesson": "033-problems-with-the-room",
+  "characters": [
+    "receptionist-sophie",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Good morning! How did you sleep last night?",
+      "thai": "อรุณสวัสดิ์ค่ะ เมื่อคืนหลับสบายไหมคะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ฮาว ดิด ยู สลีพ แลสท์ ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The people next door are too noisy.",
+      "thai": "คนห้องข้างๆ เสียงดังเกินไป",
+      "thaiPhonetic": "เดอะ-พี-เพิ่ล-เน็กซ์-ดอร์-อาร์-ทู-นอย-ซี่",
+      "acceptedAnswers": [
+        "it was too noisy",
+        "no it was too noisy",
+        "my room is too noisy",
+        "not well it was noisy",
+        "not very well",
+        "i didn't sleep well",
+        "not well",
+        "the people next door were too loud",
+        "i couldn't sleep"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "I'm so sorry! I'll talk to them. Is everything OK in your bathroom?",
+      "thai": "ขอโทษจริงๆ ค่ะ เดี๋ยวดิฉันไปคุยกับเขาให้ แล้วห้องน้ำเรียบร้อยดีไหมคะ",
+      "thaiPhonetic": "ไอม์ โซ ซา-รี่ ไอล์ ทอล์ค ทู เด็ม อิซ เอฟ-วรี-ธิง โอ-เค อิน ยัวร์ แบธ-รูม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The toilet is clogged. Can you send someone?",
+      "thai": "ชักโครกตัน ช่วยส่งคนมาดูหน่อยได้ไหม",
+      "thaiPhonetic": "เดอะ-ทอย-เล็ท-อิซ-คลากด์-แคน-ยู-เซนด์-ซัม-วัน",
+      "acceptedAnswers": [
+        "the toilet is clogged",
+        "no the toilet is clogged",
+        "it is clogged",
+        "the sink is clogged",
+        "no the toilet doesn't work",
+        "the toilet doesn't work",
+        "no can you send someone",
+        "the toilet is broken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "Someone will fix it in ten minutes. And is your room big enough for your family?",
+      "thai": "อีกสิบนาทีจะมีคนไปซ่อมค่ะ แล้วห้องกว้างพอสำหรับครอบครัวไหมคะ",
+      "thaiPhonetic": "ซัม-วัน วิล ฟิกซ์ อิท อิน เท็น มิ-นิทส์ แอนด์ อิซ ยัวร์ รูม บิ๊ก อิ-นัฟ ฟอร์ ยัวร์ แฟม-มะ-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There are three of us. Can we get an extra bed?",
+      "thai": "เรามากันสามคน ขอเตียงเสริมได้ไหม",
+      "thaiPhonetic": "แดร์-อาร์-ธรี-อัฟ-อัส-แคน-วี-เก็ท-แอน-เอ็กซ์-ทร่า-เบ็ด",
+      "acceptedAnswers": [
+        "can we get an extra bed",
+        "can we have an extra bed",
+        "we need an extra bed",
+        "no we need an extra bed",
+        "there are three of us",
+        "can we have one more bed",
+        "we need one more bed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "Of course! We'll bring one this afternoon.",
+      "thai": "ได้เลยค่ะ บ่ายนี้เราจะเอาไปให้ค่ะ",
+      "thaiPhonetic": "อัฟ คอร์ส วีล บริง วัน ดิส แอฟ-เท่อร์-นูน"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "There you two are! Why are you so tired?",
+      "thai": "มากันแล้วเหรอสองคน ทำไมเหนื่อยกันขนาดนี้ล่ะ",
+      "thaiPhonetic": "แดร์ ยู ทู อาร์ วาย อาร์ ยู โซ ไท-เอิร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "The elevator is out of order, so we took the stairs.",
+      "thai": "ลิฟต์เสีย เราเลยเดินขึ้นบันได",
+      "thaiPhonetic": "ดิ-เอล-ละ-เว-เท่อร์-อิซ-เอาท์-อัฟ-ออร์-เด้อร์-โซ-วี-ทุค-เดอะ-สแตร์ส",
+      "acceptedAnswers": [
+        "the elevator is out of order",
+        "because the elevator is out of order",
+        "it is out of order",
+        "we took the stairs",
+        "because we took the stairs",
+        "the elevator doesn't work",
+        "the elevator is broken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "Oh no, that's a lot of steps! Sit down and have some water.",
+      "thai": "แย่จัง บันไดตั้งหลายขั้น นั่งก่อน ดื่มน้ำสักหน่อยนะ",
+      "thaiPhonetic": "โอ โน แดทส์ อะ ลาท อัฟ สเต็พส์ ซิท ดาวน์ แอนด์ แฮฟ ซัม วอ-เด้อร์"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "stage": 6,
+  "lesson": "024-getting-better",
+  "characters": [
+    "friend-leo",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Hi! I heard you are sick. Can I sit next to you?",
+      "thai": "หวัดดี ได้ยินว่าเธอไม่สบาย ฉันนั่งข้างๆ ได้ไหม",
+      "thaiPhonetic": "ไฮ ไอ เฮิร์ด ยู อาร์ ซิค แคน ไอ ซิท เน็กซ์ ทู ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Don't sit too close. My cold is contagious.",
+      "thai": "อย่านั่งใกล้นะ หวัดของฉันติดต่อได้",
+      "thaiPhonetic": "โดนท์-ซิท-ทู-โคลส-มาย-โคลด์-อิซ-คัน-เท-เจิส",
+      "acceptedAnswers": [
+        "i'm contagious",
+        "no i'm contagious",
+        "my cold is contagious",
+        "no my cold is contagious",
+        "don't sit too close",
+        "please don't sit too close",
+        "no you will get sick",
+        "no i am sick"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "OK, I'll sit over here. What did the doctor tell you?",
+      "thai": "โอเค งั้นฉันนั่งตรงนี้ หมอบอกว่ายังไงบ้าง",
+      "thaiPhonetic": "โอ-เค ไอล์ ซิท โอ-เว่อร์ เฮียร์ วัท ดิด เดอะ ดาก-เท่อร์ เทล ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The doctor said I need three days of bed rest.",
+      "thai": "หมอบอกว่าฉันต้องนอนพักบนเตียงสามวัน",
+      "thaiPhonetic": "เดอะ-ดาก-เท่อร์-เซด-ไอ-นีด-ธรี-เดย์ส-อัฟ-เบ็ด-เรสท์",
+      "acceptedAnswers": [
+        "i need bed rest",
+        "i need three days of bed rest",
+        "she said bed rest",
+        "bed rest",
+        "three days of bed rest",
+        "i need to stay in bed",
+        "i have to stay in bed",
+        "i need to rest for three days",
+        "stay in bed",
+        "i need to rest"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Three days! Our big game is tomorrow. Can you play with us?",
+      "thai": "ตั้งสามวัน พรุ่งนี้มีแข่งนัดใหญ่นะ เธอเล่นกับพวกเราได้ไหม",
+      "thaiPhonetic": "ธรี เดย์ส อาวร์ บิ๊ก เกม อิซ ทู-มา-โร่ว แคน ยู เพลย์ วิธ อัส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I need a few more days to recover.",
+      "thai": "ฉันต้องพักอีกสองสามวันกว่าจะหายดี",
+      "thaiPhonetic": "ไอ-นีด-อะ-ฟิว-มอร์-เดย์ส-ทู-ริ-คัฟ-เว่อร์",
+      "acceptedAnswers": [
+        "no i need to recover",
+        "i need more time to recover",
+        "not yet i need to recover",
+        "i need to recover first",
+        "sorry i can't",
+        "no i can't",
+        "i need a few more days",
+        "no i'm not well yet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Rest is the best thing. Now, what would you like to drink for your throat?",
+      "thai": "พักผ่อนดีที่สุดจ้ะ ทีนี้หลานอยากดื่มอะไรแก้เจ็บคอดีจ๊ะ",
+      "thaiPhonetic": "เรสท์ อิซ เดอะ เบสท์ ธิง นาว วัท วูด ยู ไลค์ ทู ดริงค์ ฟอร์ ยัวร์ โธรท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd like some herbal tea for my throat.",
+      "thai": "ฉันอยากได้ชาสมุนไพรแก้เจ็บคอ",
+      "thaiPhonetic": "อายด์-ไลค์-ซัม-เออร์-เบิ้ล-ที-ฟอร์-มาย-โธรท",
+      "acceptedAnswers": [
+        "herbal tea please",
+        "herbal tea",
+        "can i have some herbal tea",
+        "i want some herbal tea",
+        "something warm",
+        "something warm please",
+        "warm tea please",
+        "hot tea please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "I'll make it with honey. You'll feel better soon.",
+      "thai": "ยายจะชงใส่น้ำผึ้งให้นะ เดี๋ยวก็หายจ้ะ",
+      "thaiPhonetic": "ไอล์ เมค อิท วิธ ฮั-นี่ ยูล ฟีล เบ-เด้อร์ ซูน"
+    }
+  ]
+}

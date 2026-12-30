@@ -1,0 +1,121 @@
+{
+  "stage": 6,
+  "lesson": "037-money-matters",
+  "characters": [
+    "classmate-noah",
+    "receptionist-sophie"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I'm going to Korea next month! But all my money is from Thailand.",
+      "thai": "เดือนหน้าฉันจะไปเกาหลี แต่เงินฉันมีแต่เงินไทย",
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู เคอะ-เรีย เน็กซ์ มันธ์ บัท ออล มาย มัน-นี่ อิซ ฟรัม ไท-แลนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What currency do they use in Korea?",
+      "thai": "ที่เกาหลีใช้เงินสกุลอะไร",
+      "thaiPhonetic": "วัท-เคอ-เริ่น-ซี่-ดู-เดย์-ยูส-อิน-เคอะ-เรีย",
+      "acceptedAnswers": [
+        "what currency do they use",
+        "you need a different currency",
+        "you need korean currency",
+        "what is the currency in korea",
+        "what money do they use there",
+        "what money do they use in korea"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Good question! Let's ask at the bank. Come with me!",
+      "thai": "ถามได้ดี ไปถามที่ธนาคารกัน ไปกับฉันนะ",
+      "thaiPhonetic": "กู๊ด เควส-ชั่น เล็ทส์ แอสก์ แอท เดอะ แบงค์ คัม วิธ มี"
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-4",
+      "text": "Hello! You can change your baht for Korean money here.",
+      "thai": "สวัสดีค่ะ แลกเงินบาทเป็นเงินเกาหลีได้ที่นี่ค่ะ",
+      "thaiPhonetic": "เฮล-โล่ว ยู แคน เชนจ์ ยัวร์ บาท ฟอร์ เคอะ-เรียน มัน-นี่ เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "What is the exchange rate today?",
+      "thai": "วันนี้อัตราแลกเปลี่ยนเท่าไร",
+      "thaiPhonetic": "วัท-อิซ-ดิ-อิกซ์-เชนจ์-เรท-ทู-เดย์",
+      "acceptedAnswers": [
+        "what's the exchange rate",
+        "what is the exchange rate",
+        "is the exchange rate good",
+        "can you tell me the exchange rate",
+        "how much will i get",
+        "how much can i get",
+        "how much is it today"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-6",
+      "text": "It's very good today! Here is your Korean money. You get some baht back, too. Are big notes OK?",
+      "thai": "วันนี้ดีมากเลยค่ะ นี่เงินเกาหลีค่ะ แล้วก็มีเงินบาททอนด้วย รับเป็นแบงก์ใหญ่ได้ไหมคะ",
+      "thaiPhonetic": "อิทส์ เว-รี่ กู๊ด ทู-เดย์ เฮียร์ อิซ ยัวร์ เคอะ-เรียน มัน-นี่ ยู เก็ท ซัม บาท แบ็ค ทู อาร์ บิ๊ก โนทส์ โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Can I have small bills, please? Twenties are good.",
+      "thai": "ขอแบงก์ย่อยได้ไหม แบงก์ยี่สิบก็ดี",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-สมอล-บิลส์-พลีส-ทเวน-ตี้ส์-อาร์-กู๊ด",
+      "acceptedAnswers": [
+        "can i have small bills",
+        "small bills please",
+        "do you have small bills",
+        "no small bills please",
+        "can i have twenties",
+        "twenties are good",
+        "no can i have twenties"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-8",
+      "text": "Thanks for your help! Where do you keep your cash when you travel?",
+      "thai": "ขอบใจที่ช่วยนะ เวลาเที่ยวเธอเก็บเงินสดไว้ที่ไหน",
+      "thaiPhonetic": "แธงค์ส ฟอร์ ยัวร์ เฮลพ์ แวร์ ดู ยู คีพ ยัวร์ แคช เว็น ยู แทร็ฟ-เวิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I keep my cash safe in a money belt.",
+      "thai": "ฉันเก็บเงินสดไว้ในเข็มขัดเก็บเงินอย่างปลอดภัย",
+      "thaiPhonetic": "ไอ-คีพ-มาย-แคช-เซฟ-อิน-อะ-มัน-นี่-เบลท์",
+      "acceptedAnswers": [
+        "in my money belt",
+        "in a money belt",
+        "i have a money belt",
+        "i use a money belt",
+        "in a safe place",
+        "under my shirt",
+        "in my bag"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-10",
+      "text": "Smart! I want one, too. Let's go and find one.",
+      "thai": "ฉลาดมาก ฉันอยากได้บ้าง ไปหาซื้อกันเถอะ",
+      "thaiPhonetic": "สมาร์ท ไอ วานท์ วัน ทู เล็ทส์ โก แอนด์ ไฟนด์ วัน"
+    }
+  ]
+}

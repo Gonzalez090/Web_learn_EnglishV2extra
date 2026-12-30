@@ -1,0 +1,122 @@
+{
+  "stage": 6,
+  "lesson": "023-at-the-pharmacy",
+  "characters": [
+    "pharmacist-dan",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-1",
+      "text": "Hello! You are holding your head. What do you need?",
+      "thai": "สวัสดีครับ เห็นจับหัวอยู่ ต้องการยาอะไรครับ",
+      "thaiPhonetic": "เฮล-โล่ว ยู อาร์ โฮล-ดิ้ง ยัวร์ เฮด วัท ดู ยู นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I need a painkiller for my headache, please.",
+      "thai": "ขอยาแก้ปวดหัวหน่อย",
+      "thaiPhonetic": "ไอ-นีด-อะ-เพน-คิล-เล่อร์-ฟอร์-มาย-เฮด-เอค-พลีส",
+      "acceptedAnswers": [
+        "i need a painkiller",
+        "a painkiller please",
+        "can i have a painkiller",
+        "a painkiller",
+        "something for my headache",
+        "i have a headache",
+        "medicine for my headache",
+        "my head hurts"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-3",
+      "text": "This one is good for a headache. Do you have any questions about it?",
+      "thai": "ตัวนี้แก้ปวดหัวได้ดีครับ มีอะไรอยากถามเกี่ยวกับยานี้ไหมครับ",
+      "thaiPhonetic": "ดิส วัน อิซ กู๊ด ฟอร์ อะ เฮด-เอค ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์ อะ-เบาท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Does this medicine have any side effects?",
+      "thai": "ยานี้มีผลข้างเคียงไหม",
+      "thaiPhonetic": "ดัส-ดิส-เม-ดิ-ซิน-แฮฟ-เอ-นี่-ไซด์-อิ-เฟ็คท์ส",
+      "acceptedAnswers": [
+        "are there any side effects",
+        "what are the side effects",
+        "does it have side effects",
+        "does it have any side effects",
+        "is it safe",
+        "how many should i take"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-5",
+      "text": "You may feel a little sleepy. Take one pill, three times a day.",
+      "thai": "อาจจะง่วงนิดหน่อยครับ กินครั้งละหนึ่งเม็ด วันละสามครั้งนะครับ",
+      "thaiPhonetic": "ยู เม ฟีล อะ ลิ-เดิ้ล สลี-ปี้ เทค วัน พิล ธรี ไทม์ส อะ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I take this pill on an empty stomach?",
+      "thai": "ยาเม็ดนี้กินตอนท้องว่างได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เทค-ดิส-พิล-อาน-แอน-เอ็มพ์-ตี้-สตัม-เมิค",
+      "acceptedAnswers": [
+        "can i take it on an empty stomach",
+        "on an empty stomach",
+        "is an empty stomach ok",
+        "can i take it before breakfast",
+        "should i eat first",
+        "do i need to eat first",
+        "can i take it without food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-7",
+      "text": "No, please eat something first. Get well soon!",
+      "thai": "ไม่ได้ครับ ต้องกินอาหารก่อน หายไวๆ นะครับ",
+      "thaiPhonetic": "โน พลีส อีท ซัม-ธิง เฟิร์สท์ เก็ท เวล ซูน"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "Look, we still have some old pills at home. Can we use those, too?",
+      "thai": "ดูสิ ที่บ้านเรายังมียาเก่าเหลืออยู่ ใช้อันนั้นด้วยได้ไหมจ๊ะ",
+      "thaiPhonetic": "ลุค วี สติล แฮฟ ซัม โอลด์ พิลส์ แอท โฮม แคน วี ยูส โดส ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Check the expiration date before you take it.",
+      "thai": "ดูวันหมดอายุก่อนกินนะ",
+      "thaiPhonetic": "เช็ค-ดิ-เอ็กซ์-เพอะ-เร-ชั่น-เดท-บิ-ฟอร์-ยู-เทค-อิท",
+      "acceptedAnswers": [
+        "check the expiration date",
+        "check the expiration date first",
+        "look at the expiration date first",
+        "what is the expiration date",
+        "they may be too old",
+        "no they are too old",
+        "no it's not safe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "Oh, it was last year! I'll throw them away.",
+      "thai": "ตายจริง หมดไปตั้งแต่ปีที่แล้ว แม่จะเอาไปทิ้งนะ",
+      "thaiPhonetic": "โอ อิท วัซ แลสท์ เยียร์ ไอล์ โธรว์ เด็ม อะ-เวย์"
+    }
+  ]
+}
