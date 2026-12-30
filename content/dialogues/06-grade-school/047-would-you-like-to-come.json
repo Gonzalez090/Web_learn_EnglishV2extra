@@ -37,9 +37,9 @@
       "kind": "character",
       "characterId": "classmate-noah",
       "id": "turn-3",
-      "text": "Yes! Where can we play?",
-      "thai": "เอาสิ เราไปเล่นที่ไหนกันดี",
-      "thaiPhonetic": "เยส แวร์ แคน วี เพลย์"
+      "text": "Yes! What do you want to do?",
+      "thai": "เอาสิ เธออยากทำอะไรล่ะ",
+      "thaiPhonetic": "เยส วัท ดู ยู วานท์ ทู ดู"
     },
     {
       "kind": "learner",
@@ -51,13 +51,11 @@
         "you can come over",
         "can you come over",
         "do you want to come over",
-        "come over to my house",
         "please come over",
-        "at my house",
-        "my house",
-        "come to my house",
-        "let's play at my house",
-        "i have a new kitten"
+        "i have a new kitten",
+        "let's play with my kitten",
+        "do you want to see my kitten",
+        "come and see my kitten"
       ]
     },
     {
