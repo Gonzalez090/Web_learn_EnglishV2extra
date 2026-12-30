@@ -3831,6 +3831,10 @@
         · ครอป bruise เหลือเข่า · เบลอป้ายเครื่องชงกาแฟ (coupon), ขีดบีกเกอร์ + ป้ายหลังห้อง (science-fair) · เพศตรง voice เดิมทุกคำ
         · แชททดสอบรอบ 1: ภาพผ่าน 18 คำ · ไม่ผ่านข้อภาพคล้าย → เพิ่ม tag look-alike-<id ภาพ> ให้ครบทุกคู่ในรายการ (ชัดเจน + ก้ำกึ่ง)
         · tag ภาพคล้าย 55 จุด (S1–S5 ทำพร้อมนำเข้า · ใหม่: button, arm-cast, tissue, ear, stand) · needsAi 74 · ค้าง: tray-table
+  - [x] 13.5.4m ภาพ AI ชุด 3 บท 033–043 + tray-table (19/19 คำ · Gemini) — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · tray-table (โต๊ะพับหลังเบาะรถไฟ), umbrella-stand, nickname, address, phone-number, police-station, hardware-store, pet-shop, community-center, manhole, opposite, around, across (สะพานข้ามแม่น้ำไปตลาด), north, south, west, reservation, fish-sauce, discount (ป้ายรูปกรรไกรตัดเหรียญ)
+        · ครอป across, south, opposite ให้คนใหญ่ขึ้น · เบลอกล่องของเล่น/ป้ายเล็ก (discount, pet-shop, hardware-store, tray-table, manhole) · west หมุนเข็มทิศให้ชี้ซ้าย-ขวา (หันหน้าไปทางตะวันตก) · เพศตรง voice เดิมทุกคำ
+        · tag ภาพคล้าย look-alike-<id ภาพ> 299 จุด (S1–S5 · รอบ 1 ไม่ผ่านเพราะขาดบางคู่ เช่น opposite กับ across → เพิ่ม 52) · needsAi 55 · ชุด 4–6 (n–p) พักไว้ก่อน รอโควตา Gemini ของผู้ใช้
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

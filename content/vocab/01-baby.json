@@ -19,7 +19,7 @@
       "audioSentenceSlow": "audio/sentences/slow/mom.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-woman-aunt"]
+      "tags": ["family", "look-alike-woman-aunt", "look-alike-across", "look-alike-fish-sauce"]
     },
     {
       "id": "dad",
@@ -39,7 +39,7 @@
       "audioSentenceSlow": "audio/sentences/slow/dad.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-man-uncle"]
+      "tags": ["family", "look-alike-man-uncle", "look-alike-hardware-store"]
     },
     {
       "id": "baby",
@@ -58,7 +58,7 @@
       "audioSentenceSlow": "audio/sentences/slow/baby.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-baby"]
+      "tags": ["family", "look-alike-baby", "look-alike-nickname"]
     },
     {
       "id": "grandma",
@@ -158,7 +158,7 @@
       "audioSentenceSlow": "audio/sentences/slow/family.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-reservation"]
     },
     {
       "id": "hello",
@@ -178,7 +178,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hello.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-waving"]
+      "tags": ["family", "look-alike-waving", "look-alike-nickname", "look-alike-opposite"]
     },
     {
       "id": "bye",
@@ -198,7 +198,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bye.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-waving"]
+      "tags": ["family", "look-alike-waving", "look-alike-nickname", "look-alike-opposite"]
     },
     {
       "id": "face",
@@ -617,7 +617,7 @@
       "audioSentenceSlow": "audio/sentences/slow/dog.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals", "look-alike-dog"]
+      "tags": ["animals", "look-alike-dog", "look-alike-pet-shop"]
     },
     {
       "id": "cat",
@@ -712,7 +712,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bird.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals", "look-alike-bird"]
+      "tags": ["animals", "look-alike-bird", "look-alike-south"]
     },
     {
       "id": "sheep",
@@ -928,7 +928,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wet.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-wet"]
+      "tags": ["bath", "look-alike-wet", "look-alike-umbrella-stand"]
     },
     {
       "id": "dry",
@@ -1125,7 +1125,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bottle.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food", "look-alike-bottle"]
+      "tags": ["food", "look-alike-bottle", "look-alike-fish-sauce"]
     },
     {
       "id": "apple",
@@ -1222,7 +1222,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toy.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-toy"]
+      "tags": ["toys", "look-alike-toy", "look-alike-discount"]
     },
     {
       "id": "teddy-bear",
@@ -1241,7 +1241,7 @@
       "audioSentenceSlow": "audio/sentences/slow/teddy-bear.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-teddy"]
+      "tags": ["toys", "look-alike-teddy", "look-alike-nickname", "look-alike-discount"]
     },
     {
       "id": "block",
@@ -1281,7 +1281,7 @@
       "audioSentenceSlow": "audio/sentences/slow/car.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-car"]
+      "tags": ["toys", "look-alike-car", "look-alike-police-station"]
     },
     {
       "id": "doll",
@@ -1678,7 +1678,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hat.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-hat"]
+      "tags": ["clothes", "look-alike-hat", "look-alike-north"]
     },
     {
       "id": "diaper",
@@ -1737,7 +1737,7 @@
       "audioSentenceSlow": "audio/sentences/slow/jacket.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-raincoat-jacket"]
+      "tags": ["clothes", "look-alike-raincoat-jacket", "look-alike-west", "look-alike-north"]
     },
     {
       "id": "pajamas",
@@ -1777,7 +1777,7 @@
       "audioSentenceSlow": "audio/sentences/slow/button.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-button"]
+      "tags": ["clothes", "look-alike-button", "look-alike-phone-number"]
     },
     {
       "id": "door",
@@ -1816,7 +1816,7 @@
       "audioSentenceSlow": "audio/sentences/slow/window.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-window"]
+      "tags": ["home", "look-alike-window", "look-alike-pet-shop"]
     },
     {
       "id": "phone",
@@ -1836,7 +1836,7 @@
       "audioSentenceSlow": "audio/sentences/slow/phone.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-phone"]
+      "tags": ["home", "look-alike-phone", "look-alike-phone-number"]
     },
     {
       "id": "clock",
@@ -1996,7 +1996,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sun.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature", "look-alike-sun"]
+      "tags": ["nature", "look-alike-sun", "look-alike-west"]
     },
     {
       "id": "rain",
@@ -2016,7 +2016,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rain.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature", "look-alike-rain"]
+      "tags": ["nature", "look-alike-rain", "look-alike-umbrella-stand"]
     },
     {
       "id": "tree",
@@ -2056,7 +2056,7 @@
       "audioSentenceSlow": "audio/sentences/slow/flower.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature", "look-alike-flower"]
+      "tags": ["nature", "look-alike-flower", "look-alike-opposite"]
     },
     {
       "id": "grass",
@@ -2096,7 +2096,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sky.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature", "look-alike-sky"]
+      "tags": ["nature", "look-alike-sky", "look-alike-south", "look-alike-west"]
     },
     {
       "id": "wind",
@@ -2156,7 +2156,7 @@
       "audioSentenceSlow": "audio/sentences/slow/walk.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature", "look-alike-walk"]
+      "tags": ["nature", "look-alike-walk", "look-alike-around", "look-alike-across"]
     },
     {
       "id": "stroller",
@@ -2276,7 +2276,7 @@
       "audioSentenceSlow": "audio/sentences/slow/smile.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-smiling"]
+      "tags": ["feelings", "look-alike-smiling", "look-alike-nickname"]
     },
     {
       "id": "hug",
@@ -2416,7 +2416,7 @@
       "audioSentenceSlow": "audio/sentences/slow/down.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-manhole"]
     },
     {
       "id": "sit",
@@ -2556,7 +2556,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wave.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions", "look-alike-waving"]
+      "tags": ["actions", "look-alike-waving", "look-alike-nickname", "look-alike-opposite"]
     },
     {
       "id": "come",
@@ -2576,7 +2576,7 @@
       "audioSentenceSlow": "audio/sentences/slow/come.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-nickname"]
     },
     {
       "id": "big",
@@ -2656,7 +2656,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cold.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing", "look-alike-cold"]
+      "tags": ["describing", "look-alike-cold", "look-alike-north"]
     },
     {
       "id": "soft",
@@ -2976,7 +2976,7 @@
       "audioSentenceSlow": "audio/sentences/slow/look.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk", "look-alike-pointing"]
+      "tags": ["baby-talk", "look-alike-pointing", "look-alike-south", "look-alike-west"]
     },
     {
       "id": "pacifier",
@@ -3135,7 +3135,7 @@
       "audioSentenceSlow": "audio/sentences/slow/swing.mp3",
       "stage": 1,
       "lesson": "019-baby-things",
-      "tags": ["baby-things", "look-alike-swing", "look-alike-playground"]
+      "tags": ["baby-things", "look-alike-swing", "look-alike-playground", "look-alike-nickname"]
     },
     {
       "id": "playpen",
