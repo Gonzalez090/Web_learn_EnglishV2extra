@@ -298,7 +298,7 @@
       "audioSentenceSlow": "audio/sentences/slow/ear.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-ear"]
     },
     {
       "id": "hair",
@@ -338,7 +338,7 @@
       "audioSentenceSlow": "audio/sentences/slow/head.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-ice-pack"]
     },
     {
       "id": "cheek",
@@ -358,7 +358,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cheek.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-earache"]
     },
     {
       "id": "teeth",
@@ -478,7 +478,7 @@
       "audioSentenceSlow": "audio/sentences/slow/leg.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-knee"]
     },
     {
       "id": "finger",
@@ -518,7 +518,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toe.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-blister"]
     },
     {
       "id": "tummy",
@@ -1047,7 +1047,7 @@
       "audioSentenceSlow": "audio/sentences/slow/drink.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food", "look-alike-drink"]
+      "tags": ["food", "look-alike-drink", "look-alike-mouthwash"]
     },
     {
       "id": "spoon",
@@ -1379,7 +1379,7 @@
       "audioSentenceSlow": "audio/sentences/slow/play.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-musical-chairs"]
     },
     {
       "id": "bed",
@@ -1558,7 +1558,7 @@
       "audioSentenceSlow": "audio/sentences/slow/light.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime", "look-alike-lamp"]
+      "tags": ["bedtime", "look-alike-lamp", "look-alike-buzzer"]
     },
     {
       "id": "dark",
@@ -1777,7 +1777,7 @@
       "audioSentenceSlow": "audio/sentences/slow/button.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-button"]
     },
     {
       "id": "door",
@@ -2216,7 +2216,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sad.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-crying"]
+      "tags": ["feelings", "look-alike-crying", "look-alike-ice-pack"]
     },
     {
       "id": "cry",
@@ -2436,7 +2436,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sit.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-screen-time"]
     },
     {
       "id": "stand",
@@ -2856,7 +2856,7 @@
       "audioSentenceSlow": "audio/sentences/slow/thank-you.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-coupon"]
     },
     {
       "id": "more",

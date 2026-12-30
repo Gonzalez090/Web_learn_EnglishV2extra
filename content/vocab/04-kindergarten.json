@@ -47,7 +47,7 @@
       "audioPhraseSlow": "audio/phrases/slow/add.mp3",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school", "look-alike-numbers"]
+      "tags": ["school", "look-alike-numbers", "look-alike-sugar-packet"]
     },
     {
       "id": "absent",
@@ -3047,7 +3047,7 @@
       "audioPhraseSlow": "audio/phrases/slow/skin.mp3",
       "stage": 4,
       "lesson": "016-body-parts",
-      "tags": ["body", "look-alike-arm"]
+      "tags": ["body", "look-alike-arm", "look-alike-bruise"]
     },
     {
       "id": "fist",
@@ -7655,7 +7655,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tube.mp3",
       "stage": 4,
       "lesson": "039-the-magic-flute",
-      "tags": ["art", "look-alike-art"]
+      "tags": ["art", "look-alike-art", "look-alike-ointment"]
     },
     {
       "id": "perfume",
@@ -8639,7 +8639,7 @@
       "audioPhraseSlow": "audio/phrases/slow/treat.mp3",
       "stage": 4,
       "lesson": "044-sea-and-shore",
-      "tags": ["food", "look-alike-icecream"]
+      "tags": ["food", "look-alike-icecream", "look-alike-bake-sale"]
     },
     {
       "id": "highway",
@@ -8759,7 +8759,7 @@
       "audioPhraseSlow": "audio/phrases/slow/display.mp3",
       "stage": 4,
       "lesson": "046-city-streets",
-      "tags": ["shopping", "look-alike-store", "look-alike-toy"]
+      "tags": ["shopping", "look-alike-store", "look-alike-toy", "look-alike-science-fair"]
     },
     {
       "id": "stray",

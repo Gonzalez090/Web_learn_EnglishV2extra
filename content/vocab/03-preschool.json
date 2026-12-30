@@ -24,7 +24,7 @@
       "audioRolePlay": "audio/roleplay/alarm.mp3",
       "stage": 3,
       "lesson": "001-morning-routine",
-      "tags": ["routine", "look-alike-clock"]
+      "tags": ["routine", "look-alike-clock", "look-alike-buzzer"]
     },
     {
       "id": "get-up",
@@ -124,7 +124,7 @@
       "audioRolePlay": "audio/roleplay/bathroom.mp3",
       "stage": 3,
       "lesson": "001-morning-routine",
-      "tags": ["routine", "look-alike-bath"]
+      "tags": ["routine", "look-alike-bath", "look-alike-mouthwash"]
     },
     {
       "id": "mirror",
@@ -1149,7 +1149,7 @@
       "audioRolePlay": "audio/roleplay/show-and-tell.mp3",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school", "look-alike-toy", "look-alike-teddy"]
+      "tags": ["school", "look-alike-toy", "look-alike-teddy", "look-alike-science-fair"]
     },
     {
       "id": "partner",
@@ -1674,7 +1674,7 @@
       "audioRolePlay": "audio/roleplay/worried.mp3",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-worried"]
+      "tags": ["feelings", "look-alike-worried", "look-alike-ice-pack", "look-alike-earache", "look-alike-sore-throat"]
     },
     {
       "id": "bored",
@@ -1849,7 +1849,7 @@
       "audioRolePlay": "audio/roleplay/relax.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings"]
+      "tags": ["feelings", "look-alike-screen-time"]
     },
     {
       "id": "frustrated",
@@ -2049,7 +2049,7 @@
       "audioRolePlay": "audio/roleplay/care.mp3",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends", "look-alike-mom-hug", "look-alike-baby", "look-alike-affection"]
+      "tags": ["friends", "look-alike-mom-hug", "look-alike-baby", "look-alike-affection", "look-alike-eye-drops"]
     },
     {
       "id": "polite",
@@ -2774,7 +2774,7 @@
       "audioRolePlay": "audio/roleplay/rest.mp3",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health", "look-alike-in-bed"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-screen-time"]
     },
     {
       "id": "sweat",
@@ -2824,7 +2824,7 @@
       "audioRolePlay": "audio/roleplay/nurse.mp3",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-eye-drops"]
     },
     {
       "id": "checkup",
@@ -3474,7 +3474,7 @@
       "audioRolePlay": "audio/roleplay/sprinkle.mp3",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-cookie"]
+      "tags": ["kitchen", "look-alike-cookie", "look-alike-sugar-packet"]
     },
     {
       "id": "whisk",
@@ -3824,7 +3824,7 @@
       "audioRolePlay": "audio/roleplay/market.mp3",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies", "look-alike-store"]
+      "tags": ["fruits-veggies", "look-alike-store", "look-alike-bake-sale"]
     },
     {
       "id": "cucumber",
@@ -6724,7 +6724,7 @@
       "audioRolePlay": "audio/roleplay/sunscreen.mp3",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
-      "tags": ["weather", "look-alike-sunny", "look-alike-smiling"]
+      "tags": ["weather", "look-alike-sunny", "look-alike-smiling", "look-alike-ointment"]
     },
     {
       "id": "sunglasses",
@@ -7824,7 +7824,7 @@
       "audioRolePlay": "audio/roleplay/game.mp3",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-boardgame", "look-alike-dice"]
+      "tags": ["play", "look-alike-boardgame", "look-alike-dice", "look-alike-musical-chairs"]
     },
     {
       "id": "hide-and-seek",
@@ -8024,7 +8024,7 @@
       "audioRolePlay": "audio/roleplay/buy.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-store"]
+      "tags": ["shopping", "look-alike-store", "look-alike-bake-sale", "look-alike-coupon"]
     },
     {
       "id": "price",
@@ -8124,7 +8124,7 @@
       "audioRolePlay": "audio/roleplay/customer.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket"]
+      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket", "look-alike-coupon"]
     },
     {
       "id": "sale",
@@ -8799,7 +8799,7 @@
       "audioRolePlay": "audio/roleplay/beep.mp3",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-checkout"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-buzzer"]
     },
     {
       "id": "taxi",
@@ -11924,7 +11924,7 @@
       "audioRolePlay": "audio/roleplay/show.mp3",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-grandma", "look-alike-grandpa", "look-alike-book"]
+      "tags": ["feelings", "look-alike-grandma", "look-alike-grandpa", "look-alike-book", "look-alike-science-fair"]
     },
     {
       "id": "fun",
@@ -11949,7 +11949,7 @@
       "audioRolePlay": "audio/roleplay/fun.mp3",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-smiling"]
+      "tags": ["feelings", "look-alike-smiling", "look-alike-musical-chairs"]
     },
     {
       "id": "photo",
@@ -15474,7 +15474,7 @@
       "audioRolePlay": "audio/roleplay/trade.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-swap", "look-alike-table"]
+      "tags": ["friends", "look-alike-swap", "look-alike-table", "look-alike-coupon"]
     },
     {
       "id": "go-ahead",

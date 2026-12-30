@@ -3826,6 +3826,11 @@
         · tag ภาพคล้าย: weather-map +tv · neck-pillow/carsick +car · pillow-fight +bed · planetarium +star · organize +toy · multiply +block · subtract +apple · pronounce +yell +teacher · name-tag +dinosaur
         · แชททดสอบรอบ 1: ภาพผ่าน 17 คำ · ไม่ผ่านข้อภาพคล้ายกับคำ Stage ก่อน → เพิ่ม tag 44 จุด (S1–S5 · ใหม่: badge, map, sort-toys, magic, chat, pajamas, feather, glue) · underline เบลอใหม่ให้เหลือลายบรรทัดจาง
         · ค้าง: tray-table ภาพแรกเป็นโต๊ะติดผนังรถไฟ ไม่ใช่โต๊ะพับหลังเบาะ → ขอผู้ใช้สร้างใหม่ (รวมกับชุดถัดไปได้) · needsAi 92
+  - [x] 13.5.4l ภาพ AI ชุด 2 บท 018–032 (18/18 คำ · Gemini) — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · musical-chairs, science-fair (ภูเขาไฟจำลอง), bake-sale, sore-throat, earache, bruise, blister, nosebleed, cast, pharmacy, ointment, eye-drops, ice-pack, screen-time (แท็บเล็ต + นาฬิกาทราย), mouthwash, coupon (รูปคุกกี้), sugar-packet, buzzer
+        · ครอป bruise เหลือเข่า · เบลอป้ายเครื่องชงกาแฟ (coupon), ขีดบีกเกอร์ + ป้ายหลังห้อง (science-fair) · เพศตรง voice เดิมทุกคำ
+        · แชททดสอบรอบ 1: ภาพผ่าน 18 คำ · ไม่ผ่านข้อภาพคล้าย → เพิ่ม tag look-alike-<id ภาพ> ให้ครบทุกคู่ในรายการ (ชัดเจน + ก้ำกึ่ง)
+        · tag ภาพคล้าย 55 จุด (S1–S5 ทำพร้อมนำเข้า · ใหม่: button, arm-cast, tissue, ear, stand) · needsAi 74 · ค้าง: tray-table
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

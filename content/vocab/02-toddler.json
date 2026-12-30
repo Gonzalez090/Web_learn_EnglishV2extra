@@ -1219,7 +1219,7 @@
       "audioSentenceSlow": "audio/sentences/slow/give.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions", "look-alike-give-help", "look-alike-flower"]
+      "tags": ["actions", "look-alike-give-help", "look-alike-flower", "look-alike-bake-sale", "look-alike-coupon"]
     },
     {
       "id": "open",
@@ -2312,7 +2312,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dance.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions", "look-alike-dance"]
+      "tags": ["actions", "look-alike-dance", "look-alike-musical-chairs"]
     },
     {
       "id": "swim",
@@ -2565,7 +2565,7 @@
       "audioPhraseSlow": "audio/phrases/slow/pour.mp3",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions", "look-alike-milk"]
+      "tags": ["actions", "look-alike-milk", "look-alike-sugar-packet"]
     },
     {
       "id": "build",
@@ -2680,7 +2680,7 @@
       "audioPhraseSlow": "audio/phrases/slow/blow.mp3",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions", "look-alike-bubble", "look-alike-blowing"]
+      "tags": ["actions", "look-alike-bubble", "look-alike-blowing", "look-alike-nosebleed"]
     },
     {
       "id": "shake",
@@ -2956,7 +2956,7 @@
       "audioPhraseSlow": "audio/phrases/slow/broken.mp3",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-old-broken", "look-alike-car"]
+      "tags": ["describing", "look-alike-old-broken", "look-alike-car", "look-alike-cast"]
     },
     {
       "id": "round",
@@ -3554,7 +3554,7 @@
       "audioPhraseSlow": "audio/phrases/slow/share.mp3",
       "stage": 2,
       "lesson": "021-no-thank-you",
-      "tags": ["manners", "look-alike-watermelon"]
+      "tags": ["manners", "look-alike-watermelon", "look-alike-bake-sale"]
     },
     {
       "id": "turn",
@@ -4635,7 +4635,7 @@
       "audioPhraseSlow": "audio/phrases/slow/hurt.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-hurt", "look-alike-crying"]
+      "tags": ["health", "look-alike-hurt", "look-alike-crying", "look-alike-cast"]
     },
     {
       "id": "boo-boo",
@@ -4681,7 +4681,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bandage.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-arm-cast"]
     },
     {
       "id": "sick",
@@ -4704,7 +4704,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sick.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer", "look-alike-earache", "look-alike-sore-throat", "look-alike-nosebleed"]
     },
     {
       "id": "medicine",
@@ -4796,7 +4796,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tissue.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-tissue"]
     },
     {
       "id": "better",
@@ -4865,7 +4865,7 @@
       "audioPhraseSlow": "audio/phrases/slow/mix.mp3",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-stir-mix"]
+      "tags": ["kitchen", "look-alike-stir-mix", "look-alike-sugar-packet"]
     },
     {
       "id": "bake",
@@ -6820,7 +6820,7 @@
       "audioPhraseSlow": "audio/phrases/slow/proud.mp3",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings", "look-alike-proud"]
+      "tags": ["feelings", "look-alike-proud", "look-alike-science-fair"]
     },
     {
       "id": "shy",

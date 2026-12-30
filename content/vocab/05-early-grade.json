@@ -2681,7 +2681,7 @@
       "searchQuery": "kids playing musical chairs",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["party", "look-alike-chair"]
+      "tags": ["party", "look-alike-chair", "look-alike-party", "look-alike-balloon", "look-alike-run", "look-alike-chase", "look-alike-musical-chairs"]
     },
     {
       "id": "face-paint",
@@ -2843,7 +2843,7 @@
       "searchQuery": "kids science fair project robot",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["science", "look-alike-robot", "fill-clash-school-event"]
+      "tags": ["science", "look-alike-robot", "fill-clash-school-event", "look-alike-fire", "look-alike-science-test", "look-alike-science-fair"]
     },
     {
       "id": "bake-sale",
@@ -2861,7 +2861,7 @@
       "searchQuery": "school bake sale table cupcakes",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["food", "look-alike-cake", "fill-clash-school-event"]
+      "tags": ["food", "look-alike-cake", "fill-clash-school-event", "look-alike-checkout", "look-alike-cookie", "look-alike-chocolate", "look-alike-stand", "look-alike-bake-sale"]
     },
     {
       "id": "fun-run",
@@ -3617,7 +3617,7 @@
       "searchQuery": "girl with sore throat holding neck",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-cold-sick"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-cold-sick", "look-alike-tissue", "look-alike-cough-sneeze", "look-alike-crying", "look-alike-neck", "look-alike-cold", "look-alike-sore-throat"]
     },
     {
       "id": "runny-nose",
@@ -3635,7 +3635,7 @@
       "searchQuery": "boy with runny nose tissue",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-cough-sneeze", "fill-clash-cold-sick"]
+      "tags": ["health", "look-alike-cough-sneeze", "fill-clash-cold-sick", "look-alike-tissue"]
     },
     {
       "id": "stomachache",
@@ -3671,7 +3671,7 @@
       "searchQuery": "girl with toothache holding cheek",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-teeth", "fill-clash-ache"]
+      "tags": ["health", "look-alike-teeth", "fill-clash-ache", "look-alike-hurt"]
     },
     {
       "id": "earache",
@@ -3689,7 +3689,7 @@
       "searchQuery": "girl holding ear in pain",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt", "fill-clash-ache"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "look-alike-crying", "look-alike-ear", "look-alike-earache"]
     },
     {
       "id": "headache",
@@ -3743,7 +3743,7 @@
       "searchQuery": "bruise on knee",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt", "fill-clash-skin-hurt", "fill-clash-broken-arm"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-skin-hurt", "fill-clash-broken-arm", "look-alike-knee", "look-alike-bruise"]
     },
     {
       "id": "blister",
@@ -3761,7 +3761,7 @@
       "searchQuery": "blister on heel",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-foot", "fill-clash-skin-hurt"]
+      "tags": ["health", "look-alike-foot", "fill-clash-skin-hurt", "look-alike-hurt", "look-alike-shoes", "look-alike-blister"]
     },
     {
       "id": "nosebleed",
@@ -3779,7 +3779,7 @@
       "searchQuery": "boy nosebleed holding tissue",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-face", "fill-clash-cold-sick", "fill-clash-sun-sick"]
+      "tags": ["health", "look-alike-face", "fill-clash-cold-sick", "fill-clash-sun-sick", "look-alike-tissue", "look-alike-cough-sneeze", "look-alike-nosebleed"]
     },
     {
       "id": "appointment",
@@ -3869,7 +3869,7 @@
       "searchQuery": "girl with arm cast",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health", "fill-clash-broken-arm"]
+      "tags": ["health", "fill-clash-broken-arm", "look-alike-arm", "look-alike-arm-cast", "look-alike-cast"]
     },
     {
       "id": "vaccine",
@@ -3941,7 +3941,7 @@
       "searchQuery": "girl wearing arm sling",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health", "fill-clash-broken-arm"]
+      "tags": ["health", "fill-clash-broken-arm", "look-alike-arm-cast"]
     },
     {
       "id": "prescription",
@@ -3977,7 +3977,7 @@
       "searchQuery": "pharmacy store front",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["places", "fill-clash-town-place"]
+      "tags": ["places", "fill-clash-town-place", "look-alike-checkout", "look-alike-doctor", "look-alike-medicine", "look-alike-store"]
     },
     {
       "id": "pharmacist",
@@ -4049,7 +4049,7 @@
       "searchQuery": "applying ointment cream on arm",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-medicine", "fill-clash-on-skin"]
+      "tags": ["health", "look-alike-medicine", "fill-clash-on-skin", "look-alike-hurt", "look-alike-arm", "look-alike-ointment"]
     },
     {
       "id": "eye-drops",
@@ -4067,7 +4067,7 @@
       "searchQuery": "putting eye drops",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-medicine"]
+      "tags": ["health", "look-alike-medicine", "look-alike-face", "look-alike-eye-drops"]
     },
     {
       "id": "ice-pack",
@@ -4085,7 +4085,7 @@
       "searchQuery": "ice pack on knee",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-ice", "fill-clash-on-skin"]
+      "tags": ["health", "look-alike-ice", "fill-clash-on-skin", "look-alike-couch", "look-alike-hurt", "look-alike-pillow", "look-alike-thermometer", "look-alike-ice-pack"]
     },
     {
       "id": "first-aid-kit",
@@ -4211,7 +4211,7 @@
       "searchQuery": "child looking at tablet screen at night",
       "stage": 5,
       "lesson": "029-healthy-choices",
-      "tags": ["health", "look-alike-tv"]
+      "tags": ["health", "look-alike-tv", "look-alike-computer", "look-alike-couch", "look-alike-clock", "look-alike-screen-time"]
     },
     {
       "id": "hand-sanitizer",
@@ -4247,7 +4247,7 @@
       "searchQuery": "mouthwash bottle and cup",
       "stage": 5,
       "lesson": "029-healthy-choices",
-      "tags": ["self-care", "look-alike-teeth"]
+      "tags": ["self-care", "look-alike-teeth", "look-alike-sink", "look-alike-mirror", "look-alike-mouthwash"]
     },
     {
       "id": "knee-pads",
@@ -4553,7 +4553,7 @@
       "searchQuery": "paper coupon in hand",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["cafe", "look-alike-paper"]
+      "tags": ["cafe", "look-alike-paper", "look-alike-checkout", "look-alike-cookie", "look-alike-cafe", "look-alike-card", "look-alike-coupon"]
     },
     {
       "id": "barista",
@@ -4589,7 +4589,7 @@
       "searchQuery": "sugar packets in bowl",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["cafe", "look-alike-sugar"]
+      "tags": ["cafe", "look-alike-sugar", "look-alike-drink", "look-alike-sugar-packet"]
     },
     {
       "id": "paper-cup",
@@ -4679,7 +4679,7 @@
       "searchQuery": "restaurant pager buzzer",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["cafe"]
+      "tags": ["cafe", "look-alike-button", "look-alike-buzzer"]
     },
     {
       "id": "stool",
@@ -10349,7 +10349,7 @@
       "searchQuery": "kids lemonade stand",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["outings", "look-alike-drink"]
+      "tags": ["outings", "look-alike-drink", "look-alike-stand"]
     },
     {
       "id": "guide-dog",
@@ -11249,7 +11249,7 @@
       "searchQuery": "smart speaker on table",
       "stage": 5,
       "lesson": "078-gadget-store",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "look-alike-buzzer"]
     },
     {
       "id": "power-bank",
