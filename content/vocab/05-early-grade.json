@@ -3023,7 +3023,7 @@
       "searchQuery": "camel in desert",
       "stage": 5,
       "lesson": "021-animals-of-africa",
-      "tags": ["animals", "look-alike-horse"]
+      "tags": ["animals", "look-alike-horse", "look-alike-desert"]
     },
     {
       "id": "vulture",
@@ -5651,7 +5651,7 @@
       "searchQuery": "chocolate factory",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-factory"]
     },
     {
       "id": "lake",
@@ -7325,7 +7325,7 @@
       "searchQuery": "girl holding purple crystal",
       "stage": 5,
       "lesson": "051-my-collections",
-      "tags": ["play", "look-alike-glitter"]
+      "tags": ["play", "look-alike-glitter", "look-alike-gem"]
     },
     {
       "id": "snow-globe",
@@ -8729,7 +8729,7 @@
       "searchQuery": "volcano with smoke",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-fire"]
     },
     {
       "id": "glacier",
@@ -9008,7 +9008,7 @@
       "thaiMeaning": "มลพิษ",
       "thaiPhonetic": "เพอะ-ลู-ชั่น",
       "ipa": "/pəˈluːʃən/",
-      "exampleSentence": {"en": "Smoke from cars makes pollution.", "th": "ควันจากรถทำให้เกิดมลพิษ"},
+      "exampleSentence": {"en": "Smoke from factories makes pollution.", "th": "ควันจากโรงงานทำให้เกิดมลพิษ"},
       "substitutes": [],
       "phrase": {"en": "We ride bikes so there is less pollution.", "th": "เราปั่นจักรยานเพื่อให้มีมลพิษน้อยลง", "thaiPhonetic": "วี-ไรด์-ไบคส์-โซ-แดร์-อิซ-เลส-เพอะ-ลู-ชั่น"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Why do you ride your bike to school?", "th": "ทำไมเธอปั่นจักรยานมาโรงเรียน", "thaiPhonetic": "วาย ดู ยู ไรด์ ยัวร์ ไบค์ ทู สคูล", "acceptedAnswers": ["we ride bikes so there is less pollution", "to make less pollution", "there is less pollution when we ride bikes"]},
@@ -9017,7 +9017,7 @@
       "searchQuery": "air pollution smoke city",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["nature", "look-alike-city"]
+      "tags": ["nature", "look-alike-city", "look-alike-factory"]
     },
     {
       "id": "plastic-straw",
@@ -9089,7 +9089,7 @@
       "searchQuery": "plastic bags",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["nature", "look-alike-bag"]
+      "tags": ["nature", "look-alike-bag", "look-alike-fish"]
     },
     {
       "id": "reusable-bag",
@@ -9125,7 +9125,7 @@
       "searchQuery": "empty glass jars",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["kitchen", "look-alike-bottle"]
+      "tags": ["kitchen", "look-alike-bottle", "look-alike-cookie"]
     },
     {
       "id": "solar-panel",
@@ -9215,7 +9215,7 @@
       "searchQuery": "forest wildfire",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-fire"]
+      "tags": ["nature", "look-alike-fire", "look-alike-firefighter"]
     },
     {
       "id": "sand-dune",
@@ -9233,7 +9233,7 @@
       "searchQuery": "kids sliding down sand dune",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-sand"]
+      "tags": ["nature", "look-alike-sand", "look-alike-desert"]
     },
     {
       "id": "oasis",
@@ -9251,7 +9251,7 @@
       "searchQuery": "desert oasis palm trees camels",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-river"]
+      "tags": ["nature", "look-alike-river", "look-alike-desert"]
     },
     {
       "id": "hot-spring",
@@ -9269,7 +9269,7 @@
       "searchQuery": "steaming hot spring pool",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-monkey"]
     },
     {
       "id": "swamp",
@@ -9431,7 +9431,7 @@
       "searchQuery": "kid tying hiking boots",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["clothes", "look-alike-shoes"]
+      "tags": ["clothes", "look-alike-shoes", "look-alike-hiking"]
     },
     {
       "id": "walking-stick",
@@ -9449,7 +9449,7 @@
       "searchQuery": "elderly man hiking with walking stick",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-stick"]
+      "tags": ["outings", "look-alike-stick", "look-alike-hiking"]
     },
     {
       "id": "firewood",
@@ -9548,7 +9548,7 @@
       "thaiMeaning": "นักสำรวจ",
       "thaiPhonetic": "เอ็กซ์-พลอ-เร่อร์",
       "ipa": "/ɪkˈsplɔːrər/",
-      "exampleSentence": {"en": "The explorer has a map and a hat.", "th": "นักสำรวจมีแผนที่และหมวก"},
+      "exampleSentence": {"en": "The explorer wears a hat in the jungle.", "th": "นักสำรวจสวมหมวกในป่าดิบ"},
       "substitutes": [],
       "phrase": {"en": "The explorer was crossing a river when he saw a crocodile.", "th": "นักสำรวจกำลังข้ามแม่น้ำตอนเห็นจระเข้", "thaiPhonetic": "ดิ-เอ็กซ์-พลอ-เร่อร์-วัซ-ครอส-ซิ่ง-อะ-ริฟ-เว่อร์-เว็น-ฮี-ซอ-อะ-คราค-โค-ไดล์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "What happened to the explorer in the story?", "th": "ในเรื่อง นักสำรวจเจออะไร", "thaiPhonetic": "วัท แฮพ-เพ่นด์ ทู ดิ เอ็กซ์-พลอ-เร่อร์ อิน เดอะ สตอ-รี่", "acceptedAnswers": ["the explorer was crossing a river when he saw a crocodile", "the explorer saw a crocodile", "the explorer was crossing a river"]},
@@ -9728,7 +9728,7 @@
       "thaiMeaning": "แผนที่สมบัติ",
       "thaiPhonetic": "เทร-เชอร์-แม็พ",
       "ipa": "/ˈtreʒər mæp/",
-      "exampleSentence": {"en": "The treasure map has a big red X.", "th": "แผนที่สมบัติมีเครื่องหมายกากบาทสีแดงใหญ่"},
+      "exampleSentence": {"en": "The treasure map has red X marks.", "th": "แผนที่สมบัติมีเครื่องหมายกากบาทสีแดง"},
       "substitutes": [],
       "phrase": {"en": "We were reading the treasure map when the ship stopped.", "th": "เรากำลังอ่านแผนที่สมบัติตอนเรือหยุด", "thaiPhonetic": "วี-เวอร์-รี-ดิ้ง-เดอะ-เทร-เชอร์-แม็พ-เว็น-เดอะ-ชิพ-สตาพท์"},
       "rolePlay": {"characterId": "friend-leo", "en": "What were you doing when the ship stopped?", "th": "ตอนเรือหยุด เธอกำลังทำอะไรอยู่", "thaiPhonetic": "วัท เวอร์ ยู ดู-อิ้ง เว็น เดอะ ชิพ สตาพท์", "acceptedAnswers": ["we were reading the treasure map", "reading the treasure map", "we were looking at the treasure map"]},
@@ -9755,7 +9755,7 @@
       "searchQuery": "open treasure chest with gold",
       "stage": 5,
       "lesson": "068-pirate-treasure",
-      "tags": ["stories", "look-alike-box"]
+      "tags": ["stories", "look-alike-box", "look-alike-gold"]
     },
     {
       "id": "shipwreck",
@@ -9809,7 +9809,7 @@
       "searchQuery": "pile of gold coins",
       "stage": 5,
       "lesson": "068-pirate-treasure",
-      "tags": ["stories", "look-alike-money"]
+      "tags": ["stories", "look-alike-money", "look-alike-gold"]
     },
     {
       "id": "jewel",
@@ -9827,7 +9827,7 @@
       "searchQuery": "sparkling jewels gems",
       "stage": 5,
       "lesson": "068-pirate-treasure",
-      "tags": ["stories"]
+      "tags": ["stories", "look-alike-gem"]
     },
     {
       "id": "spyglass",
@@ -9881,7 +9881,7 @@
       "searchQuery": "cartoon sea monster",
       "stage": 5,
       "lesson": "068-pirate-treasure",
-      "tags": ["stories"]
+      "tags": ["stories", "look-alike-octopus"]
     },
     {
       "id": "rowboat",
@@ -9908,7 +9908,7 @@
       "thaiMeaning": "มนุษย์ต่างดาว",
       "thaiPhonetic": "เอ-เลี่ยน",
       "ipa": "/ˈeɪliən/",
-      "exampleSentence": {"en": "The alien has three eyes.", "th": "มนุษย์ต่างดาวมีสามตา"},
+      "exampleSentence": {"en": "The alien has a big green head.", "th": "มนุษย์ต่างดาวมีหัวสีเขียวขนาดใหญ่"},
       "substitutes": [],
       "phrase": {"en": "I was looking at the stars when I saw an alien.", "th": "ฉันกำลังดูดาวตอนเห็นมนุษย์ต่างดาว", "thaiPhonetic": "ไอ-วัซ-ลุค-กิ้ง-แอท-เดอะ-สตาร์ส-เว็น-ไอ-ซอ-แอน-เอ-เลี่ยน"},
       "rolePlay": {"characterId": "sister-lily", "en": "What did you see in your dream?", "th": "เธอฝันเห็นอะไร", "thaiPhonetic": "วัท ดิด ยู ซี อิน ยัวร์ ดรีม", "acceptedAnswers": ["i saw an alien", "an alien", "i was looking at the stars when i saw an alien"]},
@@ -10070,7 +10070,7 @@
       "thaiMeaning": "รถสำรวจดวงจันทร์",
       "thaiPhonetic": "มูน-โร-เว่อร์",
       "ipa": "/ˈmuːn ˌroʊvər/",
-      "exampleSentence": {"en": "The moon rover has six wheels.", "th": "รถสำรวจดวงจันทร์มีหกล้อ"},
+      "exampleSentence": {"en": "The moon rover has four wheels.", "th": "รถสำรวจดวงจันทร์มีสี่ล้อ"},
       "substitutes": [],
       "phrase": {"en": "The moon rover was moving slowly when it found ice.", "th": "รถสำรวจดวงจันทร์กำลังเคลื่อนที่ช้าๆ ตอนเจอน้ำแข็ง", "thaiPhonetic": "เดอะ-มูน-โร-เว่อร์-วัซ-มู-วิ่ง-สโลว์-ลี่-เว็น-อิท-ฟาวนด์-ไอซ์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "What did the moon rover find?", "th": "รถสำรวจดวงจันทร์เจออะไร", "thaiPhonetic": "วัท ดิด เดอะ มูน โร-เว่อร์ ไฟนด์", "acceptedAnswers": ["the moon rover found ice", "the moon rover found some ice", "the moon rover was moving when it found ice"]},
@@ -10079,7 +10079,7 @@
       "searchQuery": "moon rover vehicle",
       "stage": 5,
       "lesson": "069-space-adventure",
-      "tags": ["sky", "look-alike-car"]
+      "tags": ["sky", "look-alike-car", "look-alike-space"]
     },
     {
       "id": "library-card",

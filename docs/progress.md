@@ -3773,6 +3773,20 @@
           · ข้อเสนอที่ทำ: newborn.v2 ทารกแรกเกิดนอนหลับ · ไม่ทำ: package, litter-box, bird-feeder, stamp-album (ยังสื่อคำได้)
           · ลบไฟล์ v1 ที่ไม่ใช้ (ยังไม่เคย commit) · ALL PASS 114,555 · check-dialogues-05 ผิด 0 · check-lessons-05 ไม่ผ่าน 0 · media:check ผิดพลาด 0 (needsAi 87) · ภาพบันทึก 62/80
           · รอบ 2 ผ่าน · ข้อเสนอที่ทำ: hair-clip rolePlay "These hair clips look the same!" → "I found two hair clips!" (ตรงตัวเลือก apple/flower ที่หน้าตาต่างกัน)
+  - [x] 13.5.4g ภาพบท 061–064 + 066–069 (77/80 คำ · needsAi 3) — แชททดสอบผ่าน 2026-12-30 (รอบ 1 · แก้ข้อความ/tag ตามข้อเสนอ ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · 061: waterfall · canyon แม่น้ำโค้งในหุบผาแดง · cliff หน้าผาริมทะเล · valley บ้านในหุบเขา · volcano ลาวาพุ่ง · glacier · iceberg · summit ผู้หญิงชูแขนบนยอดเขา · boulder · pebble หินรูปหัวใจในมือ
+        · 062: rainforest · mangrove · moss หินมีมอส · fern · pine-cone · wildflower · woodpecker · wolf หอน · raccoon · wild-boar
+        · 063: pollution ปล่องควันโรงไฟฟ้า · plastic-straw · recycling-bin ภาพวาดถังแยกขวด/กระดาษ/กระป๋อง · compost เปลือกผลไม้ในกองปุ๋ย · plastic-bag ปลาทองในถุง · reusable-bag ถุงผ้าเขียว (เบลอตัวหนังสือ) · glass-jar โหลคุกกี้ (เบลอป้าย) · solar-panel · wind-turbine · seedling
+        · 064: earthquake ถนนแยก · wildfire นักดับเพลิงกับไฟป่า · sand-dune อูฐบนเนินทราย · oasis · hot-spring ลิงแช่น้ำพุร้อน · swamp · cactus · bamboo · palm-tree มีมะพร้าว · orchid
+        · 066: campsite เต็นท์ริมทะเลสาบ · cabin · canteen ภาพวาดกระติกทรงแบน · hiking-boots (เบลอยี่ห้อ) · walking-stick มือผู้สูงวัยจับไม้เท้า · firewood · headlamp (เบลอยี่ห้อ) · footprint รอยรองเท้า
+        · 067: explorer ผู้ชายสวมหมวกในป่า · jaguar · toucan · python · tarantula · sloth · rope-bridge · ruins อยุธยา · tree-frog
+        · 068: treasure-map · treasure-chest · shipwreck นักดำน้ำกับซากเรือ · anchor · gold-coin · jewel · spyglass รูปปั้นโจรสลัดส่องกล้อง · submarine · sea-monster · rowboat
+        · 069: alien หัวเขียว · comet · meteor · crater · space-station · spacesuit · galaxy · mars · launch-pad · moon-rover
+        · needsAi: bug-spray · ghost-story · quicksand
+        · แก้ประโยคให้ตรงภาพ: pollution cars → factories · explorer "wears a hat in the jungle" · alien "has a big green head" · moon-rover six → four wheels
+        · tag ภาพคล้าย: factory/pollution +factory · camel/sand-dune/oasis +desert · hiking-boots/walking-stick +hiking · octopus (S4)/sea-monster +octopus · moon-rover +space · gold-coin/treasure-chest +gold · volcano +fire · jewel/crystal +gem
+        · ข้อเสนอที่ทำ: treasure-map "has red X marks" · alien ไทย "หัวสีเขียวขนาดใหญ่" · tag glass-jar +cookie · wildfire/firefighter +firefighter · hot-spring +monkey · plastic-bag/goldfish +fish
+        · check-vocab-05 ALL PASS 114,569 · check-dialogues-05 ผิด 0 · check-lessons-05 ไม่ผ่าน 0 · media:check ผิดพลาด 0 · lint + tsc ผ่าน · ตรวจ slug ที่มาทุกภาพแล้ว
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

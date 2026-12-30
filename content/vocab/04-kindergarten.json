@@ -4583,7 +4583,7 @@
       "audioPhraseSlow": "audio/phrases/slow/octopus.mp3",
       "stage": 4,
       "lesson": "024-animal-park",
-      "tags": ["sea"]
+      "tags": ["sea", "look-alike-octopus"]
     },
     {
       "id": "lobster",
