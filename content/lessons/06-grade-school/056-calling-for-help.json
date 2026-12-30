@@ -1,0 +1,29 @@
+{
+  "slug": "056-calling-for-help",
+  "stage": 6,
+  "number": 56,
+  "kind": "lesson",
+  "title": {"th": "เรียกคนมาช่วย", "en": "Calling for help"},
+  "situation": {"th": "ที่ผนังห้องพยาบาลมีประกาศสอนรับมือเหตุฉุกเฉิน ลิลลี่อ่านว่าต้องโทรเบอร์ไหน และช่วยคนเจ็บอย่างไร", "en": "A notice in the nurse's room teaches what to do in an emergency, and Lily reads which number to call and how to help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["emergency", "call-for-help", "accident", "injured", "unconscious", "cpr", "bleed", "burn", "choke", "paramedic"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "answer-the-question"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "เมื่อเกิดเหตุฉุกเฉิน", "en": "In an Emergency"},
+    "lines": [
+      {"en": "Call for help first.", "th": "โทรขอความช่วยเหลือก่อน", "thaiPhonetic": "คอล ฟอร์ เฮลพ์ เฟิร์สท์", "detail": "1669"},
+      {"en": "Do not move an injured person unless there is danger.", "th": "อย่าเคลื่อนย้ายคนที่บาดเจ็บ ยกเว้นอยู่ในที่อันตราย", "thaiPhonetic": "ดู นาท มูฟ แอน อิน-เจอร์ด เพอร์-เซิ่น อัน-เลส แดร์ อิซ เดน-เจ้อร์"},
+      {"en": "If a cut bleeds, press a clean cloth on it.", "th": "ถ้าแผลเลือดออก ให้ใช้ผ้าสะอาดกดไว้", "thaiPhonetic": "อิฟ อะ คัท บลีดส์ เพรส อะ คลีน คลอธ อาน อิท"},
+      {"en": "Put a burn under cool water.", "th": "ถ้าเป็นแผลไหม้ ให้น้ำสะอาดอุณหภูมิห้องไหลผ่าน", "thaiPhonetic": "พุท อะ เบิร์น อัน-เด้อร์ คูล วอ-เด้อร์"},
+      {"en": "Unconscious and not breathing? Start CPR.", "th": "หมดสติและไม่หายใจใช่ไหม ให้เริ่มปั๊มหัวใจ", "thaiPhonetic": "อัน-คาน-เชิส แอนด์ นาท บรี-ดิ้ง สตาร์ท ซี-พี-อาร์"},
+      {"en": "Stay until the paramedics come.", "th": "อยู่ด้วยจนกว่าเจ้าหน้าที่กู้ชีพจะมา", "thaiPhonetic": "สเตย์ อัน-ทิล เดอะ แพ-เรอะ-เม-ดิคส์ คัม"}
+    ],
+    "questions": [
+      {"word": "call-for-help", "question": {"th": "โทรขอความช่วยเหลือเบอร์ไหน", "en": "Which number do you call for help?"}, "options": ["1000", "1669", "1234"], "answer": 1, "evidence": 0},
+      {"word": "burn", "question": {"th": "ควรเอาแผลไหม้ไปไว้ใต้อะไร", "en": "Where should you put a burn?"}, "options": ["Under cool water", "Under hot water", "Under a blanket"], "answer": 0, "evidence": 3},
+      {"word": "paramedic", "question": {"th": "ควรอยู่ด้วยนานแค่ไหน", "en": "How long should you stay?"}, "options": ["Until the bell rings", "For ten minutes", "Until the paramedics come"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

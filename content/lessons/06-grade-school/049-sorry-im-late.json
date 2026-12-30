@@ -1,0 +1,29 @@
+{
+  "slug": "049-sorry-im-late",
+  "stage": 6,
+  "number": 49,
+  "kind": "lesson",
+  "title": {"th": "ขอโทษที่มาสาย", "en": "Sorry I'm late"},
+  "situation": {"th": "ห้องของแม็กซ์จะไปสวนสัตว์ เขาอ่านประกาศเรื่องจุดนัดพบ และสิ่งที่ต้องทำถ้าไปไม่ทันรถ", "en": "Max's class is going to the zoo, so he reads the notice about the meeting point and what to do if he is late."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["running-late", "stuck-in-traffic", "on-my-way", "oversleep", "punctual", "lose-track-of-time", "meeting-point", "call-off", "make-it", "apology"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "sentence-order", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "ทัศนศึกษาที่สวนสัตว์", "en": "Class Trip to the Zoo"},
+    "lines": [
+      {"en": "Meeting point", "th": "จุดนัดพบ", "thaiPhonetic": "มี-ทิ่ง พอยท์", "detail": "School gate"},
+      {"en": "Please be punctual. The bus will not wait.", "th": "กรุณาตรงต่อเวลา รถจะไม่รอ", "thaiPhonetic": "พลีส บี พังค์-ชวล เดอะ บัส วิล นาท เวท"},
+      {"en": "Set an alarm, so you don't oversleep.", "th": "ตั้งนาฬิกาปลุกไว้ จะได้ไม่ตื่นสาย", "thaiPhonetic": "เซ็ท แอน อะ-ลาร์ม โซ ยู โดนท์ โอ-เว่อร์-สลีพ"},
+      {"en": "If you are running late, call your teacher.", "th": "ถ้ากำลังจะมาสาย ให้โทรหาคุณครู", "thaiPhonetic": "อิฟ ยู อาร์ รัน-นิ่ง เลท คอล ยัวร์ ที-เช่อร์"},
+      {"en": "If you can't make it, tell us by", "th": "ถ้ามาไม่ได้ กรุณาบอกเราภายใน", "thaiPhonetic": "อิฟ ยู แคนท์ เมค อิท เทล อัส บาย", "detail": "Thursday"},
+      {"en": "We will call off the trip if it rains.", "th": "ถ้าฝนตก เราจะยกเลิกทริปนี้", "thaiPhonetic": "วี วิล คอล ออฟ เดอะ ทริป อิฟ อิท เรนส์"}
+    ],
+    "questions": [
+      {"word": "meeting-point", "question": {"th": "จุดนัดพบอยู่ที่ไหน", "en": "Where is the meeting point?"}, "options": ["At the zoo", "At the school gate", "At the bus stop"], "answer": 1, "evidence": 0},
+      {"word": "running-late", "question": {"th": "ถ้ากำลังจะมาสายควรทำอะไร", "en": "What should you do if you are running late?"}, "options": ["Call your teacher", "Go back to bed", "Walk to the zoo"], "answer": 0, "evidence": 3},
+      {"word": "call-off", "question": {"th": "ทริปจะถูกยกเลิกเมื่อไร", "en": "When will they call off the trip?"}, "options": ["If it is hot", "If it is windy", "If it rains"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

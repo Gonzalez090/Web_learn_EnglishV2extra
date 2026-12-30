@@ -1,0 +1,29 @@
+{
+  "slug": "051-on-the-phone",
+  "stage": 6,
+  "number": 51,
+  "kind": "lesson",
+  "title": {"th": "คุยโทรศัพท์", "en": "On the phone"},
+  "situation": {"th": "แม่เอ็มม่าไม่อยู่บ้านตอนป้าแอนนาโทรมา ลิลลี่จึงจดข้อความไว้ให้ว่าต้องโทรกลับเมื่อไรและเบอร์ไหน", "en": "Aunt Anna calls while Emma is out, so Lily writes down when to call back and which number to use."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["voicemail", "missed-call", "ringtone", "wrong-number", "dial", "signal", "speakerphone", "hold-on", "call-back", "area-code"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "answer-the-question", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "form",
+    "title": {"th": "ข้อความทางโทรศัพท์ถึงแม่", "en": "Phone Message for Mom"},
+    "lines": [
+      {"en": "Missed call from", "th": "สายที่ไม่ได้รับจาก", "thaiPhonetic": "มิสท์ คอล ฟรัม", "detail": "Aunt Anna"},
+      {"en": "Voicemail", "th": "ข้อความเสียง", "thaiPhonetic": "วอยซ์-เมล", "detail": "1 new message"},
+      {"en": "Please call back", "th": "กรุณาโทรกลับ", "thaiPhonetic": "พลีส คอล แบ็ค", "detail": "Before 7:00"},
+      {"en": "Her cell phone signal is bad.", "th": "สัญญาณมือถือของป้าไม่ดี", "thaiPhonetic": "เฮอร์ เซล โฟน ซิก-เนิ่ล อิซ แบด"},
+      {"en": "Dial her home number.", "th": "ให้โทรเข้าเบอร์บ้านของป้า", "thaiPhonetic": "ได-เอิ้ล เฮอร์ โฮม นัม-เบ้อร์"},
+      {"en": "Area code", "th": "รหัสพื้นที่", "thaiPhonetic": "แอ-เรีย โคด", "detail": "02"}
+    ],
+    "questions": [
+      {"word": "missed-call", "question": {"th": "สายที่ไม่ได้รับมาจากใคร", "en": "Who is the missed call from?"}, "options": ["Grandma Rose", "The teacher", "Aunt Anna"], "answer": 2, "evidence": 0},
+      {"word": "call-back", "question": {"th": "แม่ควรโทรกลับเมื่อไร", "en": "When should Mom call back?"}, "options": ["Before 7:00", "After 9:00", "Tomorrow morning"], "answer": 0, "evidence": 2},
+      {"word": "dial", "question": {"th": "แม่ควรโทรเข้าเบอร์ไหน", "en": "Which number should Mom dial?"}, "options": ["Her office number", "Her home number", "The school number"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

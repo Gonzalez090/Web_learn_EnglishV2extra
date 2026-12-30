@@ -1,0 +1,29 @@
+{
+  "slug": "058-lost-or-stolen",
+  "stage": 6,
+  "number": 58,
+  "kind": "lesson",
+  "title": {"th": "ของหายหรือถูกขโมย", "en": "Lost or stolen"},
+  "situation": {"th": "จักรยานของแม็กซ์ถูกขโมยหน้าห้องสมุด ตำรวจติดประกาศหาพยาน พร้อมบอกลักษณะคนร้ายและเงินรางวัล", "en": "Someone took Max's bike from the library, so the police put up a notice to find a witness and offer a reward."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["thief", "steal", "burglar", "police-report", "security-camera", "witness", "detective", "handcuffs", "license-plate", "reward"],
+  "games": ["answer-the-question", "mini-role-play", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "คุณเห็นขโมยคนนี้ไหม", "en": "Did You See This Thief?"},
+    "lines": [
+      {"en": "A thief took a red bike from the library.", "th": "ขโมยเอาจักรยานสีแดงไปจากห้องสมุด", "thaiPhonetic": "อะ ธีฟ ทุค อะ เร็ด ไบค์ ฟรัม เดอะ ไล-เบร-รี่"},
+      {"en": "The security camera shows a man in a green cap.", "th": "กล้องวงจรปิดเห็นผู้ชายสวมหมวกแก๊ปสีเขียว", "thaiPhonetic": "เดอะ ซิ-เคียว-ริ-ตี้ แคม-เมอ-ร่า โชว์ส อะ แมน อิน อะ กรีน แค็พ"},
+      {"en": "License plate of his truck", "th": "ทะเบียนรถกระบะของเขา", "thaiPhonetic": "ไล-เซิ่นส์ เพลท อัฟ ฮิส ทรัค", "detail": "KT 482"},
+      {"en": "Are you a witness? Tell Detective Lee.", "th": "คุณเป็นพยานใช่ไหม แจ้งนักสืบลีได้เลย", "thaiPhonetic": "อาร์ ยู อะ วิท-เนส เทล ดิ-เท็ค-ทิฟ ลี"},
+      {"en": "Reward", "th": "เงินรางวัล", "thaiPhonetic": "ริ-วอร์ด", "detail": "$50"},
+      {"en": "Lock your bike, so no one can steal it.", "th": "ล็อกจักรยานไว้ จะได้ไม่มีใครขโมยได้", "thaiPhonetic": "ลาค ยัวร์ ไบค์ โซ โน วัน แคน สตีล อิท"}
+    ],
+    "questions": [
+      {"word": "thief", "question": {"th": "ขโมยเอาอะไรไป", "en": "What did the thief take?"}, "options": ["A red bike", "A black bag", "A gold ring"], "answer": 0, "evidence": 0},
+      {"word": "security-camera", "question": {"th": "ผู้ชายในกล้องวงจรปิดสวมอะไร", "en": "What is the man on the security camera wearing?"}, "options": ["A blue coat", "A green cap", "A white mask"], "answer": 1, "evidence": 1},
+      {"word": "reward", "question": {"th": "เงินรางวัลเท่าไร", "en": "How much is the reward?"}, "options": ["$5", "$15", "$50"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

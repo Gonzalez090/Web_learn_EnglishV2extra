@@ -1,0 +1,29 @@
+{
+  "slug": "057-fire-safety",
+  "stage": 6,
+  "number": 57,
+  "kind": "lesson",
+  "title": {"th": "ปลอดภัยเมื่อไฟไหม้", "en": "Fire safety"},
+  "situation": {"th": "วันนี้โรงเรียนซ้อมหนีไฟ โนอาห์อ่านป้ายที่บันไดว่าต้องออกทางไหนและไปรวมกันที่ใด", "en": "The school has a fire drill today, and Noah reads the sign near the stairs about the way out and where to meet."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["fire-alarm", "fire-extinguisher", "evacuate", "fire-drill", "smoke-detector", "fire-escape", "assembly-point", "gas-leak", "electric-shock", "stay-calm"],
+  "games": ["dictation", "answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "ถ้าเกิดไฟไหม้", "en": "If There Is a Fire"},
+    "lines": [
+      {"en": "When you hear the fire alarm, stay calm.", "th": "เมื่อได้ยินสัญญาณเตือนไฟไหม้ ให้ตั้งสติ", "thaiPhonetic": "เว็น ยู เฮียร์ เดอะ ไฟร์ อะ-ลาร์ม สเตย์ คาม"},
+      {"en": "Do not use the elevator. Take the fire escape.", "th": "ห้ามใช้ลิฟต์ ให้ลงบันไดหนีไฟ", "thaiPhonetic": "ดู นาท ยูส ดิ เอล-ละ-เว-เท่อร์ เทค เดอะ ไฟร์ อิส-เคพ"},
+      {"en": "Evacuate right away. Leave your bags.", "th": "อพยพออกทันที ทิ้งกระเป๋าไว้", "thaiPhonetic": "อิ-แวค-คิว-เอท ไรท์ อะ-เวย์ ลีฟ ยัวร์ แบ็กส์"},
+      {"en": "Assembly point", "th": "จุดรวมพล", "thaiPhonetic": "อะ-เซ็ม-บลี่ พอยท์", "detail": "Soccer field"},
+      {"en": "Fire extinguisher", "th": "ถังดับเพลิง", "thaiPhonetic": "ไฟร์ อิกซ์-ติง-กวิช-เช่อร์", "detail": "Next to Room 4"},
+      {"en": "Next fire drill", "th": "ซ้อมหนีไฟครั้งต่อไป", "thaiPhonetic": "เน็กซ์ ไฟร์ ดริล", "detail": "March 5"}
+    ],
+    "questions": [
+      {"word": "fire-escape", "question": {"th": "ควรลงไปทางไหน", "en": "Which way should you go down?"}, "options": ["The slide", "The front ramp", "The fire escape"], "answer": 2, "evidence": 1},
+      {"word": "assembly-point", "question": {"th": "จุดรวมพลอยู่ที่ไหน", "en": "Where is the assembly point?"}, "options": ["The soccer field", "The gym", "The bus stop"], "answer": 0, "evidence": 3},
+      {"word": "fire-extinguisher", "question": {"th": "ถังดับเพลิงอยู่ที่ไหน", "en": "Where is the fire extinguisher?"}, "options": ["In the kitchen", "Next to Room 4", "On the roof"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

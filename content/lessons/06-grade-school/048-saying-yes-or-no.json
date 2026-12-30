@@ -1,0 +1,29 @@
+{
+  "slug": "048-saying-yes-or-no",
+  "stage": 6,
+  "number": 48,
+  "kind": "lesson",
+  "title": {"th": "ตอบตกลงหรือปฏิเสธ", "en": "Saying yes or no"},
+  "situation": {"th": "มาลีแชทชวนลิลลี่ไปตีแบดมินตัน วันแรกลิลลี่ไม่ว่าง ทั้งสองจึงคุยกันจนได้วันและที่ที่ถูกใจ", "en": "Mali chats with Lily about playing badminton. Lily is not free on the first day, so they find another day and place."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["accept", "turn-down", "unfortunately", "rain-check", "sounds-good", "change-my-mind", "instead", "count-me-in", "prefer", "excuse"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับมาลี", "en": "Chat with Mali"},
+    "lines": [
+      {"en": "Do you want to play badminton on Saturday?", "th": "วันเสาร์ไปตีแบดมินตันกันไหม", "thaiPhonetic": "ดู ยู วานท์ ทู เพลย์ แบด-มิน-เทิ่น อาน แซท-เท่อร์-เดย์", "from": "Mali"},
+      {"en": "Unfortunately, I have a piano lesson on Saturday.", "th": "น่าเสียดาย วันเสาร์ฉันมีเรียนเปียโน", "thaiPhonetic": "อัน-ฟอร์-เชอะ-นิท-ลี่ ไอ แฮฟ อะ พี-แอ-โน่ เล็ส-เซิ่น อาน แซท-เท่อร์-เดย์", "from": "Lily", "mine": true},
+      {"en": "How about Sunday instead?", "th": "งั้นเปลี่ยนเป็นวันอาทิตย์แทนไหม", "thaiPhonetic": "ฮาว อะ-เบาท์ ซัน-เดย์ อิน-สเต็ด", "from": "Mali"},
+      {"en": "Sounds good! Where do you want to play?", "th": "ฟังดูดีเลย! อยากเล่นที่ไหน", "thaiPhonetic": "ซาวนด์ส กู๊ด แวร์ ดู ยู วานท์ ทู เพลย์", "from": "Lily", "mine": true},
+      {"en": "I prefer the park. The gym is too hot.", "th": "ฉันชอบสวนสาธารณะมากกว่า โรงยิมร้อนเกินไป", "thaiPhonetic": "ไอ พริ-เฟอร์ เดอะ พาร์ค เดอะ จิม อิซ ทู ฮาท", "from": "Mali"},
+      {"en": "Great! Count me in!", "th": "เยี่ยม! ฉันไปด้วย!", "thaiPhonetic": "เกรท เคานท์ มี อิน", "from": "Lily", "mine": true}
+    ],
+    "questions": [
+      {"word": "unfortunately", "question": {"th": "วันเสาร์ลิลลี่มีอะไร", "en": "What does Lily have on Saturday?"}, "options": ["A dentist visit", "A birthday party", "A piano lesson"], "answer": 2, "evidence": 1},
+      {"word": "instead", "question": {"th": "มาลีถามถึงวันไหนแทน", "en": "Which day does Mali ask about instead?"}, "options": ["Sunday", "Friday", "Monday"], "answer": 0, "evidence": 2},
+      {"word": "prefer", "question": {"th": "ทำไมมาลีชอบสวนสาธารณะมากกว่า", "en": "Why does Mali prefer the park?"}, "options": ["The gym is closed", "The gym is too hot", "The gym is too far"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

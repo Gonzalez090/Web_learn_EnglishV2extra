@@ -1,0 +1,29 @@
+{
+  "slug": "046-when-are-you-free",
+  "stage": 6,
+  "number": 46,
+  "kind": "lesson",
+  "title": {"th": "ว่างกี่โมง", "en": "When are you free?"},
+  "situation": {"th": "มาลีดูตารางวันเสาร์ของตัวเองว่าช่วงไหนยุ่ง ช่วงไหนว่าง และนัดเจอลิลลี่ไว้กี่โมง", "en": "Mali looks at her Saturday plan to see when she is busy, when she is free and what time she is meeting Lily."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["free-time", "half-past", "quarter-to", "busy", "meet-up", "arrange", "postpone", "reminder", "in-advance", "time-slot"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "answer-the-question", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "schedule",
+    "title": {"th": "แผนวันเสาร์ของฉัน", "en": "My Saturday Plan"},
+    "lines": [
+      {"en": "Swimming class. I'm busy all morning.", "th": "เรียนว่ายน้ำ ยุ่งทั้งเช้า", "thaiPhonetic": "สวิม-มิ่ง แคลส ไอม์ บิ-ซี่ ออล มอร์-นิ่ง", "detail": "8:00"},
+      {"en": "Meet up with Lily at half past twelve", "th": "นัดเจอลิลลี่ตอนเที่ยงครึ่ง", "thaiPhonetic": "มีท อัพ วิธ ลิล-ลี่ แอท แฮฟ แพสท์ ทเวลฟ์", "detail": "12:30"},
+      {"en": "Our time slot in the music room", "th": "ช่วงเวลาที่เราจองห้องดนตรีไว้", "thaiPhonetic": "อาวร์ ไทม์ สลาท อิน เดอะ มิว-สิค รูม", "detail": "2:00–3:00"},
+      {"en": "Take the bus home at quarter to four", "th": "นั่งรถเมล์กลับบ้านตอนบ่ายสามโมงสี่สิบห้า", "thaiPhonetic": "เทค เดอะ บัส โฮม แอท ควอร์-เด้อร์ ทู ฟอร์", "detail": "3:45"},
+      {"en": "Free time with my family", "th": "เวลาว่างกับครอบครัว", "thaiPhonetic": "ฟรี ไทม์ วิธ มาย แฟม-มะ-ลี่", "detail": "5:00"},
+      {"en": "Reminder: pack my school bag", "th": "เตือนความจำ: จัดกระเป๋านักเรียน", "thaiPhonetic": "ริ-ไมน์-เด้อร์ แพ็ค มาย สคูล แบ็ก", "detail": "7:00"}
+    ],
+    "questions": [
+      {"word": "half-past", "question": {"th": "มาลีจะเจอใครตอนเที่ยงครึ่ง", "en": "Who will Mali meet at half past twelve?"}, "options": ["Leo", "Noah", "Lily"], "answer": 2, "evidence": 1},
+      {"word": "time-slot", "question": {"th": "ช่วงเวลาบ่ายสองโมงที่จองไว้อยู่ที่ไหน", "en": "Where is their two o'clock time slot?"}, "options": ["In the music room", "In the art room", "At the pool"], "answer": 0, "evidence": 2},
+      {"word": "reminder", "question": {"th": "มาลีเตือนตัวเองให้ทำอะไร", "en": "What is the reminder for?"}, "options": ["To call a friend", "To pack her bag", "To feed the cat"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

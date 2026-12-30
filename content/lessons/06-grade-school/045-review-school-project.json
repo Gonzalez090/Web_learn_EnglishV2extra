@@ -1,0 +1,13 @@
+{
+  "slug": "045-review-school-project",
+  "stage": 6,
+  "number": 45,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ทำงานกลุ่มจนถึงนำเสนอ", "en": "Review: our school project"},
+  "situation": {"th": "ทบทวนคำจากบท 41–44 ในสัปดาห์ทำโครงงาน แบ่งงานกัน หาข้อมูล ทำกราฟ พูดหน้าชั้น และรับคำแนะนำจากครู", "en": "Review words from lessons 41–44 during project week: share the work, find facts, make charts, speak in class and get feedback."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["topic", "research", "brainstorm", "deadline", "leader", "divide", "suggestion", "agree", "vote", "in-charge", "presentation", "slide-show", "speech", "introduction", "conclusion", "note-card", "rehearse", "stage-fright", "main-idea", "podium", "fact", "survey", "interview", "percent", "article", "headline", "summary", "pie-chart", "bar-graph", "diagram", "feedback", "improve", "certificate", "effort", "proofread", "hand-in", "award", "impressive", "congratulations", "judge"],
+  "reviewOf": ["041-planning-a-group-project", "042-giving-a-presentation", "043-facts-and-charts", "044-getting-feedback"],
+  "games": ["mini-role-play", "fill-in-the-blank", "answer-the-question", "dictation", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

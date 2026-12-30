@@ -1,0 +1,29 @@
+{
+  "slug": "054-learning-online",
+  "stage": 6,
+  "number": 54,
+  "kind": "lesson",
+  "title": {"th": "เรียนผ่านหน้าจอ", "en": "Learning online"},
+  "situation": {"th": "วันนี้โรงเรียนปิดเพราะพายุ มาลีเรียนจากที่บ้าน เธอดูตารางว่าต้องปิดไมค์ ดูคลิป และส่งการบ้านตอนไหน", "en": "School is closed because of a storm, so Mali learns at home and checks when to mute, watch a clip and send her homework."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["search-engine", "browser", "online-class", "mute", "share-screen", "upload", "subscribe", "glitch", "video-clip", "comment"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "schedule",
+    "title": {"th": "ตารางเรียนออนไลน์วันนี้", "en": "Today's Online Class"},
+    "lines": [
+      {"en": "Open your browser and join the online class.", "th": "เปิดเบราว์เซอร์แล้วเข้าห้องเรียนออนไลน์", "thaiPhonetic": "โอ-เพิ่น ยัวร์ บราว-เซ่อร์ แอนด์ จอยน์ ดิ อาน-ไลน์ แคลส", "detail": "8:50"},
+      {"en": "Mute your mic and listen.", "th": "ปิดไมค์แล้วตั้งใจฟัง", "thaiPhonetic": "มิวท์ ยัวร์ ไมค์ แอนด์ ลิ-เซิ่น", "detail": "9:00"},
+      {"en": "Watch a video clip about volcanoes.", "th": "ดูคลิปวิดีโอเรื่องภูเขาไฟ", "thaiPhonetic": "วาช อะ วิ-ดี-โอ คลิพ อะ-เบาท์ วาล-เค-โนส์", "detail": "9:15"},
+      {"en": "Press share screen and show your work.", "th": "กดแชร์หน้าจอแล้วโชว์งานของตัวเอง", "thaiPhonetic": "เพรส แชร์ สกรีน แอนด์ โชว์ ยัวร์ เวิร์ค", "detail": "9:30"},
+      {"en": "Write a kind comment to a friend.", "th": "เขียนความคิดเห็นดีๆ ให้เพื่อน", "thaiPhonetic": "ไรท์ อะ ไคนด์ คา-เมินท์ ทู อะ เฟรนด์", "detail": "9:50"},
+      {"en": "Upload your homework.", "th": "อัปโหลดการบ้าน", "thaiPhonetic": "อัพ-โหลด ยัวร์ โฮม-เวิร์ค", "detail": "10:00"}
+    ],
+    "questions": [
+      {"word": "mute", "question": {"th": "ตอนเก้าโมงควรปิดเสียงอะไร", "en": "What should you mute at 9:00?"}, "options": ["Your mic", "Your phone", "The TV"], "answer": 0, "evidence": 1},
+      {"word": "video-clip", "question": {"th": "คลิปวิดีโอเกี่ยวกับอะไร", "en": "What is the video clip about?"}, "options": ["Sharks", "The moon", "Volcanoes"], "answer": 2, "evidence": 2},
+      {"word": "upload", "question": {"th": "ต้องอัปโหลดการบ้านกี่โมง", "en": "When should you upload your homework?"}, "options": ["At 9:30", "At 10:00", "At 11:30"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

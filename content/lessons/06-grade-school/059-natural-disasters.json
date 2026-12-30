@@ -1,0 +1,29 @@
+{
+  "slug": "059-natural-disasters",
+  "stage": 6,
+  "number": 59,
+  "kind": "lesson",
+  "title": {"th": "รับมือภัยธรรมชาติ", "en": "Natural disasters"},
+  "situation": {"th": "พ่อทอมกับลิลลี่จัดกล่องของฉุกเฉินไว้รับมือน้ำท่วม แล้วติดฉลากบอกของข้างในและสิ่งที่ต้องทำ", "en": "Tom and Lily pack an emergency kit in case of a flood and put a label on it to say what is inside and what to do."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["aftershock", "shelter", "emergency-kit", "sandbag", "landslide", "tsunami", "high-ground", "rescue-team", "canned-food", "life-raft"],
+  "games": ["answer-the-question", "dictation", "sentence-order", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "label",
+    "title": {"th": "ชุดอุปกรณ์ฉุกเฉินของครอบครัว", "en": "Family Emergency Kit"},
+    "lines": [
+      {"en": "Canned food", "th": "อาหารกระป๋อง", "thaiPhonetic": "แคนด์ ฟูด", "detail": "12 cans"},
+      {"en": "Water", "th": "น้ำดื่ม", "thaiPhonetic": "วอ-เด้อร์", "detail": "10 bottles"},
+      {"en": "Keep this emergency kit by the front door.", "th": "วางชุดฉุกเฉินนี้ไว้ข้างประตูหน้าบ้าน", "thaiPhonetic": "คีพ ดิส อิ-เมอร์-เจิ้น-ซี่ คิท บาย เดอะ ฟรันท์ ดอร์"},
+      {"en": "In a storm, take it to the shelter.", "th": "เมื่อมีพายุ ให้เอาไปที่หลบภัย", "thaiPhonetic": "อิน อะ สตอร์ม เทค อิท ทู เดอะ เชล-เท่อร์"},
+      {"en": "In a flood, take it to high ground.", "th": "เมื่อน้ำท่วม ให้เอาขึ้นไปที่สูง", "thaiPhonetic": "อิน อะ ฟลัด เทค อิท ทู ไฮ กราวด์"},
+      {"en": "Call the rescue team", "th": "โทรหาทีมกู้ภัย", "thaiPhonetic": "คอล เดอะ เรส-คิว ทีม", "detail": "1784"}
+    ],
+    "questions": [
+      {"word": "canned-food", "question": {"th": "ในชุดนี้มีอาหารกระป๋องกี่กระป๋อง", "en": "How much canned food is in the kit?"}, "options": ["6 cans", "12 cans", "20 cans"], "answer": 1, "evidence": 0},
+      {"word": "emergency-kit", "question": {"th": "ควรเก็บชุดฉุกเฉินไว้ที่ไหน", "en": "Where should you keep the emergency kit?"}, "options": ["By the front door", "Under the bed", "In the car"], "answer": 0, "evidence": 2},
+      {"word": "high-ground", "question": {"th": "ถ้าน้ำท่วมควรไปที่ไหน", "en": "Where should you go in a flood?"}, "options": ["To the beach", "To the river", "To high ground"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

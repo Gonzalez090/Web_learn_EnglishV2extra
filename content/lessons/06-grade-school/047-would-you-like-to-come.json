@@ -1,0 +1,29 @@
+{
+  "slug": "047-would-you-like-to-come",
+  "stage": 6,
+  "number": 47,
+  "kind": "lesson",
+  "title": {"th": "อยากมาด้วยกันไหม", "en": "Would you like to come?"},
+  "situation": {"th": "ลีโอทำตั๋วชวนเพื่อนมาดูหนังที่บ้าน ในตั๋วบอกที่นั่ง ของที่ต้องเอามา และวันที่ต้องตอบรับ", "en": "Leo makes tickets to invite his friends to a movie night at his house, with the seat, what to bring and when to reply."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["hang-out", "come-over", "join-in", "potluck", "movie-night", "housewarming", "rsvp", "save-a-seat", "look-forward-to", "front-row"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "dictation", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "ticket",
+    "title": {"th": "คืนดูหนังบ้านลีโอ", "en": "Leo's Movie Night"},
+    "lines": [
+      {"en": "Movie night", "th": "คืนดูหนัง", "thaiPhonetic": "มู-วี่ ไนท์", "detail": "Saturday, 7:00"},
+      {"en": "Front row", "th": "แถวหน้าสุด", "thaiPhonetic": "ฟรันท์ โร", "detail": "Seat 3"},
+      {"en": "It's a potluck, so please bring a snack.", "th": "งานนี้นำของกินมาแบ่งกัน ช่วยเอาขนมมาด้วยนะ", "thaiPhonetic": "อิทส์ อะ พาท-ลัค โซ พลีส บริง อะ สแน็ค"},
+      {"en": "Come over early and join in the games.", "th": "มาบ้านฉันเร็วหน่อย จะได้ร่วมเล่นเกมด้วยกัน", "thaiPhonetic": "คัม โอ-เว่อร์ เออร์-ลี่ แอนด์ จอยน์ อิน เดอะ เกมส์"},
+      {"en": "Please RSVP by", "th": "กรุณาตอบรับภายใน", "thaiPhonetic": "พลีส อาร์-เอส-วี-พี บาย", "detail": "Thursday"},
+      {"en": "I look forward to seeing you!", "th": "ตั้งตารอเจอเธออยู่นะ!", "thaiPhonetic": "ไอ ลุค ฟอร์-เวิร์ด ทู ซี-อิ้ง ยู"}
+    ],
+    "questions": [
+      {"word": "front-row", "question": {"th": "ในตั๋วเขียนว่าที่นั่งไหนของแถวหน้าสุด", "en": "Which seat in the front row is on the ticket?"}, "options": ["Seat 3", "Seat 5", "Seat 8"], "answer": 0, "evidence": 1},
+      {"word": "potluck", "question": {"th": "ควรเอาอะไรมางานนี้", "en": "What should you bring to the potluck?"}, "options": ["A pillow", "A snack", "A gift"], "answer": 1, "evidence": 2},
+      {"word": "rsvp", "question": {"th": "ต้องตอบรับภายในวันไหน", "en": "By which day should you RSVP?"}, "options": ["Tuesday", "Wednesday", "Thursday"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

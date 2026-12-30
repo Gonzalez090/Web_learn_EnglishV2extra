@@ -1,0 +1,28 @@
+{
+  "slug": "053-staying-safe-online",
+  "stage": 6,
+  "number": 53,
+  "kind": "lesson",
+  "title": {"th": "ปลอดภัยบนโลกออนไลน์", "en": "Staying safe online"},
+  "situation": {"th": "ในห้องคอมพิวเตอร์ของโรงเรียนมีป้ายกฎความปลอดภัย นักเรียนอ่านก่อนตั้งชื่อผู้ใช้และเข้าเว็บ", "en": "There is a safety sign in the school computer room. Students read it before they choose a username and go online."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["username", "profile-picture", "privacy", "log-out", "scam", "hacker", "cyberbullying", "personal-information", "trusted-adult", "fake"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "mini-role-play", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "ปลอดภัยเมื่อออนไลน์", "en": "Stay Safe Online"},
+    "lines": [
+      {"en": "Don't use your real name as your username.", "th": "อย่าใช้ชื่อจริงเป็นชื่อผู้ใช้", "thaiPhonetic": "โดนท์ ยูส ยัวร์ เรียล เนม แอซ ยัวร์ ยู-เซ่อร์-เนม"},
+      {"en": "Never share personal information.", "th": "ห้ามบอกข้อมูลส่วนตัวเด็ดขาด", "thaiPhonetic": "เน-เว่อร์ แชร์ เพอร์-เซอะ-เนิ่ล อิน-เฟอร์-เม-ชั่น"},
+      {"en": "Did you win a free phone? It's a scam!", "th": "ได้โทรศัพท์ฟรีเหรอ นั่นคือการหลอกลวง!", "thaiPhonetic": "ดิด ยู วิน อะ ฟรี โฟน อิทส์ อะ สแกม"},
+      {"en": "If you see cyberbullying, tell a trusted adult.", "th": "ถ้าเห็นการกลั่นแกล้งทางออนไลน์ ให้บอกผู้ใหญ่ที่ไว้ใจได้", "thaiPhonetic": "อิฟ ยู ซี ไซ-เบ้อร์-บูล-ลี่-อิ้ง เทล อะ ทรัส-ทิด อะ-ดัลท์"},
+      {"en": "Log out before you leave.", "th": "ออกจากระบบก่อนออกจากห้อง", "thaiPhonetic": "ลาก เอาท์ บิ-ฟอร์ ยู ลีฟ"}
+    ],
+    "questions": [
+      {"word": "username", "question": {"th": "ไม่ควรใช้อะไรเป็นชื่อผู้ใช้", "en": "What should you not use as your username?"}, "options": ["A color", "An animal", "Your real name"], "answer": 2, "evidence": 0},
+      {"word": "scam", "question": {"th": "ข้อไหนคือการหลอกลวง", "en": "Which one is a scam?"}, "options": ["A free phone", "A school email", "A math game"], "answer": 0, "evidence": 2},
+      {"word": "log-out", "question": {"th": "ควรออกจากระบบเมื่อไร", "en": "When should you log out?"}, "options": ["When you arrive", "Before you leave", "After lunch"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

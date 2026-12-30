@@ -1,0 +1,13 @@
+{
+  "slug": "055-review-phone-and-online",
+  "stage": 6,
+  "number": 55,
+  "kind": "review",
+  "title": {"th": "ทบทวน: โทรศัพท์และโลกออนไลน์", "en": "Review: phone and online life"},
+  "situation": {"th": "ทบทวนคำจากบท 51–54 ในวันที่ใช้โทรศัพท์และคอมพิวเตอร์ทั้งวัน โทรหาญาติ แชท เรียน และระวังคนหลอก", "en": "Review words from lessons 51–54 on a day with phones and computers: call family, chat, study and watch out for scams."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["voicemail", "missed-call", "ringtone", "wrong-number", "dial", "signal", "speakerphone", "hold-on", "call-back", "area-code", "group-chat", "reply", "autocorrect", "typo", "attachment", "inbox", "subject-line", "low-battery", "silent-mode", "caption", "username", "profile-picture", "privacy", "log-out", "scam", "hacker", "cyberbullying", "personal-information", "trusted-adult", "fake", "search-engine", "browser", "online-class", "mute", "share-screen", "upload", "subscribe", "glitch", "video-clip", "comment"],
+  "reviewOf": ["051-on-the-phone", "052-sending-messages", "053-staying-safe-online", "054-learning-online"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "answer-the-question", "dictation"]
+}

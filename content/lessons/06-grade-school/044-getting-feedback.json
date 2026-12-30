@@ -1,0 +1,29 @@
+{
+  "slug": "044-getting-feedback",
+  "stage": 6,
+  "number": 44,
+  "kind": "lesson",
+  "title": {"th": "รับคำแนะนำและรางวัล", "en": "Getting feedback"},
+  "situation": {"th": "ทีมหุ่นยนต์ของโนอาห์ชนะการประกวด กรรมการเขียนโน้ตชม แนะนำจุดที่ควรแก้ และบอกที่รับใบประกาศนียบัตร", "en": "Noah's robot team wins a contest, and the judge writes a note with praise, advice and where to get the certificate."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["feedback", "improve", "certificate", "effort", "proofread", "hand-in", "award", "impressive", "congratulations", "judge"],
+  "games": ["answer-the-question", "fill-in-the-blank", "dictation", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "โน้ตจากกรรมการ", "en": "A Note from the Judge"},
+    "lines": [
+      {"en": "Congratulations! Your robot won the design award.", "th": "ยินดีด้วย! หุ่นยนต์ของพวกเธอได้รางวัลการออกแบบ", "thaiPhonetic": "คัน-แกรท-ชู-เล-ชั่นส์ ยัวร์ โร-บาท วัน เดอะ ดิ-ไซน์ อะ-วอร์ด"},
+      {"en": "It is very impressive.", "th": "มันน่าทึ่งมาก", "thaiPhonetic": "อิท อิซ เว-รี่ อิม-เพรส-ซิฟ"},
+      {"en": "You put a lot of effort into it.", "th": "พวกเธอทุ่มเทกับมันมาก", "thaiPhonetic": "ยู พุท อะ ลาท อัฟ เอฟ-เฟิร์ท อิน-ทู อิท"},
+      {"en": "Here is my feedback: make the wheels bigger.", "th": "คำแนะนำของฉันคือ ทำล้อให้ใหญ่ขึ้น", "thaiPhonetic": "เฮียร์ อิซ มาย ฟีด-แบ็ค เมค เดอะ วีลส์ บิ๊ก-เก้อร์"},
+      {"en": "Please proofread your report. Two words are wrong.", "th": "ช่วยตรวจทานรายงานด้วย มีคำผิดสองคำ", "thaiPhonetic": "พลีส พรูฟ-รีด ยัวร์ รี-พอร์ท ทู เวิร์ดส์ อาร์ รอง"},
+      {"en": "Get your certificate at the office.", "th": "รับใบประกาศนียบัตรได้ที่ห้องธุรการ", "thaiPhonetic": "เก็ท ยัวร์ เซอร์-ทิ-ฟิ-คิท แอท ดิ ออฟ-ฟิส"}
+    ],
+    "questions": [
+      {"word": "award", "question": {"th": "หุ่นยนต์ได้รางวัลอะไร", "en": "Which award did the robot win?"}, "options": ["The design award", "The speed award", "The music award"], "answer": 0, "evidence": 0},
+      {"word": "feedback", "question": {"th": "กรรมการแนะนำว่าอย่างไร", "en": "What is the judge's feedback?"}, "options": ["Paint the robot", "Change its name", "Make the wheels bigger"], "answer": 2, "evidence": 3},
+      {"word": "certificate", "question": {"th": "ทีมรับใบประกาศนียบัตรได้ที่ไหน", "en": "Where can the team get the certificate?"}, "options": ["At the library", "At the office", "At the gym"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

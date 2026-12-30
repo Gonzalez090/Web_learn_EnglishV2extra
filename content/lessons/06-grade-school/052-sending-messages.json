@@ -1,0 +1,29 @@
+{
+  "slug": "052-sending-messages",
+  "stage": 6,
+  "number": 52,
+  "kind": "lesson",
+  "title": {"th": "ส่งข้อความหากัน", "en": "Sending messages"},
+  "situation": {"th": "ลีโอสงสัยว่าทำไมโนอาห์ไม่ตอบแชท พอโนอาห์ตอบมา ทั้งคู่ก็ขำเรื่องคำที่ระบบแก้ให้ผิดใต้รูปหมา", "en": "Leo wonders why Noah didn't answer. When Noah writes back, they laugh about a wrong word under a dog photo."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["group-chat", "reply", "autocorrect", "typo", "attachment", "inbox", "subject-line", "low-battery", "silent-mode", "caption"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "dictation", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับโนอาห์", "en": "Chat with Noah"},
+    "lines": [
+      {"en": "Why didn't you reply to me?", "th": "ทำไมเธอไม่ตอบฉันเลย", "thaiPhonetic": "วาย ดิด-เดินท์ ยู ริ-พลาย ทู มี", "from": "Leo", "mine": true},
+      {"en": "Sorry! My phone was on silent mode.", "th": "ขอโทษที! โทรศัพท์ฉันปิดเสียงอยู่", "thaiPhonetic": "ซา-รี่ มาย โฟน วัซ อาน ไซ-เลิ่นท์ โหมด", "from": "Noah"},
+      {"en": "Did you see my dog photo in the group chat?", "th": "เห็นรูปหมาของฉันในแชทกลุ่มไหม", "thaiPhonetic": "ดิด ยู ซี มาย ด็อก โฟ-โต้ อิน เดอะ กรุ๊ป แชท", "from": "Leo", "mine": true},
+      {"en": "Yes, but there is a typo in your caption.", "th": "เห็นแล้ว แต่คำบรรยายภาพของเธอมีคำพิมพ์ผิดนะ", "thaiPhonetic": "เยส บัท แดร์ อิซ อะ ไท-โพ อิน ยัวร์ แคพ-ชั่น", "from": "Noah"},
+      {"en": "Oh no! Autocorrect changed dog to duck!", "th": "แย่แล้ว! ระบบแก้คำเปลี่ยนหมาเป็นเป็ด!", "thaiPhonetic": "โอ โน ออ-โต้-คะ-เร็คท์ เชนจ์ด ด็อก ทู ดั๊ค", "from": "Leo", "mine": true},
+      {"en": "That's so funny! I have a low battery, so bye!", "th": "ตลกมาก! แบตฉันใกล้หมดแล้ว ไปก่อนนะ!", "thaiPhonetic": "แดทส์ โซ ฟัน-นี่ ไอ แฮฟ อะ โลว์ แบท-เทอ-รี่ โซ บาย", "from": "Noah"}
+    ],
+    "questions": [
+      {"word": "silent-mode", "question": {"th": "ทำไมโนอาห์ไม่ตอบ", "en": "Why didn't Noah reply?"}, "options": ["He was asleep", "His phone was on silent mode", "His phone was broken"], "answer": 1, "evidence": 1},
+      {"word": "autocorrect", "question": {"th": "ระบบแก้คำเปลี่ยนคำว่าหมาเป็นคำว่าอะไร", "en": "What did autocorrect change dog to?"}, "options": ["Duck", "Door", "Doll"], "answer": 0, "evidence": 4},
+      {"word": "low-battery", "question": {"th": "ตอนนี้โทรศัพท์ของโนอาห์มีปัญหาอะไร", "en": "What is the problem with Noah's phone now?"}, "options": ["A broken screen", "A bad signal", "A low battery"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

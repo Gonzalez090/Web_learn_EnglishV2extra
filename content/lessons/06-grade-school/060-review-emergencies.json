@@ -1,0 +1,13 @@
+{
+  "slug": "060-review-emergencies",
+  "stage": 6,
+  "number": 60,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เหตุฉุกเฉินและขอความช่วยเหลือ", "en": "Review: emergencies"},
+  "situation": {"th": "ทบทวนคำจากบท 56–59 ในวันฝึกความปลอดภัยของโรงเรียน ช่วยคนเจ็บ หนีไฟ แจ้งความ และเตรียมรับภัยธรรมชาติ", "en": "Review words from lessons 56–59 on school safety day: help an injured person, get out of a fire, talk to the police and get ready for a disaster."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["emergency", "call-for-help", "accident", "injured", "unconscious", "cpr", "bleed", "burn", "choke", "paramedic", "fire-alarm", "fire-extinguisher", "evacuate", "fire-drill", "smoke-detector", "fire-escape", "assembly-point", "gas-leak", "electric-shock", "stay-calm", "thief", "steal", "burglar", "police-report", "security-camera", "witness", "detective", "handcuffs", "license-plate", "reward", "aftershock", "shelter", "emergency-kit", "sandbag", "landslide", "tsunami", "high-ground", "rescue-team", "canned-food", "life-raft"],
+  "reviewOf": ["056-calling-for-help", "057-fire-safety", "058-lost-or-stolen", "059-natural-disasters"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "answer-the-question", "dictation", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

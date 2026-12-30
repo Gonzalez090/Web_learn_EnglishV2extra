@@ -1,0 +1,29 @@
+{
+  "slug": "042-giving-a-presentation",
+  "stage": 6,
+  "number": 42,
+  "kind": "lesson",
+  "title": {"th": "นำเสนอหน้าชั้น", "en": "Giving a presentation"},
+  "situation": {"th": "พรุ่งนี้ลีโอต้องพูดหน้าชั้น เขาอ่านคำแนะนำของคุณครูเรื่องการซ้อม การ์ดจดโน้ต และวิธีแก้อาการตื่นเวที", "en": "Leo has to speak in front of the class tomorrow, so he reads his teacher's tips about rehearsing, note cards and stage fright."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["presentation", "slide-show", "speech", "introduction", "conclusion", "note-card", "rehearse", "stage-fright", "main-idea", "podium"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "dictation"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "เคล็ดลับการนำเสนอ", "en": "Tips for Your Presentation"},
+    "lines": [
+      {"en": "Rehearse your speech at home three times.", "th": "ซ้อมพูดที่บ้านสามรอบ", "thaiPhonetic": "รี-เฮิร์ส ยัวร์ สปีช แอท โฮม ธรี ไทม์ส"},
+      {"en": "Say your topic in the introduction.", "th": "บอกหัวข้อในช่วงบทนำ", "thaiPhonetic": "เซย์ ยัวร์ ทา-พิค อิน ดิ อิน-โทร-ดัค-ชั่น"},
+      {"en": "Put one big picture on each page of your slide show.", "th": "ใส่รูปใหญ่หน้าละหนึ่งรูปในสไลด์โชว์", "thaiPhonetic": "พุท วัน บิ๊ก พิค-เช่อร์ อาน อีช เพจ อัฟ ยัวร์ สไลด์ โชว์"},
+      {"en": "Write only short words on your note card.", "th": "เขียนแค่คำสั้นๆ ลงในการ์ดจดโน้ต", "thaiPhonetic": "ไรท์ โอน-ลี่ ชอร์ท เวิร์ดส์ อาน ยัวร์ โนท คาร์ด"},
+      {"en": "Say your main idea again in the conclusion.", "th": "พูดใจความสำคัญอีกครั้งในบทสรุป", "thaiPhonetic": "เซย์ ยัวร์ เมน ไอ-เดีย อะ-เกน อิน เดอะ คัน-คลู-ชั่น"},
+      {"en": "Do you get stage fright? Take three deep breaths.", "th": "ตื่นเวทีใช่ไหม หายใจเข้าลึกๆ สามครั้ง", "thaiPhonetic": "ดู ยู เก็ท สเตจ ไฟรท์ เทค ธรี ดีพ เบรธส์"}
+    ],
+    "questions": [
+      {"word": "rehearse", "question": {"th": "ควรซ้อมกี่รอบ", "en": "How many times should you rehearse?"}, "options": ["One time", "Three times", "Ten times"], "answer": 1, "evidence": 0},
+      {"word": "note-card", "question": {"th": "ควรเขียนอะไรลงในการ์ดจดโน้ต", "en": "What should you write on your note card?"}, "options": ["Your whole speech", "Your address", "Short words"], "answer": 2, "evidence": 3},
+      {"word": "stage-fright", "question": {"th": "ถ้าตื่นเวทีควรทำอย่างไร", "en": "What can you do if you get stage fright?"}, "options": ["Take deep breaths", "Run outside", "Close your eyes"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

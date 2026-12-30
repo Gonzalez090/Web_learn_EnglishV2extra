@@ -1,0 +1,29 @@
+{
+  "slug": "043-facts-and-charts",
+  "stage": 6,
+  "number": 43,
+  "kind": "lesson",
+  "title": {"th": "ข้อเท็จจริงและกราฟ", "en": "Facts and charts"},
+  "situation": {"th": "นักเรียนทำแบบสำรวจเรื่องสัตว์เลี้ยง แล้วติดผลเป็นข่าวบนบอร์ดโรงเรียน มีทั้งกราฟแท่งและเรื่องน่ารู้", "en": "Students did a survey about pets and put the results on the school news board, with a bar graph and a fun fact."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["fact", "survey", "interview", "percent", "article", "headline", "summary", "pie-chart", "bar-graph", "diagram"],
+  "games": ["mini-role-play", "answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "ข่าวโรงเรียน", "en": "School News"},
+    "lines": [
+      {"en": "Today's headline: Our School Loves Dogs!", "th": "พาดหัวข่าววันนี้: โรงเรียนเรารักหมา!", "thaiPhonetic": "ทู-เดย์ส เฮด-ไลน์ อาวร์ สคูล เลิฟส์ ด็อกส์"},
+      {"en": "We did a survey about pets.", "th": "เราทำแบบสำรวจเรื่องสัตว์เลี้ยง", "thaiPhonetic": "วี ดิด อะ เซอร์-เวย์ อะ-เบาท์ เพ็ทส์"},
+      {"en": "Fifty percent of the students like dogs best.", "th": "นักเรียนห้าสิบเปอร์เซ็นต์ชอบหมาที่สุด", "thaiPhonetic": "ฟิฟ-ตี้ เพอร์-เซ็นท์ อัฟ เดอะ สตู-เดิ้นท์ส ไลค์ ด็อกส์ เบสท์"},
+      {"en": "The bar graph by the door shows all the answers.", "th": "กราฟแท่งข้างประตูแสดงคำตอบทั้งหมด", "thaiPhonetic": "เดอะ บาร์ แกรฟ บาย เดอะ ดอร์ โชว์ส ออล ดิ แอน-เซ่อร์ส"},
+      {"en": "Fun fact: one student has seven cats!", "th": "เรื่องน่ารู้: มีนักเรียนคนหนึ่งเลี้ยงแมวเจ็ดตัว!", "thaiPhonetic": "ฟัน แฟ็คท์ วัน สตู-เดิ้นท์ แฮส เซฟ-เวิ่น แคทส์"},
+      {"en": "Read the full article in the library.", "th": "อ่านบทความฉบับเต็มได้ที่ห้องสมุด", "thaiPhonetic": "รีด เดอะ ฟูล อาร์-ทิ-เคิ่ล อิน เดอะ ไล-เบร-รี่"}
+    ],
+    "questions": [
+      {"word": "survey", "question": {"th": "แบบสำรวจนี้เกี่ยวกับอะไร", "en": "What was the survey about?"}, "options": ["Food", "Sports", "Pets"], "answer": 2, "evidence": 1},
+      {"word": "bar-graph", "question": {"th": "กราฟแท่งอยู่ที่ไหน", "en": "Where is the bar graph?"}, "options": ["By the door", "In the library", "On the bus"], "answer": 0, "evidence": 3},
+      {"word": "fact", "question": {"th": "ในเรื่องน่ารู้ นักเรียนคนหนึ่งเลี้ยงแมวกี่ตัว", "en": "In the fun fact, how many cats does one student have?"}, "options": ["Two cats", "Seven cats", "Ten cats"], "answer": 1, "evidence": 4}
+    ]
+  }
+}
