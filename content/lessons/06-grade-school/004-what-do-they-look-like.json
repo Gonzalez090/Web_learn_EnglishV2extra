@@ -1,0 +1,29 @@
+{
+  "slug": "004-what-do-they-look-like",
+  "stage": 6,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "หน้าตาเป็นอย่างไร", "en": "What do they look like?"},
+  "situation": {"th": "ลีโอฝากโนอาห์ไปรับครอบครัวที่สถานีรถไฟ จึงเขียนข้อความบอกว่าแต่ละคนหน้าตาเป็นอย่างไร", "en": "Leo asks Noah to meet his family at the train station, so he writes a message about what each person looks like."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ponytail", "bangs", "beard", "mustache", "bald", "curly-hair", "teenager", "braid", "braces", "wrinkles"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "ช่วยไปรับครอบครัวฉันหน่อย", "en": "Please Meet My Family"},
+    "lines": [
+      {"en": "Hi Noah, my family is coming by train today.", "th": "หวัดดีโนอาห์ วันนี้ครอบครัวฉันจะนั่งรถไฟมา", "thaiPhonetic": "ไฮ โน-อาห์ มาย แฟม-มะ-ลี่ อิซ คัม-มิ่ง บาย เทรน ทู-เดย์"},
+      {"en": "Grandpa is bald, and he has a gray mustache.", "th": "คุณปู่หัวล้านและมีหนวดสีเทา", "thaiPhonetic": "แกรน-ป้า อิซ บอลด์ แอนด์ ฮี แฮส อะ เกรย์ มัส-แทช"},
+      {"en": "My uncle has a long beard and red glasses.", "th": "คุณลุงมีเครายาวและใส่แว่นสีแดง", "thaiPhonetic": "มาย อัง-เคิ่ล แฮส อะ ลอง เบียร์ด แอนด์ เร็ด แกลส-ซิส"},
+      {"en": "My cousin is a teenager with a ponytail.", "th": "ลูกพี่ลูกน้องฉันเป็นวัยรุ่น ผมหางม้า", "thaiPhonetic": "มาย คัซ-เซิ่น อิซ อะ ทีน-เอ-เจ้อร์ วิธ อะ โพ-นี่-เทล"},
+      {"en": "My little sister has curly hair and a blue dress.", "th": "น้องสาวฉันผมหยิกและใส่ชุดกระโปรงสีฟ้า", "thaiPhonetic": "มาย ลิ-เดิ้ล ซิส-เติ่ร์ แฮส เคอร์-ลี่ แฮร์ แอนด์ อะ บลู เดรส"},
+      {"en": "Please wait with them. I will be there soon. Leo", "th": "ช่วยรอเป็นเพื่อนพวกเขาก่อนนะ เดี๋ยวฉันตามไป จากลีโอ", "thaiPhonetic": "พลีส เวท วิธ เด็ม ไอ วิล บี แดร์ ซูน ลี-โอ"}
+    ],
+    "questions": [
+      {"word": "mustache", "question": {"th": "ใครมีหนวดสีเทา", "en": "Who has a gray mustache?"}, "options": ["Leo", "Grandpa", "The uncle"], "answer": 1, "evidence": 1},
+      {"word": "beard", "question": {"th": "แว่นของคุณลุงสีอะไร", "en": "What color are the uncle's glasses?"}, "options": ["Gray", "Blue", "Red"], "answer": 2, "evidence": 2},
+      {"word": "curly-hair", "question": {"th": "น้องสาวของลีโอใส่อะไร", "en": "What is Leo's little sister wearing?"}, "options": ["A blue dress", "A red hat", "A gray coat"], "answer": 0, "evidence": 4}
+    ]
+  }
+}

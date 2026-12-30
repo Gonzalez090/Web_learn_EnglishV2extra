@@ -1,0 +1,29 @@
+{
+  "slug": "002-where-are-you-from",
+  "stage": 6,
+  "number": 2,
+  "kind": "lesson",
+  "title": {"th": "เธอมาจากประเทศอะไร", "en": "Where are you from?"},
+  "situation": {"th": "โนอาห์แชทกับมาลี นักเรียนแลกเปลี่ยนจากไทย ถามเรื่องประเทศ ครอบครัวอุปถัมภ์ ภาษา และเวลาที่ต่างกัน", "en": "Noah chats with Mali, an exchange student from Thailand, about her country, her host family, her languages and the time zone."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["country", "language", "accent", "translate", "exchange-student", "host-family", "capital-city", "abroad", "born", "time-zone"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับมาลี", "en": "Chat with Mali"},
+    "lines": [
+      {"en": "Hi, Mali! Which country are you from?", "th": "หวัดดีมาลี เธอมาจากประเทศอะไร", "thaiPhonetic": "ไฮ มา-ลี วิช คัน-ทรี่ อาร์ ยู ฟรัม", "from": "Noah", "mine": true},
+      {"en": "I was born in Thailand, but now I live abroad.", "th": "ฉันเกิดที่ไทย แต่ตอนนี้อยู่ต่างประเทศ", "thaiPhonetic": "ไอ วัซ บอร์น อิน ไท-แลนด์ บัท นาว ไอ ลิฟ อะ-บรอด", "from": "Mali"},
+      {"en": "Do you live with a host family?", "th": "เธออยู่กับครอบครัวอุปถัมภ์เหรอ", "thaiPhonetic": "ดู ยู ลิฟ วิธ อะ โฮสท์ แฟม-มะ-ลี่", "from": "Noah", "mine": true},
+      {"en": "Yes, and my host family is very kind.", "th": "ใช่ แล้วครอบครัวอุปถัมภ์ของฉันก็ใจดีมาก", "thaiPhonetic": "เยส แอนด์ มาย โฮสท์ แฟม-มะ-ลี่ อิซ เว-รี่ ไคนด์", "from": "Mali"},
+      {"en": "What language do you speak with your mom?", "th": "เธอพูดภาษาอะไรกับแม่", "thaiPhonetic": "วัท แลง-กวิจ ดู ยู สปีค วิธ ยัวร์ มาม", "from": "Noah", "mine": true},
+      {"en": "Thai! I call her in the morning because the time zone is different.", "th": "ภาษาไทยสิ ฉันโทรหาแม่ตอนเช้า เพราะเวลาที่โน่นไม่ตรงกับที่นี่", "thaiPhonetic": "ไท ไอ คอล เฮอร์ อิน เดอะ มอร์-นิ่ง บี-คอส เดอะ ไทม์ โซน อิซ ดิฟ-เฟอ-เร้นท์", "from": "Mali"}
+    ],
+    "questions": [
+      {"word": "born", "question": {"th": "มาลีเกิดที่ไหน", "en": "Where was Mali born?"}, "options": ["In London", "In Thailand", "In Japan"], "answer": 1, "evidence": 1},
+      {"word": "host-family", "question": {"th": "ครอบครัวอุปถัมภ์ของมาลีเป็นอย่างไร", "en": "What is Mali's host family like?"}, "options": ["Kind", "Strict", "Busy"], "answer": 0, "evidence": 3},
+      {"word": "time-zone", "question": {"th": "มาลีโทรหาแม่ตอนไหน", "en": "When does Mali call her mom?"}, "options": ["At noon", "At night", "In the morning"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

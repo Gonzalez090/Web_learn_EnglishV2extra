@@ -1,0 +1,29 @@
+{
+  "slug": "007-whats-in-it",
+  "stage": 6,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "ในจานนี้มีอะไรบ้าง", "en": "What's in it?"},
+  "situation": {"th": "อ่านฉลากซุปก๋วยเตี๋ยวก่อนซื้อ ดูส่วนผสม ความเผ็ด และคำเตือนสำหรับคนแพ้อาหาร", "en": "Read the label on a noodle soup before you buy it: what is in it, how spicy it is and who should not eat it."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ingredient", "allergic", "vegetarian", "garlic", "ginger", "lemongrass", "shellfish", "mild", "raw", "sesame-seeds"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "dictation", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "label",
+    "title": {"th": "ก๋วยเตี๋ยวน้ำสไตล์ไทย", "en": "Thai Noodle Soup"},
+    "lines": [
+      {"en": "Main ingredient", "th": "ส่วนผสมหลัก", "thaiPhonetic": "เมน อิน-กรี-เดียนท์", "detail": "Rice noodles"},
+      {"en": "Also has", "th": "มีส่วนผสมอื่นด้วย", "thaiPhonetic": "ออล-โซ แฮส", "detail": "Garlic and ginger"},
+      {"en": "Topping", "th": "โรยหน้าด้วย", "thaiPhonetic": "ทาพ-พิ่ง", "detail": "Sesame seeds"},
+      {"en": "How spicy", "th": "ความเผ็ด", "thaiPhonetic": "ฮาว สไป-ซี่", "detail": "Mild"},
+      {"en": "Do not eat the noodles raw. Cook for", "th": "ห้ามกินเส้นดิบ ต้มนาน", "thaiPhonetic": "ดู นาท อีท เดอะ นู-เดิ้ลส์ รอ คุก ฟอร์", "detail": "3 minutes"},
+      {"en": "Do not eat this if you are allergic to shellfish.", "th": "ห้ามกินถ้าคุณแพ้กุ้ง หอย หรือปู", "thaiPhonetic": "ดู นาท อีท ดิส อิฟ ยู อาร์ อะ-เลอร์-จิค ทู เชล-ฟิช"}
+    ],
+    "questions": [
+      {"word": "ingredient", "question": {"th": "ส่วนผสมหลักคืออะไร", "en": "What is the main ingredient?"}, "options": ["Shellfish", "Sesame seeds", "Rice noodles"], "answer": 2, "evidence": 0},
+      {"word": "raw", "question": {"th": "ต้องต้มเส้นนานเท่าไร", "en": "How long do you cook the noodles?"}, "options": ["3 minutes", "5 minutes", "10 minutes"], "answer": 0, "evidence": 4},
+      {"word": "allergic", "question": {"th": "ใครไม่ควรกินซุปนี้", "en": "Who should not eat this soup?"}, "options": ["Someone allergic to eggs", "Someone allergic to shellfish", "Someone allergic to milk"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

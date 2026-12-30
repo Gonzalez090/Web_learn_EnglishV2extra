@@ -1,0 +1,13 @@
+{
+  "slug": "015-review-around-the-city",
+  "stage": 6,
+  "number": 15,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เดินทางในเมือง", "en": "Review: finding your way in the city"},
+  "situation": {"th": "ทบทวนคำจากบท 11–14 ตอนพาเพื่อนจากต่างเมืองเที่ยวหนึ่งวัน ถามทาง ต่อรถ ขึ้นแท็กซี่ และแวะที่ต่างๆ", "en": "Review words from lessons 11–14 while showing a visiting friend around: ask the way, change trains, take a taxi and stop at fun places."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["straight-ahead", "shortcut", "directions", "get-lost", "nearby", "walking-distance", "dead-end", "one-way-street", "detour", "pedestrian", "transfer", "bus-route", "bus-pass", "commute", "express-train", "last-stop", "rush-hour", "bus-driver", "motorcycle-taxi", "exact-change", "taxi-stand", "destination", "drop-off", "pull-over", "meter", "backseat", "speed-limit", "drivers-license", "car-seat", "u-turn", "downtown", "convenience-store", "monument", "embassy", "construction-site", "office-building", "suburb", "hair-salon", "flea-market", "church"],
+  "reviewOf": ["011-asking-the-way", "012-getting-around", "013-taking-a-taxi", "014-around-town"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

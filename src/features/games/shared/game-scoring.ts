@@ -1,4 +1,4 @@
-import { findGame, isPlayableGame, type PlayableGameId } from "../registry";
+import { findGame, isPlayableGame, type GameDefinition, type PlayableGameId } from "../registry";
 
 /**
  * กติกากลางของเกมในบท (docs/spec.md "หลักการใช้งาน" ข้อ 6) — ฟังก์ชันล้วน ใช้ได้ทั้ง client และ server
@@ -113,8 +113,9 @@ export type GameWordMedia = {
   phonicsFocus?: string;
 };
 
-/** ไฟล์เสียงที่เกมต้องใช้จริง: เกมประโยคใช้ประโยคสั้นของการ์ด (ถ้ามี) — ตรงกับ sentencePrompt() */
-function neededAudio(word: GameWordMedia, kind: "word" | "sentence" | "phrase"): string | undefined {
+/** ไฟล์เสียงที่เกมต้องใช้จริง: เกมประโยคใช้ประโยคสั้นของการ์ด (ถ้ามี) — ตรงกับ sentencePrompt() · example = ประโยคตัวอย่างเสมอ (Dictation) */
+export function neededAudio(word: GameWordMedia, kind: NonNullable<GameDefinition["needsAudio"]>): string | undefined {
+  if (kind === "example") return word.audio.sentence;
   return kind === "sentence" && word.practiceSentence ? word.practiceSentence.audio : word.audio[kind];
 }
 

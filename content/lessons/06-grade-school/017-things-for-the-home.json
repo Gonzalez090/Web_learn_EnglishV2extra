@@ -1,0 +1,29 @@
+{
+  "slug": "017-things-for-the-home",
+  "stage": 6,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "ซื้อของใช้เข้าบ้าน", "en": "Things for the home"},
+  "situation": {"th": "แม่ฝากแม็กซ์ไปซื้อของใช้ในบ้าน จึงเขียนรายการไว้ว่าต้องซื้ออะไร กี่ชิ้น และอะไรที่ยังไม่ต้องซื้อ", "en": "Mom sends Max to the store with a list of things for the house, how many to buy and what they don't need."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["detergent", "light-bulb", "toilet-paper", "extension-cord", "trash-bag", "razor", "hand-lotion", "paper-towel", "dish-soap", "clothespin"],
+  "games": ["answer-the-question", "mini-role-play", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "รายการของแม่ฝากแม็กซ์ซื้อ", "en": "Mom's List for Max"},
+    "lines": [
+      {"en": "Toilet paper", "th": "กระดาษชำระ", "thaiPhonetic": "ทอย-เล็ท เพ-เพ่อร์", "detail": "12 rolls"},
+      {"en": "Dish soap", "th": "น้ำยาล้างจาน", "thaiPhonetic": "ดิช โซพ", "detail": "The green one"},
+      {"en": "Light bulb for the kitchen", "th": "หลอดไฟสำหรับห้องครัว", "thaiPhonetic": "ไลท์ บัลบ์ ฟอร์ เดอะ คิ-เชิ่น", "detail": "1"},
+      {"en": "Trash bags", "th": "ถุงขยะ", "thaiPhonetic": "แทรช แบ็กส์", "detail": "The big ones"},
+      {"en": "Razor for Dad", "th": "มีดโกนของพ่อ", "thaiPhonetic": "เร-เซ่อร์ ฟอร์ แดด", "detail": "1"},
+      {"en": "Don't buy paper towels. We have a lot.", "th": "ไม่ต้องซื้อกระดาษอเนกประสงค์ บ้านเรามีเยอะแล้ว", "thaiPhonetic": "โดนท์ บาย เพ-เพ่อร์ ทาว-เอิ่ลส์ วี แฮฟ อะ ลาท"}
+    ],
+    "questions": [
+      {"word": "toilet-paper", "question": {"th": "แม่อยากได้กระดาษชำระกี่ม้วน", "en": "How many rolls of toilet paper does Mom want?"}, "options": ["1 roll", "6 rolls", "12 rolls"], "answer": 2, "evidence": 0},
+      {"word": "light-bulb", "question": {"th": "หลอดไฟใช้กับห้องไหน", "en": "Where does the light bulb go?"}, "options": ["In the bathroom", "In the kitchen", "In the garage"], "answer": 1, "evidence": 2},
+      {"word": "paper-towel", "question": {"th": "แม็กซ์ไม่ต้องซื้ออะไร", "en": "What should Max not buy?"}, "options": ["Paper towels", "Trash bags", "Dish soap"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

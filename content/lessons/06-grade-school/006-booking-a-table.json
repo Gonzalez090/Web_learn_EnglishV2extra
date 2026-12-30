@@ -1,0 +1,30 @@
+{
+  "slug": "006-booking-a-table",
+  "stage": 6,
+  "number": 6,
+  "kind": "lesson",
+  "title": {"th": "จองโต๊ะร้านอาหาร", "en": "Booking a table"},
+  "situation": {"th": "แม่เอ็มม่าแชทกับร้านอาหารเพื่อจองโต๊ะคืนนี้ แต่เวลาที่อยากได้เต็มแล้ว จึงต้องเลือกเวลาใหม่", "en": "Emma chats with a restaurant to book a table for tonight, but her first time is full, so she picks another one."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["available", "booth", "waiting-list", "fully-booked", "private-room", "hostess", "confirm", "cancel", "dress-code", "live-music"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "answer-the-question", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับร้านบลูโบวล์", "en": "Chat with Blue Bowl"},
+    "lines": [
+      {"en": "Hi! Is a table available at seven tonight?", "th": "สวัสดีค่ะ คืนนี้หนึ่งทุ่มมีโต๊ะว่างไหมคะ", "thaiPhonetic": "ไฮ อิซ อะ เท-เบิ้ล อะ-เว-เลอะ-เบิ้ล แอท เซฟ-เวิ่น ทู-ไนท์", "from": "Emma", "mine": true},
+      {"en": "Sorry, we are fully booked at seven. Is eight okay?", "th": "ขอโทษค่ะ หนึ่งทุ่มเต็มแล้ว สองทุ่มได้ไหมคะ", "thaiPhonetic": "ซา-รี่ วี อาร์ ฟูล-ลี่ บุคท์ แอท เซฟ-เวิ่น อิซ เอท โอ-เค", "from": "Blue Bowl"},
+      {"en": "Eight is fine. Can we have a booth?", "th": "สองทุ่มได้ค่ะ ขอโต๊ะแบบบูธได้ไหมคะ", "thaiPhonetic": "เอท อิซ ไฟน์ แคน วี แฮฟ อะ บูธ", "from": "Emma", "mine": true},
+      {"en": "Yes, the booth by the window is free.", "th": "ได้ค่ะ บูธริมหน้าต่างว่างอยู่", "thaiPhonetic": "เยส เดอะ บูธ บาย เดอะ วิน-โดว์ อิซ ฟรี", "from": "Blue Bowl"},
+      {"en": "Great! Is there a dress code?", "th": "ดีเลยค่ะ ต้องแต่งตัวตามที่ร้านกำหนดไหมคะ", "thaiPhonetic": "เกรท อิซ แดร์ อะ เดรส โคด", "from": "Emma", "mine": true},
+      {"en": "No, wear what you like. We have live music too!", "th": "ไม่ค่ะ ใส่อะไรมาก็ได้ มีดนตรีสดด้วยนะคะ", "thaiPhonetic": "โน แวร์ วัท ยู ไลค์ วี แฮฟ ไลฟ์ มิว-สิค ทู", "from": "Blue Bowl"},
+      {"en": "Perfect. I'd like to confirm a table for four.", "th": "เยี่ยมเลยค่ะ งั้นยืนยันโต๊ะสำหรับสี่คนนะคะ", "thaiPhonetic": "เพอร์-เฟ็คท์ อายด์ ไลค์ ทู คัน-เฟิร์ม อะ เท-เบิ้ล ฟอร์ ฟอร์", "from": "Emma", "mine": true}
+    ],
+    "questions": [
+      {"word": "fully-booked", "question": {"th": "ร้านเต็มตอนกี่โมง", "en": "What time is the restaurant fully booked?"}, "options": ["At six", "At seven", "At nine"], "answer": 1, "evidence": 1},
+      {"word": "booth", "question": {"th": "บูธอยู่ตรงไหน", "en": "Where is the booth?"}, "options": ["By the door", "By the kitchen", "By the window"], "answer": 2, "evidence": 3},
+      {"word": "confirm", "question": {"th": "โต๊ะนี้สำหรับกี่คน", "en": "How many people is the table for?"}, "options": ["Four", "Seven", "Eight"], "answer": 0, "evidence": 6}
+    ]
+  }
+}

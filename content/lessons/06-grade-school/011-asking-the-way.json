@@ -1,0 +1,29 @@
+{
+  "slug": "011-asking-the-way",
+  "stage": 6,
+  "number": 11,
+  "kind": "lesson",
+  "title": {"th": "ถามทางไปบ้านเพื่อน", "en": "Asking the way"},
+  "situation": {"th": "ลีโอชวนโนอาห์ไปเล่นที่บ้าน จึงเขียนบอกทางจากป้ายรถเมล์ ทางลัด และทางที่ไม่ควรเลี้ยวเข้าไป", "en": "Leo invites Noah over and writes down the way from the bus stop, with a shortcut and a road to stay away from."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["straight-ahead", "shortcut", "directions", "get-lost", "nearby", "walking-distance", "dead-end", "one-way-street", "detour", "pedestrian"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "answer-the-question", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "วิธีมาบ้านฉัน", "en": "How to Get to My House"},
+    "lines": [
+      {"en": "Get off the bus and walk straight ahead.", "th": "ลงรถเมล์แล้วเดินตรงไป", "thaiPhonetic": "เก็ท ออฟ เดอะ บัส แอนด์ วอล์ค สเตรท อะ-เฮด"},
+      {"en": "Take the shortcut through the park.", "th": "ใช้ทางลัดผ่านสวนสาธารณะ", "thaiPhonetic": "เทค เดอะ ชอร์ท-คัท ธรู เดอะ พาร์ค"},
+      {"en": "Don't turn left at the bank. It's a dead end.", "th": "อย่าเลี้ยวซ้ายตรงธนาคาร มันเป็นทางตัน", "thaiPhonetic": "โดนท์ เทิร์น เล็ฟท์ แอท เดอะ แบงค์ อิทส์ อะ เด็ด เอนด์"},
+      {"en": "My house is on a one-way street, next to the bakery.", "th": "บ้านฉันอยู่บนถนนวันเวย์ ข้างร้านเบเกอรี่", "thaiPhonetic": "มาย เฮาส์ อิซ อาน อะ วัน-เวย์ สตรีท เน็กซ์ ทู เดอะ เบ-เค่อ-รี่"},
+      {"en": "It's within walking distance, about ten minutes.", "th": "เดินมาได้ ประมาณสิบนาที", "thaiPhonetic": "อิทส์ วิ-ธิน วอล์ค-กิ้ง ดิส-เทิ่นซ์ อะ-เบาท์ เท็น มิ-นิทส์"},
+      {"en": "If you get lost, call me for directions. Leo", "th": "ถ้าหลงทาง โทรมาถามทางฉันนะ จากลีโอ", "thaiPhonetic": "อิฟ ยู เก็ท ลอสท์ คอล มี ฟอร์ ดิ-เร็ค-ชั่นส์ ลี-โอ"}
+    ],
+    "questions": [
+      {"word": "shortcut", "question": {"th": "ทางลัดอยู่ตรงไหน", "en": "Where is the shortcut?"}, "options": ["Behind the bank", "Through the park", "Next to the school"], "answer": 1, "evidence": 1},
+      {"word": "one-way-street", "question": {"th": "ข้างบ้านลีโอคืออะไร", "en": "What is next to Leo's house?"}, "options": ["The bakery", "The bank", "The park"], "answer": 0, "evidence": 3},
+      {"word": "walking-distance", "question": {"th": "ต้องเดินนานเท่าไร", "en": "How long is the walk?"}, "options": ["About two minutes", "About an hour", "About ten minutes"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

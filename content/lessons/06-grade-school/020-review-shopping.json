@@ -1,0 +1,13 @@
+{
+  "slug": "020-review-shopping",
+  "stage": 6,
+  "number": 20,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ซื้อของอย่างฉลาด", "en": "Review: smart shopping"},
+  "situation": {"th": "ทบทวนคำจากบท 16–19 ในวันช้อปปิ้งกับครอบครัว ลองเสื้อ ซื้อของใช้ หาของลดราคา และเปลี่ยนของที่ไซซ์ผิด", "en": "Review words from lessons 16–19 on a family shopping day: try on clothes, buy things for the home, find a sale and exchange the wrong size."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["try-on", "stylish", "loose", "polka-dots", "cotton", "leather", "wool", "outfit", "blouse", "high-heels", "detergent", "light-bulb", "toilet-paper", "extension-cord", "trash-bag", "razor", "hand-lotion", "paper-towel", "dish-soap", "clothespin", "bargain", "half-price", "secondhand", "quality", "afford", "vendor", "window-shopping", "sold-out", "shopping-list", "free-sample", "refund", "exchange", "warranty", "barcode", "customer-service", "gift-card", "tracking-number", "qr-code", "membership-card", "scratch"],
+  "reviewOf": ["016-trying-on-clothes", "017-things-for-the-home", "018-finding-a-bargain", "019-returning-and-paying"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "answer-the-question", "dictation", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

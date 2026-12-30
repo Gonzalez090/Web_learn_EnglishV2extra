@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-meeting-people",
+  "stage": 6,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ทำความรู้จักคนใหม่ๆ", "en": "Review: meeting new people"},
+  "situation": {"th": "ทบทวนคำจากบท 1–4 ในงานต้อนรับนักเรียนใหม่ แนะนำตัว บอกบ้านเกิด นิสัย และหน้าตาของเพื่อน", "en": "Review words from lessons 1–4 at a welcome party: introduce yourself, say where you are from and describe your friends."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["introduce", "last-name", "stranger", "conversation", "eye-contact", "small-talk", "new-student", "in-common", "get-along", "business-card", "country", "language", "accent", "translate", "exchange-student", "host-family", "capital-city", "abroad", "born", "time-zone", "creative", "hardworking", "lazy", "talkative", "outgoing", "generous", "stubborn", "cheerful", "easygoing", "responsible", "ponytail", "bangs", "beard", "mustache", "bald", "curly-hair", "teenager", "braid", "braces", "wrinkles"],
+  "reviewOf": ["001-nice-to-meet-you", "002-where-are-you-from", "003-what-are-you-like", "004-what-do-they-look-like"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "answer-the-question", "dictation", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

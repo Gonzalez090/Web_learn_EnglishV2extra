@@ -1,0 +1,30 @@
+{
+  "slug": "016-trying-on-clothes",
+  "stage": 6,
+  "number": 16,
+  "kind": "lesson",
+  "title": {"th": "ลองเสื้อผ้า", "en": "Trying on clothes"},
+  "situation": {"th": "ลิลี่อยู่ในห้องลองเสื้อ แชทถามมาลีว่าจะใส่ชุดไหนไปงานแต่งงานของลูกพี่ลูกน้องดี", "en": "Lily is in the fitting room, asking Mali in a chat what to wear to her cousin's wedding."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["try-on", "stylish", "loose", "polka-dots", "cotton", "leather", "wool", "outfit", "blouse", "high-heels"],
+  "games": ["dictation", "answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับมาลี", "en": "Chat with Mali"},
+    "lines": [
+      {"en": "Help! I need an outfit for a wedding.", "th": "ช่วยด้วย ฉันต้องหาชุดไปงานแต่งงาน", "thaiPhonetic": "เฮลพ์ ไอ นีด แอน เอาท์-ฟิท ฟอร์ อะ เว็ด-ดิ้ง", "from": "Lily", "mine": true},
+      {"en": "Try on the blue dress with polka dots.", "th": "ลองชุดสีฟ้าลายจุดดูสิ", "thaiPhonetic": "ทราย อาน เดอะ บลู เดรส วิธ โพล-ก้า ดาทส์", "from": "Mali"},
+      {"en": "The dress is pretty, but it's too loose.", "th": "ชุดสวยนะ แต่หลวมไป", "thaiPhonetic": "เดอะ เดรส อิซ พริ-ดี้ บัท อิทส์ ทู ลูส", "from": "Lily", "mine": true},
+      {"en": "How about the white blouse? It's cotton.", "th": "งั้นเสื้อเบลาส์สีขาวล่ะ เป็นผ้าฝ้ายนะ", "thaiPhonetic": "ฮาว อะ-เบาท์ เดอะ ไวท์ เบลาส์ อิทส์ คาท-เทิ่น", "from": "Mali"},
+      {"en": "Yes! It's stylish, and it isn't hot.", "th": "ใช่เลย ดูเก๋ แถมใส่แล้วไม่ร้อน", "thaiPhonetic": "เยส อิทส์ สไต-ลิช แอนด์ อิท อิซ-เซินท์ ฮาท", "from": "Lily", "mine": true},
+      {"en": "Wear it with high heels!", "th": "ใส่กับรองเท้าส้นสูงสิ", "thaiPhonetic": "แวร์ อิท วิธ ไฮ ฮีลส์", "from": "Mali"},
+      {"en": "No high heels, please. They hurt my feet.", "th": "ไม่เอาส้นสูงนะ ใส่แล้วเจ็บเท้า", "thaiPhonetic": "โน ไฮ ฮีลส์ พลีส เดย์ เฮิร์ท มาย ฟีท", "from": "Lily", "mine": true}
+    ],
+    "questions": [
+      {"word": "outfit", "question": {"th": "ทำไมลิลี่ต้องหาชุด", "en": "Why does Lily need an outfit?"}, "options": ["For a wedding", "For school", "For a trip"], "answer": 0, "evidence": 0},
+      {"word": "loose", "question": {"th": "ชุดกระโปรงมีปัญหาอะไร", "en": "What is wrong with the dress?"}, "options": ["It's too short", "It's too loose", "It's too old"], "answer": 1, "evidence": 2},
+      {"word": "high-heels", "question": {"th": "ทำไมลิลี่ไม่เอารองเท้าส้นสูง", "en": "Why doesn't Lily want high heels?"}, "options": ["They cost too much", "They are too big", "They hurt her feet"], "answer": 2, "evidence": 6}
+    ]
+  }
+}

@@ -1,6 +1,7 @@
-import { sentencePrompt, type VocabCardData } from "@/features/vocab/vocab-card-data";
+import type { VocabCardData } from "@/features/vocab/vocab-card-data";
 
 import { findGame, isPlayableGame, PLAYABLE_GAME_IDS, type PlayableGameId } from "./registry";
+import { neededAudio } from "./shared/game-scoring";
 import { shuffle } from "./shared/picture-rounds";
 
 /**
@@ -59,7 +60,7 @@ export function wordsForGame(
     const card = cardsById.get(id);
     if (!card) return [];
     if (game.needsImages && !card.image) return [];
-    if (game.needsAudio && !(game.needsAudio === "sentence" ? sentencePrompt(card).audio : card.audio[game.needsAudio])) return [];
+    if (game.needsAudio && !neededAudio(card, game.needsAudio)) return [];
     if (game.needsRolePlay && !card.rolePlay) return [];
     if (game.needsPhonics && !card.phonicsFocus) return [];
     if (!game.allowsPassiveWords && passiveIds.has(id)) return [];

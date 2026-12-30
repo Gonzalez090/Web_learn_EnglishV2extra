@@ -1,0 +1,29 @@
+{
+  "slug": "012-getting-around",
+  "stage": 6,
+  "number": 12,
+  "kind": "lesson",
+  "title": {"th": "เดินทางด้วยรถเมล์และรถไฟ", "en": "Getting around by bus and train"},
+  "situation": {"th": "มาลียืนอ่านตารางเวลาที่สถานีกลาง เพื่อหาสายรถเมล์ไปตลาดกลางคืนและที่เปลี่ยนไปสายสีแดง", "en": "Mali reads the board at Central Station to find the bus to the night market and the place to change to the red line."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["transfer", "bus-route", "bus-pass", "commute", "express-train", "last-stop", "rush-hour", "bus-driver", "motorcycle-taxi", "exact-change"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "dictation", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "schedule",
+    "title": {"th": "รถเมล์และรถไฟวันนี้", "en": "Buses and Trains Today"},
+    "lines": [
+      {"en": "Bus route to the night market", "th": "สายรถเมล์ไปตลาดกลางคืน", "thaiPhonetic": "บัส รูท ทู เดอะ ไนท์ มาร์-เก็ท", "detail": "Every 10 minutes"},
+      {"en": "Express train to the airport", "th": "รถไฟด่วนไปสนามบิน", "thaiPhonetic": "อิกซ์-เพรส เทรน ทู ดิ แอร์-พอร์ท", "detail": "7:15"},
+      {"en": "Transfer to the red line at", "th": "เปลี่ยนไปสายสีแดงที่", "thaiPhonetic": "แทรนส์-เฟอร์ ทู เดอะ เร็ด ไลน์ แอท", "detail": "Central Station"},
+      {"en": "Last stop on the red line", "th": "ป้ายสุดท้ายของสายสีแดง", "thaiPhonetic": "แลสท์ สตาพ อาน เดอะ เร็ด ไลน์", "detail": "The beach"},
+      {"en": "Rush hour", "th": "ชั่วโมงเร่งด่วน", "thaiPhonetic": "รัช อาว-เว่อร์", "detail": "7:00–9:00"},
+      {"en": "No bus pass? Please have exact change.", "th": "ไม่มีบัตรรถเมล์ใช่ไหม กรุณาเตรียมเงินให้พอดี", "thaiPhonetic": "โน บัส แพส พลีส แฮฟ อิก-แซ็คท์ เชนจ์"}
+    ],
+    "questions": [
+      {"word": "bus-route", "question": {"th": "รถเมล์ไปตลาดกลางคืนมาทุกกี่นาที", "en": "How often does the night market bus come?"}, "options": ["Every 5 minutes", "Every 30 minutes", "Every 10 minutes"], "answer": 2, "evidence": 0},
+      {"word": "transfer", "question": {"th": "เปลี่ยนไปสายสีแดงได้ที่ไหน", "en": "Where can you transfer to the red line?"}, "options": ["Central Station", "The airport", "The beach"], "answer": 0, "evidence": 2},
+      {"word": "exact-change", "question": {"th": "ถ้าไม่มีบัตรรถเมล์ต้องเตรียมอะไร", "en": "What do you need if you have no bus pass?"}, "options": ["A helmet", "Exact change", "A phone"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

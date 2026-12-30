@@ -1,0 +1,29 @@
+{
+  "slug": "018-finding-a-bargain",
+  "stage": 6,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "หาของถูกและดี", "en": "Finding a bargain"},
+  "situation": {"th": "โนอาห์กับลีโอเดินตลาดวันเสาร์ อ่านป้ายลดราคาเพื่อหาของถูก ชิมของฟรี และดูว่าอะไรขายหมดแล้ว", "en": "Noah and Leo are at the Saturday market, reading the sale sign to find cheap things, free food and what is gone."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["bargain", "half-price", "secondhand", "quality", "afford", "vendor", "window-shopping", "sold-out", "shopping-list", "free-sample"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "ลดราคาครั้งใหญ่วันเสาร์", "en": "Big Saturday Sale"},
+    "lines": [
+      {"en": "Find a bargain before six o'clock!", "th": "รีบมาหาของถูกก่อนหกโมงเย็น", "thaiPhonetic": "ไฟนด์ อะ บาร์-เกิ้น บิ-ฟอร์ ซิกซ์ อะ-คลาค"},
+      {"en": "All toys are half price!", "th": "ของเล่นทุกชิ้นลดครึ่งราคา", "thaiPhonetic": "ออล ทอยส์ อาร์ แฮฟ ไพรซ์"},
+      {"en": "Secondhand books", "th": "หนังสือมือสอง", "thaiPhonetic": "เซ็ค-เคิ่นด์-แฮนด์ บุคส์", "detail": "$1"},
+      {"en": "Good quality shoes", "th": "รองเท้าคุณภาพดี", "thaiPhonetic": "กู๊ด ควา-ลิ-ตี้ ชูส์", "detail": "$10"},
+      {"en": "Get a free sample of mango juice at the door.", "th": "ชิมน้ำมะม่วงฟรีที่ประตู", "thaiPhonetic": "เก็ท อะ ฟรี แซม-เปิ้ล อัฟ แมง-โก จูส แอท เดอะ ดอร์"},
+      {"en": "Sorry, winter coats are sold out.", "th": "ขออภัย เสื้อโค้ทกันหนาวขายหมดแล้ว", "thaiPhonetic": "ซา-รี่ วิน-เท่อร์ โค้ทส์ อาร์ โซลด์ เอาท์"}
+    ],
+    "questions": [
+      {"word": "half-price", "question": {"th": "อะไรลดครึ่งราคา", "en": "What is half price?"}, "options": ["Shoes", "Toys", "Books"], "answer": 1, "evidence": 1},
+      {"word": "free-sample", "question": {"th": "ของชิมฟรีคืออะไร", "en": "What is the free sample?"}, "options": ["Mango juice", "Apple pie", "Hot soup"], "answer": 0, "evidence": 4},
+      {"word": "sold-out", "question": {"th": "อะไรขายหมดแล้ว", "en": "What is sold out?"}, "options": ["Mango juice", "Secondhand books", "Winter coats"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

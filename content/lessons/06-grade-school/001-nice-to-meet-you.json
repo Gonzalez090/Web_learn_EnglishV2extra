@@ -1,0 +1,29 @@
+{
+  "slug": "001-nice-to-meet-you",
+  "stage": 6,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "ยินดีที่ได้รู้จัก", "en": "Nice to meet you"},
+  "situation": {"th": "วันแรกที่โรงเรียนใหม่ มาลีกรอกแบบฟอร์มแนะนำตัว บอกนามสกุล สิ่งที่ชอบเหมือนเพื่อน และคนที่อยากรู้จัก", "en": "On her first day at a new school, Mali fills in a form about her last name, what she has in common with her friends and who she wants to meet."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["introduce", "last-name", "stranger", "conversation", "eye-contact", "small-talk", "new-student", "in-common", "get-along", "business-card"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "form",
+    "title": {"th": "แบบฟอร์มนักเรียนใหม่", "en": "New Student Form"},
+    "lines": [
+      {"en": "My last name", "th": "นามสกุลของฉัน", "thaiPhonetic": "มาย แลสท์ เนม", "detail": "Suksai"},
+      {"en": "I am a new student in", "th": "ฉันเป็นนักเรียนใหม่ของห้อง", "thaiPhonetic": "ไอ แอม อะ นู สตู-เดิ้นท์ อิน", "detail": "Class 6B"},
+      {"en": "I get along with", "th": "ฉันเข้ากันได้ดีกับ", "thaiPhonetic": "ไอ เก็ท อะ-ลอง วิธ", "detail": "Everyone"},
+      {"en": "My friends and I have this in common", "th": "สิ่งที่ฉันกับเพื่อนๆ ชอบเหมือนกัน", "thaiPhonetic": "มาย เฟรนด์ส แอนด์ ไอ แฮฟ ดิส อิน คาม-เมิ่น", "detail": "We love music"},
+      {"en": "For small talk, ask me about", "th": "ถ้าอยากชวนคุยเล่น ถามฉันเรื่อง", "thaiPhonetic": "ฟอร์ สมอล ทอล์ค แอสก์ มี อะ-เบาท์", "detail": "My cat"},
+      {"en": "Please introduce me to", "th": "ช่วยแนะนำให้ฉันรู้จักกับ", "thaiPhonetic": "พลีส อิน-โทร-ดูส มี ทู", "detail": "Leo"}
+    ],
+    "questions": [
+      {"word": "new-student", "question": {"th": "นักเรียนใหม่อยู่ห้องไหน", "en": "Which class is the new student in?"}, "options": ["Class 5B", "Class 6A", "Class 6B"], "answer": 2, "evidence": 1},
+      {"word": "in-common", "question": {"th": "เธอกับเพื่อนๆ มีอะไรเหมือนกัน", "en": "What does she have in common with her friends?"}, "options": ["They love music", "They have cats", "They are in Class 5A"], "answer": 0, "evidence": 3},
+      {"word": "introduce", "question": {"th": "เธออยากรู้จักใคร", "en": "Who does she want to meet?"}, "options": ["Everyone", "Leo", "Noah"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

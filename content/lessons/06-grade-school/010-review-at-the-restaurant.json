@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-at-the-restaurant",
+  "stage": 6,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: กินข้าวนอกบ้าน", "en": "Review: eating out"},
+  "situation": {"th": "ทบทวนคำจากบท 6–9 ในมื้อฉลองวันเกิดที่ร้านอาหาร ตั้งแต่จองโต๊ะ ถามส่วนผสม สั่งอาหาร จนถึงแจ้งปัญหา", "en": "Review words from lessons 6–9 at a birthday dinner: book a table, ask what is in the food, order and say what is wrong."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["available", "booth", "waiting-list", "fully-booked", "private-room", "hostess", "confirm", "cancel", "dress-code", "live-music", "ingredient", "allergic", "vegetarian", "garlic", "ginger", "lemongrass", "shellfish", "mild", "raw", "sesame-seeds", "main-course", "appetizer", "recommend", "medium-rare", "grilled-fish", "mashed-potatoes", "garlic-bread", "salad-dressing", "sparkling-water", "kids-menu", "complain", "manager", "lukewarm", "undercooked", "stale", "missing", "replace", "greasy", "soggy", "overcharge"],
+  "reviewOf": ["006-booking-a-table", "007-whats-in-it", "008-ready-to-order", "009-something-is-wrong"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "answer-the-question", "dictation", "sound-memory", "tap-the-picture", "say-it"]
+}

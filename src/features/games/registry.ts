@@ -18,7 +18,8 @@ export type GameDefinition = {
   /** true = ต้องมีภาพครบทุกคำที่เล่น (เกมรูป) */
   needsImages: boolean;
   /** เสียงที่เกมต้องเล่นให้ฟังก่อนตอบ (word/sentence/phrase) — คำที่ไม่มีไฟล์เสียงนี้เล่นไม่ได้ (ต้องเดา) · ไม่มี = ไม่ต้องใช้เสียง (13.2.4a) */
-  needsAudio?: "word" | "sentence" | "phrase";
+  /** sentence = ประโยคที่ฝึก (sentencePrompt: ประโยคสั้นของการ์ด ถ้าไม่มีใช้ประโยคตัวอย่าง) · example = ประโยคตัวอย่างเสมอ (Dictation) */
+  needsAudio?: "word" | "sentence" | "phrase" | "example";
   /** true = มีนับถอยหลังต่อข้อ หมดเวลาแล้วไปข้อถัดไปเอง (หยุดรอที่หน้าผลเกม — หลักการใช้งาน ข้อ 3) */
   timed: boolean;
   /** วินาทีต่อข้อ (เฉพาะ timed) — Stage 1–2 ให้เผื่อมาก (หลักการใช้งาน ข้อ 4 "ทันเวลาแบบไม่กดดัน") */
@@ -68,7 +69,7 @@ export const GAMES = [
   // Stage 6 — Read the Situation (13.6.0): อ่านป้าย/เมนู/ตั๋ว/แชทของบท (lesson.reading) แล้วตอบ 3 ข้อ — แบบเดียวกับ Story Quiz (ไม่อยู่ใน PLAYABLE_GAME_IDS)
   { id: "read-the-situation", skills: ["READ"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
   // Stage 6 — Dictation: ฟังประโยคตัวอย่างแล้วพิมพ์ (7.4.3)
-  { id: "dictation", skills: ["LISTEN", "WRITE"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
+  { id: "dictation", skills: ["LISTEN", "WRITE"], minStage: 6, needsImages: false, needsAudio: "example", timed: false, allowsPassiveWords: true },
   // Answer the Question (13.6.0b): ตัวละครพูด (rolePlay) → ผู้เรียนเลือกพูดหรือพิมพ์ตอบ · ภาพ = ใบ้เรื่องที่ตอบ
   { id: "answer-the-question", skills: ["SPEAK", "WRITE"], minStage: 6, needsImages: true, needsRolePlay: true, timed: false, allowsPassiveWords: false },
 ] as const satisfies readonly GameDefinition[];

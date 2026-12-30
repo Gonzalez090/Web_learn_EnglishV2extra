@@ -1,0 +1,29 @@
+{
+  "slug": "019-returning-and-paying",
+  "stage": 6,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "คืนของและจ่ายเงิน", "en": "Returning and paying"},
+  "situation": {"th": "นาฬิกาที่โนอาห์ซื้อมาไม่เดิน เขาจึงอ่านประกาศของร้านว่าคืนหรือเปลี่ยนของได้ภายในกี่วันและต้องไปที่ไหน", "en": "Noah's new watch doesn't work, so he reads the store notice about how many days he has to return it and where to go."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["refund", "exchange", "warranty", "barcode", "customer-service", "gift-card", "tracking-number", "qr-code", "membership-card", "scratch"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "วิธีคืนสินค้า", "en": "How to Return Things"},
+    "lines": [
+      {"en": "Get a refund within", "th": "ขอเงินคืนได้ภายใน", "thaiPhonetic": "เก็ท อะ รี-ฟันด์ วิ-ธิน", "detail": "30 days"},
+      {"en": "Exchange for a new size", "th": "เปลี่ยนไซซ์ใหม่", "thaiPhonetic": "อิกซ์-เชนจ์ ฟอร์ อะ นู ไซซ์", "detail": "Free"},
+      {"en": "Watches come with a warranty", "th": "นาฬิกามีประกัน", "thaiPhonetic": "วา-ชิซ คัม วิธ อะ วอ-เริ่น-ที่", "detail": "1 year"},
+      {"en": "Keep the box with the barcode.", "th": "เก็บกล่องที่มีบาร์โค้ดไว้", "thaiPhonetic": "คีพ เดอะ บากซ์ วิธ เดอะ บาร์-โคด"},
+      {"en": "We can't take back things with a scratch.", "th": "ทางร้านไม่รับคืนของที่มีรอยขีดข่วน", "thaiPhonetic": "วี แคนท์ เทค แบ็ค ธิงส์ วิธ อะ สแครทช์"},
+      {"en": "Go to customer service on", "th": "ติดต่อฝ่ายบริการลูกค้าที่", "thaiPhonetic": "โก ทู คัส-เตอะ-เม่อร์ เซอร์-วิส อาน", "detail": "Floor 2"}
+    ],
+    "questions": [
+      {"word": "refund", "question": {"th": "ขอเงินคืนได้ภายในกี่วัน", "en": "How many days do you have to get a refund?"}, "options": ["2 days", "7 days", "30 days"], "answer": 2, "evidence": 0},
+      {"word": "scratch", "question": {"th": "ของแบบไหนคืนไม่ได้", "en": "What can't you return?"}, "options": ["Things with a scratch", "Things with a box", "Things with a barcode"], "answer": 0, "evidence": 4},
+      {"word": "customer-service", "question": {"th": "ฝ่ายบริการลูกค้าอยู่ที่ไหน", "en": "Where is customer service?"}, "options": ["On Floor 1", "On Floor 2", "On Floor 3"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

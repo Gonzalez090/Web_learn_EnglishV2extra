@@ -1,0 +1,29 @@
+{
+  "slug": "013-taking-a-taxi",
+  "stage": 6,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "ขึ้นแท็กซี่", "en": "Taking a taxi"},
+  "situation": {"th": "ครอบครัวหนึ่งรอแท็กซี่หน้าสถานี และอ่านป้ายกติกาที่จุดจอดแท็กซี่ก่อนขึ้นรถ", "en": "A family waits for a taxi outside the station and reads the rules on the sign before they get in."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["taxi-stand", "destination", "drop-off", "pull-over", "meter", "backseat", "speed-limit", "drivers-license", "car-seat", "u-turn"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "mini-role-play", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "กติกาที่จุดจอดแท็กซี่", "en": "Taxi Stand Rules"},
+    "lines": [
+      {"en": "Tell the driver your destination first.", "th": "บอกจุดหมายกับคนขับก่อน", "thaiPhonetic": "เทล เดอะ ดราย-เว่อร์ ยัวร์ เดส-ทิ-เน-ชั่น เฟิร์สท์"},
+      {"en": "The driver must turn on the meter.", "th": "คนขับต้องเปิดมิเตอร์", "thaiPhonetic": "เดอะ ดราย-เว่อร์ มัสท์ เทิร์น อาน เดอะ มี-เท่อร์"},
+      {"en": "Children under four need a car seat.", "th": "เด็กอายุต่ำกว่าสี่ขวบต้องนั่งคาร์ซีท", "thaiPhonetic": "ชิล-เดร็น อัน-เด้อร์ ฟอร์ นีด อะ คาร์ ซีท"},
+      {"en": "Wear a seat belt in the backseat.", "th": "นั่งเบาะหลังก็ต้องคาดเข็มขัด", "thaiPhonetic": "แวร์ อะ ซีท เบลท์ อิน เดอะ แบ็ค-ซีท"},
+      {"en": "Drop off passengers at the front door only.", "th": "ส่งผู้โดยสารที่ประตูหน้าเท่านั้น", "thaiPhonetic": "ดราพ ออฟ แพส-เซ็น-เจ้อร์ส แอท เดอะ ฟรันท์ ดอร์ โอน-ลี่"},
+      {"en": "Speed limit", "th": "จำกัดความเร็ว", "thaiPhonetic": "สปีด ลิม-มิท", "detail": "20"}
+    ],
+    "questions": [
+      {"word": "meter", "question": {"th": "คนขับต้องเปิดอะไร", "en": "What must the driver turn on?"}, "options": ["The radio", "The meter", "The lights"], "answer": 1, "evidence": 1},
+      {"word": "car-seat", "question": {"th": "ใครต้องนั่งคาร์ซีท", "en": "Who needs a car seat?"}, "options": ["Children under four", "The driver", "Children over ten"], "answer": 0, "evidence": 2},
+      {"word": "drop-off", "question": {"th": "แท็กซี่ส่งผู้โดยสารได้ที่ไหน", "en": "Where can taxis drop off passengers?"}, "options": ["In the parking lot", "At the back door", "At the front door"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

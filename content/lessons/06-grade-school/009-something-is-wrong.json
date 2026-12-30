@@ -1,0 +1,29 @@
+{
+  "slug": "009-something-is-wrong",
+  "stage": 6,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "อาหารมีปัญหา", "en": "Something is wrong"},
+  "situation": {"th": "มื้อเย็นมีปัญหาหลายอย่าง พ่อทอมจึงเขียนถึงผู้จัดการร้านอย่างสุภาพ บอกว่าอะไรผิดและคิดเงินเกินเท่าไร", "en": "Dinner went wrong, so Tom writes a polite message to the restaurant manager about the food and the bill."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["complain", "manager", "lukewarm", "undercooked", "stale", "missing", "replace", "greasy", "soggy", "overcharge"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "ข้อความถึงผู้จัดการร้าน", "en": "Message to the Manager"},
+    "lines": [
+      {"en": "Dear Manager, I don't like to complain, but we had a bad dinner.", "th": "เรียนผู้จัดการ ผมไม่ชอบร้องเรียน แต่มื้อเย็นของเราแย่จริงๆ", "thaiPhonetic": "เดียร์ แมน-นิ-เจ้อร์ ไอ โดนท์ ไลค์ ทู คัม-เพลน บัท วี แฮด อะ แบด ดิน-เน่อร์"},
+      {"en": "The chicken was undercooked, and it was pink inside.", "th": "ไก่ไม่สุก ข้างในยังเป็นสีชมพู", "thaiPhonetic": "เดอะ ชิก-เค่น วัซ อัน-เด้อร์-คุกท์ แอนด์ อิท วัซ พิงค์ อิน-ไซด์"},
+      {"en": "The soup was lukewarm, and the bread was stale.", "th": "ซุปแค่อุ่นๆ และขนมปังก็ไม่สด", "thaiPhonetic": "เดอะ ซูพ วัซ ลูค-วอร์ม แอนด์ เดอะ เบรด วัซ สเตล"},
+      {"en": "One dish was missing, so my son had no dinner.", "th": "อาหารขาดไปหนึ่งจาน ลูกชายผมเลยไม่ได้กินมื้อเย็น", "thaiPhonetic": "วัน ดิช วัซ มิส-ซิ่ง โซ มาย ซัน แฮด โน ดิน-เน่อร์"},
+      {"en": "Then you overcharged us by ten dollars.", "th": "แล้วร้านก็คิดเงินเราเกินไปสิบดอลลาร์", "thaiPhonetic": "เด็น ยู โอ-เว่อร์-ชาร์จด์ อัส บาย เท็น ดา-เล่อร์ส"},
+      {"en": "Please call me tomorrow. Thank you, Tom", "th": "กรุณาโทรหาผมพรุ่งนี้ ขอบคุณครับ ทอม", "thaiPhonetic": "พลีส คอล มี ทู-มา-โร่ว แธงค์ ยู ทาม"}
+    ],
+    "questions": [
+      {"word": "undercooked", "question": {"th": "อะไรที่ไม่สุก", "en": "What was undercooked?"}, "options": ["The chicken", "The bread", "The soup"], "answer": 0, "evidence": 1},
+      {"word": "missing", "question": {"th": "ทำไมลูกชายของทอมไม่ได้กินมื้อเย็น", "en": "Why did Tom's son have no dinner?"}, "options": ["He was sick", "He was late", "His dish was missing"], "answer": 2, "evidence": 3},
+      {"word": "overcharge", "question": {"th": "ร้านคิดเงินเกินไปเท่าไร", "en": "How much did the restaurant overcharge them?"}, "options": ["Five dollars", "Ten dollars", "Twenty dollars"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "014-around-town",
+  "stage": 6,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "ทัวร์รอบเมือง", "en": "A tour around town"},
+  "situation": {"th": "ครอบครัวลิลี่ซื้อตั๋วรถบัสทัวร์ในเมือง อ่านตั๋วเพื่อดูว่ารถจอดที่ไหนบ้างและกี่โมง", "en": "Lily's family buys tickets for a bus tour and reads where the bus stops and what time."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["downtown", "convenience-store", "monument", "embassy", "construction-site", "office-building", "suburb", "hair-salon", "flea-market", "church"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "fill-in-the-blank"],
+  "reading": {
+    "kind": "ticket",
+    "title": {"th": "รถบัสทัวร์รอบเมือง", "en": "City Bus Tour"},
+    "lines": [
+      {"en": "Start downtown, next to the hair salon", "th": "เริ่มที่ย่านใจกลางเมือง ข้างร้านทำผม", "thaiPhonetic": "สตาร์ท ดาวน์-ทาวน์ เน็กซ์ ทู เดอะ แฮร์ ซะ-ลาน", "detail": "9:00"},
+      {"en": "See the old church", "th": "ชมโบสถ์เก่า", "thaiPhonetic": "ซี ดิ โอลด์ เชิร์ช", "detail": "9:30"},
+      {"en": "Take photos at the monument", "th": "ถ่ายรูปที่อนุสาวรีย์", "thaiPhonetic": "เทค โฟ-โต้ส์ แอท เดอะ มาน-เยอะ-เมิ่นท์", "detail": "10:15"},
+      {"en": "Shop at the flea market", "th": "เดินซื้อของที่ตลาดนัดของมือสอง", "thaiPhonetic": "ชาพ แอท เดอะ ฟลี มาร์-เก็ท", "detail": "11:30"},
+      {"en": "Finish at the convenience store", "th": "จบที่ร้านสะดวกซื้อ", "thaiPhonetic": "ฟิน-นิช แอท เดอะ คัน-วี-เนียนซ์ สตอร์", "detail": "1:00"},
+      {"en": "The bus may be late because of a construction site.", "th": "รถอาจมาช้าเพราะมีเขตก่อสร้าง", "thaiPhonetic": "เดอะ บัส เม บี เลท บี-คอส อัฟ อะ คัน-สตรัค-ชั่น ไซท์"}
+    ],
+    "questions": [
+      {"word": "downtown", "question": {"th": "ทัวร์เริ่มที่ไหน", "en": "Where does the tour start?"}, "options": ["At the church", "At the convenience store", "Downtown"], "answer": 2, "evidence": 0},
+      {"word": "monument", "question": {"th": "ทำอะไรได้ที่อนุสาวรีย์", "en": "What can you do at the monument?"}, "options": ["Take photos", "Eat lunch", "Buy old things"], "answer": 0, "evidence": 2},
+      {"word": "flea-market", "question": {"th": "รถถึงตลาดนัดของมือสองกี่โมง", "en": "What time does the bus get to the flea market?"}, "options": ["9:30", "11:30", "1:00"], "answer": 1, "evidence": 3}
+    ]
+  }
+}

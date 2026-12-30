@@ -1,0 +1,29 @@
+{
+  "slug": "008-ready-to-order",
+  "stage": 6,
+  "number": 8,
+  "kind": "lesson",
+  "title": {"th": "พร้อมสั่งอาหารแล้ว", "en": "Ready to order"},
+  "situation": {"th": "ครอบครัวโนอาห์นั่งที่ร้านแล้ว อ่านเมนูมื้อเย็น เลือกจานเรียกน้ำย่อย จานหลัก และเมนูเด็ก", "en": "Noah's family is at the restaurant, reading the dinner menu to choose an appetizer, main courses and something for the kids."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["main-course", "appetizer", "recommend", "medium-rare", "grilled-fish", "mashed-potatoes", "garlic-bread", "salad-dressing", "sparkling-water", "kids-menu"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "mini-role-play", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "menu",
+    "title": {"th": "เมนูมื้อเย็น", "en": "Dinner Menu"},
+    "lines": [
+      {"en": "Appetizer: garlic bread", "th": "จานเรียกน้ำย่อย: ขนมปังกระเทียม", "thaiPhonetic": "แอ็พ-เพอะ-ไท-เซ่อร์ การ์-ลิค เบรด", "detail": "$4"},
+      {"en": "Main course: grilled fish with rice", "th": "จานหลัก: ปลาย่างกับข้าว", "thaiPhonetic": "เมน คอร์ส กริลด์ ฟิช วิธ ไร้ซ์", "detail": "$12"},
+      {"en": "Main course: steak with mashed potatoes", "th": "จานหลัก: สเต๊กกับมันบด", "thaiPhonetic": "เมน คอร์ส สเต๊ก วิธ แมชท์ พะ-เท-โด่วส์", "detail": "$18"},
+      {"en": "Kids' menu: small pizza and juice", "th": "เมนูเด็ก: พิซซ่าถาดเล็กกับน้ำผลไม้", "thaiPhonetic": "คิดส์ เม็น-นิว สมอล พีท-ซ่า แอนด์ จูส", "detail": "$7"},
+      {"en": "Sparkling water", "th": "น้ำอัดก๊าซ", "thaiPhonetic": "สปาร์-คลิ่ง วอ-เด้อร์", "detail": "$3"},
+      {"en": "Today we recommend the grilled fish!", "th": "วันนี้ทางร้านแนะนำปลาย่าง", "thaiPhonetic": "ทู-เดย์ วี เร็ค-คะ-เมนด์ เดอะ กริลด์ ฟิช"}
+    ],
+    "questions": [
+      {"word": "garlic-bread", "question": {"th": "ขนมปังกระเทียมราคาเท่าไร", "en": "How much is the garlic bread?"}, "options": ["$3", "$4", "$7"], "answer": 1, "evidence": 0},
+      {"word": "mashed-potatoes", "question": {"th": "มันบดมากับอะไร", "en": "What comes with the mashed potatoes?"}, "options": ["Steak", "Fish", "Pizza"], "answer": 0, "evidence": 2},
+      {"word": "recommend", "question": {"th": "วันนี้ร้านแนะนำอะไร", "en": "What does the restaurant recommend today?"}, "options": ["The steak", "The small pizza", "The grilled fish"], "answer": 2, "evidence": 5}
+    ]
+  }
+}
