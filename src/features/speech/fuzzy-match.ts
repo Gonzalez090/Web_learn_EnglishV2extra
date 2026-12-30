@@ -319,13 +319,14 @@ function flipsMeaning(heardText: Normalized, targetText: Normalized, { allowDrop
  * คำบอกเจ้าของเป็นคำเล็กหักน้อย → "your leg hurts" เคยได้ 87 ที่ "my leg hurts" · พูดเป็นเจ้าของคนอื่น = ไม่ผ่าน (13.6.3c2–c3)
  * · เทียบตามลำดับในประโยค ("your name is Max, what is my name" ≠ "My name is Max. What is your name?") · ตกหรือเติมคำไม่นับว่าสลับ
  * · "you are"/"they are" นับเป็น your/their (ระบบฟังสะกด you're/they're ได้ และฝั่งที่ได้ยินขยาย your/their)
+ * · our = my: ของที่ใช้ร่วมกันพูดได้ทั้งสองแบบ ("near our house" / "near my house" · ผู้ใช้เลือก 13.6.3c4)
  * · แยกจาก OPPOSITES เพราะคำตอบอื่นของเทิร์นเดียวกันใช้คนละคำได้ ("I lost my card" / "Is this your card?")
  */
-const OWNERS = new Set(["my", "your", "his", "her", "our", "their"]);
+const OWNERS: Record<string, string> = { my: "my", our: "my", your: "your", his: "his", her: "her", their: "their" };
 const OWNER_CONTRACTIONS: Record<string, string> = { you: "your", they: "their" };
 function ownersOf({ spoken }: Normalized): string[] {
   return spoken.flatMap((word, i) => {
-    if (OWNERS.has(word)) return [word];
+    if (Object.hasOwn(OWNERS, word)) return [OWNERS[word]];
     return OWNER_CONTRACTIONS[word] && spoken[i + 1] === "are" ? [OWNER_CONTRACTIONS[word]] : [];
   });
 }
