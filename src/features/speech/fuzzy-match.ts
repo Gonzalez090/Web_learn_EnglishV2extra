@@ -9,6 +9,7 @@
  * - ประโยค: เทียบทีละคำ (weighted word edit distance) — คำเนื้อหาผิด/หาย หัก 1.5, คำเล็ก (the, a, is …) 0.3,
  *   รูปคำ (lift/lifts) หัก 0.15 × น้ำหนัก · คำเกิน 0.5 (คำเล็ก 0.3)
  *   · เติม a/an/the เองหัก 0.05 · คำใน required (คำของการ์ดในวลี) นับเป็นคำเนื้อหาเสมอ
+ *   · สลับเจ้าของ my↔your → ไม่เกิน 70 (ไม่ผ่าน · 13.6.3c2)
  *   · คำกลับความหมาย (on↔off, in↔out, up↔down, open↔close) หรือ not มี/ไม่มีไม่ตรงกัน → ไม่เกิน 70 (ไม่ผ่าน)
  * - ก่อนเทียบ (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (I'm = I am, don't = do not, what's = what is) · คำพ้องเสียง → ตัวแทนเดียวกัน
  *   (high/hi, too/two/to, ya/you — 13.2.1f)
@@ -283,7 +284,7 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     previous = current;
   }
   const score = Math.max(0, 1 - previous[t.length] / total) * 100;
-  return missesRequired(heard, target, required) || flipsMeaning(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+  return missesRequired(heard, target, required) || flipsMeaning(heard, target) || swapsOwner(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
 }
 
 /**
@@ -309,6 +310,23 @@ function flipsMeaning(heardText: Normalized, targetText: Normalized, { allowDrop
   return OPPOSITES.some(([a, b]) =>
     [[a, b], [b, a]].some(([want, other]) => count(heard, want) < count(target, want) && count(heard, other) > count(target, other)),
   );
+}
+
+/**
+ * my ↔ your เป็นคำเล็กหักน้อย → "your leg hurts" เคยได้ 87 ที่ "my leg hurts" · สลับกัน = คนละเจ้าของ ไม่ผ่าน (13.6.3c2)
+ * · "you are" นับเป็น your ด้วย (ระบบฟังสะกด your เป็น you're ได้ และฝั่งที่ได้ยินขยาย your → you are)
+ * · แยกจาก OPPOSITES เพราะคำตอบอื่นของเทิร์นเดียวกันใช้คนละคำได้ ("I lost my card" / "Is this your card?") จึงไม่เทียบกับคำตอบหลัก
+ */
+function countOwners({ spoken }: Normalized): { my: number; your: number } {
+  return {
+    my: spoken.filter((word) => word === "my").length,
+    your: spoken.filter((word, i) => word === "your" || (word === "you" && spoken[i + 1] === "are")).length,
+  };
+}
+function swapsOwner(heardText: Normalized, targetText: Normalized): boolean {
+  const heard = countOwners(heardText);
+  const target = countOwners(targetText);
+  return (heard.my < target.my && heard.your > target.your) || (heard.your < target.your && heard.my > target.my);
 }
 
 /**
@@ -364,11 +382,20 @@ export function matchSpeech(
     OPPOSITES.some(([a, b]) =>
       [[a, b], [b, a]].some(([said, other]) => words.includes(said) && !acceptedWords.has(said) && acceptedWords.has(other)),
     );
+  // พูด your แต่ทุกคำตอบของเทิร์นมีแค่ my (หรือกลับกัน) = ผิดเจ้าของ แม้ใกล้คำตอบที่ไม่มีทั้งสองคำ
+  const owners = targets.map((target) => countOwners(target.normalized));
+  const acceptsMy = owners.some((owner) => owner.my > 0);
+  const acceptsYour = owners.some((owner) => owner.your > 0);
+  const swapsTurnOwner = (variant: Normalized) => {
+    const { my, your } = countOwners(variant);
+    return (your > 0 && my === 0 && acceptsMy && !acceptsYour) || (my > 0 && your === 0 && acceptedWords.has("your") && !acceptsMy);
+  };
   let best: SpeechMatch = { score: 0, passed: false, heard: heard[0] ?? "", matchedIndex: -1 };
   for (const raw of heard) {
     for (const variant of heardVariants(raw)) {
       const flipsMain =
         flipsTurn(variant.words) ||
+        swapsTurnOwner(variant) ||
         (!!main && main.words.length > 1 && flipsMeaning(variant, main, { allowDroppedNot: true }));
       for (const target of targets) {
         const pair = pairScore(variant, target.normalized, requiredWords);
