@@ -1,0 +1,113 @@
+{
+  "stage": 6,
+  "lesson": "018-finding-a-bargain",
+  "characters": [
+    "clerk-jake",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Hi there! What would you like to buy today?",
+      "thai": "สวัสดีครับ วันนี้อยากซื้ออะไรครับ",
+      "thaiPhonetic": "ไฮ แดร์ วัท วูด ยู ไลค์ ทู บาย ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm just window-shopping today, but thank you.",
+      "thai": "วันนี้แค่เดินดูเฉยๆ ขอบใจนะ",
+      "thaiPhonetic": "ไอม์-จัสท์-วิน-โดว์-ชาพ-ปิ้ง-ทู-เดย์-บัท-แธงค์-ยู",
+      "acceptedAnswers": [
+        "i'm just window-shopping",
+        "just window-shopping",
+        "we're only window-shopping",
+        "window-shopping",
+        "i'm just looking",
+        "just looking",
+        "nothing today thank you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "No problem! Look, this is our new cheese. It's very tasty!",
+      "thai": "ไม่เป็นไรครับ ดูนี่สิครับ ชีสใหม่ของเรา อร่อยมากเลย",
+      "thaiPhonetic": "โน พรา-เบลิ่ม ลุค ดิส อิซ อาวร์ นู ชีส อิทส์ เว-รี่ เทส-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I have a free sample before I buy it?",
+      "thai": "ขอลองชิมก่อนซื้อได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-อะ-ฟรี-แซม-เปิ้ล-บิ-ฟอร์-ไอ-บาย-อิท",
+      "acceptedAnswers": [
+        "can i have a free sample",
+        "can i try a free sample",
+        "is there a free sample",
+        "can i try some",
+        "can i try it",
+        "can i taste it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "You're back! I asked for three mangoes. Why are there four in this bag?",
+      "thai": "กลับมาแล้วเหรอ ยายฝากซื้อมะม่วงสามลูก ทำไมในถุงมีสี่ลูกล่ะจ๊ะ",
+      "thaiPhonetic": "ยัวร์ แบ็ค ไอ แอสก์ท ฟอร์ ธรี แมง-โกส์ วาย อาร์ แดร์ ฟอร์ อิน ดิส แบ็ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The vendor gave me an extra mango for free.",
+      "thai": "แม่ค้าแถมมะม่วงให้ฉันหนึ่งลูก",
+      "thaiPhonetic": "เดอะ-เวน-เด้อร์-เกฟ-มี-แอน-เอ็กซ์-ทร่า-แมง-โก-ฟอร์-ฟรี",
+      "acceptedAnswers": [
+        "the vendor gave us one for free",
+        "the vendor gave me an extra one",
+        "a kind vendor gave me one",
+        "the vendor",
+        "because of the vendor"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "How kind! And what a nice shirt! Did you pay a lot for it?",
+      "thai": "ใจดีจัง แล้วเสื้อก็สวยนะ จ่ายไปเยอะไหมจ๊ะ",
+      "thaiPhonetic": "ฮาว ไคนด์ แอนด์ วัท อะ ไนซ์ เชิ้ร์ท ดิด ยู เพย์ อะ ลาท ฟอร์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I got a bargain! It was only five dollars.",
+      "thai": "ฉันได้ของถูกมา แค่ห้าดอลลาร์เอง",
+      "thaiPhonetic": "ไอ-กาท-อะ-บาร์-เกิ้น-อิท-วัซ-โอน-ลี่-ไฟว์-ดา-เล่อร์ส",
+      "acceptedAnswers": [
+        "it was a bargain",
+        "no it was a bargain",
+        "i got a bargain",
+        "a bargain",
+        "it was only five dollars",
+        "only five dollars",
+        "no only five dollars",
+        "no it was cheap",
+        "it was cheap"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "You're a smart shopper! Now let's eat these mangoes.",
+      "thai": "ซื้อของเก่งจริงๆ มากินมะม่วงกันเถอะ",
+      "thaiPhonetic": "ยัวร์ อะ สมาร์ท ชาพ-เพ่อร์ นาว เล็ทส์ อีท ดีส แมง-โกส์"
+    }
+  ]
+}

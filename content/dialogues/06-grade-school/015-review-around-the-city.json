@@ -1,0 +1,117 @@
+{
+  "stage": 6,
+  "lesson": "015-review-around-the-city",
+  "characters": [
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Oh no, our train leaves soon! How can we get to the station faster?",
+      "thai": "แย่แล้ว รถไฟเราใกล้ออกแล้ว ทำยังไงจะไปถึงสถานีเร็วขึ้น",
+      "thaiPhonetic": "โอ โน อาวร์ เทรน ลีฟส์ ซูน ฮาว แคน วี เก็ท ทู เดอะ สเต-ชั่น แฟส-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I know a shortcut through the park. Follow me!",
+      "thai": "ฉันรู้ทางลัดผ่านสวน ตามมาเลย",
+      "thaiPhonetic": "ไอ-โน-อะ-ชอร์ท-คัท-ธรู-เดอะ-พาร์ค-ฟาล-โล่ว-มี",
+      "acceptedAnswers": [
+        "i know a shortcut",
+        "let's take a shortcut",
+        "take the shortcut through the park",
+        "a shortcut",
+        "follow me",
+        "go through the park",
+        "through the park",
+        "we can take a shortcut"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "We made it! There are two trains here. Which one should we take?",
+      "thai": "ทันพอดี ที่นี่มีรถไฟสองขบวน เราขึ้นขบวนไหนดี",
+      "thaiPhonetic": "วี เมด อิท แดร์ อาร์ ทู เทรนส์ เฮียร์ วิช วัน ชูด วี เทค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's take the express train. It's much faster.",
+      "thai": "ขึ้นรถไฟด่วนกันเถอะ เร็วกว่ากันเยอะ",
+      "thaiPhonetic": "เล็ทส์-เทค-ดิ-อิกซ์-เพรส-เทรน-อิทส์-มัช-แฟส-เท่อร์",
+      "acceptedAnswers": [
+        "the express train",
+        "let's take the express train",
+        "the express train is faster",
+        "the faster one",
+        "the fast one",
+        "the fast train",
+        "the express"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "What a fun day! We're almost home, you two. Oh, you look sick! What's wrong?",
+      "thai": "วันนี้สนุกจังเลย ใกล้ถึงบ้านแล้วนะเด็กๆ อ้าว ลูกหน้าซีดจัง เป็นอะไรจ๊ะ",
+      "thaiPhonetic": "วัท อะ ฟัน เดย์ เวียร์ ออล-โมสท์ โฮม ยู ทู โอ ยู ลุค ซิค วัทส์ รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Please pull over here. I feel carsick.",
+      "thai": "ช่วยจอดข้างทางตรงนี้หน่อย ฉันเมารถ",
+      "thaiPhonetic": "พลีส-พูล-โอ-เว่อร์-เฮียร์-ไอ-ฟีล-คาร์-ซิค",
+      "acceptedAnswers": [
+        "please pull over",
+        "can you pull over",
+        "please pull over here",
+        "i feel carsick",
+        "i feel sick",
+        "i'm carsick",
+        "please stop the car",
+        "i don't feel well"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Do you feel better now? Look at those big trucks! Let's go over there.",
+      "thai": "ดีขึ้นหรือยัง ดูรถบรรทุกคันใหญ่พวกนั้นสิ เดินไปตรงนั้นกันเถอะ",
+      "thaiPhonetic": "ดู ยู ฟีล เบ-เด้อร์ นาว ลุค แอท โดส บิ๊ก ทรัคส์ เล็ทส์ โก โอ-เว่อร์ แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Don't walk there. It's a construction site.",
+      "thai": "อย่าเดินไปตรงนั้น เป็นเขตก่อสร้าง",
+      "thaiPhonetic": "โดนท์-วอล์ค-แดร์-อิทส์-อะ-คัน-สตรัค-ชั่น-ไซท์",
+      "acceptedAnswers": [
+        "no it's a construction site",
+        "that is a construction site",
+        "a construction site is not safe",
+        "a construction site",
+        "don't walk there",
+        "no don't walk there",
+        "it's dangerous",
+        "it's not safe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That's right. Let's stay here and get some fresh air.",
+      "thai": "ใช่แล้วจ้ะ อยู่ตรงนี้สูดอากาศสดชื่นกันดีกว่า",
+      "thaiPhonetic": "แดทส์ ไรท์ เล็ทส์ สเตย์ เฮียร์ แอนด์ เก็ท ซัม เฟรช แอร์"
+    }
+  ]
+}

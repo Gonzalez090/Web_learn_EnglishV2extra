@@ -1,0 +1,109 @@
+{
+  "stage": 6,
+  "lesson": "005-review-meeting-people",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Hello there! Are you looking for a place to sit?",
+      "thai": "สวัสดี เธอกำลังหาที่นั่งอยู่เหรอ",
+      "thaiPhonetic": "เฮล-โล่ว แดร์ อาร์ ยู ลุค-กิ้ง ฟอร์ อะ เพลส ทู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm the new student. Is this seat free?",
+      "thai": "ฉันเป็นนักเรียนใหม่ ที่นั่งนี้ว่างไหม",
+      "thaiPhonetic": "ไอม์-เดอะ-นู-สตู-เดิ้นท์-อิซ-ดิส-ซีท-ฟรี",
+      "acceptedAnswers": [
+        "i'm the new student",
+        "i'm a new student here",
+        "yes i'm the new student",
+        "is this seat free",
+        "yes is this seat free"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Welcome! We are so happy to have you here. How long will you stay?",
+      "thai": "ยินดีต้อนรับจ้ะ พวกเราดีใจมากที่หนูมา หนูจะอยู่ที่นี่นานแค่ไหนจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม วี อาร์ โซ แฮป-ปี้ ทู แฮฟ ยู เฮียร์ ฮาว ลอง วิล ยู สเตย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm an exchange student, and I'll stay for one year.",
+      "thai": "ฉันเป็นนักเรียนแลกเปลี่ยน จะอยู่ที่นี่หนึ่งปี",
+      "thaiPhonetic": "ไอม์-แอน-อิกซ์-เชนจ์-สตู-เดิ้นท์-แอนด์-ไอล์-สเตย์-ฟอร์-วัน-เยียร์",
+      "acceptedAnswers": [
+        "i'm an exchange student for one year",
+        "one year i'm an exchange student",
+        "i'm an exchange student",
+        "one year",
+        "for one year",
+        "i'll stay for one year",
+        "a year"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "You said hi to ten people today! Aren't you shy?",
+      "thai": "วันนี้เธอทักคนไปสิบคนแล้ว เธอไม่เขินเหรอ",
+      "thaiPhonetic": "ยู เซด ไฮ ทู เท็น พี-เพิ่ล ทู-เดย์ อาร์นท์ ยู ชาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm outgoing, and I love meeting new people.",
+      "thai": "ฉันเข้ากับคนง่าย และชอบพบคนใหม่ๆ",
+      "thaiPhonetic": "ไอม์-เอาท์-โก-อิ้ง-แอนด์-ไอ-เลิฟ-มี-ทิ่ง-นู-พี-เพิ่ล",
+      "acceptedAnswers": [
+        "no i'm outgoing",
+        "i'm very outgoing",
+        "i'm outgoing and not shy",
+        "no i love meeting new people",
+        "i love meeting new people",
+        "no i'm not shy",
+        "no i like meeting new people"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Let's draw our families now. What does your grandpa look like?",
+      "thai": "ตอนนี้มาวาดรูปครอบครัวกันจ้ะ คุณปู่ของหนูหน้าตาเป็นยังไง",
+      "thaiPhonetic": "เล็ทส์ ดรอ อาวร์ แฟม-มะ-ลี่ส์ นาว วัท ดัส ยัวร์ แกรน-ป้า ลุค ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Grandpa has a gray mustache but no beard.",
+      "thai": "ปู่มีหนวดสีเทาแต่ไม่มีเครา",
+      "thaiPhonetic": "แกรน-ป้า-แฮส-อะ-เกรย์-มัส-แทช-บัท-โน-เบียร์ด",
+      "acceptedAnswers": [
+        "he has a gray mustache",
+        "grandpa has a mustache",
+        "he has a mustache",
+        "a gray mustache"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a lovely picture! I can see you will like it here.",
+      "thai": "รูปน่ารักมากจ้ะ ครูว่าหนูต้องชอบที่นี่แน่ๆ",
+      "thaiPhonetic": "วัท อะ เลิฟ-ลี่ พิค-เช่อร์ ไอ แคน ซี ยู วิล ไลค์ อิท เฮียร์"
+    }
+  ]
+}

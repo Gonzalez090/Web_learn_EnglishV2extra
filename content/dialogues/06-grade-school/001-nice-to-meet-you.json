@@ -1,0 +1,112 @@
+{
+  "stage": 6,
+  "lesson": "001-nice-to-meet-you",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning! I see a new face next to you. Who is he?",
+      "thai": "อรุณสวัสดิ์จ้ะ ครูเห็นเด็กใหม่อยู่ข้างๆ หนู เขาเป็นใครจ๊ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอ ซี อะ นู เฟส เน็กซ์ ทู ยู ฮู อิซ ฮี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let me introduce my friend, Leo.",
+      "thai": "ขอแนะนำเพื่อนของฉัน เขาชื่อลีโอ",
+      "thaiPhonetic": "เล็ท-มี-อิน-โทร-ดูส-มาย-เฟรนด์-ลี-โอ",
+      "acceptedAnswers": [
+        "let me introduce leo",
+        "i want to introduce my friend leo",
+        "can i introduce my friend",
+        "this is my friend leo",
+        "this is leo",
+        "he is my friend leo",
+        "this is my friend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Hi, Leo! Nice to meet you. How did you two become such good friends?",
+      "thai": "สวัสดีลีโอ ยินดีที่ได้รู้จัก พวกเธอสองคนสนิทกันได้ยังไง",
+      "thaiPhonetic": "ไฮ ลี-โอ ไนซ์ ทู มีท ยู ฮาว ดิด ยู ทู บี-คัม ซัช กู๊ด เฟรนด์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We both love music, so we have a lot in common.",
+      "thai": "เราชอบดนตรีทั้งคู่ เลยมีอะไรเหมือนกันเยอะ",
+      "thaiPhonetic": "วี-โบธ-เลิฟ-มิว-สิค-โซ-วี-แฮฟ-อะ-ลาท-อิน-คาม-เมิ่น",
+      "acceptedAnswers": [
+        "we have a lot in common",
+        "we have so much in common",
+        "we have music in common",
+        "we both love music",
+        "because we both love music",
+        "we like the same music"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "I'm writing your names on my new list. Is your full name hard to say?",
+      "thai": "ครูกำลังเขียนชื่อพวกหนูลงในรายชื่อใหม่ ชื่อเต็มของหนูอ่านยากไหมจ๊ะ",
+      "thaiPhonetic": "ไอม์ ไร-ทิ่ง ยัวร์ เนมส์ อาน มาย นู ลิสท์ อิซ ยัวร์ ฟูล เนม ฮาร์ด ทู เซย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My last name is long, but it is easy to say.",
+      "thai": "นามสกุลของฉันยาว แต่ออกเสียงง่าย",
+      "thaiPhonetic": "มาย-แลสท์-เนม-อิซ-ลอง-บัท-อิท-อิซ-อี-ซี่-ทู-เซย์",
+      "acceptedAnswers": [
+        "my last name is easy to say",
+        "no my last name is easy",
+        "my last name is long but easy",
+        "it is long but easy to say",
+        "no it is easy to say",
+        "no it's easy to say"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I'm a little shy with new people. What do you do when you meet someone?",
+      "thai": "ฉันเขินนิดหน่อยเวลาเจอคนใหม่ๆ เธอทำยังไงตอนเจอใครครั้งแรก",
+      "thaiPhonetic": "ไอม์ อะ ลิ-เดิ้ล ชาย วิธ นู พี-เพิ่ล วัท ดู ยู ดู เว็น ยู มีท ซัม-วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I smile and make eye contact when I say hi.",
+      "thai": "ฉันยิ้มและสบตาตอนทักทาย",
+      "thaiPhonetic": "ไอ-สไมล์-แอนด์-เมค-อาย-คาน-แทคท์-เว็น-ไอ-เซย์-ไฮ",
+      "acceptedAnswers": [
+        "i make eye contact",
+        "i smile and make eye contact",
+        "i make eye contact and say hi",
+        "i smile and say hi",
+        "i say hi",
+        "i smile",
+        "i smile and say hello"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's a great way to make friends. Welcome to our class, Leo!",
+      "thai": "เป็นวิธีหาเพื่อนที่ดีมากจ้ะ ยินดีต้อนรับสู่ห้องเรานะลีโอ",
+      "thaiPhonetic": "แดทส์ อะ เกรท เวย์ ทู เมค เฟรนด์ส เวล-เคิ่ม ทู อาวร์ แคลส ลี-โอ"
+    }
+  ]
+}

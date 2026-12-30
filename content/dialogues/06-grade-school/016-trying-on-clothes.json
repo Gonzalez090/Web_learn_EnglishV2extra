@@ -1,0 +1,118 @@
+{
+  "stage": 6,
+  "lesson": "016-trying-on-clothes",
+  "characters": [
+    "clerk-jake",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Hi! It's so hot today. What kind of shirt are you looking for?",
+      "thai": "สวัสดีครับ วันนี้ร้อนมากเลย หาเสื้อแบบไหนอยู่ครับ",
+      "thaiPhonetic": "ไฮ อิทส์ โซ ฮาท ทู-เดย์ วัท ไคนด์ อัฟ เชิ้ร์ท อาร์ ยู ลุค-กิ้ง ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want a cotton shirt because it's hot outside.",
+      "thai": "ฉันอยากได้เสื้อผ้าฝ้าย เพราะข้างนอกร้อน",
+      "thaiPhonetic": "ไอ-วานท์-อะ-คาท-เทิ่น-เชิ้ร์ท-บี-คอส-อิทส์-ฮาท-เอาท์-ไซด์",
+      "acceptedAnswers": [
+        "a cotton shirt",
+        "i want a cotton shirt",
+        "something made of cotton",
+        "cotton",
+        "a cotton one",
+        "something cool",
+        "a cool shirt",
+        "something light"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "They are on this shelf. And look at this jacket! It's new.",
+      "thai": "อยู่บนชั้นนี้ครับ แล้วดูแจ็กเก็ตตัวนี้สิครับ เพิ่งมาใหม่เลย",
+      "thaiPhonetic": "เดย์ อาร์ อาน ดิส เชลฟ์ แอนด์ ลุค แอท ดิส แจ็ค-เก็ท อิทส์ นู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I try on this jacket, please?",
+      "thai": "ขอลองแจ็กเก็ตตัวนี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-ทราย-อาน-ดิส-แจ็ค-เก็ท-พลีส",
+      "acceptedAnswers": [
+        "can i try on this one",
+        "i want to try on this jacket",
+        "may i try on the jacket",
+        "can i try it on",
+        "may i try it on"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Sure, the mirror is over there. How does it fit?",
+      "thai": "ได้เลยครับ กระจกอยู่ตรงนั้น ใส่พอดีไหมครับ",
+      "thaiPhonetic": "ชัวร์ เดอะ มิ-เร่อร์ อิซ โอ-เว่อร์ แดร์ ฮาว ดัส อิท ฟิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's too loose. Do you have a smaller one?",
+      "thai": "มันหลวมไป มีตัวเล็กกว่านี้ไหม",
+      "thaiPhonetic": "อิทส์-ทู-ลูส-ดู-ยู-แฮฟ-อะ-สมอล-เล่อร์-วัน",
+      "acceptedAnswers": [
+        "it's too loose",
+        "it is a little loose",
+        "the jacket is loose",
+        "too loose",
+        "loose",
+        "it's too big",
+        "do you have a smaller one",
+        "it's a little big",
+        "too big",
+        "it's too big for me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Look at me! How do I look in my new sunglasses?",
+      "thai": "ดูพี่สิ พี่ใส่แว่นกันแดดใหม่แล้วเป็นไง",
+      "thaiPhonetic": "ลุค แอท มี ฮาว ดู ไอ ลุค อิน มาย นู ซัน-แกลส-ซิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You look stylish in those new sunglasses.",
+      "thai": "ใส่แว่นกันแดดใหม่แล้วดูมีสไตล์มาก",
+      "thaiPhonetic": "ยู-ลุค-สไต-ลิช-อิน-โดส-นู-ซัน-แกลส-ซิส",
+      "acceptedAnswers": [
+        "you look stylish",
+        "very stylish",
+        "you look so stylish",
+        "stylish",
+        "you look great",
+        "you look good",
+        "you look cool",
+        "you look amazing",
+        "you look nice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Thanks! Let's pay and go home.",
+      "thai": "ขอบใจนะ ไปจ่ายเงินแล้วกลับบ้านกัน",
+      "thaiPhonetic": "แธงค์ส เล็ทส์ เพย์ แอนด์ โก โฮม"
+    }
+  ]
+}

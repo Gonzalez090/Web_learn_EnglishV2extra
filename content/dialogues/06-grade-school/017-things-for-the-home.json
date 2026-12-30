@@ -1,0 +1,109 @@
+{
+  "stage": 6,
+  "lesson": "017-things-for-the-home",
+  "characters": [
+    "mom-emma",
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Your jeans are still in the basket. Why didn't you wash them?",
+      "thai": "กางเกงยีนส์ของลูกยังอยู่ในตะกร้าเลย ทำไมไม่ซักล่ะจ๊ะ",
+      "thaiPhonetic": "ยัวร์ จีนส์ อาร์ สติล อิน เดอะ แบส-คิท วาย ดิด-เดินท์ ยู วาช เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We're out of detergent, so I can't wash my jeans.",
+      "thai": "น้ำยาซักผ้าหมด ฉันเลยซักยีนส์ไม่ได้",
+      "thaiPhonetic": "เวียร์-เอาท์-อัฟ-ดิ-เทอร์-เจิ้นท์-โซ-ไอ-แคนท์-วาช-มาย-จีนส์",
+      "acceptedAnswers": [
+        "we're out of detergent",
+        "there is no detergent",
+        "we need more detergent",
+        "because we're out of detergent"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Let's go and buy some, then. Why was your room so dark last night?",
+      "thai": "งั้นไปซื้อกันเถอะ แล้วเมื่อคืนทำไมห้องลูกมืดจังล่ะ",
+      "thaiPhonetic": "เล็ทส์ โก แอนด์ บาย ซัม เด็น วาย วัซ ยัวร์ รูม โซ ดาร์ค แลสท์ ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My lamp is dark. I need a new light bulb.",
+      "thai": "โคมไฟฉันไม่ติด ต้องซื้อหลอดไฟใหม่",
+      "thaiPhonetic": "มาย-แลมพ์-อิซ-ดาร์ค-ไอ-นีด-อะ-นู-ไลท์-บัลบ์",
+      "acceptedAnswers": [
+        "i need a new light bulb",
+        "i need a light bulb",
+        "the light bulb is broken",
+        "a new light bulb",
+        "my lamp is dark",
+        "because my lamp is dark",
+        "my lamp is broken",
+        "my lamp doesn't work"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Hello again! Is there anything else on your list?",
+      "thai": "สวัสดีครับ เจอกันอีกแล้ว ในรายการมีอะไรอีกไหมครับ",
+      "thaiPhonetic": "เฮล-โล่ว อะ-เกน อิซ แดร์ เอ-นี่-ธิง เอลส์ อาน ยัวร์ ลิสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Dad needs a new razor for his beard.",
+      "thai": "พ่อต้องซื้อมีดโกนใหม่ไว้โกนเครา",
+      "thaiPhonetic": "แดด-นีดส์-อะ-นู-เร-เซ่อร์-ฟอร์-ฮิส-เบียร์ด",
+      "acceptedAnswers": [
+        "a razor for my dad",
+        "yes a new razor",
+        "my dad needs a razor",
+        "a razor"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "We're home! Oh no, the table is all wet! What happened?",
+      "thai": "ถึงบ้านแล้ว โอ๊ะ โต๊ะเปียกหมดเลย เกิดอะไรขึ้นจ๊ะ",
+      "thaiPhonetic": "เวียร์ โฮม โอ โน เดอะ เท-เบิ้ล อิซ ออล เว็ท วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Quick, get a paper towel! I spilled my juice.",
+      "thai": "เร็ว หยิบกระดาษซับน้ำที ฉันทำน้ำผลไม้หก",
+      "thaiPhonetic": "ควิค-เก็ท-อะ-เพ-เพ่อร์-ทาว-เอิ่ล-ไอ-สปิลด์-มาย-จูส",
+      "acceptedAnswers": [
+        "i need a paper towel",
+        "get a paper towel",
+        "can you pass me a paper towel",
+        "a paper towel",
+        "i spilled my juice",
+        "sorry i spilled my juice",
+        "i spilled some juice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Here you are. Good, the table is clean again!",
+      "thai": "นี่จ้ะ ดีมาก โต๊ะสะอาดเหมือนเดิมแล้ว",
+      "thaiPhonetic": "เฮียร์ ยู อาร์ กู๊ด เดอะ เท-เบิ้ล อิซ คลีน อะ-เกน"
+    }
+  ]
+}

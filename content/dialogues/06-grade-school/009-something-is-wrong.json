@@ -1,0 +1,117 @@
+{
+  "stage": 6,
+  "lesson": "009-something-is-wrong",
+  "characters": [
+    "waiter-carlos",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Here is your food! Do you have everything now?",
+      "thai": "อาหารมาแล้วครับ ได้ครบทุกอย่างหรือยังครับ",
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ ฟูด ดู ยู แฮฟ เอฟ-วรี-ธิง นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "One dish is missing. We ordered three.",
+      "thai": "อาหารขาดไปหนึ่งจาน เราสั่งสามจาน",
+      "thaiPhonetic": "วัน-ดิช-อิซ-มิส-ซิ่ง-วี-ออร์-เด้อร์ด-ธรี",
+      "acceptedAnswers": [
+        "one dish is missing",
+        "no one dish is missing",
+        "something is missing",
+        "we ordered three",
+        "no we ordered three",
+        "we ordered three dishes",
+        "we need one more dish",
+        "one is missing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "I'm so sorry! I'll bring it right away. How is your soup?",
+      "thai": "ขอโทษจริงๆ ครับ เดี๋ยวผมรีบเอามาให้ ซุปเป็นยังไงบ้างครับ",
+      "thaiPhonetic": "ไอม์ โซ ซา-รี่ ไอล์ บริง อิท ไรท์ อะ-เวย์ ฮาว อิซ ยัวร์ ซูพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I don't want to complain, but my soup is cold.",
+      "thai": "ฉันไม่ได้อยากบ่นนะ แต่ซุปของฉันเย็นแล้ว",
+      "thaiPhonetic": "ไอ-โดนท์-วานท์-ทู-คัม-เพลน-บัท-มาย-ซูพ-อิซ-โคลด์",
+      "acceptedAnswers": [
+        "i don't want to complain",
+        "sorry to complain but it is cold",
+        "i have to complain about the soup",
+        "it is cold",
+        "my soup is cold",
+        "the soup is cold",
+        "it's too cold"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Carlos is heating it up for you. Why are there so many fries on your plate?",
+      "thai": "คาร์ลอสกำลังเอาไปอุ่นให้จ้ะ ทำไมเฟรนช์ฟรายส์เหลือเต็มจานเลยล่ะ",
+      "thaiPhonetic": "คาร์-โลส อิซ ฮี-ทิ่ง อิท อัพ ฟอร์ ยู วาย อาร์ แดร์ โซ เม-นี่ ไฟรส์ อาน ยัวร์ เพลท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The fries are too greasy, so I can't finish them.",
+      "thai": "เฟรนช์ฟรายส์มันเกินไป ฉันกินไม่หมด",
+      "thaiPhonetic": "เดอะ-ไฟรส์-อาร์-ทู-กรี-ซี่-โซ-ไอ-แคนท์-ฟิน-นิช-เด็ม",
+      "acceptedAnswers": [
+        "they are too greasy",
+        "the fries are greasy",
+        "because they are greasy",
+        "too greasy",
+        "i can't finish them",
+        "because i can't finish them",
+        "there is too much oil",
+        "they are too oily",
+        "i'm full"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-7",
+      "text": "I'll tell the cook. Here is your bill for three drinks.",
+      "thai": "ผมจะบอกพ่อครัวนะครับ นี่บิลครับ เครื่องดื่มสามแก้ว",
+      "thaiPhonetic": "ไอล์ เทล เดอะ คุก เฮียร์ อิซ ยัวร์ บิล ฟอร์ ธรี ดริงค์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Did you overcharge us? We only had two drinks.",
+      "thai": "คิดเงินเกินหรือเปล่า เราสั่งเครื่องดื่มแค่สองแก้ว",
+      "thaiPhonetic": "ดิด-ยู-โอ-เว่อร์-ชาร์จ-อัส-วี-โอน-ลี่-แฮด-ทู-ดริงค์ส",
+      "acceptedAnswers": [
+        "did you overcharge us",
+        "i think you overcharged us",
+        "sorry you overcharged us",
+        "we only had two drinks",
+        "sorry we only had two drinks",
+        "that's wrong we only had two drinks",
+        "we had two drinks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-9",
+      "text": "You're right, I'm sorry! Your dessert is free today.",
+      "thai": "จริงด้วยครับ ขอโทษครับ วันนี้ของหวานฟรีครับ",
+      "thaiPhonetic": "ยัวร์ ไรท์ ไอม์ ซา-รี่ ยัวร์ ดิ-เซิร์ท อิซ ฟรี ทู-เดย์"
+    }
+  ]
+}

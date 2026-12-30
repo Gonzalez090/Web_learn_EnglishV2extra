@@ -1,0 +1,109 @@
+{
+  "stage": 6,
+  "lesson": "008-ready-to-order",
+  "characters": [
+    "dad-tom",
+    "waiter-carlos"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "I'm so hungry, and the big dishes take a long time. What should we do?",
+      "thai": "พ่อหิวมาก แต่จานใหญ่ทำนาน เราทำยังไงดี",
+      "thaiPhonetic": "ไอม์ โซ ฮัง-กรี้ แอนด์ เดอะ บิ๊ก ดิช-ชิส เทค อะ ลอง ไทม์ วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's share an appetizer before the main dish.",
+      "thai": "มาแบ่งอาหารเรียกน้ำย่อยกันก่อนจานหลักเถอะ",
+      "thaiPhonetic": "เล็ทส์-แชร์-แอน-แอ็พ-เพอะ-ไท-เซ่อร์-บิ-ฟอร์-เดอะ-เมน-ดิช",
+      "acceptedAnswers": [
+        "let's share an appetizer",
+        "let's get an appetizer first",
+        "an appetizer first",
+        "let's order an appetizer",
+        "an appetizer",
+        "let's order something small first",
+        "let's get something small"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "Good idea! And what would you like after that?",
+      "thai": "ความคิดดีครับ แล้วหลังจากนั้นรับอะไรดีครับ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ วัท วูด ยู ไลค์ แอฟ-เท่อร์ แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "For my main course, I'll have the chicken.",
+      "thai": "จานหลักฉันเอาไก่",
+      "thaiPhonetic": "ฟอร์-มาย-เมน-คอร์ส-ไอล์-แฮฟ-เดอะ-ชิก-เค่น",
+      "acceptedAnswers": [
+        "chicken for my main course",
+        "i'll have chicken for my main course",
+        "my main course is the chicken",
+        "i'll have the chicken",
+        "the chicken please",
+        "chicken please",
+        "i want the chicken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "Great! The chicken comes with fries. Is that OK?",
+      "thai": "เยี่ยมครับ ไก่จานนี้มากับเฟรนช์ฟรายส์ โอเคไหมครับ",
+      "thaiPhonetic": "เกรท เดอะ ชิก-เค่น คัมส์ วิธ ไฟรส์ อิซ แดท โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I get mashed potatoes instead of fries?",
+      "thai": "ขอเปลี่ยนจากเฟรนช์ฟรายส์เป็นมันบดได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เก็ท-แมชท์-พะ-เท-โด่วส์-อิน-สเต็ด-อัฟ-ไฟรส์",
+      "acceptedAnswers": [
+        "can i have mashed potatoes",
+        "mashed potatoes please",
+        "i'd like mashed potatoes instead",
+        "no mashed potatoes please",
+        "mashed potatoes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-7",
+      "text": "Sure, no problem. What can I get you to drink?",
+      "thai": "ได้ครับ ไม่มีปัญหา รับเครื่องดื่มอะไรดีครับ",
+      "thaiPhonetic": "ชัวร์ โน พรา-เบลิ่ม วัท แคน ไอ เก็ท ยู ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Just a glass of sparkling water for me, please.",
+      "thai": "ฉันขอแค่น้ำโซดาหนึ่งแก้ว",
+      "thaiPhonetic": "จัสท์-อะ-แกลส-อัฟ-สปาร์-คลิ่ง-วอ-เด้อร์-ฟอร์-มี-พลีส",
+      "acceptedAnswers": [
+        "sparkling water please",
+        "just sparkling water",
+        "a glass of sparkling water",
+        "sparkling water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Perfect! This is going to be a great dinner.",
+      "thai": "เยี่ยมไปเลย มื้อเย็นนี้ต้องอร่อยแน่ๆ",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ดิส อิซ โก-อิ้ง ทู บี อะ เกรท ดิน-เน่อร์"
+    }
+  ]
+}

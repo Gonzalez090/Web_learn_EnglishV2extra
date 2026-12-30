@@ -1,0 +1,115 @@
+{
+  "stage": 6,
+  "lesson": "013-taking-a-taxi",
+  "characters": [
+    "staff-ken",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "I'm sorry, there are no trains this morning. You'll need a car.",
+      "thai": "ขอโทษครับ เช้านี้ไม่มีรถไฟ คงต้องไปทางรถยนต์ครับ",
+      "thaiPhonetic": "ไอม์ ซา-รี่ แดร์ อาร์ โน เทรนส์ ดิส มอร์-นิ่ง ยูล นีด อะ คาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Excuse me, where is the taxi stand?",
+      "thai": "ขอโทษนะ จุดจอดแท็กซี่อยู่ตรงไหน",
+      "thaiPhonetic": "เอ็กซ์-คิวส์-มี-แวร์-อิซ-เดอะ-แท็ก-ซี่-สแตนด์",
+      "acceptedAnswers": [
+        "where is the taxi stand",
+        "is there a taxi stand",
+        "is the taxi stand near here",
+        "where can i get a taxi",
+        "where can we find a taxi",
+        "where can i find a taxi"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "It's by the front gate. I can tell the driver for you. Where are you going?",
+      "thai": "อยู่ตรงประตูหน้าครับ เดี๋ยวผมบอกคนขับให้ จะไปไหนกันครับ",
+      "thaiPhonetic": "อิทส์ บาย เดอะ ฟรันท์ เกท ไอ แคน เทล เดอะ ดราย-เว่อร์ ฟอร์ ยู แวร์ อาร์ ยู โก-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Our destination is the museum on King Street.",
+      "thai": "จุดหมายของเราคือพิพิธภัณฑ์บนถนนคิง",
+      "thaiPhonetic": "อาวร์-เดส-ทิ-เน-ชั่น-อิซ-เดอะ-มิว-เซียม-อาน-คิง-สตรีท",
+      "acceptedAnswers": [
+        "our destination is the museum",
+        "my destination is the museum",
+        "the destination is king street",
+        "to the museum",
+        "the museum",
+        "the museum on king street",
+        "we are going to the museum",
+        "king street"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "The taxi is moving, but I don't see a price. What should you say to the driver?",
+      "thai": "รถออกแล้ว แต่แม่ไม่เห็นราคาขึ้นเลย ลูกควรพูดกับคนขับว่ายังไงจ๊ะ",
+      "thaiPhonetic": "เดอะ แท็ก-ซี่ อิซ มู-วิ่ง บัท ไอ โดนท์ ซี อะ ไพรซ์ วัท ชูด ยู เซย์ ทู เดอะ ดราย-เว่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Could you turn on the meter, please?",
+      "thai": "ช่วยเปิดมิเตอร์ด้วยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-เทิร์น-อาน-เดอะ-มี-เท่อร์-พลีส",
+      "acceptedAnswers": [
+        "please turn on the meter",
+        "please use the meter",
+        "turn on the meter please",
+        "turn on the meter",
+        "can you turn on the meter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good! Oh, now we're going so fast! What should we tell the driver?",
+      "thai": "ดีมากจ้ะ โอ๊ะ ตอนนี้รถเร็วมากเลย เราควรบอกคนขับว่ายังไง",
+      "thaiPhonetic": "กู๊ด โอ นาว เวียร์ โก-อิ้ง โซ แฟสท์ วัท ชูด วี เทล เดอะ ดราย-เว่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Slow down, please. The speed limit is thirty.",
+      "thai": "ขับช้าลงหน่อย ความเร็วกำหนดไว้ที่สามสิบ",
+      "thaiPhonetic": "สโลว์-ดาวน์-พลีส-เดอะ-สปีด-ลิม-มิท-อิซ-เธอร์-ตี้",
+      "acceptedAnswers": [
+        "the speed limit is thirty",
+        "look at the speed limit",
+        "slow down the speed limit is thirty",
+        "the speed limit",
+        "slow down",
+        "slow down please",
+        "please slow down",
+        "please drive slowly",
+        "too fast",
+        "can you slow down"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That's much better. Look, I can see the museum!",
+      "thai": "ดีขึ้นเยอะเลย ดูสิ แม่เห็นพิพิธภัณฑ์แล้ว",
+      "thaiPhonetic": "แดทส์ มัช เบ-เด้อร์ ลุค ไอ แคน ซี เดอะ มิว-เซียม"
+    }
+  ]
+}

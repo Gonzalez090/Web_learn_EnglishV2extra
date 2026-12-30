@@ -1,0 +1,118 @@
+{
+  "stage": 6,
+  "lesson": "019-returning-and-paying",
+  "characters": [
+    "clerk-jake",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Welcome back! What's wrong with these headphones?",
+      "thai": "ยินดีต้อนรับครับ หูฟังนี้มีปัญหาอะไรครับ",
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค วัทส์ รอง วิธ ดีส เฮด-โฟนส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It doesn't work. Can I get a refund?",
+      "thai": "มันใช้ไม่ได้ ขอเงินคืนได้ไหม",
+      "thaiPhonetic": "อิท-ดัส-เซินท์-เวิร์ค-แคน-ไอ-เก็ท-อะ-รี-ฟันด์",
+      "acceptedAnswers": [
+        "can i get a refund",
+        "i want a refund",
+        "i'd like a refund please",
+        "a refund please",
+        "it doesn't work",
+        "they don't work",
+        "they are broken",
+        "they stopped working",
+        "it's broken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "Sure, here is your money. And what's wrong with this T-shirt?",
+      "thai": "ได้ครับ นี่เงินคืนครับ แล้วเสื้อยืดตัวนี้มีปัญหาอะไรครับ",
+      "thaiPhonetic": "ชัวร์ เฮียร์ อิซ ยัวร์ มัน-นี่ แอนด์ วัทส์ รอง วิธ ดิส ที-เชิ้ร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I exchange this for a bigger size?",
+      "thai": "ขอเปลี่ยนเป็นไซซ์ใหญ่กว่านี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-อิกซ์-เชนจ์-ดิส-ฟอร์-อะ-บิ๊ก-เก้อร์-ไซซ์",
+      "acceptedAnswers": [
+        "can i exchange it",
+        "i want to exchange it",
+        "can i exchange this shirt",
+        "it's too small",
+        "i need a bigger size",
+        "it doesn't fit",
+        "too small",
+        "it's too tight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Here is a bigger one. It's two dollars more. How would you like to pay?",
+      "thai": "นี่ตัวใหญ่ขึ้นครับ ต้องจ่ายเพิ่มสองดอลลาร์ จ่ายแบบไหนดีครับ",
+      "thaiPhonetic": "เฮียร์ อิซ อะ บิ๊ก-เก้อร์ วัน อิทส์ ทู ดา-เล่อร์ส มอร์ ฮาว วูด ยู ไลค์ ทู เพย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'll scan the QR code and pay with my phone.",
+      "thai": "ฉันจะสแกนคิวอาร์โค้ดจ่ายด้วยมือถือ",
+      "thaiPhonetic": "ไอล์-สแกน-เดอะ-คิว-อาร์-โคด-แอนด์-เพย์-วิธ-มาย-โฟน",
+      "acceptedAnswers": [
+        "can i scan the qr code",
+        "with the qr code",
+        "i'll scan the qr code",
+        "qr code",
+        "the qr code",
+        "with my phone",
+        "i'll pay with my phone",
+        "i want to pay with my phone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good job! Now, your new school bag is still in the mail. When will it get here?",
+      "thai": "เก่งมากจ้ะ ว่าแต่กระเป๋านักเรียนใบใหม่ของลูกยังส่งมาไม่ถึงเลย จะมาถึงเมื่อไรนะ",
+      "thaiPhonetic": "กู๊ด จาบ นาว ยัวร์ นู สคูล แบ็ก อิซ สติล อิน เดอะ เมล เว็น วิล อิท เก็ท เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I checked the tracking number. It comes tomorrow.",
+      "thai": "ฉันเช็กเลขพัสดุแล้ว ของจะมาพรุ่งนี้",
+      "thaiPhonetic": "ไอ-เช็คท์-เดอะ-แทรค-กิ้ง-นัม-เบ้อร์-อิท-คัมส์-ทู-มา-โร่ว",
+      "acceptedAnswers": [
+        "let me check the tracking number",
+        "check the tracking number",
+        "the tracking number says tomorrow",
+        "tomorrow",
+        "it comes tomorrow",
+        "it will come tomorrow",
+        "it will be here tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Wonderful! You can take it to school on Monday.",
+      "thai": "ดีเลยจ้ะ วันจันทร์จะได้สะพายไปโรงเรียน",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ยู แคน เทค อิท ทู สคูล อาน มัน-เดย์"
+    }
+  ]
+}

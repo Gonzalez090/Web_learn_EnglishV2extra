@@ -1,0 +1,123 @@
+{
+  "stage": 6,
+  "lesson": "010-review-at-the-restaurant",
+  "characters": [
+    "waiter-carlos",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Good evening! What a big family! Where would you all like to sit?",
+      "thai": "สวัสดีตอนเย็นครับ ครอบครัวใหญ่จัง ทุกคนอยากนั่งตรงไหนครับ",
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง วัท อะ บิ๊ก แฟม-มะ-ลี่ แวร์ วูด ยู ออล ไลค์ ทู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We need a private room for ten people, please.",
+      "thai": "เราขอห้องส่วนตัวสำหรับสิบคน",
+      "thaiPhonetic": "วี-นีด-อะ-ไพร-เว็ท-รูม-ฟอร์-เท็น-พี-เพิ่ล-พลีส",
+      "acceptedAnswers": [
+        "a private room please",
+        "we need a private room",
+        "can we have a private room",
+        "a private room",
+        "in a private room",
+        "a room for ten people",
+        "we need a room for ten people",
+        "a table for ten",
+        "a table for ten people"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "This way, please. You should try our fried rice today!",
+      "thai": "เชิญทางนี้ครับ วันนี้ต้องลองข้าวผัดของเรานะครับ",
+      "thaiPhonetic": "ดิส เวย์ พลีส ยู ชูด ทราย อาวร์ ฟรายด์ ไร้ซ์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Does this dish have any shellfish in it?",
+      "thai": "จานนี้มีกุ้ง หอย หรือปูไหม",
+      "thaiPhonetic": "ดัส-ดิส-ดิช-แฮฟ-เอ-นี่-เชล-ฟิช-อิน-อิท",
+      "acceptedAnswers": [
+        "does it have shellfish",
+        "is there any shellfish in it",
+        "i can't eat shellfish",
+        "does it have shrimp",
+        "i'm allergic to shrimp"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "Yes, there is some shrimp in it. But we have many other dishes!",
+      "thai": "มีครับ ใส่กุ้งนิดหน่อย แต่เรามีจานอื่นอีกเยอะเลยครับ",
+      "thaiPhonetic": "เยส แดร์ อิซ ซัม ชริมพ์ อิน อิท บัท วี แฮฟ เม-นี่ อัด-เธ่อร์ ดิช-ชิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "What do you recommend for someone who loves fish?",
+      "thai": "คนชอบกินปลาแนะนำเมนูไหนดี",
+      "thaiPhonetic": "วัท-ดู-ยู-เร็ค-คะ-เมนด์-ฟอร์-ซัม-วัน-ฮู-เลิฟส์-ฟิช",
+      "acceptedAnswers": [
+        "what do you recommend",
+        "which one do you recommend",
+        "can you recommend something",
+        "what is good here",
+        "which dish is the best",
+        "what's your best dish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-7",
+      "text": "Our fish with lemon is the best one. I'll bring it now, with some chicken for the kids.",
+      "thai": "ปลาราดมะนาวของเราอร่อยที่สุดครับ เดี๋ยวผมเอามาให้ พร้อมไก่สำหรับเด็กๆ ครับ",
+      "thaiPhonetic": "อาวร์ ฟิช วิธ เล-เมิ่น อิซ เดอะ เบสท์ วัน ไอล์ บริง อิท นาว วิธ ซัม ชิก-เค่น ฟอร์ เดอะ คิดส์"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "This fish is wonderful! But why aren't you eating your chicken?",
+      "thai": "ปลานี่อร่อยมาก แต่ทำไมหลานไม่กินไก่ล่ะจ๊ะ",
+      "thaiPhonetic": "ดิส ฟิช อิซ วัน-เดอร์-ฟุล บัท วาย อาร์นท์ ยู อี-ทิ่ง ยัวร์ ชิก-เค่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I think this chicken is undercooked. It's pink inside.",
+      "thai": "ฉันว่าไก่นี่ยังไม่สุก ข้างในยังชมพูอยู่",
+      "thaiPhonetic": "ไอ-ธิงค์-ดิส-ชิก-เค่น-อิซ-อัน-เด้อร์-คุกท์-อิทส์-พิงค์-อิน-ไซด์",
+      "acceptedAnswers": [
+        "it is undercooked",
+        "the chicken is undercooked",
+        "because it is undercooked",
+        "undercooked",
+        "it's pink inside",
+        "because it's pink inside",
+        "it's not cooked",
+        "it's still pink",
+        "it's raw"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "Oh dear! Don't eat it. Let's ask Carlos to cook it again.",
+      "thai": "ตายจริง อย่ากินนะ ให้คาร์ลอสเอาไปทำใหม่กันเถอะ",
+      "thaiPhonetic": "โอ เดียร์ โดนท์ อีท อิท เล็ทส์ แอสก์ คาร์-โลส ทู คุก อิท อะ-เกน"
+    }
+  ]
+}

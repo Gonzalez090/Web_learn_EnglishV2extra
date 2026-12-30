@@ -1,0 +1,118 @@
+{
+  "stage": 6,
+  "lesson": "003-what-are-you-like",
+  "characters": [
+    "mom-emma",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "You talk about Noah every day. What is he like?",
+      "thai": "ลูกพูดถึงโนอาห์ทุกวันเลย เขาเป็นคนยังไงจ๊ะ",
+      "thaiPhonetic": "ยู ทอล์ค อะ-เบาท์ โน-อาห์ เอฟ-วรี เดย์ วัท อิซ ฮี ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Noah is generous, and he always shares his snacks.",
+      "thai": "โนอาห์ใจกว้าง แบ่งขนมให้เสมอ",
+      "thaiPhonetic": "โน-อาห์-อิซ-เจ็น-เนอ-เริส-แอนด์-ฮี-ออล-เวย์ส-แชร์ส-ฮิส-สแน็คส์",
+      "acceptedAnswers": [
+        "noah is generous",
+        "he is very generous",
+        "he is generous and shares his snacks",
+        "generous",
+        "very generous",
+        "he always shares his snacks",
+        "he is kind",
+        "he is nice",
+        "he shares his snacks"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Wow, this birthday card looks so special! Where did you buy it?",
+      "thai": "โห การ์ดวันเกิดใบนี้ดูพิเศษมาก เธอซื้อที่ไหน",
+      "thaiPhonetic": "ว้าว ดิส เบิร์ธ-เดย์ คาร์ด ลุคส์ โซ สเปช-เชิ่ล แวร์ ดิด ยู บาย อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm creative, so I make my own cards.",
+      "thai": "ฉันชอบคิดสร้างสรรค์ เลยทำการ์ดเอง",
+      "thaiPhonetic": "ไอม์-ครี-เอ-ทิฟ-โซ-ไอ-เมค-มาย-โอน-คาร์ดส์",
+      "acceptedAnswers": [
+        "i'm creative",
+        "i'm very creative",
+        "i'm creative and i like making cards",
+        "because i'm creative",
+        "i made it",
+        "i made it myself",
+        "i make my own cards",
+        "i didn't buy it i made it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "That's so cool! Let's watch a movie now. Which one do you want to see?",
+      "thai": "เจ๋งมาก มาดูหนังกันเถอะ เธออยากดูเรื่องไหน",
+      "thaiPhonetic": "แดทส์ โซ คูล เล็ทส์ วาช อะ มู-วี่ นาว วิช วัน ดู ยู วานท์ ทู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm easygoing, so any movie is fine with me.",
+      "thai": "ฉันอะไรก็ได้ หนังเรื่องไหนก็โอเค",
+      "thaiPhonetic": "ไอม์-อี-ซี่-โก-อิ้ง-โซ-เอ-นี่-มู-วี่-อิซ-ไฟน์-วิธ-มี",
+      "acceptedAnswers": [
+        "any movie i'm easygoing",
+        "i'm easygoing you choose",
+        "i'm easygoing",
+        "any movie is fine",
+        "any movie is fine with me",
+        "you choose",
+        "anything is fine",
+        "you can choose"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "A puppy needs food, walks and baths. Why should we get one for you?",
+      "thai": "ลูกหมาต้องกินอาหาร เดินเล่น และอาบน้ำ ทำไมแม่ควรให้ลูกเลี้ยงล่ะจ๊ะ",
+      "thaiPhonetic": "อะ พัพ-ปี้ นีดส์ ฟูด วอล์คส์ แอนด์ แบธส์ วาย ชูด วี เก็ท วัน ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm responsible, so I can take care of a puppy.",
+      "thai": "ฉันมีความรับผิดชอบ เลยดูแลลูกหมาได้",
+      "thaiPhonetic": "ไอม์-ริ-สปาน-เซอะ-เบิ้ล-โซ-ไอ-แคน-เทค-แคร์-อัฟ-อะ-พัพ-ปี้",
+      "acceptedAnswers": [
+        "i'm responsible",
+        "because i'm responsible",
+        "i'm responsible and i can feed it",
+        "i can take care of a puppy",
+        "because i can take care of it",
+        "i will take care of it",
+        "i can feed it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Good answer! Let's go and see some puppies this weekend.",
+      "thai": "ตอบดีมากจ้ะ เสาร์อาทิตย์นี้ไปดูลูกหมากันนะ",
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ เล็ทส์ โก แอนด์ ซี ซัม พัพ-ปี้ส์ ดิส วีค-เอ็นด์"
+    }
+  ]
+}

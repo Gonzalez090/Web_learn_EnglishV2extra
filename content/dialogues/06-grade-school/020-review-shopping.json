@@ -1,0 +1,107 @@
+{
+  "stage": 6,
+  "lesson": "020-review-shopping",
+  "characters": [
+    "clerk-jake",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "Hi! Are you shopping for a special day?",
+      "thai": "สวัสดีครับ มาซื้อของสำหรับวันพิเศษหรือเปล่าครับ",
+      "thaiPhonetic": "ไฮ อาร์ ยู ชาพ-ปิ้ง ฟอร์ อะ สเปช-เชิ่ล เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I need a nice outfit for my cousin's wedding.",
+      "thai": "ฉันต้องการชุดสวยๆ ไปงานแต่งลูกพี่ลูกน้อง",
+      "thaiPhonetic": "ไอ-นีด-อะ-ไนซ์-เอาท์-ฟิท-ฟอร์-มาย-คัซ-เซิ่นส์-เว็ด-ดิ้ง",
+      "acceptedAnswers": [
+        "i need an outfit for a wedding",
+        "i need a nice outfit",
+        "yes an outfit for a wedding",
+        "an outfit",
+        "yes my cousin's wedding",
+        "my cousin's wedding",
+        "i'm going to a wedding"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "I love these shoes, but I think they cost too much.",
+      "thai": "พี่ชอบรองเท้าคู่นี้ แต่พี่ว่ามันน่าจะแพงไป",
+      "thaiPhonetic": "ไอ เลิฟ ดีส ชูส์ บัท ไอ ธิงค์ เดย์ คอสท์ ทู มัช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Look, these shoes are half price this week!",
+      "thai": "ดูสิ รองเท้าพวกนี้ลดครึ่งราคาอาทิตย์นี้",
+      "thaiPhonetic": "ลุค-ดีส-ชูส์-อาร์-แฮฟ-ไพรซ์-ดิส-วีค",
+      "acceptedAnswers": [
+        "no they are half price",
+        "they are half price today",
+        "the shoes are half price",
+        "look they are half price",
+        "half price",
+        "they are on sale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Great, I'll take them! Oh, your hands are so soft. What do you use?",
+      "thai": "เยี่ยม งั้นพี่เอาเลย โอ้โห มือน้องนุ่มจัง ใช้อะไรเหรอ",
+      "thaiPhonetic": "เกรท ไอล์ เทค เด็ม โอ ยัวร์ แฮนด์ส อาร์ โซ ซอฟท์ วัท ดู ยู ยูส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My skin is dry, so I use hand lotion.",
+      "thai": "ผิวฉันแห้ง เลยใช้โลชั่นทามือ",
+      "thaiPhonetic": "มาย-สกิน-อิซ-ดราย-โซ-ไอ-ยูส-แฮนด์-โล-ชั่น",
+      "acceptedAnswers": [
+        "i use hand lotion",
+        "it's just hand lotion",
+        "this hand lotion is good",
+        "hand lotion"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-7",
+      "text": "Is that everything? How do you want to pay?",
+      "thai": "ครบแล้วใช่ไหมครับ จ่ายแบบไหนดีครับ",
+      "thaiPhonetic": "อิซ แดท เอฟ-วรี-ธิง ฮาว ดู ยู วานท์ ทู เพย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I pay with this gift card?",
+      "thai": "จ่ายด้วยบัตรของขวัญใบนี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-เพย์-วิธ-ดิส-กิฟท์-คาร์ด",
+      "acceptedAnswers": [
+        "i have a gift card",
+        "with a gift card",
+        "can i use my gift card",
+        "a gift card"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-9",
+      "text": "Yes, you can! Thank you for shopping with us.",
+      "thai": "ได้ครับ ขอบคุณที่มาซื้อของกับเรานะครับ",
+      "thaiPhonetic": "เยส ยู แคน แธงค์ ยู ฟอร์ ชาพ-ปิ้ง วิธ อัส"
+    }
+  ]
+}

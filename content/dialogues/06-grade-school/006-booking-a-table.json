@@ -1,0 +1,122 @@
+{
+  "stage": 6,
+  "lesson": "006-booking-a-table",
+  "characters": [
+    "waiter-carlos",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Good evening, this is Carlos. What can I do for you?",
+      "thai": "สวัสดีตอนเย็นครับ ผมคาร์ลอสครับ มีอะไรให้ช่วยไหมครับ",
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง ดิส อิซ คาร์-โลส วัท แคน ไอ ดู ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Is a table available at seven tonight?",
+      "thai": "คืนนี้หนึ่งทุ่มมีโต๊ะว่างไหม",
+      "thaiPhonetic": "อิซ-อะ-เท-เบิ้ล-อะ-เว-เลอะ-เบิ้ล-แอท-เซฟ-เวิ่น-ทู-ไนท์",
+      "acceptedAnswers": [
+        "is a table available",
+        "do you have a table available",
+        "is a table available tonight",
+        "i want a table for tonight",
+        "can i book a table",
+        "i'd like to book a table",
+        "i want to reserve a table"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "Yes, we have one at seven. Where would you like to sit?",
+      "thai": "มีครับ หนึ่งทุ่มว่างหนึ่งโต๊ะ อยากนั่งตรงไหนครับ",
+      "thaiPhonetic": "เยส วี แฮฟ วัน แอท เซฟ-เวิ่น แวร์ วูด ยู ไลค์ ทู ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can we sit in the booth by the window?",
+      "thai": "ขอนั่งโต๊ะโซฟาริมหน้าต่างได้ไหม",
+      "thaiPhonetic": "แคน-วี-ซิท-อิน-เดอะ-บูธ-บาย-เดอะ-วิน-โดว์",
+      "acceptedAnswers": [
+        "can we have a booth",
+        "we want the booth by the window",
+        "a booth please",
+        "in the booth",
+        "by the window",
+        "by the window please",
+        "near the window",
+        "next to the window"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "Of course! What else would you like to know?",
+      "thai": "ได้เลยครับ อยากทราบอะไรอีกไหมครับ",
+      "thaiPhonetic": "อัฟ คอร์ส วัท เอลส์ วูด ยู ไลค์ ทู โน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Is there a dress code, or can I wear shorts?",
+      "thai": "มีกฎการแต่งกายไหม หรือใส่กางเกงขาสั้นได้",
+      "thaiPhonetic": "อิซ-แดร์-อะ-เดรส-โคด-ออร์-แคน-ไอ-แวร์-ชอร์ทส์",
+      "acceptedAnswers": [
+        "is there a dress code",
+        "what is the dress code",
+        "do you have a dress code",
+        "can i wear shorts",
+        "what should we wear",
+        "what should i wear",
+        "can i wear jeans"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-7",
+      "text": "Shorts are fine here. See you tonight!",
+      "thai": "ใส่กางเกงขาสั้นได้ครับ แล้วเจอกันคืนนี้นะครับ",
+      "thaiPhonetic": "ชอร์ทส์ อาร์ ไฟน์ เฮียร์ ซี ยู ทู-ไนท์"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "Good job on the phone! Why do you like that restaurant so much?",
+      "thai": "คุยโทรศัพท์เก่งมากจ้ะ ทำไมลูกชอบร้านนั้นมากขนาดนี้ล่ะ",
+      "thaiPhonetic": "กู๊ด จาบ อาน เดอะ โฟน วาย ดู ยู ไลค์ แดท เรส-เตอะ-รานท์ โซ มัช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I want to go there because they have live music.",
+      "thai": "ฉันอยากไปที่นั่นเพราะมีดนตรีสด",
+      "thaiPhonetic": "ไอ-วานท์-ทู-โก-แดร์-บี-คอส-เดย์-แฮฟ-ไลฟ์-มิว-สิค",
+      "acceptedAnswers": [
+        "they have live music",
+        "because they have live music",
+        "i love live music",
+        "live music",
+        "because of the live music",
+        "i like the music"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "That sounds fun! Let's get ready.",
+      "thai": "น่าสนุกจัง ไปเตรียมตัวกันเถอะ",
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน เล็ทส์ เก็ท เร็ด-ดี้"
+    }
+  ]
+}

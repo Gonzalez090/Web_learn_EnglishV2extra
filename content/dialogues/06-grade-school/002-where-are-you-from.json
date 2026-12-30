@@ -1,0 +1,112 @@
+{
+  "stage": 6,
+  "lesson": "002-where-are-you-from",
+  "characters": [
+    "jogger-olivia",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "Hello! You're new in this park. Where do you come from?",
+      "thai": "สวัสดีจ้ะ เพิ่งมาสวนนี้ครั้งแรกใช่ไหม หนูมาจากที่ไหนจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว ยัวร์ นู อิน ดิส พาร์ค แวร์ ดู ยู คัม ฟรัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I come from a warm country called Thailand.",
+      "thai": "ฉันมาจากประเทศที่อากาศอบอุ่นชื่อไทย",
+      "thaiPhonetic": "ไอ-คัม-ฟรัม-อะ-วอร์ม-คัน-ทรี่-คอลด์-ไท-แลนด์",
+      "acceptedAnswers": [
+        "my country is thailand",
+        "i come from a warm country",
+        "my country is called thailand",
+        "i come from thailand",
+        "i'm from thailand",
+        "thailand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I want to visit Thailand one day! Which city is your home in?",
+      "thai": "สักวันฉันอยากไปเที่ยวไทย บ้านเธออยู่เมืองไหน",
+      "thaiPhonetic": "ไอ วานท์ ทู วิซ-ซิท ไท-แลนด์ วัน เดย์ วิช ซิท-ตี้ อิซ ยัวร์ โฮม อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm from Bangkok, the capital city of Thailand.",
+      "thai": "ฉันมาจากกรุงเทพฯ เมืองหลวงของไทย",
+      "thaiPhonetic": "ไอม์-ฟรัม-แบง-คาค-เดอะ-แค-พิ-เทิ่ล-ซิท-ตี้-อัฟ-ไท-แลนด์",
+      "acceptedAnswers": [
+        "i'm from the capital city",
+        "bangkok is the capital city",
+        "bangkok the capital city of thailand",
+        "bangkok",
+        "i'm from bangkok",
+        "my home is in bangkok",
+        "in bangkok"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "You speak very well! What do you speak at home?",
+      "thai": "หนูพูดเก่งมากเลย อยู่บ้านหนูพูดภาษาอะไรจ๊ะ",
+      "thaiPhonetic": "ยู สปีค เว-รี่ เวล วัท ดู ยู สปีค แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Thai is my first language, and I'm learning English.",
+      "thai": "ภาษาไทยเป็นภาษาแม่ของฉัน และฉันกำลังเรียนอังกฤษ",
+      "thaiPhonetic": "ไท-อิซ-มาย-เฟิร์สท์-แลง-กวิจ-แอนด์-ไอม์-เลิร์น-นิ่ง-อิง-กลิช",
+      "acceptedAnswers": [
+        "thai is my first language",
+        "my first language is thai",
+        "thai is my language",
+        "thai",
+        "i speak thai",
+        "i speak thai at home"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Your mom and dad are far away. Who do you live with here?",
+      "thai": "พ่อแม่เธออยู่ไกล อยู่ที่นี่เธอพักกับใคร",
+      "thaiPhonetic": "ยัวร์ มาม แอนด์ แดด อาร์ ฟาร์ อะ-เวย์ ฮู ดู ยู ลิฟ วิธ เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I live with a kind host family near the school.",
+      "thai": "ฉันพักกับครอบครัวอุปถัมภ์ใจดีใกล้โรงเรียน",
+      "thaiPhonetic": "ไอ-ลิฟ-วิธ-อะ-ไคนด์-โฮสท์-แฟม-มะ-ลี่-เนียร์-เดอะ-สคูล",
+      "acceptedAnswers": [
+        "i live with a host family",
+        "with my host family",
+        "my host family is kind",
+        "a host family",
+        "with a kind family",
+        "i live with a kind family",
+        "i live with a nice family"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-9",
+      "text": "How nice! I hope you have a wonderful year here.",
+      "thai": "ดีจังเลย ขอให้หนูมีปีที่แสนวิเศษที่นี่นะ",
+      "thaiPhonetic": "ฮาว ไนซ์ ไอ โฮพ ยู แฮฟ อะ วัน-เดอร์-ฟุล เยียร์ เฮียร์"
+    }
+  ]
+}

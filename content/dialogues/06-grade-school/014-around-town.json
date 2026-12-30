@@ -1,0 +1,106 @@
+{
+  "stage": 6,
+  "lesson": "014-around-town",
+  "characters": [
+    "classmate-noah",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "There's no school tomorrow! What do you want to do?",
+      "thai": "พรุ่งนี้ไม่มีเรียน เธออยากทำอะไร",
+      "thaiPhonetic": "แดร์ส โน สคูล ทู-มา-โร่ว วัท ดู ยู วานท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's go downtown and look around the shops.",
+      "thai": "ไปใจกลางเมืองเดินดูร้านกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โก-ดาวน์-ทาวน์-แอนด์-ลุค-อะ-ราวนด์-เดอะ-ชาพส์",
+      "acceptedAnswers": [
+        "let's go downtown",
+        "i want to go downtown",
+        "we can go downtown",
+        "downtown",
+        "go downtown",
+        "let's look around the shops",
+        "let's go shopping",
+        "let's go to the shops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Great idea! Where should we meet?",
+      "thai": "ความคิดดี เราเจอกันที่ไหนดี",
+      "thaiPhonetic": "เกรท ไอ-เดีย แวร์ ชูด วี มีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Meet me in front of the monument at noon.",
+      "thai": "เจอกันหน้าอนุสาวรีย์ตอนเที่ยงนะ",
+      "thaiPhonetic": "มีท-มี-อิน-ฟรันท์-อัฟ-เดอะ-มาน-เยอะ-เมิ่นท์-แอท-นูน",
+      "acceptedAnswers": [
+        "in front of the monument",
+        "let's meet at the monument",
+        "at the monument",
+        "the monument"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "It will be very hot tomorrow. Where will you get something to drink?",
+      "thai": "พรุ่งนี้อากาศร้อนมากนะ หลานจะไปหาอะไรดื่มที่ไหน",
+      "thaiPhonetic": "อิท วิล บี เว-รี่ ฮาท ทู-มา-โร่ว แวร์ วิล ยู เก็ท ซัม-ธิง ทู ดริงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'll get some water at the convenience store.",
+      "thai": "ฉันจะไปซื้อน้ำที่ร้านสะดวกซื้อ",
+      "thaiPhonetic": "ไอล์-เก็ท-ซัม-วอ-เด้อร์-แอท-เดอะ-คัน-วี-เนียนซ์-สตอร์",
+      "acceptedAnswers": [
+        "at the convenience store",
+        "from the convenience store",
+        "i'll go to the convenience store",
+        "the convenience store"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Good. By the way, I like the old lamp in your room. Where did you find it?",
+      "thai": "ดีแล้ว ว่าแต่ปู่ชอบโคมไฟเก่าในห้องหลานนะ ไปเจอมาจากไหน",
+      "thaiPhonetic": "กู๊ด บาย เดอะ เวย์ ไอ ไลค์ ดิ โอลด์ แลมพ์ อิน ยัวร์ รูม แวร์ ดิด ยู ไฟนด์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I found this old lamp at the flea market.",
+      "thai": "ฉันเจอโคมไฟเก่านี้ที่ตลาดนัดของมือสอง",
+      "thaiPhonetic": "ไอ-ฟาวนด์-ดิส-โอลด์-แลมพ์-แอท-เดอะ-ฟลี-มาร์-เก็ท",
+      "acceptedAnswers": [
+        "at the flea market",
+        "i found it at the flea market",
+        "from the flea market",
+        "the flea market"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "What a good find! Have fun with Noah tomorrow.",
+      "thai": "ของดีเลยนะนั่น พรุ่งนี้เที่ยวกับโนอาห์ให้สนุกนะ",
+      "thaiPhonetic": "วัท อะ กู๊ด ไฟนด์ แฮฟ ฟัน วิธ โน-อาห์ ทู-มา-โร่ว"
+    }
+  ]
+}

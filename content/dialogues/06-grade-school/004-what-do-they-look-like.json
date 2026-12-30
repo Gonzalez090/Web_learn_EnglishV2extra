@@ -1,0 +1,111 @@
+{
+  "stage": 6,
+  "lesson": "004-what-do-they-look-like",
+  "characters": [
+    "friend-leo",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "There are so many people at this station! What does your uncle look like?",
+      "thai": "คนที่สถานีเยอะมาก ลุงของเธอหน้าตาเป็นยังไง",
+      "thaiPhonetic": "แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล แอท ดิส สเต-ชั่น วัท ดัส ยัวร์ อัง-เคิ่ล ลุค ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My uncle has a long beard and a big smile.",
+      "thai": "ลุงของฉันมีเครายาวและยิ้มกว้าง",
+      "thaiPhonetic": "มาย-อัง-เคิ่ล-แฮส-อะ-ลอง-เบียร์ด-แอนด์-อะ-บิ๊ก-สไมล์",
+      "acceptedAnswers": [
+        "he has a long beard",
+        "my uncle has a beard",
+        "look for the man with a beard",
+        "a long beard",
+        "a beard",
+        "he has a big smile",
+        "he has a beard"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I see him! Who is that boy next to him? How old is he?",
+      "thai": "เห็นแล้ว เด็กผู้ชายข้างๆ ลุงคือใคร เขาอายุเท่าไร",
+      "thaiPhonetic": "ไอ ซี ฮิม ฮู อิซ แดท บอย เน็กซ์ ทู ฮิม ฮาว โอลด์ อิซ ฮี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My cousin is a teenager, and he loves music.",
+      "thai": "ลูกพี่ลูกน้องฉันเป็นวัยรุ่นและชอบดนตรีมาก",
+      "thaiPhonetic": "มาย-คัซ-เซิ่น-อิซ-อะ-ทีน-เอ-เจ้อร์-แอนด์-ฮี-เลิฟส์-มิว-สิค",
+      "acceptedAnswers": [
+        "my cousin is a teenager",
+        "he is a teenager",
+        "that is my cousin he is a teenager",
+        "a teenager",
+        "he is my cousin",
+        "that is my cousin"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Your cousin has some hard candy for everyone. Why aren't you taking any?",
+      "thai": "ลูกพี่ลูกน้องเอาลูกอมมาฝากทุกคน ทำไมลูกไม่หยิบล่ะ",
+      "thaiPhonetic": "ยัวร์ คัซ-เซิ่น แฮส ซัม ฮาร์ด แคน-ดี้ ฟอร์ เอฟ-วรี-วัน วาย อาร์นท์ ยู เท-คิ่ง เอ-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I got braces, so I can't eat hard candy.",
+      "thai": "ฉันใส่เหล็กดัดฟัน เลยกินลูกอมแข็งไม่ได้",
+      "thaiPhonetic": "ไอ-กาท-เบร-ซิส-โซ-ไอ-แคนท์-อีท-ฮาร์ด-แคน-ดี้",
+      "acceptedAnswers": [
+        "i have braces",
+        "because i have braces",
+        "i got braces",
+        "i can't eat hard candy",
+        "because i can't eat hard candy",
+        "i can't eat it",
+        "because of my braces"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Oh, that's right! Now show your cousin your class photo. Who is your best friend?",
+      "thai": "อ้อ จริงด้วย เอารูปห้องเรียนให้ลูกพี่ลูกน้องดูสิ เพื่อนสนิทของลูกคือคนไหน",
+      "thaiPhonetic": "โอ แดทส์ ไรท์ นาว โชว์ ยัวร์ คัซ-เซิ่น ยัวร์ แคลส โฟ-โต้ ฮู อิซ ยัวร์ เบสท์ เฟรนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The boy with curly hair is my best friend.",
+      "thai": "เด็กผู้ชายผมหยิกคือเพื่อนสนิทของฉัน",
+      "thaiPhonetic": "เดอะ-บอย-วิธ-เคอร์-ลี่-แฮร์-อิซ-มาย-เบสท์-เฟรนด์",
+      "acceptedAnswers": [
+        "the boy with curly hair",
+        "he has curly hair",
+        "my best friend has curly hair",
+        "curly hair",
+        "the one with curly hair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "He looks so friendly! Come on, let's help your uncle with his bags.",
+      "thai": "ดูเป็นมิตรมากเลย ไปกันเถอะ ไปช่วยลุงถือกระเป๋ากัน",
+      "thaiPhonetic": "ฮี ลุคส์ โซ เฟรนด์-ลี่ คัม อาน เล็ทส์ เฮลพ์ ยัวร์ อัง-เคิ่ล วิธ ฮิส แบ็กส์"
+    }
+  ]
+}

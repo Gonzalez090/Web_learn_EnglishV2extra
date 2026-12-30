@@ -1,0 +1,116 @@
+{
+  "stage": 6,
+  "lesson": "007-whats-in-it",
+  "characters": [
+    "waiter-carlos",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-1",
+      "text": "Welcome! Before I talk to the cook, what food can't you eat?",
+      "thai": "ยินดีต้อนรับครับ ก่อนผมไปบอกพ่อครัว มีอะไรที่กินไม่ได้บ้างครับ",
+      "thaiPhonetic": "เวล-เคิ่ม บิ-ฟอร์ ไอ ทอล์ค ทู เดอะ คุก วัท ฟูด แคนท์ ยู อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm allergic to nuts. Is this safe for me?",
+      "thai": "ฉันแพ้ถั่ว จานนี้กินได้ไหม",
+      "thaiPhonetic": "ไอม์-อะ-เลอร์-จิค-ทู-นัทส์-อิซ-ดิส-เซฟ-ฟอร์-มี",
+      "acceptedAnswers": [
+        "i'm allergic to nuts",
+        "i'm allergic",
+        "i'm allergic to peanuts",
+        "nuts",
+        "i can't eat nuts",
+        "is this safe for me",
+        "i can't have nuts",
+        "i have a nut allergy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-3",
+      "text": "Don't worry, we won't use any. And would your aunt like chicken or beef?",
+      "thai": "ไม่ต้องห่วงครับ เราจะไม่ใส่เลย แล้วคุณป้าจะรับไก่หรือเนื้อดีครับ",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ วี โวนท์ ยูส เอ-นี่ แอนด์ วูด ยัวร์ แอนท์ ไลค์ ชิก-เค่น ออร์ บีฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My aunt is a vegetarian, so no meat, please.",
+      "thai": "ป้าของฉันกินมังสวิรัติ ขอไม่ใส่เนื้อสัตว์นะ",
+      "thaiPhonetic": "มาย-แอนท์-อิซ-อะ-เว็จ-เจอะ-แท-เรียน-โซ-โน-มีท-พลีส",
+      "acceptedAnswers": [
+        "my aunt is a vegetarian",
+        "she is a vegetarian",
+        "no meat she is a vegetarian",
+        "no meat please",
+        "she doesn't eat meat",
+        "she can't eat meat",
+        "she doesn't eat chicken or beef"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-5",
+      "text": "I'll bring her some vegetables, then. How spicy do you want your food?",
+      "thai": "งั้นผมจะเอาผักมาให้คุณป้านะครับ อยากได้เผ็ดแค่ไหนครับ",
+      "thaiPhonetic": "ไอล์ บริง เฮอร์ ซัม เว็จ-ทะ-เบิ้ลส์ เด็น ฮาว สไป-ซี่ ดู ยู วานท์ ยัวร์ ฟูด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Not too spicy, please. I like mild food.",
+      "thai": "ขอไม่เผ็ดมากนะ ฉันชอบรสอ่อนๆ",
+      "thaiPhonetic": "นาท-ทู-สไป-ซี่-พลีส-ไอ-ไลค์-ไมลด์-ฟูด",
+      "acceptedAnswers": [
+        "mild please",
+        "i like it mild",
+        "i want it mild",
+        "mild",
+        "not too spicy",
+        "not too spicy please",
+        "not spicy",
+        "just a little spicy",
+        "a little spicy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Mmm, my soup is good! Try some. What does it taste like?",
+      "thai": "อืม ซุปของยายอร่อยจัง ลองชิมสิ รสเหมือนอะไรจ๊ะ",
+      "thaiPhonetic": "อึมม์ มาย ซูพ อิซ กู๊ด ทราย ซัม วัท ดัส อิท เทสท์ ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "This soup tastes like ginger. It's a little hot.",
+      "thai": "ซุปนี้มีรสขิง เผ็ดร้อนนิดๆ",
+      "thaiPhonetic": "ดิส-ซูพ-เทสท์ส-ไลค์-จิน-เจ้อร์-อิทส์-อะ-ลิ-เดิ้ล-ฮาท",
+      "acceptedAnswers": [
+        "it tastes like ginger",
+        "i can taste ginger",
+        "it has ginger in it",
+        "ginger",
+        "like ginger",
+        "it's a little hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "You're right! A hot soup like this is perfect on a rainy day.",
+      "thai": "ใช่แล้วจ้ะ ซุปร้อนๆ แบบนี้เหมาะกับวันฝนตกที่สุด",
+      "thaiPhonetic": "ยัวร์ ไรท์ อะ ฮาท ซูพ ไลค์ ดิส อิซ เพอร์-เฟ็คท์ อาน อะ เรน-นี่ เดย์"
+    }
+  ]
+}
