@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "074-special-days",
+  "characters": [
+    "staff-ken",
+    "grandma-rose",
+    "sister-lily",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Good evening! This is a private party. Are you a guest?",
+      "thai": "สวัสดีตอนเย็นครับ งานนี้เป็นงานส่วนตัว เป็นแขกของงานหรือเปล่าครับ",
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง ดิส อิซ อะ ไพร-เว็ท พาร์-ตี้ อาร์ ยู อะ เกสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Is my name on the guest list?",
+      "thai": "มีชื่อฉันในรายชื่อแขกไหม",
+      "thaiPhonetic": "อิซ-มาย-เนม-อาน-เดอะ-เกสท์-ลิสท์",
+      "acceptedAnswers": [
+        "i'm on the guest list",
+        "please check the guest list",
+        "my name is on the guest list",
+        "am i on the guest list",
+        "yes i am",
+        "i'm here for the wedding",
+        "i'm with my family",
+        "my aunt is the bride",
+        "the bride is my aunt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "Let me see. Yes, here is your name! Please come in.",
+      "thai": "ขอดูก่อนนะครับ มีชื่ออยู่ครับ เชิญเข้างานได้เลยครับ",
+      "thaiPhonetic": "เล็ท มี ซี เยส เฮียร์ อิซ ยัวร์ เนม พลีส คัม อิน"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-4",
+      "text": "You're just in time, dear. Look, here comes your Aunt May!",
+      "thai": "มาทันพอดีเลยจ้ะหลาน ดูสิ ป้าเมย์เดินมาแล้ว",
+      "thaiPhonetic": "ยัวร์ จัสท์ อิน ไทม์ เดียร์ ลุค เฮียร์ คัมส์ ยัวร์ แอนท์ เม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Aunt May's wedding dress is so beautiful!",
+      "thai": "ชุดแต่งงานของคุณป้าเมย์สวยมากเลย",
+      "thaiPhonetic": "แอนท์-เมย์ส-เว็ด-ดิ้ง-เดรส-อิซ-โซ-บิว-ที-ฟูล",
+      "acceptedAnswers": [
+        "her wedding dress is beautiful",
+        "i love her wedding dress",
+        "what a pretty wedding dress",
+        "her wedding dress is so pretty",
+        "she is so beautiful",
+        "she looks beautiful",
+        "wow she is beautiful",
+        "she is so pretty",
+        "i love her dress"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-6",
+      "text": "Everyone is dancing now, and they're playing your favorite song!",
+      "thai": "ทุกคนเต้นกันแล้ว แถมเปิดเพลงโปรดของน้องด้วย",
+      "thaiPhonetic": "เอฟ-วรี-วัน อิซ แดน-ซิ่ง นาว แอนด์ เดย์ร์ เพลย์-อิ้ง ยัวร์ เฟ-เว่อ-ริท ซอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I love this song! Let's go to the dance floor.",
+      "thai": "ฉันชอบเพลงนี้ ไปที่ฟลอร์เต้นรำกันเถอะ",
+      "thaiPhonetic": "ไอ-เลิฟ-ดิส-ซอง-เล็ทส์-โก-ทู-เดอะ-แดนซ์-ฟลอร์",
+      "acceptedAnswers": [
+        "let's go to the dance floor",
+        "see you on the dance floor",
+        "meet me on the dance floor",
+        "to the dance floor",
+        "let's dance",
+        "i love this song",
+        "come on let's dance",
+        "yes let's dance",
+        "dance with me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-8",
+      "text": "That was so much fun! I want a photo of us at this party.",
+      "thai": "สนุกมากเลย ฉันอยากได้รูปเราในงานนี้จัง",
+      "thaiPhonetic": "แดท วัซ โซ มัช ฟัน ไอ วานท์ อะ โฟ-โต้ อัฟ อัส แอท ดิส พาร์-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Let's make funny faces in the photo booth!",
+      "thai": "ไปทำหน้าตลกๆ ในตู้ถ่ายรูปกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เมค-ฟัน-นี่-เฟ-ซิซ-อิน-เดอะ-โฟ-โต้-บูธ",
+      "acceptedAnswers": [
+        "let's use the photo booth",
+        "there is a photo booth",
+        "let's go to the photo booth",
+        "there is a photo booth over there",
+        "in the photo booth",
+        "let's take a photo",
+        "me too let's take one",
+        "let's make funny faces",
+        "good idea let's take one"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-10",
+      "text": "Ha ha, look at your face! I'll keep this forever.",
+      "thai": "ฮ่าๆ ดูหน้าเธอสิ ฉันจะเก็บรูปนี้ไว้ตลอดไปเลย",
+      "thaiPhonetic": "ฮา ฮา ลุค แอท ยัวร์ เฟส ไอล์ คีพ ดิส ฟอร์-เอฟ-เว่อร์"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "067-following-a-recipe",
+  "characters": [
+    "dad-tom",
+    "friend-leo",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "You have some chicken there. What are you going to make?",
+      "thai": "มีไก่อยู่ตรงนั้นนี่ จะทำอะไรกินล่ะ",
+      "thaiPhonetic": "ยู แฮฟ ซัม ชิก-เค่น แดร์ วัท อาร์ ยู โก-อิ้ง ทู เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm going to stir-fry some chicken with basil.",
+      "thai": "ฉันจะผัดไก่ใส่กะเพรา",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ทู-สเตอร์-ฟราย-ซัม-ชิก-เค่น-วิธ-เบ-เซิ่ล",
+      "acceptedAnswers": [
+        "i will stir-fry it",
+        "i'm going to stir-fry it",
+        "let's stir-fry it",
+        "i want to stir-fry it with basil",
+        "i'm going to stir-fry some chicken",
+        "chicken with basil",
+        "i'm making chicken with basil",
+        "i will cook it with basil",
+        "basil chicken"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Sounds delicious! I'm going to the store now. What do we need?",
+      "thai": "น่าอร่อยจัง พ่อกำลังจะไปร้าน เราต้องซื้ออะไรบ้าง",
+      "thaiPhonetic": "ซาวนด์ส ดิ-ลิช-ชัส ไอม์ โก-อิ้ง ทู เดอะ สตอร์ นาว วัท ดู วี นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We're out of cooking oil. Can you buy some?",
+      "thai": "น้ำมันพืชหมดแล้ว ช่วยซื้อมาหน่อยได้ไหม",
+      "thaiPhonetic": "เวียร์-เอาท์-อัฟ-คุก-กิ้ง-ออยล์-แคน-ยู-บาย-ซัม",
+      "acceptedAnswers": [
+        "we need cooking oil",
+        "cooking oil",
+        "some cooking oil please",
+        "we have no cooking oil",
+        "cooking oil please",
+        "we're out of cooking oil",
+        "oil",
+        "we need oil",
+        "some oil please",
+        "we have no oil"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Your dad is at the store, so I'll help you! What do we do with the garlic?",
+      "thai": "พ่อเธอไปร้านแล้ว งั้นฉันช่วยเธอเอง ต้องทำยังไงกับกระเทียม",
+      "thaiPhonetic": "ยัวร์ แดด อิซ แอท เดอะ สตอร์ โซ ไอล์ เฮลพ์ ยู วัท ดู วี ดู วิธ เดอะ การ์-ลิค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "First, chop the garlic. Then heat the pan.",
+      "thai": "ก่อนอื่นสับกระเทียม แล้วตั้งกระทะให้ร้อน",
+      "thaiPhonetic": "เฟิร์สท์-ชาพ-เดอะ-การ์-ลิค-เด็น-ฮีท-เดอะ-แพน",
+      "acceptedAnswers": [
+        "chop it",
+        "chop the garlic",
+        "first chop it",
+        "we chop it first",
+        "chop the garlic first",
+        "cut it",
+        "cut it into small pieces",
+        "cut the garlic",
+        "cut it up first"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "OK, I'm doing it now. It smells good!",
+      "thai": "โอเค ฉันทำอยู่ หอมจัง",
+      "thaiPhonetic": "โอ-เค ไอม์ ดู-อิ้ง อิท นาว อิท สเมลส์ กู๊ด"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "Hello, dears! I made some soup to go with your chicken. Do you like it?",
+      "thai": "หวัดดีจ้ะหลานๆ ยายทำซุปมากินกับไก่ของหลาน ชอบไหมจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ส ไอ เมด ซัม ซูพ ทู โก วิธ ยัวร์ ชิก-เค่น ดู ยู ไลค์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Can I have the recipe for this soup?",
+      "thai": "ขอสูตรซุปนี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-เดอะ-เร-เซอะ-พี่-ฟอร์-ดิส-ซูพ",
+      "acceptedAnswers": [
+        "can i have the recipe",
+        "yes can i have the recipe",
+        "is it a secret recipe",
+        "please teach me the recipe",
+        "yes i love it",
+        "it's delicious",
+        "yes it's delicious",
+        "yes how did you make it",
+        "how did you make it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "I'm happy you like it! I'll write down the recipe for you.",
+      "thai": "ยายดีใจที่หลานชอบ เดี๋ยวยายจดสูตรให้นะจ๊ะ",
+      "thaiPhonetic": "ไอม์ แฮป-ปี้ ยู ไลค์ อิท ไอล์ ไรท์ ดาวน์ เดอะ เร-เซอะ-พี่ ฟอร์ ยู"
+    }
+  ]
+}

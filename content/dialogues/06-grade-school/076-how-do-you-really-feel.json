@@ -1,0 +1,133 @@
+{
+  "stage": 6,
+  "lesson": "076-how-do-you-really-feel",
+  "characters": [
+    "mom-emma",
+    "classmate-noah",
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "I'm sorry, but our trip is canceled. Are you OK?",
+      "thai": "แม่เสียใจด้วยนะ ทริปของเราถูกยกเลิกแล้ว ลูกโอเคไหมจ๊ะ",
+      "thaiPhonetic": "ไอม์ ซา-รี่ บัท อาวร์ ทริป อิซ แคน-เซิ่ลด์ อาร์ ยู โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm disappointed because our trip was canceled.",
+      "thai": "ฉันผิดหวังเพราะทริปของเราถูกยกเลิก",
+      "thaiPhonetic": "ไอม์-ดิส-เซอะ-พอยน์-ทิด-บี-คอส-อาวร์-ทริป-วัซ-แคน-เซิ่ลด์",
+      "acceptedAnswers": [
+        "i'm disappointed",
+        "i'm a little disappointed",
+        "i feel disappointed",
+        "no i'm disappointed",
+        "i'm so disappointed",
+        "i'm sad",
+        "no i'm sad",
+        "i'm a little sad",
+        "no i wanted to go",
+        "i really wanted to go"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "I know. We'll go next month. But you shouted at Lily. How do you feel about that?",
+      "thai": "แม่เข้าใจจ้ะ เดือนหน้าเราค่อยไปกันนะ แต่ลูกตะโกนใส่ลิลลี่ ตอนนี้รู้สึกยังไงจ๊ะ",
+      "thaiPhonetic": "ไอ โน วีล โก เน็กซ์ มันธ์ บัท ยู ชาว-ทิด แอท ลิล-ลี่ ฮาว ดู ยู ฟีล อะ-เบาท์ แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I regret shouting at my sister. I'll say sorry.",
+      "thai": "ฉันเสียใจที่ตะโกนใส่พี่สาว ฉันจะไปขอโทษ",
+      "thaiPhonetic": "ไอ-ริ-เกร็ท-ชาว-ทิ่ง-แอท-มาย-ซิส-เติ่ร์-ไอล์-เซย์-ซา-รี่",
+      "acceptedAnswers": [
+        "i regret it",
+        "i regret shouting at her",
+        "i really regret it",
+        "i regret shouting at lily",
+        "i feel bad",
+        "i feel bad about it",
+        "i will say sorry",
+        "i'm sorry",
+        "it was wrong"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Hey! Look at my new bike! What do you think?",
+      "thai": "นี่ ดูจักรยานใหม่ของฉันสิ เธอว่าไง",
+      "thaiPhonetic": "เฮ ลุค แอท มาย นู ไบค์ วัท ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm a little jealous of your new bike.",
+      "thai": "ฉันอิจฉาจักรยานใหม่ของเธอนิดหน่อย",
+      "thaiPhonetic": "ไอม์-อะ-ลิ-เดิ้ล-เจ-เลิส-อัฟ-ยัวร์-นู-ไบค์",
+      "acceptedAnswers": [
+        "i'm jealous",
+        "i'm so jealous",
+        "wow i'm so jealous",
+        "it's so cool i'm jealous",
+        "i'm a little jealous",
+        "wow i want one too",
+        "i want one too",
+        "it's so cool",
+        "it's cool",
+        "i love it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "You can ride it any time!",
+      "thai": "เธอมาขี่ได้ทุกเมื่อเลย",
+      "thaiPhonetic": "ยู แคน ไรด์ อิท เอ-นี่ ไทม์"
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-8",
+      "text": "Excuse me! Is this white cat yours? She was in the park.",
+      "thai": "ขอโทษนะคะ แมวขาวตัวนี้ของหนูหรือเปล่าคะ มันอยู่ในสวนค่ะ",
+      "thaiPhonetic": "เอ็กซ์-คิวส์ มี อิซ ดิส ไวท์ แคท ยัวร์ส ชี วัซ อิน เดอะ พาร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I'm so relieved that you found my cat!",
+      "thai": "ฉันโล่งใจมากที่เธอเจอแมวฉัน",
+      "thaiPhonetic": "ไอม์-โซ-ริ-ลีฟด์-แดท-ยู-ฟาวนด์-มาย-แคท",
+      "acceptedAnswers": [
+        "i'm so relieved",
+        "thank you i'm so relieved",
+        "yes i'm so relieved",
+        "i feel so relieved",
+        "yes thank you so much",
+        "that's my cat",
+        "yes that's my cat",
+        "thank you for finding her",
+        "yes thank you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-10",
+      "text": "She's a sweet cat. I'm happy she's home!",
+      "thai": "แมวน่ารักมากค่ะ พี่ดีใจที่มันได้กลับบ้านนะคะ",
+      "thaiPhonetic": "ชีส อะ สวีท แคท ไอม์ แฮป-ปี้ ชีส โฮม"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "077-solving-problems",
+  "characters": [
+    "dad-tom",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Oh! You fell off your bike. Do you want to stop now?",
+      "thai": "โอ๊ะ ล้มจากจักรยานเลย จะหยุดก่อนไหม",
+      "thaiPhonetic": "โอ ยู เฟล ออฟ ยัวร์ ไบค์ ดู ยู วานท์ ทู สตาพ นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I fell off my bike, but I'll try again.",
+      "thai": "ฉันล้มจากจักรยาน แต่จะลองอีกครั้ง",
+      "thaiPhonetic": "ไอ-เฟล-ออฟ-มาย-ไบค์-บัท-ไอล์-ทราย-อะ-เกน",
+      "acceptedAnswers": [
+        "i'll try again",
+        "no i'll try again",
+        "no i want to try again",
+        "let me try again",
+        "i want to try again",
+        "no i'm ok",
+        "no i want to keep going",
+        "no one more time",
+        "no i don't want to stop",
+        "one more time"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Good for you! But this hill is hard. What if you can't do it?",
+      "thai": "เก่งมาก แต่เนินนี้ยากนะ ถ้าทำไม่ได้ล่ะ",
+      "thaiPhonetic": "กู๊ด ฟอร์ ยู บัท ดิส ฮิลล์ อิซ ฮาร์ด วัท อิฟ ยู แคนท์ ดู อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm not afraid to fail. I learn from it.",
+      "thai": "ฉันไม่กลัวที่จะพลาด เพราะได้เรียนรู้จากมัน",
+      "thaiPhonetic": "ไอม์-นาท-อะ-เฟรด-ทู-เฟล-ไอ-เลิร์น-ฟรัม-อิท",
+      "acceptedAnswers": [
+        "it's ok to fail",
+        "i'm not afraid to fail",
+        "if i fail i will learn",
+        "it's ok if i fail",
+        "that's ok",
+        "it's ok i will learn",
+        "i can learn from it",
+        "i will learn from it",
+        "i'm not scared"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "I'm so proud of you! Look, you did it!",
+      "thai": "พ่อภูมิใจในตัวลูกมาก ดูสิ ทำได้แล้ว",
+      "thaiPhonetic": "ไอม์ โซ พราวด์ อัฟ ยู ลุค ยู ดิด อิท"
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-6",
+      "text": "I practice the guitar every day, but it's so hard. Will I ever be good?",
+      "thai": "ฉันซ้อมกีตาร์ทุกวันแต่มันยากมาก ฉันจะเก่งได้ไหม",
+      "thaiPhonetic": "ไอ แพร็ค-ทิส เดอะ กี-ตาร์ เอฟ-วรี เดย์ บัท อิทส์ โซ ฮาร์ด วิล ไอ เอฟ-เว่อร์ บี กู๊ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I know you will succeed if you keep trying.",
+      "thai": "ฉันรู้ว่าเธอจะสำเร็จถ้าพยายามต่อไป",
+      "thaiPhonetic": "ไอ-โน-ยู-วิล-เซิค-ซีด-อิฟ-ยู-คีพ-ทราย-อิ้ง",
+      "acceptedAnswers": [
+        "you will succeed",
+        "yes you will succeed",
+        "i know you will succeed",
+        "keep trying and you will succeed",
+        "yes you will",
+        "yes keep trying",
+        "of course you will",
+        "you can do it",
+        "keep trying"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-8",
+      "text": "Thanks! But our singer is sick, and our show is tonight! What can we do?",
+      "thai": "ขอบใจนะ แต่นักร้องของเราป่วย แล้วคืนนี้ก็มีแสดงด้วย ทำยังไงดี",
+      "thaiPhonetic": "แธงค์ส บัท อาวร์ ซิง-เงอร์ อิซ ซิค แอนด์ อาวร์ โชว์ อิซ ทู-ไนท์ วัท แคน วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I think I have a solution to our problem.",
+      "thai": "ฉันว่าฉันมีทางแก้ปัญหาของเราแล้ว",
+      "thaiPhonetic": "ไอ-ธิงค์-ไอ-แฮฟ-อะ-ซะ-ลู-ชั่น-ทู-อาวร์-พรา-เบลิ่ม",
+      "acceptedAnswers": [
+        "i have a solution",
+        "let's find a solution",
+        "there is always a solution",
+        "i think i have a solution",
+        "i can sing",
+        "i have an idea",
+        "i will sing",
+        "let's ask lily",
+        "i can help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-10",
+      "text": "Really? You're the best! Let's practice right now.",
+      "thai": "จริงเหรอ เธอสุดยอดไปเลย มาซ้อมกันเดี๋ยวนี้เลย",
+      "thaiPhonetic": "เรีย-ลี่ ยัวร์ เดอะ เบสท์ เล็ทส์ แพร็ค-ทิส ไรท์ นาว"
+    }
+  ]
+}

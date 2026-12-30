@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "065-review-jobs-and-work",
+  "characters": [
+    "teacher-anna",
+    "grandma-rose",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Today we're talking about jobs. Who writes the news?",
+      "thai": "วันนี้เราจะคุยกันเรื่องอาชีพจ้ะ ใครเป็นคนเขียนข่าวจ๊ะ",
+      "thaiPhonetic": "ทู-เดย์ เวียร์ ทอล์ค-กิ้ง อะ-เบาท์ จาบส์ ฮู ไรท์ส เดอะ นูซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A journalist asks questions and writes the news.",
+      "thai": "นักข่าวถามคำถามและเขียนข่าว",
+      "thaiPhonetic": "อะ-เจอร์-เนอะ-ลิสท์-แอสก์ส-เควส-ชั่นส์-แอนด์-ไรท์ส-เดอะ-นูซ",
+      "acceptedAnswers": [
+        "a journalist",
+        "a journalist writes the news",
+        "a journalist writes it",
+        "a journalist does",
+        "journalists write the news",
+        "a news writer",
+        "a person who asks questions",
+        "a writer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Very good! Now, tell us about your family. Why does your mom like her job?",
+      "thai": "ดีมากจ้ะ ทีนี้เล่าเรื่องครอบครัวให้ฟังหน่อย ทำไมคุณแม่ถึงชอบงานของคุณแม่จ๊ะ",
+      "thaiPhonetic": "เว-รี่ กู๊ด นาว เทล อัส อะ-เบาท์ ยัวร์ แฟม-มะ-ลี่ วาย ดัส ยัวร์ มาม ไลค์ เฮอร์ จาบ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My mom's boss is kind, so she likes her job.",
+      "thai": "เจ้านายของแม่ใจดี แม่เลยชอบงาน",
+      "thaiPhonetic": "มาย-มามส์-บอส-อิซ-ไคนด์-โซ-ชี-ไลคส์-เฮอร์-จาบ",
+      "acceptedAnswers": [
+        "her boss is kind",
+        "because her boss is kind",
+        "she has a kind boss",
+        "because her boss is nice",
+        "her boss is nice",
+        "everyone is kind",
+        "the people are nice",
+        "she has nice friends there",
+        "it's fun"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "That's lovely! See you tomorrow.",
+      "thai": "ดีจังเลยจ้ะ เจอกันพรุ่งนี้นะ",
+      "thaiPhonetic": "แดทส์ เลิฟ-ลี่ ซี ยู ทู-มา-โร่ว"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-6",
+      "text": "Hello, dear! It's eight o'clock. Where is your dad?",
+      "thai": "หวัดดีจ้ะหลาน สองทุ่มแล้วนะ พ่อไปไหนล่ะจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ อิทส์ เอท อะ-คลาค แวร์ อิซ ยัวร์ แดด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Dad is working overtime, so he'll be home late.",
+      "thai": "พ่อทำงานล่วงเวลา เลยจะกลับบ้านช้า",
+      "thaiPhonetic": "แดด-อิซ-เวิร์-คิ่ง-โอ-เว่อร์-ไทม์-โซ-ฮีล-บี-โฮม-เลท",
+      "acceptedAnswers": [
+        "he is working overtime",
+        "dad is working overtime",
+        "he has to work overtime",
+        "working overtime",
+        "he's still at work",
+        "at work",
+        "he is at the office",
+        "he will be home late",
+        "he's working"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-8",
+      "text": "Your dad works so hard! Do you work, too? How do you get money for toys?",
+      "thai": "พ่อของหลานขยันจริงๆ แล้วหลานทำงานด้วยไหม เอาเงินที่ไหนไปซื้อของเล่น",
+      "thaiPhonetic": "ยัวร์ แดด เวิร์คส์ โซ ฮาร์ด ดู ยู เวิร์ค ทู ฮาว ดู ยู เก็ท มัน-นี่ ฟอร์ ทอยส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I earn fifty baht when I wash Dad's car.",
+      "thai": "ฉันได้เงินห้าสิบบาทเวลาล้างรถให้พ่อ",
+      "thaiPhonetic": "ไอ-เอิร์น-ฟิฟ-ตี้-บาท-เว็น-ไอ-วาช-แดดส์-คาร์",
+      "acceptedAnswers": [
+        "i earn it by washing cars",
+        "i earn money from dad",
+        "i work to earn it",
+        "i earn fifty baht",
+        "i earn money when i wash dad's car",
+        "i wash dad's car",
+        "i wash the car",
+        "yes i wash dad's car",
+        "dad gives me fifty baht",
+        "i help dad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-10",
+      "text": "Good for you! You can wash my car next.",
+      "thai": "เก่งมาก คราวหน้ามาล้างรถให้ปู่ด้วยสิ",
+      "thaiPhonetic": "กู๊ด ฟอร์ ยู ยู แคน วาช มาย คาร์ เน็กซ์"
+    }
+  ]
+}

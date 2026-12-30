@@ -1,0 +1,129 @@
+{
+  "stage": 6,
+  "lesson": "078-dreams-and-goals",
+  "characters": [
+    "mom-emma",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "How is your English class going?",
+      "thai": "เรียนภาษาอังกฤษเป็นยังไงบ้างจ๊ะ",
+      "thaiPhonetic": "ฮาว อิซ ยัวร์ อิง-กลิช แคลส โก-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My English is better now. I'm making progress!",
+      "thai": "ภาษาอังกฤษฉันดีขึ้นแล้ว ฉันกำลังก้าวหน้า",
+      "thaiPhonetic": "มาย-อิง-กลิช-อิซ-เบ-เด้อร์-นาว-ไอม์-เม-คิ่ง-พรา-เกรส",
+      "acceptedAnswers": [
+        "i'm making progress",
+        "good i'm making progress",
+        "i made a lot of progress",
+        "i'm making a lot of progress",
+        "it's going well",
+        "very well",
+        "my english is better now",
+        "it's great",
+        "i'm getting better"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "I can hear that! Why do you practice so hard every day?",
+      "thai": "แม่ก็ฟังออกจ้ะ ทำไมลูกถึงตั้งใจฝึกทุกวันเลยล่ะจ๊ะ",
+      "thaiPhonetic": "ไอ แคน เฮียร์ แดท วาย ดู ยู แพร็ค-ทิส โซ ฮาร์ด เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I want to achieve my goal this year.",
+      "thai": "ปีนี้ฉันอยากทำเป้าหมายให้สำเร็จ",
+      "thaiPhonetic": "ไอ-วานท์-ทู-อะ-ชีฟ-มาย-โกล-ดิส-เยียร์",
+      "acceptedAnswers": [
+        "i want to achieve my goal",
+        "to achieve my goal",
+        "i want to achieve my dream",
+        "because i want to achieve my goal",
+        "i want to speak english well",
+        "i have a big goal",
+        "i want to be the best",
+        "because i have a goal"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "You can do it! I'm always here to help.",
+      "thai": "ลูกทำได้แน่ แม่พร้อมช่วยเสมอนะ",
+      "thaiPhonetic": "ยู แคน ดู อิท ไอม์ ออล-เวย์ส เฮียร์ ทู เฮลพ์"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-6",
+      "text": "Hello, dear! What work do you want to do one day?",
+      "thai": "หวัดดีจ้ะหลาน โตขึ้นอยากทำงานอะไรจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ วัท เวิร์ค ดู ยู วานท์ ทู ดู วัน เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "My dream job is making movies.",
+      "thai": "งานในฝันของฉันคือทำหนัง",
+      "thaiPhonetic": "มาย-ดรีม-จาบ-อิซ-เม-คิ่ง-มู-วี่ส์",
+      "acceptedAnswers": [
+        "my dream job is making movies",
+        "my dream job is to be a doctor",
+        "my dream job is to be a pilot",
+        "making movies is my dream job",
+        "my dream job is to make movies",
+        "i want to make movies",
+        "make movies",
+        "making movies",
+        "i want to be a doctor",
+        "i want to be a teacher"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "How exciting! And who do you want to be like?",
+      "thai": "น่าตื่นเต้นจังจ้ะ แล้วหลานอยากเป็นเหมือนใครจ๊ะ",
+      "thaiPhonetic": "ฮาว เอ็ก-ไซ-ทิ่ง แอนด์ ฮู ดู ยู วานท์ ทู บี ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "My mom is my role model because she never gives up.",
+      "thai": "แม่เป็นแบบอย่างของฉัน เพราะไม่เคยยอมแพ้",
+      "thaiPhonetic": "มาย-มาม-อิซ-มาย-โรล-มา-เดิ้ล-บี-คอส-ชี-เน-เว่อร์-กิฟส์-อัพ",
+      "acceptedAnswers": [
+        "my mom is my role model",
+        "my role model is my mom",
+        "mom is my role model",
+        "my mom",
+        "like my mom",
+        "i want to be like my mom",
+        "mom",
+        "mom she never gives up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "That's so sweet! Go and tell her now.",
+      "thai": "น่ารักที่สุดเลย ไปบอกแม่ตอนนี้เลยจ้ะ",
+      "thaiPhonetic": "แดทส์ โซ สวีท โก แอนด์ เทล เฮอร์ นาว"
+    }
+  ]
+}

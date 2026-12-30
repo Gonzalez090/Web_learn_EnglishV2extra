@@ -1,0 +1,133 @@
+{
+  "stage": 6,
+  "lesson": "069-dinner-is-ready",
+  "characters": [
+    "mom-emma",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Dinner is almost ready! Who can help me?",
+      "thai": "ข้าวเย็นใกล้เสร็จแล้ว ใครช่วยแม่ได้บ้างจ๊ะ",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ ออล-โมสท์ เร็ด-ดี้ ฮู แคน เฮลพ์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'll set the table. How many plates do we need?",
+      "thai": "ฉันจะจัดโต๊ะเอง ต้องใช้จานกี่ใบ",
+      "thaiPhonetic": "ไอล์-เซ็ท-เดอะ-เท-เบิ้ล-ฮาว-เม-นี่-เพลทส์-ดู-วี-นีด",
+      "acceptedAnswers": [
+        "i can set the table",
+        "i'll set the table",
+        "let me set the table",
+        "i will set the table",
+        "i can help",
+        "me",
+        "i can help you",
+        "i'll get the plates",
+        "what can i do"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Thank you! We need five plates. Now, how is the soup?",
+      "thai": "ขอบใจจ้ะ ใช้จานห้าใบนะ แล้วซุปเป็นยังไงบ้างจ๊ะ",
+      "thaiPhonetic": "แธงค์ ยู วี นีด ไฟว์ เพลทส์ นาว ฮาว อิซ เดอะ ซูพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The soup is ready. Can I serve it now?",
+      "thai": "ซุปเสร็จแล้ว ตักเสิร์ฟเลยได้ไหม",
+      "thaiPhonetic": "เดอะ-ซูพ-อิซ-เร็ด-ดี้-แคน-ไอ-เสิร์ฟ-อิท-นาว",
+      "acceptedAnswers": [
+        "can i serve it now",
+        "can i serve the soup",
+        "i'll serve it now",
+        "it's ready to serve",
+        "it's ready can i serve it",
+        "it's ready",
+        "the soup is ready",
+        "it's hot",
+        "yes it's ready",
+        "it smells good"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Great! Let's serve it. Everyone, come and sit down.",
+      "thai": "เยี่ยมเลย ตักเสิร์ฟกันเลยจ้ะ ทุกคนมานั่งได้แล้ว",
+      "thaiPhonetic": "เกรท เล็ทส์ เสิร์ฟ อิท เอฟ-วรี-วัน คัม แอนด์ ซิท ดาวน์"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-6",
+      "text": "I cooked the beef. How is it? Is it too hard?",
+      "thai": "พ่อทำเนื้อเอง เป็นไงบ้าง แข็งไปไหม",
+      "thaiPhonetic": "ไอ คุกท์ เดอะ บีฟ ฮาว อิซ อิท อิซ อิท ทู ฮาร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "The beef is so tender. How long did you cook it?",
+      "thai": "เนื้อนุ่มมาก ทำนานแค่ไหน",
+      "thaiPhonetic": "เดอะ-บีฟ-อิซ-โซ-เท็น-เด้อร์-ฮาว-ลอง-ดิด-ยู-คุก-อิท",
+      "acceptedAnswers": [
+        "it's so tender",
+        "no it's very tender",
+        "the beef is tender",
+        "it's very tender",
+        "no it's tender",
+        "no it's very soft",
+        "it's so soft",
+        "no it's delicious",
+        "it's delicious",
+        "no it's perfect"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "Great! I cooked it for two hours. How much rice do you want?",
+      "thai": "เยี่ยม พ่อตุ๋นตั้งสองชั่วโมง เอาข้าวเท่าไรดี",
+      "thaiPhonetic": "เกรท ไอ คุกท์ อิท ฟอร์ ทู อาว-เวอร์ส ฮาว มัช ไร้ซ์ ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Just a small portion for me, please.",
+      "thai": "ขอฉันนิดเดียวพอ",
+      "thaiPhonetic": "จัสท์-อะ-สมอล-พอร์-ชั่น-ฟอร์-มี-พลีส",
+      "acceptedAnswers": [
+        "a small portion",
+        "a small portion please",
+        "i want a small portion",
+        "just a small portion",
+        "a big portion please",
+        "just a little please",
+        "a little please",
+        "not too much",
+        "only a little",
+        "a lot please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "Here you are. Enjoy your dinner!",
+      "thai": "นี่จ้ะ กินให้อร่อยนะ",
+      "thaiPhonetic": "เฮียร์ ยู อาร์ เอ็น-จอย ยัวร์ ดิน-เน่อร์"
+    }
+  ]
+}

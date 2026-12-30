@@ -1,0 +1,128 @@
+{
+  "stage": 6,
+  "lesson": "072-thai-festivals",
+  "characters": [
+    "jogger-olivia",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "I'm new in Thailand. When do people play with water in the street?",
+      "thai": "พี่เพิ่งมาอยู่เมืองไทยค่ะ คนเล่นน้ำกันบนถนนตอนไหนคะ",
+      "thaiPhonetic": "ไอม์ นู อิน ไท-แลนด์ เว็น ดู พี-เพิ่ล เพลย์ วิธ วอ-เด้อร์ อิน เดอะ สตรีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "At Songkran, we splash water on everyone!",
+      "thai": "วันสงกรานต์ เราสาดน้ำใส่ทุกคนเลย",
+      "thaiPhonetic": "แอท-สง-กรานต์-วี-สแปลช-วอ-เด้อร์-อาน-เอฟ-วรี-วัน",
+      "acceptedAnswers": [
+        "at songkran",
+        "on songkran",
+        "in april at songkran",
+        "we do that at songkran",
+        "songkran",
+        "in april",
+        "every april",
+        "in the hot season",
+        "at thai new year",
+        "on thai new year"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "That sounds fun! And who is that man in the orange robe?",
+      "thai": "น่าสนุกจังค่ะ แล้วผู้ชายที่ใส่ผ้าสีส้มคนนั้นคือใครคะ",
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน แอนด์ ฮู อิซ แดท แมน อิน ดิ ออ-ริ้นจ์ โรบ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We give food to the monk in the morning.",
+      "thai": "เราใส่บาตรพระตอนเช้า",
+      "thaiPhonetic": "วี-กิฟ-ฟูด-ทู-เดอะ-มังค์-อิน-เดอะ-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "he is a monk",
+        "that is a monk",
+        "he's a monk from the temple",
+        "a monk",
+        "we give food to the monk",
+        "he lives at the temple",
+        "we give him food in the morning"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Oh, I see! I can smell something sweet, too. What is it?",
+      "thai": "อ๋อ เข้าใจแล้วค่ะ พี่ได้กลิ่นหอมๆ ด้วย กลิ่นอะไรคะ",
+      "thaiPhonetic": "โอ ไอ ซี ไอ แคน สเมล ซัม-ธิง สวีท ทู วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I can smell incense from the temple.",
+      "thai": "ฉันได้กลิ่นธูปจากวัด",
+      "thaiPhonetic": "ไอ-แคน-สเมล-อิน-เซ็นส์-ฟรัม-เดอะ-เท็ม-เพิ่ล",
+      "acceptedAnswers": [
+        "it's incense",
+        "that's incense",
+        "incense",
+        "i smell incense too",
+        "it's incense from the temple",
+        "it's from the temple",
+        "it comes from the temple",
+        "the smell is from the temple"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "It's very nice. Thank you for teaching me!",
+      "thai": "หอมดีค่ะ ขอบคุณที่สอนพี่นะคะ",
+      "thaiPhonetic": "อิทส์ เว-รี่ ไนซ์ แธงค์ ยู ฟอร์ ทีช-ชิ่ง มี"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "Happy Songkran, dear! I wish you good health and a happy life.",
+      "thai": "สุขสันต์วันสงกรานต์นะจ๊ะหลาน ขอให้หลานสุขภาพแข็งแรง ชีวิตมีความสุขนะ",
+      "thaiPhonetic": "แฮป-ปี้ สง-กรานต์ เดียร์ ไอ วิช ยู กู๊ด เฮลธ์ แอนด์ อะ แฮป-ปี้ ไลฟ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Thank you for your kind blessing, Grandma.",
+      "thai": "ขอบคุณสำหรับคำอวยพรนะคุณยาย",
+      "thaiPhonetic": "แธงค์-ยู-ฟอร์-ยัวร์-ไคนด์-เบลส-ซิ่ง-แกรน-ม่า",
+      "acceptedAnswers": [
+        "thank you for your blessing",
+        "thanks for the blessing",
+        "thank you for the blessing",
+        "that is a kind blessing",
+        "thank you grandma",
+        "thank you so much",
+        "happy songkran grandma",
+        "you too grandma",
+        "thank you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "You're welcome, my dear. Come and eat with us!",
+      "thai": "ยินดีจ้ะหลานรัก มากินข้าวด้วยกันนะ",
+      "thaiPhonetic": "ยัวร์ เวล-เคิ่ม มาย เดียร์ คัม แอนด์ อีท วิธ อัส"
+    }
+  ]
+}

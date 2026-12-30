@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "070-review-in-the-kitchen",
+  "characters": [
+    "friend-leo",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "I want a mango smoothie! How do we make it?",
+      "thai": "ฉันอยากกินน้ำมะม่วงปั่น เราทำยังไงกัน",
+      "thaiPhonetic": "ไอ วานท์ อะ แมง-โก สมู-ธี่ ฮาว ดู วี เมค อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Put the mango and milk in the blender.",
+      "thai": "ใส่มะม่วงกับนมลงในเครื่องปั่น",
+      "thaiPhonetic": "พุท-เดอะ-แมง-โก-แอนด์-มิลค์-อิน-เดอะ-เบลน-เด้อร์",
+      "acceptedAnswers": [
+        "we use a blender",
+        "put it all in the blender",
+        "with a blender",
+        "put them in the blender",
+        "use the blender",
+        "with mango and milk",
+        "we need mango and milk",
+        "mix the mango and milk",
+        "cut the mango first"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Yum, that was easy! Now let's bake cookies. Do we need white sugar?",
+      "thai": "อร่อย ง่ายจัง ทีนี้มาอบคุกกี้กัน ต้องใช้น้ำตาลทรายขาวไหม",
+      "thaiPhonetic": "ยัม แดท วัซ อี-ซี่ นาว เล็ทส์ เบค คุก-กี้ส์ ดู วี นีด ไวท์ ชู-เก้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The recipe says two spoons of brown sugar.",
+      "thai": "สูตรบอกว่าใส่น้ำตาลทรายแดงสองช้อน",
+      "thaiPhonetic": "เดอะ-เร-เซอะ-พี่-เซส-ทู-สปูนส์-อัฟ-บราวน์-ชู-เก้อร์",
+      "acceptedAnswers": [
+        "no brown sugar",
+        "no use brown sugar",
+        "no we need brown sugar",
+        "the recipe says brown sugar",
+        "brown sugar",
+        "two spoons of brown sugar",
+        "no not white sugar",
+        "no the other one",
+        "no two spoons of the other sugar",
+        "let's look at the recipe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "OK! And how do we make star cookies?",
+      "thai": "โอเค แล้วเราทำคุกกี้รูปดาวยังไง",
+      "thaiPhonetic": "โอ-เค แอนด์ ฮาว ดู วี เมค สตาร์ คุก-กี้ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's roll the dough and cut out stars.",
+      "thai": "มาคลึงโดแล้วกดเป็นรูปดาวกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โรล-เดอะ-โด-แอนด์-คัท-เอาท์-สตาร์ส",
+      "acceptedAnswers": [
+        "roll the dough first",
+        "roll the dough",
+        "first we make the dough",
+        "cut stars from the dough",
+        "let's roll the dough",
+        "cut out stars",
+        "we cut out stars",
+        "make it flat first",
+        "with a star cutter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Look at them! They're so cute.",
+      "thai": "ดูสิ น่ารักมากเลย",
+      "thaiPhonetic": "ลุค แอท เด็ม เดย์ร์ โซ คิวท์"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "These cookies are delicious! Where did you learn to bake?",
+      "thai": "คุกกี้อร่อยมาก ไปเรียนอบขนมมาจากไหน",
+      "thaiPhonetic": "ดีส คุก-กี้ส์ อาร์ ดิ-ลิช-ชัส แวร์ ดิด ยู เลิร์น ทู เบค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I learned this in my cooking class.",
+      "thai": "ฉันเรียนอันนี้มาจากคลาสทำอาหาร",
+      "thaiPhonetic": "ไอ-เลิร์นด์-ดิส-อิน-มาย-คุก-กิ้ง-แคลส",
+      "acceptedAnswers": [
+        "in my cooking class",
+        "at a cooking class",
+        "i go to a cooking class",
+        "from my cooking class",
+        "cooking class",
+        "at school",
+        "from grandma",
+        "grandma taught me",
+        "my teacher taught me",
+        "i learned it at school"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "You learned so well! Can I have one more?",
+      "thai": "เรียนมาดีจริงๆ พ่อขออีกชิ้นได้ไหม",
+      "thaiPhonetic": "ยู เลิร์นด์ โซ เวล แคน ไอ แฮฟ วัน มอร์"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "064-starting-a-small-business",
+  "characters": [
+    "friend-leo",
+    "jogger-olivia",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Nobody knows about our lemonade stand! What can we do?",
+      "thai": "ไม่มีใครรู้จักร้านน้ำเลมอนของเราเลย ทำยังไงดี",
+      "thaiPhonetic": "โน-บา-ดี้ โนวส์ อะ-เบาท์ อาวร์ เล็ม-เมอะ-เนด สแตนด์ วัท แคน วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's make an advertisement for our lemonade.",
+      "thai": "มาทำโฆษณาน้ำเลมอนของเรากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เมค-แอน-แอด-เวอร์-ไทส์-เมินท์-ฟอร์-อาวร์-เล็ม-เมอะ-เนด",
+      "acceptedAnswers": [
+        "let's make an advertisement",
+        "we need an advertisement",
+        "we should make an advertisement",
+        "an advertisement",
+        "let's make a poster",
+        "we can make a poster",
+        "let's tell everyone",
+        "let's make a sign",
+        "we need a big sign"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Good idea! What are you drawing there? Is that a bee?",
+      "thai": "ความคิดดี เธอวาดอะไรอยู่ตรงนั้น นั่นผึ้งเหรอ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย วัท อาร์ ยู ดรอ-อิ้ง แดร์ อิซ แดท อะ บี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I drew a logo for our shop. Do you like it?",
+      "thai": "ฉันวาดโลโก้ร้านเราแล้ว ชอบไหม",
+      "thaiPhonetic": "ไอ-ดรู-อะ-โล-โก้-ฟอร์-อาวร์-ชาพ-ดู-ยู-ไลค์-อิท",
+      "acceptedAnswers": [
+        "it's our logo",
+        "it's a logo for our shop",
+        "yes it's our new logo",
+        "it's our new logo",
+        "i drew a logo",
+        "yes it's a bee",
+        "yes do you like it",
+        "yes it's for our shop",
+        "it's a picture for our shop"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Hi! What a cute bee! Can I order ten cups of lemonade for my party next week?",
+      "thai": "สวัสดีค่ะ ผึ้งน่ารักจัง พี่ขอสั่งน้ำเลมอนสิบแก้วไปงานปาร์ตี้อาทิตย์หน้าได้ไหมคะ",
+      "thaiPhonetic": "ไฮ วัท อะ คิวท์ บี แคน ไอ ออร์-เด้อร์ เท็น คัพส์ อัฟ เล็ม-เมอะ-เนด ฟอร์ มาย พาร์-ตี้ เน็กซ์ วีค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Just write your name on this order form.",
+      "thai": "เขียนชื่อในใบสั่งซื้อนี้ได้เลย",
+      "thaiPhonetic": "จัสท์-ไรท์-ยัวร์-เนม-อาน-ดิส-ออร์-เด้อร์-ฟอร์ม",
+      "acceptedAnswers": [
+        "please use this order form",
+        "here is the order form",
+        "write it on the order form",
+        "write your name on the order form",
+        "yes write your name here",
+        "please write your name here",
+        "sure write your name here",
+        "what is your name",
+        "yes of course"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "Here you are. Thank you!",
+      "thai": "เรียบร้อยค่ะ ขอบคุณนะคะ",
+      "thaiPhonetic": "เฮียร์ ยู อาร์ แธงค์ ยู"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "You two worked all day! How did it go?",
+      "thai": "ทำงานกันทั้งวันเลยนะ ขายเป็นยังไงบ้าง",
+      "thaiPhonetic": "ยู ทู เวิร์คท์ ออล เดย์ ฮาว ดิด อิท โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "We made a profit of two hundred baht!",
+      "thai": "เราได้กำไรสองร้อยบาท",
+      "thaiPhonetic": "วี-เมด-อะ-พรา-ฟิท-อัฟ-ทู-ฮัน-เดร็ด-บาท",
+      "acceptedAnswers": [
+        "we made a profit",
+        "great we made a profit",
+        "we made a small profit",
+        "we made a big profit",
+        "great we made two hundred baht",
+        "we made two hundred baht",
+        "very good",
+        "it was great",
+        "we sold everything"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "Two hundred baht? I'm so proud of you both!",
+      "thai": "สองร้อยบาทเลยเหรอ พ่อภูมิใจในตัวทั้งสองคนมาก",
+      "thaiPhonetic": "ทู ฮัน-เดร็ด บาท ไอม์ โซ พราวด์ อัฟ ยู โบธ"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "stage": 6,
+  "lesson": "075-review-festivals-and-culture",
+  "characters": [
+    "brother-max",
+    "sister-lily",
+    "mom-emma",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "I can hear loud drums over there! What is it?",
+      "thai": "ผมได้ยินเสียงกลองดังมาจากตรงนั้น อะไรเหรอ",
+      "thaiPhonetic": "ไอ แคน เฮียร์ เลาด์ ดรัมส์ โอ-เว่อร์ แดร์ วัท อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Listen to the drums! The dragon dance is coming.",
+      "thai": "ฟังเสียงกลองสิ ขบวนเชิดมังกรกำลังมา",
+      "thaiPhonetic": "ลิ-เซิ่น-ทู-เดอะ-ดรัมส์-เดอะ-แดร็ก-เกิ่น-แดนซ์-อิซ-คัม-มิ่ง",
+      "acceptedAnswers": [
+        "it's the dragon dance",
+        "the dragon dance is here",
+        "let's watch the dragon dance",
+        "the dragon dance is coming",
+        "the dragon dance",
+        "it's a dragon",
+        "a dragon is coming",
+        "look a dragon",
+        "let's go and see",
+        "let's go and look"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Wow! The dragon is so long!",
+      "thai": "โห มังกรตัวยาวมากเลย",
+      "thaiPhonetic": "ว้าว เดอะ แดร็ก-เกิ่น อิซ โซ ลอง"
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-4",
+      "text": "This fair is great, but I'm hungry now! Where can we eat?",
+      "thai": "งานนี้สนุกดี แต่พี่หิวแล้ว เราไปกินที่ไหนกันดี",
+      "thaiPhonetic": "ดิส แฟร์ อิซ เกรท บัท ไอม์ ฮัง-กรี้ นาว แวร์ แคน วี อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Let's get satay from that food stall.",
+      "thai": "ไปซื้อสะเต๊ะจากร้านแผงลอยนั่นกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เก็ท-ซา-เต-ฟรัม-แดท-ฟูด-สตอล",
+      "acceptedAnswers": [
+        "at that food stall",
+        "let's find a food stall",
+        "there is a food stall over there",
+        "at the food stall",
+        "let's go to that food stall",
+        "over there",
+        "let's get satay",
+        "let's eat satay",
+        "i want satay",
+        "let's eat over there"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-6",
+      "text": "Good idea! They have satay. Oh, what will your class do at the school show on Friday?",
+      "thai": "ความคิดดีจ้ะ เขามีสะเต๊ะด้วย อ้อ งานโรงเรียนวันศุกร์ ห้องของลูกจะแสดงอะไรจ๊ะ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย เดย์ แฮฟ ซา-เต โอ วัท วิล ยัวร์ แคลส ดู แอท เดอะ สคูล โชว์ อาน ฟราย-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Our class will do a folk dance at the school show.",
+      "thai": "ห้องเราจะรำพื้นบ้านในงานโรงเรียน",
+      "thaiPhonetic": "อาวร์-แคลส-วิล-ดู-อะ-โฟค-แดนซ์-แอท-เดอะ-สคูล-โชว์",
+      "acceptedAnswers": [
+        "we will do a folk dance",
+        "a folk dance",
+        "a thai folk dance",
+        "we're doing a folk dance",
+        "we will dance",
+        "a thai dance",
+        "we are going to dance",
+        "we will sing and dance",
+        "a dance"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-8",
+      "text": "Your class did so well at the show! What will your family do for New Year?",
+      "thai": "ห้องของหนูแสดงได้ดีมากจ้ะ แล้วปีใหม่นี้ครอบครัวหนูจะทำอะไรกันจ๊ะ",
+      "thaiPhonetic": "ยัวร์ แคลส ดิด โซ เวล แอท เดอะ โชว์ วัท วิล ยัวร์ แฟม-มะ-ลี่ ดู ฟอร์ นู เยียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "It's our family tradition to cook together.",
+      "thai": "การทำอาหารด้วยกันเป็นประเพณีของบ้านเรา",
+      "thaiPhonetic": "อิทส์-อาวร์-แฟม-มะ-ลี่-ทระ-ดิ-ชั่น-ทู-คุก-ทู-เก็ด-เธ่อร์",
+      "acceptedAnswers": [
+        "our tradition is to cook together",
+        "we have a family tradition",
+        "it's a tradition to visit grandma",
+        "it's our tradition to cook together",
+        "we cook together",
+        "we will cook together",
+        "cook together",
+        "we always cook together",
+        "we will visit grandma"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "How nice! Have a happy New Year with your family.",
+      "thai": "น่ารักจังเลยจ้ะ ขอให้มีความสุขกับครอบครัวในวันปีใหม่นะ",
+      "thaiPhonetic": "ฮาว ไนซ์ แฮฟ อะ แฮป-ปี้ นู เยียร์ วิธ ยัวร์ แฟม-มะ-ลี่"
+    }
+  ]
+}

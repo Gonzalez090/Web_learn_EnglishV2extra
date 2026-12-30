@@ -1,0 +1,121 @@
+{
+  "stage": 6,
+  "lesson": "066-kitchen-tools",
+  "characters": [
+    "sister-lily",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "I washed the carrots for the salad. Where do I put them?",
+      "thai": "พี่ล้างแครอทสำหรับทำสลัดแล้ว วางไว้ตรงไหนดี",
+      "thaiPhonetic": "ไอ วาชท์ เดอะ แคร์-เริทส์ ฟอร์ เดอะ แซ-ลัด แวร์ ดู ไอ พุท เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Put the carrots on the cutting board, please.",
+      "thai": "วางแครอทบนเขียงหน่อย",
+      "thaiPhonetic": "พุท-เดอะ-แคร์-เริทส์-อาน-เดอะ-คัท-ทิ่ง-บอร์ด-พลีส",
+      "acceptedAnswers": [
+        "on the cutting board",
+        "put them on the cutting board",
+        "here is the cutting board",
+        "on the cutting board please",
+        "right here",
+        "over here please",
+        "put them here",
+        "next to the knife"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "OK! The noodles are ready, too. How do I get the water out?",
+      "thai": "ได้เลย เส้นก็สุกแล้วด้วย จะเทน้ำออกยังไงดี",
+      "thaiPhonetic": "โอ-เค เดอะ นู-เดิ้ลส์ อาร์ เร็ด-ดี้ ทู ฮาว ดู ไอ เก็ท เดอะ วอ-เด้อร์ เอาท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's pour the noodles into the colander.",
+      "thai": "มาเทเส้นลงในกระชอนกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-พอร์-เดอะ-นู-เดิ้ลส์-อิน-ทู-เดอะ-คา-เลิ่น-เด้อร์",
+      "acceptedAnswers": [
+        "use the colander",
+        "pour them into the colander",
+        "you need a colander",
+        "with the colander",
+        "put them in the colander",
+        "pour it into the sink",
+        "pour the water out",
+        "be careful it's hot",
+        "let me help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "That egg looks so good! I want to touch it!",
+      "thai": "ไข่นั่นน่ากินจัง ผมอยากจับดู",
+      "thaiPhonetic": "แดท เอ็ก ลุคส์ โซ กู๊ด ไอ วานท์ ทู ทัช อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Be careful! The frying pan is very hot.",
+      "thai": "ระวังนะ กระทะร้อนมาก",
+      "thaiPhonetic": "บี-แคร์-ฟุล-เดอะ-ฟราย-อิ้ง-แพน-อิซ-เว-รี่-ฮาท",
+      "acceptedAnswers": [
+        "the frying pan is hot",
+        "no the frying pan is hot",
+        "don't touch the frying pan",
+        "careful the frying pan is hot",
+        "no it's very hot",
+        "don't touch it",
+        "no don't touch it",
+        "be careful",
+        "stop it's hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Oh, OK! Look, the corn is ready. Can I take one?",
+      "thai": "อ้อ โอเค ดูสิ ข้าวโพดสุกแล้ว ผมหยิบได้ไหม",
+      "thaiPhonetic": "โอ โอ-เค ลุค เดอะ คอร์น อิซ เร็ด-ดี้ แคน ไอ เทค วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Pick up the hot corn with tongs, not your hands.",
+      "thai": "ใช้ที่คีบคีบข้าวโพดร้อนๆ อย่าใช้มือ",
+      "thaiPhonetic": "พิค-อัพ-เดอะ-ฮาท-คอร์น-วิธ-ทางส์-นาท-ยัวร์-แฮนด์ส",
+      "acceptedAnswers": [
+        "use the tongs",
+        "yes but use tongs",
+        "pick it up with tongs",
+        "with the tongs",
+        "yes with the tongs",
+        "yes but not with your hands",
+        "not with your hands",
+        "don't use your hands",
+        "wait i'll get it for you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "I got it! Now everything is ready. Let's eat!",
+      "thai": "ได้แล้ว ทีนี้ครบทุกอย่างแล้ว กินกันเลย",
+      "thaiPhonetic": "ไอ กาท อิท นาว เอฟ-วรี-ธิง อิซ เร็ด-ดี้ เล็ทส์ อีท"
+    }
+  ]
+}

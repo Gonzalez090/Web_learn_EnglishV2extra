@@ -1,0 +1,129 @@
+{
+  "stage": 6,
+  "lesson": "062-getting-a-job",
+  "characters": [
+    "boss-linda",
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-1",
+      "text": "Hello, welcome to my cafe! What can I do for you?",
+      "thai": "สวัสดีค่ะ ยินดีต้อนรับสู่ร้านกาแฟของฉัน มีอะไรให้ช่วยไหมคะ",
+      "thaiPhonetic": "เฮล-โล่ว เวล-เคิ่ม ทู มาย แค-เฟ วัท แคน ไอ ดู ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'd like to apply for the job at your cafe.",
+      "thai": "ฉันอยากสมัครงานที่ร้านกาแฟของคุณ",
+      "thaiPhonetic": "อายด์-ไลค์-ทู-อะ-พลาย-ฟอร์-เดอะ-จาบ-แอท-ยัวร์-แค-เฟ",
+      "acceptedAnswers": [
+        "i want to apply for the job",
+        "can i apply for a job",
+        "i'm here to apply for a job",
+        "i'd like to apply for the job",
+        "can i apply for the job",
+        "i want to work here",
+        "i'm looking for a job",
+        "do you have a job for me",
+        "can i work here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-3",
+      "text": "Wonderful! Did you bring any papers for me?",
+      "thai": "เยี่ยมเลยค่ะ เอาเอกสารอะไรมาให้ดูไหมคะ",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ดิด ยู บริง เอ-นี่ เพ-เพ่อร์ส ฟอร์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Here is my resume. I can start on Monday.",
+      "thai": "นี่ประวัติย่อของฉัน เริ่มงานวันจันทร์ได้เลย",
+      "thaiPhonetic": "เฮียร์-อิซ-มาย-เร-เซอะ-เม-ไอ-แคน-สตาร์ท-อาน-มัน-เดย์",
+      "acceptedAnswers": [
+        "here is my resume",
+        "yes here is my resume",
+        "this is my resume",
+        "i brought my resume",
+        "my resume",
+        "yes here you are",
+        "yes i did",
+        "here you are",
+        "yes here it is"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-5",
+      "text": "Thank you. Did you ever work in a shop before?",
+      "thai": "ขอบคุณค่ะ เคยทำงานในร้านมาก่อนไหมคะ",
+      "thaiPhonetic": "แธงค์ ยู ดิด ยู เอฟ-เว่อร์ เวิร์ค อิน อะ ชาพ บิ-ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I have experience. I help at my mom's shop.",
+      "thai": "ฉันมีประสบการณ์ ฉันช่วยงานที่ร้านแม่",
+      "thaiPhonetic": "ไอ-แฮฟ-อิกซ์-เพียร์-เรียนซ์-ไอ-เฮลพ์-แอท-มาย-มามส์-ชาพ",
+      "acceptedAnswers": [
+        "i have experience",
+        "yes i have experience",
+        "yes i have some experience",
+        "no i don't have experience",
+        "i help at my mom's shop",
+        "yes at my mom's shop",
+        "yes i help my mom",
+        "no this is my first job"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-7",
+      "text": "I see. And what can you do very well?",
+      "thai": "อ๋อค่ะ แล้วทำอะไรเก่งที่สุดคะ",
+      "thaiPhonetic": "ไอ ซี แอนด์ วัท แคน ยู ดู เว-รี่ เวล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My best skill is drawing. What's yours?",
+      "thai": "ทักษะที่ฉันเก่งที่สุดคือวาดรูป แล้วเธอล่ะ",
+      "thaiPhonetic": "มาย-เบสท์-สกิล-อิซ-ดรอ-อิ้ง-วัทส์-ยัวร์ส",
+      "acceptedAnswers": [
+        "my best skill is drawing",
+        "drawing is my best skill",
+        "my best skill is cooking",
+        "my skill is drawing",
+        "drawing",
+        "i can draw",
+        "i can draw very well",
+        "i'm good at drawing",
+        "i can cook"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-9",
+      "text": "Mine is making coffee! You've got the job. This is Chloe, and she works here, too.",
+      "thai": "ของฉันคือชงกาแฟค่ะ ฉันรับเข้าทำงานเลยนะคะ นี่โคลอี้ ทำงานที่นี่เหมือนกันค่ะ",
+      "thaiPhonetic": "ไมน์ อิซ เม-คิ่ง คอฟ-ฟี่ ยูฟว์ กาท เดอะ จาบ ดิส อิซ โคล-อี้ แอนด์ ชี เวิร์คส์ เฮียร์ ทู"
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-10",
+      "text": "Hi! I'll see you on Monday!",
+      "thai": "สวัสดีค่ะ เจอกันวันจันทร์นะคะ",
+      "thaiPhonetic": "ไฮ ไอล์ ซี ยู อาน มัน-เดย์"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "071-festivals-around-the-world",
+  "characters": [
+    "mom-emma",
+    "classmate-noah",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Here is the last one, a gold star! Where does it go?",
+      "thai": "นี่ชิ้นสุดท้ายแล้ว ดาวสีทอง ติดไว้ตรงไหนดีจ๊ะ",
+      "thaiPhonetic": "เฮียร์ อิซ เดอะ แลสท์ วัน อะ โกลด์ สตาร์ แวร์ ดัส อิท โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's put the star on top of the Christmas tree.",
+      "thai": "เอาดาวไปติดบนยอดต้นคริสต์มาสกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-พุท-เดอะ-สตาร์-อาน-ทาพ-อัฟ-เดอะ-คริส-เมิส-ทรี",
+      "acceptedAnswers": [
+        "on the christmas tree",
+        "on top of the christmas tree",
+        "it goes on the christmas tree",
+        "at the top of the christmas tree",
+        "on the top",
+        "at the top",
+        "on top of the tree",
+        "put it on top",
+        "on the tree"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "It's so pretty! Merry Christmas!",
+      "thai": "สวยจังเลย สุขสันต์วันคริสต์มาสจ้ะ",
+      "thaiPhonetic": "อิทส์ โซ พริ-ดี้ เม-รี่ คริส-เมิส"
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-4",
+      "text": "I always go to bed at nine. When can you stay up late?",
+      "thai": "ฉันเข้านอนสามทุ่มตลอดเลย แล้วเธอได้อยู่ดึกวันไหน",
+      "thaiPhonetic": "ไอ ออล-เวย์ส โก ทู เบ็ด แอท ไนน์ เว็น แคน ยู สเตย์ อัพ เลท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "We stay up late on New Year's Eve.",
+      "thai": "เราอยู่ดึกในคืนส่งท้ายปีเก่า",
+      "thaiPhonetic": "วี-สเตย์-อัพ-เลท-อาน-นู-เยียร์ส-อีฟ",
+      "acceptedAnswers": [
+        "on new year's eve",
+        "new year's eve",
+        "every new year's eve",
+        "we stay up on new year's eve",
+        "i stay up late on new year's eve",
+        "next week",
+        "one night a year",
+        "on the last day of the year",
+        "on december thirty-first"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-6",
+      "text": "It's December thirty-first, and it's almost midnight! What's happening on TV?",
+      "thai": "วันนี้วันที่สามสิบเอ็ดธันวาแล้ว ใกล้เที่ยงคืนแล้วด้วย ในทีวีเขาทำอะไรกัน",
+      "thaiPhonetic": "อิทส์ ดี-เซม-เบอร์ เธอร์-ตี้-เฟิร์สท์ แอนด์ อิทส์ ออล-โมสท์ มิด-ไนท์ วัทส์ แฮพ-เพ่น-นิ่ง อาน ที-วี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "The countdown is starting. Ten, nine, eight!",
+      "thai": "เริ่มนับถอยหลังแล้ว สิบ เก้า แปด",
+      "thaiPhonetic": "เดอะ-เคานท์-ดาวน์-อิซ-สตาร์-ทิ่ง-เท็น-ไนน์-เอท",
+      "acceptedAnswers": [
+        "the countdown is starting",
+        "it's the countdown",
+        "it's time for the countdown",
+        "listen to the countdown",
+        "the countdown",
+        "ten nine eight",
+        "they are counting",
+        "everyone is counting",
+        "it's starting"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-8",
+      "text": "Today is Chinese New Year! Did your grandpa give you something?",
+      "thai": "วันนี้วันตรุษจีน ปู่ของเธอให้อะไรไหม",
+      "thaiPhonetic": "ทู-เดย์ อิซ ไช-นีส นู เยียร์ ดิด ยัวร์ แกรน-ป้า กิฟ ยู ซัม-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I got a red envelope from my grandpa.",
+      "thai": "ฉันได้อั่งเปาจากคุณปู่",
+      "thaiPhonetic": "ไอ-กาท-อะ-เร็ด-เอ็น-เว-โลพ-ฟรัม-มาย-แกรน-ป้า",
+      "acceptedAnswers": [
+        "a red envelope",
+        "yes a red envelope",
+        "he gave me a red envelope",
+        "yes i got a red envelope",
+        "i got a red envelope",
+        "yes he gave me some money",
+        "yes some money",
+        "he gave me money",
+        "yes he gave me one hundred baht"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-10",
+      "text": "Me too! Let's buy some books together.",
+      "thai": "ฉันก็ได้เหมือนกัน ไปซื้อหนังสือด้วยกันนะ",
+      "thaiPhonetic": "มี ทู เล็ทส์ บาย ซัม บุคส์ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

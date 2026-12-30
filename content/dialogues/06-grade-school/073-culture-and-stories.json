@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "073-culture-and-stories",
+  "characters": [
+    "jogger-olivia",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "I'm free this weekend! Where should I go?",
+      "thai": "สุดสัปดาห์นี้พี่ว่างค่ะ ไปเที่ยวไหนดีคะ",
+      "thaiPhonetic": "ไอม์ ฟรี ดิส วีค-เอ็นด์ แวร์ ชูด ไอ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You can buy fruit from a boat at the floating market.",
+      "thai": "ที่ตลาดน้ำซื้อผลไม้จากเรือได้เลย",
+      "thaiPhonetic": "ยู-แคน-บาย-ฟรูท-ฟรัม-อะ-โบท-แอท-เดอะ-โฟล-ทิ่ง-มาร์-เก็ท",
+      "acceptedAnswers": [
+        "the floating market",
+        "go to the floating market",
+        "the floating market is fun",
+        "you should see the floating market",
+        "to the floating market",
+        "go to the market",
+        "you should see the river",
+        "let's go to the market",
+        "the market on the river"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "I'm so happy we came here! These baskets are pretty. Did a machine make them?",
+      "thai": "ดีใจจังที่เรามาที่นี่ค่ะ ตะกร้าพวกนี้สวยดี ใช้เครื่องจักรทำเหรอคะ",
+      "thaiPhonetic": "ไอม์ โซ แฮป-ปี้ วี เคม เฮียร์ ดีส แบส-คิทส์ อาร์ พริ-ดี้ ดิด อะ มะ-ชีน เมค เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Each basket is handmade, so no two are the same.",
+      "thai": "ตะกร้าทุกใบทำมือ เลยไม่มีใบไหนเหมือนกัน",
+      "thaiPhonetic": "อีช-แบส-คิท-อิซ-แฮนด์-เมด-โซ-โน-ทู-อาร์-เดอะ-เซม",
+      "acceptedAnswers": [
+        "no they are handmade",
+        "they are all handmade",
+        "each basket is handmade",
+        "they're handmade",
+        "no it's handmade",
+        "no people made them",
+        "no by hand",
+        "no they are made by hand",
+        "no people make them",
+        "no my friend's family made them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Wow! And this scarf is so soft. What is it made of?",
+      "thai": "โห แล้วผ้าพันคอผืนนี้ก็นุ่มมาก ทำจากอะไรคะ",
+      "thaiPhonetic": "ว้าว แอนด์ ดิส สการ์ฟ อิซ โซ ซอฟท์ วัท อิซ อิท เมด อัฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "This scarf is Thai silk. Feel how soft it is!",
+      "thai": "ผ้าพันคอนี้เป็นไหมไทย ลองจับดูสิ นุ่มมาก",
+      "thaiPhonetic": "ดิส-สการ์ฟ-อิซ-ไท-ซิลค์-ฟีล-ฮาว-ซอฟท์-อิท-อิซ",
+      "acceptedAnswers": [
+        "it's thai silk",
+        "it's silk",
+        "thai silk",
+        "it's made of silk",
+        "silk",
+        "this scarf is silk",
+        "feel it",
+        "yes it's very soft",
+        "feel how soft it is"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "I'll buy one for my mom. Thank you for today!",
+      "thai": "พี่จะซื้อไปฝากแม่ค่ะ วันนี้ขอบคุณมากนะคะ",
+      "thaiPhonetic": "ไอล์ บาย วัน ฟอร์ มาย มาม แธงค์ ยู ฟอร์ ทู-เดย์"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "It's time for bed, dear. What story do you want tonight?",
+      "thai": "ได้เวลานอนแล้วจ้ะหลาน คืนนี้อยากฟังเรื่องอะไรจ๊ะ",
+      "thaiPhonetic": "อิทส์ ไทม์ ฟอร์ เบ็ด เดียร์ วัท สตอ-รี่ ดู ยู วานท์ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Grandma, please tell me a Thai folk tale.",
+      "thai": "คุณยาย เล่านิทานพื้นบ้านไทยให้ฟังหน่อย",
+      "thaiPhonetic": "แกรน-ม่า-พลีส-เทล-มี-อะ-ไท-โฟค-เทล",
+      "acceptedAnswers": [
+        "a folk tale please",
+        "a folk tale",
+        "tell me a folk tale",
+        "i want a thai folk tale",
+        "a thai folk tale",
+        "a thai story",
+        "an old story",
+        "an old thai story",
+        "a story about a tiger",
+        "a funny one"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "I know a good one! A long time ago, there was a kind tiger.",
+      "thai": "ยายรู้เรื่องสนุกๆ เรื่องหนึ่ง กาลครั้งหนึ่งนานมาแล้ว มีเสือใจดีตัวหนึ่ง",
+      "thaiPhonetic": "ไอ โน อะ กู๊ด วัน อะ ลอง ไทม์ อะ-โก แดร์ วัซ อะ ไคนด์ ไท-เก้อร์"
+    }
+  ]
+}

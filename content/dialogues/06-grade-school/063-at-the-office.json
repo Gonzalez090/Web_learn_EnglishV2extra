@@ -1,0 +1,128 @@
+{
+  "stage": 6,
+  "lesson": "063-at-the-office",
+  "characters": [
+    "coworker-ryan",
+    "boss-linda"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-1",
+      "text": "Good morning! It's so quiet. Where is everybody?",
+      "thai": "อรุณสวัสดิ์ครับ เงียบจังเลย ทุกคนไปไหนกันหมดครับ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิทส์ โซ ไคว-เอ็ท แวร์ อิซ เอฟ-วรี-บา-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Everyone is in the meeting room. Let's go in.",
+      "thai": "ทุกคนอยู่ในห้องประชุมแล้ว เข้าไปกันเถอะ",
+      "thaiPhonetic": "เอฟ-วรี-วัน-อิซ-อิน-เดอะ-มี-ทิ่ง-รูม-เล็ทส์-โก-อิน",
+      "acceptedAnswers": [
+        "in the meeting room",
+        "they are in the meeting room",
+        "everyone is in the meeting room",
+        "the meeting room",
+        "they are in a meeting",
+        "in a meeting",
+        "they are waiting for us",
+        "everyone is in a meeting"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-3",
+      "text": "Good, you're both here! First, please make ten copies of this page.",
+      "thai": "ดีเลย มากันครบแล้ว ก่อนอื่นช่วยถ่ายเอกสารหน้านี้สิบแผ่นนะคะ",
+      "thaiPhonetic": "กู๊ด ยัวร์ โบธ เฮียร์ เฟิร์สท์ พลีส เมค เท็น คา-ปี้ส์ อัฟ ดิส เพจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "How do I use this copy machine?",
+      "thai": "เครื่องถ่ายเอกสารนี้ใช้ยังไง",
+      "thaiPhonetic": "ฮาว-ดู-ไอ-ยูส-ดิส-คา-ปี้-มะ-ชีน",
+      "acceptedAnswers": [
+        "how do i use the copy machine",
+        "where is the copy machine",
+        "how does the copy machine work",
+        "is the copy machine working",
+        "how does it work",
+        "how do i do that",
+        "can you show me how",
+        "where do i do it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-5",
+      "text": "Just push the green button.",
+      "thai": "แค่กดปุ่มสีเขียวค่ะ",
+      "thaiPhonetic": "จัสท์ พุช เดอะ กรีน บัท-เทิ่น"
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-6",
+      "text": "The meeting was so long, and now I'm hungry! What should we eat?",
+      "thai": "ประชุมนานมาก ตอนนี้ผมหิวแล้ว เรากินอะไรกันดีครับ",
+      "thaiPhonetic": "เดอะ มี-ทิ่ง วัซ โซ ลอง แอนด์ นาว ไอม์ ฮัง-กรี้ วัท ชูด วี อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Let's get noodles on our lunch break.",
+      "thai": "พักกลางวันไปกินก๋วยเตี๋ยวกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เก็ท-นู-เดิ้ลส์-อาน-อาวร์-ลันช์-เบรค",
+      "acceptedAnswers": [
+        "let's get noodles on our lunch break",
+        "let's eat on our lunch break",
+        "our lunch break is at noon",
+        "let's go on our lunch break",
+        "let's get noodles",
+        "noodles",
+        "let's eat noodles",
+        "how about noodles",
+        "let's go out for noodles"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-8",
+      "text": "The noodles were great! Well, it's time to go home. See you at work tomorrow!",
+      "thai": "ก๋วยเตี๋ยวอร่อยมากครับ เอาละ ได้เวลากลับบ้านแล้ว พรุ่งนี้เจอกันที่ทำงานนะครับ",
+      "thaiPhonetic": "เดอะ นู-เดิ้ลส์ เวอร์ เกรท เวล อิทส์ ไทม์ ทู โก โฮม ซี ยู แอท เวิร์ค ทู-มา-โร่ว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Tomorrow is my day off. I'm going to the beach!",
+      "thai": "พรุ่งนี้วันหยุดฉัน ฉันจะไปทะเล",
+      "thaiPhonetic": "ทู-มา-โร่ว-อิซ-มาย-เดย์-ออฟ-ไอม์-โก-อิ้ง-ทู-เดอะ-บีช",
+      "acceptedAnswers": [
+        "tomorrow is my day off",
+        "no it's my day off",
+        "i have a day off tomorrow",
+        "it's my day off",
+        "no i'm going to the beach",
+        "i'm going to the beach",
+        "i don't work tomorrow",
+        "no i don't work tomorrow",
+        "i won't be here tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-10",
+      "text": "Lucky you! Have fun and bring me some photos.",
+      "thai": "โชคดีจังครับ เที่ยวให้สนุก แล้วเอารูปมาให้ผมดูด้วยนะครับ",
+      "thaiPhonetic": "ลัค-กี้ ยู แฮฟ ฟัน แอนด์ บริง มี ซัม โฟ-โต้ส์"
+    }
+  ]
+}

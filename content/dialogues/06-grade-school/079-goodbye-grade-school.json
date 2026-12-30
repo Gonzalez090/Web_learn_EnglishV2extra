@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "079-goodbye-grade-school",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I can't believe it's the last day of school! What's that book?",
+      "thai": "ไม่อยากเชื่อเลยว่าวันนี้เรียนวันสุดท้ายแล้ว นั่นหนังสืออะไรเหรอ",
+      "thaiPhonetic": "ไอ แคนท์ บิ-ลีฟ อิทส์ เดอะ แลสท์ เดย์ อัฟ สคูล วัทส์ แดท บุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Will you sign my yearbook, please?",
+      "thai": "ช่วยเซ็นหนังสือรุ่นให้หน่อยได้ไหม",
+      "thaiPhonetic": "วิล-ยู-ไซน์-มาย-เยียร์-บุค-พลีส",
+      "acceptedAnswers": [
+        "please sign my yearbook",
+        "can you sign my yearbook",
+        "it's my yearbook",
+        "it's our yearbook",
+        "my yearbook",
+        "can you write your name here",
+        "please write your name",
+        "please write something for me",
+        "can you sign it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Sure! We'll go to different schools next year. I'll miss you!",
+      "thai": "ได้เลย ปีหน้าเราเรียนคนละโรงเรียนแล้ว ฉันต้องคิดถึงเธอแน่ๆ",
+      "thaiPhonetic": "ชัวร์ วีล โก ทู ดิฟ-เฟอ-เร้นท์ สคูลส์ เน็กซ์ เยียร์ ไอล์ มิส ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's keep in touch. Here is my email.",
+      "thai": "ติดต่อกันไว้นะ นี่อีเมลฉัน",
+      "thaiPhonetic": "เล็ทส์-คีพ-อิน-ทัช-เฮียร์-อิซ-มาย-อี-เมล",
+      "acceptedAnswers": [
+        "let's keep in touch",
+        "please keep in touch",
+        "we can keep in touch online",
+        "keep in touch",
+        "i'll miss you too",
+        "here is my email",
+        "please email me",
+        "let's be friends forever",
+        "you can email me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Great! I'll write to you every week.",
+      "thai": "เยี่ยม ฉันจะเขียนหาเธอทุกอาทิตย์เลย",
+      "thaiPhonetic": "เกรท ไอล์ ไรท์ ทู ยู เอฟ-วรี วีค"
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-6",
+      "text": "Hello! What will you remember most about our school?",
+      "thai": "สวัสดีจ้ะ หนูจะจำอะไรเกี่ยวกับโรงเรียนเราได้มากที่สุดจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว วัท วิล ยู รี-เมม-เบ้อร์ โมสท์ อะ-เบาท์ อาวร์ สคูล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "My best memory is our class trip to the zoo.",
+      "thai": "ความทรงจำที่ดีที่สุดของฉันคือตอนไปสวนสัตว์กับห้อง",
+      "thaiPhonetic": "มาย-เบสท์-เม็ม-เมอ-รี่-อิซ-อาวร์-แคลส-ทริป-ทู-เดอะ-ซู",
+      "acceptedAnswers": [
+        "my best memory is our trip",
+        "my best memory is the zoo",
+        "our trip is my best memory",
+        "my best memory is our class trip",
+        "our trip to the zoo",
+        "the zoo",
+        "the class trip",
+        "our class trip",
+        "going to the zoo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-8",
+      "text": "Oh, yes, that was a fun day! And what's next for you?",
+      "thai": "ใช่เลยจ้ะ วันนั้นสนุกมาก แล้วต่อไปหนูจะเรียนที่ไหนต่อจ๊ะ",
+      "thaiPhonetic": "โอ เยส แดท วัซ อะ ฟัน เดย์ แอนด์ วัทส์ เน็กซ์ ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I'm excited to start middle school next year.",
+      "thai": "ฉันตื่นเต้นที่จะขึ้นมัธยมต้นปีหน้า",
+      "thaiPhonetic": "ไอม์-อิก-ไซ-ดิด-ทู-สตาร์ท-มิด-เดิ้ล-สคูล-เน็กซ์-เยียร์",
+      "acceptedAnswers": [
+        "middle school",
+        "i start middle school",
+        "i'm going to middle school",
+        "middle school is next",
+        "i will start middle school",
+        "i'm excited to start middle school",
+        "a new school",
+        "i'm going to a new school",
+        "i will go to a new school",
+        "a bigger school"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "You're ready for it! Come back and visit us.",
+      "thai": "หนูพร้อมแล้วจ้ะ กลับมาเยี่ยมพวกเราบ้างนะ",
+      "thaiPhonetic": "ยัวร์ เร็ด-ดี้ ฟอร์ อิท คัม แบ็ค แอนด์ วิซ-ซิท อัส"
+    }
+  ]
+}
