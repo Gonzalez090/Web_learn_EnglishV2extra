@@ -7,7 +7,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { stopAllAudio } from "@/features/audio/audio-player";
 import { DialogueBubble } from "@/features/dialogue/dialogue-bubble";
-import { matchSpeech, normalizeSpeech } from "@/features/speech/fuzzy-match";
+import { matchSpeech, normalizeSpelling } from "@/features/speech/fuzzy-match";
 import { SpeechCheck } from "@/features/speech/speech-check";
 import { MAX_SPEECH_ATTEMPTS } from "@/features/speech/speech-check-state";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
@@ -127,11 +127,11 @@ export function AnswerTheQuestion({
 
   function submit() {
     const typed = withApostropheIll(value);
-    if (done || !card || normalizeSpeech(typed) === "") return;
+    if (done || !card || normalizeSpelling(typed) === "") return;
     const match = matchSpeech([typed], [model.en, ...rolePlay.acceptedAnswers], { required: card.word });
     if (match.passed) {
       setAnswers((list) => [...list, { itemId: card.id, outcome: wrongTries > 0 ? "retried" : "correct" }]);
-      setShowModel(normalizeSpeech(typed) !== normalizeSpeech(model.en));
+      setShowModel(normalizeSpelling(typed) !== normalizeSpelling(model.en));
       setLastWrong(false);
       setStatus("correct");
       return;

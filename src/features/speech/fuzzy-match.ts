@@ -81,12 +81,34 @@ const HOMOPHONES: Record<string, string> = {
   high: "hi", too: "to", two: "to", four: "for", ya: "you", by: "bye", buy: "bye", know: "no", write: "right",
   ate: "eight", won: "one", son: "sun", sea: "see", pear: "pair", flour: "flower", dear: "deer", knight: "night",
   // ตัวสะกดอีกแบบของคำเดียวกัน (13.3.1f)
-  doughnut: "donut",
+  doughnut: "donut", songkhran: "songkran",
+  // คำพ้องเสียง (อเมริกัน) ของคำการ์ดทุก Stage (13.6.2a) · รูปคำ s/ed/ing ดูจากคำที่พูดจริงด้วย (isFormOf)
+  // · ไม่ใส่คู่ที่เสียงไม่เท่ากัน (red/read, tire/tier, ferry/fairy)
+  cell: "sell", cells: "sells", pairs: "pears", doe: "dough", prey: "pray", steel: "steal", mane: "main", higher: "hire", isle: "aisle",
+  brake: "break", brakes: "breaks", bored: "board", male: "mail", weight: "wait", weak: "week", peak: "peek", bare: "bear",
+  hare: "hair", meat: "meet", rode: "road", reign: "rain", whole: "hole", stare: "stair", stares: "stairs", nit: "knit",
+  where: "wear", tow: "toe", tows: "toes", stake: "steak", flee: "flea", heal: "heel", heals: "heels", pi: "pie", tee: "tea", rows: "rose", chews: "choose", guessed: "guest",
+  be: "bee", pee: "pea", peace: "peas", aunt: "ant", aunts: "ants", serial: "cereal", wring: "ring", rap: "wrap",
+  sight: "site", sights: "sites", soar: "sore", which: "witch", wail: "whale", role: "roll", roles: "rolls",
+  principle: "principal", fir: "fur", jim: "gym", metal: "medal", knows: "nose", poor: "pour", roe: "row", thai: "tie",
+  thrown: "throne", waive: "wave", way: "weigh", ways: "weighs", whether: "weather", bawled: "bald", bolder: "boulder",
+  brayed: "braid", capitol: "capital", cheque: "check", fare: "fair", fares: "fairs", fined: "find", grate: "great", haul: "hall",
+  hey: "hay", hoarse: "horse", jamb: "jam", quay: "key", leek: "leak", leeks: "leaks", mist: "missed", mousse: "moose",
+  mourning: "morning", past: "passed", plumb: "plum", poll: "pole", root: "route", roots: "routes", slay: "sleigh",
+  suite: "sweet", threw: "through", beech: "beach", byte: "bite", blew: "blue", cheep: "cheap", creek: "creak",
+  genes: "jeans", towed: "toad", hear: "here", knew: "new", our: "hour",
 };
 /** หลายคำที่นับเป็นคำเดียว: ระบบฟังแยกคำผิด ("zipper up" → "zip her up") · let us = let's */
 const SPLIT_MISHEARS: [RegExp, string][] = [
   [/\bzip her\b/g, "zipper"],
   [/\blet us\b/g, "lets"],
+  // พูดคำเดียวว่า eye ระบบฟังมักถอดเป็น "I" (ในประโยค I เป็นคำอื่น จึงไม่อยู่ในตารางคำพ้องเสียง)
+  [/^i$/, "eye"],
+  // knot → not เฉพาะพูดคำเดียว — ในประโยคจะกลายเป็นคำปฏิเสธ ("I can't tie a knot" ต้องไม่เท่ากับ "I can tie a knot")
+  [/^knot$/, "not"],
+  // ชื่อไทยที่ระบบฟังสะกดได้หลายแบบ (13.6.2a)
+  [/\b(?:loy|loi|lloyd) (?:krathong|kratong|kra ?th?ong)\b/g, "loy krathong"],
+  [/\b(?:muay|muai|moy|moi) (?:thai|tai|tie)\b/g, "muay thai"],
 ];
 /**
  * ระบบฟังส่งรูปไม่มี ' หรือสะกดพ้องเสียงที่ชนคำจริง — ฝั่งที่ได้ยินลองทั้งแบบเดิมและแบบขยาย แล้วเอาคะแนนสูงสุด
@@ -124,6 +146,11 @@ function toNormalized(spoken: string[]): Normalized {
 /** ตัวพิมพ์เล็ก · คำย่อ → รูปเต็ม · ตัดเครื่องหมาย · ตัวเลข 0–20 → คำ · คำพ้องเสียง → ตัวแทน · ช่องว่างเดียว */
 export function normalizeSpeech(text: string): string {
   return toNormalized(spokenWords(text)).text;
+}
+
+/** เหมือน normalizeSpeech แต่ไม่รวมคำพ้องเสียง — ใช้ดูว่าพิมพ์สะกดตรงไหม (cell ≠ sell) */
+export function normalizeSpelling(text: string): string {
+  return spokenWords(text).join(" ");
 }
 
 /**
@@ -196,12 +223,19 @@ function isInflection(a: string, b: string): boolean {
       (last === "y" && (long === short.slice(0, -1) + "ies" || long === short.slice(0, -1) + "ied")),
   );
 }
+/**
+ * คำที่ได้ยินตำแหน่ง i เป็นรูปคำของคำเป้าหมาย (คำจริง ไม่ใช่ตัวแทนคำพ้องเสียง — where → wear แล้ว "wearing" ต้องไม่นับเป็น where,
+ * sea → see แล้ว "seed" ต้องไม่นับเป็น sea) · cells → sells นับเป็นรูปคำของ sell
+ */
+function isFormOf(heard: Normalized, i: number, target: string): boolean {
+  return isInflection(heard.spoken[i], target) || isInflection(heard.words[i], target);
+}
 /** รูปคำในประโยคหัก 0.15 × น้ำหนักคำ */
 const INFLECTION_COST = 0.15;
 
-function singleWordScore(heard: Normalized, target: string): number {
+function singleWordScore(heard: Normalized, { text: target, spoken }: Normalized): number {
   const heardWords = heard.words;
-  if (heardWords.length === 1 && isInflection(heard.text, target)) return INFLECTION_SCORE;
+  if (heardWords.length === 1 && isFormOf(heard, 0, spoken[0])) return INFLECTION_SCORE;
   // คำเกินต้องเป็นคำเล็ก (ดูจากคำที่พูดจริง — "my mom" ได้ · "two mom"/"mom dad" = พูดเดาหลายคำ ไม่ได้)
   const extra = heard.spoken.filter((_, i) => heardWords[i] !== target);
   if (heardWords.length > 1 && extra.length <= MAX_EXTRA_WORDS && heardWords.includes(target) && extra.every((word) => FUNCTION_WORDS.has(word))) {
@@ -231,7 +265,7 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     ARTICLES.has(h[i]) ? ARTICLE_INSERT_COST : FUNCTION_WORDS.has(heard.spoken[i]) ? FUNCTION_WEIGHT : INSERT_CONTENT_COST;
   const substituteCost = (i: number, j: number) => {
     if (h[i] === t[j]) return 0;
-    if (isInflection(h[i], t[j])) return weights[j] * INFLECTION_COST;
+    if (isFormOf(heard, i, target.spoken[j])) return weights[j] * INFLECTION_COST;
     // คนละคำ = ผิดทั้งคำ (คำเนื้อหาหักหนัก)
     return missCost(j);
   };
@@ -249,7 +283,7 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     previous = current;
   }
   const score = Math.max(0, 1 - previous[t.length] / total) * 100;
-  return missesRequired(h, t, required) || flipsMeaning(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
+  return missesRequired(heard, target, required) || flipsMeaning(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
 }
 
 /**
@@ -281,18 +315,20 @@ function flipsMeaning(heardText: Normalized, targetText: Normalized, { allowDrop
  * คำของการ์ดที่อยู่ในคำตอบ ต้องได้ยินครบ (ยอมรูปคำ s/ed/ing · คำประสมพูดติดกัน icecream) —
  * ไม่ครบ = ไม่ผ่านแม้ประโยคยาวจะได้คะแนนรวมสูง (13.2.1g) · คำการ์ดที่ไม่อยู่ในคำตอบ (ประโยคไม่ได้ใช้คำนั้น) ไม่นับ
  */
-function missesRequired(heard: readonly string[], target: readonly string[], required: ReadonlySet<string>): boolean {
-  const sameWord = (word: string, key: string) => word === key || isInflection(word, key);
-  const inTarget = [...required].filter((key) => target.some((word) => sameWord(word, key)));
+function missesRequired(heard: Normalized, target: Normalized, required: ReadonlySet<string>): boolean {
+  const has = (text: Normalized, key: string) => text.words.some((word, i) => word === key || isFormOf(text, i, key));
+  const inTarget = [...required].filter((key) => has(target, key));
   if (inTarget.length === 0) return false;
-  if (inTarget.every((key) => heard.some((word) => sameWord(word, key)))) return false;
-  return !heard.join("").includes(inTarget.join(""));
+  if (inTarget.every((key) => has(heard, key))) return false;
+  // พูดติดกัน (icecream, oneway) — เทียบด้วยคำจริง เพราะคำที่ติดกันไม่ผ่านตารางคำพ้องเสียง
+  const joined = target.spoken.filter((_, i) => inTarget.some((key) => target.words[i] === key || isFormOf(target, i, key))).join("");
+  return !heard.words.join("").includes(inTarget.join("")) && !(joined && heard.spoken.join("").includes(joined));
 }
 
 function pairScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
   if (!heard.text || !target.text) return 0;
-  if (heard.words.join("") === target.words.join("")) return 100;
-  return target.words.length > 1 ? sentenceScore(heard, target, required) : singleWordScore(heard, target.text);
+  if (heard.words.join("") === target.words.join("") || heard.spoken.join("") === target.spoken.join("")) return 100;
+  return target.words.length > 1 ? sentenceScore(heard, target, required) : singleWordScore(heard, target);
 }
 
 export type SpeechMatch = {

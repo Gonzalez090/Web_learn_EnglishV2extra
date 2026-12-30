@@ -3911,6 +3911,15 @@
         · แชททดสอบรอบ 1 ไม่ผ่าน 2: wedding dress ตอบไม่ตรงผู้พูด · Loy Krathong ลอยกระทงไม่ใช่เทียน → แก้แล้ว + ข้อเสนอ IPA factory, tense earn/work from home, cutting → คัท-ทิ่ง (รวมบทสนทนา S2 016)
         · ค้างไว้ทำในขั้นที่แตะโค้ด (13.6.2): matchSpeech ไม่รับคำพ้องเสียง/ชื่อไทยสะกดต่าง → เพิ่มในตารางคำพ้องเสียง: sell=cell, dough=doe, pray=prey, Loy Krathong=loi krathong/loy kratong, Muay Thai=moy thai
         · ถัดไป: 13.6.2 บทเรียน + reading ของ Stage 6
+  - [x] 13.6.2a ระบบฟังรับคำพ้องเสียง + ชื่อไทยสะกดต่าง (โค้ด) — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · fuzzy-match.ts: ตารางคำพ้องเสียงอเมริกันของคำการ์ดทุก Stage (sell/cell, week/weak, hair/hare …) · Loy Krathong / Muay Thai / Songkran หลายตัวสะกด · พูด eye คำเดียวแล้วได้ "I" = ผ่าน
+        · รูปคำ s/ed/ing ดูจากคำที่พูดจริง (isFormOf) → sea ← "seed", bee ← "bed" ไม่ผ่านแล้ว · oneway = one-way
+        · เกมตอบคำถาม: พิมพ์คำพ้องเสียงผิดตัว (cell แทน sell) ยังผ่าน แต่โชว์ประโยคที่สะกดถูก (normalizeSpelling)
+        · ไม่รับโดยตั้งใจ (เสียงไม่เท่ากัน): red/read, tire/tier, ferry/fairy, colander/calendar
+        · ตรวจ: เทียบโค้ดเก่า/ใหม่ 336,715 คู่คำ + 23,165 ประโยค ไม่มีคำที่เคยผ่านแล้วไม่ผ่าน · เคสต้องผ่าน/ต้องไม่ผ่าน 26 · คำตอบทุกการ์ด 7,239 · check-vocab-06 113,908 · tsc + eslint ผ่าน
+        · เครื่องมือ scratchpad 152148988075/s6: homo.ts · neg.ts · diff.ts (เทียบกับ fuzzy-old.ts)
+        · รอบ 1 ผ่าน + ทำข้อเสนอ 2: pear ← pairs ผ่าน · knot → not เฉพาะพูดคำเดียว (ในประโยคกลายเป็นคำปฏิเสธ)
+        · ถัดไป: 13.6.2b บทเรียน + reading บท 001–020
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8
 
