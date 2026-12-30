@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Ahoy! I'm the pirate captain today. Our ship stopped. What were we reading?",
       "thai": "อาฮอย วันนี้พี่เป็นกัปตันโจรสลัด เรือเราหยุดแล้ว เมื่อกี้เรากำลังอ่านอะไรกันอยู่",
-      "thaiPhonetic": "อะ-ฮอย ไอม์ เดอะ ไพ-เร็ท แคพ-เทิ่น ทู-เดย์ อาวร์ ชิพ สตาพท์ วัท เวอร์ วี รี-ดิ้ง"
+      "thaiPhonetic": "อะ-ฮอย ไอม์ เดอะ ไพ-เร็ท แคพ-เทิ่น ทู-เดย์ อาวร์ ชิพ สตาพท์ วัท เวอร์ วี รี-ดิ้ง",
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "the treasure map",
         "we were reading the treasure map",
         "a treasure map"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Wow, you found a big box! What were you doing when you found it?",
       "thai": "ว้าว ลูกเจอกล่องใบใหญ่ ตอนเจอลูกกำลังทำอะไรอยู่",
-      "thaiPhonetic": "ว้าว ยู ฟาวนด์ อะ บิ๊ก บากซ์ วัท เวอร์ ยู ดู-อิ้ง เว็น ยู ฟาวนด์ อิท"
+      "thaiPhonetic": "ว้าว ยู ฟาวนด์ อะ บิ๊ก บากซ์ วัท เวอร์ ยู ดู-อิ้ง เว็น ยู ฟาวนด์ อิท",
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "a treasure chest in the sand",
         "we were digging in the sand",
         "digging in the sand"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Hey! Those coins are mine! What were you doing when I came back?",
       "thai": "เฮ้ เหรียญพวกนั้นของพี่นะ ตอนพี่กลับมาน้องกำลังทำอะไรอยู่",
-      "thaiPhonetic": "เฮ โดส คอยนส์ อาร์ ไมน์ วัท เวอร์ ยู ดู-อิ้ง เว็น ไอ เคม แบ็ค"
+      "thaiPhonetic": "เฮ โดส คอยนส์ อาร์ ไมน์ วัท เวอร์ ยู ดู-อิ้ง เว็น ไอ เคม แบ็ค",
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "counting the gold coins",
         "i was counting the gold coins",
         "counting gold coins"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Oh, you're all wet! Where were you sitting when it started to rain?",
       "thai": "ตายจริง ลูกเปียกไปหมดเลย ตอนฝนเริ่มตกลูกนั่งอยู่ที่ไหน",
-      "thaiPhonetic": "โอ ยัวร์ ออล เว็ท แวร์ เวอร์ ยู ซิท-ทิ่ง เว็น อิท สตาร์-ทิด ทู เรน"
+      "thaiPhonetic": "โอ ยัวร์ ออล เว็ท แวร์ เวอร์ ยู ซิท-ทิ่ง เว็น อิท สตาร์-ทิด ทู เรน",
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "in the rowboat",
         "in a rowboat",
         "we were sitting in the rowboat"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Come inside and dry off. Then you can eat your chocolate coins!",
       "thai": "เข้ามาข้างในแล้วเช็ดตัวให้แห้ง แล้วค่อยกินเหรียญช็อกโกแลตนะ",
-      "thaiPhonetic": "คัม อิน-ไซด์ แอนด์ ดราย ออฟ เด็น ยู แคน อีท ยัวร์ ชาค-เลิท คอยนส์"
+      "thaiPhonetic": "คัม อิน-ไซด์ แอนด์ ดราย ออฟ เด็น ยู แคน อีท ยัวร์ ชาค-เลิท คอยนส์",
+      "audio": "audio/dialogues/05-early-grade/068-pirate-treasure/turn-9.mp3"
     }
   ]
 }

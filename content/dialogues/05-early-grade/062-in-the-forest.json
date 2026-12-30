@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to our forest walk, class! Look at these green plants under the big trees. Why do they grow so well here?",
       "thai": "ยินดีต้อนรับสู่การเดินชมป่าจ้ะนักเรียน ดูต้นไม้สีเขียวใต้ต้นไม้ใหญ่พวกนี้สิ ทำไมมันขึ้นดีที่นี่จ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟอ-เร็สท์ วอล์ค แคลส ลุค แอท ดีส กรีน แพลนท์ส อัน-เด้อร์ เดอะ บิ๊ก ทรีส์ วาย ดู เดย์ โกรว์ โซ เวล เฮียร์"
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟอ-เร็สท์ วอล์ค แคลส ลุค แอท ดีส กรีน แพลนท์ส อัน-เด้อร์ เดอะ บิ๊ก ทรีส์ วาย ดู เดย์ โกรว์ โซ เวล เฮียร์",
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "ferns grow well in the shade",
         "because it is shady",
         "because it's shady"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "What's that brown thing in your hand? Why did you pick it up?",
       "thai": "ของสีน้ำตาลในมือเธอคืออะไร ทำไมเธอเก็บมันขึ้นมา",
-      "thaiPhonetic": "วัทส์ แดท บราวน์ ธิง อิน ยัวร์ แฮนด์ วาย ดิด ยู พิค อิท อัพ"
+      "thaiPhonetic": "วัทส์ แดท บราวน์ ธิง อิน ยัวร์ แฮนด์ วาย ดิด ยู พิค อิท อัพ",
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "it's a pine cone",
         "because the pine cone smelled nice",
         "because it smelled nice"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Tap, tap, tap! Did you hear that? What was it?",
       "thai": "ก๊อก ก๊อก ก๊อก ได้ยินไหมจ๊ะ นั่นเสียงอะไร",
-      "thaiPhonetic": "แทพ แทพ แทพ ดิด ยู เฮียร์ แดท วัท วัซ อิท"
+      "thaiPhonetic": "แทพ แทพ แทพ ดิด ยู เฮียร์ แดท วัท วัซ อิท",
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "i looked up at the woodpecker",
         "woodpecker",
         "i looked up"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "These flowers are so pretty. Let's pick some for Ms. Anna!",
       "thai": "ดอกไม้พวกนี้สวยจัง เด็ดไปให้ครูแอนนาสักหน่อยกันเถอะ",
-      "thaiPhonetic": "ดีส ฟลาว-เวอร์ส อาร์ โซ พริ-ดี้ เล็ทส์ พิค ซัม ฟอร์ มิซ แอน-นา"
+      "thaiPhonetic": "ดีส ฟลาว-เวอร์ส อาร์ โซ พริ-ดี้ เล็ทส์ พิค ซัม ฟอร์ มิซ แอน-นา",
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +98,8 @@
         "the wildflowers are for the bees",
         "because bees need them",
         "bees need them"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +107,8 @@
       "id": "turn-9",
       "text": "Well done! The forest is a home for many animals, so we must take care of it.",
       "thai": "เก่งมากจ้ะ ป่าเป็นบ้านของสัตว์หลายชนิด เราจึงต้องช่วยกันดูแลรักษา",
-      "thaiPhonetic": "เวล ดัน เดอะ ฟอ-เร็สท์ อิซ อะ โฮม ฟอร์ เม-นี่ แอ-นิ-เมิ่ลส์ โซ วี มัสท์ เทค แคร์ อัฟ อิท"
+      "thaiPhonetic": "เวล ดัน เดอะ ฟอ-เร็สท์ อิซ อะ โฮม ฟอร์ เม-นี่ แอ-นิ-เมิ่ลส์ โซ วี มัสท์ เทค แคร์ อัฟ อิท",
+      "audio": "audio/dialogues/05-early-grade/062-in-the-forest/turn-9.mp3"
     }
   ]
 }

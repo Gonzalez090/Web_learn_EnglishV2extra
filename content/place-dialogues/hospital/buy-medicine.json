@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi there! Dr. Lee sent you to me. Here is some cough syrup. Who should help you take it?",
       "thai": "สวัสดีครับ หมอลีส่งหนูมาหาผม นี่ยาแก้ไอครับ ใครควรช่วยหนูกินยานี้ครับ",
-      "thaiPhonetic": "ไฮ แดร์ ดาก-เท่อร์ ลี เซนท์ ยู ทู มี เฮียร์ อิซ ซัม คอฟ เซอร์-เริพ ฮู ชูด เฮลพ์ ยู เทค อิท"
+      "thaiPhonetic": "ไฮ แดร์ ดาก-เท่อร์ ลี เซนท์ ยู ทู มี เฮียร์ อิซ ซัม คอฟ เซอร์-เริพ ฮู ชูด เฮลพ์ ยู เทค อิท",
+      "audio": "audio/places/hospital/buy-medicine/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "ask a grown-up before i take cough syrup",
         "a grown-up",
         "my mom"
-      ]
+      ],
+      "audio": "audio/places/hospital/buy-medicine/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "That's right! Some medicine isn't sweet. It tastes very bad! Do you like that kind?",
       "thai": "ถูกต้องครับ ยาบางตัวไม่หวานเลย รสแย่มาก หนูชอบยาแบบนั้นไหมครับ",
-      "thaiPhonetic": "แดทส์ ไรท์ ซัม เม-ดิ-ซิน อิซ-เซินท์ สวีท อิท เทสท์ส เว-รี่ แบด ดู ยู ไลค์ แดท ไคนด์"
+      "thaiPhonetic": "แดทส์ ไรท์ ซัม เม-ดิ-ซิน อิซ-เซินท์ สวีท อิท เทสท์ส เว-รี่ แบด ดู ยู ไลค์ แดท ไคนด์",
+      "audio": "audio/places/hospital/buy-medicine/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "bitter medicine is yucky",
         "i hate bitter medicine",
         "no i don't"
-      ]
+      ],
+      "audio": "audio/places/hospital/buy-medicine/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Ha ha, don't worry, you don't need that kind today. These are honey drops for your throat. How should you take them?",
       "thai": "ฮ่าๆ ไม่ต้องห่วงครับ วันนี้หนูไม่ต้องกินยาแบบนั้น นี่ยาอมน้ำผึ้งสำหรับคอครับ หนูควรอมยังไงครับ",
-      "thaiPhonetic": "ฮา ฮา โดนท์ เวอ-รี่ ยู โดนท์ นีด แดท ไคนด์ ทู-เดย์ ดีส อาร์ ฮั-นี่ ดราพส์ ฟอร์ ยัวร์ โธรท ฮาว ชูด ยู เทค เด็ม"
+      "thaiPhonetic": "ฮา ฮา โดนท์ เวอ-รี่ ยู โดนท์ นีด แดท ไคนด์ ทู-เดย์ ดีส อาร์ ฮั-นี่ ดราพส์ ฟอร์ ยัวร์ โธรท ฮาว ชูด ยู เทค เด็ม",
+      "audio": "audio/places/hospital/buy-medicine/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "slowly suck the lozenge",
         "slowly",
         "suck it slowly"
-      ]
+      ],
+      "audio": "audio/places/hospital/buy-medicine/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "Perfect! Your mom wants these orange tablets for strong bones, too. They look like candy, don't they?",
       "thai": "เยี่ยมครับ คุณแม่อยากได้ยาเม็ดสีส้มนี้ให้กระดูกแข็งแรงด้วย ดูเหมือนลูกอมเลยใช่ไหมครับ",
-      "thaiPhonetic": "เพอร์-เฟ็คท์ ยัวร์ มาม วานท์ส ดีส ออ-ริ้นจ์ แท็บ-เล็ทส์ ฟอร์ สตรอง โบนส์ ทู เดย์ ลุค ไลค์ แคน-ดี้ โดนท์ เดย์"
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ยัวร์ มาม วานท์ส ดีส ออ-ริ้นจ์ แท็บ-เล็ทส์ ฟอร์ สตรอง โบนส์ ทู เดย์ ลุค ไลค์ แคน-ดี้ โดนท์ เดย์",
+      "audio": "audio/places/hospital/buy-medicine/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "vitamins are not candy",
         "i mustn't eat vitamins like candy",
         "don't eat vitamins like candy"
-      ]
+      ],
+      "audio": "audio/places/hospital/buy-medicine/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "Very smart! Here is your bag. Drink lots of water and get well soon!",
       "thai": "ฉลาดมากครับ นี่ถุงยาครับ ดื่มน้ำเยอะๆ แล้วหายเร็วๆ นะครับ",
-      "thaiPhonetic": "เว-รี่ สมาร์ท เฮียร์ อิซ ยัวร์ แบ็ก ดริงค์ ลาทส์ อัฟ วอ-เด้อร์ แอนด์ เก็ท เวล ซูน"
+      "thaiPhonetic": "เว-รี่ สมาร์ท เฮียร์ อิซ ยัวร์ แบ็ก ดริงค์ ลาทส์ อัฟ วอ-เด้อร์ แอนด์ เก็ท เวล ซูน",
+      "audio": "audio/places/hospital/buy-medicine/turn-9.mp3"
     }
   ]
 }

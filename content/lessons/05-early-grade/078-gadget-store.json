@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ซื้อของขวัญ", "en": "Shopping for a Present"},
     "sentences": [
-      {"en": "Dad and Max go to a gadget store to buy a present.", "th": "พ่อกับแม็กซ์ไปร้านแก็ดเจ็ตเพื่อซื้อของขวัญ", "thaiPhonetic": "แดด แอนด์ แม็กซ์ โก ทู อะ แก็ด-เจ็ท สตอร์ ทู บาย อะ เพร-เซิ่นท์"},
-      {"en": "Jake, the clerk, shows them a new game console.", "th": "คุณเจคพนักงานร้านให้ดูเครื่องเล่นเกมรุ่นใหม่", "thaiPhonetic": "เจค เดอะ เคลิร์ค โชว์ส เด็ม อะ นู เกม คาน-โซล"},
-      {"en": "\"This digital camera is the best in the store,\" Jake says.", "th": "คุณเจคบอกว่า \"กล้องดิจิทัลตัวนี้ดีที่สุดในร้านเลยครับ\"", "thaiPhonetic": "ดิส ดิ-จิ-เทิ่ล แคม-เมอ-ร่า อิซ เดอะ เบสท์ อิน เดอะ สตอร์ เจค เซส"},
-      {"en": "Max likes a smartwatch because it is smaller than a phone.", "th": "แม็กซ์ชอบสมาร์ตวอทช์เพราะมันเล็กกว่าโทรศัพท์", "thaiPhonetic": "แม็กซ์ ไลคส์ อะ สมาร์ท-วาช บี-คอส อิท อิซ สมอล-เล่อร์ แดน อะ โฟน"},
-      {"en": "Dad says Mom will need a power bank for long trips.", "th": "พ่อบอกว่าแม่จะต้องใช้แบตสำรองตอนเดินทางไกล", "thaiPhonetic": "แดด เซส มาม วิล นีด อะ พาว-เว่อร์ แบงค์ ฟอร์ ลอง ทริปส์"},
-      {"en": "In the end, Dad buys a walkie-talkie set for the kids.", "th": "สุดท้าย พ่อซื้อวิทยุสื่อสารหนึ่งชุดให้เด็กๆ", "thaiPhonetic": "อิน ดิ เอนด์ แดด ไบส์ อะ วอ-กี้-ทอ-กี้ เซ็ท ฟอร์ เดอะ คิดส์"}
+      {"en": "Dad and Max go to a gadget store to buy a present.", "th": "พ่อกับแม็กซ์ไปร้านแก็ดเจ็ตเพื่อซื้อของขวัญ", "thaiPhonetic": "แดด แอนด์ แม็กซ์ โก ทู อะ แก็ด-เจ็ท สตอร์ ทู บาย อะ เพร-เซิ่นท์", "audio": "audio/stories/05-early-grade/078-gadget-store/1.mp3"},
+      {"en": "Jake, the clerk, shows them a new game console.", "th": "คุณเจคพนักงานร้านให้ดูเครื่องเล่นเกมรุ่นใหม่", "thaiPhonetic": "เจค เดอะ เคลิร์ค โชว์ส เด็ม อะ นู เกม คาน-โซล", "audio": "audio/stories/05-early-grade/078-gadget-store/2.mp3"},
+      {"en": "\"This digital camera is the best in the store,\" Jake says.", "th": "คุณเจคบอกว่า \"กล้องดิจิทัลตัวนี้ดีที่สุดในร้านเลยครับ\"", "thaiPhonetic": "ดิส ดิ-จิ-เทิ่ล แคม-เมอ-ร่า อิซ เดอะ เบสท์ อิน เดอะ สตอร์ เจค เซส", "audio": "audio/stories/05-early-grade/078-gadget-store/3.mp3"},
+      {"en": "Max likes a smartwatch because it is smaller than a phone.", "th": "แม็กซ์ชอบสมาร์ตวอทช์เพราะมันเล็กกว่าโทรศัพท์", "thaiPhonetic": "แม็กซ์ ไลคส์ อะ สมาร์ท-วาช บี-คอส อิท อิซ สมอล-เล่อร์ แดน อะ โฟน", "audio": "audio/stories/05-early-grade/078-gadget-store/4.mp3"},
+      {"en": "Dad says Mom will need a power bank for long trips.", "th": "พ่อบอกว่าแม่จะต้องใช้แบตสำรองตอนเดินทางไกล", "thaiPhonetic": "แดด เซส มาม วิล นีด อะ พาว-เว่อร์ แบงค์ ฟอร์ ลอง ทริปส์", "audio": "audio/stories/05-early-grade/078-gadget-store/5.mp3"},
+      {"en": "In the end, Dad buys a walkie-talkie set for the kids.", "th": "สุดท้าย พ่อซื้อวิทยุสื่อสารหนึ่งชุดให้เด็กๆ", "thaiPhonetic": "อิน ดิ เอนด์ แดด ไบส์ อะ วอ-กี้-ทอ-กี้ เซ็ท ฟอร์ เดอะ คิดส์", "audio": "audio/stories/05-early-grade/078-gadget-store/6.mp3"}
     ],
     "questions": [
       {"word": "digital-camera", "question": {"th": "คุณเจคบอกว่าอะไรดีที่สุดในร้าน", "en": "What does Jake say is the best in the store?"}, "options": ["The digital camera", "The game console", "The smartwatch"], "answer": 0, "evidence": 2},

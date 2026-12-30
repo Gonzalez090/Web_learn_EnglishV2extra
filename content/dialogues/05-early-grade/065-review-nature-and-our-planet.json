@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's make our nature book! This picture shows green land between two mountains. Why was it so green?",
       "thai": "มาทำสมุดภาพธรรมชาติกัน รูปนี้เป็นพื้นที่สีเขียวระหว่างภูเขาสองลูก ทำไมมันเขียวขนาดนี้จ๊ะ",
-      "thaiPhonetic": "เล็ทส์ เมค อาวร์ เน-เชอร์ บุค ดิส พิค-เช่อร์ โชว์ส กรีน แลนด์ บี-ทวีน ทู เมาน์-เทิ่นส์ วาย วัซ อิท โซ กรีน"
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ เน-เชอร์ บุค ดิส พิค-เช่อร์ โชว์ส กรีน แลนด์ บี-ทวีน ทู เมาน์-เทิ่นส์ วาย วัซ อิท โซ กรีน",
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "it rained a lot in the valley",
         "lots of rain in the valley",
         "because it rained a lot"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "I drew an animal with a black mask on its face. When did it come out?",
       "thai": "ฉันวาดสัตว์ที่มีหน้ากากสีดำบนหน้า มันออกมาตอนไหน",
-      "thaiPhonetic": "ไอ ดรู แอน แอ-นิ-เมิ่ล วิธ อะ แบล็ก แมสก์ อาน อิทส์ เฟส เว็น ดิด อิท คัม เอาท์"
+      "thaiPhonetic": "ไอ ดรู แอน แอ-นิ-เมิ่ล วิธ อะ แบล็ก แมสก์ อาน อิทส์ เฟส เว็น ดิด อิท คัม เอาท์",
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "a raccoon",
         "when it got dark",
         "at night"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "This page is about the sea. How can we keep it clean?",
       "thai": "หน้านี้เกี่ยวกับทะเล เราจะช่วยให้ทะเลสะอาดได้ยังไงจ๊ะ",
-      "thaiPhonetic": "ดิส เพจ อิซ อะ-เบาท์ เดอะ ซี ฮาว แคน วี คีพ อิท คลีน"
+      "thaiPhonetic": "ดิส เพจ อิซ อะ-เบาท์ เดอะ ซี ฮาว แคน วี คีพ อิท คลีน",
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "don't use plastic bags",
         "no plastic bags",
         "we don't use plastic bags"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "This is your photo from the beach trip! Why did you all sit under that tall tree?",
       "thai": "นี่รูปจากทริปทะเลของเธอ ทำไมทุกคนนั่งใต้ต้นไม้สูงต้นนั้นล่ะ",
-      "thaiPhonetic": "ดิส อิซ ยัวร์ โฟ-โต้ ฟรัม เดอะ บีช ทริป วาย ดิด ยู ออล ซิท อัน-เด้อร์ แดท ทอล ทรี"
+      "thaiPhonetic": "ดิส อิซ ยัวร์ โฟ-โต้ ฟรัม เดอะ บีช ทริป วาย ดิด ยู ออล ซิท อัน-เด้อร์ แดท ทอล ทรี",
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +97,8 @@
         "because it was so hot",
         "because it was hot",
         "it was so hot"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +106,8 @@
       "id": "turn-9",
       "text": "What a beautiful book! Let's show it to the other classes.",
       "thai": "สมุดภาพสวยมากจ้ะ เอาไปให้ห้องอื่นดูกันเถอะ",
-      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล บุค เล็ทส์ โชว์ อิท ทู ดิ อัด-เธ่อร์ แคลส-ซิส"
+      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล บุค เล็ทส์ โชว์ อิท ทู ดิ อัด-เธ่อร์ แคลส-ซิส",
+      "audio": "audio/dialogues/05-early-grade/065-review-nature-and-our-planet/turn-9.mp3"
     }
   ]
 }

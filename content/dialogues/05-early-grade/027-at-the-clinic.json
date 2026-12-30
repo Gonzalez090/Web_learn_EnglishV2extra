@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "We are at the clinic. Who should we give Max's card to first?",
       "thai": "เรามาถึงคลินิกแล้ว เราควรยื่นบัตรของแม็กซ์ให้ใครก่อนจ๊ะ",
-      "thaiPhonetic": "วี อาร์ แอท เดอะ คลิ-นิค ฮู ชูด วี กิฟ แม็กซ์-ซิซ คาร์ด ทู เฟิร์สท์"
+      "thaiPhonetic": "วี อาร์ แอท เดอะ คลิ-นิค ฮู ชูด วี กิฟ แม็กซ์-ซิซ คาร์ด ทู เฟิร์สท์",
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "the receptionist",
         "to the receptionist",
         "give it to the receptionist"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Max's arm is broken, so I put on a cast. Can you help your brother? What mustn't he get wet?",
       "thai": "แขนของแม็กซ์หัก หมอเลยใส่เฝือกให้ ช่วยเตือนพี่ชายหน่อยได้ไหม อะไรที่ห้ามโดนน้ำ",
-      "thaiPhonetic": "แม็กซ์-ซิซ อาร์ม อิซ โบร-เคิ่น โซ ไอ พุท อาน อะ แคสท์ แคน ยู เฮลพ์ ยัวร์ บรา-เธ่อร์ วัท มัส-เซินท์ ฮี เก็ท เว็ท"
+      "thaiPhonetic": "แม็กซ์-ซิซ อาร์ม อิซ โบร-เคิ่น โซ ไอ พุท อาน อะ แคสท์ แคน ยู เฮลพ์ ยัวร์ บรา-เธ่อร์ วัท มัส-เซินท์ ฮี เก็ท เว็ท",
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "the cast",
         "his cast",
         "don't get your cast wet"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Ouch, my arm is tired. Where should I keep it?",
       "thai": "โอ๊ย แขนพี่เมื่อยจัง พี่ควรวางแขนไว้ตรงไหน",
-      "thaiPhonetic": "เอาช์ มาย อาร์ม อิซ ไท-เอิร์ด แวร์ ชูด ไอ คีพ อิท"
+      "thaiPhonetic": "เอาช์ มาย อาร์ม อิซ ไท-เอิร์ด แวร์ ชูด ไอ คีพ อิท",
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "in the sling",
         "the sling",
         "keep your arm in the sling"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "The doctor gave me this paper. What must I take to the pharmacy?",
       "thai": "หมอให้กระดาษนี้มา พี่ต้องเอาอะไรไปที่ร้านขายยา",
-      "thaiPhonetic": "เดอะ ดาก-เท่อร์ เกฟ มี ดิส เพ-เพ่อร์ วัท มัสท์ ไอ เทค ทู เดอะ ฟาร์-เมอะ-ซี่"
+      "thaiPhonetic": "เดอะ ดาก-เท่อร์ เกฟ มี ดิส เพ-เพ่อร์ วัท มัสท์ ไอ เทค ทู เดอะ ฟาร์-เมอะ-ซี่",
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +97,8 @@
         "you must take the prescription",
         "the prescription",
         "we must take the prescription"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +106,8 @@
       "id": "turn-9",
       "text": "Good job. Max, you should rest, and come back in two weeks.",
       "thai": "เก่งมาก แม็กซ์ควรพักผ่อน แล้วกลับมาอีกสองสัปดาห์นะ",
-      "thaiPhonetic": "กู๊ด จาบ แม็กซ์ ยู ชูด เรสท์ แอนด์ คัม แบ็ค อิน ทู วีคส์"
+      "thaiPhonetic": "กู๊ด จาบ แม็กซ์ ยู ชูด เรสท์ แอนด์ คัม แบ็ค อิน ทู วีคส์",
+      "audio": "audio/dialogues/05-early-grade/027-at-the-clinic/turn-9.mp3"
     }
   ]
 }

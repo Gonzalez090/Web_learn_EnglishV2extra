@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello! You can add toppings to your frozen yogurt.",
       "thai": "สวัสดีจ้ะ โยเกิร์ตเย็นของหนูใส่ท็อปปิ้งเพิ่มได้นะ",
-      "thaiPhonetic": "เฮล-โล่ว ยู แคน แอด ทาพ-พิ่งส์ ทู ยัวร์ โฟร-เซิ่น โย-เกิร์ท"
+      "thaiPhonetic": "เฮล-โล่ว ยู แคน แอด ทาพ-พิ่งส์ ทู ยัวร์ โฟร-เซิ่น โย-เกิร์ท",
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "what toppings can i add",
         "what toppings do you have",
         "which toppings can i have"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Please take this buzzer and sit at a table.",
       "thai": "รับเครื่องเรียกคิวนี้ไว้แล้วไปนั่งที่โต๊ะนะจ๊ะ",
-      "thaiPhonetic": "พลีส เทค ดิส บัซ-เซ่อร์ แอนด์ ซิท แอท อะ เท-เบิ้ล"
+      "thaiPhonetic": "พลีส เทค ดิส บัซ-เซ่อร์ แอนด์ ซิท แอท อะ เท-เบิ้ล",
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "what do i do when the buzzer beeps",
         "what happens when the buzzer beeps",
         "when will the buzzer beep"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Look, Chloe gave us a coupon for our next visit!",
       "thai": "ดูสิ โคลอี้ให้คูปองสำหรับครั้งหน้าด้วย",
-      "thaiPhonetic": "ลุค โคล-อี้ เกฟ อัส อะ คู-พาน ฟอร์ อาวร์ เน็กซ์ วิซ-ซิท"
+      "thaiPhonetic": "ลุค โคล-อี้ เกฟ อัส อะ คู-พาน ฟอร์ อาวร์ เน็กซ์ วิซ-ซิท",
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "when can i use the coupon",
         "when can we use this coupon",
         "can i use the coupon today"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Here is a coin. Put it in the big jar by the counter.",
       "thai": "นี่เหรียญ เอาไปใส่โหลใหญ่ข้างเคาน์เตอร์สิ",
-      "thaiPhonetic": "เฮียร์ อิซ อะ คอยน์ พุท อิท อิน เดอะ บิ๊ก จาร์ บาย เดอะ เคาน์-เท่อร์"
+      "thaiPhonetic": "เฮียร์ อิซ อะ คอยน์ พุท อิท อิน เดอะ บิ๊ก จาร์ บาย เดอะ เคาน์-เท่อร์",
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "whose money is in the tip jar",
         "who gets the money in the tip jar",
         "what is the tip jar for"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "It's for all of us baristas. Thank you so much!",
       "thai": "เป็นของพนักงานทุกคนในร้านจ้ะ ขอบคุณมากนะ",
-      "thaiPhonetic": "อิทส์ ฟอร์ ออล อัฟ อัส บะ-ริส-ต้าส์ แธงค์ ยู โซ มัช"
+      "thaiPhonetic": "อิทส์ ฟอร์ ออล อัฟ อัส บะ-ริส-ต้าส์ แธงค์ ยู โซ มัช",
+      "audio": "audio/dialogues/05-early-grade/032-ordering-a-drink/turn-9.mp3"
     }
   ]
 }

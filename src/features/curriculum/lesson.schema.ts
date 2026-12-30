@@ -1,6 +1,7 @@
 import { z } from "zod";
 
 import {
+  audioPathSchema,
   contentIdSchema,
   findDuplicates,
   gameIdSchema,
@@ -23,7 +24,7 @@ const storySentenceSchema = z.strictObject({
   th: z.string().min(1),
   thaiPhonetic: z.string().min(1),
   /** เสียงอ่านประโยค (path ใต้ public/media เช่น audio/stories/<stage-slug>/<lesson-slug>/1.mp3) — ใส่ตอนสร้างเสียง (13.5.5) */
-  audio: z.string().min(1).optional(),
+  audio: audioPathSchema.optional(),
 });
 
 const storyQuestionSchema = z.strictObject({
@@ -102,6 +103,13 @@ export const lessonSchema = z
       const questionWords = story.questions.map((question) => question.word);
       const repeated = findDuplicates(questionWords);
       if (repeated.length > 0) issue("story", `คำของคำถามห้ามซ้ำ: ${repeated.join(", ")}`);
+      // เสียงอ่านต้องเป็นไฟล์ของบทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท)
+      story.sentences.forEach((sentence, i) => {
+        if (!sentence.audio) return;
+        const [, folder, , lessonSlug, file, ...rest] = sentence.audio.split("/");
+        const ok = folder === "stories" && lessonSlug === lesson.slug && rest.length === 0 && file?.split(".")[0] === String(i + 1);
+        if (!ok) issue("story", `ประโยค ${i + 1}: audio ต้องเป็น audio/stories/<stage-slug>/${lesson.slug}/${i + 1}.mp3`);
+      });
       story.questions.forEach((question, i) => {
         if (!lesson.vocab.includes(question.word)) issue("story", `คำถามข้อ ${i + 1}: "${question.word}" ไม่อยู่ใน vocab ของบท`);
         if (question.answer >= question.options.length) issue("story", `คำถามข้อ ${i + 1}: answer เกินจำนวนตัวเลือก`);

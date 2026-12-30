@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ความฝันในอวกาศของโนอาห์", "en": "Noah's Space Dream"},
     "sentences": [
-      {"en": "Last night, Noah was looking at the stars with Dad.", "th": "เมื่อคืน โนอาห์กำลังดูดาวกับพ่อ", "thaiPhonetic": "แลสท์ ไนท์ โน-อาห์ วัซ ลุค-กิ้ง แอท เดอะ สตาร์ส วิธ แดด"},
-      {"en": "They were camping in the backyard when they saw a comet.", "th": "พวกเขากำลังตั้งแคมป์ที่สนามหลังบ้านตอนที่เห็นดาวหาง", "thaiPhonetic": "เดย์ เวอร์ แคม-ปิ้ง อิน เดอะ แบ็ค-ยาร์ด เว็น เดย์ ซอ อะ คา-มิท"},
-      {"en": "Noah was making a wish when a meteor flew across the sky.", "th": "โนอาห์กำลังอธิษฐานตอนที่ดาวตกพุ่งผ่านท้องฟ้า", "thaiPhonetic": "โน-อาห์ วัซ เม-คิ่ง อะ วิช เว็น อะ มี-เที-เอ้อร์ ฟลู อะ-ครอส เดอะ สกาย"},
-      {"en": "Then he was reading about the galaxy when he fell asleep.", "th": "จากนั้นเขากำลังอ่านเรื่องกาแล็กซีอยู่แล้วก็หลับไป", "thaiPhonetic": "เด็น ฮี วัซ รี-ดิ้ง อะ-เบาท์ เดอะ แกล-เลิก-ซี่ เว็น ฮี เฟล อะ-สลีพ"},
-      {"en": "In his dream, he was walking on the moon in a spacesuit.", "th": "ในความฝัน เขากำลังเดินบนดวงจันทร์ในชุดอวกาศ", "thaiPhonetic": "อิน ฮิส ดรีม ฮี วัซ วอล์ค-กิ้ง อาน เดอะ มูน อิน อะ สเปซ-ซูท"},
-      {"en": "He was driving a moon rover when he found a big crater.", "th": "เขากำลังขับรถสำรวจดวงจันทร์ตอนที่เจอหลุมอุกกาบาตใหญ่", "thaiPhonetic": "ฮี วัซ ไดร-วิ่ง อะ มูน โร-เว่อร์ เว็น ฮี ฟาวนด์ อะ บิ๊ก เคร-เท่อร์"}
+      {"en": "Last night, Noah was looking at the stars with Dad.", "th": "เมื่อคืน โนอาห์กำลังดูดาวกับพ่อ", "thaiPhonetic": "แลสท์ ไนท์ โน-อาห์ วัซ ลุค-กิ้ง แอท เดอะ สตาร์ส วิธ แดด", "audio": "audio/stories/05-early-grade/069-space-adventure/1.mp3"},
+      {"en": "They were camping in the backyard when they saw a comet.", "th": "พวกเขากำลังตั้งแคมป์ที่สนามหลังบ้านตอนที่เห็นดาวหาง", "thaiPhonetic": "เดย์ เวอร์ แคม-ปิ้ง อิน เดอะ แบ็ค-ยาร์ด เว็น เดย์ ซอ อะ คา-มิท", "audio": "audio/stories/05-early-grade/069-space-adventure/2.mp3"},
+      {"en": "Noah was making a wish when a meteor flew across the sky.", "th": "โนอาห์กำลังอธิษฐานตอนที่ดาวตกพุ่งผ่านท้องฟ้า", "thaiPhonetic": "โน-อาห์ วัซ เม-คิ่ง อะ วิช เว็น อะ มี-เที-เอ้อร์ ฟลู อะ-ครอส เดอะ สกาย", "audio": "audio/stories/05-early-grade/069-space-adventure/3.mp3"},
+      {"en": "Then he was reading about the galaxy when he fell asleep.", "th": "จากนั้นเขากำลังอ่านเรื่องกาแล็กซีอยู่แล้วก็หลับไป", "thaiPhonetic": "เด็น ฮี วัซ รี-ดิ้ง อะ-เบาท์ เดอะ แกล-เลิก-ซี่ เว็น ฮี เฟล อะ-สลีพ", "audio": "audio/stories/05-early-grade/069-space-adventure/4.mp3"},
+      {"en": "In his dream, he was walking on the moon in a spacesuit.", "th": "ในความฝัน เขากำลังเดินบนดวงจันทร์ในชุดอวกาศ", "thaiPhonetic": "อิน ฮิส ดรีม ฮี วัซ วอล์ค-กิ้ง อาน เดอะ มูน อิน อะ สเปซ-ซูท", "audio": "audio/stories/05-early-grade/069-space-adventure/5.mp3"},
+      {"en": "He was driving a moon rover when he found a big crater.", "th": "เขากำลังขับรถสำรวจดวงจันทร์ตอนที่เจอหลุมอุกกาบาตใหญ่", "thaiPhonetic": "ฮี วัซ ไดร-วิ่ง อะ มูน โร-เว่อร์ เว็น ฮี ฟาวนด์ อะ บิ๊ก เคร-เท่อร์", "audio": "audio/stories/05-early-grade/069-space-adventure/6.mp3"}
     ],
     "questions": [
       {"word": "comet", "question": {"th": "พวกเขาเห็นอะไรตอนกำลังตั้งแคมป์", "en": "What did they see when they were camping?"}, "options": ["A comet", "An alien", "A plane"], "answer": 0, "evidence": 1},

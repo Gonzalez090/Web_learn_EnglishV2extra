@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "หนึ่งวันที่ทะเลสาบ", "en": "A Day at the Lake"},
     "sentences": [
-      {"en": "Noah's family is spending Saturday at the lake.", "th": "ครอบครัวของโนอาห์กำลังใช้เวลาวันเสาร์ที่ทะเลสาบ", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ อิซ สเปน-ดิ้ง แซท-เท่อร์-เดย์ แอท เดอะ เลค"},
-      {"en": "Grandpa is holding his fishing rod very still.", "th": "คุณตากำลังถือคันเบ็ดนิ่งๆ", "thaiPhonetic": "แกรน-ป้า อิซ โฮล-ดิ้ง ฮิส ฟิช-ชิ่ง ราด เว-รี่ สติล"},
-      {"en": "Noah is looking at an eagle through his binoculars.", "th": "โนอาห์กำลังส่องนกอินทรีผ่านกล้องส่องทางไกล", "thaiPhonetic": "โน-อาห์ อิซ ลุค-กิ้ง แอท แอน อี-เกิ้ล ธรู ฮิส บิ-นา-เคียว-เล่อร์ซ"},
-      {"en": "His sister is running with her butterfly net.", "th": "น้องสาวของเขากำลังวิ่งถือสวิงจับผีเสื้อ", "thaiPhonetic": "ฮิส ซิส-เติ่ร์ อิซ รัน-นิ่ง วิธ เฮอร์ บัด-เด้อร์-ฟลาย เน็ท"},
-      {"en": "Dad is flying a small drone over the water.", "th": "พ่อกำลังบินโดรนลำเล็กเหนือผิวน้ำ", "thaiPhonetic": "แดด อิซ ฟลาย-อิ้ง อะ สมอล โดรน โอ-เว่อร์ เดอะ วอ-เด้อร์"},
-      {"en": "Now they are at home, painting their tree house blue.", "th": "ตอนนี้พวกเขากลับถึงบ้านแล้ว และกำลังทาสีบ้านต้นไม้เป็นสีฟ้า", "thaiPhonetic": "นาว เดย์ อาร์ แอท โฮม เพน-ติ้ง แดร์ ทรี เฮาส์ บลู"}
+      {"en": "Noah's family is spending Saturday at the lake.", "th": "ครอบครัวของโนอาห์กำลังใช้เวลาวันเสาร์ที่ทะเลสาบ", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ อิซ สเปน-ดิ้ง แซท-เท่อร์-เดย์ แอท เดอะ เลค", "audio": "audio/stories/05-early-grade/054-outdoor-hobbies/1.mp3"},
+      {"en": "Grandpa is holding his fishing rod very still.", "th": "คุณตากำลังถือคันเบ็ดนิ่งๆ", "thaiPhonetic": "แกรน-ป้า อิซ โฮล-ดิ้ง ฮิส ฟิช-ชิ่ง ราด เว-รี่ สติล", "audio": "audio/stories/05-early-grade/054-outdoor-hobbies/2.mp3"},
+      {"en": "Noah is looking at an eagle through his binoculars.", "th": "โนอาห์กำลังส่องนกอินทรีผ่านกล้องส่องทางไกล", "thaiPhonetic": "โน-อาห์ อิซ ลุค-กิ้ง แอท แอน อี-เกิ้ล ธรู ฮิส บิ-นา-เคียว-เล่อร์ซ", "audio": "audio/stories/05-early-grade/054-outdoor-hobbies/3.mp3"},
+      {"en": "His sister is running with her butterfly net.", "th": "น้องสาวของเขากำลังวิ่งถือสวิงจับผีเสื้อ", "thaiPhonetic": "ฮิส ซิส-เติ่ร์ อิซ รัน-นิ่ง วิธ เฮอร์ บัด-เด้อร์-ฟลาย เน็ท", "audio": "audio/stories/05-early-grade/054-outdoor-hobbies/4.mp3"},
+      {"en": "Dad is flying a small drone over the water.", "th": "พ่อกำลังบินโดรนลำเล็กเหนือผิวน้ำ", "thaiPhonetic": "แดด อิซ ฟลาย-อิ้ง อะ สมอล โดรน โอ-เว่อร์ เดอะ วอ-เด้อร์", "audio": "audio/stories/05-early-grade/054-outdoor-hobbies/5.mp3"},
+      {"en": "Now they are at home, painting their tree house blue.", "th": "ตอนนี้พวกเขากลับถึงบ้านแล้ว และกำลังทาสีบ้านต้นไม้เป็นสีฟ้า", "thaiPhonetic": "นาว เดย์ อาร์ แอท โฮม เพน-ติ้ง แดร์ ทรี เฮาส์ บลู", "audio": "audio/stories/05-early-grade/054-outdoor-hobbies/6.mp3"}
     ],
     "questions": [
       {"word": "binoculars", "question": {"th": "โนอาห์กำลังส่องอะไรผ่านกล้องส่องทางไกล", "en": "What is Noah looking at through his binoculars?"}, "options": ["A fish", "An eagle", "A plane"], "answer": 1, "evidence": 2},

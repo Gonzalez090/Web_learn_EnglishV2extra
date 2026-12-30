@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เกมฟุตบอลของแม็กซ์", "en": "Max's Soccer Game"},
     "sentences": [
-      {"en": "Max plays soccer with his team after school.", "th": "แม็กซ์เตะฟุตบอลกับทีมหลังเลิกเรียน", "thaiPhonetic": "แม็กซ์ เพลย์ส ซาค-เก้อร์ วิธ ฮิส ทีม แอฟ-เท่อร์ สคูล"},
-      {"en": "He dribbles the ball skillfully past two players.", "th": "เขาเลี้ยงลูกผ่านผู้เล่นสองคนอย่างคล่องแคล่ว", "thaiPhonetic": "ฮี ดริบ-เบิ้ลส์ เดอะ บอล สกิล-ฟุล-ลี่ แพสท์ ทู เพลย์-เย่อร์ส"},
-      {"en": "Then he shoots the ball powerfully into the goal.", "th": "แล้วเขาก็ยิงลูกเข้าประตูอย่างแรง", "thaiPhonetic": "เด็น ฮี ชูทส์ เดอะ บอล พาว-เวอร์-ฟุล-ลี่ อิน-ทู เดอะ โกล"},
-      {"en": "An older boy tackles him fairly and says sorry.", "th": "เด็กผู้ชายที่โตกว่าเข้าแย่งบอลอย่างยุติธรรมแล้วขอโทษ", "thaiPhonetic": "แอน โอล-เด้อร์ บอย แทค-เคิ่ลส์ ฮิม แฟร์-ลี่ แอนด์ เซส ซา-รี่"},
-      {"en": "Max dodges the next ball quickly and laughs loudly.", "th": "แม็กซ์หลบลูกต่อไปอย่างรวดเร็วแล้วหัวเราะเสียงดัง", "thaiPhonetic": "แม็กซ์ ดา-จิซ เดอะ เน็กซ์ บอล ควิค-ลี่ แอนด์ ลาฟส์ เลาด์-ลี่"},
-      {"en": "After the game, Max sprints off happily to catch the bus.", "th": "หลังเกม แม็กซ์วิ่งสุดแรงอย่างอารมณ์ดีไปขึ้นรถเมล์ให้ทัน", "thaiPhonetic": "แอฟ-เท่อร์ เดอะ เกม แม็กซ์ สปรินท์ส ออฟ แฮป-ปิ-ลี่ ทู แคช เดอะ บัส"}
+      {"en": "Max plays soccer with his team after school.", "th": "แม็กซ์เตะฟุตบอลกับทีมหลังเลิกเรียน", "thaiPhonetic": "แม็กซ์ เพลย์ส ซาค-เก้อร์ วิธ ฮิส ทีม แอฟ-เท่อร์ สคูล", "audio": "audio/stories/05-early-grade/047-moves-in-sports/1.mp3"},
+      {"en": "He dribbles the ball skillfully past two players.", "th": "เขาเลี้ยงลูกผ่านผู้เล่นสองคนอย่างคล่องแคล่ว", "thaiPhonetic": "ฮี ดริบ-เบิ้ลส์ เดอะ บอล สกิล-ฟุล-ลี่ แพสท์ ทู เพลย์-เย่อร์ส", "audio": "audio/stories/05-early-grade/047-moves-in-sports/2.mp3"},
+      {"en": "Then he shoots the ball powerfully into the goal.", "th": "แล้วเขาก็ยิงลูกเข้าประตูอย่างแรง", "thaiPhonetic": "เด็น ฮี ชูทส์ เดอะ บอล พาว-เวอร์-ฟุล-ลี่ อิน-ทู เดอะ โกล", "audio": "audio/stories/05-early-grade/047-moves-in-sports/3.mp3"},
+      {"en": "An older boy tackles him fairly and says sorry.", "th": "เด็กผู้ชายที่โตกว่าเข้าแย่งบอลอย่างยุติธรรมแล้วขอโทษ", "thaiPhonetic": "แอน โอล-เด้อร์ บอย แทค-เคิ่ลส์ ฮิม แฟร์-ลี่ แอนด์ เซส ซา-รี่", "audio": "audio/stories/05-early-grade/047-moves-in-sports/4.mp3"},
+      {"en": "Max dodges the next ball quickly and laughs loudly.", "th": "แม็กซ์หลบลูกต่อไปอย่างรวดเร็วแล้วหัวเราะเสียงดัง", "thaiPhonetic": "แม็กซ์ ดา-จิซ เดอะ เน็กซ์ บอล ควิค-ลี่ แอนด์ ลาฟส์ เลาด์-ลี่", "audio": "audio/stories/05-early-grade/047-moves-in-sports/5.mp3"},
+      {"en": "After the game, Max sprints off happily to catch the bus.", "th": "หลังเกม แม็กซ์วิ่งสุดแรงอย่างอารมณ์ดีไปขึ้นรถเมล์ให้ทัน", "thaiPhonetic": "แอฟ-เท่อร์ เดอะ เกม แม็กซ์ สปรินท์ส ออฟ แฮป-ปิ-ลี่ ทู แคช เดอะ บัส", "audio": "audio/stories/05-early-grade/047-moves-in-sports/6.mp3"}
     ],
     "questions": [
       {"word": "dribble", "question": {"th": "แม็กซ์เลี้ยงลูกผ่านผู้เล่นกี่คน", "en": "How many players does Max dribble past?"}, "options": ["Two", "Three", "Five"], "answer": 0, "evidence": 1},

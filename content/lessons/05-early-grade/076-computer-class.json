@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "วันเรียนคอมพิวเตอร์", "en": "Computer Class Day"},
     "sentences": [
-      {"en": "Ms. Anna's class has computer class on Wednesday.", "th": "ห้องของครูแอนนามีคาบคอมพิวเตอร์ทุกวันพุธ", "thaiPhonetic": "มิซ แอน-นาส์ แคลส แฮส คัม-พิว-เด้อร์ แคลส อาน เว้นส์-เดย์"},
-      {"en": "First, Noah types his password, but he must not share it.", "th": "อย่างแรก โนอาห์พิมพ์รหัสผ่าน แต่เขาต้องไม่บอกใคร", "thaiPhonetic": "เฟิร์สท์ โน-อาห์ ไทพ์ส ฮิส แพส-เวิร์ด บัท ฮี มัสท์ นาท แชร์ อิท"},
-      {"en": "Lily clicks the game icon because it is bigger than the others.", "th": "ลิลลี่คลิกไอคอนเกมเพราะมันใหญ่กว่าไอคอนอื่น", "thaiPhonetic": "ลิล-ลี่ คลิคส์ เดอะ เกม ไอ-คาน บี-คอส อิท อิซ บิ๊ก-เก้อร์ แดน ดิ อัด-เธ่อร์ส"},
-      {"en": "Max is scrolling down to find a fun English app.", "th": "แม็กซ์กำลังเลื่อนหน้าจอหาแอปภาษาอังกฤษสนุกๆ", "thaiPhonetic": "แม็กซ์ อิซ สโคร-ลิ่ง ดาวน์ ทู ไฟนด์ อะ ฟัน อิง-กลิช แอพ"},
-      {"en": "Noah took a screenshot when he got his best score.", "th": "โนอาห์ถ่ายภาพหน้าจอตอนที่ได้คะแนนสูงสุด", "thaiPhonetic": "โน-อาห์ ทุค อะ สกรีน-ชาท เว็น ฮี กาท ฮิส เบสท์ สกอร์"},
-      {"en": "At the end, Ms. Anna will delete the old files.", "th": "ตอนท้ายคาบ ครูแอนนาจะลบไฟล์เก่าๆ", "thaiPhonetic": "แอท ดิ เอนด์ มิซ แอน-นา วิล ดิ-ลีท ดิ โอลด์ ไฟล์ส"}
+      {"en": "Ms. Anna's class has computer class on Wednesday.", "th": "ห้องของครูแอนนามีคาบคอมพิวเตอร์ทุกวันพุธ", "thaiPhonetic": "มิซ แอน-นาส์ แคลส แฮส คัม-พิว-เด้อร์ แคลส อาน เว้นส์-เดย์", "audio": "audio/stories/05-early-grade/076-computer-class/1.mp3"},
+      {"en": "First, Noah types his password, but he must not share it.", "th": "อย่างแรก โนอาห์พิมพ์รหัสผ่าน แต่เขาต้องไม่บอกใคร", "thaiPhonetic": "เฟิร์สท์ โน-อาห์ ไทพ์ส ฮิส แพส-เวิร์ด บัท ฮี มัสท์ นาท แชร์ อิท", "audio": "audio/stories/05-early-grade/076-computer-class/2.mp3"},
+      {"en": "Lily clicks the game icon because it is bigger than the others.", "th": "ลิลลี่คลิกไอคอนเกมเพราะมันใหญ่กว่าไอคอนอื่น", "thaiPhonetic": "ลิล-ลี่ คลิคส์ เดอะ เกม ไอ-คาน บี-คอส อิท อิซ บิ๊ก-เก้อร์ แดน ดิ อัด-เธ่อร์ส", "audio": "audio/stories/05-early-grade/076-computer-class/3.mp3"},
+      {"en": "Max is scrolling down to find a fun English app.", "th": "แม็กซ์กำลังเลื่อนหน้าจอหาแอปภาษาอังกฤษสนุกๆ", "thaiPhonetic": "แม็กซ์ อิซ สโคร-ลิ่ง ดาวน์ ทู ไฟนด์ อะ ฟัน อิง-กลิช แอพ", "audio": "audio/stories/05-early-grade/076-computer-class/4.mp3"},
+      {"en": "Noah took a screenshot when he got his best score.", "th": "โนอาห์ถ่ายภาพหน้าจอตอนที่ได้คะแนนสูงสุด", "thaiPhonetic": "โน-อาห์ ทุค อะ สกรีน-ชาท เว็น ฮี กาท ฮิส เบสท์ สกอร์", "audio": "audio/stories/05-early-grade/076-computer-class/5.mp3"},
+      {"en": "At the end, Ms. Anna will delete the old files.", "th": "ตอนท้ายคาบ ครูแอนนาจะลบไฟล์เก่าๆ", "thaiPhonetic": "แอท ดิ เอนด์ มิซ แอน-นา วิล ดิ-ลีท ดิ โอลด์ ไฟล์ส", "audio": "audio/stories/05-early-grade/076-computer-class/6.mp3"}
     ],
     "questions": [
       {"word": "password", "question": {"th": "โนอาห์ต้องไม่ทำอะไรกับรหัสผ่าน", "en": "What mustn't Noah do with his password?"}, "options": ["Change it", "Share it", "Remember it"], "answer": 1, "evidence": 1},

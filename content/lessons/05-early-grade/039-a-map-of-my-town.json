@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "แผนที่เมืองของลิลลี่", "en": "Lily's Town Map"},
     "sentences": [
-      {"en": "Lily draws a map of her town for school.", "th": "ลิลลี่วาดแผนที่เมืองของเธอส่งครู", "thaiPhonetic": "ลิล-ลี่ ดรอซ อะ แม็พ อัฟ เฮอร์ ทาวน์ ฟอร์ สคูล"},
-      {"en": "There is a big clock on top of the town hall.", "th": "มีนาฬิกาใหญ่อยู่บนยอดศาลากลาง", "thaiPhonetic": "แดร์ อิซ อะ บิ๊ก คลาก อาน ทาพ อัฟ เดอะ ทาวน์ ฮอล"},
-      {"en": "There are white swans on the lake in the park.", "th": "มีหงส์ขาวอยู่บนทะเลสาบในสวนสาธารณะ", "thaiPhonetic": "แดร์ อาร์ ไวท์ สวานส์ อาน เดอะ เลค อิน เดอะ พาร์ค"},
-      {"en": "There is a chocolate factory near Grandpa's house.", "th": "มีโรงงานช็อกโกแลตอยู่ใกล้บ้านคุณตา", "thaiPhonetic": "แดร์ อิซ อะ ชาค-เลิท แฟค-เทอะ-รี่ เนียร์ แกรน-ป้าส์ เฮาส์"},
-      {"en": "There is a tall water tower behind her school.", "th": "มีหอเก็บน้ำสูงอยู่หลังโรงเรียนของเธอ", "thaiPhonetic": "แดร์ อิซ อะ ทอล วอ-เด้อร์ ทาว-เว่อร์ บิ-ไฮนด์ เฮอร์ สคูล"},
-      {"en": "There are many fishing boats in the harbor.", "th": "มีเรือประมงหลายลำอยู่ในท่าเรือ", "thaiPhonetic": "แดร์ อาร์ เม-นี่ ฟิช-ชิ่ง โบทส์ อิน เดอะ ฮาร์-เบอร์"}
+      {"en": "Lily draws a map of her town for school.", "th": "ลิลลี่วาดแผนที่เมืองของเธอส่งครู", "thaiPhonetic": "ลิล-ลี่ ดรอซ อะ แม็พ อัฟ เฮอร์ ทาวน์ ฟอร์ สคูล", "audio": "audio/stories/05-early-grade/039-a-map-of-my-town/1.mp3"},
+      {"en": "There is a big clock on top of the town hall.", "th": "มีนาฬิกาใหญ่อยู่บนยอดศาลากลาง", "thaiPhonetic": "แดร์ อิซ อะ บิ๊ก คลาก อาน ทาพ อัฟ เดอะ ทาวน์ ฮอล", "audio": "audio/stories/05-early-grade/039-a-map-of-my-town/2.mp3"},
+      {"en": "There are white swans on the lake in the park.", "th": "มีหงส์ขาวอยู่บนทะเลสาบในสวนสาธารณะ", "thaiPhonetic": "แดร์ อาร์ ไวท์ สวานส์ อาน เดอะ เลค อิน เดอะ พาร์ค", "audio": "audio/stories/05-early-grade/039-a-map-of-my-town/3.mp3"},
+      {"en": "There is a chocolate factory near Grandpa's house.", "th": "มีโรงงานช็อกโกแลตอยู่ใกล้บ้านคุณตา", "thaiPhonetic": "แดร์ อิซ อะ ชาค-เลิท แฟค-เทอะ-รี่ เนียร์ แกรน-ป้าส์ เฮาส์", "audio": "audio/stories/05-early-grade/039-a-map-of-my-town/4.mp3"},
+      {"en": "There is a tall water tower behind her school.", "th": "มีหอเก็บน้ำสูงอยู่หลังโรงเรียนของเธอ", "thaiPhonetic": "แดร์ อิซ อะ ทอล วอ-เด้อร์ ทาว-เว่อร์ บิ-ไฮนด์ เฮอร์ สคูล", "audio": "audio/stories/05-early-grade/039-a-map-of-my-town/5.mp3"},
+      {"en": "There are many fishing boats in the harbor.", "th": "มีเรือประมงหลายลำอยู่ในท่าเรือ", "thaiPhonetic": "แดร์ อาร์ เม-นี่ ฟิช-ชิ่ง โบทส์ อิน เดอะ ฮาร์-เบอร์", "audio": "audio/stories/05-early-grade/039-a-map-of-my-town/6.mp3"}
     ],
     "questions": [
       {"word": "town-hall", "question": {"th": "บนยอดศาลากลางมีอะไร", "en": "What is on top of the town hall?"}, "options": ["A big clock", "A flag", "A bell"], "answer": 0, "evidence": 1},

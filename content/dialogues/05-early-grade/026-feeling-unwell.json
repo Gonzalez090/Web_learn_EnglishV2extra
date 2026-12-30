@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You don't sound well, dear. What's wrong, and what should you do?",
       "thai": "เสียงลูกไม่ค่อยดีเลย เป็นอะไรจ๊ะ แล้วลูกควรทำยังไง",
-      "thaiPhonetic": "ยู โดนท์ ซาวนด์ เวล เดียร์ วัทส์ รอง แอนด์ วัท ชูด ยู ดู"
+      "thaiPhonetic": "ยู โดนท์ ซาวนด์ เวล เดียร์ วัทส์ รอง แอนด์ วัท ชูด ยู ดู",
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "a sore throat",
         "i have a sore throat",
         "warm water for my sore throat"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Your friends are going to the pool today. Why mustn't you swim?",
       "thai": "วันนี้เพื่อนๆ จะไปสระว่ายน้ำ ทำไมลูกห้ามว่ายน้ำจ๊ะ",
-      "thaiPhonetic": "ยัวร์ เฟรนด์ส อาร์ โก-อิ้ง ทู เดอะ พูล ทู-เดย์ วาย มัส-เซินท์ ยู สวิม"
+      "thaiPhonetic": "ยัวร์ เฟรนด์ส อาร์ โก-อิ้ง ทู เดอะ พูล ทู-เดย์ วาย มัส-เซินท์ ยู สวิม",
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "an earache",
         "i have an earache",
         "because i have an earache"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Ouch, my head hurts too. What should I do?",
       "thai": "โอ๊ย พ่อปวดหัวด้วย พ่อควรทำยังไงดี",
-      "thaiPhonetic": "เอาช์ มาย เฮด เฮิร์ทส์ ทู วัท ชูด ไอ ดู"
+      "thaiPhonetic": "เอาช์ มาย เฮด เฮิร์ทส์ ทู วัท ชูด ไอ ดู",
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "you have a headache",
         "rest when you have a headache",
         "you should rest for your headache"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "And I hit my leg on the table. Look at this purple mark! What should I do?",
       "thai": "แล้วพ่อยังขาชนโต๊ะอีก ดูรอยม่วงนี่สิ พ่อควรทำยังไง",
-      "thaiPhonetic": "แอนด์ ไอ ฮิท มาย เลก อาน เดอะ เท-เบิ้ล ลุค แอท ดิส เพอร์-เพิ้ล มาร์ค วัท ชูด ไอ ดู"
+      "thaiPhonetic": "แอนด์ ไอ ฮิท มาย เลก อาน เดอะ เท-เบิ้ล ลุค แอท ดิส เพอร์-เพิ้ล มาร์ค วัท ชูด ไอ ดู",
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +98,8 @@
         "put ice on your bruise",
         "it is a bruise",
         "a big bruise"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +107,8 @@
       "id": "turn-9",
       "text": "What a family! Everyone must rest today. I'll make some soup.",
       "thai": "ครอบครัวเราเป็นอะไรกันนี่ วันนี้ทุกคนต้องพักผ่อน แม่จะทำซุปให้นะ",
-      "thaiPhonetic": "วัท อะ แฟม-มะ-ลี่ เอฟ-วรี-วัน มัสท์ เรสท์ ทู-เดย์ ไอล์ เมค ซัม ซูพ"
+      "thaiPhonetic": "วัท อะ แฟม-มะ-ลี่ เอฟ-วรี-วัน มัสท์ เรสท์ ทู-เดย์ ไอล์ เมค ซัม ซูพ",
+      "audio": "audio/dialogues/05-early-grade/026-feeling-unwell/turn-9.mp3"
     }
   ]
 }

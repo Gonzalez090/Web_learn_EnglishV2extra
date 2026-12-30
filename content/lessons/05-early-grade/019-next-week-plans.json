@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "แผนสัปดาห์หน้าของลิลลี่", "en": "Lily's Plans for Next Week"},
     "sentences": [
-      {"en": "Lily writes her plans for next week in her planner.", "th": "ลิลลี่เขียนแผนของสัปดาห์หน้าลงในสมุดวางแผน", "thaiPhonetic": "ลิล-ลี่ ไรท์ส เฮอร์ แพลนส์ ฟอร์ เน็กซ์ วีค อิน เฮอร์ แพลน-เน่อร์"},
-      {"en": "On Monday, she is going to get a short haircut.", "th": "วันจันทร์ เธอจะไปตัดผมสั้น", "thaiPhonetic": "อาน มัน-เดย์ ชี อิซ โก-อิ้ง ทู เก็ท อะ ชอร์ท แฮร์-คัท"},
-      {"en": "On Tuesday, she will have her first swimming lesson.", "th": "วันอังคาร เธอจะได้เรียนว่ายน้ำครั้งแรก", "thaiPhonetic": "อาน ทิวส์-เดย์ ชี วิล แฮฟ เฮอร์ เฟิร์สท์ สวิม-มิ่ง เล็ส-เซิ่น"},
-      {"en": "On Wednesday, she is going to sing at the school play audition.", "th": "วันพุธ เธอจะไปร้องเพลงในการคัดตัวละครของโรงเรียน", "thaiPhonetic": "อาน เว้นส์-เดย์ ชี อิซ โก-อิ้ง ทู ซิง แอท เดอะ สคูล เพลย์ ออ-ดิ-เชิ่น"},
-      {"en": "On Thursday, Mom will bake brownies for the bake sale.", "th": "วันพฤหัสบดี แม่จะอบบราวนี่ไปขายในงานขายขนมอบ", "thaiPhonetic": "อาน เธิร์ส-เดย์ มาม วิล เบค บราว-นี่ส์ ฟอร์ เดอะ เบค เซล"},
-      {"en": "On Friday, the school will have sports day.", "th": "วันศุกร์ โรงเรียนจะจัดวันกีฬาสี", "thaiPhonetic": "อาน ฟราย-เดย์ เดอะ สคูล วิล แฮฟ สปอร์ทส์ เดย์"}
+      {"en": "Lily writes her plans for next week in her planner.", "th": "ลิลลี่เขียนแผนของสัปดาห์หน้าลงในสมุดวางแผน", "thaiPhonetic": "ลิล-ลี่ ไรท์ส เฮอร์ แพลนส์ ฟอร์ เน็กซ์ วีค อิน เฮอร์ แพลน-เน่อร์", "audio": "audio/stories/05-early-grade/019-next-week-plans/1.mp3"},
+      {"en": "On Monday, she is going to get a short haircut.", "th": "วันจันทร์ เธอจะไปตัดผมสั้น", "thaiPhonetic": "อาน มัน-เดย์ ชี อิซ โก-อิ้ง ทู เก็ท อะ ชอร์ท แฮร์-คัท", "audio": "audio/stories/05-early-grade/019-next-week-plans/2.mp3"},
+      {"en": "On Tuesday, she will have her first swimming lesson.", "th": "วันอังคาร เธอจะได้เรียนว่ายน้ำครั้งแรก", "thaiPhonetic": "อาน ทิวส์-เดย์ ชี วิล แฮฟ เฮอร์ เฟิร์สท์ สวิม-มิ่ง เล็ส-เซิ่น", "audio": "audio/stories/05-early-grade/019-next-week-plans/3.mp3"},
+      {"en": "On Wednesday, she is going to sing at the school play audition.", "th": "วันพุธ เธอจะไปร้องเพลงในการคัดตัวละครของโรงเรียน", "thaiPhonetic": "อาน เว้นส์-เดย์ ชี อิซ โก-อิ้ง ทู ซิง แอท เดอะ สคูล เพลย์ ออ-ดิ-เชิ่น", "audio": "audio/stories/05-early-grade/019-next-week-plans/4.mp3"},
+      {"en": "On Thursday, Mom will bake brownies for the bake sale.", "th": "วันพฤหัสบดี แม่จะอบบราวนี่ไปขายในงานขายขนมอบ", "thaiPhonetic": "อาน เธิร์ส-เดย์ มาม วิล เบค บราว-นี่ส์ ฟอร์ เดอะ เบค เซล", "audio": "audio/stories/05-early-grade/019-next-week-plans/5.mp3"},
+      {"en": "On Friday, the school will have sports day.", "th": "วันศุกร์ โรงเรียนจะจัดวันกีฬาสี", "thaiPhonetic": "อาน ฟราย-เดย์ เดอะ สคูล วิล แฮฟ สปอร์ทส์ เดย์", "audio": "audio/stories/05-early-grade/019-next-week-plans/6.mp3"}
     ],
     "questions": [
       {"word": "haircut", "question": {"th": "ลิลลี่จะไปตัดผมวันไหน", "en": "When is Lily going to get a haircut?"}, "options": ["On Tuesday", "On Monday", "On Friday"], "answer": 1, "evidence": 1},

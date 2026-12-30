@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Today we are talking about jobs and robots. What does your aunt do?",
       "thai": "วันนี้เราคุยเรื่องอาชีพและหุ่นยนต์กัน น้าของหนูทำงานอะไรจ๊ะ",
-      "thaiPhonetic": "ทู-เดย์ วี อาร์ ทอล์ค-กิ้ง อะ-เบาท์ จาบส์ แอนด์ โร-บาทส์ วัท ดัส ยัวร์ แอนท์ ดู"
+      "thaiPhonetic": "ทู-เดย์ วี อาร์ ทอล์ค-กิ้ง อะ-เบาท์ จาบส์ แอนด์ โร-บาทส์ วัท ดัส ยัวร์ แอนท์ ดู",
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "an engineer",
         "my aunt is an engineer",
         "engineer"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Does your family have a robot at home? What does it do?",
       "thai": "บ้านเธอมีหุ่นยนต์ไหม มันทำอะไรได้",
-      "thaiPhonetic": "ดัส ยัวร์ แฟม-มะ-ลี่ แฮฟ อะ โร-บาท แอท โฮม วัท ดัส อิท ดู"
+      "thaiPhonetic": "ดัส ยัวร์ แฟม-มะ-ลี่ แฮฟ อะ โร-บาท แอท โฮม วัท ดัส อิท ดู",
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "our robot vacuum cleans the floor",
         "a robot vacuum",
         "we have a robot vacuum"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Your dad wants a car that doesn't need gas. What is he going to buy next year?",
       "thai": "พ่อของหนูอยากได้รถที่ไม่ต้องเติมน้ำมัน ปีหน้าพ่อจะซื้ออะไรจ๊ะ",
-      "thaiPhonetic": "ยัวร์ แดด วานท์ส อะ คาร์ แดท ดัส-เซินท์ นีด แก๊ส วัท อิซ ฮี โก-อิ้ง ทู บาย เน็กซ์ เยียร์"
+      "thaiPhonetic": "ยัวร์ แดด วานท์ส อะ คาร์ แดท ดัส-เซินท์ นีด แก๊ส วัท อิซ ฮี โก-อิ้ง ทู บาย เน็กซ์ เยียร์",
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "an electric car",
         "he is going to buy an electric car",
         "dad will buy an electric car"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "What will people drive in the future? I think they will go up in the sky!",
       "thai": "ในอนาคตคนจะขับอะไร ฉันว่าพวกเขาจะขึ้นไปบนฟ้าแน่ๆ",
-      "thaiPhonetic": "วัท วิล พี-เพิ่ล ไดรฟ์ อิน เดอะ ฟิว-เช่อร์ ไอ ธิงค์ เดย์ วิล โก อัพ อิน เดอะ สกาย"
+      "thaiPhonetic": "วัท วิล พี-เพิ่ล ไดรฟ์ อิน เดอะ ฟิว-เช่อร์ ไอ ธิงค์ เดย์ วิล โก อัพ อิน เดอะ สกาย",
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "flying cars",
         "people will drive flying cars",
         "they will drive flying cars"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "What exciting ideas! Maybe you will build those cars one day.",
       "thai": "ความคิดน่าตื่นเต้นมากจ้ะ สักวันหนูอาจได้สร้างรถพวกนั้นเอง",
-      "thaiPhonetic": "วัท เอ็ก-ไซ-ทิ่ง ไอ-เดียส์ เมย์-บี ยู วิล บิลด์ โดส คาร์ส วัน เดย์"
+      "thaiPhonetic": "วัท เอ็ก-ไซ-ทิ่ง ไอ-เดียส์ เมย์-บี ยู วิล บิลด์ โดส คาร์ส วัน เดย์",
+      "audio": "audio/dialogues/05-early-grade/079-robots-and-the-future/turn-9.mp3"
     }
   ]
 }

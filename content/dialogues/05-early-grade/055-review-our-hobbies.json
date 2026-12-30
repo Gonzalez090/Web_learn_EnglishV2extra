@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's share our hobbies today! Does anyone in your family collect things?",
       "thai": "วันนี้มาเล่าเรื่องงานอดิเรกกัน มีใครในบ้านหนูสะสมของบ้างไหมจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ แชร์ อาวร์ ฮา-บี้ส์ ทู-เดย์ ดัส เอ็น-นี่-วัน อิน ยัวร์ แฟม-มะ-ลี่ คะ-เล็คท์ ธิงส์"
+      "thaiPhonetic": "เล็ทส์ แชร์ อาวร์ ฮา-บี้ส์ ทู-เดย์ ดัส เอ็น-นี่-วัน อิน ยัวร์ แฟม-มะ-ลี่ คะ-เล็คท์ ธิงส์",
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "my cousin collects bottle caps",
         "bottle caps",
         "my cousin is collecting bottle caps"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "I see you at the computer every lunchtime. What are you doing?",
       "thai": "ฉันเห็นเธอนั่งหน้าคอมทุกพักกลางวัน เธอทำอะไรอยู่",
-      "thaiPhonetic": "ไอ ซี ยู แอท เดอะ คัม-พิว-เด้อร์ เอฟ-วรี ลันช์-ไทม์ วัท อาร์ ยู ดู-อิ้ง"
+      "thaiPhonetic": "ไอ ซี ยู แอท เดอะ คัม-พิว-เด้อร์ เอฟ-วรี ลันช์-ไทม์ วัท อาร์ ยู ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "i'm coding a game",
         "coding a simple game",
         "i am coding"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "In your photo, you and Lily are on the floor with lots of small pieces. What are you doing?",
       "thai": "ในรูปของหนู หนูกับลิลลี่นั่งบนพื้นกับชิ้นเล็กๆ เยอะเลย กำลังทำอะไรกันจ๊ะ",
-      "thaiPhonetic": "อิน ยัวร์ โฟ-โต้ ยู แอนด์ ลิล-ลี่ อาร์ อาน เดอะ ฟลอร์ วิธ ลาทส์ อัฟ สมอล พี-เซส วัท อาร์ ยู ดู-อิ้ง"
+      "thaiPhonetic": "อิน ยัวร์ โฟ-โต้ ยู แอนด์ ลิล-ลี่ อาร์ อาน เดอะ ฟลอร์ วิธ ลาทส์ อัฟ สมอล พี-เซส วัท อาร์ ยู ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "a jigsaw puzzle",
         "we are finishing a jigsaw puzzle",
         "a big jigsaw puzzle of a castle"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Who took these beautiful photos? Your uncle?",
       "thai": "ใครถ่ายรูปสวยๆ พวกนี้ ลุงของเธอเหรอ",
-      "thaiPhonetic": "ฮู ทุค ดีส บิว-ที-ฟูล โฟ-โต้ส์ ยัวร์ อัง-เคิ่ล"
+      "thaiPhonetic": "ฮู ทุค ดีส บิว-ที-ฟูล โฟ-โต้ส์ ยัวร์ อัง-เคิ่ล",
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "my uncle is learning photography",
         "photography",
         "yes my uncle"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What wonderful hobbies! Your family is very creative.",
       "thai": "งานอดิเรกยอดเยี่ยมมาก ครอบครัวของหนูมีความคิดสร้างสรรค์มากจ้ะ",
-      "thaiPhonetic": "วัท วัน-เดอร์-ฟุล ฮา-บี้ส์ ยัวร์ แฟม-มะ-ลี่ อิซ เว-รี่ ครี-เอ-ทิฟ"
+      "thaiPhonetic": "วัท วัน-เดอร์-ฟุล ฮา-บี้ส์ ยัวร์ แฟม-มะ-ลี่ อิซ เว-รี่ ครี-เอ-ทิฟ",
+      "audio": "audio/dialogues/05-early-grade/055-review-our-hobbies/turn-9.mp3"
     }
   ]
 }

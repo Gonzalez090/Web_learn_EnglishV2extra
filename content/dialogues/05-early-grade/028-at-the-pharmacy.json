@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Lily has a bad cough. Where should we buy medicine?",
       "thai": "ลิลลี่ไอหนักมาก เราควรซื้อยาที่ไหนดี",
-      "thaiPhonetic": "ลิล-ลี่ แฮส อะ แบด คอฟ แวร์ ชูด วี บาย เม-ดิ-ซิน"
+      "thaiPhonetic": "ลิล-ลี่ แฮส อะ แบด คอฟ แวร์ ชูด วี บาย เม-ดิ-ซิน",
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "pharmacy",
         "the pharmacy",
         "at the pharmacy"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "There are so many medicines here. Who should we ask about them?",
       "thai": "ที่นี่มียาเยอะมาก เราควรถามใครดี",
-      "thaiPhonetic": "แดร์ อาร์ โซ เม-นี่ เม-ดิ-ซินส์ เฮียร์ ฮู ชูด วี แอสก์ อะ-เบาท์ เด็ม"
+      "thaiPhonetic": "แดร์ อาร์ โซ เม-นี่ เม-ดิ-ซินส์ เฮียร์ ฮู ชูด วี แอสก์ อะ-เบาท์ เด็ม",
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "you should ask the pharmacist",
         "the pharmacist",
         "ask the pharmacist"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Mr. Dan gave us this little tube for your rash. What should I do with it?",
       "thai": "คุณแดนให้หลอดเล็กๆ นี้มาสำหรับผื่นของลูก พ่อควรทำยังไงกับมัน",
-      "thaiPhonetic": "มิส-เท่อร์ แดน เกฟ อัส ดิส ลิ-เดิ้ล ทูบ ฟอร์ ยัวร์ แรช วัท ชูด ไอ ดู วิธ อิท"
+      "thaiPhonetic": "มิส-เท่อร์ แดน เกฟ อัส ดิส ลิ-เดิ้ล ทูบ ฟอร์ ยัวร์ แรช วัท ชูด ไอ ดู วิธ อิท",
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "the ointment",
         "rub the ointment on the rash",
         "rub the ointment on it"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "These vitamins taste sweet, like candy. But what mustn't children do?",
       "thai": "วิตามินพวกนี้รสหวานเหมือนลูกอม แต่เด็กๆ ห้ามทำอะไรครับ",
-      "thaiPhonetic": "ดีส ไว-เทอะ-มินส์ เทสท์ สวีท ไลค์ แคน-ดี้ บัท วัท มัส-เซินท์ ชิล-เดร็น ดู"
+      "thaiPhonetic": "ดีส ไว-เทอะ-มินส์ เทสท์ สวีท ไลค์ แคน-ดี้ บัท วัท มัส-เซินท์ ชิล-เดร็น ดู",
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "eat vitamins like candy",
         "don't eat vitamins like candy",
         "children mustn't eat vitamins"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Thank you, Mr. Dan. Now let's go home and make Lily some warm tea.",
       "thai": "ขอบคุณครับคุณแดน ทีนี้กลับบ้านไปชงชาอุ่นๆ ให้ลิลลี่กัน",
-      "thaiPhonetic": "แธงค์ ยู มิส-เท่อร์ แดน นาว เล็ทส์ โก โฮม แอนด์ เมค ลิล-ลี่ ซัม วอร์ม ที"
+      "thaiPhonetic": "แธงค์ ยู มิส-เท่อร์ แดน นาว เล็ทส์ โก โฮม แอนด์ เมค ลิล-ลี่ ซัม วอร์ม ที",
+      "audio": "audio/dialogues/05-early-grade/028-at-the-pharmacy/turn-9.mp3"
     }
   ]
 }

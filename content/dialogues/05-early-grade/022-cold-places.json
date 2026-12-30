@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's watch this show about cold places. Look at that white bear! Which bear is bigger, a polar bear or a brown bear?",
       "thai": "มาดูรายการเรื่องดินแดนหนาวเย็นกัน ดูหมีขาวตัวนั้นสิ หมีขั้วโลกกับหมีสีน้ำตาล ตัวไหนใหญ่กว่า",
-      "thaiPhonetic": "เล็ทส์ วาช ดิส โชว์ อะ-เบาท์ โคลด์ เพล-ซิซ ลุค แอท แดท ไวท์ แบร์ วิช แบร์ อิซ บิ๊ก-เก้อร์ อะ โพ-เล่อร์ แบร์ ออร์ อะ บราวน์ แบร์"
+      "thaiPhonetic": "เล็ทส์ วาช ดิส โชว์ อะ-เบาท์ โคลด์ เพล-ซิซ ลุค แอท แดท ไวท์ แบร์ วิช แบร์ อิซ บิ๊ก-เก้อร์ อะ โพ-เล่อร์ แบร์ ออร์ อะ บราวน์ แบร์",
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a polar bear",
         "the polar bear",
         "the polar bear is bigger"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Ha ha, that animal has long teeth and a fat body. It is fatter than a seal! What is it?",
       "thai": "ฮ่าๆ ตัวนั้นมีเขี้ยวยาวและตัวอ้วน อ้วนกว่าแมวน้ำอีก มันคือตัวอะไร",
-      "thaiPhonetic": "ฮา ฮา แดท แอ-นิ-เมิ่ล แฮส ลอง ทีธ แอนด์ อะ แฟท บา-ดี้ อิท อิซ แฟท-เท่อร์ แดน อะ ซีล วัท อิซ อิท"
+      "thaiPhonetic": "ฮา ฮา แดท แอ-นิ-เมิ่ล แฮส ลอง ทีธ แอนด์ อะ แฟท บา-ดี้ อิท อิซ แฟท-เท่อร์ แดน อะ ซีล วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "walrus",
         "a walrus",
         "it is a walrus"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Now look under the ice. This whale has one very long tooth. What is it?",
       "thai": "ทีนี้ดูใต้น้ำแข็งสิ วาฬตัวนี้มีฟันยาวมากอยู่ซี่เดียว มันคือตัวอะไร",
-      "thaiPhonetic": "นาว ลุค อัน-เด้อร์ ดิ ไอซ์ ดิส เวล แฮส วัน เว-รี่ ลอง ทูธ วัท อิซ อิท"
+      "thaiPhonetic": "นาว ลุค อัน-เด้อร์ ดิ ไอซ์ ดิส เวล แฮส วัน เว-รี่ ลอง ทูธ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "narwhal",
         "a narwhal",
         "it is a narwhal"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Look, the dogs are pulling a sled in the snow! What kind of dog is that?",
       "thai": "ดูสิ สุนัขกำลังลากเลื่อนบนหิมะ นั่นสุนัขพันธุ์อะไร",
-      "thaiPhonetic": "ลุค เดอะ ด็อกส์ อาร์ พูล-ลิ่ง อะ สเล็ด อิน เดอะ สโนว์ วัท ไคนด์ อัฟ ด็อก อิซ แดท"
+      "thaiPhonetic": "ลุค เดอะ ด็อกส์ อาร์ พูล-ลิ่ง อะ สเล็ด อิน เดอะ สโนว์ วัท ไคนด์ อัฟ ด็อก อิซ แดท",
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "husky",
         "a husky",
         "it is a husky"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Brrr! These animals love the cold, but I like our warm home.",
       "thai": "บรื๋อ สัตว์พวกนี้ชอบความหนาว แต่พ่อชอบบ้านอุ่นๆ ของเรามากกว่า",
-      "thaiPhonetic": "บรื๋อ ดีส แอ-นิ-เมิ่ลส์ เลิฟ เดอะ โคลด์ บัท ไอ ไลค์ อาวร์ วอร์ม โฮม"
+      "thaiPhonetic": "บรื๋อ ดีส แอ-นิ-เมิ่ลส์ เลิฟ เดอะ โคลด์ บัท ไอ ไลค์ อาวร์ วอร์ม โฮม",
+      "audio": "audio/dialogues/05-early-grade/022-cold-places/turn-9.mp3"
     }
   ]
 }

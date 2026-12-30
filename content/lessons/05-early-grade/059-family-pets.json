@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "วันเล่าเรื่องสัตว์เลี้ยง", "en": "Pet Photo Day"},
     "sentences": [
-      {"en": "Everyone in Lily's class brings a photo of a pet.", "th": "ทุกคนในห้องของลิลลี่เอารูปสัตว์เลี้ยงมา", "thaiPhonetic": "เอฟ-วรี-วัน อิน ลิล-ลี่ส์ แคลส บริงส์ อะ โฟ-โต้ อัฟ อะ เพ็ท"},
-      {"en": "\"That old tortoise is my grandpa's,\" says Noah.", "th": "โนอาห์บอกว่า \"เต่าบกแก่ตัวนั้นเป็นของคุณตาผม\"", "thaiPhonetic": "แดท โอลด์ ทอร์-เทิส อิซ มาย แกรน-ป้าส์ เซส โน-อาห์"},
-      {"en": "\"The white pony is my cousin's, not mine,\" says Ben.", "th": "เบนบอกว่า \"ม้าแคระสีขาวเป็นของลูกพี่ลูกน้องผม ไม่ใช่ของผม\"", "thaiPhonetic": "เดอะ ไวท์ โพ-นี่ อิซ มาย คัซ-เซิ่นส์ นาท ไมน์ เซส เบน"},
-      {"en": "\"Our neighbor's ferret likes to sleep on our doormat,\" says Lily.", "th": "ลิลลี่บอกว่า \"เฟอร์เร็ตของเพื่อนบ้านชอบมานอนบนพรมเช็ดเท้าหน้าห้องเรา\"", "thaiPhonetic": "อาวร์ เน-เบ้อร์ส เฟ-ริท ไลคส์ ทู สลีพ อาน อาวร์ ดอร์-แมท เซส ลิล-ลี่"},
-      {"en": "\"The spiky hedgehog is my best friend's pet,\" says Ms. Anna.", "th": "ครูแอนนาบอกว่า \"เม่นแคระตัวนี้เป็นสัตว์เลี้ยงของเพื่อนสนิทครู\"", "thaiPhonetic": "เดอะ สไป-กี้ เฮ็จ-ฮาก อิซ มาย เบสท์ เฟรนด์ส เพ็ท เซส มิซ แอน-นา"},
-      {"en": "Lily's cat wears a collar with a little blue bell.", "th": "แมวของลิลลี่ใส่ปลอกคอที่มีกระดิ่งสีฟ้าอันเล็กๆ", "thaiPhonetic": "ลิล-ลี่ส์ แคท แวร์ส อะ คา-เล่อร์ วิธ อะ ลิ-เดิ้ล บลู เบลล์"}
+      {"en": "Everyone in Lily's class brings a photo of a pet.", "th": "ทุกคนในห้องของลิลลี่เอารูปสัตว์เลี้ยงมา", "thaiPhonetic": "เอฟ-วรี-วัน อิน ลิล-ลี่ส์ แคลส บริงส์ อะ โฟ-โต้ อัฟ อะ เพ็ท", "audio": "audio/stories/05-early-grade/059-family-pets/1.mp3"},
+      {"en": "\"That old tortoise is my grandpa's,\" says Noah.", "th": "โนอาห์บอกว่า \"เต่าบกแก่ตัวนั้นเป็นของคุณตาผม\"", "thaiPhonetic": "แดท โอลด์ ทอร์-เทิส อิซ มาย แกรน-ป้าส์ เซส โน-อาห์", "audio": "audio/stories/05-early-grade/059-family-pets/2.mp3"},
+      {"en": "\"The white pony is my cousin's, not mine,\" says Ben.", "th": "เบนบอกว่า \"ม้าแคระสีขาวเป็นของลูกพี่ลูกน้องผม ไม่ใช่ของผม\"", "thaiPhonetic": "เดอะ ไวท์ โพ-นี่ อิซ มาย คัซ-เซิ่นส์ นาท ไมน์ เซส เบน", "audio": "audio/stories/05-early-grade/059-family-pets/3.mp3"},
+      {"en": "\"Our neighbor's ferret likes to sleep on our doormat,\" says Lily.", "th": "ลิลลี่บอกว่า \"เฟอร์เร็ตของเพื่อนบ้านชอบมานอนบนพรมเช็ดเท้าหน้าห้องเรา\"", "thaiPhonetic": "อาวร์ เน-เบ้อร์ส เฟ-ริท ไลคส์ ทู สลีพ อาน อาวร์ ดอร์-แมท เซส ลิล-ลี่", "audio": "audio/stories/05-early-grade/059-family-pets/4.mp3"},
+      {"en": "\"The spiky hedgehog is my best friend's pet,\" says Ms. Anna.", "th": "ครูแอนนาบอกว่า \"เม่นแคระตัวนี้เป็นสัตว์เลี้ยงของเพื่อนสนิทครู\"", "thaiPhonetic": "เดอะ สไป-กี้ เฮ็จ-ฮาก อิซ มาย เบสท์ เฟรนด์ส เพ็ท เซส มิซ แอน-นา", "audio": "audio/stories/05-early-grade/059-family-pets/5.mp3"},
+      {"en": "Lily's cat wears a collar with a little blue bell.", "th": "แมวของลิลลี่ใส่ปลอกคอที่มีกระดิ่งสีฟ้าอันเล็กๆ", "thaiPhonetic": "ลิล-ลี่ส์ แคท แวร์ส อะ คา-เล่อร์ วิธ อะ ลิ-เดิ้ล บลู เบลล์", "audio": "audio/stories/05-early-grade/059-family-pets/6.mp3"}
     ],
     "questions": [
       {"word": "tortoise", "question": {"th": "เต่าบกแก่เป็นของใคร", "en": "Who owns the old tortoise?"}, "options": ["Noah's grandpa", "Ben's cousin", "Ms. Anna's friend"], "answer": 0, "evidence": 1},

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "หนึ่งวันในเมืองใหญ่", "en": "A Day in the Big City"},
     "sentences": [
-      {"en": "Noah's family spent a day in the big city.", "th": "ครอบครัวของโนอาห์ใช้เวลาหนึ่งวันในเมืองใหญ่", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ สเปนท์ อะ เดย์ อิน เดอะ บิ๊ก ซิท-ตี้"},
-      {"en": "First, they went to a golden temple and took off their shoes.", "th": "อย่างแรก พวกเขาไปวัดสีทองแล้วถอดรองเท้า", "thaiPhonetic": "เฟิร์สท์ เดย์ เว็นท์ ทู อะ โกล-เดิ่น เท็ม-เพิ่ล แอนด์ ทุค ออฟ แดร์ ชูส์"},
-      {"en": "Then they rode a long-tail boat along the canal.", "th": "จากนั้นพวกเขานั่งเรือหางยาวไปตามคลอง", "thaiPhonetic": "เด็น เดย์ โรด อะ ลอง-เทล โบท อะ-ลอง เดอะ เคอะ-แนล"},
-      {"en": "A tourist took a photo of Noah's family.", "th": "นักท่องเที่ยวคนหนึ่งถ่ายรูปให้ครอบครัวของโนอาห์", "thaiPhonetic": "อะ ทัว-ริสท์ ทุค อะ โฟ-โต้ อัฟ โน-อาห์ส แฟม-มะ-ลี่"},
-      {"en": "At night, they ate street food at the night market.", "th": "ตอนกลางคืน พวกเขากินอาหารริมทางที่ตลาดกลางคืน", "thaiPhonetic": "แอท ไนท์ เดย์ เอท สตรีท ฟูด แอท เดอะ ไนท์ มาร์-เก็ท"},
-      {"en": "Noah bought a wooden elephant as a souvenir for Grandma.", "th": "โนอาห์ซื้อช้างไม้เป็นของที่ระลึกให้คุณยาย", "thaiPhonetic": "โน-อาห์ บอท อะ วู-เดิ่น เอ-ละ-เฟิ่นท์ แอซ อะ ซู-เวอะ-เนียร์ ฟอร์ แกรน-ม่า"}
+      {"en": "Noah's family spent a day in the big city.", "th": "ครอบครัวของโนอาห์ใช้เวลาหนึ่งวันในเมืองใหญ่", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ สเปนท์ อะ เดย์ อิน เดอะ บิ๊ก ซิท-ตี้", "audio": "audio/stories/05-early-grade/013-a-day-in-the-city/1.mp3"},
+      {"en": "First, they went to a golden temple and took off their shoes.", "th": "อย่างแรก พวกเขาไปวัดสีทองแล้วถอดรองเท้า", "thaiPhonetic": "เฟิร์สท์ เดย์ เว็นท์ ทู อะ โกล-เดิ่น เท็ม-เพิ่ล แอนด์ ทุค ออฟ แดร์ ชูส์", "audio": "audio/stories/05-early-grade/013-a-day-in-the-city/2.mp3"},
+      {"en": "Then they rode a long-tail boat along the canal.", "th": "จากนั้นพวกเขานั่งเรือหางยาวไปตามคลอง", "thaiPhonetic": "เด็น เดย์ โรด อะ ลอง-เทล โบท อะ-ลอง เดอะ เคอะ-แนล", "audio": "audio/stories/05-early-grade/013-a-day-in-the-city/3.mp3"},
+      {"en": "A tourist took a photo of Noah's family.", "th": "นักท่องเที่ยวคนหนึ่งถ่ายรูปให้ครอบครัวของโนอาห์", "thaiPhonetic": "อะ ทัว-ริสท์ ทุค อะ โฟ-โต้ อัฟ โน-อาห์ส แฟม-มะ-ลี่", "audio": "audio/stories/05-early-grade/013-a-day-in-the-city/4.mp3"},
+      {"en": "At night, they ate street food at the night market.", "th": "ตอนกลางคืน พวกเขากินอาหารริมทางที่ตลาดกลางคืน", "thaiPhonetic": "แอท ไนท์ เดย์ เอท สตรีท ฟูด แอท เดอะ ไนท์ มาร์-เก็ท", "audio": "audio/stories/05-early-grade/013-a-day-in-the-city/5.mp3"},
+      {"en": "Noah bought a wooden elephant as a souvenir for Grandma.", "th": "โนอาห์ซื้อช้างไม้เป็นของที่ระลึกให้คุณยาย", "thaiPhonetic": "โน-อาห์ บอท อะ วู-เดิ่น เอ-ละ-เฟิ่นท์ แอซ อะ ซู-เวอะ-เนียร์ ฟอร์ แกรน-ม่า", "audio": "audio/stories/05-early-grade/013-a-day-in-the-city/6.mp3"}
     ],
     "questions": [
       {"word": "temple", "question": {"th": "พวกเขาถอดอะไรที่วัด", "en": "What did they take off at the temple?"}, "options": ["Their hats", "Their shoes", "Their bags"], "answer": 1, "evidence": 1},

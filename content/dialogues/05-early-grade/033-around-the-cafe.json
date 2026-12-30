@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome! Oh, your umbrella is dripping on the floor.",
       "thai": "ยินดีต้อนรับจ้ะ อุ๊ย ร่มของหนูน้ำหยดลงพื้นแล้ว",
-      "thaiPhonetic": "เวล-เคิ่ม โอ ยัวร์ อัม-เบรล-ล่า อิซ ดริพ-พิ่ง อาน เดอะ ฟลอร์"
+      "thaiPhonetic": "เวล-เคิ่ม โอ ยัวร์ อัม-เบรล-ล่า อิซ ดริพ-พิ่ง อาน เดอะ ฟลอร์",
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "where is the umbrella stand",
         "is there an umbrella stand",
         "the umbrella stand"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Please take a seat by the window.",
       "thai": "เชิญนั่งที่ริมหน้าต่างนะจ๊ะ",
-      "thaiPhonetic": "พลีส เทค อะ ซีท บาย เดอะ วิน-โดว์"
+      "thaiPhonetic": "พลีส เทค อะ ซีท บาย เดอะ วิน-โดว์",
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "which stool is free",
         "is this stool free",
         "which stool can i sit on"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Are you doing homework on your laptop? The battery looks low.",
       "thai": "ทำการบ้านในแล็ปท็อปเหรอจ๊ะ แบตดูเหลือน้อยแล้วนะ",
-      "thaiPhonetic": "อาร์ ยู ดู-อิ้ง โฮม-เวิร์ค อาน ยัวร์ แลพ-ทาพ เดอะ แบท-เทอ-รี่ ลุคส์ โลว์"
+      "thaiPhonetic": "อาร์ ยู ดู-อิ้ง โฮม-เวิร์ค อาน ยัวร์ แลพ-ทาพ เดอะ แบท-เทอ-รี่ ลุคส์ โลว์",
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "where is the outlet",
         "is there an outlet",
         "where can i find an outlet"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Phew, it's very hot in here today. The fan on the ceiling isn't moving.",
       "thai": "ฟู่ วันนี้ในร้านร้อนมาก พัดลมบนเพดานไม่หมุนเลย",
-      "thaiPhonetic": "ฟิว อิทส์ เว-รี่ ฮาท อิน เฮียร์ ทู-เดย์ เดอะ แฟน อาน เดอะ ซี-ลิ่ง อิซ-เซินท์ มู-วิ่ง"
+      "thaiPhonetic": "ฟิว อิทส์ เว-รี่ ฮาท อิน เฮียร์ ทู-เดย์ เดอะ แฟน อาน เดอะ ซี-ลิ่ง อิซ-เซินท์ มู-วิ่ง",
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "why is the ceiling fan off",
         "why is the ceiling fan off today",
         "is the ceiling fan broken"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Sorry, it's broken! I'll open the window for you.",
       "thai": "ขอโทษนะจ๊ะ มันเสีย เดี๋ยวพี่เปิดหน้าต่างให้นะ",
-      "thaiPhonetic": "ซา-รี่ อิทส์ โบร-เคิ่น ไอล์ โอ-เพิ่น เดอะ วิน-โดว์ ฟอร์ ยู"
+      "thaiPhonetic": "ซา-รี่ อิทส์ โบร-เคิ่น ไอล์ โอ-เพิ่น เดอะ วิน-โดว์ ฟอร์ ยู",
+      "audio": "audio/dialogues/05-early-grade/033-around-the-cafe/turn-9.mp3"
     }
   ]
 }

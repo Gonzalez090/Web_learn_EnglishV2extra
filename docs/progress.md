@@ -3835,6 +3835,21 @@
         · tray-table (โต๊ะพับหลังเบาะรถไฟ), umbrella-stand, nickname, address, phone-number, police-station, hardware-store, pet-shop, community-center, manhole, opposite, around, across (สะพานข้ามแม่น้ำไปตลาด), north, south, west, reservation, fish-sauce, discount (ป้ายรูปกรรไกรตัดเหรียญ)
         · ครอป across, south, opposite ให้คนใหญ่ขึ้น · เบลอกล่องของเล่น/ป้ายเล็ก (discount, pet-shop, hardware-store, tray-table, manhole) · west หมุนเข็มทิศให้ชี้ซ้าย-ขวา (หันหน้าไปทางตะวันตก) · เพศตรง voice เดิมทุกคำ
         · tag ภาพคล้าย look-alike-<id ภาพ> 299 จุด (S1–S5 · รอบ 1 ไม่ผ่านเพราะขาดบางคู่ เช่น opposite กับ across → เพิ่ม 52) · needsAi 55 · ชุด 4–6 (n–p) พักไว้ก่อน รอโควตา Gemini ของผู้ใช้
+  - [x] 13.5.5 สร้างเสียง Stage 5 ครบ (5,638 + cafe/the-usual 9 ไฟล์ · Kokoro CPU) + ระบบเสียงเรื่องสั้น Story Quiz — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · `npm run audio:generate -- --stage 5`: คำศัพท์ 640 คำ × 7 = 4,480 (รวมประโยคตัวละคร roleplay 640) · บทสนทนาบทเรียน 80 บท 720 · สถานที่ 6 หัวข้อ 54 ·
+          เรื่องสั้น 64 บท × 6 ประโยค = 384 (ใหม่)
+        · โค้ดเสียงเรื่องสั้น: story-audio-fields.ts (ใส่ field audio ลงไฟล์บทเรียนแบบแก้ข้อความ ไม่จัดรูปแบบไฟล์ใหม่) · lesson.schema.ts (path ต้องตรง audio/stories/<stage>/<lesson>/<n>.mp3) ·
+          audio-plan.ts planStoryAudio · generate-audio.ts · check-assets.ts (ตรวจ schema บทเรียน + เตือนเรื่องสั้นที่เสียงไม่ครบ) · หน้า Story Quiz เล่น sentence.audio อยู่แล้ว ไม่ต้องแก้
+        · ผู้เล่าเสียงเดียวทั้งเรื่อง: บทเลขคี่ female-main · บทเลขคู่ male-main · ความเร็วปกติ (เพิ่มกฎใน spec "เสียง (TTS)")
+        · ปรับเสียงแบบ 13.4.5: คำเดี่ยว 1,280 ไฟล์ volume -1.2 dB · ไฟล์อื่น 69 ไฟล์ที่ peak > -1 dBFS → alimiter 0.6 (ferret, dining-car, toothache, food-court ตั้ง limiter แยก)
+        · ผลวัด 5,638 ไฟล์: คำเดี่ยว ค่ากลาง -18.2 · อื่นๆ -16.2 ถึง -16.4 LUFS (= S3/S4) · peak สูงสุด -1.0 dBFS
+        · ตรวจ: dry-run ต้องสร้าง 0 · media:check ผิดพลาด 0 คำเตือน 156 · check-vocab-05 114,768 / lessons 8,028 / dialogues 10,984 ไม่ผ่าน 0 · tsc + lint ผ่าน
+        · เครื่องมือ scratchpad 610760650798: measure-all.mjs · adjust5.mjs (ต้นฉบับใน orig5/) · fix5.tsv · final5.tsv
+        · แชททดสอบรอบ 1: ผ่าน (ตรวจครบ 5,638 ไฟล์ · เล่นบท 001, 068, 046 + find-the-platform) · แก้หลังรอบ 1: phrases/slow/headache peak -0.985 → -3.7 dBFS (limiter 0.55) ·
+          cafe/the-usual ไม่มีเสียง (ไม่มี minStage → --stage 5 ไม่นับ) → รันแบบไม่ใส่ --stage สร้างเพิ่ม 9 ไฟล์ · dry-run ทุก stage ต้องสร้าง 0 (มีครบ 18,402) ·
+          ก่อนปิดขั้นเสียงของทุก stage ให้ dry-run แบบไม่ใส่ --stage ด้วย ·
+          ยังไม่มีใครฟังการออกเสียงด้วยหู — ให้ผู้ใช้สุ่มฟังชื่อเฉพาะ/คำทับศัพท์ (Ploy, panini)
+        · ถัดไป: ภาพ AI ชุด 4–6 (13.5.4n–p · 2026-12-31 เพราะโควตา Gemini หมด · ถ้าภาพบังคับแก้ประโยค ต้องสร้างเสียงประโยคนั้นใหม่) → ปิด Stage 5 (predeploy)
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

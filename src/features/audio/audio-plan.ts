@@ -128,7 +128,23 @@ export function planDialogueAudio(dialogues: readonly DialogueAudioSource[], cha
   );
 }
 
-/** เสียงปัจจุบัน (รวม version · มีไฟล์จริง) ของแต่ละเทิร์นในโฟลเดอร์บทสนทนา: turnId → path */
+/**
+ * เรื่องสั้น Story Quiz (13.5.5): 1 ประโยค = 1 ไฟล์ความเร็วปกติ · ผู้อ่านคนเดียวทั้งเรื่อง
+ * บทเลขคี่ = เสียงหญิง · เลขคู่ = เสียงชาย (สลับสม่ำเสมอ ไม่สุ่ม — spec "เสียง (TTS)")
+ * path: audio/stories/<stage-slug>/<lesson-slug>/<ลำดับประโยคเริ่มที่ 1>.mp3
+ */
+export type StoryAudioSource = { folder: string; lessonNumber: number; sentences: readonly string[] };
+
+export const storyAudioFolder = (stageSlug: string, lessonSlug: string) => `audio/stories/${stageSlug}/${lessonSlug}`;
+
+export function planStoryAudio(stories: readonly StoryAudioSource[]): AudioFileEntry[] {
+  return stories.flatMap((story) => {
+    const voiceId = story.lessonNumber % 2 === 1 ? VOCAB_VOICE_IDS.female : VOCAB_VOICE_IDS.male;
+    return story.sentences.map((text, i) => ({ path: `${story.folder}/${i + 1}.mp3`, text, voiceId, speed: "normal" as const }));
+  });
+}
+
+/** เสียงปัจจุบัน (รวม version · มีไฟล์จริง) ในโฟลเดอร์บทสนทนา/เรื่องสั้น: turnId หรือเลขประโยค → path */
 export function currentDialogueAudio(
   manifest: readonly AudioFileEntry[],
   folder: string,

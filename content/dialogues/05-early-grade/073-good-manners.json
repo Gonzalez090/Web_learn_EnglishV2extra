@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hey! You broke my red crayon! I'm so upset.",
       "thai": "เฮ้ น้องทำดินสอสีแดงของพี่หัก พี่โกรธมากเลยนะ",
-      "thaiPhonetic": "เฮ ยู โบรค มาย เร็ด เคร-ยาน ไอม์ โซ อัพ-เซ็ท"
+      "thaiPhonetic": "เฮ ยู โบรค มาย เร็ด เคร-ยาน ไอม์ โซ อัพ-เซ็ท",
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i'm sorry please forgive me",
         "please forgive me",
         "can you forgive me"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Mom is talking to Grandma, but you have a question. What do you say first?",
       "thai": "แม่กำลังคุยกับยายอยู่ แต่น้องมีคำถาม น้องจะพูดอะไรก่อน",
-      "thaiPhonetic": "มาม อิซ ทอล์ค-กิ้ง ทู แกรน-ม่า บัท ยู แฮฟ อะ เควส-ชั่น วัท ดู ยู เซย์ เฟิร์สท์"
+      "thaiPhonetic": "มาม อิซ ทอล์ค-กิ้ง ทู แกรน-ม่า บัท ยู แฮฟ อะ เควส-ชั่น วัท ดู ยู เซย์ เฟิร์สท์",
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "sorry to interrupt",
         "sorry to interrupt can i ask something",
         "excuse me sorry to interrupt"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Look, we both want the new robot toy! What can we do?",
       "thai": "ดูสิ เราสองคนอยากเล่นหุ่นยนต์ตัวใหม่ทั้งคู่ เราจะทำยังไงดี",
-      "thaiPhonetic": "ลุค วี โบธ วานท์ เดอะ นู โร-บาท ทอย วัท แคน วี ดู"
+      "thaiPhonetic": "ลุค วี โบธ วานท์ เดอะ นู โร-บาท ทอย วัท แคน วี ดู",
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "let's take turns",
         "we can take turns",
         "can we take turns"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Grandma's present is in a box, but it needs pretty paper. I have it. Ask me!",
       "thai": "ของขวัญของยายอยู่ในกล่อง แต่ต้องห่อกระดาษสวยๆ พี่มีอยู่ ขอพี่สิ",
-      "thaiPhonetic": "แกรน-ม่าส์ เพร-เซิ่นท์ อิซ อิน อะ บากซ์ บัท อิท นีดส์ พริ-ดี้ เพ-เพ่อร์ ไอ แฮฟ อิท แอสก์ มี"
+      "thaiPhonetic": "แกรน-ม่าส์ เพร-เซิ่นท์ อิซ อิน อะ บากซ์ บัท อิท นีดส์ พริ-ดี้ เพ-เพ่อร์ ไอ แฮฟ อิท แอสก์ มี",
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "can you pass me the gift wrap",
         "the gift wrap please",
         "pass me the gift wrap please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Here you go! You have such good manners today.",
       "thai": "นี่จ้ะ วันนี้น้องมีมารยาทดีมากเลย",
-      "thaiPhonetic": "เฮียร์ ยู โก ยู แฮฟ ซัช กู๊ด แมน-เน่อร์ส ทู-เดย์"
+      "thaiPhonetic": "เฮียร์ ยู โก ยู แฮฟ ซัช กู๊ด แมน-เน่อร์ส ทู-เดย์",
+      "audio": "audio/dialogues/05-early-grade/073-good-manners/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's play doctor! You are the doctor. Doctor, my tooth hurts a lot. What's wrong with me?",
       "thai": "มาเล่นเป็นหมอกัน เธอเป็นหมอนะ คุณหมอครับ ฟันผมปวดมาก ผมเป็นอะไรครับ",
-      "thaiPhonetic": "เล็ทส์ เพลย์ ดาก-เท่อร์ ยู อาร์ เดอะ ดาก-เท่อร์ ดาก-เท่อร์ มาย ทูธ เฮิร์ทส์ อะ ลาท วัทส์ รอง วิธ มี"
+      "thaiPhonetic": "เล็ทส์ เพลย์ ดาก-เท่อร์ ยู อาร์ เดอะ ดาก-เท่อร์ ดาก-เท่อร์ มาย ทูธ เฮิร์ทส์ อะ ลาท วัทส์ รอง วิธ มี",
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "you must see a dentist",
         "a toothache",
         "you have a toothache"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "And I fell down. My knee is sore. What should I hold on it?",
       "thai": "แล้วผมหกล้ม เข่าเจ็บ ผมควรเอาอะไรประคบครับ",
-      "thaiPhonetic": "แอนด์ ไอ เฟล ดาวน์ มาย นี อิซ ซอร์ วัท ชูด ไอ โฮลด์ อาน อิท"
+      "thaiPhonetic": "แอนด์ ไอ เฟล ดาวน์ มาย นี อิซ ซอร์ วัท ชูด ไอ โฮลด์ อาน อิท",
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "ice pack",
         "an ice pack",
         "hold an ice pack on your knee"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Good job, doctor! It's flu season. What should every child get this year?",
       "thai": "เก่งมากคุณหมอ ช่วงนี้ไข้หวัดใหญ่ระบาด ปีนี้เด็กทุกคนควรได้อะไรจ๊ะ",
-      "thaiPhonetic": "กู๊ด จาบ ดาก-เท่อร์ อิทส์ ฟลู ซี-ซั่น วัท ชูด เอฟ-วรี ไชลด์ เก็ท ดิส เยียร์"
+      "thaiPhonetic": "กู๊ด จาบ ดาก-เท่อร์ อิทส์ ฟลู ซี-ซั่น วัท ชูด เอฟ-วรี ไชลด์ เก็ท ดิส เยียร์",
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "vaccine",
         "a flu vaccine",
         "the flu vaccine"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Doctor, it's lunchtime, and my hands are dirty. What should I use before I eat?",
       "thai": "คุณหมอครับ ถึงเวลากินข้าวแล้ว มือผมสกปรก ก่อนกินผมควรใช้อะไรครับ",
-      "thaiPhonetic": "ดาก-เท่อร์ อิทส์ ลันช์-ไทม์ แอนด์ มาย แฮนด์ส อาร์ เดอร์-ดี้ วัท ชูด ไอ ยูส บิ-ฟอร์ ไอ อีท"
+      "thaiPhonetic": "ดาก-เท่อร์ อิทส์ ลันช์-ไทม์ แอนด์ มาย แฮนด์ส อาร์ เดอร์-ดี้ วัท ชูด ไอ ยูส บิ-ฟอร์ ไอ อีท",
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "you should use hand sanitizer",
         "use hand sanitizer",
         "some hand sanitizer"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "You are a great doctor! Now it's Noah's turn to be the doctor.",
       "thai": "หนูเป็นหมอที่เก่งมาก ทีนี้ถึงตาโนอาห์เป็นหมอบ้างจ้ะ",
-      "thaiPhonetic": "ยู อาร์ อะ เกรท ดาก-เท่อร์ นาว อิทส์ โน-อาห์ส เทิร์น ทู บี เดอะ ดาก-เท่อร์"
+      "thaiPhonetic": "ยู อาร์ อะ เกรท ดาก-เท่อร์ นาว อิทส์ โน-อาห์ส เทิร์น ทู บี เดอะ ดาก-เท่อร์",
+      "audio": "audio/dialogues/05-early-grade/030-review-health-and-doctors/turn-9.mp3"
     }
   ]
 }

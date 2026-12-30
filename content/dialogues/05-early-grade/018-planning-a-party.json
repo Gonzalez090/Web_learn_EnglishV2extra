@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "My birthday party is on Saturday! Do you know what Dad will hang over the door?",
       "thai": "ปาร์ตี้วันเกิดพี่วันเสาร์นี้นะ รู้ไหมว่าพ่อจะแขวนอะไรไว้เหนือประตู",
-      "thaiPhonetic": "มาย เบิร์ธ-เดย์ พาร์-ตี้ อิซ อาน แซท-เท่อร์-เดย์ ดู ยู โน วัท แดด วิล แฮง โอ-เว่อร์ เดอะ ดอร์"
+      "thaiPhonetic": "มาย เบิร์ธ-เดย์ พาร์-ตี้ อิซ อาน แซท-เท่อร์-เดย์ ดู ยู โน วัท แดด วิล แฮง โอ-เว่อร์ เดอะ ดอร์",
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a long banner",
         "a banner",
         "dad will hang a banner"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Mom bought lots of stickers. What is she going to fill with them?",
       "thai": "แม่ซื้อสติกเกอร์มาเยอะเลย แม่จะใส่สติกเกอร์ลงในอะไร",
-      "thaiPhonetic": "มาม บอท ลาทส์ อัฟ สติ-เก้อร์ส วัท อิซ ชี โก-อิ้ง ทู ฟิล วิธ เด็ม"
+      "thaiPhonetic": "มาม บอท ลาทส์ อัฟ สติ-เก้อร์ส วัท อิซ ชี โก-อิ้ง ทู ฟิล วิธ เด็ม",
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "the goodie bags",
         "each goodie bag",
         "she will fill the goodie bags"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Someone funny is coming to make balloon animals. Who is it?",
       "thai": "จะมีคนตลกๆ มาทำลูกโป่งรูปสัตว์ด้วย ใครเอ่ย",
-      "thaiPhonetic": "ซัม-วัน ฟัน-นี่ อิซ คัม-มิ่ง ทู เมค บะ-ลูน แอ-นิ-เมิ่ลส์ ฮู อิซ อิท"
+      "thaiPhonetic": "ซัม-วัน ฟัน-นี่ อิซ คัม-มิ่ง ทู เมค บะ-ลูน แอ-นิ-เมิ่ลส์ ฮู อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "a funny clown",
         "a clown",
         "a clown is coming"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "I'm going to be a cat at the party. What are you going to wear on your face?",
       "thai": "พี่จะแต่งเป็นแมวในปาร์ตี้ แล้วน้องจะทาอะไรบนหน้า",
-      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู บี อะ แคท แอท เดอะ พาร์-ตี้ วัท อาร์ ยู โก-อิ้ง ทู แวร์ อาน ยัวร์ เฟส"
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู บี อะ แคท แอท เดอะ พาร์-ตี้ วัท อาร์ ยู โก-อิ้ง ทู แวร์ อาน ยัวร์ เฟส",
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "tiger face paint",
         "face paint",
         "i'm going to wear face paint"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "A tiger! Grrr! This is going to be the best party ever.",
       "thai": "เสือ แฮ่ ปาร์ตี้นี้จะต้องสนุกที่สุดแน่ๆ",
-      "thaiPhonetic": "อะ ไท-เก้อร์ เกรอะ ดิส อิซ โก-อิ้ง ทู บี เดอะ เบสท์ พาร์-ตี้ เอฟ-เว่อร์"
+      "thaiPhonetic": "อะ ไท-เก้อร์ เกรอะ ดิส อิซ โก-อิ้ง ทู บี เดอะ เบสท์ พาร์-ตี้ เอฟ-เว่อร์",
+      "audio": "audio/dialogues/05-early-grade/018-planning-a-party/turn-9.mp3"
     }
   ]
 }

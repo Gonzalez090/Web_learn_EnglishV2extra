@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "สถานที่มหัศจรรย์บนโลก", "en": "Amazing Places on Earth"},
     "sentences": [
-      {"en": "Lily watched a show about amazing places on Earth.", "th": "ลิลลี่ดูสารคดีเกี่ยวกับสถานที่มหัศจรรย์บนโลก", "thaiPhonetic": "ลิล-ลี่ วาชท์ อะ โชว์ อะ-เบาท์ อะ-เม-ซิ่ง เพล-ซิซ อาน เอิร์ธ"},
-      {"en": "In the desert, a cactus can live because it stores water.", "th": "ในทะเลทราย กระบองเพชรอยู่ได้เพราะมันเก็บน้ำไว้", "thaiPhonetic": "อิน เดอะ เด-เซิร์ท อะ แคค-ทัส แคน ลิฟ บี-คอส อิท สตอร์ส วอ-เด้อร์"},
-      {"en": "The camels stopped at an oasis because they were thirsty.", "th": "อูฐแวะที่โอเอซิสเพราะพวกมันกระหายน้ำ", "thaiPhonetic": "เดอะ แค-เมิ่ลส์ สตาพท์ แอท แอน โอ-เอ-ซิส บี-คอส เดย์ เวอร์ เธิร์ส-ตี้"},
-      {"en": "Children slid down a sand dune because it was fun.", "th": "เด็กๆ ไถลลงเนินทรายเพราะมันสนุก", "thaiPhonetic": "ชิล-เดร็น สลิด ดาวน์ อะ แซนด์ ดูน บี-คอส อิท วัซ ฟัน"},
-      {"en": "In the mountains, a hot spring is warm, so people relax there.", "th": "บนภูเขา น้ำพุร้อนอุ่นสบาย ผู้คนจึงไปพักผ่อนที่นั่น", "thaiPhonetic": "อิน เดอะ เมาน์-เทิ่นส์ อะ ฮาท สปริง อิซ วอร์ม โซ พี-เพิ่ล รี-แล็กซ์ แดร์"},
-      {"en": "When there is an earthquake, you should get under a table.", "th": "เวลาเกิดแผ่นดินไหว เราควรมุดเข้าไปใต้โต๊ะ", "thaiPhonetic": "เว็น แดร์ อิซ แอน เอิร์ธ-เควค ยู ชูด เก็ท อัน-เด้อร์ อะ เท-เบิ้ล"}
+      {"en": "Lily watched a show about amazing places on Earth.", "th": "ลิลลี่ดูสารคดีเกี่ยวกับสถานที่มหัศจรรย์บนโลก", "thaiPhonetic": "ลิล-ลี่ วาชท์ อะ โชว์ อะ-เบาท์ อะ-เม-ซิ่ง เพล-ซิซ อาน เอิร์ธ", "audio": "audio/stories/05-early-grade/064-amazing-earth/1.mp3"},
+      {"en": "In the desert, a cactus can live because it stores water.", "th": "ในทะเลทราย กระบองเพชรอยู่ได้เพราะมันเก็บน้ำไว้", "thaiPhonetic": "อิน เดอะ เด-เซิร์ท อะ แคค-ทัส แคน ลิฟ บี-คอส อิท สตอร์ส วอ-เด้อร์", "audio": "audio/stories/05-early-grade/064-amazing-earth/2.mp3"},
+      {"en": "The camels stopped at an oasis because they were thirsty.", "th": "อูฐแวะที่โอเอซิสเพราะพวกมันกระหายน้ำ", "thaiPhonetic": "เดอะ แค-เมิ่ลส์ สตาพท์ แอท แอน โอ-เอ-ซิส บี-คอส เดย์ เวอร์ เธิร์ส-ตี้", "audio": "audio/stories/05-early-grade/064-amazing-earth/3.mp3"},
+      {"en": "Children slid down a sand dune because it was fun.", "th": "เด็กๆ ไถลลงเนินทรายเพราะมันสนุก", "thaiPhonetic": "ชิล-เดร็น สลิด ดาวน์ อะ แซนด์ ดูน บี-คอส อิท วัซ ฟัน", "audio": "audio/stories/05-early-grade/064-amazing-earth/4.mp3"},
+      {"en": "In the mountains, a hot spring is warm, so people relax there.", "th": "บนภูเขา น้ำพุร้อนอุ่นสบาย ผู้คนจึงไปพักผ่อนที่นั่น", "thaiPhonetic": "อิน เดอะ เมาน์-เทิ่นส์ อะ ฮาท สปริง อิซ วอร์ม โซ พี-เพิ่ล รี-แล็กซ์ แดร์", "audio": "audio/stories/05-early-grade/064-amazing-earth/5.mp3"},
+      {"en": "When there is an earthquake, you should get under a table.", "th": "เวลาเกิดแผ่นดินไหว เราควรมุดเข้าไปใต้โต๊ะ", "thaiPhonetic": "เว็น แดร์ อิซ แอน เอิร์ธ-เควค ยู ชูด เก็ท อัน-เด้อร์ อะ เท-เบิ้ล", "audio": "audio/stories/05-early-grade/064-amazing-earth/6.mp3"}
     ],
     "questions": [
       {"word": "cactus", "question": {"th": "ทำไมกระบองเพชรอยู่ในทะเลทรายได้", "en": "Why can a cactus live in the desert?"}, "options": ["It stores water", "It is very tall", "It has big leaves"], "answer": 0, "evidence": 1},

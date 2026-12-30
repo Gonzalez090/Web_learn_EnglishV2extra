@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ใจดีมีน้ำใจ", "en": "Kind Hearts"},
     "sentences": [
-      {"en": "Noah's class helps other people every month.", "th": "ห้องของโนอาห์ช่วยเหลือคนอื่นทุกเดือน", "thaiPhonetic": "โน-อาห์ส แคลส เฮลพ์ส อัด-เธ่อร์ พี-เพิ่ล เอฟ-วรี มันธ์"},
-      {"en": "\"Could you help me donate these old toys?\" Noah asks Mom.", "th": "โนอาห์ถามแม่ว่า \"แม่ช่วยผมบริจาคของเล่นเก่าพวกนี้ได้ไหมครับ\"", "thaiPhonetic": "คูด ยู เฮลพ์ มี โด-เนท ดีส โอลด์ ทอยส์ โน-อาห์ แอสก์ส มาม"},
-      {"en": "Lily asks, \"May we open a lemonade stand to help the animals?\"", "th": "ลิลลี่ถามว่า \"พวกเราขอเปิดร้านน้ำมะนาวเพื่อช่วยสัตว์ได้ไหมคะ\"", "thaiPhonetic": "ลิล-ลี่ แอสก์ส เม วี โอ-เพิ่น อะ เล็ม-เมอะ-เนด สแตนด์ ทู เฮลพ์ ดิ แอ-นิ-เมิ่ลส์"},
-      {"en": "They give all the money to an animal charity.", "th": "พวกเขามอบเงินทั้งหมดให้มูลนิธิช่วยเหลือสัตว์", "thaiPhonetic": "เดย์ กิฟ ออล เดอะ มัน-นี่ ทู แอน แอ-นิ-เมิ่ล แช-ริ-ตี้"},
-      {"en": "On the bus, Noah asks, \"Would you like this priority seat?\"", "th": "บนรถเมล์ โนอาห์ถามว่า \"นั่งที่นั่งสำรองตรงนี้ไหมครับ\"", "thaiPhonetic": "อาน เดอะ บัส โน-อาห์ แอสก์ส วูด ยู ไลค์ ดิส ไพร-ออ-ริ-ตี้ ซีท"},
-      {"en": "The class sings songs at the nursing home.", "th": "นักเรียนทั้งห้องไปร้องเพลงที่บ้านพักคนชรา", "thaiPhonetic": "เดอะ แคลส ซิงส์ ซองส์ แอท เดอะ เนอร์-ซิ่ง โฮม"}
+      {"en": "Noah's class helps other people every month.", "th": "ห้องของโนอาห์ช่วยเหลือคนอื่นทุกเดือน", "thaiPhonetic": "โน-อาห์ส แคลส เฮลพ์ส อัด-เธ่อร์ พี-เพิ่ล เอฟ-วรี มันธ์", "audio": "audio/stories/05-early-grade/072-helping-others/1.mp3"},
+      {"en": "\"Could you help me donate these old toys?\" Noah asks Mom.", "th": "โนอาห์ถามแม่ว่า \"แม่ช่วยผมบริจาคของเล่นเก่าพวกนี้ได้ไหมครับ\"", "thaiPhonetic": "คูด ยู เฮลพ์ มี โด-เนท ดีส โอลด์ ทอยส์ โน-อาห์ แอสก์ส มาม", "audio": "audio/stories/05-early-grade/072-helping-others/2.mp3"},
+      {"en": "Lily asks, \"May we open a lemonade stand to help the animals?\"", "th": "ลิลลี่ถามว่า \"พวกเราขอเปิดร้านน้ำมะนาวเพื่อช่วยสัตว์ได้ไหมคะ\"", "thaiPhonetic": "ลิล-ลี่ แอสก์ส เม วี โอ-เพิ่น อะ เล็ม-เมอะ-เนด สแตนด์ ทู เฮลพ์ ดิ แอ-นิ-เมิ่ลส์", "audio": "audio/stories/05-early-grade/072-helping-others/3.mp3"},
+      {"en": "They give all the money to an animal charity.", "th": "พวกเขามอบเงินทั้งหมดให้มูลนิธิช่วยเหลือสัตว์", "thaiPhonetic": "เดย์ กิฟ ออล เดอะ มัน-นี่ ทู แอน แอ-นิ-เมิ่ล แช-ริ-ตี้", "audio": "audio/stories/05-early-grade/072-helping-others/4.mp3"},
+      {"en": "On the bus, Noah asks, \"Would you like this priority seat?\"", "th": "บนรถเมล์ โนอาห์ถามว่า \"นั่งที่นั่งสำรองตรงนี้ไหมครับ\"", "thaiPhonetic": "อาน เดอะ บัส โน-อาห์ แอสก์ส วูด ยู ไลค์ ดิส ไพร-ออ-ริ-ตี้ ซีท", "audio": "audio/stories/05-early-grade/072-helping-others/5.mp3"},
+      {"en": "The class sings songs at the nursing home.", "th": "นักเรียนทั้งห้องไปร้องเพลงที่บ้านพักคนชรา", "thaiPhonetic": "เดอะ แคลส ซิงส์ ซองส์ แอท เดอะ เนอร์-ซิ่ง โฮม", "audio": "audio/stories/05-early-grade/072-helping-others/6.mp3"}
     ],
     "questions": [
       {"word": "donate", "question": {"th": "โนอาห์อยากบริจาคอะไร", "en": "What does Noah want to donate?"}, "options": ["His books", "His old toys", "His clothes"], "answer": 1, "evidence": 1},

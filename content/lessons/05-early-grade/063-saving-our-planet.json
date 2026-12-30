@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ครอบครัวรักษ์โลกของโนอาห์", "en": "Noah's Green Family"},
     "sentences": [
-      {"en": "Noah's family helps the planet in many ways.", "th": "ครอบครัวของโนอาห์ช่วยโลกได้หลายวิธี", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ เฮลพ์ส เดอะ แพลน-เน็ท อิน เม-นี่ เวย์ส"},
-      {"en": "They ride bikes to school, so there is less pollution.", "th": "พวกเขาปั่นจักรยานไปโรงเรียน มลพิษจึงลดลง", "thaiPhonetic": "เดย์ ไรด์ ไบคส์ ทู สคูล โซ แดร์ อิซ เลส เพอะ-ลู-ชั่น"},
-      {"en": "Noah doesn't use plastic straws because they hurt sea turtles.", "th": "โนอาห์ไม่ใช้หลอดพลาสติกเพราะมันทำร้ายเต่าทะเล", "thaiPhonetic": "โน-อาห์ ดัส-เซินท์ ยูส แพลส-ทิค สตรอส บี-คอส เดย์ เฮิร์ท ซี เทอร์-เทิ่ลส์"},
-      {"en": "Mom brings a reusable bag when she goes shopping.", "th": "แม่พกถุงผ้าไปด้วยเวลาไปซื้อของ", "thaiPhonetic": "มาม บริงส์ อะ รี-ยู-ซะ-เบิ้ล แบ็ก เว็น ชี โกส์ ชาพ-ปิ้ง"},
-      {"en": "They make compost so their garden grows well.", "th": "พวกเขาทำปุ๋ยหมักเพื่อให้สวนงอกงาม", "thaiPhonetic": "เดย์ เมค คาม-โพสท์ โซ แดร์ การ์-เดิ่น โกรวส์ เวล"},
-      {"en": "On the roof, the solar panels work well when it is sunny.", "th": "บนหลังคา แผงโซลาร์เซลล์ทำงานได้ดีตอนแดดจัด", "thaiPhonetic": "อาน เดอะ รูฟ เดอะ โซ-เล่อร์ แพ-เนิ่ลส์ เวิร์ค เวล เว็น อิท อิซ ซัน-นี่"}
+      {"en": "Noah's family helps the planet in many ways.", "th": "ครอบครัวของโนอาห์ช่วยโลกได้หลายวิธี", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ เฮลพ์ส เดอะ แพลน-เน็ท อิน เม-นี่ เวย์ส", "audio": "audio/stories/05-early-grade/063-saving-our-planet/1.mp3"},
+      {"en": "They ride bikes to school, so there is less pollution.", "th": "พวกเขาปั่นจักรยานไปโรงเรียน มลพิษจึงลดลง", "thaiPhonetic": "เดย์ ไรด์ ไบคส์ ทู สคูล โซ แดร์ อิซ เลส เพอะ-ลู-ชั่น", "audio": "audio/stories/05-early-grade/063-saving-our-planet/2.mp3"},
+      {"en": "Noah doesn't use plastic straws because they hurt sea turtles.", "th": "โนอาห์ไม่ใช้หลอดพลาสติกเพราะมันทำร้ายเต่าทะเล", "thaiPhonetic": "โน-อาห์ ดัส-เซินท์ ยูส แพลส-ทิค สตรอส บี-คอส เดย์ เฮิร์ท ซี เทอร์-เทิ่ลส์", "audio": "audio/stories/05-early-grade/063-saving-our-planet/3.mp3"},
+      {"en": "Mom brings a reusable bag when she goes shopping.", "th": "แม่พกถุงผ้าไปด้วยเวลาไปซื้อของ", "thaiPhonetic": "มาม บริงส์ อะ รี-ยู-ซะ-เบิ้ล แบ็ก เว็น ชี โกส์ ชาพ-ปิ้ง", "audio": "audio/stories/05-early-grade/063-saving-our-planet/4.mp3"},
+      {"en": "They make compost so their garden grows well.", "th": "พวกเขาทำปุ๋ยหมักเพื่อให้สวนงอกงาม", "thaiPhonetic": "เดย์ เมค คาม-โพสท์ โซ แดร์ การ์-เดิ่น โกรวส์ เวล", "audio": "audio/stories/05-early-grade/063-saving-our-planet/5.mp3"},
+      {"en": "On the roof, the solar panels work well when it is sunny.", "th": "บนหลังคา แผงโซลาร์เซลล์ทำงานได้ดีตอนแดดจัด", "thaiPhonetic": "อาน เดอะ รูฟ เดอะ โซ-เล่อร์ แพ-เนิ่ลส์ เวิร์ค เวล เว็น อิท อิซ ซัน-นี่", "audio": "audio/stories/05-early-grade/063-saving-our-planet/6.mp3"}
     ],
     "questions": [
       {"word": "plastic-straw", "question": {"th": "ทำไมโนอาห์ไม่ใช้หลอดพลาสติก", "en": "Why doesn't Noah use plastic straws?"}, "options": ["They are too long", "They hurt sea turtles", "They cost a lot"], "answer": 1, "evidence": 2},

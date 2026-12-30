@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm reading a book about Africa. Look at this spotted cat! It is so fast. What is it?",
       "thai": "พี่กำลังอ่านหนังสือเรื่องแอฟริกา ดูแมวลายจุดตัวนี้สิ มันเร็วมาก มันคือตัวอะไร",
-      "thaiPhonetic": "ไอม์ รี-ดิ้ง อะ บุค อะ-เบาท์ แอฟ-ริ-เคอะ ลุค แอท ดิส สปา-ทิด แคท อิท อิซ โซ แฟสท์ วัท อิซ อิท"
+      "thaiPhonetic": "ไอม์ รี-ดิ้ง อะ บุค อะ-เบาท์ แอฟ-ริ-เคอะ ลุค แอท ดิส สปา-ทิด แคท อิท อิซ โซ แฟสท์ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a cheetah",
         "it is a cheetah",
         "the cheetah is very fast"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "This big gray animal has a horn on its nose. What is it?",
       "thai": "สัตว์ตัวใหญ่สีเทาตัวนี้มีนอบนจมูก มันคือตัวอะไร",
-      "thaiPhonetic": "ดิส บิ๊ก เกรย์ แอ-นิ-เมิ่ล แฮส อะ ฮอร์น อาน อิทส์ โนส วัท อิซ อิท"
+      "thaiPhonetic": "ดิส บิ๊ก เกรย์ แอ-นิ-เมิ่ล แฮส อะ ฮอร์น อาน อิทส์ โนส วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "a rhino",
         "it is a rhino",
         "the rhino is very heavy"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "And this animal has thin legs and long horns. It can jump very high! What is it?",
       "thai": "แล้วตัวนี้ขาเรียวเขายาว กระโดดได้สูงมาก ตัวอะไร",
-      "thaiPhonetic": "แอนด์ ดิส แอ-นิ-เมิ่ล แฮส ธิน เล็กส์ แอนด์ ลอง ฮอร์นส์ อิท แคน จัมพ์ เว-รี่ ไฮ วัท อิซ อิท"
+      "thaiPhonetic": "แอนด์ ดิส แอ-นิ-เมิ่ล แฮส ธิน เล็กส์ แอนด์ ลอง ฮอร์นส์ อิท แคน จัมพ์ เว-รี่ ไฮ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "antelope",
         "an antelope",
         "it is an antelope"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Look at the little animals on the rocks. Which one stands on the highest rock?",
       "thai": "ดูสัตว์ตัวเล็กๆ บนก้อนหินสิ ตัวไหนยืนบนก้อนหินที่สูงที่สุด",
-      "thaiPhonetic": "ลุค แอท เดอะ ลิ-เดิ้ล แอ-นิ-เมิ่ลส์ อาน เดอะ ราคส์ วิช วัน สแตนด์ส อาน เดอะ ไฮ-เอสท์ ราค"
+      "thaiPhonetic": "ลุค แอท เดอะ ลิ-เดิ้ล แอ-นิ-เมิ่ลส์ อาน เดอะ ราคส์ วิช วัน สแตนด์ส อาน เดอะ ไฮ-เอสท์ ราค",
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "the meerkat",
         "the smallest meerkat",
         "a meerkat"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Meerkats are the cutest animals in Africa. I love this book!",
       "thai": "เมียร์แคตน่ารักที่สุดในแอฟริกาเลย พี่ชอบหนังสือเล่มนี้มาก",
-      "thaiPhonetic": "เมียร์-แคทส์ อาร์ เดอะ คิว-ทิสท์ แอ-นิ-เมิ่ลส์ อิน แอฟ-ริ-เคอะ ไอ เลิฟ ดิส บุค"
+      "thaiPhonetic": "เมียร์-แคทส์ อาร์ เดอะ คิว-ทิสท์ แอ-นิ-เมิ่ลส์ อิน แอฟ-ริ-เคอะ ไอ เลิฟ ดิส บุค",
+      "audio": "audio/dialogues/05-early-grade/021-animals-of-africa/turn-9.mp3"
     }
   ]
 }

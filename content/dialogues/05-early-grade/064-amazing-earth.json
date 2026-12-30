@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "This TV show is about deserts. How can that green plant with spikes live with no rain?",
       "thai": "รายการทีวีนี้เกี่ยวกับทะเลทราย ต้นไม้สีเขียวมีหนามนั่นอยู่ได้ยังไงทั้งที่ไม่มีฝน",
-      "thaiPhonetic": "ดิส ที-วี โชว์ อิซ อะ-เบาท์ เด-เซิร์ทส์ ฮาว แคน แดท กรีน แพลนท์ วิธ สไปคส์ ลิฟ วิธ โน เรน"
+      "thaiPhonetic": "ดิส ที-วี โชว์ อิซ อะ-เบาท์ เด-เซิร์ทส์ ฮาว แคน แดท กรีน แพลนท์ วิธ สไปคส์ ลิฟ วิธ โน เรน",
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "because a cactus stores water",
         "because it stores water",
         "it stores water"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Look at the camels! Why did they stop at that little lake with palm trees?",
       "thai": "ดูอูฐสิ ทำไมพวกมันแวะที่ทะเลสาบเล็กๆ ที่มีต้นปาล์มนั่น",
-      "thaiPhonetic": "ลุค แอท เดอะ แค-เมิ่ลส์ วาย ดิด เดย์ สตาพ แอท แดท ลิ-เดิ้ล เลค วิธ พาล์ม ทรีส์"
+      "thaiPhonetic": "ลุค แอท เดอะ แค-เมิ่ลส์ วาย ดิด เดย์ สตาพ แอท แดท ลิ-เดิ้ล เลค วิธ พาล์ม ทรีส์",
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "to drink water at the oasis",
         "because they were thirsty",
         "they were thirsty"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "On the show, people are sitting in warm water in the snow. You loved that on our trip. Why?",
       "thai": "ในรายการ คนนั่งแช่น้ำอุ่นกลางหิมะ ตอนไปเที่ยวลูกชอบแบบนั้นมาก ทำไมล่ะ",
-      "thaiPhonetic": "อาน เดอะ โชว์ พี-เพิ่ล อาร์ ซิท-ทิ่ง อิน วอร์ม วอ-เด้อร์ อิน เดอะ สโนว์ ยู เลิฟด์ แดท อาน อาวร์ ทริป วาย"
+      "thaiPhonetic": "อาน เดอะ โชว์ พี-เพิ่ล อาร์ ซิท-ทิ่ง อิน วอร์ม วอ-เด้อร์ อิน เดอะ สโนว์ ยู เลิฟด์ แดท อาน อาวร์ ทริป วาย",
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -70,7 +75,8 @@
         "because the hot spring is warm",
         "because the water is warm",
         "the water is warm"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -78,7 +84,8 @@
       "id": "turn-7",
       "text": "Now the show is about the ground shaking. What should you do then?",
       "thai": "ตอนนี้รายการพูดถึงพื้นดินสั่นไหว ตอนนั้นลูกควรทำยังไง",
-      "thaiPhonetic": "นาว เดอะ โชว์ อิซ อะ-เบาท์ เดอะ กราวด์ เช-คิ่ง วัท ชูด ยู ดู เด็น"
+      "thaiPhonetic": "นาว เดอะ โชว์ อิซ อะ-เบาท์ เดอะ กราวด์ เช-คิ่ง วัท ชูด ยู ดู เด็น",
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +99,8 @@
         "hide under a table in an earthquake",
         "get under a table",
         "under a table"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +108,8 @@
       "id": "turn-9",
       "text": "That's right! You learned a lot from this show today.",
       "thai": "ถูกต้อง วันนี้น้องได้เรียนรู้จากรายการนี้เยอะเลย",
-      "thaiPhonetic": "แดทส์ ไรท์ ยู เลิร์นด์ อะ ลาท ฟรัม ดิส โชว์ ทู-เดย์"
+      "thaiPhonetic": "แดทส์ ไรท์ ยู เลิร์นด์ อะ ลาท ฟรัม ดิส โชว์ ทู-เดย์",
+      "audio": "audio/dialogues/05-early-grade/064-amazing-earth/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's make an animal poster for our wall. This ape from Africa is very clever. It uses sticks as tools! What is it?",
       "thai": "มาทำโปสเตอร์สัตว์ติดผนังห้องกัน ลิงจากแอฟริกาตัวนี้ฉลาดมาก ใช้กิ่งไม้เป็นเครื่องมือได้ด้วย มันคือตัวอะไรจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ เมค แอน แอ-นิ-เมิ่ล โพส-เต้อร์ ฟอร์ อาวร์ วอลล์ ดิส เอพ ฟรัม แอฟ-ริ-เคอะ อิซ เว-รี่ เคล-เว่อร์ อิท ยู-ซิซ สติคส์ แอซ ทูลส์ วัท อิซ อิท"
+      "thaiPhonetic": "เล็ทส์ เมค แอน แอ-นิ-เมิ่ล โพส-เต้อร์ ฟอร์ อาวร์ วอลล์ ดิส เอพ ฟรัม แอฟ-ริ-เคอะ อิซ เว-รี่ เคล-เว่อร์ อิท ยู-ซิซ สติคส์ แอซ ทูลส์ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "chimpanzee",
         "a chimpanzee",
         "the chimpanzee is smart"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "This animal lives in cold forests. It has big flat antlers, and it is taller than a horse! What is it?",
       "thai": "สัตว์ตัวนี้อยู่ในป่าที่หนาวเย็น มีเขาแบนใหญ่ และตัวสูงกว่าม้าอีก มันคือตัวอะไร",
-      "thaiPhonetic": "ดิส แอ-นิ-เมิ่ล ลิฟว์ส อิน โคลด์ ฟอ-เร็สทส์ อิท แฮส บิ๊ก แฟลท แอนท์-เลอร์ซ แอนด์ อิท อิซ ทอล-เล่อร์ แดน อะ ฮอร์ส วัท อิซ อิท"
+      "thaiPhonetic": "ดิส แอ-นิ-เมิ่ล ลิฟว์ส อิน โคลด์ ฟอ-เร็สทส์ อิท แฮส บิ๊ก แฟลท แอนท์-เลอร์ซ แอนด์ อิท อิซ ทอล-เล่อร์ แดน อะ ฮอร์ส วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "moose",
         "a moose",
         "the moose is taller"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Be careful! This snake can stand up and open a wide hood. Which snake is it?",
       "thai": "ระวังนะ งูตัวนี้ชูคอแล้วแผ่แม่เบี้ยได้ด้วย งูอะไรจ๊ะ",
-      "thaiPhonetic": "บี แคร์-ฟุล ดิส สเนค แคน สแตนด์ อัพ แอนด์ โอ-เพิ่น อะ ไวด์ ฮุด วิช สเนค อิซ อิท"
+      "thaiPhonetic": "บี แคร์-ฟุล ดิส สเนค แคน สแตนด์ อัพ แอนด์ โอ-เพิ่น อะ ไวด์ ฮุด วิช สเนค อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "cobra",
         "a cobra",
         "the cobra"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "This sea animal is fat and gray, and it swims very slowly. What is it?",
       "thai": "สัตว์ทะเลตัวนี้อ้วนสีเทา ว่ายน้ำช้ามาก มันคือตัวอะไร",
-      "thaiPhonetic": "ดิส ซี แอ-นิ-เมิ่ล อิซ แฟท แอนด์ เกรย์ แอนด์ อิท สวิมส์ เว-รี่ สโลว์-ลี่ วัท อิซ อิท"
+      "thaiPhonetic": "ดิส ซี แอ-นิ-เมิ่ล อิซ แฟท แอนด์ เกรย์ แอนด์ อิท สวิมส์ เว-รี่ สโลว์-ลี่ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "dugong",
         "a dugong",
         "it is a dugong"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Our poster is finished. It is the best poster in the school!",
       "thai": "โปสเตอร์ของเราเสร็จแล้ว เป็นโปสเตอร์ที่ดีที่สุดในโรงเรียนเลยจ้ะ",
-      "thaiPhonetic": "อาวร์ โพส-เต้อร์ อิซ ฟิน-นิชท์ อิท อิซ เดอะ เบสท์ โพส-เต้อร์ อิน เดอะ สคูล"
+      "thaiPhonetic": "อาวร์ โพส-เต้อร์ อิซ ฟิน-นิชท์ อิท อิซ เดอะ เบสท์ โพส-เต้อร์ อิน เดอะ สคูล",
+      "audio": "audio/dialogues/05-early-grade/025-review-animals-around-the-world/turn-9.mp3"
     }
   ]
 }

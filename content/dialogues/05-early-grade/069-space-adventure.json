@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning, campers! The sky was so clear last night. What did we see?",
       "thai": "อรุณสวัสดิ์ชาวแคมป์ เมื่อคืนท้องฟ้าใสมาก เราเห็นอะไรกันนะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคม-เพ่อร์ส เดอะ สกาย วัซ โซ เคลียร์ แลสท์ ไนท์ วัท ดิด วี ซี"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคม-เพ่อร์ส เดอะ สกาย วัซ โซ เคลียร์ แลสท์ ไนท์ วัท ดิด วี ซี",
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "we saw a comet",
         "a comet in the sky",
         "comet"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Your eyes were closed and you were making a wish. What flew across the sky?",
       "thai": "น้องหลับตาอธิษฐานอยู่ อะไรพุ่งผ่านฟ้าไปนะ",
-      "thaiPhonetic": "ยัวร์ อายส์ เวอร์ โคลสด์ แอนด์ ยู เวอร์ เม-คิ่ง อะ วิช วัท ฟลู อะ-ครอส เดอะ สกาย"
+      "thaiPhonetic": "ยัวร์ อายส์ เวอร์ โคลสด์ แอนด์ ยู เวอร์ เม-คิ่ง อะ วิช วัท ฟลู อะ-ครอส เดอะ สกาย",
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "meteor",
         "a shooting star",
         "shooting star"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "Before bed, a bright light flew over us very fast. What was it?",
       "thai": "ก่อนนอน มีแสงสว่างบินผ่านเหนือหัวเราเร็วมาก นั่นคืออะไร",
-      "thaiPhonetic": "บิ-ฟอร์ เบ็ด อะ ไบรท์ ไลท์ ฟลู โอ-เว่อร์ อัส เว-รี่ แฟสท์ วัท วัซ อิท"
+      "thaiPhonetic": "บิ-ฟอร์ เบ็ด อะ ไบรท์ ไลท์ ฟลู โอ-เว่อร์ อัส เว-รี่ แฟสท์ วัท วัซ อิท",
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "it was the space station",
         "a space station",
         "space station"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "Then you were very quiet in the tent. What were you reading when you fell asleep?",
       "thai": "แล้วน้องก็เงียบไปในเต็นท์ ตอนเผลอหลับน้องกำลังอ่านเรื่องอะไรอยู่",
-      "thaiPhonetic": "เด็น ยู เวอร์ เว-รี่ ไคว-เอ็ท อิน เดอะ เท้นท์ วัท เวอร์ ยู รี-ดิ้ง เว็น ยู เฟล อะ-สลีพ"
+      "thaiPhonetic": "เด็น ยู เวอร์ เว-รี่ ไคว-เอ็ท อิน เดอะ เท้นท์ วัท เวอร์ ยู รี-ดิ้ง เว็น ยู เฟล อะ-สลีพ",
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "about the galaxy",
         "a book about the galaxy",
         "i was reading about the galaxy"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "What a night! Maybe one day you will fly into space.",
       "thai": "คืนที่สุดยอดจริงๆ สักวันลูกอาจได้บินไปอวกาศ",
-      "thaiPhonetic": "วัท อะ ไนท์ เมย์-บี วัน เดย์ ยู วิล ฟลาย อิน-ทู สเปซ"
+      "thaiPhonetic": "วัท อะ ไนท์ เมย์-บี วัน เดย์ ยู วิล ฟลาย อิน-ทู สเปซ",
+      "audio": "audio/dialogues/05-early-grade/069-space-adventure/turn-9.mp3"
     }
   ]
 }

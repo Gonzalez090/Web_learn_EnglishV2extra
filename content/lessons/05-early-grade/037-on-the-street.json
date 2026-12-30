@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เดินไปสวนสาธารณะ", "en": "The Walk to the Park"},
     "sentences": [
-      {"en": "Max and Dad walk to the park on Sunday.", "th": "แม็กซ์กับพ่อเดินไปสวนสาธารณะในวันอาทิตย์", "thaiPhonetic": "แม็กซ์ แอนด์ แดด วอล์ค ทู เดอะ พาร์ค อาน ซัน-เดย์"},
-      {"en": "There is a red fire hydrant on the corner.", "th": "มีหัวดับเพลิงสีแดงอยู่ตรงหัวมุม", "thaiPhonetic": "แดร์ อิซ อะ เร็ด ไฟร์ ไฮ-เดรินท์ อาน เดอะ คอร์-เน่อร์"},
-      {"en": "There is an open manhole, so they walk around it.", "th": "มีท่อระบายน้ำที่เปิดอยู่ พวกเขาจึงเดินอ้อม", "thaiPhonetic": "แดร์ อิซ แอน โอ-เพิ่น แมน-โฮล โซ เดย์ วอล์ค อะ-ราวนด์ อิท"},
-      {"en": "There is a puppy sitting on the curb.", "th": "มีลูกหมานั่งอยู่บนขอบทางเท้า", "thaiPhonetic": "แดร์ อิซ อะ พัพ-ปี้ ซิท-ทิ่ง อาน เดอะ เคิร์บ"},
-      {"en": "There is a giant billboard above the shoe store.", "th": "มีป้ายโฆษณายักษ์อยู่เหนือร้านรองเท้า", "thaiPhonetic": "แดร์ อิซ อะ ไจ-เอิ่นท์ บิล-บอร์ด อะ-บัฟ เดอะ ชู สตอร์"},
-      {"en": "At the park, there is a safe bike lane for Max.", "th": "ที่สวนสาธารณะมีทางจักรยานที่ปลอดภัยให้แม็กซ์ปั่น", "thaiPhonetic": "แอท เดอะ พาร์ค แดร์ อิซ อะ เซฟ ไบค์ เลน ฟอร์ แม็กซ์"}
+      {"en": "Max and Dad walk to the park on Sunday.", "th": "แม็กซ์กับพ่อเดินไปสวนสาธารณะในวันอาทิตย์", "thaiPhonetic": "แม็กซ์ แอนด์ แดด วอล์ค ทู เดอะ พาร์ค อาน ซัน-เดย์", "audio": "audio/stories/05-early-grade/037-on-the-street/1.mp3"},
+      {"en": "There is a red fire hydrant on the corner.", "th": "มีหัวดับเพลิงสีแดงอยู่ตรงหัวมุม", "thaiPhonetic": "แดร์ อิซ อะ เร็ด ไฟร์ ไฮ-เดรินท์ อาน เดอะ คอร์-เน่อร์", "audio": "audio/stories/05-early-grade/037-on-the-street/2.mp3"},
+      {"en": "There is an open manhole, so they walk around it.", "th": "มีท่อระบายน้ำที่เปิดอยู่ พวกเขาจึงเดินอ้อม", "thaiPhonetic": "แดร์ อิซ แอน โอ-เพิ่น แมน-โฮล โซ เดย์ วอล์ค อะ-ราวนด์ อิท", "audio": "audio/stories/05-early-grade/037-on-the-street/3.mp3"},
+      {"en": "There is a puppy sitting on the curb.", "th": "มีลูกหมานั่งอยู่บนขอบทางเท้า", "thaiPhonetic": "แดร์ อิซ อะ พัพ-ปี้ ซิท-ทิ่ง อาน เดอะ เคิร์บ", "audio": "audio/stories/05-early-grade/037-on-the-street/4.mp3"},
+      {"en": "There is a giant billboard above the shoe store.", "th": "มีป้ายโฆษณายักษ์อยู่เหนือร้านรองเท้า", "thaiPhonetic": "แดร์ อิซ อะ ไจ-เอิ่นท์ บิล-บอร์ด อะ-บัฟ เดอะ ชู สตอร์", "audio": "audio/stories/05-early-grade/037-on-the-street/5.mp3"},
+      {"en": "At the park, there is a safe bike lane for Max.", "th": "ที่สวนสาธารณะมีทางจักรยานที่ปลอดภัยให้แม็กซ์ปั่น", "thaiPhonetic": "แอท เดอะ พาร์ค แดร์ อิซ อะ เซฟ ไบค์ เลน ฟอร์ แม็กซ์", "audio": "audio/stories/05-early-grade/037-on-the-street/6.mp3"}
     ],
     "questions": [
       {"word": "fire-hydrant", "question": {"th": "หัวดับเพลิงสีอะไร", "en": "What color is the fire hydrant?"}, "options": ["Yellow", "Red", "Blue"], "answer": 1, "evidence": 1},

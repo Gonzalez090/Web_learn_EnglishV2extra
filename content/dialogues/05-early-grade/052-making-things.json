@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "It's craft day! You and Noah have lots of wires and boxes. What are you two working on?",
       "thai": "วันนี้วันงานประดิษฐ์ หนูกับโนอาห์มีสายไฟกับกล่องเยอะเลย ทำอะไรกันอยู่จ๊ะ",
-      "thaiPhonetic": "อิทส์ แครฟท์ เดย์ ยู แอนด์ โน-อาห์ แฮฟ ลาทส์ อัฟ ไว-เอิร์ส แอนด์ บาก-ซิซ วัท อาร์ ยู ทู เวิร์-คิ่ง อาน"
+      "thaiPhonetic": "อิทส์ แครฟท์ เดย์ ยู แอนด์ โน-อาห์ แฮฟ ลาทส์ อัฟ ไว-เอิร์ส แอนด์ บาก-ซิซ วัท อาร์ ยู ทู เวิร์-คิ่ง อาน",
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "inventing a robot",
         "we're inventing a cleaning robot",
         "a robot"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Your brother Max is here, too. What is he making with the soap?",
       "thai": "แม็กซ์พี่ชายของหนูก็มาด้วย เขาทำอะไรด้วยสบู่จ๊ะ",
-      "thaiPhonetic": "ยัวร์ บรา-เธ่อร์ แม็กซ์ อิซ เฮียร์ ทู วัท อิซ ฮี เม-คิ่ง วิธ เดอะ โซพ"
+      "thaiPhonetic": "ยัวร์ บรา-เธ่อร์ แม็กซ์ อิซ เฮียร์ ทู วัท อิซ ฮี เม-คิ่ง วิธ เดอะ โซพ",
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "carving a duck",
         "he carves a duck out of soap",
         "a duck"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "And look, your grandma is our helper today! What is she making with bamboo?",
       "thai": "แล้วดูสิ วันนี้คุณยายของหนูมาเป็นผู้ช่วยด้วย คุณยายทำอะไรด้วยไม้ไผ่จ๊ะ",
-      "thaiPhonetic": "แอนด์ ลุค ยัวร์ แกรน-ม่า อิซ อาวร์ เฮล-เพ่อร์ ทู-เดย์ วัท อิซ ชี เม-คิ่ง วิธ แบม-บู"
+      "thaiPhonetic": "แอนด์ ลุค ยัวร์ แกรน-ม่า อิซ อาวร์ เฮล-เพ่อร์ ทู-เดย์ วัท อิซ ชี เม-คิ่ง วิธ แบม-บู",
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "weaving a small basket",
         "she weaves a basket",
         "a basket"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Now let's draw. What are you drawing so carefully?",
       "thai": "ทีนี้มาวาดรูปกัน หนูวาดอะไรอย่างตั้งใจจ๊ะ",
-      "thaiPhonetic": "นาว เล็ทส์ ดรอ วัท อาร์ ยู ดรอ-อิ้ง โซ แคร์-ฟุล-ลี่"
+      "thaiPhonetic": "นาว เล็ทส์ ดรอ วัท อาร์ ยู ดรอ-อิ้ง โซ แคร์-ฟุล-ลี่",
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "i'm designing a dress for my doll",
         "designing a new dress",
         "a dress for my doll"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a beautiful dress! Everyone is so creative today.",
       "thai": "ชุดสวยมาก วันนี้ทุกคนมีความคิดสร้างสรรค์มากจ้ะ",
-      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล เดรส เอฟ-วรี-วัน อิซ โซ ครี-เอ-ทิฟ ทู-เดย์"
+      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล เดรส เอฟ-วรี-วัน อิซ โซ ครี-เอ-ทิฟ ทู-เดย์",
+      "audio": "audio/dialogues/05-early-grade/052-making-things/turn-9.mp3"
     }
   ]
 }

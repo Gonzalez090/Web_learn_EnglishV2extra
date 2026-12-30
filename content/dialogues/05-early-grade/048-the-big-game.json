@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "We're at the stadium! The fans are so excited. What are they waiting for?",
       "thai": "เรามาถึงสนามแล้ว แฟนบอลตื่นเต้นกันมาก พวกเขารออะไรกันอยู่",
-      "thaiPhonetic": "เวียร์ แอท เดอะ สเต-ดี้-เอิ่ม เดอะ แฟนส์ อาร์ โซ อิก-ไซ-ดิด วัท อาร์ เดย์ เว-ทิ่ง ฟอร์"
+      "thaiPhonetic": "เวียร์ แอท เดอะ สเต-ดี้-เอิ่ม เดอะ แฟนส์ อาร์ โซ อิก-ไซ-ดิด วัท อาร์ เดย์ เว-ทิ่ง ฟอร์",
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "kickoff",
         "the kickoff",
         "they wait for the kickoff"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "Look at that big funny bird! Who is dancing on the field?",
       "thai": "ดูนกตัวใหญ่ตลกๆ นั่นสิ ใครเต้นอยู่บนสนาม",
-      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ฟัน-นี่ เบิร์ด ฮู อิซ แดน-ซิ่ง อาน เดอะ ฟีลด์"
+      "thaiPhonetic": "ลุค แอท แดท บิ๊ก ฟัน-นี่ เบิร์ด ฮู อิซ แดน-ซิ่ง อาน เดอะ ฟีลด์",
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -43,7 +46,8 @@
         "mascot",
         "the mascot",
         "the funny mascot"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -51,7 +55,8 @@
       "id": "turn-5",
       "text": "Wow, what a jump! Who stops the ball so bravely?",
       "thai": "ว้าว กระโดดสุดยอด ใครกันที่รับลูกได้อย่างกล้าหาญ",
-      "thaiPhonetic": "ว้าว วัท อะ จัมพ์ ฮู สตาพส์ เดอะ บอล โซ เบรฟ-ลี่"
+      "thaiPhonetic": "ว้าว วัท อะ จัมพ์ ฮู สตาพส์ เดอะ บอล โซ เบรฟ-ลี่",
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +68,8 @@
         "goalkeeper",
         "the goalkeeper",
         "our goalkeeper"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +77,8 @@
       "id": "turn-7",
       "text": "The players are sitting down and drinking water now. When do they rest?",
       "thai": "ตอนนี้นักฟุตบอลนั่งพักดื่มน้ำกัน พวกเขาพักตอนไหน",
-      "thaiPhonetic": "เดอะ เพลย์-เย่อร์ส อาร์ ซิท-ทิ่ง ดาวน์ แอนด์ ดริง-คิ่ง วอ-เด้อร์ นาว เว็น ดู เดย์ เรสท์"
+      "thaiPhonetic": "เดอะ เพลย์-เย่อร์ส อาร์ ซิท-ทิ่ง ดาวน์ แอนด์ ดริง-คิ่ง วอ-เด้อร์ นาว เว็น ดู เดย์ เรสท์",
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +90,8 @@
         "halftime",
         "at halftime",
         "they rest at halftime"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +99,8 @@
       "id": "turn-9",
       "text": "Right! After halftime, our team scores again. We are the champions!",
       "thai": "ถูกต้อง หลังพักครึ่ง ทีมเรายิงได้อีก เราเป็นแชมป์แล้ว",
-      "thaiPhonetic": "ไรท์ แอฟ-เท่อร์ แฮฟ-ไทม์ อาวร์ ทีม สกอร์ส อะ-เกน วี อาร์ เดอะ แชม-เพียนส์"
+      "thaiPhonetic": "ไรท์ แอฟ-เท่อร์ แฮฟ-ไทม์ อาวร์ ทีม สกอร์ส อะ-เกน วี อาร์ เดอะ แชม-เพียนส์",
+      "audio": "audio/dialogues/05-early-grade/048-the-big-game/turn-9.mp3"
     }
   ]
 }

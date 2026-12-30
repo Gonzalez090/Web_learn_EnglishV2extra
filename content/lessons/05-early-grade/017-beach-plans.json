@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "แผนเที่ยวทะเล", "en": "Plans for the Beach"},
     "sentences": [
-      {"en": "Next Saturday, Lily's family is going to go to the beach.", "th": "เสาร์หน้า ครอบครัวของลิลลี่จะไปเที่ยวทะเล", "thaiPhonetic": "เน็กซ์ แซท-เท่อร์-เดย์ ลิล-ลี่ส์ แฟม-มะ-ลี่ อิซ โก-อิ้ง ทู โก ทู เดอะ บีช"},
-      {"en": "Lily will put on her flippers and look at the coral.", "th": "ลิลลี่จะใส่ตีนกบแล้วดูปะการัง", "thaiPhonetic": "ลิล-ลี่ วิล พุท อาน เฮอร์ ฟลิพ-เพอร์ส แอนด์ ลุค แอท เดอะ คอ-เริ่ล"},
-      {"en": "She won't step on the spiky sea urchins.", "th": "เธอจะไม่เหยียบเม่นทะเลที่มีหนามแหลม", "thaiPhonetic": "ชี โวนท์ สเต็พ อาน เดอะ สไป-กี้ ซี เออร์-ชินซ์"},
-      {"en": "Her uncle is going to ride a banana boat with her.", "th": "คุณน้าจะนั่งบานาน่าโบ๊ทกับเธอ", "thaiPhonetic": "เฮอร์ อัง-เคิ่ล อิซ โก-อิ้ง ทู ไรด์ อะ บะ-แนน-น่า โบท วิธ เฮอร์"},
-      {"en": "Grandma will read a book on a beach chair.", "th": "คุณยายจะนั่งอ่านหนังสือบนเก้าอี้ชายหาด", "thaiPhonetic": "แกรน-ม่า วิล รีด อะ บุค อาน อะ บีช แชร์"},
-      {"en": "In the evening, they are going to walk on the boardwalk.", "th": "ตอนเย็น พวกเขาจะเดินเล่นบนทางเดินไม้ริมหาด", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง เดย์ อาร์ โก-อิ้ง ทู วอล์ค อาน เดอะ บอร์ด-วอล์ค"}
+      {"en": "Next Saturday, Lily's family is going to go to the beach.", "th": "เสาร์หน้า ครอบครัวของลิลลี่จะไปเที่ยวทะเล", "thaiPhonetic": "เน็กซ์ แซท-เท่อร์-เดย์ ลิล-ลี่ส์ แฟม-มะ-ลี่ อิซ โก-อิ้ง ทู โก ทู เดอะ บีช", "audio": "audio/stories/05-early-grade/017-beach-plans/1.mp3"},
+      {"en": "Lily will put on her flippers and look at the coral.", "th": "ลิลลี่จะใส่ตีนกบแล้วดูปะการัง", "thaiPhonetic": "ลิล-ลี่ วิล พุท อาน เฮอร์ ฟลิพ-เพอร์ส แอนด์ ลุค แอท เดอะ คอ-เริ่ล", "audio": "audio/stories/05-early-grade/017-beach-plans/2.mp3"},
+      {"en": "She won't step on the spiky sea urchins.", "th": "เธอจะไม่เหยียบเม่นทะเลที่มีหนามแหลม", "thaiPhonetic": "ชี โวนท์ สเต็พ อาน เดอะ สไป-กี้ ซี เออร์-ชินซ์", "audio": "audio/stories/05-early-grade/017-beach-plans/3.mp3"},
+      {"en": "Her uncle is going to ride a banana boat with her.", "th": "คุณน้าจะนั่งบานาน่าโบ๊ทกับเธอ", "thaiPhonetic": "เฮอร์ อัง-เคิ่ล อิซ โก-อิ้ง ทู ไรด์ อะ บะ-แนน-น่า โบท วิธ เฮอร์", "audio": "audio/stories/05-early-grade/017-beach-plans/4.mp3"},
+      {"en": "Grandma will read a book on a beach chair.", "th": "คุณยายจะนั่งอ่านหนังสือบนเก้าอี้ชายหาด", "thaiPhonetic": "แกรน-ม่า วิล รีด อะ บุค อาน อะ บีช แชร์", "audio": "audio/stories/05-early-grade/017-beach-plans/5.mp3"},
+      {"en": "In the evening, they are going to walk on the boardwalk.", "th": "ตอนเย็น พวกเขาจะเดินเล่นบนทางเดินไม้ริมหาด", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง เดย์ อาร์ โก-อิ้ง ทู วอล์ค อาน เดอะ บอร์ด-วอล์ค", "audio": "audio/stories/05-early-grade/017-beach-plans/6.mp3"}
     ],
     "questions": [
       {"word": "coral", "question": {"th": "ลิลลี่จะดูอะไรในทะเล", "en": "What is Lily going to look at in the sea?"}, "options": ["The coral", "The boats", "The dolphins"], "answer": 0, "evidence": 1},

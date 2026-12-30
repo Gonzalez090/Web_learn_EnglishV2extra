@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look at this tank! There is an octopus and a squid. Which one swims faster?",
       "thai": "ดูตู้นี้สิ มีปลาหมึกยักษ์กับปลาหมึกกล้วย ตัวไหนว่ายเร็วกว่า",
-      "thaiPhonetic": "ลุค แอท ดิส แทงค์ แดร์ อิซ แอน อาค-ทะ-พัส แอนด์ อะ สควิด วิช วัน สวิมส์ แฟส-เท่อร์"
+      "thaiPhonetic": "ลุค แอท ดิส แทงค์ แดร์ อิซ แอน อาค-ทะ-พัส แอนด์ อะ สควิด วิช วัน สวิมส์ แฟส-เท่อร์",
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "the squid",
         "a squid",
         "the squid is faster"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Oh, that little fish is scared. It's getting bigger and bigger! What is it?",
       "thai": "โอ้ ปลาตัวเล็กนั่นตกใจ มันพองใหญ่ขึ้นเรื่อยๆ มันคือปลาอะไร",
-      "thaiPhonetic": "โอ แดท ลิ-เดิ้ล ฟิช อิซ สแกร์ด อิทส์ เก็ท-ทิ่ง บิ๊ก-เก้อร์ แอนด์ บิ๊ก-เก้อร์ วัท อิซ อิท"
+      "thaiPhonetic": "โอ แดท ลิ-เดิ้ล ฟิช อิซ สแกร์ด อิทส์ เก็ท-ทิ่ง บิ๊ก-เก้อร์ แอนด์ บิ๊ก-เก้อร์ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "pufferfish",
         "a pufferfish",
         "it is a pufferfish"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Now look up. A huge flat fish is flying in the water. It is wider than a door! What is it?",
       "thai": "ทีนี้มองข้างบนสิ ปลาตัวแบนใหญ่มากกำลังบินอยู่ในน้ำ กว้างกว่าประตูอีก มันคือตัวอะไร",
-      "thaiPhonetic": "นาว ลุค อัพ อะ ฮิวจ์ แฟลท ฟิช อิซ ฟลาย-อิ้ง อิน เดอะ วอ-เด้อร์ อิท อิซ ไว-เด้อร์ แดน อะ ดอร์ วัท อิซ อิท"
+      "thaiPhonetic": "นาว ลุค อัพ อะ ฮิวจ์ แฟลท ฟิช อิซ ฟลาย-อิ้ง อิน เดอะ วอ-เด้อร์ อิท อิซ ไว-เด้อร์ แดน อะ ดอร์ วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "manta ray",
         "a manta ray",
         "it is a manta ray"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "And over there is a white whale. Which whale is whiter than the snow?",
       "thai": "แล้วตรงโน้นมีวาฬสีขาว วาฬตัวไหนขาวกว่าหิมะ",
-      "thaiPhonetic": "แอนด์ โอ-เว่อร์ แดร์ อิซ อะ ไวท์ เวล วิช เวล อิซ ไว-เท่อร์ แดน เดอะ สโนว์"
+      "thaiPhonetic": "แอนด์ โอ-เว่อร์ แดร์ อิซ อะ ไวท์ เวล วิช เวล อิซ ไว-เท่อร์ แดน เดอะ สโนว์",
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "beluga",
         "a beluga",
         "the beluga"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "I love the aquarium. Let's come back next month!",
       "thai": "พี่ชอบพิพิธภัณฑ์สัตว์น้ำมาก เดือนหน้ามาอีกนะ",
-      "thaiPhonetic": "ไอ เลิฟ ดิ อะ-ควา-เรียม เล็ทส์ คัม แบ็ค เน็กซ์ มันธ์"
+      "thaiPhonetic": "ไอ เลิฟ ดิ อะ-ควา-เรียม เล็ทส์ คัม แบ็ค เน็กซ์ มันธ์",
+      "audio": "audio/dialogues/05-early-grade/024-sea-and-river-animals/turn-9.mp3"
     }
   ]
 }

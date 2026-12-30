@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to the Class Two Cafe! Our iced tea comes in small and large.",
       "thai": "ยินดีต้อนรับสู่คาเฟ่ห้องสอง ชาดำเย็นของเรามีแก้วเล็กกับแก้วใหญ่",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ แคลส ทู แค-เฟ อาวร์ ไอซ์ท์ ที คัมส์ อิน สมอล แอนด์ ลาร์จ"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ แคลส ทู แค-เฟ อาวร์ ไอซ์ท์ ที คัมส์ อิน สมอล แอนด์ ลาร์จ",
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "how much is the iced tea",
         "a large iced tea please",
         "iced tea please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Here you are. Water refills are free in our cafe!",
       "thai": "นี่ครับ ร้านเราเติมน้ำเปล่าฟรีนะ",
-      "thaiPhonetic": "เฮียร์ ยู อาร์ วอ-เด้อร์ รี-ฟิลส์ อาร์ ฟรี อิน อาวร์ แค-เฟ"
+      "thaiPhonetic": "เฮียร์ ยู อาร์ วอ-เด้อร์ รี-ฟิลส์ อาร์ ฟรี อิน อาวร์ แค-เฟ",
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "where can i get a refill",
         "can i have a refill",
         "a free refill please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Oh dear, there's orange juice on the tablecloth!",
       "thai": "ตายจริง มีน้ำส้มหกบนผ้าปูโต๊ะ",
-      "thaiPhonetic": "โอ เดียร์ แดร์ส ออ-ริ้นจ์ จูส อาน เดอะ เท-เบิ้ล-คลอธ"
+      "thaiPhonetic": "โอ เดียร์ แดร์ส ออ-ริ้นจ์ จูส อาน เดอะ เท-เบิ้ล-คลอธ",
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "who spilled juice on the tablecloth",
         "who made the tablecloth dirty",
         "the tablecloth is wet"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "That was fun! But we have a big test on Friday.",
       "thai": "สนุกมากเลย แต่วันศุกร์เรามีสอบใหญ่นะ",
-      "thaiPhonetic": "แดท วัซ ฟัน บัท วี แฮฟ อะ บิ๊ก เทสท์ อาน ฟราย-เดย์"
+      "thaiPhonetic": "แดท วัซ ฟัน บัท วี แฮฟ อะ บิ๊ก เทสท์ อาน ฟราย-เดย์",
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "when is our study group",
         "when does the study group meet",
         "let's have a study group"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "On Thursday after lunch. Now, let's clean up our cafe!",
       "thai": "วันพฤหัสหลังกินข้าวกลางวันจ้ะ ทีนี้มาเก็บร้านกันเถอะ",
-      "thaiPhonetic": "อาน เธิร์ส-เดย์ แอฟ-เท่อร์ ลันช์ นาว เล็ทส์ คลีน อัพ อาวร์ แค-เฟ"
+      "thaiPhonetic": "อาน เธิร์ส-เดย์ แอฟ-เท่อร์ ลันช์ นาว เล็ทส์ คลีน อัพ อาวร์ แค-เฟ",
+      "audio": "audio/dialogues/05-early-grade/035-review-cafe-talk/turn-9.mp3"
     }
   ]
 }

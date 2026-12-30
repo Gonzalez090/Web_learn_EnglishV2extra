@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to our pretend restaurant! Your chicken comes with a side dish.",
       "thai": "ยินดีต้อนรับสู่ร้านอาหารสมมติของเรา ไก่ของคุณมีเครื่องเคียงด้วยครับ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ พรี-เทนด์ เรส-เตอะ-รานท์ ยัวร์ ชิก-เค่น คัมส์ วิธ อะ ไซด์ ดิช"
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ พรี-เทนด์ เรส-เตอะ-รานท์ ยัวร์ ชิก-เค่น คัมส์ วิธ อะ ไซด์ ดิช",
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "can i have corn as a side dish",
         "a side dish of corn",
         "can i have some corn"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Here are your spring rolls. Do you want anything else?",
       "thai": "นี่ปอเปี๊ยะครับ รับอะไรเพิ่มไหมครับ",
-      "thaiPhonetic": "เฮียร์ อาร์ ยัวร์ สปริง โรลส์ ดู ยู วานท์ เอ-นี่-ธิง เอลส์"
+      "thaiPhonetic": "เฮียร์ อาร์ ยัวร์ สปริง โรลส์ ดู ยู วานท์ เอ-นี่-ธิง เอลส์",
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "more spring rolls please",
         "a few more spring rolls",
         "can we have more spring rolls"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "These paper cakes look yummy! How much are they?",
       "thai": "เค้กกระดาษพวกนี้น่ากินจัง ราคาเท่าไรจ๊ะ",
-      "thaiPhonetic": "ดีส เพ-เพ่อร์ เค้กส์ ลุค ยัม-มี่ ฮาว มัช อาร์ เดย์"
+      "thaiPhonetic": "ดีส เพ-เพ่อร์ เค้กส์ ลุค ยัม-มี่ ฮาว มัช อาร์ เดย์",
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "there are no price tags",
         "no price tags",
         "there aren't any price tags"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Our pretend pizza is almost gone. Are you still hungry?",
       "thai": "พิซซ่าสมมติของเราใกล้หมดแล้ว ยังหิวอยู่ไหมครับ",
-      "thaiPhonetic": "อาวร์ พรี-เทนด์ พีท-ซ่า อิซ ออล-โมสท์ กอน อาร์ ยู สติล ฮัง-กรี้"
+      "thaiPhonetic": "อาวร์ พรี-เทนด์ พีท-ซ่า อิซ ออล-โมสท์ กอน อาร์ ยู สติล ฮัง-กรี้",
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "can i have another slice",
         "some more slices of pizza",
         "can i have more pizza"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a busy restaurant! Now let's pay with our pretend money.",
       "thai": "ร้านอาหารคึกคักจริงๆ ทีนี้มาจ่ายเงินด้วยเงินสมมติกันจ้ะ",
-      "thaiPhonetic": "วัท อะ บิ-ซี่ เรส-เตอะ-รานท์ นาว เล็ทส์ เพย์ วิธ อาวร์ พรี-เทนด์ มัน-นี่"
+      "thaiPhonetic": "วัท อะ บิ-ซี่ เรส-เตอะ-รานท์ นาว เล็ทส์ เพย์ วิธ อาวร์ พรี-เทนด์ มัน-นี่",
+      "audio": "audio/dialogues/05-early-grade/045-review-food-and-restaurants/turn-9.mp3"
     }
   ]
 }

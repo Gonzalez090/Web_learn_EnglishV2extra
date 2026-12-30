@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "And the bus to the airport leaves at nine, sir. Oh, hello there!",
       "thai": "แล้วรถบัสไปสนามบินออกเก้าโมงนะครับคุณ อ้าว สวัสดีครับหนู",
-      "thaiPhonetic": "แอนด์ เดอะ บัส ทู ดิ แอร์-พอร์ท ลีฟส์ แอท ไนน์ เซอร์ โอ เฮล-โล่ว แดร์"
+      "thaiPhonetic": "แอนด์ เดอะ บัส ทู ดิ แอร์-พอร์ท ลีฟส์ แอท ไนน์ เซอร์ โอ เฮล-โล่ว แดร์",
+      "audio": "audio/places/station/find-the-platform/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "sorry to interrupt",
         "sorry to interrupt can i ask something",
         "excuse me sorry to interrupt"
-      ]
+      ],
+      "audio": "audio/places/station/find-the-platform/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "That's OK! Let me see your ticket. Your train is on platform five, up the stairs. Hurry! Whoa, careful! The floor is wet here.",
       "thai": "ไม่เป็นไรครับ ขอดูตั๋วหน่อยครับ รถไฟของหนูอยู่ชานชาลาที่ห้า ขึ้นบันไดไปครับ รีบหน่อยนะ โอ๊ะ ระวังครับ ตรงนี้พื้นเปียก",
-      "thaiPhonetic": "แดทส์ โอ-เค เล็ท มี ซี ยัวร์ ทิค-เก็ท ยัวร์ เทรน อิซ อาน แพลท-ฟอร์ม ไฟว์ อัพ เดอะ สแตร์ส เฮอ-รี่ โว้ว แคร์-ฟุล เดอะ ฟลอร์ อิซ เว็ท เฮียร์"
+      "thaiPhonetic": "แดทส์ โอ-เค เล็ท มี ซี ยัวร์ ทิค-เก็ท ยัวร์ เทรน อิซ อาน แพลท-ฟอร์ม ไฟว์ อัพ เดอะ สแตร์ส เฮอ-รี่ โว้ว แคร์-ฟุล เดอะ ฟลอร์ อิซ เว็ท เฮียร์",
+      "audio": "audio/places/station/find-the-platform/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i'm sorry i missed the wet floor sign",
         "oops a wet floor sign",
         "sorry i didn't see it"
-      ]
+      ],
+      "audio": "audio/places/station/find-the-platform/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "That's OK. You are almost there. Do you need anything else?",
       "thai": "ไม่เป็นไรครับ ใกล้ถึงแล้วครับ ต้องการอะไรอีกไหมครับ",
-      "thaiPhonetic": "แดทส์ โอ-เค ยู อาร์ ออล-โมสท์ แดร์ ดู ยู นีด เอ-นี่-ธิง เอลส์"
+      "thaiPhonetic": "แดทส์ โอ-เค ยู อาร์ ออล-โมสท์ แดร์ ดู ยู นีด เอ-นี่-ธิง เอลส์",
+      "audio": "audio/places/station/find-the-platform/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "is there a water fountain",
         "where is the water fountain",
         "a water fountain please"
-      ]
+      ],
+      "audio": "audio/places/station/find-the-platform/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Yes, next to the stairs. Look, your train is here! Where are your seats?",
       "thai": "มีครับ อยู่ข้างบันได ดูสิครับ รถไฟมาแล้ว ที่นั่งของหนูอยู่ตรงไหนครับ",
-      "thaiPhonetic": "เยส เน็กซ์ ทู เดอะ สแตร์ส ลุค ยัวร์ เทรน อิซ เฮียร์ แวร์ อาร์ ยัวร์ ซีทส์"
+      "thaiPhonetic": "เยส เน็กซ์ ทู เดอะ สแตร์ส ลุค ยัวร์ เทรน อิซ เฮียร์ แวร์ อาร์ ยัวร์ ซีทส์",
+      "audio": "audio/places/station/find-the-platform/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "yes in the last train car",
         "in the last train car",
         "the last train car"
-      ]
+      ],
+      "audio": "audio/places/station/find-the-platform/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Great! The train leaves in two minutes. Have a safe trip!",
       "thai": "เยี่ยมครับ รถไฟจะออกในสองนาที เดินทางปลอดภัยนะครับ",
-      "thaiPhonetic": "เกรท เดอะ เทรน ลีฟส์ อิน ทู มิ-นิทส์ แฮฟ อะ เซฟ ทริป"
+      "thaiPhonetic": "เกรท เดอะ เทรน ลีฟส์ อิน ทู มิ-นิทส์ แฮฟ อะ เซฟ ทริป",
+      "audio": "audio/places/station/find-the-platform/turn-9.mp3"
     }
   ]
 }

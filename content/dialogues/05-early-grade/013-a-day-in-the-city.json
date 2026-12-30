@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You went to the big city! Where did you go first?",
       "thai": "หลานไปเมืองใหญ่มา ไปที่ไหนก่อนจ๊ะ",
-      "thaiPhonetic": "ยู เว็นท์ ทู เดอะ บิ๊ก ซิท-ตี้ แวร์ ดิด ยู โก เฟิร์สท์"
+      "thaiPhonetic": "ยู เว็นท์ ทู เดอะ บิ๊ก ซิท-ตี้ แวร์ ดิด ยู โก เฟิร์สท์",
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a golden temple",
         "the temple",
         "we went to a temple"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Did you ride a boat? Where did you take a boat ride?",
       "thai": "หลานได้นั่งเรือไหม นั่งเรือที่ไหนจ๊ะ",
-      "thaiPhonetic": "ดิด ยู ไรด์ อะ โบท แวร์ ดิด ยู เทค อะ โบท ไรด์"
+      "thaiPhonetic": "ดิด ยู ไรด์ อะ โบท แวร์ ดิด ยู เทค อะ โบท ไรด์",
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "along the canal",
         "on the canal",
         "the canal"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "In the evening, we ate grilled corn. Where did we eat it?",
       "thai": "ตอนเย็นเรากินข้าวโพดปิ้งกัน เรากินที่ไหนนะ",
-      "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง วี เอท กริลด์ คอร์น แวร์ ดิด วี อีท อิท"
+      "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง วี เอท กริลด์ คอร์น แวร์ ดิด วี อีท อิท",
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "at the night market",
         "the night market",
         "we went to the night market"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Now show Grandma your little present. What did you choose for her?",
       "thai": "ทีนี้เอาของขวัญชิ้นเล็กให้ยายดูสิ ลูกเลือกอะไรให้ยาย",
-      "thaiPhonetic": "นาว โชว์ แกรน-ม่า ยัวร์ ลิ-เดิ้ล เพร-เซิ่นท์ วัท ดิด ยู ชูส ฟอร์ เฮอร์"
+      "thaiPhonetic": "นาว โชว์ แกรน-ม่า ยัวร์ ลิ-เดิ้ล เพร-เซิ่นท์ วัท ดิด ยู ชูส ฟอร์ เฮอร์",
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "a souvenir",
         "a wooden elephant souvenir",
         "i chose a souvenir for you"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "A wooden elephant! Thank you, dear. I love it.",
       "thai": "ช้างไม้ ขอบใจนะจ๊ะหลาน ยายชอบมาก",
-      "thaiPhonetic": "อะ วู-เดิ่น เอ-ละ-เฟิ่นท์ แธงค์ ยู เดียร์ ไอ เลิฟ อิท"
+      "thaiPhonetic": "อะ วู-เดิ่น เอ-ละ-เฟิ่นท์ แธงค์ ยู เดียร์ ไอ เลิฟ อิท",
+      "audio": "audio/dialogues/05-early-grade/013-a-day-in-the-city/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Here is your bill! Your mom says you can pay today. Do you have any questions?",
       "thai": "นี่บิลครับ คุณแม่บอกว่าวันนี้หนูเป็นคนจ่ายนะครับ มีคำถามอะไรไหมครับ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ บิล ยัวร์ มาม เซส ยู แคน เพย์ ทู-เดย์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ บิล ยัวร์ มาม เซส ยู แคน เพย์ ทู-เดย์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์",
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "how much is the total",
         "the total please",
         "how much is it"
-      ]
+      ],
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "It's at the bottom of the bill. How would you like to pay?",
       "thai": "อยู่ด้านล่างของบิลครับ อยากจ่ายแบบไหนครับ",
-      "thaiPhonetic": "อิทส์ แอท เดอะ บา-เดิ่ม อัฟ เดอะ บิล ฮาว วูด ยู ไลค์ ทู เพย์"
+      "thaiPhonetic": "อิทส์ แอท เดอะ บา-เดิ่ม อัฟ เดอะ บิล ฮาว วูด ยู ไลค์ ทู เพย์",
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "i'll pay by card",
         "card please",
         "can i pay with a card"
-      ]
+      ],
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Of course! Here is your mom's card back. Your mom needs to sign here on the paper.",
       "thai": "ได้เลยครับ นี่บัตรของคุณแม่คืนครับ คุณแม่ต้องเซ็นชื่อตรงนี้บนกระดาษนะครับ",
-      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิซ ยัวร์ มามส์ คาร์ด แบ็ค ยัวร์ มาม นีดส์ ทู ไซน์ เฮียร์ อาน เดอะ เพ-เพ่อร์"
+      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิซ ยัวร์ มามส์ คาร์ด แบ็ค ยัวร์ มาม นีดส์ ทู ไซน์ เฮียร์ อาน เดอะ เพ-เพ่อร์",
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "how many signatures",
         "how many signatures do you need",
         "only one signature"
-      ]
+      ],
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Just one, here at the bottom. Thank you! Oh, there is still a lot of food on your table.",
       "thai": "แค่ครั้งเดียวครับ ตรงด้านล่างนี้ ขอบคุณครับ อ้าว บนโต๊ะยังมีอาหารเหลือเยอะเลยครับ",
-      "thaiPhonetic": "จัสท์ วัน เฮียร์ แอท เดอะ บา-เดิ่ม แธงค์ ยู โอ แดร์ อิซ สติล อะ ลาท อัฟ ฟูด อาน ยัวร์ เท-เบิ้ล"
+      "thaiPhonetic": "จัสท์ วัน เฮียร์ แอท เดอะ บา-เดิ่ม แธงค์ ยู โอ แดร์ อิซ สติล อะ ลาท อัฟ ฟูด อาน ยัวร์ เท-เบิ้ล",
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "can we have a takeout box",
         "some takeout boxes",
         "a box please"
-      ]
+      ],
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Here you are! Thank you for coming. Have a nice evening!",
       "thai": "นี่ครับ ขอบคุณที่มาทานนะครับ ขอให้เป็นค่ำคืนที่ดีครับ",
-      "thaiPhonetic": "เฮียร์ ยู อาร์ แธงค์ ยู ฟอร์ คัม-มิ่ง แฮฟ อะ ไนซ์ อีฟ-นิ่ง"
+      "thaiPhonetic": "เฮียร์ ยู อาร์ แธงค์ ยู ฟอร์ คัม-มิ่ง แฮฟ อะ ไนซ์ อีฟ-นิ่ง",
+      "audio": "audio/places/restaurant/ask-for-the-bill/turn-9.mp3"
     }
   ]
 }

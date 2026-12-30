@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Someone left a package outside. Can you go and look?",
       "thai": "มีคนวางพัสดุไว้ข้างนอก ไปดูหน่อยได้ไหม",
-      "thaiPhonetic": "ซัม-วัน เล็ฟท์ อะ แพ็ค-คิจ เอาท์-ไซด์ แคน ยู โก แอนด์ ลุค"
+      "thaiPhonetic": "ซัม-วัน เล็ฟท์ อะ แพ็ค-คิจ เอาท์-ไซด์ แคน ยู โก แอนด์ ลุค",
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "whose package is on the doorstep",
         "there is a package on our doorstep",
         "a package on the doorstep"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "It's very heavy. Is this package yours?",
       "thai": "หนักมากเลย พัสดุนี้ของลูกหรือเปล่า",
-      "thaiPhonetic": "อิทส์ เว-รี่ เฮฟ-วี่ อิซ ดิส แพ็ค-คิจ ยัวร์ส"
+      "thaiPhonetic": "อิทส์ เว-รี่ เฮฟ-วี่ อิซ ดิส แพ็ค-คิจ ยัวร์ส",
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "no it's max's",
         "it's my brother's",
         "no it's my brother's"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "Who is that man at the gate? He waves to us every day.",
       "thai": "ผู้ชายที่ประตูทางเข้าคนนั้นคือใคร เขาโบกมือให้เราทุกวัน",
-      "thaiPhonetic": "ฮู อิซ แดท แมน แอท เดอะ เกท ฮี เวฟส์ ทู อัส เอฟ-วรี เดย์"
+      "thaiPhonetic": "ฮู อิซ แดท แมน แอท เดอะ เกท ฮี เวฟส์ ทู อัส เอฟ-วรี เดย์",
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -71,7 +76,8 @@
         "mr somchai the security guard",
         "mr somchai",
         "his name is mr somchai"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -79,7 +85,8 @@
       "id": "turn-7",
       "text": "From the street, all the balconies look the same. Which balcony is ours?",
       "thai": "มองจากถนน ระเบียงทุกห้องดูเหมือนกันหมด ระเบียงไหนของเรา",
-      "thaiPhonetic": "ฟรัม เดอะ สตรีท ออล เดอะ แบล-เคอะ-นี่ส์ ลุค เดอะ เซม วิช แบล-เคอะ-นี่ อิซ อาวร์ส"
+      "thaiPhonetic": "ฟรัม เดอะ สตรีท ออล เดอะ แบล-เคอะ-นี่ส์ ลุค เดอะ เซม วิช แบล-เคอะ-นี่ อิซ อาวร์ส",
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +99,8 @@
         "the balcony with flowers",
         "our balcony has flowers",
         "the one with the flowers"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +108,8 @@
       "id": "turn-9",
       "text": "Of course! Mom's flowers are the prettiest in the building.",
       "thai": "ใช่เลย ดอกไม้ของแม่สวยที่สุดในตึกเลย",
-      "thaiPhonetic": "อัฟ คอร์ส มามส์ ฟลาว-เวอร์ส อาร์ เดอะ พริ-ดี้-เอสท์ อิน เดอะ บิล-ดิ้ง"
+      "thaiPhonetic": "อัฟ คอร์ส มามส์ ฟลาว-เวอร์ส อาร์ เดอะ พริ-ดี้-เอสท์ อิน เดอะ บิล-ดิ้ง",
+      "audio": "audio/dialogues/05-early-grade/057-my-neighbors/turn-9.mp3"
     }
   ]
 }

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "สัตว์ในหิมะ", "en": "Animals in the Snow"},
     "sentences": [
-      {"en": "Noah and Dad watch a show about cold places.", "th": "โนอาห์กับพ่อดูสารคดีเกี่ยวกับดินแดนที่หนาวเย็น", "thaiPhonetic": "โน-อาห์ แอนด์ แดด วาช อะ โชว์ อะ-เบาท์ โคลด์ เพล-ซิซ"},
-      {"en": "A polar bear is bigger than a brown bear.", "th": "หมีขั้วโลกตัวใหญ่กว่าหมีสีน้ำตาล", "thaiPhonetic": "อะ โพ-เล่อร์ แบร์ อิซ บิ๊ก-เก้อร์ แดน อะ บราวน์ แบร์"},
-      {"en": "A walrus is fatter than a seal.", "th": "วอลรัสอ้วนกว่าแมวน้ำ", "thaiPhonetic": "อะ วอล-เริส อิซ แฟท-เท่อร์ แดน อะ ซีล"},
-      {"en": "The arctic fox has the softest white fur.", "th": "สุนัขจิ้งจอกขั้วโลกมีขนสีขาวที่นุ่มที่สุด", "thaiPhonetic": "ดิ อาร์ค-ทิค ฟากซ์ แฮส เดอะ ซอฟ-เทสท์ ไวท์ เฟอร์"},
-      {"en": "A husky can run longer in the snow than Noah's dog.", "th": "สุนัขฮัสกี้วิ่งบนหิมะได้นานกว่าหมาของโนอาห์", "thaiPhonetic": "อะ ฮัส-กี้ แคน รัน ลอง-เก้อร์ อิน เดอะ สโนว์ แดน โน-อาห์ส ด็อก"},
-      {"en": "A narwhal has the longest tooth in the sea.", "th": "วาฬนาร์วาลมีฟันยาวที่สุดในทะเล", "thaiPhonetic": "อะ นาร์-วาล แฮส เดอะ ลอง-เกสท์ ทูธ อิน เดอะ ซี"}
+      {"en": "Noah and Dad watch a show about cold places.", "th": "โนอาห์กับพ่อดูสารคดีเกี่ยวกับดินแดนที่หนาวเย็น", "thaiPhonetic": "โน-อาห์ แอนด์ แดด วาช อะ โชว์ อะ-เบาท์ โคลด์ เพล-ซิซ", "audio": "audio/stories/05-early-grade/022-cold-places/1.mp3"},
+      {"en": "A polar bear is bigger than a brown bear.", "th": "หมีขั้วโลกตัวใหญ่กว่าหมีสีน้ำตาล", "thaiPhonetic": "อะ โพ-เล่อร์ แบร์ อิซ บิ๊ก-เก้อร์ แดน อะ บราวน์ แบร์", "audio": "audio/stories/05-early-grade/022-cold-places/2.mp3"},
+      {"en": "A walrus is fatter than a seal.", "th": "วอลรัสอ้วนกว่าแมวน้ำ", "thaiPhonetic": "อะ วอล-เริส อิซ แฟท-เท่อร์ แดน อะ ซีล", "audio": "audio/stories/05-early-grade/022-cold-places/3.mp3"},
+      {"en": "The arctic fox has the softest white fur.", "th": "สุนัขจิ้งจอกขั้วโลกมีขนสีขาวที่นุ่มที่สุด", "thaiPhonetic": "ดิ อาร์ค-ทิค ฟากซ์ แฮส เดอะ ซอฟ-เทสท์ ไวท์ เฟอร์", "audio": "audio/stories/05-early-grade/022-cold-places/4.mp3"},
+      {"en": "A husky can run longer in the snow than Noah's dog.", "th": "สุนัขฮัสกี้วิ่งบนหิมะได้นานกว่าหมาของโนอาห์", "thaiPhonetic": "อะ ฮัส-กี้ แคน รัน ลอง-เก้อร์ อิน เดอะ สโนว์ แดน โน-อาห์ส ด็อก", "audio": "audio/stories/05-early-grade/022-cold-places/5.mp3"},
+      {"en": "A narwhal has the longest tooth in the sea.", "th": "วาฬนาร์วาลมีฟันยาวที่สุดในทะเล", "thaiPhonetic": "อะ นาร์-วาล แฮส เดอะ ลอง-เกสท์ ทูธ อิน เดอะ ซี", "audio": "audio/stories/05-early-grade/022-cold-places/6.mp3"}
     ],
     "questions": [
       {"word": "walrus", "question": {"th": "สัตว์ตัวไหนอ้วนกว่าแมวน้ำ", "en": "Which animal is fatter than a seal?"}, "options": ["An arctic fox", "A walrus", "A husky"], "answer": 1, "evidence": 2},

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome back from Chiang Mai! Tell me about the train. Where did Dad buy the tickets?",
       "thai": "ยินดีต้อนรับกลับจากเชียงใหม่ เล่าเรื่องรถไฟให้แม่ฟังหน่อย พ่อซื้อตั๋วที่ไหนจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ฟรัม เชียง ใหม่ เทล มี อะ-เบาท์ เดอะ เทรน แวร์ ดิด แดด บาย เดอะ ทิค-เก็ทส์"
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ฟรัม เชียง ใหม่ เทล มี อะ-เบาท์ เดอะ เทรน แวร์ ดิด แดด บาย เดอะ ทิค-เก็ทส์",
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "from the ticket machine",
         "the ticket machine",
         "at the ticket machine"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Were you hungry before the train came? Where did you sit and eat?",
       "thai": "ก่อนรถไฟมาลูกหิวไหม ลูกนั่งกินที่ไหน",
-      "thaiPhonetic": "เวอร์ ยู ฮัง-กรี้ บิ-ฟอร์ เดอะ เทรน เคม แวร์ ดิด ยู ซิท แอนด์ อีท"
+      "thaiPhonetic": "เวอร์ ยู ฮัง-กรี้ บิ-ฟอร์ เดอะ เทรน เคม แวร์ ดิด ยู ซิท แอนด์ อีท",
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "in the waiting room",
         "the waiting room",
         "we ate bread in the waiting room"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "It was hot in the station, too. Where did you get your cold juice?",
       "thai": "ในสถานีร้อนด้วยนะ ลูกได้น้ำผลไม้เย็นๆ มาจากไหน",
-      "thaiPhonetic": "อิท วัซ ฮาท อิน เดอะ สเต-ชั่น ทู แวร์ ดิด ยู เก็ท ยัวร์ โคลด์ จูส"
+      "thaiPhonetic": "อิท วัซ ฮาท อิน เดอะ สเต-ชั่น ทู แวร์ ดิด ยู เก็ท ยัวร์ โคลด์ จูส",
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "from the vending machine",
         "the vending machine",
         "a vending machine"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "And on the train, a man in a hat came by. Who took your ticket?",
       "thai": "แล้วบนรถไฟ มีผู้ชายใส่หมวกเดินมา ใครเก็บตั๋วของลูก",
-      "thaiPhonetic": "แอนด์ อาน เดอะ เทรน อะ แมน อิน อะ แฮท เคม บาย ฮู ทุค ยัวร์ ทิค-เก็ท"
+      "thaiPhonetic": "แอนด์ อาน เดอะ เทรน อะ แมน อิน อะ แฮท เคม บาย ฮู ทุค ยัวร์ ทิค-เก็ท",
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "the conductor",
         "a conductor",
         "the conductor took it"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "He was very kind. I think we all loved our train ride.",
       "thai": "เขาใจดีมาก พ่อว่าเราทุกคนชอบนั่งรถไฟนะ",
-      "thaiPhonetic": "ฮี วัซ เว-รี่ ไคนด์ ไอ ธิงค์ วี ออล เลิฟด์ อาวร์ เทรน ไรด์"
+      "thaiPhonetic": "ฮี วัซ เว-รี่ ไคนด์ ไอ ธิงค์ วี ออล เลิฟด์ อาวร์ เทรน ไรด์",
+      "audio": "audio/dialogues/05-early-grade/011-at-the-train-station/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Did you have fun at our house last weekend? Who did you play tag with?",
       "thai": "สุดสัปดาห์ที่แล้วที่บ้านยายสนุกไหมจ๊ะ หนูเล่นไล่จับกับใคร",
-      "thaiPhonetic": "ดิด ยู แฮฟ ฟัน แอท อาวร์ เฮาส์ แลสท์ วีค-เอ็นด์ ฮู ดิด ยู เพลย์ แท็ก วิธ"
+      "thaiPhonetic": "ดิด ยู แฮฟ ฟัน แอท อาวร์ เฮาส์ แลสท์ วีค-เอ็นด์ ฮู ดิด ยู เพลย์ แท็ก วิธ",
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "my cousin",
         "with my cousin",
         "i played with my cousin"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "And what about lunch? Where did Grandpa cook the sausages?",
       "thai": "แล้วมื้อกลางวันล่ะ ตาย่างไส้กรอกที่ไหนจ๊ะ",
-      "thaiPhonetic": "แอนด์ วัท อะ-เบาท์ ลันช์ แวร์ ดิด แกรน-ป้า คุก เดอะ ซอ-ซิ-จิซ"
+      "thaiPhonetic": "แอนด์ วัท อะ-เบาท์ ลันช์ แวร์ ดิด แกรน-ป้า คุก เดอะ ซอ-ซิ-จิซ",
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "on the barbecue",
         "the barbecue",
         "he cooked them on the barbecue"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "After lunch, you were very quiet. Where did you relax?",
       "thai": "หลังกินข้าว หนูเงียบมากเลย หนูไปนอนพักที่ไหน",
-      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ยู เวอร์ เว-รี่ ไคว-เอ็ท แวร์ ดิด ยู รี-แล็กซ์"
+      "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ยู เวอร์ เว-รี่ ไคว-เอ็ท แวร์ ดิด ยู รี-แล็กซ์",
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "in the hammock",
         "the hammock",
         "i relaxed in the hammock"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Then it rained, and we went inside. What did Grandma open?",
       "thai": "จากนั้นฝนก็ตก เราเลยเข้าบ้าน ยายเปิดอะไรนะ",
-      "thaiPhonetic": "เด็น อิท เรนด์ แอนด์ วี เว็นท์ อิน-ไซด์ วัท ดิด แกรน-ม่า โอ-เพิ่น"
+      "thaiPhonetic": "เด็น อิท เรนด์ แอนด์ วี เว็นท์ อิน-ไซด์ วัท ดิด แกรน-ม่า โอ-เพิ่น",
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "her photo album",
         "the photo album",
         "she opened her photo album"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Yes! You laughed at the old photo of your mom. Come again soon!",
       "thai": "ใช่แล้ว หนูหัวเราะรูปเก่าของแม่ด้วย มาอีกเร็วๆ นะจ๊ะ",
-      "thaiPhonetic": "เยส ยู แลฟท์ แอท ดิ โอลด์ โฟ-โต้ อัฟ ยัวร์ มาม คัม อะ-เกน ซูน"
+      "thaiPhonetic": "เยส ยู แลฟท์ แอท ดิ โอลด์ โฟ-โต้ อัฟ ยัวร์ มาม คัม อะ-เกน ซูน",
+      "audio": "audio/dialogues/05-early-grade/008-at-grandmas-house/turn-9.mp3"
     }
   ]
 }

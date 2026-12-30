@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "น้าของโนอาห์ผู้เป็นวิศวกร", "en": "Noah's Aunt the Engineer"},
     "sentences": [
-      {"en": "Noah's aunt works as an engineer at a robot company.", "th": "น้าของโนอาห์ทำงานเป็นวิศวกรที่บริษัทหุ่นยนต์", "thaiPhonetic": "โน-อาห์ส แอนท์ เวิร์คส์ แอซ แอน เอ็น-จิ-เนียร์ แอท อะ โร-บาท คัม-พะ-นี่"},
-      {"en": "She shows Noah a robot arm that moves faster than a person.", "th": "น้าให้โนอาห์ดูแขนกลที่ขยับได้เร็วกว่าคน", "thaiPhonetic": "ชี โชว์ส โน-อาห์ อะ โร-บาท อาร์ม แดท มูฟส์ แฟส-เท่อร์ แดน อะ เพอร์-เซิ่น"},
-      {"en": "\"Our robot vacuum cleans the floor every morning,\" she says.", "th": "น้าบอกว่า \"หุ่นยนต์ดูดฝุ่นของเราทำความสะอาดพื้นทุกเช้า\"", "thaiPhonetic": "อาวร์ โร-บาท แวค-คิวม คลีนส์ เดอะ ฟลอร์ เอฟ-วรี มอร์-นิ่ง ชี เซส"},
-      {"en": "Next year, she is going to buy an electric car.", "th": "ปีหน้า น้าจะซื้อรถยนต์ไฟฟ้า", "thaiPhonetic": "เน็กซ์ เยียร์ ชี อิซ โก-อิ้ง ทู บาย แอน อิ-เล็ค-ทริค คาร์"},
-      {"en": "She thinks people will drive flying cars in the future.", "th": "น้าคิดว่าในอนาคตผู้คนจะขับรถบินได้", "thaiPhonetic": "ชี ธิงค์ส พี-เพิ่ล วิล ไดรฟ์ ฟลาย-อิ้ง คาร์ส อิน เดอะ ฟิว-เช่อร์"},
-      {"en": "Noah wants to be an engineer when he grows up.", "th": "โนอาห์อยากเป็นวิศวกรตอนโตขึ้น", "thaiPhonetic": "โน-อาห์ วานท์ส ทู บี แอน เอ็น-จิ-เนียร์ เว็น ฮี โกรวส์ อัพ"}
+      {"en": "Noah's aunt works as an engineer at a robot company.", "th": "น้าของโนอาห์ทำงานเป็นวิศวกรที่บริษัทหุ่นยนต์", "thaiPhonetic": "โน-อาห์ส แอนท์ เวิร์คส์ แอซ แอน เอ็น-จิ-เนียร์ แอท อะ โร-บาท คัม-พะ-นี่", "audio": "audio/stories/05-early-grade/079-robots-and-the-future/1.mp3"},
+      {"en": "She shows Noah a robot arm that moves faster than a person.", "th": "น้าให้โนอาห์ดูแขนกลที่ขยับได้เร็วกว่าคน", "thaiPhonetic": "ชี โชว์ส โน-อาห์ อะ โร-บาท อาร์ม แดท มูฟส์ แฟส-เท่อร์ แดน อะ เพอร์-เซิ่น", "audio": "audio/stories/05-early-grade/079-robots-and-the-future/2.mp3"},
+      {"en": "\"Our robot vacuum cleans the floor every morning,\" she says.", "th": "น้าบอกว่า \"หุ่นยนต์ดูดฝุ่นของเราทำความสะอาดพื้นทุกเช้า\"", "thaiPhonetic": "อาวร์ โร-บาท แวค-คิวม คลีนส์ เดอะ ฟลอร์ เอฟ-วรี มอร์-นิ่ง ชี เซส", "audio": "audio/stories/05-early-grade/079-robots-and-the-future/3.mp3"},
+      {"en": "Next year, she is going to buy an electric car.", "th": "ปีหน้า น้าจะซื้อรถยนต์ไฟฟ้า", "thaiPhonetic": "เน็กซ์ เยียร์ ชี อิซ โก-อิ้ง ทู บาย แอน อิ-เล็ค-ทริค คาร์", "audio": "audio/stories/05-early-grade/079-robots-and-the-future/4.mp3"},
+      {"en": "She thinks people will drive flying cars in the future.", "th": "น้าคิดว่าในอนาคตผู้คนจะขับรถบินได้", "thaiPhonetic": "ชี ธิงค์ส พี-เพิ่ล วิล ไดรฟ์ ฟลาย-อิ้ง คาร์ส อิน เดอะ ฟิว-เช่อร์", "audio": "audio/stories/05-early-grade/079-robots-and-the-future/5.mp3"},
+      {"en": "Noah wants to be an engineer when he grows up.", "th": "โนอาห์อยากเป็นวิศวกรตอนโตขึ้น", "thaiPhonetic": "โน-อาห์ วานท์ส ทู บี แอน เอ็น-จิ-เนียร์ เว็น ฮี โกรวส์ อัพ", "audio": "audio/stories/05-early-grade/079-robots-and-the-future/6.mp3"}
     ],
     "questions": [
       {"word": "robot-arm", "question": {"th": "แขนกลทำอะไรได้", "en": "What can the robot arm do?"}, "options": ["It moves faster than a person", "It sings songs", "It cooks dinner"], "answer": 0, "evidence": 1},

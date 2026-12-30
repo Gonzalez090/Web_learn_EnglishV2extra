@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "โนอาห์ต้องอยู่บ้าน", "en": "Noah Stays Home"},
     "sentences": [
-      {"en": "Noah has a sore throat, so he should drink warm water.", "th": "โนอาห์เจ็บคอ เขาจึงควรดื่มน้ำอุ่น", "thaiPhonetic": "โน-อาห์ แฮส อะ ซอร์ โธรท โซ ฮี ชูด ดริงค์ วอร์ม วอ-เด้อร์"},
-      {"en": "He has a runny nose too, so he must stay home.", "th": "เขาน้ำมูกไหลด้วย เขาจึงต้องอยู่บ้าน", "thaiPhonetic": "ฮี แฮส อะ รัน-นี่ โนส ทู โซ ฮี มัสท์ สเตย์ โฮม"},
-      {"en": "Dad has a headache, so he should rest in a quiet room.", "th": "พ่อปวดหัว พ่อจึงควรพักในห้องที่เงียบ", "thaiPhonetic": "แดด แฮส อะ เฮด-เอค โซ ฮี ชูด เรสท์ อิน อะ ไคว-เอ็ท รูม"},
-      {"en": "Noah should put ice on the bruise on his knee.", "th": "โนอาห์ควรเอาน้ำแข็งประคบรอยช้ำที่เข่า", "thaiPhonetic": "โน-อาห์ ชูด พุท ไอซ์ อาน เดอะ บรูซ อาน ฮิส นี"},
-      {"en": "He mustn't scratch the red rash on his arm.", "th": "เขาห้ามเกาผื่นแดงที่แขน", "thaiPhonetic": "ฮี มัส-เซินท์ สแครทช์ เดอะ เร็ด แรช อาน ฮิส อาร์ม"},
-      {"en": "By Friday, Noah feels better and goes back to school.", "th": "พอถึงวันศุกร์ โนอาห์ก็อาการดีขึ้นและกลับไปโรงเรียน", "thaiPhonetic": "บาย ฟราย-เดย์ โน-อาห์ ฟีลส์ เบ-เด้อร์ แอนด์ โกส์ แบ็ค ทู สคูล"}
+      {"en": "Noah has a sore throat, so he should drink warm water.", "th": "โนอาห์เจ็บคอ เขาจึงควรดื่มน้ำอุ่น", "thaiPhonetic": "โน-อาห์ แฮส อะ ซอร์ โธรท โซ ฮี ชูด ดริงค์ วอร์ม วอ-เด้อร์", "audio": "audio/stories/05-early-grade/026-feeling-unwell/1.mp3"},
+      {"en": "He has a runny nose too, so he must stay home.", "th": "เขาน้ำมูกไหลด้วย เขาจึงต้องอยู่บ้าน", "thaiPhonetic": "ฮี แฮส อะ รัน-นี่ โนส ทู โซ ฮี มัสท์ สเตย์ โฮม", "audio": "audio/stories/05-early-grade/026-feeling-unwell/2.mp3"},
+      {"en": "Dad has a headache, so he should rest in a quiet room.", "th": "พ่อปวดหัว พ่อจึงควรพักในห้องที่เงียบ", "thaiPhonetic": "แดด แฮส อะ เฮด-เอค โซ ฮี ชูด เรสท์ อิน อะ ไคว-เอ็ท รูม", "audio": "audio/stories/05-early-grade/026-feeling-unwell/3.mp3"},
+      {"en": "Noah should put ice on the bruise on his knee.", "th": "โนอาห์ควรเอาน้ำแข็งประคบรอยช้ำที่เข่า", "thaiPhonetic": "โน-อาห์ ชูด พุท ไอซ์ อาน เดอะ บรูซ อาน ฮิส นี", "audio": "audio/stories/05-early-grade/026-feeling-unwell/4.mp3"},
+      {"en": "He mustn't scratch the red rash on his arm.", "th": "เขาห้ามเกาผื่นแดงที่แขน", "thaiPhonetic": "ฮี มัส-เซินท์ สแครทช์ เดอะ เร็ด แรช อาน ฮิส อาร์ม", "audio": "audio/stories/05-early-grade/026-feeling-unwell/5.mp3"},
+      {"en": "By Friday, Noah feels better and goes back to school.", "th": "พอถึงวันศุกร์ โนอาห์ก็อาการดีขึ้นและกลับไปโรงเรียน", "thaiPhonetic": "บาย ฟราย-เดย์ โน-อาห์ ฟีลส์ เบ-เด้อร์ แอนด์ โกส์ แบ็ค ทู สคูล", "audio": "audio/stories/05-early-grade/026-feeling-unwell/6.mp3"}
     ],
     "questions": [
       {"word": "sore-throat", "question": {"th": "โนอาห์ควรดื่มอะไรตอนเจ็บคอ", "en": "What should Noah drink for his sore throat?"}, "options": ["Warm water", "Cold soda", "Iced tea"], "answer": 0, "evidence": 0},

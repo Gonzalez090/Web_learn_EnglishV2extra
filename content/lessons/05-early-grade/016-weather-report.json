@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "อากาศวันพรุ่งนี้", "en": "Tomorrow's Weather"},
     "sentences": [
-      {"en": "Max and Dad look at the weather map on TV.", "th": "แม็กซ์กับพ่อดูแผนที่อากาศทางทีวี", "thaiPhonetic": "แม็กซ์ แอนด์ แดด ลุค แอท เดอะ เว็ด-เธ่อร์ แม็พ อาน ที-วี"},
-      {"en": "Tomorrow morning will be hot and humid.", "th": "พรุ่งนี้เช้าอากาศจะร้อนและชื้น", "thaiPhonetic": "ทู-มา-โร่ว มอร์-นิ่ง วิล บี ฮาท แอนด์ ฮิว-มิด"},
-      {"en": "There will be a big thunderstorm in the afternoon.", "th": "ตอนบ่ายจะมีพายุฝนฟ้าคะนองลูกใหญ่", "thaiPhonetic": "แดร์ วิล บี อะ บิ๊ก ธัน-เด้อร์-สตอร์ม อิน ดิ แอฟ-เท่อร์-นูน"},
-      {"en": "The monsoon is going to start next week.", "th": "มรสุมกำลังจะเริ่มสัปดาห์หน้า", "thaiPhonetic": "เดอะ มาน-ซูน อิซ โก-อิ้ง ทู สตาร์ท เน็กซ์ วีค"},
-      {"en": "Some towns near the river will have a flood.", "th": "บางเมืองที่อยู่ใกล้แม่น้ำจะเกิดน้ำท่วม", "thaiPhonetic": "ซัม ทาวน์ซ เนียร์ เดอะ ริฟ-เว่อร์ วิล แฮฟ อะ ฟลัด"},
-      {"en": "So Max is going to take his umbrella to school.", "th": "แม็กซ์จึงจะเอาร่มไปโรงเรียน", "thaiPhonetic": "โซ แม็กซ์ อิซ โก-อิ้ง ทู เทค ฮิส อัม-เบรล-ล่า ทู สคูล"}
+      {"en": "Max and Dad look at the weather map on TV.", "th": "แม็กซ์กับพ่อดูแผนที่อากาศทางทีวี", "thaiPhonetic": "แม็กซ์ แอนด์ แดด ลุค แอท เดอะ เว็ด-เธ่อร์ แม็พ อาน ที-วี", "audio": "audio/stories/05-early-grade/016-weather-report/1.mp3"},
+      {"en": "Tomorrow morning will be hot and humid.", "th": "พรุ่งนี้เช้าอากาศจะร้อนและชื้น", "thaiPhonetic": "ทู-มา-โร่ว มอร์-นิ่ง วิล บี ฮาท แอนด์ ฮิว-มิด", "audio": "audio/stories/05-early-grade/016-weather-report/2.mp3"},
+      {"en": "There will be a big thunderstorm in the afternoon.", "th": "ตอนบ่ายจะมีพายุฝนฟ้าคะนองลูกใหญ่", "thaiPhonetic": "แดร์ วิล บี อะ บิ๊ก ธัน-เด้อร์-สตอร์ม อิน ดิ แอฟ-เท่อร์-นูน", "audio": "audio/stories/05-early-grade/016-weather-report/3.mp3"},
+      {"en": "The monsoon is going to start next week.", "th": "มรสุมกำลังจะเริ่มสัปดาห์หน้า", "thaiPhonetic": "เดอะ มาน-ซูน อิซ โก-อิ้ง ทู สตาร์ท เน็กซ์ วีค", "audio": "audio/stories/05-early-grade/016-weather-report/4.mp3"},
+      {"en": "Some towns near the river will have a flood.", "th": "บางเมืองที่อยู่ใกล้แม่น้ำจะเกิดน้ำท่วม", "thaiPhonetic": "ซัม ทาวน์ซ เนียร์ เดอะ ริฟ-เว่อร์ วิล แฮฟ อะ ฟลัด", "audio": "audio/stories/05-early-grade/016-weather-report/5.mp3"},
+      {"en": "So Max is going to take his umbrella to school.", "th": "แม็กซ์จึงจะเอาร่มไปโรงเรียน", "thaiPhonetic": "โซ แม็กซ์ อิซ โก-อิ้ง ทู เทค ฮิส อัม-เบรล-ล่า ทู สคูล", "audio": "audio/stories/05-early-grade/016-weather-report/6.mp3"}
     ],
     "questions": [
       {"word": "humid", "question": {"th": "พรุ่งนี้เช้าอากาศจะเป็นอย่างไร", "en": "What will tomorrow morning be like?"}, "options": ["Cold and windy", "Hot and humid", "Snowy"], "answer": 1, "evidence": 1},

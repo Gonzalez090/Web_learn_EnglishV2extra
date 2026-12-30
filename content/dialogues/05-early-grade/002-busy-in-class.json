@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's math time. Look, Ploy is at the board! What does she do?",
       "thai": "ได้เวลาคณิตศาสตร์แล้ว ดูสิ พลอยอยู่ที่กระดาน เธอทำอะไรน่ะ",
-      "thaiPhonetic": "อิทส์ แมธ ไทม์ ลุค พลอย อิซ แอท เดอะ บอร์ด วัท ดัส ชี ดู"
+      "thaiPhonetic": "อิทส์ แมธ ไทม์ ลุค พลอย อิซ แอท เดอะ บอร์ด วัท ดัส ชี ดู",
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "she solves the problem",
         "she solves the math problem",
         "solve the math problem"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Look at Ben. The math problem is very hard for him. What does he do?",
       "thai": "ดูเบนสิ โจทย์คณิตศาสตร์ยากมากสำหรับเขา เขาทำหน้ายังไงจ๊ะ",
-      "thaiPhonetic": "ลุค แอท เบน เดอะ แมธ พรา-เบลิ่ม อิซ เว-รี่ ฮาร์ด ฟอร์ ฮิม วัท ดัส ฮี ดู"
+      "thaiPhonetic": "ลุค แอท เบน เดอะ แมธ พรา-เบลิ่ม อิซ เว-รี่ ฮาร์ด ฟอร์ ฮิม วัท ดัส ฮี ดู",
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "he frowns",
         "he frowns because it is hard",
         "because the problem is hard he frowns"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Now Ploy is looking at her book. She covers her mouth. What does she do?",
       "thai": "ตอนนี้พลอยดูหนังสืออยู่ เธอเอามือปิดปาก เธอทำอะไร",
-      "thaiPhonetic": "นาว พลอย อิซ ลุค-กิ้ง แอท เฮอร์ บุค ชี คัฟ-เว่อร์ส เฮอร์ เมาธ์ วัท ดัส ชี ดู"
+      "thaiPhonetic": "นาว พลอย อิซ ลุค-กิ้ง แอท เฮอร์ บุค ชี คัฟ-เว่อร์ส เฮอร์ เมาธ์ วัท ดัส ชี ดู",
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "she giggles",
         "she giggles at the picture",
         "giggle at the funny picture"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "I love music class. What does Ms. Anna do every Friday?",
       "thai": "ฉันชอบคาบดนตรีมาก ทุกวันศุกร์ครูแอนนาทำอะไร",
-      "thaiPhonetic": "ไอ เลิฟ มิว-สิค แคลส วัท ดัส มิซ แอน-นา ดู เอฟ-วรี ฟราย-เดย์"
+      "thaiPhonetic": "ไอ เลิฟ มิว-สิค แคลส วัท ดัส มิซ แอน-นา ดู เอฟ-วรี ฟราย-เดย์",
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "she teaches us a song",
         "she teaches us a new song",
         "ms anna teaches us a song"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Yes! And this Friday we have a new song about numbers.",
       "thai": "ใช่แล้ว และศุกร์นี้เรามีเพลงใหม่เกี่ยวกับตัวเลขด้วยจ้ะ",
-      "thaiPhonetic": "เยส แอนด์ ดิส ฟราย-เดย์ วี แฮฟ อะ นู ซอง อะ-เบาท์ นัม-เบ้อร์ส"
+      "thaiPhonetic": "เยส แอนด์ ดิส ฟราย-เดย์ วี แฮฟ อะ นู ซอง อะ-เบาท์ นัม-เบ้อร์ส",
+      "audio": "audio/dialogues/05-early-grade/002-busy-in-class/turn-9.mp3"
     }
   ]
 }

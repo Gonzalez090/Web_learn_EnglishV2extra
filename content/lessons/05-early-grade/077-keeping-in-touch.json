@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "วิดีโอคอลวันอาทิตย์", "en": "Sunday Video Calls"},
     "sentences": [
-      {"en": "Lily's cousins live far away in Chiang Mai.", "th": "ลูกพี่ลูกน้องของลิลลี่อยู่ไกลถึงเชียงใหม่", "thaiPhonetic": "ลิล-ลี่ส์ คัซ-เซิ่นส์ ลิฟ ฟาร์ อะ-เวย์ อิน เชียง ใหม่"},
-      {"en": "Every Sunday, the family has a video call with them.", "th": "ทุกวันอาทิตย์ ครอบครัววิดีโอคอลคุยกับพวกเขา", "thaiPhonetic": "เอฟ-วรี ซัน-เดย์ เดอะ แฟม-มะ-ลี่ แฮส อะ วิ-ดี-โอ คอล วิธ เด็ม"},
-      {"en": "Grandma's smartphone has very big letters.", "th": "สมาร์ตโฟนของคุณยายมีตัวหนังสือใหญ่มาก", "thaiPhonetic": "แกรน-ม่าส์ สมาร์ท-โฟน แฮส เว-รี่ บิ๊ก เล็ท-เท่อร์ส"},
-      {"en": "Lily sends her cousin a text message with a heart emoji.", "th": "ลิลลี่ส่งข้อความหาลูกพี่ลูกน้องพร้อมอีโมจิรูปหัวใจ", "thaiPhonetic": "ลิล-ลี่ เซนด์ส เฮอร์ คัซ-เซิ่น อะ เท็กซ์ เม-ซิจ วิธ อะ ฮาร์ท อิ-โม-จี้"},
-      {"en": "Max will send Grandpa a voice message tonight.", "th": "คืนนี้แม็กซ์จะส่งข้อความเสียงหาคุณตา", "thaiPhonetic": "แม็กซ์ วิล เซนด์ แกรน-ป้า อะ วอยซ์ เม-ซิจ ทู-ไนท์"},
-      {"en": "Today the webcam isn't working, so they can only hear the cousins.", "th": "วันนี้เว็บแคมเสีย พวกเขาจึงได้ยินแค่เสียงของลูกพี่ลูกน้อง", "thaiPhonetic": "ทู-เดย์ เดอะ เว็บ-แคม อิซ-เซินท์ เวิร์-คิ่ง โซ เดย์ แคน โอน-ลี่ เฮียร์ เดอะ คัซ-เซิ่นส์"}
+      {"en": "Lily's cousins live far away in Chiang Mai.", "th": "ลูกพี่ลูกน้องของลิลลี่อยู่ไกลถึงเชียงใหม่", "thaiPhonetic": "ลิล-ลี่ส์ คัซ-เซิ่นส์ ลิฟ ฟาร์ อะ-เวย์ อิน เชียง ใหม่", "audio": "audio/stories/05-early-grade/077-keeping-in-touch/1.mp3"},
+      {"en": "Every Sunday, the family has a video call with them.", "th": "ทุกวันอาทิตย์ ครอบครัววิดีโอคอลคุยกับพวกเขา", "thaiPhonetic": "เอฟ-วรี ซัน-เดย์ เดอะ แฟม-มะ-ลี่ แฮส อะ วิ-ดี-โอ คอล วิธ เด็ม", "audio": "audio/stories/05-early-grade/077-keeping-in-touch/2.mp3"},
+      {"en": "Grandma's smartphone has very big letters.", "th": "สมาร์ตโฟนของคุณยายมีตัวหนังสือใหญ่มาก", "thaiPhonetic": "แกรน-ม่าส์ สมาร์ท-โฟน แฮส เว-รี่ บิ๊ก เล็ท-เท่อร์ส", "audio": "audio/stories/05-early-grade/077-keeping-in-touch/3.mp3"},
+      {"en": "Lily sends her cousin a text message with a heart emoji.", "th": "ลิลลี่ส่งข้อความหาลูกพี่ลูกน้องพร้อมอีโมจิรูปหัวใจ", "thaiPhonetic": "ลิล-ลี่ เซนด์ส เฮอร์ คัซ-เซิ่น อะ เท็กซ์ เม-ซิจ วิธ อะ ฮาร์ท อิ-โม-จี้", "audio": "audio/stories/05-early-grade/077-keeping-in-touch/4.mp3"},
+      {"en": "Max will send Grandpa a voice message tonight.", "th": "คืนนี้แม็กซ์จะส่งข้อความเสียงหาคุณตา", "thaiPhonetic": "แม็กซ์ วิล เซนด์ แกรน-ป้า อะ วอยซ์ เม-ซิจ ทู-ไนท์", "audio": "audio/stories/05-early-grade/077-keeping-in-touch/5.mp3"},
+      {"en": "Today the webcam isn't working, so they can only hear the cousins.", "th": "วันนี้เว็บแคมเสีย พวกเขาจึงได้ยินแค่เสียงของลูกพี่ลูกน้อง", "thaiPhonetic": "ทู-เดย์ เดอะ เว็บ-แคม อิซ-เซินท์ เวิร์-คิ่ง โซ เดย์ แคน โอน-ลี่ เฮียร์ เดอะ คัซ-เซิ่นส์", "audio": "audio/stories/05-early-grade/077-keeping-in-touch/6.mp3"}
     ],
     "questions": [
       {"word": "video-call", "question": {"th": "ครอบครัววิดีโอคอลเมื่อไร", "en": "When does the family have a video call?"}, "options": ["Every morning", "Every Sunday", "On Fridays"], "answer": 1, "evidence": 1},

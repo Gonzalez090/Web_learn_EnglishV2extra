@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ลิลลี่ไอ", "en": "Lily Has a Cough"},
     "sentences": [
-      {"en": "Lily has a cough, so Dad takes her to the pharmacy.", "th": "ลิลลี่ไอ พ่อจึงพาเธอไปร้านขายยา", "thaiPhonetic": "ลิล-ลี่ แฮส อะ คอฟ โซ แดด เทคส์ เฮอร์ ทู เดอะ ฟาร์-เมอะ-ซี่"},
-      {"en": "Dan, the pharmacist, gives them some cough syrup.", "th": "แดนซึ่งเป็นเภสัชกรให้ยาแก้ไอน้ำมา", "thaiPhonetic": "แดน เดอะ ฟาร์-เมอะ-ซิสท์ กิฟส์ เด็ม ซัม คอฟ เซอร์-เริพ"},
-      {"en": "Lily mustn't take cough syrup without a grown-up.", "th": "ลิลลี่ห้ามกินยาแก้ไอเองโดยไม่มีผู้ใหญ่ดูแล", "thaiPhonetic": "ลิล-ลี่ มัส-เซินท์ เทค คอฟ เซอร์-เริพ วิ-เดาท์ อะ โกรน-อัพ"},
-      {"en": "Dad should rub ointment on the rash on his hand.", "th": "พ่อควรทายาที่ผื่นบนมือ", "thaiPhonetic": "แดด ชูด รับ ออยนท์-เมินท์ อาน เดอะ แรช อาน ฮิส แฮนด์"},
-      {"en": "Dan says every family should keep a first aid kit.", "th": "แดนบอกว่าทุกบ้านควรมีชุดปฐมพยาบาลไว้", "thaiPhonetic": "แดน เซส เอฟ-วรี แฟม-มะ-ลี่ ชูด คีพ อะ เฟิร์สท์ เอด คิท"},
-      {"en": "And Lily mustn't eat her vitamins like candy.", "th": "และลิลลี่ห้ามกินวิตามินเหมือนกินลูกอม", "thaiPhonetic": "แอนด์ ลิล-ลี่ มัส-เซินท์ อีท เฮอร์ ไว-เทอะ-มินส์ ไลค์ แคน-ดี้"}
+      {"en": "Lily has a cough, so Dad takes her to the pharmacy.", "th": "ลิลลี่ไอ พ่อจึงพาเธอไปร้านขายยา", "thaiPhonetic": "ลิล-ลี่ แฮส อะ คอฟ โซ แดด เทคส์ เฮอร์ ทู เดอะ ฟาร์-เมอะ-ซี่", "audio": "audio/stories/05-early-grade/028-at-the-pharmacy/1.mp3"},
+      {"en": "Dan, the pharmacist, gives them some cough syrup.", "th": "แดนซึ่งเป็นเภสัชกรให้ยาแก้ไอน้ำมา", "thaiPhonetic": "แดน เดอะ ฟาร์-เมอะ-ซิสท์ กิฟส์ เด็ม ซัม คอฟ เซอร์-เริพ", "audio": "audio/stories/05-early-grade/028-at-the-pharmacy/2.mp3"},
+      {"en": "Lily mustn't take cough syrup without a grown-up.", "th": "ลิลลี่ห้ามกินยาแก้ไอเองโดยไม่มีผู้ใหญ่ดูแล", "thaiPhonetic": "ลิล-ลี่ มัส-เซินท์ เทค คอฟ เซอร์-เริพ วิ-เดาท์ อะ โกรน-อัพ", "audio": "audio/stories/05-early-grade/028-at-the-pharmacy/3.mp3"},
+      {"en": "Dad should rub ointment on the rash on his hand.", "th": "พ่อควรทายาที่ผื่นบนมือ", "thaiPhonetic": "แดด ชูด รับ ออยนท์-เมินท์ อาน เดอะ แรช อาน ฮิส แฮนด์", "audio": "audio/stories/05-early-grade/028-at-the-pharmacy/4.mp3"},
+      {"en": "Dan says every family should keep a first aid kit.", "th": "แดนบอกว่าทุกบ้านควรมีชุดปฐมพยาบาลไว้", "thaiPhonetic": "แดน เซส เอฟ-วรี แฟม-มะ-ลี่ ชูด คีพ อะ เฟิร์สท์ เอด คิท", "audio": "audio/stories/05-early-grade/028-at-the-pharmacy/5.mp3"},
+      {"en": "And Lily mustn't eat her vitamins like candy.", "th": "และลิลลี่ห้ามกินวิตามินเหมือนกินลูกอม", "thaiPhonetic": "แอนด์ ลิล-ลี่ มัส-เซินท์ อีท เฮอร์ ไว-เทอะ-มินส์ ไลค์ แคน-ดี้", "audio": "audio/stories/05-early-grade/028-at-the-pharmacy/6.mp3"}
     ],
     "questions": [
       {"word": "pharmacist", "question": {"th": "แดนเป็นใคร", "en": "Who is Dan?"}, "options": ["The pharmacist", "The doctor", "Lily's uncle"], "answer": 0, "evidence": 1},

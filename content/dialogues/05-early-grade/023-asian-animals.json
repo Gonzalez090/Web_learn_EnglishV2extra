@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome to the zoo, class! Look at the orange ape in the tree. Its arms are so long! What is it?",
       "thai": "ยินดีต้อนรับสู่สวนสัตว์จ้ะนักเรียน ดูลิงสีส้มบนต้นไม้สิ แขนยาวมากเลย มันคือตัวอะไรจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ซู แคลส ลุค แอท ดิ ออ-ริ้นจ์ เอพ อิน เดอะ ทรี อิทส์ อาร์มส์ อาร์ โซ ลอง วัท อิซ อิท"
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ซู แคลส ลุค แอท ดิ ออ-ริ้นจ์ เอพ อิน เดอะ ทรี อิทส์ อาร์มส์ อาร์ โซ ลอง วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "orangutan",
         "an orangutan",
         "it is an orangutan"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Wow, listen to that loud song! Who sings louder than all the birds?",
       "thai": "ว้าว ฟังเสียงร้องดังๆ นั่นสิ ใครร้องเพลงดังกว่านกทุกตัว",
-      "thaiPhonetic": "ว้าว ลิ-เซิ่น ทู แดท เลาด์ ซอง ฮู ซิงส์ เลาด์-เด้อร์ แดน ออล เดอะ เบิร์ดส์"
+      "thaiPhonetic": "ว้าว ลิ-เซิ่น ทู แดท เลาด์ ซอง ฮู ซิงส์ เลาด์-เด้อร์ แดน ออล เดอะ เบิร์ดส์",
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "gibbon",
         "a gibbon",
         "the gibbon"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "This little black bear has a yellow mark on its chest. It is very small! Which bear is it?",
       "thai": "หมีดำตัวเล็กตัวนี้มีรอยสีเหลืองที่หน้าอก ตัวเล็กมากเลย หมีอะไรจ๊ะ",
-      "thaiPhonetic": "ดิส ลิ-เดิ้ล แบล็ก แบร์ แฮส อะ เย-โล่ว มาร์ค อาน อิทส์ เชสท์ อิท อิซ เว-รี่ สมอล วิช แบร์ อิซ อิท"
+      "thaiPhonetic": "ดิส ลิ-เดิ้ล แบล็ก แบร์ แฮส อะ เย-โล่ว มาร์ค อาน อิทส์ เชสท์ อิท อิซ เว-รี่ สมอล วิช แบร์ อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "sun bear",
         "a sun bear",
         "it is a sun bear"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Look up! That bird has a huge yellow beak. What bird is it?",
       "thai": "มองข้างบนสิ นกตัวนั้นมีจะงอยปากสีเหลืองใหญ่มาก นกอะไร",
-      "thaiPhonetic": "ลุค อัพ แดท เบิร์ด แฮส อะ ฮิวจ์ เย-โล่ว บีค วัท เบิร์ด อิซ อิท"
+      "thaiPhonetic": "ลุค อัพ แดท เบิร์ด แฮส อะ ฮิวจ์ เย-โล่ว บีค วัท เบิร์ด อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "hornbill",
         "a hornbill",
         "it is a hornbill"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Well done, everyone! You know so many Asian animals.",
       "thai": "เก่งมากทุกคน หนูรู้จักสัตว์เอเชียเยอะมากเลยจ้ะ",
-      "thaiPhonetic": "เวล ดัน เอฟ-วรี-วัน ยู โน โซ เม-นี่ เอ-เชิ่น แอ-นิ-เมิ่ลส์"
+      "thaiPhonetic": "เวล ดัน เอฟ-วรี-วัน ยู โน โซ เม-นี่ เอ-เชิ่น แอ-นิ-เมิ่ลส์",
+      "audio": "audio/dialogues/05-early-grade/023-asian-animals/turn-9.mp3"
     }
   ]
 }

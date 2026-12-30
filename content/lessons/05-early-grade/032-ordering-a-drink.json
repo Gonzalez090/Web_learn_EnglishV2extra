@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "คูปองของโนอาห์", "en": "Noah's Coupon"},
     "sentences": [
-      {"en": "Noah and Dad wait for the buzzer at a busy cafe.", "th": "โนอาห์กับพ่อรอเครื่องเรียกคิวที่ร้านกาแฟคนแน่น", "thaiPhonetic": "โน-อาห์ แอนด์ แดด เวท ฟอร์ เดอะ บัซ-เซ่อร์ แอท อะ บิ-ซี่ แค-เฟ"},
-      {"en": "Noah asks the barista, \"When can I use this coupon?\"", "th": "โนอาห์ถามบาริสต้าว่า \"ผมใช้คูปองนี้ได้เมื่อไรครับ\"", "thaiPhonetic": "โน-อาห์ แอสก์ส เดอะ บะ-ริส-ต้า เว็น แคน ไอ ยูส ดิส คู-พาน"},
-      {"en": "The barista says the coupon is good for a free cookie today.", "th": "บาริสต้าบอกว่าวันนี้ใช้คูปองแลกคุกกี้ฟรีได้", "thaiPhonetic": "เดอะ บะ-ริส-ต้า เซส เดอะ คู-พาน อิซ กู๊ด ฟอร์ อะ ฟรี คุก-กี้ ทู-เดย์"},
-      {"en": "Dad asks, \"What toppings can I add to my frozen yogurt?\"", "th": "พ่อถามว่า \"ใส่ท็อปปิ้งอะไรในโยเกิร์ตแช่แข็งได้บ้าง\"", "thaiPhonetic": "แดด แอสก์ส วัท ทาพ-พิ่งส์ แคน ไอ แอด ทู มาย โฟร-เซิ่น โย-เกิร์ท"},
-      {"en": "The barista says the toppings are nuts, fruit and chocolate.", "th": "บาริสต้าบอกว่าท็อปปิ้งมีถั่ว ผลไม้ และช็อกโกแลต", "thaiPhonetic": "เดอะ บะ-ริส-ต้า เซส เดอะ ทาพ-พิ่งส์ อาร์ นัทส์ ฟรูท แอนด์ ชาค-เลิท"},
-      {"en": "Before they leave, Noah puts a coin in the tip jar.", "th": "ก่อนกลับ โนอาห์หยอดเหรียญลงในกระปุกทิป", "thaiPhonetic": "บิ-ฟอร์ เดย์ ลีฟ โน-อาห์ พุทส์ อะ คอยน์ อิน เดอะ ทิพ จาร์"}
+      {"en": "Noah and Dad wait for the buzzer at a busy cafe.", "th": "โนอาห์กับพ่อรอเครื่องเรียกคิวที่ร้านกาแฟคนแน่น", "thaiPhonetic": "โน-อาห์ แอนด์ แดด เวท ฟอร์ เดอะ บัซ-เซ่อร์ แอท อะ บิ-ซี่ แค-เฟ", "audio": "audio/stories/05-early-grade/032-ordering-a-drink/1.mp3"},
+      {"en": "Noah asks the barista, \"When can I use this coupon?\"", "th": "โนอาห์ถามบาริสต้าว่า \"ผมใช้คูปองนี้ได้เมื่อไรครับ\"", "thaiPhonetic": "โน-อาห์ แอสก์ส เดอะ บะ-ริส-ต้า เว็น แคน ไอ ยูส ดิส คู-พาน", "audio": "audio/stories/05-early-grade/032-ordering-a-drink/2.mp3"},
+      {"en": "The barista says the coupon is good for a free cookie today.", "th": "บาริสต้าบอกว่าวันนี้ใช้คูปองแลกคุกกี้ฟรีได้", "thaiPhonetic": "เดอะ บะ-ริส-ต้า เซส เดอะ คู-พาน อิซ กู๊ด ฟอร์ อะ ฟรี คุก-กี้ ทู-เดย์", "audio": "audio/stories/05-early-grade/032-ordering-a-drink/3.mp3"},
+      {"en": "Dad asks, \"What toppings can I add to my frozen yogurt?\"", "th": "พ่อถามว่า \"ใส่ท็อปปิ้งอะไรในโยเกิร์ตแช่แข็งได้บ้าง\"", "thaiPhonetic": "แดด แอสก์ส วัท ทาพ-พิ่งส์ แคน ไอ แอด ทู มาย โฟร-เซิ่น โย-เกิร์ท", "audio": "audio/stories/05-early-grade/032-ordering-a-drink/4.mp3"},
+      {"en": "The barista says the toppings are nuts, fruit and chocolate.", "th": "บาริสต้าบอกว่าท็อปปิ้งมีถั่ว ผลไม้ และช็อกโกแลต", "thaiPhonetic": "เดอะ บะ-ริส-ต้า เซส เดอะ ทาพ-พิ่งส์ อาร์ นัทส์ ฟรูท แอนด์ ชาค-เลิท", "audio": "audio/stories/05-early-grade/032-ordering-a-drink/5.mp3"},
+      {"en": "Before they leave, Noah puts a coin in the tip jar.", "th": "ก่อนกลับ โนอาห์หยอดเหรียญลงในกระปุกทิป", "thaiPhonetic": "บิ-ฟอร์ เดย์ ลีฟ โน-อาห์ พุทส์ อะ คอยน์ อิน เดอะ ทิพ จาร์", "audio": "audio/stories/05-early-grade/032-ordering-a-drink/6.mp3"}
     ],
     "questions": [
       {"word": "coupon", "question": {"th": "วันนี้คูปองใช้แลกอะไรได้", "en": "What is the coupon good for today?"}, "options": ["A free drink", "A free cookie", "A free cake"], "answer": 1, "evidence": 2},

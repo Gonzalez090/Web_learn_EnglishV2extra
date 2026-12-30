@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "วันฝนตกที่ร้านกาแฟ", "en": "A Rainy Day at the Cafe"},
     "sentences": [
-      {"en": "It's raining, so Lily puts her umbrella in the umbrella stand.", "th": "ฝนตก ลิลลี่จึงเสียบร่มไว้ที่ที่เสียบร่ม", "thaiPhonetic": "อิทส์ เรน-นิ่ง โซ ลิล-ลี่ พุทส์ เฮอร์ อัม-เบรล-ล่า อิน เดอะ อัม-เบรล-ล่า สแตนด์"},
-      {"en": "\"Which stool by the window is free?\" she asks.", "th": "เธอถามว่า \"เก้าอี้สตูลริมหน้าต่างตัวไหนว่างคะ\"", "thaiPhonetic": "วิช สตูล บาย เดอะ วิน-โดว์ อิซ ฟรี ชี แอสก์ส"},
-      {"en": "Max hangs his wet coat on the coat rack.", "th": "แม็กซ์แขวนเสื้อโค้ทที่เปียกไว้บนราวแขวนเสื้อ", "thaiPhonetic": "แม็กซ์ แฮงส์ ฮิส เว็ท โค้ท อาน เดอะ โค้ท แร็ค"},
-      {"en": "Then Max asks, \"Where is the outlet for my tablet?\"", "th": "แล้วแม็กซ์ก็ถามว่า \"ปลั๊กไฟสำหรับแท็บเล็ตของผมอยู่ที่ไหนครับ\"", "thaiPhonetic": "เด็น แม็กซ์ แอสก์ส แวร์ อิซ ดิ เอาท์-เล็ท ฟอร์ มาย แท็บ-เล็ท"},
-      {"en": "Chloe points to an outlet under the big armchair.", "th": "โคลอี้ชี้ไปที่ปลั๊กไฟใต้เก้าอี้นวมตัวใหญ่", "thaiPhonetic": "โคล-อี้ พอยท์ส ทู แอน เอาท์-เล็ท อัน-เด้อร์ เดอะ บิ๊ก อาร์ม-แชร์"},
-      {"en": "\"Why is the ceiling fan off today?\" Lily asks.", "th": "ลิลลี่ถามว่า \"ทำไมวันนี้ไม่เปิดพัดลมเพดานคะ\"", "thaiPhonetic": "วาย อิซ เดอะ ซี-ลิ่ง แฟน ออฟ ทู-เดย์ ลิล-ลี่ แอสก์ส"}
+      {"en": "It's raining, so Lily puts her umbrella in the umbrella stand.", "th": "ฝนตก ลิลลี่จึงเสียบร่มไว้ที่ที่เสียบร่ม", "thaiPhonetic": "อิทส์ เรน-นิ่ง โซ ลิล-ลี่ พุทส์ เฮอร์ อัม-เบรล-ล่า อิน เดอะ อัม-เบรล-ล่า สแตนด์", "audio": "audio/stories/05-early-grade/033-around-the-cafe/1.mp3"},
+      {"en": "\"Which stool by the window is free?\" she asks.", "th": "เธอถามว่า \"เก้าอี้สตูลริมหน้าต่างตัวไหนว่างคะ\"", "thaiPhonetic": "วิช สตูล บาย เดอะ วิน-โดว์ อิซ ฟรี ชี แอสก์ส", "audio": "audio/stories/05-early-grade/033-around-the-cafe/2.mp3"},
+      {"en": "Max hangs his wet coat on the coat rack.", "th": "แม็กซ์แขวนเสื้อโค้ทที่เปียกไว้บนราวแขวนเสื้อ", "thaiPhonetic": "แม็กซ์ แฮงส์ ฮิส เว็ท โค้ท อาน เดอะ โค้ท แร็ค", "audio": "audio/stories/05-early-grade/033-around-the-cafe/3.mp3"},
+      {"en": "Then Max asks, \"Where is the outlet for my tablet?\"", "th": "แล้วแม็กซ์ก็ถามว่า \"ปลั๊กไฟสำหรับแท็บเล็ตของผมอยู่ที่ไหนครับ\"", "thaiPhonetic": "เด็น แม็กซ์ แอสก์ส แวร์ อิซ ดิ เอาท์-เล็ท ฟอร์ มาย แท็บ-เล็ท", "audio": "audio/stories/05-early-grade/033-around-the-cafe/4.mp3"},
+      {"en": "Chloe points to an outlet under the big armchair.", "th": "โคลอี้ชี้ไปที่ปลั๊กไฟใต้เก้าอี้นวมตัวใหญ่", "thaiPhonetic": "โคล-อี้ พอยท์ส ทู แอน เอาท์-เล็ท อัน-เด้อร์ เดอะ บิ๊ก อาร์ม-แชร์", "audio": "audio/stories/05-early-grade/033-around-the-cafe/5.mp3"},
+      {"en": "\"Why is the ceiling fan off today?\" Lily asks.", "th": "ลิลลี่ถามว่า \"ทำไมวันนี้ไม่เปิดพัดลมเพดานคะ\"", "thaiPhonetic": "วาย อิซ เดอะ ซี-ลิ่ง แฟน ออฟ ทู-เดย์ ลิล-ลี่ แอสก์ส", "audio": "audio/stories/05-early-grade/033-around-the-cafe/6.mp3"}
     ],
     "questions": [
       {"word": "coat-rack", "question": {"th": "แม็กซ์แขวนเสื้อโค้ทเปียกไว้ที่ไหน", "en": "Where does Max hang his wet coat?"}, "options": ["On the coat rack", "On the armchair", "On the stool"], "answer": 0, "evidence": 2},

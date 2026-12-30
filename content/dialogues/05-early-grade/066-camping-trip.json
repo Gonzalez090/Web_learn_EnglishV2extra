@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "What a camping trip! The first day was so wet. What was the weather like when we arrived?",
       "thai": "ทริปตั้งแคมป์สุดยอดเลย วันแรกเปียกมาก ตอนเราไปถึงอากาศเป็นยังไงนะ",
-      "thaiPhonetic": "วัท อะ แคม-ปิ้ง ทริป เดอะ เฟิร์สท์ เดย์ วัซ โซ เว็ท วัท วัซ เดอะ เว็ด-เธ่อร์ ไลค์ เว็น วี อะ-ไรฟ์ด์"
+      "thaiPhonetic": "วัท อะ แคม-ปิ้ง ทริป เดอะ เฟิร์สท์ เดย์ วัซ โซ เว็ท วัท วัซ เดอะ เว็ด-เธ่อร์ ไลค์ เว็น วี อะ-ไรฟ์ด์",
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "it was raining when we arrived at the campsite",
         "it was raining",
         "it was rainy"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Remember the night it went dark in the little wooden house? What were we doing?",
       "thai": "จำคืนที่บ้านไม้หลังเล็กมืดลงได้ไหม ตอนนั้นเรากำลังทำอะไรกันอยู่",
-      "thaiPhonetic": "รี-เมม-เบ้อร์ เดอะ ไนท์ อิท เว็นท์ ดาร์ค อิน เดอะ ลิ-เดิ้ล วู-เดิ่น เฮาส์ วัท เวอร์ วี ดู-อิ้ง"
+      "thaiPhonetic": "รี-เมม-เบ้อร์ เดอะ ไนท์ อิท เว็นท์ ดาร์ค อิน เดอะ ลิ-เดิ้ล วู-เดิ่น เฮาส์ วัท เวอร์ วี ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "cards in the cabin",
         "we were playing cards",
         "playing cards"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "You looked so surprised by the lake. What were you doing when you saw the deer?",
       "thai": "หลานดูตกใจมากตอนอยู่ริมทะเลสาบ ตอนเห็นกวางหลานกำลังทำอะไรอยู่",
-      "thaiPhonetic": "ยู ลุคท์ โซ เซอร์-ไพรส์ด์ บาย เดอะ เลค วัท เวอร์ ยู ดู-อิ้ง เว็น ยู ซอ เดอะ เดียร์"
+      "thaiPhonetic": "ยู ลุคท์ โซ เซอร์-ไพรส์ด์ บาย เดอะ เลค วัท เวอร์ ยู ดู-อิ้ง เว็น ยู ซอ เดอะ เดียร์",
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "i was drinking from my canteen",
         "drinking water from my canteen",
         "i was drinking water"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "That night, the owl was so loud! What was Grandpa doing when it hooted?",
       "thai": "คืนนั้นนกฮูกร้องดังมาก ตอนมันร้องคุณตากำลังทำอะไรอยู่",
-      "thaiPhonetic": "แดท ไนท์ ดิ อาวล์ วัซ โซ เลาด์ วัท วัซ แกรน-ป้า ดู-อิ้ง เว็น อิท ฮู-ทิด"
+      "thaiPhonetic": "แดท ไนท์ ดิ อาวล์ วัซ โซ เลาด์ วัท วัซ แกรน-ป้า ดู-อิ้ง เว็น อิท ฮู-ทิด",
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "telling a ghost story",
         "he was telling a ghost story",
         "a ghost story"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "Ha ha! That owl scared me, too. Let's go camping again next year!",
       "thai": "ฮ่าๆ นกฮูกตัวนั้นทำตาตกใจเหมือนกัน ปีหน้าไปตั้งแคมป์กันอีกนะ",
-      "thaiPhonetic": "ฮา ฮา แดท อาวล์ สแกร์ด มี ทู เล็ทส์ โก แคม-ปิ้ง อะ-เกน เน็กซ์ เยียร์"
+      "thaiPhonetic": "ฮา ฮา แดท อาวล์ สแกร์ด มี ทู เล็ทส์ โก แคม-ปิ้ง อะ-เกน เน็กซ์ เยียร์",
+      "audio": "audio/dialogues/05-early-grade/066-camping-trip/turn-9.mp3"
     }
   ]
 }

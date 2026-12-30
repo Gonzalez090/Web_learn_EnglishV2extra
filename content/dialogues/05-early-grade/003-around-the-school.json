@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "How was school? Tell me about it. Where does the principal talk to everyone on Monday?",
       "thai": "ที่โรงเรียนเป็นยังไงบ้าง เล่าให้แม่ฟังหน่อย วันจันทร์ครูใหญ่พูดกับทุกคนที่ไหนจ๊ะ",
-      "thaiPhonetic": "ฮาว วัซ สคูล เทล มี อะ-เบาท์ อิท แวร์ ดัส เดอะ พริน-ซิ-เพิ่ล ทอล์ค ทู เอฟ-วรี-วัน อาน มัน-เดย์"
+      "thaiPhonetic": "ฮาว วัซ สคูล เทล มี อะ-เบาท์ อิท แวร์ ดัส เดอะ พริน-ซิ-เพิ่ล ทอล์ค ทู เอฟ-วรี-วัน อาน มัน-เดย์",
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "in the auditorium",
         "the auditorium",
         "in the big auditorium"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "And Lily loves science class. Where does she do her experiments?",
       "thai": "แล้วลิลลี่ชอบวิชาวิทยาศาสตร์มาก เธอทำการทดลองที่ไหนจ๊ะ",
-      "thaiPhonetic": "แอนด์ ลิล-ลี่ เลิฟส์ ไซ-เอินส์ แคลส แวร์ ดัส ชี ดู เฮอร์ เอ็กซ์-เพ-ริ-เมินทส์"
+      "thaiPhonetic": "แอนด์ ลิล-ลี่ เลิฟส์ ไซ-เอินส์ แคลส แวร์ ดัส ชี ดู เฮอร์ เอ็กซ์-เพ-ริ-เมินทส์",
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "in the science lab",
         "the science lab",
         "she mixes water in the science lab"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Poor Noah often gets a tummy ache. Where does he rest when he feels sick?",
       "thai": "น่าสงสารโนอาห์ ปวดท้องบ่อยๆ เวลาไม่สบายเขาไปพักที่ไหนจ๊ะ",
-      "thaiPhonetic": "พัวร์ โน-อาห์ ออฟ-เฟิ่น เก็ทส์ อะ ทัม-มี่ เอค แวร์ ดัส ฮี เรสท์ เว็น ฮี ฟีลส์ ซิค"
+      "thaiPhonetic": "พัวร์ โน-อาห์ ออฟ-เฟิ่น เก็ทส์ อะ ทัม-มี่ เอค แวร์ ดัส ฮี เรสท์ เว็น ฮี ฟีลส์ ซิค",
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "in the nurse's office",
         "the nurse's office",
         "he rests in the nurse's office"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Noah rides his bike to school, right? Where does he lock it?",
       "thai": "โนอาห์ปั่นจักรยานไปโรงเรียนใช่ไหม เขาล็อกจักรยานไว้ที่ไหน",
-      "thaiPhonetic": "โน-อาห์ ไรด์ส ฮิส ไบค์ ทู สคูล ไรท์ แวร์ ดัส ฮี ลาค อิท"
+      "thaiPhonetic": "โน-อาห์ ไรด์ส ฮิส ไบค์ ทู สคูล ไรท์ แวร์ ดัส ฮี ลาค อิท",
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "at the bike rack",
         "the bike rack",
         "he locks it at the bike rack"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Your school sounds great! Now wash your hands for dinner.",
       "thai": "โรงเรียนของลูกฟังดูดีมากเลย ทีนี้ไปล้างมือกินข้าวเย็นนะจ๊ะ",
-      "thaiPhonetic": "ยัวร์ สคูล ซาวนด์ส เกรท นาว วาช ยัวร์ แฮนด์ส ฟอร์ ดิน-เน่อร์"
+      "thaiPhonetic": "ยัวร์ สคูล ซาวนด์ส เกรท นาว วาช ยัวร์ แฮนด์ส ฟอร์ ดิน-เน่อร์",
+      "audio": "audio/dialogues/05-early-grade/003-around-the-school/turn-9.mp3"
     }
   ]
 }

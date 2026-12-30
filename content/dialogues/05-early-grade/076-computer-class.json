@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Can you tell me your secret word for the computer? I forgot mine.",
       "thai": "บอกคำลับสำหรับเข้าคอมของเธอหน่อยได้ไหม ฉันลืมของฉัน",
-      "thaiPhonetic": "แคน ยู เทล มี ยัวร์ ซี-เคร็ท เวิร์ด ฟอร์ เดอะ คัม-พิว-เด้อร์ ไอ เฟอร์-กาท ไมน์"
+      "thaiPhonetic": "แคน ยู เทล มี ยัวร์ ซี-เคร็ท เวิร์ด ฟอร์ เดอะ คัม-พิว-เด้อร์ ไอ เฟอร์-กาท ไมน์",
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "you must not share your password",
         "sorry i can't share my password",
         "i can't share my password"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Good answer! Now, why is the page on your screen moving? What are you doing?",
       "thai": "ตอบดีมากจ้ะ ทีนี้ทำไมหน้าบนจอของหนูเลื่อนไปเรื่อยๆ หนูกำลังทำอะไรอยู่",
-      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ นาว วาย อิซ เดอะ เพจ อาน ยัวร์ สกรีน มู-วิ่ง วัท อาร์ ยู ดู-อิ้ง"
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ นาว วาย อิซ เดอะ เพจ อาน ยัวร์ สกรีน มู-วิ่ง วัท อาร์ ยู ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "i'm scrolling down",
         "scrolling down",
         "i am scrolling down the page"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Look, it's my best score ever! What did you do when you got your best score?",
       "thai": "ดูสิ นี่คะแนนดีที่สุดของฉันเลย ตอนเธอได้คะแนนดีที่สุด เธอทำอะไร",
-      "thaiPhonetic": "ลุค อิทส์ มาย เบสท์ สกอร์ เอฟ-เว่อร์ วัท ดิด ยู ดู เว็น ยู กาท ยัวร์ เบสท์ สกอร์"
+      "thaiPhonetic": "ลุค อิทส์ มาย เบสท์ สกอร์ เอฟ-เว่อร์ วัท ดิด ยู ดู เว็น ยู กาท ยัวร์ เบสท์ สกอร์",
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "a screenshot",
         "i took a screenshot of my score",
         "screenshot"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Do you want to learn English at home, too? What can you use on a tablet?",
       "thai": "หนูอยากเรียนภาษาอังกฤษที่บ้านด้วยไหม หนูใช้อะไรบนแท็บเล็ตได้บ้างจ๊ะ",
-      "thaiPhonetic": "ดู ยู วานท์ ทู เลิร์น อิง-กลิช แอท โฮม ทู วัท แคน ยู ยูส อาน อะ แท็บ-เล็ท"
+      "thaiPhonetic": "ดู ยู วานท์ ทู เลิร์น อิง-กลิช แอท โฮม ทู วัท แคน ยู ยูส อาน อะ แท็บ-เล็ท",
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "a fun app",
         "an app for learning english",
         "i can use an english app"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Great! Now please turn off your computers. See you next week.",
       "thai": "เยี่ยมมากจ้ะ ทีนี้ปิดคอมพิวเตอร์ได้แล้ว แล้วเจอกันสัปดาห์หน้า",
-      "thaiPhonetic": "เกรท นาว พลีส เทิร์น ออฟ ยัวร์ คัม-พิว-เด้อร์ส ซี ยู เน็กซ์ วีค"
+      "thaiPhonetic": "เกรท นาว พลีส เทิร์น ออฟ ยัวร์ คัม-พิว-เด้อร์ส ซี ยู เน็กซ์ วีค",
+      "audio": "audio/dialogues/05-early-grade/076-computer-class/turn-9.mp3"
     }
   ]
 }

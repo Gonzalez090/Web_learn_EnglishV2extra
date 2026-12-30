@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เดินเขา", "en": "Hiking in the Mountains"},
     "sentences": [
-      {"en": "Noah's family went hiking in the mountains last summer.", "th": "หน้าร้อนที่แล้ว ครอบครัวของโนอาห์ไปเดินเขา", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ เว็นท์ ไฮ-คิ้ง อิน เดอะ เมาน์-เทิ่นส์ แลสท์ ซัม-เม่อร์"},
-      {"en": "They took photos when they reached a big waterfall.", "th": "พวกเขาถ่ายรูปตอนเดินมาถึงน้ำตกใหญ่", "thaiPhonetic": "เดย์ ทุค โฟ-โต้ส์ เว็น เดย์ รีชท์ อะ บิ๊ก วอ-เด้อร์-ฟอล"},
-      {"en": "Noah shouted in the canyon because he liked the echo.", "th": "โนอาห์ตะโกนในหุบผาเพราะชอบเสียงก้อง", "thaiPhonetic": "โน-อาห์ ชาว-ทิด อิน เดอะ แคน-เยิ่น บี-คอส ฮี ไลค์ท์ ดิ เอ็ค-โค่"},
-      {"en": "They walked around a boulder because it was too big.", "th": "พวกเขาเดินอ้อมก้อนหินใหญ่เพราะมันใหญ่เกินไป", "thaiPhonetic": "เดย์ วอล์คท์ อะ-ราวนด์ อะ โบล-เด้อร์ บี-คอส อิท วัซ ทู บิ๊ก"},
-      {"en": "Everyone was tired when they got to the summit.", "th": "ทุกคนเหนื่อยตอนขึ้นไปถึงยอดเขา", "thaiPhonetic": "เอฟ-วรี-วัน วัซ ไท-เอิร์ด เว็น เดย์ กาท ทู เดอะ ซัม-มิท"},
-      {"en": "Noah kept a pebble because it looked like a heart.", "th": "โนอาห์เก็บก้อนกรวดไว้เพราะมันมีรูปร่างเหมือนหัวใจ", "thaiPhonetic": "โน-อาห์ เค็พท์ อะ เพ็บ-เบิ้ล บี-คอส อิท ลุคท์ ไลค์ อะ ฮาร์ท"}
+      {"en": "Noah's family went hiking in the mountains last summer.", "th": "หน้าร้อนที่แล้ว ครอบครัวของโนอาห์ไปเดินเขา", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ เว็นท์ ไฮ-คิ้ง อิน เดอะ เมาน์-เทิ่นส์ แลสท์ ซัม-เม่อร์", "audio": "audio/stories/05-early-grade/061-mountains-and-valleys/1.mp3"},
+      {"en": "They took photos when they reached a big waterfall.", "th": "พวกเขาถ่ายรูปตอนเดินมาถึงน้ำตกใหญ่", "thaiPhonetic": "เดย์ ทุค โฟ-โต้ส์ เว็น เดย์ รีชท์ อะ บิ๊ก วอ-เด้อร์-ฟอล", "audio": "audio/stories/05-early-grade/061-mountains-and-valleys/2.mp3"},
+      {"en": "Noah shouted in the canyon because he liked the echo.", "th": "โนอาห์ตะโกนในหุบผาเพราะชอบเสียงก้อง", "thaiPhonetic": "โน-อาห์ ชาว-ทิด อิน เดอะ แคน-เยิ่น บี-คอส ฮี ไลค์ท์ ดิ เอ็ค-โค่", "audio": "audio/stories/05-early-grade/061-mountains-and-valleys/3.mp3"},
+      {"en": "They walked around a boulder because it was too big.", "th": "พวกเขาเดินอ้อมก้อนหินใหญ่เพราะมันใหญ่เกินไป", "thaiPhonetic": "เดย์ วอล์คท์ อะ-ราวนด์ อะ โบล-เด้อร์ บี-คอส อิท วัซ ทู บิ๊ก", "audio": "audio/stories/05-early-grade/061-mountains-and-valleys/4.mp3"},
+      {"en": "Everyone was tired when they got to the summit.", "th": "ทุกคนเหนื่อยตอนขึ้นไปถึงยอดเขา", "thaiPhonetic": "เอฟ-วรี-วัน วัซ ไท-เอิร์ด เว็น เดย์ กาท ทู เดอะ ซัม-มิท", "audio": "audio/stories/05-early-grade/061-mountains-and-valleys/5.mp3"},
+      {"en": "Noah kept a pebble because it looked like a heart.", "th": "โนอาห์เก็บก้อนกรวดไว้เพราะมันมีรูปร่างเหมือนหัวใจ", "thaiPhonetic": "โน-อาห์ เค็พท์ อะ เพ็บ-เบิ้ล บี-คอส อิท ลุคท์ ไลค์ อะ ฮาร์ท", "audio": "audio/stories/05-early-grade/061-mountains-and-valleys/6.mp3"}
     ],
     "questions": [
       {"word": "canyon", "question": {"th": "ทำไมโนอาห์ตะโกนในหุบผา", "en": "Why did Noah shout in the canyon?"}, "options": ["He was scared", "He liked the echo", "He saw a bear"], "answer": 1, "evidence": 2},

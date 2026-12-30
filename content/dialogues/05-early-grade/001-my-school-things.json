@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning, class! Look at Ploy. What does she write her name with?",
       "thai": "อรุณสวัสดิ์จ้ะนักเรียน ดูพลอยสิ เธอเขียนชื่อด้วยอะไรจ๊ะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส ลุค แอท พลอย วัท ดัส ชี ไรท์ เฮอร์ เนม วิธ"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส ลุค แอท พลอย วัท ดัส ชี ไรท์ เฮอร์ เนม วิธ",
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "with a blue pen",
         "she uses a pen",
         "a pen"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Ms. Anna has a new word for us. Where does she find it?",
       "thai": "ครูแอนนามีคำใหม่มาสอนเรา ครูหาคำนั้นเจอที่ไหน",
-      "thaiPhonetic": "มิซ แอน-นา แฮส อะ นู เวิร์ด ฟอร์ อัส แวร์ ดัส ชี ไฟนด์ อิท"
+      "thaiPhonetic": "มิซ แอน-นา แฮส อะ นู เวิร์ด ฟอร์ อัส แวร์ ดัส ชี ไฟนด์ อิท",
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "in the dictionary",
         "the dictionary",
         "a dictionary"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "Ben is our helper today. What does he do before the lesson starts?",
       "thai": "วันนี้เบนเป็นผู้ช่วยของเรา เขาทำอะไรก่อนเริ่มเรียนจ๊ะ",
-      "thaiPhonetic": "เบน อิซ อาวร์ เฮล-เพ่อร์ ทู-เดย์ วัท ดัส ฮี ดู บิ-ฟอร์ เดอะ เล็ส-เซิ่น สตาร์ทส์"
+      "thaiPhonetic": "เบน อิซ อาวร์ เฮล-เพ่อร์ ทู-เดย์ วัท ดัส ฮี ดู บิ-ฟอร์ เดอะ เล็ส-เซิ่น สตาร์ทส์",
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "he turns on the projector",
         "the projector",
         "turn on the projector"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "Look! Ploy is at the front with a big smile. Where does she draw?",
       "thai": "ดูสิ พลอยยิ้มกว้างอยู่ที่หน้าห้อง เธอวาดที่ไหน",
-      "thaiPhonetic": "ลุค พลอย อิซ แอท เดอะ ฟรันท์ วิธ อะ บิ๊ก สไมล์ แวร์ ดัส ชี ดรอ"
+      "thaiPhonetic": "ลุค พลอย อิซ แอท เดอะ ฟรันท์ วิธ อะ บิ๊ก สไมล์ แวร์ ดัส ชี ดรอ",
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "on the chalkboard",
         "the chalkboard",
         "a big circle on the chalkboard"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "Great job, everyone. Now open your textbooks to page ten.",
       "thai": "เก่งมากทุกคน ทีนี้เปิดหนังสือเรียนหน้าสิบจ้ะ",
-      "thaiPhonetic": "เกรท จาบ เอฟ-วรี-วัน นาว โอ-เพิ่น ยัวร์ เท็กซ์-บุคส์ ทู เพจ เท็น"
+      "thaiPhonetic": "เกรท จาบ เอฟ-วรี-วัน นาว โอ-เพิ่น ยัวร์ เท็กซ์-บุคส์ ทู เพจ เท็น",
+      "audio": "audio/dialogues/05-early-grade/001-my-school-things/turn-9.mp3"
     }
   ]
 }

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "รถไฟกลางคืน", "en": "The Night Train"},
     "sentences": [
-      {"en": "Lily and her mom took the night train to the south.", "th": "ลิลลี่กับแม่นั่งรถไฟกลางคืนลงภาคใต้", "thaiPhonetic": "ลิล-ลี่ แอนด์ เฮอร์ มาม ทุค เดอะ ไนท์ เทรน ทู เดอะ เซาธ์"},
-      {"en": "Lily sat in the window seat and watched the countryside.", "th": "ลิลลี่นั่งที่นั่งริมหน้าต่างแล้วดูวิวชนบท", "thaiPhonetic": "ลิล-ลี่ แซท อิน เดอะ วิน-โดว์ ซีท แอนด์ วาชท์ เดอะ คัน-ทรี่-ไซด์"},
-      {"en": "She saw a water buffalo in a wide rice field.", "th": "เธอเห็นควายตัวหนึ่งในทุ่งนากว้าง", "thaiPhonetic": "ชี ซอ อะ วอ-เด้อร์ บัฟ-ฟะ-โล อิน อะ ไวด์ ไร้ซ์ ฟีลด์"},
-      {"en": "At seven, they ate fried rice in the dining car.", "th": "ตอนหนึ่งทุ่ม พวกเขากินข้าวผัดในตู้เสบียง", "thaiPhonetic": "แอท เซฟ-เวิ่น เดย์ เอท ฟรายด์ ไร้ซ์ อิน เดอะ ได-นิ้ง คาร์"},
-      {"en": "Then Lily drew a picture on her tray table.", "th": "จากนั้นลิลลี่ก็วาดรูปบนโต๊ะพับหลังเบาะ", "thaiPhonetic": "เด็น ลิล-ลี่ ดรู อะ พิค-เช่อร์ อาน เฮอร์ เทรย์ เท-เบิ้ล"},
-      {"en": "At night, she slept in a bunk bed, on the top bunk.", "th": "ตอนกลางคืน เธอนอนเตียงสองชั้น โดยนอนชั้นบน", "thaiPhonetic": "แอท ไนท์ ชี สเล็พท์ อิน อะ บังค์ เบ็ด อาน เดอะ ทาพ บังค์"}
+      {"en": "Lily and her mom took the night train to the south.", "th": "ลิลลี่กับแม่นั่งรถไฟกลางคืนลงภาคใต้", "thaiPhonetic": "ลิล-ลี่ แอนด์ เฮอร์ มาม ทุค เดอะ ไนท์ เทรน ทู เดอะ เซาธ์", "audio": "audio/stories/05-early-grade/012-on-the-train/1.mp3"},
+      {"en": "Lily sat in the window seat and watched the countryside.", "th": "ลิลลี่นั่งที่นั่งริมหน้าต่างแล้วดูวิวชนบท", "thaiPhonetic": "ลิล-ลี่ แซท อิน เดอะ วิน-โดว์ ซีท แอนด์ วาชท์ เดอะ คัน-ทรี่-ไซด์", "audio": "audio/stories/05-early-grade/012-on-the-train/2.mp3"},
+      {"en": "She saw a water buffalo in a wide rice field.", "th": "เธอเห็นควายตัวหนึ่งในทุ่งนากว้าง", "thaiPhonetic": "ชี ซอ อะ วอ-เด้อร์ บัฟ-ฟะ-โล อิน อะ ไวด์ ไร้ซ์ ฟีลด์", "audio": "audio/stories/05-early-grade/012-on-the-train/3.mp3"},
+      {"en": "At seven, they ate fried rice in the dining car.", "th": "ตอนหนึ่งทุ่ม พวกเขากินข้าวผัดในตู้เสบียง", "thaiPhonetic": "แอท เซฟ-เวิ่น เดย์ เอท ฟรายด์ ไร้ซ์ อิน เดอะ ได-นิ้ง คาร์", "audio": "audio/stories/05-early-grade/012-on-the-train/4.mp3"},
+      {"en": "Then Lily drew a picture on her tray table.", "th": "จากนั้นลิลลี่ก็วาดรูปบนโต๊ะพับหลังเบาะ", "thaiPhonetic": "เด็น ลิล-ลี่ ดรู อะ พิค-เช่อร์ อาน เฮอร์ เทรย์ เท-เบิ้ล", "audio": "audio/stories/05-early-grade/012-on-the-train/5.mp3"},
+      {"en": "At night, she slept in a bunk bed, on the top bunk.", "th": "ตอนกลางคืน เธอนอนเตียงสองชั้น โดยนอนชั้นบน", "thaiPhonetic": "แอท ไนท์ ชี สเล็พท์ อิน อะ บังค์ เบ็ด อาน เดอะ ทาพ บังค์", "audio": "audio/stories/05-early-grade/012-on-the-train/6.mp3"}
     ],
     "questions": [
       {"word": "water-buffalo", "question": {"th": "ลิลลี่เห็นอะไรในทุ่งนา", "en": "What did Lily see in the rice field?"}, "options": ["A big dog", "A water buffalo", "A red car"], "answer": 1, "evidence": 2},

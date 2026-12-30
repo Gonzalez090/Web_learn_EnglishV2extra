@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เดินเล่นกับคุณยาย", "en": "A Walk with Grandma"},
     "sentences": [
-      {"en": "Lily walks around her neighborhood with Grandma.", "th": "ลิลลี่เดินเล่นรอบละแวกบ้านกับคุณยาย", "thaiPhonetic": "ลิล-ลี่ วอล์คส์ อะ-ราวนด์ เฮอร์ เน-เบอร์-ฮุด วิธ แกรน-ม่า"},
-      {"en": "There is a police station next to her school.", "th": "มีสถานีตำรวจอยู่ข้างโรงเรียนของเธอ", "thaiPhonetic": "แดร์ อิซ อะ พะ-ลีส สเต-ชั่น เน็กซ์ ทู เฮอร์ สคูล"},
-      {"en": "There is a small flower shop next to the bakery.", "th": "มีร้านดอกไม้เล็กๆ อยู่ข้างร้านขนมปัง", "thaiPhonetic": "แดร์ อิซ อะ สมอล ฟลาว-เวอร์ ชาพ เน็กซ์ ทู เดอะ เบ-เค่อ-รี่"},
-      {"en": "There are little puppies in the pet shop window.", "th": "มีลูกหมาตัวเล็กๆ อยู่ในตู้กระจกของร้านขายสัตว์เลี้ยง", "thaiPhonetic": "แดร์ อาร์ ลิ-เดิ้ล พัพ-ปี้ส์ อิน เดอะ เพ็ท ชาพ วิน-โดว์"},
-      {"en": "There is a new toy store on the corner.", "th": "มีร้านของเล่นเปิดใหม่อยู่ตรงหัวมุม", "thaiPhonetic": "แดร์ อิซ อะ นู ทอย สตอร์ อาน เดอะ คอร์-เน่อร์"},
-      {"en": "There are two bookstores, and Grandma buys a book for Lily.", "th": "มีร้านหนังสือสองร้าน และคุณยายซื้อหนังสือให้ลิลลี่หนึ่งเล่ม", "thaiPhonetic": "แดร์ อาร์ ทู บุค-สตอร์ส แอนด์ แกรน-ม่า ไบส์ อะ บุค ฟอร์ ลิล-ลี่"}
+      {"en": "Lily walks around her neighborhood with Grandma.", "th": "ลิลลี่เดินเล่นรอบละแวกบ้านกับคุณยาย", "thaiPhonetic": "ลิล-ลี่ วอล์คส์ อะ-ราวนด์ เฮอร์ เน-เบอร์-ฮุด วิธ แกรน-ม่า", "audio": "audio/stories/05-early-grade/036-in-my-neighborhood/1.mp3"},
+      {"en": "There is a police station next to her school.", "th": "มีสถานีตำรวจอยู่ข้างโรงเรียนของเธอ", "thaiPhonetic": "แดร์ อิซ อะ พะ-ลีส สเต-ชั่น เน็กซ์ ทู เฮอร์ สคูล", "audio": "audio/stories/05-early-grade/036-in-my-neighborhood/2.mp3"},
+      {"en": "There is a small flower shop next to the bakery.", "th": "มีร้านดอกไม้เล็กๆ อยู่ข้างร้านขนมปัง", "thaiPhonetic": "แดร์ อิซ อะ สมอล ฟลาว-เวอร์ ชาพ เน็กซ์ ทู เดอะ เบ-เค่อ-รี่", "audio": "audio/stories/05-early-grade/036-in-my-neighborhood/3.mp3"},
+      {"en": "There are little puppies in the pet shop window.", "th": "มีลูกหมาตัวเล็กๆ อยู่ในตู้กระจกของร้านขายสัตว์เลี้ยง", "thaiPhonetic": "แดร์ อาร์ ลิ-เดิ้ล พัพ-ปี้ส์ อิน เดอะ เพ็ท ชาพ วิน-โดว์", "audio": "audio/stories/05-early-grade/036-in-my-neighborhood/4.mp3"},
+      {"en": "There is a new toy store on the corner.", "th": "มีร้านของเล่นเปิดใหม่อยู่ตรงหัวมุม", "thaiPhonetic": "แดร์ อิซ อะ นู ทอย สตอร์ อาน เดอะ คอร์-เน่อร์", "audio": "audio/stories/05-early-grade/036-in-my-neighborhood/5.mp3"},
+      {"en": "There are two bookstores, and Grandma buys a book for Lily.", "th": "มีร้านหนังสือสองร้าน และคุณยายซื้อหนังสือให้ลิลลี่หนึ่งเล่ม", "thaiPhonetic": "แดร์ อาร์ ทู บุค-สตอร์ส แอนด์ แกรน-ม่า ไบส์ อะ บุค ฟอร์ ลิล-ลี่", "audio": "audio/stories/05-early-grade/036-in-my-neighborhood/6.mp3"}
     ],
     "questions": [
       {"word": "police-station", "question": {"th": "อะไรอยู่ข้างโรงเรียนของลิลลี่", "en": "What is next to Lily's school?"}, "options": ["A police station", "A bakery", "A toy store"], "answer": 0, "evidence": 1},

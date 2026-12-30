@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's make a calendar for next month! The news says heavy rain is coming. What will happen after the heavy rain?",
       "thai": "มาทำปฏิทินของเดือนหน้ากัน ข่าวบอกว่าฝนจะตกหนัก หลังฝนตกหนักจะเกิดอะไรขึ้น",
-      "thaiPhonetic": "เล็ทส์ เมค อะ แคล-เล็น-เด้อร์ ฟอร์ เน็กซ์ มันธ์ เดอะ นูซ เซส เฮฟ-วี่ เรน อิซ คัม-มิ่ง วัท วิล แฮพ-เพ่น แอฟ-เท่อร์ เดอะ เฮฟ-วี่ เรน"
+      "thaiPhonetic": "เล็ทส์ เมค อะ แคล-เล็น-เด้อร์ ฟอร์ เน็กซ์ มันธ์ เดอะ นูซ เซส เฮฟ-วี่ เรน อิซ คัม-มิ่ง วัท วิล แฮพ-เพ่น แอฟ-เท่อร์ เดอะ เฮฟ-วี่ เรน",
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a flood",
         "there will be a flood",
         "a flood in town"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "On the twelfth, we are going to the beach again. How are you going to ride the waves?",
       "thai": "วันที่สิบสองเราจะไปทะเลกันอีก ลูกจะเล่นคลื่นยังไง",
-      "thaiPhonetic": "อาน เดอะ ทเวลฟ์ธ วี อาร์ โก-อิ้ง ทู เดอะ บีช อะ-เกน ฮาว อาร์ ยู โก-อิ้ง ทู ไรด์ เดอะ เวฟส์"
+      "thaiPhonetic": "อาน เดอะ ทเวลฟ์ธ วี อาร์ โก-อิ้ง ทู เดอะ บีช อะ-เกน ฮาว อาร์ ยู โก-อิ้ง ทู ไรด์ เดอะ เวฟส์",
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "on my bodyboard",
         "with my bodyboard",
         "my bodyboard"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "The twentieth is our cousin's birthday party. What will we hit with a stick?",
       "thai": "วันที่ยี่สิบเป็นปาร์ตี้วันเกิดของลูกพี่ลูกน้องเรา เราจะตีอะไรด้วยไม้",
-      "thaiPhonetic": "เดอะ ทเวน-ตี้-เอิธ อิซ อาวร์ คัซ-เซิ่นส์ เบิร์ธ-เดย์ พาร์-ตี้ วัท วิล วี ฮิท วิธ อะ สติค"
+      "thaiPhonetic": "เดอะ ทเวน-ตี้-เอิธ อิซ อาวร์ คัซ-เซิ่นส์ เบิร์ธ-เดย์ พาร์-ตี้ วัท วิล วี ฮิท วิธ อะ สติค",
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "the pinata",
         "we will hit the pinata",
         "a pinata"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Look, Mom wrote something on the last Friday. What will she bake brownies for?",
       "thai": "ดูสิ แม่เขียนอะไรไว้ที่วันศุกร์สุดท้าย แม่จะอบบราวนี่ไปงานอะไร",
-      "thaiPhonetic": "ลุค มาม โรท ซัม-ธิง อาน เดอะ แลสท์ ฟราย-เดย์ วัท วิล ชี เบค บราว-นี่ส์ ฟอร์"
+      "thaiPhonetic": "ลุค มาม โรท ซัม-ธิง อาน เดอะ แลสท์ ฟราย-เดย์ วัท วิล ชี เบค บราว-นี่ส์ ฟอร์",
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "for the bake sale",
         "the school bake sale",
         "the bake sale"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "That's right! Our calendar is full. Let's hang it on the wall.",
       "thai": "ถูกต้อง ปฏิทินของเราเต็มแล้ว เอาไปแขวนที่ผนังกันเถอะ",
-      "thaiPhonetic": "แดทส์ ไรท์ อาวร์ แคล-เล็น-เด้อร์ อิซ ฟูล เล็ทส์ แฮง อิท อาน เดอะ วอลล์"
+      "thaiPhonetic": "แดทส์ ไรท์ อาวร์ แคล-เล็น-เด้อร์ อิซ ฟูล เล็ทส์ แฮง อิท อาน เดอะ วอลล์",
+      "audio": "audio/dialogues/05-early-grade/020-review-plans-and-weather/turn-9.mp3"
     }
   ]
 }

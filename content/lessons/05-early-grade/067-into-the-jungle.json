@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "นักสำรวจผู้กล้าหาญ", "en": "The Brave Explorer"},
     "sentences": [
-      {"en": "Lily read a book about an explorer in the jungle.", "th": "ลิลลี่อ่านหนังสือเกี่ยวกับนักสำรวจในป่าดิบ", "thaiPhonetic": "ลิล-ลี่ รีด อะ บุค อะ-เบาท์ แอน เอ็กซ์-พลอ-เร่อร์ อิน เดอะ จัง-เกิ้ล"},
-      {"en": "The explorer was crossing a river when he saw a crocodile.", "th": "นักสำรวจกำลังข้ามแม่น้ำตอนที่เห็นจระเข้", "thaiPhonetic": "ดิ เอ็กซ์-พลอ-เร่อร์ วัซ ครอส-ซิ่ง อะ ริฟ-เว่อร์ เว็น ฮี ซอ อะ คราค-โค-ไดล์"},
-      {"en": "A jaguar was sleeping in a tree when he walked by.", "th": "เสือจากัวร์กำลังนอนอยู่บนต้นไม้ตอนที่เขาเดินผ่าน", "thaiPhonetic": "อะ แจ็ก-วาร์ วัซ สลี-ปิ้ง อิน อะ ทรี เว็น ฮี วอล์คท์ บาย"},
-      {"en": "A toucan was eating fruit when he looked up.", "th": "นกทูแคนกำลังกินผลไม้ตอนที่เขาเงยหน้าขึ้น", "thaiPhonetic": "อะ ทู-แคน วัซ อี-ทิ่ง ฟรูท เว็น ฮี ลุคท์ อัพ"},
-      {"en": "The rope bridge was shaking when he walked across it.", "th": "สะพานเชือกกำลังโยกเยกตอนที่เขาเดินข้าม", "thaiPhonetic": "เดอะ โรพ บริดจ์ วัซ เช-คิ่ง เว็น ฮี วอล์คท์ อะ-ครอส อิท"},
-      {"en": "He was running when he fell into quicksand, but he got out!", "th": "เขากำลังวิ่งตอนที่ตกลงไปในทรายดูด แต่เขาก็ขึ้นมาได้", "thaiPhonetic": "ฮี วัซ รัน-นิ่ง เว็น ฮี เฟล อิน-ทู ควิค-แซนด์ บัท ฮี กาท เอาท์"}
+      {"en": "Lily read a book about an explorer in the jungle.", "th": "ลิลลี่อ่านหนังสือเกี่ยวกับนักสำรวจในป่าดิบ", "thaiPhonetic": "ลิล-ลี่ รีด อะ บุค อะ-เบาท์ แอน เอ็กซ์-พลอ-เร่อร์ อิน เดอะ จัง-เกิ้ล", "audio": "audio/stories/05-early-grade/067-into-the-jungle/1.mp3"},
+      {"en": "The explorer was crossing a river when he saw a crocodile.", "th": "นักสำรวจกำลังข้ามแม่น้ำตอนที่เห็นจระเข้", "thaiPhonetic": "ดิ เอ็กซ์-พลอ-เร่อร์ วัซ ครอส-ซิ่ง อะ ริฟ-เว่อร์ เว็น ฮี ซอ อะ คราค-โค-ไดล์", "audio": "audio/stories/05-early-grade/067-into-the-jungle/2.mp3"},
+      {"en": "A jaguar was sleeping in a tree when he walked by.", "th": "เสือจากัวร์กำลังนอนอยู่บนต้นไม้ตอนที่เขาเดินผ่าน", "thaiPhonetic": "อะ แจ็ก-วาร์ วัซ สลี-ปิ้ง อิน อะ ทรี เว็น ฮี วอล์คท์ บาย", "audio": "audio/stories/05-early-grade/067-into-the-jungle/3.mp3"},
+      {"en": "A toucan was eating fruit when he looked up.", "th": "นกทูแคนกำลังกินผลไม้ตอนที่เขาเงยหน้าขึ้น", "thaiPhonetic": "อะ ทู-แคน วัซ อี-ทิ่ง ฟรูท เว็น ฮี ลุคท์ อัพ", "audio": "audio/stories/05-early-grade/067-into-the-jungle/4.mp3"},
+      {"en": "The rope bridge was shaking when he walked across it.", "th": "สะพานเชือกกำลังโยกเยกตอนที่เขาเดินข้าม", "thaiPhonetic": "เดอะ โรพ บริดจ์ วัซ เช-คิ่ง เว็น ฮี วอล์คท์ อะ-ครอส อิท", "audio": "audio/stories/05-early-grade/067-into-the-jungle/5.mp3"},
+      {"en": "He was running when he fell into quicksand, but he got out!", "th": "เขากำลังวิ่งตอนที่ตกลงไปในทรายดูด แต่เขาก็ขึ้นมาได้", "thaiPhonetic": "ฮี วัซ รัน-นิ่ง เว็น ฮี เฟล อิน-ทู ควิค-แซนด์ บัท ฮี กาท เอาท์", "audio": "audio/stories/05-early-grade/067-into-the-jungle/6.mp3"}
     ],
     "questions": [
       {"word": "explorer", "question": {"th": "นักสำรวจเห็นอะไรตอนกำลังข้ามแม่น้ำ", "en": "What did the explorer see when he was crossing a river?"}, "options": ["A crocodile", "A jaguar", "A snake"], "answer": 0, "evidence": 1},

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "สุดสัปดาห์ที่บ้านคุณยาย", "en": "A Weekend at Grandma's"},
     "sentences": [
-      {"en": "Last weekend, Lily and her cousin stayed at Grandma's house.", "th": "สุดสัปดาห์ที่แล้ว ลิลลี่กับลูกพี่ลูกน้องไปค้างที่บ้านคุณยาย", "thaiPhonetic": "แลสท์ วีค-เอ็นด์ ลิล-ลี่ แอนด์ เฮอร์ คัซ-เซิ่น สเตย์ด์ แอท แกรน-ม่าส์ เฮาส์"},
-      {"en": "They played tag in the backyard all morning.", "th": "พวกเขาเล่นไล่จับที่สนามหลังบ้านทั้งเช้า", "thaiPhonetic": "เดย์ เพลย์ด์ แท็ก อิน เดอะ แบ็ค-ยาร์ด ออล มอร์-นิ่ง"},
-      {"en": "At noon, Grandpa cooked chicken on the barbecue.", "th": "ตอนเที่ยง คุณตาย่างไก่บนเตาบาร์บีคิว", "thaiPhonetic": "แอท นูน แกรน-ป้า คุกท์ ชิก-เค่น อาน เดอะ บาร์-บิ-คิว"},
-      {"en": "After lunch, Lily relaxed in the hammock.", "th": "หลังอาหารกลางวัน ลิลลี่นอนพักบนเปลญวน", "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ลิล-ลี่ รี-แล็กซ์ท์ อิน เดอะ แฮม-เมิค"},
-      {"en": "In the evening, Grandma opened her photo album on the porch.", "th": "ตอนเย็น คุณยายเปิดอัลบั้มรูปที่ระเบียงหน้าบ้าน", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง แกรน-ม่า โอ-เพิ่นด์ เฮอร์ โฟ-โต้ แอล-เบิ่ม อาน เดอะ พอร์ช"},
-      {"en": "She showed them old photos of Mom as a little girl.", "th": "คุณยายให้ดูรูปเก่าๆ ของแม่ตอนเป็นเด็กผู้หญิงตัวเล็กๆ", "thaiPhonetic": "ชี โชว์ด์ เด็ม โอลด์ โฟ-โต้ส์ อัฟ มาม แอซ อะ ลิ-เดิ้ล เกิร์ล"}
+      {"en": "Last weekend, Lily and her cousin stayed at Grandma's house.", "th": "สุดสัปดาห์ที่แล้ว ลิลลี่กับลูกพี่ลูกน้องไปค้างที่บ้านคุณยาย", "thaiPhonetic": "แลสท์ วีค-เอ็นด์ ลิล-ลี่ แอนด์ เฮอร์ คัซ-เซิ่น สเตย์ด์ แอท แกรน-ม่าส์ เฮาส์", "audio": "audio/stories/05-early-grade/008-at-grandmas-house/1.mp3"},
+      {"en": "They played tag in the backyard all morning.", "th": "พวกเขาเล่นไล่จับที่สนามหลังบ้านทั้งเช้า", "thaiPhonetic": "เดย์ เพลย์ด์ แท็ก อิน เดอะ แบ็ค-ยาร์ด ออล มอร์-นิ่ง", "audio": "audio/stories/05-early-grade/008-at-grandmas-house/2.mp3"},
+      {"en": "At noon, Grandpa cooked chicken on the barbecue.", "th": "ตอนเที่ยง คุณตาย่างไก่บนเตาบาร์บีคิว", "thaiPhonetic": "แอท นูน แกรน-ป้า คุกท์ ชิก-เค่น อาน เดอะ บาร์-บิ-คิว", "audio": "audio/stories/05-early-grade/008-at-grandmas-house/3.mp3"},
+      {"en": "After lunch, Lily relaxed in the hammock.", "th": "หลังอาหารกลางวัน ลิลลี่นอนพักบนเปลญวน", "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ลิล-ลี่ รี-แล็กซ์ท์ อิน เดอะ แฮม-เมิค", "audio": "audio/stories/05-early-grade/008-at-grandmas-house/4.mp3"},
+      {"en": "In the evening, Grandma opened her photo album on the porch.", "th": "ตอนเย็น คุณยายเปิดอัลบั้มรูปที่ระเบียงหน้าบ้าน", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง แกรน-ม่า โอ-เพิ่นด์ เฮอร์ โฟ-โต้ แอล-เบิ่ม อาน เดอะ พอร์ช", "audio": "audio/stories/05-early-grade/008-at-grandmas-house/5.mp3"},
+      {"en": "She showed them old photos of Mom as a little girl.", "th": "คุณยายให้ดูรูปเก่าๆ ของแม่ตอนเป็นเด็กผู้หญิงตัวเล็กๆ", "thaiPhonetic": "ชี โชว์ด์ เด็ม โอลด์ โฟ-โต้ส์ อัฟ มาม แอซ อะ ลิ-เดิ้ล เกิร์ล", "audio": "audio/stories/05-early-grade/008-at-grandmas-house/6.mp3"}
     ],
     "questions": [
       {"word": "backyard", "question": {"th": "ลิลลี่กับลูกพี่ลูกน้องเล่นไล่จับที่ไหน", "en": "Where did Lily and her cousin play tag?"}, "options": ["In the backyard", "On the porch", "In the kitchen"], "answer": 0, "evidence": 1},

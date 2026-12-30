@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ที่พิพิธภัณฑ์สัตว์น้ำ", "en": "At the Aquarium"},
     "sentences": [
-      {"en": "Max and Lily visit a big aquarium with Mom.", "th": "แม็กซ์กับลิลลี่ไปพิพิธภัณฑ์สัตว์น้ำแห่งใหญ่กับแม่", "thaiPhonetic": "แม็กซ์ แอนด์ ลิล-ลี่ วิซ-ซิท อะ บิ๊ก อะ-ควา-เรียม วิธ มาม"},
-      {"en": "A squid swims faster than an octopus.", "th": "ปลาหมึกกล้วยว่ายน้ำเร็วกว่าปลาหมึกยักษ์", "thaiPhonetic": "อะ สควิด สวิมส์ แฟส-เท่อร์ แดน แอน อาค-ทะ-พัส"},
-      {"en": "A piranha has sharper teeth than a goldfish.", "th": "ปลาปิรันย่ามีฟันคมกว่าปลาทอง", "thaiPhonetic": "อะ พิ-รา-น่า แฮส ชาร์-เพ่อร์ ทีธ แดน อะ โกลด์-ฟิช"},
-      {"en": "A clownfish is more colorful than a catfish.", "th": "ปลาการ์ตูนมีสีสันสดใสกว่าปลาดุก", "thaiPhonetic": "อะ คลาวน์-ฟิช อิซ มอร์ คัล-เลอร์-ฟูล แดน อะ แคท-ฟิช"},
-      {"en": "A dugong is slower than a dolphin.", "th": "พะยูนว่ายช้ากว่าโลมา", "thaiPhonetic": "อะ ดู-กาง อิซ สโลว์-เว่อร์ แดน อะ ดาล-ฟิน"},
-      {"en": "Max thinks the platypus is the strangest animal of all.", "th": "แม็กซ์คิดว่าตุ่นปากเป็ดเป็นสัตว์ที่แปลกที่สุด", "thaiPhonetic": "แม็กซ์ ธิงค์ส เดอะ แพลท-ทิ-เพิส อิซ เดอะ สเตรน-เจสท์ แอ-นิ-เมิ่ล อัฟ ออล"}
+      {"en": "Max and Lily visit a big aquarium with Mom.", "th": "แม็กซ์กับลิลลี่ไปพิพิธภัณฑ์สัตว์น้ำแห่งใหญ่กับแม่", "thaiPhonetic": "แม็กซ์ แอนด์ ลิล-ลี่ วิซ-ซิท อะ บิ๊ก อะ-ควา-เรียม วิธ มาม", "audio": "audio/stories/05-early-grade/024-sea-and-river-animals/1.mp3"},
+      {"en": "A squid swims faster than an octopus.", "th": "ปลาหมึกกล้วยว่ายน้ำเร็วกว่าปลาหมึกยักษ์", "thaiPhonetic": "อะ สควิด สวิมส์ แฟส-เท่อร์ แดน แอน อาค-ทะ-พัส", "audio": "audio/stories/05-early-grade/024-sea-and-river-animals/2.mp3"},
+      {"en": "A piranha has sharper teeth than a goldfish.", "th": "ปลาปิรันย่ามีฟันคมกว่าปลาทอง", "thaiPhonetic": "อะ พิ-รา-น่า แฮส ชาร์-เพ่อร์ ทีธ แดน อะ โกลด์-ฟิช", "audio": "audio/stories/05-early-grade/024-sea-and-river-animals/3.mp3"},
+      {"en": "A clownfish is more colorful than a catfish.", "th": "ปลาการ์ตูนมีสีสันสดใสกว่าปลาดุก", "thaiPhonetic": "อะ คลาวน์-ฟิช อิซ มอร์ คัล-เลอร์-ฟูล แดน อะ แคท-ฟิช", "audio": "audio/stories/05-early-grade/024-sea-and-river-animals/4.mp3"},
+      {"en": "A dugong is slower than a dolphin.", "th": "พะยูนว่ายช้ากว่าโลมา", "thaiPhonetic": "อะ ดู-กาง อิซ สโลว์-เว่อร์ แดน อะ ดาล-ฟิน", "audio": "audio/stories/05-early-grade/024-sea-and-river-animals/5.mp3"},
+      {"en": "Max thinks the platypus is the strangest animal of all.", "th": "แม็กซ์คิดว่าตุ่นปากเป็ดเป็นสัตว์ที่แปลกที่สุด", "thaiPhonetic": "แม็กซ์ ธิงค์ส เดอะ แพลท-ทิ-เพิส อิซ เดอะ สเตรน-เจสท์ แอ-นิ-เมิ่ล อัฟ ออล", "audio": "audio/stories/05-early-grade/024-sea-and-river-animals/6.mp3"}
     ],
     "questions": [
       {"word": "piranha", "question": {"th": "ปลาตัวไหนมีฟันคมกว่าปลาทอง", "en": "Which fish has sharper teeth than a goldfish?"}, "options": ["A clownfish", "A piranha", "A catfish"], "answer": 1, "evidence": 2},

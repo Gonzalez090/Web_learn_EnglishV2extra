@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "นั่งรถไฟครั้งแรกของโนอาห์", "en": "Noah's First Train Trip"},
     "sentences": [
-      {"en": "Last month, Noah went to Chiang Mai by train.", "th": "เดือนที่แล้ว โนอาห์ไปเชียงใหม่ด้วยรถไฟ", "thaiPhonetic": "แลสท์ มันธ์ โน-อาห์ เว็นท์ ทู เชียง ใหม่ บาย เทรน"},
-      {"en": "Dad bought two tickets from the ticket machine.", "th": "พ่อซื้อตั๋วสองใบจากตู้ขายตั๋ว", "thaiPhonetic": "แดด บอท ทู ทิค-เก็ทส์ ฟรัม เดอะ ทิค-เก็ท มะ-ชีน"},
-      {"en": "They sat in the waiting room and ate some bread.", "th": "พวกเขานั่งในห้องพักผู้โดยสารแล้วกินขนมปัง", "thaiPhonetic": "เดย์ แซท อิน เดอะ เว-ทิ่ง รูม แอนด์ เอท ซัม เบรด"},
-      {"en": "Then they heard an announcement and went to platform three.", "th": "แล้วพวกเขาก็ได้ยินประกาศ จึงไปที่ชานชาลาที่สาม", "thaiPhonetic": "เด็น เดย์ เฮิร์ด แอน อะ-นาวน์ซ-เมินท์ แอนด์ เว็นท์ ทู แพลท-ฟอร์ม ธรี"},
-      {"en": "Noah saw an old black locomotive at the station.", "th": "โนอาห์เห็นหัวรถจักรเก่าสีดำที่สถานี", "thaiPhonetic": "โน-อาห์ ซอ แอน โอลด์ แบล็ก โล-เคอะ-โม-ทิฟ แอท เดอะ สเต-ชั่น"},
-      {"en": "On the train, the conductor took their tickets with a smile.", "th": "บนรถไฟ พนักงานตรวจตั๋วยิ้มแล้วรับตั๋วของพวกเขาไป", "thaiPhonetic": "อาน เดอะ เทรน เดอะ เคิน-ดัค-เท่อร์ ทุค แดร์ ทิค-เก็ทส์ วิธ อะ สไมล์"}
+      {"en": "Last month, Noah went to Chiang Mai by train.", "th": "เดือนที่แล้ว โนอาห์ไปเชียงใหม่ด้วยรถไฟ", "thaiPhonetic": "แลสท์ มันธ์ โน-อาห์ เว็นท์ ทู เชียง ใหม่ บาย เทรน", "audio": "audio/stories/05-early-grade/011-at-the-train-station/1.mp3"},
+      {"en": "Dad bought two tickets from the ticket machine.", "th": "พ่อซื้อตั๋วสองใบจากตู้ขายตั๋ว", "thaiPhonetic": "แดด บอท ทู ทิค-เก็ทส์ ฟรัม เดอะ ทิค-เก็ท มะ-ชีน", "audio": "audio/stories/05-early-grade/011-at-the-train-station/2.mp3"},
+      {"en": "They sat in the waiting room and ate some bread.", "th": "พวกเขานั่งในห้องพักผู้โดยสารแล้วกินขนมปัง", "thaiPhonetic": "เดย์ แซท อิน เดอะ เว-ทิ่ง รูม แอนด์ เอท ซัม เบรด", "audio": "audio/stories/05-early-grade/011-at-the-train-station/3.mp3"},
+      {"en": "Then they heard an announcement and went to platform three.", "th": "แล้วพวกเขาก็ได้ยินประกาศ จึงไปที่ชานชาลาที่สาม", "thaiPhonetic": "เด็น เดย์ เฮิร์ด แอน อะ-นาวน์ซ-เมินท์ แอนด์ เว็นท์ ทู แพลท-ฟอร์ม ธรี", "audio": "audio/stories/05-early-grade/011-at-the-train-station/4.mp3"},
+      {"en": "Noah saw an old black locomotive at the station.", "th": "โนอาห์เห็นหัวรถจักรเก่าสีดำที่สถานี", "thaiPhonetic": "โน-อาห์ ซอ แอน โอลด์ แบล็ก โล-เคอะ-โม-ทิฟ แอท เดอะ สเต-ชั่น", "audio": "audio/stories/05-early-grade/011-at-the-train-station/5.mp3"},
+      {"en": "On the train, the conductor took their tickets with a smile.", "th": "บนรถไฟ พนักงานตรวจตั๋วยิ้มแล้วรับตั๋วของพวกเขาไป", "thaiPhonetic": "อาน เดอะ เทรน เดอะ เคิน-ดัค-เท่อร์ ทุค แดร์ ทิค-เก็ทส์ วิธ อะ สไมล์", "audio": "audio/stories/05-early-grade/011-at-the-train-station/6.mp3"}
     ],
     "questions": [
       {"word": "ticket-machine", "question": {"th": "พ่อได้ตั๋วมาจากที่ไหน", "en": "Where did Dad get the tickets?"}, "options": ["From the conductor", "From the ticket machine", "From a shop"], "answer": 1, "evidence": 1},

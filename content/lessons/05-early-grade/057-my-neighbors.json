@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ชีวิตบนถนนกรีน", "en": "Life on Green Street"},
     "sentences": [
-      {"en": "Lily lives in a small apartment on Green Street.", "th": "ลิลลี่อยู่ในอพาร์ตเมนต์เล็กๆ บนถนนกรีน", "thaiPhonetic": "ลิล-ลี่ ลิฟว์ส อิน อะ สมอล อะ-พาร์ท-เม้นท์ อาน กรีน สตรีท"},
-      {"en": "\"The balcony with the flowers is ours,\" says Lily.", "th": "ลิลลี่บอกว่า \"ระเบียงที่มีดอกไม้เป็นของบ้านเราค่ะ\"", "thaiPhonetic": "เดอะ แบล-เคอะ-นี่ วิธ เดอะ ฟลาว-เวอร์ส อิซ อาวร์ส เซส ลิล-ลี่"},
-      {"en": "\"Whose package is on our doorstep?\" Mom asks.", "th": "แม่ถามว่า \"พัสดุหน้าประตูบ้านเราเป็นของใคร\"", "thaiPhonetic": "ฮูซ แพ็ค-คิจ อิซ อาน อาวร์ ดอร์-สเต็พ มาม แอสก์ส"},
-      {"en": "\"This package isn't mine; it's Max's,\" says Lily.", "th": "ลิลลี่ตอบว่า \"พัสดุนี้ไม่ใช่ของหนู เป็นของแม็กซ์ค่ะ\"", "thaiPhonetic": "ดิส แพ็ค-คิจ อิซ-เซินท์ ไมน์ อิทส์ แม็กซ์-ซิซ เซส ลิล-ลี่"},
-      {"en": "The security guard's name is Mr. Somchai.", "th": "ยามของที่นี่ชื่อคุณสมชาย", "thaiPhonetic": "เดอะ ซิ-เคียว-ริ-ตี้ การ์ดส์ เนม อิซ มิส-เท่อร์ สม-ชาย"},
-      {"en": "Lily's neighbor's gardener waters the roses every morning.", "th": "คนสวนของเพื่อนบ้านลิลลี่รดน้ำต้นกุหลาบทุกเช้า", "thaiPhonetic": "ลิล-ลี่ส์ เน-เบ้อร์ส การ์ด-เน่อร์ วอ-เด้อร์ส เดอะ โร-ซิซ เอฟ-วรี มอร์-นิ่ง"}
+      {"en": "Lily lives in a small apartment on Green Street.", "th": "ลิลลี่อยู่ในอพาร์ตเมนต์เล็กๆ บนถนนกรีน", "thaiPhonetic": "ลิล-ลี่ ลิฟว์ส อิน อะ สมอล อะ-พาร์ท-เม้นท์ อาน กรีน สตรีท", "audio": "audio/stories/05-early-grade/057-my-neighbors/1.mp3"},
+      {"en": "\"The balcony with the flowers is ours,\" says Lily.", "th": "ลิลลี่บอกว่า \"ระเบียงที่มีดอกไม้เป็นของบ้านเราค่ะ\"", "thaiPhonetic": "เดอะ แบล-เคอะ-นี่ วิธ เดอะ ฟลาว-เวอร์ส อิซ อาวร์ส เซส ลิล-ลี่", "audio": "audio/stories/05-early-grade/057-my-neighbors/2.mp3"},
+      {"en": "\"Whose package is on our doorstep?\" Mom asks.", "th": "แม่ถามว่า \"พัสดุหน้าประตูบ้านเราเป็นของใคร\"", "thaiPhonetic": "ฮูซ แพ็ค-คิจ อิซ อาน อาวร์ ดอร์-สเต็พ มาม แอสก์ส", "audio": "audio/stories/05-early-grade/057-my-neighbors/3.mp3"},
+      {"en": "\"This package isn't mine; it's Max's,\" says Lily.", "th": "ลิลลี่ตอบว่า \"พัสดุนี้ไม่ใช่ของหนู เป็นของแม็กซ์ค่ะ\"", "thaiPhonetic": "ดิส แพ็ค-คิจ อิซ-เซินท์ ไมน์ อิทส์ แม็กซ์-ซิซ เซส ลิล-ลี่", "audio": "audio/stories/05-early-grade/057-my-neighbors/4.mp3"},
+      {"en": "The security guard's name is Mr. Somchai.", "th": "ยามของที่นี่ชื่อคุณสมชาย", "thaiPhonetic": "เดอะ ซิ-เคียว-ริ-ตี้ การ์ดส์ เนม อิซ มิส-เท่อร์ สม-ชาย", "audio": "audio/stories/05-early-grade/057-my-neighbors/5.mp3"},
+      {"en": "Lily's neighbor's gardener waters the roses every morning.", "th": "คนสวนของเพื่อนบ้านลิลลี่รดน้ำต้นกุหลาบทุกเช้า", "thaiPhonetic": "ลิล-ลี่ส์ เน-เบ้อร์ส การ์ด-เน่อร์ วอ-เด้อร์ส เดอะ โร-ซิซ เอฟ-วรี มอร์-นิ่ง", "audio": "audio/stories/05-early-grade/057-my-neighbors/6.mp3"}
     ],
     "questions": [
       {"word": "balcony", "question": {"th": "ระเบียงไหนเป็นของบ้านลิลลี่", "en": "Which balcony is Lily's family's?"}, "options": ["The balcony with the flowers", "The balcony with the bikes", "The balcony with the cat"], "answer": 0, "evidence": 1},

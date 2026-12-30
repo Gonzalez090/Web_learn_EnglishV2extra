@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เช้าวันเรียนของโนอาห์", "en": "Noah's School Morning"},
     "sentences": [
-      {"en": "Noah wears a name tag on his shirt every Monday.", "th": "โนอาห์ติดป้ายชื่อบนเสื้อทุกวันจันทร์", "thaiPhonetic": "โน-อาห์ แวร์ส อะ เนม แท็ก อาน ฮิส เชิ้ร์ท เอฟ-วรี มัน-เดย์"},
-      {"en": "He keeps his worksheets in a red binder.", "th": "เขาเก็บใบงานไว้ในแฟ้มห่วงสีแดง", "thaiPhonetic": "ฮี คีพส์ ฮิส เวิร์ค-ชีทส์ อิน อะ เร็ด ไบน์-เด้อร์"},
-      {"en": "Ms. Anna writes the date on the chalkboard.", "th": "ครูแอนนาเขียนวันที่บนกระดานดำ", "thaiPhonetic": "มิซ แอน-นา ไรท์ส เดอะ เดท อาน เดอะ ชอล์ค-บอร์ด"},
-      {"en": "Then she turns on the projector and shows a map.", "th": "จากนั้นครูก็เปิดเครื่องฉายภาพแล้วให้ดูแผนที่", "thaiPhonetic": "เด็น ชี เทิร์นส์ อาน เดอะ เพรอะ-เจ็ค-เท่อร์ แอนด์ โชว์ส อะ แม็พ"},
-      {"en": "Noah looks up a new word in his dictionary.", "th": "โนอาห์เปิดหาคำใหม่ในพจนานุกรมของเขา", "thaiPhonetic": "โน-อาห์ ลุคส์ อัพ อะ นู เวิร์ด อิน ฮิส ดิค-ชั่น-แน-รี่"},
-      {"en": "He writes it on a yellow sticky note.", "th": "เขาเขียนคำนั้นลงบนกระดาษโน้ตกาวสีเหลือง", "thaiPhonetic": "ฮี ไรท์ส อิท อาน อะ เย-โล่ว สติ-กี้ โนท"}
+      {"en": "Noah wears a name tag on his shirt every Monday.", "th": "โนอาห์ติดป้ายชื่อบนเสื้อทุกวันจันทร์", "thaiPhonetic": "โน-อาห์ แวร์ส อะ เนม แท็ก อาน ฮิส เชิ้ร์ท เอฟ-วรี มัน-เดย์", "audio": "audio/stories/05-early-grade/001-my-school-things/1.mp3"},
+      {"en": "He keeps his worksheets in a red binder.", "th": "เขาเก็บใบงานไว้ในแฟ้มห่วงสีแดง", "thaiPhonetic": "ฮี คีพส์ ฮิส เวิร์ค-ชีทส์ อิน อะ เร็ด ไบน์-เด้อร์", "audio": "audio/stories/05-early-grade/001-my-school-things/2.mp3"},
+      {"en": "Ms. Anna writes the date on the chalkboard.", "th": "ครูแอนนาเขียนวันที่บนกระดานดำ", "thaiPhonetic": "มิซ แอน-นา ไรท์ส เดอะ เดท อาน เดอะ ชอล์ค-บอร์ด", "audio": "audio/stories/05-early-grade/001-my-school-things/3.mp3"},
+      {"en": "Then she turns on the projector and shows a map.", "th": "จากนั้นครูก็เปิดเครื่องฉายภาพแล้วให้ดูแผนที่", "thaiPhonetic": "เด็น ชี เทิร์นส์ อาน เดอะ เพรอะ-เจ็ค-เท่อร์ แอนด์ โชว์ส อะ แม็พ", "audio": "audio/stories/05-early-grade/001-my-school-things/4.mp3"},
+      {"en": "Noah looks up a new word in his dictionary.", "th": "โนอาห์เปิดหาคำใหม่ในพจนานุกรมของเขา", "thaiPhonetic": "โน-อาห์ ลุคส์ อัพ อะ นู เวิร์ด อิน ฮิส ดิค-ชั่น-แน-รี่", "audio": "audio/stories/05-early-grade/001-my-school-things/5.mp3"},
+      {"en": "He writes it on a yellow sticky note.", "th": "เขาเขียนคำนั้นลงบนกระดาษโน้ตกาวสีเหลือง", "thaiPhonetic": "ฮี ไรท์ส อิท อาน อะ เย-โล่ว สติ-กี้ โนท", "audio": "audio/stories/05-early-grade/001-my-school-things/6.mp3"}
     ],
     "questions": [
       {"word": "binder", "question": {"th": "แฟ้มห่วงของโนอาห์สีอะไร", "en": "What color is Noah's binder?"}, "options": ["Blue", "Red", "Green"], "answer": 1, "evidence": 1},

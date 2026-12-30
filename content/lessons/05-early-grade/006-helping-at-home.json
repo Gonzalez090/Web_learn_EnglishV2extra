@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "วันเสาร์แสนยุ่ง", "en": "A Busy Saturday"},
     "sentences": [
-      {"en": "Last Saturday, everyone in Max's family helped at home.", "th": "เมื่อวันเสาร์ที่แล้ว ทุกคนในครอบครัวของแม็กซ์ช่วยกันทำงานบ้าน", "thaiPhonetic": "แลสท์ แซท-เท่อร์-เดย์ เอฟ-วรี-วัน อิน แม็กซ์-ซิซ แฟม-มะ-ลี่ เฮลพ์ท์ แอท โฮม"},
-      {"en": "Grandpa mowed the lawn in the morning.", "th": "คุณตาตัดหญ้าที่สนามหญ้าตอนเช้า", "thaiPhonetic": "แกรน-ป้า โมด์ เดอะ ลอน อิน เดอะ มอร์-นิ่ง"},
-      {"en": "Dad opened his toolbox and repaired a broken chair.", "th": "พ่อเปิดกล่องเครื่องมือแล้วซ่อมเก้าอี้ที่พัง", "thaiPhonetic": "แดด โอ-เพิ่นด์ ฮิส ทูล-บากซ์ แอนด์ ริ-แพร์ด์ อะ โบร-เคิ่น แชร์"},
-      {"en": "Max turned the small screws with a screwdriver.", "th": "แม็กซ์ใช้ไขควงขันสกรูตัวเล็กๆ", "thaiPhonetic": "แม็กซ์ เทิร์นด์ เดอะ สมอล สครูซ วิธ อะ สครู-ไดร-เว่อร์"},
-      {"en": "Grandma knitted a warm scarf with two long needles.", "th": "คุณยายถักผ้าพันคออุ่นๆ ด้วยเข็มยาวสองเล่ม", "thaiPhonetic": "แกรน-ม่า นิท-ทิด อะ วอร์ม สการ์ฟ วิธ ทู ลอง นี-เดิ้ลส์"},
-      {"en": "In the evening, Mom ironed Max's school shirt.", "th": "ตอนเย็น แม่รีดเสื้อนักเรียนของแม็กซ์", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง มาม ไอ-เอิร์นด์ แม็กซ์-ซิซ สคูล เชิ้ร์ท"}
+      {"en": "Last Saturday, everyone in Max's family helped at home.", "th": "เมื่อวันเสาร์ที่แล้ว ทุกคนในครอบครัวของแม็กซ์ช่วยกันทำงานบ้าน", "thaiPhonetic": "แลสท์ แซท-เท่อร์-เดย์ เอฟ-วรี-วัน อิน แม็กซ์-ซิซ แฟม-มะ-ลี่ เฮลพ์ท์ แอท โฮม", "audio": "audio/stories/05-early-grade/006-helping-at-home/1.mp3"},
+      {"en": "Grandpa mowed the lawn in the morning.", "th": "คุณตาตัดหญ้าที่สนามหญ้าตอนเช้า", "thaiPhonetic": "แกรน-ป้า โมด์ เดอะ ลอน อิน เดอะ มอร์-นิ่ง", "audio": "audio/stories/05-early-grade/006-helping-at-home/2.mp3"},
+      {"en": "Dad opened his toolbox and repaired a broken chair.", "th": "พ่อเปิดกล่องเครื่องมือแล้วซ่อมเก้าอี้ที่พัง", "thaiPhonetic": "แดด โอ-เพิ่นด์ ฮิส ทูล-บากซ์ แอนด์ ริ-แพร์ด์ อะ โบร-เคิ่น แชร์", "audio": "audio/stories/05-early-grade/006-helping-at-home/3.mp3"},
+      {"en": "Max turned the small screws with a screwdriver.", "th": "แม็กซ์ใช้ไขควงขันสกรูตัวเล็กๆ", "thaiPhonetic": "แม็กซ์ เทิร์นด์ เดอะ สมอล สครูซ วิธ อะ สครู-ไดร-เว่อร์", "audio": "audio/stories/05-early-grade/006-helping-at-home/4.mp3"},
+      {"en": "Grandma knitted a warm scarf with two long needles.", "th": "คุณยายถักผ้าพันคออุ่นๆ ด้วยเข็มยาวสองเล่ม", "thaiPhonetic": "แกรน-ม่า นิท-ทิด อะ วอร์ม สการ์ฟ วิธ ทู ลอง นี-เดิ้ลส์", "audio": "audio/stories/05-early-grade/006-helping-at-home/5.mp3"},
+      {"en": "In the evening, Mom ironed Max's school shirt.", "th": "ตอนเย็น แม่รีดเสื้อนักเรียนของแม็กซ์", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง มาม ไอ-เอิร์นด์ แม็กซ์-ซิซ สคูล เชิ้ร์ท", "audio": "audio/stories/05-early-grade/006-helping-at-home/6.mp3"}
     ],
     "questions": [
       {"word": "mow", "question": {"th": "คุณตาทำอะไรตอนเช้า", "en": "What did Grandpa do in the morning?"}, "options": ["He ironed a shirt", "He mowed the lawn", "He knitted a scarf"], "answer": 1, "evidence": 1},

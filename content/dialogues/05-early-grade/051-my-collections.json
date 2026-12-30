@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "What a rainy afternoon! What are you doing with that shell?",
       "thai": "บ่ายนี้ฝนตกจริงๆ หลานทำอะไรกับเปลือกหอยนั่นจ๊ะ",
-      "thaiPhonetic": "วัท อะ เรน-นี่ แอฟ-เท่อร์-นูน วัท อาร์ ยู ดู-อิ้ง วิธ แดท เชลล์"
+      "thaiPhonetic": "วัท อะ เรน-นี่ แอฟ-เท่อร์-นูน วัท อาร์ ยู ดู-อิ้ง วิธ แดท เชลล์",
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "i'm adding it to my collection",
         "my collection",
         "adding a shell to my collection"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Where is Grandpa? What is he painting at his desk?",
       "thai": "คุณตาอยู่ไหนนะ ตากำลังทาสีอะไรอยู่ที่โต๊ะ",
-      "thaiPhonetic": "แวร์ อิซ แกรน-ป้า วัท อิซ ฮี เพน-ติ้ง แอท ฮิส เดสก์"
+      "thaiPhonetic": "แวร์ อิซ แกรน-ป้า วัท อิซ ฮี เพน-ติ้ง แอท ฮิส เดสก์",
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "a model car",
         "a tiny yellow model car",
         "he is painting a model car"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Listen! Where is that sweet song coming from?",
       "thai": "ฟังสิ เพลงเพราะๆ นั่นดังมาจากไหน",
-      "thaiPhonetic": "ลิ-เซิ่น แวร์ อิซ แดท สวีท ซอง คัม-มิ่ง ฟรัม"
+      "thaiPhonetic": "ลิ-เซิ่น แวร์ อิซ แดท สวีท ซอง คัม-มิ่ง ฟรัม",
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "my music box",
         "it's my music box",
         "the music box"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Look at Grandma with those stamps. What is she doing?",
       "thai": "ดูคุณยายกับแสตมป์พวกนั้นสิ ยายทำอะไรอยู่",
-      "thaiPhonetic": "ลุค แอท แกรน-ม่า วิธ โดส สแตมพ์ส วัท อิซ ชี ดู-อิ้ง"
+      "thaiPhonetic": "ลุค แอท แกรน-ม่า วิธ โดส สแตมพ์ส วัท อิซ ชี ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "she is putting stamps in my stamp album",
         "my stamp album",
         "stamps in my stamp album"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Your stamp album is almost full! You have wonderful collections.",
       "thai": "สมุดสะสมแสตมป์ของหลานใกล้เต็มแล้ว หลานมีของสะสมที่ยอดเยี่ยมจริงๆ",
-      "thaiPhonetic": "ยัวร์ สแตมป์ แอล-เบิ่ม อิซ ออล-โมสท์ ฟูล ยู แฮฟ วัน-เดอร์-ฟุล เคอะ-เล็ค-ชั่นส์"
+      "thaiPhonetic": "ยัวร์ สแตมป์ แอล-เบิ่ม อิซ ออล-โมสท์ ฟูล ยู แฮฟ วัน-เดอร์-ฟุล เคอะ-เล็ค-ชั่นส์",
+      "audio": "audio/dialogues/05-early-grade/051-my-collections/turn-9.mp3"
     }
   ]
 }

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "มือไม่ว่างในวันงานประดิษฐ์", "en": "Busy Hands on Craft Day"},
     "sentences": [
-      {"en": "It's craft day at Lily's school.", "th": "วันนี้เป็นวันงานประดิษฐ์ที่โรงเรียนของลิลลี่", "thaiPhonetic": "อิทส์ แครฟท์ เดย์ แอท ลิล-ลี่ส์ สคูล"},
-      {"en": "Lily is designing a new dress for her doll.", "th": "ลิลลี่กำลังออกแบบชุดใหม่ให้ตุ๊กตาของเธอ", "thaiPhonetic": "ลิล-ลี่ อิซ ดิ-ไซ-นิ่ง อะ นู เดรส ฟอร์ เฮอร์ ดาล"},
-      {"en": "Noah and Ben are inventing a robot that cleans the room.", "th": "โนอาห์กับเบนกำลังประดิษฐ์หุ่นยนต์ทำความสะอาดห้อง", "thaiPhonetic": "โน-อาห์ แอนด์ เบน อาร์ อิน-เว็น-ทิ่ง อะ โร-บาท แดท คลีนส์ เดอะ รูม"},
-      {"en": "Ms. Anna is filming the class with her phone.", "th": "ครูแอนนากำลังถ่ายวิดีโอนักเรียนด้วยโทรศัพท์", "thaiPhonetic": "มิซ แอน-นา อิซ ฟิล-มิ่ง เดอะ แคลส วิธ เฮอร์ โฟน"},
-      {"en": "Max is carving a duck out of soap.", "th": "แม็กซ์กำลังแกะสลักสบู่เป็นรูปเป็ด", "thaiPhonetic": "แม็กซ์ อิซ คาร์-ฟวิ่ง อะ ดั๊ค เอาท์ อัฟ โซพ"},
-      {"en": "Lily's grandma is showing the class how to weave a basket.", "th": "คุณยายของลิลลี่กำลังสอนนักเรียนสานตะกร้า", "thaiPhonetic": "ลิล-ลี่ส์ แกรน-ม่า อิซ โชว์-อิ้ง เดอะ แคลส ฮาว ทู วีฟ อะ แบส-คิท"}
+      {"en": "It's craft day at Lily's school.", "th": "วันนี้เป็นวันงานประดิษฐ์ที่โรงเรียนของลิลลี่", "thaiPhonetic": "อิทส์ แครฟท์ เดย์ แอท ลิล-ลี่ส์ สคูล", "audio": "audio/stories/05-early-grade/052-making-things/1.mp3"},
+      {"en": "Lily is designing a new dress for her doll.", "th": "ลิลลี่กำลังออกแบบชุดใหม่ให้ตุ๊กตาของเธอ", "thaiPhonetic": "ลิล-ลี่ อิซ ดิ-ไซ-นิ่ง อะ นู เดรส ฟอร์ เฮอร์ ดาล", "audio": "audio/stories/05-early-grade/052-making-things/2.mp3"},
+      {"en": "Noah and Ben are inventing a robot that cleans the room.", "th": "โนอาห์กับเบนกำลังประดิษฐ์หุ่นยนต์ทำความสะอาดห้อง", "thaiPhonetic": "โน-อาห์ แอนด์ เบน อาร์ อิน-เว็น-ทิ่ง อะ โร-บาท แดท คลีนส์ เดอะ รูม", "audio": "audio/stories/05-early-grade/052-making-things/3.mp3"},
+      {"en": "Ms. Anna is filming the class with her phone.", "th": "ครูแอนนากำลังถ่ายวิดีโอนักเรียนด้วยโทรศัพท์", "thaiPhonetic": "มิซ แอน-นา อิซ ฟิล-มิ่ง เดอะ แคลส วิธ เฮอร์ โฟน", "audio": "audio/stories/05-early-grade/052-making-things/4.mp3"},
+      {"en": "Max is carving a duck out of soap.", "th": "แม็กซ์กำลังแกะสลักสบู่เป็นรูปเป็ด", "thaiPhonetic": "แม็กซ์ อิซ คาร์-ฟวิ่ง อะ ดั๊ค เอาท์ อัฟ โซพ", "audio": "audio/stories/05-early-grade/052-making-things/5.mp3"},
+      {"en": "Lily's grandma is showing the class how to weave a basket.", "th": "คุณยายของลิลลี่กำลังสอนนักเรียนสานตะกร้า", "thaiPhonetic": "ลิล-ลี่ส์ แกรน-ม่า อิซ โชว์-อิ้ง เดอะ แคลส ฮาว ทู วีฟ อะ แบส-คิท", "audio": "audio/stories/05-early-grade/052-making-things/6.mp3"}
     ],
     "questions": [
       {"word": "design", "question": {"th": "ลิลลี่กำลังออกแบบอะไร", "en": "What is Lily designing?"}, "options": ["A dress for her doll", "A robot", "A basket"], "answer": 0, "evidence": 1},

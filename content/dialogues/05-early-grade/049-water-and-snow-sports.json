@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look at the photos from our trip! In this one, we are on the snowy hill. How do we go down?",
       "thai": "ดูรูปจากทริปของเราสิ รูปนี้เราอยู่บนเนินหิมะ เราลงเนินกันยังไง",
-      "thaiPhonetic": "ลุค แอท เดอะ โฟ-โต้ส์ ฟรัม อาวร์ ทริป อิน ดิส วัน วี อาร์ อาน เดอะ สโน-วี่ ฮิลล์ ฮาว ดู วี โก ดาวน์"
+      "thaiPhonetic": "ลุค แอท เดอะ โฟ-โต้ส์ ฟรัม อาวร์ ทริป อิน ดิส วัน วี อาร์ อาน เดอะ สโน-วี่ ฮิลล์ ฮาว ดู วี โก ดาวน์",
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "on our sled",
         "on a sled",
         "we slide down on our sled"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "And here is Grandpa in the deep snow. How does he walk?",
       "thai": "แล้วนี่คุณตาในหิมะลึก ตาเดินยังไงจ๊ะ",
-      "thaiPhonetic": "แอนด์ เฮียร์ อิซ แกรน-ป้า อิน เดอะ ดีพ สโนว์ ฮาว ดัส ฮี วอล์ค"
+      "thaiPhonetic": "แอนด์ เฮียร์ อิซ แกรน-ป้า อิน เดอะ ดีพ สโนว์ ฮาว ดัส ฮี วอล์ค",
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "he walks in snowshoes",
         "slowly",
         "he walks slowly"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "This one is from the summer. How do we go down the river?",
       "thai": "รูปนี้ถ่ายตอนหน้าร้อน เราล่องแม่น้ำกันยังไง",
-      "thaiPhonetic": "ดิส วัน อิซ ฟรัม เดอะ ซัม-เม่อร์ ฮาว ดู วี โก ดาวน์ เดอะ ริฟ-เว่อร์"
+      "thaiPhonetic": "ดิส วัน อิซ ฟรัม เดอะ ซัม-เม่อร์ ฮาว ดู วี โก ดาวน์ เดอะ ริฟ-เว่อร์",
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "in our red canoe",
         "in a canoe",
         "we paddle our canoe"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Look at Lily at the pool! Where does she jump from so bravely?",
       "thai": "ดูลิลลี่ที่สระว่ายน้ำสิ เธอกระโดดลงมาจากไหนอย่างกล้าหาญ",
-      "thaiPhonetic": "ลุค แอท ลิล-ลี่ แอท เดอะ พูล แวร์ ดัส ชี จัมพ์ ฟรัม โซ เบรฟ-ลี่"
+      "thaiPhonetic": "ลุค แอท ลิล-ลี่ แอท เดอะ พูล แวร์ ดัส ชี จัมพ์ ฟรัม โซ เบรฟ-ลี่",
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "the high diving board",
         "off the diving board",
         "from the diving board"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a brave girl! Your family loves sports all year.",
       "thai": "เด็กกล้าหาญจริงๆ ครอบครัวหลานชอบกีฬาทั้งปีเลยนะ",
-      "thaiPhonetic": "วัท อะ เบรฟ เกิร์ล ยัวร์ แฟม-มะ-ลี่ เลิฟส์ สปอร์ทส์ ออล เยียร์"
+      "thaiPhonetic": "วัท อะ เบรฟ เกิร์ล ยัวร์ แฟม-มะ-ลี่ เลิฟส์ สปอร์ทส์ ออล เยียร์",
+      "audio": "audio/dialogues/05-early-grade/049-water-and-snow-sports/turn-9.mp3"
     }
   ]
 }

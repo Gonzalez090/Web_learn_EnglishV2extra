@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's practice asking politely! It's story time, and I'm holding a book with lots of pictures. What do you say?",
       "thai": "มาฝึกขอร้องอย่างสุภาพกัน ถึงเวลาเล่านิทานแล้ว ครูถือหนังสือที่มีรูปเยอะๆ อยู่ หนูจะพูดว่าอะไรจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ แพร็ค-ทิส แอส-คิ่ง เพอะ-ไลท์-ลี่ อิทส์ สตอ-รี่ ไทม์ แอนด์ ไอม์ โฮล-ดิ้ง อะ บุค วิธ ลาทส์ อัฟ พิค-เช่อร์ส วัท ดู ยู เซย์"
+      "thaiPhonetic": "เล็ทส์ แพร็ค-ทิส แอส-คิ่ง เพอะ-ไลท์-ลี่ อิทส์ สตอ-รี่ ไทม์ แอนด์ ไอม์ โฮล-ดิ้ง อะ บุค วิธ ลาทส์ อัฟ พิค-เช่อร์ส วัท ดู ยู เซย์",
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "can you read this picture book to us",
         "please read the picture book",
         "read us the picture book please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "My cousin can't hear, so she talks with her hands. I can teach you! What do you ask me?",
       "thai": "ลูกพี่ลูกน้องของฉันหูไม่ได้ยิน เธอเลยพูดด้วยมือ ฉันสอนเธอได้นะ เธอจะขอฉันว่าอะไร",
-      "thaiPhonetic": "มาย คัซ-เซิ่น แคนท์ เฮียร์ โซ ชี ทอล์คส์ วิธ เฮอร์ แฮนด์ส ไอ แคน ทีช ยู วัท ดู ยู แอสก์ มี"
+      "thaiPhonetic": "มาย คัซ-เซิ่น แคนท์ เฮียร์ โซ ชี ทอล์คส์ วิธ เฮอร์ แฮนด์ส ไอ แคน ทีช ยู วัท ดู ยู แอสก์ มี",
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "can you teach me sign language",
         "teach me some sign language please",
         "i want to learn sign language"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Now, pretend I'm your mom. You want to play outside with your friends. What do you ask?",
       "thai": "ทีนี้สมมติว่าครูเป็นแม่ของหนู หนูอยากออกไปเล่นข้างนอกกับเพื่อน หนูจะขอว่าอะไรจ๊ะ",
-      "thaiPhonetic": "นาว พรี-เทนด์ ไอม์ ยัวร์ มาม ยู วานท์ ทู เพลย์ เอาท์-ไซด์ วิธ ยัวร์ เฟรนด์ส วัท ดู ยู แอสก์"
+      "thaiPhonetic": "นาว พรี-เทนด์ ไอม์ ยัวร์ มาม ยู วานท์ ทู เพลย์ เอาท์-ไซด์ วิธ ยัวร์ เฟรนด์ส วัท ดู ยู แอสก์",
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "permission to go to the park please",
         "may i go to the park",
         "can i go to the park"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Pretend we're at the mall. You're buying the drinks, and I'm going to the tables first. What do you ask me?",
       "thai": "สมมติว่าเราอยู่ที่ห้าง เธอไปซื้อเครื่องดื่ม ส่วนฉันไปที่โต๊ะก่อน เธอจะขอฉันว่าอะไร",
-      "thaiPhonetic": "พรี-เทนด์ เวียร์ แอท เดอะ มอล ยัวร์ บาย-อิ้ง เดอะ ดริงค์ส แอนด์ ไอม์ โก-อิ้ง ทู เดอะ เท-เบิ้ลส์ เฟิร์สท์ วัท ดู ยู แอสก์ มี"
+      "thaiPhonetic": "พรี-เทนด์ เวียร์ แอท เดอะ มอล ยัวร์ บาย-อิ้ง เดอะ ดริงค์ส แอนด์ ไอม์ โก-อิ้ง ทู เดอะ เท-เบิ้ลส์ เฟิร์สท์ วัท ดู ยู แอสก์ มี",
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "save us a table at the food court please",
         "please save a table for us at the food court",
         "can you save a table for us"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "Wonderful! You all sound very polite.",
       "thai": "ยอดเยี่ยมจ้ะ ทุกคนพูดสุภาพมาก",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล ยู ออล ซาวนด์ เว-รี่ โพ-ไลท์"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ยู ออล ซาวนด์ เว-รี่ โพ-ไลท์",
+      "audio": "audio/dialogues/05-early-grade/075-review-manners-and-requests/turn-9.mp3"
     }
   ]
 }

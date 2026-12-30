@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "Hi, it's Leo! I saw your photos. There is a big water slide in the first one. Where was it?",
       "thai": "หวัดดี ลีโอเองนะ ฉันเห็นรูปของเธอแล้ว รูปแรกมีสไลเดอร์น้ำใหญ่ ที่นั่นที่ไหน",
-      "thaiPhonetic": "ไฮ อิทส์ ลี-โอ ไอ ซอ ยัวร์ โฟ-โต้ส์ แดร์ อิซ อะ บิ๊ก วอ-เด้อร์ สไลด์ อิน เดอะ เฟิร์สท์ วัน แวร์ วัซ อิท"
+      "thaiPhonetic": "ไฮ อิทส์ ลี-โอ ไอ ซอ ยัวร์ โฟ-โต้ส์ แดร์ อิซ อะ บิ๊ก วอ-เด้อร์ สไลด์ อิน เดอะ เฟิร์สท์ วัน แวร์ วัซ อิท",
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -23,7 +24,8 @@
         "the water park",
         "at the water park",
         "we went to the water park"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -31,7 +33,8 @@
       "id": "turn-3",
       "text": "In the next photo, you and Lily are in little cars. Where were you?",
       "thai": "รูปต่อมา เธอกับลิลลี่อยู่ในรถคันเล็กๆ เธออยู่ที่ไหน",
-      "thaiPhonetic": "อิน เดอะ เน็กซ์ โฟ-โต้ ยู แอนด์ ลิล-ลี่ อาร์ อิน ลิ-เดิ้ล คาร์ส แวร์ เวอร์ ยู"
+      "thaiPhonetic": "อิน เดอะ เน็กซ์ โฟ-โต้ ยู แอนด์ ลิล-ลี่ อาร์ อิน ลิ-เดิ้ล คาร์ส แวร์ เวอร์ ยู",
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "on the bumper cars",
         "the bumper cars",
         "we played bumper cars"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Brrr, this photo looks cold! You are holding your mom's hand. Where were you?",
       "thai": "บรื๋อ รูปนี้ดูหนาวจัง เธอจับมือแม่อยู่ เธออยู่ที่ไหน",
-      "thaiPhonetic": "บรื๋อ ดิส โฟ-โต้ ลุคส์ โคลด์ ยู อาร์ โฮล-ดิ้ง ยัวร์ มามส์ แฮนด์ แวร์ เวอร์ ยู"
+      "thaiPhonetic": "บรื๋อ ดิส โฟ-โต้ ลุคส์ โคลด์ ยู อาร์ โฮล-ดิ้ง ยัวร์ มามส์ แฮนด์ แวร์ เวอร์ ยู",
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "at the ice rink",
         "the ice rink",
         "i skated at the ice rink"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "And the last photo is dark, with lots of stars. Where did you see them?",
       "thai": "แล้วรูปสุดท้ายมืดๆ มีดาวเต็มไปหมด เธอเห็นดาวที่ไหน",
-      "thaiPhonetic": "แอนด์ เดอะ แลสท์ โฟ-โต้ อิซ ดาร์ค วิธ ลาทส์ อัฟ สตาร์ส แวร์ ดิด ยู ซี เด็ม"
+      "thaiPhonetic": "แอนด์ เดอะ แลสท์ โฟ-โต้ อิซ ดาร์ค วิธ ลาทส์ อัฟ สตาร์ส แวร์ ดิด ยู ซี เด็ม",
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "at the planetarium",
         "the planetarium",
         "we went to the planetarium"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "What a fun week! Next time, please visit me in Chiang Mai.",
       "thai": "สัปดาห์ที่สนุกจริงๆ คราวหน้ามาเที่ยวหาฉันที่เชียงใหม่นะ",
-      "thaiPhonetic": "วัท อะ ฟัน วีค เน็กซ์ ไทม์ พลีส วิซ-ซิท มี อิน เชียง ใหม่"
+      "thaiPhonetic": "วัท อะ ฟัน วีค เน็กซ์ ไทม์ พลีส วิซ-ซิท มี อิน เชียง ใหม่",
+      "audio": "audio/dialogues/05-early-grade/007-fun-places/turn-9.mp3"
     }
   ]
 }

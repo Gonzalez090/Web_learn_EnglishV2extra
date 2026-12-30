@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's look at your new planner for next week. What are you going to get on Monday?",
       "thai": "มาดูสมุดวางแผนเล่มใหม่ของลูกสำหรับสัปดาห์หน้ากัน วันจันทร์ลูกจะไปทำอะไร",
-      "thaiPhonetic": "เล็ทส์ ลุค แอท ยัวร์ นู แพลน-เน่อร์ ฟอร์ เน็กซ์ วีค วัท อาร์ ยู โก-อิ้ง ทู เก็ท อาน มัน-เดย์"
+      "thaiPhonetic": "เล็ทส์ ลุค แอท ยัวร์ นู แพลน-เน่อร์ ฟอร์ เน็กซ์ วีค วัท อาร์ ยู โก-อิ้ง ทู เก็ท อาน มัน-เดย์",
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a short haircut",
         "a haircut",
         "i'm going to get a haircut"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Your swimsuit is in the bag. What will you have on Tuesday?",
       "thai": "ชุดว่ายน้ำอยู่ในกระเป๋าแล้ว วันอังคารลูกจะมีอะไร",
-      "thaiPhonetic": "ยัวร์ สวิม-ซูท อิซ อิน เดอะ แบ็ก วัท วิล ยู แฮฟ อาน ทิวส์-เดย์"
+      "thaiPhonetic": "ยัวร์ สวิม-ซูท อิซ อิน เดอะ แบ็ก วัท วิล ยู แฮฟ อาน ทิวส์-เดย์",
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "my first swimming lesson",
         "a swimming lesson",
         "i will have a swimming lesson"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "You practice a song every day. Where will you sing it?",
       "thai": "ลูกซ้อมร้องเพลงทุกวันเลย ลูกจะไปร้องที่ไหน",
-      "thaiPhonetic": "ยู แพร็ค-ทิส อะ ซอง เอฟ-วรี เดย์ แวร์ วิล ยู ซิง อิท"
+      "thaiPhonetic": "ยู แพร็ค-ทิส อะ ซอง เอฟ-วรี เดย์ แวร์ วิล ยู ซิง อิท",
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "at the audition",
         "the school play audition",
         "at the school play audition"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "And your robot is ready! Where are you going to show it?",
       "thai": "แล้วหุ่นยนต์ของลูกก็เสร็จแล้ว ลูกจะเอาไปโชว์ที่ไหน",
-      "thaiPhonetic": "แอนด์ ยัวร์ โร-บาท อิซ เร็ด-ดี้ แวร์ อาร์ ยู โก-อิ้ง ทู โชว์ อิท"
+      "thaiPhonetic": "แอนด์ ยัวร์ โร-บาท อิซ เร็ด-ดี้ แวร์ อาร์ ยู โก-อิ้ง ทู โชว์ อิท",
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "at the science fair",
         "the science fair",
         "we will show it at the science fair"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a busy week! I'm going to come and watch you.",
       "thai": "สัปดาห์ที่ยุ่งจริงๆ แม่จะไปดูลูกนะ",
-      "thaiPhonetic": "วัท อะ บิ-ซี่ วีค ไอม์ โก-อิ้ง ทู คัม แอนด์ วาช ยู"
+      "thaiPhonetic": "วัท อะ บิ-ซี่ วีค ไอม์ โก-อิ้ง ทู คัม แอนด์ วาช ยู",
+      "audio": "audio/dialogues/05-early-grade/019-next-week-plans/turn-9.mp3"
     }
   ]
 }

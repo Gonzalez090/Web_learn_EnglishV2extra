@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ได้เวลาจ่ายเงิน", "en": "Time to Pay"},
     "sentences": [
-      {"en": "After dinner, Dad asks Carlos, \"How much is the total?\"", "th": "หลังมื้อเย็น พ่อถามคาร์ลอสว่า \"ทั้งหมดเท่าไรครับ\"", "thaiPhonetic": "แอฟ-เท่อร์ ดิน-เน่อร์ แดด แอสก์ส คาร์-โลส ฮาว มัช อิซ เดอะ โท-เทิ่ล"},
-      {"en": "Carlos says there is a small discount for children.", "th": "คาร์ลอสบอกว่าเด็กได้ส่วนลดนิดหน่อย", "thaiPhonetic": "คาร์-โลส เซส แดร์ อิซ อะ สมอล ดิส-เคานท์ ฟอร์ ชิล-เดร็น"},
-      {"en": "Dad doesn't have any cash, so he uses his credit card.", "th": "พ่อไม่มีเงินสดเลย จึงจ่ายด้วยบัตรเครดิต", "thaiPhonetic": "แดด ดัส-เซินท์ แฮฟ เอ-นี่ แคช โซ ฮี ยู-ซิซ ฮิส เคร-ดิท คาร์ด"},
-      {"en": "There are many leftovers on the table.", "th": "บนโต๊ะมีอาหารเหลืออยู่เยอะ", "thaiPhonetic": "แดร์ อาร์ เม-นี่ เล็ฟท์-โอ-เว่อร์ส อาน เดอะ เท-เบิ้ล"},
-      {"en": "So Carlos brings some takeout boxes for the leftovers.", "th": "คาร์ลอสจึงเอากล่องใส่อาหารกลับบ้านมาให้ใส่ของที่เหลือ", "thaiPhonetic": "โซ คาร์-โลส บริงส์ ซัม เทค-เอาท์ บาก-ซิซ ฟอร์ เดอะ เล็ฟท์-โอ-เว่อร์ส"},
-      {"en": "Before they leave, Dad leaves some coins as a tip.", "th": "ก่อนกลับ พ่อวางเหรียญไว้ให้เป็นทิป", "thaiPhonetic": "บิ-ฟอร์ เดย์ ลีฟ แดด ลีฟส์ ซัม คอยนส์ แอซ อะ ทิพ"}
+      {"en": "After dinner, Dad asks Carlos, \"How much is the total?\"", "th": "หลังมื้อเย็น พ่อถามคาร์ลอสว่า \"ทั้งหมดเท่าไรครับ\"", "thaiPhonetic": "แอฟ-เท่อร์ ดิน-เน่อร์ แดด แอสก์ส คาร์-โลส ฮาว มัช อิซ เดอะ โท-เทิ่ล", "audio": "audio/stories/05-early-grade/043-paying-the-bill/1.mp3"},
+      {"en": "Carlos says there is a small discount for children.", "th": "คาร์ลอสบอกว่าเด็กได้ส่วนลดนิดหน่อย", "thaiPhonetic": "คาร์-โลส เซส แดร์ อิซ อะ สมอล ดิส-เคานท์ ฟอร์ ชิล-เดร็น", "audio": "audio/stories/05-early-grade/043-paying-the-bill/2.mp3"},
+      {"en": "Dad doesn't have any cash, so he uses his credit card.", "th": "พ่อไม่มีเงินสดเลย จึงจ่ายด้วยบัตรเครดิต", "thaiPhonetic": "แดด ดัส-เซินท์ แฮฟ เอ-นี่ แคช โซ ฮี ยู-ซิซ ฮิส เคร-ดิท คาร์ด", "audio": "audio/stories/05-early-grade/043-paying-the-bill/3.mp3"},
+      {"en": "There are many leftovers on the table.", "th": "บนโต๊ะมีอาหารเหลืออยู่เยอะ", "thaiPhonetic": "แดร์ อาร์ เม-นี่ เล็ฟท์-โอ-เว่อร์ส อาน เดอะ เท-เบิ้ล", "audio": "audio/stories/05-early-grade/043-paying-the-bill/4.mp3"},
+      {"en": "So Carlos brings some takeout boxes for the leftovers.", "th": "คาร์ลอสจึงเอากล่องใส่อาหารกลับบ้านมาให้ใส่ของที่เหลือ", "thaiPhonetic": "โซ คาร์-โลส บริงส์ ซัม เทค-เอาท์ บาก-ซิซ ฟอร์ เดอะ เล็ฟท์-โอ-เว่อร์ส", "audio": "audio/stories/05-early-grade/043-paying-the-bill/5.mp3"},
+      {"en": "Before they leave, Dad leaves some coins as a tip.", "th": "ก่อนกลับ พ่อวางเหรียญไว้ให้เป็นทิป", "thaiPhonetic": "บิ-ฟอร์ เดย์ ลีฟ แดด ลีฟส์ ซัม คอยนส์ แอซ อะ ทิพ", "audio": "audio/stories/05-early-grade/043-paying-the-bill/6.mp3"}
     ],
     "questions": [
       {"word": "discount", "question": {"th": "วันนี้ใครได้ส่วนลด", "en": "Who gets a discount today?"}, "options": ["Children", "Dad", "Grandma"], "answer": 0, "evidence": 1},

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "มื้อเย็นที่ร้านอาหาร", "en": "Dinner at the Restaurant"},
     "sentences": [
-      {"en": "Noah's family has a reservation at a busy restaurant.", "th": "ครอบครัวของโนอาห์จองโต๊ะไว้ที่ร้านอาหารที่คนเยอะ", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ แฮส อะ เร-เซอร์-เว-ชั่น แอท อะ บิ-ซี่ เรส-เตอะ-รานท์"},
-      {"en": "There is so much food at the buffet tonight.", "th": "คืนนี้บุฟเฟต์มีอาหารเยอะมาก", "thaiPhonetic": "แดร์ อิซ โซ มัช ฟูด แอท เดอะ เบอะ-เฟ ทู-ไนท์"},
-      {"en": "Noah asks Carlos, \"Is there any fish sauce for my rice?\"", "th": "โนอาห์ถามคาร์ลอสว่า \"มีน้ำปลาให้ใส่ข้าวไหมครับ\"", "thaiPhonetic": "โน-อาห์ แอสก์ส คาร์-โลส อิซ แดร์ เอ-นี่ ฟิช ซอส ฟอร์ มาย ไร้ซ์"},
-      {"en": "Carlos brings some fish sauce and a pitcher of water.", "th": "คาร์ลอสเอาน้ำปลากับน้ำเปล่าหนึ่งเหยือกมาให้", "thaiPhonetic": "คาร์-โลส บริงส์ ซัม ฟิช ซอส แอนด์ อะ พิช-เช่อร์ อัฟ วอ-เด้อร์"},
-      {"en": "Dad orders two steaks and some corn as a side dish.", "th": "พ่อสั่งสเต๊กสองจานกับข้าวโพดเป็นเครื่องเคียง", "thaiPhonetic": "แดด ออร์-เด้อร์ส ทู สเต๊กส์ แอนด์ ซัม คอร์น แอซ อะ ไซด์ ดิช"},
-      {"en": "After dinner, there aren't any toothpicks on the table.", "th": "หลังมื้อเย็น บนโต๊ะไม่มีไม้จิ้มฟันเลยสักอัน", "thaiPhonetic": "แอฟ-เท่อร์ ดิน-เน่อร์ แดร์ อาร์นท์ เอ-นี่ ทูธ-พิคส์ อาน เดอะ เท-เบิ้ล"}
+      {"en": "Noah's family has a reservation at a busy restaurant.", "th": "ครอบครัวของโนอาห์จองโต๊ะไว้ที่ร้านอาหารที่คนเยอะ", "thaiPhonetic": "โน-อาห์ส แฟม-มะ-ลี่ แฮส อะ เร-เซอร์-เว-ชั่น แอท อะ บิ-ซี่ เรส-เตอะ-รานท์", "audio": "audio/stories/05-early-grade/041-ordering-food/1.mp3"},
+      {"en": "There is so much food at the buffet tonight.", "th": "คืนนี้บุฟเฟต์มีอาหารเยอะมาก", "thaiPhonetic": "แดร์ อิซ โซ มัช ฟูด แอท เดอะ เบอะ-เฟ ทู-ไนท์", "audio": "audio/stories/05-early-grade/041-ordering-food/2.mp3"},
+      {"en": "Noah asks Carlos, \"Is there any fish sauce for my rice?\"", "th": "โนอาห์ถามคาร์ลอสว่า \"มีน้ำปลาให้ใส่ข้าวไหมครับ\"", "thaiPhonetic": "โน-อาห์ แอสก์ส คาร์-โลส อิซ แดร์ เอ-นี่ ฟิช ซอส ฟอร์ มาย ไร้ซ์", "audio": "audio/stories/05-early-grade/041-ordering-food/3.mp3"},
+      {"en": "Carlos brings some fish sauce and a pitcher of water.", "th": "คาร์ลอสเอาน้ำปลากับน้ำเปล่าหนึ่งเหยือกมาให้", "thaiPhonetic": "คาร์-โลส บริงส์ ซัม ฟิช ซอส แอนด์ อะ พิช-เช่อร์ อัฟ วอ-เด้อร์", "audio": "audio/stories/05-early-grade/041-ordering-food/4.mp3"},
+      {"en": "Dad orders two steaks and some corn as a side dish.", "th": "พ่อสั่งสเต๊กสองจานกับข้าวโพดเป็นเครื่องเคียง", "thaiPhonetic": "แดด ออร์-เด้อร์ส ทู สเต๊กส์ แอนด์ ซัม คอร์น แอซ อะ ไซด์ ดิช", "audio": "audio/stories/05-early-grade/041-ordering-food/5.mp3"},
+      {"en": "After dinner, there aren't any toothpicks on the table.", "th": "หลังมื้อเย็น บนโต๊ะไม่มีไม้จิ้มฟันเลยสักอัน", "thaiPhonetic": "แอฟ-เท่อร์ ดิน-เน่อร์ แดร์ อาร์นท์ เอ-นี่ ทูธ-พิคส์ อาน เดอะ เท-เบิ้ล", "audio": "audio/stories/05-early-grade/041-ordering-food/6.mp3"}
     ],
     "questions": [
       {"word": "fish-sauce", "question": {"th": "โนอาห์ขออะไรจากคาร์ลอส", "en": "What does Noah ask Carlos for?"}, "options": ["Soy sauce", "Fish sauce", "Ice"], "answer": 1, "evidence": 2},

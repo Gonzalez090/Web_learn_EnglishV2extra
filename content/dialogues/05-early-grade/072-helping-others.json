@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Your old toys are in this box. You don't play with them now. What do you want to do?",
       "thai": "ของเล่นเก่าของลูกอยู่ในกล่องนี้ ตอนนี้ลูกไม่เล่นแล้ว ลูกอยากทำอะไรกับมันจ๊ะ",
-      "thaiPhonetic": "ยัวร์ โอลด์ ทอยส์ อาร์ อิน ดิส บากซ์ ยู โดนท์ เพลย์ วิธ เด็ม นาว วัท ดู ยู วานท์ ทู ดู"
+      "thaiPhonetic": "ยัวร์ โอลด์ ทอยส์ อาร์ อิน ดิส บากซ์ ยู โดนท์ เพลย์ วิธ เด็ม นาว วัท ดู ยู วานท์ ทู ดู",
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "let's donate the old toys",
         "i want to donate these toys",
         "can you help me donate them"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Let's take the box on the bus. Oh my, these steps are so high!",
       "thai": "เอากล่องขึ้นรถเมล์กัน ตายแล้ว บันไดสูงจัง",
-      "thaiPhonetic": "เล็ทส์ เทค เดอะ บากซ์ อาน เดอะ บัส โอ มาย ดีส สเต็พส์ อาร์ โซ ไฮ"
+      "thaiPhonetic": "เล็ทส์ เทค เดอะ บากซ์ อาน เดอะ บัส โอ มาย ดีส สเต็พส์ อาร์ โซ ไฮ",
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "grandma please hold the handrail",
         "hold the handrail grandma",
         "please hold the handrail"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "The bus is full. An old man is standing next to you, and you are in the special blue seat. What do you say?",
       "thai": "รถเมล์คนเต็ม มีคุณตาคนหนึ่งยืนอยู่ข้างลูก และลูกนั่งที่นั่งสีฟ้าพิเศษอยู่ ลูกจะพูดว่าอะไร",
-      "thaiPhonetic": "เดอะ บัส อิซ ฟูล แอน โอลด์ แมน อิซ สแตน-ดิ้ง เน็กซ์ ทู ยู แอนด์ ยู อาร์ อิน เดอะ สเปช-เชิ่ล บลู ซีท วัท ดู ยู เซย์"
+      "thaiPhonetic": "เดอะ บัส อิซ ฟูล แอน โอลด์ แมน อิซ สแตน-ดิ้ง เน็กซ์ ทู ยู แอนด์ ยู อาร์ อิน เดอะ สเปช-เชิ่ล บลู ซีท วัท ดู ยู เซย์",
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "do you want this priority seat",
         "would you like my seat",
         "please sit here"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Look, that lady's dog wears a special harness. It helps her walk. What do you want to ask her?",
       "thai": "ดูสิ หมาของคุณผู้หญิงคนนั้นใส่สายรัดตัวพิเศษ มันช่วยพาเธอเดิน หลานอยากถามเธอว่าอะไร",
-      "thaiPhonetic": "ลุค แดท เล-ดี้ส์ ด็อก แวร์ส อะ สเปช-เชิ่ล ฮาร์-เนิส อิท เฮลพ์ส เฮอร์ วอล์ค วัท ดู ยู วานท์ ทู แอสก์ เฮอร์"
+      "thaiPhonetic": "ลุค แดท เล-ดี้ส์ ด็อก แวร์ส อะ สเปช-เชิ่ล ฮาร์-เนิส อิท เฮลพ์ส เฮอร์ วอล์ค วัท ดู ยู วานท์ ทู แอสก์ เฮอร์",
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "can i pet your guide dog",
         "may i pet your guide dog",
         "can i touch your guide dog"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "She said, \"Not now, he's working.\" That's OK. You asked very politely!",
       "thai": "เธอบอกว่า \"ตอนนี้ยังไม่ได้นะ เขากำลังทำงานอยู่\" ไม่เป็นไรจ้ะ ลูกถามสุภาพมากเลย",
-      "thaiPhonetic": "ชี เซด นาท นาว ฮีส์ เวิร์-คิ่ง แดทส์ โอ-เค ยู แอสก์ท เว-รี่ เพอะ-ไลท์-ลี่"
+      "thaiPhonetic": "ชี เซด นาท นาว ฮีส์ เวิร์-คิ่ง แดทส์ โอ-เค ยู แอสก์ท เว-รี่ เพอะ-ไลท์-ลี่",
+      "audio": "audio/dialogues/05-early-grade/072-helping-others/turn-9.mp3"
     }
   ]
 }

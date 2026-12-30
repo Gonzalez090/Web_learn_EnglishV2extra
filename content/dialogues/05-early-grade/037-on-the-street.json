@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's walk to the park. Our street is so dark at night. Do you know why?",
       "thai": "เดินไปสวนกันเถอะ ถนนบ้านเรามืดมากตอนกลางคืน ลูกรู้ไหมว่าทำไม",
-      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค อาวร์ สตรีท อิซ โซ ดาร์ค แอท ไนท์ ดู ยู โน วาย"
+      "thaiPhonetic": "เล็ทส์ วอล์ค ทู เดอะ พาร์ค อาวร์ สตรีท อิซ โซ ดาร์ค แอท ไนท์ ดู ยู โน วาย",
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "a broken streetlight",
         "the streetlight is broken",
         "there is a broken streetlight"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "If there is a fire, where can the firefighters get water?",
       "thai": "ถ้าเกิดไฟไหม้ นักดับเพลิงจะเอาน้ำจากไหน",
-      "thaiPhonetic": "อิฟ แดร์ อิซ อะ ไฟร์ แวร์ แคน เดอะ ไฟ-เออร์-ไฟ-เด้อร์ส เก็ท วอ-เด้อร์"
+      "thaiPhonetic": "อิฟ แดร์ อิซ อะ ไฟร์ แวร์ แคน เดอะ ไฟ-เออร์-ไฟ-เด้อร์ส เก็ท วอ-เด้อร์",
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "the fire hydrant",
         "a fire hydrant",
         "from the fire hydrant"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "Careful! Why do we have to walk around here?",
       "thai": "ระวังนะ ทำไมเราต้องเดินอ้อมตรงนี้",
-      "thaiPhonetic": "แคร์-ฟุล วาย ดู วี แฮฟ ทู วอล์ค อะ-ราวนด์ เฮียร์"
+      "thaiPhonetic": "แคร์-ฟุล วาย ดู วี แฮฟ ทู วอล์ค อะ-ราวนด์ เฮียร์",
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "an open manhole",
         "the manhole is open",
         "there is an open manhole"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Look up! What is that big picture above the shoe store?",
       "thai": "มองข้างบนสิ รูปใหญ่ๆ เหนือร้านรองเท้านั่นคืออะไร",
-      "thaiPhonetic": "ลุค อัพ วัท อิซ แดท บิ๊ก พิค-เช่อร์ อะ-บัฟ เดอะ ชู สตอร์"
+      "thaiPhonetic": "ลุค อัพ วัท อิซ แดท บิ๊ก พิค-เช่อร์ อะ-บัฟ เดอะ ชู สตอร์",
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "a billboard",
         "a giant billboard",
         "it is a billboard"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "It's a new ad for sneakers. Come on, the park is just across the road.",
       "thai": "โฆษณารองเท้าผ้าใบรุ่นใหม่น่ะ มาเถอะ สวนอยู่ฝั่งตรงข้ามถนนนี่เอง",
-      "thaiPhonetic": "อิทส์ อะ นู แอด ฟอร์ สนี-เก้อร์ส คัม อาน เดอะ พาร์ค อิซ จัสท์ อะ-ครอส เดอะ โรด"
+      "thaiPhonetic": "อิทส์ อะ นู แอด ฟอร์ สนี-เก้อร์ส คัม อาน เดอะ พาร์ค อิซ จัสท์ อะ-ครอส เดอะ โรด",
+      "audio": "audio/dialogues/05-early-grade/037-on-the-street/turn-9.mp3"
     }
   ]
 }

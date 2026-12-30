@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Leo is visiting us! Let's interview him for our class newspaper. You can ask the first question.",
       "thai": "ลีโอมาเยี่ยมเรา มาสัมภาษณ์เขาลงหนังสือพิมพ์ห้องกัน เธอถามคำถามแรกเลย",
-      "thaiPhonetic": "ลี-โอ อิซ วิซ-ซิ-ทิ่ง อัส เล็ทส์ อิน-เทอร์-วิว ฮิม ฟอร์ อาวร์ แคลส นูซ-เพ-เพ่อร์ ยู แคน แอสก์ เดอะ เฟิร์สท์ เควส-ชั่น"
+      "thaiPhonetic": "ลี-โอ อิซ วิซ-ซิ-ทิ่ง อัส เล็ทส์ อิน-เทอร์-วิว ฮิม ฟอร์ อาวร์ แคลส นูซ-เพ-เพ่อร์ ยู แคน แอสก์ เดอะ เฟิร์สท์ เควส-ชั่น",
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "what is your hometown",
         "where is your hometown",
         "which city is your hometown"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "My hometown is Chiang Mai, of course! Next question, please.",
       "thai": "บ้านเกิดของฉันคือเชียงใหม่อยู่แล้ว คำถามต่อไปเลย",
-      "thaiPhonetic": "มาย โฮม-ทาวน์ อิซ เชียง ใหม่ อัฟ คอร์ส เน็กซ์ เควส-ชั่น พลีส"
+      "thaiPhonetic": "มาย โฮม-ทาวน์ อิซ เชียง ใหม่ อัฟ คอร์ส เน็กซ์ เควส-ชั่น พลีส",
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "what is your hobby",
         "what is your favorite hobby",
         "do you have a hobby"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "I like building model planes. Everyone at school calls me Rocket!",
       "thai": "ฉันชอบประกอบเครื่องบินจำลอง ที่โรงเรียนทุกคนเรียกฉันว่าร็อกเก็ต",
-      "thaiPhonetic": "ไอ ไลค์ บิล-ดิ้ง มา-เดิ้ล เพลนส์ เอฟ-วรี-วัน แอท สคูล คอลส์ มี รา-เคิท"
+      "thaiPhonetic": "ไอ ไลค์ บิล-ดิ้ง มา-เดิ้ล เพลนส์ เอฟ-วรี-วัน แอท สคูล คอลส์ มี รา-เคิท",
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "why is your nickname rocket",
         "why do they call you that nickname",
         "why that nickname"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Great interview! Leo goes home tomorrow. Let's mail him our newspaper.",
       "thai": "สัมภาษณ์ได้ดีมาก พรุ่งนี้ลีโอกลับบ้านแล้ว ส่งหนังสือพิมพ์ของเราไปให้เขาทางไปรษณีย์กัน",
-      "thaiPhonetic": "เกรท อิน-เทอร์-วิว ลี-โอ โกส์ โฮม ทู-มา-โร่ว เล็ทส์ เมล ฮิม อาวร์ นูซ-เพ-เพ่อร์"
+      "thaiPhonetic": "เกรท อิน-เทอร์-วิว ลี-โอ โกส์ โฮม ทู-มา-โร่ว เล็ทส์ เมล ฮิม อาวร์ นูซ-เพ-เพ่อร์",
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "what is your address",
         "can i have your address",
         "please tell me your address"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Here it is. Please write to me, and I'll write back!",
       "thai": "นี่ไง เขียนจดหมายมาหาฉันนะ แล้วฉันจะเขียนตอบ",
-      "thaiPhonetic": "เฮียร์ อิท อิซ พลีส ไรท์ ทู มี แอนด์ ไอล์ ไรท์ แบ็ค"
+      "thaiPhonetic": "เฮียร์ อิท อิซ พลีส ไรท์ ทู มี แอนด์ ไอล์ ไรท์ แบ็ค",
+      "audio": "audio/dialogues/05-early-grade/034-friends-at-the-cafe/turn-9.mp3"
     }
   ]
 }

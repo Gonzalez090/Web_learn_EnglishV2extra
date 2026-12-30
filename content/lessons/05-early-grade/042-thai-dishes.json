@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ลิลลี่ที่ตลาดอาหาร", "en": "Lily at the Food Market"},
     "sentences": [
-      {"en": "Lily and Mom go to a Thai food market on Sunday.", "th": "ลิลลี่กับแม่ไปตลาดอาหารไทยในวันอาทิตย์", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม โก ทู อะ ไท ฟูด มาร์-เก็ท อาน ซัน-เดย์"},
-      {"en": "Mom buys some sticky rice and grilled chicken.", "th": "แม่ซื้อข้าวเหนียวกับไก่ย่าง", "thaiPhonetic": "มาม ไบส์ ซัม สติ-กี้ ไร้ซ์ แอนด์ กริลด์ ชิก-เค่น"},
-      {"en": "Lily wants papaya salad, but she doesn't want any chili.", "th": "ลิลลี่อยากกินส้มตำ แต่ไม่อยากให้ใส่พริกเลย", "thaiPhonetic": "ลิล-ลี่ วานท์ส เพอะ-พาย-ย่า แซ-ลัด บัท ชี ดัส-เซินท์ วานท์ เอ-นี่ ชิล-ลี่"},
-      {"en": "Then she eats too many satay sticks!", "th": "แล้วเธอก็กินสะเต๊ะไปหลายไม้เกินไป", "thaiPhonetic": "เด็น ชี อีทส์ ทู เม-นี่ ซา-เต สติคส์"},
-      {"en": "At home, there isn't much coconut milk for the curry.", "th": "พอถึงบ้าน กะทิสำหรับทำแกงมีไม่ค่อยพอ", "thaiPhonetic": "แอท โฮม แดร์ อิซ-เซินท์ มัช โค-โค-นัท มิลค์ ฟอร์ เดอะ เคอร์-รี่"},
-      {"en": "So Lily runs to the shop for more coconut milk.", "th": "ลิลลี่จึงวิ่งไปซื้อกะทิเพิ่มที่ร้าน", "thaiPhonetic": "โซ ลิล-ลี่ รันส์ ทู เดอะ ชาพ ฟอร์ มอร์ โค-โค-นัท มิลค์"}
+      {"en": "Lily and Mom go to a Thai food market on Sunday.", "th": "ลิลลี่กับแม่ไปตลาดอาหารไทยในวันอาทิตย์", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม โก ทู อะ ไท ฟูด มาร์-เก็ท อาน ซัน-เดย์", "audio": "audio/stories/05-early-grade/042-thai-dishes/1.mp3"},
+      {"en": "Mom buys some sticky rice and grilled chicken.", "th": "แม่ซื้อข้าวเหนียวกับไก่ย่าง", "thaiPhonetic": "มาม ไบส์ ซัม สติ-กี้ ไร้ซ์ แอนด์ กริลด์ ชิก-เค่น", "audio": "audio/stories/05-early-grade/042-thai-dishes/2.mp3"},
+      {"en": "Lily wants papaya salad, but she doesn't want any chili.", "th": "ลิลลี่อยากกินส้มตำ แต่ไม่อยากให้ใส่พริกเลย", "thaiPhonetic": "ลิล-ลี่ วานท์ส เพอะ-พาย-ย่า แซ-ลัด บัท ชี ดัส-เซินท์ วานท์ เอ-นี่ ชิล-ลี่", "audio": "audio/stories/05-early-grade/042-thai-dishes/3.mp3"},
+      {"en": "Then she eats too many satay sticks!", "th": "แล้วเธอก็กินสะเต๊ะไปหลายไม้เกินไป", "thaiPhonetic": "เด็น ชี อีทส์ ทู เม-นี่ ซา-เต สติคส์", "audio": "audio/stories/05-early-grade/042-thai-dishes/4.mp3"},
+      {"en": "At home, there isn't much coconut milk for the curry.", "th": "พอถึงบ้าน กะทิสำหรับทำแกงมีไม่ค่อยพอ", "thaiPhonetic": "แอท โฮม แดร์ อิซ-เซินท์ มัช โค-โค-นัท มิลค์ ฟอร์ เดอะ เคอร์-รี่", "audio": "audio/stories/05-early-grade/042-thai-dishes/5.mp3"},
+      {"en": "So Lily runs to the shop for more coconut milk.", "th": "ลิลลี่จึงวิ่งไปซื้อกะทิเพิ่มที่ร้าน", "thaiPhonetic": "โซ ลิล-ลี่ รันส์ ทู เดอะ ชาพ ฟอร์ มอร์ โค-โค-นัท มิลค์", "audio": "audio/stories/05-early-grade/042-thai-dishes/6.mp3"}
     ],
     "questions": [
       {"word": "sticky-rice", "question": {"th": "แม่ซื้ออะไรมากินกับไก่ย่าง", "en": "What does Mom buy with the grilled chicken?"}, "options": ["Sticky rice", "Noodle soup", "Spring rolls"], "answer": 0, "evidence": 1},

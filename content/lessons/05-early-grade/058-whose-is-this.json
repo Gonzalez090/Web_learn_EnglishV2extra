@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "แม่ทำความสะอาดบ้าน", "en": "Mom Cleans the House"},
     "sentences": [
-      {"en": "Mom is cleaning the house and finds many things.", "th": "แม่กำลังทำความสะอาดบ้านแล้วเจอของหลายอย่าง", "thaiPhonetic": "มาม อิซ คลี-นิ่ง เดอะ เฮาส์ แอนด์ ไฟนด์ส เม-นี่ ธิงส์"},
-      {"en": "\"These shiny earrings are mine,\" says Mom.", "th": "แม่บอกว่า \"ต่างหูวิบวับคู่นี้เป็นของแม่เอง\"", "thaiPhonetic": "ดีส ไช-นี่ เอียร์-ริ่งส์ อาร์ ไมน์ เซส มาม"},
-      {"en": "\"Whose handbag is on the kitchen chair?\" she asks.", "th": "แม่ถามว่า \"กระเป๋าถือบนเก้าอี้ในครัวเป็นของใคร\"", "thaiPhonetic": "ฮูซ แฮนด์-แบ็ก อิซ อาน เดอะ คิ-เชิ่น แชร์ ชี แอสก์ส"},
-      {"en": "The black briefcase by the door is Dad's.", "th": "กระเป๋าเอกสารสีดำข้างประตูเป็นของพ่อ", "thaiPhonetic": "เดอะ แบล็ก บรีฟ-เคส บาย เดอะ ดอร์ อิซ แดดส์"},
-      {"en": "\"This red baseball cap is Max's,\" says Lily.", "th": "ลิลลี่บอกว่า \"หมวกแก๊ปสีแดงใบนี้เป็นของแม็กซ์ค่ะ\"", "thaiPhonetic": "ดิส เร็ด เบส-บอล แค็พ อิซ แม็กซ์-ซิซ เซส ลิล-ลี่"},
-      {"en": "The pink hair clip on the sofa is Lily's.", "th": "กิ๊บติดผมสีชมพูบนโซฟาเป็นของลิลลี่", "thaiPhonetic": "เดอะ พิงค์ แฮร์ คลิพ อาน เดอะ โซ-ฟา อิซ ลิล-ลี่ส์"}
+      {"en": "Mom is cleaning the house and finds many things.", "th": "แม่กำลังทำความสะอาดบ้านแล้วเจอของหลายอย่าง", "thaiPhonetic": "มาม อิซ คลี-นิ่ง เดอะ เฮาส์ แอนด์ ไฟนด์ส เม-นี่ ธิงส์", "audio": "audio/stories/05-early-grade/058-whose-is-this/1.mp3"},
+      {"en": "\"These shiny earrings are mine,\" says Mom.", "th": "แม่บอกว่า \"ต่างหูวิบวับคู่นี้เป็นของแม่เอง\"", "thaiPhonetic": "ดีส ไช-นี่ เอียร์-ริ่งส์ อาร์ ไมน์ เซส มาม", "audio": "audio/stories/05-early-grade/058-whose-is-this/2.mp3"},
+      {"en": "\"Whose handbag is on the kitchen chair?\" she asks.", "th": "แม่ถามว่า \"กระเป๋าถือบนเก้าอี้ในครัวเป็นของใคร\"", "thaiPhonetic": "ฮูซ แฮนด์-แบ็ก อิซ อาน เดอะ คิ-เชิ่น แชร์ ชี แอสก์ส", "audio": "audio/stories/05-early-grade/058-whose-is-this/3.mp3"},
+      {"en": "The black briefcase by the door is Dad's.", "th": "กระเป๋าเอกสารสีดำข้างประตูเป็นของพ่อ", "thaiPhonetic": "เดอะ แบล็ก บรีฟ-เคส บาย เดอะ ดอร์ อิซ แดดส์", "audio": "audio/stories/05-early-grade/058-whose-is-this/4.mp3"},
+      {"en": "\"This red baseball cap is Max's,\" says Lily.", "th": "ลิลลี่บอกว่า \"หมวกแก๊ปสีแดงใบนี้เป็นของแม็กซ์ค่ะ\"", "thaiPhonetic": "ดิส เร็ด เบส-บอล แค็พ อิซ แม็กซ์-ซิซ เซส ลิล-ลี่", "audio": "audio/stories/05-early-grade/058-whose-is-this/5.mp3"},
+      {"en": "The pink hair clip on the sofa is Lily's.", "th": "กิ๊บติดผมสีชมพูบนโซฟาเป็นของลิลลี่", "thaiPhonetic": "เดอะ พิงค์ แฮร์ คลิพ อาน เดอะ โซ-ฟา อิซ ลิล-ลี่ส์", "audio": "audio/stories/05-early-grade/058-whose-is-this/6.mp3"}
     ],
     "questions": [
       {"word": "earrings", "question": {"th": "ต่างหูเป็นของใคร", "en": "Whose earrings are they?"}, "options": ["Mom's", "Lily's", "Grandma's"], "answer": 0, "evidence": 1},

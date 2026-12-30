@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi again! Your usual chocolate milk? Or do you want something new today?",
       "thai": "สวัสดีอีกแล้วค่ะ นมช็อกโกแลตแก้วเดิมไหมคะ หรือวันนี้อยากลองอะไรใหม่คะ",
-      "thaiPhonetic": "ไฮ อะ-เกน ยัวร์ ยู-ชวล ชาค-เลิท มิลค์ ออร์ ดู ยู วานท์ ซัม-ธิง นู ทู-เดย์"
+      "thaiPhonetic": "ไฮ อะ-เกน ยัวร์ ยู-ชวล ชาค-เลิท มิลค์ ออร์ ดู ยู วานท์ ซัม-ธิง นู ทู-เดย์",
+      "audio": "audio/places/cafe/the-usual/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "what flavors of bubble tea do you have",
         "bubble tea please",
         "i want bubble tea"
-      ]
+      ],
+      "audio": "audio/places/cafe/the-usual/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "We have taro, mango and brown sugar. Brown sugar? I know you love sweet things! Do you want anything to eat?",
       "thai": "มีเผือก มะม่วง แล้วก็บราวน์ชูการ์ค่ะ บราวน์ชูการ์ใช่ไหม รู้อยู่แล้วว่าชอบของหวาน รับอะไรทานด้วยไหมคะ",
-      "thaiPhonetic": "วี แฮฟ ทา-โร่ แมง-โก แอนด์ บราวน์ ชู-เก้อร์ บราวน์ ชู-เก้อร์ ไอ โน ยู เลิฟ สวีท ธิงส์ ดู ยู วานท์ เอ-นี่-ธิง ทู อีท"
+      "thaiPhonetic": "วี แฮฟ ทา-โร่ แมง-โก แอนด์ บราวน์ ชู-เก้อร์ บราวน์ ชู-เก้อร์ ไอ โน ยู เลิฟ สวีท ธิงส์ ดู ยู วานท์ เอ-นี่-ธิง ทู อีท",
+      "audio": "audio/places/cafe/the-usual/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "are the cinnamon rolls ready",
         "when are the cinnamon rolls ready",
         "a cinnamon roll please"
-      ]
+      ],
+      "audio": "audio/places/cafe/the-usual/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "In five minutes! Take this. It will beep when your cinnamon roll is ready.",
       "thai": "อีกห้านาทีค่ะ รับนี่ไปนะคะ มันจะดังเมื่อซินนามอนโรลพร้อม",
-      "thaiPhonetic": "อิน ไฟว์ มิ-นิทส์ เทค ดิส อิท วิล บีพ เว็น ยัวร์ ซิน-นะ-เมิ่น โรล อิซ เร็ด-ดี้"
+      "thaiPhonetic": "อิน ไฟว์ มิ-นิทส์ เทค ดิส อิท วิล บีพ เว็น ยัวร์ ซิน-นะ-เมิ่น โรล อิซ เร็ด-ดี้",
+      "audio": "audio/places/cafe/the-usual/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "and when the buzzer beeps",
         "do i come back when the buzzer beeps",
         "what do i do when it beeps"
-      ]
+      ],
+      "audio": "audio/places/cafe/the-usual/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Just bring it back to me. And look, here is something for you, because you come here every week!",
       "thai": "แค่ถือมันกลับมาหาพี่ค่ะ แล้วก็ดูสิ นี่ของให้หนูค่ะ เพราะหนูมาที่นี่ทุกสัปดาห์",
-      "thaiPhonetic": "จัสท์ บริง อิท แบ็ค ทู มี แอนด์ ลุค เฮียร์ อิซ ซัม-ธิง ฟอร์ ยู บี-คอส ยู คัม เฮียร์ เอฟ-วรี วีค"
+      "thaiPhonetic": "จัสท์ บริง อิท แบ็ค ทู มี แอนด์ ลุค เฮียร์ อิซ ซัม-ธิง ฟอร์ ยู บี-คอส ยู คัม เฮียร์ เอฟ-วรี วีค",
+      "audio": "audio/places/cafe/the-usual/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "can i use this coupon today",
         "when can i use the coupon",
         "a coupon for a free cookie"
-      ]
+      ],
+      "audio": "audio/places/cafe/the-usual/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Right now! Here is your free cookie. See you next week, as usual!",
       "thai": "ตอนนี้เลยค่ะ นี่คุกกี้ฟรีของหนู เจอกันสัปดาห์หน้าเหมือนเดิมนะคะ",
-      "thaiPhonetic": "ไรท์ นาว เฮียร์ อิซ ยัวร์ ฟรี คุก-กี้ ซี ยู เน็กซ์ วีค แอซ ยู-ชวล"
+      "thaiPhonetic": "ไรท์ นาว เฮียร์ อิซ ยัวร์ ฟรี คุก-กี้ ซี ยู เน็กซ์ วีค แอซ ยู-ชวล",
+      "audio": "audio/places/cafe/the-usual/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome back from the jungle park! Did you see the big spotted cat? What was it doing?",
       "thai": "กลับมาจากสวนป่าแล้ว ลูกเห็นแมวใหญ่ลายจุดไหม มันกำลังทำอะไรอยู่",
-      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ฟรัม เดอะ จัง-เกิ้ล พาร์ค ดิด ยู ซี เดอะ บิ๊ก สปา-ทิด แคท วัท วัซ อิท ดู-อิ้ง"
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ฟรัม เดอะ จัง-เกิ้ล พาร์ค ดิด ยู ซี เดอะ บิ๊ก สปา-ทิด แคท วัท วัซ อิท ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "jaguar",
         "it was sleeping in a tree",
         "sleeping in a tree"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "What colorful bird with a big beak did we see when we walked by?",
       "thai": "ตอนเราเดินผ่าน เราเห็นนกสีสันสดใสปากใหญ่ตัวไหนนะ",
-      "thaiPhonetic": "วัท คัล-เลอร์-ฟูล เบิร์ด วิธ อะ บิ๊ก บีค ดิด วี ซี เว็น วี วอล์คท์ บาย"
+      "thaiPhonetic": "วัท คัล-เลอร์-ฟูล เบิร์ด วิธ อะ บิ๊ก บีค ดิด วี ซี เว็น วี วอล์คท์ บาย",
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "a toucan was eating fruit",
         "it was a toucan",
         "toucan"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "And what was that slow, sleepy animal doing up there?",
       "thai": "แล้วสัตว์เชื่องช้าขี้เซาบนนั้นกำลังทำอะไรอยู่",
-      "thaiPhonetic": "แอนด์ วัท วัซ แดท สโลว์ สลี-ปี้ แอ-นิ-เมิ่ล ดู-อิ้ง อัพ แดร์"
+      "thaiPhonetic": "แอนด์ วัท วัซ แดท สโลว์ สลี-ปี้ แอ-นิ-เมิ่ล ดู-อิ้ง อัพ แดร์",
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -71,7 +76,8 @@
         "sloth",
         "it was hanging from a branch",
         "hanging from a branch"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -79,7 +85,8 @@
       "id": "turn-7",
       "text": "You held my hand very tightly high up in the trees. Why?",
       "thai": "น้องจับมือพี่แน่นมากตอนอยู่สูงบนต้นไม้ ทำไมล่ะ",
-      "thaiPhonetic": "ยู เฮลด์ มาย แฮนด์ เว-รี่ ไทท์-ลี่ ไฮ อัพ อิน เดอะ ทรีส์ วาย"
+      "thaiPhonetic": "ยู เฮลด์ มาย แฮนด์ เว-รี่ ไทท์-ลี่ ไฮ อัพ อิน เดอะ ทรีส์ วาย",
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -93,7 +100,8 @@
         "the rope bridge was moving",
         "it was shaking",
         "because it was shaking"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -101,7 +109,8 @@
       "id": "turn-9",
       "text": "Wow, what an adventure! You can be a jungle explorer one day.",
       "thai": "ว้าว ผจญภัยสุดๆ เลย สักวันลูกเป็นนักสำรวจป่าได้แน่",
-      "thaiPhonetic": "ว้าว วัท แอน แอด-เวน-เชอร์ ยู แคน บี อะ จัง-เกิ้ล เอ็กซ์-พลอ-เร่อร์ วัน เดย์"
+      "thaiPhonetic": "ว้าว วัท แอน แอด-เวน-เชอร์ ยู แคน บี อะ จัง-เกิ้ล เอ็กซ์-พลอ-เร่อร์ วัน เดย์",
+      "audio": "audio/dialogues/05-early-grade/067-into-the-jungle/turn-9.mp3"
     }
   ]
 }

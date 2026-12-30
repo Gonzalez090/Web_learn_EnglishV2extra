@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's so nice to have dinner together. Tell us about school! Max looks tired. Why is his bag so heavy?",
       "thai": "ดีจังที่ได้กินข้าวเย็นด้วยกัน เล่าเรื่องโรงเรียนให้ฟังหน่อย แม็กซ์ดูเหนื่อยนะ ทำไมกระเป๋าเขาหนักจัง",
-      "thaiPhonetic": "อิทส์ โซ ไนซ์ ทู แฮฟ ดิน-เน่อร์ ทู-เก็ด-เธ่อร์ เทล อัส อะ-เบาท์ สคูล แม็กซ์ ลุคส์ ไท-เอิร์ด วาย อิซ ฮิส แบ็ก โซ เฮฟ-วี่"
+      "thaiPhonetic": "อิทส์ โซ ไนซ์ ทู แฮฟ ดิน-เน่อร์ ทู-เก็ด-เธ่อร์ เทล อัส อะ-เบาท์ สคูล แม็กซ์ ลุคส์ ไท-เอิร์ด วาย อิซ ฮิส แบ็ก โซ เฮฟ-วี่",
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "a heavy textbook",
         "he carries a heavy textbook",
         "his textbook is heavy"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Lily says the same words again and again. What does she do with the poem?",
       "thai": "ลิลลี่พูดคำเดิมซ้ำไปซ้ำมา เธอทำอะไรกับกลอนนั้น",
-      "thaiPhonetic": "ลิล-ลี่ เซส เดอะ เซม เวิร์ดส์ อะ-เกน แอนด์ อะ-เกน วัท ดัส ชี ดู วิธ เดอะ โพ-เอิ่ม"
+      "thaiPhonetic": "ลิล-ลี่ เซส เดอะ เซม เวิร์ดส์ อะ-เกน แอนด์ อะ-เกน วัท ดัส ชี ดู วิธ เดอะ โพ-เอิ่ม",
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -47,7 +50,8 @@
         "she memorizes the poem",
         "she memorizes a poem",
         "memorize a short poem"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -55,7 +59,8 @@
       "id": "turn-5",
       "text": "And she is very fit! Where does she run before class?",
       "thai": "แล้วเธอก็แข็งแรงมากด้วย เธอวิ่งที่ไหนก่อนเข้าเรียน",
-      "thaiPhonetic": "แอนด์ ชี อิซ เว-รี่ ฟิท แวร์ ดัส ชี รัน บิ-ฟอร์ แคลส"
+      "thaiPhonetic": "แอนด์ ชี อิซ เว-รี่ ฟิท แวร์ ดัส ชี รัน บิ-ฟอร์ แคลส",
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "around the soccer field",
         "the soccer field",
         "she runs on the soccer field"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Your friend Ploy likes sports too. What does she play with her dad on Saturdays?",
       "thai": "เพื่อนหนูชื่อพลอยก็ชอบกีฬาเหมือนกัน วันเสาร์เธอเล่นอะไรกับพ่อ",
-      "thaiPhonetic": "ยัวร์ เฟรนด์ พลอย ไลคส์ สปอร์ทส์ ทู วัท ดัส ชี เพลย์ วิธ เฮอร์ แดด อาน แซท-เท่อร์-เดย์ส"
+      "thaiPhonetic": "ยัวร์ เฟรนด์ พลอย ไลคส์ สปอร์ทส์ ทู วัท ดัส ชี เพลย์ วิธ เฮอร์ แดด อาน แซท-เท่อร์-เดย์ส",
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "badminton",
         "she plays badminton",
         "she plays badminton with her dad"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "What a busy school life! Now, who wants some cake?",
       "thai": "ชีวิตที่โรงเรียนยุ่งจริงๆ เลย เอาล่ะ ใครอยากกินเค้กบ้าง",
-      "thaiPhonetic": "วัท อะ บิ-ซี่ สคูล ไลฟ์ นาว ฮู วานท์ส ซัม เค้ก"
+      "thaiPhonetic": "วัท อะ บิ-ซี่ สคูล ไลฟ์ นาว ฮู วานท์ส ซัม เค้ก",
+      "audio": "audio/dialogues/05-early-grade/005-review-school-life/turn-9.mp3"
     }
   ]
 }

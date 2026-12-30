@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "What a busy Saturday! Your white shirt looks so neat now. What did Dad do?",
       "thai": "วันเสาร์ที่ยุ่งจริงๆ เสื้อเชิ้ตขาวของลูกดูเรียบร้อยมากเลย พ่อทำอะไรให้จ๊ะ",
-      "thaiPhonetic": "วัท อะ บิ-ซี่ แซท-เท่อร์-เดย์ ยัวร์ ไวท์ เชิ้ร์ท ลุคส์ โซ นีท นาว วัท ดิด แดด ดู"
+      "thaiPhonetic": "วัท อะ บิ-ซี่ แซท-เท่อร์-เดย์ ยัวร์ ไวท์ เชิ้ร์ท ลุคส์ โซ นีท นาว วัท ดิด แดด ดู",
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "he ironed it",
         "he ironed my shirt",
         "dad ironed my white shirt"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Your chair was broken this morning. Look at it now! What did Dad do?",
       "thai": "เก้าอี้ของลูกพังเมื่อเช้านี้ ดูตอนนี้สิ พ่อทำอะไรไปจ๊ะ",
-      "thaiPhonetic": "ยัวร์ แชร์ วัซ โบร-เคิ่น ดิส มอร์-นิ่ง ลุค แอท อิท นาว วัท ดิด แดด ดู"
+      "thaiPhonetic": "ยัวร์ แชร์ วัซ โบร-เคิ่น ดิส มอร์-นิ่ง ลุค แอท อิท นาว วัท ดิด แดด ดู",
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "dad repaired it",
         "he repaired my chair",
         "dad repaired my chair"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "You helped me too! What did you use to turn the little screw?",
       "thai": "ลูกก็ช่วยพ่อด้วยนะ ลูกใช้อะไรหมุนสกรูตัวเล็กนั้น",
-      "thaiPhonetic": "ยู เฮลพ์ท์ มี ทู วัท ดิด ยู ยูส ทู เทิร์น เดอะ ลิ-เดิ้ล สครู"
+      "thaiPhonetic": "ยู เฮลพ์ท์ มี ทู วัท ดิด ยู ยูส ทู เทิร์น เดอะ ลิ-เดิ้ล สครู",
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "a screwdriver",
         "with a screwdriver",
         "i used a screwdriver"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Everything outside is green again. What did you water?",
       "thai": "ข้างนอกกลับมาเขียวอีกแล้ว ลูกรดน้ำอะไรจ๊ะ",
-      "thaiPhonetic": "เอฟ-วรี-ธิง เอาท์-ไซด์ อิซ กรีน อะ-เกน วัท ดิด ยู วอ-เด้อร์"
+      "thaiPhonetic": "เอฟ-วรี-ธิง เอาท์-ไซด์ อิซ กรีน อะ-เกน วัท ดิด ยู วอ-เด้อร์",
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +97,8 @@
         "the lawn looked dry",
         "because the lawn was dry",
         "we watered the lawn"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +106,8 @@
       "id": "turn-9",
       "text": "Thank you for your help. Let's have some cold juice together.",
       "thai": "ขอบใจที่ช่วยนะลูก มาดื่มน้ำผลไม้เย็นๆ ด้วยกันเถอะ",
-      "thaiPhonetic": "แธงค์ ยู ฟอร์ ยัวร์ เฮลพ์ เล็ทส์ แฮฟ ซัม โคลด์ จูส ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "แธงค์ ยู ฟอร์ ยัวร์ เฮลพ์ เล็ทส์ แฮฟ ซัม โคลด์ จูส ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/05-early-grade/006-helping-at-home/turn-9.mp3"
     }
   ]
 }

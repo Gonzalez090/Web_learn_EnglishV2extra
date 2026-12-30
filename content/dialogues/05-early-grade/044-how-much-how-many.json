@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's bake a banana cake! First, the sugar. Ask Lily how much we need.",
       "thai": "มาอบเค้กกล้วยกัน อย่างแรกน้ำตาล ถามลิลลี่สิว่าต้องใช้เท่าไร",
-      "thaiPhonetic": "เล็ทส์ เบค อะ บะ-แนน-น่า เค้ก เฟิร์สท์ เดอะ ชู-เก้อร์ แอสก์ ลิล-ลี่ ฮาว มัช วี นีด"
+      "thaiPhonetic": "เล็ทส์ เบค อะ บะ-แนน-น่า เค้ก เฟิร์สท์ เดอะ ชู-เก้อร์ แอสก์ ลิล-ลี่ ฮาว มัช วี นีด",
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "how many tablespoons",
         "how many tablespoons do we need",
         "how much sugar do we need"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Three. And now the salt. How much salt goes in?",
       "thai": "สามช้อนโต๊ะ แล้วก็เกลือ ใส่เกลือเท่าไรนะ",
-      "thaiPhonetic": "ธรี แอนด์ นาว เดอะ ซอลท์ ฮาว มัช ซอลท์ โกส์ อิน"
+      "thaiPhonetic": "ธรี แอนด์ นาว เดอะ ซอลท์ ฮาว มัช ซอลท์ โกส์ อิน",
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "a teaspoon",
         "a teaspoon of salt",
         "one teaspoon"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Hmm, we need milk, too. I'm checking the fridge.",
       "thai": "อืม เราต้องใช้นมด้วย พ่อจะดูในตู้เย็น",
-      "thaiPhonetic": "อืมม์ วี นีด มิลค์ ทู ไอม์ เช็ค-คิ่ง เดอะ ฟริจ"
+      "thaiPhonetic": "อืมม์ วี นีด มิลค์ ทู ไอม์ เช็ค-คิ่ง เดอะ ฟริจ",
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "how many cartons of milk",
         "how many cartons are there",
         "is there a carton of milk"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "The nuts are gone! Did you eat all the nuts?",
       "thai": "ถั่วหายหมดเลย น้องกินถั่วหมดเลยเหรอ",
-      "thaiPhonetic": "เดอะ นัทส์ อาร์ กอน ดิด ยู อีท ออล เดอะ นัทส์"
+      "thaiPhonetic": "เดอะ นัทส์ อาร์ กอน ดิด ยู อีท ออล เดอะ นัทส์",
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "just a handful",
         "only a handful",
         "i took a handful"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Ha ha! That's OK. Now let's put the cake in the oven.",
       "thai": "ฮ่าๆ ไม่เป็นไร ทีนี้เอาเค้กเข้าเตาอบกัน",
-      "thaiPhonetic": "ฮา ฮา แดทส์ โอ-เค นาว เล็ทส์ พุท เดอะ เค้ก อิน ดิ อะ-เวิ่น"
+      "thaiPhonetic": "ฮา ฮา แดทส์ โอ-เค นาว เล็ทส์ พุท เดอะ เค้ก อิน ดิ อะ-เวิ่น",
+      "audio": "audio/dialogues/05-early-grade/044-how-much-how-many/turn-9.mp3"
     }
   ]
 }

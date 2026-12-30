@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I was at work all day on this rainy Sunday. What did you play with Max after lunch?",
       "thai": "พ่อทำงานทั้งวันเลยในวันอาทิตย์ฝนตกนี้ หลังกินข้าวกลางวันลูกเล่นอะไรกับแม็กซ์",
-      "thaiPhonetic": "ไอ วัซ แอท เวิร์ค ออล เดย์ อาน ดิส เรน-นี่ ซัน-เดย์ วัท ดิด ยู เพลย์ วิธ แม็กซ์ แอฟ-เท่อร์ ลันช์"
+      "thaiPhonetic": "ไอ วัซ แอท เวิร์ค ออล เดย์ อาน ดิส เรน-นี่ ซัน-เดย์ วัท ดิด ยู เพลย์ วิธ แม็กซ์ แอฟ-เท่อร์ ลันช์",
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "a video game",
         "we played a video game",
         "i played a video game"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Wow, there are little blocks in a long line on the floor. What did you line up?",
       "thai": "ว้าว มีชิ้นเล็กๆ เรียงยาวบนพื้นเลย ลูกเรียงอะไร",
-      "thaiPhonetic": "ว้าว แดร์ อาร์ ลิ-เดิ้ล บลากส์ อิน อะ ลอง ไลน์ อาน เดอะ ฟลอร์ วัท ดิด ยู ไลน์ อัพ"
+      "thaiPhonetic": "ว้าว แดร์ อาร์ ลิ-เดิ้ล บลากส์ อิน อะ ลอง ไลน์ อาน เดอะ ฟลอร์ วัท ดิด ยู ไลน์ อัพ",
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "the dominoes",
         "dominoes",
         "we lined up the dominoes"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "The cookies are shaped like hearts! What did you press into the dough?",
       "thai": "คุกกี้เป็นรูปหัวใจด้วย ลูกกดอะไรลงในแป้ง",
-      "thaiPhonetic": "เดอะ คุก-กี้ส์ อาร์ เชพท์ ไลค์ ฮาร์ทส์ วัท ดิด ยู เพรส อิน-ทู เดอะ โด"
+      "thaiPhonetic": "เดอะ คุก-กี้ส์ อาร์ เชพท์ ไลค์ ฮาร์ทส์ วัท ดิด ยู เพรส อิน-ทู เดอะ โด",
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "a cookie cutter",
         "a heart cookie cutter",
         "i used a cookie cutter"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "The neighbors said our house was very loud. What did you all sing?",
       "thai": "เพื่อนบ้านบอกว่าบ้านเราเสียงดังมาก ทุกคนร้องอะไรกัน",
-      "thaiPhonetic": "เดอะ เน-เบ้อร์ส เซด อาวร์ เฮาส์ วัซ เว-รี่ เลาด์ วัท ดิด ยู ออล ซิง"
+      "thaiPhonetic": "เดอะ เน-เบ้อร์ส เซด อาวร์ เฮาส์ วัซ เว-รี่ เลาด์ วัท ดิด ยู ออล ซิง",
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "karaoke",
         "we sang karaoke",
         "mom danced to karaoke"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Yes, and I danced too! Rainy days can be really fun.",
       "thai": "ใช่ แล้วแม่ก็เต้นด้วย วันฝนตกก็สนุกได้จริงๆ นะ",
-      "thaiPhonetic": "เยส แอนด์ ไอ แดนซ์ท์ ทู เรน-นี่ เดย์ส แคน บี เรีย-ลี่ ฟัน"
+      "thaiPhonetic": "เยส แอนด์ ไอ แดนซ์ท์ ทู เรน-นี่ เดย์ส แคน บี เรีย-ลี่ ฟัน",
+      "audio": "audio/dialogues/05-early-grade/009-rainy-day-fun/turn-9.mp3"
     }
   ]
 }

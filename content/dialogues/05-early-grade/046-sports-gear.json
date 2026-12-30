@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's sports day! Look at Lily in the race. How does she jump over the hurdles?",
       "thai": "วันกีฬาแล้ว ดูลิลลี่ในการแข่งสิ เธอกระโดดข้ามรั้วยังไงจ๊ะ",
-      "thaiPhonetic": "อิทส์ สปอร์ทส์ เดย์ ลุค แอท ลิล-ลี่ อิน เดอะ เรซ ฮาว ดัส ชี จัมพ์ โอ-เว่อร์ เดอะ เฮอร์-เดิ้ลส์"
+      "thaiPhonetic": "อิทส์ สปอร์ทส์ เดย์ ลุค แอท ลิล-ลี่ อิน เดอะ เรซ ฮาว ดัส ชี จัมพ์ โอ-เว่อร์ เดอะ เฮอร์-เดิ้ลส์",
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "easily over every hurdle",
         "she jumps over every hurdle",
         "easily"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Now look at Noah with his bow. How does he aim?",
       "thai": "ทีนี้ดูโนอาห์ถือคันธนูสิ เขาเล็งยังไงจ๊ะ",
-      "thaiPhonetic": "นาว ลุค แอท โน-อาห์ วิธ ฮิส เบา ฮาว ดัส ฮี เอม"
+      "thaiPhonetic": "นาว ลุค แอท โน-อาห์ วิธ ฮิส เบา ฮาว ดัส ฮี เอม",
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "he aims carefully in archery",
         "carefully in archery class",
         "carefully"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "I hit the middle! Look, Max is playing baseball now. How does he throw?",
       "thai": "ฉันยิงโดนตรงกลางเลย ดูสิ แม็กซ์กำลังเล่นเบสบอล เขาขว้างยังไง",
-      "thaiPhonetic": "ไอ ฮิท เดอะ มิด-เดิ้ล ลุค แม็กซ์ อิซ เพลย์-อิ้ง เบส-บอล นาว ฮาว ดัส ฮี โธรว์"
+      "thaiPhonetic": "ไอ ฮิท เดอะ มิด-เดิ้ล ลุค แม็กซ์ อิซ เพลย์-อิ้ง เบส-บอล นาว ฮาว ดัส ฮี โธรว์",
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "he throws it very quickly",
         "he throws the baseball quickly",
         "quickly"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Lily won the race! Look at her. How does she show us her medal?",
       "thai": "ลิลลี่ชนะการแข่งขัน ดูเธอสิ เธออวดเหรียญยังไงจ๊ะ",
-      "thaiPhonetic": "ลิล-ลี่ วัน เดอะ เรซ ลุค แอท เฮอร์ ฮาว ดัส ชี โชว์ อัส เฮอร์ เม-เดิ้ล"
+      "thaiPhonetic": "ลิล-ลี่ วัน เดอะ เรซ ลุค แอท เฮอร์ ฮาว ดัส ชี โชว์ อัส เฮอร์ เม-เดิ้ล",
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -87,7 +94,8 @@
         "proudly",
         "she shows her medal proudly",
         "she proudly shows her gold medal"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +103,8 @@
       "id": "turn-9",
       "text": "She is so happy! Well done, everyone. Sports day was great.",
       "thai": "เธอดีใจมาก เก่งมากทุกคน วันกีฬาสนุกมากจ้ะ",
-      "thaiPhonetic": "ชี อิซ โซ แฮป-ปี้ เวล ดัน เอฟ-วรี-วัน สปอร์ทส์ เดย์ วัซ เกรท"
+      "thaiPhonetic": "ชี อิซ โซ แฮป-ปี้ เวล ดัน เอฟ-วรี-วัน สปอร์ทส์ เดย์ วัซ เกรท",
+      "audio": "audio/dialogues/05-early-grade/046-sports-gear/turn-9.mp3"
     }
   ]
 }

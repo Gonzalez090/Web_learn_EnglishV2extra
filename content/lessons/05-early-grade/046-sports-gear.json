@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เหรียญทองของลิลลี่", "en": "Lily's Gold Medal"},
     "sentences": [
-      {"en": "Today is sports day at Lily's school.", "th": "วันนี้เป็นวันกีฬาของโรงเรียนลิลลี่", "thaiPhonetic": "ทู-เดย์ อิซ สปอร์ทส์ เดย์ แอท ลิล-ลี่ส์ สคูล"},
-      {"en": "Lily jumps easily over every hurdle in the race.", "th": "ลิลลี่กระโดดข้ามรั้วทุกอันในการแข่งได้อย่างง่ายดาย", "thaiPhonetic": "ลิล-ลี่ จัมพ์ส อี-ซิ-ลี่ โอ-เว่อร์ เอฟ-วรี เฮอร์-เดิ้ล อิน เดอะ เรซ"},
-      {"en": "Noah aims slowly and carefully at the archery target.", "th": "โนอาห์เล็งเป้ายิงธนูช้าๆ อย่างระมัดระวัง", "thaiPhonetic": "โน-อาห์ เอมส์ สโลว์-ลี่ แอนด์ แคร์-ฟุล-ลี่ แอท ดิ อาร์-เชอะ-รี่ ทาร์-เก็ท"},
-      {"en": "Max throws the baseball very quickly to his friend.", "th": "แม็กซ์ขว้างลูกเบสบอลไปให้เพื่อนเร็วมาก", "thaiPhonetic": "แม็กซ์ โธรว์ส เดอะ เบส-บอล เว-รี่ ควิค-ลี่ ทู ฮิส เฟรนด์"},
-      {"en": "Lily runs happily across the finish line first.", "th": "ลิลลี่วิ่งเข้าเส้นชัยเป็นคนแรกอย่างมีความสุข", "thaiPhonetic": "ลิล-ลี่ รันส์ แฮป-ปิ-ลี่ อะ-ครอส เดอะ ฟิน-นิช ไลน์ เฟิร์สท์"},
-      {"en": "Ms. Anna proudly gives her a shiny gold medal.", "th": "ครูแอนนามอบเหรียญทองเงาวับให้เธออย่างภูมิใจ", "thaiPhonetic": "มิซ แอน-นา พราวด์-ลี่ กิฟส์ เฮอร์ อะ ไช-นี่ โกลด์ เม-เดิ้ล"}
+      {"en": "Today is sports day at Lily's school.", "th": "วันนี้เป็นวันกีฬาของโรงเรียนลิลลี่", "thaiPhonetic": "ทู-เดย์ อิซ สปอร์ทส์ เดย์ แอท ลิล-ลี่ส์ สคูล", "audio": "audio/stories/05-early-grade/046-sports-gear/1.mp3"},
+      {"en": "Lily jumps easily over every hurdle in the race.", "th": "ลิลลี่กระโดดข้ามรั้วทุกอันในการแข่งได้อย่างง่ายดาย", "thaiPhonetic": "ลิล-ลี่ จัมพ์ส อี-ซิ-ลี่ โอ-เว่อร์ เอฟ-วรี เฮอร์-เดิ้ล อิน เดอะ เรซ", "audio": "audio/stories/05-early-grade/046-sports-gear/2.mp3"},
+      {"en": "Noah aims slowly and carefully at the archery target.", "th": "โนอาห์เล็งเป้ายิงธนูช้าๆ อย่างระมัดระวัง", "thaiPhonetic": "โน-อาห์ เอมส์ สโลว์-ลี่ แอนด์ แคร์-ฟุล-ลี่ แอท ดิ อาร์-เชอะ-รี่ ทาร์-เก็ท", "audio": "audio/stories/05-early-grade/046-sports-gear/3.mp3"},
+      {"en": "Max throws the baseball very quickly to his friend.", "th": "แม็กซ์ขว้างลูกเบสบอลไปให้เพื่อนเร็วมาก", "thaiPhonetic": "แม็กซ์ โธรว์ส เดอะ เบส-บอล เว-รี่ ควิค-ลี่ ทู ฮิส เฟรนด์", "audio": "audio/stories/05-early-grade/046-sports-gear/4.mp3"},
+      {"en": "Lily runs happily across the finish line first.", "th": "ลิลลี่วิ่งเข้าเส้นชัยเป็นคนแรกอย่างมีความสุข", "thaiPhonetic": "ลิล-ลี่ รันส์ แฮป-ปิ-ลี่ อะ-ครอส เดอะ ฟิน-นิช ไลน์ เฟิร์สท์", "audio": "audio/stories/05-early-grade/046-sports-gear/5.mp3"},
+      {"en": "Ms. Anna proudly gives her a shiny gold medal.", "th": "ครูแอนนามอบเหรียญทองเงาวับให้เธออย่างภูมิใจ", "thaiPhonetic": "มิซ แอน-นา พราวด์-ลี่ กิฟส์ เฮอร์ อะ ไช-นี่ โกลด์ เม-เดิ้ล", "audio": "audio/stories/05-early-grade/046-sports-gear/6.mp3"}
     ],
     "questions": [
       {"word": "hurdle", "question": {"th": "ลิลลี่กระโดดข้ามรั้วอย่างไร", "en": "How does Lily jump over the hurdles?"}, "options": ["Easily", "Slowly", "Badly"], "answer": 0, "evidence": 1},

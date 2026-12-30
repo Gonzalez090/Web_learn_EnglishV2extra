@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome back, class! Tell us about your school break. You took a train, right? Why did you run to it?",
       "thai": "ยินดีต้อนรับกลับจ้ะนักเรียน เล่าเรื่องช่วงปิดเทอมให้ฟังหน่อย หนูนั่งรถไฟใช่ไหม ทำไมหนูต้องวิ่งไปขึ้นรถไฟ",
-      "thaiPhonetic": "เวล-เคิ่ม แบ็ค แคลส เทล อัส อะ-เบาท์ ยัวร์ สคูล เบรค ยู ทุค อะ เทรน ไรท์ วาย ดิด ยู รัน ทู อิท"
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค แคลส เทล อัส อะ-เบาท์ ยัวร์ สคูล เบรค ยู ทุค อะ เทรน ไรท์ วาย ดิด ยู รัน ทู อิท",
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "we heard an announcement",
         "an announcement",
         "because of the announcement"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Did you eat on the train? Where did your mom buy snacks?",
       "thai": "เธอกินอะไรบนรถไฟไหม แม่เธอซื้อขนมที่ไหน",
-      "thaiPhonetic": "ดิด ยู อีท อาน เดอะ เทรน แวร์ ดิด ยัวร์ มาม บาย สแน็คส์"
+      "thaiPhonetic": "ดิด ยู อีท อาน เดอะ เทรน แวร์ ดิด ยัวร์ มาม บาย สแน็คส์",
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "from the snack cart",
         "the snack cart",
         "at the snack cart"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "This is a nice photo of your whole family in the city. Who took it?",
       "thai": "รูปครอบครัวของหนูในเมืองรูปนี้สวยจัง ใครถ่ายให้จ๊ะ",
-      "thaiPhonetic": "ดิส อิซ อะ ไนซ์ โฟ-โต้ อัฟ ยัวร์ โฮล แฟม-มะ-ลี่ อิน เดอะ ซิท-ตี้ ฮู ทุค อิท"
+      "thaiPhonetic": "ดิส อิซ อะ ไนซ์ โฟ-โต้ อัฟ ยัวร์ โฮล แฟม-มะ-ลี่ อิน เดอะ ซิท-ตี้ ฮู ทุค อิท",
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "a tourist",
         "a tourist took it",
         "a tourist took the photo"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Ha ha, you all look so funny in this one by the lake! What is it?",
       "thai": "ฮ่าๆ รูปริมทะเลสาบรูปนี้ทุกคนดูตลกมาก นี่รูปอะไร",
-      "thaiPhonetic": "ฮา ฮา ยู ออล ลุค โซ ฟัน-นี่ อิน ดิส วัน บาย เดอะ เลค วัท อิซ อิท"
+      "thaiPhonetic": "ฮา ฮา ยู ออล ลุค โซ ฟัน-นี่ อิน ดิส วัน บาย เดอะ เลค วัท อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "a funny selfie",
         "it is a selfie",
         "we took a selfie"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "What wonderful trips! Now let's write about them in our diaries.",
       "thai": "การเดินทางที่ยอดเยี่ยมจริงๆ ทีนี้มาเขียนเล่าลงในสมุดบันทึกกันจ้ะ",
-      "thaiPhonetic": "วัท วัน-เดอร์-ฟุล ทริปส์ นาว เล็ทส์ ไรท์ อะ-เบาท์ เด็ม อิน อาวร์ ได-อะ-รี่ส์"
+      "thaiPhonetic": "วัท วัน-เดอร์-ฟุล ทริปส์ นาว เล็ทส์ ไรท์ อะ-เบาท์ เด็ม อิน อาวร์ ได-อะ-รี่ส์",
+      "audio": "audio/dialogues/05-early-grade/015-review-travel-stories/turn-9.mp3"
     }
   ]
 }

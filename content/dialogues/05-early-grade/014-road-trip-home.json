@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You are finally home! Why were you so late?",
       "thai": "ในที่สุดก็ถึงบ้านแล้ว ทำไมมาช้าจังจ๊ะ",
-      "thaiPhonetic": "ยู อาร์ ไฟ-นะ-ลี่ โฮม วาย เวอร์ ยู โซ เลท"
+      "thaiPhonetic": "ยู อาร์ ไฟ-นะ-ลี่ โฮม วาย เวอร์ ยู โซ เลท",
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "a traffic jam",
         "we sat in a traffic jam",
         "there was a traffic jam"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Lily looks pale. What happened to her?",
       "thai": "ลิลลี่หน้าซีดนะ เกิดอะไรขึ้นกับเธอจ๊ะ",
-      "thaiPhonetic": "ลิล-ลี่ ลุคส์ เพล วัท แฮพ-เพ่นด์ ทู เฮอร์"
+      "thaiPhonetic": "ลิล-ลี่ ลุคส์ เพล วัท แฮพ-เพ่นด์ ทู เฮอร์",
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "she felt carsick",
         "she was carsick",
         "my sister felt carsick"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "We were so hungry on the highway. Where did we eat noodles?",
       "thai": "ตอนอยู่บนทางหลวงเราหิวกันมาก เรากินก๋วยเตี๋ยวที่ไหนนะ",
-      "thaiPhonetic": "วี เวอร์ โซ ฮัง-กรี้ อาน เดอะ ไฮ-เวย์ แวร์ ดิด วี อีท นู-เดิ้ลส์"
+      "thaiPhonetic": "วี เวอร์ โซ ฮัง-กรี้ อาน เดอะ ไฮ-เวย์ แวร์ ดิด วี อีท นู-เดิ้ลส์",
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "at a rest stop",
         "at the rest stop",
         "a busy rest stop"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "Oh dear. Did anything else happen on the road?",
       "thai": "ตายจริง แล้วบนถนนมีอะไรเกิดขึ้นอีกไหม",
-      "thaiPhonetic": "โอ เดียร์ ดิด เอ-นี่-ธิง เอลส์ แฮพ-เพ่น อาน เดอะ โรด"
+      "thaiPhonetic": "โอ เดียร์ ดิด เอ-นี่-ธิง เอลส์ แฮพ-เพ่น อาน เดอะ โรด",
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +95,8 @@
         "a flat tire",
         "we got a flat tire",
         "the car got a flat tire"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +104,8 @@
       "id": "turn-9",
       "text": "What a long day! Now everyone needs a good sleep.",
       "thai": "วันนี้ยาวจริงๆ ทีนี้ทุกคนต้องนอนพักให้เต็มที่",
-      "thaiPhonetic": "วัท อะ ลอง เดย์ นาว เอฟ-วรี-วัน นีดส์ อะ กู๊ด สลีพ"
+      "thaiPhonetic": "วัท อะ ลอง เดย์ นาว เอฟ-วรี-วัน นีดส์ อะ กู๊ด สลีพ",
+      "audio": "audio/dialogues/05-early-grade/014-road-trip-home/turn-9.mp3"
     }
   ]
 }

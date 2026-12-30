@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Our family reunion is so big this year! Let's see if you know everyone. Who is that tiny baby?",
       "thai": "งานรวมญาติปีนี้คนเยอะมาก มาดูซิว่าหลานรู้จักทุกคนไหม เด็กทารกตัวน้อยนั่นคือใครจ๊ะ",
-      "thaiPhonetic": "อาวร์ แฟม-มะ-ลี่ รี-ยูน-เยิ่น อิซ โซ บิ๊ก ดิส เยียร์ เล็ทส์ ซี อิฟ ยู โน เอฟ-วรี-วัน ฮู อิซ แดท ไท-นี่ เบ-บี้"
+      "thaiPhonetic": "อาวร์ แฟม-มะ-ลี่ รี-ยูน-เยิ่น อิซ โซ บิ๊ก ดิส เยียร์ เล็ทส์ ซี อิฟ ยู โน เอฟ-วรี-วัน ฮู อิซ แดท ไท-นี่ เบ-บี้",
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "it's my cousin",
         "my aunt's baby",
         "it's my aunt's baby"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "And who is playing the guitar?",
       "thai": "แล้วใครเล่นกีตาร์อยู่จ๊ะ",
-      "thaiPhonetic": "แอนด์ ฮู อิซ เพลย์-อิ้ง เดอะ กี-ตาร์"
+      "thaiPhonetic": "แอนด์ ฮู อิซ เพลย์-อิ้ง เดอะ กี-ตาร์",
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -49,7 +52,8 @@
         "her husband",
         "my uncle",
         "it's my uncle"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -57,7 +61,8 @@
       "id": "turn-5",
       "text": "Look at this old photo on the wall. Whose is it?",
       "thai": "ดูรูปเก่าบนผนังนี่สิ รูปของใคร",
-      "thaiPhonetic": "ลุค แอท ดิส โอลด์ โฟ-โต้ อาน เดอะ วอลล์ ฮูซ อิซ อิท"
+      "thaiPhonetic": "ลุค แอท ดิส โอลด์ โฟ-โต้ อาน เดอะ วอลล์ ฮูซ อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -69,7 +74,8 @@
         "my great-grandma's",
         "great-grandma's wedding photo",
         "it's my great-grandma's photo"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -77,7 +83,8 @@
       "id": "turn-7",
       "text": "Why are there so many shoes by the door?",
       "thai": "ทำไมมีรองเท้าเยอะแยะที่หน้าประตู",
-      "thaiPhonetic": "วาย อาร์ แดร์ โซ เม-นี่ ชูส์ บาย เดอะ ดอร์"
+      "thaiPhonetic": "วาย อาร์ แดร์ โซ เม-นี่ ชูส์ บาย เดอะ ดอร์",
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "they are our relatives' shoes",
         "our relatives' shoes",
         "the relatives are here"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "That's right! Now let's take a big family photo together.",
       "thai": "ถูกต้อง ทีนี้มาถ่ายรูปครอบครัวรวมกันเถอะ",
-      "thaiPhonetic": "แดทส์ ไรท์ นาว เล็ทส์ เทค อะ บิ๊ก แฟม-มะ-ลี่ โฟ-โต้ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "แดทส์ ไรท์ นาว เล็ทส์ เทค อะ บิ๊ก แฟม-มะ-ลี่ โฟ-โต้ ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/05-early-grade/056-my-big-family/turn-9.mp3"
     }
   ]
 }

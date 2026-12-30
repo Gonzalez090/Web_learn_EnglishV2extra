@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm drawing a map of our town. Where is the big clock?",
       "thai": "พี่กำลังวาดแผนที่เมืองเรา นาฬิกาใหญ่อยู่ตรงไหนนะ",
-      "thaiPhonetic": "ไอม์ ดรอ-อิ้ง อะ แม็พ อัฟ อาวร์ ทาวน์ แวร์ อิซ เดอะ บิ๊ก คลาก"
+      "thaiPhonetic": "ไอม์ ดรอ-อิ้ง อะ แม็พ อัฟ อาวร์ ทาวน์ แวร์ อิซ เดอะ บิ๊ก คลาก",
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "on the town hall",
         "on top of the town hall",
         "the town hall"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Don't forget the boats. Where do the fishermen keep their boats?",
       "thai": "อย่าลืมเรือนะ ชาวประมงจอดเรือไว้ที่ไหนนะ",
-      "thaiPhonetic": "โดนท์ ฟอร์-เก็ท เดอะ โบทส์ แวร์ ดู เดอะ ฟิช-เช่อร์-เม็น คีพ แดร์ โบทส์"
+      "thaiPhonetic": "โดนท์ ฟอร์-เก็ท เดอะ โบทส์ แวร์ ดู เดอะ ฟิช-เช่อร์-เม็น คีพ แดร์ โบทส์",
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "in the harbor",
         "the harbor",
         "there are boats in the harbor"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "I want to draw the white swans, too. Where are they?",
       "thai": "พี่อยากวาดหงส์ขาวด้วย พวกมันอยู่ที่ไหนนะ",
-      "thaiPhonetic": "ไอ วานท์ ทู ดรอ เดอะ ไวท์ สวานส์ ทู แวร์ อาร์ เดย์"
+      "thaiPhonetic": "ไอ วานท์ ทู ดรอ เดอะ ไวท์ สวานส์ ทู แวร์ อาร์ เดย์",
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "on the lake",
         "on the lake in the park",
         "there are swans on the lake"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "My street always smells so sweet. Do you know why?",
       "thai": "ถนนบ้านตาหอมหวานตลอดเลย หลานรู้ไหมว่าทำไม",
-      "thaiPhonetic": "มาย สตรีท ออล-เวย์ส สเมลส์ โซ สวีท ดู ยู โน วาย"
+      "thaiPhonetic": "มาย สตรีท ออล-เวย์ส สเมลส์ โซ สวีท ดู ยู โน วาย",
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "a chocolate factory",
         "the chocolate factory",
         "there is a chocolate factory"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "I'll draw the chocolate factory, too. Our map is almost done!",
       "thai": "พี่จะวาดโรงงานช็อกโกแลตด้วย แผนที่ของเราใกล้เสร็จแล้ว",
-      "thaiPhonetic": "ไอล์ ดรอ เดอะ ชาค-เลิท แฟค-เทอะ-รี่ ทู อาวร์ แม็พ อิซ ออล-โมสท์ ดัน"
+      "thaiPhonetic": "ไอล์ ดรอ เดอะ ชาค-เลิท แฟค-เทอะ-รี่ ทู อาวร์ แม็พ อิซ ออล-โมสท์ ดัน",
+      "audio": "audio/dialogues/05-early-grade/039-a-map-of-my-town/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "It's Sunday, and everyone is busy. What are you looking at so closely?",
       "thai": "วันอาทิตย์นี้ทุกคนยุ่งกันหมด ลูกกำลังดูอะไรใกล้ๆ อย่างตั้งใจจ๊ะ",
-      "thaiPhonetic": "อิทส์ ซัน-เดย์ แอนด์ เอฟ-วรี-วัน อิซ บิ-ซี่ วัท อาร์ ยู ลุค-กิ้ง แอท โซ โคลส-ลี่"
+      "thaiPhonetic": "อิทส์ ซัน-เดย์ แอนด์ เอฟ-วรี-วัน อิซ บิ-ซี่ วัท อาร์ ยู ลุค-กิ้ง แอท โซ โคลส-ลี่",
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "i'm using my microscope",
         "my microscope",
         "a leaf"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "What is that buzzing sound in the bedroom?",
       "thai": "เสียงหึ่งๆ ในห้องนอนนั่นเสียงอะไรจ๊ะ",
-      "thaiPhonetic": "วัท อิซ แดท บัซ-ซิ่ง ซาวนด์ อิน เดอะ เบ็ด-รูม"
+      "thaiPhonetic": "วัท อิซ แดท บัซ-ซิ่ง ซาวนด์ อิน เดอะ เบ็ด-รูม",
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -45,7 +48,8 @@
         "mom's sewing machine",
         "it's the sewing machine",
         "mom is using her sewing machine"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -53,7 +57,8 @@
       "id": "turn-5",
       "text": "And what is Grandpa practicing at the table with his brush?",
       "thai": "แล้วคุณตาฝึกอะไรอยู่ที่โต๊ะกับพู่กันจ๊ะ",
-      "thaiPhonetic": "แอนด์ วัท อิซ แกรน-ป้า แพร็ค-ทิ-ซิ่ง แอท เดอะ เท-เบิ้ล วิธ ฮิส บรัช"
+      "thaiPhonetic": "แอนด์ วัท อิซ แกรน-ป้า แพร็ค-ทิ-ซิ่ง แอท เดอะ เท-เบิ้ล วิธ ฮิส บรัช",
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "calligraphy",
         "he is practicing calligraphy",
         "calligraphy with black ink"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "Look out the window! What do you see?",
       "thai": "มองออกไปนอกหน้าต่างสิ เห็นอะไรจ๊ะ",
-      "thaiPhonetic": "ลุค เอาท์ เดอะ วิน-โดว์ วัท ดู ยู ซี"
+      "thaiPhonetic": "ลุค เอาท์ เดอะ วิน-โดว์ วัท ดู ยู ซี",
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "two birds at our bird feeder",
         "the bird feeder",
         "two little birds"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "How lovely! Now come and help me with my crossword.",
       "thai": "น่ารักจัง ทีนี้มาช่วยพ่อทำปริศนาอักษรไขว้หน่อย",
-      "thaiPhonetic": "ฮาว เลิฟ-ลี่ นาว คัม แอนด์ เฮลพ์ มี วิธ มาย ครอส-เวิร์ด"
+      "thaiPhonetic": "ฮาว เลิฟ-ลี่ นาว คัม แอนด์ เฮลพ์ มี วิธ มาย ครอส-เวิร์ด",
+      "audio": "audio/dialogues/05-early-grade/053-hobbies-at-home/turn-9.mp3"
     }
   ]
 }

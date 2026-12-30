@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "งานรวมญาติ", "en": "The Family Reunion"},
     "sentences": [
-      {"en": "Today is Lily's family reunion at Grandma's house.", "th": "วันนี้เป็นงานรวมญาติของครอบครัวลิลลี่ที่บ้านคุณยาย", "thaiPhonetic": "ทู-เดย์ อิซ ลิล-ลี่ส์ แฟม-มะ-ลี่ รี-ยูน-เยิ่น แอท แกรน-ม่าส์ เฮาส์"},
-      {"en": "Lily holds her aunt's tiny newborn for the first time.", "th": "ลิลลี่ได้อุ้มทารกแรกเกิดตัวเล็กๆ ของน้าเป็นครั้งแรก", "thaiPhonetic": "ลิล-ลี่ โฮลด์ส เฮอร์ แอนท์ส ไท-นี่ นู-บอร์น ฟอร์ เดอะ เฟิร์สท์ ไทม์"},
-      {"en": "Her aunt's husband plays the guitar for everyone.", "th": "สามีของน้าเล่นกีตาร์ให้ทุกคนฟัง", "thaiPhonetic": "เฮอร์ แอนท์ส ฮัซ-เบินด์ เพลย์ส เดอะ กี-ตาร์ ฟอร์ เอฟ-วรี-วัน"},
-      {"en": "Lily looks at her great-grandma's wedding photo.", "th": "ลิลลี่ดูรูปแต่งงานของยายทวด", "thaiPhonetic": "ลิล-ลี่ ลุคส์ แอท เฮอร์ เกรท-แกรน-ม่าส์ เว็ด-ดิ้ง โฟ-โต้"},
-      {"en": "\"Whose shoes are those by the door?\" Mom asks.", "th": "แม่ถามว่า \"รองเท้าตรงประตูนั่นของใครจ๊ะ\"", "thaiPhonetic": "ฮูซ ชูส์ อาร์ โดส บาย เดอะ ดอร์ มาม แอสก์ส"},
-      {"en": "\"They're our relatives' shoes,\" Lily says with a smile.", "th": "ลิลลี่ยิ้มแล้วตอบว่า \"เป็นรองเท้าของญาติๆ เราค่ะ\"", "thaiPhonetic": "เดย์ร์ อาวร์ เร-เลอะ-ทิฟวซ์ ชูส์ ลิล-ลี่ เซส วิธ อะ สไมล์"}
+      {"en": "Today is Lily's family reunion at Grandma's house.", "th": "วันนี้เป็นงานรวมญาติของครอบครัวลิลลี่ที่บ้านคุณยาย", "thaiPhonetic": "ทู-เดย์ อิซ ลิล-ลี่ส์ แฟม-มะ-ลี่ รี-ยูน-เยิ่น แอท แกรน-ม่าส์ เฮาส์", "audio": "audio/stories/05-early-grade/056-my-big-family/1.mp3"},
+      {"en": "Lily holds her aunt's tiny newborn for the first time.", "th": "ลิลลี่ได้อุ้มทารกแรกเกิดตัวเล็กๆ ของน้าเป็นครั้งแรก", "thaiPhonetic": "ลิล-ลี่ โฮลด์ส เฮอร์ แอนท์ส ไท-นี่ นู-บอร์น ฟอร์ เดอะ เฟิร์สท์ ไทม์", "audio": "audio/stories/05-early-grade/056-my-big-family/2.mp3"},
+      {"en": "Her aunt's husband plays the guitar for everyone.", "th": "สามีของน้าเล่นกีตาร์ให้ทุกคนฟัง", "thaiPhonetic": "เฮอร์ แอนท์ส ฮัซ-เบินด์ เพลย์ส เดอะ กี-ตาร์ ฟอร์ เอฟ-วรี-วัน", "audio": "audio/stories/05-early-grade/056-my-big-family/3.mp3"},
+      {"en": "Lily looks at her great-grandma's wedding photo.", "th": "ลิลลี่ดูรูปแต่งงานของยายทวด", "thaiPhonetic": "ลิล-ลี่ ลุคส์ แอท เฮอร์ เกรท-แกรน-ม่าส์ เว็ด-ดิ้ง โฟ-โต้", "audio": "audio/stories/05-early-grade/056-my-big-family/4.mp3"},
+      {"en": "\"Whose shoes are those by the door?\" Mom asks.", "th": "แม่ถามว่า \"รองเท้าตรงประตูนั่นของใครจ๊ะ\"", "thaiPhonetic": "ฮูซ ชูส์ อาร์ โดส บาย เดอะ ดอร์ มาม แอสก์ส", "audio": "audio/stories/05-early-grade/056-my-big-family/5.mp3"},
+      {"en": "\"They're our relatives' shoes,\" Lily says with a smile.", "th": "ลิลลี่ยิ้มแล้วตอบว่า \"เป็นรองเท้าของญาติๆ เราค่ะ\"", "thaiPhonetic": "เดย์ร์ อาวร์ เร-เลอะ-ทิฟวซ์ ชูส์ ลิล-ลี่ เซส วิธ อะ สไมล์", "audio": "audio/stories/05-early-grade/056-my-big-family/6.mp3"}
     ],
     "questions": [
       {"word": "newborn", "question": {"th": "ลิลลี่อุ้มทารกแรกเกิดของใคร", "en": "Whose newborn does Lily hold?"}, "options": ["Her aunt's", "Her mom's", "Her cousin's"], "answer": 0, "evidence": 1},

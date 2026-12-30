@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Shh! Is a fish coming? What are you doing?",
       "thai": "ชู่ว ปลามาหรือเปล่า หลานทำอะไรอยู่",
-      "thaiPhonetic": "ชู่ว อิซ อะ ฟิช คัม-มิ่ง วัท อาร์ ยู ดู-อิ้ง"
+      "thaiPhonetic": "ชู่ว อิซ อะ ฟิช คัม-มิ่ง วัท อาร์ ยู ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "i'm holding my fishing rod still",
         "my fishing rod",
         "i'm fishing"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Now you're looking at the sky. What are you looking at up there?",
       "thai": "ตอนนี้หลานมองท้องฟ้าอยู่ มองอะไรอยู่ข้างบนนั้น",
-      "thaiPhonetic": "นาว ยัวร์ ลุค-กิ้ง แอท เดอะ สกาย วัท อาร์ ยู ลุค-กิ้ง แอท อัพ แดร์"
+      "thaiPhonetic": "นาว ยัวร์ ลุค-กิ้ง แอท เดอะ สกาย วัท อาร์ ยู ลุค-กิ้ง แอท อัพ แดร์",
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "i'm using my binoculars",
         "with my binoculars",
         "an eagle"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Why is your sister running in the grass?",
       "thai": "ทำไมพี่สาวของลูกวิ่งอยู่บนหญ้าล่ะ",
-      "thaiPhonetic": "วาย อิซ ยัวร์ ซิส-เติ่ร์ รัน-นิ่ง อิน เดอะ แกรส"
+      "thaiPhonetic": "วาย อิซ ยัวร์ ซิส-เติ่ร์ รัน-นิ่ง อิน เดอะ แกรส",
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +72,8 @@
         "she has a butterfly net",
         "with her butterfly net",
         "she is catching butterflies"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +81,8 @@
       "id": "turn-7",
       "text": "What is that noisy thing in the sky?",
       "thai": "สิ่งที่ส่งเสียงดังบนฟ้านั่นคืออะไรจ๊ะ",
-      "thaiPhonetic": "วัท อิซ แดท นอย-ซี่ ธิง อิน เดอะ สกาย"
+      "thaiPhonetic": "วัท อิซ แดท นอย-ซี่ ธิง อิน เดอะ สกาย",
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -89,7 +96,8 @@
         "a drone",
         "dad's drone",
         "dad is flying a drone"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +105,8 @@
       "id": "turn-9",
       "text": "Ha ha, your dad loves his new toy! Let's all go and see it.",
       "thai": "ฮ่าๆ พ่อของหลานชอบของเล่นใหม่มาก ไปดูกันเถอะ",
-      "thaiPhonetic": "ฮา ฮา ยัวร์ แดด เลิฟส์ ฮิส นู ทอย เล็ทส์ ออล โก แอนด์ ซี อิท"
+      "thaiPhonetic": "ฮา ฮา ยัวร์ แดด เลิฟส์ ฮิส นู ทอย เล็ทส์ ออล โก แอนด์ ซี อิท",
+      "audio": "audio/dialogues/05-early-grade/054-outdoor-hobbies/turn-9.mp3"
     }
   ]
 }

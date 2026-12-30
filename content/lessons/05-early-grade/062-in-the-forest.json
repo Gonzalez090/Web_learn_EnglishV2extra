@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เดินเล่นในป่า", "en": "A Walk in the Forest"},
     "sentences": [
-      {"en": "Lily's class went on a forest walk with Ms. Anna.", "th": "ห้องของลิลลี่ไปเดินป่ากับครูแอนนา", "thaiPhonetic": "ลิล-ลี่ส์ แคลส เว็นท์ อาน อะ ฟอ-เร็สท์ วอล์ค วิธ มิซ แอน-นา"},
-      {"en": "The forest was green because it rained every day.", "th": "ป่าเขียวชอุ่มเพราะฝนตกทุกวัน", "thaiPhonetic": "เดอะ ฟอ-เร็สท์ วัซ กรีน บี-คอส อิท เรนด์ เอฟ-วรี เดย์"},
-      {"en": "Moss and ferns grew well because it was shady.", "th": "มอสกับเฟิร์นขึ้นงามเพราะร่มรื่น", "thaiPhonetic": "มอส แอนด์ เฟิร์นส์ กรู เวล บี-คอส อิท วัซ เช-ดี้"},
-      {"en": "Lily looked up when she heard a woodpecker.", "th": "ลิลลี่เงยหน้าขึ้นตอนได้ยินเสียงนกหัวขวาน", "thaiPhonetic": "ลิล-ลี่ ลุคท์ อัพ เว็น ชี เฮิร์ด อะ วูด-เพ็ค-เก้อร์"},
-      {"en": "She picked up a pine cone because it smelled nice.", "th": "เธอเก็บลูกสนขึ้นมาเพราะมันกลิ่นหอม", "thaiPhonetic": "ชี พิคท์ อัพ อะ ไพน์ โคน บี-คอส อิท สเมลด์ ไนซ์"},
-      {"en": "The children didn't pick the wildflowers because bees need them.", "th": "เด็กๆ ไม่เด็ดดอกไม้ป่าเพราะผึ้งต้องใช้มัน", "thaiPhonetic": "เดอะ ชิล-เดร็น ดิด-เดินท์ พิค เดอะ ไวลด์-ฟลาว-เวอร์ส บี-คอส บีส์ นีด เด็ม"}
+      {"en": "Lily's class went on a forest walk with Ms. Anna.", "th": "ห้องของลิลลี่ไปเดินป่ากับครูแอนนา", "thaiPhonetic": "ลิล-ลี่ส์ แคลส เว็นท์ อาน อะ ฟอ-เร็สท์ วอล์ค วิธ มิซ แอน-นา", "audio": "audio/stories/05-early-grade/062-in-the-forest/1.mp3"},
+      {"en": "The forest was green because it rained every day.", "th": "ป่าเขียวชอุ่มเพราะฝนตกทุกวัน", "thaiPhonetic": "เดอะ ฟอ-เร็สท์ วัซ กรีน บี-คอส อิท เรนด์ เอฟ-วรี เดย์", "audio": "audio/stories/05-early-grade/062-in-the-forest/2.mp3"},
+      {"en": "Moss and ferns grew well because it was shady.", "th": "มอสกับเฟิร์นขึ้นงามเพราะร่มรื่น", "thaiPhonetic": "มอส แอนด์ เฟิร์นส์ กรู เวล บี-คอส อิท วัซ เช-ดี้", "audio": "audio/stories/05-early-grade/062-in-the-forest/3.mp3"},
+      {"en": "Lily looked up when she heard a woodpecker.", "th": "ลิลลี่เงยหน้าขึ้นตอนได้ยินเสียงนกหัวขวาน", "thaiPhonetic": "ลิล-ลี่ ลุคท์ อัพ เว็น ชี เฮิร์ด อะ วูด-เพ็ค-เก้อร์", "audio": "audio/stories/05-early-grade/062-in-the-forest/4.mp3"},
+      {"en": "She picked up a pine cone because it smelled nice.", "th": "เธอเก็บลูกสนขึ้นมาเพราะมันกลิ่นหอม", "thaiPhonetic": "ชี พิคท์ อัพ อะ ไพน์ โคน บี-คอส อิท สเมลด์ ไนซ์", "audio": "audio/stories/05-early-grade/062-in-the-forest/5.mp3"},
+      {"en": "The children didn't pick the wildflowers because bees need them.", "th": "เด็กๆ ไม่เด็ดดอกไม้ป่าเพราะผึ้งต้องใช้มัน", "thaiPhonetic": "เดอะ ชิล-เดร็น ดิด-เดินท์ พิค เดอะ ไวลด์-ฟลาว-เวอร์ส บี-คอส บีส์ นีด เด็ม", "audio": "audio/stories/05-early-grade/062-in-the-forest/6.mp3"}
     ],
     "questions": [
       {"word": "woodpecker", "question": {"th": "ลิลลี่เงยหน้าขึ้นตอนไหน", "en": "When did Lily look up?"}, "options": ["When it rained", "When she heard a woodpecker", "When she saw a wolf"], "answer": 1, "evidence": 3},

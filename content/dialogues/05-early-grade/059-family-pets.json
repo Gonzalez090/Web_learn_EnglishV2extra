@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's share our pet photos! Whose old tortoise is that?",
       "thai": "มาแชร์รูปสัตว์เลี้ยงกัน เต่าบกแก่ๆ ตัวนั้นเป็นของใครจ๊ะ",
-      "thaiPhonetic": "เล็ทส์ แชร์ อาวร์ เพ็ท โฟ-โต้ส์ ฮูซ โอลด์ ทอร์-เทิส อิซ แดท"
+      "thaiPhonetic": "เล็ทส์ แชร์ อาวร์ เพ็ท โฟ-โต้ส์ ฮูซ โอลด์ ทอร์-เทิส อิซ แดท",
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "the tortoise is my grandpa's",
         "my grandpa's",
         "it's my grandpa's"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Wow, a white pony! Is it yours?",
       "thai": "ว้าว ม้าแคระสีขาว ของเธอเหรอ",
-      "thaiPhonetic": "ว้าว อะ ไวท์ โพ-นี่ อิซ อิท ยัวร์ส"
+      "thaiPhonetic": "ว้าว อะ ไวท์ โพ-นี่ อิซ อิท ยัวร์ส",
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -48,7 +51,8 @@
         "the pony is my cousin's",
         "my cousin's",
         "it's my cousin's"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -56,7 +60,8 @@
       "id": "turn-5",
       "text": "And this photo has a big fish tank. Whose is it?",
       "thai": "แล้วรูปนี้มีตู้ปลาใหญ่ เป็นของใครจ๊ะ",
-      "thaiPhonetic": "แอนด์ ดิส โฟ-โต้ แฮส อะ บิ๊ก ฟิช แทงค์ ฮูซ อิซ อิท"
+      "thaiPhonetic": "แอนด์ ดิส โฟ-โต้ แฮส อะ บิ๊ก ฟิช แทงค์ ฮูซ อิซ อิท",
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -70,7 +75,8 @@
         "the fish tank is ours",
         "ours",
         "it's ours"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -78,7 +84,8 @@
       "id": "turn-7",
       "text": "Look at that little spiky animal! Whose pet is that?",
       "thai": "ดูสัตว์ตัวเล็กมีหนามนั่นสิ สัตว์เลี้ยงของใคร",
-      "thaiPhonetic": "ลุค แอท แดท ลิ-เดิ้ล สไป-กี้ แอ-นิ-เมิ่ล ฮูซ เพ็ท อิซ แดท"
+      "thaiPhonetic": "ลุค แอท แดท ลิ-เดิ้ล สไป-กี้ แอ-นิ-เมิ่ล ฮูซ เพ็ท อิซ แดท",
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +99,8 @@
         "a hedgehog",
         "my best friend's",
         "it's my best friend's"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +108,8 @@
       "id": "turn-9",
       "text": "What lovely pets! Thank you for sharing, everyone.",
       "thai": "สัตว์เลี้ยงน่ารักทั้งนั้น ขอบใจทุกคนที่แชร์นะจ๊ะ",
-      "thaiPhonetic": "วัท เลิฟ-ลี่ เพ็ทส์ แธงค์ ยู ฟอร์ แชร์-ริ่ง เอฟ-วรี-วัน"
+      "thaiPhonetic": "วัท เลิฟ-ลี่ เพ็ทส์ แธงค์ ยู ฟอร์ แชร์-ริ่ง เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/05-early-grade/059-family-pets/turn-9.mp3"
     }
   ]
 }

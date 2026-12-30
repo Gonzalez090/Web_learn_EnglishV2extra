@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "อบเค้กกล้วย", "en": "Baking a Banana Cake"},
     "sentences": [
-      {"en": "Lily and Dad make a banana cake on Saturday.", "th": "ลิลลี่กับพ่อทำเค้กกล้วยในวันเสาร์", "thaiPhonetic": "ลิล-ลี่ แอนด์ แดด เมค อะ บะ-แนน-น่า เค้ก อาน แซท-เท่อร์-เดย์"},
-      {"en": "\"How many tablespoons of sugar does the cake need?\" Lily asks.", "th": "ลิลลี่ถามว่า \"เค้กต้องใส่น้ำตาลกี่ช้อนโต๊ะคะ\"", "thaiPhonetic": "ฮาว เม-นี่ เท-เบิ้ล-สปูนส์ อัฟ ชู-เก้อร์ ดัส เดอะ เค้ก นีด ลิล-ลี่ แอสก์ส"},
-      {"en": "Dad says, \"Two tablespoons, but don't add too much.\"", "th": "พ่อบอกว่า \"สองช้อนโต๊ะ แต่อย่าใส่เยอะเกินนะ\"", "thaiPhonetic": "แดด เซส ทู เท-เบิ้ล-สปูนส์ บัท โดนท์ แอด ทู มัช"},
-      {"en": "They need a carton of milk and a teaspoon of salt.", "th": "พวกเขาต้องใช้นมหนึ่งกล่องกับเกลือหนึ่งช้อนชา", "thaiPhonetic": "เดย์ นีด อะ คาร์-เทิ่น อัฟ มิลค์ แอนด์ อะ ที-สปูน อัฟ ซอลท์"},
-      {"en": "Lily adds a handful of nuts, but not too many.", "th": "ลิลลี่ใส่ถั่วหนึ่งกำมือ แต่ไม่ใส่เยอะเกินไป", "thaiPhonetic": "ลิล-ลี่ แอดส์ อะ แฮนด์-ฟุล อัฟ นัทส์ บัท นาท ทู เม-นี่"},
-      {"en": "There is plenty of cake, so they give some to the neighbors.", "th": "เค้กมีเยอะมาก พวกเขาจึงแบ่งให้เพื่อนบ้านด้วย", "thaiPhonetic": "แดร์ อิซ เพล็น-ตี้ อัฟ เค้ก โซ เดย์ กิฟ ซัม ทู เดอะ เน-เบ้อร์ส"}
+      {"en": "Lily and Dad make a banana cake on Saturday.", "th": "ลิลลี่กับพ่อทำเค้กกล้วยในวันเสาร์", "thaiPhonetic": "ลิล-ลี่ แอนด์ แดด เมค อะ บะ-แนน-น่า เค้ก อาน แซท-เท่อร์-เดย์", "audio": "audio/stories/05-early-grade/044-how-much-how-many/1.mp3"},
+      {"en": "\"How many tablespoons of sugar does the cake need?\" Lily asks.", "th": "ลิลลี่ถามว่า \"เค้กต้องใส่น้ำตาลกี่ช้อนโต๊ะคะ\"", "thaiPhonetic": "ฮาว เม-นี่ เท-เบิ้ล-สปูนส์ อัฟ ชู-เก้อร์ ดัส เดอะ เค้ก นีด ลิล-ลี่ แอสก์ส", "audio": "audio/stories/05-early-grade/044-how-much-how-many/2.mp3"},
+      {"en": "Dad says, \"Two tablespoons, but don't add too much.\"", "th": "พ่อบอกว่า \"สองช้อนโต๊ะ แต่อย่าใส่เยอะเกินนะ\"", "thaiPhonetic": "แดด เซส ทู เท-เบิ้ล-สปูนส์ บัท โดนท์ แอด ทู มัช", "audio": "audio/stories/05-early-grade/044-how-much-how-many/3.mp3"},
+      {"en": "They need a carton of milk and a teaspoon of salt.", "th": "พวกเขาต้องใช้นมหนึ่งกล่องกับเกลือหนึ่งช้อนชา", "thaiPhonetic": "เดย์ นีด อะ คาร์-เทิ่น อัฟ มิลค์ แอนด์ อะ ที-สปูน อัฟ ซอลท์", "audio": "audio/stories/05-early-grade/044-how-much-how-many/4.mp3"},
+      {"en": "Lily adds a handful of nuts, but not too many.", "th": "ลิลลี่ใส่ถั่วหนึ่งกำมือ แต่ไม่ใส่เยอะเกินไป", "thaiPhonetic": "ลิล-ลี่ แอดส์ อะ แฮนด์-ฟุล อัฟ นัทส์ บัท นาท ทู เม-นี่", "audio": "audio/stories/05-early-grade/044-how-much-how-many/5.mp3"},
+      {"en": "There is plenty of cake, so they give some to the neighbors.", "th": "เค้กมีเยอะมาก พวกเขาจึงแบ่งให้เพื่อนบ้านด้วย", "thaiPhonetic": "แดร์ อิซ เพล็น-ตี้ อัฟ เค้ก โซ เดย์ กิฟ ซัม ทู เดอะ เน-เบ้อร์ส", "audio": "audio/stories/05-early-grade/044-how-much-how-many/6.mp3"}
     ],
     "questions": [
       {"word": "tablespoon", "question": {"th": "เค้กต้องใส่น้ำตาลกี่ช้อนโต๊ะ", "en": "How many tablespoons of sugar does the cake need?"}, "options": ["One", "Two", "Five"], "answer": 1, "evidence": 2},

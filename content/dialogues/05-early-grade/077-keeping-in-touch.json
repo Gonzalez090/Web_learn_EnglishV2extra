@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Leo sent you a text. He wants to play a game online now. Tell him what we are doing.",
       "thai": "ลีโอส่งข้อความมา เขาอยากเล่นเกมออนไลน์ตอนนี้ บอกเขาสิว่าเรากำลังทำอะไรอยู่",
-      "thaiPhonetic": "ลี-โอ เซนท์ ยู อะ เท็กซ์ ฮี วานท์ส ทู เพลย์ อะ เกม อาน-ไลน์ นาว เทล ฮิม วัท วี อาร์ ดู-อิ้ง"
+      "thaiPhonetic": "ลี-โอ เซนท์ ยู อะ เท็กซ์ ฮี วานท์ส ทู เพลย์ อะ เกม อาน-ไลน์ นาว เทล ฮิม วัท วี อาร์ ดู-อิ้ง",
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "a video call with our cousins",
         "we are having a video call",
         "video call with the cousins"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Hmm, the screen is black. We can only hear our cousins. What do you tell them?",
       "thai": "อืม จอดำเลย เราได้ยินแค่เสียงลูกพี่ลูกน้อง น้องจะบอกพวกเขาว่าอะไร",
-      "thaiPhonetic": "อืมม์ เดอะ สกรีน อิซ แบล็ก วี แคน โอน-ลี่ เฮียร์ อาวร์ คัซ-เซิ่นส์ วัท ดู ยู เทล เด็ม"
+      "thaiPhonetic": "อืมม์ เดอะ สกรีน อิซ แบล็ก วี แคน โอน-ลี่ เฮียร์ อาวร์ คัซ-เซิ่นส์ วัท ดู ยู เทล เด็ม",
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "your webcam isn't working",
         "the webcam is broken",
         "we can't see you the webcam isn't working"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Grandma sent you a message with a little smiley face. You want to send one back. What do you ask me?",
       "thai": "คุณยายส่งข้อความมีหน้ายิ้มเล็กๆ มาให้ลูก ลูกอยากส่งกลับ ลูกจะถามแม่ว่าอะไร",
-      "thaiPhonetic": "แกรน-ม่า เซนท์ ยู อะ เม-ซิจ วิธ อะ ลิ-เดิ้ล สไม-ลี่ เฟส ยู วานท์ ทู เซนด์ วัน แบ็ค วัท ดู ยู แอสก์ มี"
+      "thaiPhonetic": "แกรน-ม่า เซนท์ ยู อะ เม-ซิจ วิธ อะ ลิ-เดิ้ล สไม-ลี่ เฟส ยู วานท์ ทู เซนด์ วัน แบ็ค วัท ดู ยู แอสก์ มี",
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "which emoji should i send",
         "what emoji should i send to grandma",
         "can i send grandma an emoji"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Grandpa can't read small letters. Tonight, how will you talk to him?",
       "thai": "คุณตาอ่านตัวหนังสือเล็กๆ ไม่ได้ คืนนี้น้องจะคุยกับคุณตายังไง",
-      "thaiPhonetic": "แกรน-ป้า แคนท์ รีด สมอล เล็ท-เท่อร์ส ทู-ไนท์ ฮาว วิล ยู ทอล์ค ทู ฮิม"
+      "thaiPhonetic": "แกรน-ป้า แคนท์ รีด สมอล เล็ท-เท่อร์ส ทู-ไนท์ ฮาว วิล ยู ทอล์ค ทู ฮิม",
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "a voice message",
         "i will send him a voice message",
         "send grandpa a voice message"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "Good idea! Grandpa will love that. Now say goodbye to your cousins.",
       "thai": "ความคิดดีจ้ะ คุณตาต้องชอบแน่ ทีนี้บอกลาลูกพี่ลูกน้องได้แล้ว",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย แกรน-ป้า วิล เลิฟ แดท นาว เซย์ กู๊ด-บาย ทู ยัวร์ คัซ-เซิ่นส์"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แกรน-ป้า วิล เลิฟ แดท นาว เซย์ กู๊ด-บาย ทู ยัวร์ คัซ-เซิ่นส์",
+      "audio": "audio/dialogues/05-early-grade/077-keeping-in-touch/turn-9.mp3"
     }
   ]
 }

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "ไปเที่ยวสวนสัตว์", "en": "A Trip to the Zoo"},
     "sentences": [
-      {"en": "Lily's class visits a big zoo in Thailand.", "th": "ห้องของลิลลี่ไปเที่ยวสวนสัตว์ใหญ่ในประเทศไทย", "thaiPhonetic": "ลิล-ลี่ส์ แคลส วิซ-ซิทส์ อะ บิ๊ก ซู อิน ไท-แลนด์"},
-      {"en": "An orangutan has longer arms than Ms. Anna.", "th": "อุรังอุตังมีแขนยาวกว่าครูแอนนา", "thaiPhonetic": "แอน อะ-แรง-เงอะ-แทน แฮส ลอง-เก้อร์ อาร์มส์ แดน มิซ แอน-นา"},
-      {"en": "A gibbon sings louder than all the birds.", "th": "ชะนีร้องเสียงดังกว่านกทุกตัว", "thaiPhonetic": "อะ กิบ-เบิ่น ซิงส์ เลาด์-เด้อร์ แดน ออล เดอะ เบิร์ดส์"},
-      {"en": "The sun bear is the smallest bear in the world.", "th": "หมีหมาเป็นหมีที่ตัวเล็กที่สุดในโลก", "thaiPhonetic": "เดอะ ซัน แบร์ อิซ เดอะ สมอล-เลสท์ แบร์ อิน เดอะ เวิร์ลด์"},
-      {"en": "A hornbill has the biggest beak in the forest.", "th": "นกเงือกมีจะงอยปากใหญ่ที่สุดในป่า", "thaiPhonetic": "อะ ฮอร์น-บิล แฮส เดอะ บิ๊ก-เกสท์ บีค อิน เดอะ ฟอ-เร็สท์"},
-      {"en": "A cobra is more dangerous than a garden snake.", "th": "งูเห่าอันตรายกว่างูในสวน", "thaiPhonetic": "อะ โค-บร้า อิซ มอร์ เดน-เจอ-เริส แดน อะ การ์-เดิ่น สเนค"}
+      {"en": "Lily's class visits a big zoo in Thailand.", "th": "ห้องของลิลลี่ไปเที่ยวสวนสัตว์ใหญ่ในประเทศไทย", "thaiPhonetic": "ลิล-ลี่ส์ แคลส วิซ-ซิทส์ อะ บิ๊ก ซู อิน ไท-แลนด์", "audio": "audio/stories/05-early-grade/023-asian-animals/1.mp3"},
+      {"en": "An orangutan has longer arms than Ms. Anna.", "th": "อุรังอุตังมีแขนยาวกว่าครูแอนนา", "thaiPhonetic": "แอน อะ-แรง-เงอะ-แทน แฮส ลอง-เก้อร์ อาร์มส์ แดน มิซ แอน-นา", "audio": "audio/stories/05-early-grade/023-asian-animals/2.mp3"},
+      {"en": "A gibbon sings louder than all the birds.", "th": "ชะนีร้องเสียงดังกว่านกทุกตัว", "thaiPhonetic": "อะ กิบ-เบิ่น ซิงส์ เลาด์-เด้อร์ แดน ออล เดอะ เบิร์ดส์", "audio": "audio/stories/05-early-grade/023-asian-animals/3.mp3"},
+      {"en": "The sun bear is the smallest bear in the world.", "th": "หมีหมาเป็นหมีที่ตัวเล็กที่สุดในโลก", "thaiPhonetic": "เดอะ ซัน แบร์ อิซ เดอะ สมอล-เลสท์ แบร์ อิน เดอะ เวิร์ลด์", "audio": "audio/stories/05-early-grade/023-asian-animals/4.mp3"},
+      {"en": "A hornbill has the biggest beak in the forest.", "th": "นกเงือกมีจะงอยปากใหญ่ที่สุดในป่า", "thaiPhonetic": "อะ ฮอร์น-บิล แฮส เดอะ บิ๊ก-เกสท์ บีค อิน เดอะ ฟอ-เร็สท์", "audio": "audio/stories/05-early-grade/023-asian-animals/5.mp3"},
+      {"en": "A cobra is more dangerous than a garden snake.", "th": "งูเห่าอันตรายกว่างูในสวน", "thaiPhonetic": "อะ โค-บร้า อิซ มอร์ เดน-เจอ-เริส แดน อะ การ์-เดิ่น สเนค", "audio": "audio/stories/05-early-grade/023-asian-animals/6.mp3"}
     ],
     "questions": [
       {"word": "orangutan", "question": {"th": "ใครมีแขนยาวกว่าครูแอนนา", "en": "Who has longer arms than Ms. Anna?"}, "options": ["A gibbon", "An orangutan", "A sun bear"], "answer": 1, "evidence": 1},

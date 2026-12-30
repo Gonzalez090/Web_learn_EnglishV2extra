@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Today you are sports reporters! Watch this basketball game. What is changing so quickly?",
       "thai": "วันนี้หนูเป็นนักข่าวกีฬา ดูการแข่งบาสเกตบอลนี้สิ อะไรเปลี่ยนเร็วมาก",
-      "thaiPhonetic": "ทู-เดย์ ยู อาร์ สปอร์ทส์ รี-พอร์-เท่อร์ส วาช ดิส แบส-คิท-บอล เกม วัท อิซ เชน-จิ้ง โซ ควิค-ลี่"
+      "thaiPhonetic": "ทู-เดย์ ยู อาร์ สปอร์ทส์ รี-พอร์-เท่อร์ส วาช ดิส แบส-คิท-บอล เกม วัท อิซ เชน-จิ้ง โซ ควิค-ลี่",
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "the scoreboard",
         "the numbers on the scoreboard",
         "the score"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Now it's volleyball. How does she hit the ball back?",
       "thai": "ทีนี้เป็นวอลเลย์บอล เธอตีลูกกลับไปยังไง",
-      "thaiPhonetic": "นาว อิทส์ วาล-ลี่-บอล ฮาว ดัส ชี ฮิท เดอะ บอล แบ็ค"
+      "thaiPhonetic": "นาว อิทส์ วาล-ลี่-บอล ฮาว ดัส ชี ฮิท เดอะ บอล แบ็ค",
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "she volleys the ball back",
         "she volleys it back over the net",
         "she hits it softly"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Who is that player sitting on the bench?",
       "thai": "นักกีฬาที่นั่งอยู่บนม้านั่งคนนั้นคือใครจ๊ะ",
-      "thaiPhonetic": "ฮู อิซ แดท เพลย์-เย่อร์ ซิท-ทิ่ง อาน เดอะ เบ็นช์"
+      "thaiPhonetic": "ฮู อิซ แดท เพลย์-เย่อร์ ซิท-ทิ่ง อาน เดอะ เบ็นช์",
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "substitute",
         "the substitute",
         "a substitute"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "The last video is under the sea! Who swims silently near the coral?",
       "thai": "วิดีโอสุดท้ายอยู่ใต้ทะเล ใครว่ายน้ำเงียบๆ ใกล้ปะการัง",
-      "thaiPhonetic": "เดอะ แลสท์ วิ-ดี-โอ อิซ อัน-เด้อร์ เดอะ ซี ฮู สวิมส์ ไซ-เลินท์-ลี่ เนียร์ เดอะ คอ-เริ่ล"
+      "thaiPhonetic": "เดอะ แลสท์ วิ-ดี-โอ อิซ อัน-เด้อร์ เดอะ ซี ฮู สวิมส์ ไซ-เลินท์-ลี่ เนียร์ เดอะ คอ-เริ่ล",
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "scuba diver",
         "the scuba diver",
         "a scuba diver"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Great reporting, everyone! You used so many good words.",
       "thai": "รายงานข่าวเก่งมากทุกคน ใช้คำดีๆ เยอะมากเลยจ้ะ",
-      "thaiPhonetic": "เกรท รี-พอร์-ทิ่ง เอฟ-วรี-วัน ยู ยูสด์ โซ เม-นี่ กู๊ด เวิร์ดส์"
+      "thaiPhonetic": "เกรท รี-พอร์-ทิ่ง เอฟ-วรี-วัน ยู ยูสด์ โซ เม-นี่ กู๊ด เวิร์ดส์",
+      "audio": "audio/dialogues/05-early-grade/050-review-sports-and-matches/turn-9.mp3"
     }
   ]
 }

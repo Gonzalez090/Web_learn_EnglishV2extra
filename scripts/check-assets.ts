@@ -23,6 +23,7 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 
 import { placeDialogueSchema, placesFileSchema } from "@/features/city-map/place.schema";
+import { lessonSchema } from "@/features/curriculum/lesson.schema";
 import { charactersFileSchema } from "@/features/dialogue/character.schema";
 import { lessonDialogueSchema } from "@/features/dialogue/dialogue.schema";
 import { audioManifestSchema, imageManifestSchema } from "@/features/media/media-manifest.schema";
@@ -239,6 +240,17 @@ async function main(): Promise<number> {
     dialogueTurns += parsed.data.turns.length;
     const missing = parsed.data.turns.filter((turn) => !turn.audio).length;
     if (missing > 0) add(report.warnings, "บทสนทนาที่ยังไม่มีเสียงครบ", `${file} (${missing}/${parsed.data.turns.length} เทิร์น)`);
+  }
+  // เรื่องสั้น Story Quiz (13.5.5): schema ตรวจว่า path ตรงบทและเลขประโยค · ประโยคที่ยังไม่มีเสียง = คำเตือน (1 บรรทัดต่อบท)
+  for (const file of contentFiles.filter((name) => name.startsWith("lessons/"))) {
+    const parsed = lessonSchema.safeParse(await readJson(file));
+    if (!parsed.success) {
+      add(report.errors, "ไฟล์บทเรียนผิดรูปแบบ", `${file}: ${parsed.error.issues[0]?.message ?? "?"}`);
+      continue;
+    }
+    const sentences = parsed.data.story?.sentences ?? [];
+    const missing = sentences.filter((sentence) => !sentence.audio).length;
+    if (missing > 0) add(report.warnings, "เรื่องสั้นที่ยังไม่มีเสียงครบ", `${file} (${missing}/${sentences.length} ประโยค)`);
   }
   for (const stage of stages) {
     if (!imageById.has(`stage-${stage.slug}`)) add(report.warnings, "Stage ที่ยังไม่มีภาพประจำ Stage", `stage-${stage.slug}`);

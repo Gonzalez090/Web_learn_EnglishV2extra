@@ -11,7 +11,8 @@
       "id": "turn-1",
       "text": "School is over, but lots of kids stay for clubs. Listen! Lily is singing. What does she do on Thursdays?",
       "thai": "เลิกเรียนแล้ว แต่เด็กหลายคนอยู่ทำชมรม ฟังสิ ลิลลี่ร้องเพลงอยู่ เธอทำอะไรทุกวันพฤหัส",
-      "thaiPhonetic": "สคูล อิซ โอ-เว่อร์ บัท ลาทส์ อัฟ คิดส์ สเตย์ ฟอร์ คลับส์ ลิ-เซิ่น ลิล-ลี่ อิซ ซิง-กิ้ง วัท ดัส ชี ดู อาน เธิร์ส-เดย์ส"
+      "thaiPhonetic": "สคูล อิซ โอ-เว่อร์ บัท ลาทส์ อัฟ คิดส์ สเตย์ ฟอร์ คลับส์ ลิ-เซิ่น ลิล-ลี่ อิซ ซิง-กิ้ง วัท ดัส ชี ดู อาน เธิร์ส-เดย์ส",
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "she sings in the choir",
         "the school choir",
         "the choir"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Who is that boy in the white uniform? Oh, it's Ben! What does he practice?",
       "thai": "เด็กผู้ชายในชุดขาวนั่นใคร อ้อ เบนนี่เอง เขาฝึกอะไร",
-      "thaiPhonetic": "ฮู อิซ แดท บอย อิน เดอะ ไวท์ ยู-นิ-ฟอร์ม โอ อิทส์ เบน วัท ดัส ฮี แพร็ค-ทิส"
+      "thaiPhonetic": "ฮู อิซ แดท บอย อิน เดอะ ไวท์ ยู-นิ-ฟอร์ม โอ อิทส์ เบน วัท ดัส ฮี แพร็ค-ทิส",
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "karate",
         "he practices karate",
         "he does karate"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Look in the gym. A girl is upside down! What does she do?",
       "thai": "ดูในโรงยิมสิ มีเด็กผู้หญิงกลับหัวอยู่ เธอทำอะไร",
-      "thaiPhonetic": "ลุค อิน เดอะ จิม อะ เกิร์ล อิซ อัพ-ไซด์ ดาวน์ วัท ดัส ชี ดู"
+      "thaiPhonetic": "ลุค อิน เดอะ จิม อะ เกิร์ล อิซ อัพ-ไซด์ ดาวน์ วัท ดัส ชี ดู",
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "a cartwheel",
         "she does a cartwheel",
         "she does cartwheels"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "And there is my friend Sam with a red scarf. What does he show us?",
       "thai": "แล้วนั่นแซมเพื่อนฉันถือผ้าพันคอสีแดง เขาโชว์อะไรให้เราดู",
-      "thaiPhonetic": "แอนด์ แดร์ อิซ มาย เฟรนด์ แซม วิธ อะ เร็ด สการ์ฟ วัท ดัส ฮี โชว์ อัส"
+      "thaiPhonetic": "แอนด์ แดร์ อิซ มาย เฟรนด์ แซม วิธ อะ เร็ด สการ์ฟ วัท ดัส ฮี โชว์ อัส",
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +92,8 @@
         "a magic trick",
         "he shows us a magic trick",
         "a magic trick with a scarf"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +101,8 @@
       "id": "turn-9",
       "text": "Wow, the scarf is gone! I want to join the magic club too.",
       "thai": "ว้าว ผ้าพันคอหายไปแล้ว ฉันอยากเข้าชมรมมายากลด้วย",
-      "thaiPhonetic": "ว้าว เดอะ สการ์ฟ อิซ กอน ไอ วานท์ ทู จอยน์ เดอะ แมจ-จิค คลับ ทู"
+      "thaiPhonetic": "ว้าว เดอะ สการ์ฟ อิซ กอน ไอ วานท์ ทู จอยน์ เดอะ แมจ-จิค คลับ ทู",
+      "audio": "audio/dialogues/05-early-grade/004-after-school-clubs/turn-9.mp3"
     }
   ]
 }

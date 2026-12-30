@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "หนึ่งวันที่ห้าง", "en": "A Day at the Mall"},
     "sentences": [
-      {"en": "Lily and Mom go to the big shopping mall.", "th": "ลิลลี่กับแม่ไปห้างสรรพสินค้าใหญ่", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม โก ทู เดอะ บิ๊ก ชาพ-ปิ้ง มอล"},
-      {"en": "\"Excuse me, could you help us read this mall map?\" Mom asks.", "th": "แม่ถามว่า \"ขอโทษค่ะ ช่วยอ่านแผนผังห้างนี้ให้หน่อยได้ไหมคะ\"", "thaiPhonetic": "เอ็กซ์-คิวส์ มี คูด ยู เฮลพ์ อัส รีด ดิส มอล แม็พ มาม แอสก์ส"},
-      {"en": "Ken at the information desk shows them the way.", "th": "คุณเคนที่จุดประชาสัมพันธ์บอกทางให้", "thaiPhonetic": "เค็น แอท ดิ อิน-เฟอร์-เม-ชั่น เดสก์ โชว์ส เด็ม เดอะ เวย์"},
-      {"en": "\"I'm sorry, I didn't see the wet floor sign,\" says Lily.", "th": "ลิลลี่พูดว่า \"ขอโทษค่ะ หนูไม่เห็นป้ายระวังพื้นเปียก\"", "thaiPhonetic": "ไอม์ ซา-รี่ ไอ ดิด-เดินท์ ซี เดอะ เว็ท ฟลอร์ ไซน์ เซส ลิล-ลี่"},
-      {"en": "\"Excuse me, is there a water fountain near here?\" she asks.", "th": "เธอถามว่า \"ขอโทษค่ะ แถวนี้มีที่กดน้ำดื่มไหมคะ\"", "thaiPhonetic": "เอ็กซ์-คิวส์ มี อิซ แดร์ อะ วอ-เด้อร์ ฟาวน์-เทิ่น เนียร์ เฮียร์ ชี แอสก์ส"},
-      {"en": "After that, they eat noodles at the food court.", "th": "หลังจากนั้น พวกเขากินก๋วยเตี๋ยวที่ศูนย์อาหาร", "thaiPhonetic": "แอฟ-เท่อร์ แดท เดย์ อีท นู-เดิ้ลส์ แอท เดอะ ฟูด คอร์ท"}
+      {"en": "Lily and Mom go to the big shopping mall.", "th": "ลิลลี่กับแม่ไปห้างสรรพสินค้าใหญ่", "thaiPhonetic": "ลิล-ลี่ แอนด์ มาม โก ทู เดอะ บิ๊ก ชาพ-ปิ้ง มอล", "audio": "audio/stories/05-early-grade/074-out-and-about/1.mp3"},
+      {"en": "\"Excuse me, could you help us read this mall map?\" Mom asks.", "th": "แม่ถามว่า \"ขอโทษค่ะ ช่วยอ่านแผนผังห้างนี้ให้หน่อยได้ไหมคะ\"", "thaiPhonetic": "เอ็กซ์-คิวส์ มี คูด ยู เฮลพ์ อัส รีด ดิส มอล แม็พ มาม แอสก์ส", "audio": "audio/stories/05-early-grade/074-out-and-about/2.mp3"},
+      {"en": "Ken at the information desk shows them the way.", "th": "คุณเคนที่จุดประชาสัมพันธ์บอกทางให้", "thaiPhonetic": "เค็น แอท ดิ อิน-เฟอร์-เม-ชั่น เดสก์ โชว์ส เด็ม เดอะ เวย์", "audio": "audio/stories/05-early-grade/074-out-and-about/3.mp3"},
+      {"en": "\"I'm sorry, I didn't see the wet floor sign,\" says Lily.", "th": "ลิลลี่พูดว่า \"ขอโทษค่ะ หนูไม่เห็นป้ายระวังพื้นเปียก\"", "thaiPhonetic": "ไอม์ ซา-รี่ ไอ ดิด-เดินท์ ซี เดอะ เว็ท ฟลอร์ ไซน์ เซส ลิล-ลี่", "audio": "audio/stories/05-early-grade/074-out-and-about/4.mp3"},
+      {"en": "\"Excuse me, is there a water fountain near here?\" she asks.", "th": "เธอถามว่า \"ขอโทษค่ะ แถวนี้มีที่กดน้ำดื่มไหมคะ\"", "thaiPhonetic": "เอ็กซ์-คิวส์ มี อิซ แดร์ อะ วอ-เด้อร์ ฟาวน์-เทิ่น เนียร์ เฮียร์ ชี แอสก์ส", "audio": "audio/stories/05-early-grade/074-out-and-about/5.mp3"},
+      {"en": "After that, they eat noodles at the food court.", "th": "หลังจากนั้น พวกเขากินก๋วยเตี๋ยวที่ศูนย์อาหาร", "thaiPhonetic": "แอฟ-เท่อร์ แดท เดย์ อีท นู-เดิ้ลส์ แอท เดอะ ฟูด คอร์ท", "audio": "audio/stories/05-early-grade/074-out-and-about/6.mp3"}
     ],
     "questions": [
       {"word": "information-desk", "question": {"th": "ใครบอกทางให้พวกเขา", "en": "Who shows them the way?"}, "options": ["Ken at the information desk", "A police officer", "Lily"], "answer": 0, "evidence": 2},

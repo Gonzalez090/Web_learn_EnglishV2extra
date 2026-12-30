@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "วันอาทิตย์ฝนตก", "en": "A Rainy Sunday"},
     "sentences": [
-      {"en": "It rained all day last Sunday, so Lily stayed home.", "th": "วันอาทิตย์ที่แล้วฝนตกทั้งวัน ลิลลี่จึงอยู่บ้าน", "thaiPhonetic": "อิท เรนด์ ออล เดย์ แลสท์ ซัน-เดย์ โซ ลิล-ลี่ สเตย์ด์ โฮม"},
-      {"en": "In the morning, she watched a funny cartoon with Max.", "th": "ตอนเช้า เธอดูการ์ตูนตลกๆ กับแม็กซ์", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง ชี วาชท์ อะ ฟัน-นี่ คาร์-ทูน วิธ แม็กซ์"},
-      {"en": "Then they lined up the dominoes and pushed the first one.", "th": "จากนั้นพวกเขาตั้งโดมิโนเป็นแถวแล้วผลักตัวแรก", "thaiPhonetic": "เด็น เดย์ ไลน์ด์ อัพ เดอะ ดา-เมอะ-โนซ แอนด์ พุชท์ เดอะ เฟิร์สท์ วัน"},
-      {"en": "After lunch, Lily glued beach photos in her scrapbook.", "th": "หลังอาหารกลางวัน ลิลลี่แปะรูปเที่ยวทะเลลงในสมุดภาพสะสม", "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ลิล-ลี่ กลูด์ บีช โฟ-โต้ส์ อิน เฮอร์ สแครพ-บุค"},
-      {"en": "Mom pressed a star cookie cutter into the dough.", "th": "แม่กดแม่พิมพ์คุกกี้รูปดาวลงบนแป้ง", "thaiPhonetic": "มาม เพรสท์ อะ สตาร์ คุก-กี้ คัท-เท่อร์ อิน-ทู เดอะ โด"},
-      {"en": "In the evening, the whole family danced to karaoke songs.", "th": "ตอนค่ำ ทั้งครอบครัวเต้นตามเพลงคาราโอเกะ", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง เดอะ โฮล แฟม-มะ-ลี่ แดนซ์ท์ ทู แค-รี-โอ-กี้ ซองส์"}
+      {"en": "It rained all day last Sunday, so Lily stayed home.", "th": "วันอาทิตย์ที่แล้วฝนตกทั้งวัน ลิลลี่จึงอยู่บ้าน", "thaiPhonetic": "อิท เรนด์ ออล เดย์ แลสท์ ซัน-เดย์ โซ ลิล-ลี่ สเตย์ด์ โฮม", "audio": "audio/stories/05-early-grade/009-rainy-day-fun/1.mp3"},
+      {"en": "In the morning, she watched a funny cartoon with Max.", "th": "ตอนเช้า เธอดูการ์ตูนตลกๆ กับแม็กซ์", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง ชี วาชท์ อะ ฟัน-นี่ คาร์-ทูน วิธ แม็กซ์", "audio": "audio/stories/05-early-grade/009-rainy-day-fun/2.mp3"},
+      {"en": "Then they lined up the dominoes and pushed the first one.", "th": "จากนั้นพวกเขาตั้งโดมิโนเป็นแถวแล้วผลักตัวแรก", "thaiPhonetic": "เด็น เดย์ ไลน์ด์ อัพ เดอะ ดา-เมอะ-โนซ แอนด์ พุชท์ เดอะ เฟิร์สท์ วัน", "audio": "audio/stories/05-early-grade/009-rainy-day-fun/3.mp3"},
+      {"en": "After lunch, Lily glued beach photos in her scrapbook.", "th": "หลังอาหารกลางวัน ลิลลี่แปะรูปเที่ยวทะเลลงในสมุดภาพสะสม", "thaiPhonetic": "แอฟ-เท่อร์ ลันช์ ลิล-ลี่ กลูด์ บีช โฟ-โต้ส์ อิน เฮอร์ สแครพ-บุค", "audio": "audio/stories/05-early-grade/009-rainy-day-fun/4.mp3"},
+      {"en": "Mom pressed a star cookie cutter into the dough.", "th": "แม่กดแม่พิมพ์คุกกี้รูปดาวลงบนแป้ง", "thaiPhonetic": "มาม เพรสท์ อะ สตาร์ คุก-กี้ คัท-เท่อร์ อิน-ทู เดอะ โด", "audio": "audio/stories/05-early-grade/009-rainy-day-fun/5.mp3"},
+      {"en": "In the evening, the whole family danced to karaoke songs.", "th": "ตอนค่ำ ทั้งครอบครัวเต้นตามเพลงคาราโอเกะ", "thaiPhonetic": "อิน ดิ อีฟ-นิ่ง เดอะ โฮล แฟม-มะ-ลี่ แดนซ์ท์ ทู แค-รี-โอ-กี้ ซองส์", "audio": "audio/stories/05-early-grade/009-rainy-day-fun/6.mp3"}
     ],
     "questions": [
       {"word": "cartoon", "question": {"th": "ลิลลี่ดูอะไรกับแม็กซ์", "en": "What did Lily watch with Max?"}, "options": ["A funny cartoon", "A cooking show", "A soccer game"], "answer": 0, "evidence": 1},

@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "เพื่อนทางจดหมายของโนอาห์", "en": "Noah's Pen Pal"},
     "sentences": [
-      {"en": "Noah's pen pal, Leo, visits from his hometown, Chiang Mai.", "th": "ลีโอเพื่อนทางจดหมายของโนอาห์มาเยี่ยมจากบ้านเกิดที่เชียงใหม่", "thaiPhonetic": "โน-อาห์ส เพ็น แพล ลี-โอ วิซ-ซิทส์ ฟรัม ฮิส โฮม-ทาวน์ เชียง ใหม่"},
-      {"en": "At the cafe, Noah asks, \"What is your favorite hobby?\"", "th": "ที่ร้านกาแฟ โนอาห์ถามว่า \"งานอดิเรกที่ชอบที่สุดของนายคืออะไร\"", "thaiPhonetic": "แอท เดอะ แค-เฟ โน-อาห์ แอสก์ส วัท อิซ ยัวร์ เฟ-เว่อ-ริท ฮา-บี้"},
-      {"en": "Leo says his hobby is drawing comics.", "th": "ลีโอบอกว่างานอดิเรกของเขาคือวาดการ์ตูน", "thaiPhonetic": "ลี-โอ เซส ฮิส ฮา-บี้ อิซ ดรอ-อิ้ง คา-มิคส์"},
-      {"en": "Then Leo asks, \"Why is your nickname Tiger?\"", "th": "แล้วลีโอก็ถามว่า \"ทำไมชื่อเล่นของนายถึงเป็นไทเกอร์\"", "thaiPhonetic": "เด็น ลี-โอ แอสก์ส วาย อิซ ยัวร์ นิค-เนม ไท-เก้อร์"},
-      {"en": "Noah laughs and says, \"Because I run very fast!\"", "th": "โนอาห์หัวเราะแล้วตอบว่า \"เพราะฉันวิ่งเร็วมากไง\"", "thaiPhonetic": "โน-อาห์ ลาฟส์ แอนด์ เซส บี-คอส ไอ รัน เว-รี่ แฟสท์"},
-      {"en": "Before Leo goes home, they write down each other's email.", "th": "ก่อนลีโอกลับบ้าน ทั้งคู่จดอีเมลของกันและกันไว้", "thaiPhonetic": "บิ-ฟอร์ ลี-โอ โกส์ โฮม เดย์ ไรท์ ดาวน์ อีช อัด-เธ่อร์ส อี-เมล"}
+      {"en": "Noah's pen pal, Leo, visits from his hometown, Chiang Mai.", "th": "ลีโอเพื่อนทางจดหมายของโนอาห์มาเยี่ยมจากบ้านเกิดที่เชียงใหม่", "thaiPhonetic": "โน-อาห์ส เพ็น แพล ลี-โอ วิซ-ซิทส์ ฟรัม ฮิส โฮม-ทาวน์ เชียง ใหม่", "audio": "audio/stories/05-early-grade/034-friends-at-the-cafe/1.mp3"},
+      {"en": "At the cafe, Noah asks, \"What is your favorite hobby?\"", "th": "ที่ร้านกาแฟ โนอาห์ถามว่า \"งานอดิเรกที่ชอบที่สุดของนายคืออะไร\"", "thaiPhonetic": "แอท เดอะ แค-เฟ โน-อาห์ แอสก์ส วัท อิซ ยัวร์ เฟ-เว่อ-ริท ฮา-บี้", "audio": "audio/stories/05-early-grade/034-friends-at-the-cafe/2.mp3"},
+      {"en": "Leo says his hobby is drawing comics.", "th": "ลีโอบอกว่างานอดิเรกของเขาคือวาดการ์ตูน", "thaiPhonetic": "ลี-โอ เซส ฮิส ฮา-บี้ อิซ ดรอ-อิ้ง คา-มิคส์", "audio": "audio/stories/05-early-grade/034-friends-at-the-cafe/3.mp3"},
+      {"en": "Then Leo asks, \"Why is your nickname Tiger?\"", "th": "แล้วลีโอก็ถามว่า \"ทำไมชื่อเล่นของนายถึงเป็นไทเกอร์\"", "thaiPhonetic": "เด็น ลี-โอ แอสก์ส วาย อิซ ยัวร์ นิค-เนม ไท-เก้อร์", "audio": "audio/stories/05-early-grade/034-friends-at-the-cafe/4.mp3"},
+      {"en": "Noah laughs and says, \"Because I run very fast!\"", "th": "โนอาห์หัวเราะแล้วตอบว่า \"เพราะฉันวิ่งเร็วมากไง\"", "thaiPhonetic": "โน-อาห์ ลาฟส์ แอนด์ เซส บี-คอส ไอ รัน เว-รี่ แฟสท์", "audio": "audio/stories/05-early-grade/034-friends-at-the-cafe/5.mp3"},
+      {"en": "Before Leo goes home, they write down each other's email.", "th": "ก่อนลีโอกลับบ้าน ทั้งคู่จดอีเมลของกันและกันไว้", "thaiPhonetic": "บิ-ฟอร์ ลี-โอ โกส์ โฮม เดย์ ไรท์ ดาวน์ อีช อัด-เธ่อร์ส อี-เมล", "audio": "audio/stories/05-early-grade/034-friends-at-the-cafe/6.mp3"}
     ],
     "questions": [
       {"word": "hometown", "question": {"th": "บ้านเกิดของลีโออยู่ที่ไหน", "en": "What is Leo's hometown?"}, "options": ["Chiang Mai", "Bangkok", "Phuket"], "answer": 0, "evidence": 0},

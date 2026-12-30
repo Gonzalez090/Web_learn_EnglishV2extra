@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You took the night train with Mom and Lily! Where did you sit?",
       "thai": "หลานนั่งรถไฟกลางคืนกับแม่และลิลลี่มา หลานนั่งตรงไหน",
-      "thaiPhonetic": "ยู ทุค เดอะ ไนท์ เทรน วิธ มาม แอนด์ ลิล-ลี่ แวร์ ดิด ยู ซิท"
+      "thaiPhonetic": "ยู ทุค เดอะ ไนท์ เทรน วิธ มาม แอนด์ ลิล-ลี่ แวร์ ดิด ยู ซิท",
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "in the window seat",
         "the window seat",
         "i sat in the window seat"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Remember lunch? We ate fried rice. Where did we eat it?",
       "thai": "จำมื้อกลางวันได้ไหม เรากินข้าวผัดกัน เรากินที่ไหนนะ",
-      "thaiPhonetic": "รี-เมม-เบ้อร์ ลันช์ วี เอท ฟรายด์ ไร้ซ์ แวร์ ดิด วี อีท อิท"
+      "thaiPhonetic": "รี-เมม-เบ้อร์ ลันช์ วี เอท ฟรายด์ ไร้ซ์ แวร์ ดิด วี อีท อิท",
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "in the dining car",
         "the dining car",
         "we ate in the dining car"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "Did you see any farmers? Where did you see one?",
       "thai": "หลานเห็นชาวนาบ้างไหม เห็นที่ไหน",
-      "thaiPhonetic": "ดิด ยู ซี เอ-นี่ ฟาร์-เม่อร์ส แวร์ ดิด ยู ซี วัน"
+      "thaiPhonetic": "ดิด ยู ซี เอ-นี่ ฟาร์-เม่อร์ส แวร์ ดิด ยู ซี วัน",
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +70,8 @@
         "in a rice field",
         "in the rice field",
         "a wide rice field"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +79,8 @@
       "id": "turn-7",
       "text": "And at night, where did you sleep?",
       "thai": "แล้วตอนกลางคืน หลานนอนตรงไหน",
-      "thaiPhonetic": "แอนด์ แอท ไนท์ แวร์ ดิด ยู สลีพ"
+      "thaiPhonetic": "แอนด์ แอท ไนท์ แวร์ ดิด ยู สลีพ",
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "on the top bunk bed",
         "the bunk bed",
         "i slept on the bunk bed"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "And I slept on the bottom one. The train was like a moving hotel!",
       "thai": "ส่วนพี่นอนเตียงล่าง รถไฟเหมือนโรงแรมที่วิ่งได้เลย",
-      "thaiPhonetic": "แอนด์ ไอ สเล็พท์ อาน เดอะ บา-เดิ่ม วัน เดอะ เทรน วัซ ไลค์ อะ มู-วิ่ง โฮ-เท็ล"
+      "thaiPhonetic": "แอนด์ ไอ สเล็พท์ อาน เดอะ บา-เดิ่ม วัน เดอะ เทรน วัซ ไลค์ อะ มู-วิ่ง โฮ-เท็ล",
+      "audio": "audio/dialogues/05-early-grade/012-on-the-train/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Let's make our family chart! This photo is from our cousin's wedding. What color is the groom's suit?",
       "thai": "มาทำแผนผังครอบครัวกัน รูปนี้จากงานแต่งของลูกพี่ลูกน้องเรา ชุดสูทของเจ้าบ่าวสีอะไร",
-      "thaiPhonetic": "เล็ทส์ เมค อาวร์ แฟม-มะ-ลี่ ชาร์ท ดิส โฟ-โต้ อิซ ฟรัม อาวร์ คัซ-เซิ่นส์ เว็ด-ดิ้ง วัท คัล-เล่อร์ อิซ เดอะ กรูมส์ ซูท"
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ แฟม-มะ-ลี่ ชาร์ท ดิส โฟ-โต้ อิซ ฟรัม อาวร์ คัซ-เซิ่นส์ เว็ด-ดิ้ง วัท คัล-เล่อร์ อิซ เดอะ กรูมส์ ซูท",
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "the groom's tie is red",
         "it's black",
         "black"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "Now let's draw our neighbors. Who takes those dogs to the park?",
       "thai": "ทีนี้มาวาดรูปเพื่อนบ้านกัน ใครพาหมาพวกนั้นไปสวน",
-      "thaiPhonetic": "นาว เล็ทส์ ดรอ อาวร์ เน-เบ้อร์ส ฮู เทคส์ โดส ด็อกส์ ทู เดอะ พาร์ค"
+      "thaiPhonetic": "นาว เล็ทส์ ดรอ อาวร์ เน-เบ้อร์ส ฮู เทคส์ โดส ด็อกส์ ทู เดอะ พาร์ค",
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "dog walker",
         "the dog walker",
         "a dog walker"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "This photo is from the family party. Whose birdcage is that by the window?",
       "thai": "รูปนี้จากงานเลี้ยงครอบครัว กรงนกข้างหน้าต่างนั่นของใคร",
-      "thaiPhonetic": "ดิส โฟ-โต้ อิซ ฟรัม เดอะ แฟม-มะ-ลี่ พาร์-ตี้ ฮูซ เบิร์ด-เคจ อิซ แดท บาย เดอะ วิน-โดว์"
+      "thaiPhonetic": "ดิส โฟ-โต้ อิซ ฟรัม เดอะ แฟม-มะ-ลี่ พาร์-ตี้ ฮูซ เบิร์ด-เคจ อิซ แดท บาย เดอะ วิน-โดว์",
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +73,8 @@
         "the birdcage is my aunt's",
         "my aunt's",
         "it's my aunt's"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +82,8 @@
       "id": "turn-7",
       "text": "In this park photo, Grandma is sitting near a bench. Whose yellow wristband is on the bench?",
       "thai": "ในรูปที่สวนนี้ ยายนั่งอยู่ใกล้ม้านั่ง สายรัดข้อมือสีเหลืองบนม้านั่งเป็นของใคร",
-      "thaiPhonetic": "อิน ดิส พาร์ค โฟ-โต้ แกรน-ม่า อิซ ซิท-ทิ่ง เนียร์ อะ เบ็นช์ ฮูซ เย-โล่ว ริสท์-แบนด์ อิซ อาน เดอะ เบ็นช์"
+      "thaiPhonetic": "อิน ดิส พาร์ค โฟ-โต้ แกรน-ม่า อิซ ซิท-ทิ่ง เนียร์ อะ เบ็นช์ ฮูซ เย-โล่ว ริสท์-แบนด์ อิซ อาน เดอะ เบ็นช์",
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +97,8 @@
         "the yellow wristband is grandma's",
         "it's hers",
         "it's grandma's"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +106,8 @@
       "id": "turn-9",
       "text": "Yes, Grandma wears it on her morning walks. Our family chart looks great!",
       "thai": "ใช่ ยายใส่ตอนเดินออกกำลังตอนเช้า แผนผังครอบครัวของเราดูดีมาก",
-      "thaiPhonetic": "เยส แกรน-ม่า แวร์ส อิท อาน เฮอร์ มอร์-นิ่ง วอล์คส์ อาวร์ แฟม-มะ-ลี่ ชาร์ท ลุคส์ เกรท"
+      "thaiPhonetic": "เยส แกรน-ม่า แวร์ส อิท อาน เฮอร์ มอร์-นิ่ง วอล์คส์ อาวร์ แฟม-มะ-ลี่ ชาร์ท ลุคส์ เกรท",
+      "audio": "audio/dialogues/05-early-grade/060-review-family-and-neighbors/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "This is the town library! You need a card to borrow books. Ask Walter to help you.",
       "thai": "นี่คือห้องสมุดของเมือง ต้องมีบัตรถึงจะยืมหนังสือได้ ขอให้คุณวอลเตอร์ช่วยสิ",
-      "thaiPhonetic": "ดิส อิซ เดอะ ทาวน์ ไล-เบร-รี่ ยู นีด อะ คาร์ด ทู บา-โร่ว บุคส์ แอสก์ วอล-เท่อร์ ทู เฮลพ์ ยู"
+      "thaiPhonetic": "ดิส อิซ เดอะ ทาวน์ ไล-เบร-รี่ ยู นีด อะ คาร์ด ทู บา-โร่ว บุคส์ แอสก์ วอล-เท่อร์ ทู เฮลพ์ ยู",
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "can you help me make a library card",
         "i need a library card",
         "a library card please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Here is your new card! Now you can borrow books. Do you have any questions?",
       "thai": "นี่บัตรใหม่ของหนูครับ ตอนนี้ยืมหนังสือได้แล้ว มีคำถามอะไรไหมครับ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ นู คาร์ด นาว ยู แคน บา-โร่ว บุคส์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ นู คาร์ด นาว ยู แคน บา-โร่ว บุคส์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์",
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -44,7 +47,8 @@
         "what is the due date",
         "when is the due date",
         "can you tell me the due date"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -52,7 +56,8 @@
       "id": "turn-5",
       "text": "We're going to Grandma's by car tomorrow. You can listen to a story on the way! Ask Walter.",
       "thai": "พรุ่งนี้เราจะนั่งรถไปบ้านยาย ฟังนิทานระหว่างทางได้นะ ถามคุณวอลเตอร์สิ",
-      "thaiPhonetic": "เวียร์ โก-อิ้ง ทู แกรน-ม่าส์ บาย คาร์ ทู-มา-โร่ว ยู แคน ลิ-เซิ่น ทู อะ สตอ-รี่ อาน เดอะ เวย์ แอสก์ วอล-เท่อร์"
+      "thaiPhonetic": "เวียร์ โก-อิ้ง ทู แกรน-ม่าส์ บาย คาร์ ทู-มา-โร่ว ยู แคน ลิ-เซิ่น ทู อะ สตอ-รี่ อาน เดอะ เวย์ แอสก์ วอล-เท่อร์",
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +69,8 @@
         "can i borrow this audiobook",
         "may i borrow an audiobook",
         "an audiobook for my trip please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +78,8 @@
       "id": "turn-7",
       "text": "Shh! You are talking very loudly. Please look at the sign on the wall.",
       "thai": "ชู่ว หนูพูดเสียงดังมากครับ ดูป้ายบนผนังหน่อยนะครับ",
-      "thaiPhonetic": "ชู่ว ยู อาร์ ทอล์ค-กิ้ง เว-รี่ เลาด์-ลี่ พลีส ลุค แอท เดอะ ไซน์ อาน เดอะ วอลล์"
+      "thaiPhonetic": "ชู่ว ยู อาร์ ทอล์ค-กิ้ง เว-รี่ เลาด์-ลี่ พลีส ลุค แอท เดอะ ไซน์ อาน เดอะ วอลล์",
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +91,8 @@
         "sorry this is a quiet zone",
         "i'm sorry it's a quiet zone",
         "i forgot this is a quiet zone"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +100,8 @@
       "id": "turn-9",
       "text": "That's OK. Enjoy your books, and see you next week!",
       "thai": "ไม่เป็นไรครับ ขอให้สนุกกับหนังสือนะครับ แล้วพบกันสัปดาห์หน้า",
-      "thaiPhonetic": "แดทส์ โอ-เค เอ็น-จอย ยัวร์ บุคส์ แอนด์ ซี ยู เน็กซ์ วีค"
+      "thaiPhonetic": "แดทส์ โอ-เค เอ็น-จอย ยัวร์ บุคส์ แอนด์ ซี ยู เน็กซ์ วีค",
+      "audio": "audio/dialogues/05-early-grade/071-at-the-library/turn-9.mp3"
     }
   ]
 }

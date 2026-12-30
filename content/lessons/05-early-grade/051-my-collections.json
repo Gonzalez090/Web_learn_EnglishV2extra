@@ -12,12 +12,12 @@
   "story": {
     "title": {"th": "บ่ายวันฝนตก", "en": "A Rainy Afternoon"},
     "sentences": [
-      {"en": "It's a rainy afternoon, and Noah's friends are at his house.", "th": "บ่ายวันฝนตก เพื่อนๆ ของโนอาห์มาอยู่ที่บ้านเขา", "thaiPhonetic": "อิทส์ อะ เรน-นี่ แอฟ-เท่อร์-นูน แอนด์ โน-อาห์ส เฟรนด์ส อาร์ แอท ฮิส เฮาส์"},
-      {"en": "Noah is adding a new shell to his collection.", "th": "โนอาห์กำลังเพิ่มเปลือกหอยอันใหม่ลงในของสะสม", "thaiPhonetic": "โน-อาห์ อิซ แอด-ดิ้ง อะ นู เชลล์ ทู ฮิส เคอะ-เล็ค-ชั่น"},
-      {"en": "Leo and Max are swapping trading cards on the floor.", "th": "ลีโอกับแม็กซ์กำลังแลกการ์ดสะสมกันอยู่บนพื้น", "thaiPhonetic": "ลี-โอ แอนด์ แม็กซ์ อาร์ สวาพ-ปิ้ง เทร-ดิ้ง คาร์ดส์ อาน เดอะ ฟลอร์"},
-      {"en": "Noah's little sister is playing with her action figures.", "th": "น้องสาวของโนอาห์กำลังเล่นฟิกเกอร์ของเธอ", "thaiPhonetic": "โน-อาห์ส ลิ-เดิ้ล ซิส-เติ่ร์ อิซ เพลย์-อิ้ง วิธ เฮอร์ แอค-ชั่น ฟิก-เกียร์ส"},
-      {"en": "Grandpa is painting a tiny yellow model car.", "th": "คุณตากำลังทาสีรถจำลองสีเหลืองคันจิ๋ว", "thaiPhonetic": "แกรน-ป้า อิซ เพน-ติ้ง อะ ไท-นี่ เย-โล่ว มา-เดิ้ล คาร์"},
-      {"en": "Listen! Noah's music box is playing a sweet song.", "th": "ฟังสิ กล่องดนตรีของโนอาห์กำลังเล่นเพลงเพราะๆ", "thaiPhonetic": "ลิ-เซิ่น โน-อาห์ส มิว-สิค บากซ์ อิซ เพลย์-อิ้ง อะ สวีท ซอง"}
+      {"en": "It's a rainy afternoon, and Noah's friends are at his house.", "th": "บ่ายวันฝนตก เพื่อนๆ ของโนอาห์มาอยู่ที่บ้านเขา", "thaiPhonetic": "อิทส์ อะ เรน-นี่ แอฟ-เท่อร์-นูน แอนด์ โน-อาห์ส เฟรนด์ส อาร์ แอท ฮิส เฮาส์", "audio": "audio/stories/05-early-grade/051-my-collections/1.mp3"},
+      {"en": "Noah is adding a new shell to his collection.", "th": "โนอาห์กำลังเพิ่มเปลือกหอยอันใหม่ลงในของสะสม", "thaiPhonetic": "โน-อาห์ อิซ แอด-ดิ้ง อะ นู เชลล์ ทู ฮิส เคอะ-เล็ค-ชั่น", "audio": "audio/stories/05-early-grade/051-my-collections/2.mp3"},
+      {"en": "Leo and Max are swapping trading cards on the floor.", "th": "ลีโอกับแม็กซ์กำลังแลกการ์ดสะสมกันอยู่บนพื้น", "thaiPhonetic": "ลี-โอ แอนด์ แม็กซ์ อาร์ สวาพ-ปิ้ง เทร-ดิ้ง คาร์ดส์ อาน เดอะ ฟลอร์", "audio": "audio/stories/05-early-grade/051-my-collections/3.mp3"},
+      {"en": "Noah's little sister is playing with her action figures.", "th": "น้องสาวของโนอาห์กำลังเล่นฟิกเกอร์ของเธอ", "thaiPhonetic": "โน-อาห์ส ลิ-เดิ้ล ซิส-เติ่ร์ อิซ เพลย์-อิ้ง วิธ เฮอร์ แอค-ชั่น ฟิก-เกียร์ส", "audio": "audio/stories/05-early-grade/051-my-collections/4.mp3"},
+      {"en": "Grandpa is painting a tiny yellow model car.", "th": "คุณตากำลังทาสีรถจำลองสีเหลืองคันจิ๋ว", "thaiPhonetic": "แกรน-ป้า อิซ เพน-ติ้ง อะ ไท-นี่ เย-โล่ว มา-เดิ้ล คาร์", "audio": "audio/stories/05-early-grade/051-my-collections/5.mp3"},
+      {"en": "Listen! Noah's music box is playing a sweet song.", "th": "ฟังสิ กล่องดนตรีของโนอาห์กำลังเล่นเพลงเพราะๆ", "thaiPhonetic": "ลิ-เซิ่น โน-อาห์ส มิว-สิค บากซ์ อิซ เพลย์-อิ้ง อะ สวีท ซอง", "audio": "audio/stories/05-early-grade/051-my-collections/6.mp3"}
     ],
     "questions": [
       {"word": "collection", "question": {"th": "โนอาห์กำลังเพิ่มอะไรลงในของสะสม", "en": "What is Noah adding to his collection?"}, "options": ["A new shell", "A stamp", "A crystal"], "answer": 0, "evidence": 1},

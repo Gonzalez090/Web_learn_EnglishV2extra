@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "This mall is so big! I can't find the toy shop on this board. Ask the man next to us for help.",
       "thai": "ห้างนี้ใหญ่จัง แม่หาร้านของเล่นบนป้ายนี้ไม่เจอ ขอให้คุณผู้ชายข้างๆ เราช่วยหน่อยสิ",
-      "thaiPhonetic": "ดิส มอล อิซ โซ บิ๊ก ไอ แคนท์ ไฟนด์ เดอะ ทอย ชาพ อาน ดิส บอร์ด แอสก์ เดอะ แมน เน็กซ์ ทู อัส ฟอร์ เฮลพ์"
+      "thaiPhonetic": "ดิส มอล อิซ โซ บิ๊ก ไอ แคนท์ ไฟนด์ เดอะ ทอย ชาพ อาน ดิส บอร์ด แอสก์ เดอะ แมน เน็กซ์ ทู อัส ฟอร์ เฮลพ์",
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -24,7 +25,8 @@
         "can you help me read this mall map",
         "help me read the mall map please",
         "where is the toy shop on the mall map"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -32,7 +34,8 @@
       "id": "turn-3",
       "text": "Oops! Be careful! The floor is wet here. Did you see the yellow sign?",
       "thai": "อุ๊ย ระวังครับ ตรงนี้พื้นเปียก หนูเห็นป้ายสีเหลืองไหมครับ",
-      "thaiPhonetic": "อุ๊พส์ บี แคร์-ฟุล เดอะ ฟลอร์ อิซ เว็ท เฮียร์ ดิด ยู ซี เดอะ เย-โล่ว ไซน์"
+      "thaiPhonetic": "อุ๊พส์ บี แคร์-ฟุล เดอะ ฟลอร์ อิซ เว็ท เฮียร์ ดิด ยู ซี เดอะ เย-โล่ว ไซน์",
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -46,7 +49,8 @@
         "i'm sorry i missed the wet floor sign",
         "no i didn't",
         "sorry i didn't see it"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -54,7 +58,8 @@
       "id": "turn-5",
       "text": "Oh no, you lost your hat! Ask Ken where people take lost things.",
       "thai": "ตายแล้ว ลูกทำหมวกหาย ถามคุณเคนสิว่าของหายเขาเอาไปไว้ที่ไหน",
-      "thaiPhonetic": "โอ โน ยู ลอสท์ ยัวร์ แฮท แอสก์ เค็น แวร์ พี-เพิ่ล เทค ลอสท์ ธิงส์"
+      "thaiPhonetic": "โอ โน ยู ลอสท์ ยัวร์ แฮท แอสก์ เค็น แวร์ พี-เพิ่ล เทค ลอสท์ ธิงส์",
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +71,8 @@
         "where is the lost and found",
         "is there a lost and found",
         "the lost and found please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +80,8 @@
       "id": "turn-7",
       "text": "Here is your hat! You look thirsty after all that walking. Can I help you with anything else?",
       "thai": "นี่หมวกของหนูครับ เดินมาเยอะคงหิวน้ำ มีอะไรให้ช่วยอีกไหมครับ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ แฮท ยู ลุค เธิร์ส-ตี้ แอฟ-เท่อร์ ออล แดท วอล์ค-กิ้ง แคน ไอ เฮลพ์ ยู วิธ เอ-นี่-ธิง เอลส์"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ แฮท ยู ลุค เธิร์ส-ตี้ แอฟ-เท่อร์ ออล แดท วอล์ค-กิ้ง แคน ไอ เฮลพ์ ยู วิธ เอ-นี่-ธิง เอลส์",
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -86,7 +93,8 @@
         "is there a water fountain",
         "where is the water fountain",
         "a water fountain please"
-      ]
+      ],
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +102,8 @@
       "id": "turn-9",
       "text": "Yes, it's next to the food court. Have a nice day!",
       "thai": "มีครับ อยู่ข้างศูนย์อาหาร ขอให้เป็นวันที่ดีนะครับ",
-      "thaiPhonetic": "เยส อิทส์ เน็กซ์ ทู เดอะ ฟูด คอร์ท แฮฟ อะ ไนซ์ เดย์"
+      "thaiPhonetic": "เยส อิทส์ เน็กซ์ ทู เดอะ ฟูด คอร์ท แฮฟ อะ ไนซ์ เดย์",
+      "audio": "audio/dialogues/05-early-grade/074-out-and-about/turn-9.mp3"
     }
   ]
 }
