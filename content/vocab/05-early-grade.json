@@ -53,7 +53,7 @@
       "searchQuery": "girl looking up word in dictionary",
       "stage": 5,
       "lesson": "001-my-school-things",
-      "tags": ["school", "look-alike-book"]
+      "tags": ["school", "look-alike-book", "look-alike-homework", "look-alike-writing"]
     },
     {
       "id": "binder",
@@ -107,7 +107,7 @@
       "searchQuery": "boy wearing name tag sticker on shirt",
       "stage": 5,
       "lesson": "001-my-school-things",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-dinosaur", "look-alike-badge"]
     },
     {
       "id": "chalkboard",
@@ -251,7 +251,7 @@
       "searchQuery": "boy underlining with ruler",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-writing", "fill-clash-word-study"]
+      "tags": ["school", "look-alike-writing", "fill-clash-word-study", "look-alike-crayon"]
     },
     {
       "id": "memorize",
@@ -269,7 +269,7 @@
       "searchQuery": "girl memorizing eyes closed holding paper",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-thinking", "fill-clash-word-study"]
+      "tags": ["school", "look-alike-thinking", "fill-clash-word-study", "look-alike-hurt", "look-alike-homework"]
     },
     {
       "id": "pronounce",
@@ -287,7 +287,7 @@
       "searchQuery": "boy speaking clearly mouth open",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "fill-clash-word-study"]
+      "tags": ["school", "fill-clash-word-study", "look-alike-yell", "look-alike-teacher", "look-alike-singing", "look-alike-secret"]
     },
     {
       "id": "subtract",
@@ -305,7 +305,7 @@
       "searchQuery": "girl doing subtraction on board",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-numbers"]
+      "tags": ["school", "look-alike-numbers", "look-alike-apple"]
     },
     {
       "id": "multiply",
@@ -323,7 +323,7 @@
       "searchQuery": "boy doing multiplication on board",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-numbers"]
+      "tags": ["school", "look-alike-numbers", "look-alike-block"]
     },
     {
       "id": "giggle",
@@ -503,7 +503,7 @@
       "searchQuery": "teacher grading papers in teachers lounge",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school", "look-alike-teacher", "fill-clash-school-room"]
+      "tags": ["school", "look-alike-teacher", "fill-clash-school-room", "look-alike-couch", "look-alike-chat"]
     },
     {
       "id": "parking-lot",
@@ -683,7 +683,7 @@
       "searchQuery": "boy doing magic trick with scarf",
       "stage": 5,
       "lesson": "004-after-school-clubs",
-      "tags": ["play"]
+      "tags": ["play", "look-alike-magic", "look-alike-shocked"]
     },
     {
       "id": "cartwheel",
@@ -809,7 +809,7 @@
       "searchQuery": "girl organizing books on shelf",
       "stage": 5,
       "lesson": "006-helping-at-home",
-      "tags": ["chores", "look-alike-shelf", "fill-clash-set-up"]
+      "tags": ["chores", "look-alike-shelf", "fill-clash-set-up", "look-alike-toy", "look-alike-sort-toys"]
     },
     {
       "id": "toolbox",
@@ -1079,7 +1079,7 @@
       "searchQuery": "planetarium dome stars children",
       "stage": 5,
       "lesson": "007-fun-places",
-      "tags": ["outings", "look-alike-space"]
+      "tags": ["outings", "look-alike-space", "look-alike-star", "look-alike-sky", "look-alike-seats", "look-alike-night"]
     },
     {
       "id": "cousin",
@@ -1313,7 +1313,7 @@
       "searchQuery": "sisters pillow fight on bed",
       "stage": 5,
       "lesson": "009-rainy-day-fun",
-      "tags": ["play", "look-alike-pillow"]
+      "tags": ["play", "look-alike-pillow", "look-alike-bed", "look-alike-in-bed", "look-alike-pajamas", "look-alike-feather"]
     },
     {
       "id": "karaoke",
@@ -1367,7 +1367,7 @@
       "searchQuery": "girl gluing photos in scrapbook",
       "stage": 5,
       "lesson": "009-rainy-day-fun",
-      "tags": ["art", "look-alike-book"]
+      "tags": ["art", "look-alike-book", "look-alike-paper", "look-alike-glue"]
     },
     {
       "id": "comic-book",
@@ -2087,7 +2087,7 @@
       "searchQuery": "girl feeling carsick in back seat",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-car", "look-alike-cough-sneeze", "look-alike-thermometer"]
     },
     {
       "id": "neck-pillow",
@@ -2105,7 +2105,7 @@
       "searchQuery": "man sleeping with travel neck pillow",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["vehicles", "look-alike-pillow", "fill-clash-train-ask"]
+      "tags": ["vehicles", "look-alike-pillow", "fill-clash-train-ask", "look-alike-car", "look-alike-in-bed", "look-alike-grandpa"]
     },
     {
       "id": "diary",
@@ -2267,7 +2267,7 @@
       "searchQuery": "sweaty girl humid weather",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-hot"]
+      "tags": ["weather", "look-alike-hot", "look-alike-wet", "look-alike-towel"]
     },
     {
       "id": "monsoon",
@@ -2303,7 +2303,7 @@
       "searchQuery": "weather map with rain clouds icons",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-tv", "look-alike-map", "look-alike-sky"]
     },
     {
       "id": "drought",
@@ -2627,7 +2627,7 @@
       "searchQuery": "magician with top hat at kids party",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["jobs", "look-alike-hat"]
+      "tags": ["jobs", "look-alike-hat", "look-alike-magic"]
     },
     {
       "id": "clown",

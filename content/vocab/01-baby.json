@@ -1757,7 +1757,7 @@
       "audioSentenceSlow": "audio/sentences/slow/pajamas.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-pajamas"]
     },
     {
       "id": "button",

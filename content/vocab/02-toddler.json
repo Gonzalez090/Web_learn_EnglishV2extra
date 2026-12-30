@@ -2795,7 +2795,7 @@
       "audioPhraseSlow": "audio/phrases/slow/old.mp3",
       "stage": 2,
       "lesson": "017-what-is-it-like",
-      "tags": ["describing", "look-alike-new-old", "look-alike-old-broken", "look-alike-teddy"]
+      "tags": ["describing", "look-alike-new-old", "look-alike-old-broken", "look-alike-teddy", "look-alike-grandpa"]
     },
     {
       "id": "pretty",
@@ -6337,7 +6337,7 @@
       "audioPhraseSlow": "audio/phrases/slow/scarf.mp3",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes", "look-alike-cold", "look-alike-hat"]
+      "tags": ["clothes", "look-alike-cold", "look-alike-hat", "look-alike-magic"]
     },
     {
       "id": "belt",

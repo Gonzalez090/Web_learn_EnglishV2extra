@@ -3818,6 +3818,14 @@
         · คำแปลไทยของผู้เรียนเป็นกลาง (ฉัน · ไม่มี ครับ/ค่ะ) เหมือนบทสนทนาส่วนใหญ่ของเว็บ · แก้ที่ phrase การ์ด S5 16 ใบ + บทสนทนาที่ใช้ประโยคเดียวกัน (รวม 041, 073, 075) · อังกฤษ/คำอ่านไม่เปลี่ยน
         · คำพูดตัวละคร (วอลเตอร์ เคน) ยังใช้ ครับ ตามเดิม · การ์ดใหม่ให้ใช้คำแปลกลางแบบนี้ (Excuse me = ขอโทษที่รบกวน · I'm sorry = ขอโทษนะ)
         · check-vocab-05, check-lessons-05, check-dialogues-05 ผ่าน · lint + tsc ผ่าน
+  - 13.5.4k–p ภาพ AI Stage 5 (Gemini · ภาพถ่ายสมจริง · ผู้ใช้สร้าง → npm run image:import-ai) — 6 ชุด 109 คำ: k บท 001–016 (18) · l 018–032 (18) · m 033–043 (18) · n 043–052 (18) · o 052–067 (18) · p 071–077 (19)
+        · prompt ทั้ง 109 ภาพ: scratchpad 610760650798/ai-prompts-s5.md (เพศคนหลักตรง voice เดิม · ไม่มีตัวหนังสือ)
+  - [x] 13.5.4k ภาพ AI ชุด 1 บท 001–016 (17/18 คำ · Gemini) — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · dictionary, name-tag (ป้ายรูปไดโนเสาร์), underline, memorize, pronounce, subtract (แอปเปิล 2+3), multiply (บล็อก 2×4), teachers-lounge, magic-trick, organize, planetarium, pillow-fight, scrapbook, carsick, neck-pillow, humid, weather-map
+        · เบลอ: underline ตัวอักษรในสมุด · teachers-lounge ยี่ห้อเครื่องชงกาแฟ · scrapbook ลายคล้ายตัวหนังสือ · ครอป: humid, planetarium · เพศตรง voice เดิมทุกคำ
+        · tag ภาพคล้าย: weather-map +tv · neck-pillow/carsick +car · pillow-fight +bed · planetarium +star · organize +toy · multiply +block · subtract +apple · pronounce +yell +teacher · name-tag +dinosaur
+        · แชททดสอบรอบ 1: ภาพผ่าน 17 คำ · ไม่ผ่านข้อภาพคล้ายกับคำ Stage ก่อน → เพิ่ม tag 44 จุด (S1–S5 · ใหม่: badge, map, sort-toys, magic, chat, pajamas, feather, glue) · underline เบลอใหม่ให้เหลือลายบรรทัดจาง
+        · ค้าง: tray-table ภาพแรกเป็นโต๊ะติดผนังรถไฟ ไม่ใช่โต๊ะพับหลังเบาะ → ขอผู้ใช้สร้างใหม่ (รวมกับชุดถัดไปได้) · needsAi 92
 - [ ] 13.6 Stage 6
 - [ ] 13.7 Stage 7
 - [ ] 13.8 Stage 8

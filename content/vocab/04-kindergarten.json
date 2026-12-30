@@ -95,7 +95,7 @@
       "audioPhraseSlow": "audio/phrases/slow/badge.mp3",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-badge"]
     },
     {
       "id": "bookshelf",
@@ -407,7 +407,7 @@
       "audioPhraseSlow": "audio/phrases/slow/feather.mp3",
       "stage": 4,
       "lesson": "002-art-corner",
-      "tags": ["art"]
+      "tags": ["art", "look-alike-feather"]
     },
     {
       "id": "frame",
@@ -2807,7 +2807,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chat.mp3",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["family", "look-alike-dinner"]
+      "tags": ["family", "look-alike-dinner", "look-alike-chat"]
     },
     {
       "id": "lap",
