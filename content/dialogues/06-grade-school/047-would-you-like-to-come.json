@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "047-would-you-like-to-come",
+  "characters": [
+    "classmate-noah",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I'm free on Saturday and Sunday! What about you?",
+      "thai": "วันเสาร์อาทิตย์ฉันว่าง แล้วเธอล่ะ",
+      "thaiPhonetic": "ไอม์ ฟรี อาน แซท-เท่อร์-เดย์ แอนด์ ซัน-เดย์ วัท อะ-เบาท์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Do you want to hang out this weekend?",
+      "thai": "สุดสัปดาห์นี้ไปเที่ยวเล่นด้วยกันไหม",
+      "thaiPhonetic": "ดู-ยู-วานท์-ทู-แฮง-เอาท์-ดิส-วีค-เอ็นด์",
+      "acceptedAnswers": [
+        "let's hang out",
+        "we can hang out",
+        "do you want to hang out",
+        "let's hang out this weekend",
+        "me too let's hang out",
+        "i'm free too",
+        "me too",
+        "let's play together",
+        "let's do something together",
+        "do you want to play"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Yes! Where can we play?",
+      "thai": "เอาสิ เราไปเล่นที่ไหนกันดี",
+      "thaiPhonetic": "เยส แวร์ แคน วี เพลย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can you come over and see my new kitten?",
+      "thai": "มาบ้านฉันดูลูกแมวตัวใหม่ไหม",
+      "thaiPhonetic": "แคน-ยู-คัม-โอ-เว่อร์-แอนด์-ซี-มาย-นู-คิท-เทิ่น",
+      "acceptedAnswers": [
+        "you can come over",
+        "can you come over",
+        "do you want to come over",
+        "come over to my house",
+        "please come over",
+        "at my house",
+        "my house",
+        "come to my house",
+        "let's play at my house",
+        "i have a new kitten"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "A new kitten? I want to see it! Oh, and I'll be at the school show early tomorrow.",
+      "thai": "ลูกแมวตัวใหม่เหรอ อยากเห็นจัง อ้อ พรุ่งนี้ฉันจะไปถึงงานแสดงของโรงเรียนก่อนเวลานะ",
+      "thaiPhonetic": "อะ นู คิท-เทิ่น ไอ วานท์ ทู ซี อิท โอ แอนด์ ไอล์ บี แอท เดอะ สคูล โชว์ เออร์-ลี่ ทู-มา-โร่ว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can you save a seat for me, please?",
+      "thai": "ช่วยจองที่นั่งให้ฉันหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-เซฟ-อะ-ซีท-ฟอร์-มี-พลีส",
+      "acceptedAnswers": [
+        "can you save a seat for me",
+        "please save a seat for me",
+        "save a seat for me please",
+        "can you save a seat",
+        "please save a seat",
+        "can i sit next to you",
+        "i want to sit with you",
+        "can i sit with you",
+        "let's sit together"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "No problem! I'll find two good ones.",
+      "thai": "ไม่มีปัญหา เดี๋ยวฉันหาที่ดีๆ ให้สองที่",
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ ไฟนด์ ทู กู๊ด วันส์"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "That smells good! Why are you taking noodles to the party tonight?",
+      "thai": "หอมจังเลย ทำไมเอาก๋วยเตี๋ยวไปงานปาร์ตี้คืนนี้ล่ะจ๊ะ",
+      "thaiPhonetic": "แดท สเมลส์ กู๊ด วาย อาร์ ยู เท-คิ่ง นู-เดิ้ลส์ ทู เดอะ พาร์-ตี้ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "It's a potluck, so I'm bringing noodles.",
+      "thai": "เป็นปาร์ตี้เอาอาหารมาแบ่งกัน ฉันเลยจะเอาก๋วยเตี๋ยวไป",
+      "thaiPhonetic": "อิทส์-อะ-พาท-ลัค-โซ-ไอม์-บริง-กิ้ง-นู-เดิ้ลส์",
+      "acceptedAnswers": [
+        "it's a potluck",
+        "because it's a potluck",
+        "it's a potluck party",
+        "it's a potluck so we all bring food",
+        "we all bring food",
+        "everyone brings food",
+        "because everyone brings food",
+        "to share with my friends",
+        "they are for my friends"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "What a nice idea! Your friends will love them.",
+      "thai": "ความคิดดีจังจ้ะ เพื่อนๆ ต้องชอบแน่เลย",
+      "thaiPhonetic": "วัท อะ ไนซ์ ไอ-เดีย ยัวร์ เฟรนด์ส วิล เลิฟ เด็ม"
+    }
+  ]
+}

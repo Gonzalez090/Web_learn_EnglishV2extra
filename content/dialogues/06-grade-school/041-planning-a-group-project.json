@@ -1,0 +1,119 @@
+{
+  "stage": 6,
+  "lesson": "041-planning-a-group-project",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "We need an idea for our project, but I don't have one!",
+      "thai": "เราต้องมีไอเดียทำโปรเจกต์ แต่ฉันคิดไม่ออกเลย",
+      "thaiPhonetic": "วี นีด แอน ไอ-เดีย ฟอร์ อาวร์ พรา-เจ็คท์ บัท ไอ โดนท์ แฮฟ วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's brainstorm together and write down every idea.",
+      "thai": "มาช่วยกันคิดแล้วจดทุกไอเดียกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เบรน-สตอร์ม-ทู-เก็ด-เธ่อร์-แอนด์-ไรท์-ดาวน์-เอฟ-วรี-ไอ-เดีย",
+      "acceptedAnswers": [
+        "let's brainstorm",
+        "we can brainstorm together",
+        "let's brainstorm together",
+        "we should brainstorm",
+        "let's think together",
+        "we can think together",
+        "let's write down our ideas",
+        "let's ask our friends"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Good plan! Now, how can we make our project more fun?",
+      "thai": "แผนดีเลย แล้วเราจะทำให้โปรเจกต์สนุกขึ้นได้ยังไง",
+      "thaiPhonetic": "กู๊ด แพลน นาว ฮาว แคน วี เมค อาวร์ พรา-เจ็คท์ มอร์ ฟัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I have a suggestion. Let's make a short video.",
+      "thai": "ฉันมีข้อเสนอ เรามาทำวิดีโอสั้นกันเถอะ",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-ซะ-เจส-ชั่น-เล็ทส์-เมค-อะ-ชอร์ท-วิ-ดี-โอ",
+      "acceptedAnswers": [
+        "i have a suggestion",
+        "here is my suggestion",
+        "my suggestion is a video",
+        "i have a suggestion let's make a video",
+        "let's make a video",
+        "we can make a video",
+        "a short video",
+        "let's play a game"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I love it! When do we have to finish?",
+      "thai": "ชอบเลย แล้วเราต้องทำให้เสร็จเมื่อไร",
+      "thaiPhonetic": "ไอ เลิฟ อิท เว็น ดู วี แฮฟ ทู ฟิน-นิช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The deadline is Friday, so we have three days.",
+      "thai": "กำหนดส่งวันศุกร์ เราเลยเหลือสามวัน",
+      "thaiPhonetic": "เดอะ-เด็ด-ไลน์-อิซ-ฟราย-เดย์-โซ-วี-แฮฟ-ธรี-เดย์ส",
+      "acceptedAnswers": [
+        "the deadline is friday",
+        "our deadline is friday",
+        "the deadline is on friday",
+        "on friday",
+        "by friday",
+        "in three days",
+        "we have three days",
+        "this friday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Your plan looks great! Who will lead your group?",
+      "thai": "แผนของพวกเธอดูดีมากจ้ะ ใครจะเป็นคนนำกลุ่มจ๊ะ",
+      "thaiPhonetic": "ยัวร์ แพลน ลุคส์ เกรท ฮู วิล ลีด ยัวร์ กรุ๊ป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I think Noah should be our leader.",
+      "thai": "ฉันว่าโนอาห์ควรเป็นหัวหน้ากลุ่ม",
+      "thaiPhonetic": "ไอ-ธิงค์-โน-อาห์-ชูด-บี-อาวร์-ลี-เด้อร์",
+      "acceptedAnswers": [
+        "noah is our leader",
+        "our leader is noah",
+        "noah should be our leader",
+        "i want to be the leader",
+        "noah",
+        "i think noah",
+        "noah will",
+        "noah can do it",
+        "me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Good choice! Have fun, everyone.",
+      "thai": "เลือกได้ดีจ้ะ ขอให้สนุกกันทุกคนนะ",
+      "thaiPhonetic": "กู๊ด ชอยส์ แฮฟ ฟัน เอฟ-วรี-วัน"
+    }
+  ]
+}

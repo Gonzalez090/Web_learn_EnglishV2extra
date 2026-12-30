@@ -1,0 +1,125 @@
+{
+  "stage": 6,
+  "lesson": "057-fire-safety",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "What's that loud noise? It hurts my ears!",
+      "thai": "เสียงดังนั่นเสียงอะไร ปวดหูจัง",
+      "thaiPhonetic": "วัทส์ แดท เลาด์ นอยซ์ อิท เฮิร์ทส์ มาย เอียร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "That's the fire alarm! We have to go outside.",
+      "thai": "สัญญาณไฟไหม้ดังแล้ว เราต้องออกไปข้างนอก",
+      "thaiPhonetic": "แดทส์-เดอะ-ไฟร์-อะ-ลาร์ม-วี-แฮฟ-ทู-โก-เอาท์-ไซด์",
+      "acceptedAnswers": [
+        "it's the fire alarm",
+        "that's the fire alarm",
+        "the fire alarm is ringing",
+        "the fire alarm",
+        "there is a fire",
+        "we have to go outside",
+        "we have to get out",
+        "let's go outside",
+        "maybe there is a fire"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "A fire? I'm so scared! Should we run?",
+      "thai": "ไฟไหม้เหรอ ผมกลัวมากเลย เราต้องวิ่งไหม",
+      "thaiPhonetic": "อะ ไฟร์ ไอม์ โซ สแกร์ด ชูด วี รัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's stay calm and walk, not run.",
+      "thai": "ใจเย็นๆ แล้วเดินนะ อย่าวิ่ง",
+      "thaiPhonetic": "เล็ทส์-สเตย์-คาม-แอนด์-วอล์ค-นาท-รัน",
+      "acceptedAnswers": [
+        "stay calm",
+        "no stay calm",
+        "stay calm and walk",
+        "we should stay calm",
+        "let's stay calm",
+        "no let's walk",
+        "no don't run",
+        "don't run",
+        "no walk slowly",
+        "no we should walk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "I can smell smoke! Should we take the elevator?",
+      "thai": "พี่ได้กลิ่นควัน เราลงลิฟต์กันดีไหม",
+      "thaiPhonetic": "ไอ แคน สเมล สโมค ชูด วี เทค ดิ เอล-ละ-เว-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Don't use the elevator. Take the fire escape.",
+      "thai": "อย่าใช้ลิฟต์ ลงบันไดหนีไฟนะ",
+      "thaiPhonetic": "โดนท์-ยูส-ดิ-เอล-ละ-เว-เท่อร์-เทค-เดอะ-ไฟร์-อิส-เคพ",
+      "acceptedAnswers": [
+        "take the fire escape",
+        "no take the fire escape",
+        "no use the fire escape",
+        "the fire escape is safer",
+        "use the fire escape",
+        "no it's not safe",
+        "take the stairs",
+        "use the stairs",
+        "no take the stairs",
+        "don't use the elevator"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "You're right. Good, we're outside now! Where do we go?",
+      "thai": "จริงด้วย ดีเลย เราออกมาข้างนอกแล้ว ไปที่ไหนกันต่อ",
+      "thaiPhonetic": "ยัวร์ ไรท์ กู๊ด เวียร์ เอาท์-ไซด์ นาว แวร์ ดู วี โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's walk to the assembly point and wait.",
+      "thai": "เดินไปรอที่จุดรวมพลกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-วอล์ค-ทู-ดิ-อะ-เซ็ม-บลี่-พอยท์-แอนด์-เวท",
+      "acceptedAnswers": [
+        "to the assembly point",
+        "let's go to the assembly point",
+        "the assembly point is over there",
+        "the assembly point",
+        "go to the assembly point",
+        "over there with everyone",
+        "let's go over there",
+        "to the parking lot",
+        "follow the other people",
+        "let's wait over there"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "OK! Look, Mom and Dad are there, too. We're all safe!",
+      "thai": "โอเค ดูสิ พ่อกับแม่ก็อยู่ตรงนั้นด้วย เราปลอดภัยกันทุกคนแล้ว",
+      "thaiPhonetic": "โอ-เค ลุค มาม แอนด์ แดด อาร์ แดร์ ทู เวียร์ ออล เซฟ"
+    }
+  ]
+}

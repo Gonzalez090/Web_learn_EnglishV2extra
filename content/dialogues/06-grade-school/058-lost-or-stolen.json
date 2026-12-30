@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "058-lost-or-stolen",
+  "characters": [
+    "staff-ken",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Hey, are you OK? Why are you shouting?",
+      "thai": "น้องครับ เป็นอะไรไหม ตะโกนทำไมครับ",
+      "thaiPhonetic": "เฮ อาร์ ยู โอ-เค วาย อาร์ ยู ชาว-ทิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Stop that thief! He took my bag!",
+      "thai": "จับขโมยคนนั้นที เขาเอากระเป๋าฉันไป",
+      "thaiPhonetic": "สตาพ-แดท-ธีฟ-ฮี-ทุค-มาย-แบ็ก",
+      "acceptedAnswers": [
+        "a thief took my bag",
+        "that man is a thief",
+        "stop that thief",
+        "stop the thief",
+        "i saw a thief",
+        "he took my bag",
+        "that man took my bag",
+        "someone took my bag",
+        "help he took my bag",
+        "stop that man"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "He ran away, and I didn't see his face. How can we find him?",
+      "thai": "เขาหนีไปแล้ว ผมไม่เห็นหน้าเขาเลย เราจะหาตัวเขายังไงดีครับ",
+      "thaiPhonetic": "ฮี แรน อะ-เวย์ แอนด์ ไอ ดิด-เดินท์ ซี ฮิส เฟส ฮาว แคน วี ไฟนด์ ฮิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can we look at the video from the security camera?",
+      "thai": "ขอดูวิดีโอจากกล้องวงจรปิดได้ไหม",
+      "thaiPhonetic": "แคน-วี-ลุค-แอท-เดอะ-วิ-ดี-โอ-ฟรัม-เดอะ-ซิ-เคียว-ริ-ตี้-แคม-เมอ-ร่า",
+      "acceptedAnswers": [
+        "is there a security camera",
+        "can we check the security camera",
+        "look at the security camera",
+        "check the security camera",
+        "let's look at the security camera",
+        "is there a video",
+        "can we watch the video",
+        "let's look at the video"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Good idea! Look, he got into a white car. Do you remember anything about it?",
+      "thai": "ความคิดดีครับ ดูสิ เขาขึ้นรถสีขาว จำอะไรเกี่ยวกับรถได้ไหมครับ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ลุค ฮี กาท อิน-ทู อะ ไวท์ คาร์ ดู ยู รี-เมม-เบ้อร์ เอ-นี่-ธิง อะ-เบาท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I took a photo of the car's license plate.",
+      "thai": "ฉันถ่ายรูปป้ายทะเบียนรถไว้แล้ว",
+      "thaiPhonetic": "ไอ-ทุค-อะ-โฟ-โต้-อัฟ-เดอะ-คาร์ส-ไล-เซิ่นส์-เพลท",
+      "acceptedAnswers": [
+        "i saw the license plate",
+        "i remember the license plate",
+        "i have a photo of the license plate",
+        "yes i remember the license plate",
+        "yes the license plate",
+        "i took a photo of it",
+        "i have a photo of the car",
+        "yes i have a photo",
+        "i took a photo of the car",
+        "yes i took a photo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "Wonderful! I'll send it to the police right now.",
+      "thai": "เยี่ยมมากครับ เดี๋ยวผมส่งให้ตำรวจเลย",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ไอล์ เซนด์ อิท ทู เดอะ พะ-ลีส ไรท์ นาว"
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-8",
+      "text": "The police found him! What is that on the man's hands?",
+      "thai": "ตำรวจเจอตัวเขาแล้ว นั่นอะไรอยู่ที่มือเขาเหรอ",
+      "thaiPhonetic": "เดอะ พะ-ลีส ฟาวนด์ ฮิม วัท อิซ แดท อาน เดอะ แมนส์ แฮนด์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Look! The police put handcuffs on the thief.",
+      "thai": "ดูสิ ตำรวจใส่กุญแจมือขโมยแล้ว",
+      "thaiPhonetic": "ลุค-เดอะ-พะ-ลีส-พุท-แฮนด์-คัฟส์-อาน-เดอะ-ธีฟ",
+      "acceptedAnswers": [
+        "they are handcuffs",
+        "those are handcuffs",
+        "handcuffs",
+        "the police put handcuffs on him",
+        "he has handcuffs",
+        "now he can't run away",
+        "the police put them on him",
+        "they are from the police",
+        "so he can't run away"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-10",
+      "text": "Great! And here is your bag. Everything is still in it!",
+      "thai": "เยี่ยมเลย แล้วนี่กระเป๋าของพี่ ของยังอยู่ครบเลย",
+      "thaiPhonetic": "เกรท แอนด์ เฮียร์ อิซ ยัวร์ แบ็ก เอฟ-วรี-ธิง อิซ สติล อิน อิท"
+    }
+  ]
+}

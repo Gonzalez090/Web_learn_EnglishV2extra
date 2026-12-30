@@ -1,0 +1,133 @@
+{
+  "stage": 6,
+  "lesson": "050-review-making-plans",
+  "characters": [
+    "classmate-noah",
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I have nothing to do this afternoon.",
+      "thai": "บ่ายนี้ฉันไม่มีอะไรทำเลย",
+      "thaiPhonetic": "ไอ แฮฟ นัธ-ธิง ทู ดู ดิส แอฟ-เท่อร์-นูน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Do you want to meet up after school?",
+      "thai": "เลิกเรียนแล้วเจอกันไหม",
+      "thaiPhonetic": "ดู-ยู-วานท์-ทู-มีท-อัพ-แอฟ-เท่อร์-สคูล",
+      "acceptedAnswers": [
+        "let's meet up",
+        "we can meet up",
+        "do you want to meet up",
+        "let's meet up after school",
+        "can we meet up",
+        "let's play after school",
+        "do you want to play",
+        "let's do something together",
+        "me too",
+        "do you want to play soccer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Yes, let's play soccer! And are you coming to my party on Saturday?",
+      "thai": "เอาสิ ไปเล่นฟุตบอลกัน แล้ววันเสาร์เธอจะมางานปาร์ตี้ของฉันไหม",
+      "thaiPhonetic": "เยส เล็ทส์ เพลย์ ซาค-เก้อร์ แอนด์ อาร์ ยู คัม-มิ่ง ทู มาย พาร์-ตี้ อาน แซท-เท่อร์-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I look forward to your party on Saturday!",
+      "thai": "ฉันตั้งตารองานปาร์ตี้ของเธอวันเสาร์นะ",
+      "thaiPhonetic": "ไอ-ลุค-ฟอร์-เวิร์ด-ทู-ยัวร์-พาร์-ตี้-อาน-แซท-เท่อร์-เดย์",
+      "acceptedAnswers": [
+        "i look forward to it",
+        "yes i look forward to it",
+        "i look forward to your party",
+        "yes i look forward to your party",
+        "yes i can't wait",
+        "i can't wait",
+        "yes i'm coming",
+        "yes i'll be there",
+        "of course i'm coming"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Me too! It will be so much fun.",
+      "thai": "ฉันก็เหมือนกัน ต้องสนุกมากแน่ๆ",
+      "thaiPhonetic": "มี ทู อิท วิล บี โซ มัช ฟัน"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-6",
+      "text": "Dinner was good! How about some ice cream in town now?",
+      "thai": "มื้อเย็นอร่อยจัง ตอนนี้ไปกินไอศกรีมในเมืองกันไหม",
+      "thaiPhonetic": "ดิน-เน่อร์ วัซ กู๊ด ฮาว อะ-เบาท์ ซัม ไอซ์ ครีม อิน ทาวน์ นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "That sounds good to me! Let's go.",
+      "thai": "ฉันว่าดีนะ ไปกันเถอะ",
+      "thaiPhonetic": "แดท-ซาวนด์ส-กู๊ด-ทู-มี-เล็ทส์-โก",
+      "acceptedAnswers": [
+        "sounds good",
+        "that sounds good",
+        "yes that sounds good",
+        "ice cream sounds good",
+        "yes let's go",
+        "yes please",
+        "great idea",
+        "good idea",
+        "i love ice cream",
+        "let's go"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "Hello? It's late! Where are you and Dad?",
+      "thai": "ฮัลโหล ดึกแล้วนะจ๊ะ ลูกกับพ่ออยู่ไหนกัน",
+      "thaiPhonetic": "เฮล-โล่ว อิทส์ เลท แวร์ อาร์ ยู แอนด์ แดด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I'm stuck in traffic. I'll be there soon.",
+      "thai": "รถติดอยู่ เดี๋ยวฉันก็ถึงแล้ว",
+      "thaiPhonetic": "ไอม์-สตัค-อิน-แทร็ฟ-ฟิค-ไอล์-บี-แดร์-ซูน",
+      "acceptedAnswers": [
+        "i'm stuck in traffic",
+        "we're stuck in traffic",
+        "sorry we're stuck in traffic",
+        "stuck in traffic",
+        "we're in the car",
+        "we're still in the car",
+        "i'll be there soon",
+        "we're coming home",
+        "there are too many cars"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "OK, there's no hurry. Come home safely!",
+      "thai": "ไม่ต้องรีบจ้ะ กลับบ้านดีๆ นะ",
+      "thaiPhonetic": "โอ-เค แดร์ส โน เฮอ-รี่ คัม โฮม เซฟ-ลี่"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "046-when-are-you-free",
+  "characters": [
+    "friend-leo",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "What do you like to do after your homework?",
+      "thai": "ทำการบ้านเสร็จแล้วเธอชอบทำอะไร",
+      "thaiPhonetic": "วัท ดู ยู ไลค์ ทู ดู แอฟ-เท่อร์ ยัวร์ โฮม-เวิร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I play chess in my free time.",
+      "thai": "ฉันเล่นหมากรุกในเวลาว่าง",
+      "thaiPhonetic": "ไอ-เพลย์-เช็ส-อิน-มาย-ฟรี-ไทม์",
+      "acceptedAnswers": [
+        "i play chess in my free time",
+        "i read in my free time",
+        "i draw in my free time",
+        "in my free time i play chess",
+        "i play chess",
+        "i like to play chess",
+        "i like playing chess",
+        "i read books",
+        "i like to draw"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I play chess, too! Can you come to my house today?",
+      "thai": "ฉันก็เล่นหมากรุกเหมือนกัน วันนี้มาบ้านฉันได้ไหม",
+      "thaiPhonetic": "ไอ เพลย์ เช็ส ทู แคน ยู คัม ทู มาย เฮาส์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm busy today, but I'm free tomorrow.",
+      "thai": "วันนี้ฉันไม่ว่าง แต่พรุ่งนี้ว่าง",
+      "thaiPhonetic": "ไอม์-บิ-ซี่-ทู-เดย์-บัท-ไอม์-ฟรี-ทู-มา-โร่ว",
+      "acceptedAnswers": [
+        "i'm busy today",
+        "sorry i'm busy today",
+        "no i'm busy",
+        "i'm busy",
+        "i'm busy but i'm free tomorrow",
+        "sorry i can't today",
+        "not today",
+        "no i can't",
+        "i'm free tomorrow",
+        "can i come tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "OK, tomorrow is good! What time should we meet?",
+      "thai": "โอเค พรุ่งนี้ก็ได้ เจอกันกี่โมงดี",
+      "thaiPhonetic": "โอ-เค ทู-มา-โร่ว อิซ กู๊ด วัท ไทม์ ชูด วี มีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's meet at half past three.",
+      "thai": "เจอกันตอนบ่ายสามโมงครึ่งนะ",
+      "thaiPhonetic": "เล็ทส์-มีท-แอท-แฮฟ-แพสท์-ธรี",
+      "acceptedAnswers": [
+        "at half past three",
+        "half past three",
+        "how about half past three",
+        "half past three is good",
+        "let's meet at half past four",
+        "at three thirty",
+        "three thirty",
+        "how about three thirty",
+        "after school"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Great! I'll get my chess board ready.",
+      "thai": "เยี่ยม เดี๋ยวฉันเตรียมกระดานหมากรุกไว้",
+      "thaiPhonetic": "เกรท ไอล์ เก็ท มาย เช็ส บอร์ด เร็ด-ดี้"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "You have so many plans, dear! Will you remember to call me on Sunday?",
+      "thai": "หลานมีแผนเยอะจังเลยนะจ๊ะ จะจำได้ไหมว่าต้องโทรหายายวันอาทิตย์",
+      "thaiPhonetic": "ยู แฮฟ โซ เม-นี่ แพลนส์ เดียร์ วิล ยู รี-เมม-เบ้อร์ ทู คอล มี อาน ซัน-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I set a reminder, so I won't forget.",
+      "thai": "ฉันตั้งเตือนไว้แล้ว จะได้ไม่ลืม",
+      "thaiPhonetic": "ไอ-เซ็ท-อะ-ริ-ไมน์-เด้อร์-โซ-ไอ-โวนท์-ฟอร์-เก็ท",
+      "acceptedAnswers": [
+        "i set a reminder",
+        "yes i set a reminder",
+        "i have a reminder on my phone",
+        "i'll set a reminder",
+        "yes i will",
+        "yes i won't forget",
+        "i won't forget",
+        "of course",
+        "yes i'll remember"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "Good! I can't wait to talk to you.",
+      "thai": "ดีจ้ะ ยายรอคุยกับหลานอยู่นะ",
+      "thaiPhonetic": "กู๊ด ไอ แคนท์ เวท ทู ทอล์ค ทู ยู"
+    }
+  ]
+}

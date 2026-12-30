@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "048-saying-yes-or-no",
+  "characters": [
+    "friend-leo",
+    "clerk-jake"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "We're having a pizza party on Saturday. Do you want to come?",
+      "thai": "วันเสาร์เราจะจัดปาร์ตี้พิซซ่า เธออยากมาไหม",
+      "thaiPhonetic": "เวียร์ แฮฟ-วิ่ง อะ พีท-ซ่า พาร์-ตี้ อาน แซท-เท่อร์-เดย์ ดู ยู วานท์ ทู คัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A pizza party? Count me in!",
+      "thai": "ปาร์ตี้พิซซ่าเหรอ ฉันไปด้วย",
+      "thaiPhonetic": "อะ-พีท-ซ่า-พาร์-ตี้-เคานท์-มี-อิน",
+      "acceptedAnswers": [
+        "count me in",
+        "yes count me in",
+        "sure count me in",
+        "of course count me in",
+        "yes i love pizza",
+        "yes i want to come",
+        "i'd love to",
+        "yes i'd love to come",
+        "yes please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Great! Can you come to the beach with us on Monday, too?",
+      "thai": "เยี่ยม แล้ววันจันทร์ไปทะเลกับพวกเราด้วยได้ไหม",
+      "thaiPhonetic": "เกรท แคน ยู คัม ทู เดอะ บีช วิธ อัส อาน มัน-เดย์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Unfortunately, I have a dentist appointment that day.",
+      "thai": "น่าเสียดาย วันนั้นฉันมีนัดหมอฟัน",
+      "thaiPhonetic": "อัน-ฟอร์-เชอะ-นิท-ลี่-ไอ-แฮฟ-อะ-เด็น-ทิสท์-อะ-พอยนท์-เมินท์-แดท-เดย์",
+      "acceptedAnswers": [
+        "unfortunately i can't",
+        "unfortunately i'm not free",
+        "unfortunately i can't come",
+        "unfortunately no",
+        "unfortunately i have a dentist appointment",
+        "sorry i can't",
+        "i have to see the dentist",
+        "no i have a dentist appointment",
+        "i have a dentist appointment",
+        "sorry i'm not free"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Oh no! Then let's go swimming on Friday.",
+      "thai": "แย่จัง งั้นเราไปว่ายน้ำกันวันศุกร์นะ",
+      "thaiPhonetic": "โอ โน เด็น เล็ทส์ โก สวิม-มิ่ง อาน ฟราย-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I can't go on Friday. How about Sunday instead?",
+      "thai": "วันศุกร์ฉันไปไม่ได้ วันอาทิตย์แทนได้ไหม",
+      "thaiPhonetic": "ไอ-แคนท์-โก-อาน-ฟราย-เดย์-ฮาว-อะ-เบาท์-ซัน-เดย์-อิน-สเต็ด",
+      "acceptedAnswers": [
+        "how about sunday instead",
+        "can we go on sunday instead",
+        "let's go on sunday instead",
+        "sunday instead",
+        "how about sunday",
+        "can we go on sunday",
+        "is sunday ok",
+        "let's go on sunday",
+        "i'm free on sunday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Sunday is perfect! Now let's buy you a cap for the sun.",
+      "thai": "วันอาทิตย์เหมาะเลย ทีนี้ไปซื้อหมวกกันแดดให้เธอกัน",
+      "thaiPhonetic": "ซัน-เดย์ อิซ เพอร์-เฟ็คท์ นาว เล็ทส์ บาย ยู อะ แค็พ ฟอร์ เดอะ ซัน"
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-8",
+      "text": "Hi! Here is your red cap. Do you need anything else?",
+      "thai": "สวัสดีครับ นี่หมวกสีแดงครับ ต้องการอะไรอีกไหมครับ",
+      "thaiPhonetic": "ไฮ เฮียร์ อิซ ยัวร์ เร็ด แค็พ ดู ยู นีด เอ-นี่-ธิง เอลส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Can I change my mind? I want the blue one.",
+      "thai": "ขอเปลี่ยนใจได้ไหม ฉันอยากได้อันสีน้ำเงิน",
+      "thaiPhonetic": "แคน-ไอ-เชนจ์-มาย-ไมนด์-ไอ-วานท์-เดอะ-บลู-วัน",
+      "acceptedAnswers": [
+        "can i change my mind",
+        "sorry i want to change my mind",
+        "i want to change my mind",
+        "is it ok to change my mind",
+        "can i have the blue one",
+        "i want the blue one",
+        "i like the blue one better",
+        "sorry i want the blue one",
+        "the blue one please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-10",
+      "text": "Sure, no problem! Blue looks great on you.",
+      "thai": "ได้เลยครับ สีน้ำเงินเหมาะกับคุณมากครับ",
+      "thaiPhonetic": "ชัวร์ โน พรา-เบลิ่ม บลู ลุคส์ เกรท อาน ยู"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "060-review-emergencies",
+  "characters": [
+    "brother-max",
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Look! I can eat five grapes at one time!",
+      "thai": "ดูนะ ผมกินองุ่นทีเดียวห้าลูกได้",
+      "thaiPhonetic": "ลุค ไอ แคน อีท ไฟว์ เกรปส์ แอท วัน ไทม์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Eat slowly, or you might choke.",
+      "thai": "กินช้าๆ นะ เดี๋ยวติดคอ",
+      "thaiPhonetic": "อีท-สโลว์-ลี่-ออร์-ยู-ไมท์-โชค",
+      "acceptedAnswers": [
+        "you might choke",
+        "no you might choke",
+        "don't you might choke",
+        "stop you can choke",
+        "you will choke",
+        "eat slowly",
+        "stop",
+        "be careful",
+        "one at a time",
+        "no that's dangerous"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "OK, one at a time. Oh, my hands are wet now. Can I plug in the fan?",
+      "thai": "ก็ได้ กินทีละลูก อุ๊ย มือผมเปียกแล้ว เสียบปลั๊กพัดลมได้ไหม",
+      "thaiPhonetic": "โอ-เค วัน แอท อะ ไทม์ โอ มาย แฮนด์ส อาร์ เว็ท นาว แคน ไอ ปลั๊ก อิน เดอะ แฟน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Dry your hands, or you could get an electric shock.",
+      "thai": "เช็ดมือให้แห้งก่อนนะ เดี๋ยวไฟช็อต",
+      "thaiPhonetic": "ดราย-ยัวร์-แฮนด์ส-ออร์-ยู-คูด-เก็ท-แอน-อิ-เล็ค-ทริค-ชาค",
+      "acceptedAnswers": [
+        "you could get an electric shock",
+        "no you'll get an electric shock",
+        "no you could get an electric shock",
+        "it can give you an electric shock",
+        "no dry your hands first",
+        "dry your hands first",
+        "your hands are wet",
+        "it's dangerous",
+        "no it isn't safe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "OK, I'll get a towel first.",
+      "thai": "โอเค ผมไปเอาผ้าขนหนูก่อน",
+      "thaiPhonetic": "โอ-เค ไอล์ เก็ท อะ ทาว-เอิ่ล เฟิร์สท์"
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-6",
+      "text": "Hi! I saw your poster about a lost cat. Can you tell me more?",
+      "thai": "สวัสดีค่ะ พี่เห็นโปสเตอร์แมวหายของหนู เล่าให้ฟังเพิ่มหน่อยได้ไหมคะ",
+      "thaiPhonetic": "ไฮ ไอ ซอ ยัวร์ โพส-เต้อร์ อะ-เบาท์ อะ ลอสท์ แคท แคน ยู เทล มี มอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "We lost our cat. There's a reward if you find her.",
+      "thai": "แมวเราหาย ถ้าใครเจอมีรางวัลให้",
+      "thaiPhonetic": "วี-ลอสท์-อาวร์-แคท-แดร์ส-อะ-ริ-วอร์ด-อิฟ-ยู-ไฟนด์-เฮอร์",
+      "acceptedAnswers": [
+        "there is a reward",
+        "yes there is a reward",
+        "you get a reward if you find her",
+        "we will give a reward",
+        "we lost our cat",
+        "yes we lost our cat",
+        "she is small and white",
+        "please help us find her",
+        "we can't find her"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-8",
+      "text": "I'll look for her! I want to drive up the mountain today, but I can't. What happened?",
+      "thai": "เดี๋ยวพี่ช่วยหาค่ะ วันนี้พี่อยากขับรถขึ้นเขาแต่ขึ้นไม่ได้ เกิดอะไรขึ้นคะ",
+      "thaiPhonetic": "ไอล์ ลุค ฟอร์ เฮอร์ ไอ วานท์ ทู ไดรฟ์ อัพ เดอะ เมาน์-เทิ่น ทู-เดย์ บัท ไอ แคนท์ วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "The road is closed because of a landslide.",
+      "thai": "ถนนปิดเพราะดินถล่ม",
+      "thaiPhonetic": "เดอะ-โรด-อิซ-โคลสด์-บี-คอส-อัฟ-อะ-แลนด์-สไลด์",
+      "acceptedAnswers": [
+        "there was a landslide",
+        "because of a landslide",
+        "a landslide closed the road",
+        "a landslide",
+        "the road is closed",
+        "they closed the road",
+        "there are rocks on the road",
+        "it rained too much",
+        "because the road is closed"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-10",
+      "text": "Oh no! Then I'll stay in town and help you find your cat.",
+      "thai": "แย่จัง งั้นพี่จะอยู่ในเมืองช่วยหนูหาแมวนะคะ",
+      "thaiPhonetic": "โอ โน เด็น ไอล์ สเตย์ อิน ทาวน์ แอนด์ เฮลพ์ ยู ไฟนด์ ยัวร์ แคท"
+    }
+  ]
+}

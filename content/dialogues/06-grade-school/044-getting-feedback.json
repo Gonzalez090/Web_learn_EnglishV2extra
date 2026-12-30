@@ -1,0 +1,130 @@
+{
+  "stage": 6,
+  "lesson": "044-getting-feedback",
+  "characters": [
+    "teacher-anna",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Hello! I have your poster here. What can I do for you?",
+      "thai": "สวัสดีจ้ะ โปสเตอร์ของหนูอยู่ที่ครูนะ ให้ครูช่วยอะไรดีจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว ไอ แฮฟ ยัวร์ โพส-เต้อร์ เฮียร์ วัท แคน ไอ ดู ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can you give me some feedback on my poster?",
+      "thai": "ช่วยให้ความเห็นเรื่องโปสเตอร์ของฉันหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-กิฟ-มี-ซัม-ฟีด-แบ็ค-อาน-มาย-โพส-เต้อร์",
+      "acceptedAnswers": [
+        "can i get some feedback",
+        "i want some feedback",
+        "some feedback please",
+        "can you give me some feedback",
+        "i need some feedback",
+        "is my poster good",
+        "do you like my poster",
+        "what do you think about my poster",
+        "please look at my poster"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "The pictures are beautiful! I read your story, too. It's good, but it can be better.",
+      "thai": "รูปสวยมากจ้ะ ครูอ่านเรื่องที่หนูเขียนแล้วด้วย ดีนะ แต่ยังดีขึ้นได้อีก",
+      "thaiPhonetic": "เดอะ พิค-เช่อร์ส อาร์ บิว-ที-ฟูล ไอ รีด ยัวร์ สตอ-รี่ ทู อิทส์ กู๊ด บัท อิท แคน บี เบ-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "How can I improve my writing?",
+      "thai": "ฉันจะเขียนให้ดีขึ้นได้ยังไง",
+      "thaiPhonetic": "ฮาว-แคน-ไอ-อิม-พรูฟ-มาย-ไร-ทิ่ง",
+      "acceptedAnswers": [
+        "how can i improve",
+        "how can i improve it",
+        "what can i improve",
+        "i want to improve it",
+        "how can i make it better",
+        "what should i do",
+        "how can i write better",
+        "can you help me",
+        "what should i change"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Read a lot, and use new words. Now, please do this worksheet at home.",
+      "thai": "อ่านเยอะๆ แล้วลองใช้คำใหม่ๆ จ้ะ ทีนี้เอาใบงานนี้ไปทำที่บ้านนะ",
+      "thaiPhonetic": "รีด อะ ลาท แอนด์ ยูส นู เวิร์ดส์ นาว พลีส ดู ดิส เวิร์ค-ชีท แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "When do we have to hand in this worksheet?",
+      "thai": "เราต้องส่งใบงานนี้เมื่อไร",
+      "thaiPhonetic": "เว็น-ดู-วี-แฮฟ-ทู-แฮนด์-อิน-ดิส-เวิร์ค-ชีท",
+      "acceptedAnswers": [
+        "when do we hand in this worksheet",
+        "do i hand in this tomorrow",
+        "when do we have to hand in this",
+        "can i hand in mine on monday",
+        "when do you want it",
+        "is it for tomorrow",
+        "do you want it tomorrow",
+        "when is it due",
+        "when do i hand it in"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "On Monday, please. See you then!",
+      "thai": "วันจันทร์จ้ะ แล้วเจอกันนะ",
+      "thaiPhonetic": "อาน มัน-เดย์ พลีส ซี ยู เด็น"
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-8",
+      "text": "Welcome home! You look so happy. What is that in your hand?",
+      "thai": "กลับมาแล้วเหรอจ๊ะ ดูมีความสุขจังเลย ในมือนั่นอะไรจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม โฮม ยู ลุค โซ แฮป-ปี้ วัท อิซ แดท อิน ยัวร์ แฮนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I got a certificate for reading fifty books!",
+      "thai": "ฉันได้ใบประกาศที่อ่านหนังสือครบห้าสิบเล่ม",
+      "thaiPhonetic": "ไอ-กาท-อะ-เซอร์-ทิ-ฟิ-คิท-ฟอร์-รี-ดิ้ง-ฟิฟ-ตี้-บุคส์",
+      "acceptedAnswers": [
+        "i got a certificate",
+        "a certificate for reading",
+        "it's a certificate",
+        "it's my certificate",
+        "a certificate",
+        "it's for reading fifty books",
+        "i read fifty books",
+        "it's a prize for reading",
+        "it's from my teacher"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-10",
+      "text": "Fifty books! I'm so proud of you.",
+      "thai": "ตั้งห้าสิบเล่ม แม่ภูมิใจในตัวลูกมากจ้ะ",
+      "thaiPhonetic": "ฟิฟ-ตี้ บุคส์ ไอม์ โซ พราวด์ อัฟ ยู"
+    }
+  ]
+}

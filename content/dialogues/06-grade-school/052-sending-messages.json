@@ -1,0 +1,129 @@
+{
+  "stage": 6,
+  "lesson": "052-sending-messages",
+  "characters": [
+    "friend-leo",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Hey! I sent you three messages last night. Are you OK?",
+      "thai": "นี่ เมื่อคืนฉันส่งข้อความหาเธอตั้งสามข้อความ เธอโอเคไหม",
+      "thaiPhonetic": "เฮ ไอ เซนท์ ยู ธรี เม-ซิ-จิซ แลสท์ ไนท์ อาร์ ยู โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Sorry I didn't reply. I was asleep.",
+      "thai": "ขอโทษที่ไม่ได้ตอบ ฉันหลับไปแล้ว",
+      "thaiPhonetic": "ซา-รี่-ไอ-ดิด-เดินท์-ริ-พลาย-ไอ-วัซ-อะ-สลีพ",
+      "acceptedAnswers": [
+        "sorry i didn't reply",
+        "i forgot to reply",
+        "i'm sorry i didn't reply",
+        "sorry i was asleep",
+        "i was asleep",
+        "i was sleeping",
+        "yes i was asleep",
+        "sorry i went to bed early"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "That's OK! But this morning you wrote, \"I love my new duck.\" Do you have a duck?",
+      "thai": "ไม่เป็นไร แต่เมื่อเช้าเธอเขียนว่า \"ฉันรักเป็ดตัวใหม่ของฉัน\" เธอมีเป็ดเหรอ",
+      "thaiPhonetic": "แดทส์ โอ-เค บัท ดิส มอร์-นิ่ง ยู โรท ไอ เลิฟ มาย นู ดั๊ค ดู ยู แฮฟ อะ ดั๊ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Oops, autocorrect changed my word to duck!",
+      "thai": "อุ๊ย ระบบแก้คำเปลี่ยนคำของฉันเป็นเป็ด",
+      "thaiPhonetic": "อุ๊พส์-ออ-โต้-คะ-เร็คท์-เชนจ์ด-มาย-เวิร์ด-ทู-ดั๊ค",
+      "acceptedAnswers": [
+        "that was autocorrect",
+        "autocorrect changed it",
+        "no it was autocorrect",
+        "no autocorrect changed my word",
+        "no it was a mistake",
+        "no it's the wrong word",
+        "no i don't have a duck",
+        "that's the wrong word",
+        "no my phone changed it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Ha ha, that's so funny! Now, how can I get news from our soccer team?",
+      "thai": "ฮ่าๆ ตลกจัง แล้วฉันจะรู้ข่าวจากทีมฟุตบอลของเราได้ยังไง",
+      "thaiPhonetic": "ฮา ฮา แดทส์ โซ ฟัน-นี่ นาว ฮาว แคน ไอ เก็ท นูซ ฟรัม อาวร์ ซาค-เก้อร์ ทีม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'll add you to our group chat.",
+      "thai": "ฉันจะเพิ่มเธอเข้าแชทกลุ่มของเรา",
+      "thaiPhonetic": "ไอล์-แอด-ยู-ทู-อาวร์-กรุ๊ป-แชท",
+      "acceptedAnswers": [
+        "join our group chat",
+        "we have a group chat",
+        "in our group chat",
+        "i'll add you to the group chat",
+        "from our group chat",
+        "you can join our group chat",
+        "i can add you",
+        "i'll add you now",
+        "i'll send you the news"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Thanks! I'll say hi to everyone.",
+      "thai": "ขอบใจ เดี๋ยวฉันไปทักทายทุกคนนะ",
+      "thaiPhonetic": "แธงค์ส ไอล์ เซย์ ไฮ ทู เอฟ-วรี-วัน"
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-8",
+      "text": "Hello! I got your email, but where is your homework?",
+      "thai": "สวัสดีจ้ะ ครูได้อีเมลของหนูแล้ว แต่การบ้านอยู่ไหนจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว ไอ กาท ยัวร์ อี-เมล บัท แวร์ อิซ ยัวร์ โฮม-เวิร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I forgot the attachment. I'll send it again.",
+      "thai": "ฉันลืมแนบไฟล์ เดี๋ยวส่งให้ใหม่",
+      "thaiPhonetic": "ไอ-เฟอร์-กาท-ดิ-อะ-แทช-เมินท์-ไอล์-เซนด์-อิท-อะ-เกน",
+      "acceptedAnswers": [
+        "i forgot the attachment",
+        "sorry i forgot the attachment",
+        "oh no i forgot the attachment",
+        "i didn't send the attachment",
+        "sorry i'll send it again",
+        "i'll send it again",
+        "i forgot to send it",
+        "sorry i forgot it",
+        "oh no i forgot it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "No problem. I'll check my email again tonight.",
+      "thai": "ไม่เป็นไรจ้ะ คืนนี้ครูจะเช็กอีเมลอีกรอบนะ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ เช็ค มาย อี-เมล อะ-เกน ทู-ไนท์"
+    }
+  ]
+}

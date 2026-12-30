@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "045-review-school-project",
+  "characters": [
+    "friend-leo",
+    "teacher-anna",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "I can draw the pictures for our project. What will you do?",
+      "thai": "ฉันวาดรูปให้โปรเจกต์ของเราได้ แล้วเธอจะทำอะไร",
+      "thaiPhonetic": "ไอ แคน ดรอ เดอะ พิค-เช่อร์ส ฟอร์ อาวร์ พรา-เจ็คท์ วัท วิล ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'll do the research, and you can draw.",
+      "thai": "ฉันจะค้นข้อมูล ส่วนเธอวาดรูปนะ",
+      "thaiPhonetic": "ไอล์-ดู-เดอะ-รี-เซิร์ช-แอนด์-ยู-แคน-ดรอ",
+      "acceptedAnswers": [
+        "i'll do the research",
+        "i can do the research",
+        "i will do the research",
+        "the research",
+        "i want to do the research",
+        "i'll read about it",
+        "i will find the information",
+        "i'll look for information",
+        "i'll write the words"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Great! Let's start right now.",
+      "thai": "เยี่ยม มาเริ่มกันเลย",
+      "thaiPhonetic": "เกรท เล็ทส์ สตาร์ท ไรท์ นาว"
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-4",
+      "text": "Today is the science fair! It's almost your turn. Why are your hands shaking?",
+      "thai": "วันนี้วันงานวิทยาศาสตร์แล้วจ้ะ ใกล้ถึงตาหนูแล้วนะ ทำไมมือสั่นล่ะจ๊ะ",
+      "thaiPhonetic": "ทู-เดย์ อิซ เดอะ ไซ-เอินส์ แฟร์ อิทส์ ออล-โมสท์ ยัวร์ เทิร์น วาย อาร์ ยัวร์ แฮนด์ส เช-คิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "I get stage fright, so my hands shake.",
+      "thai": "ฉันตื่นเวที มือเลยสั่น",
+      "thaiPhonetic": "ไอ-เก็ท-สเตจ-ไฟรท์-โซ-มาย-แฮนด์ส-เชค",
+      "acceptedAnswers": [
+        "i have stage fright",
+        "i get stage fright",
+        "it's just stage fright",
+        "because i have stage fright",
+        "i'm nervous",
+        "i'm so nervous",
+        "because i'm nervous",
+        "i'm scared",
+        "i feel nervous"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-6",
+      "text": "Just look at me and smile. Now, show us your day. What is the biggest part of this circle?",
+      "thai": "แค่มองครูแล้วยิ้มนะ เอาละ เล่าเรื่องวันของหนูให้เราฟังหน่อย ส่วนที่ใหญ่ที่สุดของวงกลมนี้คืออะไรจ๊ะ",
+      "thaiPhonetic": "จัสท์ ลุค แอท มี แอนด์ สไมล์ นาว โชว์ อัส ยัวร์ เดย์ วัท อิซ เดอะ บิ๊ก-เกสท์ พาร์ท อัฟ ดิส เซอร์-เคิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "The biggest part of my pie chart is sleep.",
+      "thai": "ส่วนที่ใหญ่ที่สุดในแผนภูมิของฉันคือการนอน",
+      "thaiPhonetic": "เดอะ-บิ๊ก-เกสท์-พาร์ท-อัฟ-มาย-พาย-ชาร์ท-อิซ-สลีพ",
+      "acceptedAnswers": [
+        "my pie chart says sleep",
+        "it's my pie chart",
+        "this is a pie chart about my day",
+        "my pie chart shows sleep",
+        "sleep",
+        "it's sleep",
+        "the biggest part is sleep",
+        "sleep is the biggest part",
+        "sleeping"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "You're home! How did your team do at the science fair?",
+      "thai": "กลับมาแล้ว ทีมของลูกที่งานวิทยาศาสตร์เป็นยังไงบ้าง",
+      "thaiPhonetic": "ยัวร์ โฮม ฮาว ดิด ยัวร์ ทีม ดู แอท เดอะ ไซ-เอินส์ แฟร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Our team won an award for the best design!",
+      "thai": "ทีมเราได้รางวัลออกแบบยอดเยี่ยม",
+      "thaiPhonetic": "อาวร์-ทีม-วัน-แอน-อะ-วอร์ด-ฟอร์-เดอะ-เบสท์-ดิ-ไซน์",
+      "acceptedAnswers": [
+        "we won an award",
+        "our team won an award",
+        "our team got an award",
+        "we got an award",
+        "we won",
+        "we won first prize",
+        "our team won",
+        "we did great",
+        "we won a prize"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "That's amazing! Let's have a special dinner tonight.",
+      "thai": "สุดยอดไปเลย คืนนี้มากินมื้อพิเศษกัน",
+      "thaiPhonetic": "แดทส์ อะ-เม-ซิ่ง เล็ทส์ แฮฟ อะ สเปช-เชิ่ล ดิน-เน่อร์ ทู-ไนท์"
+    }
+  ]
+}

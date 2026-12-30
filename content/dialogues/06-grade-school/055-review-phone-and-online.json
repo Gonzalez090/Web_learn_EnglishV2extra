@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "055-review-phone-and-online",
+  "characters": [
+    "classmate-noah",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Are you still on the computer? The library is closing. Let's go!",
+      "thai": "ยังเล่นคอมอยู่อีกเหรอ ห้องสมุดจะปิดแล้ว ไปกันเถอะ",
+      "thaiPhonetic": "อาร์ ยู สติล อาน เดอะ คัม-พิว-เด้อร์ เดอะ ไล-เบร-รี่ อิซ โคล-ซิ่ง เล็ทส์ โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Wait! I have to log out first.",
+      "thai": "เดี๋ยวก่อน ฉันต้องออกจากระบบก่อน",
+      "thaiPhonetic": "เวท-ไอ-แฮฟ-ทู-ลาก-เอาท์-เฟิร์สท์",
+      "acceptedAnswers": [
+        "i have to log out",
+        "wait i have to log out",
+        "i need to log out",
+        "let me log out first",
+        "i have to log out first",
+        "wait a minute",
+        "wait for me",
+        "one minute please",
+        "please wait",
+        "just a minute"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Good idea! It keeps your page safe.",
+      "thai": "ความคิดดี แบบนั้นหน้าของเธอจะได้ปลอดภัย",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย อิท คีพส์ ยัวร์ เพจ เซฟ"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-4",
+      "text": "Hello, dear! Are you home with Max? I want to talk to both of you!",
+      "thai": "ฮัลโหลจ้ะหลาน อยู่บ้านกับแม็กซ์หรือเปล่า ยายอยากคุยกับหลานทั้งสองคนเลย",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ อาร์ ยู โฮม วิธ แม็กซ์ ไอ วานท์ ทู ทอล์ค ทู โบธ อัฟ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "I'll put you on speakerphone so Max can hear.",
+      "thai": "ฉันจะเปิดลำโพงนะ แม็กซ์จะได้ฟังด้วย",
+      "thaiPhonetic": "ไอล์-พุท-ยู-อาน-สปี-เก้อร์-โฟน-โซ-แม็กซ์-แคน-เฮียร์",
+      "acceptedAnswers": [
+        "i'll use speakerphone",
+        "you're on speakerphone",
+        "i'll put you on speakerphone",
+        "let me put you on speakerphone",
+        "yes i'll use speakerphone",
+        "yes max is here",
+        "max is here too",
+        "yes he is here",
+        "yes we can both hear you",
+        "max can hear you too"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-6",
+      "text": "Hello, Max! Now, can you help me? This website isn't working. What should I do?",
+      "thai": "ฮัลโหลจ้ะแม็กซ์ เอาละ ช่วยยายหน่อยได้ไหม เว็บนี้ใช้ไม่ได้เลย ยายต้องทำยังไงดีจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว แม็กซ์ นาว แคน ยู เฮลพ์ มี ดิส เว็บ-ไซท์ อิซ-เซินท์ เวิร์-คิ่ง วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Close the browser and open it again.",
+      "thai": "ปิดเบราว์เซอร์แล้วเปิดใหม่นะ",
+      "thaiPhonetic": "โคลส-เดอะ-บราว-เซ่อร์-แอนด์-โอ-เพิ่น-อิท-อะ-เกน",
+      "acceptedAnswers": [
+        "close the browser",
+        "open the browser again",
+        "try a new browser",
+        "close your browser and open it again",
+        "close the browser and try again",
+        "close it and open it again",
+        "open it again",
+        "try again",
+        "turn it off and on again"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-8",
+      "text": "It works now, thank you! Can we talk a little more?",
+      "thai": "ใช้ได้แล้วจ้ะ ขอบใจนะ คุยกันต่ออีกหน่อยได้ไหมจ๊ะ",
+      "thaiPhonetic": "อิท เวิร์คส์ นาว แธงค์ ยู แคน วี ทอล์ค อะ ลิ-เดิ้ล มอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "My phone has a low battery, so I have to go.",
+      "thai": "แบตฉันใกล้หมดแล้ว ต้องวางก่อนนะ",
+      "thaiPhonetic": "มาย-โฟน-แฮส-อะ-โลว์-แบท-เทอ-รี่-โซ-ไอ-แฮฟ-ทู-โก",
+      "acceptedAnswers": [
+        "my phone has a low battery",
+        "sorry my phone has a low battery",
+        "sorry i have a low battery",
+        "i have a low battery",
+        "sorry i have to go",
+        "sorry my phone is dying",
+        "i have to go now",
+        "can i call you later",
+        "can we talk tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-10",
+      "text": "OK, bye-bye, my dears! Talk to you soon.",
+      "thai": "โอเค บ๊ายบายจ้ะหลานรัก แล้วค่อยคุยกันใหม่นะ",
+      "thaiPhonetic": "โอ-เค บาย-บาย มาย เดียร์ส ทอล์ค ทู ยู ซูน"
+    }
+  ]
+}

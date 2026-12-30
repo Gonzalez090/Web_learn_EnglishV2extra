@@ -1,0 +1,126 @@
+{
+  "stage": 6,
+  "lesson": "042-giving-a-presentation",
+  "characters": [
+    "dad-tom",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "You didn't eat your dinner. Why are you nervous about tomorrow?",
+      "thai": "ไม่กินข้าวเย็นเลย ทำไมตื่นเต้นเรื่องพรุ่งนี้ล่ะ",
+      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ยัวร์ ดิน-เน่อร์ วาย อาร์ ยู เนอร์-วัส อะ-เบาท์ ทู-มา-โร่ว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have to give a speech in front of the class.",
+      "thai": "ฉันต้องกล่าวสุนทรพจน์หน้าชั้น",
+      "thaiPhonetic": "ไอ-แฮฟ-ทู-กิฟ-อะ-สปีช-อิน-ฟรันท์-อัฟ-เดอะ-แคลส",
+      "acceptedAnswers": [
+        "i have to give a speech",
+        "i'm giving a speech tomorrow",
+        "because of my speech",
+        "i have a speech tomorrow",
+        "my speech",
+        "i have to talk in front of the class",
+        "i have to speak in front of everyone",
+        "it's my turn to talk tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Don't worry. You can do it! How can I help you tonight?",
+      "thai": "ไม่ต้องห่วง ลูกทำได้อยู่แล้ว คืนนี้ให้พ่อช่วยอะไรดี",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ ยู แคน ดู อิท ฮาว แคน ไอ เฮลพ์ ยู ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I rehearse my talk with you, Dad?",
+      "thai": "ขอซ้อมพูดกับพ่อได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-รี-เฮิร์ส-มาย-ทอล์ค-วิธ-ยู-แดด",
+      "acceptedAnswers": [
+        "can i rehearse with you",
+        "i want to rehearse",
+        "please watch me rehearse",
+        "can i rehearse my talk",
+        "can i practice with you",
+        "can you listen to me",
+        "please listen to me",
+        "i want to practice with you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Sure, I'm listening. But what will you do if you forget your words?",
+      "thai": "ได้สิ พ่อฟังอยู่ แต่ถ้าลืมคำขึ้นมาจะทำยังไง",
+      "thaiPhonetic": "ชัวร์ ไอม์ ลิ-เซิ่น-นิ่ง บัท วัท วิล ยู ดู อิฟ ยู ฟอร์-เก็ท ยัวร์ เวิร์ดส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I look at my note card when I forget a word.",
+      "thai": "ฉันดูการ์ดโน้ตเวลาลืมคำ",
+      "thaiPhonetic": "ไอ-ลุค-แอท-มาย-โนท-คาร์ด-เว็น-ไอ-ฟอร์-เก็ท-อะ-เวิร์ด",
+      "acceptedAnswers": [
+        "i look at my note card",
+        "i use a note card",
+        "i will look at my note card",
+        "i have a note card",
+        "i will look at my notes",
+        "i look at my notes",
+        "i read my notes",
+        "i will stop and think"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Very smart! Now go to bed early.",
+      "thai": "ฉลาดมาก ทีนี้รีบเข้านอนนะ",
+      "thaiPhonetic": "เว-รี่ สมาร์ท นาว โก ทู เบ็ด เออร์-ลี่"
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-8",
+      "text": "Good morning! It's your turn now. What will you talk about today?",
+      "thai": "อรุณสวัสดิ์จ้ะ ถึงตาหนูแล้วนะ วันนี้จะพูดเรื่องอะไรจ๊ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิทส์ ยัวร์ เทิร์น นาว วัท วิล ยู ทอล์ค อะ-เบาท์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "My presentation is about elephants in Thailand.",
+      "thai": "การนำเสนอของฉันเกี่ยวกับช้างในไทย",
+      "thaiPhonetic": "มาย-เพร-เซิ่น-เท-ชั่น-อิซ-อะ-เบาท์-เอล-ลิ-เฟินท์ส-อิน-ไท-แลนด์",
+      "acceptedAnswers": [
+        "my presentation is about elephants",
+        "my presentation is about thailand",
+        "it's a presentation about elephants",
+        "elephants",
+        "about elephants",
+        "elephants in thailand",
+        "i will talk about elephants",
+        "about elephants in thailand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "Wonderful! We all love elephants.",
+      "thai": "เยี่ยมเลย พวกเราชอบช้างกันทุกคนจ้ะ",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล วี ออล เลิฟ เอล-ลิ-เฟินท์ส"
+    }
+  ]
+}

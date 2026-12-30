@@ -1,0 +1,123 @@
+{
+  "stage": 6,
+  "lesson": "053-staying-safe-online",
+  "characters": [
+    "brother-max",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Look at this message! It says I won a million baht! Can I click on it?",
+      "thai": "ดูข้อความนี้สิ มันบอกว่าผมได้เงินล้านบาท กดได้ไหม",
+      "thaiPhonetic": "ลุค แอท ดิส เม-ซิจ อิท เซส ไอ วัน อะ มิล-เลี่ยน บาท แคน ไอ คลิก อาน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Don't click on it! I think it's a scam.",
+      "thai": "อย่ากดนะ ฉันว่าเป็นการหลอกลวง",
+      "thaiPhonetic": "โดนท์-คลิก-อาน-อิท-ไอ-ธิงค์-อิทส์-อะ-สแกม",
+      "acceptedAnswers": [
+        "it's a scam",
+        "no it's a scam",
+        "be careful it's a scam",
+        "that is a scam",
+        "i think it's a scam",
+        "no don't click on it",
+        "don't click on it",
+        "no don't touch it",
+        "it's a trick"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Oh, OK. I won't click. Wow, a cat with wings! Is this photo real?",
+      "thai": "อ้อ โอเค ผมไม่กดแล้ว โห แมวมีปีก รูปนี้ของจริงไหม",
+      "thaiPhonetic": "โอ โอ-เค ไอ โวนท์ คลิก ว้าว อะ แคท วิธ วิงส์ อิซ ดิส โฟ-โต้ เรียล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Don't believe that photo. I think it's fake.",
+      "thai": "อย่าเชื่อรูปนั้นนะ ฉันว่าเป็นรูปปลอม",
+      "thaiPhonetic": "โดนท์-บิ-ลีฟ-แดท-โฟ-โต้-ไอ-ธิงค์-อิทส์-เฟค",
+      "acceptedAnswers": [
+        "it's fake",
+        "no it's fake",
+        "the photo is fake",
+        "i think it's fake",
+        "that photo is fake",
+        "cats don't have wings",
+        "no cats don't have wings",
+        "it's not real",
+        "no it isn't",
+        "a computer made it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "You're very careful. What do you do if a player in a game asks where you live?",
+      "thai": "ลูกระวังตัวดีมากจ้ะ ถ้ามีผู้เล่นในเกมถามว่าบ้านอยู่ไหน ลูกทำยังไงจ๊ะ",
+      "thaiPhonetic": "ยัวร์ เว-รี่ แคร์-ฟุล วัท ดู ยู ดู อิฟ อะ เพลย์-เย่อร์ อิน อะ เกม แอสก์ส แวร์ ยู ลิฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I never share personal information in a game.",
+      "thai": "ฉันไม่เคยบอกข้อมูลส่วนตัวในเกม",
+      "thaiPhonetic": "ไอ-เน-เว่อร์-แชร์-เพอร์-เซอะ-เนิ่ล-อิน-เฟอร์-เม-ชั่น-อิน-อะ-เกม",
+      "acceptedAnswers": [
+        "i don't share personal information",
+        "i never give personal information",
+        "that's personal information",
+        "i never share personal information",
+        "i don't tell them",
+        "i never tell them",
+        "i say no",
+        "i don't answer",
+        "i never tell them my address"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good! And what do you do if something online scares you?",
+      "thai": "ดีมากจ้ะ แล้วถ้าเจออะไรในเน็ตที่ทำให้กลัว ลูกทำยังไงจ๊ะ",
+      "thaiPhonetic": "กู๊ด แอนด์ วัท ดู ยู ดู อิฟ ซัม-ธิง อาน-ไลน์ สแกร์ส ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I tell a trusted adult if I feel scared online.",
+      "thai": "ถ้ารู้สึกกลัวตอนออนไลน์ ฉันจะบอกผู้ใหญ่ที่ไว้ใจ",
+      "thaiPhonetic": "ไอ-เทล-อะ-ทรัส-ทิด-อะ-ดัลท์-อิฟ-ไอ-ฟีล-สแกร์ด-อาน-ไลน์",
+      "acceptedAnswers": [
+        "i tell a trusted adult",
+        "i talk to a trusted adult",
+        "tell a trusted adult",
+        "a trusted adult",
+        "i tell you",
+        "i tell my mom",
+        "i tell mom or dad",
+        "i talk to you",
+        "i tell my teacher"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That's right. You can always talk to me.",
+      "thai": "ถูกต้องจ้ะ ลูกมาคุยกับแม่ได้เสมอนะ",
+      "thaiPhonetic": "แดทส์ ไรท์ ยู แคน ออล-เวย์ส ทอล์ค ทู มี"
+    }
+  ]
+}

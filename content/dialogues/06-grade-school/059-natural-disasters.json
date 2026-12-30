@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "059-natural-disasters",
+  "characters": [
+    "dad-tom",
+    "grandma-rose",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "A big storm is coming tonight. Where should I put these batteries?",
+      "thai": "คืนนี้พายุใหญ่จะเข้า พ่อควรเก็บถ่านพวกนี้ไว้ที่ไหนดี",
+      "thaiPhonetic": "อะ บิ๊ก สตอร์ม อิซ คัม-มิ่ง ทู-ไนท์ แวร์ ชูด ไอ พุท ดีส แบท-เทอ-รี่ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's put batteries in our emergency kit.",
+      "thai": "ใส่ถ่านไว้ในชุดฉุกเฉินของเรากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-พุท-แบท-เทอ-รี่ส์-อิน-อาวร์-อิ-เมอร์-เจิ้น-ซี่-คิท",
+      "acceptedAnswers": [
+        "in our emergency kit",
+        "in the emergency kit",
+        "put them in the emergency kit",
+        "put them in our emergency kit",
+        "put them in this bag",
+        "in this bag",
+        "in the red bag",
+        "with the flashlight",
+        "put them in the box"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Hello, dear! I saw the news about the storm. What will you eat if there is a flood?",
+      "thai": "ฮัลโหลจ้ะหลาน ยายดูข่าวเรื่องพายุแล้ว ถ้าน้ำท่วมหลานจะกินอะไรกันล่ะจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ ไอ ซอ เดอะ นูซ อะ-เบาท์ เดอะ สตอร์ม วัท วิล ยู อีท อิฟ แดร์ อิซ อะ ฟลัด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We keep canned food at home for a flood.",
+      "thai": "เราเก็บอาหารกระป๋องไว้ที่บ้านเผื่อน้ำท่วม",
+      "thaiPhonetic": "วี-คีพ-แคนด์-ฟูด-แอท-โฮม-ฟอร์-อะ-ฟลัด",
+      "acceptedAnswers": [
+        "we have canned food",
+        "we can eat canned food",
+        "canned food",
+        "there is a lot of canned food",
+        "we keep canned food at home",
+        "we have a lot of food",
+        "we have food at home",
+        "don't worry we have food",
+        "we have fish and rice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Good! Please be careful, all of you.",
+      "thai": "ดีแล้วจ้ะ ระวังตัวกันด้วยนะทุกคน",
+      "thaiPhonetic": "กู๊ด พลีส บี แคร์-ฟุล ออล อัฟ ยู"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-6",
+      "text": "Oh no! Water is coming under the door downstairs!",
+      "thai": "แย่แล้ว น้ำเข้ามาใต้ประตูชั้นล่างแล้ว",
+      "thaiPhonetic": "โอ โน วอ-เด้อร์ อิซ คัม-มิ่ง อัน-เด้อร์ เดอะ ดอร์ ดาวน์-สแตร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Put one more sandbag by the door to stop the water.",
+      "thai": "วางกระสอบทรายที่ประตูอีกใบกันน้ำเข้า",
+      "thaiPhonetic": "พุท-วัน-มอร์-แซนด์-แบ็ก-บาย-เดอะ-ดอร์-ทู-สตาพ-เดอะ-วอ-เด้อร์",
+      "acceptedAnswers": [
+        "we need one more sandbag",
+        "put a sandbag there",
+        "put a sandbag by the door",
+        "let's put a sandbag by the door",
+        "we need a sandbag",
+        "let's stop the water",
+        "we have to stop the water",
+        "how can we stop it",
+        "let's close the door"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-8",
+      "text": "The water is still getting higher! Where should we go?",
+      "thai": "น้ำยังสูงขึ้นเรื่อยๆ เลย เราควรไปที่ไหนดี",
+      "thaiPhonetic": "เดอะ วอ-เด้อร์ อิซ สติล เก็ท-ทิ่ง ไฮ-เอ้อร์ แวร์ ชูด วี โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "The river is rising. Let's go to high ground!",
+      "thai": "แม่น้ำกำลังขึ้น ไปที่สูงกันเถอะ",
+      "thaiPhonetic": "เดอะ-ริฟ-เว่อร์-อิซ-ไร-ซิ่ง-เล็ทส์-โก-ทู-ไฮ-กราวด์",
+      "acceptedAnswers": [
+        "to high ground",
+        "let's go to high ground",
+        "we must get to high ground",
+        "high ground",
+        "we should go to high ground",
+        "up the hill",
+        "let's go up the hill",
+        "to the hill",
+        "let's go to the hill",
+        "to a high place"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-10",
+      "text": "OK, let's go together. I'll carry the kit!",
+      "thai": "โอเค ไปด้วยกันนะ เดี๋ยวพี่ถือชุดฉุกเฉินเอง",
+      "thaiPhonetic": "โอ-เค เล็ทส์ โก ทู-เก็ด-เธ่อร์ ไอล์ แค-รี่ เดอะ คิท"
+    }
+  ]
+}

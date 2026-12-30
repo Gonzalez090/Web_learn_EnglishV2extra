@@ -1,0 +1,131 @@
+{
+  "stage": 6,
+  "lesson": "051-on-the-phone",
+  "characters": [
+    "brother-max",
+    "clerk-jake",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "What's that funny song? Is it from your bag?",
+      "thai": "เพลงตลกๆ นั่นเพลงอะไร ดังมาจากกระเป๋าพี่เหรอ",
+      "thaiPhonetic": "วัทส์ แดท ฟัน-นี่ ซอง อิซ อิท ฟรัม ยัวร์ แบ็ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "That's my ringtone! Someone is calling me.",
+      "thai": "นั่นเสียงโทรศัพท์ฉัน มีคนโทรมา",
+      "thaiPhonetic": "แดทส์-มาย-ริง-โทน-ซัม-วัน-อิซ-คอล-ลิ่ง-มี",
+      "acceptedAnswers": [
+        "it's my ringtone",
+        "that's my ringtone",
+        "yes it's my ringtone",
+        "it's my new ringtone",
+        "it's my phone",
+        "that's my phone",
+        "yes it's my phone",
+        "someone is calling me",
+        "my phone is ringing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-3",
+      "text": "Hello! Is this the pizza shop?",
+      "thai": "สวัสดีครับ นั่นร้านพิซซ่าใช่ไหมครับ",
+      "thaiPhonetic": "เฮล-โล่ว อิซ ดิส เดอะ พีท-ซ่า ชาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm sorry, you have the wrong number.",
+      "thai": "ขอโทษนะ คุณโทรผิดเบอร์แล้ว",
+      "thaiPhonetic": "ไอม์-ซา-รี่-ยู-แฮฟ-เดอะ-รอง-นัม-เบ้อร์",
+      "acceptedAnswers": [
+        "you have the wrong number",
+        "no you have the wrong number",
+        "sorry wrong number",
+        "wrong number",
+        "sorry you have the wrong number",
+        "no it isn't",
+        "no this is my house",
+        "no this is not a pizza shop",
+        "sorry this is not the pizza shop"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Oh, I'm so sorry! Goodbye.",
+      "thai": "อ้าว ขอโทษด้วยครับ สวัสดีครับ",
+      "thaiPhonetic": "โอ ไอม์ โซ ซา-รี่ กู๊ด-บาย"
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-6",
+      "text": "Hello! This is your teacher. Can I speak to your mom?",
+      "thai": "สวัสดีจ้ะ นี่ครูเองนะ ขอพูดกับคุณแม่หน่อยได้ไหมจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว ดิส อิซ ยัวร์ ที-เช่อร์ แคน ไอ สปีค ทู ยัวร์ มาม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Hold on, please. I'll get my mom.",
+      "thai": "รอสักครู่นะ เดี๋ยวไปตามแม่ให้",
+      "thaiPhonetic": "โฮลด์-อาน-พลีส-ไอล์-เก็ท-มาย-มาม",
+      "acceptedAnswers": [
+        "hold on please",
+        "yes hold on please",
+        "please hold on",
+        "hold on",
+        "yes one moment please",
+        "one moment please",
+        "please wait",
+        "yes i'll get her",
+        "yes she is here",
+        "just a minute please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-8",
+      "text": "Mom gave your phone back. Why are you looking at it?",
+      "thai": "แม่คืนโทรศัพท์ให้พี่แล้วนี่ พี่ดูอะไรอยู่เหรอ",
+      "thaiPhonetic": "มาม เกฟ ยัวร์ โฟน แบ็ค วาย อาร์ ยู ลุค-กิ้ง แอท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I have a missed call from Dad.",
+      "thai": "ฉันมีสายที่ไม่ได้รับจากพ่อ",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-มิสท์-คอล-ฟรัม-แดด",
+      "acceptedAnswers": [
+        "i have a missed call",
+        "there is a missed call",
+        "a missed call from dad",
+        "i got a missed call from dad",
+        "dad called me",
+        "dad called",
+        "because dad called me",
+        "dad tried to call me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-10",
+      "text": "Call him now! Maybe he has a surprise for us.",
+      "thai": "โทรหาพ่อเลย พ่ออาจจะมีเซอร์ไพรส์ให้เราก็ได้",
+      "thaiPhonetic": "คอล ฮิม นาว เมย์-บี ฮี แฮส อะ เซอร์-ไพรส์ ฟอร์ อัส"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "stage": 6,
+  "lesson": "056-calling-for-help",
+  "characters": [
+    "friend-leo",
+    "receptionist-sophie",
+    "coworker-ryan"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Oh no! That man fell off his bike, and he can't get up!",
+      "thai": "แย่แล้ว ผู้ชายคนนั้นตกจักรยาน เขาลุกไม่ขึ้น",
+      "thaiPhonetic": "โอ โน แดท แมน เฟล ออฟ ฮิส ไบค์ แอนด์ ฮี แคนท์ เก็ท อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Stay with him. I'll call for help!",
+      "thai": "อยู่กับเขานะ ฉันจะไปเรียกคนช่วย",
+      "thaiPhonetic": "สเตย์-วิธ-ฮิม-ไอล์-คอล-ฟอร์-เฮลพ์",
+      "acceptedAnswers": [
+        "i'll call for help",
+        "let's call for help",
+        "we need to call for help",
+        "stay with him i'll call for help",
+        "stay with him",
+        "let's help him",
+        "we have to help him",
+        "call an ambulance",
+        "i'll call an ambulance"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Hello! You called for an ambulance. What is happening there?",
+      "thai": "สวัสดีค่ะ ศูนย์รถพยาบาลค่ะ เกิดอะไรขึ้นคะ",
+      "thaiPhonetic": "เฮล-โล่ว ยู คอลด์ ฟอร์ แอน แอม-บิว-เลินซ์ วัท อิซ แฮพ-เพ่น-นิ่ง แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "This is an emergency! Please send an ambulance.",
+      "thai": "เหตุฉุกเฉิน ช่วยส่งรถพยาบาลมาด้วย",
+      "thaiPhonetic": "ดิส-อิซ-แอน-อิ-เมอร์-เจิ้น-ซี่-พลีส-เซนด์-แอน-แอม-บิว-เลินซ์",
+      "acceptedAnswers": [
+        "this is an emergency",
+        "it's an emergency",
+        "we have an emergency",
+        "it's an emergency please help",
+        "a man fell off his bike",
+        "please send an ambulance",
+        "we need an ambulance",
+        "please help us",
+        "please come quickly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "OK, stay on the phone. Is anyone hurt?",
+      "thai": "ค่ะ อย่าเพิ่งวางสายนะคะ มีใครเจ็บไหมคะ",
+      "thaiPhonetic": "โอ-เค สเตย์ อาน เดอะ โฟน อิซ เอ-นี่-วัน เฮิร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "One man is injured. He can't move his leg.",
+      "thai": "มีผู้ชายบาดเจ็บหนึ่งคน เขาขยับขาไม่ได้",
+      "thaiPhonetic": "วัน-แมน-อิซ-อิน-เจอร์ด-ฮี-แคนท์-มูฟ-ฮิส-เลก",
+      "acceptedAnswers": [
+        "one man is injured",
+        "yes one man is injured",
+        "one person is injured",
+        "yes a man is injured",
+        "he is injured",
+        "yes one man is hurt",
+        "yes he can't move his leg",
+        "he can't move his leg",
+        "a man is hurt",
+        "one man is hurt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "Please don't move him. An ambulance is coming now.",
+      "thai": "อย่าขยับตัวเขานะคะ รถพยาบาลกำลังไปแล้วค่ะ",
+      "thaiPhonetic": "พลีส โดนท์ มูฟ ฮิม แอน แอม-บิว-เลินซ์ อิซ คัม-มิ่ง นาว"
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-8",
+      "text": "Ouch! My leg hurts so much. Who will help me?",
+      "thai": "โอ๊ย เจ็บขามากเลยครับ ใครจะช่วยผมได้",
+      "thaiPhonetic": "เอาช์ มาย เลก เฮิร์ทส์ โซ มัช ฮู วิล เฮลพ์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Don't worry. The paramedic will take care of you.",
+      "thai": "ไม่ต้องห่วง เจ้าหน้าที่กู้ชีพจะดูแลเธอ",
+      "thaiPhonetic": "โดนท์-เวอ-รี่-เดอะ-แพ-เรอะ-เม-ดิค-วิล-เทค-แคร์-อัฟ-ยู",
+      "acceptedAnswers": [
+        "the paramedic will help you",
+        "a paramedic is coming",
+        "the paramedic is here",
+        "the paramedic is coming",
+        "help is coming",
+        "don't worry help is coming",
+        "the ambulance is coming",
+        "an ambulance is coming",
+        "don't worry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-10",
+      "text": "Thank you for staying with me. You are very kind!",
+      "thai": "ขอบคุณที่อยู่เป็นเพื่อนผมนะครับ ใจดีมากเลย",
+      "thaiPhonetic": "แธงค์ ยู ฟอร์ สเตย์-อิ้ง วิธ มี ยู อาร์ เว-รี่ ไคนด์"
+    }
+  ]
+}
