@@ -9,7 +9,7 @@
  * - ประโยค: เทียบทีละคำ (weighted word edit distance) — คำเนื้อหาผิด/หาย หัก 1.5, คำเล็ก (the, a, is …) 0.3,
  *   รูปคำ (lift/lifts) หัก 0.15 × น้ำหนัก · คำเกิน 0.5 (คำเล็ก 0.3)
  *   · เติม a/an/the เองหัก 0.05 · คำใน required (คำของการ์ดในวลี) นับเป็นคำเนื้อหาเสมอ
- *   · สลับเจ้าของ my↔your → ไม่เกิน 70 (ไม่ผ่าน · 13.6.3c2)
+ *   · สลับเจ้าของ (my/your/his/her/our/their) → ไม่เกิน 70 (ไม่ผ่าน · 13.6.3c2–c3)
  *   · คำกลับความหมาย (on↔off, in↔out, up↔down, open↔close) หรือ not มี/ไม่มีไม่ตรงกัน → ไม่เกิน 70 (ไม่ผ่าน)
  * - ก่อนเทียบ (ทั้งสองฝั่ง): คำย่อ → รูปเต็ม (I'm = I am, don't = do not, what's = what is) · คำพ้องเสียง → ตัวแทนเดียวกัน
  *   (high/hi, too/two/to, ya/you — 13.2.1f)
@@ -254,7 +254,7 @@ const ARTICLE_INSERT_COST = 0.05;
  * required = คำของการ์ด — ทุกคำนับเป็นคำเนื้อหา (ขาด particle ของ come in / put on / next to ไม่ผ่าน)
  * น้ำหนักคิดจากคำที่พูดจริง (target.spoken) — two/four เป็นคำเนื้อหา แม้เทียบด้วยตัวแทน to/for
  */
-function sentenceScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
+function wordScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
   const h = heard.words;
   const t = target.words;
   const weights = t.map((word, j) =>
@@ -283,7 +283,10 @@ function sentenceScore(heard: Normalized, target: Normalized, required: Readonly
     }
     previous = current;
   }
-  const score = Math.max(0, 1 - previous[t.length] / total) * 100;
+  return Math.max(0, 1 - previous[t.length] / total) * 100;
+}
+function sentenceScore(heard: Normalized, target: Normalized, required: ReadonlySet<string>): number {
+  const score = wordScore(heard, target, required);
   return missesRequired(heard, target, required) || flipsMeaning(heard, target) || swapsOwner(heard, target) ? Math.min(score, NOT_SAME_WORD_MAX) : score;
 }
 
@@ -313,20 +316,30 @@ function flipsMeaning(heardText: Normalized, targetText: Normalized, { allowDrop
 }
 
 /**
- * my ↔ your เป็นคำเล็กหักน้อย → "your leg hurts" เคยได้ 87 ที่ "my leg hurts" · สลับกัน = คนละเจ้าของ ไม่ผ่าน (13.6.3c2)
- * · "you are" นับเป็น your ด้วย (ระบบฟังสะกด your เป็น you're ได้ และฝั่งที่ได้ยินขยาย your → you are)
- * · แยกจาก OPPOSITES เพราะคำตอบอื่นของเทิร์นเดียวกันใช้คนละคำได้ ("I lost my card" / "Is this your card?") จึงไม่เทียบกับคำตอบหลัก
+ * คำบอกเจ้าของเป็นคำเล็กหักน้อย → "your leg hurts" เคยได้ 87 ที่ "my leg hurts" · พูดเป็นเจ้าของคนอื่น = ไม่ผ่าน (13.6.3c2–c3)
+ * · เทียบตามลำดับในประโยค ("your name is Max, what is my name" ≠ "My name is Max. What is your name?") · ตกหรือเติมคำไม่นับว่าสลับ
+ * · "you are"/"they are" นับเป็น your/their (ระบบฟังสะกด you're/they're ได้ และฝั่งที่ได้ยินขยาย your/their)
+ * · แยกจาก OPPOSITES เพราะคำตอบอื่นของเทิร์นเดียวกันใช้คนละคำได้ ("I lost my card" / "Is this your card?")
  */
-function countOwners({ spoken }: Normalized): { my: number; your: number } {
-  return {
-    my: spoken.filter((word) => word === "my").length,
-    your: spoken.filter((word, i) => word === "your" || (word === "you" && spoken[i + 1] === "are")).length,
-  };
+const OWNERS = new Set(["my", "your", "his", "her", "our", "their"]);
+const OWNER_CONTRACTIONS: Record<string, string> = { you: "your", they: "their" };
+function ownersOf({ spoken }: Normalized): string[] {
+  return spoken.flatMap((word, i) => {
+    if (OWNERS.has(word)) return [word];
+    return OWNER_CONTRACTIONS[word] && spoken[i + 1] === "are" ? [OWNER_CONTRACTIONS[word]] : [];
+  });
 }
 function swapsOwner(heardText: Normalized, targetText: Normalized): boolean {
-  const heard = countOwners(heardText);
-  const target = countOwners(targetText);
-  return (heard.my < target.my && heard.your > target.your) || (heard.your < target.your && heard.my > target.my);
+  const heard = ownersOf(heardText);
+  const target = ownersOf(targetText);
+  // จำนวนคำที่ตรงกันตามลำดับ (longest common subsequence) น้อยกว่าฝั่งที่สั้นกว่า = มีตำแหน่งที่เป็นคนละเจ้าของ
+  let previous = target.map(() => 0).concat(0);
+  for (const owner of heard) {
+    const current = [0];
+    target.forEach((word, j) => current.push(owner === word ? previous[j] + 1 : Math.max(previous[j + 1], current[j])));
+    previous = current;
+  }
+  return previous[target.length] < Math.min(heard.length, target.length);
 }
 
 /**
@@ -382,25 +395,22 @@ export function matchSpeech(
     OPPOSITES.some(([a, b]) =>
       [[a, b], [b, a]].some(([said, other]) => words.includes(said) && !acceptedWords.has(said) && acceptedWords.has(other)),
     );
-  // พูด your แต่ทุกคำตอบของเทิร์นมีแค่ my (หรือกลับกัน) = ผิดเจ้าของ แม้ใกล้คำตอบที่ไม่มีทั้งสองคำ
-  const owners = targets.map((target) => countOwners(target.normalized));
-  const acceptsMy = owners.some((owner) => owner.my > 0);
-  const acceptsYour = owners.some((owner) => owner.your > 0);
-  const swapsTurnOwner = (variant: Normalized) => {
-    const { my, your } = countOwners(variant);
-    return (your > 0 && my === 0 && acceptsMy && !acceptsYour) || (my > 0 && your === 0 && acceptedWords.has("your") && !acceptsMy);
-  };
   let best: SpeechMatch = { score: 0, passed: false, heard: heard[0] ?? "", matchedIndex: -1 };
   for (const raw of heard) {
     for (const variant of heardVariants(raw)) {
       const flipsMain =
         flipsTurn(variant.words) ||
-        swapsTurnOwner(variant) ||
         (!!main && main.words.length > 1 && flipsMeaning(variant, main, { allowDroppedNot: true }));
+      // คำตอบที่ใกล้ที่สุดเป็นคนละเจ้าของ = ไม่ผ่าน แม้ใกล้คำตอบสั้นที่ไม่บอกเจ้าของ ("your leg hurts" ← "my leg hurts" / "leg hurts")
+      const swappedScore = Math.max(
+        -1,
+        ...targets.filter((target) => swapsOwner(variant, target.normalized)).map((target) => wordScore(variant, target.normalized, requiredWords)),
+      );
       for (const target of targets) {
         const pair = pairScore(variant, target.normalized, requiredWords);
+        const flips = flipsMain || (swappedScore >= 0 && wordScore(variant, target.normalized, requiredWords) <= swappedScore);
         // พูดตรงกับคำตอบที่ยอมรับทุกคำ = ผ่านเสมอ ("No, it's a dead end." · 13.6.1a) — เช็กกลับความหมายเฉพาะที่พูดไม่ตรง
-        const score = Math.round(flipsMain && pair < 100 ? Math.min(pair, NOT_SAME_WORD_MAX) : pair);
+        const score = Math.round(flips && pair < 100 ? Math.min(pair, NOT_SAME_WORD_MAX) : pair);
         if (score > best.score) best = { score, passed: score >= threshold, heard: raw, matchedIndex: target.index };
       }
     }
