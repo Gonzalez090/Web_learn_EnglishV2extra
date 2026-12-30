@@ -71,9 +71,12 @@ export function splitWordsForGames<T>(items: readonly T[], gameCount: number): T
 /** Story Quiz (13.5.0) — ไม่อยู่ใน PLAYABLE_GAME_IDS (ข้อมาจาก lesson.story ไม่ใช่จากคำ) · เล่นท้ายเกมของบทเมื่อบทมี story */
 export const STORY_QUIZ_GAME_ID = "story-quiz";
 
-/** itemId ที่ Story Quiz ต้องตอบครบพอดี = คำของคำถามตามลำดับ (schema บังคับไม่ซ้ำ + อยู่ใน vocab ของบท) — server ใช้ตรวจ (13.5.0b) */
-export function storyQuizItemIds(story: { questions: readonly { word: string }[] }): string[] {
-  return story.questions.map((question) => question.word);
+/** Read the Situation (13.6.0) — แบบเดียวกับ Story Quiz แต่ข้อมาจาก lesson.reading */
+export const READ_SITUATION_GAME_ID = "read-the-situation";
+
+/** itemId ที่ Story Quiz / Read the Situation ต้องตอบครบพอดี = คำของคำถามตามลำดับ (schema บังคับไม่ซ้ำ + อยู่ใน vocab ของบท) — server ใช้ตรวจ (13.5.0b) */
+export function textQuizItemIds(text: { questions: readonly { word: string }[] }): string[] {
+  return text.questions.map((question) => question.word);
 }
 
 /** จำนวนเกมที่เล่นต่อบท (ผู้ใช้เลือก 2026-12-08 — เดิม 3 เกมต่อบท): บทปกติ 1 เกม · บททบทวน 2 เกม (คำเยอะ — 40 คำ = 20/20) */

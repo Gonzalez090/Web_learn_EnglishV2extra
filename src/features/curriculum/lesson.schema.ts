@@ -11,6 +11,7 @@ import {
   stageNumberSchema,
 } from "./content.schema";
 import {
+  READING_MIN_STAGE,
   STORY_MIN_STAGE,
   LESSON_MINUTES_MAX,
   LESSON_MINUTES_MIN,
@@ -27,15 +28,16 @@ const storySentenceSchema = z.strictObject({
   audio: audioPathSchema.optional(),
 });
 
-const storyQuestionSchema = z.strictObject({
-  /** คำของบท (lesson.vocab) ที่ข้อนี้ทดสอบ = itemId ของผลเกม (ตอบผิด → คำนี้เข้าทบทวนพรุ่งนี้) · ไม่ซ้ำกันในเรื่องเดียว */
+/** คำถามเลือกตอบของ story / reading */
+const textQuestionSchema = z.strictObject({
+  /** คำของบท (lesson.vocab) ที่ข้อนี้ทดสอบ = itemId ของผลเกม (ตอบผิด → คำนี้เข้าทบทวนพรุ่งนี้) · ไม่ซ้ำกันในบทเดียว */
   word: contentIdSchema,
   question: localizedTextSchema,
   /** ตัวเลือกภาษาอังกฤษ 3–4 ตัว (ไม่ซ้ำ) */
   options: z.array(z.string().min(1)).min(3).max(4),
   /** ลำดับตัวเลือกที่ถูก (เริ่ม 0) */
   answer: z.number().int().min(0),
-  /** ลำดับประโยค (เริ่ม 0) ที่มีคำตอบ — ตอบผิดแล้วไฮไลต์ประโยคนี้เป็นตัวช่วย */
+  /** ลำดับประโยค/บรรทัด (เริ่ม 0) ที่มีคำตอบ — ตอบผิดแล้วไฮไลต์เป็นตัวช่วย */
   evidence: z.number().int().min(0),
 });
 
@@ -43,10 +45,51 @@ const storyQuestionSchema = z.strictObject({
 export const lessonStorySchema = z.strictObject({
   title: localizedTextSchema,
   sentences: z.array(storySentenceSchema).min(4).max(6),
-  questions: z.array(storyQuestionSchema).length(3),
+  questions: z.array(textQuestionSchema).length(3),
 });
 
 export type LessonStory = z.infer<typeof lessonStorySchema>;
+
+/** ชนิดของสิ่งที่อ่าน = หน้าตาที่แสดงในเกม (ป้าย เมนู ตั๋ว แชท ประกาศ ฉลาก ตารางเวลา แบบฟอร์ม ข้อความ/อีเมล) */
+export const READING_KINDS = ["sign", "menu", "ticket", "chat", "notice", "label", "schedule", "form", "note"] as const;
+
+const readingLineSchema = z.strictObject({
+  en: z.string().min(1),
+  th: z.string().min(1),
+  /** ไม่มีไฟล์เสียง (เกมอ่านล้วน) → คำอ่านไทยเป็นตัวช่วยออกเสียงอย่างเดียว */
+  thaiPhonetic: z.string().min(1),
+  /** ค่าทางขวาของบรรทัด: ราคา เวลา ขนาด หรือคำที่กรอกในแบบฟอร์ม เช่น "$4.50" "9:15" (ใช้ใน chat ไม่ได้) */
+  detail: z.string().min(1).max(24).optional(),
+  /** ชื่อคนส่ง (chat เท่านั้น — ต้องมีทุกบรรทัด) */
+  from: z.string().min(1).max(24).optional(),
+  /** ข้อความฝั่งเจ้าของโทรศัพท์ (chat เท่านั้น — ฟองทางขวา) */
+  mine: z.boolean().optional(),
+});
+
+/** สิ่งที่อ่านจริงของบทสอน Stage 6 (ผู้ใช้เลือก 2026-12-30): 1 ชิ้น 4–8 บรรทัด + คำถามเลือกตอบ 3 ข้อ → เกม Read the Situation */
+export const lessonReadingSchema = z.strictObject({
+  kind: z.enum(READING_KINDS),
+  title: localizedTextSchema,
+  lines: z.array(readingLineSchema).min(4).max(8),
+  questions: z.array(textQuestionSchema).length(3),
+});
+
+export type LessonReading = z.infer<typeof lessonReadingSchema>;
+
+/** ปัญหาของคำถาม 3 ข้อ (ใช้ร่วม story / reading) — lineCount = จำนวนประโยค/บรรทัดที่ evidence ชี้ได้ */
+function textQuestionProblems(questions: readonly z.infer<typeof textQuestionSchema>[], vocab: readonly string[], lineCount: number): string[] {
+  const problems: string[] = [];
+  const repeated = findDuplicates(questions.map((question) => question.word));
+  if (repeated.length > 0) problems.push(`คำของคำถามห้ามซ้ำ: ${repeated.join(", ")}`);
+  questions.forEach((question, i) => {
+    if (!vocab.includes(question.word)) problems.push(`คำถามข้อ ${i + 1}: "${question.word}" ไม่อยู่ใน vocab ของบท`);
+    if (question.answer >= question.options.length) problems.push(`คำถามข้อ ${i + 1}: answer เกินจำนวนตัวเลือก`);
+    if (question.evidence >= lineCount) problems.push(`คำถามข้อ ${i + 1}: evidence เกินจำนวนประโยค`);
+    const sameOptions = findDuplicates(question.options.map((option) => option.trim().toLowerCase()));
+    if (sameOptions.length > 0) problems.push(`คำถามข้อ ${i + 1}: ตัวเลือกซ้ำ ${sameOptions.join(", ")}`);
+  });
+  return problems;
+}
 
 /**
  * 1 บทเรียน: content/lessons/<stage-slug>/<lesson-slug>.json
@@ -73,6 +116,8 @@ export const lessonSchema = z
     games: z.array(gameIdSchema).min(MIN_GAMES_PER_LESSON),
     /** เรื่องสั้น + คำถาม (เฉพาะบทสอน Stage 5+ · เกม Story Quiz เล่นต่อจากเกมของบทเมื่อมี story) */
     story: lessonStorySchema.optional(),
+    /** สิ่งที่อ่านจริง + คำถาม (เฉพาะบทสอน Stage 6+ · ใช้แทน story · เกม Read the Situation เล่นต่อจากเกมของบท) */
+    reading: lessonReadingSchema.optional(),
   })
   .superRefine((lesson, ctx) => {
     const issue = (path: string, message: string) => ctx.addIssue({ code: "custom", path: [path], message });
@@ -100,9 +145,6 @@ export const lessonSchema = z
       const { story } = lesson;
       if (lesson.kind !== "lesson") issue("story", "story ใช้ได้เฉพาะบทสอน (kind = lesson)");
       if (lesson.stage < STORY_MIN_STAGE) issue("story", `story ใช้ได้ตั้งแต่ Stage ${STORY_MIN_STAGE}`);
-      const questionWords = story.questions.map((question) => question.word);
-      const repeated = findDuplicates(questionWords);
-      if (repeated.length > 0) issue("story", `คำของคำถามห้ามซ้ำ: ${repeated.join(", ")}`);
       // เสียงอ่านต้องเป็นไฟล์ของบทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท)
       story.sentences.forEach((sentence, i) => {
         if (!sentence.audio) return;
@@ -110,13 +152,23 @@ export const lessonSchema = z
         const ok = folder === "stories" && lessonSlug === lesson.slug && rest.length === 0 && file?.split(".")[0] === String(i + 1);
         if (!ok) issue("story", `ประโยค ${i + 1}: audio ต้องเป็น audio/stories/<stage-slug>/${lesson.slug}/${i + 1}.mp3`);
       });
-      story.questions.forEach((question, i) => {
-        if (!lesson.vocab.includes(question.word)) issue("story", `คำถามข้อ ${i + 1}: "${question.word}" ไม่อยู่ใน vocab ของบท`);
-        if (question.answer >= question.options.length) issue("story", `คำถามข้อ ${i + 1}: answer เกินจำนวนตัวเลือก`);
-        if (question.evidence >= story.sentences.length) issue("story", `คำถามข้อ ${i + 1}: evidence เกินจำนวนประโยค`);
-        const sameOptions = findDuplicates(question.options.map((option) => option.trim().toLowerCase()));
-        if (sameOptions.length > 0) issue("story", `คำถามข้อ ${i + 1}: ตัวเลือกซ้ำ ${sameOptions.join(", ")}`);
+      for (const problem of textQuestionProblems(story.questions, lesson.vocab, story.sentences.length)) issue("story", problem);
+    }
+
+    if (lesson.reading) {
+      const { reading } = lesson;
+      if (lesson.kind !== "lesson") issue("reading", "reading ใช้ได้เฉพาะบทสอน (kind = lesson)");
+      if (lesson.stage < READING_MIN_STAGE) issue("reading", `reading ใช้ได้ตั้งแต่ Stage ${READING_MIN_STAGE}`);
+      if (lesson.story) issue("reading", "บทเดียวมีได้อย่างเดียว: story หรือ reading");
+      reading.lines.forEach((line, i) => {
+        if (reading.kind === "chat") {
+          if (!line.from) issue("reading", `บรรทัด ${i + 1}: chat ต้องมี from (ชื่อคนส่ง)`);
+          if (line.detail) issue("reading", `บรรทัด ${i + 1}: chat ใช้ detail ไม่ได้`);
+        } else if (line.from || line.mine !== undefined) {
+          issue("reading", `บรรทัด ${i + 1}: from/mine ใช้ได้เฉพาะ chat`);
+        }
       });
+      for (const problem of textQuestionProblems(reading.questions, lesson.vocab, reading.lines.length)) issue("reading", problem);
     }
 
     for (const [path, values] of [

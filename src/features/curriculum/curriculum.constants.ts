@@ -24,6 +24,9 @@ export const REVIEW_LESSON_INTERVAL = 5;
 /** เรื่องสั้น + Story Quiz ในบทสอน เริ่ม Stage 5 (spec "เกม" · 13.5.0) */
 export const STORY_MIN_STAGE = 5;
 
+/** สิ่งที่อ่านจริง (ป้าย เมนู แชท …) + เกม Read the Situation ในบทสอน เริ่ม Stage 6 แทน story (spec "เกม" · 13.6.0) */
+export const READING_MIN_STAGE = 6;
+
 /** ความยาวบทเรียน (นาที) */
 export const LESSON_MINUTES_MIN = 5;
 export const LESSON_MINUTES_MAX = 8;

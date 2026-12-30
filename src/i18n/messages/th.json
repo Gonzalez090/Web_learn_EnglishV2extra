@@ -441,6 +441,19 @@
     "storyOptionsLabel": "คำตอบให้เลือก",
     "storyChoiceWrong": "{option} — ยังไม่ใช่",
     "storyEvidence": "ประโยคที่มีคำตอบ",
+    "readingHint": "ตัวช่วย: คำตอบอยู่ตรงนี้ (แถบสีเหลือง) อ่านแล้วเลือกใหม่",
+    "readingEvidence": "บรรทัดที่มีคำตอบ",
+    "readingKinds": {
+      "sign": "ป้าย",
+      "menu": "เมนู",
+      "ticket": "ตั๋ว",
+      "chat": "แชท",
+      "notice": "ประกาศ",
+      "label": "ฉลาก",
+      "schedule": "ตารางเวลา",
+      "form": "แบบฟอร์ม",
+      "note": "ข้อความ"
+    },
     "wordChoicesLabel": "คำให้เลือก",
     "wordChoiceWrong": "{word} — ไม่ใช่คำนี้",
     "typeWordLabel": "พิมพ์คำของรูปนี้ (ข้อ {current} จาก {total})",
@@ -502,7 +515,8 @@
       "fill-in-the-blank": "เติมคำในช่องว่าง",
       "sentence-order": "เรียงประโยค",
       "dictation": "ฟังแล้วพิมพ์ประโยค",
-      "story-quiz": "อ่านเรื่องแล้วตอบ"
+      "story-quiz": "อ่านเรื่องแล้วตอบ",
+      "read-the-situation": "อ่านสถานการณ์"
     },
     "phonicsOption": "ตัวอักษร {letters}",
     "phonicsWrong": "ตัวอักษร {letters} — ยังไม่ใช่",
@@ -526,6 +540,7 @@
       "sentence-order": "แตะคำเรียงให้เป็นประโยคตามความหมาย",
       "dictation": "ฟังประโยค แล้วพิมพ์ให้ครบทุกคำ",
       "story-quiz": "อ่านเรื่องสั้น แล้วแตะคำตอบที่ถูก",
+      "read-the-situation": "อ่านป้าย เมนู หรือข้อความ แล้วแตะคำตอบที่ถูก",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },
     "result": {

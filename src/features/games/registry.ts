@@ -65,6 +65,8 @@ export const GAMES = [
   // Story Quiz (13.5.0): อ่านเรื่องสั้นของบท (lesson.story) แล้วตอบ 3 ข้อ — ข้อมาจากเรื่อง ไม่ใช่จากคำ →
   // ไม่อยู่ใน PLAYABLE_GAME_IDS (ไม่หมุนเวียนกับเกมคำ · ไม่อยู่ในมินิเกม/ทบทวน) · บทที่มี story เล่นต่อจากเกมของบท (13.5.0b)
   { id: "story-quiz", skills: ["READ"], minStage: 5, needsImages: false, timed: false, allowsPassiveWords: true },
+  // Stage 6 — Read the Situation (13.6.0): อ่านป้าย/เมนู/ตั๋ว/แชทของบท (lesson.reading) แล้วตอบ 3 ข้อ — แบบเดียวกับ Story Quiz (ไม่อยู่ใน PLAYABLE_GAME_IDS)
+  { id: "read-the-situation", skills: ["READ"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
   // Stage 6 — Dictation: ฟังประโยคตัวอย่างแล้วพิมพ์ (7.4.3)
   { id: "dictation", skills: ["LISTEN", "WRITE"], minStage: 6, needsImages: false, timed: false, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];

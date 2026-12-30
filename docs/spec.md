@@ -198,6 +198,7 @@ phrase (ไม่บังคับ — วลีสองคำแบบเด�
   · Stage 4 (13.4.1): phrase = ประโยคต่อเนื่อง 5–10 คำ มีคำเชื่อม (and / but / because / so / then) เช่น boil → "The water is boiling, so don't touch the pot." (บทละ 10 คำ) ·
     Stage 3+ เกมประโยค (Say the Sentence, Listen & Pick Scene) ใช้ phrase แทนประโยคตัวอย่าง (13.4.2a)
   · Stage 5 (ผู้ใช้เลือก 2026-12-29): phrase = ประโยคสมบูรณ์ 6–12 คำ ใช้รูปไวยากรณ์ของหน่วย เช่น ticket → "We bought two tickets at the station yesterday." + rolePlay ทุกคำ (บทละ 10 คำ)
+  · Stage 6 (ผู้ใช้เลือก 2026-12-30): phrase = ประโยคใช้จริงในสถานการณ์ของหน่วย 6–12 คำ + rolePlay ทุกคำ (บทละ 10 คำ)
 rolePlay (ไม่บังคับ · ต้องมี phrase — Mini Role-play Stage 3 · ผู้ใช้เลือก 2026-12-17): ประโยคที่ตัวละครพูดก่อน แล้วผู้เรียนตอบด้วย phrase
   { characterId (characters.json), en, th, thaiPhonetic, acceptedAnswers[] (มีคำการ์ด) } เช่น lemonade → Chloe "What would you like?"
 phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอักษร/กลุ่มเสียงที่เกม Phonics Sound ถาม เช่น b, sh, ee, igh, a_e (สระยาว e ท้าย) · ต้องอยู่ในคำ
@@ -330,6 +331,8 @@ phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอ�
 - Stage 6 Grade School – สนทนาชีวิตจริง:
   Role-play Dialogue, Dictation (ฟังแล้วพิมพ์ประโยค), Answer the Question (พูดหรือพิมพ์ตอบคำถาม),
   Read the Situation (อ่านป้าย/เมนู/ข้อความแล้วเลือกคำตอบ)
+  · Read the Situation (ผู้ใช้เลือก 2026-12-30): บทสอนทุกบทมี reading ในไฟล์บท (แทน story ของ Stage 5) = ของจริงให้อ่าน 1 ชิ้น (ป้าย เมนู ตั๋ว แชท ประกาศ ฉลาก ตาราง แบบฟอร์ม)
+    ใช้คำของบท ≥ 5 คำ + คำถามเลือกตอบ 3 ข้อ (คำตอบหาได้จากสิ่งที่อ่าน) · เป็นเกมอ่านล้วน ไม่มีไฟล์เสียง
 - Stage 7–8 (พูดคล่อง):
   Listening Comprehension (ฟังบทยาวแล้วตอบ), Phrasal Verb Match, Speed Tap,
   Free Role-play (ตอบได้หลายแบบ), Opinion Speaking (พูดแสดงความเห็นสั้นๆ), Short Writing
