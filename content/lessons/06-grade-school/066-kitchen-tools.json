@@ -1,0 +1,29 @@
+{
+  "slug": "066-kitchen-tools",
+  "stage": 6,
+  "number": 66,
+  "kind": "lesson",
+  "title": {"th": "อุปกรณ์ในครัว", "en": "Kitchen tools"},
+  "situation": {"th": "ร้านเครื่องครัวกำลังลดราคา แม่เอ็มม่าอ่านป้ายหน้าร้านเพื่อดูราคาหม้อหุงข้าวและของแถม", "en": "A kitchen store is having a sale, and Emma reads the sign to check the price of a rice cooker and what comes free."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["cutting-board", "frying-pan", "blender", "rice-cooker", "microwave", "measuring-cup", "colander", "rolling-pin", "can-opener", "tongs"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "answer-the-question", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "ลดราคาเครื่องครัวครั้งใหญ่", "en": "Big Kitchen Sale"},
+    "lines": [
+      {"en": "Frying pan", "th": "กระทะ", "thaiPhonetic": "ฟราย-อิ้ง แพน", "detail": "$12"},
+      {"en": "Rice cooker", "th": "หม้อหุงข้าว", "thaiPhonetic": "ไร้ซ์ คุก-เค่อร์", "detail": "$20"},
+      {"en": "Microwave", "th": "ไมโครเวฟ", "thaiPhonetic": "ไม-โคร-เวฟ", "detail": "$45"},
+      {"en": "Can opener and tongs", "th": "ที่เปิดกระป๋องและที่คีบ", "thaiPhonetic": "แคน โอ-เพิ่น-เน่อร์ แอนด์ ทางส์", "detail": "$6"},
+      {"en": "Buy a blender and get a free measuring cup.", "th": "ซื้อเครื่องปั่น แถมถ้วยตวงฟรี", "thaiPhonetic": "บาย อะ เบลน-เด้อร์ แอนด์ เก็ท อะ ฟรี เม-เช่อ-ริ่ง คัพ"},
+      {"en": "Every cutting board is made of wood.", "th": "เขียงทุกอันทำจากไม้", "thaiPhonetic": "เอฟ-วรี คัท-ทิ่ง บอร์ด อิซ เมด อัฟ วูด"}
+    ],
+    "questions": [
+      {"word": "rice-cooker", "question": {"th": "หม้อหุงข้าวราคาเท่าไร", "en": "How much is the rice cooker?"}, "options": ["$12", "$20", "$45"], "answer": 1, "evidence": 1},
+      {"word": "blender", "question": {"th": "ซื้อเครื่องปั่นแล้วได้อะไรแถม", "en": "What do you get free with a blender?"}, "options": ["A rolling pin", "A colander", "A measuring cup"], "answer": 2, "evidence": 4},
+      {"word": "cutting-board", "question": {"th": "เขียงทุกอันทำจากอะไร", "en": "What is every cutting board made of?"}, "options": ["Wood", "Glass", "Plastic"], "answer": 0, "evidence": 5}
+    ]
+  }
+}

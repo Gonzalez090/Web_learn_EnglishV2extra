@@ -1,0 +1,29 @@
+{
+  "slug": "064-starting-a-small-business",
+  "stage": 6,
+  "number": 64,
+  "kind": "lesson",
+  "title": {"th": "เปิดร้านเล็กๆ ของเรา", "en": "Starting a small business"},
+  "situation": {"th": "มาลีกับลีโอทำคุกกี้ขายที่โรงเรียน โนอาห์อ่านใบสั่งซื้อว่าขายอะไร ต้องส่งวันไหน และกำไรเอาไปทำอะไร", "en": "Mali and Leo make cookies for their classmates, and Noah reads the form to see what they have, when to return it and where the money goes."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["small-business", "sell", "advertisement", "logo", "earn", "profit", "invention", "order-form", "employee", "factory-worker"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "fill-in-the-blank", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "form",
+    "title": {"th": "ร้านสตาร์คุกกี้", "en": "Star Cookies"},
+    "lines": [
+      {"en": "Our small business sells", "th": "ธุรกิจเล็กๆ ของเราขาย", "thaiPhonetic": "อาวร์ สมอล บิซ-เนส เซลส์", "detail": "Banana cookies"},
+      {"en": "Logo by", "th": "คนออกแบบโลโก้", "thaiPhonetic": "โล-โก้ บาย", "detail": "Leo"},
+      {"en": "Employee", "th": "พนักงาน", "thaiPhonetic": "เอ็ม-พลอย-อี", "detail": "Mali"},
+      {"en": "Your order", "th": "รายการที่คุณสั่ง", "thaiPhonetic": "ยัวร์ ออร์-เด้อร์", "detail": "3 boxes"},
+      {"en": "Return this order form by", "th": "ส่งใบสั่งซื้อนี้คืนภายใน", "thaiPhonetic": "รี-เทิร์น ดิส ออร์-เด้อร์ ฟอร์ม บาย", "detail": "Friday"},
+      {"en": "All of our profit goes to", "th": "กำไรทั้งหมดของเรามอบให้", "thaiPhonetic": "ออล อัฟ อาวร์ พรา-ฟิท โกส์ ทู", "detail": "The cat shelter"}
+    ],
+    "questions": [
+      {"word": "small-business", "question": {"th": "ธุรกิจเล็กๆ นี้ขายอะไร", "en": "What does this small business sell?"}, "options": ["Banana cookies", "Lemon cakes", "Apple juice"], "answer": 0, "evidence": 0},
+      {"word": "order-form", "question": {"th": "ต้องส่งใบสั่งซื้อคืนภายในวันไหน", "en": "By which day should you return the order form?"}, "options": ["Monday", "Wednesday", "Friday"], "answer": 2, "evidence": 4},
+      {"word": "profit", "question": {"th": "กำไรจะมอบให้ที่ไหน", "en": "Where does the profit go?"}, "options": ["To the school band", "To the cat shelter", "To the hospital"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

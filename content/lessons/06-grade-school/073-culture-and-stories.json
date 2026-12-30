@@ -1,0 +1,29 @@
+{
+  "slug": "073-culture-and-stories",
+  "stage": 6,
+  "number": 73,
+  "kind": "lesson",
+  "title": {"th": "วัฒนธรรมและเรื่องเล่า", "en": "Culture and stories"},
+  "situation": {"th": "โรงเรียนจัดงานวัฒนธรรมไทย ลิลลี่อ่านป้ายหน้างานเพื่อเลือกว่าจะดูการแสดงไหนและซื้ออะไรกลับบ้าน", "en": "The school has a Thai culture fair, and Lily reads the sign at the door to choose a show and something to take home."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["culture", "folk-tale", "legend", "shadow-puppet", "silk", "handmade", "floating-market", "muay-thai", "folk-dance", "respect"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "sign",
+    "title": {"th": "งานวัฒนธรรมไทย", "en": "Thai Culture Fair"},
+    "lines": [
+      {"en": "Folk dance on the big stage", "th": "รำพื้นบ้านบนเวทีใหญ่", "thaiPhonetic": "โฟค แดนซ์ อาน เดอะ บิ๊ก สเตจ", "detail": "10:00"},
+      {"en": "Shadow puppet show: The Lake Dragon", "th": "การแสดงหนังตะลุง เรื่องพญานาคแห่งทะเลสาบ", "thaiPhonetic": "แชด-โด้ว พัพ-พิท โชว์ เดอะ เลค แดร็ก-เกิ่น", "detail": "11:00"},
+      {"en": "Muay Thai class for kids", "th": "สอนมวยไทยสำหรับเด็ก", "thaiPhonetic": "มวย ไท แคลส ฟอร์ คิดส์", "detail": "1:00"},
+      {"en": "Handmade silk scarves", "th": "ผ้าพันคอไหมทำมือ", "thaiPhonetic": "แฮนด์-เมด ซิลค์ สคาร์ฟส์", "detail": "Table 4"},
+      {"en": "Try fruit from our little floating market.", "th": "ชิมผลไม้จากตลาดน้ำเล็กๆ ของเรา", "thaiPhonetic": "ทราย ฟรูท ฟรัม อาวร์ ลิ-เดิ้ล โฟล-ทิ่ง มาร์-เก็ท"},
+      {"en": "Show respect. Take off your shoes at the door.", "th": "แสดงความเคารพ โปรดถอดรองเท้าที่ประตู", "thaiPhonetic": "โชว์ ริ-สเป็คท์ เทค ออฟ ยัวร์ ชูส์ แอท เดอะ ดอร์"}
+    ],
+    "questions": [
+      {"word": "shadow-puppet", "question": {"th": "การแสดงหนังตะลุงเกี่ยวกับอะไร", "en": "What is the shadow puppet show about?"}, "options": ["A lake dragon", "A lost prince", "A clever monkey"], "answer": 0, "evidence": 1},
+      {"word": "silk", "question": {"th": "อะไรที่ทำจากผ้าไหม", "en": "What is made of silk?"}, "options": ["Pillows", "Scarves", "Hats"], "answer": 1, "evidence": 3},
+      {"word": "respect", "question": {"th": "แสดงความเคารพได้อย่างไร", "en": "How can you show respect?"}, "options": ["Bring a gift", "Sing a song", "Take off your shoes"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

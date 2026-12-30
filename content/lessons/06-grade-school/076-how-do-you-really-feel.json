@@ -1,0 +1,29 @@
+{
+  "slug": "076-how-do-you-really-feel",
+  "stage": 6,
+  "number": 76,
+  "kind": "lesson",
+  "title": {"th": "จริงๆ แล้วรู้สึกอย่างไร", "en": "How do you really feel?"},
+  "situation": {"th": "มาลีเห็นโนอาห์เงียบไป จึงแชทถามความรู้สึก แล้วช่วยให้เขากล้าขอโทษลีโอ", "en": "Mali sees that Noah is very quiet, so she chats with him about his feelings and helps him say sorry to Leo."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["confused", "embarrassed", "disappointed", "jealous", "relieved", "annoyed", "stressed", "homesick", "amazed", "regret"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "answer-the-question", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับโนอาห์", "en": "Chat with Noah"},
+    "lines": [
+      {"en": "Are you OK? You look stressed.", "th": "โอเคไหม เธอดูเครียดๆ นะ", "thaiPhonetic": "อาร์ ยู โอ-เค ยู ลุค สเตรสท์", "from": "Mali", "mine": true},
+      {"en": "I'm disappointed because my team lost.", "th": "ฉันผิดหวังที่ทีมฉันแพ้", "thaiPhonetic": "ไอม์ ดิส-เซอะ-พอยน์-ทิด บี-คอส มาย ทีม ลอสท์", "from": "Noah"},
+      {"en": "I'm sorry. You played so well!", "th": "เสียใจด้วยนะ เธอเล่นดีมากเลย!", "thaiPhonetic": "ไอม์ ซา-รี่ ยู เพลย์ด์ โซ เวล", "from": "Mali", "mine": true},
+      {"en": "Thanks. I also regret shouting at Leo.", "th": "ขอบใจนะ ฉันเสียใจที่ตะโกนใส่ลีโอด้วย", "thaiPhonetic": "แธงค์ส ไอ ออล-โซ ริ-เกร็ท ชาว-ทิ่ง แอท ลี-โอ", "from": "Noah"},
+      {"en": "He isn't annoyed. Just say sorry.", "th": "เขาไม่ได้รำคาญเธอหรอก แค่ขอโทษก็พอ", "thaiPhonetic": "ฮี อิซ-เซินท์ อะ-นอยด์ จัสท์ เซย์ ซา-รี่", "from": "Mali", "mine": true},
+      {"en": "Really? I'm so relieved!", "th": "จริงเหรอ โล่งใจจัง!", "thaiPhonetic": "เรีย-ลี่ ไอม์ โซ ริ-ลีฟด์", "from": "Noah"}
+    ],
+    "questions": [
+      {"word": "disappointed", "question": {"th": "ทำไมโนอาห์ถึงผิดหวัง", "en": "Why is Noah disappointed?"}, "options": ["His team lost", "His bike broke", "He is sick"], "answer": 0, "evidence": 1},
+      {"word": "regret", "question": {"th": "โนอาห์เสียใจที่ทำอะไรลงไป", "en": "What does Noah regret?"}, "options": ["Eating too much", "Shouting at Leo", "Being late"], "answer": 1, "evidence": 3},
+      {"word": "relieved", "question": {"th": "ตอนท้ายโนอาห์รู้สึกอย่างไร", "en": "How does Noah feel at the end?"}, "options": ["Jealous", "Homesick", "Relieved"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

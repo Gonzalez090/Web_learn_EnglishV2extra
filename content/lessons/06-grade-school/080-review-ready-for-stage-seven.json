@@ -1,0 +1,13 @@
+{
+  "slug": "080-review-ready-for-stage-seven",
+  "stage": 6,
+  "number": 80,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ความรู้สึก ความฝัน และก้าวต่อไป", "en": "Review: feelings, dreams and the next step"},
+  "situation": {"th": "ทบทวนคำจากบท 76–79 ในวันสุดท้ายของชั้นประถม เล่าความรู้สึก ให้คำแนะนำเพื่อน และบอกความฝันก่อนขึ้นด่านต่อไป", "en": "Review words from lessons 76–79 on the last day of grade school: share feelings, give advice and talk about dreams before the next stage."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["confused", "embarrassed", "disappointed", "jealous", "relieved", "annoyed", "stressed", "homesick", "amazed", "regret", "solution", "decision", "choice", "advice", "challenge", "encourage", "succeed", "fail", "try-again", "opinion", "future", "dream-job", "habit", "achieve", "progress", "role-model", "college", "scholarship", "independent", "bucket-list", "middle-school", "subject", "history", "geography", "biology", "yearbook", "keep-in-touch", "farewell-party", "memory", "time-capsule"],
+  "reviewOf": ["076-how-do-you-really-feel", "077-solving-problems", "078-dreams-and-goals", "079-goodbye-grade-school"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "answer-the-question", "dictation", "sound-memory", "tap-the-picture", "say-it"]
+}

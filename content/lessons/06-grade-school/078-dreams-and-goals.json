@@ -1,0 +1,28 @@
+{
+  "slug": "078-dreams-and-goals",
+  "stage": 6,
+  "number": 78,
+  "kind": "lesson",
+  "title": {"th": "ความฝันและเป้าหมาย", "en": "Dreams and goals"},
+  "situation": {"th": "คุณครูให้นักเรียนกรอกแบบฟอร์มเรื่องความฝัน มาลีเขียนถึงงานที่อยากทำ คนที่เป็นแบบอย่าง และสิ่งที่อยากเห็นสักครั้ง", "en": "The teacher asks the class to fill in a form about their dreams. Mali writes about her job, her hero and one thing she wants to see."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["future", "dream-job", "habit", "achieve", "progress", "role-model", "college", "scholarship", "independent", "bucket-list"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "mini-role-play", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "form",
+    "title": {"th": "เป้าหมายของมาลี", "en": "Mali's Goals"},
+    "lines": [
+      {"en": "Dream job", "th": "งานในฝัน", "thaiPhonetic": "ดรีม จาบ", "detail": "Animal doctor"},
+      {"en": "Role model", "th": "คนที่เป็นแบบอย่าง", "thaiPhonetic": "โรล มา-เดิ้ล", "detail": "My mom"},
+      {"en": "Good habit", "th": "นิสัยที่ดี", "thaiPhonetic": "กู๊ด แฮ-บิท", "detail": "Reading every night"},
+      {"en": "A goal to achieve this year", "th": "เป้าหมายที่อยากทำให้สำเร็จปีนี้", "thaiPhonetic": "อะ โกล ทู อะ-ชีฟ ดิส เยียร์", "detail": "Win a scholarship"},
+      {"en": "First on my bucket list", "th": "อย่างแรกที่อยากทำในชีวิต", "thaiPhonetic": "เฟิร์สท์ อาน มาย บัค-คิท ลิสท์", "detail": "See the snow"}
+    ],
+    "questions": [
+      {"word": "dream-job", "question": {"th": "งานในฝันของมาลีคืออะไร", "en": "What is Mali's dream job?"}, "options": ["A pilot", "An animal doctor", "A singer"], "answer": 1, "evidence": 0},
+      {"word": "role-model", "question": {"th": "ใครเป็นแบบอย่างของมาลี", "en": "Who is Mali's role model?"}, "options": ["Her mom", "Her teacher", "Her brother"], "answer": 0, "evidence": 1},
+      {"word": "bucket-list", "question": {"th": "อย่างแรกที่มาลีอยากทำในชีวิตคืออะไร", "en": "What is first on her bucket list?"}, "options": ["Climb a mountain", "Swim with sharks", "See the snow"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

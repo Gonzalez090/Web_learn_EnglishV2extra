@@ -1,0 +1,29 @@
+{
+  "slug": "079-goodbye-grade-school",
+  "stage": 6,
+  "number": 79,
+  "kind": "lesson",
+  "title": {"th": "ลาก่อนชั้นประถม", "en": "Goodbye, grade school"},
+  "situation": {"th": "ก่อนเรียนจบ ห้องของลิลลี่ฝังแคปซูลเวลาไว้ในสวนโรงเรียน บนฝามีฉลากบอกของข้างในและปีที่จะเปิด", "en": "Before they finish grade school, Lily's class buries a box in the school garden with a label about what is inside and when to open it."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["middle-school", "subject", "history", "geography", "biology", "yearbook", "keep-in-touch", "farewell-party", "memory", "time-capsule"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "label",
+    "title": {"th": "แคปซูลเวลาของห้องเรา", "en": "Our Class Time Capsule"},
+    "lines": [
+      {"en": "Open this time capsule in", "th": "เปิดแคปซูลเวลานี้ในปี", "thaiPhonetic": "โอ-เพิ่น ดิส ไทม์ แคพ-เซิ่ล อิน", "detail": "2037"},
+      {"en": "Our yearbook", "th": "หนังสือรุ่นของเรา", "thaiPhonetic": "อาวร์ เยียร์-บุค", "detail": "1 book"},
+      {"en": "A happy memory from every student", "th": "ความทรงจำดีๆ จากนักเรียนทุกคน", "thaiPhonetic": "อะ แฮป-ปี้ เม็ม-เมอ-รี่ ฟรัม เอฟ-วรี สตู-เดิ้นท์"},
+      {"en": "A short history of our school", "th": "ประวัติย่อของโรงเรียนเรา", "thaiPhonetic": "อะ ชอร์ท ฮิส-ทรี่ อัฟ อาวร์ สคูล"},
+      {"en": "Pictures from the farewell party", "th": "รูปจากงานเลี้ยงอำลา", "thaiPhonetic": "พิค-เช่อร์ส ฟรัม เดอะ แฟร์-เวล พาร์-ตี้", "detail": "20 pictures"},
+      {"en": "Keep in touch, and have fun in middle school!", "th": "ติดต่อกันไว้นะ ขอให้สนุกกับชั้นมัธยมต้น!", "thaiPhonetic": "คีพ อิน ทัช แอนด์ แฮฟ ฟัน อิน มิด-เดิ้ล สคูล"}
+    ],
+    "questions": [
+      {"word": "time-capsule", "question": {"th": "จะเปิดแคปซูลเวลาปีไหน", "en": "When will they open the time capsule?"}, "options": ["In 2037", "In 2050", "In 2100"], "answer": 0, "evidence": 0},
+      {"word": "history", "question": {"th": "ประวัติย่อนี้เป็นเรื่องของอะไร", "en": "What is the short history about?"}, "options": ["A king", "A river", "Our school"], "answer": 2, "evidence": 3},
+      {"word": "farewell-party", "question": {"th": "มีรูปจากงานเลี้ยงอำลากี่รูป", "en": "How many pictures are from the farewell party?"}, "options": ["10 pictures", "20 pictures", "50 pictures"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

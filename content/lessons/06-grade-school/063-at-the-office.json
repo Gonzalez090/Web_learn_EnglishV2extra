@@ -1,0 +1,29 @@
+{
+  "slug": "063-at-the-office",
+  "stage": 6,
+  "number": 63,
+  "kind": "lesson",
+  "title": {"th": "วันแรกที่ออฟฟิศ", "en": "At the office"},
+  "situation": {"th": "ไรอันเขียนโน้ตให้เพื่อนร่วมงานคนใหม่ บอกว่าของอยู่ตรงไหน พักเที่ยงกี่โมง และวันไหนทำงานที่บ้านได้", "en": "Ryan writes a note for a new coworker about where things are, when lunch is and which day people can stay home to work."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["coworker", "meeting-room", "copy-machine", "paperwork", "lunch-break", "filing-cabinet", "work-from-home", "night-shift", "overtime", "day-off"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "mini-role-play", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "ยินดีต้อนรับสู่ออฟฟิศของเรา", "en": "Welcome to Our Office"},
+    "lines": [
+      {"en": "Your desk is next to the filing cabinet.", "th": "โต๊ะของคุณอยู่ข้างตู้เก็บเอกสาร", "thaiPhonetic": "ยัวร์ เดสก์ อิซ เน็กซ์ ทู เดอะ ไฟ-ลิ่ง แค-บิ-เน็ท"},
+      {"en": "The copy machine is in the meeting room.", "th": "เครื่องถ่ายเอกสารอยู่ในห้องประชุม", "thaiPhonetic": "เดอะ คา-ปี้ มะ-ชีน อิซ อิน เดอะ มี-ทิ่ง รูม"},
+      {"en": "Please give your paperwork to Linda.", "th": "ส่งงานเอกสารให้คุณลินดา", "thaiPhonetic": "พลีส กิฟ ยัวร์ เพ-เพ่อร์-เวิร์ค ทู ลิน-ด้า"},
+      {"en": "Our lunch break starts at noon.", "th": "พักกลางวันเริ่มตอนเที่ยง", "thaiPhonetic": "อาวร์ ลันช์ เบรค สตาร์ทส์ แอท นูน"},
+      {"en": "We can work from home on Fridays.", "th": "วันศุกร์พวกเราทำงานที่บ้านได้", "thaiPhonetic": "วี แคน เวิร์ค ฟรัม โฮม อาน ไฟร-เดย์ส"},
+      {"en": "Tomorrow is my day off. See you soon!", "th": "พรุ่งนี้เป็นวันหยุดของผม แล้วเจอกันนะ!", "thaiPhonetic": "ทู-มา-โร่ว อิซ มาย เดย์ ออฟ ซี ยู ซูน"}
+    ],
+    "questions": [
+      {"word": "copy-machine", "question": {"th": "เครื่องถ่ายเอกสารอยู่ที่ไหน", "en": "Where is the copy machine?"}, "options": ["In the meeting room", "In the kitchen", "By the elevator"], "answer": 0, "evidence": 1},
+      {"word": "lunch-break", "question": {"th": "พักกลางวันเริ่มเมื่อไร", "en": "When does the lunch break start?"}, "options": ["At eleven", "At one", "At noon"], "answer": 2, "evidence": 3},
+      {"word": "work-from-home", "question": {"th": "ทำงานที่บ้านได้วันไหน", "en": "When can they work from home?"}, "options": ["On Mondays", "On Fridays", "On Sundays"], "answer": 1, "evidence": 4}
+    ]
+  }
+}

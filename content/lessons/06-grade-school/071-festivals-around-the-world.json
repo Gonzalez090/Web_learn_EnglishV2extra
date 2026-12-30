@@ -1,0 +1,29 @@
+{
+  "slug": "071-festivals-around-the-world",
+  "stage": 6,
+  "number": 71,
+  "kind": "lesson",
+  "title": {"th": "เทศกาลทั่วโลก", "en": "Festivals around the world"},
+  "situation": {"th": "โนอาห์ดูปฏิทินเทศกาลของเมือง แล้ววงวันที่อยากไป ตั้งแต่เชิดมังกรจนถึงคืนนับถอยหลังปีใหม่", "en": "Noah looks at the city's festival calendar and circles the days he likes, from the dragon dance to the last night of the year."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["new-years-eve", "countdown", "christmas-tree", "halloween", "haunted-house", "trick-or-treat", "red-envelope", "dragon-dance", "valentines-day", "thanksgiving"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "schedule",
+    "title": {"th": "ปฏิทินเทศกาลของเมือง", "en": "City Festival Calendar"},
+    "lines": [
+      {"en": "Dragon dance in the park", "th": "เชิดมังกรที่สวนสาธารณะ", "thaiPhonetic": "แดร็ก-เกิ่น แดนซ์ อิน เดอะ พาร์ค", "detail": "February 6"},
+      {"en": "Make a card for Valentine's Day", "th": "ทำการ์ดวันวาเลนไทน์", "thaiPhonetic": "เมค อะ คาร์ด ฟอร์ แวล-เลิ่น-ไทน์ส เดย์", "detail": "February 14"},
+      {"en": "Haunted house for Halloween", "th": "บ้านผีสิงวันฮาโลวีน", "thaiPhonetic": "ฮอน-ทิด เฮาส์ ฟอร์ แฮล-โล-วีน", "detail": "October 31"},
+      {"en": "Thanksgiving dinner for everyone", "th": "มื้อเย็นวันขอบคุณพระเจ้าสำหรับทุกคน", "thaiPhonetic": "แธงค์ส-กิฟ-วิ่ง ดิน-เน่อร์ ฟอร์ เอฟ-วรี-วัน", "detail": "November 25"},
+      {"en": "See the big Christmas tree at the mall", "th": "ชมต้นคริสต์มาสยักษ์ที่ห้าง", "thaiPhonetic": "ซี เดอะ บิ๊ก คริส-เมิส ทรี แอท เดอะ มอล", "detail": "December 10"},
+      {"en": "New Year's Eve countdown", "th": "นับถอยหลังคืนส่งท้ายปีเก่า", "thaiPhonetic": "นู เยียร์ส อีฟ เคานท์-ดาวน์", "detail": "December 31"}
+    ],
+    "questions": [
+      {"word": "dragon-dance", "question": {"th": "เชิดมังกรจัดที่ไหน", "en": "Where is the dragon dance?"}, "options": ["In the park", "At the beach", "At the zoo"], "answer": 0, "evidence": 0},
+      {"word": "christmas-tree", "question": {"th": "ต้นคริสต์มาสยักษ์อยู่ที่ไหน", "en": "Where is the big Christmas tree?"}, "options": ["At the school", "At the library", "At the mall"], "answer": 2, "evidence": 4},
+      {"word": "countdown", "question": {"th": "นับถอยหลังวันไหน", "en": "When is the countdown?"}, "options": ["December 1", "December 31", "January 5"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

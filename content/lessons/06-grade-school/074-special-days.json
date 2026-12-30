@@ -1,0 +1,29 @@
+{
+  "slug": "074-special-days",
+  "stage": 6,
+  "number": 74,
+  "kind": "lesson",
+  "title": {"th": "วันพิเศษ", "en": "Special days"},
+  "situation": {"th": "แม็กซ์ซื้อตั๋วงานวันแม่ให้แม่เอ็มม่า ในตั๋วบอกเวลาขบวนวงดนตรี ของขวัญฟรี และราคาตู้ถ่ายรูป", "en": "Max gets his mom a ticket to a Mother's Day fair. It tells them about the band, a free gift and the photo booth."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["anniversary", "wedding-dress", "bouquet", "bridesmaid", "mothers-day", "marching-band", "food-stall", "photo-booth", "dance-floor", "guest-list"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "ticket",
+    "title": {"th": "งานวันแม่", "en": "Mother's Day Fair"},
+    "lines": [
+      {"en": "Mother's Day", "th": "วันแม่", "thaiPhonetic": "มา-เธ่อร์ส เดย์", "detail": "August 12"},
+      {"en": "See the marching band at the gate", "th": "ชมวงโยธวาทิตที่ประตูงาน", "thaiPhonetic": "ซี เดอะ มาร์-ชิ่ง แบนด์ แอท เดอะ เกท", "detail": "9:00"},
+      {"en": "Free bouquet for every mom", "th": "ช่อดอกไม้ฟรีสำหรับคุณแม่ทุกคน", "thaiPhonetic": "ฟรี บู-เค ฟอร์ เอฟ-วรี มาม"},
+      {"en": "Get one free drink at any food stall", "th": "รับเครื่องดื่มฟรีหนึ่งแก้วที่ร้านแผงลอยร้านไหนก็ได้", "thaiPhonetic": "เก็ท วัน ฟรี ดริงค์ แอท เอ-นี่ ฟูด สตอล"},
+      {"en": "Photo booth", "th": "ตู้ถ่ายรูป", "thaiPhonetic": "โฟ-โต้ บูธ", "detail": "$2"},
+      {"en": "The dance floor opens at", "th": "ฟลอร์เต้นรำเปิดเวลา", "thaiPhonetic": "เดอะ แดนซ์ ฟลอร์ โอ-เพิ่นส์ แอท", "detail": "6:00"}
+    ],
+    "questions": [
+      {"word": "bouquet", "question": {"th": "ใครได้ช่อดอกไม้ฟรี", "en": "Who gets a free bouquet?"}, "options": ["Every dad", "Every teacher", "Every mom"], "answer": 2, "evidence": 2},
+      {"word": "photo-booth", "question": {"th": "ตู้ถ่ายรูปราคาเท่าไร", "en": "How much is the photo booth?"}, "options": ["$2", "$5", "$8"], "answer": 0, "evidence": 4},
+      {"word": "dance-floor", "question": {"th": "ฟลอร์เต้นรำเปิดกี่โมง", "en": "When does the dance floor open?"}, "options": ["At 4:00", "At 6:00", "At 9:00"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "067-following-a-recipe",
+  "stage": 6,
+  "number": 67,
+  "kind": "lesson",
+  "title": {"th": "ทำตามสูตรอาหาร", "en": "Following a recipe"},
+  "situation": {"th": "ลิลลี่อยากทำไก่ผัดกะเพราเหมือนคุณยาย จึงเปิดสมุดสูตรแล้วทำตามทีละข้อกับแม่", "en": "Lily wants to cook basil chicken like Grandma, so she opens the recipe book and follows each step with Mom."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["recipe", "chop", "simmer", "stir-fry", "mixing-bowl", "preheat", "marinate", "cooking-oil", "dough", "grill"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "dictation", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "ไก่ผัดกะเพราของคุณยาย", "en": "Grandma's Basil Chicken"},
+    "lines": [
+      {"en": "This recipe is for four people.", "th": "สูตรนี้ทำได้สำหรับสี่คน", "thaiPhonetic": "ดิส เร-เซอะ-พี่ อิซ ฟอร์ ฟอร์ พี-เพิ่ล"},
+      {"en": "Marinate the chicken.", "th": "หมักไก่", "thaiPhonetic": "แม-ริ-เนท เดอะ ชิก-เค่น", "detail": "1 hour"},
+      {"en": "Chop the garlic and wash the basil.", "th": "สับกระเทียมและล้างใบกะเพรา", "thaiPhonetic": "ชาพ เดอะ การ์-ลิค แอนด์ วาช เดอะ เบ-เซิ่ล"},
+      {"en": "Heat the cooking oil in a pan.", "th": "ตั้งน้ำมันพืชในกระทะให้ร้อน", "thaiPhonetic": "ฮีท เดอะ คุก-กิ้ง ออยล์ อิน อะ แพน"},
+      {"en": "Stir-fry the chicken with the garlic.", "th": "ผัดไก่กับกระเทียม", "thaiPhonetic": "สเตอร์-ฟราย เดอะ ชิก-เค่น วิธ เดอะ การ์-ลิค", "detail": "5 minutes"},
+      {"en": "Add the sauce and let it simmer.", "th": "ใส่ซอสแล้วเคี่ยวไฟอ่อน", "thaiPhonetic": "แอด เดอะ ซอส แอนด์ เล็ท อิท ซิม-เม่อร์", "detail": "3 minutes"},
+      {"en": "Add the basil last.", "th": "ใส่ใบกะเพราเป็นอย่างสุดท้าย", "thaiPhonetic": "แอด เดอะ เบ-เซิ่ล แลสท์"}
+    ],
+    "questions": [
+      {"word": "marinate", "question": {"th": "หมักไก่นานเท่าไร", "en": "How long do you marinate the chicken?"}, "options": ["1 hour", "2 hours", "1 day"], "answer": 0, "evidence": 1},
+      {"word": "chop", "question": {"th": "ต้องสับอะไร", "en": "What should you chop?"}, "options": ["The onion", "The carrot", "The garlic"], "answer": 2, "evidence": 2},
+      {"word": "simmer", "question": {"th": "ต้องเคี่ยวนานเท่าไร", "en": "How long should it simmer?"}, "options": ["1 minute", "3 minutes", "10 minutes"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "061-people-and-their-jobs",
+  "stage": 6,
+  "number": 61,
+  "kind": "lesson",
+  "title": {"th": "ผู้คนกับอาชีพ", "en": "People and their jobs"},
+  "situation": {"th": "โรงเรียนจัดวันแนะนำอาชีพ มาลีดูตารางว่าใครจะมาพูดเรื่องงานของตัวเองบ้างและมากี่โมง", "en": "It is career day at school, and Mali checks the schedule to see who is coming to talk about their job and when."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["lawyer", "accountant", "architect", "journalist", "photographer", "programmer", "hairdresser", "carpenter", "tour-guide", "news-anchor"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "answer-the-question", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "schedule",
+    "title": {"th": "วันแนะนำอาชีพ", "en": "Career Day"},
+    "lines": [
+      {"en": "A carpenter shows us how to make a chair.", "th": "ช่างไม้สาธิตวิธีทำเก้าอี้", "thaiPhonetic": "อะ คาร์-เพิ่น-เท่อร์ โชว์ส อัส ฮาว ทู เมค อะ แชร์", "detail": "9:00"},
+      {"en": "A journalist talks about writing the news.", "th": "นักข่าวเล่าเรื่องการเขียนข่าว", "thaiPhonetic": "อะ เจอร์-เนอะ-ลิสท์ ทอล์คส์ อะ-เบาท์ ไร-ทิ่ง เดอะ นูซ", "detail": "9:30"},
+      {"en": "A programmer shows us a new game.", "th": "โปรแกรมเมอร์โชว์เกมใหม่ให้ดู", "thaiPhonetic": "อะ โปร-แกรม-เม่อร์ โชว์ส อัส อะ นู เกม", "detail": "10:00"},
+      {"en": "A lawyer answers our questions.", "th": "ทนายความตอบคำถามของพวกเรา", "thaiPhonetic": "อะ ลอ-เย่อร์ แอน-เซ่อร์ส อาวร์ เควส-ชั่นส์", "detail": "10:30"},
+      {"en": "An architect brings a model of a tall building.", "th": "สถาปนิกนำแบบจำลองตึกสูงมาให้ดู", "thaiPhonetic": "แอน อาร์-คิ-เท็คท์ บริงส์ อะ มา-เดิ้ล อัฟ อะ ทอล บิล-ดิ้ง", "detail": "11:00"},
+      {"en": "A photographer takes our class photo.", "th": "ช่างภาพถ่ายรูปหมู่ของห้องเรา", "thaiPhonetic": "อะ เฟอะ-ทา-เกรอะ-เฟ่อร์ เทคส์ อาวร์ แคลส โฟ-โต้", "detail": "11:30"}
+    ],
+    "questions": [
+      {"word": "carpenter", "question": {"th": "ช่างไม้จะทำอะไร", "en": "What will the carpenter make?"}, "options": ["A chair", "A boat", "A door"], "answer": 0, "evidence": 0},
+      {"word": "programmer", "question": {"th": "โปรแกรมเมอร์จะโชว์อะไร", "en": "What will the programmer show?"}, "options": ["A robot dog", "An old computer", "A new game"], "answer": 2, "evidence": 2},
+      {"word": "photographer", "question": {"th": "ช่างภาพจะถ่ายรูปหมู่กี่โมง", "en": "When will the photographer take the class photo?"}, "options": ["At 9:30", "At 11:30", "At 12:00"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

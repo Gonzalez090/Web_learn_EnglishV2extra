@@ -1,0 +1,13 @@
+{
+  "slug": "070-review-in-the-kitchen",
+  "stage": 6,
+  "number": 70,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เข้าครัวทำอาหาร", "en": "Review: from recipe to table"},
+  "situation": {"th": "ทบทวนคำจากบท 66–69 ตอนทำมื้อเย็นให้ครอบครัว หยิบอุปกรณ์ ทำตามสูตร ปรุงรส และจัดโต๊ะ", "en": "Review words from lessons 66–69 while making a family dinner: get the tools, follow a recipe, add flavor and set the table."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["cutting-board", "frying-pan", "blender", "rice-cooker", "microwave", "measuring-cup", "colander", "rolling-pin", "can-opener", "tongs", "recipe", "chop", "simmer", "stir-fry", "mixing-bowl", "preheat", "marinate", "cooking-oil", "dough", "grill", "vinegar", "oyster-sauce", "basil", "cinnamon", "black-pepper", "brown-sugar", "yeast", "powder", "instant-noodles", "frozen-food", "serve", "set-the-table", "portion", "homemade", "tender", "creamy", "overcook", "taste-test", "step-by-step", "cooking-class"],
+  "reviewOf": ["066-kitchen-tools", "067-following-a-recipe", "068-in-the-pantry", "069-dinner-is-ready"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "answer-the-question"]
+}

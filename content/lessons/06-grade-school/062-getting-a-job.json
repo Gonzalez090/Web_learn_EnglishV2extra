@@ -1,0 +1,29 @@
+{
+  "slug": "062-getting-a-job",
+  "stage": 6,
+  "number": 62,
+  "kind": "lesson",
+  "title": {"th": "สมัครงาน", "en": "Getting a job"},
+  "situation": {"th": "พี่สาวของลีโออยากทำงานพิเศษ เธออ่านประกาศรับสมัครงานหน้าร้านกาแฟว่าต้องเตรียมอะไรและสัมภาษณ์วันไหน", "en": "Leo's big sister wants to work at a cafe, so she reads the job notice to see what to bring and when the interviews are."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["job-interview", "resume", "salary", "part-time-job", "hire", "experience", "skill", "boss", "apply-for", "retire"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "dictation", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "notice",
+    "title": {"th": "มาทำงานที่ร้านซันนี่คาเฟ่!", "en": "Work at Sunny Cafe!"},
+    "lines": [
+      {"en": "Part-time job", "th": "งานพาร์ตไทม์", "thaiPhonetic": "พาร์ท-ไทม์ จาบ", "detail": "Weekends"},
+      {"en": "Salary", "th": "เงินเดือน", "thaiPhonetic": "แซ-เลอ-รี่", "detail": "$400 a month"},
+      {"en": "No experience? We will teach you.", "th": "ไม่มีประสบการณ์ใช่ไหม เราสอนให้", "thaiPhonetic": "โน อิกซ์-เพียร์-เรียนซ์ วี วิล ทีช ยู"},
+      {"en": "The most important skill is being kind.", "th": "ทักษะที่สำคัญที่สุดคือความใจดี", "thaiPhonetic": "เดอะ โมสท์ อิม-พอร์-เทินท์ สกิล อิซ บี-อิ้ง ไคนด์"},
+      {"en": "To apply for this job, bring your resume.", "th": "ถ้าจะสมัครงานนี้ ให้นำประวัติย่อมาด้วย", "thaiPhonetic": "ทู อะ-พลาย ฟอร์ ดิส จาบ บริง ยัวร์ เร-เซอะ-เม"},
+      {"en": "Job interviews", "th": "วันสัมภาษณ์งาน", "thaiPhonetic": "จาบ อิน-เทอร์-วิวส์", "detail": "Friday, 4:00"}
+    ],
+    "questions": [
+      {"word": "salary", "question": {"th": "เงินเดือนเท่าไร", "en": "What is the salary?"}, "options": ["$400 a month", "$900 a month", "$40 a week"], "answer": 0, "evidence": 1},
+      {"word": "skill", "question": {"th": "ทักษะไหนสำคัญที่สุด", "en": "What is the most important skill?"}, "options": ["Being fast", "Being kind", "Being strong"], "answer": 1, "evidence": 3},
+      {"word": "apply-for", "question": {"th": "ถ้าจะสมัครงานนี้ต้องนำอะไรมา", "en": "What should you bring to apply for the job?"}, "options": ["A cake", "Your lunch", "Your resume"], "answer": 2, "evidence": 4}
+    ]
+  }
+}

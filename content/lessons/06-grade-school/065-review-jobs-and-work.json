@@ -1,0 +1,13 @@
+{
+  "slug": "065-review-jobs-and-work",
+  "stage": 6,
+  "number": 65,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อาชีพและการทำงาน", "en": "Review: jobs and work"},
+  "situation": {"th": "ทบทวนคำจากบท 61–64 ในวันไปดูที่ทำงานของผู้ใหญ่ ถามเรื่องอาชีพ สมัครงาน เดินดูออฟฟิศ และลองขายของ", "en": "Review words from lessons 61–64 on a visit to work: ask about jobs, apply for one, see the office and try selling something."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["lawyer", "accountant", "architect", "journalist", "photographer", "programmer", "hairdresser", "carpenter", "tour-guide", "news-anchor", "job-interview", "resume", "salary", "part-time-job", "hire", "experience", "skill", "boss", "apply-for", "retire", "coworker", "meeting-room", "copy-machine", "paperwork", "lunch-break", "filing-cabinet", "work-from-home", "night-shift", "overtime", "day-off", "small-business", "sell", "advertisement", "logo", "earn", "profit", "invention", "order-form", "employee", "factory-worker"],
+  "reviewOf": ["061-people-and-their-jobs", "062-getting-a-job", "063-at-the-office", "064-starting-a-small-business"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "answer-the-question", "dictation", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

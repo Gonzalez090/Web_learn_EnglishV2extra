@@ -1,0 +1,29 @@
+{
+  "slug": "077-solving-problems",
+  "stage": 6,
+  "number": 77,
+  "kind": "lesson",
+  "title": {"th": "แก้ปัญหาด้วยกัน", "en": "Solving problems"},
+  "situation": {"th": "ก่อนวันแข่งใหญ่ โค้ชเขียนโน้ตให้ทีมของลีโอ บอกวิธีให้กำลังใจเพื่อนและสิ่งที่ควรทำเมื่อพลาด", "en": "Before the big game, the coach writes a note to Leo's team about helping each other and what to do after a mistake."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["solution", "decision", "choice", "advice", "challenge", "encourage", "succeed", "fail", "try-again", "opinion"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "dictation", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "note",
+    "title": {"th": "โน้ตจากโค้ช", "en": "A Note from Your Coach"},
+    "lines": [
+      {"en": "Here is my advice for the big game.", "th": "นี่คือคำแนะนำของโค้ชสำหรับการแข่งใหญ่", "thaiPhonetic": "เฮียร์ อิซ มาย แอด-ไวซ์ ฟอร์ เดอะ บิ๊ก เกม"},
+      {"en": "Every challenge makes you stronger.", "th": "ทุกความท้าทายทำให้เธอแข็งแกร่งขึ้น", "thaiPhonetic": "เอฟ-วรี แชล-ลินจ์ เมคส์ ยู สตรอง-เก้อร์"},
+      {"en": "Encourage your friends when they are tired.", "th": "ให้กำลังใจเพื่อนตอนที่เขาเหนื่อย", "thaiPhonetic": "เอ็น-เคอ-ริจ ยัวร์ เฟรนด์ส เว็น เดย์ อาร์ ไท-เอิร์ด"},
+      {"en": "If you fail, try again.", "th": "ถ้าทำไม่สำเร็จ ให้ลองอีกครั้ง", "thaiPhonetic": "อิฟ ยู เฟล ทราย อะ-เกน"},
+      {"en": "Is there a problem? Find a solution together.", "th": "มีปัญหาใช่ไหม ช่วยกันหาทางแก้", "thaiPhonetic": "อิซ แดร์ อะ พรา-เบลิ่ม ไฟนด์ อะ ซะ-ลู-ชั่น ทู-เก็ด-เธ่อร์"},
+      {"en": "Make a good choice tonight and sleep early.", "th": "คืนนี้เลือกสิ่งที่ดีให้ตัวเอง เข้านอนเร็วๆ นะ", "thaiPhonetic": "เมค อะ กู๊ด ชอยส์ ทู-ไนท์ แอนด์ สลีพ เออร์-ลี่"}
+    ],
+    "questions": [
+      {"word": "encourage", "question": {"th": "ควรให้กำลังใจเพื่อนตอนไหน", "en": "When should you encourage your friends?"}, "options": ["When they are tired", "When they are late", "When they are loud"], "answer": 0, "evidence": 2},
+      {"word": "fail", "question": {"th": "ถ้าทำไม่สำเร็จควรทำอย่างไร", "en": "What should you do if you fail?"}, "options": ["Go home", "Get angry", "Try again"], "answer": 2, "evidence": 3},
+      {"word": "choice", "question": {"th": "คืนนี้ควรเลือกทำอะไร", "en": "What is a good choice tonight?"}, "options": ["Watch TV", "Sleep early", "Eat candy"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

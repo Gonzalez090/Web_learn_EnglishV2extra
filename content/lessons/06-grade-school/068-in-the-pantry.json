@@ -1,0 +1,29 @@
+{
+  "slug": "068-in-the-pantry",
+  "stage": 6,
+  "number": 68,
+  "kind": "lesson",
+  "title": {"th": "ของในตู้กับข้าว", "en": "In the pantry"},
+  "situation": {"th": "พ่อทอมอยู่ที่ร้านขายของ จึงแชทถามแม่เอ็มม่าว่าที่บ้านขาดอะไรบ้างและควรหยิบอะไรเป็นอย่างสุดท้าย", "en": "Tom is at the store and chats with Emma to ask what they need at home and what he should pick up last."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["vinegar", "oyster-sauce", "basil", "cinnamon", "black-pepper", "brown-sugar", "yeast", "powder", "instant-noodles", "frozen-food"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "mini-role-play", "tap-the-picture", "say-it"],
+  "reading": {
+    "kind": "chat",
+    "title": {"th": "แชทกับเอ็มม่า", "en": "Chat with Emma"},
+    "lines": [
+      {"en": "I'm at the store. What do we need?", "th": "ผมอยู่ที่ร้านแล้ว บ้านเราขาดอะไรบ้าง", "thaiPhonetic": "ไอม์ แอท เดอะ สตอร์ วัท ดู วี นีด", "from": "Tom", "mine": true},
+      {"en": "We need oyster sauce and vinegar.", "th": "ขาดซอสหอยนางรมกับน้ำส้มสายชู", "thaiPhonetic": "วี นีด ออย-สเต้อร์ ซอส แอนด์ วิ-นิ-เก้อร์", "from": "Emma"},
+      {"en": "Do we have yeast for the bread?", "th": "มียีสต์ทำขนมปังไหม", "thaiPhonetic": "ดู วี แฮฟ ยีสท์ ฟอร์ เดอะ เบรด", "from": "Tom", "mine": true},
+      {"en": "Yes, but we're out of brown sugar.", "th": "มี แต่น้ำตาลทรายแดงหมดแล้ว", "thaiPhonetic": "เยส บัท เวียร์ เอาท์ อัฟ บราวน์ ชู-เก้อร์", "from": "Emma"},
+      {"en": "OK. I want instant noodles and frozen food, too.", "th": "ได้เลย ผมอยากได้บะหมี่กึ่งสำเร็จรูปกับอาหารแช่แข็งด้วย", "thaiPhonetic": "โอ-เค ไอ วานท์ อิน-สเทิ่นท์ นู-เดิ้ลส์ แอนด์ โฟร-เซิ่น ฟูด ทู", "from": "Tom", "mine": true},
+      {"en": "Get the frozen food last, or it will melt.", "th": "หยิบอาหารแช่แข็งเป็นอย่างสุดท้ายนะ ไม่งั้นจะละลาย", "thaiPhonetic": "เก็ท เดอะ โฟร-เซิ่น ฟูด แลสท์ ออร์ อิท วิล เมลท์", "from": "Emma"}
+    ],
+    "questions": [
+      {"word": "oyster-sauce", "question": {"th": "นอกจากซอสหอยนางรมแล้วยังขาดอะไร", "en": "What else do they need besides oyster sauce?"}, "options": ["Vinegar", "Honey", "Butter"], "answer": 0, "evidence": 1},
+      {"word": "brown-sugar", "question": {"th": "ที่บ้านอะไรหมด", "en": "What are they out of?"}, "options": ["Yeast", "Brown sugar", "Black pepper"], "answer": 1, "evidence": 3},
+      {"word": "frozen-food", "question": {"th": "ทำไมทอมควรหยิบอาหารแช่แข็งเป็นอย่างสุดท้าย", "en": "Why should Tom get the frozen food last?"}, "options": ["It is heavy", "It is cheap", "It will melt"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

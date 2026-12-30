@@ -1,0 +1,13 @@
+{
+  "slug": "075-review-festivals-and-culture",
+  "stage": 6,
+  "number": 75,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เทศกาลและวัฒนธรรม", "en": "Review: festivals and culture"},
+  "situation": {"th": "ทบทวนคำจากบท 71–74 ตอนเล่าเรื่องเทศกาลไทยให้เพื่อนต่างชาติฟัง และถามว่าบ้านเขาฉลองวันพิเศษกันอย่างไร", "en": "Review words from lessons 71–74 while telling a friend from abroad about Thai festivals and asking about special days in their country."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["new-years-eve", "countdown", "christmas-tree", "halloween", "haunted-house", "trick-or-treat", "red-envelope", "dragon-dance", "valentines-day", "thanksgiving", "tradition", "ceremony", "celebrate", "songkran", "loy-krathong", "monk", "elder", "incense", "pray", "blessing", "culture", "folk-tale", "legend", "shadow-puppet", "silk", "handmade", "floating-market", "muay-thai", "folk-dance", "respect", "anniversary", "wedding-dress", "bouquet", "bridesmaid", "mothers-day", "marching-band", "food-stall", "photo-booth", "dance-floor", "guest-list"],
+  "reviewOf": ["071-festivals-around-the-world", "072-thai-festivals", "073-culture-and-stories", "074-special-days"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "answer-the-question", "dictation", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
