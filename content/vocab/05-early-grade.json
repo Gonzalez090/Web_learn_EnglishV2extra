@@ -215,7 +215,7 @@
       "searchQuery": "boy studying at desk",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-writing", "look-alike-homework"]
+      "tags": ["school", "look-alike-writing", "look-alike-homework", "fill-clash-word-study", "fill-clash-think-work"]
     },
     {
       "id": "solve",
@@ -251,7 +251,7 @@
       "searchQuery": "boy underlining with ruler",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-writing"]
+      "tags": ["school", "look-alike-writing", "fill-clash-word-study"]
     },
     {
       "id": "memorize",
@@ -269,7 +269,7 @@
       "searchQuery": "girl memorizing eyes closed holding paper",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-thinking"]
+      "tags": ["school", "look-alike-thinking", "fill-clash-word-study"]
     },
     {
       "id": "pronounce",
@@ -287,7 +287,7 @@
       "searchQuery": "boy speaking clearly mouth open",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school"]
+      "tags": ["school", "fill-clash-word-study"]
     },
     {
       "id": "subtract",
@@ -377,7 +377,7 @@
       "searchQuery": "school auditorium stage seats",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school", "look-alike-seats"]
+      "tags": ["school", "look-alike-seats", "fill-clash-school-room"]
     },
     {
       "id": "science-lab",
@@ -413,7 +413,7 @@
       "searchQuery": "school music room instruments",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school"]
+      "tags": ["school", "fill-clash-school-room"]
     },
     {
       "id": "art-room",
@@ -431,7 +431,7 @@
       "searchQuery": "boy painting in school art room",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school"]
+      "tags": ["school", "fill-clash-school-room"]
     },
     {
       "id": "nurses-office",
@@ -503,7 +503,7 @@
       "searchQuery": "teacher grading papers in teachers lounge",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school", "look-alike-teacher"]
+      "tags": ["school", "look-alike-teacher", "fill-clash-school-room"]
     },
     {
       "id": "parking-lot",
@@ -791,7 +791,7 @@
       "searchQuery": "grandma knitting red scarf",
       "stage": 5,
       "lesson": "006-helping-at-home",
-      "tags": ["home", "look-alike-knit"]
+      "tags": ["home", "look-alike-knit", "fill-clash-making"]
     },
     {
       "id": "organize",
@@ -809,7 +809,7 @@
       "searchQuery": "girl organizing books on shelf",
       "stage": 5,
       "lesson": "006-helping-at-home",
-      "tags": ["chores", "look-alike-shelf"]
+      "tags": ["chores", "look-alike-shelf", "fill-clash-set-up"]
     },
     {
       "id": "toolbox",
@@ -881,7 +881,7 @@
       "searchQuery": "girl watering green lawn with hose",
       "stage": 5,
       "lesson": "006-helping-at-home",
-      "tags": ["garden", "look-alike-grass"]
+      "tags": ["garden", "look-alike-grass", "fill-clash-yard"]
     },
     {
       "id": "needle",
@@ -1097,7 +1097,7 @@
       "searchQuery": "two cousins playing tag in backyard",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["family", "look-alike-chase", "look-alike-two-girls"]
+      "tags": ["family", "look-alike-chase", "look-alike-two-girls", "fill-clash-relative"]
     },
     {
       "id": "twins",
@@ -1169,7 +1169,7 @@
       "searchQuery": "grandpa grilling sausages barbecue garden",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["food", "look-alike-sausage"]
+      "tags": ["food", "look-alike-sausage", "fill-clash-street-meal"]
     },
     {
       "id": "hammock",
@@ -1205,7 +1205,7 @@
       "searchQuery": "family sitting on front porch rain",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["house", "look-alike-house-outside", "look-alike-porch"]
+      "tags": ["house", "look-alike-house-outside", "look-alike-porch", "fill-clash-house-front"]
     },
     {
       "id": "backyard",
@@ -1223,7 +1223,7 @@
       "searchQuery": "child planting tomatoes in backyard garden",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["garden", "look-alike-grass"]
+      "tags": ["garden", "look-alike-grass", "fill-clash-yard"]
     },
     {
       "id": "rocking-chair",
@@ -1475,7 +1475,7 @@
       "searchQuery": "man buying ticket at ticket machine station",
       "stage": 5,
       "lesson": "011-at-the-train-station",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "fill-clash-coin-machine"]
     },
     {
       "id": "conductor",
@@ -1637,7 +1637,7 @@
       "searchQuery": "girl sitting at train window seat",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["vehicles", "look-alike-window"]
+      "tags": ["vehicles", "look-alike-window", "fill-clash-train-ask"]
     },
     {
       "id": "village",
@@ -1655,7 +1655,7 @@
       "searchQuery": "small village houses by river",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["places", "look-alike-house-outside", "look-alike-river"]
+      "tags": ["places", "look-alike-house-outside", "look-alike-river", "fill-clash-hometown"]
     },
     {
       "id": "dining-car",
@@ -1727,7 +1727,7 @@
       "searchQuery": "green countryside fields from train",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["nature", "look-alike-grass"]
+      "tags": ["nature", "look-alike-grass", "fill-clash-scenery"]
     },
     {
       "id": "rice-field",
@@ -1763,7 +1763,7 @@
       "searchQuery": "girl looking at mountain view",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["nature"]
+      "tags": ["nature", "fill-clash-scenery"]
     },
     {
       "id": "bunk-bed",
@@ -1817,7 +1817,7 @@
       "searchQuery": "golden thai temple",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places", "look-alike-thai-roof"]
+      "tags": ["places", "look-alike-thai-roof", "fill-clash-historic", "fill-clash-town-place"]
     },
     {
       "id": "palace",
@@ -1835,7 +1835,7 @@
       "searchQuery": "palace with gold roof",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places", "look-alike-castle", "look-alike-thai-roof"]
+      "tags": ["places", "look-alike-castle", "look-alike-thai-roof", "fill-clash-historic"]
     },
     {
       "id": "tram",
@@ -1871,7 +1871,7 @@
       "searchQuery": "street food stall",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["food"]
+      "tags": ["food", "fill-clash-street-meal", "fill-clash-night-food"]
     },
     {
       "id": "night-market",
@@ -1889,7 +1889,7 @@
       "searchQuery": "night market lights stalls",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["shopping", "look-alike-night"]
+      "tags": ["shopping", "look-alike-night", "fill-clash-night-food"]
     },
     {
       "id": "souvenir",
@@ -1907,7 +1907,7 @@
       "searchQuery": "wooden elephant souvenir in hand",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["shopping", "look-alike-present"]
+      "tags": ["shopping", "look-alike-present", "fill-clash-price"]
     },
     {
       "id": "tourist",
@@ -1979,7 +1979,7 @@
       "searchQuery": "tall hotel building",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places"]
+      "tags": ["places", "fill-clash-town-place"]
     },
     {
       "id": "road-trip",
@@ -2033,7 +2033,7 @@
       "searchQuery": "car at highway toll booth",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["vehicles", "look-alike-money"]
+      "tags": ["vehicles", "look-alike-money", "fill-clash-coin-machine"]
     },
     {
       "id": "rest-stop",
@@ -2105,7 +2105,7 @@
       "searchQuery": "man sleeping with travel neck pillow",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["vehicles", "look-alike-pillow"]
+      "tags": ["vehicles", "look-alike-pillow", "fill-clash-train-ask"]
     },
     {
       "id": "diary",
@@ -2141,7 +2141,7 @@
       "searchQuery": "family taking selfie at lake",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["my-things", "look-alike-camera"]
+      "tags": ["my-things", "look-alike-camera", "fill-clash-phone-send"]
     },
     {
       "id": "flat-tire",
@@ -2177,7 +2177,7 @@
       "searchQuery": "thunderstorm lightning dark sky",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-storm"]
+      "tags": ["weather", "look-alike-storm", "fill-clash-bad-rain"]
     },
     {
       "id": "tornado",
@@ -2213,7 +2213,7 @@
       "searchQuery": "hurricane palm trees strong wind",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-storm"]
+      "tags": ["weather", "look-alike-storm", "fill-clash-bad-rain"]
     },
     {
       "id": "heatwave",
@@ -2231,7 +2231,7 @@
       "searchQuery": "girl hot sun heatwave wearing hat",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-hot"]
+      "tags": ["weather", "look-alike-hot", "fill-clash-dry-weather"]
     },
     {
       "id": "flood",
@@ -2249,7 +2249,7 @@
       "searchQuery": "flooded street",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-water"]
+      "tags": ["weather", "look-alike-water", "fill-clash-bad-rain"]
     },
     {
       "id": "humid",
@@ -2285,7 +2285,7 @@
       "searchQuery": "monsoon heavy rain street umbrellas",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-rain"]
+      "tags": ["weather", "look-alike-rain", "fill-clash-bad-rain"]
     },
     {
       "id": "weather-map",
@@ -2321,7 +2321,7 @@
       "searchQuery": "cracked dry ground drought",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather"]
+      "tags": ["weather", "fill-clash-dry-weather"]
     },
     {
       "id": "blizzard",
@@ -2339,7 +2339,7 @@
       "searchQuery": "blizzard snow storm town",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-storm"]
+      "tags": ["weather", "look-alike-storm", "fill-clash-bad-rain"]
     },
     {
       "id": "flippers",
@@ -2537,7 +2537,7 @@
       "searchQuery": "children birthday party",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "fill-clash-party-item"]
     },
     {
       "id": "banner",
@@ -2555,7 +2555,7 @@
       "searchQuery": "man hanging party banner over door",
       "stage": 5,
       "lesson": "018-planning-a-party",
-      "tags": ["party"]
+      "tags": ["party", "fill-clash-party-item"]
     },
     {
       "id": "party-hat",
@@ -2717,7 +2717,7 @@
       "searchQuery": "school sports day race children",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["sports", "look-alike-team"]
+      "tags": ["sports", "look-alike-team", "fill-clash-match-event", "fill-clash-school-event"]
     },
     {
       "id": "haircut",
@@ -2762,7 +2762,7 @@
       "thaiMeaning": "การแสดงดนตรีของนักเรียน",
       "thaiPhonetic": "ริ-ไซ-เทิ่ล",
       "ipa": "/rɪˈsaɪtəl/",
-      "exampleSentence": {"en": "I play the piano at my recital.", "th": "ฉันเล่นเปียโนในการแสดงดนตรี"},
+      "exampleSentence": {"en": "I play the violin at my recital.", "th": "ฉันเล่นไวโอลินในการแสดงดนตรี"},
       "substitutes": [],
       "phrase": {"en": "My sister is going to play the violin at her recital.", "th": "พี่สาวจะเล่นไวโอลินในการแสดงดนตรีของเธอ", "thaiPhonetic": "มาย-ซิส-เติ่ร์-อิซ-โก-อิ้ง-ทู-เพลย์-เดอะ-ไว-โอ-ลิน-แอท-เฮอร์-ริ-ไซ-เทิ่ล"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Where is your sister going to play the violin?", "th": "พี่สาวจะเล่นไวโอลินที่ไหน", "thaiPhonetic": "แวร์ อิซ ยัวร์ ซิส-เติ่ร์ โก-อิ้ง ทู เพลย์ เดอะ ไว-โอ-ลิน", "acceptedAnswers": ["at her recital", "her recital", "at the recital"]},
@@ -2771,7 +2771,7 @@
       "searchQuery": "girl violin recital on stage",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["music", "look-alike-concert"]
+      "tags": ["music", "look-alike-concert", "fill-clash-stage-show"]
     },
     {
       "id": "tournament",
@@ -2789,7 +2789,7 @@
       "searchQuery": "team holding up trophy",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["sports", "look-alike-team"]
+      "tags": ["sports", "look-alike-team", "fill-clash-match-event", "fill-clash-school-event"]
     },
     {
       "id": "planner",
@@ -2825,7 +2825,7 @@
       "searchQuery": "girl singing audition on stage",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "fill-clash-stage-show"]
     },
     {
       "id": "science-fair",
@@ -2843,7 +2843,7 @@
       "searchQuery": "kids science fair project robot",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["science", "look-alike-robot"]
+      "tags": ["science", "look-alike-robot", "fill-clash-school-event"]
     },
     {
       "id": "bake-sale",
@@ -2861,7 +2861,7 @@
       "searchQuery": "school bake sale table cupcakes",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["food", "look-alike-cake"]
+      "tags": ["food", "look-alike-cake", "fill-clash-school-event"]
     },
     {
       "id": "fun-run",
@@ -2879,7 +2879,7 @@
       "searchQuery": "father and child running fun run",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "fill-clash-match-event", "fill-clash-school-event"]
     },
     {
       "id": "cheetah",
@@ -3617,7 +3617,7 @@
       "searchQuery": "girl with sore throat holding neck",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-cold-sick"]
     },
     {
       "id": "runny-nose",
@@ -3635,7 +3635,7 @@
       "searchQuery": "boy with runny nose tissue",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-cough-sneeze"]
+      "tags": ["health", "look-alike-cough-sneeze", "fill-clash-cold-sick"]
     },
     {
       "id": "stomachache",
@@ -3653,7 +3653,7 @@
       "searchQuery": "boy holding stomach ache",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache"]
     },
     {
       "id": "toothache",
@@ -3671,7 +3671,7 @@
       "searchQuery": "girl with toothache holding cheek",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-teeth"]
+      "tags": ["health", "look-alike-teeth", "fill-clash-ache"]
     },
     {
       "id": "earache",
@@ -3689,7 +3689,7 @@
       "searchQuery": "girl holding ear in pain",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache"]
     },
     {
       "id": "headache",
@@ -3707,7 +3707,7 @@
       "searchQuery": "boy with headache resting",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-sun-sick"]
     },
     {
       "id": "rash",
@@ -3725,7 +3725,7 @@
       "searchQuery": "red rash on arm",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-skin-hurt", "fill-clash-sun-sick"]
     },
     {
       "id": "bruise",
@@ -3743,7 +3743,7 @@
       "searchQuery": "bruise on knee",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-skin-hurt", "fill-clash-broken-arm"]
     },
     {
       "id": "blister",
@@ -3761,7 +3761,7 @@
       "searchQuery": "blister on heel",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-foot"]
+      "tags": ["health", "look-alike-foot", "fill-clash-skin-hurt"]
     },
     {
       "id": "nosebleed",
@@ -3779,7 +3779,7 @@
       "searchQuery": "boy nosebleed holding tissue",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-face"]
+      "tags": ["health", "look-alike-face", "fill-clash-cold-sick", "fill-clash-sun-sick"]
     },
     {
       "id": "appointment",
@@ -3815,7 +3815,7 @@
       "searchQuery": "clinic receptionist at desk",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["jobs", "look-alike-reception"]
+      "tags": ["jobs", "look-alike-reception", "fill-clash-gate-job"]
     },
     {
       "id": "wheelchair",
@@ -3869,7 +3869,7 @@
       "searchQuery": "girl with arm cast",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health"]
+      "tags": ["health", "fill-clash-broken-arm"]
     },
     {
       "id": "vaccine",
@@ -3941,7 +3941,7 @@
       "searchQuery": "girl wearing arm sling",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health"]
+      "tags": ["health", "fill-clash-broken-arm"]
     },
     {
       "id": "prescription",
@@ -3968,7 +3968,7 @@
       "thaiMeaning": "ร้านขายยา",
       "thaiPhonetic": "ฟาร์-เมอะ-ซี่",
       "ipa": "/ˈfɑːrməsi/",
-      "exampleSentence": {"en": "The pharmacy is next to the bakery.", "th": "ร้านขายยาอยู่ข้างร้านเบเกอรี่"},
+      "exampleSentence": {"en": "We buy medicine at the pharmacy.", "th": "เราซื้อยาที่ร้านขายยา"},
       "substitutes": [],
       "phrase": {"en": "We should buy medicine at the pharmacy on the corner.", "th": "เราควรซื้อยาที่ร้านขายยาตรงหัวมุม", "thaiPhonetic": "วี-ชูด-บาย-เม-ดิ-ซิน-แอท-เดอะ-ฟาร์-เมอะ-ซี่-อาน-เดอะ-คอร์-เน่อร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Where should we buy the medicine?", "th": "เราควรซื้อยาที่ไหน", "thaiPhonetic": "แวร์ ชูด วี บาย เดอะ เม-ดิ-ซิน", "acceptedAnswers": ["at the pharmacy", "the pharmacy on the corner", "the pharmacy"]},
@@ -3977,7 +3977,7 @@
       "searchQuery": "pharmacy store front",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["places"]
+      "tags": ["places", "fill-clash-town-place"]
     },
     {
       "id": "pharmacist",
@@ -4049,7 +4049,7 @@
       "searchQuery": "applying ointment cream on arm",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-medicine"]
+      "tags": ["health", "look-alike-medicine", "fill-clash-on-skin"]
     },
     {
       "id": "eye-drops",
@@ -4085,7 +4085,7 @@
       "searchQuery": "ice pack on knee",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-ice"]
+      "tags": ["health", "look-alike-ice", "fill-clash-on-skin"]
     },
     {
       "id": "first-aid-kit",
@@ -4193,7 +4193,7 @@
       "searchQuery": "father and son jogging",
       "stage": 5,
       "lesson": "029-healthy-choices",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "fill-clash-chase-ball"]
     },
     {
       "id": "screen-time",
@@ -4895,7 +4895,7 @@
       "searchQuery": "kids name tags nicknames",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["friends"]
+      "tags": ["friends", "fill-clash-contact"]
     },
     {
       "id": "pen-pal",
@@ -4931,7 +4931,7 @@
       "searchQuery": "writing address on envelope",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["friends", "look-alike-mail"]
+      "tags": ["friends", "look-alike-mail", "fill-clash-contact"]
     },
     {
       "id": "hometown",
@@ -4949,7 +4949,7 @@
       "searchQuery": "small town near mountains",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["places"]
+      "tags": ["places", "fill-clash-hometown"]
     },
     {
       "id": "study-group",
@@ -5003,7 +5003,7 @@
       "searchQuery": "child dialing phone number",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "fill-clash-contact"]
     },
     {
       "id": "email",
@@ -5021,7 +5021,7 @@
       "searchQuery": "child typing email on laptop",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "fill-clash-send-message", "fill-clash-contact"]
     },
     {
       "id": "age",
@@ -5048,7 +5048,7 @@
       "thaiMeaning": "สถานีตำรวจ",
       "thaiPhonetic": "พะ-ลีส-สเต-ชั่น",
       "ipa": "/pəˈliːs ˌsteɪʃən/",
-      "exampleSentence": {"en": "The police station has a blue light outside.", "th": "สถานีตำรวจมีไฟสีฟ้าข้างนอก"},
+      "exampleSentence": {"en": "I see police cars at the police station.", "th": "ฉันเห็นรถตำรวจที่สถานีตำรวจ"},
       "substitutes": [],
       "phrase": {"en": "There is a police station next to the school.", "th": "มีสถานีตำรวจอยู่ข้างโรงเรียน", "thaiPhonetic": "แดร์-อิซ-อะ-พะ-ลีส-สเต-ชั่น-เน็กซ์-ทู-เดอะ-สคูล"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Excuse me, is there a police station near here?", "th": "ขอโทษนะ แถวนี้มีสถานีตำรวจไหม", "thaiPhonetic": "เอ็กซ์-คิวส์ มี อิซ แดร์ อะ พะ-ลีส สเต-ชั่น เนียร์ เฮียร์", "acceptedAnswers": ["there is a police station next to the school", "a police station next to the school", "the police station is next to the school"]},
@@ -5057,7 +5057,7 @@
       "searchQuery": "police station building",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["places", "look-alike-police"]
+      "tags": ["places", "look-alike-police", "fill-clash-town-place"]
     },
     {
       "id": "laundromat",
@@ -5075,7 +5075,7 @@
       "searchQuery": "laundromat washing machines",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["places", "look-alike-laundry"]
+      "tags": ["places", "look-alike-laundry", "fill-clash-town-place"]
     },
     {
       "id": "hardware-store",
@@ -5093,7 +5093,7 @@
       "searchQuery": "hardware store tools aisle",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["places", "look-alike-tools"]
+      "tags": ["places", "look-alike-tools", "fill-clash-big-shop"]
     },
     {
       "id": "flower-shop",
@@ -5183,7 +5183,7 @@
       "searchQuery": "supermarket aisle cart",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["shopping", "look-alike-store"]
+      "tags": ["shopping", "look-alike-store", "fill-clash-big-shop"]
     },
     {
       "id": "shopping-mall",
@@ -5201,7 +5201,7 @@
       "searchQuery": "busy shopping mall",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["places", "look-alike-store"]
+      "tags": ["places", "look-alike-store", "fill-clash-mall", "fill-clash-big-shop", "fill-clash-town-place"]
     },
     {
       "id": "community-center",
@@ -5219,7 +5219,7 @@
       "searchQuery": "children art class community center",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["places"]
+      "tags": ["places", "fill-clash-town-place"]
     },
     {
       "id": "streetlight",
@@ -5291,7 +5291,7 @@
       "searchQuery": "puppy sitting on curb",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["safety", "look-alike-street"]
+      "tags": ["safety", "look-alike-street", "fill-clash-street-corner"]
     },
     {
       "id": "bike-lane",
@@ -5345,7 +5345,7 @@
       "searchQuery": "parking meter on street",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["vehicles", "look-alike-money"]
+      "tags": ["vehicles", "look-alike-money", "fill-clash-coin-machine"]
     },
     {
       "id": "billboard",
@@ -5399,7 +5399,7 @@
       "searchQuery": "busy intersection traffic lights",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["vehicles", "look-alike-car", "look-alike-road"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-road", "fill-clash-street-corner"]
     },
     {
       "id": "in-front-of",
@@ -5417,7 +5417,7 @@
       "searchQuery": "fountain in front of museum",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words"]
+      "tags": ["location-words", "fill-clash-facing"]
     },
     {
       "id": "opposite",
@@ -5435,7 +5435,7 @@
       "searchQuery": "bus stop opposite hospital",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words"]
+      "tags": ["location-words", "fill-clash-facing"]
     },
     {
       "id": "around",
@@ -5453,7 +5453,7 @@
       "searchQuery": "fence around playground",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words", "look-alike-fence"]
+      "tags": ["location-words", "look-alike-fence", "fill-clash-path"]
     },
     {
       "id": "across",
@@ -5471,7 +5471,7 @@
       "searchQuery": "bakery across the street from school",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words"]
+      "tags": ["location-words", "fill-clash-path"]
     },
     {
       "id": "along",
@@ -5489,7 +5489,7 @@
       "searchQuery": "trees along river path",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words", "look-alike-tree", "look-alike-river"]
+      "tags": ["location-words", "look-alike-tree", "look-alike-river", "fill-clash-path"]
     },
     {
       "id": "compass",
@@ -5525,7 +5525,7 @@
       "searchQuery": "clock tower landmark town square",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["places"]
+      "tags": ["places", "fill-clash-historic"]
     },
     {
       "id": "north",
@@ -5543,7 +5543,7 @@
       "searchQuery": "compass pointing north mountains",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words"]
+      "tags": ["location-words", "fill-clash-direction"]
     },
     {
       "id": "south",
@@ -5561,7 +5561,7 @@
       "searchQuery": "tropical beach south thailand",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words"]
+      "tags": ["location-words", "fill-clash-direction"]
     },
     {
       "id": "west",
@@ -5579,7 +5579,7 @@
       "searchQuery": "map west lake",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words", "look-alike-sunset"]
+      "tags": ["location-words", "look-alike-sunset", "fill-clash-direction"]
     },
     {
       "id": "town-hall",
@@ -5597,7 +5597,7 @@
       "searchQuery": "town hall building clock",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["places", "look-alike-tower"]
+      "tags": ["places", "look-alike-tower", "fill-clash-historic"]
     },
     {
       "id": "stadium",
@@ -5669,7 +5669,7 @@
       "searchQuery": "white swans on lake",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["nature", "look-alike-pond"]
+      "tags": ["nature", "look-alike-pond", "fill-clash-waterside"]
     },
     {
       "id": "train-station",
@@ -5741,7 +5741,7 @@
       "searchQuery": "fishermen on riverbank",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["nature", "look-alike-river"]
+      "tags": ["nature", "look-alike-river", "fill-clash-waterside"]
     },
     {
       "id": "orchard",
@@ -5759,7 +5759,7 @@
       "searchQuery": "apple orchard trees",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["garden", "look-alike-tree"]
+      "tags": ["garden", "look-alike-tree", "fill-clash-yard"]
     },
     {
       "id": "reservation",
@@ -5777,7 +5777,7 @@
       "searchQuery": "restaurant reserved table sign",
       "stage": 5,
       "lesson": "041-ordering-food",
-      "tags": ["places"]
+      "tags": ["places", "fill-clash-six-people"]
     },
     {
       "id": "buffet",
@@ -5795,7 +5795,7 @@
       "searchQuery": "restaurant buffet table",
       "stage": 5,
       "lesson": "041-ordering-food",
-      "tags": ["food"]
+      "tags": ["food", "fill-clash-self-serve"]
     },
     {
       "id": "salad-bar",
@@ -5813,7 +5813,7 @@
       "searchQuery": "salad bar vegetables",
       "stage": 5,
       "lesson": "041-ordering-food",
-      "tags": ["food"]
+      "tags": ["food", "fill-clash-self-serve"]
     },
     {
       "id": "soy-sauce",
@@ -5921,7 +5921,7 @@
       "searchQuery": "steak on plate",
       "stage": 5,
       "lesson": "041-ordering-food",
-      "tags": ["food"]
+      "tags": ["food", "fill-clash-six-people"]
     },
     {
       "id": "side-dish",
@@ -5939,7 +5939,7 @@
       "searchQuery": "small side dish of corn",
       "stage": 5,
       "lesson": "041-ordering-food",
-      "tags": ["food", "look-alike-plate"]
+      "tags": ["food", "look-alike-plate", "fill-clash-amount", "fill-clash-six-people"]
     },
     {
       "id": "curry",
@@ -6155,7 +6155,7 @@
       "searchQuery": "discount sign percent",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-price"]
+      "tags": ["shopping", "look-alike-price", "fill-clash-price"]
     },
     {
       "id": "total",
@@ -6173,7 +6173,7 @@
       "searchQuery": "restaurant bill total",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "fill-clash-price"]
     },
     {
       "id": "leftovers",
@@ -6227,7 +6227,7 @@
       "searchQuery": "price tag on cake",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-price"]
+      "tags": ["shopping", "look-alike-price", "fill-clash-price"]
     },
     {
       "id": "banknote",
@@ -6281,7 +6281,7 @@
       "searchQuery": "cash register drawer open",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-money", "look-alike-pay"]
+      "tags": ["shopping", "look-alike-money", "look-alike-pay", "fill-clash-price"]
     },
     {
       "id": "tip",
@@ -6317,7 +6317,7 @@
       "searchQuery": "spoonful of rice",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["food", "look-alike-cutlery", "look-alike-rice"]
+      "tags": ["food", "look-alike-cutlery", "look-alike-rice", "fill-clash-amount"]
     },
     {
       "id": "slice",
@@ -6353,7 +6353,7 @@
       "searchQuery": "mangoes on market scale",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["shopping", "look-alike-scale"]
+      "tags": ["shopping", "look-alike-scale", "fill-clash-amount"]
     },
     {
       "id": "handful",
@@ -6371,7 +6371,7 @@
       "searchQuery": "handful of nuts",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["food", "look-alike-hand"]
+      "tags": ["food", "look-alike-hand", "fill-clash-amount"]
     },
     {
       "id": "carton",
@@ -6389,7 +6389,7 @@
       "searchQuery": "milk cartons in fridge",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["food", "look-alike-milk"]
+      "tags": ["food", "look-alike-milk", "fill-clash-amount"]
     },
     {
       "id": "teaspoon",
@@ -6407,7 +6407,7 @@
       "searchQuery": "teaspoon of salt",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["kitchen", "look-alike-cutlery"]
+      "tags": ["kitchen", "look-alike-cutlery", "fill-clash-amount"]
     },
     {
       "id": "tablespoon",
@@ -6425,7 +6425,7 @@
       "searchQuery": "tablespoon of sugar baking",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["kitchen", "look-alike-cutlery"]
+      "tags": ["kitchen", "look-alike-cutlery", "fill-clash-amount"]
     },
     {
       "id": "liter",
@@ -6443,7 +6443,7 @@
       "searchQuery": "one liter water bottle",
       "stage": 5,
       "lesson": "044-how-much-how-many",
-      "tags": ["food", "look-alike-bottle"]
+      "tags": ["food", "look-alike-bottle", "fill-clash-amount"]
     },
     {
       "id": "chocolate-bar",
@@ -6677,7 +6677,7 @@
       "searchQuery": "boy sprinting",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "fill-clash-chase-ball", "fill-clash-wrestle-move"]
     },
     {
       "id": "dribble",
@@ -6695,7 +6695,7 @@
       "searchQuery": "girl dribbling soccer ball",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-ball"]
+      "tags": ["sports", "look-alike-ball", "fill-clash-ball-action"]
     },
     {
       "id": "dodge",
@@ -6713,7 +6713,7 @@
       "searchQuery": "boy dodging ball dodgeball",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-ball"]
+      "tags": ["sports", "look-alike-ball", "fill-clash-ball-action"]
     },
     {
       "id": "shoot",
@@ -6731,7 +6731,7 @@
       "searchQuery": "girl shooting soccer goal",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-score"]
+      "tags": ["sports", "look-alike-score", "fill-clash-ball-action"]
     },
     {
       "id": "pitch",
@@ -6749,7 +6749,7 @@
       "searchQuery": "father pitching baseball to child",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-throw"]
+      "tags": ["sports", "look-alike-throw", "fill-clash-ball-action"]
     },
     {
       "id": "row",
@@ -6785,7 +6785,7 @@
       "searchQuery": "girl gymnast tumbling on mat",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-workout"]
+      "tags": ["sports", "look-alike-workout", "fill-clash-wrestle-move"]
     },
     {
       "id": "tackle",
@@ -6803,7 +6803,7 @@
       "searchQuery": "boy soccer tackle",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-team"]
+      "tags": ["sports", "look-alike-team", "fill-clash-ball-action", "fill-clash-chase-ball"]
     },
     {
       "id": "volley",
@@ -6821,7 +6821,7 @@
       "searchQuery": "girl volleying tennis ball at net",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-tennis"]
+      "tags": ["sports", "look-alike-tennis", "fill-clash-ball-action"]
     },
     {
       "id": "wrestle",
@@ -6839,7 +6839,7 @@
       "searchQuery": "brothers play wrestling on carpet",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["play"]
+      "tags": ["play", "fill-clash-wrestle-move"]
     },
     {
       "id": "cheerleader",
@@ -6893,7 +6893,7 @@
       "searchQuery": "goalkeeper diving to save ball",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-goal"]
+      "tags": ["sports", "look-alike-goal", "fill-clash-player"]
     },
     {
       "id": "captain",
@@ -6911,7 +6911,7 @@
       "searchQuery": "girl team captain armband talking to team",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-team"]
+      "tags": ["sports", "look-alike-team", "fill-clash-player"]
     },
     {
       "id": "champion",
@@ -6929,7 +6929,7 @@
       "searchQuery": "champion lifting trophy",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-proud"]
+      "tags": ["sports", "look-alike-proud", "fill-clash-player"]
     },
     {
       "id": "halftime",
@@ -6947,7 +6947,7 @@
       "searchQuery": "soccer players resting at halftime",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports"]
+      "tags": ["sports", "fill-clash-match-event"]
     },
     {
       "id": "penalty",
@@ -6983,7 +6983,7 @@
       "searchQuery": "soccer kickoff center circle",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-goal"]
+      "tags": ["sports", "look-alike-goal", "fill-clash-match-event"]
     },
     {
       "id": "opponent",
@@ -7001,7 +7001,7 @@
       "searchQuery": "girls shaking hands after match",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-holding-hands"]
+      "tags": ["sports", "look-alike-holding-hands", "fill-clash-player"]
     },
     {
       "id": "substitute",
@@ -7019,7 +7019,7 @@
       "searchQuery": "substitute player on bench",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-bench"]
+      "tags": ["sports", "look-alike-bench", "fill-clash-player"]
     },
     {
       "id": "diving-board",
@@ -7235,7 +7235,7 @@
       "searchQuery": "kids swapping trading cards",
       "stage": 5,
       "lesson": "051-my-collections",
-      "tags": ["play", "look-alike-card"]
+      "tags": ["play", "look-alike-card", "fill-clash-swap"]
     },
     {
       "id": "action-figure",
@@ -7325,7 +7325,7 @@
       "searchQuery": "girl holding purple crystal",
       "stage": 5,
       "lesson": "051-my-collections",
-      "tags": ["play", "look-alike-glitter", "look-alike-gem"]
+      "tags": ["play", "look-alike-glitter", "look-alike-gem", "fill-clash-swap"]
     },
     {
       "id": "snow-globe",
@@ -7397,7 +7397,7 @@
       "searchQuery": "boy carving soap duck",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art"]
+      "tags": ["art", "fill-clash-making"]
     },
     {
       "id": "weave",
@@ -7415,7 +7415,7 @@
       "searchQuery": "grandma weaving bamboo basket",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-knit"]
+      "tags": ["art", "look-alike-knit", "fill-clash-making"]
     },
     {
       "id": "invent",
@@ -7433,7 +7433,7 @@
       "searchQuery": "kids inventing robot",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["science", "look-alike-robot"]
+      "tags": ["science", "look-alike-robot", "fill-clash-making", "fill-clash-think-work"]
     },
     {
       "id": "design",
@@ -7451,7 +7451,7 @@
       "searchQuery": "girl designing doll dress drawing",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-dress"]
+      "tags": ["art", "look-alike-dress", "fill-clash-making"]
     },
     {
       "id": "film",
@@ -7469,7 +7469,7 @@
       "searchQuery": "father filming with phone",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-camera", "look-alike-tv"]
+      "tags": ["art", "look-alike-camera", "look-alike-tv", "fill-clash-filming"]
     },
     {
       "id": "record",
@@ -7487,7 +7487,7 @@
       "searchQuery": "girl recording song microphone",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "fill-clash-filming"]
     },
     {
       "id": "code",
@@ -7505,7 +7505,7 @@
       "searchQuery": "boy coding on computer",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["science", "look-alike-computer"]
+      "tags": ["science", "look-alike-computer", "fill-clash-making"]
     },
     {
       "id": "juggle",
@@ -7541,7 +7541,7 @@
       "searchQuery": "father and child assembling desk",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["home", "look-alike-tools"]
+      "tags": ["home", "look-alike-tools", "fill-clash-making", "fill-clash-set-up"]
     },
     {
       "id": "mold",
@@ -7559,7 +7559,7 @@
       "searchQuery": "girl molding clay bowl",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-clay"]
+      "tags": ["art", "look-alike-clay", "fill-clash-making"]
     },
     {
       "id": "jigsaw-puzzle",
@@ -7685,7 +7685,7 @@
       "searchQuery": "houseplant in pot new leaves",
       "stage": 5,
       "lesson": "053-hobbies-at-home",
-      "tags": ["garden", "look-alike-sprout"]
+      "tags": ["garden", "look-alike-sprout", "fill-clash-potted-plant"]
     },
     {
       "id": "crossword",
@@ -7757,7 +7757,7 @@
       "searchQuery": "grandpa and child bird watching binoculars",
       "stage": 5,
       "lesson": "054-outdoor-hobbies",
-      "tags": ["nature", "look-alike-bird", "look-alike-binoculars"]
+      "tags": ["nature", "look-alike-bird", "look-alike-binoculars", "fill-clash-go-outdoor"]
     },
     {
       "id": "fishing-rod",
@@ -7793,7 +7793,7 @@
       "searchQuery": "woman rock climbing wall",
       "stage": 5,
       "lesson": "054-outdoor-hobbies",
-      "tags": ["sports", "look-alike-climb"]
+      "tags": ["sports", "look-alike-climb", "fill-clash-go-outdoor"]
     },
     {
       "id": "binoculars",
@@ -7901,7 +7901,7 @@
       "searchQuery": "kids painting tree house",
       "stage": 5,
       "lesson": "054-outdoor-hobbies",
-      "tags": ["outings", "look-alike-tree"]
+      "tags": ["outings", "look-alike-tree", "fill-clash-camp-place"]
     },
     {
       "id": "scavenger-hunt",
@@ -7955,7 +7955,7 @@
       "searchQuery": "man playing guitar at family party",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-man-uncle"]
+      "tags": ["family", "look-alike-man-uncle", "fill-clash-relative"]
     },
     {
       "id": "wife",
@@ -7973,7 +7973,7 @@
       "searchQuery": "woman baker decorating cake",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-woman-aunt"]
+      "tags": ["family", "look-alike-woman-aunt", "fill-clash-relative"]
     },
     {
       "id": "newborn",
@@ -8027,7 +8027,7 @@
       "searchQuery": "grandma waving to grandson on bike",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-grandpa", "look-alike-grandma"]
+      "tags": ["family", "look-alike-grandpa", "look-alike-grandma", "fill-clash-relative"]
     },
     {
       "id": "granddaughter",
@@ -8045,7 +8045,7 @@
       "searchQuery": "grandma hugging granddaughter",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-grandma"]
+      "tags": ["family", "look-alike-grandma", "fill-clash-relative"]
     },
     {
       "id": "great-grandma",
@@ -8099,7 +8099,7 @@
       "searchQuery": "groom black suit red tie",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-suit"]
+      "tags": ["family", "look-alike-suit", "fill-clash-relative"]
     },
     {
       "id": "balcony",
@@ -8117,7 +8117,7 @@
       "searchQuery": "apartment balcony with flowers",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["house", "look-alike-house-outside"]
+      "tags": ["house", "look-alike-house-outside", "fill-clash-house-front"]
     },
     {
       "id": "doorstep",
@@ -8135,7 +8135,7 @@
       "searchQuery": "package on doorstep",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["house", "look-alike-door", "look-alike-box"]
+      "tags": ["house", "look-alike-door", "look-alike-box", "fill-clash-house-front"]
     },
     {
       "id": "front-yard",
@@ -8153,7 +8153,7 @@
       "searchQuery": "front yard tire swing",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["house", "look-alike-grass"]
+      "tags": ["house", "look-alike-grass", "fill-clash-yard"]
     },
     {
       "id": "security-guard",
@@ -8171,7 +8171,7 @@
       "searchQuery": "security guard at apartment gate",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["jobs", "look-alike-uniform"]
+      "tags": ["jobs", "look-alike-uniform", "fill-clash-gate-job"]
     },
     {
       "id": "gardener",
@@ -8189,7 +8189,7 @@
       "searchQuery": "gardener watering roses",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["jobs"]
+      "tags": ["jobs", "fill-clash-gate-job"]
     },
     {
       "id": "babysitter",
@@ -8333,7 +8333,7 @@
       "searchQuery": "pink and blue bead bracelets",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-beads", "look-alike-jewelry"]
+      "tags": ["clothes", "look-alike-beads", "look-alike-jewelry", "fill-clash-tennis-wear"]
     },
     {
       "id": "handbag",
@@ -8387,7 +8387,7 @@
       "searchQuery": "red baseball cap",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-hat"]
+      "tags": ["clothes", "look-alike-hat", "fill-clash-tennis-wear"]
     },
     {
       "id": "hair-clip",
@@ -8459,7 +8459,7 @@
       "searchQuery": "yellow sports wristband",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-tennis"]
+      "tags": ["clothes", "look-alike-tennis", "fill-clash-tennis-wear"]
     },
     {
       "id": "tortoise",
@@ -8549,7 +8549,7 @@
       "searchQuery": "fish tank in living room",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets", "look-alike-fish"]
+      "tags": ["pets", "look-alike-fish", "fill-clash-pet-home"]
     },
     {
       "id": "collar",
@@ -8585,7 +8585,7 @@
       "searchQuery": "wooden doghouse",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets", "look-alike-dog"]
+      "tags": ["pets", "look-alike-dog", "fill-clash-pet-home"]
     },
     {
       "id": "birdcage",
@@ -8603,7 +8603,7 @@
       "searchQuery": "birdcage by window",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets", "look-alike-bird"]
+      "tags": ["pets", "look-alike-bird", "fill-clash-pet-home"]
     },
     {
       "id": "litter-box",
@@ -8621,7 +8621,7 @@
       "searchQuery": "cat litter box",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets", "look-alike-cat"]
+      "tags": ["pets", "look-alike-cat", "fill-clash-pet-home"]
     },
     {
       "id": "scratching-post",
@@ -8675,7 +8675,7 @@
       "searchQuery": "deep red rock canyon",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-rock"]
+      "tags": ["nature", "look-alike-rock", "fill-clash-landform"]
     },
     {
       "id": "cliff",
@@ -8693,7 +8693,7 @@
       "searchQuery": "tall sea cliff",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-rock"]
+      "tags": ["nature", "look-alike-rock", "fill-clash-landform"]
     },
     {
       "id": "valley",
@@ -8711,7 +8711,7 @@
       "searchQuery": "green valley between mountains",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-grass"]
+      "tags": ["nature", "look-alike-grass", "fill-clash-scenery", "fill-clash-landform"]
     },
     {
       "id": "volcano",
@@ -8783,7 +8783,7 @@
       "searchQuery": "hikers on mountain summit",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-climb"]
+      "tags": ["nature", "look-alike-climb", "fill-clash-landform"]
     },
     {
       "id": "boulder",
@@ -8837,7 +8837,7 @@
       "searchQuery": "tropical rainforest",
       "stage": 5,
       "lesson": "062-in-the-forest",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "fill-clash-wild-forest"]
     },
     {
       "id": "mangrove",
@@ -8855,7 +8855,7 @@
       "searchQuery": "mangrove forest roots in water",
       "stage": 5,
       "lesson": "062-in-the-forest",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "fill-clash-wild-forest"]
     },
     {
       "id": "moss",
@@ -8873,7 +8873,7 @@
       "searchQuery": "green moss on rock",
       "stage": 5,
       "lesson": "062-in-the-forest",
-      "tags": ["nature", "look-alike-grass"]
+      "tags": ["nature", "look-alike-grass", "fill-clash-ground-plant"]
     },
     {
       "id": "fern",
@@ -8891,7 +8891,7 @@
       "searchQuery": "green fern leaves in forest",
       "stage": 5,
       "lesson": "062-in-the-forest",
-      "tags": ["nature", "look-alike-leaf"]
+      "tags": ["nature", "look-alike-leaf", "fill-clash-ground-plant"]
     },
     {
       "id": "pine-cone",
@@ -9179,7 +9179,7 @@
       "searchQuery": "child holding seedling plant",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["garden", "look-alike-sprout"]
+      "tags": ["garden", "look-alike-sprout", "fill-clash-potted-plant"]
     },
     {
       "id": "earthquake",
@@ -9251,7 +9251,7 @@
       "searchQuery": "desert oasis palm trees camels",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-river", "look-alike-desert"]
+      "tags": ["nature", "look-alike-river", "look-alike-desert", "fill-clash-waterside"]
     },
     {
       "id": "hot-spring",
@@ -9287,7 +9287,7 @@
       "searchQuery": "swamp with trees and water",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-river"]
+      "tags": ["nature", "look-alike-river", "fill-clash-waterside", "fill-clash-wild-forest"]
     },
     {
       "id": "cactus",
@@ -9359,7 +9359,7 @@
       "searchQuery": "purple orchid flowers",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["garden", "look-alike-flower"]
+      "tags": ["garden", "look-alike-flower", "fill-clash-potted-plant"]
     },
     {
       "id": "campsite",
@@ -9377,7 +9377,7 @@
       "searchQuery": "family campsite tents",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-tent"]
+      "tags": ["outings", "look-alike-tent", "fill-clash-camp-place"]
     },
     {
       "id": "cabin",
@@ -9395,7 +9395,7 @@
       "searchQuery": "wooden cabin in woods",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-house-outside"]
+      "tags": ["outings", "look-alike-house-outside", "fill-clash-camp-place"]
     },
     {
       "id": "canteen",
@@ -9431,7 +9431,7 @@
       "searchQuery": "kid tying hiking boots",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["clothes", "look-alike-shoes", "look-alike-hiking"]
+      "tags": ["clothes", "look-alike-shoes", "look-alike-hiking", "fill-clash-hike-wear"]
     },
     {
       "id": "walking-stick",
@@ -9494,7 +9494,7 @@
       "thaiMeaning": "สเปรย์กันแมลง",
       "thaiPhonetic": "บัก-สเปรย์",
       "ipa": "/ˈbʌɡ spreɪ/",
-      "exampleSentence": {"en": "Put on bug spray before the hike.", "th": "ฉีดสเปรย์กันแมลงก่อนเดินป่า"},
+      "exampleSentence": {"en": "Bug spray keeps mosquitoes away.", "th": "สเปรย์กันแมลงช่วยไล่ยุง"},
       "substitutes": [],
       "phrase": {"en": "Mosquitoes were biting me when I forgot my bug spray.", "th": "ยุงกัดฉันตอนที่ฉันลืมสเปรย์กันแมลง", "thaiPhonetic": "เมอะ-สกี-โต้ส์-เวอร์-ไบ-ทิ่ง-มี-เว็น-ไอ-เฟอร์-กาท-มาย-บัก-สเปรย์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why do you have so many bites?", "th": "ทำไมเธอโดนกัดเยอะขนาดนี้", "thaiPhonetic": "วาย ดู ยู แฮฟ โซ เม-นี่ ไบทส์", "acceptedAnswers": ["i forgot my bug spray", "mosquitoes were biting me when i forgot my bug spray", "because i forgot my bug spray"]},
@@ -9503,7 +9503,7 @@
       "searchQuery": "spraying bug spray on arm",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-bug"]
+      "tags": ["outings", "look-alike-bug", "fill-clash-hike-wear"]
     },
     {
       "id": "footprint",
@@ -9701,7 +9701,7 @@
       "searchQuery": "ancient temple ruins",
       "stage": 5,
       "lesson": "067-into-the-jungle",
-      "tags": ["places", "look-alike-statue"]
+      "tags": ["places", "look-alike-statue", "fill-clash-historic"]
     },
     {
       "id": "tree-frog",
@@ -10205,7 +10205,7 @@
       "searchQuery": "teacher reading picture book to kids",
       "stage": 5,
       "lesson": "071-at-the-library",
-      "tags": ["school", "look-alike-book"]
+      "tags": ["school", "look-alike-book", "fill-clash-kind-gift"]
     },
     {
       "id": "quiet-zone",
@@ -10223,7 +10223,7 @@
       "searchQuery": "library quiet zone sign",
       "stage": 5,
       "lesson": "071-at-the-library",
-      "tags": ["school"]
+      "tags": ["school", "fill-clash-school-room"]
     },
     {
       "id": "book-cart",
@@ -10295,7 +10295,7 @@
       "searchQuery": "charity donation box",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["people", "look-alike-money"]
+      "tags": ["people", "look-alike-money", "fill-clash-giving"]
     },
     {
       "id": "food-bank",
@@ -10313,7 +10313,7 @@
       "searchQuery": "food bank volunteers with boxes",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["people", "look-alike-give-help"]
+      "tags": ["people", "look-alike-give-help", "fill-clash-giving", "fill-clash-visit-care"]
     },
     {
       "id": "community-garden",
@@ -10331,7 +10331,7 @@
       "searchQuery": "kids in community garden",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["garden", "look-alike-sprout"]
+      "tags": ["garden", "look-alike-sprout", "fill-clash-yard"]
     },
     {
       "id": "lemonade-stand",
@@ -10421,7 +10421,7 @@
       "searchQuery": "kids visiting elderly at nursing home",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["places", "look-alike-grandma", "look-alike-affection"]
+      "tags": ["places", "look-alike-grandma", "look-alike-affection", "fill-clash-visit-care"]
     },
     {
       "id": "priority-seat",
@@ -10439,7 +10439,7 @@
       "searchQuery": "priority seat sign on train",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["vehicles", "look-alike-chair"]
+      "tags": ["vehicles", "look-alike-chair", "fill-clash-visit-care"]
     },
     {
       "id": "apologize",
@@ -10547,7 +10547,7 @@
       "searchQuery": "kids smiling giving compliment",
       "stage": 5,
       "lesson": "073-good-manners",
-      "tags": ["manners", "look-alike-smiling"]
+      "tags": ["manners", "look-alike-smiling", "fill-clash-kind-gift"]
     },
     {
       "id": "handshake",
@@ -10565,7 +10565,7 @@
       "searchQuery": "kids handshake after game",
       "stage": 5,
       "lesson": "073-good-manners",
-      "tags": ["manners", "look-alike-holding-hands"]
+      "tags": ["manners", "look-alike-holding-hands", "fill-clash-kind-gift"]
     },
     {
       "id": "take-turns",
@@ -10601,7 +10601,7 @@
       "searchQuery": "child writing thank you card",
       "stage": 5,
       "lesson": "073-good-manners",
-      "tags": ["manners", "look-alike-card", "look-alike-crayon"]
+      "tags": ["manners", "look-alike-card", "look-alike-crayon", "fill-clash-kind-gift"]
     },
     {
       "id": "gift-wrap",
@@ -10637,7 +10637,7 @@
       "searchQuery": "lost and found box",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-box"]
+      "tags": ["places", "look-alike-box", "fill-clash-help-desk", "fill-clash-town-place"]
     },
     {
       "id": "information-desk",
@@ -10655,7 +10655,7 @@
       "searchQuery": "mall information desk",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-checkout", "look-alike-reception"]
+      "tags": ["places", "look-alike-checkout", "look-alike-reception", "fill-clash-help-desk"]
     },
     {
       "id": "wet-floor-sign",
@@ -10709,7 +10709,7 @@
       "searchQuery": "ticket counter at zoo",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-checkout"]
+      "tags": ["places", "look-alike-checkout", "fill-clash-help-desk"]
     },
     {
       "id": "revolving-door",
@@ -10745,7 +10745,7 @@
       "searchQuery": "mall food court tables",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-table"]
+      "tags": ["places", "look-alike-table", "fill-clash-mall"]
     },
     {
       "id": "fitting-room",
@@ -10997,7 +10997,7 @@
       "searchQuery": "grandmother using smartphone",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "fill-clash-photo-tool"]
     },
     {
       "id": "video-call",
@@ -11033,7 +11033,7 @@
       "searchQuery": "child sending text message on phone",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "fill-clash-phone-alert", "fill-clash-send-message"]
     },
     {
       "id": "emoji",
@@ -11069,7 +11069,7 @@
       "searchQuery": "phone notification bell",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-bell"]
+      "tags": ["my-things", "look-alike-bell", "fill-clash-phone-alert"]
     },
     {
       "id": "voice-message",
@@ -11087,7 +11087,7 @@
       "searchQuery": "child recording voice message on phone",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "fill-clash-phone-alert", "fill-clash-send-message", "fill-clash-phone-send"]
     },
     {
       "id": "earbuds",
@@ -11123,7 +11123,7 @@
       "searchQuery": "family with selfie stick at beach",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-camera"]
+      "tags": ["my-things", "look-alike-camera", "fill-clash-photo-tool"]
     },
     {
       "id": "tripod",
@@ -11141,7 +11141,7 @@
       "searchQuery": "camera on tripod",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-camera"]
+      "tags": ["my-things", "look-alike-camera", "fill-clash-photo-tool"]
     },
     {
       "id": "webcam",
@@ -11303,7 +11303,7 @@
       "searchQuery": "digital camera",
       "stage": 5,
       "lesson": "078-gadget-store",
-      "tags": ["my-things", "look-alike-camera"]
+      "tags": ["my-things", "look-alike-camera", "fill-clash-photo-tool"]
     },
     {
       "id": "memory-card",

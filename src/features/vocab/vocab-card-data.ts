@@ -39,6 +39,11 @@ export type VocabCardData = {
   phonicsFocus?: string;
   /** tag look-alike-* ของคำ (ภาพคล้ายกัน) — เกมรูปไม่เอาคำที่มี tag เดียวกันมาเป็นตัวเลือกพร้อมกัน */
   lookAlike: string[];
+  /** บทของคำ + หมวด (tag แรกที่ไม่ใช่ look-alike-* หรือ fill-clash-*) — เกมเติมคำเลือกคำหลอกบท/หมวดเดียวกันก่อน (13.5.4i) */
+  lesson: string;
+  topic?: string;
+  /** tag fill-clash-* ของคำ (ความหมายใกล้กันจนใส่ช่องว่างเดียวกันได้ เช่น film/record) — เกมเติมคำไม่เอามาเป็นตัวเลือกพร้อมกัน · เกมรูปไม่ใช้ */
+  fillClash: string[];
   image?: { path: string; width: number; height: number };
 };
 
@@ -49,6 +54,7 @@ export type VocabCardData = {
 export type VocabTextMode = "always" | "reveal";
 
 const LOOK_ALIKE_PREFIX = "look-alike-";
+const FILL_CLASH_PREFIX = "fill-clash-";
 
 /**
  * วางภาพในกรอบ 4:3: ภาพแนวตั้งใช้ contain (ไม่ตัดหัว/ท้าย — ตัวเลขเทียน 1:2, ยีราฟ) · แนวนอนใช้ cover เต็มกรอบ
@@ -76,6 +82,9 @@ export function toVocabCardData(word: VocabEntry, manifest: ImageManifest, chara
     exampleSentence: word.exampleSentence,
     substitutes: word.substitutes,
     lookAlike: word.tags.filter((tag) => tag.startsWith(LOOK_ALIKE_PREFIX)),
+    lesson: word.lesson,
+    topic: word.tags.find((tag) => !tag.startsWith(LOOK_ALIKE_PREFIX) && !tag.startsWith(FILL_CLASH_PREFIX)),
+    fillClash: word.tags.filter((tag) => tag.startsWith(FILL_CLASH_PREFIX)),
     audio: {
       word: word.audioWord,
       wordSlow: word.audioWordSlow,

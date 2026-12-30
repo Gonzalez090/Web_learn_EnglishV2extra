@@ -107,6 +107,8 @@ export function FillInTheBlank({
   if (!round) return null;
   const { card, match } = round;
   const sentence = card.exampleSentence.en;
+  const imageSrc = card.image ? mediaUrl(card.image.path) : null;
+  const showHint = !done && (wrongIds.length > 0 || !imageSrc);
 
   function pick(option: Option) {
     if (done || wrongIds.includes(option.id) || !card) return;
@@ -134,9 +136,9 @@ export function FillInTheBlank({
       feedback={feedback}
       advance={done ? { ms: ADVANCE_MS, last } : null}
     >
-      {card.image && mediaUrl(card.image.path) && (
+      {card.image && imageSrc && (
         <Image
-          src={mediaUrl(card.image.path) ?? ""}
+          src={imageSrc}
           alt={t("blankPicture")}
           width={card.image.width}
           height={card.image.height}
@@ -158,10 +160,10 @@ export function FillInTheBlank({
         {sentence.slice(match.end)}
       </p>
 
-      {/* ตัวช่วยหลังผิด: คำแปลไทยของประโยค · หลังถูก: ปุ่มฟังประโยค */}
+      {/* ตัวช่วยหลังผิด (คำที่ยังไม่มีรูป = แสดงตั้งแต่แรก — ประโยคอย่างเดียวบางข้อเติมได้หลายคำ · แชททดสอบ 13.5.4i): คำแปลไทยของประโยค · หลังถูก: ปุ่มฟังประโยค */}
       {/* role=status อยู่ในหน้าตลอด → screen reader อ่านตัวช่วยเองเมื่อผิด (ข้อเสนอแชททดสอบ 7.4.1) */}
-      <p role="status" className={cn(wrongIds.length > 0 && !done ? "rounded-xl bg-muted px-4 py-2 text-center text-base" : "sr-only")}>
-        {wrongIds.length > 0 && !done ? t("blankHint", { th: card.exampleSentence.th }) : ""}
+      <p role="status" className={cn(showHint ? "rounded-xl bg-muted px-4 py-2 text-center text-base" : "sr-only")}>
+        {showHint ? t("blankHint", { th: card.exampleSentence.th }) : ""}
       </p>
       {done && (
         <div className="grid grid-cols-2 gap-3">

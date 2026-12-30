@@ -51,6 +51,7 @@ export function StoryQuiz({
   const [answers, setAnswers] = useState<GameAnswer[]>([]);
   const [showTranslation, setShowTranslation] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const hintRef = useRef<HTMLDivElement>(null);
   const onFinishRef = useRef(onFinish);
   useEffect(() => {
     onFinishRef.current = onFinish;
@@ -77,6 +78,13 @@ export function StoryQuiz({
     }, ADVANCE_MS);
     return () => window.clearTimeout(id);
   }, [done, last, answers]);
+
+  // ตอบผิด → เลื่อนให้เห็นกล่องตัวช่วยใต้ตัวเลือก (เห็นอยู่แล้ว = ไม่เลื่อน)
+  useEffect(() => {
+    if (wrong.length === 0) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    hintRef.current?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
+  }, [wrong.length]);
 
   useEffect(() => () => stopAllAudio(), []);
 
@@ -167,19 +175,6 @@ export function StoryQuiz({
         <p className="text-base text-muted-foreground">{question.question.th}</p>
       </div>
 
-      {/* role=status อยู่ในหน้าตลอด → screen reader อ่านตัวช่วยเองเมื่อผิด (แบบเดียวกับเติมคำในช่องว่าง)
-          แสดงประโยคที่มีคำตอบซ้ำในกล่องนี้ — จอมือถือประโยคที่ไฮไลต์อาจอยู่เหนือจอ (ข้อเสนอแชททดสอบ 13.5.0a) */}
-      <div role="status" className={cn(evidence !== null && !done ? "flex flex-col gap-1 rounded-xl border-2 border-warning bg-warning-soft px-4 py-2 text-base" : "sr-only")}>
-        {evidence !== null && !done && (
-          <>
-            <p>{t("storyHint")}</p>
-            <p lang="en" className="text-lg font-semibold">
-              {story.sentences[evidence]?.en}
-            </p>
-          </>
-        )}
-      </div>
-
       <ul aria-label={t("storyOptionsLabel")} className="grid grid-cols-1 gap-3 sm:grid-cols-2" lang="en">
         {round.options.map((option) => {
           const isAnswer = option.index === question.answer;
@@ -209,6 +204,24 @@ export function StoryQuiz({
           );
         })}
       </ul>
+
+      {/* role=status อยู่ในหน้าตลอด → screen reader อ่านตัวช่วยเองเมื่อผิด (แบบเดียวกับเติมคำในช่องว่าง)
+          แสดงประโยคที่มีคำตอบซ้ำในกล่องนี้ — จอมือถือประโยคที่ไฮไลต์อาจอยู่เหนือจอ (ข้อเสนอแชททดสอบ 13.5.0a)
+          อยู่ใต้ตัวเลือก: ตอบผิดแล้วตัวเลือกไม่ขยับ · เลื่อนให้เห็นกล่องเหนือแถบผลที่ลอยติดล่างจอ (scroll-mb) · ค้างไว้ตอนถูก กันหน้าหดแล้วกระโดด (13.5.4i) */}
+      <div
+        ref={hintRef}
+        role="status"
+        className={cn(evidence !== null ? "flex scroll-mb-28 sm:scroll-mb-36 flex-col gap-1 rounded-xl border-2 border-warning bg-warning-soft px-4 py-2 text-base" : "sr-only")}
+      >
+        {evidence !== null && (
+          <>
+            <p>{t("storyHint")}</p>
+            <p lang="en" className="text-lg font-semibold">
+              {story.sentences[evidence]?.en}
+            </p>
+          </>
+        )}
+      </div>
     </GameShell>
   );
 }

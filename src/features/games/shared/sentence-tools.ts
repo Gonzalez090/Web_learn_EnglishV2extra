@@ -22,26 +22,31 @@ export function findWordInSentence(sentence: string, word: string): WordMatch | 
   return { start, end: start + match[2].length, text: sentence.slice(start, start + match[2].length) };
 }
 
-export type SentenceItem = PictureItem & { word: string; partOfSpeech: string; substitutes: readonly string[]; exampleSentence: { en: string; th: string } };
+export type SentenceItem = PictureItem & { word: string; partOfSpeech: string; substitutes: readonly string[]; exampleSentence: { en: string; th: string }; lesson: string; topic?: string; fillClash: readonly string[] };
 
 /**
  * คำหลอกสำหรับช่องว่างในประโยคของ target (เรียงจากเหมาะสุด): ไม่ใช่คำเดียวกัน/ความหมายเดียวกัน/ตัวสะกดเดียวกัน/รูปคล้าย ·
  * ไม่เป็นคำที่ประโยคเอ่ยถึงอยู่แล้ว (จะสับสน) · ไม่ซ้ำกันเอง · ชนิดคำเดียวกับคำตอบมาก่อน (นามกับนาม กริยากับกริยา — แชททดสอบ 7.4.1)
+ * ในชนิดคำเดียวกัน: บทเดียวกันหรือหมวดเดียวกันมาก่อน (คนละหมวดเดาง่ายไป — แชททดสอบ 13.5.2b · 13.5.4i)
  */
 export function pickWordDistractors<T extends SentenceItem>(target: T, pool: readonly T[], count: number, random: () => number = Math.random): T[] {
+  const related = (item: T) => item.lesson === target.lesson || (item.topic !== undefined && item.topic === target.topic);
+  const rank = (item: T) => (item.partOfSpeech === target.partOfSpeech ? 0 : 2) + (related(item) ? 0 : 1);
   const chosen: T[] = [];
-  for (const candidate of shuffle(pool, random)) {
+  // sort คงลำดับสุ่มในกลุ่มที่ rank เท่ากัน
+  for (const candidate of shuffle(pool, random).sort((a, b) => rank(a) - rank(b))) {
     if (chosen.length >= count) break;
     if (candidate.id === target.id || candidate.thaiMeaning === target.thaiMeaning) continue;
     // รูปคล้าย/รูปเดียวกับคำตอบ — เกมแสดงรูปของคำตอบ ตัวหลอกต้องไม่เข้ากับรูปนั้น (แชททดสอบ 7.4.1)
     if (picturesClash(candidate, target)) continue;
+    // ใส่ช่องว่างแล้วถูกได้ทั้งคู่ (film/record, buffet/salad bar) — tag fill-clash-* เดียวกัน (แชททดสอบ 13.5.4i)
+    if (candidate.fillClash.some((tag) => target.fillClash.includes(tag))) continue;
     if (candidate.word.toLowerCase() === target.word.toLowerCase()) continue;
     if (sentenceMentions(target.exampleSentence.en, [candidate.word, ...candidate.substitutes])) continue;
     if (chosen.some((other) => other.word.toLowerCase() === candidate.word.toLowerCase())) continue;
     chosen.push(candidate);
   }
-  // ชนิดคำเดียวกันก่อน (คงลำดับสุ่ม)
-  return [...chosen.filter((item) => item.partOfSpeech === target.partOfSpeech), ...chosen.filter((item) => item.partOfSpeech !== target.partOfSpeech)];
+  return chosen;
 }
 
 /** คำนามนับไม่ได้ที่พบบ่อย — ไม่ผันเป็นพหูพจน์ (ไม่ใช้เป็นตัวหลอกในข้อพหูพจน์ — แชททดสอบ 7.4.1: "waters", "milks") */
@@ -49,6 +54,8 @@ const UNCOUNTABLE = new Set([
   "water", "milk", "juice", "rice", "bread", "food", "soap", "sand", "hair", "money", "music", "tea", "coffee", "sugar", "salt",
   "homework", "weather", "love", "fun", "sleep", "air", "ice", "toothpaste", "shampoo", "cereal", "cheese", "meat", "mud", "snow",
   "rain", "grass", "furniture", "information", "news", "luggage", "paper", "soup", "candy",
+  "bird-watching", "permission", "satay", "firewood", "pollution", "compost", "moss", "bamboo", "quicksand", "luggage", "porridge", "coral", "countryside", "karate", "badminton",
+  "hockey", "archery", "skiing", "photography", "calligraphy", "pottery", "karaoke", "chess", "ping-pong", "halftime", "mars", "north", "south", "west",
 ]);
 
 /** พหูพจน์ไม่ปกติที่พบบ่อยในคำเด็ก */
@@ -64,6 +71,12 @@ const IRREGULAR_PLURALS: Record<string, string> = {
   person: "people",
   goose: "geese",
   deer: "deer",
+  reindeer: "reindeer",
+  moose: "moose",
+  wolf: "wolves",
+  oasis: "oases",
+  cactus: "cacti",
+  volcano: "volcanoes",
 };
 
 /** ส่วนเติมท้ายที่ประโยคใช้กับคำ (เช่น arms → "s", babies → "ies", smiles → "s", running → "ing") · ไม่เติม = "" */
