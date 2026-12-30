@@ -38,7 +38,7 @@
       "kind": "learner",
       "id": "turn-4",
       "text": "Excuse me, could you tell me the due date?",
-      "thai": "ขอโทษค่ะ ช่วยบอกวันกำหนดคืนหน่อยได้ไหม",
+      "thai": "ขอโทษที่รบกวน ช่วยบอกวันกำหนดคืนหน่อยได้ไหม",
       "thaiPhonetic": "เอ็กซ์-คิวส์-มี-คูด-ยู-เทล-มี-เดอะ-ดู-เดท",
       "acceptedAnswers": [
         "what is the due date",
@@ -78,7 +78,7 @@
       "kind": "learner",
       "id": "turn-8",
       "text": "I'm sorry, I forgot this is a quiet zone.",
-      "thai": "ขอโทษครับ ผมลืมไปว่าตรงนี้เป็นเขตห้ามส่งเสียง",
+      "thai": "ขอโทษนะ ฉันลืมไปว่าตรงนี้เป็นเขตห้ามส่งเสียง",
       "thaiPhonetic": "ไอม์-ซา-รี่-ไอ-เฟอร์-กาท-ดิส-อิซ-อะ-ไคว-เอ็ท-โซน",
       "acceptedAnswers": [
         "sorry this is a quiet zone",

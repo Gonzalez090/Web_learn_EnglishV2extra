@@ -38,7 +38,7 @@
       "kind": "learner",
       "id": "turn-4",
       "text": "Could you hold the handrail, Grandma?",
-      "thai": "คุณยายช่วยจับราวไว้ด้วยได้ไหมคะ",
+      "thai": "คุณยายช่วยจับราวไว้ด้วยได้ไหม",
       "thaiPhonetic": "คูด-ยู-โฮลด์-เดอะ-แฮนด์-เรล-แกรน-ม่า",
       "acceptedAnswers": [
         "grandma please hold the handrail",
@@ -58,7 +58,7 @@
       "kind": "learner",
       "id": "turn-6",
       "text": "Excuse me, would you like this priority seat?",
-      "thai": "ขอโทษครับ คุณอยากนั่งที่นั่งสำรองนี้ไหมครับ",
+      "thai": "ขอโทษที่รบกวน คุณอยากนั่งที่นั่งสำรองนี้ไหม",
       "thaiPhonetic": "เอ็กซ์-คิวส์-มี-วูด-ยู-ไลค์-ดิส-ไพร-ออ-ริ-ตี้-ซีท",
       "acceptedAnswers": [
         "would you like this priority seat",
@@ -80,7 +80,7 @@
       "kind": "learner",
       "id": "turn-8",
       "text": "May I pet your guide dog, please?",
-      "thai": "ขอลูบสุนัขนำทางของคุณได้ไหมคะ",
+      "thai": "ขอลูบสุนัขนำทางของคุณหน่อยได้ไหม",
       "thaiPhonetic": "เม-ไอ-เพ็ท-ยัวร์-ไกด์-ด็อก-พลีส",
       "acceptedAnswers": [
         "can i pet your guide dog",

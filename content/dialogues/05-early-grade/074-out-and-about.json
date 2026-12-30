@@ -38,7 +38,7 @@
       "kind": "learner",
       "id": "turn-4",
       "text": "I'm sorry, I didn't see the wet floor sign.",
-      "thai": "ขอโทษครับ ผมไม่เห็นป้ายระวังพื้นเปียก",
+      "thai": "ขอโทษนะ ฉันไม่เห็นป้ายระวังพื้นเปียก",
       "thaiPhonetic": "ไอม์-ซา-รี่-ไอ-ดิด-เดินท์-ซี-เดอะ-เว็ท-ฟลอร์-ไซน์",
       "acceptedAnswers": [
         "sorry i didn't see the wet floor sign",
@@ -60,7 +60,7 @@
       "kind": "learner",
       "id": "turn-6",
       "text": "Excuse me, where is the lost and found?",
-      "thai": "ขอโทษครับ จุดรับแจ้งของหายอยู่ตรงไหน",
+      "thai": "ขอโทษที่รบกวน จุดรับแจ้งของหายอยู่ตรงไหน",
       "thaiPhonetic": "เอ็กซ์-คิวส์-มี-แวร์-อิซ-เดอะ-ลอสท์-แอนด์-ฟาวนด์",
       "acceptedAnswers": [
         "where is the lost and found",
@@ -80,7 +80,7 @@
       "kind": "learner",
       "id": "turn-8",
       "text": "Excuse me, is there a water fountain near here?",
-      "thai": "ขอโทษค่ะ แถวนี้มีที่กดน้ำดื่มไหมคะ",
+      "thai": "ขอโทษที่รบกวน แถวนี้มีที่กดน้ำดื่มไหม",
       "thaiPhonetic": "เอ็กซ์-คิวส์-มี-อิซ-แดร์-อะ-วอ-เด้อร์-ฟาวน์-เทิ่น-เนียร์-เฮียร์",
       "acceptedAnswers": [
         "is there a water fountain",
