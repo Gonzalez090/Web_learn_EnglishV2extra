@@ -15010,7 +15010,7 @@
       "ipa": "/ˈpæswɜːrd/",
       "exampleSentence": {"en": "Don't tell anyone your password.", "th": "อย่าบอกรหัสผ่านให้ใครรู้"},
       "substitutes": [],
-      "phrase": {"en": "You must not share your password with anyone.", "th": "เธอต้องไม่บอกรหัสผ่านให้ใครรู้", "thaiPhonetic": "ยู-มัสท์-นาท-แชร์-ยัวร์-แพส-เวิร์ด-วิธ-เอ็น-นี่-วัน"},
+      "phrase": {"en": "You must not share your password with anyone.", "th": "เธอต้องไม่บอกรหัสผ่านให้ใครรู้", "thaiPhonetic": "ยู-มัสท์-นาท-แชร์-ยัวร์-แพส-เวิร์ด-วิธ-เอ-นี่-วัน"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Can you tell me your password?", "th": "บอกรหัสผ่านของเธอให้ฉันได้ไหม", "thaiPhonetic": "แคน ยู เทล มี ยัวร์ แพส-เวิร์ด", "acceptedAnswers": ["no you must not share your password", "i must not share my password", "my password is a secret"]},
       "usage": "active",
       "voice": "female",

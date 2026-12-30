@@ -336,7 +336,8 @@ export function matchSpeech(
         (!!main && main.words.length > 1 && flipsMeaning(variant, main, { allowDroppedNot: true }));
       for (const target of targets) {
         const pair = pairScore(variant, target.normalized, requiredWords);
-        const score = Math.round(flipsMain ? Math.min(pair, NOT_SAME_WORD_MAX) : pair);
+        // พูดตรงกับคำตอบที่ยอมรับทุกคำ = ผ่านเสมอ ("No, it's a dead end." · 13.6.1a) — เช็กกลับความหมายเฉพาะที่พูดไม่ตรง
+        const score = Math.round(flipsMain && pair < 100 ? Math.min(pair, NOT_SAME_WORD_MAX) : pair);
         if (score > best.score) best = { score, passed: score >= threshold, heard: raw, matchedIndex: target.index };
       }
     }
