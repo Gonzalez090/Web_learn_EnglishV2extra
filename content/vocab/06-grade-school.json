@@ -71,7 +71,7 @@
       "searchQuery": "two people talking on bus",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings", "look-alike-talking", "look-alike-interrupt"]
+      "tags": ["greetings", "look-alike-talking", "look-alike-interrupt", "look-alike-friends-sitting"]
     },
     {
       "id": "eye-contact",
@@ -1475,7 +1475,7 @@
       "searchQuery": "path through park grass",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["location-words", "look-alike-street-walk", "look-alike-forest-walk", "look-alike-tree"]
+      "tags": ["location-words", "look-alike-street-walk", "look-alike-forest-walk", "look-alike-tree", "look-alike-path"]
     },
     {
       "id": "directions",
@@ -1745,7 +1745,7 @@
       "searchQuery": "crowded subway at rush hour",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["time", "look-alike-train", "look-alike-crowd"]
+      "tags": ["time", "look-alike-train", "look-alike-crowd", "look-alike-traffic"]
     },
     {
       "id": "bus-driver",
@@ -2555,7 +2555,7 @@
       "searchQuery": "fifty percent off sale tag",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["shopping", "look-alike-sale", "look-alike-used-books"]
+      "tags": ["shopping", "look-alike-sale", "look-alike-used-books", "look-alike-percent-sign"]
     },
     {
       "id": "secondhand",
@@ -5791,11 +5791,11 @@
       "phrase": {"en": "I'll do the research, and you can draw.", "th": "ฉันจะค้นข้อมูล ส่วนเธอวาดรูปนะ", "thaiPhonetic": "ไอล์-ดู-เดอะ-รี-เซิร์ช-แอนด์-ยู-แคน-ดรอ"},
       "rolePlay": {"characterId": "friend-leo", "en": "I can draw the pictures. What will you do?", "th": "ฉันวาดรูปได้ แล้วเธอจะทำอะไร", "thaiPhonetic": "ไอ แคน ดรอ เดอะ พิค-เช่อร์ส วัท วิล ยู ดู", "acceptedAnswers": ["i'll do the research", "i can do the research", "i want to do the research"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "student researching with books and laptop",
       "stage": 6,
       "lesson": "041-planning-a-group-project",
-      "tags": ["school", "look-alike-book"]
+      "tags": ["school", "look-alike-book", "look-alike-library-room"]
     },
     {
       "id": "brainstorm",
@@ -5813,7 +5813,7 @@
       "searchQuery": "students brainstorming with sticky notes",
       "stage": 6,
       "lesson": "041-planning-a-group-project",
-      "tags": ["school", "look-alike-team"]
+      "tags": ["school", "look-alike-team", "look-alike-sticky-notes"]
     },
     {
       "id": "deadline",
@@ -5849,7 +5849,7 @@
       "searchQuery": "child leading group of students",
       "stage": 6,
       "lesson": "041-planning-a-group-project",
-      "tags": ["school", "look-alike-team"]
+      "tags": ["school", "look-alike-team", "look-alike-boat"]
     },
     {
       "id": "divide",
@@ -5858,7 +5858,7 @@
       "thaiMeaning": "แบ่ง",
       "thaiPhonetic": "ดิ-ไวด์",
       "ipa": "/dɪˈvaɪd/",
-      "exampleSentence": {"en": "Divide the pizza into six pieces.", "th": "แบ่งพิซซ่าเป็นหกชิ้น"},
+      "exampleSentence": {"en": "Divide the pizza into eight pieces.", "th": "แบ่งพิซซ่าเป็นแปดชิ้น"},
       "substitutes": ["split up"],
       "phrase": {"en": "Let's divide the work into four parts.", "th": "แบ่งงานเป็นสี่ส่วนกันเถอะ", "thaiPhonetic": "เล็ทส์-ดิ-ไวด์-เดอะ-เวิร์ค-อิน-ทู-ฟอร์-พาร์ทส"},
       "rolePlay": {"characterId": "friend-leo", "en": "This is too much work for one person!", "th": "งานเยอะเกินไปสำหรับคนเดียว", "thaiPhonetic": "ดิส อิซ ทู มัช เวิร์ค ฟอร์ วัน เพอร์-เซิ่น", "acceptedAnswers": ["let's divide the work", "we can divide it", "we should divide the work"]},
@@ -5867,7 +5867,7 @@
       "searchQuery": "hands dividing pizza slices",
       "stage": 6,
       "lesson": "041-planning-a-group-project",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-pizza"]
     },
     {
       "id": "suggestion",
@@ -5903,7 +5903,7 @@
       "searchQuery": "kids nodding with thumbs up",
       "stage": 6,
       "lesson": "041-planning-a-group-project",
-      "tags": ["friends", "look-alike-thumbs"]
+      "tags": ["friends", "look-alike-thumbs", "look-alike-team"]
     },
     {
       "id": "vote",
@@ -5957,7 +5957,7 @@
       "searchQuery": "child giving presentation in class",
       "stage": 6,
       "lesson": "042-giving-a-presentation",
-      "tags": ["school", "look-alike-teacher"]
+      "tags": ["school", "look-alike-teacher", "look-alike-screen-talk", "look-alike-full-hall"]
     },
     {
       "id": "slide-show",
@@ -5975,7 +5975,7 @@
       "searchQuery": "slides on classroom screen",
       "stage": 6,
       "lesson": "042-giving-a-presentation",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-screen-talk"]
     },
     {
       "id": "speech",
@@ -5989,11 +5989,11 @@
       "phrase": {"en": "I have to give a speech in front of the class.", "th": "ฉันต้องกล่าวสุนทรพจน์หน้าชั้น", "thaiPhonetic": "ไอ-แฮฟ-ทู-กิฟ-อะ-สปีช-อิน-ฟรันท์-อัฟ-เดอะ-แคลส"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are you nervous today?", "th": "ทำไมวันนี้ลูกตื่นเต้นจ๊ะ", "thaiPhonetic": "วาย อาร์ ยู เนอร์-วัส ทู-เดย์", "acceptedAnswers": ["i have to give a speech", "i'm giving a speech today", "because of my speech"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "student giving speech with microphone",
       "stage": 6,
       "lesson": "042-giving-a-presentation",
-      "tags": ["school", "look-alike-singing"]
+      "tags": ["school", "look-alike-singing", "look-alike-speaking-man"]
     },
     {
       "id": "introduction",
@@ -6047,7 +6047,7 @@
       "searchQuery": "hand holding small note cards",
       "stage": 6,
       "lesson": "042-giving-a-presentation",
-      "tags": ["school", "look-alike-card", "look-alike-flashcard"]
+      "tags": ["school", "look-alike-card", "look-alike-flashcard", "look-alike-paper"]
     },
     {
       "id": "rehearse",
@@ -6101,7 +6101,7 @@
       "searchQuery": "light bulb idea on notebook",
       "stage": 6,
       "lesson": "042-giving-a-presentation",
-      "tags": ["school", "look-alike-lamp"]
+      "tags": ["school", "look-alike-lamp", "look-alike-idea", "look-alike-sticky-notes"]
     },
     {
       "id": "podium",
@@ -6173,7 +6173,7 @@
       "searchQuery": "child interviewing adult with microphone",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["school", "look-alike-talking"]
+      "tags": ["school", "look-alike-talking", "look-alike-speaking-man"]
     },
     {
       "id": "percent",
@@ -6191,7 +6191,7 @@
       "searchQuery": "percent sign",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["numbers", "look-alike-numbers"]
+      "tags": ["numbers", "look-alike-numbers", "look-alike-percent-sign"]
     },
     {
       "id": "article",
@@ -6209,7 +6209,7 @@
       "searchQuery": "person reading magazine article",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["school", "look-alike-paper"]
+      "tags": ["school", "look-alike-paper", "look-alike-glasses", "look-alike-newspaper"]
     },
     {
       "id": "headline",
@@ -6227,7 +6227,7 @@
       "searchQuery": "newspaper front page headline",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["school", "look-alike-paper"]
+      "tags": ["school", "look-alike-paper", "look-alike-newspaper"]
     },
     {
       "id": "summary",
@@ -6290,7 +6290,7 @@
       "thaiMeaning": "แผนภาพ",
       "thaiPhonetic": "ได-อะ-แกรม",
       "ipa": "/ˈdaɪəɡræm/",
-      "exampleSentence": {"en": "The diagram shows the parts of a flower.", "th": "แผนภาพแสดงส่วนต่างๆ ของดอกไม้"},
+      "exampleSentence": {"en": "The diagram shows the parts of a bee.", "th": "แผนภาพแสดงส่วนต่างๆ ของผึ้ง"},
       "substitutes": [],
       "phrase": {"en": "I drew a diagram to show how it works.", "th": "ฉันวาดแผนภาพให้เห็นว่ามันทำงานยังไง", "thaiPhonetic": "ไอ-ดรู-อะ-ได-อะ-แกรม-ทู-โชว์-ฮาว-อิท-เวิร์คส์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "I don't understand this machine. Can you explain?", "th": "ยายไม่เข้าใจเครื่องนี้ อธิบายหน่อยได้ไหมจ๊ะ", "thaiPhonetic": "ไอ โดนท์ อัน-เด้อร์-สแตนด์ ดิส มะ-ชีน แคน ยู เอ็กซ์-เพลน", "acceptedAnswers": ["look at this diagram", "i drew a diagram for you", "i can draw a diagram"]},
@@ -6299,7 +6299,7 @@
       "searchQuery": "student drawing science diagram",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["school", "look-alike-writing"]
+      "tags": ["school", "look-alike-writing", "look-alike-bee"]
     },
     {
       "id": "feedback",
@@ -6313,11 +6313,11 @@
       "phrase": {"en": "Can you give me some feedback on my poster?", "th": "ช่วยให้ความเห็นเรื่องโปสเตอร์ของฉันหน่อยได้ไหม", "thaiPhonetic": "แคน-ยู-กิฟ-มี-ซัม-ฟีด-แบ็ค-อาน-มาย-โพส-เต้อร์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Your poster is on my desk. What do you need?", "th": "โปสเตอร์หนูอยู่บนโต๊ะครูแล้ว ต้องการอะไรจ๊ะ", "thaiPhonetic": "ยัวร์ โพส-เต้อร์ อิซ อาน มาย เดสก์ วัท ดู ยู นีด", "acceptedAnswers": ["i want some feedback", "can i get some feedback", "some feedback, please"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "teacher talking to student about work",
       "stage": 6,
       "lesson": "044-getting-feedback",
-      "tags": ["school", "look-alike-teacher"]
+      "tags": ["school", "look-alike-teacher", "look-alike-coach-talk", "look-alike-helmet"]
     },
     {
       "id": "improve",
@@ -6335,7 +6335,7 @@
       "searchQuery": "student studying with progress chart",
       "stage": 6,
       "lesson": "044-getting-feedback",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-chart"]
     },
     {
       "id": "certificate",
@@ -6362,7 +6362,7 @@
       "thaiMeaning": "ความพยายาม",
       "thaiPhonetic": "เอฟ-เฟิร์ท",
       "ipa": "/ˈefərt/",
-      "exampleSentence": {"en": "Good work takes time and effort.", "th": "งานดีต้องใช้เวลาและความพยายาม"},
+      "exampleSentence": {"en": "It takes a lot of effort to pull this rope.", "th": "ต้องใช้ความพยายามมากในการดึงเชือกนี้"},
       "substitutes": [],
       "phrase": {"en": "We put a lot of effort into this model.", "th": "เราทุ่มเทกับโมเดลนี้มาก", "thaiPhonetic": "วี-พุท-อะ-ลาท-อัฟ-เอฟ-เฟิร์ท-อิน-ทู-ดิส-มา-เดิ้ล"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Wow, this model looks amazing!", "th": "โอ้โห โมเดลนี้สวยมากเลย", "thaiPhonetic": "ว้าว ดิส มา-เดิ้ล ลุคส์ อะ-เม-ซิ่ง", "acceptedAnswers": ["thanks, it took a lot of effort", "we put in a lot of effort", "it took a lot of effort"]},
@@ -6371,7 +6371,7 @@
       "searchQuery": "kids building model together carefully",
       "stage": 6,
       "lesson": "044-getting-feedback",
-      "tags": ["school", "look-alike-team"]
+      "tags": ["school", "look-alike-team", "look-alike-tug", "look-alike-hard-hat"]
     },
     {
       "id": "proofread",
@@ -6389,7 +6389,7 @@
       "searchQuery": "red pen correcting paper",
       "stage": 6,
       "lesson": "044-getting-feedback",
-      "tags": ["school", "look-alike-writing"]
+      "tags": ["school", "look-alike-writing", "look-alike-paper"]
     },
     {
       "id": "hand-in",
@@ -6416,7 +6416,7 @@
       "thaiMeaning": "รางวัล",
       "thaiPhonetic": "อะ-วอร์ด",
       "ipa": "/əˈwɔːrd/",
-      "exampleSentence": {"en": "The kind boy got an award.", "th": "เด็กชายใจดีได้รับรางวัล"},
+      "exampleSentence": {"en": "Our team got a gold cup as an award.", "th": "ทีมเราได้ถ้วยทองเป็นรางวัล"},
       "substitutes": [],
       "phrase": {"en": "Our team won an award for the best design!", "th": "ทีมเราได้รางวัลออกแบบยอดเยี่ยม", "thaiPhonetic": "อาวร์-ทีม-วัน-แอน-อะ-วอร์ด-ฟอร์-เดอะ-เบสท์-ดิ-ไซน์"},
       "rolePlay": {"characterId": "dad-tom", "en": "How did the science fair go?", "th": "งานวิทยาศาสตร์เป็นยังไงบ้างลูก", "thaiPhonetic": "ฮาว ดิด เดอะ ไซ-เอินส์ แฟร์ โก", "acceptedAnswers": ["we won an award", "our team got an award", "great, we won an award"]},
@@ -6425,7 +6425,7 @@
       "searchQuery": "kids receiving award on stage",
       "stage": 6,
       "lesson": "044-getting-feedback",
-      "tags": ["school", "look-alike-win", "look-alike-proud"]
+      "tags": ["school", "look-alike-win", "look-alike-proud", "look-alike-trophy"]
     },
     {
       "id": "impressive",
@@ -6452,7 +6452,7 @@
       "thaiMeaning": "ยินดีด้วย",
       "thaiPhonetic": "คัน-แกรท-ชู-เล-ชั่นส์",
       "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
-      "exampleSentence": {"en": "Congratulations on your new baby!", "th": "ยินดีด้วยที่มีลูกน้อยคนใหม่"},
+      "exampleSentence": {"en": "Congratulations on finishing school!", "th": "ยินดีด้วยที่เรียนจบแล้ว"},
       "substitutes": ["congrats"],
       "phrase": {"en": "Congratulations! You worked so hard for this.", "th": "ยินดีด้วยนะ เธอทุ่มเทกับสิ่งนี้มาก", "thaiPhonetic": "คัน-แกรท-ชู-เล-ชั่นส์-ยู-เวิร์คท์-โซ-ฮาร์ด-ฟอร์-ดิส"},
       "rolePlay": {"characterId": "friend-leo", "en": "I won first prize!", "th": "ฉันได้ที่หนึ่ง", "thaiPhonetic": "ไอ วัน เฟิร์สท์ ไพรซ์", "acceptedAnswers": ["wow, congratulations", "congratulations, leo", "congratulations, i'm so happy for you"]},
@@ -6461,7 +6461,7 @@
       "searchQuery": "friends celebrating with confetti",
       "stage": 6,
       "lesson": "044-getting-feedback",
-      "tags": ["greetings", "look-alike-party"]
+      "tags": ["greetings", "look-alike-party", "look-alike-graduation"]
     },
     {
       "id": "judge",
@@ -6497,7 +6497,7 @@
       "searchQuery": "child relaxing with hobby at home",
       "stage": 6,
       "lesson": "046-when-are-you-free",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-art", "look-alike-painting"]
     },
     {
       "id": "half-past",
@@ -6524,7 +6524,7 @@
       "thaiMeaning": "อีกสิบห้านาที (จะถึงโมง)",
       "thaiPhonetic": "ควอร์-เด้อร์-ทู",
       "ipa": "/ˈkwɔːrtər tuː/",
-      "exampleSentence": {"en": "It is quarter to nine now.", "th": "ตอนนี้อีกสิบห้านาทีเก้าโมง"},
+      "exampleSentence": {"en": "It is quarter to eight now.", "th": "ตอนนี้อีกสิบห้านาทีแปดโมง"},
       "substitutes": [],
       "phrase": {"en": "The movie starts at quarter to six.", "th": "หนังเริ่มตอนห้าโมงสี่สิบห้า", "thaiPhonetic": "เดอะ-มู-วี่-สตาร์ทส์-แอท-ควอร์-เด้อร์-ทู-ซิกซ์"},
       "rolePlay": {"characterId": "sister-lily", "en": "When does the movie start?", "th": "หนังเริ่มกี่โมง", "thaiPhonetic": "เว็น ดัส เดอะ มู-วี่ สตาร์ท", "acceptedAnswers": ["at quarter to six", "it starts at quarter to six", "quarter to six"]},
@@ -6542,16 +6542,16 @@
       "thaiMeaning": "ยุ่ง ไม่ว่าง",
       "thaiPhonetic": "บิ-ซี่",
       "ipa": "/ˈbɪzi/",
-      "exampleSentence": {"en": "The busy cook makes fifty meals an hour.", "th": "พ่อครัวที่ยุ่งทำอาหารชั่วโมงละห้าสิบจาน"},
+      "exampleSentence": {"en": "The busy woman has a lot of work to do.", "th": "ผู้หญิงที่กำลังยุ่งมีงานต้องทำเยอะมาก"},
       "substitutes": [],
       "phrase": {"en": "I'm busy today, but I'm free tomorrow.", "th": "วันนี้ฉันไม่ว่าง แต่พรุ่งนี้ว่าง", "thaiPhonetic": "ไอม์-บิ-ซี่-ทู-เดย์-บัท-ไอม์-ฟรี-ทู-มา-โร่ว"},
       "rolePlay": {"characterId": "friend-leo", "en": "Can you come to my house today?", "th": "วันนี้มาบ้านฉันได้ไหม", "thaiPhonetic": "แคน ยู คัม ทู มาย เฮาส์ ทู-เดย์", "acceptedAnswers": ["sorry, i'm busy today", "i'm busy today", "no, i'm busy"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "busy person at desk with papers",
       "stage": 6,
       "lesson": "046-when-are-you-free",
-      "tags": ["time", "look-alike-paper"]
+      "tags": ["time", "look-alike-paper", "look-alike-office"]
     },
     {
       "id": "meet-up",
@@ -6569,7 +6569,7 @@
       "searchQuery": "friends meeting in park",
       "stage": 6,
       "lesson": "046-when-are-you-free",
-      "tags": ["friends", "look-alike-waving"]
+      "tags": ["friends", "look-alike-waving", "look-alike-friends-sitting", "look-alike-computer"]
     },
     {
       "id": "arrange",
@@ -6578,7 +6578,7 @@
       "thaiMeaning": "จัดเตรียม นัดหมาย",
       "thaiPhonetic": "อะ-เรนจ์",
       "ipa": "/əˈreɪndʒ/",
-      "exampleSentence": {"en": "Mom will arrange a trip to the zoo.", "th": "แม่จะจัดทริปไปสวนสัตว์"},
+      "exampleSentence": {"en": "Dad will arrange a trip to the zoo.", "th": "พ่อจะจัดทริปไปสวนสัตว์"},
       "substitutes": [],
       "phrase": {"en": "Can we arrange a time to practice together?", "th": "เรานัดเวลาซ้อมด้วยกันได้ไหม", "thaiPhonetic": "แคน-วี-อะ-เรนจ์-อะ-ไทม์-ทู-แพร็ค-ทิส-ทู-เก็ด-เธ่อร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "We need to practice our song!", "th": "เราต้องซ้อมเพลงกันแล้วนะ", "thaiPhonetic": "วี นีด ทู แพร็ค-ทิส อาวร์ ซอง", "acceptedAnswers": ["let's arrange a time", "we should arrange a day", "can we arrange a time"]},
@@ -6605,7 +6605,7 @@
       "searchQuery": "rainy picnic umbrella",
       "stage": 6,
       "lesson": "046-when-are-you-free",
-      "tags": ["plans", "look-alike-rain"]
+      "tags": ["plans", "look-alike-rain", "look-alike-calendar", "look-alike-clock", "look-alike-umbrella"]
     },
     {
       "id": "reminder",
@@ -6614,7 +6614,7 @@
       "thaiMeaning": "การเตือนความจำ",
       "thaiPhonetic": "ริ-ไมน์-เด้อร์",
       "ipa": "/rɪˈmaɪndər/",
-      "exampleSentence": {"en": "My phone gives me a reminder at eight.", "th": "โทรศัพท์เตือนฉันตอนแปดโมง"},
+      "exampleSentence": {"en": "Each note on my laptop is a reminder.", "th": "โน้ตแต่ละใบบนแล็ปท็อปช่วยเตือนความจำฉัน"},
       "substitutes": [],
       "phrase": {"en": "I set a reminder, so I won't forget.", "th": "ฉันตั้งเตือนไว้แล้ว จะได้ไม่ลืม", "thaiPhonetic": "ไอ-เซ็ท-อะ-ริ-ไมน์-เด้อร์-โซ-ไอ-โวนท์-ฟอร์-เก็ท"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Will you remember to call me on Sunday?", "th": "จะไม่ลืมโทรหายายวันอาทิตย์ใช่ไหมจ๊ะ", "thaiPhonetic": "วิล ยู รี-เมม-เบ้อร์ ทู คอล มี อาน ซัน-เดย์", "acceptedAnswers": ["yes, i set a reminder", "i have a reminder on my phone", "i'll set a reminder"]},
@@ -6623,7 +6623,7 @@
       "searchQuery": "phone reminder on screen",
       "stage": 6,
       "lesson": "046-when-are-you-free",
-      "tags": ["plans", "look-alike-smartphone", "look-alike-bell"]
+      "tags": ["plans", "look-alike-smartphone", "look-alike-bell", "look-alike-computer", "look-alike-sticky-notes"]
     },
     {
       "id": "in-advance",
@@ -6668,7 +6668,7 @@
       "thaiMeaning": "เที่ยวเล่นด้วยกัน",
       "thaiPhonetic": "แฮง-เอาท์",
       "ipa": "/ˌhæŋ ˈaʊt/",
-      "exampleSentence": {"en": "We hang out at the mall on Saturdays.", "th": "เราไปเที่ยวเล่นที่ห้างทุกวันเสาร์"},
+      "exampleSentence": {"en": "We hang out by the fountain on Saturdays.", "th": "เราไปนั่งเล่นกันข้างน้ำพุทุกวันเสาร์"},
       "substitutes": [],
       "phrase": {"en": "Do you want to hang out this weekend?", "th": "สุดสัปดาห์นี้ไปเที่ยวเล่นด้วยกันไหม", "thaiPhonetic": "ดู-ยู-วานท์-ทู-แฮง-เอาท์-ดิส-วีค-เอ็นด์"},
       "rolePlay": {"characterId": "friend-leo", "en": "I'm free on Saturday and Sunday!", "th": "เสาร์อาทิตย์นี้ฉันว่างนะ", "thaiPhonetic": "ไอม์ ฟรี อาน แซท-เท่อร์-เดย์ แอนด์ ซัน-เดย์", "acceptedAnswers": ["let's hang out", "we can hang out", "great, let's hang out on saturday"]},
@@ -6677,7 +6677,7 @@
       "searchQuery": "friends hanging out together",
       "stage": 6,
       "lesson": "047-would-you-like-to-come",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-friends-sitting", "look-alike-by-fountain"]
     },
     {
       "id": "come-over",
@@ -6731,7 +6731,7 @@
       "searchQuery": "table full of shared dishes at party",
       "stage": 6,
       "lesson": "047-would-you-like-to-come",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-dinner", "look-alike-plenty"]
     },
     {
       "id": "movie-night",
@@ -6749,7 +6749,7 @@
       "searchQuery": "family watching movie at home with popcorn",
       "stage": 6,
       "lesson": "047-would-you-like-to-come",
-      "tags": ["plans", "look-alike-tv"]
+      "tags": ["plans", "look-alike-tv", "look-alike-corn"]
     },
     {
       "id": "housewarming",
@@ -6857,7 +6857,7 @@
       "searchQuery": "person smiling reading invitation",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["friends", "look-alike-card"]
+      "tags": ["friends", "look-alike-card", "look-alike-shake-hands"]
     },
     {
       "id": "turn-down",
@@ -6866,16 +6866,16 @@
       "thaiMeaning": "ปฏิเสธ",
       "thaiPhonetic": "เทิร์น-ดาวน์",
       "ipa": "/ˌtɜːrn ˈdaʊn/",
-      "exampleSentence": {"en": "It is hard to turn down free cake.", "th": "เค้กฟรีปฏิเสธยากจริงๆ"},
+      "exampleSentence": {"en": "It is smart to turn down cigarettes.", "th": "การปฏิเสธบุหรี่เป็นเรื่องฉลาด"},
       "substitutes": ["say no to"],
       "phrase": {"en": "I had to turn down the invitation.", "th": "ฉันต้องปฏิเสธคำเชิญ", "thaiPhonetic": "ไอ-แฮด-ทู-เทิร์น-ดาวน์-ดิ-อิน-วิ-เท-ชั่น"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why aren't you going to Ploy's party?", "th": "ทำไมไม่ไปงานปาร์ตี้ของพลอยล่ะ", "thaiPhonetic": "วาย อาร์นท์ ยู โก-อิ้ง ทู พลอยส์ พาร์-ตี้", "acceptedAnswers": ["i had to turn down the invitation", "i have to turn down the invitation", "i'm sick, so i had to turn down the invitation"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person politely saying no with hand",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["friends", "look-alike-stop"]
+      "tags": ["friends", "look-alike-stop", "look-alike-cigarette"]
     },
     {
       "id": "unfortunately",
@@ -6893,7 +6893,7 @@
       "searchQuery": "disappointed person looking at calendar",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["feelings", "look-alike-sad"]
+      "tags": ["feelings", "look-alike-sad", "look-alike-sign"]
     },
     {
       "id": "rain-check",
@@ -6929,7 +6929,7 @@
       "searchQuery": "child giving thumbs up",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["friends", "look-alike-thumbs"]
+      "tags": ["friends", "look-alike-thumbs", "look-alike-ok-smile"]
     },
     {
       "id": "change-my-mind",
@@ -7028,16 +7028,16 @@
       "thaiMeaning": "กำลังจะสาย",
       "thaiPhonetic": "รัน-นิ่ง-เลท",
       "ipa": "/ˌrʌnɪŋ ˈleɪt/",
-      "exampleSentence": {"en": "The doctor is running late today.", "th": "วันนี้คุณหมอมาช้ากว่ากำหนด"},
+      "exampleSentence": {"en": "He is running late for work today.", "th": "วันนี้เขากำลังจะไปทำงานสาย"},
       "substitutes": [],
       "phrase": {"en": "Sorry, I'm running late. Please wait for me.", "th": "ขอโทษนะ ฉันจะไปสาย รอฉันหน่อย", "thaiPhonetic": "ซา-รี่-ไอม์-รัน-นิ่ง-เลท-พลีส-เวท-ฟอร์-มี"},
       "rolePlay": {"characterId": "friend-leo", "en": "Hello? The movie starts in five minutes!", "th": "ฮัลโหล หนังจะเริ่มในห้านาทีแล้วนะ", "thaiPhonetic": "เฮล-โล่ว เดอะ มู-วี่ สตาร์ทส์ อิน ไฟว์ มิ-นิทส์", "acceptedAnswers": ["sorry, i'm running late", "i'm running late", "i'm running late, please wait"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "person running and checking watch",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["time", "look-alike-hurry"]
+      "tags": ["time", "look-alike-hurry", "look-alike-clock", "look-alike-run"]
     },
     {
       "id": "stuck-in-traffic",
@@ -7055,7 +7055,7 @@
       "searchQuery": "driver frustrated in traffic jam",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["vehicles", "look-alike-car"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-traffic"]
     },
     {
       "id": "on-my-way",
@@ -7069,11 +7069,11 @@
       "phrase": {"en": "I'm on my way! I just left my house.", "th": "กำลังไปแล้ว เพิ่งออกจากบ้าน", "thaiPhonetic": "ไอม์-อาน-มาย-เวย์-ไอ-จัสท์-เล็ฟท์-มาย-เฮาส์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Are you coming? We're all here!", "th": "มาหรือยัง พวกเราอยู่กันครบแล้ว", "thaiPhonetic": "อาร์ ยู คัม-มิ่ง เวียร์ ออล เฮียร์", "acceptedAnswers": ["yes, i'm on my way", "i'm on my way", "i'm on my way now"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child riding bike to meet friends",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["plans"]
+      "tags": ["plans", "look-alike-path", "look-alike-bag"]
     },
     {
       "id": "oversleep",
@@ -7087,11 +7087,11 @@
       "phrase": {"en": "I don't want to oversleep, so I set two alarms.", "th": "ฉันไม่อยากตื่นสาย เลยตั้งปลุกสองครั้ง", "thaiPhonetic": "ไอ-โดนท์-วานท์-ทู-โอ-เว่อร์-สลีพ-โซ-ไอ-เซ็ท-ทู-อะ-ลาร์มส์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why do you need two alarms?", "th": "ทำไมต้องตั้งปลุกสองครั้งล่ะจ๊ะ", "thaiPhonetic": "วาย ดู ยู นีด ทู อะ-ลาร์มส์", "acceptedAnswers": ["i don't want to oversleep", "because i always oversleep", "so i don't oversleep"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person in bed shocked at alarm clock",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["routine", "look-alike-in-bed", "look-alike-clock"]
+      "tags": ["routine", "look-alike-in-bed", "look-alike-clock", "look-alike-lying", "look-alike-asleep-bed"]
     },
     {
       "id": "punctual",
@@ -7105,11 +7105,11 @@
       "phrase": {"en": "I'm always punctual. I came ten minutes early.", "th": "ฉันตรงเวลาเสมอ มาก่อนสิบนาทีด้วย", "thaiPhonetic": "ไอม์-ออล-เวย์ส-พังค์-ชวล-ไอ-เคม-เท็น-มิ-นิทส์-เออร์-ลี่"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You're here before everyone else!", "th": "หนูมาก่อนใครเลยนะจ๊ะ", "thaiPhonetic": "ยัวร์ เฮียร์ บิ-ฟอร์ เอฟ-วรี-วัน เอลส์", "acceptedAnswers": ["i'm always punctual", "i like to be punctual", "yes, i'm very punctual"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "person arriving early looking at watch",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["describing", "look-alike-clock"]
+      "tags": ["describing", "look-alike-clock", "look-alike-suit"]
     },
     {
       "id": "lose-track-of-time",
@@ -7127,7 +7127,7 @@
       "searchQuery": "child absorbed in book at night",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["time", "look-alike-book"]
+      "tags": ["time", "look-alike-book", "look-alike-in-bed"]
     },
     {
       "id": "meeting-point",
@@ -7136,7 +7136,7 @@
       "thaiMeaning": "จุดนัดพบ",
       "thaiPhonetic": "มี-ทิ่ง-พอยท์",
       "ipa": "/ˈmiːtɪŋ pɔɪnt/",
-      "exampleSentence": {"en": "The clock tower is our meeting point.", "th": "หอนาฬิกาเป็นจุดนัดพบของเรา"},
+      "exampleSentence": {"en": "The fountain is our meeting point.", "th": "น้ำพุเป็นจุดนัดพบของเรา"},
       "substitutes": ["meeting place"],
       "phrase": {"en": "If we get lost, our meeting point is the fountain.", "th": "ถ้าหลงกัน จุดนัดพบของเราคือน้ำพุ", "thaiPhonetic": "อิฟ-วี-เก็ท-ลอสท์-อาวร์-มี-ทิ่ง-พอยท์-อิซ-เดอะ-ฟาวน์-เทิ่น"},
       "rolePlay": {"characterId": "mom-emma", "en": "This park is so big! What if we get lost?", "th": "สวนนี้ใหญ่มาก ถ้าหลงกันจะทำยังไงจ๊ะ", "thaiPhonetic": "ดิส พาร์ค อิซ โซ บิ๊ก วัท อิฟ วี เก็ท ลอสท์", "acceptedAnswers": ["let's choose a meeting point", "our meeting point is the fountain", "we need a meeting point"]},
@@ -7145,7 +7145,7 @@
       "searchQuery": "people meeting at fountain",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-by-fountain"]
     },
     {
       "id": "call-off",
@@ -7163,7 +7163,7 @@
       "searchQuery": "empty soccer field in rain",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["plans", "look-alike-rain"]
+      "tags": ["plans", "look-alike-rain", "look-alike-soccer", "look-alike-umbrella"]
     },
     {
       "id": "make-it",
@@ -7199,7 +7199,7 @@
       "searchQuery": "child saying sorry with flowers",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["manners", "look-alike-sad"]
+      "tags": ["manners", "look-alike-sad", "look-alike-writing"]
     },
     {
       "id": "voicemail",
@@ -10997,7 +10997,7 @@
       "searchQuery": "light bulb idea solving puzzle",
       "stage": 6,
       "lesson": "077-solving-problems",
-      "tags": ["school", "look-alike-puzzle"]
+      "tags": ["school", "look-alike-puzzle", "look-alike-idea"]
     },
     {
       "id": "decision",

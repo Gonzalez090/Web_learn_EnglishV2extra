@@ -5649,7 +5649,7 @@
       "audioRolePlay": "audio/roleplay/path.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-walk", "look-alike-tree", "look-alike-around", "look-alike-forest-walk"]
+      "tags": ["nature", "look-alike-walk", "look-alike-tree", "look-alike-around", "look-alike-forest-walk", "look-alike-path"]
     },
     {
       "id": "bridge",
@@ -5699,7 +5699,7 @@
       "audioRolePlay": "audio/roleplay/fountain.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-by-fountain"]
     },
     {
       "id": "bush",
@@ -10049,7 +10049,7 @@
       "audioRolePlay": "audio/roleplay/smoke.mp3",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-fire"]
+      "tags": ["jobs", "look-alike-fire", "look-alike-cigarette"]
     },
     {
       "id": "hose",
@@ -10399,7 +10399,7 @@
       "audioRolePlay": "audio/roleplay/coach.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-team", "look-alike-whistle"]
+      "tags": ["jobs", "look-alike-team", "look-alike-whistle", "look-alike-coach-talk"]
     },
     {
       "id": "morning",
@@ -11274,7 +11274,7 @@
       "audioRolePlay": "audio/roleplay/picnic.mp3",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
-      "tags": ["outings", "look-alike-grass"]
+      "tags": ["outings", "look-alike-grass", "look-alike-friends-sitting"]
     },
     {
       "id": "trip",
@@ -11774,7 +11774,7 @@
       "audioRolePlay": "audio/roleplay/traffic.mp3",
       "stage": 3,
       "lesson": "073-a-visit-to-the-city",
-      "tags": ["outings", "look-alike-car"]
+      "tags": ["outings", "look-alike-car", "look-alike-traffic"]
     },
     {
       "id": "sign",
@@ -12999,7 +12999,7 @@
       "audioRolePlay": "audio/roleplay/idea.mp3",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words", "look-alike-lamp"]
+      "tags": ["question-words", "look-alike-lamp", "look-alike-idea"]
     },
     {
       "id": "curious",

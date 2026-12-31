@@ -124,7 +124,7 @@
       "audioRolePlay": "audio/roleplay/sticky-note.mp3",
       "stage": 5,
       "lesson": "001-my-school-things",
-      "tags": ["school", "look-alike-writing", "look-alike-list"]
+      "tags": ["school", "look-alike-writing", "look-alike-list", "look-alike-sticky-notes"]
     },
     {
       "id": "name-tag",
@@ -2799,7 +2799,7 @@
       "audioRolePlay": "audio/roleplay/traffic-jam.mp3",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["vehicles", "look-alike-car"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-traffic"]
     },
     {
       "id": "toll-booth",
@@ -6774,7 +6774,7 @@
       "audioRolePlay": "audio/roleplay/hobby.mp3",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["play"]
+      "tags": ["play", "look-alike-painting"]
     },
     {
       "id": "nickname",
@@ -8549,7 +8549,7 @@
       "audioRolePlay": "audio/roleplay/discount.mp3",
       "stage": 5,
       "lesson": "043-paying-the-bill",
-      "tags": ["shopping", "look-alike-price", "fill-clash-price", "look-alike-discount", "look-alike-sale"]
+      "tags": ["shopping", "look-alike-price", "fill-clash-price", "look-alike-discount", "look-alike-sale", "look-alike-percent-sign"]
     },
     {
       "id": "total",
@@ -14674,7 +14674,7 @@
       "audioRolePlay": "audio/roleplay/handshake.mp3",
       "stage": 5,
       "lesson": "073-good-manners",
-      "tags": ["manners", "look-alike-holding-hands", "fill-clash-kind-gift", "look-alike-host-family", "look-alike-introduce"]
+      "tags": ["manners", "look-alike-holding-hands", "fill-clash-kind-gift", "look-alike-host-family", "look-alike-introduce", "look-alike-shake-hands"]
     },
     {
       "id": "take-turns",

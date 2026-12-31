@@ -5854,7 +5854,7 @@
       "audioPhraseSlow": "audio/phrases/slow/umbrella.mp3",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather", "look-alike-rain", "look-alike-umbrella-stand"]
+      "tags": ["weather", "look-alike-rain", "look-alike-umbrella-stand", "look-alike-umbrella"]
     },
     {
       "id": "boots",
@@ -6797,7 +6797,7 @@
       "audioPhraseSlow": "audio/phrases/slow/excited.mp3",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings", "look-alike-smiling"]
+      "tags": ["feelings", "look-alike-smiling", "look-alike-ok-smile"]
     },
     {
       "id": "proud",

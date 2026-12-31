@@ -1535,7 +1535,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tug-of-war.mp3",
       "stage": 4,
       "lesson": "008-team-games",
-      "tags": ["sports", "look-alike-team", "look-alike-quicksand"]
+      "tags": ["sports", "look-alike-team", "look-alike-quicksand", "look-alike-tug"]
     },
     {
       "id": "teammate",
@@ -11447,7 +11447,7 @@
       "audioPhraseSlow": "audio/phrases/slow/audience.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-concert", "look-alike-clap"]
+      "tags": ["music", "look-alike-concert", "look-alike-clap", "look-alike-full-hall"]
     },
     {
       "id": "watercolor",
@@ -15119,7 +15119,7 @@
       "audioPhraseSlow": "audio/phrases/slow/graduate.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["school", "look-alike-proud"]
+      "tags": ["school", "look-alike-proud", "look-alike-graduation"]
     },
     {
       "id": "grown-up",
@@ -15311,7 +15311,7 @@
       "audioPhraseSlow": "audio/phrases/slow/teamwork.mp3",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["friends", "look-alike-team", "look-alike-puzzle"]
+      "tags": ["friends", "look-alike-team", "look-alike-puzzle", "look-alike-tug"]
     },
     {
       "id": "volunteer",
