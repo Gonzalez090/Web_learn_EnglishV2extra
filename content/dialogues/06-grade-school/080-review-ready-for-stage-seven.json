@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "You start at a new school soon, and you look worried. Do you want to talk?",
       "thai": "ใกล้จะไปโรงเรียนใหม่แล้ว ดูกังวลนะ อยากคุยกับปู่ไหม",
-      "thaiPhonetic": "ยู สตาร์ท แอท อะ นู สคูล ซูน แอนด์ ยู ลุค เวอร์-รี่ด ดู ยู วานท์ ทู ทอล์ค"
+      "thaiPhonetic": "ยู สตาร์ท แอท อะ นู สคูล ซูน แอนด์ ยู ลุค เวอร์-รี่ด ดู ยู วานท์ ทู ทอล์ค",
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -32,7 +33,8 @@
         "yes i'm worried",
         "yes what should i do",
         "what should i do"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -40,7 +42,8 @@
       "id": "turn-3",
       "text": "Of course! When you don't understand something, just ask.",
       "thai": "ได้สิ ถ้าไม่เข้าใจอะไร ก็ถามได้เลย",
-      "thaiPhonetic": "อัฟ คอร์ส เว็น ยู โดนท์ อัน-เด้อร์-สแตนด์ ซัม-ธิง จัสท์ แอสก์"
+      "thaiPhonetic": "อัฟ คอร์ส เว็น ยู โดนท์ อัน-เด้อร์-สแตนด์ ซัม-ธิง จัสท์ แอสก์",
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +51,8 @@
       "id": "turn-4",
       "text": "Welcome to our last math class! Do you understand this problem?",
       "thai": "ยินดีต้อนรับสู่คาบเลขคาบสุดท้ายจ้ะ เข้าใจโจทย์ข้อนี้ไหมจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ แลสท์ แมธ แคลส ดู ยู อัน-เด้อร์-สแตนด์ ดิส พรา-เบลิ่ม"
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ แลสท์ แมธ แคลส ดู ยู อัน-เด้อร์-สแตนด์ ดิส พรา-เบลิ่ม",
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -67,7 +71,8 @@
         "sorry i don't understand",
         "can you explain it again",
         "not really"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -75,7 +80,8 @@
       "id": "turn-6",
       "text": "I'll show you after class. Today, let's talk about the future! Where will you live when you're thirty?",
       "thai": "เดี๋ยวหลังเลิกคาบครูทำให้ดูนะ วันนี้มาคุยเรื่องอนาคตกันดีกว่า ตอนอายุสามสิบหนูอยากอยู่ที่ไหนจ๊ะ",
-      "thaiPhonetic": "ไอล์ โชว์ ยู แอฟ-เท่อร์ แคลส ทู-เดย์ เล็ทส์ ทอล์ค อะ-เบาท์ เดอะ ฟิว-เช่อร์ แวร์ วิล ยู ลิฟ เว็น ยัวร์ เธอร์-ตี้"
+      "thaiPhonetic": "ไอล์ โชว์ ยู แอฟ-เท่อร์ แคลส ทู-เดย์ เล็ทส์ ทอล์ค อะ-เบาท์ เดอะ ฟิว-เช่อร์ แวร์ วิล ยู ลิฟ เว็น ยัวร์ เธอร์-ตี้",
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -93,7 +99,8 @@
         "i want to live by the sea",
         "in a big city",
         "i will live by the sea"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -101,7 +108,8 @@
       "id": "turn-8",
       "text": "Hey, why are you putting a box in the ground?",
       "thai": "นี่ ทำไมพี่เอากล่องไปฝังดินล่ะ",
-      "thaiPhonetic": "เฮ วาย อาร์ ยู พุท-ทิ่ง อะ บากซ์ อิน เดอะ กราวด์"
+      "thaiPhonetic": "เฮ วาย อาร์ ยู พุท-ทิ่ง อะ บากซ์ อิน เดอะ กราวด์",
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -120,7 +128,8 @@
         "i put a letter in it",
         "to open it when i'm older",
         "i will open it in ten years"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -128,7 +137,8 @@
       "id": "turn-10",
       "text": "Cool! Let's open it together when we're big!",
       "thai": "เจ๋งเลย โตแล้วเรามาเปิดด้วยกันนะ",
-      "thaiPhonetic": "คูล เล็ทส์ โอ-เพิ่น อิท ทู-เก็ด-เธ่อร์ เว็น เวียร์ บิ๊ก"
+      "thaiPhonetic": "คูล เล็ทส์ โอ-เพิ่น อิท ทู-เก็ด-เธ่อร์ เว็น เวียร์ บิ๊ก",
+      "audio": "audio/dialogues/06-grade-school/080-review-ready-for-stage-seven/turn-10.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Dinner is almost ready! Who can help me?",
       "thai": "ข้าวเย็นใกล้เสร็จแล้ว ใครช่วยแม่ได้บ้างจ๊ะ",
-      "thaiPhonetic": "ดิน-เน่อร์ อิซ ออล-โมสท์ เร็ด-ดี้ ฮู แคน เฮลพ์ มี"
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ ออล-โมสท์ เร็ด-ดี้ ฮู แคน เฮลพ์ มี",
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "i can help you",
         "i'll get the plates",
         "what can i do"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Thank you! We need five plates. Now, how is the soup?",
       "thai": "ขอบใจจ้ะ ใช้จานห้าใบนะ แล้วซุปเป็นยังไงบ้างจ๊ะ",
-      "thaiPhonetic": "แธงค์ ยู วี นีด ไฟว์ เพลทส์ นาว ฮาว อิซ เดอะ ซูพ"
+      "thaiPhonetic": "แธงค์ ยู วี นีด ไฟว์ เพลทส์ นาว ฮาว อิซ เดอะ ซูพ",
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "it's hot",
         "yes it's ready",
         "it smells good"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "Great! Let's serve it. Everyone, come and sit down.",
       "thai": "เยี่ยมเลย ตักเสิร์ฟกันเลยจ้ะ ทุกคนมานั่งได้แล้ว",
-      "thaiPhonetic": "เกรท เล็ทส์ เสิร์ฟ อิท เอฟ-วรี-วัน คัม แอนด์ ซิท ดาวน์"
+      "thaiPhonetic": "เกรท เล็ทส์ เสิร์ฟ อิท เอฟ-วรี-วัน คัม แอนด์ ซิท ดาวน์",
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +78,8 @@
       "id": "turn-6",
       "text": "I cooked the beef. How is it? Is it too hard?",
       "thai": "พ่อทำเนื้อเอง เป็นไงบ้าง แข็งไปไหม",
-      "thaiPhonetic": "ไอ คุกท์ เดอะ บีฟ ฮาว อิซ อิท อิซ อิท ทู ฮาร์ด"
+      "thaiPhonetic": "ไอ คุกท์ เดอะ บีฟ ฮาว อิซ อิท อิซ อิท ทู ฮาร์ด",
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +98,8 @@
         "no it's delicious",
         "it's delicious",
         "no it's perfect"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "Great! I cooked it for two hours. How much rice do you want?",
       "thai": "เยี่ยม พ่อตุ๋นตั้งสองชั่วโมง เอาข้าวเท่าไรดี",
-      "thaiPhonetic": "เกรท ไอ คุกท์ อิท ฟอร์ ทู อาว-เวอร์ส ฮาว มัช ไร้ซ์ ดู ยู วานท์"
+      "thaiPhonetic": "เกรท ไอ คุกท์ อิท ฟอร์ ทู อาว-เวอร์ส ฮาว มัช ไร้ซ์ ดู ยู วานท์",
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -119,7 +127,8 @@
         "not too much",
         "only a little",
         "a lot please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -127,7 +136,8 @@
       "id": "turn-10",
       "text": "Here you are. Enjoy your dinner!",
       "thai": "นี่จ้ะ กินให้อร่อยนะ",
-      "thaiPhonetic": "เฮียร์ ยู อาร์ เอ็น-จอย ยัวร์ ดิน-เน่อร์"
+      "thaiPhonetic": "เฮียร์ ยู อาร์ เอ็น-จอย ยัวร์ ดิน-เน่อร์",
+      "audio": "audio/dialogues/06-grade-school/069-dinner-is-ready/turn-10.mp3"
     }
   ]
 }

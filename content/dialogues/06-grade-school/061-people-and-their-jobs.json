@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "What a nice family photo on the wall! Who took it?",
       "thai": "รูปครอบครัวบนผนังสวยจัง ใครถ่ายให้เหรอ",
-      "thaiPhonetic": "วัท อะ ไนซ์ แฟม-มะ-ลี่ โฟ-โต้ อาน เดอะ วอลล์ ฮู ทุค อิท"
+      "thaiPhonetic": "วัท อะ ไนซ์ แฟม-มะ-ลี่ โฟ-โต้ อาน เดอะ วอลล์ ฮู ทุค อิท",
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "a man at the park",
         "a friend of my dad",
         "someone at the park"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "You all look so happy! Is this your aunt? What does she do?",
       "thai": "ทุกคนดูมีความสุขมากเลย นี่ป้าของเธอเหรอ ป้าทำงานอะไร",
-      "thaiPhonetic": "ยู ออล ลุค โซ แฮป-ปี้ อิซ ดิส ยัวร์ แอนท์ วัท ดัส ชี ดู"
+      "thaiPhonetic": "ยู ออล ลุค โซ แฮป-ปี้ อิซ ดิส ยัวร์ แอนท์ วัท ดัส ชี ดู",
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -54,7 +57,8 @@
         "she helps people",
         "yes she helps people",
         "she works in an office"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -62,7 +66,8 @@
       "id": "turn-5",
       "text": "Cool! And I love this wooden table. Who made it?",
       "thai": "เจ๋งเลย แล้วฉันก็ชอบโต๊ะไม้ตัวนี้ ใครทำเหรอ",
-      "thaiPhonetic": "คูล แอนด์ ไอ เลิฟ ดิส วู-เดิ่น เท-เบิ้ล ฮู เมด อิท"
+      "thaiPhonetic": "คูล แอนด์ ไอ เลิฟ ดิส วู-เดิ่น เท-เบิ้ล ฮู เมด อิท",
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "my grandpa made it",
         "grandpa made it",
         "my grandpa made this table"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "Wow, he is really good!",
       "thai": "โห ปู่เก่งมากเลย",
-      "thaiPhonetic": "ว้าว ฮี อิซ เรีย-ลี่ กู๊ด"
+      "thaiPhonetic": "ว้าว ฮี อิซ เรีย-ลี่ กู๊ด",
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +102,8 @@
       "id": "turn-8",
       "text": "Hello, you two! You drew another tall building today. Is that your dream?",
       "thai": "หวัดดีจ้ะทั้งสองคน วันนี้ลูกวาดตึกสูงอีกแล้ว เป็นความฝันของลูกเหรอจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ยู ทู ยู ดรู อะ-นะ-เธ่อร์ ทอล บิล-ดิ้ง ทู-เดย์ อิซ แดท ยัวร์ ดรีม"
+      "thaiPhonetic": "เฮล-โล่ว ยู ทู ยู ดรู อะ-นะ-เธ่อร์ ทอล บิล-ดิ้ง ทู-เดย์ อิซ แดท ยัวร์ ดรีม",
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -112,7 +120,8 @@
         "yes i want to design buildings",
         "i want to design tall buildings",
         "yes i love buildings"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -120,7 +129,8 @@
       "id": "turn-10",
       "text": "Then you can design a new home for us one day!",
       "thai": "งั้นวันหนึ่งลูกก็ออกแบบบ้านใหม่ให้เราได้เลยนะ",
-      "thaiPhonetic": "เด็น ยู แคน ดิ-ไซน์ อะ นู โฮม ฟอร์ อัส วัน เดย์"
+      "thaiPhonetic": "เด็น ยู แคน ดิ-ไซน์ อะ นู โฮม ฟอร์ อัส วัน เดย์",
+      "audio": "audio/dialogues/06-grade-school/061-people-and-their-jobs/turn-10.mp3"
     }
   ]
 }

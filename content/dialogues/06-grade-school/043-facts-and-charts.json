@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! Why are you asking everyone in the park about fruit?",
       "thai": "สวัสดีค่ะ ทำไมหนูถามทุกคนในสวนเรื่องผลไม้คะ",
-      "thaiPhonetic": "ไฮ วาย อาร์ ยู แอส-คิ่ง เอฟ-วรี-วัน อิน เดอะ พาร์ค อะ-เบาท์ ฟรูท"
+      "thaiPhonetic": "ไฮ วาย อาร์ ยู แอส-คิ่ง เอฟ-วรี-วัน อิน เดอะ พาร์ค อะ-เบาท์ ฟรูท",
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "it's my homework",
         "it's for my school project",
         "what fruit do you like"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "I like mangoes best! Good luck with your survey.",
       "thai": "พี่ชอบมะม่วงที่สุดค่ะ ขอให้ทำแบบสำรวจสำเร็จนะคะ",
-      "thaiPhonetic": "ไอ ไลค์ แมง-โกส์ เบสท์ กู๊ด ลัค วิธ ยัวร์ เซอร์-เวย์"
+      "thaiPhonetic": "ไอ ไลค์ แมง-โกส์ เบสท์ กู๊ด ลัค วิธ ยัวร์ เซอร์-เวย์",
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -45,7 +48,8 @@
       "id": "turn-4",
       "text": "Hey! You asked our class about pets, too. Which pet do most people like?",
       "thai": "นี่ เธอถามห้องเราเรื่องสัตว์เลี้ยงด้วยนี่ คนส่วนใหญ่ชอบตัวอะไร",
-      "thaiPhonetic": "เฮ ยู แอสก์ท อาวร์ แคลส อะ-เบาท์ เพ็ทส์ ทู วิช เพ็ท ดู โมสท์ พี-เพิ่ล ไลค์"
+      "thaiPhonetic": "เฮ ยู แอสก์ท อาวร์ แคลส อะ-เบาท์ เพ็ทส์ ทู วิช เพ็ท ดู โมสท์ พี-เพิ่ล ไลค์",
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -63,7 +67,8 @@
         "they like dogs",
         "dogs are number one",
         "dogs are first"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +76,8 @@
       "id": "turn-6",
       "text": "I love dogs! But I'm writing about sharks. How do you know so much about them?",
       "thai": "ฉันรักหมา แต่ฉันกำลังเขียนเรื่องฉลาม ทำไมเธอรู้เรื่องฉลามเยอะจัง",
-      "thaiPhonetic": "ไอ เลิฟ ด็อกส์ บัท ไอม์ ไร-ทิ่ง อะ-เบาท์ ชาร์คส์ ฮาว ดู ยู โน โซ มัช อะ-เบาท์ เด็ม"
+      "thaiPhonetic": "ไอ เลิฟ ด็อกส์ บัท ไอม์ ไร-ทิ่ง อะ-เบาท์ ชาร์คส์ ฮาว ดู ยู โน โซ มัช อะ-เบาท์ เด็ม",
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +94,8 @@
         "i read about sharks",
         "i read a lot",
         "from a book"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +103,8 @@
       "id": "turn-8",
       "text": "Cool! Can you tell me something fun about the octopus, too?",
       "thai": "เจ๋งเลย เล่าเรื่องสนุกๆ ของหมึกยักษ์ให้ฟังด้วยได้ไหม",
-      "thaiPhonetic": "คูล แคน ยู เทล มี ซัม-ธิง ฟัน อะ-เบาท์ ดิ อาค-ทะ-พัส ทู"
+      "thaiPhonetic": "คูล แคน ยู เทล มี ซัม-ธิง ฟัน อะ-เบาท์ ดิ อาค-ทะ-พัส ทู",
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -113,7 +121,8 @@
         "an octopus has three hearts",
         "yes it has three hearts",
         "it has eight arms"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -121,7 +130,8 @@
       "id": "turn-10",
       "text": "Wow, really? I have to write that down!",
       "thai": "โห จริงเหรอ ฉันต้องจดไว้แล้ว",
-      "thaiPhonetic": "ว้าว เรีย-ลี่ ไอ แฮฟ ทู ไรท์ แดท ดาวน์"
+      "thaiPhonetic": "ว้าว เรีย-ลี่ ไอ แฮฟ ทู ไรท์ แดท ดาวน์",
+      "audio": "audio/dialogues/06-grade-school/043-facts-and-charts/turn-10.mp3"
     }
   ]
 }

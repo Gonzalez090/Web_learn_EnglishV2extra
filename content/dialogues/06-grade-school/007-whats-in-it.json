@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome! Before I talk to the cook, what food can't you eat?",
       "thai": "ยินดีต้อนรับครับ ก่อนผมไปบอกพ่อครัว มีอะไรที่กินไม่ได้บ้างครับ",
-      "thaiPhonetic": "เวล-เคิ่ม บิ-ฟอร์ ไอ ทอล์ค ทู เดอะ คุก วัท ฟูด แคนท์ ยู อีท"
+      "thaiPhonetic": "เวล-เคิ่ม บิ-ฟอร์ ไอ ทอล์ค ทู เดอะ คุก วัท ฟูด แคนท์ ยู อีท",
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "is this safe for me",
         "i can't have nuts",
         "i have a nut allergy"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Don't worry, we won't use any. And would your aunt like chicken or beef?",
       "thai": "ไม่ต้องห่วงครับ เราจะไม่ใส่เลย แล้วคุณป้าจะรับไก่หรือเนื้อดีครับ",
-      "thaiPhonetic": "โดนท์ เวอ-รี่ วี โวนท์ ยูส เอ-นี่ แอนด์ วูด ยัวร์ แอนท์ ไลค์ ชิก-เค่น ออร์ บีฟ"
+      "thaiPhonetic": "โดนท์ เวอ-รี่ วี โวนท์ ยูส เอ-นี่ แอนด์ วูด ยัวร์ แอนท์ ไลค์ ชิก-เค่น ออร์ บีฟ",
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "she doesn't eat meat",
         "she can't eat meat",
         "she doesn't eat chicken or beef"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "I'll bring her some vegetables, then. How spicy do you want your food?",
       "thai": "งั้นผมจะเอาผักมาให้คุณป้านะครับ อยากได้เผ็ดแค่ไหนครับ",
-      "thaiPhonetic": "ไอล์ บริง เฮอร์ ซัม เว็จ-ทะ-เบิ้ลส์ เด็น ฮาว สไป-ซี่ ดู ยู วานท์ ยัวร์ ฟูด"
+      "thaiPhonetic": "ไอล์ บริง เฮอร์ ซัม เว็จ-ทะ-เบิ้ลส์ เด็น ฮาว สไป-ซี่ ดู ยู วานท์ ยัวร์ ฟูด",
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "not spicy",
         "just a little spicy",
         "a little spicy"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "Mmm, my soup is good! Try some. What does it taste like?",
       "thai": "อืม ซุปของยายอร่อยจัง ลองชิมสิ รสเหมือนอะไรจ๊ะ",
-      "thaiPhonetic": "อึมม์ มาย ซูพ อิซ กู๊ด ทราย ซัม วัท ดัส อิท เทสท์ ไลค์"
+      "thaiPhonetic": "อึมม์ มาย ซูพ อิซ กู๊ด ทราย ซัม วัท ดัส อิท เทสท์ ไลค์",
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -102,7 +109,8 @@
         "ginger",
         "like ginger",
         "it's a little hot"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -110,7 +118,8 @@
       "id": "turn-9",
       "text": "You're right! A hot soup like this is perfect on a rainy day.",
       "thai": "ใช่แล้วจ้ะ ซุปร้อนๆ แบบนี้เหมาะกับวันฝนตกที่สุด",
-      "thaiPhonetic": "ยัวร์ ไรท์ อะ ฮาท ซูพ ไลค์ ดิส อิซ เพอร์-เฟ็คท์ อาน อะ เรน-นี่ เดย์"
+      "thaiPhonetic": "ยัวร์ ไรท์ อะ ฮาท ซูพ ไลค์ ดิส อิซ เพอร์-เฟ็คท์ อาน อะ เรน-นี่ เดย์",
+      "audio": "audio/dialogues/06-grade-school/007-whats-in-it/turn-9.mp3"
     }
   ]
 }

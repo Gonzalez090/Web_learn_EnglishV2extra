@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "What's that loud noise? It hurts my ears!",
       "thai": "เสียงดังนั่นเสียงอะไร ปวดหูจัง",
-      "thaiPhonetic": "วัทส์ แดท เลาด์ นอยซ์ อิท เฮิร์ทส์ มาย เอียร์ส"
+      "thaiPhonetic": "วัทส์ แดท เลาด์ นอยซ์ อิท เฮิร์ทส์ มาย เอียร์ส",
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "we have to get out",
         "let's go outside",
         "maybe there is a fire"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "A fire? I'm so scared! Should we run?",
       "thai": "ไฟไหม้เหรอ ผมกลัวมากเลย เราต้องวิ่งไหม",
-      "thaiPhonetic": "อะ ไฟร์ ไอม์ โซ สแกร์ด ชูด วี รัน"
+      "thaiPhonetic": "อะ ไฟร์ ไอม์ โซ สแกร์ด ชูด วี รัน",
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "don't run",
         "no walk slowly",
         "no we should walk"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "I can smell smoke! Should we take the elevator?",
       "thai": "พี่ได้กลิ่นควัน เราลงลิฟต์กันดีไหม",
-      "thaiPhonetic": "ไอ แคน สเมล สโมค ชูด วี เทค ดิ เอล-ละ-เว-เท่อร์"
+      "thaiPhonetic": "ไอ แคน สเมล สโมค ชูด วี เทค ดิ เอล-ละ-เว-เท่อร์",
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +89,8 @@
         "use the stairs",
         "no take the stairs",
         "don't use the elevator"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +98,8 @@
       "id": "turn-7",
       "text": "You're right. Good, we're outside now! Where do we go?",
       "thai": "จริงด้วย ดีเลย เราออกมาข้างนอกแล้ว ไปที่ไหนกันต่อ",
-      "thaiPhonetic": "ยัวร์ ไรท์ กู๊ด เวียร์ เอาท์-ไซด์ นาว แวร์ ดู วี โก"
+      "thaiPhonetic": "ยัวร์ ไรท์ กู๊ด เวียร์ เอาท์-ไซด์ นาว แวร์ ดู วี โก",
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -111,7 +118,8 @@
         "to the parking lot",
         "follow the other people",
         "let's wait over there"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -119,7 +127,8 @@
       "id": "turn-9",
       "text": "OK! Look, Mom and Dad are there, too. We're all safe!",
       "thai": "โอเค ดูสิ พ่อกับแม่ก็อยู่ตรงนั้นด้วย เราปลอดภัยกันทุกคนแล้ว",
-      "thaiPhonetic": "โอ-เค ลุค มาม แอนด์ แดด อาร์ แดร์ ทู เวียร์ ออล เซฟ"
+      "thaiPhonetic": "โอ-เค ลุค มาม แอนด์ แดด อาร์ แดร์ ทู เวียร์ ออล เซฟ",
+      "audio": "audio/dialogues/06-grade-school/057-fire-safety/turn-9.mp3"
     }
   ]
 }

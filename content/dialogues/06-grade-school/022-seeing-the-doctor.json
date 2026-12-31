@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! How will you pay for your visit today?",
       "thai": "อรุณสวัสดิ์ค่ะ วันนี้จะชำระเงินแบบไหนคะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ฮาว วิล ยู เพย์ ฟอร์ ยัวร์ วิซ-ซิท ทู-เดย์"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ฮาว วิล ยู เพย์ ฟอร์ ยัวร์ วิซ-ซิท ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "here is my card",
         "with this card",
         "i have insurance"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "Thank you. The doctor is ready for you.",
       "thai": "ขอบคุณค่ะ คุณหมอพร้อมตรวจแล้วค่ะ",
-      "thaiPhonetic": "แธงค์ ยู เดอะ ดาก-เท่อร์ อิซ เร็ด-ดี้ ฟอร์ ยู"
+      "thaiPhonetic": "แธงค์ ยู เดอะ ดาก-เท่อร์ อิซ เร็ด-ดี้ ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -44,7 +47,8 @@
       "id": "turn-4",
       "text": "Hello! What can I do for you today?",
       "thai": "สวัสดีจ้ะ วันนี้ให้หมอช่วยอะไรดีจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว วัท แคน ไอ ดู ฟอร์ ยู ทู-เดย์"
+      "thaiPhonetic": "เฮล-โล่ว วัท แคน ไอ ดู ฟอร์ ยู ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +64,8 @@
         "my knee hurts",
         "can you look at my knee",
         "please check my knee"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +73,8 @@
       "id": "turn-6",
       "text": "Your knee looks fine, but the nurse will take a little blood from your arm.",
       "thai": "เข่าดูปกติดีจ้ะ แต่เดี๋ยวพยาบาลจะเจาะเลือดที่แขนนิดหน่อยนะ",
-      "thaiPhonetic": "ยัวร์ นี ลุคส์ ไฟน์ บัท เดอะ เนิร์ส วิล เทค อะ ลิ-เดิ้ล บลัด ฟรัม ยัวร์ อาร์ม"
+      "thaiPhonetic": "ยัวร์ นี ลุคส์ ไฟน์ บัท เดอะ เนิร์ส วิล เทค อะ ลิ-เดิ้ล บลัด ฟรัม ยัวร์ อาร์ม",
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +91,8 @@
         "i'm a little scared",
         "i'm scared",
         "i'm afraid"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +100,8 @@
       "id": "turn-8",
       "text": "It's very quick. What do you do when you feel nervous?",
       "thai": "แป๊บเดียวเองจ้ะ เวลาตื่นเต้นหนูทำยังไง",
-      "thaiPhonetic": "อิทส์ เว-รี่ ควิค วัท ดู ยู ดู เว็น ยู ฟีล เนอร์-วัส"
+      "thaiPhonetic": "อิทส์ เว-รี่ ควิค วัท ดู ยู ดู เว็น ยู ฟีล เนอร์-วัส",
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -108,7 +116,8 @@
         "a deep breath",
         "i breathe slowly",
         "i close my eyes"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -116,7 +125,8 @@
       "id": "turn-10",
       "text": "Perfect! Do that now. One, two, three. All done!",
       "thai": "เยี่ยมเลย ทำตอนนี้เลยนะ หนึ่ง สอง สาม เสร็จแล้วจ้ะ",
-      "thaiPhonetic": "เพอร์-เฟ็คท์ ดู แดท นาว วัน ทู ธรี ออล ดัน"
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ดู แดท นาว วัน ทู ธรี ออล ดัน",
+      "audio": "audio/dialogues/06-grade-school/022-seeing-the-doctor/turn-10.mp3"
     }
   ]
 }

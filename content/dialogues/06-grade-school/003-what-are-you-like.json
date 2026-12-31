@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You talk about Noah every day. What is he like?",
       "thai": "ลูกพูดถึงโนอาห์ทุกวันเลย เขาเป็นคนยังไงจ๊ะ",
-      "thaiPhonetic": "ยู ทอล์ค อะ-เบาท์ โน-อาห์ เอฟ-วรี เดย์ วัท อิซ ฮี ไลค์"
+      "thaiPhonetic": "ยู ทอล์ค อะ-เบาท์ โน-อาห์ เอฟ-วรี เดย์ วัท อิซ ฮี ไลค์",
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "he is kind",
         "he is nice",
         "he shares his snacks"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Wow, this birthday card looks so special! Where did you buy it?",
       "thai": "โห การ์ดวันเกิดใบนี้ดูพิเศษมาก เธอซื้อที่ไหน",
-      "thaiPhonetic": "ว้าว ดิส เบิร์ธ-เดย์ คาร์ด ลุคส์ โซ สเปช-เชิ่ล แวร์ ดิด ยู บาย อิท"
+      "thaiPhonetic": "ว้าว ดิส เบิร์ธ-เดย์ คาร์ด ลุคส์ โซ สเปช-เชิ่ล แวร์ ดิด ยู บาย อิท",
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "i made it myself",
         "i make my own cards",
         "i didn't buy it i made it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "That's so cool! Let's watch a movie now. Which one do you want to see?",
       "thai": "เจ๋งมาก มาดูหนังกันเถอะ เธออยากดูเรื่องไหน",
-      "thaiPhonetic": "แดทส์ โซ คูล เล็ทส์ วาช อะ มู-วี่ นาว วิช วัน ดู ยู วานท์ ทู ซี"
+      "thaiPhonetic": "แดทส์ โซ คูล เล็ทส์ วาช อะ มู-วี่ นาว วิช วัน ดู ยู วานท์ ทู ซี",
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +85,8 @@
         "you choose",
         "anything is fine",
         "you can choose"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +94,8 @@
       "id": "turn-7",
       "text": "A puppy needs food, walks and baths. Why should we get one for you?",
       "thai": "ลูกหมาต้องกินอาหาร เดินเล่น และอาบน้ำ ทำไมแม่ควรให้ลูกเลี้ยงล่ะจ๊ะ",
-      "thaiPhonetic": "อะ พัพ-ปี้ นีดส์ ฟูด วอล์คส์ แอนด์ แบธส์ วาย ชูด วี เก็ท วัน ฟอร์ ยู"
+      "thaiPhonetic": "อะ พัพ-ปี้ นีดส์ ฟูด วอล์คส์ แอนด์ แบธส์ วาย ชูด วี เก็ท วัน ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -104,7 +111,8 @@
         "because i can take care of it",
         "i will take care of it",
         "i can feed it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -112,7 +120,8 @@
       "id": "turn-9",
       "text": "Good answer! Let's go and see some puppies this weekend.",
       "thai": "ตอบดีมากจ้ะ เสาร์อาทิตย์นี้ไปดูลูกหมากันนะ",
-      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ เล็ทส์ โก แอนด์ ซี ซัม พัพ-ปี้ส์ ดิส วีค-เอ็นด์"
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ เล็ทส์ โก แอนด์ ซี ซัม พัพ-ปี้ส์ ดิส วีค-เอ็นด์",
+      "audio": "audio/dialogues/06-grade-school/003-what-are-you-like/turn-9.mp3"
     }
   ]
 }

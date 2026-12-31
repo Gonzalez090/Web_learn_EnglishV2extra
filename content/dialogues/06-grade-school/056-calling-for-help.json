@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Oh no! That man fell off his bike, and he can't get up!",
       "thai": "แย่แล้ว ผู้ชายคนนั้นตกจักรยาน เขาลุกไม่ขึ้น",
-      "thaiPhonetic": "โอ โน แดท แมน เฟล ออฟ ฮิส ไบค์ แอนด์ ฮี แคนท์ เก็ท อัพ"
+      "thaiPhonetic": "โอ โน แดท แมน เฟล ออฟ ฮิส ไบค์ แอนด์ ฮี แคนท์ เก็ท อัพ",
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "we have to help him",
         "call an ambulance",
         "i'll call an ambulance"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Hello! You called for an ambulance. What is happening there?",
       "thai": "สวัสดีค่ะ ศูนย์รถพยาบาลค่ะ เกิดอะไรขึ้นคะ",
-      "thaiPhonetic": "เฮล-โล่ว ยู คอลด์ ฟอร์ แอน แอม-บิว-เลินซ์ วัท อิซ แฮพ-เพ่น-นิ่ง แดร์"
+      "thaiPhonetic": "เฮล-โล่ว ยู คอลด์ ฟอร์ แอน แอม-บิว-เลินซ์ วัท อิซ แฮพ-เพ่น-นิ่ง แดร์",
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "we need an ambulance",
         "please help us",
         "please come quickly"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "OK, stay on the phone. Is anyone hurt?",
       "thai": "ค่ะ อย่าเพิ่งวางสายนะคะ มีใครเจ็บไหมคะ",
-      "thaiPhonetic": "โอ-เค สเตย์ อาน เดอะ โฟน อิซ เอ-นี่-วัน เฮิร์ท"
+      "thaiPhonetic": "โอ-เค สเตย์ อาน เดอะ โฟน อิซ เอ-นี่-วัน เฮิร์ท",
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +89,8 @@
         "he can't move his leg",
         "a man is hurt",
         "one man is hurt"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +98,8 @@
       "id": "turn-7",
       "text": "Please don't move him. An ambulance is coming now.",
       "thai": "อย่าขยับตัวเขานะคะ รถพยาบาลกำลังไปแล้วค่ะ",
-      "thaiPhonetic": "พลีส โดนท์ มูฟ ฮิม แอน แอม-บิว-เลินซ์ อิซ คัม-มิ่ง นาว"
+      "thaiPhonetic": "พลีส โดนท์ มูฟ ฮิม แอน แอม-บิว-เลินซ์ อิซ คัม-มิ่ง นาว",
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "Ouch! My leg hurts so much. Who will help me?",
       "thai": "โอ๊ย เจ็บขามากเลยครับ ใครจะช่วยผมได้",
-      "thaiPhonetic": "เอาช์ มาย เลก เฮิร์ทส์ โซ มัช ฮู วิล เฮลพ์ มี"
+      "thaiPhonetic": "เอาช์ มาย เลก เฮิร์ทส์ โซ มัช ฮู วิล เฮลพ์ มี",
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "the ambulance is coming",
         "an ambulance is coming",
         "don't worry"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "Thank you for staying with me. You are very kind!",
       "thai": "ขอบคุณที่อยู่เป็นเพื่อนผมนะครับ ใจดีมากเลย",
-      "thaiPhonetic": "แธงค์ ยู ฟอร์ สเตย์-อิ้ง วิธ มี ยู อาร์ เว-รี่ ไคนด์"
+      "thaiPhonetic": "แธงค์ ยู ฟอร์ สเตย์-อิ้ง วิธ มี ยู อาร์ เว-รี่ ไคนด์",
+      "audio": "audio/dialogues/06-grade-school/056-calling-for-help/turn-10.mp3"
     }
   ]
 }

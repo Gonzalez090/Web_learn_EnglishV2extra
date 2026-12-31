@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "How is your English class going?",
       "thai": "เรียนภาษาอังกฤษเป็นยังไงบ้างจ๊ะ",
-      "thaiPhonetic": "ฮาว อิซ ยัวร์ อิง-กลิช แคลส โก-อิ้ง"
+      "thaiPhonetic": "ฮาว อิซ ยัวร์ อิง-กลิช แคลส โก-อิ้ง",
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "my english is better now",
         "it's great",
         "i'm getting better"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "I can hear that! Why do you practice so hard every day?",
       "thai": "แม่ก็ฟังออกจ้ะ ทำไมลูกถึงตั้งใจฝึกทุกวันเลยล่ะจ๊ะ",
-      "thaiPhonetic": "ไอ แคน เฮียร์ แดท วาย ดู ยู แพร็ค-ทิส โซ ฮาร์ด เอฟ-วรี เดย์"
+      "thaiPhonetic": "ไอ แคน เฮียร์ แดท วาย ดู ยู แพร็ค-ทิส โซ ฮาร์ด เอฟ-วรี เดย์",
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "i have a big goal",
         "i want to be the best",
         "because i have a goal"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "You can do it! I'm always here to help.",
       "thai": "ลูกทำได้แน่ แม่พร้อมช่วยเสมอนะ",
-      "thaiPhonetic": "ยู แคน ดู อิท ไอม์ ออล-เวย์ส เฮียร์ ทู เฮลพ์"
+      "thaiPhonetic": "ยู แคน ดู อิท ไอม์ ออล-เวย์ส เฮียร์ ทู เฮลพ์",
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -71,7 +76,8 @@
       "id": "turn-6",
       "text": "Hello, dear! What work do you want to do one day?",
       "thai": "หวัดดีจ้ะหลาน โตขึ้นอยากทำงานอะไรจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว เดียร์ วัท เวิร์ค ดู ยู วานท์ ทู ดู วัน เดย์"
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ วัท เวิร์ค ดู ยู วานท์ ทู ดู วัน เดย์",
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +96,8 @@
         "making movies",
         "i want to be a doctor",
         "i want to be a teacher"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +105,8 @@
       "id": "turn-8",
       "text": "How exciting! And who do you want to be like?",
       "thai": "น่าตื่นเต้นจังจ้ะ แล้วหลานอยากเป็นเหมือนใครจ๊ะ",
-      "thaiPhonetic": "ฮาว เอ็ก-ไซ-ทิ่ง แอนด์ ฮู ดู ยู วานท์ ทู บี ไลค์"
+      "thaiPhonetic": "ฮาว เอ็ก-ไซ-ทิ่ง แอนด์ ฮู ดู ยู วานท์ ทู บี ไลค์",
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -115,7 +123,8 @@
         "i want to be like my mom",
         "mom",
         "mom she never gives up"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -123,7 +132,8 @@
       "id": "turn-10",
       "text": "That's so sweet! Go and tell her now.",
       "thai": "น่ารักที่สุดเลย ไปบอกแม่ตอนนี้เลยจ้ะ",
-      "thaiPhonetic": "แดทส์ โซ สวีท โก แอนด์ เทล เฮอร์ นาว"
+      "thaiPhonetic": "แดทส์ โซ สวีท โก แอนด์ เทล เฮอร์ นาว",
+      "audio": "audio/dialogues/06-grade-school/078-dreams-and-goals/turn-10.mp3"
     }
   ]
 }

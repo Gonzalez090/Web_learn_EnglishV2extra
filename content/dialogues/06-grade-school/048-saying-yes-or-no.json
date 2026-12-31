@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We're having a pizza party on Saturday. Do you want to come?",
       "thai": "วันเสาร์เราจะจัดปาร์ตี้พิซซ่า เธออยากมาไหม",
-      "thaiPhonetic": "เวียร์ แฮฟ-วิ่ง อะ พีท-ซ่า พาร์-ตี้ อาน แซท-เท่อร์-เดย์ ดู ยู วานท์ ทู คัม"
+      "thaiPhonetic": "เวียร์ แฮฟ-วิ่ง อะ พีท-ซ่า พาร์-ตี้ อาน แซท-เท่อร์-เดย์ ดู ยู วานท์ ทู คัม",
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "i'd love to",
         "yes i'd love to come",
         "yes please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Great! Can you come to the beach with us on Monday, too?",
       "thai": "เยี่ยม แล้ววันจันทร์ไปทะเลกับพวกเราด้วยได้ไหม",
-      "thaiPhonetic": "เกรท แคน ยู คัม ทู เดอะ บีช วิธ อัส อาน มัน-เดย์ ทู"
+      "thaiPhonetic": "เกรท แคน ยู คัม ทู เดอะ บีช วิธ อัส อาน มัน-เดย์ ทู",
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "no i have a dentist appointment",
         "i have a dentist appointment",
         "sorry i'm not free"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "Oh no! Then let's go swimming on Friday.",
       "thai": "แย่จัง งั้นเราไปว่ายน้ำกันวันศุกร์นะ",
-      "thaiPhonetic": "โอ โน เด็น เล็ทส์ โก สวิม-มิ่ง อาน ฟราย-เดย์"
+      "thaiPhonetic": "โอ โน เด็น เล็ทส์ โก สวิม-มิ่ง อาน ฟราย-เดย์",
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +88,8 @@
         "is sunday ok",
         "let's go on sunday",
         "i'm free on sunday"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +97,8 @@
       "id": "turn-7",
       "text": "Sunday is perfect! Now let's buy you a cap for the sun.",
       "thai": "วันอาทิตย์เหมาะเลย ทีนี้ไปซื้อหมวกกันแดดให้เธอกัน",
-      "thaiPhonetic": "ซัน-เดย์ อิซ เพอร์-เฟ็คท์ นาว เล็ทส์ บาย ยู อะ แค็พ ฟอร์ เดอะ ซัน"
+      "thaiPhonetic": "ซัน-เดย์ อิซ เพอร์-เฟ็คท์ นาว เล็ทส์ บาย ยู อะ แค็พ ฟอร์ เดอะ ซัน",
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "Hi! Here is your red cap. Do you need anything else?",
       "thai": "สวัสดีครับ นี่หมวกสีแดงครับ ต้องการอะไรอีกไหมครับ",
-      "thaiPhonetic": "ไฮ เฮียร์ อิซ ยัวร์ เร็ด แค็พ ดู ยู นีด เอ-นี่-ธิง เอลส์"
+      "thaiPhonetic": "ไฮ เฮียร์ อิซ ยัวร์ เร็ด แค็พ ดู ยู นีด เอ-นี่-ธิง เอลส์",
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "i like the blue one better",
         "sorry i want the blue one",
         "the blue one please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Sure, no problem! Blue looks great on you.",
       "thai": "ได้เลยครับ สีน้ำเงินเหมาะกับคุณมากครับ",
-      "thaiPhonetic": "ชัวร์ โน พรา-เบลิ่ม บลู ลุคส์ เกรท อาน ยู"
+      "thaiPhonetic": "ชัวร์ โน พรา-เบลิ่ม บลู ลุคส์ เกรท อาน ยู",
+      "audio": "audio/dialogues/06-grade-school/048-saying-yes-or-no/turn-10.mp3"
     }
   ]
 }

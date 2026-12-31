@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look at this message! It says I won a million baht! Can I click on it?",
       "thai": "ดูข้อความนี้สิ มันบอกว่าผมได้เงินล้านบาท กดได้ไหม",
-      "thaiPhonetic": "ลุค แอท ดิส เม-ซิจ อิท เซส ไอ วัน อะ มิล-เลี่ยน บาท แคน ไอ คลิก อาน อิท"
+      "thaiPhonetic": "ลุค แอท ดิส เม-ซิจ อิท เซส ไอ วัน อะ มิล-เลี่ยน บาท แคน ไอ คลิก อาน อิท",
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "don't click on it",
         "no don't touch it",
         "it's a trick"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Oh, OK. I won't click. Wow, a cat with wings! Is this photo real?",
       "thai": "อ้อ โอเค ผมไม่กดแล้ว โห แมวมีปีก รูปนี้ของจริงไหม",
-      "thaiPhonetic": "โอ โอ-เค ไอ โวนท์ คลิก ว้าว อะ แคท วิธ วิงส์ อิซ ดิส โฟ-โต้ เรียล"
+      "thaiPhonetic": "โอ โอ-เค ไอ โวนท์ คลิก ว้าว อะ แคท วิธ วิงส์ อิซ ดิส โฟ-โต้ เรียล",
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "it's not real",
         "no it's not real",
         "a computer made it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "You're very careful. What do you do if a player in a game asks where you live?",
       "thai": "ลูกระวังตัวดีมากจ้ะ ถ้ามีผู้เล่นในเกมถามว่าบ้านอยู่ไหน ลูกทำยังไงจ๊ะ",
-      "thaiPhonetic": "ยัวร์ เว-รี่ แคร์-ฟุล วัท ดู ยู ดู อิฟ อะ เพลย์-เย่อร์ อิน อะ เกม แอสก์ส แวร์ ยู ลิฟ"
+      "thaiPhonetic": "ยัวร์ เว-รี่ แคร์-ฟุล วัท ดู ยู ดู อิฟ อะ เพลย์-เย่อร์ อิน อะ เกม แอสก์ส แวร์ ยู ลิฟ",
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +88,8 @@
         "i say no",
         "i don't answer",
         "i never tell them my address"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +97,8 @@
       "id": "turn-7",
       "text": "Good! And what do you do if something online scares you?",
       "thai": "ดีมากจ้ะ แล้วถ้าเจออะไรในเน็ตที่ทำให้กลัว ลูกทำยังไงจ๊ะ",
-      "thaiPhonetic": "กู๊ด แอนด์ วัท ดู ยู ดู อิฟ ซัม-ธิง อาน-ไลน์ สแกร์ส ยู"
+      "thaiPhonetic": "กู๊ด แอนด์ วัท ดู ยู ดู อิฟ ซัม-ธิง อาน-ไลน์ สแกร์ส ยู",
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -109,7 +116,8 @@
         "i tell mom or dad",
         "i talk to you",
         "i tell my teacher"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -117,7 +125,8 @@
       "id": "turn-9",
       "text": "That's right. You can always talk to me.",
       "thai": "ถูกต้องจ้ะ ลูกมาคุยกับแม่ได้เสมอนะ",
-      "thaiPhonetic": "แดทส์ ไรท์ ยู แคน ออล-เวย์ส ทอล์ค ทู มี"
+      "thaiPhonetic": "แดทส์ ไรท์ ยู แคน ออล-เวย์ส ทอล์ค ทู มี",
+      "audio": "audio/dialogues/06-grade-school/053-staying-safe-online/turn-9.mp3"
     }
   ]
 }

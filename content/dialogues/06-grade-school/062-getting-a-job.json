@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello, welcome to my cafe! What can I do for you?",
       "thai": "สวัสดีค่ะ ยินดีต้อนรับสู่ร้านกาแฟของฉัน มีอะไรให้ช่วยไหมคะ",
-      "thaiPhonetic": "เฮล-โล่ว เวล-เคิ่ม ทู มาย แค-เฟ วัท แคน ไอ ดู ฟอร์ ยู"
+      "thaiPhonetic": "เฮล-โล่ว เวล-เคิ่ม ทู มาย แค-เฟ วัท แคน ไอ ดู ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "i'm looking for a job",
         "do you have a job for me",
         "can i work here"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Wonderful! Did you bring any papers for me?",
       "thai": "เยี่ยมเลยค่ะ เอาเอกสารอะไรมาให้ดูไหมคะ",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล ดิด ยู บริง เอ-นี่ เพ-เพ่อร์ส ฟอร์ มี"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ดิด ยู บริง เอ-นี่ เพ-เพ่อร์ส ฟอร์ มี",
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "yes i did",
         "here you are",
         "yes here it is"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Thank you. Did you ever work in a shop before?",
       "thai": "ขอบคุณค่ะ เคยทำงานในร้านมาก่อนไหมคะ",
-      "thaiPhonetic": "แธงค์ ยู ดิด ยู เอฟ-เว่อร์ เวิร์ค อิน อะ ชาพ บิ-ฟอร์"
+      "thaiPhonetic": "แธงค์ ยู ดิด ยู เอฟ-เว่อร์ เวิร์ค อิน อะ ชาพ บิ-ฟอร์",
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +86,8 @@
         "yes at my mom's shop",
         "yes i help my mom",
         "no this is my first job"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +95,8 @@
       "id": "turn-7",
       "text": "I see. And what can you do very well?",
       "thai": "อ๋อค่ะ แล้วทำอะไรเก่งที่สุดคะ",
-      "thaiPhonetic": "ไอ ซี แอนด์ วัท แคน ยู ดู เว-รี่ เวล"
+      "thaiPhonetic": "ไอ ซี แอนด์ วัท แคน ยู ดู เว-รี่ เวล",
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +114,8 @@
         "i can draw very well",
         "i'm good at drawing",
         "i can cook"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +123,8 @@
       "id": "turn-9",
       "text": "Mine is making coffee! You've got the job. This is Chloe, and she works here, too.",
       "thai": "ของฉันคือชงกาแฟค่ะ ฉันรับเข้าทำงานเลยนะคะ นี่โคลอี้ ทำงานที่นี่เหมือนกันค่ะ",
-      "thaiPhonetic": "ไมน์ อิซ เม-คิ่ง คอฟ-ฟี่ ยูฟว์ กาท เดอะ จาบ ดิส อิซ โคล-อี้ แอนด์ ชี เวิร์คส์ เฮียร์ ทู"
+      "thaiPhonetic": "ไมน์ อิซ เม-คิ่ง คอฟ-ฟี่ ยูฟว์ กาท เดอะ จาบ ดิส อิซ โคล-อี้ แอนด์ ชี เวิร์คส์ เฮียร์ ทู",
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -123,7 +132,8 @@
       "id": "turn-10",
       "text": "Hi! I'll see you on Monday!",
       "thai": "สวัสดีค่ะ เจอกันวันจันทร์นะคะ",
-      "thaiPhonetic": "ไฮ ไอล์ ซี ยู อาน มัน-เดย์"
+      "thaiPhonetic": "ไฮ ไอล์ ซี ยู อาน มัน-เดย์",
+      "audio": "audio/dialogues/06-grade-school/062-getting-a-job/turn-10.mp3"
     }
   ]
 }

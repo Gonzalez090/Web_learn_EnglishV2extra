@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! It's so hot today. What kind of shirt are you looking for?",
       "thai": "สวัสดีครับ วันนี้ร้อนมากเลย หาเสื้อแบบไหนอยู่ครับ",
-      "thaiPhonetic": "ไฮ อิทส์ โซ ฮาท ทู-เดย์ วัท ไคนด์ อัฟ เชิ้ร์ท อาร์ ยู ลุค-กิ้ง ฟอร์"
+      "thaiPhonetic": "ไฮ อิทส์ โซ ฮาท ทู-เดย์ วัท ไคนด์ อัฟ เชิ้ร์ท อาร์ ยู ลุค-กิ้ง ฟอร์",
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "something cool",
         "a cool shirt",
         "something light"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "They are on this shelf. And look at this jacket! It's new.",
       "thai": "อยู่บนชั้นนี้ครับ แล้วดูแจ็กเก็ตตัวนี้สิครับ เพิ่งมาใหม่เลย",
-      "thaiPhonetic": "เดย์ อาร์ อาน ดิส เชลฟ์ แอนด์ ลุค แอท ดิส แจ็ค-เก็ท อิทส์ นู"
+      "thaiPhonetic": "เดย์ อาร์ อาน ดิส เชลฟ์ แอนด์ ลุค แอท ดิส แจ็ค-เก็ท อิทส์ นู",
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "may i try on the jacket",
         "can i try it on",
         "may i try it on"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "Sure, the mirror is over there. How does it fit?",
       "thai": "ได้เลยครับ กระจกอยู่ตรงนั้น ใส่พอดีไหมครับ",
-      "thaiPhonetic": "ชัวร์ เดอะ มิ-เร่อร์ อิซ โอ-เว่อร์ แดร์ ฮาว ดัส อิท ฟิท"
+      "thaiPhonetic": "ชัวร์ เดอะ มิ-เร่อร์ อิซ โอ-เว่อร์ แดร์ ฮาว ดัส อิท ฟิท",
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +83,8 @@
         "it's a little big",
         "too big",
         "it's too big for me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +92,8 @@
       "id": "turn-7",
       "text": "Look at me! How do I look in my new sunglasses?",
       "thai": "ดูพี่สิ พี่ใส่แว่นกันแดดใหม่แล้วเป็นไง",
-      "thaiPhonetic": "ลุค แอท มี ฮาว ดู ไอ ลุค อิน มาย นู ซัน-แกลส-ซิส"
+      "thaiPhonetic": "ลุค แอท มี ฮาว ดู ไอ ลุค อิน มาย นู ซัน-แกลส-ซิส",
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -104,7 +111,8 @@
         "you look cool",
         "you look amazing",
         "you look nice"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -112,7 +120,8 @@
       "id": "turn-9",
       "text": "Thanks! Let's pay and go home.",
       "thai": "ขอบใจนะ ไปจ่ายเงินแล้วกลับบ้านกัน",
-      "thaiPhonetic": "แธงค์ส เล็ทส์ เพย์ แอนด์ โก โฮม"
+      "thaiPhonetic": "แธงค์ส เล็ทส์ เพย์ แอนด์ โก โฮม",
+      "audio": "audio/dialogues/06-grade-school/016-trying-on-clothes/turn-9.mp3"
     }
   ]
 }

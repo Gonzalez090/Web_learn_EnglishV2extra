@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm free this weekend! Where should I go?",
       "thai": "สุดสัปดาห์นี้พี่ว่างค่ะ ไปเที่ยวไหนดีคะ",
-      "thaiPhonetic": "ไอม์ ฟรี ดิส วีค-เอ็นด์ แวร์ ชูด ไอ โก"
+      "thaiPhonetic": "ไอม์ ฟรี ดิส วีค-เอ็นด์ แวร์ ชูด ไอ โก",
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "you should see the river",
         "let's go to the market",
         "the market on the river"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "I'm so happy we came here! These baskets are pretty. Did a machine make them?",
       "thai": "ดีใจจังที่เรามาที่นี่ค่ะ ตะกร้าพวกนี้สวยดี ใช้เครื่องจักรทำเหรอคะ",
-      "thaiPhonetic": "ไอม์ โซ แฮป-ปี้ วี เคม เฮียร์ ดีส แบส-คิทส์ อาร์ พริ-ดี้ ดิด อะ มะ-ชีน เมค เด็ม"
+      "thaiPhonetic": "ไอม์ โซ แฮป-ปี้ วี เคม เฮียร์ ดีส แบส-คิทส์ อาร์ พริ-ดี้ ดิด อะ มะ-ชีน เมค เด็ม",
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "no they are made by hand",
         "no people make them",
         "no my friend's family made them"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "Wow! And this scarf is so soft. What is it made of?",
       "thai": "โห แล้วผ้าพันคอผืนนี้ก็นุ่มมาก ทำจากอะไรคะ",
-      "thaiPhonetic": "ว้าว แอนด์ ดิส สการ์ฟ อิซ โซ ซอฟท์ วัท อิซ อิท เมด อัฟ"
+      "thaiPhonetic": "ว้าว แอนด์ ดิส สการ์ฟ อิซ โซ ซอฟท์ วัท อิซ อิท เมด อัฟ",
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +88,8 @@
         "feel it",
         "yes it's very soft",
         "feel how soft it is"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +97,8 @@
       "id": "turn-7",
       "text": "I'll buy one for my mom. Thank you for today!",
       "thai": "พี่จะซื้อไปฝากแม่ค่ะ วันนี้ขอบคุณมากนะคะ",
-      "thaiPhonetic": "ไอล์ บาย วัน ฟอร์ มาย มาม แธงค์ ยู ฟอร์ ทู-เดย์"
+      "thaiPhonetic": "ไอล์ บาย วัน ฟอร์ มาย มาม แธงค์ ยู ฟอร์ ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "It's time for bed, dear. What story do you want tonight?",
       "thai": "ได้เวลานอนแล้วจ้ะหลาน คืนนี้อยากฟังเรื่องอะไรจ๊ะ",
-      "thaiPhonetic": "อิทส์ ไทม์ ฟอร์ เบ็ด เดียร์ วัท สตอ-รี่ ดู ยู วานท์ ทู-ไนท์"
+      "thaiPhonetic": "อิทส์ ไทม์ ฟอร์ เบ็ด เดียร์ วัท สตอ-รี่ ดู ยู วานท์ ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "an old thai story",
         "a story about a tiger",
         "a funny one"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "I know a good one! A long time ago, there was a kind tiger.",
       "thai": "ยายรู้เรื่องสนุกๆ เรื่องหนึ่ง กาลครั้งหนึ่งนานมาแล้ว มีเสือใจดีตัวหนึ่ง",
-      "thaiPhonetic": "ไอ โน อะ กู๊ด วัน อะ ลอง ไทม์ อะ-โก แดร์ วัซ อะ ไคนด์ ไท-เก้อร์"
+      "thaiPhonetic": "ไอ โน อะ กู๊ด วัน อะ ลอง ไทม์ อะ-โก แดร์ วัซ อะ ไคนด์ ไท-เก้อร์",
+      "audio": "audio/dialogues/06-grade-school/073-culture-and-stories/turn-10.mp3"
     }
   ]
 }

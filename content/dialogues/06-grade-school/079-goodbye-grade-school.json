@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I can't believe it's the last day of school! What's that book?",
       "thai": "ไม่อยากเชื่อเลยว่าวันนี้เรียนวันสุดท้ายแล้ว นั่นหนังสืออะไรเหรอ",
-      "thaiPhonetic": "ไอ แคนท์ บิ-ลีฟ อิทส์ เดอะ แลสท์ เดย์ อัฟ สคูล วัทส์ แดท บุค"
+      "thaiPhonetic": "ไอ แคนท์ บิ-ลีฟ อิทส์ เดอะ แลสท์ เดย์ อัฟ สคูล วัทส์ แดท บุค",
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "please write your name",
         "please write something for me",
         "can you sign it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Sure! We'll go to different schools next year. I'll miss you!",
       "thai": "ได้เลย ปีหน้าเราเรียนคนละโรงเรียนแล้ว ฉันต้องคิดถึงเธอแน่ๆ",
-      "thaiPhonetic": "ชัวร์ วีล โก ทู ดิฟ-เฟอ-เร้นท์ สคูลส์ เน็กซ์ เยียร์ ไอล์ มิส ยู"
+      "thaiPhonetic": "ชัวร์ วีล โก ทู ดิฟ-เฟอ-เร้นท์ สคูลส์ เน็กซ์ เยียร์ ไอล์ มิส ยู",
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "please email me",
         "let's be friends forever",
         "you can email me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Great! I'll write to you every week.",
       "thai": "เยี่ยม ฉันจะเขียนหาเธอทุกอาทิตย์เลย",
-      "thaiPhonetic": "เกรท ไอล์ ไรท์ ทู ยู เอฟ-วรี วีค"
+      "thaiPhonetic": "เกรท ไอล์ ไรท์ ทู ยู เอฟ-วรี วีค",
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +77,8 @@
       "id": "turn-6",
       "text": "Hello! What will you remember most about our school?",
       "thai": "สวัสดีจ้ะ หนูจะจำอะไรเกี่ยวกับโรงเรียนเราได้มากที่สุดจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว วัท วิล ยู รี-เมม-เบ้อร์ โมสท์ อะ-เบาท์ อาวร์ สคูล"
+      "thaiPhonetic": "เฮล-โล่ว วัท วิล ยู รี-เมม-เบ้อร์ โมสท์ อะ-เบาท์ อาวร์ สคูล",
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +96,8 @@
         "the class trip",
         "our class trip",
         "going to the zoo"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +105,8 @@
       "id": "turn-8",
       "text": "Oh, yes, that was a fun day! And what's next for you?",
       "thai": "ใช่เลยจ้ะ วันนั้นสนุกมาก แล้วต่อไปหนูจะเรียนที่ไหนต่อจ๊ะ",
-      "thaiPhonetic": "โอ เยส แดท วัซ อะ ฟัน เดย์ แอนด์ วัทส์ เน็กซ์ ฟอร์ ยู"
+      "thaiPhonetic": "โอ เยส แดท วัซ อะ ฟัน เดย์ แอนด์ วัทส์ เน็กซ์ ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "i'm going to a new school",
         "i will go to a new school",
         "a bigger school"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "You're ready for it! Come back and visit us.",
       "thai": "หนูพร้อมแล้วจ้ะ กลับมาเยี่ยมพวกเราบ้างนะ",
-      "thaiPhonetic": "ยัวร์ เร็ด-ดี้ ฟอร์ อิท คัม แบ็ค แอนด์ วิซ-ซิท อัส"
+      "thaiPhonetic": "ยัวร์ เร็ด-ดี้ ฟอร์ อิท คัม แบ็ค แอนด์ วิซ-ซิท อัส",
+      "audio": "audio/dialogues/06-grade-school/079-goodbye-grade-school/turn-10.mp3"
     }
   ]
 }

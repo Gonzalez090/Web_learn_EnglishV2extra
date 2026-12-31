@@ -14,7 +14,8 @@
       "id": "turn-1",
       "text": "Good evening! This is a private party. Are you a guest?",
       "thai": "สวัสดีตอนเย็นครับ งานนี้เป็นงานส่วนตัว เป็นแขกของงานหรือเปล่าครับ",
-      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง ดิส อิซ อะ ไพร-เว็ท พาร์-ตี้ อาร์ ยู อะ เกสท์"
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง ดิส อิซ อะ ไพร-เว็ท พาร์-ตี้ อาร์ ยู อะ เกสท์",
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -32,7 +33,8 @@
         "i'm with my family",
         "my aunt is the bride",
         "the bride is my aunt"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -40,7 +42,8 @@
       "id": "turn-3",
       "text": "Let me see. Yes, here is your name! Please come in.",
       "thai": "ขอดูก่อนนะครับ มีชื่ออยู่ครับ เชิญเข้างานได้เลยครับ",
-      "thaiPhonetic": "เล็ท มี ซี เยส เฮียร์ อิซ ยัวร์ เนม พลีส คัม อิน"
+      "thaiPhonetic": "เล็ท มี ซี เยส เฮียร์ อิซ ยัวร์ เนม พลีส คัม อิน",
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +51,8 @@
       "id": "turn-4",
       "text": "You're just in time, dear. Look, here comes your Aunt May!",
       "thai": "มาทันพอดีเลยจ้ะหลาน ดูสิ ป้าเมย์เดินมาแล้ว",
-      "thaiPhonetic": "ยัวร์ จัสท์ อิน ไทม์ เดียร์ ลุค เฮียร์ คัมส์ ยัวร์ แอนท์ เม"
+      "thaiPhonetic": "ยัวร์ จัสท์ อิน ไทม์ เดียร์ ลุค เฮียร์ คัมส์ ยัวร์ แอนท์ เม",
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +70,8 @@
         "wow she is beautiful",
         "she is so pretty",
         "i love her dress"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +79,8 @@
       "id": "turn-6",
       "text": "Everyone is dancing now, and they're playing your favorite song!",
       "thai": "ทุกคนเต้นกันแล้ว แถมเปิดเพลงโปรดของน้องด้วย",
-      "thaiPhonetic": "เอฟ-วรี-วัน อิซ แดน-ซิ่ง นาว แอนด์ เดย์ร์ เพลย์-อิ้ง ยัวร์ เฟ-เว่อ-ริท ซอง"
+      "thaiPhonetic": "เอฟ-วรี-วัน อิซ แดน-ซิ่ง นาว แอนด์ เดย์ร์ เพลย์-อิ้ง ยัวร์ เฟ-เว่อ-ริท ซอง",
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +98,8 @@
         "come on let's dance",
         "yes let's dance",
         "dance with me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "That was so much fun! I want a photo of us at this party.",
       "thai": "สนุกมากเลย ฉันอยากได้รูปเราในงานนี้จัง",
-      "thaiPhonetic": "แดท วัซ โซ มัช ฟัน ไอ วานท์ อะ โฟ-โต้ อัฟ อัส แอท ดิส พาร์-ตี้"
+      "thaiPhonetic": "แดท วัซ โซ มัช ฟัน ไอ วานท์ อะ โฟ-โต้ อัฟ อัส แอท ดิส พาร์-ตี้",
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "me too let's take one",
         "let's make funny faces",
         "good idea let's take one"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "Ha ha, look at your face! I'll keep this forever.",
       "thai": "ฮ่าๆ ดูหน้าเธอสิ ฉันจะเก็บรูปนี้ไว้ตลอดไปเลย",
-      "thaiPhonetic": "ฮา ฮา ลุค แอท ยัวร์ เฟส ไอล์ คีพ ดิส ฟอร์-เอฟ-เว่อร์"
+      "thaiPhonetic": "ฮา ฮา ลุค แอท ยัวร์ เฟส ไอล์ คีพ ดิส ฟอร์-เอฟ-เว่อร์",
+      "audio": "audio/dialogues/06-grade-school/074-special-days/turn-10.mp3"
     }
   ]
 }

@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "You have some chicken there. What are you going to make?",
       "thai": "มีไก่อยู่ตรงนั้นนี่ จะทำอะไรกินล่ะ",
-      "thaiPhonetic": "ยู แฮฟ ซัม ชิก-เค่น แดร์ วัท อาร์ ยู โก-อิ้ง ทู เมค"
+      "thaiPhonetic": "ยู แฮฟ ซัม ชิก-เค่น แดร์ วัท อาร์ ยู โก-อิ้ง ทู เมค",
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "i'm making chicken with basil",
         "i will cook it with basil",
         "basil chicken"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Sounds delicious! I'm going to the store now. What do we need?",
       "thai": "น่าอร่อยจัง พ่อกำลังจะไปร้าน เราต้องซื้ออะไรบ้าง",
-      "thaiPhonetic": "ซาวนด์ส ดิ-ลิช-ชัส ไอม์ โก-อิ้ง ทู เดอะ สตอร์ นาว วัท ดู วี นีด"
+      "thaiPhonetic": "ซาวนด์ส ดิ-ลิช-ชัส ไอม์ โก-อิ้ง ทู เดอะ สตอร์ นาว วัท ดู วี นีด",
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +61,8 @@
         "we need oil",
         "some oil please",
         "we have no oil"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +70,8 @@
       "id": "turn-5",
       "text": "Your dad is at the store, so I'll help you! What do we do with the garlic?",
       "thai": "พ่อเธอไปร้านแล้ว งั้นฉันช่วยเธอเอง ต้องทำยังไงกับกระเทียม",
-      "thaiPhonetic": "ยัวร์ แดด อิซ แอท เดอะ สตอร์ โซ ไอล์ เฮลพ์ ยู วัท ดู วี ดู วิธ เดอะ การ์-ลิค"
+      "thaiPhonetic": "ยัวร์ แดด อิซ แอท เดอะ สตอร์ โซ ไอล์ เฮลพ์ ยู วัท ดู วี ดู วิธ เดอะ การ์-ลิค",
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +89,8 @@
         "cut it into small pieces",
         "cut the garlic",
         "cut it up first"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +98,8 @@
       "id": "turn-7",
       "text": "OK, I'm doing it now. It smells good!",
       "thai": "โอเค ฉันทำอยู่ หอมจัง",
-      "thaiPhonetic": "โอ-เค ไอม์ ดู-อิ้ง อิท นาว อิท สเมลส์ กู๊ด"
+      "thaiPhonetic": "โอ-เค ไอม์ ดู-อิ้ง อิท นาว อิท สเมลส์ กู๊ด",
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "Hello, dears! I made some soup to go with your chicken. Do you like it?",
       "thai": "หวัดดีจ้ะหลานๆ ยายทำซุปมากินกับไก่ของหลาน ชอบไหมจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว เดียร์ส ไอ เมด ซัม ซูพ ทู โก วิธ ยัวร์ ชิก-เค่น ดู ยู ไลค์ อิท"
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ส ไอ เมด ซัม ซูพ ทู โก วิธ ยัวร์ ชิก-เค่น ดู ยู ไลค์ อิท",
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "yes it's delicious",
         "yes how did you make it",
         "how did you make it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "I'm happy you like it! I'll write down the recipe for you.",
       "thai": "ยายดีใจที่หลานชอบ เดี๋ยวยายจดสูตรให้นะจ๊ะ",
-      "thaiPhonetic": "ไอม์ แฮป-ปี้ ยู ไลค์ อิท ไอล์ ไรท์ ดาวน์ เดอะ เร-เซอะ-พี่ ฟอร์ ยู"
+      "thaiPhonetic": "ไอม์ แฮป-ปี้ ยู ไลค์ อิท ไอล์ ไรท์ ดาวน์ เดอะ เร-เซอะ-พี่ ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/067-following-a-recipe/turn-10.mp3"
     }
   ]
 }

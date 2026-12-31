@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! How did you sleep last night?",
       "thai": "อรุณสวัสดิ์ค่ะ เมื่อคืนหลับสบายไหมคะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ฮาว ดิด ยู สลีพ แลสท์ ไนท์"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ฮาว ดิด ยู สลีพ แลสท์ ไนท์",
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "not well",
         "the people next door were too loud",
         "i couldn't sleep"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "I'm so sorry! I'll talk to them. Is everything OK in your bathroom?",
       "thai": "ขอโทษจริงๆ ค่ะ เดี๋ยวดิฉันไปคุยกับเขาให้ แล้วห้องน้ำเรียบร้อยดีไหมคะ",
-      "thaiPhonetic": "ไอม์ โซ ซา-รี่ ไอล์ ทอล์ค ทู เด็ม อิซ เอฟ-วรี-ธิง โอ-เค อิน ยัวร์ แบธ-รูม"
+      "thaiPhonetic": "ไอม์ โซ ซา-รี่ ไอล์ ทอล์ค ทู เด็ม อิซ เอฟ-วรี-ธิง โอ-เค อิน ยัวร์ แบธ-รูม",
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "the toilet doesn't work",
         "no can you send someone",
         "the toilet is broken"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "Someone will fix it in ten minutes. And is your room big enough for your family?",
       "thai": "อีกสิบนาทีจะมีคนไปซ่อมค่ะ แล้วห้องกว้างพอสำหรับครอบครัวไหมคะ",
-      "thaiPhonetic": "ซัม-วัน วิล ฟิกซ์ อิท อิน เท็น มิ-นิทส์ แอนด์ อิซ ยัวร์ รูม บิ๊ก อิ-นัฟ ฟอร์ ยัวร์ แฟม-มะ-ลี่"
+      "thaiPhonetic": "ซัม-วัน วิล ฟิกซ์ อิท อิน เท็น มิ-นิทส์ แอนด์ อิซ ยัวร์ รูม บิ๊ก อิ-นัฟ ฟอร์ ยัวร์ แฟม-มะ-ลี่",
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "there are three of us",
         "can we have one more bed",
         "we need one more bed"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "Of course! We'll bring one this afternoon.",
       "thai": "ได้เลยค่ะ บ่ายนี้เราจะเอาไปให้ค่ะ",
-      "thaiPhonetic": "อัฟ คอร์ส วีล บริง วัน ดิส แอฟ-เท่อร์-นูน"
+      "thaiPhonetic": "อัฟ คอร์ส วีล บริง วัน ดิส แอฟ-เท่อร์-นูน",
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +102,8 @@
       "id": "turn-8",
       "text": "There you two are! Why are you so tired?",
       "thai": "มากันแล้วเหรอสองคน ทำไมเหนื่อยกันขนาดนี้ล่ะ",
-      "thaiPhonetic": "แดร์ ยู ทู อาร์ วาย อาร์ ยู โซ ไท-เอิร์ด"
+      "thaiPhonetic": "แดร์ ยู ทู อาร์ วาย อาร์ ยู โซ ไท-เอิร์ด",
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -111,7 +119,8 @@
         "because we took the stairs",
         "the elevator doesn't work",
         "the elevator is broken"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -119,7 +128,8 @@
       "id": "turn-10",
       "text": "Oh no, that's a lot of steps! Sit down and have some water.",
       "thai": "แย่จัง บันไดตั้งหลายขั้น นั่งก่อน ดื่มน้ำสักหน่อยนะ",
-      "thaiPhonetic": "โอ โน แดทส์ อะ ลาท อัฟ สเต็พส์ ซิท ดาวน์ แอนด์ แฮฟ ซัม วอ-เด้อร์"
+      "thaiPhonetic": "โอ โน แดทส์ อะ ลาท อัฟ สเต็พส์ ซิท ดาวน์ แอนด์ แฮฟ ซัม วอ-เด้อร์",
+      "audio": "audio/dialogues/06-grade-school/033-problems-with-the-room/turn-10.mp3"
     }
   ]
 }

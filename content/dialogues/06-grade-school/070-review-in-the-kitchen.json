@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I want a mango smoothie! How do we make it?",
       "thai": "ฉันอยากกินน้ำมะม่วงปั่น เราทำยังไงกัน",
-      "thaiPhonetic": "ไอ วานท์ อะ แมง-โก สมู-ธี่ ฮาว ดู วี เมค อิท"
+      "thaiPhonetic": "ไอ วานท์ อะ แมง-โก สมู-ธี่ ฮาว ดู วี เมค อิท",
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "we need mango and milk",
         "mix the mango and milk",
         "cut the mango first"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Yum, that was easy! Now let's bake cookies. Do we need white sugar?",
       "thai": "อร่อย ง่ายจัง ทีนี้มาอบคุกกี้กัน ต้องใช้น้ำตาลทรายขาวไหม",
-      "thaiPhonetic": "ยัม แดท วัซ อี-ซี่ นาว เล็ทส์ เบค คุก-กี้ส์ ดู วี นีด ไวท์ ชู-เก้อร์"
+      "thaiPhonetic": "ยัม แดท วัซ อี-ซี่ นาว เล็ทส์ เบค คุก-กี้ส์ ดู วี นีด ไวท์ ชู-เก้อร์",
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "no the other one",
         "no two spoons of the other sugar",
         "let's look at the recipe"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "OK! And how do we make star cookies?",
       "thai": "โอเค แล้วเราทำคุกกี้รูปดาวยังไง",
-      "thaiPhonetic": "โอ-เค แอนด์ ฮาว ดู วี เมค สตาร์ คุก-กี้ส์"
+      "thaiPhonetic": "โอ-เค แอนด์ ฮาว ดู วี เมค สตาร์ คุก-กี้ส์",
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +88,8 @@
         "we cut out stars",
         "make it flat first",
         "with a star cutter"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +97,8 @@
       "id": "turn-7",
       "text": "Look at them! They're so cute.",
       "thai": "ดูสิ น่ารักมากเลย",
-      "thaiPhonetic": "ลุค แอท เด็ม เดย์ร์ โซ คิวท์"
+      "thaiPhonetic": "ลุค แอท เด็ม เดย์ร์ โซ คิวท์",
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "These cookies are delicious! Where did you learn to bake?",
       "thai": "คุกกี้อร่อยมาก ไปเรียนอบขนมมาจากไหน",
-      "thaiPhonetic": "ดีส คุก-กี้ส์ อาร์ ดิ-ลิช-ชัส แวร์ ดิด ยู เลิร์น ทู เบค"
+      "thaiPhonetic": "ดีส คุก-กี้ส์ อาร์ ดิ-ลิช-ชัส แวร์ ดิด ยู เลิร์น ทู เบค",
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "grandma taught me",
         "my teacher taught me",
         "i learned it at school"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "You learned so well! Can I have one more?",
       "thai": "เรียนมาดีจริงๆ พ่อขออีกชิ้นได้ไหม",
-      "thaiPhonetic": "ยู เลิร์นด์ โซ เวล แคน ไอ แฮฟ วัน มอร์"
+      "thaiPhonetic": "ยู เลิร์นด์ โซ เวล แคน ไอ แฮฟ วัน มอร์",
+      "audio": "audio/dialogues/06-grade-school/070-review-in-the-kitchen/turn-10.mp3"
     }
   ]
 }

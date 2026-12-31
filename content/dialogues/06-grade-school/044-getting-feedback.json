@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello! I have your poster here. What can I do for you?",
       "thai": "สวัสดีจ้ะ โปสเตอร์ของหนูอยู่ที่ครูนะ ให้ครูช่วยอะไรดีจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ไอ แฮฟ ยัวร์ โพส-เต้อร์ เฮียร์ วัท แคน ไอ ดู ฟอร์ ยู"
+      "thaiPhonetic": "เฮล-โล่ว ไอ แฮฟ ยัวร์ โพส-เต้อร์ เฮียร์ วัท แคน ไอ ดู ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "do you like my poster",
         "what do you think about my poster",
         "please look at my poster"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "The pictures are beautiful! I read your story, too. It's good, but it can be better.",
       "thai": "รูปสวยมากจ้ะ ครูอ่านเรื่องที่หนูเขียนแล้วด้วย ดีนะ แต่ยังดีขึ้นได้อีก",
-      "thaiPhonetic": "เดอะ พิค-เช่อร์ส อาร์ บิว-ที-ฟูล ไอ รีด ยัวร์ สตอ-รี่ ทู อิทส์ กู๊ด บัท อิท แคน บี เบ-เด้อร์"
+      "thaiPhonetic": "เดอะ พิค-เช่อร์ส อาร์ บิว-ที-ฟูล ไอ รีด ยัวร์ สตอ-รี่ ทู อิทส์ กู๊ด บัท อิท แคน บี เบ-เด้อร์",
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "how can i write better",
         "can you help me",
         "what should i change"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Read a lot, and use new words. Now, please do this worksheet at home.",
       "thai": "อ่านเยอะๆ แล้วลองใช้คำใหม่ๆ จ้ะ ทีนี้เอาใบงานนี้ไปทำที่บ้านนะ",
-      "thaiPhonetic": "รีด อะ ลาท แอนด์ ยูส นู เวิร์ดส์ นาว พลีส ดู ดิส เวิร์ค-ชีท แอท โฮม"
+      "thaiPhonetic": "รีด อะ ลาท แอนด์ ยูส นู เวิร์ดส์ นาว พลีส ดู ดิส เวิร์ค-ชีท แอท โฮม",
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +87,8 @@
         "do you want it tomorrow",
         "when is it due",
         "when do i hand it in"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +96,8 @@
       "id": "turn-7",
       "text": "On Monday, please. See you then!",
       "thai": "วันจันทร์จ้ะ แล้วเจอกันนะ",
-      "thaiPhonetic": "อาน มัน-เดย์ พลีส ซี ยู เด็น"
+      "thaiPhonetic": "อาน มัน-เดย์ พลีส ซี ยู เด็น",
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +105,8 @@
       "id": "turn-8",
       "text": "Welcome home! You look so happy. What is that in your hand?",
       "thai": "กลับมาแล้วเหรอจ๊ะ ดูมีความสุขจังเลย ในมือนั่นอะไรจ๊ะ",
-      "thaiPhonetic": "เวล-เคิ่ม โฮม ยู ลุค โซ แฮป-ปี้ วัท อิซ แดท อิน ยัวร์ แฮนด์"
+      "thaiPhonetic": "เวล-เคิ่ม โฮม ยู ลุค โซ แฮป-ปี้ วัท อิซ แดท อิน ยัวร์ แฮนด์",
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -116,7 +124,8 @@
         "i read fifty books",
         "it's a prize for reading",
         "it's from my teacher"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -124,7 +133,8 @@
       "id": "turn-10",
       "text": "Fifty books! I'm so proud of you.",
       "thai": "ตั้งห้าสิบเล่ม แม่ภูมิใจในตัวลูกมากจ้ะ",
-      "thaiPhonetic": "ฟิฟ-ตี้ บุคส์ ไอม์ โซ พราวด์ อัฟ ยู"
+      "thaiPhonetic": "ฟิฟ-ตี้ บุคส์ ไอม์ โซ พราวด์ อัฟ ยู",
+      "audio": "audio/dialogues/06-grade-school/044-getting-feedback/turn-10.mp3"
     }
   ]
 }

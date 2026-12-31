@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! I see a new face next to you. Who is he?",
       "thai": "อรุณสวัสดิ์จ้ะ ครูเห็นเด็กใหม่อยู่ข้างๆ หนู เขาเป็นใครจ๊ะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอ ซี อะ นู เฟส เน็กซ์ ทู ยู ฮู อิซ ฮี"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอ ซี อะ นู เฟส เน็กซ์ ทู ยู ฮู อิซ ฮี",
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "this is leo",
         "he is my friend leo",
         "this is my friend"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "Hi, Leo! Nice to meet you. How did you two become such good friends?",
       "thai": "สวัสดีลีโอ ยินดีที่ได้รู้จัก พวกเธอสองคนสนิทกันได้ยังไง",
-      "thaiPhonetic": "ไฮ ลี-โอ ไนซ์ ทู มีท ยู ฮาว ดิด ยู ทู บี-คัม ซัช กู๊ด เฟรนด์ส"
+      "thaiPhonetic": "ไฮ ลี-โอ ไนซ์ ทู มีท ยู ฮาว ดิด ยู ทู บี-คัม ซัช กู๊ด เฟรนด์ส",
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "we both love music",
         "because we both love music",
         "we like the same music"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "I'm writing your names on my new list. Is your full name hard to say?",
       "thai": "ครูกำลังเขียนชื่อพวกหนูลงในรายชื่อใหม่ ชื่อเต็มของหนูอ่านยากไหมจ๊ะ",
-      "thaiPhonetic": "ไอม์ ไร-ทิ่ง ยัวร์ เนมส์ อาน มาย นู ลิสท์ อิซ ยัวร์ ฟูล เนม ฮาร์ด ทู เซย์"
+      "thaiPhonetic": "ไอม์ ไร-ทิ่ง ยัวร์ เนมส์ อาน มาย นู ลิสท์ อิซ ยัวร์ ฟูล เนม ฮาร์ด ทู เซย์",
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -74,7 +79,8 @@
         "it is long but easy to say",
         "no it is easy to say",
         "no it's easy to say"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -82,7 +88,8 @@
       "id": "turn-7",
       "text": "I'm a little shy with new people. What do you do when you meet someone?",
       "thai": "ฉันเขินนิดหน่อยเวลาเจอคนใหม่ๆ เธอทำยังไงตอนเจอใครครั้งแรก",
-      "thaiPhonetic": "ไอม์ อะ ลิ-เดิ้ล ชาย วิธ นู พี-เพิ่ล วัท ดู ยู ดู เว็น ยู มีท ซัม-วัน"
+      "thaiPhonetic": "ไอม์ อะ ลิ-เดิ้ล ชาย วิธ นู พี-เพิ่ล วัท ดู ยู ดู เว็น ยู มีท ซัม-วัน",
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -98,7 +105,8 @@
         "i say hi",
         "i smile",
         "i smile and say hello"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -106,7 +114,8 @@
       "id": "turn-9",
       "text": "That's a great way to make friends. Welcome to our class, Leo!",
       "thai": "เป็นวิธีหาเพื่อนที่ดีมากจ้ะ ยินดีต้อนรับสู่ห้องเรานะลีโอ",
-      "thaiPhonetic": "แดทส์ อะ เกรท เวย์ ทู เมค เฟรนด์ส เวล-เคิ่ม ทู อาวร์ แคลส ลี-โอ"
+      "thaiPhonetic": "แดทส์ อะ เกรท เวย์ ทู เมค เฟรนด์ส เวล-เคิ่ม ทู อาวร์ แคลส ลี-โอ",
+      "audio": "audio/dialogues/06-grade-school/001-nice-to-meet-you/turn-9.mp3"
     }
   ]
 }

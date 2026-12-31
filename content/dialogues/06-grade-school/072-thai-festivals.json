@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm new in Thailand. When do people play with water in the street?",
       "thai": "พี่เพิ่งมาอยู่เมืองไทยค่ะ คนเล่นน้ำกันบนถนนตอนไหนคะ",
-      "thaiPhonetic": "ไอม์ นู อิน ไท-แลนด์ เว็น ดู พี-เพิ่ล เพลย์ วิธ วอ-เด้อร์ อิน เดอะ สตรีท"
+      "thaiPhonetic": "ไอม์ นู อิน ไท-แลนด์ เว็น ดู พี-เพิ่ล เพลย์ วิธ วอ-เด้อร์ อิน เดอะ สตรีท",
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "in the hot season",
         "at thai new year",
         "on thai new year"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "That sounds fun! And who is that man in the orange robe?",
       "thai": "น่าสนุกจังค่ะ แล้วผู้ชายที่ใส่ผ้าสีส้มคนนั้นคือใครคะ",
-      "thaiPhonetic": "แดท ซาวนด์ส ฟัน แอนด์ ฮู อิซ แดท แมน อิน ดิ ออ-ริ้นจ์ โรบ"
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน แอนด์ ฮู อิซ แดท แมน อิน ดิ ออ-ริ้นจ์ โรบ",
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "we give food to the monk",
         "he lives at the temple",
         "we give him food in the morning"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "Oh, I see! I can smell something sweet, too. What is it?",
       "thai": "อ๋อ เข้าใจแล้วค่ะ พี่ได้กลิ่นหอมๆ ด้วย กลิ่นอะไรคะ",
-      "thaiPhonetic": "โอ ไอ ซี ไอ แคน สเมล ซัม-ธิง สวีท ทู วัท อิซ อิท"
+      "thaiPhonetic": "โอ ไอ ซี ไอ แคน สเมล ซัม-ธิง สวีท ทู วัท อิซ อิท",
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +85,8 @@
         "it's from the temple",
         "it comes from the temple",
         "the smell is from the temple"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +94,8 @@
       "id": "turn-7",
       "text": "It's very nice. Thank you for teaching me!",
       "thai": "หอมดีค่ะ ขอบคุณที่สอนพี่นะคะ",
-      "thaiPhonetic": "อิทส์ เว-รี่ ไนซ์ แธงค์ ยู ฟอร์ ทีช-ชิ่ง มี"
+      "thaiPhonetic": "อิทส์ เว-รี่ ไนซ์ แธงค์ ยู ฟอร์ ทีช-ชิ่ง มี",
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +103,8 @@
       "id": "turn-8",
       "text": "Happy Songkran, dear! I wish you good health and a happy life.",
       "thai": "สุขสันต์วันสงกรานต์นะจ๊ะหลาน ขอให้หลานสุขภาพแข็งแรง ชีวิตมีความสุขนะ",
-      "thaiPhonetic": "แฮป-ปี้ สง-กรานต์ เดียร์ ไอ วิช ยู กู๊ด เฮลธ์ แอนด์ อะ แฮป-ปี้ ไลฟ์"
+      "thaiPhonetic": "แฮป-ปี้ สง-กรานต์ เดียร์ ไอ วิช ยู กู๊ด เฮลธ์ แอนด์ อะ แฮป-ปี้ ไลฟ์",
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -114,7 +122,8 @@
         "happy songkran grandma",
         "you too grandma",
         "thank you"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -122,7 +131,8 @@
       "id": "turn-10",
       "text": "You're welcome, my dear. Come and eat with us!",
       "thai": "ยินดีจ้ะหลานรัก มากินข้าวด้วยกันนะ",
-      "thaiPhonetic": "ยัวร์ เวล-เคิ่ม มาย เดียร์ คัม แอนด์ อีท วิธ อัส"
+      "thaiPhonetic": "ยัวร์ เวล-เคิ่ม มาย เดียร์ คัม แอนด์ อีท วิธ อัส",
+      "audio": "audio/dialogues/06-grade-school/072-thai-festivals/turn-10.mp3"
     }
   ]
 }

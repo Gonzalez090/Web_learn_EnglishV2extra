@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good evening! There are many buses here. Where do you want to go?",
       "thai": "สวัสดีตอนเย็นครับ ที่นี่มีรถเมล์หลายสาย จะไปไหนครับ",
-      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง แดร์ อาร์ เม-นี่ บัส-ซิส เฮียร์ แวร์ ดู ยู วานท์ ทู โก"
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง แดร์ อาร์ เม-นี่ บัส-ซิส เฮียร์ แวร์ ดู ยู วานท์ ทู โก",
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "the night market",
         "we want to go to the night market",
         "which bus goes to the night market"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "Take bus number nine. You can pay me here.",
       "thai": "ขึ้นสายเก้าครับ จ่ายค่ารถกับผมตรงนี้ได้เลยครับ",
-      "thaiPhonetic": "เทค บัส นัม-เบ้อร์ ไนน์ ยู แคน เพย์ มี เฮียร์"
+      "thaiPhonetic": "เทค บัส นัม-เบ้อร์ ไนน์ ยู แคน เพย์ มี เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "can i pay cash",
         "can i pay with cash",
         "do you take cash"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "Cash is fine! It's two dollars, but I don't have any coins to give back.",
       "thai": "เงินสดก็ได้ครับ สองดอลลาร์ครับ แต่ผมไม่มีเหรียญทอนนะครับ",
-      "thaiPhonetic": "แคช อิซ ไฟน์ อิทส์ ทู ดา-เล่อร์ส บัท ไอ โดนท์ แฮฟ เอ-นี่ คอยนส์ ทู กิฟ แบ็ค"
+      "thaiPhonetic": "แคช อิซ ไฟน์ อิทส์ ทู ดา-เล่อร์ส บัท ไอ โดนท์ แฮฟ เอ-นี่ คอยนส์ ทู กิฟ แบ็ค",
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -74,7 +79,8 @@
         "exact change",
         "here you go",
         "here you are"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -82,7 +88,8 @@
       "id": "turn-7",
       "text": "I've never been to this market. How will we find the right stop?",
       "thai": "ยายไม่เคยไปตลาดนี้เลย เราจะรู้ได้ยังไงว่าต้องลงป้ายไหน",
-      "thaiPhonetic": "อายฟ์ เน-เว่อร์ บิน ทู ดิส มาร์-เก็ท ฮาว วิล วี ไฟนด์ เดอะ ไรท์ สตาพ"
+      "thaiPhonetic": "อายฟ์ เน-เว่อร์ บิน ทู ดิส มาร์-เก็ท ฮาว วิล วี ไฟนด์ เดอะ ไรท์ สตาพ",
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +104,8 @@
         "the bus driver",
         "ask the bus driver",
         "i'll ask the driver"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +113,8 @@
       "id": "turn-9",
       "text": "Good thinking! Come and sit next to me.",
       "thai": "คิดได้ดีจ้ะ มานั่งข้างๆ ยายนะ",
-      "thaiPhonetic": "กู๊ด ธิง-กิ้ง คัม แอนด์ ซิท เน็กซ์ ทู มี"
+      "thaiPhonetic": "กู๊ด ธิง-กิ้ง คัม แอนด์ ซิท เน็กซ์ ทู มี",
+      "audio": "audio/dialogues/06-grade-school/012-getting-around/turn-9.mp3"
     }
   ]
 }

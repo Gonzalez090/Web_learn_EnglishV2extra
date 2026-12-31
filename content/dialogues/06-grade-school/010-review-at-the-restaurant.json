@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good evening! What a big family! Where would you all like to sit?",
       "thai": "สวัสดีตอนเย็นครับ ครอบครัวใหญ่จัง ทุกคนอยากนั่งตรงไหนครับ",
-      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง วัท อะ บิ๊ก แฟม-มะ-ลี่ แวร์ วูด ยู ออล ไลค์ ทู ซิท"
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง วัท อะ บิ๊ก แฟม-มะ-ลี่ แวร์ วูด ยู ออล ไลค์ ทู ซิท",
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "we need a room for ten people",
         "a table for ten",
         "a table for ten people"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "This way, please. You should try our fried rice today!",
       "thai": "เชิญทางนี้ครับ วันนี้ต้องลองข้าวผัดของเรานะครับ",
-      "thaiPhonetic": "ดิส เวย์ พลีส ยู ชูด ทราย อาวร์ ฟรายด์ ไร้ซ์ ทู-เดย์"
+      "thaiPhonetic": "ดิส เวย์ พลีส ยู ชูด ทราย อาวร์ ฟรายด์ ไร้ซ์ ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "i can't eat shellfish",
         "does it have shrimp",
         "i'm allergic to shrimp"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "Yes, there is some shrimp in it. But we have many other dishes!",
       "thai": "มีครับ ใส่กุ้งนิดหน่อย แต่เรามีจานอื่นอีกเยอะเลยครับ",
-      "thaiPhonetic": "เยส แดร์ อิซ ซัม ชริมพ์ อิน อิท บัท วี แฮฟ เม-นี่ อัด-เธ่อร์ ดิช-ชิส"
+      "thaiPhonetic": "เยส แดร์ อิซ ซัม ชริมพ์ อิน อิท บัท วี แฮฟ เม-นี่ อัด-เธ่อร์ ดิช-ชิส",
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -75,7 +80,8 @@
         "what is good here",
         "which dish is the best",
         "what's your best dish"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -83,7 +89,8 @@
       "id": "turn-7",
       "text": "Our fish with lemon is the best one. I'll bring it now, with some chicken for the kids.",
       "thai": "ปลาราดมะนาวของเราอร่อยที่สุดครับ เดี๋ยวผมเอามาให้ พร้อมไก่สำหรับเด็กๆ ครับ",
-      "thaiPhonetic": "อาวร์ ฟิช วิธ เล-เมิ่น อิซ เดอะ เบสท์ วัน ไอล์ บริง อิท นาว วิธ ซัม ชิก-เค่น ฟอร์ เดอะ คิดส์"
+      "thaiPhonetic": "อาวร์ ฟิช วิธ เล-เมิ่น อิซ เดอะ เบสท์ วัน ไอล์ บริง อิท นาว วิธ ซัม ชิก-เค่น ฟอร์ เดอะ คิดส์",
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +98,8 @@
       "id": "turn-8",
       "text": "This fish is wonderful! But why aren't you eating your chicken?",
       "thai": "ปลานี่อร่อยมาก แต่ทำไมหลานไม่กินไก่ล่ะจ๊ะ",
-      "thaiPhonetic": "ดิส ฟิช อิซ วัน-เดอร์-ฟุล บัท วาย อาร์นท์ ยู อี-ทิ่ง ยัวร์ ชิก-เค่น"
+      "thaiPhonetic": "ดิส ฟิช อิซ วัน-เดอร์-ฟุล บัท วาย อาร์นท์ ยู อี-ทิ่ง ยัวร์ ชิก-เค่น",
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -109,7 +117,8 @@
         "it's not cooked",
         "it's still pink",
         "it's raw"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -117,7 +126,8 @@
       "id": "turn-10",
       "text": "Oh dear! Don't eat it. Let's ask Carlos to cook it again.",
       "thai": "ตายจริง อย่ากินนะ ให้คาร์ลอสเอาไปทำใหม่กันเถอะ",
-      "thaiPhonetic": "โอ เดียร์ โดนท์ อีท อิท เล็ทส์ แอสก์ คาร์-โลส ทู คุก อิท อะ-เกน"
+      "thaiPhonetic": "โอ เดียร์ โดนท์ อีท อิท เล็ทส์ แอสก์ คาร์-โลส ทู คุก อิท อะ-เกน",
+      "audio": "audio/dialogues/06-grade-school/010-review-at-the-restaurant/turn-10.mp3"
     }
   ]
 }

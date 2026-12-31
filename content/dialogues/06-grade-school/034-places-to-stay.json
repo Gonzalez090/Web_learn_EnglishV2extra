@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "No more school for two weeks! Where is your family going?",
       "thai": "ปิดเทอมสองสัปดาห์ ครอบครัวเธอจะไปไหนกัน",
-      "thaiPhonetic": "โน มอร์ สคูล ฟอร์ ทู วีคส์ แวร์ อิซ ยัวร์ แฟม-มะ-ลี่ โก-อิ้ง"
+      "thaiPhonetic": "โน มอร์ สคูล ฟอร์ ทู วีคส์ แวร์ อิซ ยัวร์ แฟม-มะ-ลี่ โก-อิ้ง",
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "to the beach",
         "to the sea",
         "we're going to the beach"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "We're finally here! It's so beautiful. Where should we take our first photo?",
       "thai": "ถึงสักที สวยมากเลย ถ่ายรูปแรกตรงไหนดี",
-      "thaiPhonetic": "เวียร์ ไฟ-นะ-ลี่ เฮียร์ อิทส์ โซ บิว-ที-ฟูล แวร์ ชูด วี เทค อาวร์ เฟิร์สท์ โฟ-โต้"
+      "thaiPhonetic": "เวียร์ ไฟ-นะ-ลี่ เฮียร์ อิทส์ โซ บิว-ที-ฟูล แวร์ ชูด วี เทค อาวร์ เฟิร์สท์ โฟ-โต้",
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "by the pool",
         "at the pool",
         "next to the pool"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "We walked all morning! What would you like to do now, dear?",
       "thai": "เราเดินกันทั้งเช้าเลย ทีนี้หลานอยากทำอะไรจ๊ะ",
-      "thaiPhonetic": "วี วอล์คท์ ออล มอร์-นิ่ง วัท วูด ยู ไลค์ ทู ดู นาว เดียร์"
+      "thaiPhonetic": "วี วอล์คท์ ออล มอร์-นิ่ง วัท วูด ยู ไลค์ ทู ดู นาว เดียร์",
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -77,7 +82,8 @@
         "my back hurts",
         "i want to rest",
         "i want to relax"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -85,7 +91,8 @@
       "id": "turn-7",
       "text": "The sun is going down! Where can we see the whole city?",
       "thai": "พระอาทิตย์กำลังตกแล้ว เราจะเห็นทั้งเมืองได้จากตรงไหน",
-      "thaiPhonetic": "เดอะ ซัน อิซ โก-อิ้ง ดาวน์ แวร์ แคน วี ซี เดอะ โฮล ซิท-ตี้"
+      "thaiPhonetic": "เดอะ ซัน อิซ โก-อิ้ง ดาวน์ แวร์ แคน วี ซี เดอะ โฮล ซิท-ตี้",
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -102,7 +109,8 @@
         "on the top floor",
         "from the top floor",
         "on the roof"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -110,7 +118,8 @@
       "id": "turn-9",
       "text": "Wow, look at all the lights! This is my favorite place.",
       "thai": "โห ดูแสงไฟพวกนั้นสิ พี่ชอบที่นี่ที่สุดเลย",
-      "thaiPhonetic": "ว้าว ลุค แอท ออล เดอะ ไลท์ส ดิส อิซ มาย เฟ-เว่อ-ริท เพลส"
+      "thaiPhonetic": "ว้าว ลุค แอท ออล เดอะ ไลท์ส ดิส อิซ มาย เฟ-เว่อ-ริท เพลส",
+      "audio": "audio/dialogues/06-grade-school/034-places-to-stay/turn-9.mp3"
     }
   ]
 }

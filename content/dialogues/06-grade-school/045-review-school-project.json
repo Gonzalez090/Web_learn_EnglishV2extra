@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "I can draw the pictures for our project. What will you do?",
       "thai": "ฉันวาดรูปให้โปรเจกต์ของเราได้ แล้วเธอจะทำอะไร",
-      "thaiPhonetic": "ไอ แคน ดรอ เดอะ พิค-เช่อร์ส ฟอร์ อาวร์ พรา-เจ็คท์ วัท วิล ยู ดู"
+      "thaiPhonetic": "ไอ แคน ดรอ เดอะ พิค-เช่อร์ส ฟอร์ อาวร์ พรา-เจ็คท์ วัท วิล ยู ดู",
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "i will find the information",
         "i'll look for information",
         "i'll write the words"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Great! Let's start right now.",
       "thai": "เยี่ยม มาเริ่มกันเลย",
-      "thaiPhonetic": "เกรท เล็ทส์ สตาร์ท ไรท์ นาว"
+      "thaiPhonetic": "เกรท เล็ทส์ สตาร์ท ไรท์ นาว",
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +50,8 @@
       "id": "turn-4",
       "text": "Today is the science fair! It's almost your turn. Why are your hands shaking?",
       "thai": "วันนี้วันงานวิทยาศาสตร์แล้วจ้ะ ใกล้ถึงตาหนูแล้วนะ ทำไมมือสั่นล่ะจ๊ะ",
-      "thaiPhonetic": "ทู-เดย์ อิซ เดอะ ไซ-เอินส์ แฟร์ อิทส์ ออล-โมสท์ ยัวร์ เทิร์น วาย อาร์ ยัวร์ แฮนด์ส เช-คิ่ง"
+      "thaiPhonetic": "ทู-เดย์ อิซ เดอะ ไซ-เอินส์ แฟร์ อิทส์ ออล-โมสท์ ยัวร์ เทิร์น วาย อาร์ ยัวร์ แฮนด์ส เช-คิ่ง",
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +69,8 @@
         "because i'm nervous",
         "i'm scared",
         "i feel nervous"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +78,8 @@
       "id": "turn-6",
       "text": "Just look at me and smile. Now, show us your day. What is the biggest part of this circle?",
       "thai": "แค่มองครูแล้วยิ้มนะ เอาละ เล่าเรื่องวันของหนูให้เราฟังหน่อย ส่วนที่ใหญ่ที่สุดของวงกลมนี้คืออะไรจ๊ะ",
-      "thaiPhonetic": "จัสท์ ลุค แอท มี แอนด์ สไมล์ นาว โชว์ อัส ยัวร์ เดย์ วัท อิซ เดอะ บิ๊ก-เกสท์ พาร์ท อัฟ ดิส เซอร์-เคิ่ล"
+      "thaiPhonetic": "จัสท์ ลุค แอท มี แอนด์ สไมล์ นาว โชว์ อัส ยัวร์ เดย์ วัท อิซ เดอะ บิ๊ก-เกสท์ พาร์ท อัฟ ดิส เซอร์-เคิ่ล",
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +97,8 @@
         "the biggest part is sleep",
         "sleep is the biggest part",
         "sleeping"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "You're home! How did your team do at the science fair?",
       "thai": "กลับมาแล้ว ทีมของลูกที่งานวิทยาศาสตร์เป็นยังไงบ้าง",
-      "thaiPhonetic": "ยัวร์ โฮม ฮาว ดิด ยัวร์ ทีม ดู แอท เดอะ ไซ-เอินส์ แฟร์"
+      "thaiPhonetic": "ยัวร์ โฮม ฮาว ดิด ยัวร์ ทีม ดู แอท เดอะ ไซ-เอินส์ แฟร์",
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "our team won",
         "we did great",
         "we won a prize"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "That's amazing! Let's have a special dinner tonight.",
       "thai": "สุดยอดไปเลย คืนนี้มากินมื้อพิเศษกัน",
-      "thaiPhonetic": "แดทส์ อะ-เม-ซิ่ง เล็ทส์ แฮฟ อะ สเปช-เชิ่ล ดิน-เน่อร์ ทู-ไนท์"
+      "thaiPhonetic": "แดทส์ อะ-เม-ซิ่ง เล็ทส์ แฮฟ อะ สเปช-เชิ่ล ดิน-เน่อร์ ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/045-review-school-project/turn-10.mp3"
     }
   ]
 }

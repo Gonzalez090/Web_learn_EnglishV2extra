@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "There are so many people at this station! What does your uncle look like?",
       "thai": "คนที่สถานีเยอะมาก ลุงของเธอหน้าตาเป็นยังไง",
-      "thaiPhonetic": "แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล แอท ดิส สเต-ชั่น วัท ดัส ยัวร์ อัง-เคิ่ล ลุค ไลค์"
+      "thaiPhonetic": "แดร์ อาร์ โซ เม-นี่ พี-เพิ่ล แอท ดิส สเต-ชั่น วัท ดัส ยัวร์ อัง-เคิ่ล ลุค ไลค์",
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "a beard",
         "he has a big smile",
         "he has a beard"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "I see him! Who is that boy next to him? How old is he?",
       "thai": "เห็นแล้ว เด็กผู้ชายข้างๆ ลุงคือใคร เขาอายุเท่าไร",
-      "thaiPhonetic": "ไอ ซี ฮิม ฮู อิซ แดท บอย เน็กซ์ ทู ฮิม ฮาว โอลด์ อิซ ฮี"
+      "thaiPhonetic": "ไอ ซี ฮิม ฮู อิซ แดท บอย เน็กซ์ ทู ฮิม ฮาว โอลด์ อิซ ฮี",
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "a teenager",
         "he is my cousin",
         "that is my cousin"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "Your cousin has some hard candy for everyone. Why aren't you taking any?",
       "thai": "ลูกพี่ลูกน้องเอาลูกอมมาฝากทุกคน ทำไมลูกไม่หยิบล่ะ",
-      "thaiPhonetic": "ยัวร์ คัซ-เซิ่น แฮส ซัม ฮาร์ด แคน-ดี้ ฟอร์ เอฟ-วรี-วัน วาย อาร์นท์ ยู เท-คิ่ง เอ-นี่"
+      "thaiPhonetic": "ยัวร์ คัซ-เซิ่น แฮส ซัม ฮาร์ด แคน-ดี้ ฟอร์ เอฟ-วรี-วัน วาย อาร์นท์ ยู เท-คิ่ง เอ-นี่",
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -75,7 +80,8 @@
         "because i can't eat hard candy",
         "i can't eat it",
         "because of my braces"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -83,7 +89,8 @@
       "id": "turn-7",
       "text": "Oh, that's right! Now show your cousin your class photo. Who is your best friend?",
       "thai": "อ้อ จริงด้วย เอารูปห้องเรียนให้ลูกพี่ลูกน้องดูสิ เพื่อนสนิทของลูกคือคนไหน",
-      "thaiPhonetic": "โอ แดทส์ ไรท์ นาว โชว์ ยัวร์ คัซ-เซิ่น ยัวร์ แคลส โฟ-โต้ ฮู อิซ ยัวร์ เบสท์ เฟรนด์"
+      "thaiPhonetic": "โอ แดทส์ ไรท์ นาว โชว์ ยัวร์ คัซ-เซิ่น ยัวร์ แคลส โฟ-โต้ ฮู อิซ ยัวร์ เบสท์ เฟรนด์",
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +104,8 @@
         "my best friend has curly hair",
         "curly hair",
         "the one with curly hair"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +113,8 @@
       "id": "turn-9",
       "text": "He looks so friendly! Come on, let's help your uncle with his bags.",
       "thai": "ดูเป็นมิตรมากเลย ไปกันเถอะ ไปช่วยลุงถือกระเป๋ากัน",
-      "thaiPhonetic": "ฮี ลุคส์ โซ เฟรนด์-ลี่ คัม อาน เล็ทส์ เฮลพ์ ยัวร์ อัง-เคิ่ล วิธ ฮิส แบ็กส์"
+      "thaiPhonetic": "ฮี ลุคส์ โซ เฟรนด์-ลี่ คัม อาน เล็ทส์ เฮลพ์ ยัวร์ อัง-เคิ่ล วิธ ฮิส แบ็กส์",
+      "audio": "audio/dialogues/06-grade-school/004-what-do-they-look-like/turn-9.mp3"
     }
   ]
 }

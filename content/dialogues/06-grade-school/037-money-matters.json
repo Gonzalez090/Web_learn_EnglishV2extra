@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm going to Korea next month! But all my money is from Thailand.",
       "thai": "เดือนหน้าฉันจะไปเกาหลี แต่เงินฉันมีแต่เงินไทย",
-      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู เคอะ-เรีย เน็กซ์ มันธ์ บัท ออล มาย มัน-นี่ อิซ ฟรัม ไท-แลนด์"
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ทู เคอะ-เรีย เน็กซ์ มันธ์ บัท ออล มาย มัน-นี่ อิซ ฟรัม ไท-แลนด์",
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "what is the currency in korea",
         "what money do they use there",
         "what money do they use in korea"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "Good question! Let's ask at the bank. Come with me!",
       "thai": "ถามได้ดี ไปถามที่ธนาคารกัน ไปกับฉันนะ",
-      "thaiPhonetic": "กู๊ด เควส-ชั่น เล็ทส์ แอสก์ แอท เดอะ แบงค์ คัม วิธ มี"
+      "thaiPhonetic": "กู๊ด เควส-ชั่น เล็ทส์ แอสก์ แอท เดอะ แบงค์ คัม วิธ มี",
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -43,7 +46,8 @@
       "id": "turn-4",
       "text": "Hello! You can change your baht for Korean money here.",
       "thai": "สวัสดีค่ะ แลกเงินบาทเป็นเงินเกาหลีได้ที่นี่ค่ะ",
-      "thaiPhonetic": "เฮล-โล่ว ยู แคน เชนจ์ ยัวร์ บาท ฟอร์ เคอะ-เรียน มัน-นี่ เฮียร์"
+      "thaiPhonetic": "เฮล-โล่ว ยู แคน เชนจ์ ยัวร์ บาท ฟอร์ เคอะ-เรียน มัน-นี่ เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -59,7 +63,8 @@
         "how much will i get",
         "how much can i get",
         "how much is it today"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -67,7 +72,8 @@
       "id": "turn-6",
       "text": "It's very good today! Here is your Korean money. You get some baht back, too. Are big notes OK?",
       "thai": "วันนี้ดีมากเลยค่ะ นี่เงินเกาหลีค่ะ แล้วก็มีเงินบาททอนด้วย รับเป็นแบงก์ใหญ่ได้ไหมคะ",
-      "thaiPhonetic": "อิทส์ เว-รี่ กู๊ด ทู-เดย์ เฮียร์ อิซ ยัวร์ เคอะ-เรียน มัน-นี่ ยู เก็ท ซัม บาท แบ็ค ทู อาร์ บิ๊ก โนทส์ โอ-เค"
+      "thaiPhonetic": "อิทส์ เว-รี่ กู๊ด ทู-เดย์ เฮียร์ อิซ ยัวร์ เคอะ-เรียน มัน-นี่ ยู เก็ท ซัม บาท แบ็ค ทู อาร์ บิ๊ก โนทส์ โอ-เค",
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +89,8 @@
         "can i have twenties",
         "twenties are good",
         "no can i have twenties"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +98,8 @@
       "id": "turn-8",
       "text": "Thanks for your help! Where do you keep your cash when you travel?",
       "thai": "ขอบใจที่ช่วยนะ เวลาเที่ยวเธอเก็บเงินสดไว้ที่ไหน",
-      "thaiPhonetic": "แธงค์ส ฟอร์ ยัวร์ เฮลพ์ แวร์ ดู ยู คีพ ยัวร์ แคช เว็น ยู แทร็ฟ-เวิ่ล"
+      "thaiPhonetic": "แธงค์ส ฟอร์ ยัวร์ เฮลพ์ แวร์ ดู ยู คีพ ยัวร์ แคช เว็น ยู แทร็ฟ-เวิ่ล",
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +115,8 @@
         "in a safe place",
         "under my shirt",
         "in my bag"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +124,8 @@
       "id": "turn-10",
       "text": "Smart! I want one, too. Let's go and find one.",
       "thai": "ฉลาดมาก ฉันอยากได้บ้าง ไปหาซื้อกันเถอะ",
-      "thaiPhonetic": "สมาร์ท ไอ วานท์ วัน ทู เล็ทส์ โก แอนด์ ไฟนด์ วัน"
+      "thaiPhonetic": "สมาร์ท ไอ วานท์ วัน ทู เล็ทส์ โก แอนด์ ไฟนด์ วัน",
+      "audio": "audio/dialogues/06-grade-school/037-money-matters/turn-10.mp3"
     }
   ]
 }

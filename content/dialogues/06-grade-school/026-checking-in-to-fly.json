@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Our plane leaves at ten. When should we get to the airport?",
       "thai": "เครื่องบินเราออกสิบโมง เราควรไปถึงสนามบินกี่โมงดีจ๊ะ",
-      "thaiPhonetic": "อาวร์ เพลน ลีฟส์ แอท เท็น เว็น ชูด วี เก็ท ทู ดิ แอร์-พอร์ท"
+      "thaiPhonetic": "อาวร์ เพลน ลีฟส์ แอท เท็น เว็น ชูด วี เก็ท ทู ดิ แอร์-พอร์ท",
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "two hours before",
         "two hours early",
         "at eight o'clock"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "Good morning! What can I do for you?",
       "thai": "อรุณสวัสดิ์ครับ มีอะไรให้ช่วยไหมครับ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท แคน ไอ ดู ฟอร์ ยู"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท แคน ไอ ดู ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "i'm flying to tokyo",
         "we are flying to tokyo",
         "i have a flight to tokyo"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "Sure! Where would you like to sit?",
       "thai": "ได้ครับ อยากนั่งตรงไหนครับ",
-      "thaiPhonetic": "ชัวร์ แวร์ วูด ยู ไลค์ ทู ซิท"
+      "thaiPhonetic": "ชัวร์ แวร์ วูด ยู ไลค์ ทู ซิท",
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -76,7 +81,8 @@
         "next to the aisle",
         "by the aisle please",
         "on the aisle"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +90,8 @@
       "id": "turn-7",
       "text": "No problem. How many big bags do you want to send?",
       "thai": "ไม่มีปัญหาครับ จะโหลดกระเป๋าใบใหญ่กี่ใบครับ",
-      "thaiPhonetic": "โน พรา-เบลิ่ม ฮาว เม-นี่ บิ๊ก แบ็กส์ ดู ยู วานท์ ทู เซนด์"
+      "thaiPhonetic": "โน พรา-เบลิ่ม ฮาว เม-นี่ บิ๊ก แบ็กส์ ดู ยู วานท์ ทู เซนด์",
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -102,7 +109,8 @@
         "one big bag",
         "only one",
         "one bag"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -110,7 +118,8 @@
       "id": "turn-9",
       "text": "All done! Here are your tickets. Have a nice flight!",
       "thai": "เสร็จแล้วครับ นี่ตั๋วครับ เดินทางปลอดภัยนะครับ",
-      "thaiPhonetic": "ออล ดัน เฮียร์ อาร์ ยัวร์ ทิค-เก็ทส์ แฮฟ อะ ไนซ์ ไฟลท์"
+      "thaiPhonetic": "ออล ดัน เฮียร์ อาร์ ยัวร์ ทิค-เก็ทส์ แฮฟ อะ ไนซ์ ไฟลท์",
+      "audio": "audio/dialogues/06-grade-school/026-checking-in-to-fly/turn-9.mp3"
     }
   ]
 }

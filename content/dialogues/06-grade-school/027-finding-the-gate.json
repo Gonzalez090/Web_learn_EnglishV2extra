@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "This airport is so big! Which gate do we go to?",
       "thai": "สนามบินนี้ใหญ่จัง เราต้องไปประตูไหน",
-      "thaiPhonetic": "ดิส แอร์-พอร์ท อิซ โซ บิ๊ก วิช เกท ดู วี โก ทู"
+      "thaiPhonetic": "ดิส แอร์-พอร์ท อิซ โซ บิ๊ก วิช เกท ดู วี โก ทู",
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "gate nine",
         "we go to gate nine",
         "to gate nine"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "Gate nine is so far away! My feet hurt.",
       "thai": "ประตูเก้าไกลมากเลย พี่เจ็บเท้าแล้ว",
-      "thaiPhonetic": "เกท ไนน์ อิซ โซ ฟาร์ อะ-เวย์ มาย ฟีท เฮิร์ท"
+      "thaiPhonetic": "เกท ไนน์ อิซ โซ ฟาร์ อะ-เวย์ มาย ฟีท เฮิร์ท",
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -50,7 +53,8 @@
         "the moving walkway",
         "my legs are tired too",
         "me too"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -58,7 +62,8 @@
       "id": "turn-5",
       "text": "I stopped to get some coffee. Is our plane late?",
       "thai": "พ่อแวะซื้อกาแฟมา เครื่องบินเราดีเลย์ไหม",
-      "thaiPhonetic": "ไอ สตาพท์ ทู เก็ท ซัม คอฟ-ฟี่ อิซ อาวร์ เพลน เลท"
+      "thaiPhonetic": "ไอ สตาพท์ ทู เก็ท ซัม คอฟ-ฟี่ อิซ อาวร์ เพลน เลท",
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -74,7 +79,8 @@
         "on time",
         "no it isn't",
         "no it's not late"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -82,7 +88,8 @@
       "id": "turn-7",
       "text": "Great! We still have one hour. What do you want to do?",
       "thai": "เยี่ยม ยังเหลืออีกหนึ่งชั่วโมง อยากทำอะไรล่ะ",
-      "thaiPhonetic": "เกรท วี สติล แฮฟ วัน อาว-เว่อร์ วัท ดู ยู วานท์ ทู ดู"
+      "thaiPhonetic": "เกรท วี สติล แฮฟ วัน อาว-เว่อร์ วัท ดู ยู วานท์ ทู ดู",
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +104,8 @@
         "the duty-free shop",
         "let's go shopping",
         "let's look around the shops"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +113,8 @@
       "id": "turn-9",
       "text": "OK, but only for a few minutes. Let's buy a gift for Grandma.",
       "thai": "ได้ แต่แค่ไม่กี่นาทีนะ ไปซื้อของฝากให้คุณยายกัน",
-      "thaiPhonetic": "โอ-เค บัท โอน-ลี่ ฟอร์ อะ ฟิว มิ-นิทส์ เล็ทส์ บาย อะ กิฟท์ ฟอร์ แกรน-ม่า"
+      "thaiPhonetic": "โอ-เค บัท โอน-ลี่ ฟอร์ อะ ฟิว มิ-นิทส์ เล็ทส์ บาย อะ กิฟท์ ฟอร์ แกรน-ม่า",
+      "audio": "audio/dialogues/06-grade-school/027-finding-the-gate/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "There's no school tomorrow! What do you want to do?",
       "thai": "พรุ่งนี้ไม่มีเรียน เธออยากทำอะไร",
-      "thaiPhonetic": "แดร์ส โน สคูล ทู-มา-โร่ว วัท ดู ยู วานท์ ทู ดู"
+      "thaiPhonetic": "แดร์ส โน สคูล ทู-มา-โร่ว วัท ดู ยู วานท์ ทู ดู",
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "let's look around the shops",
         "let's go shopping",
         "let's go to the shops"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Great idea! Where should we meet?",
       "thai": "ความคิดดี เราเจอกันที่ไหนดี",
-      "thaiPhonetic": "เกรท ไอ-เดีย แวร์ ชูด วี มีท"
+      "thaiPhonetic": "เกรท ไอ-เดีย แวร์ ชูด วี มีท",
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -50,7 +53,8 @@
         "let's meet at the monument",
         "at the monument",
         "the monument"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -58,7 +62,8 @@
       "id": "turn-5",
       "text": "It will be very hot tomorrow. Where will you get something to drink?",
       "thai": "พรุ่งนี้อากาศร้อนมากนะ หลานจะไปหาอะไรดื่มที่ไหน",
-      "thaiPhonetic": "อิท วิล บี เว-รี่ ฮาท ทู-มา-โร่ว แวร์ วิล ยู เก็ท ซัม-ธิง ทู ดริงค์"
+      "thaiPhonetic": "อิท วิล บี เว-รี่ ฮาท ทู-มา-โร่ว แวร์ วิล ยู เก็ท ซัม-ธิง ทู ดริงค์",
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -71,7 +76,8 @@
         "from the convenience store",
         "i'll go to the convenience store",
         "the convenience store"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -79,7 +85,8 @@
       "id": "turn-7",
       "text": "Good. By the way, I like the old lamp in your room. Where did you find it?",
       "thai": "ดีแล้ว ว่าแต่ปู่ชอบโคมไฟเก่าในห้องหลานนะ ไปเจอมาจากไหน",
-      "thaiPhonetic": "กู๊ด บาย เดอะ เวย์ ไอ ไลค์ ดิ โอลด์ แลมพ์ อิน ยัวร์ รูม แวร์ ดิด ยู ไฟนด์ อิท"
+      "thaiPhonetic": "กู๊ด บาย เดอะ เวย์ ไอ ไลค์ ดิ โอลด์ แลมพ์ อิน ยัวร์ รูม แวร์ ดิด ยู ไฟนด์ อิท",
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +99,8 @@
         "i found it at the flea market",
         "from the flea market",
         "the flea market"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +108,8 @@
       "id": "turn-9",
       "text": "What a good find! Have fun with Noah tomorrow.",
       "thai": "ของดีเลยนะนั่น พรุ่งนี้เที่ยวกับโนอาห์ให้สนุกนะ",
-      "thaiPhonetic": "วัท อะ กู๊ด ไฟนด์ แฮฟ ฟัน วิธ โน-อาห์ ทู-มา-โร่ว"
+      "thaiPhonetic": "วัท อะ กู๊ด ไฟนด์ แฮฟ ฟัน วิธ โน-อาห์ ทู-มา-โร่ว",
+      "audio": "audio/dialogues/06-grade-school/014-around-town/turn-9.mp3"
     }
   ]
 }

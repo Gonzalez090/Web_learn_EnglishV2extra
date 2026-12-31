@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hmm, I saw this shop ten minutes ago. I don't know where we are! What should we do?",
       "thai": "อืม พ่อเห็นร้านนี้เมื่อสิบนาทีก่อน พ่อไม่รู้ว่าเราอยู่ไหนแล้ว ทำยังไงดี",
-      "thaiPhonetic": "อืมม์ ไอ ซอ ดิส ชาพ เท็น มิ-นิทส์ อะ-โก ไอ โดนท์ โน แวร์ วี อาร์ วัท ชูด วี ดู"
+      "thaiPhonetic": "อืมม์ ไอ ซอ ดิส ชาพ เท็น มิ-นิทส์ อะ-โก ไอ โดนท์ โน แวร์ วี อาร์ วัท ชูด วี ดู",
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "let's ask someone",
         "we should ask someone",
         "let's ask for help"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "OK! I'll just drive to the end of this road first.",
       "thai": "ได้เลย พ่อขอขับไปให้สุดถนนนี้ก่อนนะ",
-      "thaiPhonetic": "โอ-เค ไอล์ จัสท์ ไดรฟ์ ทู ดิ เอนด์ อัฟ ดิส โรด เฟิร์สท์"
+      "thaiPhonetic": "โอ-เค ไอล์ จัสท์ ไดรฟ์ ทู ดิ เอนด์ อัฟ ดิส โรด เฟิร์สท์",
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -49,7 +52,8 @@
         "it is a dead end",
         "a dead end",
         "stop"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -57,7 +61,8 @@
       "id": "turn-5",
       "text": "Oh, you're right! I'll go back and turn left here.",
       "thai": "จริงด้วย งั้นพ่อถอยกลับแล้วเลี้ยวซ้ายตรงนี้นะ",
-      "thaiPhonetic": "โอ ยัวร์ ไรท์ ไอล์ โก แบ็ค แอนด์ เทิร์น เล็ฟท์ เฮียร์"
+      "thaiPhonetic": "โอ ยัวร์ ไรท์ ไอล์ โก แบ็ค แอนด์ เทิร์น เล็ฟท์ เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -72,7 +77,8 @@
         "one-way street",
         "you can't turn here",
         "no you can't turn here"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -80,7 +86,8 @@
       "id": "turn-7",
       "text": "Excuse me! I'm lost, too. Where is the bank? Can you see it from your car?",
       "thai": "ขอโทษนะคะ ฉันก็หลงทางเหมือนกัน ธนาคารอยู่ไหนคะ มองจากในรถเห็นไหมคะ",
-      "thaiPhonetic": "เอ็กซ์-คิวส์ มี ไอม์ ลอสท์ ทู แวร์ อิซ เดอะ แบงค์ แคน ยู ซี อิท ฟรัม ยัวร์ คาร์"
+      "thaiPhonetic": "เอ็กซ์-คิวส์ มี ไอม์ ลอสท์ ทู แวร์ อิซ เดอะ แบงค์ แคน ยู ซี อิท ฟรัม ยัวร์ คาร์",
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -97,7 +104,8 @@
         "it's next to the park",
         "the bank is next to the park",
         "it's over there next to the park"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -105,7 +113,8 @@
       "id": "turn-9",
       "text": "Thank you so much! And the main road is behind you. Good luck!",
       "thai": "ขอบคุณมากนะคะ ส่วนถนนใหญ่อยู่ข้างหลังพวกคุณค่ะ โชคดีนะคะ",
-      "thaiPhonetic": "แธงค์ ยู โซ มัช แอนด์ เดอะ เมน โรด อิซ บิ-ไฮนด์ ยู กู๊ด ลัค"
+      "thaiPhonetic": "แธงค์ ยู โซ มัช แอนด์ เดอะ เมน โรด อิซ บิ-ไฮนด์ ยู กู๊ด ลัค",
+      "audio": "audio/dialogues/06-grade-school/011-asking-the-way/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hey! I sent you three messages last night. Are you OK?",
       "thai": "นี่ เมื่อคืนฉันส่งข้อความหาเธอตั้งสามข้อความ เธอโอเคไหม",
-      "thaiPhonetic": "เฮ ไอ เซนท์ ยู ธรี เม-ซิ-จิซ แลสท์ ไนท์ อาร์ ยู โอ-เค"
+      "thaiPhonetic": "เฮ ไอ เซนท์ ยู ธรี เม-ซิ-จิซ แลสท์ ไนท์ อาร์ ยู โอ-เค",
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "i was sleeping",
         "yes i was asleep",
         "sorry i went to bed early"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "That's OK! But this morning you wrote, \"I love my new duck.\" Do you have a duck?",
       "thai": "ไม่เป็นไร แต่เมื่อเช้าเธอเขียนว่า \"ฉันรักเป็ดตัวใหม่ของฉัน\" เธอมีเป็ดเหรอ",
-      "thaiPhonetic": "แดทส์ โอ-เค บัท ดิส มอร์-นิ่ง ยู โรท ไอ เลิฟ มาย นู ดั๊ค ดู ยู แฮฟ อะ ดั๊ค"
+      "thaiPhonetic": "แดทส์ โอ-เค บัท ดิส มอร์-นิ่ง ยู โรท ไอ เลิฟ มาย นู ดั๊ค ดู ยู แฮฟ อะ ดั๊ค",
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "no i don't have a duck",
         "that's the wrong word",
         "no my phone changed it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "Ha ha, that's so funny! Now, how can I get news from our soccer team?",
       "thai": "ฮ่าๆ ตลกจัง แล้วฉันจะรู้ข่าวจากทีมฟุตบอลของเราได้ยังไง",
-      "thaiPhonetic": "ฮา ฮา แดทส์ โซ ฟัน-นี่ นาว ฮาว แคน ไอ เก็ท นูซ ฟรัม อาวร์ ซาค-เก้อร์ ทีม"
+      "thaiPhonetic": "ฮา ฮา แดทส์ โซ ฟัน-นี่ นาว ฮาว แคน ไอ เก็ท นูซ ฟรัม อาวร์ ซาค-เก้อร์ ทีม",
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +86,8 @@
         "i can add you",
         "i'll add you now",
         "i'll send you the news"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +95,8 @@
       "id": "turn-7",
       "text": "Thanks! I'll say hi to everyone.",
       "thai": "ขอบใจ เดี๋ยวฉันไปทักทายทุกคนนะ",
-      "thaiPhonetic": "แธงค์ส ไอล์ เซย์ ไฮ ทู เอฟ-วรี-วัน"
+      "thaiPhonetic": "แธงค์ส ไอล์ เซย์ ไฮ ทู เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -97,7 +104,8 @@
       "id": "turn-8",
       "text": "Hello! I got your email, but where is your homework?",
       "thai": "สวัสดีจ้ะ ครูได้อีเมลของหนูแล้ว แต่การบ้านอยู่ไหนจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ไอ กาท ยัวร์ อี-เมล บัท แวร์ อิซ ยัวร์ โฮม-เวิร์ค"
+      "thaiPhonetic": "เฮล-โล่ว ไอ กาท ยัวร์ อี-เมล บัท แวร์ อิซ ยัวร์ โฮม-เวิร์ค",
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -115,7 +123,8 @@
         "i forgot to send it",
         "sorry i forgot it",
         "oh no i forgot it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -123,7 +132,8 @@
       "id": "turn-10",
       "text": "No problem. I'll check my email again tonight.",
       "thai": "ไม่เป็นไรจ้ะ คืนนี้ครูจะเช็กอีเมลอีกรอบนะ",
-      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ เช็ค มาย อี-เมล อะ-เกน ทู-ไนท์"
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ เช็ค มาย อี-เมล อะ-เกน ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/052-sending-messages/turn-10.mp3"
     }
   ]
 }

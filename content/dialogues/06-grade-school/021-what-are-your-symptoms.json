@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hey, you were the fastest runner! Why did you stop?",
       "thai": "นี่ เธอวิ่งเร็วที่สุดเลยนะ ทำไมหยุดล่ะ",
-      "thaiPhonetic": "เฮ ยู เวอร์ เดอะ แฟส-เทสท์ รัน-เน่อร์ วาย ดิด ยู สตาพ"
+      "thaiPhonetic": "เฮ ยู เวอร์ เดอะ แฟส-เทสท์ รัน-เน่อร์ วาย ดิด ยู สตาพ",
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "my leg hurts",
         "because my leg hurts",
         "my leg hurts a lot"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Hello! Please sit down. I heard you fell, too. What's wrong with your ankle?",
       "thai": "สวัสดีจ้ะ นั่งก่อนนะ หมอได้ยินว่าหนูล้มด้วย ข้อเท้าเป็นอะไรจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว พลีส ซิท ดาวน์ ไอ เฮิร์ด ยู เฟล ทู วัทส์ รอง วิธ ยัวร์ แอง-เคิ่ล"
+      "thaiPhonetic": "เฮล-โล่ว พลีส ซิท ดาวน์ ไอ เฮิร์ด ยู เฟล ทู วัทส์ รอง วิธ ยัวร์ แอง-เคิ่ล",
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "i can't walk on it",
         "it hurts a lot",
         "it hurts"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "I'll put some ice on it. You look very tired, too. Why is that?",
       "thai": "เดี๋ยวหมอประคบน้ำแข็งให้นะ หนูดูเหนื่อยมากด้วย เป็นเพราะอะไรจ๊ะ",
-      "thaiPhonetic": "ไอล์ พุท ซัม ไอซ์ อาน อิท ยู ลุค เว-รี่ ไท-เอิร์ด ทู วาย อิซ แดท"
+      "thaiPhonetic": "ไอล์ พุท ซัม ไอซ์ อาน อิท ยู ลุค เว-รี่ ไท-เอิร์ด ทู วาย อิซ แดท",
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -77,7 +82,8 @@
         "because i didn't sleep last night",
         "i didn't sleep well",
         "i couldn't sleep last night"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -85,7 +91,8 @@
       "id": "turn-7",
       "text": "You need a good night's sleep. And what is this red spot on your arm?",
       "thai": "คืนนี้ต้องนอนให้เต็มที่นะ แล้วจุดแดงบนแขนนี้คืออะไรจ๊ะ",
-      "thaiPhonetic": "ยู นีด อะ กู๊ด ไนท์ส สลีพ แอนด์ วัท อิซ ดิส เร็ด สปาท อาน ยัวร์ อาร์ม"
+      "thaiPhonetic": "ยู นีด อะ กู๊ด ไนท์ส สลีพ แอนด์ วัท อิซ ดิส เร็ด สปาท อาน ยัวร์ อาร์ม",
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -103,7 +110,8 @@
         "a mosquito bite",
         "it's itchy",
         "a bug bite"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -111,7 +119,8 @@
       "id": "turn-9",
       "text": "Don't scratch it. This cream will help. Get well soon!",
       "thai": "อย่าเกานะจ๊ะ ครีมนี้ช่วยได้ หายไวๆ นะ",
-      "thaiPhonetic": "โดนท์ สแครทช์ อิท ดิส ครีม วิล เฮลพ์ เก็ท เวล ซูน"
+      "thaiPhonetic": "โดนท์ สแครทช์ อิท ดิส ครีม วิล เฮลพ์ เก็ท เวล ซูน",
+      "audio": "audio/dialogues/06-grade-school/021-what-are-your-symptoms/turn-9.mp3"
     }
   ]
 }

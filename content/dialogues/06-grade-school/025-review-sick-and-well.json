@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Your chair was empty all day yesterday! Where were you?",
       "thai": "เมื่อวานเก้าอี้เธอว่างทั้งวันเลย เธอไปไหนมา",
-      "thaiPhonetic": "ยัวร์ แชร์ วัซ เอ็มพ์-ตี้ ออล เดย์ เยส-เท่อร์-เดย์ แวร์ เวอร์ ยู"
+      "thaiPhonetic": "ยัวร์ แชร์ วัซ เอ็มพ์-ตี้ ออล เดย์ เยส-เท่อร์-เดย์ แวร์ เวอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "i was at home",
         "i ate old shrimp",
         "i stayed home"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Oh no! Let's do something fun, then. Do you want to go to the pool?",
       "thai": "แย่จัง งั้นไปทำอะไรสนุกๆ กัน ไปสระว่ายน้ำไหม",
-      "thaiPhonetic": "โอ โน เล็ทส์ ดู ซัม-ธิง ฟัน เด็น ดู ยู วานท์ ทู โก ทู เดอะ พูล"
+      "thaiPhonetic": "โอ โน เล็ทส์ ดู ซัม-ธิง ฟัน เด็น ดู ยู วานท์ ทู โก ทู เดอะ พูล",
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -54,7 +57,8 @@
         "no i can't go swimming",
         "my ear hurts",
         "i can't swim"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -62,7 +66,8 @@
       "id": "turn-5",
       "text": "Hello again! You took your ear medicine this morning. How do you feel now?",
       "thai": "เจอกันอีกแล้วนะ เมื่อเช้าหนูกินยาแก้หูอักเสบแล้ว ตอนนี้รู้สึกยังไงจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว อะ-เกน ยู ทุค ยัวร์ เอียร์ เม-ดิ-ซิน ดิส มอร์-นิ่ง ฮาว ดู ยู ฟีล นาว"
+      "thaiPhonetic": "เฮล-โล่ว อะ-เกน ยู ทุค ยัวร์ เอียร์ เม-ดิ-ซิน ดิส มอร์-นิ่ง ฮาว ดู ยู ฟีล นาว",
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +86,8 @@
         "i want to sleep",
         "i'm sleepy",
         "i'm tired"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +95,8 @@
       "id": "turn-7",
       "text": "That's normal. Stay home for two days. Do you need anything else from me?",
       "thai": "เป็นเรื่องปกติจ้ะ หยุดพักที่บ้านสองวันนะ ต้องการอะไรจากหมออีกไหมจ๊ะ",
-      "thaiPhonetic": "แดทส์ นอร์-เมิ่ล สเตย์ โฮม ฟอร์ ทู เดย์ส ดู ยู นีด เอ-นี่-ธิง เอลส์ ฟรัม มี"
+      "thaiPhonetic": "แดทส์ นอร์-เมิ่ล สเตย์ โฮม ฟอร์ ทู เดย์ส ดู ยู นีด เอ-นี่-ธิง เอลส์ ฟรัม มี",
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -106,7 +113,8 @@
         "a note for my school please",
         "can you write a note for my school",
         "a doctor's note please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -114,7 +122,8 @@
       "id": "turn-9",
       "text": "Of course! Here it is. Sleep well and drink lots of water.",
       "thai": "ได้เลยจ้ะ นี่จ้ะ นอนให้เยอะๆ แล้วก็ดื่มน้ำมากๆ นะ",
-      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิท อิซ สลีพ เวล แอนด์ ดริงค์ ลาทส์ อัฟ วอ-เด้อร์"
+      "thaiPhonetic": "อัฟ คอร์ส เฮียร์ อิท อิซ สลีพ เวล แอนด์ ดริงค์ ลาทส์ อัฟ วอ-เด้อร์",
+      "audio": "audio/dialogues/06-grade-school/025-review-sick-and-well/turn-9.mp3"
     }
   ]
 }

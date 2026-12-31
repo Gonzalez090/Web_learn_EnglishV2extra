@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm free on Saturday and Sunday! What about you?",
       "thai": "วันเสาร์อาทิตย์ฉันว่าง แล้วเธอล่ะ",
-      "thaiPhonetic": "ไอม์ ฟรี อาน แซท-เท่อร์-เดย์ แอนด์ ซัน-เดย์ วัท อะ-เบาท์ ยู"
+      "thaiPhonetic": "ไอม์ ฟรี อาน แซท-เท่อร์-เดย์ แอนด์ ซัน-เดย์ วัท อะ-เบาท์ ยู",
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "let's play together",
         "let's do something together",
         "do you want to play"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Yes! What do you want to do?",
       "thai": "เอาสิ เธออยากทำอะไรล่ะ",
-      "thaiPhonetic": "เยส วัท ดู ยู วานท์ ทู ดู"
+      "thaiPhonetic": "เยส วัท ดู ยู วานท์ ทู ดู",
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "let's play with my kitten",
         "do you want to see my kitten",
         "come and see my kitten"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "A new kitten? I want to see it! Oh, and I'll be at the school show early tomorrow.",
       "thai": "ลูกแมวตัวใหม่เหรอ อยากเห็นจัง อ้อ พรุ่งนี้ฉันจะไปถึงงานแสดงของโรงเรียนก่อนเวลานะ",
-      "thaiPhonetic": "อะ นู คิท-เทิ่น ไอ วานท์ ทู ซี อิท โอ แอนด์ ไอล์ บี แอท เดอะ สคูล โชว์ เออร์-ลี่ ทู-มา-โร่ว"
+      "thaiPhonetic": "อะ นู คิท-เทิ่น ไอ วานท์ ทู ซี อิท โอ แอนด์ ไอล์ บี แอท เดอะ สคูล โชว์ เออร์-ลี่ ทู-มา-โร่ว",
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +87,8 @@
         "i want to sit with you",
         "can i sit with you",
         "let's sit together"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +96,8 @@
       "id": "turn-7",
       "text": "No problem! I'll find two good ones.",
       "thai": "ไม่มีปัญหา เดี๋ยวฉันหาที่ดีๆ ให้สองที่",
-      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ ไฟนด์ ทู กู๊ด วันส์"
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ ไฟนด์ ทู กู๊ด วันส์",
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +105,8 @@
       "id": "turn-8",
       "text": "That smells good! Why are you taking noodles to the party tonight?",
       "thai": "หอมจังเลย ทำไมเอาก๋วยเตี๋ยวไปงานปาร์ตี้คืนนี้ล่ะจ๊ะ",
-      "thaiPhonetic": "แดท สเมลส์ กู๊ด วาย อาร์ ยู เท-คิ่ง นู-เดิ้ลส์ ทู เดอะ พาร์-ตี้ ทู-ไนท์"
+      "thaiPhonetic": "แดท สเมลส์ กู๊ด วาย อาร์ ยู เท-คิ่ง นู-เดิ้ลส์ ทู เดอะ พาร์-ตี้ ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -116,7 +124,8 @@
         "because everyone brings food",
         "to share with my friends",
         "they are for my friends"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -124,7 +133,8 @@
       "id": "turn-10",
       "text": "What a nice idea! Your friends will love them.",
       "thai": "ความคิดดีจังจ้ะ เพื่อนๆ ต้องชอบแน่เลย",
-      "thaiPhonetic": "วัท อะ ไนซ์ ไอ-เดีย ยัวร์ เฟรนด์ส วิล เลิฟ เด็ม"
+      "thaiPhonetic": "วัท อะ ไนซ์ ไอ-เดีย ยัวร์ เฟรนด์ส วิล เลิฟ เด็ม",
+      "audio": "audio/dialogues/06-grade-school/047-would-you-like-to-come/turn-10.mp3"
     }
   ]
 }

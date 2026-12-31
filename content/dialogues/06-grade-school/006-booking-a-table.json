@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good evening, this is Carlos. What can I do for you?",
       "thai": "สวัสดีตอนเย็นครับ ผมคาร์ลอสครับ มีอะไรให้ช่วยไหมครับ",
-      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง ดิส อิซ คาร์-โลส วัท แคน ไอ ดู ฟอร์ ยู"
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง ดิส อิซ คาร์-โลส วัท แคน ไอ ดู ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "can i book a table",
         "i'd like to book a table",
         "i want to reserve a table"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "Yes, we have one at seven. Where would you like to sit?",
       "thai": "มีครับ หนึ่งทุ่มว่างหนึ่งโต๊ะ อยากนั่งตรงไหนครับ",
-      "thaiPhonetic": "เยส วี แฮฟ วัน แอท เซฟ-เวิ่น แวร์ วูด ยู ไลค์ ทู ซิท"
+      "thaiPhonetic": "เยส วี แฮฟ วัน แอท เซฟ-เวิ่น แวร์ วูด ยู ไลค์ ทู ซิท",
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "by the window please",
         "near the window",
         "next to the window"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "Of course! What else would you like to know?",
       "thai": "ได้เลยครับ อยากทราบอะไรอีกไหมครับ",
-      "thaiPhonetic": "อัฟ คอร์ส วัท เอลส์ วูด ยู ไลค์ ทู โน"
+      "thaiPhonetic": "อัฟ คอร์ส วัท เอลส์ วูด ยู ไลค์ ทู โน",
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -77,7 +82,8 @@
         "what should we wear",
         "what should i wear",
         "can i wear jeans"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -85,7 +91,8 @@
       "id": "turn-7",
       "text": "Shorts are fine here. See you tonight!",
       "thai": "ใส่กางเกงขาสั้นได้ครับ แล้วเจอกันคืนนี้นะครับ",
-      "thaiPhonetic": "ชอร์ทส์ อาร์ ไฟน์ เฮียร์ ซี ยู ทู-ไนท์"
+      "thaiPhonetic": "ชอร์ทส์ อาร์ ไฟน์ เฮียร์ ซี ยู ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +100,8 @@
       "id": "turn-8",
       "text": "Good job on the phone! Why do you like that restaurant so much?",
       "thai": "คุยโทรศัพท์เก่งมากจ้ะ ทำไมลูกชอบร้านนั้นมากขนาดนี้ล่ะ",
-      "thaiPhonetic": "กู๊ด จาบ อาน เดอะ โฟน วาย ดู ยู ไลค์ แดท เรส-เตอะ-รานท์ โซ มัช"
+      "thaiPhonetic": "กู๊ด จาบ อาน เดอะ โฟน วาย ดู ยู ไลค์ แดท เรส-เตอะ-รานท์ โซ มัช",
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -108,7 +116,8 @@
         "live music",
         "because of the live music",
         "i like the music"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -116,7 +125,8 @@
       "id": "turn-10",
       "text": "That sounds fun! Let's get ready.",
       "thai": "น่าสนุกจัง ไปเตรียมตัวกันเถอะ",
-      "thaiPhonetic": "แดท ซาวนด์ส ฟัน เล็ทส์ เก็ท เร็ด-ดี้"
+      "thaiPhonetic": "แดท ซาวนด์ส ฟัน เล็ทส์ เก็ท เร็ด-ดี้",
+      "audio": "audio/dialogues/06-grade-school/006-booking-a-table/turn-10.mp3"
     }
   ]
 }

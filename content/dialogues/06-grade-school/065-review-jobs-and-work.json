@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Today we're talking about jobs. Who writes the news?",
       "thai": "วันนี้เราจะคุยกันเรื่องอาชีพจ้ะ ใครเป็นคนเขียนข่าวจ๊ะ",
-      "thaiPhonetic": "ทู-เดย์ เวียร์ ทอล์ค-กิ้ง อะ-เบาท์ จาบส์ ฮู ไรท์ส เดอะ นูซ"
+      "thaiPhonetic": "ทู-เดย์ เวียร์ ทอล์ค-กิ้ง อะ-เบาท์ จาบส์ ฮู ไรท์ส เดอะ นูซ",
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "a news writer",
         "a person who asks questions",
         "a writer"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Very good! Now, tell us about your family. Why does your mom like her job?",
       "thai": "ดีมากจ้ะ ทีนี้เล่าเรื่องครอบครัวให้ฟังหน่อย ทำไมคุณแม่ถึงชอบงานของคุณแม่จ๊ะ",
-      "thaiPhonetic": "เว-รี่ กู๊ด นาว เทล อัส อะ-เบาท์ ยัวร์ แฟม-มะ-ลี่ วาย ดัส ยัวร์ มาม ไลค์ เฮอร์ จาบ"
+      "thaiPhonetic": "เว-รี่ กู๊ด นาว เทล อัส อะ-เบาท์ ยัวร์ แฟม-มะ-ลี่ วาย ดัส ยัวร์ มาม ไลค์ เฮอร์ จาบ",
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "the people are nice",
         "she has nice friends there",
         "it's fun"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "That's lovely! See you tomorrow.",
       "thai": "ดีจังเลยจ้ะ เจอกันพรุ่งนี้นะ",
-      "thaiPhonetic": "แดทส์ เลิฟ-ลี่ ซี ยู ทู-มา-โร่ว"
+      "thaiPhonetic": "แดทส์ เลิฟ-ลี่ ซี ยู ทู-มา-โร่ว",
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +77,8 @@
       "id": "turn-6",
       "text": "Hello, dear! It's eight o'clock. Where is your dad?",
       "thai": "หวัดดีจ้ะหลาน สองทุ่มแล้วนะ พ่อไปไหนล่ะจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว เดียร์ อิทส์ เอท อะ-คลาค แวร์ อิซ ยัวร์ แดด"
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ อิทส์ เอท อะ-คลาค แวร์ อิซ ยัวร์ แดด",
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -90,7 +96,8 @@
         "he is at the office",
         "he will be home late",
         "he's working"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +105,8 @@
       "id": "turn-8",
       "text": "Your dad works so hard! Do you work, too? How do you get money for toys?",
       "thai": "พ่อของหลานขยันจริงๆ แล้วหลานทำงานด้วยไหม เอาเงินที่ไหนไปซื้อของเล่น",
-      "thaiPhonetic": "ยัวร์ แดด เวิร์คส์ โซ ฮาร์ด ดู ยู เวิร์ค ทู ฮาว ดู ยู เก็ท มัน-นี่ ฟอร์ ทอยส์"
+      "thaiPhonetic": "ยัวร์ แดด เวิร์คส์ โซ ฮาร์ด ดู ยู เวิร์ค ทู ฮาว ดู ยู เก็ท มัน-นี่ ฟอร์ ทอยส์",
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "yes i wash dad's car",
         "dad gives me fifty baht",
         "i help dad"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Good for you! You can wash my car next.",
       "thai": "เก่งมาก คราวหน้ามาล้างรถให้ปู่ด้วยสิ",
-      "thaiPhonetic": "กู๊ด ฟอร์ ยู ยู แคน วาช มาย คาร์ เน็กซ์"
+      "thaiPhonetic": "กู๊ด ฟอร์ ยู ยู แคน วาช มาย คาร์ เน็กซ์",
+      "audio": "audio/dialogues/06-grade-school/065-review-jobs-and-work/turn-10.mp3"
     }
   ]
 }

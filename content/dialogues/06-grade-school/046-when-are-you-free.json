@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "What do you like to do after your homework?",
       "thai": "ทำการบ้านเสร็จแล้วเธอชอบทำอะไร",
-      "thaiPhonetic": "วัท ดู ยู ไลค์ ทู ดู แอฟ-เท่อร์ ยัวร์ โฮม-เวิร์ค"
+      "thaiPhonetic": "วัท ดู ยู ไลค์ ทู ดู แอฟ-เท่อร์ ยัวร์ โฮม-เวิร์ค",
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "i like playing chess",
         "i read books",
         "i like to draw"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "I play chess, too! Can you come to my house today?",
       "thai": "ฉันก็เล่นหมากรุกเหมือนกัน วันนี้มาบ้านฉันได้ไหม",
-      "thaiPhonetic": "ไอ เพลย์ เช็ส ทู แคน ยู คัม ทู มาย เฮาส์ ทู-เดย์"
+      "thaiPhonetic": "ไอ เพลย์ เช็ส ทู แคน ยู คัม ทู มาย เฮาส์ ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "no i can't",
         "i'm free tomorrow",
         "can i come tomorrow"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "OK, tomorrow is good! What time should we meet?",
       "thai": "โอเค พรุ่งนี้ก็ได้ เจอกันกี่โมงดี",
-      "thaiPhonetic": "โอ-เค ทู-มา-โร่ว อิซ กู๊ด วัท ไทม์ ชูด วี มีท"
+      "thaiPhonetic": "โอ-เค ทู-มา-โร่ว อิซ กู๊ด วัท ไทม์ ชูด วี มีท",
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +88,8 @@
         "three thirty",
         "how about three thirty",
         "after school"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +97,8 @@
       "id": "turn-7",
       "text": "Great! I'll get my chess board ready.",
       "thai": "เยี่ยม เดี๋ยวฉันเตรียมกระดานหมากรุกไว้",
-      "thaiPhonetic": "เกรท ไอล์ เก็ท มาย เช็ส บอร์ด เร็ด-ดี้"
+      "thaiPhonetic": "เกรท ไอล์ เก็ท มาย เช็ส บอร์ด เร็ด-ดี้",
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "You have so many plans, dear! Will you remember to call me on Sunday?",
       "thai": "หลานมีแผนเยอะจังเลยนะจ๊ะ จะจำได้ไหมว่าต้องโทรหายายวันอาทิตย์",
-      "thaiPhonetic": "ยู แฮฟ โซ เม-นี่ แพลนส์ เดียร์ วิล ยู รี-เมม-เบ้อร์ ทู คอล มี อาน ซัน-เดย์"
+      "thaiPhonetic": "ยู แฮฟ โซ เม-นี่ แพลนส์ เดียร์ วิล ยู รี-เมม-เบ้อร์ ทู คอล มี อาน ซัน-เดย์",
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "i won't forget",
         "of course",
         "yes i'll remember"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Good! I can't wait to talk to you.",
       "thai": "ดีจ้ะ ยายรอคุยกับหลานอยู่นะ",
-      "thaiPhonetic": "กู๊ด ไอ แคนท์ เวท ทู ทอล์ค ทู ยู"
+      "thaiPhonetic": "กู๊ด ไอ แคนท์ เวท ทู ทอล์ค ทู ยู",
+      "audio": "audio/dialogues/06-grade-school/046-when-are-you-free/turn-10.mp3"
     }
   ]
 }

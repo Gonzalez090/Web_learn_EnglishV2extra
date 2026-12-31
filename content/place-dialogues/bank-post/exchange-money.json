@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello! Welcome home from America! So, you want to change your dollars for baht. What would you like to know first?",
       "thai": "สวัสดีครับ ยินดีต้อนรับกลับจากอเมริกาครับ หนูอยากแลกดอลลาร์เป็นเงินบาทสินะครับ อยากรู้อะไรก่อนดีครับ",
-      "thaiPhonetic": "เฮล-โล่ว เวล-เคิ่ม โฮม ฟรัม อะ-เม-ริ-เคอะ โซ ยู วานท์ ทู เชนจ์ ยัวร์ ดา-เล่อร์ส ฟอร์ บาท วัท วูด ยู ไลค์ ทู โน เฟิร์สท์"
+      "thaiPhonetic": "เฮล-โล่ว เวล-เคิ่ม โฮม ฟรัม อะ-เม-ริ-เคอะ โซ ยู วานท์ ทู เชนจ์ ยัวร์ ดา-เล่อร์ส ฟอร์ บาท วัท วูด ยู ไลค์ ทู โน เฟิร์สท์",
+      "audio": "audio/places/bank-post/exchange-money/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "how much can i get",
         "what is the exchange rate",
         "what is the rate today"
-      ]
+      ],
+      "audio": "audio/places/bank-post/exchange-money/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "You can get thirty-two baht today. Wow, you still have fifty dollars! How do you save so much money?",
       "thai": "วันนี้แลกได้สามสิบสองบาทครับ โอ้โห หนูยังเหลือตั้งห้าสิบดอลลาร์ เก็บเงินเก่งขนาดนี้ได้ยังไงครับ",
-      "thaiPhonetic": "ยู แคน เก็ท เธอร์-ตี้-ทู บาท ทู-เดย์ ว้าว ยู สติล แฮฟ ฟิฟ-ตี้ ดา-เล่อร์ส ฮาว ดู ยู เซฟ โซ มัช มัน-นี่"
+      "thaiPhonetic": "ยู แคน เก็ท เธอร์-ตี้-ทู บาท ทู-เดย์ ว้าว ยู สติล แฮฟ ฟิฟ-ตี้ ดา-เล่อร์ส ฮาว ดู ยู เซฟ โซ มัช มัน-นี่",
+      "audio": "audio/places/bank-post/exchange-money/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "i save money every week",
         "i save every week",
         "i save my money"
-      ]
+      ],
+      "audio": "audio/places/bank-post/exchange-money/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "That's very smart! Now, here is your baht. What kind of bills would you like?",
       "thai": "ฉลาดมากครับ ทีนี้ก็เงินบาทของหนู อยากได้แบงก์แบบไหนครับ",
-      "thaiPhonetic": "แดทส์ เว-รี่ สมาร์ท นาว เฮียร์ อิซ ยัวร์ บาท วัท ไคนด์ อัฟ บิลส์ วูด ยู ไลค์"
+      "thaiPhonetic": "แดทส์ เว-รี่ สมาร์ท นาว เฮียร์ อิซ ยัวร์ บาท วัท ไคนด์ อัฟ บิลส์ วูด ยู ไลค์",
+      "audio": "audio/places/bank-post/exchange-money/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +87,8 @@
         "can i have twenties",
         "small ones please",
         "twenties"
-      ]
+      ],
+      "audio": "audio/places/bank-post/exchange-money/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +96,8 @@
       "id": "turn-7",
       "text": "Here you go! Next time, you can change your money at this machine. It's very fast. Do you have any questions?",
       "thai": "นี่ครับ คราวหน้าหนูแลกเงินที่ตู้นี้ก็ได้นะครับ เร็วมากเลย มีคำถามไหมครับ",
-      "thaiPhonetic": "เฮียร์ ยู โก เน็กซ์ ไทม์ ยู แคน เชนจ์ ยัวร์ มัน-นี่ แอท ดิส มะ-ชีน อิทส์ เว-รี่ แฟสท์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+      "thaiPhonetic": "เฮียร์ ยู โก เน็กซ์ ไทม์ ยู แคน เชนจ์ ยัวร์ มัน-นี่ แอท ดิส มะ-ชีน อิทส์ เว-รี่ แฟสท์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์",
+      "audio": "audio/places/bank-post/exchange-money/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +114,8 @@
         "do i have to pay",
         "is the machine free",
         "do i have to pay to use it"
-      ]
+      ],
+      "audio": "audio/places/bank-post/exchange-money/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +123,8 @@
       "id": "turn-9",
       "text": "It's free to use! Put your money in your bag now, and get home safely.",
       "thai": "ใช้ฟรีครับ เก็บเงินใส่กระเป๋าให้เรียบร้อยนะครับ แล้วกลับบ้านดีๆ ครับ",
-      "thaiPhonetic": "อิทส์ ฟรี ทู ยูส พุท ยัวร์ มัน-นี่ อิน ยัวร์ แบ็ก นาว แอนด์ เก็ท โฮม เซฟ-ลี่"
+      "thaiPhonetic": "อิทส์ ฟรี ทู ยูส พุท ยัวร์ มัน-นี่ อิน ยัวร์ แบ็ก นาว แอนด์ เก็ท โฮม เซฟ-ลี่",
+      "audio": "audio/places/bank-post/exchange-money/turn-9.mp3"
     }
   ]
 }

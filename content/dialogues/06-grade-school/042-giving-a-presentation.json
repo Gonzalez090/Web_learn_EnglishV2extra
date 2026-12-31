@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "You didn't eat your dinner. Why are you nervous about tomorrow?",
       "thai": "ไม่กินข้าวเย็นเลย ทำไมตื่นเต้นเรื่องพรุ่งนี้ล่ะ",
-      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ยัวร์ ดิน-เน่อร์ วาย อาร์ ยู เนอร์-วัส อะ-เบาท์ ทู-มา-โร่ว"
+      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ยัวร์ ดิน-เน่อร์ วาย อาร์ ยู เนอร์-วัส อะ-เบาท์ ทู-มา-โร่ว",
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "i have to talk in front of the class",
         "i have to speak in front of everyone",
         "it's my turn to talk tomorrow"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Don't worry. You can do it! How can I help you tonight?",
       "thai": "ไม่ต้องห่วง ลูกทำได้อยู่แล้ว คืนนี้ให้พ่อช่วยอะไรดี",
-      "thaiPhonetic": "โดนท์ เวอ-รี่ ยู แคน ดู อิท ฮาว แคน ไอ เฮลพ์ ยู ทู-ไนท์"
+      "thaiPhonetic": "โดนท์ เวอ-รี่ ยู แคน ดู อิท ฮาว แคน ไอ เฮลพ์ ยู ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -54,7 +57,8 @@
         "can you listen to me",
         "please listen to me",
         "i want to practice with you"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -62,7 +66,8 @@
       "id": "turn-5",
       "text": "Sure, I'm listening. But what will you do if you forget your words?",
       "thai": "ได้สิ พ่อฟังอยู่ แต่ถ้าลืมคำขึ้นมาจะทำยังไง",
-      "thaiPhonetic": "ชัวร์ ไอม์ ลิ-เซิ่น-นิ่ง บัท วัท วิล ยู ดู อิฟ ยู ฟอร์-เก็ท ยัวร์ เวิร์ดส์"
+      "thaiPhonetic": "ชัวร์ ไอม์ ลิ-เซิ่น-นิ่ง บัท วัท วิล ยู ดู อิฟ ยู ฟอร์-เก็ท ยัวร์ เวิร์ดส์",
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "i look at my notes",
         "i read my notes",
         "i will stop and think"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "Very smart! Now go to bed early.",
       "thai": "ฉลาดมาก ทีนี้รีบเข้านอนนะ",
-      "thaiPhonetic": "เว-รี่ สมาร์ท นาว โก ทู เบ็ด เออร์-ลี่"
+      "thaiPhonetic": "เว-รี่ สมาร์ท นาว โก ทู เบ็ด เออร์-ลี่",
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +102,8 @@
       "id": "turn-8",
       "text": "Good morning! It's your turn now. What will you talk about today?",
       "thai": "อรุณสวัสดิ์จ้ะ ถึงตาหนูแล้วนะ วันนี้จะพูดเรื่องอะไรจ๊ะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิทส์ ยัวร์ เทิร์น นาว วัท วิล ยู ทอล์ค อะ-เบาท์ ทู-เดย์"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิทส์ ยัวร์ เทิร์น นาว วัท วิล ยู ทอล์ค อะ-เบาท์ ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -112,7 +120,8 @@
         "elephants in thailand",
         "i will talk about elephants",
         "about elephants in thailand"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -120,7 +129,8 @@
       "id": "turn-10",
       "text": "Wonderful! We all love elephants.",
       "thai": "เยี่ยมเลย พวกเราชอบช้างกันทุกคนจ้ะ",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล วี ออล เลิฟ เอล-ลิ-เฟินท์ส"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล วี ออล เลิฟ เอล-ลิ-เฟินท์ส",
+      "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-10.mp3"
     }
   ]
 }

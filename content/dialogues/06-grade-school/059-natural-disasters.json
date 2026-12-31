@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "A big storm is coming tonight. Where should I put these batteries?",
       "thai": "คืนนี้พายุใหญ่จะเข้า พ่อควรเก็บถ่านพวกนี้ไว้ที่ไหนดี",
-      "thaiPhonetic": "อะ บิ๊ก สตอร์ม อิซ คัม-มิ่ง ทู-ไนท์ แวร์ ชูด ไอ พุท ดีส แบท-เทอ-รี่ส์"
+      "thaiPhonetic": "อะ บิ๊ก สตอร์ม อิซ คัม-มิ่ง ทู-ไนท์ แวร์ ชูด ไอ พุท ดีส แบท-เทอ-รี่ส์",
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "in the red bag",
         "with the flashlight",
         "put them in the box"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Hello, dear! I saw the news about the storm. What will you eat if there is a flood?",
       "thai": "ฮัลโหลจ้ะหลาน ยายดูข่าวเรื่องพายุแล้ว ถ้าน้ำท่วมหลานจะกินอะไรกันล่ะจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว เดียร์ ไอ ซอ เดอะ นูซ อะ-เบาท์ เดอะ สตอร์ม วัท วิล ยู อีท อิฟ แดร์ อิซ อะ ฟลัด"
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ ไอ ซอ เดอะ นูซ อะ-เบาท์ เดอะ สตอร์ม วัท วิล ยู อีท อิฟ แดร์ อิซ อะ ฟลัด",
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "we have food at home",
         "don't worry we have food",
         "we have fish and rice"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "Good! Please be careful, all of you.",
       "thai": "ดีแล้วจ้ะ ระวังตัวกันด้วยนะทุกคน",
-      "thaiPhonetic": "กู๊ด พลีส บี แคร์-ฟุล ออล อัฟ ยู"
+      "thaiPhonetic": "กู๊ด พลีส บี แคร์-ฟุล ออล อัฟ ยู",
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +78,8 @@
       "id": "turn-6",
       "text": "Oh no! Water is coming under the door downstairs!",
       "thai": "แย่แล้ว น้ำเข้ามาใต้ประตูชั้นล่างแล้ว",
-      "thaiPhonetic": "โอ โน วอ-เด้อร์ อิซ คัม-มิ่ง อัน-เด้อร์ เดอะ ดอร์ ดาวน์-สแตร์ส"
+      "thaiPhonetic": "โอ โน วอ-เด้อร์ อิซ คัม-มิ่ง อัน-เด้อร์ เดอะ ดอร์ ดาวน์-สแตร์ส",
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +97,8 @@
         "we have to stop the water",
         "how can we stop it",
         "let's close the door"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "The water is still getting higher! Where should we go?",
       "thai": "น้ำยังสูงขึ้นเรื่อยๆ เลย เราควรไปที่ไหนดี",
-      "thaiPhonetic": "เดอะ วอ-เด้อร์ อิซ สติล เก็ท-ทิ่ง ไฮ-เอ้อร์ แวร์ ชูด วี โก"
+      "thaiPhonetic": "เดอะ วอ-เด้อร์ อิซ สติล เก็ท-ทิ่ง ไฮ-เอ้อร์ แวร์ ชูด วี โก",
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "to the hill",
         "let's go to the hill",
         "to a high place"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "OK, let's go together. I'll carry the kit!",
       "thai": "โอเค ไปด้วยกันนะ เดี๋ยวพี่ถือชุดฉุกเฉินเอง",
-      "thaiPhonetic": "โอ-เค เล็ทส์ โก ทู-เก็ด-เธ่อร์ ไอล์ แค-รี่ เดอะ คิท"
+      "thaiPhonetic": "โอ-เค เล็ทส์ โก ทู-เก็ด-เธ่อร์ ไอล์ แค-รี่ เดอะ คิท",
+      "audio": "audio/dialogues/06-grade-school/059-natural-disasters/turn-10.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello! You're new in this park. Where do you come from?",
       "thai": "สวัสดีจ้ะ เพิ่งมาสวนนี้ครั้งแรกใช่ไหม หนูมาจากที่ไหนจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ยัวร์ นู อิน ดิส พาร์ค แวร์ ดู ยู คัม ฟรัม"
+      "thaiPhonetic": "เฮล-โล่ว ยัวร์ นู อิน ดิส พาร์ค แวร์ ดู ยู คัม ฟรัม",
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "i come from thailand",
         "i'm from thailand",
         "thailand"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "I want to visit Thailand one day! Which city is your home in?",
       "thai": "สักวันฉันอยากไปเที่ยวไทย บ้านเธออยู่เมืองไหน",
-      "thaiPhonetic": "ไอ วานท์ ทู วิซ-ซิท ไท-แลนด์ วัน เดย์ วิช ซิท-ตี้ อิซ ยัวร์ โฮม อิน"
+      "thaiPhonetic": "ไอ วานท์ ทู วิซ-ซิท ไท-แลนด์ วัน เดย์ วิช ซิท-ตี้ อิซ ยัวร์ โฮม อิน",
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "i'm from bangkok",
         "my home is in bangkok",
         "in bangkok"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "You speak very well! What do you speak at home?",
       "thai": "หนูพูดเก่งมากเลย อยู่บ้านหนูพูดภาษาอะไรจ๊ะ",
-      "thaiPhonetic": "ยู สปีค เว-รี่ เวล วัท ดู ยู สปีค แอท โฮม"
+      "thaiPhonetic": "ยู สปีค เว-รี่ เวล วัท ดู ยู สปีค แอท โฮม",
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -74,7 +79,8 @@
         "thai",
         "i speak thai",
         "i speak thai at home"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -82,7 +88,8 @@
       "id": "turn-7",
       "text": "Your mom and dad are far away. Who do you live with here?",
       "thai": "พ่อแม่เธออยู่ไกล อยู่ที่นี่เธอพักกับใคร",
-      "thaiPhonetic": "ยัวร์ มาม แอนด์ แดด อาร์ ฟาร์ อะ-เวย์ ฮู ดู ยู ลิฟ วิธ เฮียร์"
+      "thaiPhonetic": "ยัวร์ มาม แอนด์ แดด อาร์ ฟาร์ อะ-เวย์ ฮู ดู ยู ลิฟ วิธ เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -98,7 +105,8 @@
         "with a kind family",
         "i live with a kind family",
         "i live with a nice family"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -106,7 +114,8 @@
       "id": "turn-9",
       "text": "How nice! I hope you have a wonderful year here.",
       "thai": "ดีจังเลย ขอให้หนูมีปีที่แสนวิเศษที่นี่นะ",
-      "thaiPhonetic": "ฮาว ไนซ์ ไอ โฮพ ยู แฮฟ อะ วัน-เดอร์-ฟุล เยียร์ เฮียร์"
+      "thaiPhonetic": "ฮาว ไนซ์ ไอ โฮพ ยู แฮฟ อะ วัน-เดอร์-ฟุล เยียร์ เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/002-where-are-you-from/turn-9.mp3"
     }
   ]
 }

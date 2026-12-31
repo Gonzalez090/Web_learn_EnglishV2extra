@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Welcome back to the bank! You look worried. What happened?",
       "thai": "ยินดีต้อนรับกลับมาค่ะ ดูกังวลนะคะ เกิดอะไรขึ้นคะ",
-      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ทู เดอะ แบงค์ ยู ลุค เวอร์-รี่ด วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค ทู เดอะ แบงค์ ยู ลุค เวอร์-รี่ด วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "i lost my bank card",
         "i can't find my card",
         "what should i do"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Don't worry. I'll make a new one for you today.",
       "thai": "ไม่ต้องกังวลค่ะ วันนี้จะทำใบใหม่ให้เลยค่ะ",
-      "thaiPhonetic": "โดนท์ เวอ-รี่ ไอล์ เมค อะ นู วัน ฟอร์ ยู ทู-เดย์"
+      "thaiPhonetic": "โดนท์ เวอ-รี่ ไอล์ เมค อะ นู วัน ฟอร์ ยู ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -45,7 +48,8 @@
       "id": "turn-4",
       "text": "Good afternoon! Who will get this box?",
       "thai": "สวัสดีตอนบ่ายจ้ะ กล่องนี้ส่งให้ใคร",
-      "thaiPhonetic": "กู๊ด แอฟ-เท่อร์-นูน ฮู วิล เก็ท ดิส บากซ์"
+      "thaiPhonetic": "กู๊ด แอฟ-เท่อร์-นูน ฮู วิล เก็ท ดิส บากซ์",
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -60,7 +64,8 @@
         "it's for my grandma",
         "for my grandma",
         "this is her address"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +73,8 @@
       "id": "turn-6",
       "text": "How sweet! There's a camera inside. Do you want to pay a little more to keep it safe?",
       "thai": "น่ารักจัง ข้างในมีกล้องอยู่นะ อยากจ่ายเพิ่มอีกนิดเพื่อความปลอดภัยไหม",
-      "thaiPhonetic": "ฮาว สวีท แดร์ส อะ แคม-เมอ-ร่า อิน-ไซด์ ดู ยู วานท์ ทู เพย์ อะ ลิ-เดิ้ล มอร์ ทู คีพ อิท เซฟ"
+      "thaiPhonetic": "ฮาว สวีท แดร์ส อะ แคม-เมอ-ร่า อิน-ไซด์ ดู ยู วานท์ ทู เพย์ อะ ลิ-เดิ้ล มอร์ ทู คีพ อิท เซฟ",
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +91,8 @@
         "yes please it's expensive",
         "yes the camera is expensive",
         "yes please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +100,8 @@
       "id": "turn-8",
       "text": "You did so many things today! I paid for our lunch while you were busy.",
       "thai": "วันนี้เธอทำธุระตั้งหลายอย่าง ตอนเธอยุ่งอยู่ฉันจ่ายค่าข้าวเที่ยงให้แล้วนะ",
-      "thaiPhonetic": "ยู ดิด โซ เม-นี่ ธิงส์ ทู-เดย์ ไอ เพด ฟอร์ อาวร์ ลันช์ ไวล์ ยู เวอร์ บิ-ซี่"
+      "thaiPhonetic": "ยู ดิด โซ เม-นี่ ธิงส์ ทู-เดย์ ไอ เพด ฟอร์ อาวร์ ลันช์ ไวล์ ยู เวอร์ บิ-ซี่",
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -109,7 +117,8 @@
         "how much was it",
         "thanks how much was it",
         "thank you how much was it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -117,7 +126,8 @@
       "id": "turn-10",
       "text": "Nothing! You can buy lunch next time.",
       "thai": "ไม่ต้องหรอก ไว้คราวหน้าเธอเลี้ยงก็แล้วกัน",
-      "thaiPhonetic": "นัธ-ธิง ยู แคน บาย ลันช์ เน็กซ์ ไทม์"
+      "thaiPhonetic": "นัธ-ธิง ยู แคน บาย ลันช์ เน็กซ์ ไทม์",
+      "audio": "audio/dialogues/06-grade-school/040-review-bank-and-post-office/turn-10.mp3"
     }
   ]
 }

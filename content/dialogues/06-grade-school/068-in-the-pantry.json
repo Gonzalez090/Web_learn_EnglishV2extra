@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "I'm so hungry! What can we cook in five minutes?",
       "thai": "พี่หิวมากเลย มีอะไรที่ทำเสร็จในห้านาทีบ้าง",
-      "thaiPhonetic": "ไอม์ โซ ฮัง-กรี้ วัท แคน วี คุก อิน ไฟว์ มิ-นิทส์"
+      "thaiPhonetic": "ไอม์ โซ ฮัง-กรี้ วัท แคน วี คุก อิน ไฟว์ มิ-นิทส์",
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "fried eggs",
         "we can cook eggs",
         "an omelet"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Good idea! I'll cook some vegetables, too. Hmm, they have no taste.",
       "thai": "ความคิดดี พี่ผัดผักด้วยดีกว่า อืม ผักไม่มีรสเลย",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย ไอล์ คุก ซัม เว็จ-ทะ-เบิ้ลส์ ทู อืมม์ เดย์ แฮฟ โน เทสท์"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ไอล์ คุก ซัม เว็จ-ทะ-เบิ้ลส์ ทู อืมม์ เดย์ แฮฟ โน เทสท์",
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +61,8 @@
         "you need some sauce",
         "add some salt",
         "put some salt in"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +70,8 @@
       "id": "turn-5",
       "text": "Wow, dinner smells good! I just came from the store. Which bag should we unpack first?",
       "thai": "โห มื้อเย็นหอมจัง พ่อเพิ่งกลับจากร้าน แกะถุงไหนก่อนดี",
-      "thaiPhonetic": "ว้าว ดิน-เน่อร์ สเมลส์ กู๊ด ไอ จัสท์ เคม ฟรัม เดอะ สตอร์ วิช แบ็ก ชูด วี อัน-แพ็ค เฟิร์สท์"
+      "thaiPhonetic": "ว้าว ดิน-เน่อร์ สเมลส์ กู๊ด ไอ จัสท์ เคม ฟรัม เดอะ สตอร์ วิช แบ็ก ชูด วี อัน-แพ็ค เฟิร์สท์",
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -84,7 +89,8 @@
         "the ice cream first",
         "the bag with ice cream",
         "the cold food first"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +98,8 @@
       "id": "turn-7",
       "text": "You're right. We don't want water on the floor!",
       "thai": "จริงด้วย เดี๋ยวน้ำนองพื้น",
-      "thaiPhonetic": "ยัวร์ ไรท์ วี โดนท์ วานท์ วอ-เด้อร์ อาน เดอะ ฟลอร์"
+      "thaiPhonetic": "ยัวร์ ไรท์ วี โดนท์ วานท์ วอ-เด้อร์ อาน เดอะ ฟลอร์",
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "Hello, dear! I'm making a pie for you. Can you guess what's in it?",
       "thai": "หวัดดีจ้ะหลาน ยายกำลังทำพายให้หลานอยู่ ทายสิว่าใส่อะไร",
-      "thaiPhonetic": "เฮล-โล่ว เดียร์ ไอม์ เม-คิ่ง อะ พาย ฟอร์ ยู แคน ยู เกส วัทส์ อิน อิท"
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ ไอม์ เม-คิ่ง อะ พาย ฟอร์ ยู แคน ยู เกส วัทส์ อิน อิท",
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -119,7 +127,8 @@
         "apple pie",
         "it smells so good",
         "is it apple pie"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -127,7 +136,8 @@
       "id": "turn-10",
       "text": "You have a very good nose! It will be ready soon.",
       "thai": "จมูกดีจริงๆ เลยจ้ะ อีกเดี๋ยวก็เสร็จแล้วนะ",
-      "thaiPhonetic": "ยู แฮฟ อะ เว-รี่ กู๊ด โนส อิท วิล บี เร็ด-ดี้ ซูน"
+      "thaiPhonetic": "ยู แฮฟ อะ เว-รี่ กู๊ด โนส อิท วิล บี เร็ด-ดี้ ซูน",
+      "audio": "audio/dialogues/06-grade-school/068-in-the-pantry/turn-10.mp3"
     }
   ]
 }

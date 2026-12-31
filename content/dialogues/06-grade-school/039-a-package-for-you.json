@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I can hear someone outside. Who is it?",
       "thai": "แม่ได้ยินเสียงคนอยู่ข้างนอก ใครมาจ๊ะ",
-      "thaiPhonetic": "ไอ แคน เฮียร์ ซัม-วัน เอาท์-ไซด์ ฮู อิซ อิท"
+      "thaiPhonetic": "ไอ แคน เฮียร์ ซัม-วัน เอาท์-ไซด์ ฮู อิซ อิท",
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "it's a man with a box",
         "a man with a box",
         "someone with a box"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Hello! This box is for your mom. Can you take it for her?",
       "thai": "สวัสดีครับ กล่องนี้ของคุณแม่ครับ รับแทนได้ไหมครับ",
-      "thaiPhonetic": "เฮล-โล่ว ดิส บากซ์ อิซ ฟอร์ ยัวร์ มาม แคน ยู เทค อิท ฟอร์ เฮอร์"
+      "thaiPhonetic": "เฮล-โล่ว ดิส บากซ์ อิซ ฟอร์ ยัวร์ มาม แคน ยู เทค อิท ฟอร์ เฮอร์",
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "yes where do i write my name",
         "where do i write my name",
         "yes of course"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "Right here, please. Thank you! Is everything OK with the box?",
       "thai": "ตรงนี้ครับ ขอบคุณครับ กล่องเรียบร้อยดีไหมครับ",
-      "thaiPhonetic": "ไรท์ เฮียร์ พลีส แธงค์ ยู อิซ เอฟ-วรี-ธิง โอ-เค วิธ เดอะ บากซ์"
+      "thaiPhonetic": "ไรท์ เฮียร์ พลีส แธงค์ ยู อิซ เอฟ-วรี-ธิง โอ-เค วิธ เดอะ บากซ์",
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "no it's broken",
         "it's broken",
         "the box is broken"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "Oh, I'm sorry! I'll take it back to the shop for you.",
       "thai": "โอ๊ะ ขอโทษครับ เดี๋ยวผมเอากลับไปคืนร้านให้ครับ",
-      "thaiPhonetic": "โอ ไอม์ ซา-รี่ ไอล์ เทค อิท แบ็ค ทู เดอะ ชาพ ฟอร์ ยู"
+      "thaiPhonetic": "โอ ไอม์ ซา-รี่ ไอล์ เทค อิท แบ็ค ทู เดอะ ชาพ ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -95,7 +102,8 @@
       "id": "turn-8",
       "text": "Now I want to mail Grandma's old ring to your aunt. Why should we be careful?",
       "thai": "ทีนี้แม่อยากส่งแหวนเก่าของคุณยายไปให้ป้า ทำไมเราต้องระวังล่ะจ๊ะ",
-      "thaiPhonetic": "นาว ไอ วานท์ ทู เมล แกรน-ม่าส์ โอลด์ ริง ทู ยัวร์ แอนท์ วาย ชูด วี บี แคร์-ฟุล"
+      "thaiPhonetic": "นาว ไอ วานท์ ทู เมล แกรน-ม่าส์ โอลด์ ริง ทู ยัวร์ แอนท์ วาย ชูด วี บี แคร์-ฟุล",
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -112,7 +120,8 @@
         "it's very expensive",
         "it's old but special",
         "because it's old"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -120,7 +129,8 @@
       "id": "turn-10",
       "text": "Exactly! Let's put it in a small, strong box.",
       "thai": "ใช่เลยจ้ะ ใส่กล่องเล็กๆ ที่แข็งแรงกันนะ",
-      "thaiPhonetic": "อิก-แซ็คท์-ลี่ เล็ทส์ พุท อิท อิน อะ สมอล สตรอง บากซ์"
+      "thaiPhonetic": "อิก-แซ็คท์-ลี่ เล็ทส์ พุท อิท อิน อะ สมอล สตรอง บากซ์",
+      "audio": "audio/dialogues/06-grade-school/039-a-package-for-you/turn-10.mp3"
     }
   ]
 }

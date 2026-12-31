@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Good morning, and welcome to our office! I'm Linda. Where are you from?",
       "thai": "สวัสดีตอนเช้าค่ะ ยินดีต้อนรับสู่ออฟฟิศของเรา ฉันชื่อลินดาค่ะ คุณมาจากที่ไหนคะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แอนด์ เวล-เคิ่ม ทู อาวร์ ออฟ-ฟิส ไอม์ ลิน-ด้า แวร์ อาร์ ยู ฟรัม"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แอนด์ เวล-เคิ่ม ทู อาวร์ ออฟ-ฟิส ไอม์ ลิน-ด้า แวร์ อาร์ ยู ฟรัม",
+      "audio": "audio/places/office/introduce-yourself/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -32,7 +33,8 @@
         "from bangkok thailand",
         "thailand",
         "from thailand"
-      ]
+      ],
+      "audio": "audio/places/office/introduce-yourself/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -40,7 +42,8 @@
       "id": "turn-3",
       "text": "How lovely! Ryan, come and say hello to our new helper.",
       "thai": "ดีจังเลยค่ะ ไรอัน มาทักทายผู้ช่วยคนใหม่ของเราหน่อย",
-      "thaiPhonetic": "ฮาว เลิฟ-ลี่ ไร-เอิ้น คัม แอนด์ เซย์ เฮล-โล่ว ทู อาวร์ นู เฮล-เพ่อร์"
+      "thaiPhonetic": "ฮาว เลิฟ-ลี่ ไร-เอิ้น คัม แอนด์ เซย์ เฮล-โล่ว ทู อาวร์ นู เฮล-เพ่อร์",
+      "audio": "audio/places/office/introduce-yourself/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -48,7 +51,8 @@
       "id": "turn-4",
       "text": "Hi, I'm Ryan! It's nice to meet you. What languages do you speak?",
       "thai": "หวัดดีครับ ผมชื่อไรอัน ยินดีที่ได้รู้จักครับ คุณพูดภาษาอะไรได้บ้างครับ",
-      "thaiPhonetic": "ไฮ ไอม์ ไร-เอิ้น อิทส์ ไนซ์ ทู มีท ยู วัท แลง-กวิจ-จิส ดู ยู สปีค"
+      "thaiPhonetic": "ไฮ ไอม์ ไร-เอิ้น อิทส์ ไนซ์ ทู มีท ยู วัท แลง-กวิจ-จิส ดู ยู สปีค",
+      "audio": "audio/places/office/introduce-yourself/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +70,8 @@
         "i speak thai and a little english",
         "i speak thai and i'm learning english",
         "i speak thai"
-      ]
+      ],
+      "audio": "audio/places/office/introduce-yourself/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +79,8 @@
       "id": "turn-6",
       "text": "Your English is really good! So, what are you good at?",
       "thai": "ภาษาอังกฤษของคุณดีมากเลยครับ แล้วคุณเก่งเรื่องอะไรครับ",
-      "thaiPhonetic": "ยัวร์ อิง-กลิช อิซ เรีย-ลี่ กู๊ด โซ วัท อาร์ ยู กู๊ด แอท"
+      "thaiPhonetic": "ยัวร์ อิง-กลิช อิซ เรีย-ลี่ กู๊ด โซ วัท อาร์ ยู กู๊ด แอท",
+      "audio": "audio/places/office/introduce-yourself/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +97,8 @@
         "i can draw well",
         "i'm good at drawing what about you",
         "i can draw"
-      ]
+      ],
+      "audio": "audio/places/office/introduce-yourself/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "Me? I make very good coffee!",
       "thai": "ผมเหรอครับ ผมชงกาแฟอร่อยมาก",
-      "thaiPhonetic": "มี ไอ เมค เว-รี่ กู๊ด คอฟ-ฟี่"
+      "thaiPhonetic": "มี ไอ เมค เว-รี่ กู๊ด คอฟ-ฟี่",
+      "audio": "audio/places/office/introduce-yourself/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -107,7 +115,8 @@
       "id": "turn-9",
       "text": "Yes, he does! And have you ever had a job before?",
       "thai": "จริงค่ะ แล้วคุณเคยทำงานมาก่อนไหมคะ",
-      "thaiPhonetic": "เยส ฮี ดัส แอนด์ แฮฟ ยู เอฟ-เว่อร์ แฮด อะ จาบ บิ-ฟอร์"
+      "thaiPhonetic": "เยส ฮี ดัส แอนด์ แฮฟ ยู เอฟ-เว่อร์ แฮด อะ จาบ บิ-ฟอร์",
+      "audio": "audio/places/office/introduce-yourself/turn-9.mp3"
     },
     {
       "kind": "learner",
@@ -126,7 +135,8 @@
         "no this is my first job",
         "no i haven't",
         "this is my first job"
-      ]
+      ],
+      "audio": "audio/places/office/introduce-yourself/turn-10.mp3"
     },
     {
       "kind": "character",
@@ -134,7 +144,8 @@
       "id": "turn-11",
       "text": "Wonderful! We're so happy to have you here. Come on, I'll show you your desk.",
       "thai": "ยอดเยี่ยมเลยค่ะ เราดีใจมากที่ได้คุณมาร่วมงาน มาค่ะ ฉันจะพาไปดูโต๊ะของคุณ",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล เวียร์ โซ แฮป-ปี้ ทู แฮฟ ยู เฮียร์ คัม อาน ไอล์ โชว์ ยู ยัวร์ เดสก์"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล เวียร์ โซ แฮป-ปี้ ทู แฮฟ ยู เฮียร์ คัม อาน ไอล์ โชว์ ยู ยัวร์ เดสก์",
+      "audio": "audio/places/office/introduce-yourself/turn-11.mp3"
     }
   ]
 }

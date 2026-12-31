@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! I'm helping at the airport today. Please put your suitcase here. Oh, it looks heavy!",
       "thai": "สวัสดีตอนเช้าค่ะ วันนี้ฉันมาช่วยงานที่สนามบิน วางกระเป๋าเดินทางตรงนี้ได้เลยค่ะ โอ้ ดูหนักจังเลย",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอม์ เฮล-ปิ้ง แอท ดิ แอร์-พอร์ท ทู-เดย์ พลีส พุท ยัวร์ ซูท-เคส เฮียร์ โอ อิท ลุคส์ เฮฟ-วี่"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอม์ เฮล-ปิ้ง แอท ดิ แอร์-พอร์ท ทู-เดย์ พลีส พุท ยัวร์ ซูท-เคส เฮียร์ โอ อิท ลุคส์ เฮฟ-วี่",
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "there are many books in it",
         "yes it is very heavy",
         "yes it's heavy"
-      ]
+      ],
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Let me see. No, it's just right, so keep your books! Many suitcases look the same. How will you find yours later?",
       "thai": "ขอดูก่อนนะคะ ไม่เกินค่ะ กำลังพอดี เก็บหนังสือไว้ได้เลย กระเป๋าหลายใบหน้าตาเหมือนกัน แล้วหนูจะหากระเป๋าตัวเองเจอได้ยังไงคะ",
-      "thaiPhonetic": "เล็ท มี ซี โน อิทส์ จัสท์ ไรท์ โซ คีพ ยัวร์ บุคส์ เม-นี่ ซูท-เคส-ซิซ ลุค เดอะ เซม ฮาว วิล ยู ไฟนด์ ยัวร์ส เล-เด้อร์"
+      "thaiPhonetic": "เล็ท มี ซี โน อิทส์ จัสท์ ไรท์ โซ คีพ ยัวร์ บุคส์ เม-นี่ ซูท-เคส-ซิซ ลุค เดอะ เซม ฮาว วิล ยู ไฟนด์ ยัวร์ส เล-เด้อร์",
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "it has a red tag",
         "i put my name on it",
         "it has my name on it"
-      ]
+      ],
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Great idea! And what about the little bag on your back?",
       "thai": "ความคิดดีมากค่ะ แล้วกระเป๋าใบเล็กบนหลังหนูล่ะคะ",
-      "thaiPhonetic": "เกรท ไอ-เดีย แอนด์ วัท อะ-เบาท์ เดอะ ลิ-เดิ้ล แบ็ก อาน ยัวร์ แบ็ค"
+      "thaiPhonetic": "เกรท ไอ-เดีย แอนด์ วัท อะ-เบาท์ เดอะ ลิ-เดิ้ล แบ็ก อาน ยัวร์ แบ็ค",
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +87,8 @@
         "it goes with me",
         "i'll keep it with me",
         "i will take it with me"
-      ]
+      ],
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +96,8 @@
       "id": "turn-7",
       "text": "OK, you can take it on the plane. Is there any water or juice inside?",
       "thai": "ได้ค่ะ เอาขึ้นเครื่องได้เลย ข้างในมีน้ำหรือน้ำผลไม้ไหมคะ",
-      "thaiPhonetic": "โอ-เค ยู แคน เทค อิท อาน เดอะ เพลน อิซ แดร์ เอ-นี่ วอ-เด้อร์ ออร์ จูส อิน-ไซด์"
+      "thaiPhonetic": "โอ-เค ยู แคน เทค อิท อาน เดอะ เพลน อิซ แดร์ เอ-นี่ วอ-เด้อร์ ออร์ จูส อิน-ไซด์",
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +114,8 @@
         "no there is no water",
         "no i drank it all",
         "no water or juice"
-      ]
+      ],
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +123,8 @@
       "id": "turn-9",
       "text": "Perfect! Your plane leaves from gate twelve. Have a great flight!",
       "thai": "เยี่ยมเลยค่ะ เครื่องบินของหนูออกที่ประตูสิบสองนะคะ เดินทางปลอดภัยค่ะ",
-      "thaiPhonetic": "เพอร์-เฟ็คท์ ยัวร์ เพลน ลีฟส์ ฟรัม เกท ทเวลฟ์ แฮฟ อะ เกรท ไฟลท์"
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ยัวร์ เพลน ลีฟส์ ฟรัม เกท ทเวลฟ์ แฮฟ อะ เกรท ไฟลท์",
+      "audio": "audio/places/airport-hotel/flight-check-in/turn-9.mp3"
     }
   ]
 }

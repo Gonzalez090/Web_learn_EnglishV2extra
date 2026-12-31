@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "I have nothing to do this afternoon.",
       "thai": "บ่ายนี้ฉันไม่มีอะไรทำเลย",
-      "thaiPhonetic": "ไอ แฮฟ นัธ-ธิง ทู ดู ดิส แอฟ-เท่อร์-นูน"
+      "thaiPhonetic": "ไอ แฮฟ นัธ-ธิง ทู ดู ดิส แอฟ-เท่อร์-นูน",
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -32,7 +33,8 @@
         "let's do something together",
         "me too",
         "do you want to play soccer"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -40,7 +42,8 @@
       "id": "turn-3",
       "text": "Yes, let's play soccer! And are you coming to my party on Saturday?",
       "thai": "เอาสิ ไปเล่นฟุตบอลกัน แล้ววันเสาร์เธอจะมางานปาร์ตี้ของฉันไหม",
-      "thaiPhonetic": "เยส เล็ทส์ เพลย์ ซาค-เก้อร์ แอนด์ อาร์ ยู คัม-มิ่ง ทู มาย พาร์-ตี้ อาน แซท-เท่อร์-เดย์"
+      "thaiPhonetic": "เยส เล็ทส์ เพลย์ ซาค-เก้อร์ แอนด์ อาร์ ยู คัม-มิ่ง ทู มาย พาร์-ตี้ อาน แซท-เท่อร์-เดย์",
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -58,7 +61,8 @@
         "yes i'm coming",
         "yes i'll be there",
         "of course i'm coming"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -66,7 +70,8 @@
       "id": "turn-5",
       "text": "Me too! It will be so much fun.",
       "thai": "ฉันก็เหมือนกัน ต้องสนุกมากแน่ๆ",
-      "thaiPhonetic": "มี ทู อิท วิล บี โซ มัช ฟัน"
+      "thaiPhonetic": "มี ทู อิท วิล บี โซ มัช ฟัน",
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +79,8 @@
       "id": "turn-6",
       "text": "Dinner was good! How about some ice cream in town now?",
       "thai": "มื้อเย็นอร่อยจัง ตอนนี้ไปกินไอศกรีมในเมืองกันไหม",
-      "thaiPhonetic": "ดิน-เน่อร์ วัซ กู๊ด ฮาว อะ-เบาท์ ซัม ไอซ์ ครีม อิน ทาวน์ นาว"
+      "thaiPhonetic": "ดิน-เน่อร์ วัซ กู๊ด ฮาว อะ-เบาท์ ซัม ไอซ์ ครีม อิน ทาวน์ นาว",
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -93,7 +99,8 @@
         "good idea",
         "i love ice cream",
         "let's go"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -101,7 +108,8 @@
       "id": "turn-8",
       "text": "Hello? It's late! Where are you and Dad?",
       "thai": "ฮัลโหล ดึกแล้วนะจ๊ะ ลูกกับพ่ออยู่ไหนกัน",
-      "thaiPhonetic": "เฮล-โล่ว อิทส์ เลท แวร์ อาร์ ยู แอนด์ แดด"
+      "thaiPhonetic": "เฮล-โล่ว อิทส์ เลท แวร์ อาร์ ยู แอนด์ แดด",
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -119,7 +127,8 @@
         "i'll be there soon",
         "we're coming home",
         "there are too many cars"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -127,7 +136,8 @@
       "id": "turn-10",
       "text": "OK, there's no hurry. Come home safely!",
       "thai": "ไม่ต้องรีบจ้ะ กลับบ้านดีๆ นะ",
-      "thaiPhonetic": "โอ-เค แดร์ส โน เฮอ-รี่ คัม โฮม เซฟ-ลี่"
+      "thaiPhonetic": "โอ-เค แดร์ส โน เฮอ-รี่ คัม โฮม เซฟ-ลี่",
+      "audio": "audio/dialogues/06-grade-school/050-review-making-plans/turn-10.mp3"
     }
   ]
 }

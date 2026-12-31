@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello! You are holding your head. What do you need?",
       "thai": "สวัสดีครับ เห็นจับหัวอยู่ ต้องการยาอะไรครับ",
-      "thaiPhonetic": "เฮล-โล่ว ยู อาร์ โฮล-ดิ้ง ยัวร์ เฮด วัท ดู ยู นีด"
+      "thaiPhonetic": "เฮล-โล่ว ยู อาร์ โฮล-ดิ้ง ยัวร์ เฮด วัท ดู ยู นีด",
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "i have a headache",
         "medicine for my headache",
         "my head hurts"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "This one is good for a headache. Do you have any questions about it?",
       "thai": "ตัวนี้แก้ปวดหัวได้ดีครับ มีอะไรอยากถามเกี่ยวกับยานี้ไหมครับ",
-      "thaiPhonetic": "ดิส วัน อิซ กู๊ด ฟอร์ อะ เฮด-เอค ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์ อะ-เบาท์ อิท"
+      "thaiPhonetic": "ดิส วัน อิซ กู๊ด ฟอร์ อะ เฮด-เอค ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์ อะ-เบาท์ อิท",
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "does it have any side effects",
         "is it safe",
         "how many should i take"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "You may feel a little sleepy. Take one pill, three times a day.",
       "thai": "อาจจะง่วงนิดหน่อยครับ กินครั้งละหนึ่งเม็ด วันละสามครั้งนะครับ",
-      "thaiPhonetic": "ยู เม ฟีล อะ ลิ-เดิ้ล สลี-ปี้ เทค วัน พิล ธรี ไทม์ส อะ เดย์"
+      "thaiPhonetic": "ยู เม ฟีล อะ ลิ-เดิ้ล สลี-ปี้ เทค วัน พิล ธรี ไทม์ส อะ เดย์",
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -76,7 +81,8 @@
         "should i eat first",
         "do i need to eat first",
         "can i take it without food"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -84,7 +90,8 @@
       "id": "turn-7",
       "text": "No, please eat something first. Get well soon!",
       "thai": "ไม่ได้ครับ ต้องกินอาหารก่อน หายไวๆ นะครับ",
-      "thaiPhonetic": "โน พลีส อีท ซัม-ธิง เฟิร์สท์ เก็ท เวล ซูน"
+      "thaiPhonetic": "โน พลีส อีท ซัม-ธิง เฟิร์สท์ เก็ท เวล ซูน",
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -92,7 +99,8 @@
       "id": "turn-8",
       "text": "Look, we still have some old pills at home. Can we use those, too?",
       "thai": "ดูสิ ที่บ้านเรายังมียาเก่าเหลืออยู่ ใช้อันนั้นด้วยได้ไหมจ๊ะ",
-      "thaiPhonetic": "ลุค วี สติล แฮฟ ซัม โอลด์ พิลส์ แอท โฮม แคน วี ยูส โดส ทู"
+      "thaiPhonetic": "ลุค วี สติล แฮฟ ซัม โอลด์ พิลส์ แอท โฮม แคน วี ยูส โดส ทู",
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -108,7 +116,8 @@
         "they may be too old",
         "no they are too old",
         "no it's not safe"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -116,7 +125,8 @@
       "id": "turn-10",
       "text": "Oh, it was last year! I'll throw them away.",
       "thai": "ตายจริง หมดไปตั้งแต่ปีที่แล้ว แม่จะเอาไปทิ้งนะ",
-      "thaiPhonetic": "โอ อิท วัซ แลสท์ เยียร์ ไอล์ โธรว์ เด็ม อะ-เวย์"
+      "thaiPhonetic": "โอ อิท วัซ แลสท์ เยียร์ ไอล์ โธรว์ เด็ม อะ-เวย์",
+      "audio": "audio/dialogues/06-grade-school/023-at-the-pharmacy/turn-10.mp3"
     }
   ]
 }

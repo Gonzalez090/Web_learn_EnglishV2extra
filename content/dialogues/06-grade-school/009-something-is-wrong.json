@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Here is your food! Do you have everything now?",
       "thai": "อาหารมาแล้วครับ ได้ครบทุกอย่างหรือยังครับ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ ฟูด ดู ยู แฮฟ เอฟ-วรี-ธิง นาว"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ ฟูด ดู ยู แฮฟ เอฟ-วรี-ธิง นาว",
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "we ordered three dishes",
         "we need one more dish",
         "one is missing"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "I'm so sorry! I'll bring it right away. How is your soup?",
       "thai": "ขอโทษจริงๆ ครับ เดี๋ยวผมรีบเอามาให้ ซุปเป็นยังไงบ้างครับ",
-      "thaiPhonetic": "ไอม์ โซ ซา-รี่ ไอล์ บริง อิท ไรท์ อะ-เวย์ ฮาว อิซ ยัวร์ ซูพ"
+      "thaiPhonetic": "ไอม์ โซ ซา-รี่ ไอล์ บริง อิท ไรท์ อะ-เวย์ ฮาว อิซ ยัวร์ ซูพ",
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "my soup is cold",
         "the soup is cold",
         "it's too cold"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "Carlos is heating it up for you. Why are there so many fries on your plate?",
       "thai": "คาร์ลอสกำลังเอาไปอุ่นให้จ้ะ ทำไมเฟรนช์ฟรายส์เหลือเต็มจานเลยล่ะ",
-      "thaiPhonetic": "คาร์-โลส อิซ ฮี-ทิ่ง อิท อัพ ฟอร์ ยู วาย อาร์ แดร์ โซ เม-นี่ ไฟรส์ อาน ยัวร์ เพลท"
+      "thaiPhonetic": "คาร์-โลส อิซ ฮี-ทิ่ง อิท อัพ ฟอร์ ยู วาย อาร์ แดร์ โซ เม-นี่ ไฟรส์ อาน ยัวร์ เพลท",
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "there is too much oil",
         "they are too oily",
         "i'm full"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "I'll tell the cook. Here is your bill for three drinks.",
       "thai": "ผมจะบอกพ่อครัวนะครับ นี่บิลครับ เครื่องดื่มสามแก้ว",
-      "thaiPhonetic": "ไอล์ เทล เดอะ คุก เฮียร์ อิซ ยัวร์ บิล ฟอร์ ธรี ดริงค์ส"
+      "thaiPhonetic": "ไอล์ เทล เดอะ คุก เฮียร์ อิซ ยัวร์ บิล ฟอร์ ธรี ดริงค์ส",
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -103,7 +110,8 @@
         "sorry we only had two drinks",
         "that's wrong we only had two drinks",
         "we had two drinks"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -111,7 +119,8 @@
       "id": "turn-9",
       "text": "You're right, I'm sorry! Your dessert is free today.",
       "thai": "จริงด้วยครับ ขอโทษครับ วันนี้ของหวานฟรีครับ",
-      "thaiPhonetic": "ยัวร์ ไรท์ ไอม์ ซา-รี่ ยัวร์ ดิ-เซิร์ท อิซ ฟรี ทู-เดย์"
+      "thaiPhonetic": "ยัวร์ ไรท์ ไอม์ ซา-รี่ ยัวร์ ดิ-เซิร์ท อิซ ฟรี ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/009-something-is-wrong/turn-9.mp3"
     }
   ]
 }

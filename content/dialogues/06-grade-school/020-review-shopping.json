@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! Are you shopping for a special day?",
       "thai": "สวัสดีครับ มาซื้อของสำหรับวันพิเศษหรือเปล่าครับ",
-      "thaiPhonetic": "ไฮ อาร์ ยู ชาพ-ปิ้ง ฟอร์ อะ สเปช-เชิ่ล เดย์"
+      "thaiPhonetic": "ไฮ อาร์ ยู ชาพ-ปิ้ง ฟอร์ อะ สเปช-เชิ่ล เดย์",
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "yes my cousin's wedding",
         "my cousin's wedding",
         "i'm going to a wedding"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "I love these shoes, but I think they cost too much.",
       "thai": "พี่ชอบรองเท้าคู่นี้ แต่พี่ว่ามันน่าจะแพงไป",
-      "thaiPhonetic": "ไอ เลิฟ ดีส ชูส์ บัท ไอ ธิงค์ เดย์ คอสท์ ทู มัช"
+      "thaiPhonetic": "ไอ เลิฟ ดีส ชูส์ บัท ไอ ธิงค์ เดย์ คอสท์ ทู มัช",
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "look they are half price",
         "half price",
         "they are on sale"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "Great, I'll take them! Oh, your hands are so soft. What do you use?",
       "thai": "เยี่ยม งั้นพี่เอาเลย โอ้โห มือน้องนุ่มจัง ใช้อะไรเหรอ",
-      "thaiPhonetic": "เกรท ไอล์ เทค เด็ม โอ ยัวร์ แฮนด์ส อาร์ โซ ซอฟท์ วัท ดู ยู ยูส"
+      "thaiPhonetic": "เกรท ไอล์ เทค เด็ม โอ ยัวร์ แฮนด์ส อาร์ โซ ซอฟท์ วัท ดู ยู ยูส",
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -72,7 +77,8 @@
         "it's just hand lotion",
         "this hand lotion is good",
         "hand lotion"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -80,7 +86,8 @@
       "id": "turn-7",
       "text": "Is that everything? How do you want to pay?",
       "thai": "ครบแล้วใช่ไหมครับ จ่ายแบบไหนดีครับ",
-      "thaiPhonetic": "อิซ แดท เอฟ-วรี-ธิง ฮาว ดู ยู วานท์ ทู เพย์"
+      "thaiPhonetic": "อิซ แดท เอฟ-วรี-ธิง ฮาว ดู ยู วานท์ ทู เพย์",
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -93,7 +100,8 @@
         "with a gift card",
         "can i use my gift card",
         "a gift card"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -101,7 +109,8 @@
       "id": "turn-9",
       "text": "Yes, you can! Thank you for shopping with us.",
       "thai": "ได้ครับ ขอบคุณที่มาซื้อของกับเรานะครับ",
-      "thaiPhonetic": "เยส ยู แคน แธงค์ ยู ฟอร์ ชาพ-ปิ้ง วิธ อัส"
+      "thaiPhonetic": "เยส ยู แคน แธงค์ ยู ฟอร์ ชาพ-ปิ้ง วิธ อัส",
+      "audio": "audio/dialogues/06-grade-school/020-review-shopping/turn-9.mp3"
     }
   ]
 }

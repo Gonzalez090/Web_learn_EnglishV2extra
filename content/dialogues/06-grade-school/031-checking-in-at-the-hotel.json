@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good evening! Welcome to our hotel. How can I help you?",
       "thai": "สวัสดีตอนเย็นค่ะ ยินดีต้อนรับสู่โรงแรมของเรา มีอะไรให้ช่วยไหมคะ",
-      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล ฮาว แคน ไอ เฮลพ์ ยู"
+      "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล ฮาว แคน ไอ เฮลพ์ ยู",
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "do you have a free room",
         "we need a room for tonight",
         "do you have a room"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "Yes, we do! What kind of room do you two need?",
       "thai": "มีค่ะ สองท่านต้องการห้องแบบไหนคะ",
-      "thaiPhonetic": "เยส วี ดู วัท ไคนด์ อัฟ รูม ดู ยู ทู นีด"
+      "thaiPhonetic": "เยส วี ดู วัท ไคนด์ อัฟ รูม ดู ยู ทู นีด",
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "a room for two",
         "a room for two people",
         "for two nights please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "Here is your key. What else would you like to know?",
       "thai": "นี่กุญแจค่ะ อยากทราบอะไรเพิ่มอีกไหมคะ",
-      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ คี วัท เอลส์ วูด ยู ไลค์ ทู โน"
+      "thaiPhonetic": "เฮียร์ อิซ ยัวร์ คี วัท เอลส์ วูด ยู ไลค์ ทู โน",
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -75,7 +80,8 @@
         "what time is check out",
         "when do we have to leave",
         "what time do we have to leave"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -83,7 +89,8 @@
       "id": "turn-7",
       "text": "Before noon. Have a good night!",
       "thai": "ก่อนเที่ยงค่ะ ราตรีสวัสดิ์นะคะ",
-      "thaiPhonetic": "บิ-ฟอร์ นูน แฮฟ อะ กู๊ด ไนท์"
+      "thaiPhonetic": "บิ-ฟอร์ นูน แฮฟ อะ กู๊ด ไนท์",
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +98,8 @@
       "id": "turn-8",
       "text": "I'm going for a run early tomorrow. Where should we meet after that?",
       "thai": "พรุ่งนี้พ่อจะไปวิ่งแต่เช้า หลังจากนั้นเราเจอกันที่ไหนดี",
-      "thaiPhonetic": "ไอม์ โก-อิ้ง ฟอร์ อะ รัน เออร์-ลี่ ทู-มา-โร่ว แวร์ ชูด วี มีท แอฟ-เท่อร์ แดท"
+      "thaiPhonetic": "ไอม์ โก-อิ้ง ฟอร์ อะ รัน เออร์-ลี่ ทู-มา-โร่ว แวร์ ชูด วี มีท แอฟ-เท่อร์ แดท",
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +115,8 @@
         "at nine",
         "downstairs",
         "let's meet downstairs"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +124,8 @@
       "id": "turn-10",
       "text": "Good. Then we can have breakfast together.",
       "thai": "ดีเลย แล้วเราค่อยไปกินมื้อเช้าด้วยกัน",
-      "thaiPhonetic": "กู๊ด เด็น วี แคน แฮฟ เบร็ค-ฟัสท์ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "กู๊ด เด็น วี แคน แฮฟ เบร็ค-ฟัสท์ ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/06-grade-school/031-checking-in-at-the-hotel/turn-10.mp3"
     }
   ]
 }

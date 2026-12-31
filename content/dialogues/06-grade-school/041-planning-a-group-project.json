@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "We need an idea for our project, but I don't have one!",
       "thai": "เราต้องมีไอเดียทำโปรเจกต์ แต่ฉันคิดไม่ออกเลย",
-      "thaiPhonetic": "วี นีด แอน ไอ-เดีย ฟอร์ อาวร์ พรา-เจ็คท์ บัท ไอ โดนท์ แฮฟ วัน"
+      "thaiPhonetic": "วี นีด แอน ไอ-เดีย ฟอร์ อาวร์ พรา-เจ็คท์ บัท ไอ โดนท์ แฮฟ วัน",
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "we can think together",
         "let's write down our ideas",
         "let's ask our friends"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Good plan! Now, how can we make our project more fun?",
       "thai": "แผนดีเลย แล้วเราจะทำให้โปรเจกต์สนุกขึ้นได้ยังไง",
-      "thaiPhonetic": "กู๊ด แพลน นาว ฮาว แคน วี เมค อาวร์ พรา-เจ็คท์ มอร์ ฟัน"
+      "thaiPhonetic": "กู๊ด แพลน นาว ฮาว แคน วี เมค อาวร์ พรา-เจ็คท์ มอร์ ฟัน",
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -54,7 +57,8 @@
         "we can make a video",
         "a short video",
         "let's play a game"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -62,7 +66,8 @@
       "id": "turn-5",
       "text": "I love it! When do we have to finish?",
       "thai": "ชอบเลย แล้วเราต้องทำให้เสร็จเมื่อไร",
-      "thaiPhonetic": "ไอ เลิฟ อิท เว็น ดู วี แฮฟ ทู ฟิน-นิช"
+      "thaiPhonetic": "ไอ เลิฟ อิท เว็น ดู วี แฮฟ ทู ฟิน-นิช",
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "in three days",
         "we have three days",
         "this friday"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "Your plan looks great! Who will lead your group?",
       "thai": "แผนของพวกเธอดูดีมากจ้ะ ใครจะเป็นคนนำกลุ่มจ๊ะ",
-      "thaiPhonetic": "ยัวร์ แพลน ลุคส์ เกรท ฮู วิล ลีด ยัวร์ กรุ๊ป"
+      "thaiPhonetic": "ยัวร์ แพลน ลุคส์ เกรท ฮู วิล ลีด ยัวร์ กรุ๊ป",
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -105,7 +112,8 @@
         "noah will",
         "noah can do it",
         "me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -113,7 +121,8 @@
       "id": "turn-9",
       "text": "Good choice! Have fun, everyone.",
       "thai": "เลือกได้ดีจ้ะ ขอให้สนุกกันทุกคนนะ",
-      "thaiPhonetic": "กู๊ด ชอยส์ แฮฟ ฟัน เอฟ-วรี-วัน"
+      "thaiPhonetic": "กู๊ด ชอยส์ แฮฟ ฟัน เอฟ-วรี-วัน",
+      "audio": "audio/dialogues/06-grade-school/041-planning-a-group-project/turn-9.mp3"
     }
   ]
 }

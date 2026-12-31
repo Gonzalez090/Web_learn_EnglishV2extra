@@ -14,7 +14,8 @@
       "id": "turn-1",
       "text": "I can hear loud drums over there! What is it?",
       "thai": "ผมได้ยินเสียงกลองดังมาจากตรงนั้น อะไรเหรอ",
-      "thaiPhonetic": "ไอ แคน เฮียร์ เลาด์ ดรัมส์ โอ-เว่อร์ แดร์ วัท อิซ อิท"
+      "thaiPhonetic": "ไอ แคน เฮียร์ เลาด์ ดรัมส์ โอ-เว่อร์ แดร์ วัท อิซ อิท",
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -33,7 +34,8 @@
         "look a dragon",
         "let's go and see",
         "let's go and look"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -41,7 +43,8 @@
       "id": "turn-3",
       "text": "Wow! The dragon is so long!",
       "thai": "โห มังกรตัวยาวมากเลย",
-      "thaiPhonetic": "ว้าว เดอะ แดร็ก-เกิ่น อิซ โซ ลอง"
+      "thaiPhonetic": "ว้าว เดอะ แดร็ก-เกิ่น อิซ โซ ลอง",
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -49,7 +52,8 @@
       "id": "turn-4",
       "text": "This fair is great, but I'm hungry now! Where can we eat?",
       "thai": "งานนี้สนุกดี แต่พี่หิวแล้ว เราไปกินที่ไหนกันดี",
-      "thaiPhonetic": "ดิส แฟร์ อิซ เกรท บัท ไอม์ ฮัง-กรี้ นาว แวร์ แคน วี อีท"
+      "thaiPhonetic": "ดิส แฟร์ อิซ เกรท บัท ไอม์ ฮัง-กรี้ นาว แวร์ แคน วี อีท",
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -68,7 +72,8 @@
         "let's eat satay",
         "i want satay",
         "let's eat over there"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -76,7 +81,8 @@
       "id": "turn-6",
       "text": "Good idea! They have satay. Oh, what will your class do at the school show on Friday?",
       "thai": "ความคิดดีจ้ะ เขามีสะเต๊ะด้วย อ้อ งานโรงเรียนวันศุกร์ ห้องของลูกจะแสดงอะไรจ๊ะ",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย เดย์ แฮฟ ซา-เต โอ วัท วิล ยัวร์ แคลส ดู แอท เดอะ สคูล โชว์ อาน ฟราย-เดย์"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย เดย์ แฮฟ ซา-เต โอ วัท วิล ยัวร์ แคลส ดู แอท เดอะ สคูล โชว์ อาน ฟราย-เดย์",
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -94,7 +100,8 @@
         "we are going to dance",
         "we will sing and dance",
         "a dance"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -102,7 +109,8 @@
       "id": "turn-8",
       "text": "Your class did so well at the show! What will your family do for New Year?",
       "thai": "ห้องของหนูแสดงได้ดีมากจ้ะ แล้วปีใหม่นี้ครอบครัวหนูจะทำอะไรกันจ๊ะ",
-      "thaiPhonetic": "ยัวร์ แคลส ดิด โซ เวล แอท เดอะ โชว์ วัท วิล ยัวร์ แฟม-มะ-ลี่ ดู ฟอร์ นู เยียร์"
+      "thaiPhonetic": "ยัวร์ แคลส ดิด โซ เวล แอท เดอะ โชว์ วัท วิล ยัวร์ แฟม-มะ-ลี่ ดู ฟอร์ นู เยียร์",
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -120,7 +128,8 @@
         "cook together",
         "we always cook together",
         "we will visit grandma"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -128,7 +137,8 @@
       "id": "turn-10",
       "text": "How nice! Have a happy New Year with your family.",
       "thai": "น่ารักจังเลยจ้ะ ขอให้มีความสุขกับครอบครัวในวันปีใหม่นะ",
-      "thaiPhonetic": "ฮาว ไนซ์ แฮฟ อะ แฮป-ปี้ นู เยียร์ วิธ ยัวร์ แฟม-มะ-ลี่"
+      "thaiPhonetic": "ฮาว ไนซ์ แฮฟ อะ แฮป-ปี้ นู เยียร์ วิธ ยัวร์ แฟม-มะ-ลี่",
+      "audio": "audio/dialogues/06-grade-school/075-review-festivals-and-culture/turn-10.mp3"
     }
   ]
 }

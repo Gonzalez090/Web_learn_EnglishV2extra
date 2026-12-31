@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome! Please put your hand on this glass.",
       "thai": "ยินดีต้อนรับครับ วางมือบนกระจกนี้ครับ",
-      "thaiPhonetic": "เวล-เคิ่ม พลีส พุท ยัวร์ แฮนด์ อาน ดิส แกลส"
+      "thaiPhonetic": "เวล-เคิ่ม พลีส พุท ยัวร์ แฮนด์ อาน ดิส แกลส",
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -26,7 +27,8 @@
         "which finger for my fingerprint",
         "which finger",
         "which finger do you need"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -34,7 +36,8 @@
       "id": "turn-3",
       "text": "All four fingers, please. Good! Do you have any food or plants with you?",
       "thai": "สี่นิ้วเลยครับ ดีมาก มีอาหารหรือต้นไม้ติดตัวมาด้วยไหมครับ",
-      "thaiPhonetic": "ออล ฟอร์ ฟิง-เก้อร์ส พลีส กู๊ด ดู ยู แฮฟ เอ-นี่ ฟูด ออร์ แพลนท์ส วิธ ยู"
+      "thaiPhonetic": "ออล ฟอร์ ฟิง-เก้อร์ส พลีส กู๊ด ดู ยู แฮฟ เอ-นี่ ฟูด ออร์ แพลนท์ส วิธ ยู",
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "no i only have clothes",
         "no",
         "no food"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "Thank you. You can go now. Enjoy your trip!",
       "thai": "ขอบคุณครับ เชิญผ่านได้เลย เที่ยวให้สนุกนะครับ",
-      "thaiPhonetic": "แธงค์ ยู ยู แคน โก นาว เอ็น-จอย ยัวร์ ทริป"
+      "thaiPhonetic": "แธงค์ ยู ยู แคน โก นาว เอ็น-จอย ยัวร์ ทริป",
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -68,7 +73,8 @@
       "id": "turn-6",
       "text": "We have our bags! Now, how can we get to the hotel?",
       "thai": "ได้กระเป๋าครบแล้ว ทีนี้เราไปโรงแรมกันยังไงดีจ๊ะ",
-      "thaiPhonetic": "วี แฮฟ อาวร์ แบ็กส์ นาว ฮาว แคน วี เก็ท ทู เดอะ โฮ-เท็ล"
+      "thaiPhonetic": "วี แฮฟ อาวร์ แบ็กส์ นาว ฮาว แคน วี เก็ท ทู เดอะ โฮ-เท็ล",
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -85,7 +91,8 @@
         "let's take the bus",
         "let's take the free bus",
         "let's take a taxi"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -93,7 +100,8 @@
       "id": "turn-8",
       "text": "It's midnight now, and your eyes are still open! What's wrong?",
       "thai": "เที่ยงคืนแล้วนะ ลูกยังตาสว่างอยู่เลย เป็นอะไรจ๊ะ",
-      "thaiPhonetic": "อิทส์ มิด-ไนท์ นาว แอนด์ ยัวร์ อายส์ อาร์ สติล โอ-เพิ่น วัทส์ รอง"
+      "thaiPhonetic": "อิทส์ มิด-ไนท์ นาว แอนด์ ยัวร์ อายส์ อาร์ สติล โอ-เพิ่น วัทส์ รอง",
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -108,7 +116,8 @@
         "jet lag",
         "i can't sleep",
         "i'm not sleepy"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -116,7 +125,8 @@
       "id": "turn-10",
       "text": "Me too! Let's read a quiet story together.",
       "thai": "แม่ก็เหมือนกัน มาอ่านนิทานเงียบๆ ด้วยกันเถอะ",
-      "thaiPhonetic": "มี ทู เล็ทส์ รีด อะ ไคว-เอ็ท สตอ-รี่ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "มี ทู เล็ทส์ รีด อะ ไคว-เอ็ท สตอ-รี่ ทู-เก็ด-เธ่อร์",
+      "audio": "audio/dialogues/06-grade-school/029-arriving-in-a-new-country/turn-10.mp3"
     }
   ]
 }

@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "What's that funny song? Is it from your bag?",
       "thai": "เพลงตลกๆ นั่นเพลงอะไร ดังมาจากกระเป๋าพี่เหรอ",
-      "thaiPhonetic": "วัทส์ แดท ฟัน-นี่ ซอง อิซ อิท ฟรัม ยัวร์ แบ็ก"
+      "thaiPhonetic": "วัทส์ แดท ฟัน-นี่ ซอง อิซ อิท ฟรัม ยัวร์ แบ็ก",
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "yes it's my phone",
         "someone is calling me",
         "my phone is ringing"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Hello! Is this the pizza shop?",
       "thai": "สวัสดีครับ นั่นร้านพิซซ่าใช่ไหมครับ",
-      "thaiPhonetic": "เฮล-โล่ว อิซ ดิส เดอะ พีท-ซ่า ชาพ"
+      "thaiPhonetic": "เฮล-โล่ว อิซ ดิส เดอะ พีท-ซ่า ชาพ",
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "no this is my house",
         "no this is not a pizza shop",
         "sorry this is not the pizza shop"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "Oh, I'm so sorry! Goodbye.",
       "thai": "อ้าว ขอโทษด้วยครับ สวัสดีครับ",
-      "thaiPhonetic": "โอ ไอม์ โซ ซา-รี่ กู๊ด-บาย"
+      "thaiPhonetic": "โอ ไอม์ โซ ซา-รี่ กู๊ด-บาย",
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +78,8 @@
       "id": "turn-6",
       "text": "Hello! This is your teacher. Can I speak to your mom?",
       "thai": "สวัสดีจ้ะ นี่ครูเองนะ ขอพูดกับคุณแม่หน่อยได้ไหมจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว ดิส อิซ ยัวร์ ที-เช่อร์ แคน ไอ สปีค ทู ยัวร์ มาม"
+      "thaiPhonetic": "เฮล-โล่ว ดิส อิซ ยัวร์ ที-เช่อร์ แคน ไอ สปีค ทู ยัวร์ มาม",
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +98,8 @@
         "yes i'll get her",
         "yes she is here",
         "just a minute please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "Mom gave your phone back. Why are you looking at it?",
       "thai": "แม่คืนโทรศัพท์ให้พี่แล้วนี่ พี่ดูอะไรอยู่เหรอ",
-      "thaiPhonetic": "มาม เกฟ ยัวร์ โฟน แบ็ค วาย อาร์ ยู ลุค-กิ้ง แอท อิท"
+      "thaiPhonetic": "มาม เกฟ ยัวร์ โฟน แบ็ค วาย อาร์ ยู ลุค-กิ้ง แอท อิท",
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "dad called",
         "because dad called me",
         "dad tried to call me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Call him now! Maybe he has a surprise for us.",
       "thai": "โทรหาพ่อเลย พ่ออาจจะมีเซอร์ไพรส์ให้เราก็ได้",
-      "thaiPhonetic": "คอล ฮิม นาว เมย์-บี ฮี แฮส อะ เซอร์-ไพรส์ ฟอร์ อัส"
+      "thaiPhonetic": "คอล ฮิม นาว เมย์-บี ฮี แฮส อะ เซอร์-ไพรส์ ฟอร์ อัส",
+      "audio": "audio/dialogues/06-grade-school/051-on-the-phone/turn-10.mp3"
     }
   ]
 }

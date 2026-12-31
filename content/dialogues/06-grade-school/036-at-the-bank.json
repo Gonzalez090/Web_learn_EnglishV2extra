@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! What number is on your little paper?",
       "thai": "อรุณสวัสดิ์ค่ะ บนกระดาษใบเล็กเขียนเลขอะไรคะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท นัม-เบ้อร์ อิซ อาน ยัวร์ ลิ-เดิ้ล เพ-เพ่อร์"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท นัม-เบ้อร์ อิซ อาน ยัวร์ ลิ-เดิ้ล เพ-เพ่อร์",
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "it's fifty",
         "it's number fifty",
         "how long is the wait"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "You're next! What can I do for you today?",
       "thai": "ถึงคิวพอดีเลยค่ะ วันนี้ให้ช่วยอะไรดีคะ",
-      "thaiPhonetic": "ยัวร์ เน็กซ์ วัท แคน ไอ ดู ฟอร์ ยู ทู-เดย์"
+      "thaiPhonetic": "ยัวร์ เน็กซ์ วัท แคน ไอ ดู ฟอร์ ยู ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "i want to save my money",
         "i want to save money",
         "i want to open an account"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "Great! Here is some paper and a pen for you.",
       "thai": "ได้เลยค่ะ นี่กระดาษกับปากกาค่ะ",
-      "thaiPhonetic": "เกรท เฮียร์ อิซ ซัม เพ-เพ่อร์ แอนด์ อะ เพ็น ฟอร์ ยู"
+      "thaiPhonetic": "เกรท เฮียร์ อิซ ซัม เพ-เพ่อร์ แอนด์ อะ เพ็น ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -75,7 +80,8 @@
         "do i have to fill out this form",
         "what do i write here",
         "do i write my name here"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -83,7 +89,8 @@
       "id": "turn-7",
       "text": "Cool, you have a new bank card! What are your four secret numbers?",
       "thai": "เจ๋ง มีบัตรธนาคารใบใหม่แล้ว เลขลับสี่ตัวของเธอคืออะไร",
-      "thaiPhonetic": "คูล ยู แฮฟ อะ นู แบงค์ คาร์ด วัท อาร์ ยัวร์ ฟอร์ ซี-เคร็ท นัม-เบ้อร์ส"
+      "thaiPhonetic": "คูล ยู แฮฟ อะ นู แบงค์ คาร์ด วัท อาร์ ยัวร์ ฟอร์ ซี-เคร็ท นัม-เบ้อร์ส",
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -100,7 +107,8 @@
         "it's a secret",
         "sorry it's a secret",
         "no it's a secret"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -108,7 +116,8 @@
       "id": "turn-9",
       "text": "Good answer! I was only testing you.",
       "thai": "ตอบดีมาก ฉันแค่ลองใจเธอเฉยๆ",
-      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ ไอ วัซ โอน-ลี่ เทส-ติ้ง ยู"
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ ไอ วัซ โอน-ลี่ เทส-ติ้ง ยู",
+      "audio": "audio/dialogues/06-grade-school/036-at-the-bank/turn-9.mp3"
     }
   ]
 }

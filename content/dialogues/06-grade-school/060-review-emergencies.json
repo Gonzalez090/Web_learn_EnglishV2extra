@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Look! I can eat five grapes at one time!",
       "thai": "ดูนะ ผมกินองุ่นทีเดียวห้าลูกได้",
-      "thaiPhonetic": "ลุค ไอ แคน อีท ไฟว์ เกรปส์ แอท วัน ไทม์"
+      "thaiPhonetic": "ลุค ไอ แคน อีท ไฟว์ เกรปส์ แอท วัน ไทม์",
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "be careful",
         "one at a time",
         "no that's dangerous"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "OK, one at a time. Oh, my hands are wet now. Can I plug in the fan?",
       "thai": "ก็ได้ กินทีละลูก อุ๊ย มือผมเปียกแล้ว เสียบปลั๊กพัดลมได้ไหม",
-      "thaiPhonetic": "โอ-เค วัน แอท อะ ไทม์ โอ มาย แฮนด์ส อาร์ เว็ท นาว แคน ไอ ปลั๊ก อิน เดอะ แฟน"
+      "thaiPhonetic": "โอ-เค วัน แอท อะ ไทม์ โอ มาย แฮนด์ส อาร์ เว็ท นาว แคน ไอ ปลั๊ก อิน เดอะ แฟน",
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "your hands are wet",
         "it's dangerous",
         "no it isn't safe"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "OK, I'll get a towel first.",
       "thai": "โอเค ผมไปเอาผ้าขนหนูก่อน",
-      "thaiPhonetic": "โอ-เค ไอล์ เก็ท อะ ทาว-เอิ่ล เฟิร์สท์"
+      "thaiPhonetic": "โอ-เค ไอล์ เก็ท อะ ทาว-เอิ่ล เฟิร์สท์",
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +78,8 @@
       "id": "turn-6",
       "text": "Hi! I saw your poster about a lost cat. Can you tell me more?",
       "thai": "สวัสดีค่ะ พี่เห็นโปสเตอร์แมวหายของหนู เล่าให้ฟังเพิ่มหน่อยได้ไหมคะ",
-      "thaiPhonetic": "ไฮ ไอ ซอ ยัวร์ โพส-เต้อร์ อะ-เบาท์ อะ ลอสท์ แคท แคน ยู เทล มี มอร์"
+      "thaiPhonetic": "ไฮ ไอ ซอ ยัวร์ โพส-เต้อร์ อะ-เบาท์ อะ ลอสท์ แคท แคน ยู เทล มี มอร์",
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +97,8 @@
         "she is small and white",
         "please help us find her",
         "we can't find her"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "I'll look for her! I want to drive up the mountain today, but I can't. What happened?",
       "thai": "เดี๋ยวพี่ช่วยหาค่ะ วันนี้พี่อยากขับรถขึ้นเขาแต่ขึ้นไม่ได้ เกิดอะไรขึ้นคะ",
-      "thaiPhonetic": "ไอล์ ลุค ฟอร์ เฮอร์ ไอ วานท์ ทู ไดรฟ์ อัพ เดอะ เมาน์-เทิ่น ทู-เดย์ บัท ไอ แคนท์ วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "ไอล์ ลุค ฟอร์ เฮอร์ ไอ วานท์ ทู ไดรฟ์ อัพ เดอะ เมาน์-เทิ่น ทู-เดย์ บัท ไอ แคนท์ วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "there are rocks on the road",
         "it rained too much",
         "because the road is closed"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Oh no! Then I'll stay in town and help you find your cat.",
       "thai": "แย่จัง งั้นพี่จะอยู่ในเมืองช่วยหนูหาแมวนะคะ",
-      "thaiPhonetic": "โอ โน เด็น ไอล์ สเตย์ อิน ทาวน์ แอนด์ เฮลพ์ ยู ไฟนด์ ยัวร์ แคท"
+      "thaiPhonetic": "โอ โน เด็น ไอล์ สเตย์ อิน ทาวน์ แอนด์ เฮลพ์ ยู ไฟนด์ ยัวร์ แคท",
+      "audio": "audio/dialogues/06-grade-school/060-review-emergencies/turn-10.mp3"
     }
   ]
 }

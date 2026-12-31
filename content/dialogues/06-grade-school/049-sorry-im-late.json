@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hello? The movie starts in five minutes, and you aren't here!",
       "thai": "ฮัลโหล หนังจะเริ่มในห้านาทีแล้วนะ เธอยังไม่มาเลย",
-      "thaiPhonetic": "เฮล-โล่ว เดอะ มู-วี่ สตาร์ทส์ อิน ไฟว์ มิ-นิทส์ แอนด์ ยู อาร์นท์ เฮียร์"
+      "thaiPhonetic": "เฮล-โล่ว เดอะ มู-วี่ สตาร์ทส์ อิน ไฟว์ มิ-นิทส์ แอนด์ ยู อาร์นท์ เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "please wait for me",
         "sorry please wait for me",
         "wait for me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "OK, I'll wait. But why are you always late?",
       "thai": "โอเค ฉันรอก็ได้ แต่ทำไมเธอสายตลอดเลย",
-      "thaiPhonetic": "โอ-เค ไอล์ เวท บัท วาย อาร์ ยู ออล-เวย์ส เลท"
+      "thaiPhonetic": "โอ-เค ไอล์ เวท บัท วาย อาร์ ยู ออล-เวย์ส เลท",
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "i forgot the time",
         "my book was so good",
         "i didn't look at the clock"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Ha ha, you and your books! So, are you coming now?",
       "thai": "ฮ่าๆ เธอกับหนังสือนี่นะ แล้วตอนนี้มาหรือยัง",
-      "thaiPhonetic": "ฮา ฮา ยู แอนด์ ยัวร์ บุคส์ โซ อาร์ ยู คัม-มิ่ง นาว"
+      "thaiPhonetic": "ฮา ฮา ยู แอนด์ ยัวร์ บุคส์ โซ อาร์ ยู คัม-มิ่ง นาว",
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +87,8 @@
         "yes i just left home",
         "yes i'm coming",
         "i'm coming now"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +96,8 @@
       "id": "turn-7",
       "text": "Good! I'll wait by the door.",
       "thai": "ดี ฉันรออยู่ตรงประตูนะ",
-      "thaiPhonetic": "กู๊ด ไอล์ เวท บาย เดอะ ดอร์"
+      "thaiPhonetic": "กู๊ด ไอล์ เวท บาย เดอะ ดอร์",
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -98,7 +105,8 @@
       "id": "turn-8",
       "text": "You're home at last! We waited one hour for you, and dinner is cold.",
       "thai": "กลับมาสักทีนะจ๊ะ เรารอลูกตั้งหนึ่งชั่วโมง ข้าวเย็นชืดหมดแล้ว",
-      "thaiPhonetic": "ยัวร์ โฮม แอท แลสท์ วี เว-ทิด วัน อาว-เว่อร์ ฟอร์ ยู แอนด์ ดิน-เน่อร์ อิซ โคลด์"
+      "thaiPhonetic": "ยัวร์ โฮม แอท แลสท์ วี เว-ทิด วัน อาว-เว่อร์ ฟอร์ ยู แอนด์ ดิน-เน่อร์ อิซ โคลด์",
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -115,7 +123,8 @@
         "i'm sorry mom",
         "i'm very sorry",
         "sorry mom"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -123,7 +132,8 @@
       "id": "turn-10",
       "text": "It's OK. Next time, please call me first.",
       "thai": "ไม่เป็นไรจ้ะ คราวหน้าโทรบอกแม่ก่อนนะ",
-      "thaiPhonetic": "อิทส์ โอ-เค เน็กซ์ ไทม์ พลีส คอล มี เฟิร์สท์"
+      "thaiPhonetic": "อิทส์ โอ-เค เน็กซ์ ไทม์ พลีส คอล มี เฟิร์สท์",
+      "audio": "audio/dialogues/06-grade-school/049-sorry-im-late/turn-10.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome! That bag looks heavy. Can I help you with it?",
       "thai": "ยินดีต้อนรับครับ กระเป๋าดูหนักนะครับ ให้ผมช่วยไหมครับ",
-      "thaiPhonetic": "เวล-เคิ่ม แดท แบ็ก ลุคส์ เฮฟ-วี่ แคน ไอ เฮลพ์ ยู วิธ อิท"
+      "thaiPhonetic": "เวล-เคิ่ม แดท แบ็ก ลุคส์ เฮฟ-วี่ แคน ไอ เฮลพ์ ยู วิธ อิท",
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "yes please",
         "yes please put it up there",
         "yes thank you"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "There you go! We are leaving soon. Is your seatbelt on?",
       "thai": "เรียบร้อยครับ เราใกล้จะออกแล้ว คาดเข็มขัดหรือยังครับ",
-      "thaiPhonetic": "แดร์ ยู โก วี อาร์ ลีฟ-วิ่ง ซูน อิซ ยัวร์ ซีท-เบลท์ อาน"
+      "thaiPhonetic": "แดร์ ยู โก วี อาร์ ลีฟ-วิ่ง ซูน อิซ ยัวร์ ซีท-เบลท์ อาน",
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -51,7 +54,8 @@
         "no i can't fasten it",
         "no can you help me",
         "not yet can you help me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -59,7 +63,8 @@
       "id": "turn-5",
       "text": "Whoa! Everything is moving! What's happening?",
       "thai": "โอ๊ะ ทุกอย่างสั่นไปหมดเลย เกิดอะไรขึ้น",
-      "thaiPhonetic": "โว้ว เอฟ-วรี-ธิง อิซ มู-วิ่ง วัทส์ แฮพ-เพ่น-นิ่ง"
+      "thaiPhonetic": "โว้ว เอฟ-วรี-ธิง อิซ มู-วิ่ง วัทส์ แฮพ-เพ่น-นิ่ง",
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -74,7 +79,8 @@
         "turbulence",
         "it will stop soon",
         "don't worry it will stop soon"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -82,7 +88,8 @@
       "id": "turn-7",
       "text": "Everything is fine. Oh, you look pale. Are you all right?",
       "thai": "ไม่มีอะไรครับ อ้าว หน้าซีดจัง ไหวไหมครับ",
-      "thaiPhonetic": "เอฟ-วรี-ธิง อิซ ไฟน์ โอ ยู ลุค เพล อาร์ ยู ออล ไรท์"
+      "thaiPhonetic": "เอฟ-วรี-ธิง อิซ ไฟน์ โอ ยู ลุค เพล อาร์ ยู ออล ไรท์",
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -99,7 +106,8 @@
         "i feel sick",
         "no i feel sick",
         "i don't feel well"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -107,7 +115,8 @@
       "id": "turn-9",
       "text": "Here is a bag and some cold water. Close your eyes and rest.",
       "thai": "นี่ถุงกับน้ำเย็นครับ หลับตาพักสักหน่อยนะครับ",
-      "thaiPhonetic": "เฮียร์ อิซ อะ แบ็ก แอนด์ ซัม โคลด์ วอ-เด้อร์ โคลส ยัวร์ อายส์ แอนด์ เรสท์"
+      "thaiPhonetic": "เฮียร์ อิซ อะ แบ็ก แอนด์ ซัม โคลด์ วอ-เด้อร์ โคลส ยัวร์ อายส์ แอนด์ เรสท์",
+      "audio": "audio/dialogues/06-grade-school/028-on-the-plane/turn-9.mp3"
     }
   ]
 }

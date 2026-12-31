@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! What about this little bag? Do you want to send it, too?",
       "thai": "อรุณสวัสดิ์ครับ แล้วกระเป๋าใบเล็กนี้ล่ะครับ จะโหลดด้วยไหม",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท อะ-เบาท์ ดิส ลิ-เดิ้ล แบ็ก ดู ยู วานท์ ทู เซนด์ อิท ทู"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท อะ-เบาท์ ดิส ลิ-เดิ้ล แบ็ก ดู ยู วานท์ ทู เซนด์ อิท ทู",
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "no i want to take it on the plane",
         "i'll take it on the plane",
         "no i'll keep it with me"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "OK, you can keep it. You look a little lost. Where do you need to go?",
       "thai": "ได้ครับ ถือขึ้นไปได้เลย ดูเหมือนหลงทางนิดหน่อยนะครับ จะไปที่ไหนครับ",
-      "thaiPhonetic": "โอ-เค ยู แคน คีพ อิท ยู ลุค อะ ลิ-เดิ้ล ลอสท์ แวร์ ดู ยู นีด ทู โก"
+      "thaiPhonetic": "โอ-เค ยู แคน คีพ อิท ยู ลุค อะ ลิ-เดิ้ล ลอสท์ แวร์ ดู ยู นีด ทู โก",
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "i'm looking for my gate",
         "where is my gate",
         "to my gate"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "It's just over there. The seats on this plane are a little small. Is that OK for you?",
       "thai": "อยู่ตรงนั้นเองครับ ที่นั่งบนเครื่องลำนี้แคบนิดหน่อย โอเคไหมครับ",
-      "thaiPhonetic": "อิทส์ จัสท์ โอ-เว่อร์ แดร์ เดอะ ซีทส์ อาน ดิส เพลน อาร์ อะ ลิ-เดิ้ล สมอล อิซ แดท โอ-เค ฟอร์ ยู"
+      "thaiPhonetic": "อิทส์ จัสท์ โอ-เว่อร์ แดร์ เดอะ ซีทส์ อาน ดิส เพลน อาร์ อะ ลิ-เดิ้ล สมอล อิซ แดท โอ-เค ฟอร์ ยู",
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -78,7 +83,8 @@
         "i'm tall",
         "i need a bigger seat",
         "can i have a bigger seat"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -86,7 +92,8 @@
       "id": "turn-7",
       "text": "No problem. I'll give you a seat in the front row!",
       "thai": "ไม่มีปัญหาครับ ผมเปลี่ยนเป็นที่นั่งแถวหน้าสุดให้ครับ",
-      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ กิฟ ยู อะ ซีท อิน เดอะ ฟรันท์ โร"
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ กิฟ ยู อะ ซีท อิน เดอะ ฟรันท์ โร",
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -94,7 +101,8 @@
       "id": "turn-8",
       "text": "Hi, welcome! Do you need internet for your trip?",
       "thai": "สวัสดีครับ ยินดีต้อนรับ ต้องการอินเทอร์เน็ตใช้ระหว่างเที่ยวไหมครับ",
-      "thaiPhonetic": "ไฮ เวล-เคิ่ม ดู ยู นีด อิน-เท่อร์-เน็ท ฟอร์ ยัวร์ ทริป"
+      "thaiPhonetic": "ไฮ เวล-เคิ่ม ดู ยู นีด อิน-เท่อร์-เน็ท ฟอร์ ยัวร์ ทริป",
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -111,7 +119,8 @@
         "yes please for seven days",
         "for seven days please",
         "yes please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -119,7 +128,8 @@
       "id": "turn-10",
       "text": "Here you are! Now you can call your family.",
       "thai": "นี่ครับ ทีนี้โทรหาครอบครัวได้แล้วครับ",
-      "thaiPhonetic": "เฮียร์ ยู อาร์ นาว ยู แคน คอล ยัวร์ แฟม-มะ-ลี่"
+      "thaiPhonetic": "เฮียร์ ยู อาร์ นาว ยู แคน คอล ยัวร์ แฟม-มะ-ลี่",
+      "audio": "audio/dialogues/06-grade-school/030-review-flying-abroad/turn-10.mp3"
     }
   ]
 }

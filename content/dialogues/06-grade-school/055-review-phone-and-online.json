@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Are you still on the computer? The library is closing. Let's go!",
       "thai": "ยังเล่นคอมอยู่อีกเหรอ ห้องสมุดจะปิดแล้ว ไปกันเถอะ",
-      "thaiPhonetic": "อาร์ ยู สติล อาน เดอะ คัม-พิว-เด้อร์ เดอะ ไล-เบร-รี่ อิซ โคล-ซิ่ง เล็ทส์ โก"
+      "thaiPhonetic": "อาร์ ยู สติล อาน เดอะ คัม-พิว-เด้อร์ เดอะ ไล-เบร-รี่ อิซ โคล-ซิ่ง เล็ทส์ โก",
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "one minute please",
         "please wait",
         "just a minute"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Good idea! It keeps your page safe.",
       "thai": "ความคิดดี แบบนั้นหน้าของเธอจะได้ปลอดภัย",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย อิท คีพส์ ยัวร์ เพจ เซฟ"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย อิท คีพส์ ยัวร์ เพจ เซฟ",
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -47,7 +50,8 @@
       "id": "turn-4",
       "text": "Hello, dear! Are you home with Max? I want to talk to both of you!",
       "thai": "ฮัลโหลจ้ะหลาน อยู่บ้านกับแม็กซ์หรือเปล่า ยายอยากคุยกับหลานทั้งสองคนเลย",
-      "thaiPhonetic": "เฮล-โล่ว เดียร์ อาร์ ยู โฮม วิธ แม็กซ์ ไอ วานท์ ทู ทอล์ค ทู โบธ อัฟ ยู"
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ อาร์ ยู โฮม วิธ แม็กซ์ ไอ วานท์ ทู ทอล์ค ทู โบธ อัฟ ยู",
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -66,7 +70,8 @@
         "yes he is here",
         "yes we can both hear you",
         "max can hear you too"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -74,7 +79,8 @@
       "id": "turn-6",
       "text": "Hello, Max! Now, can you help me? This website isn't working. What should I do?",
       "thai": "ฮัลโหลจ้ะแม็กซ์ เอาละ ช่วยยายหน่อยได้ไหม เว็บนี้ใช้ไม่ได้เลย ยายต้องทำยังไงดีจ๊ะ",
-      "thaiPhonetic": "เฮล-โล่ว แม็กซ์ นาว แคน ยู เฮลพ์ มี ดิส เว็บ-ไซท์ อิซ-เซินท์ เวิร์-คิ่ง วัท ชูด ไอ ดู"
+      "thaiPhonetic": "เฮล-โล่ว แม็กซ์ นาว แคน ยู เฮลพ์ มี ดิส เว็บ-ไซท์ อิซ-เซินท์ เวิร์-คิ่ง วัท ชูด ไอ ดู",
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -92,7 +98,8 @@
         "open it again",
         "try again",
         "turn it off and on again"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -100,7 +107,8 @@
       "id": "turn-8",
       "text": "It works now, thank you! Can we talk a little more?",
       "thai": "ใช้ได้แล้วจ้ะ ขอบใจนะ คุยกันต่ออีกหน่อยได้ไหมจ๊ะ",
-      "thaiPhonetic": "อิท เวิร์คส์ นาว แธงค์ ยู แคน วี ทอล์ค อะ ลิ-เดิ้ล มอร์"
+      "thaiPhonetic": "อิท เวิร์คส์ นาว แธงค์ ยู แคน วี ทอล์ค อะ ลิ-เดิ้ล มอร์",
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "i have to go now",
         "can i call you later",
         "can we talk tomorrow"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "OK, bye-bye, my dears! Talk to you soon.",
       "thai": "โอเค บ๊ายบายจ้ะหลานรัก แล้วค่อยคุยกันใหม่นะ",
-      "thaiPhonetic": "โอ-เค บาย-บาย มาย เดียร์ส ทอล์ค ทู ยู ซูน"
+      "thaiPhonetic": "โอ-เค บาย-บาย มาย เดียร์ส ทอล์ค ทู ยู ซูน",
+      "audio": "audio/dialogues/06-grade-school/055-review-phone-and-online/turn-10.mp3"
     }
   ]
 }

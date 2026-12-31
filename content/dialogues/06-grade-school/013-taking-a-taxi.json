@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm sorry, there are no trains this morning. You'll need a car.",
       "thai": "ขอโทษครับ เช้านี้ไม่มีรถไฟ คงต้องไปทางรถยนต์ครับ",
-      "thaiPhonetic": "ไอม์ ซา-รี่ แดร์ อาร์ โน เทรนส์ ดิส มอร์-นิ่ง ยูล นีด อะ คาร์"
+      "thaiPhonetic": "ไอม์ ซา-รี่ แดร์ อาร์ โน เทรนส์ ดิส มอร์-นิ่ง ยูล นีด อะ คาร์",
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -27,7 +28,8 @@
         "where can i get a taxi",
         "where can we find a taxi",
         "where can i find a taxi"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -35,7 +37,8 @@
       "id": "turn-3",
       "text": "It's by the front gate. I can tell the driver for you. Where are you going?",
       "thai": "อยู่ตรงประตูหน้าครับ เดี๋ยวผมบอกคนขับให้ จะไปไหนกันครับ",
-      "thaiPhonetic": "อิทส์ บาย เดอะ ฟรันท์ เกท ไอ แคน เทล เดอะ ดราย-เว่อร์ ฟอร์ ยู แวร์ อาร์ ยู โก-อิ้ง"
+      "thaiPhonetic": "อิทส์ บาย เดอะ ฟรันท์ เกท ไอ แคน เทล เดอะ ดราย-เว่อร์ ฟอร์ ยู แวร์ อาร์ ยู โก-อิ้ง",
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -52,7 +55,8 @@
         "the museum on king street",
         "we are going to the museum",
         "king street"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -60,7 +64,8 @@
       "id": "turn-5",
       "text": "The taxi is moving, but I don't see a price. What should you say to the driver?",
       "thai": "รถออกแล้ว แต่แม่ไม่เห็นราคาขึ้นเลย ลูกควรพูดกับคนขับว่ายังไงจ๊ะ",
-      "thaiPhonetic": "เดอะ แท็ก-ซี่ อิซ มู-วิ่ง บัท ไอ โดนท์ ซี อะ ไพรซ์ วัท ชูด ยู เซย์ ทู เดอะ ดราย-เว่อร์"
+      "thaiPhonetic": "เดอะ แท็ก-ซี่ อิซ มู-วิ่ง บัท ไอ โดนท์ ซี อะ ไพรซ์ วัท ชูด ยู เซย์ ทู เดอะ ดราย-เว่อร์",
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -74,7 +79,8 @@
         "turn on the meter please",
         "turn on the meter",
         "can you turn on the meter"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -82,7 +88,8 @@
       "id": "turn-7",
       "text": "Good! Oh, now we're going so fast! What should we tell the driver?",
       "thai": "ดีมากจ้ะ โอ๊ะ ตอนนี้รถเร็วมากเลย เราควรบอกคนขับว่ายังไง",
-      "thaiPhonetic": "กู๊ด โอ นาว เวียร์ โก-อิ้ง โซ แฟสท์ วัท ชูด วี เทล เดอะ ดราย-เว่อร์"
+      "thaiPhonetic": "กู๊ด โอ นาว เวียร์ โก-อิ้ง โซ แฟสท์ วัท ชูด วี เทล เดอะ ดราย-เว่อร์",
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -101,7 +108,8 @@
         "please drive slowly",
         "too fast",
         "can you slow down"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -109,7 +117,8 @@
       "id": "turn-9",
       "text": "That's much better. Look, I can see the museum!",
       "thai": "ดีขึ้นเยอะเลย ดูสิ แม่เห็นพิพิธภัณฑ์แล้ว",
-      "thaiPhonetic": "แดทส์ มัช เบ-เด้อร์ ลุค ไอ แคน ซี เดอะ มิว-เซียม"
+      "thaiPhonetic": "แดทส์ มัช เบ-เด้อร์ ลุค ไอ แคน ซี เดอะ มิว-เซียม",
+      "audio": "audio/dialogues/06-grade-school/013-taking-a-taxi/turn-9.mp3"
     }
   ]
 }

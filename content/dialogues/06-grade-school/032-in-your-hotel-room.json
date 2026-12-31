@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Wow, I like this room! But I'm so hot. What about you?",
       "thai": "โห พี่ชอบห้องนี้ แต่พี่ร้อนมากเลย แล้วน้องล่ะ",
-      "thaiPhonetic": "ว้าว ไอ ไลค์ ดิส รูม บัท ไอม์ โซ ฮาท วัท อะ-เบาท์ ยู"
+      "thaiPhonetic": "ว้าว ไอ ไลค์ ดิส รูม บัท ไอม์ โซ ฮาท วัท อะ-เบาท์ ยู",
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -28,7 +29,8 @@
         "i'm hot too",
         "me too",
         "it's very hot"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -36,7 +38,8 @@
       "id": "turn-3",
       "text": "That's better! It was a long trip today. Where should we eat tonight?",
       "thai": "ค่อยยังชั่ว วันนี้เดินทางมาไกล คืนนี้เรากินข้าวกันที่ไหนดี",
-      "thaiPhonetic": "แดทส์ เบ-เด้อร์ อิท วัซ อะ ลอง ทริป ทู-เดย์ แวร์ ชูด วี อีท ทู-ไนท์"
+      "thaiPhonetic": "แดทส์ เบ-เด้อร์ อิท วัซ อะ ลอง ทริป ทู-เดย์ แวร์ ชูด วี อีท ทู-ไนท์",
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -54,7 +57,8 @@
         "let's eat in the room",
         "i'm too tired to go out",
         "let's stay here"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -62,7 +66,8 @@
       "id": "turn-5",
       "text": "OK, I'll call them. Do you want to watch a movie on your tablet while we wait?",
       "thai": "ได้ เดี๋ยวพ่อโทรสั่ง ระหว่างรออยากดูหนังในแท็บเล็ตไหม",
-      "thaiPhonetic": "โอ-เค ไอล์ คอล เด็ม ดู ยู วานท์ ทู วาช อะ มู-วี่ อาน ยัวร์ แท็บ-เล็ท ไวล์ วี เวท"
+      "thaiPhonetic": "โอ-เค ไอล์ คอล เด็ม ดู ยู วานท์ ทู วาช อะ มู-วี่ อาน ยัวร์ แท็บ-เล็ท ไวล์ วี เวท",
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -77,7 +82,8 @@
         "is there wi-fi here",
         "yes what is the password",
         "what is the password"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -85,7 +91,8 @@
       "id": "turn-7",
       "text": "It's on this little card. Oh, I want to sleep late tomorrow. What if someone knocks?",
       "thai": "อยู่บนการ์ดใบเล็กนี้ อ้อ พรุ่งนี้พี่อยากตื่นสาย ถ้ามีคนมาเคาะประตูล่ะ",
-      "thaiPhonetic": "อิทส์ อาน ดิส ลิ-เดิ้ล คาร์ด โอ ไอ วานท์ ทู สลีพ เลท ทู-มา-โร่ว วัท อิฟ ซัม-วัน นาคส์"
+      "thaiPhonetic": "อิทส์ อาน ดิส ลิ-เดิ้ล คาร์ด โอ ไอ วานท์ ทู สลีพ เลท ทู-มา-โร่ว วัท อิฟ ซัม-วัน นาคส์",
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -100,7 +107,8 @@
         "i put up the do not disturb sign",
         "don't worry there is a sign on the door",
         "there is a sign on our door"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -108,7 +116,8 @@
       "id": "turn-9",
       "text": "Perfect! Now we can all sleep well.",
       "thai": "เยี่ยมไปเลย ทีนี้ทุกคนจะได้หลับสบาย",
-      "thaiPhonetic": "เพอร์-เฟ็คท์ นาว วี แคน ออล สลีพ เวล"
+      "thaiPhonetic": "เพอร์-เฟ็คท์ นาว วี แคน ออล สลีพ เวล",
+      "audio": "audio/dialogues/06-grade-school/032-in-your-hotel-room/turn-9.mp3"
     }
   ]
 }

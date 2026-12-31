@@ -13,7 +13,8 @@
       "id": "turn-1",
       "text": "Good morning, class! Today, four students will make one poster together.",
       "thai": "สวัสดีตอนเช้าจ้ะนักเรียน วันนี้ให้จับกลุ่มสี่คนทำโปสเตอร์ด้วยกันหนึ่งแผ่นนะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส ทู-เดย์ ฟอร์ สตู-เดิ้นท์ส วิล เมค วัน โพส-เต้อร์ ทู-เก็ด-เธ่อร์"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส ทู-เดย์ ฟอร์ สตู-เดิ้นท์ส วิล เมค วัน โพส-เต้อร์ ทู-เก็ด-เธ่อร์",
+      "audio": "audio/places/school/school-project/turn-1.mp3"
     },
     {
       "kind": "character",
@@ -21,7 +22,8 @@
       "id": "turn-2",
       "text": "Two of us want to do the sea, but the other two want to do the moon. What should we do?",
       "thai": "พวกเราสองคนอยากทำเรื่องทะเล แต่อีกสองคนอยากทำเรื่องดวงจันทร์ ทำยังไงดี",
-      "thaiPhonetic": "ทู อัฟ อัส วานท์ ทู ดู เดอะ ซี บัท ดิ อัด-เธ่อร์ ทู วานท์ ทู ดู เดอะ มูน วัท ชูด วี ดู"
+      "thaiPhonetic": "ทู อัฟ อัส วานท์ ทู ดู เดอะ ซี บัท ดิ อัด-เธ่อร์ ทู วานท์ ทู ดู เดอะ มูน วัท ชูด วี ดู",
+      "audio": "audio/places/school/school-project/turn-2.mp3"
     },
     {
       "kind": "learner",
@@ -38,7 +40,8 @@
         "let's choose together",
         "let's ask the teacher",
         "let's play rock paper scissors"
-      ]
+      ],
+      "audio": "audio/places/school/school-project/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -46,7 +49,8 @@
       "id": "turn-4",
       "text": "Good idea! Yay, the sea wins! But there is so much work to do. How can we finish it all?",
       "thai": "ความคิดดี เย้ ทะเลชนะ แต่งานเยอะมากเลย เราจะทำให้เสร็จหมดได้ยังไง",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย เย เดอะ ซี วินส์ บัท แดร์ อิซ โซ มัช เวิร์ค ทู ดู ฮาว แคน วี ฟิน-นิช อิท ออล"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย เย เดอะ ซี วินส์ บัท แดร์ อิซ โซ มัช เวิร์ค ทู ดู ฮาว แคน วี ฟิน-นิช อิท ออล",
+      "audio": "audio/places/school/school-project/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -65,7 +69,8 @@
         "let's help each other",
         "we can work together",
         "let's split the work"
-      ]
+      ],
+      "audio": "audio/places/school/school-project/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -73,7 +78,8 @@
       "id": "turn-6",
       "text": "OK! I'll write the words for our poster. What will you do?",
       "thai": "โอเค ฉันจะเขียนข้อความในโปสเตอร์ของเรา แล้วเธอจะทำอะไร",
-      "thaiPhonetic": "โอ-เค ไอล์ ไรท์ เดอะ เวิร์ดส์ ฟอร์ อาวร์ โพส-เต้อร์ วัท วิล ยู ดู"
+      "thaiPhonetic": "โอ-เค ไอล์ ไรท์ เดอะ เวิร์ดส์ ฟอร์ อาวร์ โพส-เต้อร์ วัท วิล ยู ดู",
+      "audio": "audio/places/school/school-project/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +97,8 @@
         "the pictures",
         "i'll do the pictures",
         "i'll draw"
-      ]
+      ],
+      "audio": "audio/places/school/school-project/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "You two are working so hard! I know a lot about the sea because I go diving. How can I help you?",
       "thai": "ตั้งใจทำงานกันมากเลยนะทั้งสองคน ครูรู้เรื่องทะเลเยอะเพราะครูชอบไปดำน้ำ ให้ครูช่วยอะไรดีจ๊ะ",
-      "thaiPhonetic": "ยู ทู อาร์ เวิร์-คิ่ง โซ ฮาร์ด ไอ โน อะ ลาท อะ-เบาท์ เดอะ ซี บี-คอส ไอ โก ได-วิ่ง ฮาว แคน ไอ เฮลพ์ ยู"
+      "thaiPhonetic": "ยู ทู อาร์ เวิร์-คิ่ง โซ ฮาร์ด ไอ โน อะ ลาท อะ-เบาท์ เดอะ ซี บี-คอส ไอ โก ได-วิ่ง ฮาว แคน ไอ เฮลพ์ ยู",
+      "audio": "audio/places/school/school-project/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -118,7 +126,8 @@
         "can you tell us about the sea",
         "please tell us about the sea",
         "tell us about the sea"
-      ]
+      ],
+      "audio": "audio/places/school/school-project/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -126,7 +135,8 @@
       "id": "turn-10",
       "text": "Of course! Come to my desk after lunch, and ask me anything.",
       "thai": "ได้สิจ๊ะ หลังมื้อเที่ยงมาที่โต๊ะครูนะ ถามอะไรก็ได้เลย",
-      "thaiPhonetic": "อัฟ คอร์ส คัม ทู มาย เดสก์ แอฟ-เท่อร์ ลันช์ แอนด์ แอสก์ มี เอ-นี่-ธิง"
+      "thaiPhonetic": "อัฟ คอร์ส คัม ทู มาย เดสก์ แอฟ-เท่อร์ ลันช์ แอนด์ แอสก์ มี เอ-นี่-ธิง",
+      "audio": "audio/places/school/school-project/turn-10.mp3"
     }
   ]
 }

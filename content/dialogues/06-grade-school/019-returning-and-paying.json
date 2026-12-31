@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Welcome back! What's wrong with these headphones?",
       "thai": "ยินดีต้อนรับครับ หูฟังนี้มีปัญหาอะไรครับ",
-      "thaiPhonetic": "เวล-เคิ่ม แบ็ค วัทส์ รอง วิธ ดีส เฮด-โฟนส์"
+      "thaiPhonetic": "เวล-เคิ่ม แบ็ค วัทส์ รอง วิธ ดีส เฮด-โฟนส์",
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "they are broken",
         "they stopped working",
         "it's broken"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "Sure, here is your money. And what's wrong with this T-shirt?",
       "thai": "ได้ครับ นี่เงินคืนครับ แล้วเสื้อยืดตัวนี้มีปัญหาอะไรครับ",
-      "thaiPhonetic": "ชัวร์ เฮียร์ อิซ ยัวร์ มัน-นี่ แอนด์ วัทส์ รอง วิธ ดิส ที-เชิ้ร์ท"
+      "thaiPhonetic": "ชัวร์ เฮียร์ อิซ ยัวร์ มัน-นี่ แอนด์ วัทส์ รอง วิธ ดิส ที-เชิ้ร์ท",
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "it doesn't fit",
         "too small",
         "it's too tight"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "Here is a bigger one. It's two dollars more. How would you like to pay?",
       "thai": "นี่ตัวใหญ่ขึ้นครับ ต้องจ่ายเพิ่มสองดอลลาร์ จ่ายแบบไหนดีครับ",
-      "thaiPhonetic": "เฮียร์ อิซ อะ บิ๊ก-เก้อร์ วัน อิทส์ ทู ดา-เล่อร์ส มอร์ ฮาว วูด ยู ไลค์ ทู เพย์"
+      "thaiPhonetic": "เฮียร์ อิซ อะ บิ๊ก-เก้อร์ วัน อิทส์ ทู ดา-เล่อร์ส มอร์ ฮาว วูด ยู ไลค์ ทู เพย์",
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -80,7 +85,8 @@
         "with my phone",
         "i'll pay with my phone",
         "i want to pay with my phone"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -88,7 +94,8 @@
       "id": "turn-7",
       "text": "Good job! Now, your new school bag is still in the mail. When will it get here?",
       "thai": "เก่งมากจ้ะ ว่าแต่กระเป๋านักเรียนใบใหม่ของลูกยังส่งมาไม่ถึงเลย จะมาถึงเมื่อไรนะ",
-      "thaiPhonetic": "กู๊ด จาบ นาว ยัวร์ นู สคูล แบ็ก อิซ สติล อิน เดอะ เมล เว็น วิล อิท เก็ท เฮียร์"
+      "thaiPhonetic": "กู๊ด จาบ นาว ยัวร์ นู สคูล แบ็ก อิซ สติล อิน เดอะ เมล เว็น วิล อิท เก็ท เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -104,7 +111,8 @@
         "it comes tomorrow",
         "it will come tomorrow",
         "it will be here tomorrow"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -112,7 +120,8 @@
       "id": "turn-9",
       "text": "Wonderful! You can take it to school on Monday.",
       "thai": "ดีเลยจ้ะ วันจันทร์จะได้สะพายไปโรงเรียน",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล ยู แคน เทค อิท ทู สคูล อาน มัน-เดย์"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ยู แคน เทค อิท ทู สคูล อาน มัน-เดย์",
+      "audio": "audio/dialogues/06-grade-school/019-returning-and-paying/turn-9.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I'm bored. Can I play my drum in here?",
       "thai": "เบื่อจัง ผมตีกลองในห้องนี้ได้ไหม",
-      "thaiPhonetic": "ไอม์ บอร์ด แคน ไอ เพลย์ มาย ดรัม อิน เฮียร์"
+      "thaiPhonetic": "ไอม์ บอร์ด แคน ไอ เพลย์ มาย ดรัม อิน เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -30,7 +31,8 @@
         "not now i have a class",
         "no i have to study",
         "i have a class at nine"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -38,7 +40,8 @@
       "id": "turn-3",
       "text": "OK, I'll play it in the living room!",
       "thai": "ก็ได้ งั้นผมไปตีในห้องนั่งเล่น",
-      "thaiPhonetic": "โอ-เค ไอล์ เพลย์ อิท อิน เดอะ ลิฟ-วิ่ง รูม"
+      "thaiPhonetic": "โอ-เค ไอล์ เพลย์ อิท อิน เดอะ ลิฟ-วิ่ง รูม",
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-3.mp3"
     },
     {
       "kind": "character",
@@ -46,7 +49,8 @@
       "id": "turn-4",
       "text": "Good morning, class! Oh, I can hear a drum in your home.",
       "thai": "อรุณสวัสดิ์จ้ะนักเรียน อ้าว ครูได้ยินเสียงกลองจากบ้านหนูจ้ะ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส โอ ไอ แคน เฮียร์ อะ ดรัม อิน ยัวร์ โฮม"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส โอ ไอ แคน เฮียร์ อะ ดรัม อิน ยัวร์ โฮม",
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-4.mp3"
     },
     {
       "kind": "learner",
@@ -64,7 +68,8 @@
         "it's my brother",
         "sorry it's noisy here",
         "i'll turn off my mic"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -72,7 +77,8 @@
       "id": "turn-6",
       "text": "Thank you! Now it's your turn. Please show us your slides.",
       "thai": "ขอบใจจ้ะ ทีนี้ถึงตาหนูแล้ว เปิดสไลด์ให้พวกเราดูหน่อยนะ",
-      "thaiPhonetic": "แธงค์ ยู นาว อิทส์ ยัวร์ เทิร์น พลีส โชว์ อัส ยัวร์ สไลด์ส"
+      "thaiPhonetic": "แธงค์ ยู นาว อิทส์ ยัวร์ เทิร์น พลีส โชว์ อัส ยัวร์ สไลด์ส",
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -91,7 +97,8 @@
         "which button is it",
         "what do i click",
         "how do i share my screen"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "It's the green one. Good work! Please put your homework on our class page, too.",
       "thai": "ปุ่มสีเขียวจ้ะ ทำได้ดีมาก อย่าลืมเอาการบ้านขึ้นหน้าห้องเรียนด้วยนะ",
-      "thaiPhonetic": "อิทส์ เดอะ กรีน วัน กู๊ด เวิร์ค พลีส พุท ยัวร์ โฮม-เวิร์ค อาน อาวร์ แคลส เพจ ทู"
+      "thaiPhonetic": "อิทส์ เดอะ กรีน วัน กู๊ด เวิร์ค พลีส พุท ยัวร์ โฮม-เวิร์ค อาน อาวร์ แคลส เพจ ทู",
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "can i send a photo",
         "where do i put it",
         "can you show me how"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Just click the blue button and choose your file.",
       "thai": "แค่กดปุ่มสีฟ้าแล้วเลือกไฟล์จ้ะ",
-      "thaiPhonetic": "จัสท์ คลิก เดอะ บลู บัท-เทิ่น แอนด์ ชูส ยัวร์ ไฟล์"
+      "thaiPhonetic": "จัสท์ คลิก เดอะ บลู บัท-เทิ่น แอนด์ ชูส ยัวร์ ไฟล์",
+      "audio": "audio/dialogues/06-grade-school/054-learning-online/turn-10.mp3"
     }
   ]
 }

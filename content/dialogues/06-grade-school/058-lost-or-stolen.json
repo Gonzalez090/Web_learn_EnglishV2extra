@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hey, are you OK? Why are you shouting?",
       "thai": "น้องครับ เป็นอะไรไหม ตะโกนทำไมครับ",
-      "thaiPhonetic": "เฮ อาร์ ยู โอ-เค วาย อาร์ ยู ชาว-ทิ่ง"
+      "thaiPhonetic": "เฮ อาร์ ยู โอ-เค วาย อาร์ ยู ชาว-ทิ่ง",
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "someone took my bag",
         "help he took my bag",
         "stop that man"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "He ran away, and I didn't see his face. How can we find him?",
       "thai": "เขาหนีไปแล้ว ผมไม่เห็นหน้าเขาเลย เราจะหาตัวเขายังไงดีครับ",
-      "thaiPhonetic": "ฮี แรน อะ-เวย์ แอนด์ ไอ ดิด-เดินท์ ซี ฮิส เฟส ฮาว แคน วี ไฟนด์ ฮิม"
+      "thaiPhonetic": "ฮี แรน อะ-เวย์ แอนด์ ไอ ดิด-เดินท์ ซี ฮิส เฟส ฮาว แคน วี ไฟนด์ ฮิม",
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "is there a video",
         "can we watch the video",
         "let's look at the video"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Good idea! Look, he got into a white car. Do you remember anything about it?",
       "thai": "ความคิดดีครับ ดูสิ เขาขึ้นรถสีขาว จำอะไรเกี่ยวกับรถได้ไหมครับ",
-      "thaiPhonetic": "กู๊ด ไอ-เดีย ลุค ฮี กาท อิน-ทู อะ ไวท์ คาร์ ดู ยู รี-เมม-เบ้อร์ เอ-นี่-ธิง อะ-เบาท์ อิท"
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ลุค ฮี กาท อิน-ทู อะ ไวท์ คาร์ ดู ยู รี-เมม-เบ้อร์ เอ-นี่-ธิง อะ-เบาท์ อิท",
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -83,7 +88,8 @@
         "yes i have a photo",
         "i took a photo of the car",
         "yes i took a photo"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -91,7 +97,8 @@
       "id": "turn-7",
       "text": "Wonderful! I'll send it to the police right now.",
       "thai": "เยี่ยมมากครับ เดี๋ยวผมส่งให้ตำรวจเลย",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล ไอล์ เซนด์ อิท ทู เดอะ พะ-ลีส ไรท์ นาว"
+      "thaiPhonetic": "วัน-เดอร์-ฟุล ไอล์ เซนด์ อิท ทู เดอะ พะ-ลีส ไรท์ นาว",
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -99,7 +106,8 @@
       "id": "turn-8",
       "text": "The police found him! What is that on the man's hands?",
       "thai": "ตำรวจเจอตัวเขาแล้ว นั่นอะไรอยู่ที่มือเขาเหรอ",
-      "thaiPhonetic": "เดอะ พะ-ลีส ฟาวนด์ ฮิม วัท อิซ แดท อาน เดอะ แมนส์ แฮนด์ส"
+      "thaiPhonetic": "เดอะ พะ-ลีส ฟาวนด์ ฮิม วัท อิซ แดท อาน เดอะ แมนส์ แฮนด์ส",
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -117,7 +125,8 @@
         "the police put them on him",
         "they are from the police",
         "so he can't run away"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -125,7 +134,8 @@
       "id": "turn-10",
       "text": "Great! And here is your bag. Everything is still in it!",
       "thai": "เยี่ยมเลย แล้วนี่กระเป๋าของพี่ ของยังอยู่ครบเลย",
-      "thaiPhonetic": "เกรท แอนด์ เฮียร์ อิซ ยัวร์ แบ็ก เอฟ-วรี-ธิง อิซ สติล อิน อิท"
+      "thaiPhonetic": "เกรท แอนด์ เฮียร์ อิซ ยัวร์ แบ็ก เอฟ-วรี-ธิง อิซ สติล อิน อิท",
+      "audio": "audio/dialogues/06-grade-school/058-lost-or-stolen/turn-10.mp3"
     }
   ]
 }

@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! It's so quiet. Where is everybody?",
       "thai": "อรุณสวัสดิ์ครับ เงียบจังเลย ทุกคนไปไหนกันหมดครับ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิทส์ โซ ไคว-เอ็ท แวร์ อิซ เอฟ-วรี-บา-ดี้"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิทส์ โซ ไคว-เอ็ท แวร์ อิซ เอฟ-วรี-บา-ดี้",
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "in a meeting",
         "they are waiting for us",
         "everyone is in a meeting"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Good, you're both here! First, please make ten copies of this page.",
       "thai": "ดีเลย มากันครบแล้ว ก่อนอื่นช่วยถ่ายเอกสารหน้านี้สิบแผ่นนะคะ",
-      "thaiPhonetic": "กู๊ด ยัวร์ โบธ เฮียร์ เฟิร์สท์ พลีส เมค เท็น คา-ปี้ส์ อัฟ ดิส เพจ"
+      "thaiPhonetic": "กู๊ด ยัวร์ โบธ เฮียร์ เฟิร์สท์ พลีส เมค เท็น คา-ปี้ส์ อัฟ ดิส เพจ",
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -54,7 +57,8 @@
         "how do i do that",
         "can you show me how",
         "where do i do it"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -62,7 +66,8 @@
       "id": "turn-5",
       "text": "Just push the green button.",
       "thai": "แค่กดปุ่มสีเขียวค่ะ",
-      "thaiPhonetic": "จัสท์ พุช เดอะ กรีน บัท-เทิ่น"
+      "thaiPhonetic": "จัสท์ พุช เดอะ กรีน บัท-เทิ่น",
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-5.mp3"
     },
     {
       "kind": "character",
@@ -70,7 +75,8 @@
       "id": "turn-6",
       "text": "The meeting was so long, and now I'm hungry! What should we eat?",
       "thai": "ประชุมนานมาก ตอนนี้ผมหิวแล้ว เรากินอะไรกันดีครับ",
-      "thaiPhonetic": "เดอะ มี-ทิ่ง วัซ โซ ลอง แอนด์ นาว ไอม์ ฮัง-กรี้ วัท ชูด วี อีท"
+      "thaiPhonetic": "เดอะ มี-ทิ่ง วัซ โซ ลอง แอนด์ นาว ไอม์ ฮัง-กรี้ วัท ชูด วี อีท",
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-6.mp3"
     },
     {
       "kind": "learner",
@@ -88,7 +94,8 @@
         "let's eat noodles",
         "how about noodles",
         "let's go out for noodles"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-7.mp3"
     },
     {
       "kind": "character",
@@ -96,7 +103,8 @@
       "id": "turn-8",
       "text": "The noodles were great! Well, it's time to go home. See you at work tomorrow!",
       "thai": "ก๋วยเตี๋ยวอร่อยมากครับ เอาละ ได้เวลากลับบ้านแล้ว พรุ่งนี้เจอกันที่ทำงานนะครับ",
-      "thaiPhonetic": "เดอะ นู-เดิ้ลส์ เวอร์ เกรท เวล อิทส์ ไทม์ ทู โก โฮม ซี ยู แอท เวิร์ค ทู-มา-โร่ว"
+      "thaiPhonetic": "เดอะ นู-เดิ้ลส์ เวอร์ เกรท เวล อิทส์ ไทม์ ทู โก โฮม ซี ยู แอท เวิร์ค ทู-มา-โร่ว",
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-8.mp3"
     },
     {
       "kind": "learner",
@@ -114,7 +122,8 @@
         "i don't work tomorrow",
         "no i don't work tomorrow",
         "i won't be here tomorrow"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-9.mp3"
     },
     {
       "kind": "character",
@@ -122,7 +131,8 @@
       "id": "turn-10",
       "text": "Lucky you! Have fun and bring me some photos.",
       "thai": "โชคดีจังครับ เที่ยวให้สนุก แล้วเอารูปมาให้ผมดูด้วยนะครับ",
-      "thaiPhonetic": "ลัค-กี้ ยู แฮฟ ฟัน แอนด์ บริง มี ซัม โฟ-โต้ส์"
+      "thaiPhonetic": "ลัค-กี้ ยู แฮฟ ฟัน แอนด์ บริง มี ซัม โฟ-โต้ส์",
+      "audio": "audio/dialogues/06-grade-school/063-at-the-office/turn-10.mp3"
     }
   ]
 }

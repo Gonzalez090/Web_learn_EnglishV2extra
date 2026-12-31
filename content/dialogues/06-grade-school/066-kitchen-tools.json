@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "I washed the carrots for the salad. Where do I put them?",
       "thai": "พี่ล้างแครอทสำหรับทำสลัดแล้ว วางไว้ตรงไหนดี",
-      "thaiPhonetic": "ไอ วาชท์ เดอะ แคร์-เริทส์ ฟอร์ เดอะ แซ-ลัด แวร์ ดู ไอ พุท เด็ม"
+      "thaiPhonetic": "ไอ วาชท์ เดอะ แคร์-เริทส์ ฟอร์ เดอะ แซ-ลัด แวร์ ดู ไอ พุท เด็ม",
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "over here please",
         "put them here",
         "next to the knife"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "OK! The noodles are ready, too. How do I get the water out?",
       "thai": "ได้เลย เส้นก็สุกแล้วด้วย จะเทน้ำออกยังไงดี",
-      "thaiPhonetic": "โอ-เค เดอะ นู-เดิ้ลส์ อาร์ เร็ด-ดี้ ทู ฮาว ดู ไอ เก็ท เดอะ วอ-เด้อร์ เอาท์"
+      "thaiPhonetic": "โอ-เค เดอะ นู-เดิ้ลส์ อาร์ เร็ด-ดี้ ทู ฮาว ดู ไอ เก็ท เดอะ วอ-เด้อร์ เอาท์",
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -55,7 +58,8 @@
         "pour the water out",
         "be careful it's hot",
         "let me help you"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -63,7 +67,8 @@
       "id": "turn-5",
       "text": "That egg looks so good! I want to touch it!",
       "thai": "ไข่นั่นน่ากินจัง ผมอยากจับดู",
-      "thaiPhonetic": "แดท เอ็ก ลุคส์ โซ กู๊ด ไอ วานท์ ทู ทัช อิท"
+      "thaiPhonetic": "แดท เอ็ก ลุคส์ โซ กู๊ด ไอ วานท์ ทู ทัช อิท",
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +86,8 @@
         "no don't touch it",
         "be careful",
         "stop it's hot"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +95,8 @@
       "id": "turn-7",
       "text": "Oh, OK! Look, the corn is ready. Can I take one?",
       "thai": "อ้อ โอเค ดูสิ ข้าวโพดสุกแล้ว ผมหยิบได้ไหม",
-      "thaiPhonetic": "โอ โอ-เค ลุค เดอะ คอร์น อิซ เร็ด-ดี้ แคน ไอ เทค วัน"
+      "thaiPhonetic": "โอ โอ-เค ลุค เดอะ คอร์น อิซ เร็ด-ดี้ แคน ไอ เทค วัน",
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -107,7 +114,8 @@
         "not with your hands",
         "don't use your hands",
         "wait i'll get it for you"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -115,7 +123,8 @@
       "id": "turn-9",
       "text": "I got it! Now everything is ready. Let's eat!",
       "thai": "ได้แล้ว ทีนี้ครบทุกอย่างแล้ว กินกันเลย",
-      "thaiPhonetic": "ไอ กาท อิท นาว เอฟ-วรี-ธิง อิซ เร็ด-ดี้ เล็ทส์ อีท"
+      "thaiPhonetic": "ไอ กาท อิท นาว เอฟ-วรี-ธิง อิซ เร็ด-ดี้ เล็ทส์ อีท",
+      "audio": "audio/dialogues/06-grade-school/066-kitchen-tools/turn-9.mp3"
     }
   ]
 }

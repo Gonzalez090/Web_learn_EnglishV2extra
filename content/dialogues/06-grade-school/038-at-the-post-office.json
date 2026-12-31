@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! What are you sending today?",
       "thai": "อรุณสวัสดิ์จ้ะ วันนี้จะส่งอะไรดี",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท อาร์ ยู เซ็น-ดิ้ง ทู-เดย์"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท อาร์ ยู เซ็น-ดิ้ง ทู-เดย์",
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "i want to send this box",
         "a box to chiang mai",
         "a gift"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "Wait! There's a glass cup inside. How can we keep it safe?",
       "thai": "เดี๋ยวก่อน ข้างในมีถ้วยแก้วอยู่ ทำยังไงไม่ให้แตกดี",
-      "thaiPhonetic": "เวท แดร์ส อะ แกลส คัพ อิน-ไซด์ ฮาว แคน วี คีพ อิท เซฟ"
+      "thaiPhonetic": "เวท แดร์ส อะ แกลส คัพ อิน-ไซด์ ฮาว แคน วี คีพ อิท เซฟ",
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -53,7 +56,8 @@
         "with bubble wrap",
         "the cup may break",
         "let's wrap it well"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -61,7 +65,8 @@
       "id": "turn-5",
       "text": "Very good. Now it won't break. How fast do you want to send it?",
       "thai": "ดีมาก ทีนี้ไม่แตกแล้ว อยากให้ส่งเร็วแค่ไหนล่ะ",
-      "thaiPhonetic": "เว-รี่ กู๊ด นาว อิท โวนท์ เบรค ฮาว แฟสท์ ดู ยู วานท์ ทู เซนด์ อิท"
+      "thaiPhonetic": "เว-รี่ กู๊ด นาว อิท โวนท์ เบรค ฮาว แฟสท์ ดู ยู วานท์ ทู เซนด์ อิท",
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -79,7 +84,8 @@
         "it's a birthday gift",
         "as fast as you can",
         "as fast as possible"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -87,7 +93,8 @@
       "id": "turn-7",
       "text": "No problem! Hmm, there is no number after the city name here.",
       "thai": "ไม่มีปัญหา อืม ตรงนี้ไม่มีตัวเลขหลังชื่อเมืองนะ",
-      "thaiPhonetic": "โน พรา-เบลิ่ม อืมม์ แดร์ อิซ โน นัม-เบ้อร์ แอฟ-เท่อร์ เดอะ ซิท-ตี้ เนม เฮียร์"
+      "thaiPhonetic": "โน พรา-เบลิ่ม อืมม์ แดร์ อิซ โน นัม-เบ้อร์ แอฟ-เท่อร์ เดอะ ซิท-ตี้ เนม เฮียร์",
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -104,7 +111,8 @@
         "i don't know the number",
         "sorry i don't know it",
         "i don't remember"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -112,7 +120,8 @@
       "id": "turn-9",
       "text": "I found it for you. Your gift will get there tomorrow!",
       "thai": "ลุงหาให้แล้ว ของขวัญจะไปถึงพรุ่งนี้นะ",
-      "thaiPhonetic": "ไอ ฟาวนด์ อิท ฟอร์ ยู ยัวร์ กิฟท์ วิล เก็ท แดร์ ทู-มา-โร่ว"
+      "thaiPhonetic": "ไอ ฟาวนด์ อิท ฟอร์ ยู ยัวร์ กิฟท์ วิล เก็ท แดร์ ทู-มา-โร่ว",
+      "audio": "audio/dialogues/06-grade-school/038-at-the-post-office/turn-9.mp3"
     }
   ]
 }

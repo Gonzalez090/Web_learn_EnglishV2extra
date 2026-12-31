@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Your jeans are still in the basket. Why didn't you wash them?",
       "thai": "กางเกงยีนส์ของลูกยังอยู่ในตะกร้าเลย ทำไมไม่ซักล่ะจ๊ะ",
-      "thaiPhonetic": "ยัวร์ จีนส์ อาร์ สติล อิน เดอะ แบส-คิท วาย ดิด-เดินท์ ยู วาช เด็ม"
+      "thaiPhonetic": "ยัวร์ จีนส์ อาร์ สติล อิน เดอะ แบส-คิท วาย ดิด-เดินท์ ยู วาช เด็ม",
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -25,7 +26,8 @@
         "there is no detergent",
         "we need more detergent",
         "because we're out of detergent"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -33,7 +35,8 @@
       "id": "turn-3",
       "text": "Let's go and buy some, then. Why was your room so dark last night?",
       "thai": "งั้นไปซื้อกันเถอะ แล้วเมื่อคืนทำไมห้องลูกมืดจังล่ะ",
-      "thaiPhonetic": "เล็ทส์ โก แอนด์ บาย ซัม เด็น วาย วัซ ยัวร์ รูม โซ ดาร์ค แลสท์ ไนท์"
+      "thaiPhonetic": "เล็ทส์ โก แอนด์ บาย ซัม เด็น วาย วัซ ยัวร์ รูม โซ ดาร์ค แลสท์ ไนท์",
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -50,7 +53,8 @@
         "because my lamp is dark",
         "my lamp is broken",
         "my lamp doesn't work"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -58,7 +62,8 @@
       "id": "turn-5",
       "text": "Hello again! Is there anything else on your list?",
       "thai": "สวัสดีครับ เจอกันอีกแล้ว ในรายการมีอะไรอีกไหมครับ",
-      "thaiPhonetic": "เฮล-โล่ว อะ-เกน อิซ แดร์ เอ-นี่-ธิง เอลส์ อาน ยัวร์ ลิสท์"
+      "thaiPhonetic": "เฮล-โล่ว อะ-เกน อิซ แดร์ เอ-นี่-ธิง เอลส์ อาน ยัวร์ ลิสท์",
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -71,7 +76,8 @@
         "yes a new razor",
         "my dad needs a razor",
         "a razor"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -79,7 +85,8 @@
       "id": "turn-7",
       "text": "We're home! Oh no, the table is all wet! What happened?",
       "thai": "ถึงบ้านแล้ว โอ๊ะ โต๊ะเปียกหมดเลย เกิดอะไรขึ้นจ๊ะ",
-      "thaiPhonetic": "เวียร์ โฮม โอ โน เดอะ เท-เบิ้ล อิซ ออล เว็ท วัท แฮพ-เพ่นด์"
+      "thaiPhonetic": "เวียร์ โฮม โอ โน เดอะ เท-เบิ้ล อิซ ออล เว็ท วัท แฮพ-เพ่นด์",
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -95,7 +102,8 @@
         "i spilled my juice",
         "sorry i spilled my juice",
         "i spilled some juice"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -103,7 +111,8 @@
       "id": "turn-9",
       "text": "Here you are. Good, the table is clean again!",
       "thai": "นี่จ้ะ ดีมาก โต๊ะสะอาดเหมือนเดิมแล้ว",
-      "thaiPhonetic": "เฮียร์ ยู อาร์ กู๊ด เดอะ เท-เบิ้ล อิซ คลีน อะ-เกน"
+      "thaiPhonetic": "เฮียร์ ยู อาร์ กู๊ด เดอะ เท-เบิ้ล อิซ คลีน อะ-เกน",
+      "audio": "audio/dialogues/06-grade-school/017-things-for-the-home/turn-9.mp3"
     }
   ]
 }

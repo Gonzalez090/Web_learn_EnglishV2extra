@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Hi! I heard you are sick. Can I sit next to you?",
       "thai": "หวัดดี ได้ยินว่าเธอไม่สบาย ฉันนั่งข้างๆ ได้ไหม",
-      "thaiPhonetic": "ไฮ ไอ เฮิร์ด ยู อาร์ ซิค แคน ไอ ซิท เน็กซ์ ทู ยู"
+      "thaiPhonetic": "ไฮ ไอ เฮิร์ด ยู อาร์ ซิค แคน ไอ ซิท เน็กซ์ ทู ยู",
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -29,7 +30,8 @@
         "please don't sit too close",
         "no you will get sick",
         "no i am sick"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -37,7 +39,8 @@
       "id": "turn-3",
       "text": "OK, I'll sit over here. What did the doctor tell you?",
       "thai": "โอเค งั้นฉันนั่งตรงนี้ หมอบอกว่ายังไงบ้าง",
-      "thaiPhonetic": "โอ-เค ไอล์ ซิท โอ-เว่อร์ เฮียร์ วัท ดิด เดอะ ดาก-เท่อร์ เทล ยู"
+      "thaiPhonetic": "โอ-เค ไอล์ ซิท โอ-เว่อร์ เฮียร์ วัท ดิด เดอะ ดาก-เท่อร์ เทล ยู",
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -56,7 +59,8 @@
         "i need to rest for three days",
         "stay in bed",
         "i need to rest"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -64,7 +68,8 @@
       "id": "turn-5",
       "text": "Three days! Our big game is tomorrow. Can you play with us?",
       "thai": "ตั้งสามวัน พรุ่งนี้มีแข่งนัดใหญ่นะ เธอเล่นกับพวกเราได้ไหม",
-      "thaiPhonetic": "ธรี เดย์ส อาวร์ บิ๊ก เกม อิซ ทู-มา-โร่ว แคน ยู เพลย์ วิธ อัส"
+      "thaiPhonetic": "ธรี เดย์ส อาวร์ บิ๊ก เกม อิซ ทู-มา-โร่ว แคน ยู เพลย์ วิธ อัส",
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -81,7 +86,8 @@
         "no i can't",
         "i need a few more days",
         "no i'm not well yet"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -89,7 +95,8 @@
       "id": "turn-7",
       "text": "Rest is the best thing. Now, what would you like to drink for your throat?",
       "thai": "พักผ่อนดีที่สุดจ้ะ ทีนี้หลานอยากดื่มอะไรแก้เจ็บคอดีจ๊ะ",
-      "thaiPhonetic": "เรสท์ อิซ เดอะ เบสท์ ธิง นาว วัท วูด ยู ไลค์ ทู ดริงค์ ฟอร์ ยัวร์ โธรท"
+      "thaiPhonetic": "เรสท์ อิซ เดอะ เบสท์ ธิง นาว วัท วูด ยู ไลค์ ทู ดริงค์ ฟอร์ ยัวร์ โธรท",
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -106,7 +113,8 @@
         "something warm please",
         "warm tea please",
         "hot tea please"
-      ]
+      ],
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -114,7 +122,8 @@
       "id": "turn-9",
       "text": "I'll make it with honey. You'll feel better soon.",
       "thai": "ยายจะชงใส่น้ำผึ้งให้นะ เดี๋ยวก็หายจ้ะ",
-      "thaiPhonetic": "ไอล์ เมค อิท วิธ ฮั-นี่ ยูล ฟีล เบ-เด้อร์ ซูน"
+      "thaiPhonetic": "ไอล์ เมค อิท วิธ ฮั-นี่ ยูล ฟีล เบ-เด้อร์ ซูน",
+      "audio": "audio/dialogues/06-grade-school/024-getting-better/turn-9.mp3"
     }
   ]
 }

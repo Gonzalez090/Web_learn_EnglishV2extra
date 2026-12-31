@@ -12,7 +12,8 @@
       "id": "turn-1",
       "text": "Good morning! That's a big box. Wait, your things may fall out! What's wrong with it?",
       "thai": "สวัสดีตอนเช้าครับ กล่องใหญ่จังเลย เดี๋ยวก่อนครับ ของอาจหล่นออกมานะ กล่องเป็นอะไรเหรอครับ",
-      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แดทส์ อะ บิ๊ก บากซ์ เวท ยัวร์ ธิงส์ เม ฟอล เอาท์ วัทส์ รอง วิธ อิท"
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แดทส์ อะ บิ๊ก บากซ์ เวท ยัวร์ ธิงส์ เม ฟอล เอาท์ วัทส์ รอง วิธ อิท",
+      "audio": "audio/places/bank-post/send-a-parcel/turn-1.mp3"
     },
     {
       "kind": "learner",
@@ -31,7 +32,8 @@
         "can i borrow some tape",
         "do you have any tape",
         "i need some tape"
-      ]
+      ],
+      "audio": "audio/places/bank-post/send-a-parcel/turn-2.mp3"
     },
     {
       "kind": "character",
@@ -39,7 +41,8 @@
       "id": "turn-3",
       "text": "Here you are. There, now it's closed! What did you put inside?",
       "thai": "นี่ครับ เรียบร้อย ปิดสนิทแล้ว หนูใส่อะไรไว้ข้างในบ้างครับ",
-      "thaiPhonetic": "เฮียร์ ยู อาร์ แดร์ นาว อิทส์ โคลสด์ วัท ดิด ยู พุท อิน-ไซด์"
+      "thaiPhonetic": "เฮียร์ ยู อาร์ แดร์ นาว อิทส์ โคลสด์ วัท ดิด ยู พุท อิน-ไซด์",
+      "audio": "audio/places/bank-post/send-a-parcel/turn-3.mp3"
     },
     {
       "kind": "learner",
@@ -57,7 +60,8 @@
         "i put books and toys inside",
         "just books and toys",
         "toys and books"
-      ]
+      ],
+      "audio": "audio/places/bank-post/send-a-parcel/turn-4.mp3"
     },
     {
       "kind": "character",
@@ -65,7 +69,8 @@
       "id": "turn-5",
       "text": "How nice! And where is your box going today?",
       "thai": "ดีจังเลยครับ แล้ววันนี้จะส่งกล่องไปที่ไหนครับ",
-      "thaiPhonetic": "ฮาว ไนซ์ แอนด์ แวร์ อิซ ยัวร์ บากซ์ โก-อิ้ง ทู-เดย์"
+      "thaiPhonetic": "ฮาว ไนซ์ แอนด์ แวร์ อิซ ยัวร์ บากซ์ โก-อิ้ง ทู-เดย์",
+      "audio": "audio/places/bank-post/send-a-parcel/turn-5.mp3"
     },
     {
       "kind": "learner",
@@ -82,7 +87,8 @@
         "i want to send it to japan",
         "to my friend in japan",
         "japan"
-      ]
+      ],
+      "audio": "audio/places/bank-post/send-a-parcel/turn-6.mp3"
     },
     {
       "kind": "character",
@@ -90,7 +96,8 @@
       "id": "turn-7",
       "text": "For Japan, yes. Here it is. Let me help you write it. All done! What else would you like to know?",
       "thai": "ถ้าส่งไปญี่ปุ่นต้องใช้ครับ นี่ครับแบบฟอร์ม เดี๋ยวผมช่วยเขียน เสร็จแล้วครับ อยากรู้อะไรอีกไหมครับ",
-      "thaiPhonetic": "ฟอร์ เจอะ-แพน เยส เฮียร์ อิท อิซ เล็ท มี เฮลพ์ ยู ไรท์ อิท ออล ดัน วัท เอลส์ วูด ยู ไลค์ ทู โน"
+      "thaiPhonetic": "ฟอร์ เจอะ-แพน เยส เฮียร์ อิท อิซ เล็ท มี เฮลพ์ ยู ไรท์ อิท ออล ดัน วัท เอลส์ วูด ยู ไลค์ ทู โน",
+      "audio": "audio/places/bank-post/send-a-parcel/turn-7.mp3"
     },
     {
       "kind": "learner",
@@ -108,7 +115,8 @@
         "when will it get there",
         "how long will it take",
         "when will it arrive"
-      ]
+      ],
+      "audio": "audio/places/bank-post/send-a-parcel/turn-8.mp3"
     },
     {
       "kind": "character",
@@ -116,7 +124,8 @@
       "id": "turn-9",
       "text": "About seven days. Your friend will be so happy to get it!",
       "thai": "ประมาณเจ็ดวันครับ เพื่อนของหนูต้องดีใจมากแน่ๆ ที่ได้รับ",
-      "thaiPhonetic": "อะ-เบาท์ เซฟ-เวิ่น เดย์ส ยัวร์ เฟรนด์ วิล บี โซ แฮป-ปี้ ทู เก็ท อิท"
+      "thaiPhonetic": "อะ-เบาท์ เซฟ-เวิ่น เดย์ส ยัวร์ เฟรนด์ วิล บี โซ แฮป-ปี้ ทู เก็ท อิท",
+      "audio": "audio/places/bank-post/send-a-parcel/turn-9.mp3"
     }
   ]
 }
