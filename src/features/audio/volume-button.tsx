@@ -2,10 +2,18 @@
 
 import { Popover } from "@base-ui/react/popover";
 import { useTranslations } from "next-intl";
+import { useEffect, useState } from "react";
 
 import { cn } from "@/lib/utils";
 
 import { MuteButton, useVolumeLevel, VolumeIcon, VolumeSlider } from "./volume-slider";
+
+let openCount = 0;
+
+/** กล่องปรับเสียงเปิดอยู่ไหม — เกมจับเวลาหยุดเวลาระหว่างนี้ (ผู้ใช้เลือก 2026-12-31) */
+export function isVolumeBoxOpen(): boolean {
+  return openCount > 0;
+}
 
 /**
  * ปุ่มลำโพง 44px → กล่องปรับความดัง (ภาพตัวอย่างที่ผู้ใช้เลือก 2026-12-31)
@@ -14,9 +22,17 @@ import { MuteButton, useVolumeLevel, VolumeIcon, VolumeSlider } from "./volume-s
 export function VolumeButton({ placement = "lesson" }: { placement?: "lesson" | "sidebar" }) {
   const t = useTranslations("audio.volume");
   const level = useVolumeLevel();
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    openCount += 1;
+    return () => {
+      openCount -= 1; // ปิดกล่อง หรือออกจากหน้าทั้งที่ยังเปิดอยู่
+    };
+  }, [open]);
   const label = level === 0 ? t("buttonMuted") : t("button", { level });
   return (
-    <Popover.Root>
+    <Popover.Root open={open} onOpenChange={setOpen}>
       <Popover.Trigger
         aria-label={label}
         title={label}

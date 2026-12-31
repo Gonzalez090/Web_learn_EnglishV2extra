@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 import { IconTile } from "@/components/ui/icon-tile";
-import { VolumeButton } from "@/features/audio/volume-button";
+import { isVolumeBoxOpen, VolumeButton } from "@/features/audio/volume-button";
 import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
 import { isBreakReminderOpen } from "@/features/study-timer/study-timer-store";
 import { Link } from "@/i18n/navigation";
@@ -246,8 +246,8 @@ function Countdown({ totalSeconds, running, onTimeout }: GameTimer) {
   useEffect(() => {
     if (!running) return;
     const id = window.setInterval(() => {
-      // ป๊อปอัปแจ้งเตือนพักเปิดอยู่ = หยุดเวลาของข้อ (กันเสียข้อตอนอ่านป๊อปอัป)
-      if (document.visibilityState === "visible" && !isBreakReminderOpen()) setLeft((value) => Math.max(0, value - 1));
+      // ป๊อปอัปแจ้งเตือนพัก/กล่องปรับเสียงเปิดอยู่ = หยุดเวลาของข้อ (กันเสียข้อ)
+      if (document.visibilityState === "visible" && !isBreakReminderOpen() && !isVolumeBoxOpen()) setLeft((value) => Math.max(0, value - 1));
     }, 1000);
     return () => window.clearInterval(id);
   }, [running]);

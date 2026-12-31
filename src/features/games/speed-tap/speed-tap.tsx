@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
-import { VolumeButton } from "@/features/audio/volume-button";
+import { isVolumeBoxOpen, VolumeButton } from "@/features/audio/volume-button";
 import { mediaUrl } from "@/features/media/media-url";
 import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
 import { imageFitClass, type VocabCardData } from "@/features/vocab/vocab-card-data";
@@ -92,7 +92,7 @@ export function SpeedTap({
     if (promptSrc) void getAudioPlayer().play(promptSrc, { id: PROMPT_AUDIO_ID });
   }, [deck.number, promptSrc]);
 
-  // นับถอยหลังจากเวลาจริง (ไม่ใช่นับครั้งของ interval) · แท็บซ่อน = หยุดนับ
+  // นับถอยหลังจากเวลาจริง (ไม่ใช่นับครั้งของ interval) · แท็บซ่อน/กล่องปรับเสียงเปิดอยู่ = หยุดนับ
   useEffect(() => {
     if (over) return;
     let last = performance.now();
@@ -100,7 +100,7 @@ export function SpeedTap({
       const now = performance.now();
       const delta = now - last;
       last = now;
-      if (document.visibilityState === "visible") setLeftMs((value) => Math.max(0, value - delta));
+      if (document.visibilityState === "visible" && !isVolumeBoxOpen()) setLeftMs((value) => Math.max(0, value - delta));
     }, TICK_MS);
     return () => window.clearInterval(id);
   }, [over]);
