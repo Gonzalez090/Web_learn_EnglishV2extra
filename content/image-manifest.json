@@ -931,6 +931,7 @@
     {"id":"hand","path":"images/vocab/body/hand.webp","width":600,"height":400,"source":{"provider":"pixabay","pageUrl":"https://pixabay.com/photos/christmas-wallpaper-man-child-hands-3120717/","author":"skalekar1992"}},
     {"id":"handbag","path":"images/vocab/clothes/handbag.webp","width":600,"height":414,"source":{"provider":"pixabay","pageUrl":"https://pixabay.com/photos/apparel-boutique-bags-shoes-shop-1850804/","author":"Pexels"}},
     {"id":"handful","path":"images/vocab/food/handful.webp","width":600,"height":449,"source":{"provider":"pixabay","pageUrl":"https://pixabay.com/photos/almonds-hand-handful-nuts-639536/","author":"writerchick"}},
+    {"id":"handrail","path":"images/vocab/safety/handrail.webp","width":600,"height":450,"source":{"provider":"ai","tool":"Gemini"}},
     {"id":"hand-sanitizer","path":"images/vocab/health/hand-sanitizer.webp","width":600,"height":400,"source":{"provider":"pixabay","pageUrl":"https://pixabay.com/photos/corona-covid-19-mask-nose-mask-5086496/","author":"soumen82hazra"}},
     {"id":"handshake","path":"images/vocab/manners/handshake.webp","width":600,"height":305,"source":{"provider":"pixabay","pageUrl":"https://pixabay.com/photos/shaking-hands-handshake-hands-3091906/","author":"geralt"}},
     {"id":"hanger","path":"images/vocab/clothes/hanger.webp","width":600,"height":308,"source":{"provider":"pixabay","pageUrl":"https://pixabay.com/vectors/hanger-wooden-brown-clothing-coat-29414/","author":"Clker-Free-Vector-Images"}},
@@ -3420,6 +3421,7 @@
     "hand": "hand",
     "handbag": "handbag",
     "handful": "handful",
+    "handrail": "handrail",
     "hand-sanitizer": "hand-sanitizer",
     "handshake": "handshake",
     "hanger": "hanger",
@@ -4968,8 +4970,5 @@
     "zoo": "zoo",
     "zookeeper": "zookeeper",
     "zoom": "zoom"
-  },
-  "needsAi": [
-    "handrail"
-  ]
+  }
 }

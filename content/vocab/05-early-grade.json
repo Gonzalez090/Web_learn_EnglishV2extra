@@ -11174,7 +11174,7 @@
       "audioRolePlay": "audio/roleplay/granddaughter.mp3",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-grandma", "fill-clash-relative"]
+      "tags": ["family", "look-alike-grandma", "fill-clash-relative", "look-alike-handrail"]
     },
     {
       "id": "great-grandma",
@@ -11199,7 +11199,7 @@
       "audioRolePlay": "audio/roleplay/great-grandma.mp3",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-grandma"]
+      "tags": ["family", "look-alike-grandma", "look-alike-handrail"]
     },
     {
       "id": "relatives",
@@ -13124,7 +13124,7 @@
       "audioRolePlay": "audio/roleplay/walking-stick.mp3",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-stick", "look-alike-hiking", "look-alike-on-bus"]
+      "tags": ["outings", "look-alike-stick", "look-alike-hiking", "look-alike-on-bus", "look-alike-handrail"]
     },
     {
       "id": "firewood",
@@ -14449,7 +14449,7 @@
       "audioRolePlay": "audio/roleplay/handrail.mp3",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["safety", "look-alike-stairs"]
+      "tags": ["safety", "look-alike-stairs", "look-alike-handrail"]
     },
     {
       "id": "nursing-home",

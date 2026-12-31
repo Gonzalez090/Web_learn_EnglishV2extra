@@ -78,7 +78,7 @@
       "audioSentenceSlow": "audio/sentences/slow/grandma.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-grandma"]
+      "tags": ["family", "look-alike-grandma", "look-alike-handrail"]
     },
     {
       "id": "grandpa",

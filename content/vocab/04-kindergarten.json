@@ -3791,7 +3791,7 @@
       "audioPhraseSlow": "audio/phrases/slow/step.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-walk", "look-alike-stairs"]
+      "tags": ["self-care", "look-alike-walk", "look-alike-stairs", "look-alike-handrail"]
     },
     {
       "id": "energy",
@@ -9407,7 +9407,7 @@
       "audioPhraseSlow": "audio/phrases/slow/railing.mp3",
       "stage": 4,
       "lesson": "049-city-park",
-      "tags": ["places", "look-alike-fence", "look-alike-stairs"]
+      "tags": ["places", "look-alike-fence", "look-alike-stairs", "look-alike-handrail"]
     },
     {
       "id": "hail",
@@ -15239,7 +15239,7 @@
       "audioPhraseSlow": "audio/phrases/slow/helpful.mp3",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["manners", "look-alike-give-help", "look-alike-car", "look-alike-clean-dirty"]
+      "tags": ["manners", "look-alike-give-help", "look-alike-car", "look-alike-clean-dirty", "look-alike-handrail"]
     },
     {
       "id": "excellent",

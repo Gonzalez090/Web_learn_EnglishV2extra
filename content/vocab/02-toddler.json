@@ -739,7 +739,7 @@
       "audioSentenceSlow": "audio/sentences/slow/stairs.mp3",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house", "look-alike-stairs"]
+      "tags": ["house", "look-alike-stairs", "look-alike-handrail"]
     },
     {
       "id": "tv",
@@ -1319,7 +1319,7 @@
       "audioSentenceSlow": "audio/sentences/slow/help.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions", "look-alike-give-help"]
+      "tags": ["actions", "look-alike-give-help", "look-alike-handrail"]
     },
     {
       "id": "carry",
