@@ -1,28 +1,8 @@
-import type { ReactNode } from "react";
+import { Art, Eye } from "./stage-scene-parts";
 
-/**
- * ตัวละครสัตว์ในฉากของแผนที่ Stage (6.9 — แบบที่ผู้ใช้เลือกจากภาพตัวอย่าง 2026-12-31: ภาพวาดแบนเรียบ)
- * ทุกตัววาดหันซ้ายในกรอบ -70..70 × -62..62 · เป็นภาพตกแต่ง (ตัวครอบเป็น aria-hidden) · กลับด้านด้วย CSS ใน stage-scenery
- */
+/** สัตว์ในฉากทะเล (Stage 1) — แบบที่ผู้ใช้เลือกจากภาพตัวอย่าง 2026-12-31 (ภาพวาดแบนเรียบ) · วาดหันซ้ายในกรอบของ Art */
 
 const INK = "#2b2a33";
-
-function Art({ children }: { children: ReactNode }) {
-  return (
-    <svg viewBox="-70 -62 140 124" className="block h-auto w-full overflow-visible" strokeLinecap="round" strokeLinejoin="round">
-      {children}
-    </svg>
-  );
-}
-
-function Eye({ x, y, r }: { x: number; y: number; r: number }) {
-  return (
-    <>
-      <circle cx={x} cy={y} r={r} fill={INK} />
-      <circle cx={x - r * 0.3} cy={y - r * 0.35} r={r * 0.36} fill="#fff" />
-    </>
-  );
-}
 
 const FISH_COLORS = {
   orange: { body: "#ff8a3d", stripe: "#fff3e0", fin: "#e56a1c" },

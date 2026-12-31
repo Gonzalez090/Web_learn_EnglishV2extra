@@ -9,7 +9,8 @@ import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import { isStageUnlocked, type UnlockContext } from "./lesson-lock";
-import { HORIZON, SceneScenery, STAGE_SCENES } from "./stage-scenery";
+import { HORIZON, type StageScene } from "./stage-scene-parts";
+import { SceneScenery, STAGE_SCENES } from "./stage-scenery";
 
 /**
  * แผนที่เกาะของ Stage (6.8.5 — spec UI/UX "เมนู Stage 2 ชั้น" ชั้นที่ 2): ทะเล + บทละเกาะ + เส้นทางคดซ้ายขวา
@@ -138,9 +139,23 @@ export function StageMap({
       </div>
 
       <div ref={measureMap} className={cn("relative overflow-hidden rounded-3xl", ground)} style={{ height: rem(height) }}>
-        <Scenery count={lessons.length} y={y} wavesOnly={Boolean(scene)} />
-        {scene && <SceneScenery scene={scene} count={lessons.length} currentIndex={currentIndex} x={xOf} y={y} />}
+        {scene ? <SceneScenery scene={scene} count={lessons.length} currentIndex={currentIndex} x={xOf} y={y} /> : <Scenery count={lessons.length} y={y} />}
         <svg aria-hidden className="absolute inset-0 size-full" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none">
+          {/* ฉากของตัวเอง: ขอบเข้มรอบจุด + ขอบขาวรอบเส้นเขียว ให้เห็นทางชัดบนพื้นทุกสี */}
+          {scene && (
+            <>
+              <path
+                d={pathFrom(lastDone, lessons.length - 1)}
+                fill="none"
+                className={scene.dotEdge}
+                strokeWidth={9}
+                strokeLinecap="round"
+                strokeDasharray="1 13"
+                vectorEffect="non-scaling-stroke"
+              />
+              <path d={pathFrom(0, lastDone)} fill="none" className="stroke-white dark:stroke-transparent" strokeWidth={10} strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+            </>
+          )}
           <path
             d={pathFrom(lastDone, lessons.length - 1)}
             fill="none"
@@ -158,7 +173,7 @@ export function StageMap({
             const status = isDone(lesson) ? "done" : index === currentIndex ? "current" : "locked";
             return (
               <li key={lesson.slug} className="contents">
-                <Island x={xOf(index)} y={y(index)} big={status === "current"} muted={status === "locked"} />
+                <Island pad={scene?.pad ?? SEA_PAD} x={xOf(index)} y={y(index)} big={status === "current"} muted={status === "locked"} />
                 <LessonNode
                   lesson={lesson}
                   status={status}
@@ -186,14 +201,22 @@ export function StageMap({
   );
 }
 
-function Island({ x, y, big, muted }: { x: number; y: number; big: boolean; muted: boolean }) {
+/** แท่นวงบทของทะเลแบบเดิม (Stage ที่ยังไม่มีฉากของตัวเอง) */
+const SEA_PAD: StageScene["pad"] = {
+  shadow: "bg-[#b6dff5] dark:bg-[#0d2539]",
+  rim: "bg-[#f4e1ae] dark:bg-[#6b5a35]",
+  top: "bg-[#9bdba8] dark:bg-[#2f6b45]",
+  topLocked: "bg-[#c9e6cf] dark:bg-[#2b4a37]",
+};
+
+function Island({ pad, x, y, big, muted }: { pad: StageScene["pad"]; x: number; y: number; big: boolean; muted: boolean }) {
   // จุดศูนย์กลางเกาะ = ตำแหน่งบท (เลื่อนลงนิดให้วงบทอยู่บนหญ้า) · 3 ชั้น: เงาน้ำ / ทราย / หญ้า
   const layer = (width: number, height: number, dy: number) => ({ width: rem(width), height: rem(height), left: rem(-width / 2), top: rem(-height / 2 + dy) });
   return (
     <span aria-hidden className="pointer-events-none absolute" style={{ left: `${x}%`, top: rem(y + 0.75), scale: big ? "1.2" : undefined }}>
-      <span className="absolute rounded-[50%] bg-[#7fc3e4]/45 dark:bg-[#0d2539]" style={layer(7.25, 3, 0.375)} />
-      <span className="absolute rounded-[50%] bg-[#f4e1ae] dark:bg-[#6b5a35]" style={layer(6.25, 2.75, 0)} />
-      <span className={cn("absolute rounded-[50%]", muted ? "bg-[#c9e6cf] dark:bg-[#2b4a37]" : "bg-[#9bdba8] dark:bg-[#2f6b45]")} style={layer(5.125, 2, -0.3)} />
+      <span className={cn("absolute rounded-[50%]", pad.shadow)} style={layer(7.25, 3, 0.375)} />
+      <span className={cn("absolute rounded-[50%]", pad.rim)} style={layer(6.25, 2.75, 0)} />
+      <span className={cn("absolute rounded-[50%]", muted ? pad.topLocked : pad.top)} style={layer(5.125, 2, -0.3)} />
     </span>
   );
 }
@@ -322,8 +345,8 @@ function LessonNode({
   );
 }
 
-/** ฉากทะเลเดิม: คลื่น ต้นมะพร้าว เมฆ เรือ — ตำแหน่งตายตัวตามลำดับบท (ไม่สุ่ม: SSR/ทุกครั้งเหมือนกัน) · wavesOnly = มีฉากของตัวเองแล้ว เหลือแค่คลื่น */
-function Scenery({ count, y: yAt, wavesOnly }: { count: number; y: (index: number) => number; wavesOnly: boolean }) {
+/** ฉากทะเลเดิม: คลื่น ต้นมะพร้าว เมฆ เรือ — ตำแหน่งตายตัวตามลำดับบท (ไม่สุ่ม: SSR/ทุกครั้งเหมือนกัน) */
+function Scenery({ count, y: yAt }: { count: number; y: (index: number) => number }) {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
       {Array.from({ length: count }, (_, index) => {
@@ -333,22 +356,22 @@ function Scenery({ count, y: yAt, wavesOnly }: { count: number; y: (index: numbe
         return (
           <span key={index}>
             <svg className="absolute animate-map-drift motion-reduce:animate-none" style={{ left: `${away}%`, top: rem(y + 2.25) }} width="38" height="8" viewBox="0 0 38 8">
-              <path d="M1 6 q6 -5 12 0 t12 0 t12 0" className={wavesOnly ? "stroke-[#7fc6e6] dark:stroke-[#2b5a80]" : "stroke-[#9ed3f0] dark:stroke-[#2b5a80]"} strokeWidth="2.5" fill="none" strokeLinecap="round" />
+              <path d="M1 6 q6 -5 12 0 t12 0 t12 0" className="stroke-[#9ed3f0] dark:stroke-[#2b5a80]" strokeWidth="2.5" fill="none" strokeLinecap="round" />
             </svg>
-            {!wavesOnly && index % 4 === 0 && (
+            {index % 4 === 0 && (
               <svg className="absolute" style={{ left: `calc(${x}% + ${x <= 50 ? "-3rem" : "2rem"})`, top: rem(y - 1.9) }} width="34" height="44" viewBox="-16 -44 40 46">
                 <path d="M0 0 C2 -10 1 -20 4 -28" stroke="#9a6b3f" strokeWidth="3" fill="none" strokeLinecap="round" />
                 <path d="M4 -28 C-6 -32 -12 -26 -14 -22 C-6 -26 0 -26 4 -28Z M4 -28 C14 -33 20 -27 22 -22 C14 -27 8 -27 4 -28Z M4 -28 C2 -38 8 -42 12 -42 C8 -38 6 -33 4 -28Z" fill="#3fa968" />
               </svg>
             )}
-            {!wavesOnly && index % 5 === 2 && (
+            {index % 5 === 2 && (
               <svg className="absolute animate-map-drift opacity-95 motion-reduce:animate-none dark:opacity-30" style={{ left: `${away - 4}%`, top: rem(y - 2.5) }} width="60" height="30" viewBox="-24 -18 60 30">
                 <ellipse cx="0" cy="0" rx="22" ry="11" fill="#ffffff" />
                 <ellipse cx="14" cy="-6" rx="14" ry="11" fill="#ffffff" />
                 <ellipse cx="-12" cy="-3" rx="11" ry="8" fill="#ffffff" />
               </svg>
             )}
-            {!wavesOnly && index % 7 === 4 && (
+            {index % 7 === 4 && (
               <svg className="absolute animate-map-drift motion-reduce:animate-none" style={{ left: `${away}%`, top: rem(y - 0.4) }} width="32" height="36" viewBox="-16 -28 32 36">
                 <path d="M-14 0 h28 l-5 7 h-18 Z" fill="#c9844e" />
                 <path d="M0 -1 V-26 L14 -6 Z" fill="#ffffff" />
