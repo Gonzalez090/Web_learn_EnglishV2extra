@@ -1836,7 +1836,7 @@
       "audioSentenceSlow": "audio/sentences/slow/phone.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-phone", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk"]
+      "tags": ["home", "look-alike-phone", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk", "look-alike-smartphone"]
     },
     {
       "id": "clock",
@@ -1936,7 +1936,7 @@
       "audioSentenceSlow": "audio/sentences/slow/quiet.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-finger-lips"]
+      "tags": ["home", "look-alike-finger-lips", "look-alike-sound-off"]
     },
     {
       "id": "loud",
@@ -2236,7 +2236,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cry.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-crying", "look-alike-forgive"]
+      "tags": ["feelings", "look-alike-crying", "look-alike-forgive", "look-alike-sad"]
     },
     {
       "id": "laugh",
@@ -2556,7 +2556,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wave.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions", "look-alike-waving", "look-alike-nickname", "look-alike-opposite", "look-alike-introduce"]
+      "tags": ["actions", "look-alike-waving", "look-alike-nickname", "look-alike-opposite", "look-alike-introduce", "look-alike-big-wave"]
     },
     {
       "id": "come",

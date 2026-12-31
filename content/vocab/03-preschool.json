@@ -1324,7 +1324,7 @@
       "audioRolePlay": "audio/roleplay/picture.mp3",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art", "look-alike-crayon"]
+      "tags": ["art", "look-alike-crayon", "look-alike-photo-card"]
     },
     {
       "id": "color",
@@ -6024,7 +6024,7 @@
       "audioRolePlay": "audio/roleplay/ocean.mp3",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea", "look-alike-sand", "look-alike-ocean-wave", "look-alike-south", "look-alike-west"]
+      "tags": ["sea", "look-alike-sand", "look-alike-ocean-wave", "look-alike-south", "look-alike-west", "look-alike-big-wave"]
     },
     {
       "id": "shell",
@@ -11974,7 +11974,7 @@
       "audioRolePlay": "audio/roleplay/photo.mp3",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-camera", "look-alike-phone", "look-alike-photo-taking"]
+      "tags": ["feelings", "look-alike-camera", "look-alike-phone", "look-alike-photo-taking", "look-alike-photo-card"]
     },
     {
       "id": "special",
@@ -13274,7 +13274,7 @@
       "audioRolePlay": "audio/roleplay/battery.mp3",
       "stage": 3,
       "lesson": "083-how-does-it-work",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-battery"]
     },
     {
       "id": "plug",

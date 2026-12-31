@@ -5249,7 +5249,7 @@
       "audioRolePlay": "audio/roleplay/nosebleed.mp3",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-face", "fill-clash-cold-sick", "fill-clash-sun-sick", "look-alike-tissue", "look-alike-cough-sneeze", "look-alike-nosebleed"]
+      "tags": ["health", "look-alike-face", "fill-clash-cold-sick", "fill-clash-sun-sick", "look-alike-tissue", "look-alike-cough-sneeze", "look-alike-nosebleed", "look-alike-blood"]
     },
     {
       "id": "appointment",
@@ -5699,7 +5699,7 @@
       "audioRolePlay": "audio/roleplay/first-aid-kit.mp3",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-emergency"]
+      "tags": ["health", "look-alike-emergency", "look-alike-first-aid"]
     },
     {
       "id": "vitamins",
@@ -6974,7 +6974,7 @@
       "audioRolePlay": "audio/roleplay/email.mp3",
       "stage": 5,
       "lesson": "034-friends-at-the-cafe",
-      "tags": ["my-things", "look-alike-computer", "fill-clash-send-message", "fill-clash-contact"]
+      "tags": ["my-things", "look-alike-computer", "fill-clash-send-message", "fill-clash-contact", "look-alike-mail", "look-alike-email"]
     },
     {
       "id": "age",
@@ -10374,7 +10374,7 @@
       "audioRolePlay": "audio/roleplay/film.mp3",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-camera", "look-alike-tv", "fill-clash-filming", "look-alike-phone-game"]
+      "tags": ["art", "look-alike-camera", "look-alike-tv", "fill-clash-filming", "look-alike-phone-game", "look-alike-play-button"]
     },
     {
       "id": "record",
@@ -12074,7 +12074,7 @@
       "audioRolePlay": "audio/roleplay/cliff.mp3",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-rock", "fill-clash-landform"]
+      "tags": ["nature", "look-alike-rock", "fill-clash-landform", "look-alike-hill"]
     },
     {
       "id": "valley",
@@ -12774,7 +12774,7 @@
       "audioRolePlay": "audio/roleplay/earthquake.mp3",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["safety", "look-alike-emergency"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-broken", "look-alike-ruin"]
     },
     {
       "id": "wildfire",
@@ -15024,7 +15024,7 @@
       "audioRolePlay": "audio/roleplay/password.mp3",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["school", "look-alike-computer", "look-alike-key"]
+      "tags": ["school", "look-alike-computer", "look-alike-key", "look-alike-login"]
     },
     {
       "id": "website",
@@ -15074,7 +15074,7 @@
       "audioRolePlay": "audio/roleplay/app.mp3",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["my-things", "look-alike-phone", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-computer", "look-alike-smartphone"]
     },
     {
       "id": "download",
@@ -15099,7 +15099,7 @@
       "audioRolePlay": "audio/roleplay/download.mp3",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-arrow-icon"]
     },
     {
       "id": "click",
@@ -15249,7 +15249,7 @@
       "audioRolePlay": "audio/roleplay/screenshot.mp3",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["my-things", "look-alike-phone", "look-alike-phone-game"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-phone-game", "look-alike-smartphone"]
     },
     {
       "id": "smartphone",
@@ -15274,7 +15274,7 @@
       "audioRolePlay": "audio/roleplay/smartphone.mp3",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-phone", "fill-clash-photo-tool", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk"]
+      "tags": ["my-things", "look-alike-phone", "fill-clash-photo-tool", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk", "look-alike-smartphone"]
     },
     {
       "id": "video-call",
@@ -15299,7 +15299,7 @@
       "audioRolePlay": "audio/roleplay/video-call.mp3",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-computer", "look-alike-phone-number", "look-alike-phone-talk"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-phone-number", "look-alike-phone-talk", "look-alike-screen-share"]
     },
     {
       "id": "text-message",
@@ -15324,7 +15324,7 @@
       "audioRolePlay": "audio/roleplay/text-message.mp3",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-phone", "fill-clash-phone-alert", "fill-clash-send-message"]
+      "tags": ["my-things", "look-alike-phone", "fill-clash-phone-alert", "fill-clash-send-message", "look-alike-smartphone"]
     },
     {
       "id": "emoji",
@@ -15499,7 +15499,7 @@
       "audioRolePlay": "audio/roleplay/webcam.mp3",
       "stage": 5,
       "lesson": "077-keeping-in-touch",
-      "tags": ["my-things", "look-alike-computer", "look-alike-camera"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-camera", "look-alike-screen-share"]
     },
     {
       "id": "smartwatch",

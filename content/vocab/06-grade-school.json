@@ -5381,7 +5381,7 @@
       "searchQuery": "hand stealing wallet from pocket",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["safety", "look-alike-bag", "look-alike-open-bag"]
+      "tags": ["safety", "look-alike-bag", "look-alike-open-bag", "look-alike-thief"]
     },
     {
       "id": "money-belt",
@@ -6281,7 +6281,7 @@
       "searchQuery": "colorful bar graph",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["school", "look-alike-chart"]
+      "tags": ["school", "look-alike-chart", "look-alike-screen-share"]
     },
     {
       "id": "diagram",
@@ -7217,7 +7217,7 @@
       "searchQuery": "person listening to phone message",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-smartphone"]
     },
     {
       "id": "missed-call",
@@ -7235,7 +7235,7 @@
       "searchQuery": "phone screen with missed call",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-phone", "look-alike-missed-red"]
     },
     {
       "id": "ringtone",
@@ -7253,7 +7253,7 @@
       "searchQuery": "ringing phone with music notes",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-smartphone"]
     },
     {
       "id": "wrong-number",
@@ -7262,16 +7262,16 @@
       "thaiMeaning": "โทรผิดเบอร์",
       "thaiPhonetic": "รอง-นัม-เบ้อร์",
       "ipa": "/ˌrɔːŋ ˈnʌmbər/",
-      "exampleSentence": {"en": "He called the wrong number twice.", "th": "เขาโทรผิดเบอร์สองครั้ง"},
+      "exampleSentence": {"en": "She called the wrong number twice.", "th": "เธอโทรผิดเบอร์สองครั้ง"},
       "substitutes": [],
       "phrase": {"en": "I'm sorry, you have the wrong number.", "th": "ขอโทษนะ คุณโทรผิดเบอร์แล้ว", "thaiPhonetic": "ไอม์-ซา-รี่-ยู-แฮฟ-เดอะ-รอง-นัม-เบ้อร์"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Hello! Is this the pizza shop?", "th": "สวัสดีครับ ร้านพิซซ่าใช่ไหมครับ", "thaiPhonetic": "เฮล-โล่ว อิซ ดิส เดอะ พีท-ซ่า ชาพ", "acceptedAnswers": ["no, you have the wrong number", "sorry, wrong number", "no, this is the wrong number"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "confused person on phone",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-phone-talk", "look-alike-phone-call"]
     },
     {
       "id": "dial",
@@ -7289,7 +7289,7 @@
       "searchQuery": "finger dialing phone keypad",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone-number"]
+      "tags": ["my-things", "look-alike-phone-number", "look-alike-phone", "look-alike-typing"]
     },
     {
       "id": "signal",
@@ -7298,7 +7298,7 @@
       "thaiMeaning": "สัญญาณโทรศัพท์",
       "thaiPhonetic": "ซิก-เนิ่ล",
       "ipa": "/ˈsɪɡnəl/",
-      "exampleSentence": {"en": "There is no signal in the cave.", "th": "ในถ้ำไม่มีสัญญาณ"},
+      "exampleSentence": {"en": "The signal is weak in the cave.", "th": "ในถ้ำสัญญาณอ่อน"},
       "substitutes": [],
       "phrase": {"en": "I can't hear you. The signal is bad here.", "th": "ฉันไม่ได้ยินเธอเลย ตรงนี้สัญญาณไม่ดี", "thaiPhonetic": "ไอ-แคนท์-เฮียร์-ยู-เดอะ-ซิก-เนิ่ล-อิซ-แบด-เฮียร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Hello? Can you hear me?", "th": "ฮัลโหล ได้ยินฉันไหม", "thaiPhonetic": "เฮล-โล่ว แคน ยู เฮียร์ มี", "acceptedAnswers": ["no, the signal is bad", "my signal is bad", "i don't have a good signal"]},
@@ -7307,7 +7307,7 @@
       "searchQuery": "person holding phone up looking for signal",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-chart"]
     },
     {
       "id": "speakerphone",
@@ -7325,7 +7325,7 @@
       "searchQuery": "phone on table on speaker with family",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-phone", "look-alike-missed-red"]
     },
     {
       "id": "hold-on",
@@ -7343,7 +7343,7 @@
       "searchQuery": "child holding phone calling parent",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-missed-red"]
     },
     {
       "id": "call-back",
@@ -7361,7 +7361,7 @@
       "searchQuery": "person talking on phone with notepad",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-missed-red", "look-alike-arrow-icon"]
     },
     {
       "id": "area-code",
@@ -7379,7 +7379,7 @@
       "searchQuery": "phone keypad close up",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["numbers", "look-alike-phone-number"]
+      "tags": ["numbers", "look-alike-phone-number", "look-alike-smartphone", "look-alike-phone"]
     },
     {
       "id": "group-chat",
@@ -7397,7 +7397,7 @@
       "searchQuery": "friends messaging on phones together",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-chat"]
     },
     {
       "id": "reply",
@@ -7406,7 +7406,7 @@
       "thaiMeaning": "ตอบกลับ",
       "thaiPhonetic": "ริ-พลาย",
       "ipa": "/rɪˈplaɪ/",
-      "exampleSentence": {"en": "She will reply to the letter tonight.", "th": "เธอจะตอบจดหมายคืนนี้"},
+      "exampleSentence": {"en": "He will reply to the message tonight.", "th": "เขาจะตอบข้อความคืนนี้"},
       "substitutes": ["answer back"],
       "phrase": {"en": "Sorry I didn't reply. I was asleep.", "th": "ขอโทษที่ไม่ได้ตอบ ฉันหลับไปแล้ว", "thaiPhonetic": "ซา-รี่-ไอ-ดิด-เดินท์-ริ-พลาย-ไอ-วัซ-อะ-สลีพ"},
       "rolePlay": {"characterId": "friend-leo", "en": "I sent you three messages last night!", "th": "เมื่อคืนฉันส่งข้อความหาเธอตั้งสามอัน", "thaiPhonetic": "ไอ เซนท์ ยู ธรี เม-ซิ-จิซ แลสท์ ไนท์", "acceptedAnswers": ["sorry i didn't reply", "i forgot to reply", "sorry, i will reply now"]},
@@ -7415,7 +7415,7 @@
       "searchQuery": "person typing reply on phone",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-chat", "look-alike-typing"]
     },
     {
       "id": "autocorrect",
@@ -7424,7 +7424,7 @@
       "thaiMeaning": "ระบบแก้คำอัตโนมัติ",
       "thaiPhonetic": "ออ-โต้-คะ-เร็คท์",
       "ipa": "/ˈɔːtoʊkəˌrekt/",
-      "exampleSentence": {"en": "Autocorrect changed my name to a fruit.", "th": "ระบบแก้คำเปลี่ยนชื่อฉันเป็นผลไม้"},
+      "exampleSentence": {"en": "Autocorrect fixed my spelling mistake.", "th": "ระบบแก้คำช่วยแก้คำที่ฉันสะกดผิด"},
       "substitutes": [],
       "phrase": {"en": "Oops, autocorrect changed my word to duck!", "th": "อุ๊ย ระบบแก้คำเปลี่ยนคำของฉันเป็นเป็ด", "thaiPhonetic": "อุ๊พส์-ออ-โต้-คะ-เร็คท์-เชนจ์ด-มาย-เวิร์ด-ทู-ดั๊ค"},
       "rolePlay": {"characterId": "friend-leo", "en": "Did you really mean that you love your duck?", "th": "เธอหมายความว่ารักเป็ดของเธอจริงๆ เหรอ", "thaiPhonetic": "ดิด ยู เรีย-ลี่ มีน แดท ยู เลิฟ ยัวร์ ดั๊ค", "acceptedAnswers": ["that was autocorrect", "autocorrect changed it", "it was autocorrect, not me"]},
@@ -7433,7 +7433,7 @@
       "searchQuery": "person laughing at phone message",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-chat", "look-alike-typing", "look-alike-writing"]
     },
     {
       "id": "typo",
@@ -7442,7 +7442,7 @@
       "thaiMeaning": "คำที่พิมพ์ผิด",
       "thaiPhonetic": "ไท-โพ",
       "ipa": "/ˈtaɪpoʊ/",
-      "exampleSentence": {"en": "I found a typo on the menu.", "th": "ฉันเจอคำพิมพ์ผิดในเมนู"},
+      "exampleSentence": {"en": "I found a typo in this sentence.", "th": "ฉันเจอคำพิมพ์ผิดในประโยคนี้"},
       "substitutes": [],
       "phrase": {"en": "There's a typo in my message. I have a new cat.", "th": "ข้อความฉันพิมพ์ผิด ฉันมีแมวตัวใหม่ต่างหาก", "thaiPhonetic": "แดร์ส-อะ-ไท-โพ-อิน-มาย-เม-ซิจ-ไอ-แฮฟ-อะ-นู-แคท"},
       "rolePlay": {"characterId": "classmate-noah", "en": "You have a new car? But you're only ten!", "th": "เธอมีรถคันใหม่เหรอ เธอเพิ่งสิบขวบนะ", "thaiPhonetic": "ยู แฮฟ อะ นู คาร์ บัท ยัวร์ โอน-ลี่ เท็น", "acceptedAnswers": ["it's a typo", "sorry, that's a typo", "that was a typo"]},
@@ -7469,7 +7469,7 @@
       "searchQuery": "paper clip email icon on laptop",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-mail", "look-alike-email", "look-alike-photo-card", "look-alike-clip"]
     },
     {
       "id": "inbox",
@@ -7487,7 +7487,7 @@
       "searchQuery": "email inbox on laptop screen",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-chat", "look-alike-mail", "look-alike-email"]
     },
     {
       "id": "subject-line",
@@ -7505,7 +7505,7 @@
       "searchQuery": "writing email on laptop",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-mail", "look-alike-email", "look-alike-writing"]
     },
     {
       "id": "low-battery",
@@ -7523,7 +7523,7 @@
       "searchQuery": "phone with low battery warning",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-battery"]
     },
     {
       "id": "silent-mode",
@@ -7541,7 +7541,7 @@
       "searchQuery": "phone with mute icon",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-sound-off", "look-alike-bell"]
     },
     {
       "id": "caption",
@@ -7550,7 +7550,7 @@
       "thaiMeaning": "คำบรรยายภาพ",
       "thaiPhonetic": "แคพ-ชั่น",
       "ipa": "/ˈkæpʃən/",
-      "exampleSentence": {"en": "The caption under the photo is funny.", "th": "คำบรรยายใต้ภาพตลกดี"},
+      "exampleSentence": {"en": "The caption under the photo is short.", "th": "คำบรรยายใต้ภาพสั้นๆ"},
       "substitutes": [],
       "phrase": {"en": "Can you help me write a caption for this photo?", "th": "ช่วยคิดคำบรรยายภาพนี้หน่อยได้ไหม", "thaiPhonetic": "แคน-ยู-เฮลพ์-มี-ไรท์-อะ-แคพ-ชั่น-ฟอร์-ดิส-โฟ-โต้"},
       "rolePlay": {"characterId": "sister-lily", "en": "That's a cute photo of your cat!", "th": "รูปแมวของเธอน่ารักจัง", "thaiPhonetic": "แดทส์ อะ คิวท์ โฟ-โต้ อัฟ ยัวร์ แคท", "acceptedAnswers": ["it needs a funny caption", "what is a good caption", "help me write a caption"]},
@@ -7559,7 +7559,7 @@
       "searchQuery": "photo with text caption",
       "stage": 6,
       "lesson": "052-sending-messages",
-      "tags": ["my-things", "look-alike-camera"]
+      "tags": ["my-things", "look-alike-camera", "look-alike-photo-card", "look-alike-writing"]
     },
     {
       "id": "username",
@@ -7577,7 +7577,7 @@
       "searchQuery": "login screen on laptop",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-login"]
     },
     {
       "id": "profile-picture",
@@ -7586,7 +7586,7 @@
       "thaiMeaning": "รูปโปรไฟล์",
       "thaiPhonetic": "โปร-ไฟล์-พิค-เช่อร์",
       "ipa": "/ˈproʊfaɪl ˌpɪktʃər/",
-      "exampleSentence": {"en": "His profile picture is a green frog.", "th": "รูปโปรไฟล์ของเขาเป็นกบสีเขียว"},
+      "exampleSentence": {"en": "His profile picture is an orange cat.", "th": "รูปโปรไฟล์ของเขาเป็นแมวสีส้ม"},
       "substitutes": [],
       "phrase": {"en": "I use a cartoon cat as my profile picture.", "th": "ฉันใช้แมวการ์ตูนเป็นรูปโปรไฟล์", "thaiPhonetic": "ไอ-ยูส-อะ-คาร์-ทูน-แคท-แอซ-มาย-โปร-ไฟล์-พิค-เช่อร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Is your face on your game page?", "th": "ในหน้าเกมมีรูปหน้าลูกไหมจ๊ะ", "thaiPhonetic": "อิซ ยัวร์ เฟส อาน ยัวร์ เกม เพจ", "acceptedAnswers": ["no, my profile picture is a cat", "my profile picture is a cartoon", "no, i have a cat profile picture"]},
@@ -7595,7 +7595,7 @@
       "searchQuery": "user avatar on screen",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-login"]
     },
     {
       "id": "privacy",
@@ -7631,7 +7631,7 @@
       "searchQuery": "student using school computer",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-computer"]
+      "tags": ["safety", "look-alike-computer", "look-alike-login", "look-alike-arrow-icon"]
     },
     {
       "id": "scam",
@@ -7649,7 +7649,7 @@
       "searchQuery": "warning message on phone",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-smartphone"]
+      "tags": ["safety", "look-alike-smartphone", "look-alike-computer", "look-alike-hoodie"]
     },
     {
       "id": "hacker",
@@ -7667,7 +7667,7 @@
       "searchQuery": "hooded person at computer in dark",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-computer"]
+      "tags": ["safety", "look-alike-computer", "look-alike-typing", "look-alike-hoodie"]
     },
     {
       "id": "cyberbullying",
@@ -7685,7 +7685,7 @@
       "searchQuery": "sad child looking at phone",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-sad"]
+      "tags": ["safety", "look-alike-sad", "look-alike-computer"]
     },
     {
       "id": "personal-information",
@@ -7703,7 +7703,7 @@
       "searchQuery": "form with name and address",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-writing"]
+      "tags": ["safety", "look-alike-writing", "look-alike-login"]
     },
     {
       "id": "trusted-adult",
@@ -7730,16 +7730,16 @@
       "thaiMeaning": "ปลอม ไม่จริง",
       "thaiPhonetic": "เฟค",
       "ipa": "/feɪk/",
-      "exampleSentence": {"en": "The fake flowers look real.", "th": "ดอกไม้ปลอมดูเหมือนจริง"},
+      "exampleSentence": {"en": "Her fake smile hides a sad face.", "th": "รอยยิ้มปลอมของเธอซ่อนใบหน้าที่เศร้า"},
       "substitutes": [],
       "phrase": {"en": "Don't believe that photo. I think it's fake.", "th": "อย่าเชื่อรูปนั้นนะ ฉันว่าเป็นรูปปลอม", "thaiPhonetic": "โดนท์-บิ-ลีฟ-แดท-โฟ-โต้-ไอ-ธิงค์-อิทส์-เฟค"},
       "rolePlay": {"characterId": "brother-max", "en": "Wow! A cat with wings! Is this real?", "th": "ว้าว แมวมีปีก จริงหรือเปล่า", "thaiPhonetic": "ว้าว อะ แคท วิธ วิงส์ อิซ ดิส เรียล", "acceptedAnswers": ["no, it's fake", "the photo is fake", "i think it's fake"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person doubting photo on phone",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["describing", "look-alike-smartphone"]
+      "tags": ["describing", "look-alike-smartphone", "look-alike-sad"]
     },
     {
       "id": "search-engine",
@@ -7757,7 +7757,7 @@
       "searchQuery": "search bar on computer screen",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-typing"]
     },
     {
       "id": "browser",
@@ -7789,11 +7789,11 @@
       "phrase": {"en": "I have an online class at nine, so please be quiet.", "th": "เก้าโมงฉันมีเรียนออนไลน์ ช่วยเงียบหน่อยนะ", "thaiPhonetic": "ไอ-แฮฟ-แอน-อาน-ไลน์-แคลส-แอท-ไนน์-โซ-พลีส-บี-ไคว-เอ็ท"},
       "rolePlay": {"characterId": "brother-max", "en": "Can I play my drum in here?", "th": "ขอตีกลองในนี้ได้ไหม", "thaiPhonetic": "แคน ไอ เพลย์ มาย ดรัม อิน เฮียร์", "acceptedAnswers": ["no, i have an online class", "not now, i have an online class", "my online class starts soon"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child in online class at home",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-screen-share"]
     },
     {
       "id": "mute",
@@ -7802,7 +7802,7 @@
       "thaiMeaning": "ปิดไมค์ ปิดเสียง",
       "thaiPhonetic": "มิวท์",
       "ipa": "/mjuːt/",
-      "exampleSentence": {"en": "Mute your phone during the movie.", "th": "ปิดเสียงโทรศัพท์ระหว่างดูหนัง"},
+      "exampleSentence": {"en": "Mute your microphone when you are not talking.", "th": "ปิดเสียงไมค์ตอนที่ไม่ได้พูด"},
       "substitutes": [],
       "phrase": {"en": "It's noisy at home, so I'll mute my mic.", "th": "ที่บ้านเสียงดัง ฉันจะปิดไมค์นะ", "thaiPhonetic": "อิทส์-นอย-ซี่-แอท-โฮม-โซ-ไอล์-มิวท์-มาย-ไมค์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "I can hear a dog in your room!", "th": "ครูได้ยินเสียงหมาในห้องหนูนะจ๊ะ", "thaiPhonetic": "ไอ แคน เฮียร์ อะ ด็อก อิน ยัวร์ รูม", "acceptedAnswers": ["sorry, i'll mute my mic", "i will mute it now", "let me mute myself"]},
@@ -7811,7 +7811,7 @@
       "searchQuery": "muted microphone icon on screen",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-smartphone", "look-alike-sound-off"]
     },
     {
       "id": "share-screen",
@@ -7829,7 +7829,7 @@
       "searchQuery": "video call with shared screen",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-screen-share"]
     },
     {
       "id": "upload",
@@ -7847,7 +7847,7 @@
       "searchQuery": "upload icon on laptop",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-screen-share", "look-alike-arrow-icon"]
     },
     {
       "id": "subscribe",
@@ -7865,7 +7865,7 @@
       "searchQuery": "subscribe button on video screen",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-bell", "look-alike-play-button", "look-alike-computer"]
     },
     {
       "id": "glitch",
@@ -7901,7 +7901,7 @@
       "searchQuery": "kids watching video on tablet laughing",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-play-button"]
     },
     {
       "id": "comment",
@@ -7919,7 +7919,7 @@
       "searchQuery": "comment bubble on phone screen",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-chat", "look-alike-photo-card"]
     },
     {
       "id": "emergency",
@@ -7928,7 +7928,7 @@
       "thaiMeaning": "เหตุฉุกเฉิน",
       "thaiPhonetic": "อิ-เมอร์-เจิ้น-ซี่",
       "ipa": "/ɪˈmɜːrdʒənsi/",
-      "exampleSentence": {"en": "Break the glass only in an emergency.", "th": "ทุบกระจกเฉพาะตอนฉุกเฉิน"},
+      "exampleSentence": {"en": "Call an ambulance in an emergency.", "th": "เรียกรถพยาบาลเมื่อมีเหตุฉุกเฉิน"},
       "substitutes": [],
       "phrase": {"en": "This is an emergency! Please send an ambulance.", "th": "เหตุฉุกเฉิน ช่วยส่งรถพยาบาลมาด้วย", "thaiPhonetic": "ดิส-อิซ-แอน-อิ-เมอร์-เจิ้น-ซี่-พลีส-เซนด์-แอน-แอม-บิว-เลินซ์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Hello! What is happening there?", "th": "สวัสดีค่ะ เกิดอะไรขึ้นที่นั่นคะ", "thaiPhonetic": "เฮล-โล่ว วัท อิซ แฮพ-เพ่น-นิ่ง แดร์", "acceptedAnswers": ["it's an emergency", "we have an emergency", "this is an emergency"]},
@@ -7937,7 +7937,7 @@
       "searchQuery": "person calling emergency services",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["safety", "look-alike-emergency"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-ambulance", "look-alike-police"]
     },
     {
       "id": "call-for-help",
@@ -7955,7 +7955,7 @@
       "searchQuery": "person shouting for help",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["safety", "look-alike-yell"]
+      "tags": ["safety", "look-alike-yell", "look-alike-swim"]
     },
     {
       "id": "accident",
@@ -7964,7 +7964,7 @@
       "thaiMeaning": "อุบัติเหตุ",
       "thaiPhonetic": "แอ็ค-ซิ-เดิ้นท์",
       "ipa": "/ˈæksɪdənt/",
-      "exampleSentence": {"en": "The accident happened on a wet road.", "th": "อุบัติเหตุเกิดบนถนนเปียก"},
+      "exampleSentence": {"en": "The bike was in an accident with a car.", "th": "จักรยานเกิดอุบัติเหตุกับรถยนต์"},
       "substitutes": [],
       "phrase": {"en": "There was a bike accident in front of our school.", "th": "มีอุบัติเหตุจักรยานหน้าโรงเรียนเรา", "thaiPhonetic": "แดร์-วัซ-อะ-ไบค์-แอ็ค-ซิ-เดิ้นท์-อิน-ฟรันท์-อัฟ-อาวร์-สคูล"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why is there an ambulance at your school?", "th": "ทำไมมีรถพยาบาลที่โรงเรียนลูกล่ะ", "thaiPhonetic": "วาย อิซ แดร์ แอน แอม-บิว-เลินซ์ แอท ยัวร์ สคูล", "acceptedAnswers": ["there was an accident", "there was a bike accident", "because of an accident"]},
@@ -7973,7 +7973,7 @@
       "searchQuery": "fallen bicycle on road accident",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["safety", "look-alike-bike"]
+      "tags": ["safety", "look-alike-bike", "look-alike-hurt", "look-alike-ambulance", "look-alike-police", "look-alike-car"]
     },
     {
       "id": "injured",
@@ -7982,7 +7982,7 @@
       "thaiMeaning": "บาดเจ็บ",
       "thaiPhonetic": "อิน-เจอร์ด",
       "ipa": "/ˈɪndʒərd/",
-      "exampleSentence": {"en": "The injured player sat on the bench.", "th": "ผู้เล่นที่บาดเจ็บนั่งที่ม้านั่ง"},
+      "exampleSentence": {"en": "The injured player lay on the grass.", "th": "ผู้เล่นที่บาดเจ็บนอนอยู่บนหญ้า"},
       "substitutes": [],
       "phrase": {"en": "One man is injured. He can't move his leg.", "th": "มีผู้ชายบาดเจ็บหนึ่งคน เขาขยับขาไม่ได้", "thaiPhonetic": "วัน-แมน-อิซ-อิน-เจอร์ด-ฮี-แคนท์-มูฟ-ฮิส-เลก"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Is anyone hurt?", "th": "มีใครเจ็บไหมคะ", "thaiPhonetic": "อิซ เอ-นี่-วัน เฮิร์ท", "acceptedAnswers": ["yes, one man is injured", "one person is injured", "my friend is injured"]},
@@ -7991,7 +7991,7 @@
       "searchQuery": "injured athlete holding leg",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-soccer"]
     },
     {
       "id": "unconscious",
@@ -8018,7 +8018,7 @@
       "thaiMeaning": "การกู้ชีพ (ปั๊มหัวใจ)",
       "thaiPhonetic": "ซี-พี-อาร์",
       "ipa": "/ˌsiː piː ˈɑːr/",
-      "exampleSentence": {"en": "The lifeguard did CPR on the man.", "th": "ไลฟ์การ์ดปั๊มหัวใจให้ชายคนนั้น"},
+      "exampleSentence": {"en": "We practiced CPR on a plastic doll.", "th": "พวกเราฝึกปั๊มหัวใจกับหุ่นพลาสติก"},
       "substitutes": [],
       "phrase": {"en": "He isn't breathing! Does anyone know CPR?", "th": "เขาไม่หายใจ มีใครทำซีพีอาร์เป็นไหม", "thaiPhonetic": "ฮี-อิซ-เซินท์-บรี-ดิ้ง-ดัส-เอ-นี่-วัน-โน-ซี-พี-อาร์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "This man isn't breathing!", "th": "ผู้ชายคนนี้ไม่หายใจค่ะ", "thaiPhonetic": "ดิส แมน อิซ-เซินท์ บรี-ดิ้ง", "acceptedAnswers": ["do you know cpr", "he needs cpr", "who knows cpr"]},
@@ -8045,7 +8045,7 @@
       "searchQuery": "pressing cloth on bleeding cut",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-blood"]
     },
     {
       "id": "burn",
@@ -8090,7 +8090,7 @@
       "thaiMeaning": "เจ้าหน้าที่กู้ชีพ",
       "thaiPhonetic": "แพ-เรอะ-เม-ดิค",
       "ipa": "/ˌpærəˈmedɪk/",
-      "exampleSentence": {"en": "The paramedic checked his heartbeat.", "th": "เจ้าหน้าที่กู้ชีพตรวจการเต้นของหัวใจ"},
+      "exampleSentence": {"en": "The paramedic came in a yellow ambulance.", "th": "เจ้าหน้าที่กู้ชีพมากับรถพยาบาลสีเหลือง"},
       "substitutes": ["EMT"],
       "phrase": {"en": "Don't worry. The paramedic will take care of you.", "th": "ไม่ต้องห่วง เจ้าหน้าที่กู้ชีพจะดูแลเธอ", "thaiPhonetic": "โดนท์-เวอ-รี่-เดอะ-แพ-เรอะ-เม-ดิค-วิล-เทค-แคร์-อัฟ-ยู"},
       "rolePlay": {"characterId": "classmate-noah", "en": "My arm hurts so much! Who will help me?", "th": "แขนฉันเจ็บมาก ใครจะช่วยฉัน", "thaiPhonetic": "มาย อาร์ม เฮิร์ทส์ โซ มัช ฮู วิล เฮลพ์ มี", "acceptedAnswers": ["the paramedic will help you", "the paramedic is here", "a paramedic is coming"]},
@@ -8099,7 +8099,7 @@
       "searchQuery": "paramedic with patient near ambulance",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["jobs", "look-alike-emergency"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-ambulance"]
     },
     {
       "id": "fire-alarm",
@@ -8198,7 +8198,7 @@
       "thaiMeaning": "บันไดหนีไฟ",
       "thaiPhonetic": "ไฟร์-อิส-เคพ",
       "ipa": "/ˈfaɪər ɪˌskeɪp/",
-      "exampleSentence": {"en": "The fire escape is outside the window.", "th": "บันไดหนีไฟอยู่นอกหน้าต่าง"},
+      "exampleSentence": {"en": "The fire escape is outside the building.", "th": "บันไดหนีไฟอยู่ด้านนอกตึก"},
       "substitutes": [],
       "phrase": {"en": "Don't use the elevator. Take the fire escape.", "th": "อย่าใช้ลิฟต์ ลงบันไดหนีไฟนะ", "thaiPhonetic": "โดนท์-ยูส-ดิ-เอล-ละ-เว-เท่อร์-เทค-เดอะ-ไฟร์-อิส-เคพ"},
       "rolePlay": {"characterId": "sister-lily", "en": "There's smoke! Should we take the elevator?", "th": "มีควัน เราลงลิฟต์กันไหม", "thaiPhonetic": "แดร์ส สโมค ชูด วี เทค ดิ เอล-ละ-เว-เท่อร์", "acceptedAnswers": ["no, use the fire escape", "no, take the fire escape", "the fire escape is safer"]},
@@ -8216,7 +8216,7 @@
       "thaiMeaning": "จุดรวมพล",
       "thaiPhonetic": "อะ-เซ็ม-บลี่-พอยท์",
       "ipa": "/əˈsembli pɔɪnt/",
-      "exampleSentence": {"en": "The assembly point is on the soccer field.", "th": "จุดรวมพลอยู่ที่สนามบอล"},
+      "exampleSentence": {"en": "The assembly point has a big green sign.", "th": "จุดรวมพลมีป้ายสีเขียวใหญ่"},
       "substitutes": [],
       "phrase": {"en": "Let's walk to the assembly point and wait.", "th": "เดินไปรอที่จุดรวมพลกันเถอะ", "thaiPhonetic": "เล็ทส์-วอล์ค-ทู-ดิ-อะ-เซ็ม-บลี่-พอยท์-แอนด์-เวท"},
       "rolePlay": {"characterId": "classmate-noah", "en": "We're outside now. Where do we go?", "th": "ออกมาข้างนอกแล้ว ไปไหนต่อ", "thaiPhonetic": "เวียร์ เอาท์-ไซด์ นาว แวร์ ดู วี โก", "acceptedAnswers": ["to the assembly point", "go to the assembly point", "the assembly point is over there"]},
@@ -8297,7 +8297,7 @@
       "searchQuery": "masked thief running with bag",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-run"]
+      "tags": ["safety", "look-alike-run", "look-alike-hoodie", "look-alike-thief"]
     },
     {
       "id": "steal",
@@ -8315,7 +8315,7 @@
       "searchQuery": "hand taking phone from bag",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-bag"]
+      "tags": ["safety", "look-alike-bag", "look-alike-hoodie"]
     },
     {
       "id": "burglar",
@@ -8333,7 +8333,7 @@
       "searchQuery": "burglar climbing into window at night",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-window"]
+      "tags": ["safety", "look-alike-window", "look-alike-hoodie", "look-alike-thief"]
     },
     {
       "id": "police-report",
@@ -8360,7 +8360,7 @@
       "thaiMeaning": "กล้องวงจรปิด",
       "thaiPhonetic": "ซิ-เคียว-ริ-ตี้-แคม-เมอ-ร่า",
       "ipa": "/sɪˈkjʊrəti ˌkæmərə/",
-      "exampleSentence": {"en": "The security camera is above the door.", "th": "กล้องวงจรปิดอยู่เหนือประตู"},
+      "exampleSentence": {"en": "The security camera is outside the house.", "th": "กล้องวงจรปิดอยู่นอกบ้าน"},
       "substitutes": [],
       "phrase": {"en": "Can we look at the video from the security camera?", "th": "ขอดูวิดีโอจากกล้องวงจรปิดได้ไหม", "thaiPhonetic": "แคน-วี-ลุค-แอท-เดอะ-วิ-ดี-โอ-ฟรัม-เดอะ-ซิ-เคียว-ริ-ตี้-แคม-เมอ-ร่า"},
       "rolePlay": {"characterId": "staff-ken", "en": "Sorry, nobody saw who took your bag.", "th": "ขอโทษครับ ไม่มีใครเห็นคนเอากระเป๋าไป", "thaiPhonetic": "ซา-รี่ โน-บา-ดี้ ซอ ฮู ทุค ยัวร์ แบ็ก", "acceptedAnswers": ["is there a security camera", "can we check the security camera", "look at the security camera"]},
@@ -8383,7 +8383,7 @@
       "phrase": {"en": "I'm a witness. I saw the whole thing.", "th": "ฉันเป็นพยาน ฉันเห็นเหตุการณ์ทั้งหมด", "thaiPhonetic": "ไอม์-อะ-วิท-เนส-ไอ-ซอ-เดอะ-โฮล-ธิง"},
       "rolePlay": {"characterId": "staff-ken", "en": "Did you see the accident?", "th": "คุณเห็นอุบัติเหตุไหมครับ", "thaiPhonetic": "ดิด ยู ซี ดิ แอ็ค-ซิ-เดิ้นท์", "acceptedAnswers": ["yes, i'm a witness", "i was a witness", "yes, i am a witness"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person talking to police officer on street",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
@@ -8396,12 +8396,12 @@
       "thaiMeaning": "นักสืบ",
       "thaiPhonetic": "ดิ-เท็ค-ทิฟ",
       "ipa": "/dɪˈtektɪv/",
-      "exampleSentence": {"en": "The detective found a clue under the rug.", "th": "นักสืบเจอเบาะแสใต้พรม"},
+      "exampleSentence": {"en": "The detective looked for clues with a magnifying glass.", "th": "นักสืบใช้แว่นขยายหาเบาะแส"},
       "substitutes": [],
       "phrase": {"en": "I want to be a detective and solve crimes.", "th": "ฉันอยากเป็นนักสืบไขคดี", "thaiPhonetic": "ไอ-วานท์-ทู-บี-อะ-ดิ-เท็ค-ทิฟ-แอนด์-ซาลฟ์-ไครม์ส"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You love clues and secrets! What do you want to be?", "th": "หนูชอบเบาะแสกับความลับ โตขึ้นอยากเป็นอะไรจ๊ะ", "thaiPhonetic": "ยู เลิฟ คลูส แอนด์ ซี-เคร็ทส์ วัท ดู ยู วานท์ ทู บี", "acceptedAnswers": ["i want to be a detective", "a detective", "i'd like to be a detective"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "detective with magnifying glass",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
@@ -8414,7 +8414,7 @@
       "thaiMeaning": "กุญแจมือ",
       "thaiPhonetic": "แฮนด์-คัฟส์",
       "ipa": "/ˈhændkʌfs/",
-      "exampleSentence": {"en": "The officer has handcuffs on her belt.", "th": "ตำรวจมีกุญแจมือที่เข็มขัด"},
+      "exampleSentence": {"en": "The police found handcuffs in the snow.", "th": "ตำรวจเจอกุญแจมือบนหิมะ"},
       "substitutes": [],
       "phrase": {"en": "Look! The police put handcuffs on the thief.", "th": "ดูสิ ตำรวจใส่กุญแจมือขโมยแล้ว", "thaiPhonetic": "ลุค-เดอะ-พะ-ลีส-พุท-แฮนด์-คัฟส์-อาน-เดอะ-ธีฟ"},
       "rolePlay": {"characterId": "brother-max", "en": "What is that on the man's hands?", "th": "ที่มือผู้ชายคนนั้นคืออะไร", "thaiPhonetic": "วัท อิซ แดท อาน เดอะ แมนส์ แฮนด์ส", "acceptedAnswers": ["they are handcuffs", "those are handcuffs", "the police put handcuffs on him"]},
@@ -8423,7 +8423,7 @@
       "searchQuery": "metal handcuffs",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-police"]
+      "tags": ["safety", "look-alike-police", "look-alike-snow"]
     },
     {
       "id": "license-plate",
@@ -8432,7 +8432,7 @@
       "thaiMeaning": "ป้ายทะเบียนรถ",
       "thaiPhonetic": "ไล-เซิ่นส์-เพลท",
       "ipa": "/ˈlaɪsəns pleɪt/",
-      "exampleSentence": {"en": "The license plate has four numbers.", "th": "ป้ายทะเบียนมีเลขสี่ตัว"},
+      "exampleSentence": {"en": "The license plate has five numbers.", "th": "ป้ายทะเบียนมีเลขห้าตัว"},
       "substitutes": [],
       "phrase": {"en": "I took a photo of the car's license plate.", "th": "ฉันถ่ายรูปป้ายทะเบียนรถไว้แล้ว", "thaiPhonetic": "ไอ-ทุค-อะ-โฟ-โต้-อัฟ-เดอะ-คาร์ส-ไล-เซิ่นส์-เพลท"},
       "rolePlay": {"characterId": "staff-ken", "en": "Do you remember anything about the car?", "th": "จำอะไรเกี่ยวกับรถคันนั้นได้ไหมครับ", "thaiPhonetic": "ดู ยู รี-เมม-เบ้อร์ เอ-นี่-ธิง อะ-เบาท์ เดอะ คาร์", "acceptedAnswers": ["i remember the license plate", "i have a photo of the license plate", "i saw the license plate"]},
@@ -8459,7 +8459,7 @@
       "searchQuery": "lost cat poster with reward",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["shopping", "look-alike-paper"]
+      "tags": ["shopping", "look-alike-paper", "look-alike-dog"]
     },
     {
       "id": "aftershock",
@@ -8468,7 +8468,7 @@
       "thaiMeaning": "แผ่นดินไหวตาม",
       "thaiPhonetic": "แอฟ-เท่อร์-ชาค",
       "ipa": "/ˈæftərʃɑːk/",
-      "exampleSentence": {"en": "The aftershock came one hour later.", "th": "แผ่นดินไหวตามมาหลังจากนั้นหนึ่งชั่วโมง"},
+      "exampleSentence": {"en": "The aftershock broke the walls of the house.", "th": "แผ่นดินไหวตามทำให้ผนังบ้านพัง"},
       "substitutes": [],
       "phrase": {"en": "Don't go inside yet. There may be an aftershock.", "th": "อย่าเพิ่งเข้าไป อาจมีแผ่นดินไหวตามมาอีก", "thaiPhonetic": "โดนท์-โก-อิน-ไซด์-เย็ท-แดร์-เม-บี-แอน-แอฟ-เท่อร์-ชาค"},
       "rolePlay": {"characterId": "classmate-noah", "en": "The shaking stopped! Can we go back in?", "th": "หยุดสั่นแล้ว เรากลับเข้าไปได้ไหม", "thaiPhonetic": "เดอะ เช-คิ่ง สตาพท์ แคน วี โก แบ็ค อิน", "acceptedAnswers": ["no, there may be an aftershock", "wait, there could be an aftershock", "not yet, an aftershock may come"]},
@@ -8477,7 +8477,7 @@
       "searchQuery": "cracked building after earthquake",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["safety", "look-alike-emergency"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-rock", "look-alike-broken", "look-alike-ruin"]
     },
     {
       "id": "shelter",
@@ -8504,7 +8504,7 @@
       "thaiMeaning": "ชุดอุปกรณ์ฉุกเฉิน",
       "thaiPhonetic": "อิ-เมอร์-เจิ้น-ซี่-คิท",
       "ipa": "/ɪˈmɜːrdʒənsi kɪt/",
-      "exampleSentence": {"en": "Our emergency kit has water and a flashlight.", "th": "ชุดฉุกเฉินของเรามีน้ำและไฟฉาย"},
+      "exampleSentence": {"en": "Our emergency kit has a flashlight and a rope.", "th": "ชุดฉุกเฉินของเรามีไฟฉายและเชือก"},
       "substitutes": [],
       "phrase": {"en": "Let's put batteries in our emergency kit.", "th": "ใส่ถ่านไว้ในชุดฉุกเฉินของเรากันเถอะ", "thaiPhonetic": "เล็ทส์-พุท-แบท-เทอ-รี่ส์-อิน-อาวร์-อิ-เมอร์-เจิ้น-ซี่-คิท"},
       "rolePlay": {"characterId": "dad-tom", "en": "Where should I put these batteries?", "th": "เอาถ่านพวกนี้ไว้ไหนดี", "thaiPhonetic": "แวร์ ชูด ไอ พุท ดีส แบท-เทอ-รี่ส์", "acceptedAnswers": ["in our emergency kit", "put them in the emergency kit", "we need them in our emergency kit"]},
@@ -8513,7 +8513,7 @@
       "searchQuery": "emergency supplies with flashlight and water",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["safety", "look-alike-emergency"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-first-aid"]
     },
     {
       "id": "sandbag",
@@ -8549,7 +8549,7 @@
       "searchQuery": "landslide blocking mountain road",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["nature", "look-alike-rock"]
+      "tags": ["nature", "look-alike-rock", "look-alike-broken", "look-alike-hill", "look-alike-big-wave"]
     },
     {
       "id": "tsunami",
@@ -8567,7 +8567,7 @@
       "searchQuery": "tsunami warning sign on beach",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["nature", "look-alike-ocean-wave"]
+      "tags": ["nature", "look-alike-ocean-wave", "look-alike-storm", "look-alike-big-wave"]
     },
     {
       "id": "high-ground",
@@ -8576,7 +8576,7 @@
       "thaiMeaning": "ที่สูง",
       "thaiPhonetic": "ไฮ-กราวด์",
       "ipa": "/ˌhaɪ ˈɡraʊnd/",
-      "exampleSentence": {"en": "The animals ran to high ground.", "th": "สัตว์วิ่งขึ้นที่สูง"},
+      "exampleSentence": {"en": "The sheep stood on high ground.", "th": "แกะยืนอยู่บนที่สูง"},
       "substitutes": [],
       "phrase": {"en": "The river is rising. Let's go to high ground!", "th": "แม่น้ำกำลังขึ้น ไปที่สูงกันเถอะ", "thaiPhonetic": "เดอะ-ริฟ-เว่อร์-อิซ-ไร-ซิ่ง-เล็ทส์-โก-ทู-ไฮ-กราวด์"},
       "rolePlay": {"characterId": "sister-lily", "en": "The water is getting higher! Where should we go?", "th": "น้ำสูงขึ้นเรื่อยๆ เราไปไหนดี", "thaiPhonetic": "เดอะ วอ-เด้อร์ อิซ เก็ท-ทิ่ง ไฮ-เอ้อร์ แวร์ ชูด วี โก", "acceptedAnswers": ["to high ground", "let's go to high ground", "we must get to high ground"]},
@@ -8585,7 +8585,7 @@
       "searchQuery": "people standing on hill above flood",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["places", "look-alike-water"]
+      "tags": ["places", "look-alike-water", "look-alike-sheep", "look-alike-rock", "look-alike-hill"]
     },
     {
       "id": "rescue-team",
@@ -8594,7 +8594,7 @@
       "thaiMeaning": "ทีมกู้ภัย",
       "thaiPhonetic": "เรส-คิว-ทีม",
       "ipa": "/ˈreskjuː tiːm/",
-      "exampleSentence": {"en": "The rescue team has two dogs.", "th": "ทีมกู้ภัยมีหมาสองตัว"},
+      "exampleSentence": {"en": "The rescue team is looking for people.", "th": "ทีมกู้ภัยกำลังค้นหาผู้คน"},
       "substitutes": [],
       "phrase": {"en": "I can hear the rescue team! We're over here!", "th": "ฉันได้ยินเสียงทีมกู้ภัยแล้ว เราอยู่ตรงนี้", "thaiPhonetic": "ไอ-แคน-เฮียร์-เดอะ-เรส-คิว-ทีม-เวียร์-โอ-เว่อร์-เฮียร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Who will find us here?", "th": "ใครจะมาเจอพวกเราที่นี่", "thaiPhonetic": "ฮู วิล ไฟนด์ อัส เฮียร์", "acceptedAnswers": ["the rescue team will find us", "a rescue team is coming", "i hear the rescue team"]},
@@ -8603,7 +8603,7 @@
       "searchQuery": "rescue workers in helmets",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["jobs", "look-alike-team", "look-alike-uniform"]
+      "tags": ["jobs", "look-alike-team", "look-alike-uniform", "look-alike-ruin", "look-alike-hard-hat", "look-alike-talking"]
     },
     {
       "id": "canned-food",
