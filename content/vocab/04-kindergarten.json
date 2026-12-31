@@ -6935,7 +6935,7 @@
       "audioPhraseSlow": "audio/phrases/slow/awake.mp3",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-in-bed", "look-alike-lamp"]
+      "tags": ["stories", "look-alike-in-bed", "look-alike-lamp", "look-alike-waking"]
     },
     {
       "id": "escape",
@@ -10535,7 +10535,7 @@
       "audioPhraseSlow": "audio/phrases/slow/perform.mp3",
       "stage": 4,
       "lesson": "054-the-school-show",
-      "tags": ["music", "look-alike-concert", "look-alike-costume"]
+      "tags": ["music", "look-alike-concert", "look-alike-costume", "look-alike-on-stage"]
     },
     {
       "id": "drummer",
@@ -10847,7 +10847,7 @@
       "audioPhraseSlow": "audio/phrases/slow/stage.mp3",
       "stage": 4,
       "lesson": "057-the-band",
-      "tags": ["music", "look-alike-concert"]
+      "tags": ["music", "look-alike-concert", "look-alike-on-stage"]
     },
     {
       "id": "headphones",
@@ -11447,7 +11447,7 @@
       "audioPhraseSlow": "audio/phrases/slow/audience.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-concert", "look-alike-clap", "look-alike-full-hall"]
+      "tags": ["music", "look-alike-concert", "look-alike-clap", "look-alike-full-hall", "look-alike-on-stage"]
     },
     {
       "id": "watercolor",
@@ -11495,7 +11495,7 @@
       "audioPhraseSlow": "audio/phrases/slow/spotlight.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-lamp", "look-alike-concert", "look-alike-singing"]
+      "tags": ["music", "look-alike-lamp", "look-alike-concert", "look-alike-singing", "look-alike-on-stage"]
     },
     {
       "id": "applause",
@@ -15095,7 +15095,7 @@
       "audioPhraseSlow": "audio/phrases/slow/experiment.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["science", "look-alike-science-test"]
+      "tags": ["science", "look-alike-science-test", "look-alike-experiment"]
     },
     {
       "id": "graduate",

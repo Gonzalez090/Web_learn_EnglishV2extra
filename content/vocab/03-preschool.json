@@ -49,7 +49,7 @@
       "audioRolePlay": "audio/roleplay/get-up.mp3",
       "stage": 3,
       "lesson": "001-morning-routine",
-      "tags": ["routine", "look-alike-in-bed", "look-alike-yawn"]
+      "tags": ["routine", "look-alike-in-bed", "look-alike-yawn", "look-alike-waking"]
     },
     {
       "id": "stretch",
@@ -74,7 +74,7 @@
       "audioRolePlay": "audio/roleplay/stretch.mp3",
       "stage": 3,
       "lesson": "001-morning-routine",
-      "tags": ["routine", "look-alike-in-bed", "look-alike-community-center"]
+      "tags": ["routine", "look-alike-in-bed", "look-alike-community-center", "look-alike-waking"]
     },
     {
       "id": "slippers",
@@ -4324,7 +4324,7 @@
       "audioRolePlay": "audio/roleplay/poster.mp3",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house", "look-alike-wall"]
+      "tags": ["house", "look-alike-wall", "look-alike-classroom-group"]
     },
     {
       "id": "hook",
@@ -9074,7 +9074,7 @@
       "audioRolePlay": "audio/roleplay/seatbelt.mp3",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles", "look-alike-car", "look-alike-in-car"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-in-car", "look-alike-buckle-up"]
     },
     {
       "id": "passenger",
@@ -9174,7 +9174,7 @@
       "audioRolePlay": "audio/roleplay/map.mp3",
       "stage": 3,
       "lesson": "057-on-the-bus",
-      "tags": ["vehicles", "look-alike-map", "look-alike-mall-map"]
+      "tags": ["vehicles", "look-alike-map", "look-alike-mall-map", "look-alike-plane-map"]
     },
     {
       "id": "crowded",
@@ -9924,7 +9924,7 @@
       "audioRolePlay": "audio/roleplay/deliver.mp3",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs", "look-alike-mail", "look-alike-box", "look-alike-donation-hall", "look-alike-handing-box", "look-alike-delivery-job"]
+      "tags": ["jobs", "look-alike-mail", "look-alike-box", "look-alike-donation-hall", "look-alike-handing-box", "look-alike-delivery-job", "look-alike-parcel"]
     },
     {
       "id": "hammer",
@@ -11174,7 +11174,7 @@
       "audioRolePlay": "audio/roleplay/watch.mp3",
       "stage": 3,
       "lesson": "069-the-calendar",
-      "tags": ["time", "look-alike-clock"]
+      "tags": ["time", "look-alike-clock", "look-alike-wristwatch"]
     },
     {
       "id": "minute",

@@ -5026,7 +5026,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fridge.mp3",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-carton"]
+      "tags": ["kitchen", "look-alike-carton", "look-alike-fridge-open"]
     },
     {
       "id": "sink",
@@ -5256,7 +5256,7 @@
       "audioPhraseSlow": "audio/phrases/slow/wake-up.mp3",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime", "look-alike-in-bed"]
+      "tags": ["bedtime", "look-alike-in-bed", "look-alike-waking"]
     },
     {
       "id": "snuggle",

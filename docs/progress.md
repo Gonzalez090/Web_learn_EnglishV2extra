@@ -4116,6 +4116,15 @@
         · เครื่องมือ scratchpad 355556245118/aud6: measure-all.mjs · adjust6.mjs (ต้นฉบับใน orig6/) · final6.tsv
         · ยังไม่มีใครฟังการออกเสียงด้วยหู
         · ถัดไป: 13.6.6 ภาพ AI Stage 6 (119 ภาพ 6 ชุด · ได้แล้ว 4 ชุด 80 ภาพ) → สร้างเสียงใหม่เฉพาะคำที่แก้ประโยค/เสียง → ปิด stage (predeploy)
+  - [x] 13.6.6a นำเข้าภาพ AI Stage 6 ชุด 1–4 (80 คำ · Gemini) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เติม tag 16 กลุ่ม + แก้ประโยค judge ไม่ต้องรอบ 2 · บัญชีจริง: เวลาเรียนอาจเพิ่มเล็กน้อย)
+        · คำทั้งหมด = ชุด 1–4 ใน prompt ภาพ AI S6 (เช่น bus-pass, airsick, allowance, certificate) · needsAi เหลือ 37 (+ เปลี่ยน fire-alarm, silk = 39 ภาพ ชุด 5–6 รอผู้ใช้ส่ง)
+        · แก้ภาพก่อนนำเข้า: ครอปแถบเทา free-sample, overweight, out-of-order (โหลดไม่ครบ) · ครอป airsick (มือเกิน 1 ข้าง) · ลบฝากระปุกที่ลอยใน allowance
+        · ปรับประโยคตัวอย่างให้ตรงภาพ 20 คำ: airsick, scratch, uncomfortable, out-of-order, damaged, locked-out, in-charge, topic, impressive, judge, fact, rehearse, join-in, pull-over, suggestion, ticket-number, introduction, save-a-seat, free-sample, infection
+        · เสียงตามคนในภาพ: housekeeping → female · สร้างเสียงใหม่ 46 ไฟล์ (.v2) ลบไฟล์เดิม 46 · ความดังเท่าเดิม (คำ -17.6/-17.9 · ประโยค -16.2 ถึง -16.7 LUFS · peak ≤ -1.0)
+        · tag ภาพคล้าย S2–S6 (กลุ่มใหม่ เช่น class-talk, on-stage, parcel, classroom-group) · ไม่มี tag เดี่ยวทั้งเว็บ
+        · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,705 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + lint ผ่าน · dry-run S6 ต้องสร้าง 0
+        · judge เสียงเป็น .v3 · ไม่บังคับ (เปลี่ยนภาพเมื่อมีโอกาส): wake-up-call หูโทรศัพท์ไม่มีมือจับ · stage-fright คนดูหันหลังให้ · ยังไม่มีใครฟังเสียงใหม่ด้วยหู
+        · ถัดไป: 13.6.6b ภาพ AI ชุด 5–6 (39 ภาพ) → ปิด Stage 6 (predeploy)
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)
