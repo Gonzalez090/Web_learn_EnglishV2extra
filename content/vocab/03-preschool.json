@@ -1299,7 +1299,7 @@
       "audioRolePlay": "audio/roleplay/tape.mp3",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art"]
+      "tags": ["art", "look-alike-tape-roll"]
     },
     {
       "id": "picture",
@@ -2424,7 +2424,7 @@
       "audioRolePlay": "audio/roleplay/shoulder.mp3",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body", "look-alike-arm"]
+      "tags": ["body", "look-alike-arm", "look-alike-back"]
     },
     {
       "id": "elbow",
@@ -2649,7 +2649,7 @@
       "audioRolePlay": "audio/roleplay/exercise.mp3",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health", "look-alike-jump", "look-alike-community-center"]
+      "tags": ["health", "look-alike-jump", "look-alike-community-center", "look-alike-run"]
     },
     {
       "id": "vegetable",
@@ -4024,7 +4024,7 @@
       "audioRolePlay": "audio/roleplay/living-room.mp3",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-couch"]
+      "tags": ["house", "look-alike-couch", "look-alike-sofa-room"]
     },
     {
       "id": "bedroom",
@@ -4049,7 +4049,7 @@
       "audioRolePlay": "audio/roleplay/bedroom.mp3",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-bed"]
+      "tags": ["house", "look-alike-bed", "look-alike-room"]
     },
     {
       "id": "dining-room",
@@ -6699,7 +6699,7 @@
       "audioRolePlay": "audio/roleplay/fan.mp3",
       "stage": 3,
       "lesson": "042-hot-and-cold-days",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-white-machine"]
     },
     {
       "id": "sunscreen",
@@ -8074,7 +8074,7 @@
       "audioRolePlay": "audio/roleplay/coin.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-discount"]
+      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-discount", "look-alike-coin-pile"]
     },
     {
       "id": "receipt",
@@ -8099,7 +8099,7 @@
       "audioRolePlay": "audio/roleplay/receipt.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-checkout", "look-alike-paper", "look-alike-total"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-paper", "look-alike-total", "look-alike-receipt"]
     },
     {
       "id": "customer",
@@ -8174,7 +8174,7 @@
       "audioRolePlay": "audio/roleplay/change.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-hands-money"]
     },
     {
       "id": "list",
@@ -8624,7 +8624,7 @@
       "audioRolePlay": "audio/roleplay/cash.mp3",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-banknotes"]
     },
     {
       "id": "card",
@@ -8674,7 +8674,7 @@
       "audioRolePlay": "audio/roleplay/bill.mp3",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-money", "look-alike-price"]
+      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-banknotes"]
     },
     {
       "id": "purse",
@@ -8699,7 +8699,7 @@
       "audioRolePlay": "audio/roleplay/purse.mp3",
       "stage": 3,
       "lesson": "054-paying",
-      "tags": ["shopping", "look-alike-bag", "look-alike-money"]
+      "tags": ["shopping", "look-alike-bag", "look-alike-money", "look-alike-open-bag"]
     },
     {
       "id": "pocket",
@@ -8874,7 +8874,7 @@
       "audioRolePlay": "audio/roleplay/ambulance.mp3",
       "stage": 3,
       "lesson": "056-vehicles-in-town",
-      "tags": ["vehicles", "look-alike-emergency", "look-alike-ambulance"]
+      "tags": ["vehicles", "look-alike-emergency", "look-alike-ambulance", "look-alike-delivery-van"]
     },
     {
       "id": "fire-truck",
@@ -9599,7 +9599,7 @@
       "audioRolePlay": "audio/roleplay/swimming-pool.mp3",
       "stage": 3,
       "lesson": "059-places-in-town",
-      "tags": ["places", "look-alike-swim"]
+      "tags": ["places", "look-alike-swim", "look-alike-pool"]
     },
     {
       "id": "mail-carrier",
@@ -9624,7 +9624,7 @@
       "audioRolePlay": "audio/roleplay/mail-carrier.mp3",
       "stage": 3,
       "lesson": "061-community-helpers",
-      "tags": ["jobs", "look-alike-mail"]
+      "tags": ["jobs", "look-alike-mail", "look-alike-scooter"]
     },
     {
       "id": "farmer",
@@ -9924,7 +9924,7 @@
       "audioRolePlay": "audio/roleplay/deliver.mp3",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs", "look-alike-mail", "look-alike-box", "look-alike-donation-hall"]
+      "tags": ["jobs", "look-alike-mail", "look-alike-box", "look-alike-donation-hall", "look-alike-handing-box", "look-alike-delivery-job"]
     },
     {
       "id": "hammer",
@@ -15724,7 +15724,7 @@
       "audioRolePlay": "audio/roleplay/dust.mp3",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores", "look-alike-broom"]
+      "tags": ["chores", "look-alike-broom", "look-alike-smell"]
     },
     {
       "id": "polish",
@@ -15874,7 +15874,7 @@
       "audioRolePlay": "audio/roleplay/write.mp3",
       "stage": 3,
       "lesson": "099-ready-for-kindergarten",
-      "tags": ["school", "look-alike-crayon", "look-alike-paper", "look-alike-address", "look-alike-desk-writing"]
+      "tags": ["school", "look-alike-crayon", "look-alike-paper", "look-alike-address", "look-alike-desk-writing", "look-alike-form-writing"]
     },
     {
       "id": "letter",

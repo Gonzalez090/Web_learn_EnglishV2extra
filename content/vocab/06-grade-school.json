@@ -1295,7 +1295,7 @@
       "searchQuery": "restaurant manager in suit",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["jobs", "look-alike-suit", "look-alike-briefcase"]
+      "tags": ["jobs", "look-alike-suit", "look-alike-briefcase", "look-alike-hotel-counter"]
     },
     {
       "id": "lukewarm",
@@ -1781,7 +1781,7 @@
       "searchQuery": "motorcycle taxi driver orange vest bangkok",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-scooter"]
     },
     {
       "id": "exact-change",
@@ -2861,7 +2861,7 @@
       "searchQuery": "hand holding store member card",
       "stage": 6,
       "lesson": "019-returning-and-paying",
-      "tags": ["shopping", "look-alike-plastic-card"]
+      "tags": ["shopping", "look-alike-plastic-card", "look-alike-wifi-waves"]
     },
     {
       "id": "scratch",
@@ -3239,7 +3239,7 @@
       "searchQuery": "health insurance card and stethoscope",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-plastic-card", "look-alike-suit"]
+      "tags": ["health", "look-alike-plastic-card", "look-alike-suit", "look-alike-insurance-family"]
     },
     {
       "id": "painkiller",
@@ -3527,7 +3527,7 @@
       "searchQuery": "doctor writing a note",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["health", "look-alike-paper", "look-alike-doctor", "look-alike-clipboard"]
+      "tags": ["health", "look-alike-paper", "look-alike-doctor", "look-alike-clipboard", "look-alike-form-writing"]
     },
     {
       "id": "get-well-card",
@@ -4355,7 +4355,7 @@
       "searchQuery": "hotel front desk",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["places", "look-alike-reception"]
+      "tags": ["places", "look-alike-reception", "look-alike-hotel-counter", "look-alike-suit"]
     },
     {
       "id": "key-card",
@@ -4373,7 +4373,7 @@
       "searchQuery": "hand using hotel key card on door",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["house", "look-alike-plastic-card"]
+      "tags": ["house", "look-alike-plastic-card", "look-alike-door", "look-alike-key"]
     },
     {
       "id": "lobby",
@@ -4391,7 +4391,7 @@
       "searchQuery": "hotel lobby with sofas",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-sofa-room"]
     },
     {
       "id": "double-room",
@@ -4409,7 +4409,7 @@
       "searchQuery": "hotel room with double bed",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["house", "look-alike-bed"]
+      "tags": ["house", "look-alike-bed", "look-alike-room"]
     },
     {
       "id": "single-room",
@@ -4427,7 +4427,7 @@
       "searchQuery": "small hotel room with one bed",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["house", "look-alike-bed"]
+      "tags": ["house", "look-alike-bed", "look-alike-room"]
     },
     {
       "id": "deposit",
@@ -4445,7 +4445,7 @@
       "searchQuery": "paying cash at hotel counter",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-hands-money"]
     },
     {
       "id": "bellhop",
@@ -4472,7 +4472,7 @@
       "thaiMeaning": "ห้องว่าง",
       "thaiPhonetic": "เว-เคิ่น-ซี่",
       "ipa": "/ˈveɪkənsi/",
-      "exampleSentence": {"en": "The sign says there is no vacancy.", "th": "ป้ายบอกว่าไม่มีห้องว่าง"},
+      "exampleSentence": {"en": "This hotel has a vacancy tonight.", "th": "คืนนี้โรงแรมนี้มีห้องว่าง"},
       "substitutes": [],
       "phrase": {"en": "Do you have a vacancy for tonight?", "th": "คืนนี้มีห้องว่างไหม", "thaiPhonetic": "ดู-ยู-แฮฟ-อะ-เว-เคิ่น-ซี่-ฟอร์-ทู-ไนท์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Good evening! Welcome to our hotel.", "th": "สวัสดีค่ะ ยินดีต้อนรับสู่โรงแรมค่ะ", "thaiPhonetic": "กู๊ด อีฟ-นิ่ง เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล", "acceptedAnswers": ["do you have a vacancy", "is there a vacancy tonight", "i'm looking for a vacancy"]},
@@ -4481,7 +4481,7 @@
       "searchQuery": "vacancy sign at motel",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["places", "look-alike-road-sign"]
+      "tags": ["places", "look-alike-road-sign", "look-alike-sign", "look-alike-hotel"]
     },
     {
       "id": "room-number",
@@ -4517,7 +4517,7 @@
       "searchQuery": "hotel room service tray",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["food", "look-alike-plate-of-food"]
+      "tags": ["food", "look-alike-plate-of-food", "look-alike-bed"]
     },
     {
       "id": "minibar",
@@ -4553,7 +4553,7 @@
       "searchQuery": "air conditioner on wall",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["house"]
+      "tags": ["house", "look-alike-white-machine"]
     },
     {
       "id": "housekeeping",
@@ -4607,7 +4607,7 @@
       "searchQuery": "ironing board with iron",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-iron"]
     },
     {
       "id": "mattress",
@@ -4625,7 +4625,7 @@
       "searchQuery": "soft white mattress on bed",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["bedtime", "look-alike-bed"]
+      "tags": ["bedtime", "look-alike-bed", "look-alike-teddy"]
     },
     {
       "id": "kettle",
@@ -4643,7 +4643,7 @@
       "searchQuery": "electric kettle",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["kitchen", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-white-machine"]
     },
     {
       "id": "wi-fi",
@@ -4661,7 +4661,7 @@
       "searchQuery": "wifi symbol on phone screen",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-wifi-waves"]
     },
     {
       "id": "do-not-disturb",
@@ -4670,7 +4670,7 @@
       "thaiMeaning": "ห้ามรบกวน",
       "thaiPhonetic": "ดู-นาท-ดิ-สเตอร์บ",
       "ipa": "/duː ˌnɑːt dɪˈstɜːrb/",
-      "exampleSentence": {"en": "The red card says do not disturb.", "th": "ป้ายสีแดงเขียนว่าห้ามรบกวน"},
+      "exampleSentence": {"en": "The card on the door says do not disturb.", "th": "ป้ายที่ประตูเขียนว่าห้ามรบกวน"},
       "substitutes": [],
       "phrase": {"en": "I put the do not disturb sign on our door.", "th": "ฉันแขวนป้ายห้ามรบกวนไว้ที่ประตูแล้ว", "thaiPhonetic": "ไอ-พุท-เดอะ-ดู-นาท-ดิ-สเตอร์บ-ไซน์-อาน-อาวร์-ดอร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "I want to sleep late. Will someone knock?", "th": "แม่อยากนอนตื่นสาย จะมีคนมาเคาะไหม", "thaiPhonetic": "ไอ วานท์ ทู สลีพ เลท วิล ซัม-วัน นาค", "acceptedAnswers": ["use the do not disturb sign", "our sign says do not disturb", "no, the sign says do not disturb"]},
@@ -4697,7 +4697,7 @@
       "searchQuery": "person covering ears with pillow in bed",
       "stage": 6,
       "lesson": "033-problems-with-the-room",
-      "tags": ["senses", "look-alike-in-bed"]
+      "tags": ["senses", "look-alike-in-bed", "look-alike-loud"]
     },
     {
       "id": "clogged",
@@ -4733,7 +4733,7 @@
       "searchQuery": "woman holding nose bad smell",
       "stage": 6,
       "lesson": "033-problems-with-the-room",
-      "tags": ["senses"]
+      "tags": ["senses", "look-alike-smell", "look-alike-hurt"]
     },
     {
       "id": "out-of-order",
@@ -4760,16 +4760,16 @@
       "thaiMeaning": "ฝ่ายซ่อมบำรุง",
       "thaiPhonetic": "เมน-เทอะ-เนิ่นซ์",
       "ipa": "/ˈmeɪntənəns/",
-      "exampleSentence": {"en": "The maintenance man has a big toolbox.", "th": "ช่างซ่อมบำรุงมีกล่องเครื่องมือใหญ่"},
+      "exampleSentence": {"en": "The maintenance man wears a tool belt.", "th": "ช่างซ่อมบำรุงคาดเข็มขัดใส่เครื่องมือ"},
       "substitutes": [],
       "phrase": {"en": "Could you send maintenance to fix our shower?", "th": "ช่วยส่งช่างมาซ่อมฝักบัวให้หน่อยได้ไหม", "thaiPhonetic": "คูด-ยู-เซนด์-เมน-เทอะ-เนิ่นซ์-ทู-ฟิกซ์-อาวร์-ชาว-เว่อร์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Oh no! Is your shower broken?", "th": "ตายจริง ฝักบัวเสียเหรอคะ", "thaiPhonetic": "โอ โน อิซ ยัวร์ ชาว-เว่อร์ โบร-เคิ่น", "acceptedAnswers": ["yes, please call maintenance", "yes, we need maintenance", "can you send maintenance"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "maintenance worker with toolbox",
       "stage": 6,
       "lesson": "033-problems-with-the-room",
-      "tags": ["jobs", "look-alike-tools"]
+      "tags": ["jobs", "look-alike-tools", "look-alike-hard-hat"]
     },
     {
       "id": "power-outage",
@@ -4787,7 +4787,7 @@
       "searchQuery": "candle in dark room during blackout",
       "stage": 6,
       "lesson": "033-problems-with-the-room",
-      "tags": ["house", "look-alike-lamp"]
+      "tags": ["house", "look-alike-lamp", "look-alike-candle", "look-alike-dark"]
     },
     {
       "id": "uncomfortable",
@@ -4850,7 +4850,7 @@
       "thaiMeaning": "ฝุ่นเยอะ",
       "thaiPhonetic": "ดัส-ตี้",
       "ipa": "/ˈdʌsti/",
-      "exampleSentence": {"en": "I found a dusty box under the bed.", "th": "ฉันเจอกล่องฝุ่นเขรอะใต้เตียง"},
+      "exampleSentence": {"en": "I found a dusty book in the old house.", "th": "ฉันเจอหนังสือฝุ่นเขรอะในบ้านเก่า"},
       "substitutes": [],
       "phrase": {"en": "The shelf is dusty, and it makes me sneeze.", "th": "ชั้นวางฝุ่นเยอะ ทำให้ฉันจาม", "thaiPhonetic": "เดอะ-เชลฟ์-อิซ-ดัส-ตี้-แอนด์-อิท-เมคส์-มี-สนีซ"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why do you keep sneezing in here?", "th": "ทำไมจามไม่หยุดเลยลูก", "thaiPhonetic": "วาย ดู ยู คีพ สนี-ซิ่ง อิน เฮียร์", "acceptedAnswers": ["this room is dusty", "it's too dusty in here", "because the room is dusty"]},
@@ -4859,7 +4859,7 @@
       "searchQuery": "dusty shelf",
       "stage": 6,
       "lesson": "033-problems-with-the-room",
-      "tags": ["cleanup", "look-alike-clean-dirty"]
+      "tags": ["cleanup", "look-alike-clean-dirty", "look-alike-book"]
     },
     {
       "id": "hostel",
@@ -4877,7 +4877,7 @@
       "searchQuery": "hostel dorm room with bunk beds",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-bed"]
+      "tags": ["places", "look-alike-bed", "look-alike-bunk-bed"]
     },
     {
       "id": "guesthouse",
@@ -4895,7 +4895,7 @@
       "searchQuery": "small guesthouse exterior",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-house-outside"]
+      "tags": ["places", "look-alike-house-outside", "look-alike-hotel"]
     },
     {
       "id": "homestay",
@@ -4913,7 +4913,7 @@
       "searchQuery": "wooden homestay house in village",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-house-outside"]
+      "tags": ["places", "look-alike-house-outside", "look-alike-field"]
     },
     {
       "id": "resort",
@@ -4931,7 +4931,7 @@
       "searchQuery": "beach resort with pool",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-palm"]
+      "tags": ["places", "look-alike-palm", "look-alike-pool", "look-alike-beach"]
     },
     {
       "id": "rooftop",
@@ -4940,7 +4940,7 @@
       "thaiMeaning": "ดาดฟ้า",
       "thaiPhonetic": "รูฟ-ทาพ",
       "ipa": "/ˈruːftɑːp/",
-      "exampleSentence": {"en": "They grow vegetables on the rooftop.", "th": "พวกเขาปลูกผักบนดาดฟ้า"},
+      "exampleSentence": {"en": "We can see tall buildings from the rooftop.", "th": "เรามองเห็นตึกสูงจากดาดฟ้า"},
       "substitutes": [],
       "phrase": {"en": "Let's go up to the rooftop and see the city.", "th": "ขึ้นไปดูวิวเมืองบนดาดฟ้ากันเถอะ", "thaiPhonetic": "เล็ทส์-โก-อัพ-ทู-เดอะ-รูฟ-ทาพ-แอนด์-ซี-เดอะ-ซิท-ตี้"},
       "rolePlay": {"characterId": "sister-lily", "en": "Where can we see the whole city?", "th": "ดูวิวทั้งเมืองได้จากตรงไหน", "thaiPhonetic": "แวร์ แคน วี ซี เดอะ โฮล ซิท-ตี้", "acceptedAnswers": ["from the rooftop", "let's go to the rooftop", "we can see it from the rooftop"]},
@@ -4949,7 +4949,7 @@
       "searchQuery": "rooftop view of city at sunset",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-city"]
+      "tags": ["places", "look-alike-city", "look-alike-rooftop-view"]
     },
     {
       "id": "fitness-center",
@@ -4967,7 +4967,7 @@
       "searchQuery": "hotel gym with treadmills",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-workout"]
+      "tags": ["places", "look-alike-workout", "look-alike-run", "look-alike-fitness-room"]
     },
     {
       "id": "sauna",
@@ -4985,7 +4985,7 @@
       "searchQuery": "wooden sauna room",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-hot"]
+      "tags": ["places", "look-alike-hot", "look-alike-wood"]
     },
     {
       "id": "infinity-pool",
@@ -5003,7 +5003,7 @@
       "searchQuery": "infinity pool with ocean view",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["places", "look-alike-swim"]
+      "tags": ["places", "look-alike-swim", "look-alike-pool", "look-alike-beach"]
     },
     {
       "id": "massage",
@@ -5021,7 +5021,7 @@
       "searchQuery": "thai massage",
       "stage": 6,
       "lesson": "034-places-to-stay",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-hurt", "look-alike-back"]
     },
     {
       "id": "roommate",
@@ -5075,7 +5075,7 @@
       "searchQuery": "jar full of coins savings",
       "stage": 6,
       "lesson": "036-at-the-bank",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-jar", "look-alike-coin-pile"]
     },
     {
       "id": "withdraw",
@@ -5093,7 +5093,7 @@
       "searchQuery": "withdrawing cash from bank machine",
       "stage": 6,
       "lesson": "036-at-the-bank",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-hands-money", "look-alike-bank-machine"]
     },
     {
       "id": "atm",
@@ -5107,11 +5107,11 @@
       "phrase": {"en": "Is there an ATM near here? I need cash.", "th": "แถวนี้มีตู้เอทีเอ็มไหม ฉันต้องใช้เงินสด", "thaiPhonetic": "อิซ-แดร์-แอน-เอ-ที-เอ็ม-เนียร์-เฮียร์-ไอ-นีด-แคช"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "This little shop only takes cash.", "th": "ร้านเล็กๆ นี้รับแต่เงินสดนะคะ", "thaiPhonetic": "ดิส ลิ-เดิ้ล ชาพ โอน-ลี่ เทคส์ แคช", "acceptedAnswers": ["is there an atm here", "where is the atm", "i need to find an atm"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "atm machine",
       "stage": 6,
       "lesson": "036-at-the-bank",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-bank-machine"]
     },
     {
       "id": "teller",
@@ -5147,7 +5147,7 @@
       "searchQuery": "hand covering keypad entering pin",
       "stage": 6,
       "lesson": "036-at-the-bank",
-      "tags": ["safety", "look-alike-secret", "look-alike-numbers"]
+      "tags": ["safety", "look-alike-secret", "look-alike-numbers", "look-alike-bank-machine", "look-alike-keypad"]
     },
     {
       "id": "bankbook",
@@ -5197,11 +5197,11 @@
       "phrase": {"en": "Do I need to fill out this form?", "th": "ฉันต้องกรอกแบบฟอร์มนี้ไหม", "thaiPhonetic": "ดู-ไอ-นีด-ทู-ฟิล-เอาท์-ดิส-ฟอร์ม"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Here is a paper and a pen for you.", "th": "นี่กระดาษกับปากกาค่ะ", "thaiPhonetic": "เฮียร์ อิซ อะ เพ-เพ่อร์ แอนด์ อะ เพ็น ฟอร์ ยู", "acceptedAnswers": ["should i fill out this form", "do i fill out this paper", "how do i fill out this form"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "person filling out form with pen",
       "stage": 6,
       "lesson": "036-at-the-bank",
-      "tags": ["school", "look-alike-writing", "look-alike-paper"]
+      "tags": ["school", "look-alike-writing", "look-alike-paper", "look-alike-form-writing"]
     },
     {
       "id": "ticket-number",
@@ -5237,7 +5237,7 @@
       "searchQuery": "different world currency banknotes",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-banknotes"]
     },
     {
       "id": "exchange-rate",
@@ -5255,7 +5255,7 @@
       "searchQuery": "currency exchange rate board",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["shopping", "look-alike-numbers"]
+      "tags": ["shopping", "look-alike-numbers", "look-alike-banknotes"]
     },
     {
       "id": "dollar",
@@ -5273,7 +5273,7 @@
       "searchQuery": "one dollar bill",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-banknotes"]
     },
     {
       "id": "fee",
@@ -5309,7 +5309,7 @@
       "searchQuery": "small banknotes in hand",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-hands-money", "look-alike-banknotes"]
     },
     {
       "id": "budget",
@@ -5327,7 +5327,7 @@
       "searchQuery": "planning budget with calculator and notebook",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["shopping", "look-alike-writing"]
+      "tags": ["shopping", "look-alike-writing", "look-alike-receipt", "look-alike-calculator"]
     },
     {
       "id": "allowance",
@@ -5363,7 +5363,7 @@
       "searchQuery": "friend giving money to friend",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-hands-money", "look-alike-banknotes"]
     },
     {
       "id": "pickpocket",
@@ -5372,7 +5372,7 @@
       "thaiMeaning": "นักล้วงกระเป๋า",
       "thaiPhonetic": "พิค-พา-เคิท",
       "ipa": "/ˈpɪkpɑːkɪt/",
-      "exampleSentence": {"en": "A pickpocket took his phone on the train.", "th": "นักล้วงกระเป๋าเอาโทรศัพท์เขาไปบนรถไฟ"},
+      "exampleSentence": {"en": "A pickpocket opened his backpack.", "th": "นักล้วงกระเป๋าเปิดกระเป๋าเป้ของเขา"},
       "substitutes": [],
       "phrase": {"en": "Watch your bag! There may be a pickpocket here.", "th": "ระวังกระเป๋านะ แถวนี้อาจมีนักล้วงกระเป๋า", "thaiPhonetic": "วาช-ยัวร์-แบ็ก-แดร์-เม-บี-อะ-พิค-พา-เคิท-เฮียร์"},
       "rolePlay": {"characterId": "sister-lily", "en": "It's so crowded in this market!", "th": "ตลาดนี้คนแน่นมากเลย", "thaiPhonetic": "อิทส์ โซ คราว-ดิด อิน ดิส มาร์-เก็ท", "acceptedAnswers": ["watch out for a pickpocket", "be careful of a pickpocket", "a pickpocket could take your bag"]},
@@ -5381,7 +5381,7 @@
       "searchQuery": "hand stealing wallet from pocket",
       "stage": 6,
       "lesson": "037-money-matters",
-      "tags": ["safety", "look-alike-bag"]
+      "tags": ["safety", "look-alike-bag", "look-alike-open-bag"]
     },
     {
       "id": "money-belt",
@@ -5408,7 +5408,7 @@
       "thaiMeaning": "พัสดุ",
       "thaiPhonetic": "พาร์-เซิ่ล",
       "ipa": "/ˈpɑːrsəl/",
-      "exampleSentence": {"en": "The parcel has a red ribbon around it.", "th": "พัสดุมีริบบิ้นแดงผูกอยู่"},
+      "exampleSentence": {"en": "The parcel has a blue ribbon around it.", "th": "พัสดุมีริบบิ้นสีน้ำเงินผูกอยู่"},
       "substitutes": ["package"],
       "phrase": {"en": "I'd like to send this parcel to Chiang Mai.", "th": "ฉันอยากส่งพัสดุนี้ไปเชียงใหม่", "thaiPhonetic": "อายด์-ไลค์-ทู-เซนด์-ดิส-พาร์-เซิ่ล-ทู-เชียง-ใหม่"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Good morning! What are you sending today?", "th": "สวัสดีครับ วันนี้ส่งอะไรครับ", "thaiPhonetic": "กู๊ด มอร์-นิ่ง วัท อาร์ ยู เซ็น-ดิ้ง ทู-เดย์", "acceptedAnswers": ["i want to send this parcel", "this parcel, please", "a parcel to chiang mai"]},
@@ -5417,7 +5417,7 @@
       "searchQuery": "person sending parcel at post office",
       "stage": 6,
       "lesson": "038-at-the-post-office",
-      "tags": ["house", "look-alike-box"]
+      "tags": ["house", "look-alike-box", "look-alike-gift"]
     },
     {
       "id": "postage",
@@ -5435,7 +5435,7 @@
       "searchQuery": "envelope with postage stamps",
       "stage": 6,
       "lesson": "038-at-the-post-office",
-      "tags": ["shopping", "look-alike-mail"]
+      "tags": ["shopping", "look-alike-mail", "look-alike-stamps"]
     },
     {
       "id": "express-mail",
@@ -5543,7 +5543,7 @@
       "searchQuery": "sealing cardboard box with packing tape",
       "stage": 6,
       "lesson": "038-at-the-post-office",
-      "tags": ["art", "look-alike-box"]
+      "tags": ["art", "look-alike-box", "look-alike-tape-roll"]
     },
     {
       "id": "return-address",
@@ -5561,7 +5561,7 @@
       "searchQuery": "addressed envelope with return address",
       "stage": 6,
       "lesson": "038-at-the-post-office",
-      "tags": ["house", "look-alike-address"]
+      "tags": ["house", "look-alike-address", "look-alike-stamps", "look-alike-mail"]
     },
     {
       "id": "mail-slot",
@@ -5579,7 +5579,7 @@
       "searchQuery": "mail slot in door",
       "stage": 6,
       "lesson": "038-at-the-post-office",
-      "tags": ["house", "look-alike-mail", "look-alike-door"]
+      "tags": ["house", "look-alike-mail", "look-alike-door", "look-alike-newspaper"]
     },
     {
       "id": "delivery",
@@ -5597,7 +5597,7 @@
       "searchQuery": "delivery person handing over box",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["shopping", "look-alike-box"]
+      "tags": ["shopping", "look-alike-box", "look-alike-handing-box", "look-alike-delivery-job"]
     },
     {
       "id": "fragile",
@@ -5606,7 +5606,7 @@
       "thaiMeaning": "แตกง่าย",
       "thaiPhonetic": "แฟร-เจิ้ล",
       "ipa": "/ˈfrædʒəl/",
-      "exampleSentence": {"en": "The box is full of fragile glasses.", "th": "ในกล่องมีแต่แก้วแตกง่าย"},
+      "exampleSentence": {"en": "This vase is fragile, so I packed it in paper.", "th": "แจกันนี้แตกง่าย ฉันเลยเอากระดาษรองไว้"},
       "substitutes": [],
       "phrase": {"en": "Please be careful. This box is fragile.", "th": "ระวังหน่อยนะ ของในกล่องนี้แตกง่าย", "thaiPhonetic": "พลีส-บี-แคร์-ฟุล-ดิส-บากซ์-อิซ-แฟร-เจิ้ล"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Is there glass in this box?", "th": "ในกล่องนี้มีแก้วไหมครับ", "thaiPhonetic": "อิซ แดร์ แกลส อิน ดิส บากซ์", "acceptedAnswers": ["yes, it's fragile", "yes, this box is fragile", "be careful, it's fragile"]},
@@ -5615,7 +5615,7 @@
       "searchQuery": "fragile sticker on box",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["safety", "look-alike-box"]
+      "tags": ["safety", "look-alike-box", "look-alike-vase"]
     },
     {
       "id": "courier",
@@ -5629,11 +5629,11 @@
       "phrase": {"en": "The courier is at our gate. I'll go get it.", "th": "คนส่งของอยู่หน้าประตูแล้ว เดี๋ยวฉันไปรับ", "thaiPhonetic": "เดอะ-คู-เรีย-เอ้อร์-อิซ-แอท-อาวร์-เกท-ไอล์-โก-เก็ท-อิท"},
       "rolePlay": {"characterId": "mom-emma", "en": "Who is outside our house?", "th": "ใครอยู่หน้าบ้านเราน่ะ", "thaiPhonetic": "ฮู อิซ เอาท์-ไซด์ อาวร์ เฮาส์", "acceptedAnswers": ["it's the courier", "the courier is here", "a courier with a box"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "courier on motorcycle with box",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["jobs", "look-alike-mail"]
+      "tags": ["jobs", "look-alike-mail", "look-alike-scooter", "look-alike-food-delivery", "look-alike-delivery-job"]
     },
     {
       "id": "damaged",
@@ -5669,7 +5669,7 @@
       "searchQuery": "open box with items inside",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["house", "look-alike-box"]
+      "tags": ["house", "look-alike-box", "look-alike-open-bag"]
     },
     {
       "id": "customs-form",
@@ -5705,7 +5705,7 @@
       "searchQuery": "insurance paper with pen",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["safety", "look-alike-paper"]
+      "tags": ["safety", "look-alike-paper", "look-alike-insurance-family"]
     },
     {
       "id": "delivery-truck",
@@ -5723,7 +5723,7 @@
       "searchQuery": "delivery truck on street",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["vehicles", "look-alike-truck"]
+      "tags": ["vehicles", "look-alike-truck", "look-alike-delivery-van", "look-alike-delivery-job"]
     },
     {
       "id": "valuable",
@@ -5741,7 +5741,7 @@
       "searchQuery": "old gold ring in jewelry box",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["describing", "look-alike-jewelry"]
+      "tags": ["describing", "look-alike-jewelry", "look-alike-treasure", "look-alike-gold-jewelry"]
     },
     {
       "id": "sign-for",

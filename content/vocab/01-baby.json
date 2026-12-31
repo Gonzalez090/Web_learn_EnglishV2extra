@@ -558,7 +558,7 @@
       "audioSentenceSlow": "audio/sentences/slow/back.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body"]
+      "tags": ["body", "look-alike-back"]
     },
     {
       "id": "knee",
@@ -1578,7 +1578,7 @@
       "audioSentenceSlow": "audio/sentences/slow/dark.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime"]
+      "tags": ["bedtime", "look-alike-dark"]
     },
     {
       "id": "shirt",
@@ -1956,7 +1956,7 @@
       "audioSentenceSlow": "audio/sentences/slow/loud.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-loud"]
     },
     {
       "id": "sing",

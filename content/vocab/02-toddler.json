@@ -419,7 +419,7 @@
       "audioSentenceSlow": "audio/sentences/slow/truck.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles", "look-alike-truck"]
+      "tags": ["vehicles", "look-alike-truck", "look-alike-delivery-van"]
     },
     {
       "id": "bus",
@@ -579,7 +579,7 @@
       "audioSentenceSlow": "audio/sentences/slow/motorcycle.mp3",
       "stage": 2,
       "lesson": "003-things-that-go",
-      "tags": ["vehicles"]
+      "tags": ["vehicles", "look-alike-scooter"]
     },
     {
       "id": "rocket",
@@ -4267,7 +4267,7 @@
       "audioPhraseSlow": "audio/phrases/slow/beach.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-sand", "look-alike-south"]
+      "tags": ["places", "look-alike-sand", "look-alike-south", "look-alike-beach"]
     },
     {
       "id": "farm",
@@ -4290,7 +4290,7 @@
       "audioPhraseSlow": "audio/phrases/slow/farm.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-farm"]
+      "tags": ["places", "look-alike-farm", "look-alike-field"]
     },
     {
       "id": "library",
@@ -5578,7 +5578,7 @@
       "audioPhraseSlow": "audio/phrases/slow/money.mp3",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-coin-pile"]
     },
     {
       "id": "basket",

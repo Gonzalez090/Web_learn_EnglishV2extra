@@ -359,7 +359,7 @@
       "audioPhraseSlow": "audio/phrases/slow/envelope.mp3",
       "stage": 4,
       "lesson": "002-art-corner",
-      "tags": ["art", "look-alike-mail", "look-alike-address"]
+      "tags": ["art", "look-alike-mail", "look-alike-address", "look-alike-stamps"]
     },
     {
       "id": "edge",
@@ -1847,7 +1847,7 @@
       "audioPhraseSlow": "audio/phrases/slow/yell.mp3",
       "stage": 4,
       "lesson": "009-move-and-wiggle",
-      "tags": ["sports", "look-alike-cheer", "look-alike-yell", "look-alike-nickname"]
+      "tags": ["sports", "look-alike-cheer", "look-alike-yell", "look-alike-nickname", "look-alike-loud"]
     },
     {
       "id": "zigzag",
@@ -3167,7 +3167,7 @@
       "audioPhraseSlow": "audio/phrases/slow/smell.mp3",
       "stage": 4,
       "lesson": "017-five-senses",
-      "tags": ["senses", "look-alike-flower"]
+      "tags": ["senses", "look-alike-flower", "look-alike-smell"]
     },
     {
       "id": "fresh",
@@ -13607,7 +13607,7 @@
       "audioPhraseSlow": "audio/phrases/slow/padlock.mp3",
       "stage": 4,
       "lesson": "071-packing-for-a-trip",
-      "tags": ["my-things", "look-alike-key"]
+      "tags": ["my-things", "look-alike-key", "look-alike-door"]
     },
     {
       "id": "bathrobe",
@@ -13751,7 +13751,7 @@
       "audioPhraseSlow": "audio/phrases/slow/skyline.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["places", "look-alike-city"]
+      "tags": ["places", "look-alike-city", "look-alike-rooftop-view"]
     },
     {
       "id": "hot-air-balloon",
@@ -14039,7 +14039,7 @@
       "audioPhraseSlow": "audio/phrases/slow/motorhome.mp3",
       "stage": 4,
       "lesson": "073-road-trip",
-      "tags": ["vehicles", "look-alike-truck", "look-alike-car"]
+      "tags": ["vehicles", "look-alike-truck", "look-alike-car", "look-alike-delivery-van"]
     },
     {
       "id": "signpost",
@@ -14063,7 +14063,7 @@
       "audioPhraseSlow": "audio/phrases/slow/signpost.mp3",
       "stage": 4,
       "lesson": "073-road-trip",
-      "tags": ["outings", "look-alike-stop", "look-alike-arrow"]
+      "tags": ["outings", "look-alike-stop", "look-alike-arrow", "look-alike-sign"]
     },
     {
       "id": "milkshake",
@@ -14135,7 +14135,7 @@
       "audioPhraseSlow": "audio/phrases/slow/farmhouse.mp3",
       "stage": 4,
       "lesson": "073-road-trip",
-      "tags": ["places", "look-alike-farm"]
+      "tags": ["places", "look-alike-farm", "look-alike-field"]
     },
     {
       "id": "haystack",
@@ -14879,7 +14879,7 @@
       "audioPhraseSlow": "audio/phrases/slow/calculator.mp3",
       "stage": 4,
       "lesson": "077-my-school-bag",
-      "tags": ["school", "look-alike-numbers", "look-alike-phone-number"]
+      "tags": ["school", "look-alike-numbers", "look-alike-phone-number", "look-alike-calculator"]
     },
     {
       "id": "homework",
@@ -14975,7 +14975,7 @@
       "audioPhraseSlow": "audio/phrases/slow/gym.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["sports", "look-alike-ball", "look-alike-community-center", "look-alike-dodge", "look-alike-tumble"]
+      "tags": ["sports", "look-alike-ball", "look-alike-community-center", "look-alike-dodge", "look-alike-tumble", "look-alike-fitness-room"]
     },
     {
       "id": "field-trip",
