@@ -4088,6 +4088,16 @@
         · tag ภาพคล้าย 80 คำ (S1–S6) · ไม่มี tag เดี่ยวทั้งเว็บ
         · ตรวจ slug ทุกภาพแล้ว · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,391 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน
         · ถัดไป: 13.6.4g ภาพบท 061–064 + 066–069
+  - [x] 13.6.4g ภาพบท 061–064 + 066–069 (74/80 คำ · needsAi 6) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เติม tag 3 จุด ไม่ต้องรอบ 2)
+        · เครื่องมือ scratchpad 355556245118/img6 (draw4g, fix4g, sent4g, tags4g .cjs)
+        · needsAi (ค้นแล้วไม่ตรงความหมาย): tour-guide · lunch-break · night-shift · vinegar · oyster-sauce · yeast
+        · Pixabay 68 ภาพ · วาดเอง 6 ภาพ (SVG): advertisement · logo · order-form · step-by-step · microwave · rice-cooker
+        · เบลอตัวหนังสือ: news-anchor (ที่อยู่เว็บ) · apply-for (คำว่า Application)
+        · เสียงตามคนในภาพ: accountant, journalist, programmer, part-time-job, day-off, sell, rolling-pin, cooking-class → female · architect, skill, apply-for, overtime, mixing-bowl → male
+        · ปรับประโยคตัวอย่างให้ตรงภาพ 27 คำ (S6 ยังไม่มีเสียง)
+        · tag ภาพคล้ายข้าม S2–S6 · ไม่มี tag เดี่ยวทั้งเว็บ
+        · ตรวจ slug ทุกภาพแล้ว · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,480 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน
+        · ถัดไป: 13.6.4h ภาพบท 071–074 + 076–079
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)

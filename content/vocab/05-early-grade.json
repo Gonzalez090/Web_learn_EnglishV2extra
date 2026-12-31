@@ -99,7 +99,7 @@
       "audioRolePlay": "audio/roleplay/binder.mp3",
       "stage": 5,
       "lesson": "001-my-school-things",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-binders"]
     },
     {
       "id": "sticky-note",
@@ -224,7 +224,7 @@
       "audioRolePlay": "audio/roleplay/printer.mp3",
       "stage": 5,
       "lesson": "001-my-school-things",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-printer"]
     },
     {
       "id": "bulletin-board",
@@ -1624,7 +1624,7 @@
       "audioRolePlay": "audio/roleplay/barbecue.mp3",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["food", "look-alike-sausage", "fill-clash-street-meal"]
+      "tags": ["food", "look-alike-sausage", "fill-clash-street-meal", "look-alike-barbecue"]
     },
     {
       "id": "hammock",
@@ -2674,7 +2674,7 @@
       "audioRolePlay": "audio/roleplay/tourist.mp3",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["people", "look-alike-camera", "look-alike-photo-taking", "look-alike-tourist"]
+      "tags": ["people", "look-alike-camera", "look-alike-photo-taking", "look-alike-tourist", "look-alike-camera-person"]
     },
     {
       "id": "guidebook",
@@ -3799,7 +3799,7 @@
       "audioRolePlay": "audio/roleplay/haircut.mp3",
       "stage": 5,
       "lesson": "019-next-week-plans",
-      "tags": ["self-care", "look-alike-hair-tools"]
+      "tags": ["self-care", "look-alike-hair-tools", "look-alike-hair-salon"]
     },
     {
       "id": "swimming-lesson",
@@ -6349,7 +6349,7 @@
       "audioRolePlay": "audio/roleplay/barista.mp3",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["jobs", "look-alike-cafe"]
+      "tags": ["jobs", "look-alike-cafe", "look-alike-coffee-shop"]
     },
     {
       "id": "sugar-packet",
@@ -7199,7 +7199,7 @@
       "audioRolePlay": "audio/roleplay/supermarket.mp3",
       "stage": 5,
       "lesson": "036-in-my-neighborhood",
-      "tags": ["shopping", "look-alike-store", "fill-clash-big-shop", "look-alike-hardware-store", "look-alike-library-room", "look-alike-shelf"]
+      "tags": ["shopping", "look-alike-store", "fill-clash-big-shop", "look-alike-hardware-store", "look-alike-library-room", "look-alike-shelf", "look-alike-cashier", "look-alike-market-aisle"]
     },
     {
       "id": "shopping-mall",
@@ -7449,7 +7449,7 @@
       "audioRolePlay": "audio/roleplay/billboard.mp3",
       "stage": 5,
       "lesson": "037-on-the-street",
-      "tags": ["places", "look-alike-sign"]
+      "tags": ["places", "look-alike-sign", "look-alike-billboard"]
     },
     {
       "id": "roundabout",
@@ -10899,7 +10899,7 @@
       "audioRolePlay": "audio/roleplay/photography.mp3",
       "stage": 5,
       "lesson": "054-outdoor-hobbies",
-      "tags": ["art", "look-alike-camera"]
+      "tags": ["art", "look-alike-camera", "look-alike-camera-person"]
     },
     {
       "id": "drone",
@@ -13224,7 +13224,7 @@
       "audioRolePlay": "audio/roleplay/footprint.mp3",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-foot"]
+      "tags": ["outings", "look-alike-foot", "look-alike-footprints"]
     },
     {
       "id": "ghost-story",

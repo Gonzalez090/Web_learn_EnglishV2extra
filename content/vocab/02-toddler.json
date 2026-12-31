@@ -39,7 +39,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cookie.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food", "look-alike-cookie"]
+      "tags": ["food", "look-alike-cookie", "look-alike-cookies"]
     },
     {
       "id": "bread",
@@ -119,7 +119,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rice.mp3",
       "stage": 2,
       "lesson": "001-first-foods",
-      "tags": ["food", "look-alike-rice", "look-alike-fish-sauce"]
+      "tags": ["food", "look-alike-rice", "look-alike-fish-sauce", "look-alike-rice-bowl"]
     },
     {
       "id": "cracker",
@@ -1239,7 +1239,7 @@
       "audioSentenceSlow": "audio/sentences/slow/open.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions", "look-alike-present"]
+      "tags": ["actions", "look-alike-present", "look-alike-sign", "look-alike-open-sign"]
     },
     {
       "id": "close",
@@ -4198,7 +4198,7 @@
       "audioPhraseSlow": "audio/phrases/slow/store.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-store", "look-alike-hardware-store", "look-alike-pet-shop", "look-alike-discount", "look-alike-shelf"]
+      "tags": ["places", "look-alike-store", "look-alike-hardware-store", "look-alike-pet-shop", "look-alike-discount", "look-alike-shelf", "look-alike-shopfront"]
     },
     {
       "id": "school",
@@ -4888,7 +4888,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bake.mp3",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-oven", "look-alike-cookie"]
+      "tags": ["kitchen", "look-alike-oven", "look-alike-cookie", "look-alike-dough"]
     },
     {
       "id": "oven",
@@ -5670,7 +5670,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cashier.mp3",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-checkout"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-cashier"]
     },
     {
       "id": "shelf",

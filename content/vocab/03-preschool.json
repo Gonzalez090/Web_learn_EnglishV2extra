@@ -1424,7 +1424,7 @@
       "audioRolePlay": "audio/roleplay/snack.mp3",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks", "look-alike-egg", "look-alike-mushroom"]
+      "tags": ["snacks", "look-alike-egg", "look-alike-mushroom", "look-alike-small-food"]
     },
     {
       "id": "fruit",
@@ -1849,7 +1849,7 @@
       "audioRolePlay": "audio/roleplay/relax.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-screen-time", "look-alike-lying"]
+      "tags": ["feelings", "look-alike-screen-time", "look-alike-lying", "look-alike-couch"]
     },
     {
       "id": "frustrated",
@@ -3849,7 +3849,7 @@
       "audioRolePlay": "audio/roleplay/cucumber.mp3",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies", "look-alike-greens"]
+      "tags": ["fruits-veggies", "look-alike-greens", "look-alike-cucumber"]
     },
     {
       "id": "pumpkin",
@@ -3874,7 +3874,7 @@
       "audioRolePlay": "audio/roleplay/pumpkin.mp3",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies", "look-alike-orange"]
+      "tags": ["fruits-veggies", "look-alike-orange", "look-alike-soup-bowl"]
     },
     {
       "id": "onion",
@@ -4224,7 +4224,7 @@
       "audioRolePlay": "audio/roleplay/drawer.mp3",
       "stage": 3,
       "lesson": "027-in-my-bedroom",
-      "tags": ["house", "look-alike-box"]
+      "tags": ["house", "look-alike-box", "look-alike-drawer"]
     },
     {
       "id": "curtain",
@@ -5749,7 +5749,7 @@
       "audioRolePlay": "audio/roleplay/leaf.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-tree", "look-alike-leaf"]
+      "tags": ["nature", "look-alike-tree", "look-alike-leaf", "look-alike-herb-leaf"]
     },
     {
       "id": "hill",
@@ -8074,7 +8074,7 @@
       "audioRolePlay": "audio/roleplay/coin.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-discount", "look-alike-coin-pile"]
+      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-discount", "look-alike-coin-pile", "look-alike-coins"]
     },
     {
       "id": "receipt",
@@ -9699,7 +9699,7 @@
       "audioRolePlay": "audio/roleplay/chef.mp3",
       "stage": 3,
       "lesson": "061-community-helpers",
-      "tags": ["jobs", "look-alike-kitchen", "look-alike-fish-sauce"]
+      "tags": ["jobs", "look-alike-kitchen", "look-alike-fish-sauce", "look-alike-cooking"]
     },
     {
       "id": "mechanic",
@@ -10349,7 +10349,7 @@
       "audioRolePlay": "audio/roleplay/waiter.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-table", "look-alike-reservation", "look-alike-total", "look-alike-waiter-table"]
+      "tags": ["jobs", "look-alike-table", "look-alike-reservation", "look-alike-total", "look-alike-waiter-table", "look-alike-coffee-shop"]
     },
     {
       "id": "zookeeper",
@@ -10999,7 +10999,7 @@
       "audioRolePlay": "audio/roleplay/first.mp3",
       "stage": 3,
       "lesson": "068-yesterday-and-tomorrow",
-      "tags": ["time", "look-alike-teeth"]
+      "tags": ["time", "look-alike-teeth", "look-alike-numbered"]
     },
     {
       "id": "calendar",
@@ -12999,7 +12999,7 @@
       "audioRolePlay": "audio/roleplay/idea.mp3",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words", "look-alike-lamp", "look-alike-idea"]
+      "tags": ["question-words", "look-alike-lamp", "look-alike-idea", "look-alike-light-bulb"]
     },
     {
       "id": "curious",

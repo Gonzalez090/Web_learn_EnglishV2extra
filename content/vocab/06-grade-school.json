@@ -737,7 +737,7 @@
       "searchQuery": "empty restaurant table by window",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["food", "look-alike-restaurant-table"]
+      "tags": ["food", "look-alike-restaurant-table", "look-alike-set-table"]
     },
     {
       "id": "booth",
@@ -1115,7 +1115,7 @@
       "searchQuery": "small appetizer plate",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-plate-of-food", "look-alike-bread"]
+      "tags": ["food", "look-alike-plate-of-food", "look-alike-bread", "look-alike-small-food"]
     },
     {
       "id": "recommend",
@@ -2375,7 +2375,7 @@
       "searchQuery": "light bulb",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["home", "look-alike-lamp"]
+      "tags": ["home", "look-alike-lamp", "look-alike-light-bulb"]
     },
     {
       "id": "toilet-paper",
@@ -7109,7 +7109,7 @@
       "searchQuery": "person arriving early looking at watch",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["describing", "look-alike-clock", "look-alike-suit"]
+      "tags": ["describing", "look-alike-clock", "look-alike-suit", "look-alike-man-suit"]
     },
     {
       "id": "lose-track-of-time",
@@ -7667,7 +7667,7 @@
       "searchQuery": "hooded person at computer in dark",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-computer", "look-alike-typing", "look-alike-hoodie"]
+      "tags": ["safety", "look-alike-computer", "look-alike-typing", "look-alike-hoodie", "look-alike-code-screen"]
     },
     {
       "id": "cyberbullying",
@@ -7883,7 +7883,7 @@
       "searchQuery": "glitchy computer screen",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-code-screen"]
     },
     {
       "id": "video-clip",
@@ -8648,7 +8648,7 @@
       "thaiMeaning": "ทนายความ",
       "thaiPhonetic": "ลอ-เย่อร์",
       "ipa": "/ˈlɔːjər/",
-      "exampleSentence": {"en": "The lawyer helped the family in court.", "th": "ทนายความช่วยครอบครัวนี้ในศาล"},
+      "exampleSentence": {"en": "The lawyer is talking on the phone.", "th": "ทนายความกำลังคุยโทรศัพท์"},
       "substitutes": [],
       "phrase": {"en": "My aunt is a lawyer, and she helps people.", "th": "ป้าของฉันเป็นทนายความ คอยช่วยเหลือผู้คน", "thaiPhonetic": "มาย-แอนท์-อิซ-อะ-ลอ-เย่อร์-แอนด์-ชี-เฮลพ์ส-พี-เพิ่ล"},
       "rolePlay": {"characterId": "classmate-noah", "en": "What does your aunt do?", "th": "ป้าของเธอทำงานอะไร", "thaiPhonetic": "วัท ดัส ยัวร์ แอนท์ ดู", "acceptedAnswers": ["my aunt is a lawyer", "she is a lawyer", "she works as a lawyer"]},
@@ -8657,7 +8657,7 @@
       "searchQuery": "lawyer with law books in office",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-suit"]
+      "tags": ["jobs", "look-alike-suit", "look-alike-phone-call", "look-alike-computer"]
     },
     {
       "id": "accountant",
@@ -8671,11 +8671,11 @@
       "phrase": {"en": "My dad is an accountant. He is great at math.", "th": "พ่อฉันเป็นนักบัญชี เก่งเลขมาก", "thaiPhonetic": "มาย-แดด-อิซ-แอน-อะ-เคาน์-เทิ่นท์-ฮี-อิซ-เกรท-แอท-แมธ"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Your dad is so good at math! What is his job?", "th": "คุณพ่อเก่งเลขจัง ทำงานอะไรจ๊ะ", "thaiPhonetic": "ยัวร์ แดด อิซ โซ กู๊ด แอท แมธ วัท อิซ ฮิส จาบ", "acceptedAnswers": ["he is an accountant", "my dad is an accountant", "he works as an accountant"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "accountant with calculator and papers",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-paper"]
+      "tags": ["jobs", "look-alike-paper", "look-alike-computer", "look-alike-calculator"]
     },
     {
       "id": "architect",
@@ -8689,7 +8689,7 @@
       "phrase": {"en": "I want to be an architect and design tall buildings.", "th": "ฉันอยากเป็นสถาปนิก ออกแบบตึกสูง", "thaiPhonetic": "ไอ-วานท์-ทู-บี-แอน-อาร์-คิ-เท็คท์-แอนด์-ดิ-ไซน์-ทอล-บิล-ดิ้งส์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "You draw so many houses! Is this your dream?", "th": "วาดบ้านเยอะเลยนะ นี่คือความฝันของหลานเหรอ", "thaiPhonetic": "ยู ดรอ โซ เม-นี่ เฮา-ซิซ อิซ ดิส ยัวร์ ดรีม", "acceptedAnswers": ["yes, i want to be an architect", "i want to be an architect", "i will be an architect"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "architect drawing building plans",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
@@ -8702,16 +8702,16 @@
       "thaiMeaning": "นักข่าว",
       "thaiPhonetic": "เจอร์-เนอะ-ลิสท์",
       "ipa": "/ˈdʒɜːrnəlɪst/",
-      "exampleSentence": {"en": "The journalist wrote about the flood.", "th": "นักข่าวเขียนเรื่องน้ำท่วม"},
+      "exampleSentence": {"en": "The journalist speaks to the camera.", "th": "นักข่าวพูดกับกล้อง"},
       "substitutes": ["reporter"],
       "phrase": {"en": "A journalist asks questions and writes the news.", "th": "นักข่าวถามคำถามและเขียนข่าว", "thaiPhonetic": "อะ-เจอร์-เนอะ-ลิสท์-แอสก์ส-เควส-ชั่นส์-แอนด์-ไรท์ส-เดอะ-นูซ"},
       "rolePlay": {"characterId": "brother-max", "en": "Who writes the stories in the newspaper?", "th": "ใครเขียนเรื่องในหนังสือพิมพ์", "thaiPhonetic": "ฮู ไรท์ส เดอะ สตอ-รี่ส์ อิน เดอะ นูซ-เพ-เพ่อร์", "acceptedAnswers": ["a journalist", "a journalist writes the news", "a journalist writes them"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "journalist with notebook and microphone",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-talking"]
+      "tags": ["jobs", "look-alike-talking", "look-alike-camera", "look-alike-reporter-tv"]
     },
     {
       "id": "photographer",
@@ -8729,7 +8729,7 @@
       "searchQuery": "photographer holding camera",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-camera"]
+      "tags": ["jobs", "look-alike-camera", "look-alike-camera-person"]
     },
     {
       "id": "programmer",
@@ -8743,11 +8743,11 @@
       "phrase": {"en": "My brother is a programmer. He makes phone games.", "th": "พี่ชายฉันเป็นโปรแกรมเมอร์ ทำเกมมือถือ", "thaiPhonetic": "มาย-บรา-เธ่อร์-อิซ-อะ-โปร-แกรม-เม่อร์-ฮี-เมคส์-โฟน-เกมส์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Your brother makes games? What is his job?", "th": "พี่ชายเธอทำเกมเหรอ เขาทำงานอะไร", "thaiPhonetic": "ยัวร์ บรา-เธ่อร์ เมคส์ เกมส์ วัท อิซ ฮิส จาบ", "acceptedAnswers": ["he is a programmer", "my brother is a programmer", "he works as a programmer"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "programmer with code on screens",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-computer"]
+      "tags": ["jobs", "look-alike-computer", "look-alike-code-screen"]
     },
     {
       "id": "hairdresser",
@@ -8756,7 +8756,7 @@
       "thaiMeaning": "ช่างทำผม",
       "thaiPhonetic": "แฮร์-เดรส-เซ่อร์",
       "ipa": "/ˈherdresər/",
-      "exampleSentence": {"en": "The hairdresser washed my hair first.", "th": "ช่างทำผมสระผมให้ฉันก่อน"},
+      "exampleSentence": {"en": "The hairdresser cut her hair with scissors.", "th": "ช่างทำผมตัดผมให้เธอด้วยกรรไกร"},
       "substitutes": [],
       "phrase": {"en": "I asked the hairdresser to cut my hair short.", "th": "ฉันบอกช่างให้ตัดผมสั้น", "thaiPhonetic": "ไอ-แอสก์ท-เดอะ-แฮร์-เดรส-เซ่อร์-ทู-คัท-มาย-แฮร์-ชอร์ท"},
       "rolePlay": {"characterId": "sister-lily", "en": "I love your new hair! Who cut it?", "th": "ผมทรงใหม่สวยจัง ใครตัดให้", "thaiPhonetic": "ไอ เลิฟ ยัวร์ นู แฮร์ ฮู คัท อิท", "acceptedAnswers": ["my hairdresser cut it", "a new hairdresser", "the hairdresser near my house"]},
@@ -8765,7 +8765,7 @@
       "searchQuery": "hairdresser cutting hair in salon",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-hair-tools"]
+      "tags": ["jobs", "look-alike-hair-tools", "look-alike-hair-salon"]
     },
     {
       "id": "carpenter",
@@ -8783,7 +8783,7 @@
       "searchQuery": "carpenter working with wood",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-tools"]
+      "tags": ["jobs", "look-alike-tools", "look-alike-workshop", "look-alike-wood"]
     },
     {
       "id": "tour-guide",
@@ -8819,7 +8819,7 @@
       "searchQuery": "news anchor in tv studio",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-tv"]
+      "tags": ["jobs", "look-alike-tv", "look-alike-man-suit", "look-alike-reporter-tv"]
     },
     {
       "id": "job-interview",
@@ -8837,7 +8837,7 @@
       "searchQuery": "job interview in office",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-talking"]
+      "tags": ["jobs", "look-alike-talking", "look-alike-table-meeting", "look-alike-shake-hands"]
     },
     {
       "id": "resume",
@@ -8855,7 +8855,7 @@
       "searchQuery": "resume paper on desk",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-paper"]
+      "tags": ["jobs", "look-alike-paper", "look-alike-writing"]
     },
     {
       "id": "salary",
@@ -8882,16 +8882,16 @@
       "thaiMeaning": "งานพาร์ตไทม์",
       "thaiPhonetic": "พาร์ท-ไทม์-จาบ",
       "ipa": "/ˌpɑːrt taɪm ˈdʒɑːb/",
-      "exampleSentence": {"en": "He has a part-time job at a cafe.", "th": "เขาทำงานพาร์ตไทม์ที่ร้านกาแฟ"},
+      "exampleSentence": {"en": "She has a part-time job at a cafe.", "th": "เธอทำงานพาร์ตไทม์ที่ร้านกาแฟ"},
       "substitutes": [],
       "phrase": {"en": "I want a part-time job when I'm in college.", "th": "ตอนเรียนมหาวิทยาลัย ฉันอยากทำงานพาร์ตไทม์", "thaiPhonetic": "ไอ-วานท์-อะ-พาร์ท-ไทม์-จาบ-เว็น-ไอม์-อิน-คา-ลิจ"},
       "rolePlay": {"characterId": "barista-chloe", "en": "I only work here on weekends!", "th": "ฉันทำงานที่นี่แค่เสาร์อาทิตย์ค่ะ", "thaiPhonetic": "ไอ โอน-ลี่ เวิร์ค เฮียร์ อาน วีค-เอ็นดส์", "acceptedAnswers": ["is it a part-time job", "i want a part-time job too", "do you like your part-time job"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "teen working in cafe",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-cafe"]
+      "tags": ["jobs", "look-alike-cafe", "look-alike-coffee-shop"]
     },
     {
       "id": "hire",
@@ -8900,7 +8900,7 @@
       "thaiMeaning": "จ้าง",
       "thaiPhonetic": "ไฮ-เอ้อร์",
       "ipa": "/ˈhaɪər/",
-      "exampleSentence": {"en": "The bakery will hire two new bakers.", "th": "ร้านขนมปังจะจ้างคนทำขนมใหม่สองคน"},
+      "exampleSentence": {"en": "The company will hire her next week.", "th": "บริษัทจะจ้างเธอสัปดาห์หน้า"},
       "substitutes": [],
       "phrase": {"en": "Will you hire me? I work hard and I'm never late.", "th": "จะจ้างฉันไหม ฉันขยันและไม่เคยมาสาย", "thaiPhonetic": "วิล-ยู-ไฮ-เอ้อร์-มี-ไอ-เวิร์ค-ฮาร์ด-แอนด์-ไอม์-เน-เว่อร์-เลท"},
       "rolePlay": {"characterId": "boss-linda", "en": "So, do you have any questions for me?", "th": "แล้วมีอะไรจะถามฉันไหมคะ", "thaiPhonetic": "โซ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์ ฟอร์ มี", "acceptedAnswers": ["will you hire me", "when will you hire someone", "do you want to hire me"]},
@@ -8909,7 +8909,7 @@
       "searchQuery": "shaking hands after getting hired",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-suit"]
+      "tags": ["jobs", "look-alike-suit", "look-alike-shake-hands"]
     },
     {
       "id": "experience",
@@ -8918,7 +8918,7 @@
       "thaiMeaning": "ประสบการณ์",
       "thaiPhonetic": "อิกซ์-เพียร์-เรียนซ์",
       "ipa": "/ɪkˈspɪriəns/",
-      "exampleSentence": {"en": "She has ten years of experience as a nurse.", "th": "เธอมีประสบการณ์เป็นพยาบาลสิบปี"},
+      "exampleSentence": {"en": "He has forty years of experience with wood.", "th": "เขามีประสบการณ์งานไม้สี่สิบปี"},
       "substitutes": [],
       "phrase": {"en": "I have experience. I help at my mom's shop.", "th": "ฉันมีประสบการณ์ ฉันช่วยงานที่ร้านแม่", "thaiPhonetic": "ไอ-แฮฟ-อิกซ์-เพียร์-เรียนซ์-ไอ-เฮลพ์-แอท-มาย-มามส์-ชาพ"},
       "rolePlay": {"characterId": "boss-linda", "en": "Did you ever work in a shop before?", "th": "เคยทำงานในร้านมาก่อนไหมคะ", "thaiPhonetic": "ดิด ยู เอฟ-เว่อร์ เวิร์ค อิน อะ ชาพ บิ-ฟอร์", "acceptedAnswers": ["yes, i have experience", "yes, i have some experience", "no, i don't have experience"]},
@@ -8927,7 +8927,7 @@
       "searchQuery": "young person helping in shop",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-counter"]
+      "tags": ["jobs", "look-alike-counter", "look-alike-workshop", "look-alike-elderly"]
     },
     {
       "id": "skill",
@@ -8936,12 +8936,12 @@
       "thaiMeaning": "ทักษะ",
       "thaiPhonetic": "สกิล",
       "ipa": "/skɪl/",
-      "exampleSentence": {"en": "Cooking is a useful skill.", "th": "การทำอาหารเป็นทักษะที่มีประโยชน์"},
+      "exampleSentence": {"en": "Throwing and catching three sticks takes skill.", "th": "การโยนและรับไม้สามอันต้องใช้ทักษะ"},
       "substitutes": [],
       "phrase": {"en": "My best skill is drawing. What's yours?", "th": "ทักษะที่ฉันเก่งที่สุดคือวาดรูป แล้วเธอล่ะ", "thaiPhonetic": "มาย-เบสท์-สกิล-อิซ-ดรอ-อิ้ง-วัทส์-ยัวร์ส"},
       "rolePlay": {"characterId": "boss-linda", "en": "What can you do very well?", "th": "คุณทำอะไรได้ดีมากๆ คะ", "thaiPhonetic": "วัท แคน ยู ดู เว-รี่ เวล", "acceptedAnswers": ["my best skill is drawing", "my best skill is cooking", "drawing is my best skill"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "person drawing skillfully",
       "stage": 6,
       "lesson": "062-getting-a-job",
@@ -8963,7 +8963,7 @@
       "searchQuery": "smiling boss with team",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-suit"]
+      "tags": ["jobs", "look-alike-suit", "look-alike-man-suit"]
     },
     {
       "id": "apply-for",
@@ -8972,16 +8972,16 @@
       "thaiMeaning": "สมัคร",
       "thaiPhonetic": "อะ-พลาย-ฟอร์",
       "ipa": "/əˈplaɪ fɔːr/",
-      "exampleSentence": {"en": "You can apply for the job online.", "th": "สมัครงานทางออนไลน์ได้"},
+      "exampleSentence": {"en": "You can apply for the job with this form.", "th": "ใช้แบบฟอร์มนี้สมัครงานได้"},
       "substitutes": [],
       "phrase": {"en": "I'd like to apply for the job at your cafe.", "th": "ฉันอยากสมัครงานที่ร้านกาแฟของคุณ", "thaiPhonetic": "อายด์-ไลค์-ทู-อะ-พลาย-ฟอร์-เดอะ-จาบ-แอท-ยัวร์-แค-เฟ"},
       "rolePlay": {"characterId": "boss-linda", "en": "Hello! What can I do for you?", "th": "สวัสดีค่ะ มีอะไรให้ช่วยคะ", "thaiPhonetic": "เฮล-โล่ว วัท แคน ไอ ดู ฟอร์ ยู", "acceptedAnswers": ["i want to apply for the job", "can i apply for a job", "i'm here to apply for a job"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "person filling job application form",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-writing"]
+      "tags": ["jobs", "look-alike-writing", "look-alike-paper"]
     },
     {
       "id": "retire",
@@ -8999,7 +8999,7 @@
       "searchQuery": "happy retired man in garden",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-grandpa"]
+      "tags": ["jobs", "look-alike-grandpa", "look-alike-elderly"]
     },
     {
       "id": "coworker",
@@ -9008,7 +9008,7 @@
       "thaiMeaning": "เพื่อนร่วมงาน",
       "thaiPhonetic": "โค-เวิร์ค-เค่อร์",
       "ipa": "/ˈkoʊwɜːrkər/",
-      "exampleSentence": {"en": "Mom eats lunch with her coworker.", "th": "แม่กินข้าวกลางวันกับเพื่อนร่วมงาน"},
+      "exampleSentence": {"en": "Mom works on a laptop with her coworker.", "th": "แม่ทำงานบนแล็ปท็อปกับเพื่อนร่วมงาน"},
       "substitutes": ["colleague"],
       "phrase": {"en": "Ryan is my coworker. We share a desk.", "th": "ไรอันเป็นเพื่อนร่วมงานของฉัน เรานั่งโต๊ะเดียวกัน", "thaiPhonetic": "ไร-เอิ้น-อิซ-มาย-โค-เวิร์ค-เค่อร์-วี-แชร์-อะ-เดสก์"},
       "rolePlay": {"characterId": "boss-linda", "en": "How do you know Ryan?", "th": "คุณรู้จักไรอันได้ยังไงคะ", "thaiPhonetic": "ฮาว ดู ยู โน ไร-เอิ้น", "acceptedAnswers": ["ryan is my coworker", "he is my coworker", "he's a coworker of mine"]},
@@ -9017,7 +9017,7 @@
       "searchQuery": "two colleagues working together",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["people", "look-alike-office"]
+      "tags": ["people", "look-alike-office", "look-alike-computer", "look-alike-table-meeting"]
     },
     {
       "id": "meeting-room",
@@ -9026,7 +9026,7 @@
       "thaiMeaning": "ห้องประชุม",
       "thaiPhonetic": "มี-ทิ่ง-รูม",
       "ipa": "/ˈmiːtɪŋ ruːm/",
-      "exampleSentence": {"en": "The meeting room has ten chairs.", "th": "ห้องประชุมมีเก้าอี้สิบตัว"},
+      "exampleSentence": {"en": "The meeting room has a long white table.", "th": "ห้องประชุมมีโต๊ะยาวสีขาว"},
       "substitutes": [],
       "phrase": {"en": "Everyone is in the meeting room. Let's go in.", "th": "ทุกคนอยู่ในห้องประชุมแล้ว เข้าไปกันเถอะ", "thaiPhonetic": "เอฟ-วรี-วัน-อิซ-อิน-เดอะ-มี-ทิ่ง-รูม-เล็ทส์-โก-อิน"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Where is everybody this morning?", "th": "เช้านี้ทุกคนไปไหนกันหมดครับ", "thaiPhonetic": "แวร์ อิซ เอฟ-วรี-บา-ดี้ ดิส มอร์-นิ่ง", "acceptedAnswers": ["in the meeting room", "they are in the meeting room", "everyone is in the meeting room"]},
@@ -9035,7 +9035,7 @@
       "searchQuery": "empty meeting room with table",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["jobs", "look-alike-office"]
+      "tags": ["jobs", "look-alike-office", "look-alike-table-meeting"]
     },
     {
       "id": "copy-machine",
@@ -9053,7 +9053,7 @@
       "searchQuery": "office copy machine",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["jobs", "look-alike-office"]
+      "tags": ["jobs", "look-alike-office", "look-alike-printer"]
     },
     {
       "id": "paperwork",
@@ -9071,7 +9071,7 @@
       "searchQuery": "pile of papers on desk",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["jobs", "look-alike-paper"]
+      "tags": ["jobs", "look-alike-paper", "look-alike-binders"]
     },
     {
       "id": "lunch-break",
@@ -9098,7 +9098,7 @@
       "thaiMeaning": "ตู้เก็บเอกสาร",
       "thaiPhonetic": "ไฟ-ลิ่ง-แค-บิ-เน็ท",
       "ipa": "/ˈfaɪlɪŋ ˌkæbɪnət/",
-      "exampleSentence": {"en": "The filing cabinet has four drawers.", "th": "ตู้เก็บเอกสารมีสี่ลิ้นชัก"},
+      "exampleSentence": {"en": "One drawer of the filing cabinet is open.", "th": "ลิ้นชักหนึ่งของตู้เก็บเอกสารเปิดอยู่"},
       "substitutes": [],
       "phrase": {"en": "Please put these papers in the filing cabinet.", "th": "ช่วยเอาเอกสารพวกนี้ใส่ตู้เก็บเอกสารหน่อย", "thaiPhonetic": "พลีส-พุท-ดีส-เพ-เพ่อร์ส-อิน-เดอะ-ไฟ-ลิ่ง-แค-บิ-เน็ท"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Where do these old papers go?", "th": "กระดาษเก่าพวกนี้เก็บไว้ไหนครับ", "thaiPhonetic": "แวร์ ดู ดีส โอลด์ เพ-เพ่อร์ส โก", "acceptedAnswers": ["in the filing cabinet", "put them in the filing cabinet", "they go in the filing cabinet"]},
@@ -9107,7 +9107,7 @@
       "searchQuery": "metal filing cabinet",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["jobs", "look-alike-office"]
+      "tags": ["jobs", "look-alike-office", "look-alike-drawer"]
     },
     {
       "id": "work-from-home",
@@ -9116,7 +9116,7 @@
       "thaiMeaning": "ทำงานที่บ้าน",
       "thaiPhonetic": "เวิร์ค-ฟรัม-โฮม",
       "ipa": "/ˌwɜːrk frəm ˈhoʊm/",
-      "exampleSentence": {"en": "My parents work from home on Fridays.", "th": "พ่อแม่ฉันทำงานที่บ้านทุกวันศุกร์"},
+      "exampleSentence": {"en": "I work from home on Fridays.", "th": "ฉันทำงานที่บ้านทุกวันศุกร์"},
       "substitutes": [],
       "phrase": {"en": "I work from home, so my cat sits with me.", "th": "ฉันทำงานที่บ้าน แมวเลยมานั่งด้วย", "thaiPhonetic": "ไอ-เวิร์ค-ฟรัม-โฮม-โซ-มาย-แคท-ซิทส์-วิธ-มี"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "I didn't see you at the office today!", "th": "วันนี้ไม่เห็นคุณที่ออฟฟิศเลยครับ", "thaiPhonetic": "ไอ ดิด-เดินท์ ซี ยู แอท ดิ ออฟ-ฟิส ทู-เดย์", "acceptedAnswers": ["i work from home on mondays", "i work from home on fridays", "i work from home now"]},
@@ -9125,7 +9125,7 @@
       "searchQuery": "person working at home with cat",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["jobs", "look-alike-computer"]
+      "tags": ["jobs", "look-alike-computer", "look-alike-couch"]
     },
     {
       "id": "night-shift",
@@ -9152,16 +9152,16 @@
       "thaiMeaning": "ล่วงเวลา",
       "thaiPhonetic": "โอ-เว่อร์-ไทม์",
       "ipa": "/ˈoʊvərtaɪm/",
-      "exampleSentence": {"en": "They worked overtime to finish the bridge.", "th": "พวกเขาทำงานล่วงเวลาเพื่อสร้างสะพานให้เสร็จ"},
+      "exampleSentence": {"en": "He worked overtime to finish the report.", "th": "เขาทำงานล่วงเวลาเพื่อทำรายงานให้เสร็จ"},
       "substitutes": [],
       "phrase": {"en": "Dad is working overtime, so he'll be home late.", "th": "พ่อทำงานล่วงเวลา เลยจะกลับบ้านช้า", "thaiPhonetic": "แดด-อิซ-เวิร์-คิ่ง-โอ-เว่อร์-ไทม์-โซ-ฮีล-บี-โฮม-เลท"},
       "rolePlay": {"characterId": "grandma-rose", "en": "It's eight o'clock! Where is your dad?", "th": "สองทุ่มแล้ว พ่อของหลานอยู่ไหนจ๊ะ", "thaiPhonetic": "อิทส์ เอท อะ-คลาค แวร์ อิซ ยัวร์ แดด", "acceptedAnswers": ["he is working overtime", "dad is working overtime", "he has to work overtime"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "man working late in dark office",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["time", "look-alike-office"]
+      "tags": ["time", "look-alike-office", "look-alike-computer", "look-alike-man-suit"]
     },
     {
       "id": "day-off",
@@ -9175,7 +9175,7 @@
       "phrase": {"en": "Tomorrow is my day off. I'm going to the beach!", "th": "พรุ่งนี้วันหยุดฉัน ฉันจะไปทะเล", "thaiPhonetic": "ทู-มา-โร่ว-อิซ-มาย-เดย์-ออฟ-ไอม์-โก-อิ้ง-ทู-เดอะ-บีช"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "See you at work tomorrow!", "th": "พรุ่งนี้เจอกันที่ทำงานนะครับ", "thaiPhonetic": "ซี ยู แอท เวิร์ค ทู-มา-โร่ว", "acceptedAnswers": ["tomorrow is my day off", "no, it's my day off", "i have a day off tomorrow"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person relaxing at home on sofa",
       "stage": 6,
       "lesson": "063-at-the-office",
@@ -9188,7 +9188,7 @@
       "thaiMeaning": "ธุรกิจขนาดเล็ก",
       "thaiPhonetic": "สมอล-บิซ-เนส",
       "ipa": "/ˌsmɔːl ˈbɪznəs/",
-      "exampleSentence": {"en": "Her small business makes soap.", "th": "ธุรกิจเล็กๆ ของเธอทำสบู่"},
+      "exampleSentence": {"en": "Her small business is open today.", "th": "ธุรกิจเล็กๆ ของเธอเปิดวันนี้"},
       "substitutes": [],
       "phrase": {"en": "We have a small business. We sell cookies.", "th": "เรามีธุรกิจเล็กๆ ขายคุกกี้", "thaiPhonetic": "วี-แฮฟ-อะ-สมอล-บิซ-เนส-วี-เซล-คุก-กี้ส์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Do you make all these cookies yourselves?", "th": "คุกกี้พวกนี้ทำเองหมดเลยเหรอคะ", "thaiPhonetic": "ดู ยู เมค ออล ดีส คุก-กี้ส์ ยัวร์-เซลฟ์ส", "acceptedAnswers": ["yes, it's our small business", "we have a small business", "it's a small business"]},
@@ -9197,7 +9197,7 @@
       "searchQuery": "small shop owner at counter",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["shopping", "look-alike-counter"]
+      "tags": ["shopping", "look-alike-counter", "look-alike-sign", "look-alike-open-sign"]
     },
     {
       "id": "sell",
@@ -9211,11 +9211,11 @@
       "phrase": {"en": "I want to sell my old toys and buy a book.", "th": "ฉันอยากขายของเล่นเก่าแล้วซื้อหนังสือ", "thaiPhonetic": "ไอ-วานท์-ทู-เซล-มาย-โอลด์-ทอยส์-แอนด์-บาย-อะ-บุค"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are all your old toys in a box?", "th": "ทำไมเอาของเล่นเก่าใส่กล่องหมดเลยจ๊ะ", "thaiPhonetic": "วาย อาร์ ออล ยัวร์ โอลด์ ทอยส์ อิน อะ บากซ์", "acceptedAnswers": ["i want to sell them", "i'm going to sell them", "i want to sell my old toys"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "child selling toys at table",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["shopping", "look-alike-bake-sale"]
+      "tags": ["shopping", "look-alike-bake-sale", "look-alike-market", "look-alike-fish"]
     },
     {
       "id": "advertisement",
@@ -9233,7 +9233,7 @@
       "searchQuery": "kids making poster for lemonade",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["shopping", "look-alike-writing"]
+      "tags": ["shopping", "look-alike-writing", "look-alike-sign", "look-alike-billboard"]
     },
     {
       "id": "logo",
@@ -9251,7 +9251,7 @@
       "searchQuery": "designer drawing logo",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["art", "look-alike-art"]
+      "tags": ["art", "look-alike-art", "look-alike-shopfront", "look-alike-bird"]
     },
     {
       "id": "earn",
@@ -9269,7 +9269,7 @@
       "searchQuery": "child washing car",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-car-washing"]
     },
     {
       "id": "profit",
@@ -9287,7 +9287,7 @@
       "searchQuery": "counting money with calculator",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-coins"]
     },
     {
       "id": "invention",
@@ -9305,7 +9305,7 @@
       "searchQuery": "child with homemade machine",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["science", "look-alike-science-fair"]
+      "tags": ["science", "look-alike-science-fair", "look-alike-light-bulb"]
     },
     {
       "id": "order-form",
@@ -9332,7 +9332,7 @@
       "thaiMeaning": "พนักงาน",
       "thaiPhonetic": "เอ็ม-พลอย-อี",
       "ipa": "/ɪmˈplɔɪiː/",
-      "exampleSentence": {"en": "Each employee wears a name tag.", "th": "พนักงานทุกคนติดป้ายชื่อ"},
+      "exampleSentence": {"en": "The employee is helping a customer.", "th": "พนักงานกำลังช่วยลูกค้า"},
       "substitutes": [],
       "phrase": {"en": "Our shop is small, so we have only one employee.", "th": "ร้านเราเล็ก เลยมีพนักงานแค่คนเดียว", "thaiPhonetic": "อาวร์-ชาพ-อิซ-สมอล-โซ-วี-แฮฟ-โอน-ลี่-วัน-เอ็ม-พลอย-อี"},
       "rolePlay": {"characterId": "teacher-anna", "en": "How many people work at your family's shop?", "th": "ร้านที่บ้านหนูมีคนทำงานกี่คนจ๊ะ", "thaiPhonetic": "ฮาว เม-นี่ พี-เพิ่ล เวิร์ค แอท ยัวร์ แฟม-มะ-ลี่ส์ ชาพ", "acceptedAnswers": ["we have one employee", "only one employee", "we have just one employee"]},
@@ -9341,7 +9341,7 @@
       "searchQuery": "shop employee with name tag",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["jobs", "look-alike-badge"]
+      "tags": ["jobs", "look-alike-badge", "look-alike-cashier"]
     },
     {
       "id": "factory-worker",
@@ -9359,7 +9359,7 @@
       "searchQuery": "factory worker with hard hat",
       "stage": 6,
       "lesson": "064-starting-a-small-business",
-      "tags": ["jobs", "look-alike-factory"]
+      "tags": ["jobs", "look-alike-factory", "look-alike-hard-hat"]
     },
     {
       "id": "cutting-board",
@@ -9377,7 +9377,7 @@
       "searchQuery": "wooden cutting board with vegetables",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-knife"]
+      "tags": ["kitchen", "look-alike-knife", "look-alike-cutting-food"]
     },
     {
       "id": "frying-pan",
@@ -9395,7 +9395,7 @@
       "searchQuery": "frying pan on stove",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-pan"]
     },
     {
       "id": "blender",
@@ -9431,7 +9431,7 @@
       "searchQuery": "electric rice cooker",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-rice"]
+      "tags": ["kitchen", "look-alike-rice", "look-alike-rice-bowl"]
     },
     {
       "id": "microwave",
@@ -9458,7 +9458,7 @@
       "thaiMeaning": "ถ้วยตวง",
       "thaiPhonetic": "เม-เช่อ-ริ่ง-คัพ",
       "ipa": "/ˈmeʒərɪŋ kʌp/",
-      "exampleSentence": {"en": "Fill the measuring cup with milk.", "th": "ใส่นมให้เต็มถ้วยตวง"},
+      "exampleSentence": {"en": "There is some oil in the measuring cup.", "th": "มีน้ำมันนิดหน่อยในถ้วยตวง"},
       "substitutes": [],
       "phrase": {"en": "I need the measuring cup for one cup of milk.", "th": "ฉันต้องใช้ถ้วยตวง ตวงนมหนึ่งถ้วย", "thaiPhonetic": "ไอ-นีด-เดอะ-เม-เช่อ-ริ่ง-คัพ-ฟอร์-วัน-คัพ-อัฟ-มิลค์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "How will you know it's one cup of milk?", "th": "จะรู้ได้ยังไงว่านมครบหนึ่งถ้วยจ๊ะ", "thaiPhonetic": "ฮาว วิล ยู โน อิทส์ วัน คัพ อัฟ มิลค์", "acceptedAnswers": ["i use the measuring cup", "with the measuring cup", "i have a measuring cup"]},
@@ -9467,7 +9467,7 @@
       "searchQuery": "measuring cup with milk",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-measure"]
+      "tags": ["kitchen", "look-alike-measure", "look-alike-oil"]
     },
     {
       "id": "colander",
@@ -9476,7 +9476,7 @@
       "thaiMeaning": "กระชอน",
       "thaiPhonetic": "คา-เลิ่น-เด้อร์",
       "ipa": "/ˈkɑːləndər/",
-      "exampleSentence": {"en": "The water runs out of the colander.", "th": "น้ำไหลออกจากกระชอน"},
+      "exampleSentence": {"en": "The cucumbers are in the colander.", "th": "แตงกวาอยู่ในกระชอน"},
       "substitutes": ["strainer"],
       "phrase": {"en": "Let's pour the noodles into the colander.", "th": "มาเทเส้นลงในกระชอนกันเถอะ", "thaiPhonetic": "เล็ทส์-พอร์-เดอะ-นู-เดิ้ลส์-อิน-ทู-เดอะ-คา-เลิ่น-เด้อร์"},
       "rolePlay": {"characterId": "sister-lily", "en": "How do I get the water out of the noodles?", "th": "จะเอาน้ำออกจากเส้นยังไง", "thaiPhonetic": "ฮาว ดู ไอ เก็ท เดอะ วอ-เด้อร์ เอาท์ อัฟ เดอะ นู-เดิ้ลส์", "acceptedAnswers": ["use the colander", "pour them into the colander", "you need a colander"]},
@@ -9485,7 +9485,7 @@
       "searchQuery": "pasta in colander",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-noodles"]
+      "tags": ["kitchen", "look-alike-noodles", "look-alike-cucumber"]
     },
     {
       "id": "rolling-pin",
@@ -9494,16 +9494,16 @@
       "thaiMeaning": "ไม้นวดแป้ง",
       "thaiPhonetic": "โรล-ลิ่ง-พิน",
       "ipa": "/ˈroʊlɪŋ pɪn/",
-      "exampleSentence": {"en": "He made the pizza flat with a rolling pin.", "th": "เขาคลึงพิซซ่าให้แบนด้วยไม้นวดแป้ง"},
+      "exampleSentence": {"en": "She made the pizza flat with a rolling pin.", "th": "เธอคลึงพิซซ่าให้แบนด้วยไม้นวดแป้ง"},
       "substitutes": [],
       "phrase": {"en": "Use the rolling pin to make it flat.", "th": "ใช้ไม้นวดแป้งคลึงให้แบน", "thaiPhonetic": "ยูส-เดอะ-โรล-ลิ่ง-พิน-ทู-เมค-อิท-แฟลท"},
       "rolePlay": {"characterId": "brother-max", "en": "My cookie is too thick! How do I fix it?", "th": "คุกกี้ฉันหนาไป ทำยังไงดี", "thaiPhonetic": "มาย คุก-กี้ อิซ ทู ธิค ฮาว ดู ไอ ฟิกซ์ อิท", "acceptedAnswers": ["use the rolling pin", "roll it with the rolling pin", "you need the rolling pin"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "rolling pin with cookie dough",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-bread"]
+      "tags": ["kitchen", "look-alike-bread", "look-alike-dough"]
     },
     {
       "id": "can-opener",
@@ -9530,7 +9530,7 @@
       "thaiMeaning": "ที่คีบ",
       "thaiPhonetic": "ทางส์",
       "ipa": "/tɑːŋz/",
-      "exampleSentence": {"en": "Dad turned the chicken with tongs.", "th": "พ่อพลิกไก่ด้วยที่คีบ"},
+      "exampleSentence": {"en": "Dad turned the meat with tongs.", "th": "พ่อพลิกเนื้อด้วยที่คีบ"},
       "substitutes": [],
       "phrase": {"en": "Pick up the hot corn with tongs, not your hands.", "th": "ใช้ที่คีบคีบข้าวโพดร้อนๆ อย่าใช้มือ", "thaiPhonetic": "พิค-อัพ-เดอะ-ฮาท-คอร์น-วิธ-ทางส์-นาท-ยัวร์-แฮนด์ส"},
       "rolePlay": {"characterId": "brother-max", "en": "The corn is ready! Can I take one?", "th": "ข้าวโพดสุกแล้ว ฉันหยิบได้ไหม", "thaiPhonetic": "เดอะ คอร์น อิซ เร็ด-ดี้ แคน ไอ เทค วัน", "acceptedAnswers": ["use the tongs", "yes, but use tongs", "pick it up with tongs"]},
@@ -9539,7 +9539,7 @@
       "searchQuery": "metal kitchen tongs with food",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-cutlery"]
+      "tags": ["kitchen", "look-alike-cutlery", "look-alike-steak", "look-alike-barbecue", "look-alike-tongs"]
     },
     {
       "id": "recipe",
@@ -9566,7 +9566,7 @@
       "thaiMeaning": "สับ หั่น",
       "thaiPhonetic": "ชาพ",
       "ipa": "/tʃɑːp/",
-      "exampleSentence": {"en": "Chop the onion into small pieces.", "th": "สับหัวหอมเป็นชิ้นเล็ก"},
+      "exampleSentence": {"en": "Chop the vegetables into small pieces.", "th": "หั่นผักเป็นชิ้นเล็ก"},
       "substitutes": [],
       "phrase": {"en": "First, chop the garlic. Then heat the pan.", "th": "ก่อนอื่นสับกระเทียม แล้วตั้งกระทะให้ร้อน", "thaiPhonetic": "เฟิร์สท์-ชาพ-เดอะ-การ์-ลิค-เด็น-ฮีท-เดอะ-แพน"},
       "rolePlay": {"characterId": "friend-leo", "en": "What do we do with the garlic first?", "th": "ต้องทำอะไรกับกระเทียมก่อน", "thaiPhonetic": "วัท ดู วี ดู วิธ เดอะ การ์-ลิค เฟิร์สท์", "acceptedAnswers": ["chop the garlic", "first, chop it", "we chop it first"]},
@@ -9575,7 +9575,7 @@
       "searchQuery": "chopping vegetables on board",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["kitchen", "look-alike-knife"]
+      "tags": ["kitchen", "look-alike-knife", "look-alike-cutting-food", "look-alike-cooking"]
     },
     {
       "id": "simmer",
@@ -9593,7 +9593,7 @@
       "searchQuery": "soup simmering in pot",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["kitchen", "look-alike-soup"]
+      "tags": ["kitchen", "look-alike-soup", "look-alike-pan", "look-alike-big-pot"]
     },
     {
       "id": "stir-fry",
@@ -9611,7 +9611,7 @@
       "searchQuery": "stir frying vegetables in wok",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["kitchen", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-pan"]
     },
     {
       "id": "mixing-bowl",
@@ -9625,11 +9625,11 @@
       "phrase": {"en": "Put the sugar and butter in a mixing bowl.", "th": "ใส่น้ำตาลกับเนยลงในชามผสม", "thaiPhonetic": "พุท-เดอะ-ชู-เก้อร์-แอนด์-บัท-เท่อร์-อิน-อะ-มิก-ซิ่ง-โบวล์"},
       "rolePlay": {"characterId": "brother-max", "en": "I have the sugar and butter. Where do they go?", "th": "ฉันมีน้ำตาลกับเนยแล้ว ใส่ตรงไหน", "thaiPhonetic": "ไอ แฮฟ เดอะ ชู-เก้อร์ แอนด์ บัท-เท่อร์ แวร์ ดู เดย์ โก", "acceptedAnswers": ["in the mixing bowl", "put them in the mixing bowl", "they go in the mixing bowl"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "mixing bowl with batter",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["kitchen", "look-alike-stir-mix"]
+      "tags": ["kitchen", "look-alike-stir-mix", "look-alike-cooking"]
     },
     {
       "id": "preheat",
@@ -9665,7 +9665,7 @@
       "searchQuery": "chicken marinating in bowl",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["kitchen", "look-alike-chicken"]
+      "tags": ["kitchen", "look-alike-chicken", "look-alike-tongs"]
     },
     {
       "id": "cooking-oil",
@@ -9683,7 +9683,7 @@
       "searchQuery": "bottle of cooking oil",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["food", "look-alike-bottle"]
+      "tags": ["food", "look-alike-bottle", "look-alike-oil"]
     },
     {
       "id": "dough",
@@ -9701,7 +9701,7 @@
       "searchQuery": "ball of dough on floured table",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["food", "look-alike-bread"]
+      "tags": ["food", "look-alike-bread", "look-alike-dough"]
     },
     {
       "id": "grill",
@@ -9710,7 +9710,7 @@
       "thaiMeaning": "ย่าง",
       "thaiPhonetic": "กริล",
       "ipa": "/ɡrɪl/",
-      "exampleSentence": {"en": "We grill fish on the beach.", "th": "เราย่างปลาที่ชายหาด"},
+      "exampleSentence": {"en": "We grill burgers on Sundays.", "th": "เราย่างเบอร์เกอร์ทุกวันอาทิตย์"},
       "substitutes": [],
       "phrase": {"en": "Let's grill some corn in the backyard.", "th": "ไปย่างข้าวโพดที่สวนหลังบ้านกันเถอะ", "thaiPhonetic": "เล็ทส์-กริล-ซัม-คอร์น-อิน-เดอะ-แบ็ค-ยาร์ด"},
       "rolePlay": {"characterId": "mom-emma", "en": "It's a sunny day! What should we cook?", "th": "วันนี้แดดดี ทำอะไรกินกันดีจ๊ะ", "thaiPhonetic": "อิทส์ อะ ซัน-นี่ เดย์ วัท ชูด วี คุก", "acceptedAnswers": ["let's grill some corn", "let's grill fish", "can we grill some chicken"]},
@@ -9719,7 +9719,7 @@
       "searchQuery": "grilling food on barbecue",
       "stage": 6,
       "lesson": "067-following-a-recipe",
-      "tags": ["kitchen", "look-alike-fire"]
+      "tags": ["kitchen", "look-alike-fire", "look-alike-barbecue"]
     },
     {
       "id": "vinegar",
@@ -9737,7 +9737,7 @@
       "searchQuery": "bottle of vinegar",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-bottle"]
+      "tags": ["food", "look-alike-bottle", "look-alike-oil"]
     },
     {
       "id": "oyster-sauce",
@@ -9773,7 +9773,7 @@
       "searchQuery": "fresh basil leaves",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["fruits-veggies", "look-alike-leaf"]
+      "tags": ["fruits-veggies", "look-alike-leaf", "look-alike-herb-leaf"]
     },
     {
       "id": "cinnamon",
@@ -9791,7 +9791,7 @@
       "searchQuery": "cinnamon sticks and powder",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-stick"]
+      "tags": ["food", "look-alike-stick", "look-alike-spice"]
     },
     {
       "id": "black-pepper",
@@ -9809,7 +9809,7 @@
       "searchQuery": "black pepper grinder",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-pepper"]
+      "tags": ["food", "look-alike-pepper", "look-alike-spice"]
     },
     {
       "id": "brown-sugar",
@@ -9845,7 +9845,7 @@
       "searchQuery": "yeast in bowl with flour",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-bread"]
+      "tags": ["food", "look-alike-bread", "look-alike-dough"]
     },
     {
       "id": "powder",
@@ -9854,7 +9854,7 @@
       "thaiMeaning": "ผง",
       "thaiPhonetic": "พาว-เด้อร์",
       "ipa": "/ˈpaʊdər/",
-      "exampleSentence": {"en": "The white powder is sugar.", "th": "ผงสีขาวคือน้ำตาล"},
+      "exampleSentence": {"en": "Put a spoon of yellow powder in the soup.", "th": "ใส่ผงสีเหลืองหนึ่งช้อนในซุป"},
       "substitutes": [],
       "phrase": {"en": "Mix the chocolate powder with hot milk.", "th": "ผสมผงช็อกโกแลตกับนมร้อน", "thaiPhonetic": "มิกซ์-เดอะ-ชาค-เลิท-พาว-เด้อร์-วิธ-ฮาท-มิลค์"},
       "rolePlay": {"characterId": "brother-max", "en": "How do you make chocolate milk?", "th": "ทำนมช็อกโกแลตยังไง", "thaiPhonetic": "ฮาว ดู ยู เมค ชาค-เลิท มิลค์", "acceptedAnswers": ["mix the powder with milk", "put the powder in hot milk", "you need chocolate powder"]},
@@ -9863,7 +9863,7 @@
       "searchQuery": "cocoa powder with spoon",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-chocolate"]
+      "tags": ["food", "look-alike-chocolate", "look-alike-spice"]
     },
     {
       "id": "instant-noodles",
@@ -9899,7 +9899,7 @@
       "searchQuery": "frozen food in freezer",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-shelf"]
+      "tags": ["food", "look-alike-shelf", "look-alike-market-aisle"]
     },
     {
       "id": "serve",
@@ -9908,7 +9908,7 @@
       "thaiMeaning": "เสิร์ฟ ตักแบ่ง",
       "thaiPhonetic": "เสิร์ฟ",
       "ipa": "/sɜːrv/",
-      "exampleSentence": {"en": "Serve the pie with ice cream.", "th": "เสิร์ฟพายกับไอศกรีม"},
+      "exampleSentence": {"en": "Serve the soup while it is hot.", "th": "เสิร์ฟซุปตอนยังร้อน"},
       "substitutes": [],
       "phrase": {"en": "The soup is ready. Can I serve it now?", "th": "ซุปเสร็จแล้ว ตักเสิร์ฟเลยได้ไหม", "thaiPhonetic": "เดอะ-ซูพ-อิซ-เร็ด-ดี้-แคน-ไอ-เสิร์ฟ-อิท-นาว"},
       "rolePlay": {"characterId": "mom-emma", "en": "Everyone is at the table!", "th": "ทุกคนนั่งที่โต๊ะแล้วจ้ะ", "thaiPhonetic": "เอฟ-วรี-วัน อิซ แอท เดอะ เท-เบิ้ล", "acceptedAnswers": ["can i serve the soup", "let's serve dinner", "i'll serve the rice"]},
@@ -9917,7 +9917,7 @@
       "searchQuery": "serving soup in bowl",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["kitchen", "look-alike-soup"]
+      "tags": ["kitchen", "look-alike-soup", "look-alike-big-pot"]
     },
     {
       "id": "set-the-table",
@@ -9935,7 +9935,7 @@
       "searchQuery": "child setting dinner table",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["chores", "look-alike-table"]
+      "tags": ["chores", "look-alike-table", "look-alike-set-table"]
     },
     {
       "id": "portion",
@@ -9944,7 +9944,7 @@
       "thaiMeaning": "ปริมาณต่อหนึ่งที่",
       "thaiPhonetic": "พอร์-ชั่น",
       "ipa": "/ˈpɔːrʃən/",
-      "exampleSentence": {"en": "This portion is enough for two people.", "th": "ปริมาณนี้พอสำหรับสองคน"},
+      "exampleSentence": {"en": "This portion is too small for me.", "th": "ปริมาณนี้น้อยไปสำหรับฉัน"},
       "substitutes": [],
       "phrase": {"en": "Just a small portion for me, please.", "th": "ขอฉันนิดเดียวพอ", "thaiPhonetic": "จัสท์-อะ-สมอล-พอร์-ชั่น-ฟอร์-มี-พลีส"},
       "rolePlay": {"characterId": "grandma-rose", "en": "How much rice do you want?", "th": "เอาข้าวเยอะแค่ไหนจ๊ะ", "thaiPhonetic": "ฮาว มัช ไร้ซ์ ดู ยู วานท์", "acceptedAnswers": ["a small portion, please", "i want a small portion", "a big portion, please"]},
@@ -9953,7 +9953,7 @@
       "searchQuery": "small portion of food on plate",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["food", "look-alike-plate-of-food"]
+      "tags": ["food", "look-alike-plate-of-food", "look-alike-small-food"]
     },
     {
       "id": "homemade",
@@ -9962,7 +9962,7 @@
       "thaiMeaning": "ทำเอง",
       "thaiPhonetic": "โฮม-เมด",
       "ipa": "/ˌhoʊmˈmeɪd/",
-      "exampleSentence": {"en": "The homemade jam is very sweet.", "th": "แยมทำเองหวานมาก"},
+      "exampleSentence": {"en": "The homemade cookies are in the jar.", "th": "คุกกี้ทำเองอยู่ในขวดโหล"},
       "substitutes": [],
       "phrase": {"en": "It's homemade. I baked it with my grandma.", "th": "ทำเองนะ ฉันอบกับคุณยาย", "thaiPhonetic": "อิทส์-โฮม-เมด-ไอ-เบคท์-อิท-วิธ-มาย-แกรน-ม่า"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "This cake is so good! Which shop is it from?", "th": "เค้กอร่อยมากค่ะ ซื้อจากร้านไหนคะ", "thaiPhonetic": "ดิส เค้ก อิซ โซ กู๊ด วิช ชาพ อิซ อิท ฟรัม", "acceptedAnswers": ["it's homemade", "it's not from a shop, it's homemade", "this cake is homemade"]},
@@ -9971,7 +9971,7 @@
       "searchQuery": "homemade cake on table",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["food", "look-alike-cake"]
+      "tags": ["food", "look-alike-cake", "look-alike-cookies"]
     },
     {
       "id": "tender",
@@ -9989,7 +9989,7 @@
       "searchQuery": "tender beef stew",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["tastes", "look-alike-plate-of-food"]
+      "tags": ["tastes", "look-alike-plate-of-food", "look-alike-steak"]
     },
     {
       "id": "creamy",
@@ -10016,7 +10016,7 @@
       "thaiMeaning": "ทำสุกเกินไป",
       "thaiPhonetic": "โอ-เว่อร์-คุก",
       "ipa": "/ˌoʊvərˈkʊk/",
-      "exampleSentence": {"en": "If you overcook fish, it gets dry.", "th": "ถ้าทำปลาสุกเกินไป ปลาจะแห้ง"},
+      "exampleSentence": {"en": "If you overcook cookies, they turn black.", "th": "ถ้าอบคุกกี้นานเกินไป คุกกี้จะดำ"},
       "substitutes": [],
       "phrase": {"en": "Don't overcook the shrimp. Two minutes is enough.", "th": "อย่าผัดกุ้งนานไป สองนาทีก็พอ", "thaiPhonetic": "โดนท์-โอ-เว่อร์-คุก-เดอะ-ชริมพ์-ทู-มิ-นิทส์-อิซ-อิ-นัฟ"},
       "rolePlay": {"characterId": "friend-leo", "en": "Should I cook the shrimp for ten minutes?", "th": "ผัดกุ้งสิบนาทีดีไหม", "thaiPhonetic": "ชูด ไอ คุก เดอะ ชริมพ์ ฟอร์ เท็น มิ-นิทส์", "acceptedAnswers": ["no, you will overcook it", "don't overcook it", "no, don't overcook the shrimp"]},
@@ -10025,7 +10025,7 @@
       "searchQuery": "overcooked dry food in pan",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["kitchen", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-cookies"]
     },
     {
       "id": "taste-test",
@@ -10034,7 +10034,7 @@
       "thaiMeaning": "การทดสอบรสชาติ",
       "thaiPhonetic": "เทสท์-เทสท์",
       "ipa": "/ˈteɪst test/",
-      "exampleSentence": {"en": "The taste test had three kinds of cola.", "th": "การทดสอบรสชาติมีโคล่าสามแบบ"},
+      "exampleSentence": {"en": "He did a taste test with his eyes covered.", "th": "เขาทดสอบรสชาติโดยปิดตา"},
       "substitutes": [],
       "phrase": {"en": "Let's do a taste test. Close your eyes!", "th": "มาทดสอบรสชาติกัน หลับตาก่อน", "thaiPhonetic": "เล็ทส์-ดู-อะ-เทสท์-เทสท์-โคลส-ยัวร์-อายส์"},
       "rolePlay": {"characterId": "brother-max", "en": "Why are there three cups of juice?", "th": "ทำไมมีน้ำผลไม้สามแก้ว", "thaiPhonetic": "วาย อาร์ แดร์ ธรี คัพส์ อัฟ จูส", "acceptedAnswers": ["it's a taste test", "let's do a taste test", "they are for a taste test"]},
@@ -10061,7 +10061,7 @@
       "searchQuery": "adult teaching child to cook",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["school", "look-alike-kitchen"]
+      "tags": ["school", "look-alike-kitchen", "look-alike-numbered", "look-alike-footprints"]
     },
     {
       "id": "cooking-class",
@@ -10075,11 +10075,11 @@
       "phrase": {"en": "I learned this in my cooking class.", "th": "ฉันเรียนอันนี้มาจากคลาสทำอาหาร", "thaiPhonetic": "ไอ-เลิร์นด์-ดิส-อิน-มาย-คุก-กิ้ง-แคลส"},
       "rolePlay": {"characterId": "dad-tom", "en": "This is delicious! Where did you learn to cook?", "th": "อร่อยมากเลย ไปหัดทำมาจากไหนลูก", "thaiPhonetic": "ดิส อิซ ดิ-ลิช-ชัส แวร์ ดิด ยู เลิร์น ทู คุก", "acceptedAnswers": ["in my cooking class", "at a cooking class", "i go to a cooking class"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "kids in cooking class",
       "stage": 6,
       "lesson": "069-dinner-is-ready",
-      "tags": ["school", "look-alike-kitchen"]
+      "tags": ["school", "look-alike-kitchen", "look-alike-team", "look-alike-big-pot", "look-alike-cooking"]
     },
     {
       "id": "new-years-eve",
@@ -10997,7 +10997,7 @@
       "searchQuery": "light bulb idea solving puzzle",
       "stage": 6,
       "lesson": "077-solving-problems",
-      "tags": ["school", "look-alike-puzzle", "look-alike-idea"]
+      "tags": ["school", "look-alike-puzzle", "look-alike-idea", "look-alike-light-bulb"]
     },
     {
       "id": "decision",

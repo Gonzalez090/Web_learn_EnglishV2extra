@@ -10319,7 +10319,7 @@
       "audioPhraseSlow": "audio/phrases/slow/barber.mp3",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["jobs", "look-alike-hair-tools"]
+      "tags": ["jobs", "look-alike-hair-tools", "look-alike-hair-salon"]
     },
     {
       "id": "guitar",
@@ -14015,7 +14015,7 @@
       "audioPhraseSlow": "audio/phrases/slow/car-wash.mp3",
       "stage": 4,
       "lesson": "073-road-trip",
-      "tags": ["vehicles", "look-alike-car"]
+      "tags": ["vehicles", "look-alike-car", "look-alike-car-washing"]
     },
     {
       "id": "motorhome",
@@ -14735,7 +14735,7 @@
       "audioPhraseSlow": "audio/phrases/slow/folder.mp3",
       "stage": 4,
       "lesson": "077-my-school-bag",
-      "tags": ["school", "look-alike-paper", "look-alike-crayon"]
+      "tags": ["school", "look-alike-paper", "look-alike-crayon", "look-alike-binders"]
     },
     {
       "id": "stapler",
