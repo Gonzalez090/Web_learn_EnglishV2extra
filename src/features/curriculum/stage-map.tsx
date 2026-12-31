@@ -2,18 +2,20 @@
 
 import { CheckIcon, LockIcon, RotateCcwIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 import { lessonKey, loadCompletedLessons } from "@/features/progress/load-progress";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import { isStageUnlocked, type UnlockContext } from "./lesson-lock";
+import { HORIZON, SceneScenery, STAGE_SCENES } from "./stage-scenery";
 
 /**
  * แผนที่เกาะของ Stage (6.8.5 — spec UI/UX "เมนู Stage 2 ชั้น" ชั้นที่ 2): ทะเล + บทละเกาะ + เส้นทางคดซ้ายขวา
  * ตำแหน่งแนวนอนเป็น % ของความกว้าง (พอดีทุกจอ 320px–คอม) · แนวตั้งเป็น px ทีละบท
  * บทจบแล้ว = วงเขียวเครื่องหมายถูก (กดเรียนซ้ำได้) · บทถัดไป = วงฟ้าใหญ่ลอยขึ้นลง + กล่อง "เริ่มเรียน" · ล็อก = วงเทากุญแจ · บททบทวน = เพชรม่วง
+ * Stage ที่มีฉากของตัวเอง (6.9 stage-scenery) มีขอบฟ้าด้านบน + สัตว์ประจำฉาก · ที่ยังไม่มีใช้ทะเลแบบเดิม
  * ปลดล็อกทีละบทตามลำดับ (บทถัดไป = บทแรกที่ยังไม่จบ) · ภาพเคลื่อนไหวปิดเมื่อ prefers-reduced-motion · ฉากทะเลเป็นภาพตกแต่ง (aria-hidden)
  */
 
@@ -28,12 +30,20 @@ const X_PATTERN = [50, 32, 24, 32, 50, 68, 76, 68];
 const TOP = 4.5;
 const STEP = 7;
 const CURRENT_EXTRA = 3.5;
+/**
+ * จอแคบ (6.9.1): บทถัดไปที่วงอยู่กลางจอ เหลือที่ข้างวงไม่พอ → กล่องอยู่ใต้วงแทน (BELOW_TOP) และเว้นที่มากขึ้น
+ * แคบมาก (จอ 320 + ตัวใหญ่): ป้ายข้างวงกลางจอสูงหลายบรรทัด → ระยะต่อบทกว้างขึ้น
+ */
+const NARROW = 24;
+const TIGHT = 17;
+const TIGHT_STEP = 8.5;
+const BELOW_TOP = 3.5;
+const BELOW_EXTRA = 8.75;
 const BOTTOM = 4.5;
 /** ระยะจากศูนย์กลางวงบทถึงป้าย (rem) — มากกว่าครึ่งความกว้างวงใหญ่สุด (เพชรทบทวน ~2.3rem) */
 const LABEL_GAP = 2.75;
 
 const xOf = (index: number) => X_PATTERN[index % X_PATTERN.length];
-const yOf = (index: number, currentIndex: number) => TOP + index * STEP + (currentIndex >= 0 && index > currentIndex ? CURRENT_EXTRA : 0);
 const rem = (value: number) => `${value}rem`;
 
 export function StageMap({
@@ -51,7 +61,19 @@ export function StageMap({
   unlock?: UnlockContext;
 }) {
   const t = useTranslations("stageMap");
+  const scene = STAGE_SCENES[stageSlug];
+  const ground = scene?.ground ?? "bg-[#cfebfb] dark:bg-[#12304a]";
   const [completed, setCompleted] = useState<Set<string> | null>(null);
+  // ความกว้างแผนที่เป็น rem (รวมผลของขนาดตัวอักษรที่ผู้ใช้เลือก) — วัดทันทีตอนวางลงหน้า จึงไม่กระพริบ
+  const [mapWidth, setMapWidth] = useState(44);
+  const measureMap = useCallback((node: HTMLDivElement | null) => {
+    if (!node) return;
+    const measure = () => setMapWidth(node.clientWidth / parseFloat(getComputedStyle(document.documentElement).fontSize));
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -65,7 +87,7 @@ export function StageMap({
 
   if (completed === null) {
     return (
-      <div role="status" aria-busy="true" className="min-h-[40rem] rounded-3xl bg-[#cfebfb] dark:bg-[#12304a]">
+      <div role="status" aria-busy="true" className={cn("min-h-[40rem] rounded-3xl", ground)}>
         <span className="sr-only">{t("loading")}</span>
       </div>
     );
@@ -76,8 +98,11 @@ export function StageMap({
   const firstNotDone = lessons.findIndex((lesson) => !isDone(lesson));
   const currentIndex = stageOpen ? firstNotDone : -1;
   const doneCount = lessons.filter(isDone).length;
-  const y = (index: number) => yOf(index, currentIndex);
-  const height = y(lessons.length - 1) + BOTTOM + (plannedCount > lessons.length ? 2.5 : 0);
+  const step = mapWidth < TIGHT ? TIGHT_STEP : STEP;
+  const boxBelow = currentIndex >= 0 && mapWidth < NARROW && xOf(currentIndex) === 50;
+  const currentExtra = boxBelow ? BELOW_EXTRA : CURRENT_EXTRA;
+  const y = (index: number) => TOP + (scene ? HORIZON : 0) + index * step + (currentIndex >= 0 && index > currentIndex ? currentExtra : 0);
+  const height = y(lessons.length - 1) + BOTTOM + (currentIndex === lessons.length - 1 ? currentExtra + 2.5 : 0) + (plannedCount > lessons.length ? 2.5 : 0);
   const point = (index: number) => ({ x: xOf(index), y: y(index) });
   const segment = (a: number, b: number) => {
     const p = point(a);
@@ -112,8 +137,9 @@ export function StageMap({
         )}
       </div>
 
-      <div className="relative overflow-hidden rounded-3xl bg-[#cfebfb] dark:bg-[#12304a]" style={{ height: rem(height) }}>
-        <Scenery count={lessons.length} y={y} />
+      <div ref={measureMap} className={cn("relative overflow-hidden rounded-3xl", ground)} style={{ height: rem(height) }}>
+        <Scenery count={lessons.length} y={y} wavesOnly={Boolean(scene)} />
+        {scene && <SceneScenery scene={scene} count={lessons.length} currentIndex={currentIndex} x={xOf} y={y} />}
         <svg aria-hidden className="absolute inset-0 size-full" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none">
           <path
             d={pathFrom(lastDone, lessons.length - 1)}
@@ -137,6 +163,7 @@ export function StageMap({
                   lesson={lesson}
                   status={status}
                   linked={stageOpen}
+                  boxBelow={boxBelow}
                   x={xOf(index)}
                   y={y(index)}
                   href={`/stage/${stageSlug}/lesson/${lesson.slug}`}
@@ -164,7 +191,7 @@ function Island({ x, y, big, muted }: { x: number; y: number; big: boolean; mute
   const layer = (width: number, height: number, dy: number) => ({ width: rem(width), height: rem(height), left: rem(-width / 2), top: rem(-height / 2 + dy) });
   return (
     <span aria-hidden className="pointer-events-none absolute" style={{ left: `${x}%`, top: rem(y + 0.75), scale: big ? "1.2" : undefined }}>
-      <span className="absolute rounded-[50%] bg-[#b6dff5] dark:bg-[#0d2539]" style={layer(7.25, 3, 0.375)} />
+      <span className="absolute rounded-[50%] bg-[#7fc3e4]/45 dark:bg-[#0d2539]" style={layer(7.25, 3, 0.375)} />
       <span className="absolute rounded-[50%] bg-[#f4e1ae] dark:bg-[#6b5a35]" style={layer(6.25, 2.75, 0)} />
       <span className={cn("absolute rounded-[50%]", muted ? "bg-[#c9e6cf] dark:bg-[#2b4a37]" : "bg-[#9bdba8] dark:bg-[#2f6b45]")} style={layer(5.125, 2, -0.3)} />
     </span>
@@ -181,6 +208,7 @@ function LessonNode({
   lesson,
   status,
   linked,
+  boxBelow,
   x,
   y,
   href,
@@ -188,6 +216,8 @@ function LessonNode({
   lesson: MapLesson;
   status: "done" | "current" | "locked";
   linked: boolean;
+  /** กล่องบทถัดไปอยู่ใต้วง (จอแคบ) แทนข้างวง */
+  boxBelow: boolean;
   x: number;
   y: number;
   href: string;
@@ -260,7 +290,11 @@ function LessonNode({
         <div
           aria-hidden
           className="absolute flex flex-col gap-1.5 rounded-2xl bg-card p-3 text-card-foreground shadow-float"
-          style={{ ...labelStyle, top: rem(y - 2.5), width: "15rem" }}
+          style={
+            boxBelow
+              ? { left: "50%", translate: "-50% 0", top: rem(y + BELOW_TOP), width: "min(15rem, calc(100% - 1rem))" }
+              : { ...labelStyle, top: rem(y - 2.5), width: "15rem" }
+          }
         >
           <span className="text-sm font-semibold text-secondary-foreground">{t("nextTag", { tag })}</span>
           <span className="line-clamp-2 text-base font-bold">{shortTitle(lesson)}</span>
@@ -288,8 +322,8 @@ function LessonNode({
   );
 }
 
-/** ฉากตกแต่ง: คลื่น ต้นมะพร้าว เมฆ เรือ — ตำแหน่งตายตัวตามลำดับบท (ไม่สุ่ม: SSR/ทุกครั้งเหมือนกัน) */
-function Scenery({ count, y: yAt }: { count: number; y: (index: number) => number }) {
+/** ฉากทะเลเดิม: คลื่น ต้นมะพร้าว เมฆ เรือ — ตำแหน่งตายตัวตามลำดับบท (ไม่สุ่ม: SSR/ทุกครั้งเหมือนกัน) · wavesOnly = มีฉากของตัวเองแล้ว เหลือแค่คลื่น */
+function Scenery({ count, y: yAt, wavesOnly }: { count: number; y: (index: number) => number; wavesOnly: boolean }) {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
       {Array.from({ length: count }, (_, index) => {
@@ -299,22 +333,22 @@ function Scenery({ count, y: yAt }: { count: number; y: (index: number) => numbe
         return (
           <span key={index}>
             <svg className="absolute animate-map-drift motion-reduce:animate-none" style={{ left: `${away}%`, top: rem(y + 2.25) }} width="38" height="8" viewBox="0 0 38 8">
-              <path d="M1 6 q6 -5 12 0 t12 0 t12 0" className="stroke-[#9ed3f0] dark:stroke-[#2b5a80]" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+              <path d="M1 6 q6 -5 12 0 t12 0 t12 0" className={wavesOnly ? "stroke-[#7fc6e6] dark:stroke-[#2b5a80]" : "stroke-[#9ed3f0] dark:stroke-[#2b5a80]"} strokeWidth="2.5" fill="none" strokeLinecap="round" />
             </svg>
-            {index % 4 === 0 && (
+            {!wavesOnly && index % 4 === 0 && (
               <svg className="absolute" style={{ left: `calc(${x}% + ${x <= 50 ? "-3rem" : "2rem"})`, top: rem(y - 1.9) }} width="34" height="44" viewBox="-16 -44 40 46">
                 <path d="M0 0 C2 -10 1 -20 4 -28" stroke="#9a6b3f" strokeWidth="3" fill="none" strokeLinecap="round" />
                 <path d="M4 -28 C-6 -32 -12 -26 -14 -22 C-6 -26 0 -26 4 -28Z M4 -28 C14 -33 20 -27 22 -22 C14 -27 8 -27 4 -28Z M4 -28 C2 -38 8 -42 12 -42 C8 -38 6 -33 4 -28Z" fill="#3fa968" />
               </svg>
             )}
-            {index % 5 === 2 && (
+            {!wavesOnly && index % 5 === 2 && (
               <svg className="absolute animate-map-drift opacity-95 motion-reduce:animate-none dark:opacity-30" style={{ left: `${away - 4}%`, top: rem(y - 2.5) }} width="60" height="30" viewBox="-24 -18 60 30">
                 <ellipse cx="0" cy="0" rx="22" ry="11" fill="#ffffff" />
                 <ellipse cx="14" cy="-6" rx="14" ry="11" fill="#ffffff" />
                 <ellipse cx="-12" cy="-3" rx="11" ry="8" fill="#ffffff" />
               </svg>
             )}
-            {index % 7 === 4 && (
+            {!wavesOnly && index % 7 === 4 && (
               <svg className="absolute animate-map-drift motion-reduce:animate-none" style={{ left: `${away}%`, top: rem(y - 0.4) }} width="32" height="36" viewBox="-16 -28 32 36">
                 <path d="M-14 0 h28 l-5 7 h-18 Z" fill="#c9844e" />
                 <path d="M0 -1 V-26 L14 -6 Z" fill="#ffffff" />
