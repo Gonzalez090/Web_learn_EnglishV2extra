@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { AudioButton } from "@/features/audio/audio-button";
 import { getAudioPlayer, stopAllAudio } from "@/features/audio/audio-player";
+import { VolumeButton } from "@/features/audio/volume-button";
 import { mediaUrl } from "@/features/media/media-url";
 import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
 import { imageFitClass, type VocabCardData } from "@/features/vocab/vocab-card-data";
@@ -148,6 +149,7 @@ export function SpeedTap({
             style={{ width: `${(leftMs / (SPEED_TAP_SECONDS * 1000)) * 100}%` }}
           />
         </div>
+        <VolumeButton />
       </div>
 
       <h1

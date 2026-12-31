@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Suspense } from "react";
 
+import { VolumeButton } from "@/features/audio/volume-button";
 import { UserMenu, UserMenuFallback } from "@/features/auth/user-menu";
 import { Link } from "@/i18n/navigation";
 
@@ -23,9 +24,10 @@ export function AppSidebar() {
         {t("appName")}
       </Link>
       <NavLinks />
-      {/* ล่างสุด แถวเดียว: ภาษา + ธีม ซ้าย · วงกลมบัญชีชิดขวา (ผู้ใช้ขอ 2026-12-08 แบบ Gmail) · ยังไม่ login = ปุ่มเข้าสู่ระบบเต็มแถวถัดไป */}
-      <div className="mt-auto flex flex-wrap items-center gap-2 border-t pt-4">
+      {/* ล่างสุด แถวเดียว: ภาษา + เสียง + ธีม ซ้าย · วงกลมบัญชีชิดขวา (ผู้ใช้ขอ 2026-12-08 แบบ Gmail) · ยังไม่ login = ปุ่มเข้าสู่ระบบเต็มแถวถัดไป */}
+      <div className="mt-auto -mx-2 flex flex-wrap items-center gap-1 border-t px-1 pt-4">
         <LanguageSwitcher />
+        <VolumeButton placement="sidebar" />
         <ThemeToggle label={t("toggleTheme")} />
         <Suspense fallback={<UserMenuFallback />}>
           <UserMenu placement="sidebar" />

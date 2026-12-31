@@ -7,14 +7,19 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FontSizePicker } from "@/components/layout/font-size-picker";
 import { OnboardingGuide } from "@/components/layout/onboarding-guide";
 import { IconTile } from "@/components/ui/icon-tile";
+import { VolumeSettings } from "@/features/audio/volume-settings";
 import { DailyGoalPicker } from "@/features/study-timer/daily-goal-picker";
+import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
 import { routing } from "@/i18n/routing";
 
 /**
- * /settings — ตั้งค่า (spec 6.6): ขนาดตัวอักษร (เล็ก/กลาง/ใหญ่) + เป้าเวลาเรียนต่อวัน · มีผลทันที ไม่มีปุ่มบันทึก
+ * /settings — ตั้งค่า (spec 6.6): ความดังเสียง + ขนาดตัวอักษร (เล็ก/กลาง/ใหญ่) + เป้าเวลาเรียนต่อวัน · มีผลทันที ไม่มีปุ่มบันทึก
  * ค่าเก็บในเครื่อง (localStorage) — เป้าเวลาจะ sync ลงบัญชีในเฟส 10.4 · ปุ่ม "ดูแนะนำการใช้งานอีกครั้ง" (6.6.3)
  * static (ไม่อ่าน session) · ไม่ต้อง login · 6.8.7: การ์ด surface + ไอคอนสีหน้าหัวข้อ (ตัวอักษร = ฟ้า, เป้าเวลา = เหลือง, แนะนำ = ม่วง)
  */
+
+/** เสียงของปุ่ม "ลองฟัง" = คำ hello (อ่าน path จากเนื้อหา — ไฟล์เปลี่ยน version แล้วไม่ต้องแก้ที่นี่) */
+const VOLUME_SAMPLE = loadVocabCards("01-baby", ["hello"])[0]?.audio.word;
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/settings">): Promise<Metadata> {
   const { locale } = await params;
@@ -35,6 +40,9 @@ export default async function SettingsPage({ params }: PageProps<"/[locale]/sett
         <h1 className="font-heading text-2xl font-bold md:text-3xl">{t("title")}</h1>
         <p className="text-base text-muted-foreground">{t("intro")}</p>
       </header>
+      <section aria-labelledby="settings-volume" className="surface p-4 md:p-6">
+        <VolumeSettings samplePath={VOLUME_SAMPLE} />
+      </section>
       <section className="surface p-4 md:p-6">
         <FontSizePicker />
       </section>

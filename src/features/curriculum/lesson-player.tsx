@@ -34,6 +34,7 @@ import { isLessonUnlocked, type UnlockContext } from "./lesson-lock";
 import { type LessonGameResult, saveGameResults } from "@/features/progress/save-game-results";
 import { saveLessonResult, type SaveLessonResultOutcome } from "@/features/progress/save-lesson-result";
 import { isSpeechRecognitionSupported } from "@/features/speech/speech-recognizer";
+import { VolumeButton } from "@/features/audio/volume-button";
 import { StudyTimerBadge } from "@/features/study-timer/study-timer-badge";
 import { VocabCard } from "@/features/vocab/vocab-card";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
@@ -312,6 +313,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
         <div className="flex items-center gap-3">
           {exitIcon}
           <span className="min-w-0 flex-1 text-sm font-semibold text-muted-foreground">{props.stageLabel}</span>
+          <VolumeButton />
         </div>
         <DialoguePlayer
           headingRef={headingRef}
@@ -467,8 +469,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col gap-4 p-4 md:p-8">
       {/* ตัวอักษรขนาดใหญ่บนจอแคบ: ตัวจับเวลาขึ้นบรรทัดใหม่ได้ (ไม่ล้นแนวนอน) */}
-      {/* 6.8.6: แถวบน = ปุ่มกากบาท + แถบความคืบหน้า (เขียว) + เวลา */}
-      <div className="flex items-center gap-3">
+      {/* 6.8.6: แถวบน = ปุ่มกากบาท + แถบความคืบหน้า (เขียว) + เวลา + ความดังเสียง */}
+      <div className="@container flex items-center gap-2 sm:gap-3">
         {exitIcon}
         <div
           role="progressbar"
@@ -485,7 +487,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
           />
         </div>
         {/* ไม่บันทึกผล (หน้า dev) = ไม่นับเวลาเรียนเข้าบัญชีด้วย (แชททดสอบ 13.3.4a2) */}
-        {props.saveResults !== false && <StudyTimerBadge compact />}
+        {/* แถวแคบกว่า 16rem (จอ 320 + ตัวใหญ่): ซ่อนเวลาจากตา (ยังนับอยู่) ให้แถบความคืบหน้ามีที่ — แชททดสอบ 6.10 */}
+        {props.saveResults !== false && <StudyTimerBadge compact className="@max-[16rem]:sr-only" />}
+        <VolumeButton />
       </div>
 
       <div className="flex flex-col gap-2">

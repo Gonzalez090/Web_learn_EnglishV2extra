@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useReducer, useRef, useState, useSyncExternalStore } from "react";
 
 import { onBeforeAudioPlay, stopAllAudio } from "@/features/audio/audio-player";
+import { audibleLevel, readVolume } from "@/features/audio/audio-volume";
 
 import { MIC_IDLE, type MicErrorCode, micReducer } from "./mic-state";
 import { createWebSpeechRecognizer, isSpeechRecognitionSupported, type SpeechRecognizer } from "./speech-recognizer";
@@ -24,12 +25,14 @@ let abortActiveSession: (() => void) | null = null;
 
 /** เสียงสั้น "พร้อมพูด" (สร้างด้วย Web Audio — ไม่ต้องมีไฟล์) */
 function playReadyBeep() {
+  const volume = audibleLevel(readVolume()) / 100;
+  if (volume === 0) return; // ปิดเสียงอยู่
   try {
     const context = new AudioContext();
     const oscillator = context.createOscillator();
     const gain = context.createGain();
     oscillator.frequency.value = 880;
-    gain.gain.setValueAtTime(0.08, context.currentTime);
+    gain.gain.setValueAtTime(0.08 * volume, context.currentTime);
     gain.gain.exponentialRampToValueAtTime(0.0001, context.currentTime + 0.15);
     oscillator.connect(gain).connect(context.destination);
     oscillator.start();

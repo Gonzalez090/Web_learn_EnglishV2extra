@@ -8,5 +8,6 @@
   · `audio-player.ts` (ตัวเล่นตัวเดียวทั้งหน้า: play หยุดเสียงเดิมก่อนเสมอ, stop/stopAllAudio, สถานะ idle/loading/playing/error)
   · `use-audio-player.ts` (hook ผ่าน useSyncExternalStore) · `audio-button.tsx` (ปุ่มลำโพง/เต่า 48px, aria-label + tooltip,
   ข้อความ error ภาษาไทย) · ลองได้ที่หน้า `/dev/ui-preview` (dev-only)
+- ความดัง: `audio-volume.ts` (ค่าเดียวทั้งเว็บ, localStorage) → `audio-output.ts` (el.volume · iPhone/iPad = GainNode) · `volume-button.tsx` (ปุ่ม + กล่อง) · `volume-settings.tsx` (หน้าตั้งค่า) · `volume-slider.tsx` (ชิ้นส่วนร่วม)
 - กฎ: ก่อนเล่นเสียงใหม่ต้องหยุดเสียงเดิมเสมอ (ห้ามซ้อน) · มีคำสั่งหยุดทุกเสียง (ให้ speech เรียกก่อนเปิดไมค์) ·
   คำ/ประโยคใช้ไฟล์ slow แยก · บทสนทนาใช้ playbackRate 0.85 + preservesPitch

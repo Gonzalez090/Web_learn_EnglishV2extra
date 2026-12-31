@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 import { IconTile } from "@/components/ui/icon-tile";
+import { VolumeButton } from "@/features/audio/volume-button";
 import { useStudyBusy } from "@/features/study-timer/study-timer-badge";
 import { isBreakReminderOpen } from "@/features/study-timer/study-timer-store";
 import { Link } from "@/i18n/navigation";
@@ -115,6 +116,7 @@ export function GameShell({
             />
           )}
         </div>
+        <VolumeButton />
       </div>
 
       <h1

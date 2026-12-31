@@ -187,6 +187,18 @@
     }
   },
   "audio": {
+    "volume": {
+      "title": "Volume",
+      "description": "Applies to all sound on the site.",
+      "button": "Volume {level}%",
+      "buttonMuted": "Volume: muted",
+      "up": "Volume up",
+      "down": "Volume down",
+      "mute": "Mute",
+      "unmute": "Unmute",
+      "muted": "Muted",
+      "test": "Test sound"
+    },
     "listen": "Listen",
     "listenSlow": "Listen slowly",
     "play": "Listen: {label}",

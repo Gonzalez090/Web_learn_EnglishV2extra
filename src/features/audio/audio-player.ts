@@ -6,6 +6,8 @@
  * เล่นแค่ไฟล์ที่สร้างไว้แล้ว ไม่เรียก TTS ตอนผู้ใช้กดฟัง
  */
 
+import { type AudioOutput, createAudioOutput } from "./audio-output";
+
 export type AudioErrorCode =
   /** เบราว์เซอร์ไม่ให้เล่น (ยังไม่ได้แตะหน้าจอ / autoplay ถูกปิด) */
   | "not_allowed"
@@ -36,6 +38,8 @@ export type AudioElementLike = Pick<
   | "currentTime"
   | "playbackRate"
   | "preservesPitch"
+  | "volume"
+  | "muted"
   | "error"
   | "paused"
   | "ended"
@@ -58,6 +62,8 @@ export function onBeforeAudioPlay(listener: () => void): () => void {
 
 export function createAudioPlayer(createElement: () => AudioElementLike = () => new Audio()) {
   let element: AudioElementLike | null = null;
+  /** ความดังที่ผู้ใช้ตั้งไว้ (รวมทางของ iPhone/iPad) — สร้างคู่กับ element */
+  let output: AudioOutput | null = null;
   let state: AudioState = IDLE;
   /** เพิ่มทุกครั้งที่เล่น/หยุด — event ของเสียงเก่าที่มาช้าจะถูกทิ้ง */
   let generation = 0;
@@ -103,6 +109,7 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
       if (state.status === "loading" || state.status === "playing") setState({ status: "error", id: state.id, error: errorCodeOf(el) });
     });
     element = el;
+    output = createAudioOutput(el);
     return el;
   }
 
@@ -132,8 +139,16 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
       el.playbackRate = rate;
       el.preservesPitch = preservesPitch;
       el.currentTime = 0;
+      output?.apply();
       try {
         await el.play();
+        const audible = await output?.waitUntilAudible();
+        if (current !== generation) return;
+        if (audible === "resumed") el.currentTime = 0;
+        if (audible === "blocked") {
+          halt(el);
+          setState({ status: "error", id, error: "not_allowed" });
+        }
       } catch (error) {
         if (current !== generation) return; // ถูกเสียงใหม่/stop แทรก (AbortError) — ไม่ใช่ error
         const name = error instanceof Error ? error.name : "";
