@@ -49,7 +49,7 @@
       "phrase": {"en": "I don't tell a stranger where I live.", "th": "ฉันไม่บอกคนแปลกหน้าว่าบ้านอยู่ไหน", "thaiPhonetic": "ไอ-โดนท์-เทล-อะ-สเตรน-เจ้อร์-แวร์-ไอ-ลิฟ"},
       "rolePlay": {"characterId": "mom-emma", "en": "What do you do if someone you don't know asks for your address?", "th": "ถ้าคนที่ไม่รู้จักถามที่อยู่ ลูกจะทำยังไง", "thaiPhonetic": "วัท ดู ยู ดู อิฟ ซัม-วัน ยู โดนท์ โน แอสก์ส ฟอร์ ยัวร์ แอด-เดรส", "acceptedAnswers": ["i don't talk to a stranger", "i don't tell a stranger", "i never tell a stranger where i live"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child looking at unknown adult in park",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
@@ -67,7 +67,7 @@
       "phrase": {"en": "We had a nice conversation on the bus.", "th": "เราคุยกันสนุกมากบนรถบัส", "thaiPhonetic": "วี-แฮด-อะ-ไนซ์-คาน-เว่อร์-เซ-ชั่น-อาน-เดอะ-บัส"},
       "rolePlay": {"characterId": "dad-tom", "en": "Did you meet anyone new on the way home?", "th": "ระหว่างทางกลับบ้านได้รู้จักใครใหม่ไหม", "thaiPhonetic": "ดิด ยู มีท เอ-นี่-วัน นู อาน เดอะ เวย์ โฮม", "acceptedAnswers": ["yes, we had a nice conversation", "we had a conversation on the bus", "i had a nice conversation with a girl"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "two people talking on bus",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
@@ -85,7 +85,7 @@
       "phrase": {"en": "I smile and make eye contact when I say hi.", "th": "ฉันยิ้มและสบตาตอนทักทาย", "thaiPhonetic": "ไอ-สไมล์-แอนด์-เมค-อาย-คาน-แทคท์-เว็น-ไอ-เซย์-ไฮ"},
       "rolePlay": {"characterId": "teacher-anna", "en": "How do you greet a new person?", "th": "หนูทักทายคนที่เพิ่งรู้จักยังไงจ๊ะ", "thaiPhonetic": "ฮาว ดู ยู กรีท อะ นู เพอร์-เซิ่น", "acceptedAnswers": ["i make eye contact", "i smile and make eye contact", "i make eye contact and say hi"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "two people looking at each other smiling",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
@@ -121,7 +121,7 @@
       "phrase": {"en": "I'm the new student. Is this seat free?", "th": "ฉันเป็นนักเรียนใหม่ ที่นั่งนี้ว่างไหม", "thaiPhonetic": "ไอม์-เดอะ-นู-สตู-เดิ้นท์-อิซ-ดิส-ซีท-ฟรี"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Hi! I haven't seen you here before.", "th": "หวัดดี ฉันไม่เคยเห็นเธอที่นี่มาก่อนเลย", "thaiPhonetic": "ไฮ ไอ แฮฟ-เวิ่นท์ ซีน ยู เฮียร์ บิ-ฟอร์", "acceptedAnswers": ["i'm the new student", "i'm a new student here", "hi, i'm the new student"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "new student standing in front of class",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
@@ -143,7 +143,7 @@
       "searchQuery": "two friends sharing headphones",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-guitar"]
     },
     {
       "id": "get-along",
@@ -157,11 +157,11 @@
       "phrase": {"en": "I get along well with my new classmates.", "th": "ฉันเข้ากับเพื่อนร่วมชั้นใหม่ได้ดี", "thaiPhonetic": "ไอ-เก็ท-อะ-ลอง-เวล-วิธ-มาย-นู-แคลส-เมทส์"},
       "rolePlay": {"characterId": "mom-emma", "en": "How are things with your new classmates?", "th": "กับเพื่อนใหม่ในห้องเป็นยังไงบ้างจ๊ะ", "thaiPhonetic": "ฮาว อาร์ ธิงส์ วิธ ยัวร์ นู แคลส-เมทส์", "acceptedAnswers": ["we get along well", "we all get along", "i get along with everyone"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "classmates laughing together",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-schoolboys"]
     },
     {
       "id": "business-card",
@@ -211,7 +211,7 @@
       "phrase": {"en": "Thai is my first language, and I'm learning English.", "th": "ภาษาไทยเป็นภาษาแม่ของฉัน และฉันกำลังเรียนอังกฤษ", "thaiPhonetic": "ไท-อิซ-มาย-เฟิร์สท์-แลง-กวิจ-แอนด์-ไอม์-เลิร์น-นิ่ง-อิง-กลิช"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Do you speak Thai at home?", "th": "เธอพูดไทยที่บ้านเหรอ", "thaiPhonetic": "ดู ยู สปีค ไท แอท โฮม", "acceptedAnswers": ["yes, thai is my first language", "thai is my language", "my first language is thai"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "hello in many languages",
       "stage": 6,
       "lesson": "002-where-are-you-from",
@@ -319,7 +319,7 @@
       "phrase": {"en": "I want to study abroad when I'm older.", "th": "โตขึ้นฉันอยากไปเรียนต่างประเทศ", "thaiPhonetic": "ไอ-วานท์-ทู-สตัด-ดี้-อะ-บรอด-เว็น-ไอม์-โอล-เด้อร์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What do you want to do when you're older?", "th": "โตขึ้นหนูอยากทำอะไรจ๊ะ", "thaiPhonetic": "วัท ดู ยู วานท์ ทู ดู เว็น ยัวร์ โอล-เด้อร์", "acceptedAnswers": ["i want to study abroad", "i want to live abroad", "study abroad"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "student with backpack at airport",
       "stage": 6,
       "lesson": "002-where-are-you-from",
@@ -355,7 +355,7 @@
       "phrase": {"en": "It's night there because the time zone is different.", "th": "ที่นั่นเป็นกลางคืนเพราะอยู่คนละเขตเวลา", "thaiPhonetic": "อิทส์-ไนท์-แดร์-บี-คอส-เดอะ-ไทม์-โซน-อิซ-ดิฟ-เฟอ-เร้นท์"},
       "rolePlay": {"characterId": "brother-max", "en": "Why is Grandma sleeping now? It's daytime!", "th": "ทำไมตอนนี้คุณยายหลับอยู่ล่ะ นี่กลางวันนะ", "thaiPhonetic": "วาย อิซ แกรน-ม่า สลี-ปิ้ง นาว อิทส์ เดย์-ไทม์", "acceptedAnswers": ["she is in a different time zone", "the time zone is different", "it's a different time zone"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "world clocks on wall",
       "stage": 6,
       "lesson": "002-where-are-you-from",
@@ -391,11 +391,11 @@
       "phrase": {"en": "My mom is hardworking, and she never gives up.", "th": "แม่ของฉันขยันและไม่เคยยอมแพ้", "thaiPhonetic": "มาย-มาม-อิซ-ฮาร์ด-เวิร์-คิ่ง-แอนด์-ชี-เน-เว่อร์-กิฟส์-อัพ"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Can you tell me about your mom?", "th": "เล่าเรื่องแม่ของหนูให้ครูฟังหน่อยได้ไหม", "thaiPhonetic": "แคน ยู เทล มี อะ-เบาท์ ยัวร์ มาม", "acceptedAnswers": ["my mom is hardworking", "she is very hardworking", "she is hardworking and kind"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "farmer working in field at sunrise",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing", "jobs"]
+      "tags": ["describing", "jobs", "look-alike-tools"]
     },
     {
       "id": "lazy",
@@ -413,7 +413,7 @@
       "searchQuery": "lazy cat lying on sofa",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-in-bed"]
     },
     {
       "id": "talkative",
@@ -431,7 +431,7 @@
       "searchQuery": "girl talking a lot to friends",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing", "look-alike-talking"]
+      "tags": ["describing", "look-alike-talking", "look-alike-phone-call"]
     },
     {
       "id": "outgoing",
@@ -449,7 +449,7 @@
       "searchQuery": "boy waving happily at group of kids",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-schoolboys"]
     },
     {
       "id": "generous",
@@ -481,7 +481,7 @@
       "phrase": {"en": "My little brother is stubborn and won't wear shoes.", "th": "น้องชายฉันดื้อ ไม่ยอมใส่รองเท้า", "thaiPhonetic": "มาย-ลิ-เดิ้ล-บรา-เธ่อร์-อิซ-สตับ-เบิ้น-แอนด์-โวนท์-แวร์-ชูส์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Why is your brother standing there with no shoes?", "th": "ทำไมน้องยืนเท้าเปล่าอยู่ตรงนั้นล่ะ", "thaiPhonetic": "วาย อิซ ยัวร์ บรา-เธ่อร์ สแตน-ดิ้ง แดร์ วิธ โน ชูส์", "acceptedAnswers": ["my brother is stubborn", "he is so stubborn", "he is stubborn and won't wear shoes"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "stubborn donkey refusing to move",
       "stage": 6,
       "lesson": "003-what-are-you-like",
@@ -539,7 +539,7 @@
       "searchQuery": "girl feeding puppy",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-dog"]
     },
     {
       "id": "ponytail",
@@ -665,7 +665,7 @@
       "searchQuery": "teenage boy with headphones",
       "stage": 6,
       "lesson": "004-what-do-they-look-like",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-guitar"]
     },
     {
       "id": "braid",
@@ -845,7 +845,7 @@
       "searchQuery": "man calling restaurant with calendar",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["food", "look-alike-smartphone"]
+      "tags": ["food", "look-alike-smartphone", "look-alike-phone-call"]
     },
     {
       "id": "cancel",
@@ -863,7 +863,7 @@
       "searchQuery": "crossed out calendar date",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-phone-call"]
     },
     {
       "id": "dress-code",
@@ -895,11 +895,11 @@
       "phrase": {"en": "I want to go there because they have live music.", "th": "ฉันอยากไปที่นั่นเพราะมีดนตรีสด", "thaiPhonetic": "ไอ-วานท์-ทู-โก-แดร์-บี-คอส-เดย์-แฮฟ-ไลฟ์-มิว-สิค"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why do you want to eat there?", "th": "ทำไมอยากไปกินที่นั่น", "thaiPhonetic": "วาย ดู ยู วานท์ ทู อีท แดร์", "acceptedAnswers": ["they have live music", "because they have live music", "i love live music"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "band playing in restaurant",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["music"]
+      "tags": ["music", "look-alike-concert"]
     },
     {
       "id": "ingredient",
@@ -917,7 +917,7 @@
       "searchQuery": "cooking ingredients on table",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-soup", "look-alike-broccoli"]
     },
     {
       "id": "allergic",
@@ -953,7 +953,7 @@
       "searchQuery": "woman eating vegetable meal",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-greens"]
     },
     {
       "id": "garlic",
@@ -989,7 +989,7 @@
       "searchQuery": "fresh ginger root",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-ginger"]
     },
     {
       "id": "lemongrass",
@@ -1007,7 +1007,7 @@
       "searchQuery": "fresh lemongrass stalks",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["fruits-veggies", "look-alike-grass"]
+      "tags": ["fruits-veggies", "look-alike-grass", "look-alike-ginger"]
     },
     {
       "id": "shellfish",
@@ -1025,7 +1025,7 @@
       "searchQuery": "shrimp crab and clams on ice",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-lobster"]
     },
     {
       "id": "mild",
@@ -1043,7 +1043,7 @@
       "searchQuery": "mild yellow curry with rice",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["tastes", "look-alike-soup-bowl"]
+      "tags": ["tastes", "look-alike-soup-bowl", "look-alike-soup"]
     },
     {
       "id": "raw",
@@ -1097,7 +1097,7 @@
       "searchQuery": "plate of chicken main dish",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-plate-of-food"]
+      "tags": ["food", "look-alike-plate-of-food", "look-alike-mash"]
     },
     {
       "id": "appetizer",
@@ -1115,7 +1115,7 @@
       "searchQuery": "small appetizer plate",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-plate-of-food"]
+      "tags": ["food", "look-alike-plate-of-food", "look-alike-bread"]
     },
     {
       "id": "recommend",
@@ -1151,7 +1151,7 @@
       "searchQuery": "sliced medium rare steak",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-steak"]
     },
     {
       "id": "grilled-fish",
@@ -1187,7 +1187,7 @@
       "searchQuery": "bowl of mashed potatoes",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-soup-bowl"]
+      "tags": ["food", "look-alike-soup-bowl", "look-alike-mash"]
     },
     {
       "id": "garlic-bread",
@@ -1223,7 +1223,7 @@
       "searchQuery": "pouring dressing on salad",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-greens"]
     },
     {
       "id": "sparkling-water",
@@ -1291,7 +1291,7 @@
       "phrase": {"en": "Can I speak to the manager, please?", "th": "ขอคุยกับผู้จัดการได้ไหม", "thaiPhonetic": "แคน-ไอ-สปีค-ทู-เดอะ-แมน-นิ-เจ้อร์-พลีส"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Sorry, I don't know how to fix this problem.", "th": "ขอโทษครับ ผมไม่รู้จะแก้ปัญหานี้ยังไง", "thaiPhonetic": "ซา-รี่ ไอ โดนท์ โน ฮาว ทู ฟิกซ์ ดิส พรา-เบลิ่ม", "acceptedAnswers": ["can i talk to the manager", "where is the manager", "i want to see the manager"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "restaurant manager in suit",
       "stage": 6,
       "lesson": "009-something-is-wrong",
@@ -1309,7 +1309,7 @@
       "phrase": {"en": "My tea is lukewarm. Can you heat it up?", "th": "ชาของฉันไม่ค่อยร้อน ช่วยอุ่นให้หน่อยได้ไหม", "thaiPhonetic": "มาย-ที-อิซ-ลูค-วอร์ม-แคน-ยู-ฮีท-อิท-อัพ"},
       "rolePlay": {"characterId": "barista-chloe", "en": "Is your tea hot enough?", "th": "ชาร้อนพอไหมคะ", "thaiPhonetic": "อิซ ยัวร์ ที ฮาท อิ-นัฟ", "acceptedAnswers": ["no, it's lukewarm", "my tea is lukewarm", "it is only lukewarm"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person holding cup looking disappointed",
       "stage": 6,
       "lesson": "009-something-is-wrong",
@@ -1367,7 +1367,7 @@
       "searchQuery": "puzzle with missing piece",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-puzzle"]
     },
     {
       "id": "replace",
@@ -1439,7 +1439,7 @@
       "searchQuery": "customer checking restaurant bill",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-paper"]
     },
     {
       "id": "straight-ahead",

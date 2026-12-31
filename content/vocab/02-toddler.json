@@ -6130,7 +6130,7 @@
       "audioPhraseSlow": "audio/phrases/slow/broccoli.mp3",
       "stage": 2,
       "lesson": "034-fruits-and-veggies",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-broccoli"]
     },
     {
       "id": "pear",

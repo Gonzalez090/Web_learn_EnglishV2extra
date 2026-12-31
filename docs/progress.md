@@ -4007,7 +4007,17 @@
         · ตรวจ: check-place-06 27 ไฟล์ 3,800 เคส ไม่ผ่าน 0 · คำอ่าน 0/0 · media:check ผิดพลาด 0 (คำเตือน 5,361) · tsc + eslint ผ่าน
         · เครื่องมือ: scratchpad 539673602021/place6 — places-06e.mjs · gen-places-06.mjs · check-place-06.ts
         · แชททดสอบรอบ 1 ไม่ผ่าน 3 (คำพูดตัวละครไม่เข้ากับคำตอบที่ยอมรับ): แลกเงิน "No, it's free" → "It's free to use" · โรงแรม บอกรหัสไวไฟ/เวลาคืนเงินประกันให้ชัด · เพิ่มคำตอบธรรมชาติ ~27 แบบ (ออฟฟิศรับ "ไม่เคยทำงาน" ด้วย) · เพดาน 10 แบบต่อเทิร์น
-        · ถัดไป: 13.6.4 ภาพ Stage 6
+        · ถัดไป: 13.6.4b ภาพบท 011–014 + 016–019
+  - 13.6.4 ภาพคำศัพท์ Stage 6 (640 คำ) — หลักเดียวกับ 13.5.4 · ขั้นละ 2 หน่วย (บทสอน 8 บท = 80 คำ) · a–h → ภาพ AI
+        · เครื่องมือ scratchpad 539673602021/img6 (คัดจาก img5 · ชี้ 06-grade-school)
+  - [x] 13.6.4a ภาพบท 001–004 + 006–009 (69/80 คำ · needsAi 11) — แชททดสอบผ่าน 2026-12-31 (รอบ 2 + tag lazy in-bed ไม่ต้องรอบ 3 · บัญชีจริงไม่ได้เขียน)
+        · needsAi (ค้น 2–4 คำค้นแล้วไม่ตรงความหมาย): introduce · last-name · translate · host-family · allergic · recommend · kids-menu · complain · undercooked · stale · soggy
+        · เบลอตัวหนังสือ: booth · waiting-list (หัวกระดาษ) · language (คำว่า HELLO) · accent (ตู้โทรศัพท์ลอนดอน) · time-zone (ชื่อเมือง) · overcharge (ชื่อร้าน ใบเสร็จฝรั่งเศส) · country (ชื่อเรือ)
+        · เสียงตามคนในภาพ: → male stranger eye-contact new-student get-along stubborn live-music manager · → female conversation language abroad time-zone hardworking lukewarm
+        · tag ภาพคล้าย: phone-call (talkative confirm cancel) · schoolboys (outgoing get-along) · guitar (in-common teenager) · ginger (ginger lemongrass) · mash (main-course mashed-potatoes) · appetizer +bread
+        · ตรวจ slug ที่มาทุกภาพแล้ว · media:check ผิดพลาด 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน · แผ่นรวม ca1, ca2
+        · แชททดสอบรอบ 1 ไม่ผ่าน → แก้: lazy.v2 เด็กชายนอนเล่นบนโซฟา (v1 ผู้หญิงไหล่เปลือยบนเตียง — ภาพคนบนเตียงต้องแต่งตัวมิดชิด) · accent เบลอ PULL · replace.v2 แก้วแตกสว่างชัด · sesame-seeds.v2 งาขาว · cancel ครอปครึ่งตัวบน · soggy → รอ AI (ขนมปังชุ่มซอส)
+          · tag ข้าม Stage (หน้าทบทวนใช้คำข้าม Stage): puzzle · concert · lobster · soup · greens · steak (+S5 steak) · broccoli (+S2 broccoli) · tools · dog · paper → ชุดต่อไปเช็กคำ Stage ก่อนหน้าด้วย · ตัวตรวจ check-vocab-05 (เก่า) ตก 1 ข้อเพราะมองไม่เห็น S6: steak คู่กับ medium-rare — นับทั้งเว็บแล้วมีคู่จริง
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)
