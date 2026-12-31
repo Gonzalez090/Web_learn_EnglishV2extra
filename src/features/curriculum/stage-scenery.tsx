@@ -6,7 +6,9 @@ import { farmScene } from "./stage-scene-farm";
 import { forestScene } from "./stage-scene-forest";
 import { gardenScene } from "./stage-scene-garden";
 import { BOB, DRIFT, Place, type StageScene } from "./stage-scene-parts";
+import { savannaScene } from "./stage-scene-savanna";
 import { seaScene } from "./stage-scene-sea";
+import { snowScene } from "./stage-scene-snow";
 
 /**
  * ฉากประจำ Stage + สัตว์ (6.9 — ผู้ใช้สั่ง 2026-12-31: แต่ละ Stage ฉากไม่ซ้ำ มีสัตว์ที่อยู่ในที่แบบนั้น)
@@ -22,6 +24,8 @@ export const STAGE_SCENES: Partial<Record<string, StageScene>> = {
   "02-toddler": farmScene,
   "03-preschool": forestScene,
   "04-kindergarten": gardenScene,
+  "05-early-grade": savannaScene,
+  "06-grade-school": snowScene,
 };
 
 export function SceneScenery({
@@ -55,7 +59,7 @@ export function SceneScenery({
         const delay = { animationDelay: `${-(index % 5) * 0.7}s` };
         return (
           <span key={index}>
-            <Place style={{ left: x <= 50 ? "84%" : "12%", top: `${y + 2.25}rem` }}>
+            <Place style={{ left: x <= 50 ? "84%" : "12%", top: `${y + 2.25}rem` }} className={!centered && !scene.textureUnderAnimals ? "@min-[34rem]:hidden" : undefined}>
               <scene.Texture />
             </Place>
             <Place style={style} className={cn("-translate-y-1/2", centered ? "-translate-x-1/2" : "hidden @min-[34rem]:block")}>

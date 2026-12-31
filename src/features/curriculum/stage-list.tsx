@@ -169,6 +169,7 @@ function CurrentStageCard({ stage, done, mapHref }: { stage: StageCard; done: nu
 
 function StageItem({ stage, status, previous, hasMap }: { stage: StageCard; status: Status; previous: number; hasMap: boolean }) {
   const t = useTranslations("stageList");
+  const tMap = useTranslations("stageMap");
   const linked = hasMap && status !== "locked";
   const badge =
     status === "done" ? (
@@ -197,7 +198,11 @@ function StageItem({ stage, status, previous, hasMap }: { stage: StageCard; stat
         <p className="text-sm text-muted-foreground">{t("stageAge", { number: stage.number, age: stage.ageLabel })}</p>
         <h3 className="font-heading text-base font-bold">
           {linked ? (
-            <Link href={`/stage/${stage.slug}`} className="outline-none after:absolute after:inset-0 after:rounded-[inherit]">
+            <Link
+              href={`/stage/${stage.slug}`}
+              aria-label={tMap("title", { number: stage.number, name: stage.name })}
+              className="outline-none after:absolute after:inset-0 after:rounded-[inherit]"
+            >
               {stage.name}
             </Link>
           ) : (

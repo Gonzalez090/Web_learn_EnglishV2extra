@@ -67,6 +67,7 @@ export const seaScene: StageScene = {
   dotEdge: "stroke-[#5fb0d6] dark:stroke-transparent",
   Horizon: SeaHorizon,
   Texture: Wave,
+  textureUnderAnimals: true,
   decor: [
     { Art: SeaTurtle, width: 8.5 },
     { Art: OrangeFish, width: 7 },

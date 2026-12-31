@@ -22,6 +22,8 @@ export type StageScene = {
   Horizon: ComponentType;
   /** ลายพื้นเล็กๆ ทุกแถว เช่น คลื่น กอหญ้า */
   Texture: ComponentType;
+  /** ลายพื้นอยู่ใต้ตัวสัตว์ได้ (คลื่น) · ไม่ใส่ = จอกว้างซ่อนในแถวที่มีสัตว์ฝั่งเดียวกัน */
+  textureUnderAnimals?: boolean;
   /** วนตามลำดับบท · ตัวที่ 1, 5, 9, 13 อยู่ข้างวงกลางจอ (จอมือถือเห็นตัวเหล่านี้) */
   decor: Decor[];
   /** ตัวเล็กระหว่างแถวบนจอแคบ */
@@ -103,12 +105,14 @@ export function Tree() {
   );
 }
 
-export function Pine() {
+/** snowy = มีหิมะบนยอด */
+export function Pine({ snowy = false }: { snowy?: boolean }) {
   return (
     <svg viewBox="-28 -74 56 76" className="block h-auto w-full">
       <rect x="-4" y="-10" width="8" height="12" fill="#7b5232" />
       <path d="M-26 -8 L0 -44 L26 -8Z" className="fill-[#267a50] dark:fill-[#1d5c3d]" />
       <path d="M-21 -26 L0 -58 L21 -26Z M-15 -44 L0 -72 L15 -44Z" className="fill-[#2f8a5c] dark:fill-[#246b48]" />
+      {snowy && <path d="M-15 -44 L0 -72 L15 -44 Q8 -50 4 -45 Q0 -52 -5 -45 Q-9 -50 -15 -44Z M-13 -8 q6 -7 13 0Z M4 -26 q6 -7 13 0Z" className="fill-white dark:fill-[#c3d4e4]" />}
     </svg>
   );
 }

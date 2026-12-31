@@ -1,3 +1,5 @@
+import { cn } from "@/lib/utils";
+
 import { Bee, Ladybug, OrangeButterfly, PinkButterfly, PondFrog } from "./stage-animals-garden";
 import { Cloud, Flower, Place, Sky, Tuft, type StageScene } from "./stage-scene-parts";
 
@@ -19,7 +21,7 @@ function GardenHorizon() {
         </svg>
       </Place>
       {[5, 12, 19, 81, 88, 95].map((left, index) => (
-        <Place key={left} style={{ left: `${left}%`, bottom: "0.25rem", width: "2.25rem" }} className="-translate-x-1/2">
+        <Place key={left} style={{ left: `${left}%`, bottom: "0.25rem", width: "2.25rem" }} className={cn("-translate-x-1/2", (index === 0 || index === 5) && "hidden @min-[24rem]:block")}>
           <Flower c={PETALS[index % 3]} />
         </Place>
       ))}

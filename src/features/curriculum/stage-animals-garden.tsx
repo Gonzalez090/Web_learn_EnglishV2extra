@@ -12,9 +12,9 @@ export function PinkButterfly() {
       <circle cx="34" cy="-26" r="9" fill="#ffd1e6" />
       <circle cx="-24" cy="22" r="6" fill="#d9bdf7" />
       <circle cx="24" cy="22" r="6" fill="#d9bdf7" />
-      <path d="M-2 -20 Q-6 -36 -14 -38 M2 -20 Q6 -36 14 -38" fill="none" stroke="#4b3a5e" strokeWidth="2.5" />
-      <rect x="-5" y="-16" width="10" height="42" rx="5" fill="#4b3a5e" />
-      <circle cx="0" cy="-17" r="8" fill="#4b3a5e" />
+      <path d="M-2 -20 Q-6 -36 -14 -38 M2 -20 Q6 -36 14 -38" fill="none" className="stroke-[#4b3a5e] dark:stroke-[#a994c9]" strokeWidth="2.5" />
+      <rect x="-5" y="-16" width="10" height="42" rx="5" className="fill-[#4b3a5e] dark:fill-[#a994c9]" />
+      <circle cx="0" cy="-17" r="8" className="fill-[#4b3a5e] dark:fill-[#a994c9]" />
       <circle cx="-3" cy="-18" r="1.8" fill="#fff" />
       <circle cx="3" cy="-18" r="1.8" fill="#fff" />
     </Art>
@@ -31,9 +31,9 @@ export function OrangeButterfly() {
       <circle cx="34" cy="-26" r="9" fill="#ffe6ad" />
       <circle cx="-24" cy="22" r="6" fill="#d9bdf7" />
       <circle cx="24" cy="22" r="6" fill="#d9bdf7" />
-      <path d="M-2 -20 Q-6 -36 -14 -38 M2 -20 Q6 -36 14 -38" fill="none" stroke="#4b3a5e" strokeWidth="2.5" />
-      <rect x="-5" y="-16" width="10" height="42" rx="5" fill="#4b3a5e" />
-      <circle cx="0" cy="-17" r="8" fill="#4b3a5e" />
+      <path d="M-2 -20 Q-6 -36 -14 -38 M2 -20 Q6 -36 14 -38" fill="none" className="stroke-[#4b3a5e] dark:stroke-[#a994c9]" strokeWidth="2.5" />
+      <rect x="-5" y="-16" width="10" height="42" rx="5" className="fill-[#4b3a5e] dark:fill-[#a994c9]" />
+      <circle cx="0" cy="-17" r="8" className="fill-[#4b3a5e] dark:fill-[#a994c9]" />
       <circle cx="-3" cy="-18" r="1.8" fill="#fff" />
       <circle cx="3" cy="-18" r="1.8" fill="#fff" />
     </Art>
@@ -59,9 +59,9 @@ export function Bee() {
 export function Ladybug() {
   return (
     <Art>
-      <path d="M-26 6 L-40 0 M-24 20 L-40 26 M26 6 L40 0 M24 20 L40 26" fill="none" stroke="#33303a" strokeWidth="4" />
-      <path d="M-6 -28 Q-10 -42 -20 -42 M6 -28 Q10 -42 20 -42" fill="none" stroke="#33303a" strokeWidth="3" />
-      <circle cx="0" cy="-18" r="16" fill="#33303a" />
+      <path d="M-26 6 L-40 0 M-24 20 L-40 26 M26 6 L40 0 M24 20 L40 26" fill="none" className="stroke-[#33303a] dark:stroke-[#9d98b0]" strokeWidth="4" />
+      <path d="M-6 -28 Q-10 -42 -20 -42 M6 -28 Q10 -42 20 -42" fill="none" className="stroke-[#33303a] dark:stroke-[#9d98b0]" strokeWidth="3" />
+      <circle cx="0" cy="-18" r="16" className="fill-[#33303a] dark:fill-[#6a657d]" />
       <ellipse cx="0" cy="12" rx="32" ry="30" fill="#ec4438" />
       <path d="M0 -17 V42" fill="none" stroke="#33303a" strokeWidth="3" />
       <circle cx="-15" cy="2" r="6" fill="#33303a" />
