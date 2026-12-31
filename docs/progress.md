@@ -4038,6 +4038,18 @@
         · ตรวจ slug ที่มาทุกภาพแล้ว · media:check ผิดพลาด 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน · แผ่นรวม ca1, ca2
         · แชททดสอบรอบ 1 ไม่ผ่าน → แก้: lazy.v2 เด็กชายนอนเล่นบนโซฟา (v1 ผู้หญิงไหล่เปลือยบนเตียง — ภาพคนบนเตียงต้องแต่งตัวมิดชิด) · accent เบลอ PULL · replace.v2 แก้วแตกสว่างชัด · sesame-seeds.v2 งาขาว · cancel ครอปครึ่งตัวบน · soggy → รอ AI (ขนมปังชุ่มซอส)
           · tag ข้าม Stage (หน้าทบทวนใช้คำข้าม Stage): puzzle · concert · lobster · soup · greens · steak (+S5 steak) · broccoli (+S2 broccoli) · tools · dog · paper → ชุดต่อไปเช็กคำ Stage ก่อนหน้าด้วย · ตัวตรวจ check-vocab-05 (เก่า) ตก 1 ข้อเพราะมองไม่เห็น S6: steak คู่กับ medium-rare — นับทั้งเว็บแล้วมีคู่จริง
+  - [x] 13.6.4b ภาพบท 011–014 + 016–019 (66/80 คำ · needsAi 14) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + แก้ข้อความ/เบลอเพิ่ม ไม่ต้องรอบ 2 · บัญชีจริง: เวลาเรียนวันนี้อาจเพิ่มไม่กี่วินาที)
+        · เครื่องมือ scratchpad 560182676374/img6 (คัดจาก 539673602021/img6 · tags4b.cjs, fix4b.cjs)
+        · needsAi (ค้น 2–4 คำค้นแล้วไม่ตรงความหมาย): bus-route · bus-pass · motorcycle-taxi · drop-off · pull-over · u-turn · quality · free-sample · refund · exchange · warranty · gift-card · tracking-number · scratch
+        · ลบคำบนป้ายที่เฉลยคำตอบ (ทาสีพื้นป้าย): detour · one-way-street · speed-limit (เหลือเลข 30 ตรงประโยค) · shopping-list (เหลือรายการ Butter, Eggs ฯลฯ)
+        · เบลอตัวหนังสือ/ยี่ห้อ: last-stop · rush-hour · transfer · convenience-store · hair-salon · half-price (เหลือ -50%) · membership-card · construction-site · qr-code · ครอปขยาย meter
+        · เสียงตามคนในภาพ: bargain → female
+        · tag ภาพคล้าย 118 คำ (S1–S6) กลุ่มใหม่ เช่น road-sign, restroom, bus-stop, crosswalk, hard-hat, uniform, plug, trash, lotion, dishes, sale, used-books · ไม่มี tag เดี่ยวทั้งเว็บ
+        · ตรวจ slug ที่มาทุกภาพแล้ว · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,027 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน · แผ่นรวม cb1, cb2
+        · check-vocab-05 ตก 6 ข้อเพราะตัวตรวจเก่ามองไม่เห็นคู่ใน S6 (นับทั้งเว็บแล้วมีคู่จริง)
+        · ข้อเสนอที่ทำ: commute ประโยค by bus → by train · detergent คำแปล → ผงซักฟอก (+บทสนทนา 017) · เอา tag pump-bottle ออก (detergent, dish-soap) · bargain เบลอชื่อร้านบนถุง · half-price เห็น % ครบ
+        · ค้างไว้ทำรอบภาพ AI (ไม่บังคับ): membership-card (บัตรลายคลื่นคล้ายบัตรแตะจ่าย)
+        · ถัดไป: 13.6.4c ภาพบท 021–024 + 026–029
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)

@@ -1475,7 +1475,7 @@
       "searchQuery": "path through park grass",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-street-walk", "look-alike-forest-walk", "look-alike-tree"]
     },
     {
       "id": "directions",
@@ -1493,7 +1493,7 @@
       "searchQuery": "tourist asking local for directions with map",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["places", "look-alike-map"]
+      "tags": ["places", "look-alike-map", "look-alike-tourist"]
     },
     {
       "id": "get-lost",
@@ -1511,7 +1511,7 @@
       "searchQuery": "confused girl with map on street",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["places", "look-alike-map"]
+      "tags": ["places", "look-alike-map", "look-alike-tourist"]
     },
     {
       "id": "nearby",
@@ -1529,7 +1529,7 @@
       "searchQuery": "restroom sign on street",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-restroom", "look-alike-road-sign"]
     },
     {
       "id": "walking-distance",
@@ -1547,7 +1547,7 @@
       "searchQuery": "people walking on city sidewalk",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["location-words"]
+      "tags": ["location-words", "look-alike-street-walk"]
     },
     {
       "id": "dead-end",
@@ -1565,7 +1565,7 @@
       "searchQuery": "dead end road with wall",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["places", "look-alike-road"]
+      "tags": ["places", "look-alike-road", "look-alike-road-sign"]
     },
     {
       "id": "one-way-street",
@@ -1583,7 +1583,7 @@
       "searchQuery": "one way street with arrow",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["places", "look-alike-road"]
+      "tags": ["places", "look-alike-road", "look-alike-road-sign"]
     },
     {
       "id": "detour",
@@ -1601,7 +1601,7 @@
       "searchQuery": "road detour orange arrow",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["places", "look-alike-road"]
+      "tags": ["places", "look-alike-road", "look-alike-road-sign"]
     },
     {
       "id": "pedestrian",
@@ -1619,7 +1619,7 @@
       "searchQuery": "people crossing at crosswalk",
       "stage": 6,
       "lesson": "011-asking-the-way",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-crosswalk", "look-alike-street-walk"]
     },
     {
       "id": "transfer",
@@ -1637,7 +1637,7 @@
       "searchQuery": "passengers changing trains",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["vehicles", "look-alike-train"]
+      "tags": ["vehicles", "look-alike-train", "look-alike-crowd"]
     },
     {
       "id": "bus-route",
@@ -1684,8 +1684,8 @@
       "ipa": "/kəˈmjuːt/",
       "exampleSentence": {"en": "Many people commute to the city by train.", "th": "หลายคนเดินทางเข้าเมืองด้วยรถไฟ"},
       "substitutes": [],
-      "phrase": {"en": "I commute to school by bus every day.", "th": "ฉันเดินทางไปกลับโรงเรียนด้วยรถเมล์ทุกวัน", "thaiPhonetic": "ไอ-คะ-มิวท์-ทู-สคูล-บาย-บัส-เอฟ-วรี-เดย์"},
-      "rolePlay": {"characterId": "teacher-anna", "en": "How do you get to school?", "th": "หนูมาโรงเรียนยังไงจ๊ะ", "thaiPhonetic": "ฮาว ดู ยู เก็ท ทู สคูล", "acceptedAnswers": ["i commute by bus", "i commute to school by bus", "i commute by train"]},
+      "phrase": {"en": "I commute to school by train every day.", "th": "ฉันเดินทางไปกลับโรงเรียนด้วยรถไฟทุกวัน", "thaiPhonetic": "ไอ-คะ-มิวท์-ทู-สคูล-บาย-เทรน-เอฟ-วรี-เดย์"},
+      "rolePlay": {"characterId": "teacher-anna", "en": "How do you get to school?", "th": "หนูมาโรงเรียนยังไงจ๊ะ", "thaiPhonetic": "ฮาว ดู ยู เก็ท ทู สคูล", "acceptedAnswers": ["i commute by bus", "i commute to school by train", "i commute to school by bus", "i commute by train"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "commuters on train in morning",
@@ -1727,7 +1727,7 @@
       "searchQuery": "bus at final stop",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["vehicles", "look-alike-bus"]
+      "tags": ["vehicles", "look-alike-bus", "look-alike-bus-stop"]
     },
     {
       "id": "rush-hour",
@@ -1745,7 +1745,7 @@
       "searchQuery": "crowded subway at rush hour",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-train", "look-alike-crowd"]
     },
     {
       "id": "bus-driver",
@@ -1763,7 +1763,7 @@
       "searchQuery": "bus driver at wheel",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["jobs", "look-alike-bus"]
+      "tags": ["jobs", "look-alike-bus", "look-alike-uniform"]
     },
     {
       "id": "motorcycle-taxi",
@@ -1799,7 +1799,7 @@
       "searchQuery": "coins in hand",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-money"]
     },
     {
       "id": "taxi-stand",
@@ -1817,7 +1817,7 @@
       "searchQuery": "taxis lined up at stand",
       "stage": 6,
       "lesson": "013-taking-a-taxi",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-car"]
     },
     {
       "id": "destination",
@@ -1907,7 +1907,7 @@
       "searchQuery": "bag on car back seat",
       "stage": 6,
       "lesson": "013-taking-a-taxi",
-      "tags": ["vehicles", "look-alike-car-seat"]
+      "tags": ["vehicles", "look-alike-car-seat", "look-alike-car"]
     },
     {
       "id": "speed-limit",
@@ -1961,7 +1961,7 @@
       "searchQuery": "baby in car seat",
       "stage": 6,
       "lesson": "013-taking-a-taxi",
-      "tags": ["baby-things", "look-alike-car-seat"]
+      "tags": ["baby-things", "look-alike-car-seat", "look-alike-sleeping-baby"]
     },
     {
       "id": "u-turn",
@@ -1997,7 +1997,7 @@
       "searchQuery": "busy downtown street",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-city"]
+      "tags": ["places", "look-alike-city", "look-alike-crosswalk"]
     },
     {
       "id": "convenience-store",
@@ -2015,7 +2015,7 @@
       "searchQuery": "convenience store front at night",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-shop"]
+      "tags": ["places", "look-alike-shop", "look-alike-shelf"]
     },
     {
       "id": "monument",
@@ -2051,7 +2051,7 @@
       "searchQuery": "embassy building with flag",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-building"]
+      "tags": ["places", "look-alike-building", "look-alike-flag"]
     },
     {
       "id": "construction-site",
@@ -2069,7 +2069,7 @@
       "searchQuery": "construction site with crane",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-hard-hat"]
     },
     {
       "id": "office-building",
@@ -2087,7 +2087,7 @@
       "searchQuery": "glass office building",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-building"]
+      "tags": ["places", "look-alike-building", "look-alike-city"]
     },
     {
       "id": "suburb",
@@ -2105,7 +2105,7 @@
       "searchQuery": "suburban houses with lawns",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-house-outside"]
     },
     {
       "id": "hair-salon",
@@ -2123,7 +2123,7 @@
       "searchQuery": "woman at hair salon",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-hair-tools"]
     },
     {
       "id": "flea-market",
@@ -2141,7 +2141,7 @@
       "searchQuery": "flea market with old things",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-market"]
+      "tags": ["places", "look-alike-market", "look-alike-lamp"]
     },
     {
       "id": "church",
@@ -2195,7 +2195,7 @@
       "searchQuery": "stylish man in sunglasses",
       "stage": 6,
       "lesson": "016-trying-on-clothes",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-glasses", "look-alike-suit"]
     },
     {
       "id": "loose",
@@ -2285,7 +2285,7 @@
       "searchQuery": "wool sweater and yarn",
       "stage": 6,
       "lesson": "016-trying-on-clothes",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-knit"]
     },
     {
       "id": "outfit",
@@ -2303,7 +2303,7 @@
       "searchQuery": "complete outfit laid on bed",
       "stage": 6,
       "lesson": "016-trying-on-clothes",
-      "tags": ["clothes", "look-alike-dress"]
+      "tags": ["clothes", "look-alike-dress", "look-alike-sweater-shirt"]
     },
     {
       "id": "blouse",
@@ -2321,7 +2321,7 @@
       "searchQuery": "white blouse on hanger",
       "stage": 6,
       "lesson": "016-trying-on-clothes",
-      "tags": ["clothes", "look-alike-shirt"]
+      "tags": ["clothes", "look-alike-shirt", "look-alike-sweater-shirt"]
     },
     {
       "id": "high-heels",
@@ -2339,7 +2339,7 @@
       "searchQuery": "red high heels",
       "stage": 6,
       "lesson": "016-trying-on-clothes",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-shoes"]
     },
     {
       "id": "detergent",
@@ -2348,16 +2348,16 @@
       "thaiMeaning": "ผงซักฟอก/น้ำยาซักผ้า",
       "thaiPhonetic": "ดิ-เทอร์-เจิ้นท์",
       "ipa": "/dɪˈtɜːrdʒənt/",
-      "exampleSentence": {"en": "Put a little detergent in the washing machine.", "th": "ใส่น้ำยาซักผ้าลงในเครื่องซักผ้านิดหน่อย"},
+      "exampleSentence": {"en": "Put a little detergent in the washing machine.", "th": "ใส่ผงซักฟอกลงในเครื่องซักผ้านิดหน่อย"},
       "substitutes": [],
-      "phrase": {"en": "We're out of detergent, so I can't wash my jeans.", "th": "น้ำยาซักผ้าหมด ฉันเลยซักยีนส์ไม่ได้", "thaiPhonetic": "เวียร์-เอาท์-อัฟ-ดิ-เทอร์-เจิ้นท์-โซ-ไอ-แคนท์-วาช-มาย-จีนส์"},
+      "phrase": {"en": "We're out of detergent, so I can't wash my jeans.", "th": "ผงซักฟอกหมด ฉันเลยซักยีนส์ไม่ได้", "thaiPhonetic": "เวียร์-เอาท์-อัฟ-ดิ-เทอร์-เจิ้นท์-โซ-ไอ-แคนท์-วาช-มาย-จีนส์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are your jeans still dirty?", "th": "ทำไมกางเกงยีนส์ยังสกปรกอยู่ล่ะ", "thaiPhonetic": "วาย อาร์ ยัวร์ จีนส์ สติล เดอร์-ดี้", "acceptedAnswers": ["we're out of detergent", "there is no detergent", "we need more detergent"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "laundry detergent bottle",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["chores", "look-alike-pump-bottle"]
+      "tags": ["chores", "look-alike-laundry"]
     },
     {
       "id": "light-bulb",
@@ -2375,7 +2375,7 @@
       "searchQuery": "light bulb",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-lamp"]
     },
     {
       "id": "toilet-paper",
@@ -2411,7 +2411,7 @@
       "searchQuery": "white extension cord",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-plug"]
     },
     {
       "id": "trash-bag",
@@ -2429,7 +2429,7 @@
       "searchQuery": "black trash bag tied",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["chores", "look-alike-bag"]
+      "tags": ["chores", "look-alike-bag", "look-alike-trash"]
     },
     {
       "id": "razor",
@@ -2447,7 +2447,7 @@
       "searchQuery": "shaving razor",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-bath-stick"]
     },
     {
       "id": "hand-lotion",
@@ -2465,7 +2465,7 @@
       "searchQuery": "applying hand cream",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["self-care"]
+      "tags": ["self-care", "look-alike-lotion"]
     },
     {
       "id": "paper-towel",
@@ -2501,7 +2501,7 @@
       "searchQuery": "dish soap bottle by sink",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["kitchen", "look-alike-pump-bottle"]
+      "tags": ["kitchen", "look-alike-dishes"]
     },
     {
       "id": "clothespin",
@@ -2519,7 +2519,7 @@
       "searchQuery": "clothespins on line",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-laundry"]
     },
     {
       "id": "bargain",
@@ -2533,11 +2533,11 @@
       "phrase": {"en": "I got a bargain! It was only five dollars.", "th": "ฉันได้ของถูกมา แค่ห้าดอลลาร์เอง", "thaiPhonetic": "ไอ-กาท-อะ-บาร์-เกิ้น-อิท-วัซ-โอน-ลี่-ไฟว์-ดา-เล่อร์ส"},
       "rolePlay": {"characterId": "mom-emma", "en": "Did you pay a lot for that shirt?", "th": "เสื้อตัวนั้นแพงไหมลูก", "thaiPhonetic": "ดิด ยู เพย์ อะ ลาท ฟอร์ แดท เชิ้ร์ท", "acceptedAnswers": ["no, it was a bargain", "it was a bargain", "i got a bargain"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "happy shopper with sale bag",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-shopper"]
     },
     {
       "id": "half-price",
@@ -2555,7 +2555,7 @@
       "searchQuery": "fifty percent off sale tag",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-sale", "look-alike-used-books"]
     },
     {
       "id": "secondhand",
@@ -2573,7 +2573,7 @@
       "searchQuery": "secondhand bookshop shelves",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-used-books"]
     },
     {
       "id": "quality",
@@ -2609,7 +2609,7 @@
       "searchQuery": "boy looking at toy price with coins",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-pants"]
     },
     {
       "id": "vendor",
@@ -2627,7 +2627,7 @@
       "searchQuery": "street vendor selling fruit",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["jobs", "look-alike-market"]
+      "tags": ["jobs", "look-alike-market", "look-alike-fruit"]
     },
     {
       "id": "window-shopping",
@@ -2771,7 +2771,7 @@
       "searchQuery": "barcode on package",
       "stage": 6,
       "lesson": "019-returning-and-paying",
-      "tags": ["shopping"]
+      "tags": ["shopping", "look-alike-code"]
     },
     {
       "id": "customer-service",
@@ -2789,7 +2789,7 @@
       "searchQuery": "customer service desk with headset",
       "stage": 6,
       "lesson": "019-returning-and-paying",
-      "tags": ["shopping", "look-alike-counter"]
+      "tags": ["shopping", "look-alike-counter", "look-alike-headset"]
     },
     {
       "id": "gift-card",
@@ -2843,7 +2843,7 @@
       "searchQuery": "phone scanning qr code",
       "stage": 6,
       "lesson": "019-returning-and-paying",
-      "tags": ["shopping", "look-alike-smartphone"]
+      "tags": ["shopping", "look-alike-smartphone", "look-alike-code", "look-alike-phone"]
     },
     {
       "id": "membership-card",

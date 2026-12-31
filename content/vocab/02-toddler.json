@@ -1875,7 +1875,7 @@
       "audioPhraseSlow": "audio/phrases/slow/plate.mp3",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup", "look-alike-plate"]
+      "tags": ["cleanup", "look-alike-plate", "look-alike-dishes"]
     },
     {
       "id": "napkin",
@@ -4198,7 +4198,7 @@
       "audioPhraseSlow": "audio/phrases/slow/store.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-store", "look-alike-hardware-store", "look-alike-pet-shop", "look-alike-discount"]
+      "tags": ["places", "look-alike-store", "look-alike-hardware-store", "look-alike-pet-shop", "look-alike-discount", "look-alike-shelf"]
     },
     {
       "id": "school",
@@ -4313,7 +4313,7 @@
       "audioPhraseSlow": "audio/phrases/slow/library.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-book", "look-alike-library-room"]
+      "tags": ["places", "look-alike-book", "look-alike-library-room", "look-alike-used-books"]
     },
     {
       "id": "home",
@@ -5693,7 +5693,7 @@
       "audioPhraseSlow": "audio/phrases/slow/shelf.mp3",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket", "look-alike-hardware-store"]
+      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket", "look-alike-hardware-store", "look-alike-shelf"]
     },
     {
       "id": "wallet",
@@ -6268,7 +6268,7 @@
       "audioPhraseSlow": "audio/phrases/slow/skirt.mp3",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes", "look-alike-cold"]
+      "tags": ["clothes", "look-alike-cold", "look-alike-dress"]
     },
     {
       "id": "mittens",
@@ -7050,7 +7050,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dishes.mp3",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores", "look-alike-sink"]
+      "tags": ["chores", "look-alike-sink", "look-alike-dishes"]
     },
     {
       "id": "feed",
@@ -7096,7 +7096,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sponge.mp3",
       "stage": 2,
       "lesson": "039-helping-at-home",
-      "tags": ["chores"]
+      "tags": ["chores", "look-alike-dishes"]
     },
     {
       "id": "apron",

@@ -58,7 +58,7 @@
       "audioSentenceSlow": "audio/sentences/slow/baby.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-baby", "look-alike-nickname"]
+      "tags": ["family", "look-alike-baby", "look-alike-nickname", "look-alike-sleeping-baby"]
     },
     {
       "id": "grandma",
@@ -848,7 +848,7 @@
       "audioSentenceSlow": "audio/sentences/slow/soap.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-soap", "look-alike-carve"]
+      "tags": ["bath", "look-alike-soap", "look-alike-carve", "look-alike-lotion"]
     },
     {
       "id": "towel",
@@ -967,7 +967,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toothbrush.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-teeth"]
+      "tags": ["bath", "look-alike-teeth", "look-alike-bath-stick"]
     },
     {
       "id": "splash",
@@ -1419,7 +1419,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sleep.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime", "look-alike-in-bed"]
+      "tags": ["bedtime", "look-alike-in-bed", "look-alike-sleeping-baby"]
     },
     {
       "id": "pillow",

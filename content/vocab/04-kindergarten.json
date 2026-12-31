@@ -119,7 +119,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bookshelf.mp3",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school", "look-alike-book", "look-alike-shelf", "look-alike-library-room"]
+      "tags": ["school", "look-alike-book", "look-alike-shelf", "look-alike-library-room", "look-alike-used-books"]
     },
     {
       "id": "bookmark",
@@ -455,7 +455,7 @@
       "audioPhraseSlow": "audio/phrases/slow/flag.mp3",
       "stage": 4,
       "lesson": "002-art-corner",
-      "tags": ["art", "look-alike-waving"]
+      "tags": ["art", "look-alike-waving", "look-alike-flag"]
     },
     {
       "id": "foil",
@@ -8663,7 +8663,7 @@
       "audioPhraseSlow": "audio/phrases/slow/highway.mp3",
       "stage": 4,
       "lesson": "046-city-streets",
-      "tags": ["places", "look-alike-street"]
+      "tags": ["places", "look-alike-street", "look-alike-road"]
     },
     {
       "id": "driveway",
@@ -10871,7 +10871,7 @@
       "audioPhraseSlow": "audio/phrases/slow/headphones.mp3",
       "stage": 4,
       "lesson": "057-the-band",
-      "tags": ["music", "look-alike-singing", "look-alike-in-car"]
+      "tags": ["music", "look-alike-singing", "look-alike-in-car", "look-alike-headset"]
     },
     {
       "id": "melody",
@@ -13487,7 +13487,7 @@
       "audioPhraseSlow": "audio/phrases/slow/checklist.mp3",
       "stage": 4,
       "lesson": "071-packing-for-a-trip",
-      "tags": ["plans", "look-alike-paper", "look-alike-pinecone"]
+      "tags": ["plans", "look-alike-paper", "look-alike-pinecone", "look-alike-list"]
     },
     {
       "id": "laptop",
@@ -14591,7 +14591,7 @@
       "audioPhraseSlow": "audio/phrases/slow/flagpole.mp3",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["school", "look-alike-waving", "look-alike-line", "look-alike-school"]
+      "tags": ["school", "look-alike-waving", "look-alike-line", "look-alike-school", "look-alike-flag"]
     },
     {
       "id": "crossing-guard",
