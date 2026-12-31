@@ -551,7 +551,7 @@
       "audioPhraseSlow": "audio/phrases/slow/globe.mp3",
       "stage": 4,
       "lesson": "003-science-corner",
-      "tags": ["science"]
+      "tags": ["science", "look-alike-globe"]
     },
     {
       "id": "hen",
@@ -6983,7 +6983,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bride.mp3",
       "stage": 4,
       "lesson": "037-magic-forest",
-      "tags": ["people", "look-alike-crown", "look-alike-groom"]
+      "tags": ["people", "look-alike-crown", "look-alike-groom", "look-alike-wedding-scene"]
     },
     {
       "id": "wise",
@@ -10463,7 +10463,7 @@
       "audioPhraseSlow": "audio/phrases/slow/orchestra.mp3",
       "stage": 4,
       "lesson": "054-the-school-show",
-      "tags": ["music", "look-alike-concert", "look-alike-strings"]
+      "tags": ["music", "look-alike-concert", "look-alike-strings", "look-alike-band"]
     },
     {
       "id": "concert",
@@ -10823,7 +10823,7 @@
       "audioPhraseSlow": "audio/phrases/slow/band.mp3",
       "stage": 4,
       "lesson": "057-the-band",
-      "tags": ["music", "look-alike-concert", "look-alike-drum"]
+      "tags": ["music", "look-alike-concert", "look-alike-drum", "look-alike-band"]
     },
     {
       "id": "stage",
@@ -12023,7 +12023,7 @@
       "audioPhraseSlow": "audio/phrases/slow/test.mp3",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-science-test", "look-alike-ball"]
+      "tags": ["science", "look-alike-science-test", "look-alike-ball", "look-alike-test-paper"]
     },
     {
       "id": "notice",
@@ -12599,7 +12599,7 @@
       "audioPhraseSlow": "audio/phrases/slow/parade.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["party", "look-alike-costume", "look-alike-drum"]
+      "tags": ["party", "look-alike-costume", "look-alike-drum", "look-alike-band"]
     },
     {
       "id": "festival",
@@ -12719,7 +12719,7 @@
       "audioPhraseSlow": "audio/phrases/slow/water-gun.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["party", "look-alike-water"]
+      "tags": ["party", "look-alike-water", "look-alike-water-fight"]
     },
     {
       "id": "ornament",
@@ -13487,7 +13487,7 @@
       "audioPhraseSlow": "audio/phrases/slow/checklist.mp3",
       "stage": 4,
       "lesson": "071-packing-for-a-trip",
-      "tags": ["plans", "look-alike-paper", "look-alike-pinecone", "look-alike-list"]
+      "tags": ["plans", "look-alike-paper", "look-alike-pinecone", "look-alike-list", "look-alike-checklist"]
     },
     {
       "id": "laptop",
@@ -14495,7 +14495,7 @@
       "audioPhraseSlow": "audio/phrases/slow/locker.mp3",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["school", "look-alike-shelf"]
+      "tags": ["school", "look-alike-shelf", "look-alike-lockers"]
     },
     {
       "id": "cafeteria",
@@ -14903,7 +14903,7 @@
       "audioPhraseSlow": "audio/phrases/slow/homework.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["school", "look-alike-writing", "look-alike-address", "look-alike-desk-writing"]
+      "tags": ["school", "look-alike-writing", "look-alike-address", "look-alike-desk-writing", "look-alike-study-tired"]
     },
     {
       "id": "spell",
@@ -14951,7 +14951,7 @@
       "audioPhraseSlow": "audio/phrases/slow/quiz.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["school", "look-alike-paper", "look-alike-writing", "look-alike-school", "look-alike-address"]
+      "tags": ["school", "look-alike-paper", "look-alike-writing", "look-alike-school", "look-alike-address", "look-alike-study-tired", "look-alike-test-paper"]
     },
     {
       "id": "gym",

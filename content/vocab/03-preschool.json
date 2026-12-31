@@ -3874,7 +3874,7 @@
       "audioRolePlay": "audio/roleplay/pumpkin.mp3",
       "stage": 3,
       "lesson": "024-at-the-market",
-      "tags": ["fruits-veggies", "look-alike-orange", "look-alike-soup-bowl"]
+      "tags": ["fruits-veggies", "look-alike-orange", "look-alike-soup-bowl", "look-alike-halloween-scene"]
     },
     {
       "id": "onion",
@@ -7449,7 +7449,7 @@
       "audioRolePlay": "audio/roleplay/costume.mp3",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play", "look-alike-costume", "look-alike-dinosaur", "look-alike-nickname"]
+      "tags": ["play", "look-alike-costume", "look-alike-dinosaur", "look-alike-nickname", "look-alike-folk-costume"]
     },
     {
       "id": "superhero",
@@ -7549,7 +7549,7 @@
       "audioRolePlay": "audio/roleplay/dragon.mp3",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play", "look-alike-dinosaur"]
+      "tags": ["play", "look-alike-dinosaur", "look-alike-dragon"]
     },
     {
       "id": "castle",
@@ -7574,7 +7574,7 @@
       "audioRolePlay": "audio/roleplay/castle.mp3",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play", "look-alike-castle"]
+      "tags": ["play", "look-alike-castle", "look-alike-building"]
     },
     {
       "id": "wand",
@@ -11974,7 +11974,7 @@
       "audioRolePlay": "audio/roleplay/photo.mp3",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-camera", "look-alike-phone", "look-alike-photo-taking", "look-alike-photo-card"]
+      "tags": ["feelings", "look-alike-camera", "look-alike-phone", "look-alike-photo-taking", "look-alike-photo-card", "look-alike-photo-people"]
     },
     {
       "id": "special",
@@ -14124,7 +14124,7 @@
       "audioRolePlay": "audio/roleplay/chocolate.mp3",
       "stage": 3,
       "lesson": "088-ice-cream-shop",
-      "tags": ["snacks", "look-alike-chocolate"]
+      "tags": ["snacks", "look-alike-chocolate", "look-alike-chocolate-box"]
     },
     {
       "id": "cherry",

@@ -1241,7 +1241,7 @@
       "audioSentenceSlow": "audio/sentences/slow/teddy-bear.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-teddy", "look-alike-nickname", "look-alike-discount", "look-alike-teddy-lost"]
+      "tags": ["toys", "look-alike-teddy", "look-alike-nickname", "look-alike-discount", "look-alike-teddy-lost", "look-alike-teddy-bear"]
     },
     {
       "id": "block",
@@ -2836,7 +2836,7 @@
       "audioSentenceSlow": "audio/sentences/slow/please.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-hands-together"]
     },
     {
       "id": "thank-you",

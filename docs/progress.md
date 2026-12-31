@@ -4098,6 +4098,16 @@
         · tag ภาพคล้ายข้าม S2–S6 · ไม่มี tag เดี่ยวทั้งเว็บ
         · ตรวจ slug ทุกภาพแล้ว · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,480 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน
         · ถัดไป: 13.6.4h ภาพบท 071–074 + 076–079
+  - [x] 13.6.4h ภาพบท 071–074 + 076–079 (70/80 คำ · needsAi 10) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เติม tag 3 จุด ไม่ต้องรอบ 2)
+        · เครื่องมือ scratchpad 355556245118/img6 (draw4h, draw4h2, sent4h, tags4h, pretag .cjs)
+        · needsAi (ค้นแล้วไม่ตรงความหมาย): tradition · blessing · mothers-day · dance-floor · jealous · relieved · homesick · try-again · role-model · farewell-party
+        · Pixabay 58 ภาพ · วาดเอง 12 ภาพ (SVG): countdown · folk-tale · anniversary · guest-list · choice · fail · future · progress · bucket-list · subject · yearbook · time-capsule
+        · เปลี่ยน shadow-puppet, progress เพราะ slug ต้นทางไม่เหมาะ (ไฟล์จึงเป็น .v2 / .v3)
+        · เสียงตามคนในภาพ: elder, confused, disappointed, independent → male · trick-or-treat, respect, wedding-dress, bridesmaid, annoyed, decision, encourage → female
+        · ปรับประโยคตัวอย่างให้ตรงภาพ 24 คำ (S6 ยังไม่มีเสียง)
+        · tag ภาพคล้าย S1–S4, S6 · ไม่มี tag เดี่ยวทั้งเว็บ
+        · ตรวจ slug ทุกภาพแล้ว · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,569 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน
+        · ถัดไป: รอบภาพ AI ของ Stage 6 (คำ needsAi 117 คำ + เปลี่ยน fire-alarm ให้สะอาดขึ้น + silk ให้เห็นรอยพับผ้าชัด) แล้ว 13.6.5 เสียง
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)
