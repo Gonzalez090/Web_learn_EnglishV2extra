@@ -17,7 +17,7 @@
       "searchQuery": "girl introducing friend to classmate",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings", "look-alike-talking"]
+      "tags": ["greetings", "look-alike-talking", "look-alike-kid-parents", "look-alike-introduce"]
     },
     {
       "id": "last-name",
@@ -35,7 +35,7 @@
       "searchQuery": "person filling name on form",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings"]
+      "tags": ["greetings", "look-alike-front-counter", "look-alike-desk-writing"]
     },
     {
       "id": "stranger",
@@ -71,7 +71,7 @@
       "searchQuery": "two people talking on bus",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings", "look-alike-talking"]
+      "tags": ["greetings", "look-alike-talking", "look-alike-interrupt"]
     },
     {
       "id": "eye-contact",
@@ -107,7 +107,7 @@
       "searchQuery": "neighbors chatting outside",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings", "look-alike-talking"]
+      "tags": ["greetings", "look-alike-talking", "look-alike-interrupt"]
     },
     {
       "id": "new-student",
@@ -125,7 +125,7 @@
       "searchQuery": "new student standing in front of class",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-introduce"]
     },
     {
       "id": "in-common",
@@ -179,7 +179,7 @@
       "searchQuery": "hand giving business card",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings", "look-alike-plastic-card"]
+      "tags": ["greetings", "look-alike-plastic-card", "look-alike-give-card"]
     },
     {
       "id": "country",
@@ -215,7 +215,7 @@
       "searchQuery": "hello in many languages",
       "stage": 6,
       "lesson": "002-where-are-you-from",
-      "tags": ["greetings"]
+      "tags": ["greetings", "look-alike-translate"]
     },
     {
       "id": "accent",
@@ -251,7 +251,7 @@
       "searchQuery": "phone translating a sign",
       "stage": 6,
       "lesson": "002-where-are-you-from",
-      "tags": ["greetings", "look-alike-smartphone"]
+      "tags": ["greetings", "look-alike-smartphone", "look-alike-photo-taking", "look-alike-noodle-stall", "look-alike-translate"]
     },
     {
       "id": "exchange-student",
@@ -269,7 +269,7 @@
       "searchQuery": "exchange student with suitcase at school",
       "stage": 6,
       "lesson": "002-where-are-you-from",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-noodle-stall", "look-alike-host-family"]
     },
     {
       "id": "host-family",
@@ -287,7 +287,7 @@
       "searchQuery": "family welcoming student at front door",
       "stage": 6,
       "lesson": "002-where-are-you-from",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-front-door", "look-alike-host-family"]
     },
     {
       "id": "capital-city",
@@ -935,7 +935,7 @@
       "searchQuery": "child with peanut allergy sign",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-waiter-table", "look-alike-allergic"]
     },
     {
       "id": "vegetarian",
@@ -1061,7 +1061,7 @@
       "searchQuery": "raw salmon slices",
       "stage": 6,
       "lesson": "007-whats-in-it",
-      "tags": ["food", "look-alike-fish-food"]
+      "tags": ["food", "look-alike-fish-food", "look-alike-undercooked"]
     },
     {
       "id": "sesame-seeds",
@@ -1133,7 +1133,7 @@
       "searchQuery": "waiter pointing at menu for customer",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-menu"]
+      "tags": ["food", "look-alike-menu", "look-alike-waiter-table", "look-alike-fish-dish"]
     },
     {
       "id": "medium-rare",
@@ -1151,7 +1151,7 @@
       "searchQuery": "sliced medium rare steak",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-steak"]
+      "tags": ["food", "look-alike-steak", "look-alike-undercooked"]
     },
     {
       "id": "grilled-fish",
@@ -1169,7 +1169,7 @@
       "searchQuery": "grilled whole fish with lemon",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-fish-food"]
+      "tags": ["food", "look-alike-fish-food", "look-alike-fish-dish"]
     },
     {
       "id": "mashed-potatoes",
@@ -1259,7 +1259,7 @@
       "searchQuery": "child looking at colorful menu",
       "stage": 6,
       "lesson": "008-ready-to-order",
-      "tags": ["food", "look-alike-menu"]
+      "tags": ["food", "look-alike-menu", "look-alike-waiter-table", "look-alike-kids-menu"]
     },
     {
       "id": "complain",
@@ -1277,7 +1277,7 @@
       "searchQuery": "customer talking to waiter about food",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-waiter-table", "look-alike-soup-complain"]
     },
     {
       "id": "manager",
@@ -1313,7 +1313,7 @@
       "searchQuery": "person holding cup looking disappointed",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["tastes", "look-alike-coffee"]
+      "tags": ["tastes", "look-alike-coffee", "look-alike-soup-complain"]
     },
     {
       "id": "undercooked",
@@ -1331,7 +1331,7 @@
       "searchQuery": "undercooked chicken cut open",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["food", "look-alike-chicken"]
+      "tags": ["food", "look-alike-chicken", "look-alike-undercooked"]
     },
     {
       "id": "stale",
@@ -1349,7 +1349,7 @@
       "searchQuery": "old hard bread",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["food", "look-alike-bread"]
+      "tags": ["food", "look-alike-bread", "look-alike-undercooked", "look-alike-stale"]
     },
     {
       "id": "missing",
@@ -1421,7 +1421,7 @@
       "searchQuery": "soggy cereal in milk",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["tastes", "look-alike-soup-bowl"]
+      "tags": ["tastes", "look-alike-soup-bowl", "look-alike-undercooked", "look-alike-stale", "look-alike-soggy"]
     },
     {
       "id": "overcharge",

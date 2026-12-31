@@ -3845,6 +3845,13 @@
         · แชททดสอบรอบ 1: ภาพผ่าน 35 คำ · เพิ่ม tag คู่ที่ขาด 20+ คู่ (เช่น opponent–principal, security-guard–police-officer, total–overcharge)
         · ของเดิมที่แชททดสอบเจอ → แก้ในขั้น 13.5.4p: self-care/tie.v4.webp แถบล่าง 77px เสีย (สแกนครบ 2,456 ภาพ เจอภาพเดียว)
         · ค้าง: assemble (โต๊ะมีขาชี้ขึ้นเหนือหน้าโต๊ะ) → ขอผู้ใช้สร้างใหม่รวมกับชุด 6 · needsAi 31 (S5 20 · S6 11) · prompt ชุด 4–7: Downloads/ai-prompts-sets-4-7.html
+  - [x] 13.5.4p ภาพ AI ชุด 6 + assemble (S5 20 คำ) + ชุด 7 (S6 11 คำ บท 001–009) + แก้ภาพ tie — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เพิ่ม tag ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · แชททดสอบรอบ 1: ภาพผ่าน 31 คำ + tie · เพิ่ม tag คู่ที่ขาดครบทั้งรายการหลักและรอง
+        · S5: library-card, audiobook, quiet-zone, book-cart, donate, food-bank, priority-seat, apologize, forgive, interrupt, permission, favor, compliment, take-turns, lost-and-found, ticket-counter, mall-map, screenshot, voice-message, assemble
+        · S6: introduce, last-name, translate, host-family, allergic, recommend, kids-menu, complain, undercooked, stale, soggy
+        · เพศตรง voice เดิมทุกคำ · ไม่แก้ประโยค/เสียง · tie.v5 = ครอปแถบเสียของ v4 ออก
+        · ผู้ใช้ใช้เว็บคนเดียว → ไม่ขอทำภาพใหม่ด้วยเหตุผลว่าไม่เหมาะกับเด็ก (audiobook ไม่คาดเข็มขัด ใช้ได้)
+        · tag ภาพคล้าย 182 จุด (S1–S6) · handrail เคยหลุดจาก needsAi → ใส่กลับ (Pixabay ไม่มีภาพมือจับราวที่ดี · รอผู้ใช้สร้าง) · ภาพ S5 639/640 · ถัดไป: handrail → ปิด Stage 5 (predeploy)
   - [x] 13.5.5 สร้างเสียง Stage 5 ครบ (5,638 + cafe/the-usual 9 ไฟล์ · Kokoro CPU) + ระบบเสียงเรื่องสั้น Story Quiz — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · บัญชีจริงไม่ได้เขียน)
         · `npm run audio:generate -- --stage 5`: คำศัพท์ 640 คำ × 7 = 4,480 (รวมประโยคตัวละคร roleplay 640) · บทสนทนาบทเรียน 80 บท 720 · สถานที่ 6 หัวข้อ 54 ·
           เรื่องสั้น 64 บท × 6 ประโยค = 384 (ใหม่)

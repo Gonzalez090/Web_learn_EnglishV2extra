@@ -118,7 +118,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sister.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-forgive"]
     },
     {
       "id": "brother",
@@ -158,7 +158,7 @@
       "audioSentenceSlow": "audio/sentences/slow/family.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-reservation"]
+      "tags": ["family", "look-alike-reservation", "look-alike-kid-parents", "look-alike-host-family"]
     },
     {
       "id": "hello",
@@ -178,7 +178,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hello.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-waving", "look-alike-nickname", "look-alike-opposite"]
+      "tags": ["family", "look-alike-waving", "look-alike-nickname", "look-alike-opposite", "look-alike-introduce"]
     },
     {
       "id": "bye",
@@ -1241,7 +1241,7 @@
       "audioSentenceSlow": "audio/sentences/slow/teddy-bear.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-teddy", "look-alike-nickname", "look-alike-discount"]
+      "tags": ["toys", "look-alike-teddy", "look-alike-nickname", "look-alike-discount", "look-alike-teddy-lost"]
     },
     {
       "id": "block",
@@ -1261,7 +1261,7 @@
       "audioSentenceSlow": "audio/sentences/slow/block.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-block"]
+      "tags": ["toys", "look-alike-block", "look-alike-apologize"]
     },
     {
       "id": "car",
@@ -1281,7 +1281,7 @@
       "audioSentenceSlow": "audio/sentences/slow/car.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-car", "look-alike-police-station"]
+      "tags": ["toys", "look-alike-car", "look-alike-police-station", "look-alike-toy-turns"]
     },
     {
       "id": "doll",
@@ -1797,7 +1797,7 @@
       "audioSentenceSlow": "audio/sentences/slow/door.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-door"]
+      "tags": ["home", "look-alike-door", "look-alike-front-door"]
     },
     {
       "id": "window",
@@ -1836,7 +1836,7 @@
       "audioSentenceSlow": "audio/sentences/slow/phone.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-phone", "look-alike-phone-number"]
+      "tags": ["home", "look-alike-phone", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk"]
     },
     {
       "id": "clock",
@@ -1936,7 +1936,7 @@
       "audioSentenceSlow": "audio/sentences/slow/quiet.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home"]
+      "tags": ["home", "look-alike-finger-lips"]
     },
     {
       "id": "loud",
@@ -2216,7 +2216,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sad.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-crying", "look-alike-ice-pack"]
+      "tags": ["feelings", "look-alike-crying", "look-alike-ice-pack", "look-alike-stale"]
     },
     {
       "id": "cry",
@@ -2236,7 +2236,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cry.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-crying"]
+      "tags": ["feelings", "look-alike-crying", "look-alike-forgive"]
     },
     {
       "id": "laugh",
@@ -2296,7 +2296,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hug.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-affection", "look-alike-wrestle"]
+      "tags": ["feelings", "look-alike-affection", "look-alike-wrestle", "look-alike-forgive"]
     },
     {
       "id": "kiss",
@@ -2516,7 +2516,7 @@
       "audioSentenceSlow": "audio/sentences/slow/clap.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions", "look-alike-clap"]
+      "tags": ["actions", "look-alike-clap", "look-alike-compliment"]
     },
     {
       "id": "crawl",
@@ -2556,7 +2556,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wave.mp3",
       "stage": 1,
       "lesson": "016-moving-my-body",
-      "tags": ["actions", "look-alike-waving", "look-alike-nickname", "look-alike-opposite"]
+      "tags": ["actions", "look-alike-waving", "look-alike-nickname", "look-alike-opposite", "look-alike-introduce"]
     },
     {
       "id": "come",

@@ -119,7 +119,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bookshelf.mp3",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school", "look-alike-book", "look-alike-shelf"]
+      "tags": ["school", "look-alike-book", "look-alike-shelf", "look-alike-library-room"]
     },
     {
       "id": "bookmark",
@@ -839,7 +839,7 @@
       "audioPhraseSlow": "audio/phrases/slow/lend.mp3",
       "stage": 4,
       "lesson": "004-classroom-jobs",
-      "tags": ["school", "look-alike-give-help", "look-alike-crayon"]
+      "tags": ["school", "look-alike-give-help", "look-alike-crayon", "look-alike-toy-turns"]
     },
     {
       "id": "line-leader",
@@ -1007,7 +1007,7 @@
       "audioPhraseSlow": "audio/phrases/slow/nod.mp3",
       "stage": 4,
       "lesson": "006-sports-day",
-      "tags": ["actions", "look-alike-ball"]
+      "tags": ["actions", "look-alike-ball", "look-alike-kid-parents"]
     },
     {
       "id": "obstacle-course",
@@ -2015,7 +2015,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tin-can.mp3",
       "stage": 4,
       "lesson": "011-in-the-kitchen",
-      "tags": ["kitchen"]
+      "tags": ["kitchen", "look-alike-food-bank"]
     },
     {
       "id": "mash",
@@ -2735,7 +2735,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cashew.mp3",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["food", "look-alike-nut"]
+      "tags": ["food", "look-alike-nut", "look-alike-allergic"]
     },
     {
       "id": "fancy",
@@ -2807,7 +2807,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chat.mp3",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["family", "look-alike-dinner", "look-alike-chat"]
+      "tags": ["family", "look-alike-dinner", "look-alike-chat", "look-alike-interrupt"]
     },
     {
       "id": "lap",
@@ -2879,7 +2879,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bland.mp3",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["tastes", "look-alike-soup"]
+      "tags": ["tastes", "look-alike-soup", "look-alike-soup-complain"]
     },
     {
       "id": "chest",
@@ -3263,7 +3263,7 @@
       "audioPhraseSlow": "audio/phrases/slow/whisper.mp3",
       "stage": 4,
       "lesson": "017-five-senses",
-      "tags": ["senses", "look-alike-secret"]
+      "tags": ["senses", "look-alike-secret", "look-alike-finger-lips"]
     },
     {
       "id": "sniff",
@@ -3335,7 +3335,7 @@
       "audioPhraseSlow": "audio/phrases/slow/itchy.mp3",
       "stage": 4,
       "lesson": "017-five-senses",
-      "tags": ["senses", "look-alike-arm", "look-alike-bug-spray"]
+      "tags": ["senses", "look-alike-arm", "look-alike-bug-spray", "look-alike-allergic"]
     },
     {
       "id": "eyelid",
@@ -3503,7 +3503,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bless-you.mp3",
       "stage": 4,
       "lesson": "018-feeling-sick",
-      "tags": ["health", "look-alike-cough-sneeze"]
+      "tags": ["health", "look-alike-cough-sneeze", "look-alike-allergic"]
     },
     {
       "id": "well",
@@ -4055,7 +4055,7 @@
       "audioPhraseSlow": "audio/phrases/slow/nut.mp3",
       "stage": 4,
       "lesson": "021-forest-friends",
-      "tags": ["nature", "look-alike-nut"]
+      "tags": ["nature", "look-alike-nut", "look-alike-allergic"]
     },
     {
       "id": "hunt",
@@ -5015,7 +5015,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chomp.mp3",
       "stage": 4,
       "lesson": "026-under-the-sea",
-      "tags": ["actions", "look-alike-bite"]
+      "tags": ["actions", "look-alike-bite", "look-alike-soggy"]
     },
     {
       "id": "breath",
@@ -5591,7 +5591,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chips.mp3",
       "stage": 4,
       "lesson": "029-seaside-fun",
-      "tags": ["snacks", "look-alike-cracker", "look-alike-fries"]
+      "tags": ["snacks", "look-alike-cracker", "look-alike-fries", "look-alike-stale"]
     },
     {
       "id": "chowder",
@@ -7703,7 +7703,7 @@
       "audioPhraseSlow": "audio/phrases/slow/seat.mp3",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["sky", "look-alike-chair", "look-alike-bench", "look-alike-car", "look-alike-tray-table"]
+      "tags": ["sky", "look-alike-chair", "look-alike-bench", "look-alike-car", "look-alike-tray-table", "look-alike-on-bus"]
     },
     {
       "id": "speed",
@@ -7847,7 +7847,7 @@
       "audioPhraseSlow": "audio/phrases/slow/greet.mp3",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["greetings", "look-alike-waving", "look-alike-dinosaur", "look-alike-nickname", "look-alike-opposite"]
+      "tags": ["greetings", "look-alike-waving", "look-alike-dinosaur", "look-alike-nickname", "look-alike-opposite", "look-alike-introduce"]
     },
     {
       "id": "gleam",
@@ -8615,7 +8615,7 @@
       "audioPhraseSlow": "audio/phrases/slow/peanut.mp3",
       "stage": 4,
       "lesson": "044-sea-and-shore",
-      "tags": ["food", "look-alike-nut"]
+      "tags": ["food", "look-alike-nut", "look-alike-allergic"]
     },
     {
       "id": "treat",
@@ -10223,7 +10223,7 @@
       "audioPhraseSlow": "audio/phrases/slow/clerk.mp3",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["shopping", "look-alike-checkout", "look-alike-shoes", "look-alike-store"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-shoes", "look-alike-store", "look-alike-front-counter"]
     },
     {
       "id": "perfect",
@@ -10871,7 +10871,7 @@
       "audioPhraseSlow": "audio/phrases/slow/headphones.mp3",
       "stage": 4,
       "lesson": "057-the-band",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "look-alike-in-car"]
     },
     {
       "id": "melody",
@@ -11207,7 +11207,7 @@
       "audioPhraseSlow": "audio/phrases/slow/portrait.mp3",
       "stage": 4,
       "lesson": "058-art-studio",
-      "tags": ["art", "look-alike-art"]
+      "tags": ["art", "look-alike-art", "look-alike-compliment"]
     },
     {
       "id": "mosaic",
@@ -11327,7 +11327,7 @@
       "audioPhraseSlow": "audio/phrases/slow/masterpiece.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["art", "look-alike-proud", "look-alike-art"]
+      "tags": ["art", "look-alike-proud", "look-alike-art", "look-alike-compliment"]
     },
     {
       "id": "smudge",
@@ -11471,7 +11471,7 @@
       "audioPhraseSlow": "audio/phrases/slow/watercolor.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["art", "look-alike-art"]
+      "tags": ["art", "look-alike-art", "look-alike-compliment"]
     },
     {
       "id": "spotlight",
@@ -11519,7 +11519,7 @@
       "audioPhraseSlow": "audio/phrases/slow/applause.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-concert", "look-alike-clap"]
+      "tags": ["music", "look-alike-concert", "look-alike-clap", "look-alike-compliment"]
     },
     {
       "id": "boil",
@@ -14471,7 +14471,7 @@
       "audioPhraseSlow": "audio/phrases/slow/principal.mp3",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["school", "look-alike-teacher", "look-alike-school", "look-alike-opponent"]
+      "tags": ["school", "look-alike-teacher", "look-alike-school", "look-alike-opponent", "look-alike-host-family", "look-alike-introduce"]
     },
     {
       "id": "locker",
@@ -14903,7 +14903,7 @@
       "audioPhraseSlow": "audio/phrases/slow/homework.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["school", "look-alike-writing", "look-alike-address"]
+      "tags": ["school", "look-alike-writing", "look-alike-address", "look-alike-desk-writing"]
     },
     {
       "id": "spell",
@@ -15335,7 +15335,7 @@
       "audioPhraseSlow": "audio/phrases/slow/volunteer.mp3",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["school", "look-alike-raise-hand", "look-alike-school"]
+      "tags": ["school", "look-alike-raise-hand", "look-alike-school", "look-alike-donation-hall"]
     },
     {
       "id": "follow",
