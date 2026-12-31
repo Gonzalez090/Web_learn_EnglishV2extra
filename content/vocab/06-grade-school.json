@@ -149,7 +149,7 @@
       "audioRolePlay": "audio/roleplay/small-talk.mp3",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["greetings", "look-alike-talking", "look-alike-interrupt"]
+      "tags": ["greetings", "look-alike-talking", "look-alike-interrupt", "look-alike-friends-sitting"]
     },
     {
       "id": "new-student",
@@ -574,7 +574,7 @@
       "audioRolePlay": "audio/roleplay/lazy.mp3",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing", "look-alike-in-bed"]
+      "tags": ["describing", "look-alike-in-bed", "look-alike-rest-sick"]
     },
     {
       "id": "talkative",
@@ -1249,7 +1249,7 @@
       "audioRolePlay": "audio/roleplay/live-music.mp3",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["music", "look-alike-concert"]
+      "tags": ["music", "look-alike-concert", "look-alike-party-lights"]
     },
     {
       "id": "ingredient",
@@ -3124,7 +3124,7 @@
       "audioRolePlay": "audio/roleplay/cotton.mp3",
       "stage": 6,
       "lesson": "016-trying-on-clothes",
-      "tags": ["clothes", "look-alike-shirt"]
+      "tags": ["clothes", "look-alike-shirt", "look-alike-cloth"]
     },
     {
       "id": "leather",
@@ -6049,7 +6049,7 @@
       "audioRolePlay": "audio/roleplay/front-desk.mp3",
       "stage": 6,
       "lesson": "031-checking-in-at-the-hotel",
-      "tags": ["places", "look-alike-reception", "look-alike-hotel-counter", "look-alike-suit", "look-alike-ticket-window"]
+      "tags": ["places", "look-alike-reception", "look-alike-hotel-counter", "look-alike-suit", "look-alike-ticket-window", "look-alike-front-desk-work"]
     },
     {
       "id": "key-card",
@@ -6274,7 +6274,7 @@
       "audioRolePlay": "audio/roleplay/room-service.mp3",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["food", "look-alike-plate-of-food", "look-alike-bed"]
+      "tags": ["food", "look-alike-plate-of-food", "look-alike-bed", "look-alike-tray-bed"]
     },
     {
       "id": "minibar",
@@ -7774,7 +7774,7 @@
       "audioRolePlay": "audio/roleplay/delivery.mp3",
       "stage": 6,
       "lesson": "039-a-package-for-you",
-      "tags": ["shopping", "look-alike-box", "look-alike-handing-box", "look-alike-delivery-job", "look-alike-parcel"]
+      "tags": ["shopping", "look-alike-box", "look-alike-handing-box", "look-alike-delivery-job", "look-alike-parcel", "look-alike-at-door"]
     },
     {
       "id": "fragile",
@@ -8574,7 +8574,7 @@
       "audioRolePlay": "audio/roleplay/interview.mp3",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["school", "look-alike-talking", "look-alike-speaking-man"]
+      "tags": ["school", "look-alike-talking", "look-alike-speaking-man", "look-alike-interview"]
     },
     {
       "id": "percent",
@@ -9299,7 +9299,7 @@
       "audioRolePlay": "audio/roleplay/come-over.mp3",
       "stage": 6,
       "lesson": "047-would-you-like-to-come",
-      "tags": ["visits", "look-alike-door", "look-alike-cat", "look-alike-party"]
+      "tags": ["visits", "look-alike-door", "look-alike-cat", "look-alike-party", "look-alike-front-door"]
     },
     {
       "id": "join-in",
@@ -9583,7 +9583,7 @@
       "thaiMeaning": "การขอผลัดไว้คราวหน้า",
       "thaiPhonetic": "เรน-เช็ค",
       "ipa": "/ˈreɪn tʃek/",
-      "exampleSentence": {"en": "He asked for a rain check on dinner.", "th": "เขาขอผลัดมื้อเย็นไว้คราวหน้า"},
+      "exampleSentence": {"en": "He asked for a rain check on ice skating.", "th": "เขาขอผลัดไปเล่นสเก็ตน้ำแข็งไว้คราวหน้า"},
       "substitutes": [],
       "phrase": {"en": "I'm tired tonight. Can I take a rain check?", "th": "คืนนี้ฉันเหนื่อย ขอไว้คราวหน้าได้ไหม", "thaiPhonetic": "ไอม์-ไท-เอิร์ด-ทู-ไนท์-แคน-ไอ-เทค-อะ-เรน-เช็ค"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Do you want to go skating with us tonight?", "th": "คืนนี้ไปเล่นสเก็ตกับพวกเราไหม", "thaiPhonetic": "ดู ยู วานท์ ทู โก สเก-ทิ่ง วิธ อัส ทู-ไนท์", "acceptedAnswers": ["can i take a rain check", "i'll take a rain check", "sorry, i need a rain check"]},
@@ -9592,14 +9592,14 @@
       "searchQuery": "tired person on phone at home",
       "audioWord": "audio/words/normal/rain-check.mp3",
       "audioWordSlow": "audio/words/slow/rain-check.mp3",
-      "audioSentence": "audio/sentences/normal/rain-check.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/rain-check.mp3",
+      "audioSentence": "audio/sentences/normal/rain-check.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/rain-check.v2.mp3",
       "audioPhrase": "audio/phrases/normal/rain-check.mp3",
       "audioPhraseSlow": "audio/phrases/slow/rain-check.mp3",
       "audioRolePlay": "audio/roleplay/rain-check.mp3",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["plans", "look-alike-phone"]
+      "tags": ["plans", "look-alike-phone", "look-alike-front-door", "look-alike-door", "look-alike-at-door"]
     },
     {
       "id": "sounds-good",
@@ -9633,7 +9633,7 @@
       "thaiMeaning": "เปลี่ยนใจ",
       "thaiPhonetic": "เชนจ์-มาย-ไมนด์",
       "ipa": "/ˌtʃeɪndʒ maɪ ˈmaɪnd/",
-      "exampleSentence": {"en": "I may change my mind about the red shoes.", "th": "ฉันอาจเปลี่ยนใจเรื่องรองเท้าแดง"},
+      "exampleSentence": {"en": "I may change my mind about the red cap.", "th": "ฉันอาจเปลี่ยนใจเรื่องหมวกแก๊ปสีแดง"},
       "substitutes": [],
       "phrase": {"en": "Can I change my mind? I want the blue one.", "th": "ขอเปลี่ยนใจได้ไหม ฉันอยากได้อันสีน้ำเงิน", "thaiPhonetic": "แคน-ไอ-เชนจ์-มาย-ไมนด์-ไอ-วานท์-เดอะ-บลู-วัน"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Here is your red cap!", "th": "นี่หมวกสีแดงครับ", "thaiPhonetic": "เฮียร์ อิซ ยัวร์ เร็ด แค็พ", "acceptedAnswers": ["can i change my mind", "sorry, i want to change my mind", "is it ok to change my mind"]},
@@ -9642,14 +9642,14 @@
       "searchQuery": "child choosing between two items",
       "audioWord": "audio/words/normal/change-my-mind.mp3",
       "audioWordSlow": "audio/words/slow/change-my-mind.mp3",
-      "audioSentence": "audio/sentences/normal/change-my-mind.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/change-my-mind.mp3",
+      "audioSentence": "audio/sentences/normal/change-my-mind.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/change-my-mind.v2.mp3",
       "audioPhrase": "audio/phrases/normal/change-my-mind.mp3",
       "audioPhraseSlow": "audio/phrases/slow/change-my-mind.mp3",
       "audioRolePlay": "audio/roleplay/change-my-mind.mp3",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["feelings", "look-alike-thinking"]
+      "tags": ["feelings", "look-alike-thinking", "look-alike-hat-shop", "look-alike-counter"]
     },
     {
       "id": "instead",
@@ -9674,7 +9674,7 @@
       "audioRolePlay": "audio/roleplay/instead.mp3",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["plans", "look-alike-arrow"]
+      "tags": ["plans", "look-alike-arrow", "look-alike-raincoat-jacket", "look-alike-bus-stop", "look-alike-walk", "look-alike-puddle-boots"]
     },
     {
       "id": "count-me-in",
@@ -9683,7 +9683,7 @@
       "thaiMeaning": "ฉันเอาด้วย",
       "thaiPhonetic": "เคานท์-มี-อิน",
       "ipa": "/ˌkaʊnt mi ˈɪn/",
-      "exampleSentence": {"en": "If you go camping, count me in.", "th": "ถ้าไปแคมป์ ฉันไปด้วย"},
+      "exampleSentence": {"en": "If you order pizza, count me in.", "th": "ถ้าสั่งพิซซ่า ฉันเอาด้วย"},
       "substitutes": [],
       "phrase": {"en": "A pizza party? Count me in!", "th": "ปาร์ตี้พิซซ่าเหรอ ฉันไปด้วย", "thaiPhonetic": "อะ-พีท-ซ่า-พาร์-ตี้-เคานท์-มี-อิน"},
       "rolePlay": {"characterId": "friend-leo", "en": "We're having a pizza party. Do you want to come?", "th": "เราจะจัดปาร์ตี้พิซซ่า เธอจะมาไหม", "thaiPhonetic": "เวียร์ แฮฟ-วิ่ง อะ พีท-ซ่า พาร์-ตี้ ดู ยู วานท์ ทู คัม", "acceptedAnswers": ["yes, count me in", "count me in", "sure, count me in"]},
@@ -9692,14 +9692,14 @@
       "searchQuery": "excited child raising hand",
       "audioWord": "audio/words/normal/count-me-in.mp3",
       "audioWordSlow": "audio/words/slow/count-me-in.mp3",
-      "audioSentence": "audio/sentences/normal/count-me-in.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/count-me-in.mp3",
+      "audioSentence": "audio/sentences/normal/count-me-in.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/count-me-in.v2.mp3",
       "audioPhrase": "audio/phrases/normal/count-me-in.mp3",
       "audioPhraseSlow": "audio/phrases/slow/count-me-in.mp3",
       "audioRolePlay": "audio/roleplay/count-me-in.mp3",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["friends", "look-alike-raise-hand"]
+      "tags": ["friends", "look-alike-raise-hand", "look-alike-pizza"]
     },
     {
       "id": "prefer",
@@ -9708,7 +9708,7 @@
       "thaiMeaning": "ชอบมากกว่า",
       "thaiPhonetic": "พริ-เฟอร์",
       "ipa": "/prɪˈfɜːr/",
-      "exampleSentence": {"en": "Cats prefer fish to carrots.", "th": "แมวชอบปลามากกว่าแครอท"},
+      "exampleSentence": {"en": "Some people prefer to stay home.", "th": "บางคนชอบอยู่บ้านมากกว่า"},
       "substitutes": [],
       "phrase": {"en": "I prefer a quiet night at home.", "th": "ฉันชอบอยู่บ้านเงียบๆ มากกว่า", "thaiPhonetic": "ไอ-พริ-เฟอร์-อะ-ไคว-เอ็ท-ไนท์-แอท-โฮม"},
       "rolePlay": {"characterId": "sister-lily", "en": "Do you want to go to a big party tonight?", "th": "คืนนี้อยากไปปาร์ตี้ใหญ่ไหม", "thaiPhonetic": "ดู ยู วานท์ ทู โก ทู อะ บิ๊ก พาร์-ตี้ ทู-ไนท์", "acceptedAnswers": ["no, i prefer to stay home", "i prefer a quiet night", "i prefer to stay at home"]},
@@ -9717,14 +9717,14 @@
       "searchQuery": "person reading at home cozy",
       "audioWord": "audio/words/normal/prefer.mp3",
       "audioWordSlow": "audio/words/slow/prefer.mp3",
-      "audioSentence": "audio/sentences/normal/prefer.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/prefer.mp3",
+      "audioSentence": "audio/sentences/normal/prefer.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/prefer.v2.mp3",
       "audioPhrase": "audio/phrases/normal/prefer.mp3",
       "audioPhraseSlow": "audio/phrases/slow/prefer.mp3",
       "audioRolePlay": "audio/roleplay/prefer.mp3",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["feelings", "look-alike-thinking"]
+      "tags": ["feelings", "look-alike-thinking", "look-alike-couch", "look-alike-book", "look-alike-party"]
     },
     {
       "id": "excuse",
@@ -9749,7 +9749,7 @@
       "audioRolePlay": "audio/roleplay/excuse.mp3",
       "stage": 6,
       "lesson": "048-saying-yes-or-no",
-      "tags": ["school", "look-alike-shrug"]
+      "tags": ["school", "look-alike-shrug", "look-alike-couch", "look-alike-lying", "look-alike-rest-sick"]
     },
     {
       "id": "running-late",
@@ -9958,7 +9958,7 @@
       "thaiMeaning": "ไปได้ มาทัน",
       "thaiPhonetic": "เมค-อิท",
       "ipa": "/ˈmeɪk ɪt/",
-      "exampleSentence": {"en": "I hope you can make it to my show.", "th": "หวังว่าเธอจะมาดูการแสดงของฉันได้"},
+      "exampleSentence": {"en": "She could not make it to the dinner.", "th": "เธอไปงานมื้อเย็นไม่ได้"},
       "substitutes": [],
       "phrase": {"en": "I'm sorry, I can't make it tonight.", "th": "ขอโทษนะ คืนนี้ฉันไปไม่ได้", "thaiPhonetic": "ไอม์-ซา-รี่-ไอ-แคนท์-เมค-อิท-ทู-ไนท์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Will we see you at dinner tonight?", "th": "คืนนี้เธอจะมากินข้าวกับพวกเราไหม", "thaiPhonetic": "วิล วี ซี ยู แอท ดิน-เน่อร์ ทู-ไนท์", "acceptedAnswers": ["sorry, i can't make it", "yes, i can make it", "i don't think i can make it"]},
@@ -9967,14 +9967,14 @@
       "searchQuery": "person on phone apologizing",
       "audioWord": "audio/words/normal/make-it.mp3",
       "audioWordSlow": "audio/words/slow/make-it.mp3",
-      "audioSentence": "audio/sentences/normal/make-it.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/make-it.mp3",
+      "audioSentence": "audio/sentences/normal/make-it.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/make-it.v2.mp3",
       "audioPhrase": "audio/phrases/normal/make-it.mp3",
       "audioPhraseSlow": "audio/phrases/slow/make-it.mp3",
       "audioRolePlay": "audio/roleplay/make-it.mp3",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["plans", "look-alike-phone"]
+      "tags": ["plans", "look-alike-phone", "look-alike-computer", "look-alike-office", "look-alike-screen-share"]
     },
     {
       "id": "apology",
@@ -10199,7 +10199,7 @@
       "audioRolePlay": "audio/roleplay/hold-on.mp3",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone", "look-alike-missed-red"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-missed-red", "look-alike-phone-talk", "look-alike-phone-call"]
     },
     {
       "id": "call-back",
@@ -10558,7 +10558,7 @@
       "thaiMeaning": "ความเป็นส่วนตัว",
       "thaiPhonetic": "ไพร-เวอะ-ซี่",
       "ipa": "/ˈpraɪvəsi/",
-      "exampleSentence": {"en": "Close the door if you want privacy.", "th": "ปิดประตูถ้าต้องการความเป็นส่วนตัว"},
+      "exampleSentence": {"en": "Respect her privacy and put the phone down.", "th": "เคารพความเป็นส่วนตัวของเธอ แล้ววางโทรศัพท์ลง"},
       "substitutes": [],
       "phrase": {"en": "Please don't post my photo. I want my privacy.", "th": "อย่าโพสต์รูปฉันนะ ฉันอยากมีความเป็นส่วนตัว", "thaiPhonetic": "พลีส-โดนท์-โพสท์-มาย-โฟ-โต้-ไอ-วานท์-มาย-ไพร-เวอะ-ซี่"},
       "rolePlay": {"characterId": "sister-lily", "en": "Can I put this photo of you online?", "th": "ขอลงรูปนี้ของเธอในเน็ตได้ไหม", "thaiPhonetic": "แคน ไอ พุท ดิส โฟ-โต้ อัฟ ยู อาน-ไลน์", "acceptedAnswers": ["no, i want privacy", "no, i like my privacy", "please think of my privacy"]},
@@ -10567,14 +10567,14 @@
       "searchQuery": "lock icon on phone screen",
       "audioWord": "audio/words/normal/privacy.mp3",
       "audioWordSlow": "audio/words/slow/privacy.mp3",
-      "audioSentence": "audio/sentences/normal/privacy.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/privacy.mp3",
+      "audioSentence": "audio/sentences/normal/privacy.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/privacy.v2.mp3",
       "audioPhrase": "audio/phrases/normal/privacy.mp3",
       "audioPhraseSlow": "audio/phrases/slow/privacy.mp3",
       "audioRolePlay": "audio/roleplay/privacy.mp3",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-key"]
+      "tags": ["safety", "look-alike-key", "look-alike-stop", "look-alike-palm", "look-alike-photo-taking"]
     },
     {
       "id": "log-out",
@@ -10724,7 +10724,7 @@
       "audioRolePlay": "audio/roleplay/trusted-adult.mp3",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-talking"]
+      "tags": ["safety", "look-alike-talking", "look-alike-teacher", "look-alike-affection", "look-alike-tablet"]
     },
     {
       "id": "fake",
@@ -11074,7 +11074,7 @@
       "audioRolePlay": "audio/roleplay/accident.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["safety", "look-alike-bike", "look-alike-hurt", "look-alike-ambulance", "look-alike-police", "look-alike-car"]
+      "tags": ["safety", "look-alike-bike", "look-alike-hurt", "look-alike-ambulance", "look-alike-police", "look-alike-car", "look-alike-accident"]
     },
     {
       "id": "injured",
@@ -11099,7 +11099,7 @@
       "audioRolePlay": "audio/roleplay/injured.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt", "look-alike-soccer"]
+      "tags": ["health", "look-alike-hurt", "look-alike-soccer", "look-alike-accident"]
     },
     {
       "id": "unconscious",
@@ -11108,7 +11108,7 @@
       "thaiMeaning": "หมดสติ",
       "thaiPhonetic": "อัน-คาน-เชิส",
       "ipa": "/ʌnˈkɑːnʃəs/",
-      "exampleSentence": {"en": "The unconscious man could not hear us.", "th": "ชายที่หมดสติไม่ได้ยินพวกเรา"},
+      "exampleSentence": {"en": "The unconscious woman could not hear us.", "th": "ผู้หญิงที่หมดสติไม่ได้ยินพวกเรา"},
       "substitutes": [],
       "phrase": {"en": "She won't wake up. I think she's unconscious.", "th": "เธอไม่ตื่นเลย ฉันว่าเธอหมดสติ", "thaiPhonetic": "ชี-โวนท์-เวค-อัพ-ไอ-ธิงค์-ชีส-อัน-คาน-เชิส"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Is the woman awake? Can she talk?", "th": "ผู้หญิงคนนั้นรู้สึกตัวไหมคะ พูดได้ไหม", "thaiPhonetic": "อิซ เดอะ วู-เมิ่น อะ-เวค แคน ชี ทอล์ค", "acceptedAnswers": ["no, she's unconscious", "she is unconscious", "i think she's unconscious"]},
@@ -11117,14 +11117,14 @@
       "searchQuery": "person lying unconscious being helped",
       "audioWord": "audio/words/normal/unconscious.mp3",
       "audioWordSlow": "audio/words/slow/unconscious.mp3",
-      "audioSentence": "audio/sentences/normal/unconscious.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/unconscious.mp3",
+      "audioSentence": "audio/sentences/normal/unconscious.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/unconscious.v2.mp3",
       "audioPhrase": "audio/phrases/normal/unconscious.mp3",
       "audioPhraseSlow": "audio/phrases/slow/unconscious.mp3",
       "audioRolePlay": "audio/roleplay/unconscious.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-lying", "look-alike-phone-talk", "look-alike-accident", "look-alike-emergency"]
     },
     {
       "id": "cpr",
@@ -11149,7 +11149,7 @@
       "audioRolePlay": "audio/roleplay/cpr.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-emergency"]
+      "tags": ["health", "look-alike-emergency", "look-alike-accident"]
     },
     {
       "id": "bleed",
@@ -11199,7 +11199,7 @@
       "audioRolePlay": "audio/roleplay/burn.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-sink"]
     },
     {
       "id": "choke",
@@ -11208,7 +11208,7 @@
       "thaiMeaning": "สำลัก (ติดคอ)",
       "thaiPhonetic": "โชค",
       "ipa": "/tʃoʊk/",
-      "exampleSentence": {"en": "Babies can choke on small toys.", "th": "ทารกอาจสำลักของเล่นชิ้นเล็กได้"},
+      "exampleSentence": {"en": "Small children can choke on grapes.", "th": "เด็กเล็กอาจสำลักองุ่นได้"},
       "substitutes": [],
       "phrase": {"en": "Eat slowly, or you might choke.", "th": "กินช้าๆ นะ เดี๋ยวติดคอ", "thaiPhonetic": "อีท-สโลว์-ลี่-ออร์-ยู-ไมท์-โชค"},
       "rolePlay": {"characterId": "brother-max", "en": "I can eat five grapes at one time!", "th": "ฉันกินองุ่นห้าลูกพร้อมกันได้นะ", "thaiPhonetic": "ไอ แคน อีท ไฟว์ เกรปส์ แอท วัน ไทม์", "acceptedAnswers": ["don't, you might choke", "no, you will choke", "stop, you can choke"]},
@@ -11217,14 +11217,14 @@
       "searchQuery": "person choking holding throat",
       "audioWord": "audio/words/normal/choke.mp3",
       "audioWordSlow": "audio/words/slow/choke.mp3",
-      "audioSentence": "audio/sentences/normal/choke.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/choke.mp3",
+      "audioSentence": "audio/sentences/normal/choke.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/choke.v2.mp3",
       "audioPhrase": "audio/phrases/normal/choke.mp3",
       "audioPhraseSlow": "audio/phrases/slow/choke.mp3",
       "audioRolePlay": "audio/roleplay/choke.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-sore-throat"]
+      "tags": ["health", "look-alike-sore-throat", "look-alike-berries", "look-alike-table", "look-alike-cough-sneeze"]
     },
     {
       "id": "paramedic",
@@ -11249,7 +11249,7 @@
       "audioRolePlay": "audio/roleplay/paramedic.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["jobs", "look-alike-emergency", "look-alike-ambulance"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-ambulance", "look-alike-accident"]
     },
     {
       "id": "fire-alarm",
@@ -11274,7 +11274,7 @@
       "audioRolePlay": "audio/roleplay/fire-alarm.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["safety", "look-alike-fire-gear"]
+      "tags": ["safety", "look-alike-fire-gear", "look-alike-ear", "look-alike-loud", "look-alike-hallway", "look-alike-bell"]
     },
     {
       "id": "fire-extinguisher",
@@ -11324,7 +11324,7 @@
       "audioRolePlay": "audio/roleplay/evacuate.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["safety", "look-alike-line"]
+      "tags": ["safety", "look-alike-line", "look-alike-crowd", "look-alike-emergency", "look-alike-safety", "look-alike-evacuate"]
     },
     {
       "id": "fire-drill",
@@ -11349,7 +11349,7 @@
       "audioRolePlay": "audio/roleplay/fire-drill.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["school", "look-alike-line"]
+      "tags": ["school", "look-alike-line", "look-alike-school", "look-alike-safety"]
     },
     {
       "id": "smoke-detector",
@@ -11399,7 +11399,7 @@
       "audioRolePlay": "audio/roleplay/fire-escape.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["safety", "look-alike-stairs"]
+      "tags": ["safety", "look-alike-stairs", "look-alike-safety"]
     },
     {
       "id": "assembly-point",
@@ -11424,7 +11424,7 @@
       "audioRolePlay": "audio/roleplay/assembly-point.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["places", "look-alike-road-sign"]
+      "tags": ["places", "look-alike-road-sign", "look-alike-safety"]
     },
     {
       "id": "gas-leak",
@@ -11449,7 +11449,7 @@
       "audioRolePlay": "audio/roleplay/gas-leak.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["safety", "look-alike-fire"]
+      "tags": ["safety", "look-alike-fire", "look-alike-smell", "look-alike-kitchen"]
     },
     {
       "id": "electric-shock",
@@ -11499,7 +11499,7 @@
       "audioRolePlay": "audio/roleplay/stay-calm.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["feelings", "look-alike-calm"]
+      "tags": ["feelings", "look-alike-calm", "look-alike-walk", "look-alike-hallway", "look-alike-holding-hands", "look-alike-school", "look-alike-evacuate"]
     },
     {
       "id": "thief",
@@ -11549,7 +11549,7 @@
       "audioRolePlay": "audio/roleplay/steal.mp3",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-bag", "look-alike-hoodie"]
+      "tags": ["safety", "look-alike-bag", "look-alike-hoodie", "look-alike-bike", "look-alike-thief"]
     },
     {
       "id": "burglar",
@@ -11599,7 +11599,7 @@
       "audioRolePlay": "audio/roleplay/police-report.mp3",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-police", "look-alike-writing"]
+      "tags": ["safety", "look-alike-police", "look-alike-writing", "look-alike-counter", "look-alike-interview"]
     },
     {
       "id": "security-camera",
@@ -11799,7 +11799,7 @@
       "audioRolePlay": "audio/roleplay/shelter.mp3",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["places", "look-alike-tent"]
+      "tags": ["places", "look-alike-tent", "look-alike-crowd", "look-alike-fitness-room", "look-alike-mat"]
     },
     {
       "id": "emergency-kit",
@@ -12224,7 +12224,7 @@
       "audioRolePlay": "audio/roleplay/tour-guide.mp3",
       "stage": 6,
       "lesson": "061-people-and-their-jobs",
-      "tags": ["jobs", "look-alike-team"]
+      "tags": ["jobs", "look-alike-team", "look-alike-line", "look-alike-photo-taking", "look-alike-tourist", "look-alike-thai-roof", "look-alike-flag"]
     },
     {
       "id": "news-anchor",
@@ -12274,7 +12274,7 @@
       "audioRolePlay": "audio/roleplay/job-interview.mp3",
       "stage": 6,
       "lesson": "062-getting-a-job",
-      "tags": ["jobs", "look-alike-talking", "look-alike-table-meeting", "look-alike-shake-hands"]
+      "tags": ["jobs", "look-alike-talking", "look-alike-table-meeting", "look-alike-shake-hands", "look-alike-interview"]
     },
     {
       "id": "resume",
@@ -12624,7 +12624,7 @@
       "audioRolePlay": "audio/roleplay/lunch-break.mp3",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["time", "look-alike-dinner"]
+      "tags": ["time", "look-alike-dinner", "look-alike-noodles", "look-alike-table-meeting", "look-alike-friends-sitting", "look-alike-noodle-stall"]
     },
     {
       "id": "filing-cabinet",
@@ -12688,18 +12688,18 @@
       "phrase": {"en": "Mom is a nurse, and she works the night shift.", "th": "แม่เป็นพยาบาล และทำงานกะกลางคืน", "thaiPhonetic": "มาม-อิซ-อะ-เนิร์ส-แอนด์-ชี-เวิร์คส์-เดอะ-ไนท์-ชิฟท์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why is your mom sleeping now? It's noon!", "th": "ทำไมแม่เธอหลับตอนนี้ล่ะ เที่ยงแล้วนะ", "thaiPhonetic": "วาย อิซ ยัวร์ มาม สลี-ปิ้ง นาว อิทส์ นูน", "acceptedAnswers": ["she works the night shift", "she had the night shift", "because she works the night shift"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "nurse working at night in hospital",
-      "audioWord": "audio/words/normal/night-shift.mp3",
-      "audioWordSlow": "audio/words/slow/night-shift.mp3",
-      "audioSentence": "audio/sentences/normal/night-shift.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/night-shift.mp3",
-      "audioPhrase": "audio/phrases/normal/night-shift.mp3",
-      "audioPhraseSlow": "audio/phrases/slow/night-shift.mp3",
+      "audioWord": "audio/words/normal/night-shift.v2.mp3",
+      "audioWordSlow": "audio/words/slow/night-shift.v2.mp3",
+      "audioSentence": "audio/sentences/normal/night-shift.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/night-shift.v2.mp3",
+      "audioPhrase": "audio/phrases/normal/night-shift.v2.mp3",
+      "audioPhraseSlow": "audio/phrases/slow/night-shift.v2.mp3",
       "audioRolePlay": "audio/roleplay/night-shift.mp3",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["time", "look-alike-doctor"]
+      "tags": ["time", "look-alike-doctor", "look-alike-office", "look-alike-writing", "look-alike-night", "look-alike-front-desk-work"]
     },
     {
       "id": "overtime",
@@ -13524,7 +13524,7 @@
       "audioRolePlay": "audio/roleplay/vinegar.mp3",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-bottle", "look-alike-oil"]
+      "tags": ["food", "look-alike-bottle", "look-alike-oil", "look-alike-noodles", "look-alike-noodle-stall", "look-alike-lemon"]
     },
     {
       "id": "oyster-sauce",
@@ -13549,7 +13549,7 @@
       "audioRolePlay": "audio/roleplay/oyster-sauce.mp3",
       "stage": 6,
       "lesson": "068-in-the-pantry",
-      "tags": ["food", "look-alike-bottle", "look-alike-fish-sauce"]
+      "tags": ["food", "look-alike-bottle", "look-alike-fish-sauce", "look-alike-greens"]
     },
     {
       "id": "basil",
@@ -14274,7 +14274,7 @@
       "audioRolePlay": "audio/roleplay/tradition.mp3",
       "stage": 6,
       "lesson": "072-thai-festivals",
-      "tags": ["party", "look-alike-family"]
+      "tags": ["party", "look-alike-family", "look-alike-kitchen", "look-alike-grandma", "look-alike-cooking", "look-alike-dumpling"]
     },
     {
       "id": "ceremony",
@@ -14483,7 +14483,7 @@
       "thaiMeaning": "คำอวยพร",
       "thaiPhonetic": "เบลส-ซิ่ง",
       "ipa": "/ˈblesɪŋ/",
-      "exampleSentence": {"en": "Grandpa gave a blessing to the new baby.", "th": "คุณปู่ให้พรเด็กแรกเกิด"},
+      "exampleSentence": {"en": "Grandma gave him a blessing.", "th": "คุณยายให้พรเขา"},
       "substitutes": [],
       "phrase": {"en": "Thank you for your kind blessing, Grandma.", "th": "ขอบคุณสำหรับคำอวยพรนะคุณยาย", "thaiPhonetic": "แธงค์-ยู-ฟอร์-ยัวร์-ไคนด์-เบลส-ซิ่ง-แกรน-ม่า"},
       "rolePlay": {"characterId": "grandma-rose", "en": "I wish you good health and a happy life!", "th": "ขอให้หลานแข็งแรงและมีความสุขนะจ๊ะ", "thaiPhonetic": "ไอ วิช ยู กู๊ด เฮลธ์ แอนด์ อะ แฮป-ปี้ ไลฟ์", "acceptedAnswers": ["thank you for your blessing", "thanks for the blessing", "that is a kind blessing"]},
@@ -14492,14 +14492,14 @@
       "searchQuery": "grandparent giving blessing to child",
       "audioWord": "audio/words/normal/blessing.mp3",
       "audioWordSlow": "audio/words/slow/blessing.mp3",
-      "audioSentence": "audio/sentences/normal/blessing.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/blessing.mp3",
+      "audioSentence": "audio/sentences/normal/blessing.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/blessing.v2.mp3",
       "audioPhrase": "audio/phrases/normal/blessing.mp3",
       "audioPhraseSlow": "audio/phrases/slow/blessing.mp3",
       "audioRolePlay": "audio/roleplay/blessing.mp3",
       "stage": 6,
       "lesson": "072-thai-festivals",
-      "tags": ["family", "look-alike-grandma"]
+      "tags": ["family", "look-alike-grandma", "look-alike-hands-together", "look-alike-beads"]
     },
     {
       "id": "culture",
@@ -14624,7 +14624,7 @@
       "audioRolePlay": "audio/roleplay/silk.mp3",
       "stage": 6,
       "lesson": "073-culture-and-stories",
-      "tags": ["clothes", "look-alike-towel"]
+      "tags": ["clothes", "look-alike-towel", "look-alike-cloth"]
     },
     {
       "id": "handmade",
@@ -14874,7 +14874,7 @@
       "audioRolePlay": "audio/roleplay/mothers-day.mp3",
       "stage": 6,
       "lesson": "074-special-days",
-      "tags": ["family", "look-alike-mom-hug"]
+      "tags": ["family", "look-alike-mom-hug", "look-alike-present", "look-alike-in-bed", "look-alike-flower", "look-alike-tray-bed"]
     },
     {
       "id": "marching-band",
@@ -14974,7 +14974,7 @@
       "audioRolePlay": "audio/roleplay/dance-floor.mp3",
       "stage": 6,
       "lesson": "074-special-days",
-      "tags": ["party", "look-alike-dance", "look-alike-party"]
+      "tags": ["party", "look-alike-dance", "look-alike-party", "look-alike-party-lights"]
     },
     {
       "id": "guest-list",
@@ -15083,7 +15083,7 @@
       "thaiMeaning": "อิจฉา",
       "thaiPhonetic": "เจ-เลิส",
       "ipa": "/ˈdʒeləs/",
-      "exampleSentence": {"en": "The cat is jealous of the new puppy.", "th": "แมวอิจฉาลูกหมาตัวใหม่"},
+      "exampleSentence": {"en": "He is jealous of his friend's bike.", "th": "เขาอิจฉาจักรยานของเพื่อน"},
       "substitutes": [],
       "phrase": {"en": "I'm a little jealous of your new bike.", "th": "ฉันอิจฉาจักรยานใหม่ของเธอนิดหน่อย", "thaiPhonetic": "ไอม์-อะ-ลิ-เดิ้ล-เจ-เลิส-อัฟ-ยัวร์-นู-ไบค์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Look at my new bike! What do you think?", "th": "ดูจักรยานใหม่ฉันสิ เธอว่าไง", "thaiPhonetic": "ลุค แอท มาย นู ไบค์ วัท ดู ยู ธิงค์", "acceptedAnswers": ["i'm jealous", "wow, i'm so jealous", "it's so cool, i'm jealous"]},
@@ -15092,14 +15092,14 @@
       "searchQuery": "jealous child watching sibling",
       "audioWord": "audio/words/normal/jealous.mp3",
       "audioWordSlow": "audio/words/slow/jealous.mp3",
-      "audioSentence": "audio/sentences/normal/jealous.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/jealous.mp3",
+      "audioSentence": "audio/sentences/normal/jealous.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/jealous.v2.mp3",
       "audioPhrase": "audio/phrases/normal/jealous.mp3",
       "audioPhraseSlow": "audio/phrases/slow/jealous.mp3",
       "audioRolePlay": "audio/roleplay/jealous.mp3",
       "stage": 6,
       "lesson": "076-how-do-you-really-feel",
-      "tags": ["feelings", "look-alike-angry"]
+      "tags": ["feelings", "look-alike-angry", "look-alike-bike"]
     },
     {
       "id": "relieved",
@@ -15108,7 +15108,7 @@
       "thaiMeaning": "โล่งใจ",
       "thaiPhonetic": "ริ-ลีฟด์",
       "ipa": "/rɪˈliːvd/",
-      "exampleSentence": {"en": "Mom was relieved when we got home.", "th": "แม่โล่งใจที่เรากลับถึงบ้าน"},
+      "exampleSentence": {"en": "She was relieved to see her cat.", "th": "เธอโล่งใจที่ได้เห็นแมวของเธอ"},
       "substitutes": [],
       "phrase": {"en": "I'm so relieved that you found my cat!", "th": "ฉันโล่งใจมากที่เธอเจอแมวฉัน", "thaiPhonetic": "ไอม์-โซ-ริ-ลีฟด์-แดท-ยู-ฟาวนด์-มาย-แคท"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "She is safe! I found your cat!", "th": "แมวปลอดภัยดีค่ะ ฉันเจอแมวของเธอแล้ว", "thaiPhonetic": "ชี อิซ เซฟ ไอ ฟาวนด์ ยัวร์ แคท", "acceptedAnswers": ["i'm so relieved", "thank you, i'm so relieved", "i feel so relieved"]},
@@ -15117,14 +15117,14 @@
       "searchQuery": "relieved person with hand on chest",
       "audioWord": "audio/words/normal/relieved.mp3",
       "audioWordSlow": "audio/words/slow/relieved.mp3",
-      "audioSentence": "audio/sentences/normal/relieved.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/relieved.mp3",
+      "audioSentence": "audio/sentences/normal/relieved.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/relieved.v2.mp3",
       "audioPhrase": "audio/phrases/normal/relieved.mp3",
       "audioPhraseSlow": "audio/phrases/slow/relieved.mp3",
       "audioRolePlay": "audio/roleplay/relieved.mp3",
       "stage": 6,
       "lesson": "076-how-do-you-really-feel",
-      "tags": ["feelings", "look-alike-calm"]
+      "tags": ["feelings", "look-alike-calm", "look-alike-front-door", "look-alike-door", "look-alike-cat", "look-alike-at-door"]
     },
     {
       "id": "annoyed",
@@ -15183,7 +15183,7 @@
       "thaiMeaning": "คิดถึงบ้าน",
       "thaiPhonetic": "โฮม-ซิค",
       "ipa": "/ˈhoʊmsɪk/",
-      "exampleSentence": {"en": "The homesick boy called his mom.", "th": "เด็กชายที่คิดถึงบ้านโทรหาแม่"},
+      "exampleSentence": {"en": "The homesick boy looked at a photo.", "th": "เด็กชายที่คิดถึงบ้านมองรูปถ่าย"},
       "substitutes": [],
       "phrase": {"en": "I'm homesick. I miss my family and my dog.", "th": "ฉันคิดถึงบ้าน คิดถึงครอบครัวกับหมาของฉัน", "thaiPhonetic": "ไอม์-โฮม-ซิค-ไอ-มิส-มาย-แฟม-มะ-ลี่-แอนด์-มาย-ด็อก"},
       "rolePlay": {"characterId": "teacher-anna", "en": "It's your first night at camp. How do you feel?", "th": "คืนแรกที่ค่าย รู้สึกยังไงบ้างจ๊ะ", "thaiPhonetic": "อิทส์ ยัวร์ เฟิร์สท์ ไนท์ แอท แคมพ์ ฮาว ดู ยู ฟีล", "acceptedAnswers": ["i'm homesick", "i feel homesick", "i'm a little homesick"]},
@@ -15192,14 +15192,14 @@
       "searchQuery": "sad child at camp looking at family photo",
       "audioWord": "audio/words/normal/homesick.mp3",
       "audioWordSlow": "audio/words/slow/homesick.mp3",
-      "audioSentence": "audio/sentences/normal/homesick.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/homesick.mp3",
+      "audioSentence": "audio/sentences/normal/homesick.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/homesick.v2.mp3",
       "audioPhrase": "audio/phrases/normal/homesick.mp3",
       "audioPhraseSlow": "audio/phrases/slow/homesick.mp3",
       "audioRolePlay": "audio/roleplay/homesick.mp3",
       "stage": 6,
       "lesson": "076-how-do-you-really-feel",
-      "tags": ["feelings", "look-alike-sad"]
+      "tags": ["feelings", "look-alike-sad", "look-alike-bed", "look-alike-photo-card"]
     },
     {
       "id": "amazed",
@@ -15458,7 +15458,7 @@
       "thaiMeaning": "ลองอีกครั้ง",
       "thaiPhonetic": "ทราย-อะ-เกน",
       "ipa": "/ˌtraɪ əˈɡen/",
-      "exampleSentence": {"en": "Wait one minute and try again.", "th": "รอหนึ่งนาทีแล้วลองอีกครั้ง"},
+      "exampleSentence": {"en": "If you fall, get up and try again.", "th": "ถ้าล้ม ก็ลุกขึ้นแล้วลองอีกครั้ง"},
       "substitutes": [],
       "phrase": {"en": "I fell off my bike, but I'll try again.", "th": "ฉันล้มจากจักรยาน แต่จะลองอีกครั้ง", "thaiPhonetic": "ไอ-เฟล-ออฟ-มาย-ไบค์-บัท-ไอล์-ทราย-อะ-เกน"},
       "rolePlay": {"characterId": "dad-tom", "en": "Oh! You fell off. Do you want to stop?", "th": "โอ๊ะ ล้มเลย จะหยุดก่อนไหมลูก", "thaiPhonetic": "โอ ยู เฟล ออฟ ดู ยู วานท์ ทู สตาพ", "acceptedAnswers": ["no, i'll try again", "no, i want to try again", "let me try again"]},
@@ -15467,8 +15467,8 @@
       "searchQuery": "child getting back on bike",
       "audioWord": "audio/words/normal/try-again.mp3",
       "audioWordSlow": "audio/words/slow/try-again.mp3",
-      "audioSentence": "audio/sentences/normal/try-again.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/try-again.mp3",
+      "audioSentence": "audio/sentences/normal/try-again.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/try-again.v2.mp3",
       "audioPhrase": "audio/phrases/normal/try-again.mp3",
       "audioPhraseSlow": "audio/phrases/slow/try-again.mp3",
       "audioRolePlay": "audio/roleplay/try-again.mp3",
@@ -15649,7 +15649,7 @@
       "audioRolePlay": "audio/roleplay/role-model.mp3",
       "stage": 6,
       "lesson": "078-dreams-and-goals",
-      "tags": ["people", "look-alike-mom-hug"]
+      "tags": ["people", "look-alike-mom-hug", "look-alike-firefighter", "look-alike-proud", "look-alike-fire-truck"]
     },
     {
       "id": "college",
@@ -15933,7 +15933,7 @@
       "thaiMeaning": "งานเลี้ยงอำลา",
       "thaiPhonetic": "แฟร์-เวล-พาร์-ตี้",
       "ipa": "/ˌferˈwel ˌpɑːrti/",
-      "exampleSentence": {"en": "Everyone cried at the farewell party.", "th": "ทุกคนร้องไห้ในงานเลี้ยงอำลา"},
+      "exampleSentence": {"en": "We hugged our teacher at the farewell party.", "th": "พวกเรากอดคุณครูในงานเลี้ยงอำลา"},
       "substitutes": [],
       "phrase": {"en": "We're having a farewell party for our teacher.", "th": "เราจะจัดงานเลี้ยงอำลาให้คุณครู", "thaiPhonetic": "เวียร์-แฮฟ-วิ่ง-อะ-แฟร์-เวล-พาร์-ตี้-ฟอร์-อาวร์-ที-เช่อร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are you making a cake for your teacher?", "th": "ทำไมทำเค้กให้คุณครูล่ะจ๊ะ", "thaiPhonetic": "วาย อาร์ ยู เม-คิ่ง อะ เค้ก ฟอร์ ยัวร์ ที-เช่อร์", "acceptedAnswers": ["it's for her farewell party", "we have a farewell party", "it's for the farewell party"]},
@@ -15942,14 +15942,14 @@
       "searchQuery": "farewell party in classroom",
       "audioWord": "audio/words/normal/farewell-party.mp3",
       "audioWordSlow": "audio/words/slow/farewell-party.mp3",
-      "audioSentence": "audio/sentences/normal/farewell-party.mp3",
-      "audioSentenceSlow": "audio/sentences/slow/farewell-party.mp3",
+      "audioSentence": "audio/sentences/normal/farewell-party.v2.mp3",
+      "audioSentenceSlow": "audio/sentences/slow/farewell-party.v2.mp3",
       "audioPhrase": "audio/phrases/normal/farewell-party.mp3",
       "audioPhraseSlow": "audio/phrases/slow/farewell-party.mp3",
       "audioRolePlay": "audio/roleplay/farewell-party.mp3",
       "stage": 6,
       "lesson": "079-goodbye-grade-school",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-teacher", "look-alike-affection", "look-alike-waving", "look-alike-present", "look-alike-balloon"]
     },
     {
       "id": "memory",

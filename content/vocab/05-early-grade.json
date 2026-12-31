@@ -1849,7 +1849,7 @@
       "audioRolePlay": "audio/roleplay/karaoke.mp3",
       "stage": 5,
       "lesson": "009-rainy-day-fun",
-      "tags": ["music", "look-alike-singing"]
+      "tags": ["music", "look-alike-singing", "look-alike-party-lights"]
     },
     {
       "id": "craft",
@@ -5149,7 +5149,7 @@
       "audioRolePlay": "audio/roleplay/headache.mp3",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-sun-sick"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-sun-sick", "look-alike-rest-sick"]
     },
     {
       "id": "rash",
@@ -5299,7 +5299,7 @@
       "audioRolePlay": "audio/roleplay/receptionist.mp3",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["jobs", "look-alike-reception", "fill-clash-gate-job", "look-alike-front-counter", "look-alike-headset", "look-alike-hotel-counter"]
+      "tags": ["jobs", "look-alike-reception", "fill-clash-gate-job", "look-alike-front-counter", "look-alike-headset", "look-alike-hotel-counter", "look-alike-front-desk-work"]
     },
     {
       "id": "wheelchair",
@@ -5699,7 +5699,7 @@
       "audioRolePlay": "audio/roleplay/first-aid-kit.mp3",
       "stage": 5,
       "lesson": "028-at-the-pharmacy",
-      "tags": ["health", "look-alike-emergency", "look-alike-first-aid"]
+      "tags": ["health", "look-alike-emergency", "look-alike-first-aid", "look-alike-accident"]
     },
     {
       "id": "vitamins",
@@ -10299,7 +10299,7 @@
       "audioRolePlay": "audio/roleplay/weave.mp3",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-knit", "fill-clash-making"]
+      "tags": ["art", "look-alike-knit", "fill-clash-making", "look-alike-cloth"]
     },
     {
       "id": "invent",
@@ -11649,7 +11649,7 @@
       "audioRolePlay": "audio/roleplay/baseball-cap.mp3",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-hat", "fill-clash-tennis-wear"]
+      "tags": ["clothes", "look-alike-hat", "fill-clash-tennis-wear", "look-alike-hat-shop"]
     },
     {
       "id": "hair-clip",
@@ -14974,7 +14974,7 @@
       "audioRolePlay": "audio/roleplay/emergency-exit.mp3",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["safety", "look-alike-emergency", "look-alike-door"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-door", "look-alike-safety"]
     },
     {
       "id": "mall-map",

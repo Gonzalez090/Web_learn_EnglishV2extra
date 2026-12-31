@@ -4149,7 +4149,7 @@
       "audioRolePlay": "audio/roleplay/hallway.mp3",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-door"]
+      "tags": ["house", "look-alike-door", "look-alike-hallway"]
     },
     {
       "id": "roof",
@@ -8899,7 +8899,7 @@
       "audioRolePlay": "audio/roleplay/fire-truck.mp3",
       "stage": 3,
       "lesson": "056-vehicles-in-town",
-      "tags": ["vehicles", "look-alike-emergency"]
+      "tags": ["vehicles", "look-alike-emergency", "look-alike-fire-truck"]
     },
     {
       "id": "police-car",
@@ -9924,7 +9924,7 @@
       "audioRolePlay": "audio/roleplay/deliver.mp3",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs", "look-alike-mail", "look-alike-box", "look-alike-donation-hall", "look-alike-handing-box", "look-alike-delivery-job", "look-alike-parcel"]
+      "tags": ["jobs", "look-alike-mail", "look-alike-box", "look-alike-donation-hall", "look-alike-handing-box", "look-alike-delivery-job", "look-alike-parcel", "look-alike-at-door"]
     },
     {
       "id": "hammer",
@@ -10099,7 +10099,7 @@
       "audioRolePlay": "audio/roleplay/siren.mp3",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-emergency"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-bell"]
     },
     {
       "id": "rescue",

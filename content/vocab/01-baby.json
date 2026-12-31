@@ -1678,7 +1678,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hat.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-hat", "look-alike-north"]
+      "tags": ["clothes", "look-alike-hat", "look-alike-north", "look-alike-hat-shop"]
     },
     {
       "id": "diaper",
@@ -2216,7 +2216,7 @@
       "audioSentenceSlow": "audio/sentences/slow/sad.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-crying", "look-alike-ice-pack", "look-alike-stale"]
+      "tags": ["feelings", "look-alike-crying", "look-alike-ice-pack", "look-alike-stale", "look-alike-sad"]
     },
     {
       "id": "cry",
@@ -2816,7 +2816,7 @@
       "audioSentenceSlow": "audio/sentences/slow/no.mp3",
       "stage": 1,
       "lesson": "018-little-words",
-      "tags": ["baby-talk"]
+      "tags": ["baby-talk", "look-alike-palm"]
     },
     {
       "id": "please",

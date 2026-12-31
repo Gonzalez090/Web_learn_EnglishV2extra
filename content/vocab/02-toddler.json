@@ -2450,7 +2450,7 @@
       "audioPhraseSlow": "audio/phrases/slow/ride.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions", "look-alike-ride"]
+      "tags": ["actions", "look-alike-ride", "look-alike-bike"]
     },
     {
       "id": "fall",
@@ -2473,7 +2473,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fall.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions", "look-alike-fall"]
+      "tags": ["actions", "look-alike-fall", "look-alike-bike"]
     },
     {
       "id": "hide",
@@ -4704,7 +4704,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sick.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer", "look-alike-earache", "look-alike-sore-throat", "look-alike-nosebleed", "look-alike-sick-person"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer", "look-alike-earache", "look-alike-sore-throat", "look-alike-nosebleed", "look-alike-sick-person", "look-alike-rest-sick"]
     },
     {
       "id": "medicine",
@@ -6337,7 +6337,7 @@
       "audioPhraseSlow": "audio/phrases/slow/scarf.mp3",
       "stage": 2,
       "lesson": "036-on-and-off",
-      "tags": ["clothes", "look-alike-cold", "look-alike-hat", "look-alike-magic", "look-alike-north"]
+      "tags": ["clothes", "look-alike-cold", "look-alike-hat", "look-alike-magic", "look-alike-north", "look-alike-cloth"]
     },
     {
       "id": "belt",

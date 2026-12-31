@@ -2855,7 +2855,7 @@
       "audioPhraseSlow": "audio/phrases/slow/tablet.mp3",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["home", "look-alike-phone", "look-alike-computer"]
+      "tags": ["home", "look-alike-phone", "look-alike-computer", "look-alike-tablet"]
     },
     {
       "id": "bland",
@@ -5759,7 +5759,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cloth.mp3",
       "stage": 4,
       "lesson": "029-seaside-fun",
-      "tags": ["chores", "look-alike-towel"]
+      "tags": ["chores", "look-alike-towel", "look-alike-cloth"]
     },
     {
       "id": "bloom",
@@ -12647,7 +12647,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dumpling.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-dumpling"]
     },
     {
       "id": "mooncake",
@@ -14495,7 +14495,7 @@
       "audioPhraseSlow": "audio/phrases/slow/locker.mp3",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["school", "look-alike-shelf", "look-alike-lockers"]
+      "tags": ["school", "look-alike-shelf", "look-alike-lockers", "look-alike-hallway"]
     },
     {
       "id": "cafeteria",
@@ -15071,7 +15071,7 @@
       "audioPhraseSlow": "audio/phrases/slow/report-card.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["school", "look-alike-paper", "look-alike-card", "look-alike-star"]
+      "tags": ["school", "look-alike-paper", "look-alike-card", "look-alike-star", "look-alike-tablet"]
     },
     {
       "id": "experiment",

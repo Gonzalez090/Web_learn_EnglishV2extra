@@ -4125,6 +4125,12 @@
         · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS 114,705 · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + lint ผ่าน · dry-run S6 ต้องสร้าง 0
         · judge เสียงเป็น .v3 · ไม่บังคับ (เปลี่ยนภาพเมื่อมีโอกาส): wake-up-call หูโทรศัพท์ไม่มีมือจับ · stage-fright คนดูหันหลังให้ · ยังไม่มีใครฟังเสียงใหม่ด้วยหู
         · ถัดไป: 13.6.6b ภาพ AI ชุด 5–6 (39 ภาพ) → ปิด Stage 6 (predeploy)
+  - [x] 13.6.6b นำเข้าภาพ AI Stage 6 ชุด 5–6 (39 ภาพ · Gemini · 37 คำใหม่ + เปลี่ยน fire-alarm, silk เป็น .v2) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เติม tag 17 กลุ่ม ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · ภาพ S6 ครบ 640/640 · needsAi ว่าง · ภาพเดิม fire-alarm, silk ย้ายไป .cache/media-unused
+        · ปรับประโยคตัวอย่างให้ตรงภาพ 14 คำ: unconscious, change-my-mind, choke, count-me-in, make-it, prefer, privacy, rain-check, blessing, farewell-party, homesick, jealous, relieved, try-again
+        · เสียงตามคนในภาพ: night-shift → female · สร้างเสียงใหม่ 34 ไฟล์ (.v2) ลบไฟล์เดิม 34 · คำ -18.0/-18.2 · peak ≤ -1.7
+        · tag ภาพคล้าย S1–S6 · ไม่มี tag เดี่ยว
+        · ถัดไป: 13.6.7 ปิด Stage 6 (npm run predeploy → รีสตาร์ท dev) → ผู้ใช้ push → 13.7 Stage 7
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)
