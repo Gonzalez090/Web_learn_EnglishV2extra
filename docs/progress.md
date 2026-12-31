@@ -4050,6 +4050,15 @@
         · ข้อเสนอที่ทำ: commute ประโยค by bus → by train · detergent คำแปล → ผงซักฟอก (+บทสนทนา 017) · เอา tag pump-bottle ออก (detergent, dish-soap) · bargain เบลอชื่อร้านบนถุง · half-price เห็น % ครบ
         · ค้างไว้ทำรอบภาพ AI (ไม่บังคับ): membership-card (บัตรลายคลื่นคล้ายบัตรแตะจ่าย)
         · ถัดไป: 13.6.4c ภาพบท 021–024 + 026–029
+  - [x] 13.6.4c ภาพบท 021–024 + 026–029 (62/80 คำ · needsAi 18) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เติม tag/ลบคำบนปก visa ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · needsAi (ค้นแล้วไม่ตรงความหมาย): dehydrated · food-poisoning · infection · side-effect · expiration-date · empty-stomach · recover · get-well-card · overweight · round-trip · security-check · airsick · fasten · legroom · oxygen-mask · recline · customs · declare
+        · ลบ/เบลอคำเฉลยและยี่ห้อ: emergency-room · boarding-pass · luggage-tag (ปรับป้ายเป็นสีแดงให้ตรงประโยค) · passport-control · visa · arrival · ครอป shuttle-bus ให้เห็นรถชัด
+        · เสียงตามคนในภาพ: faint, specialist, nasal-spray → female · cramp, exhausted, stitches, hospital-gown, blood-test, boarding-pass → male
+        · ปรับประโยคให้ตรงภาพ (S6 ยังไม่มีเสียง): cramp · exhausted · insect-bite · specialist · tweezers · conveyor-belt · visiting-hours (คุณยาย → คุณตา)
+        · tag ภาพคล้าย 104 คำ (S1–S6) เช่น airport, suitcase, passport, cabin, in-hospital · ไม่มี tag เดี่ยวทั้งเว็บ
+        · ตรวจ slug ทุกภาพแล้ว · media:check ผิดพลาด 0 · check-vocab-06 ALL PASS (หลังเติม tag) · check-lessons-06 8,534 ไม่ผ่าน 0 · check-dialogues-06 19,219 ผิด 0 · tsc + eslint ผ่าน
+        · ภาพ AI เสริม (ไม่บังคับ): gauze (ผ้าก๊อซขาวบาง) · dose (ยา 1–2 เม็ดในมือ/ยาน้ำในถ้วยตวง)
+        · ถัดไป: 13.6.4d ภาพบท 031–034 + 036–039
 - [ ] 6.9 ฉากประจำ Stage + สัตว์ (ผู้ใช้สั่ง 2026-12-31 · แทรกก่อน 13.6.3e · ภาพตัวอย่าง https://claude.ai/artifact/6kEy9cWLnLoVKfT6yo3RBD — ผู้ใช้เลือก "แบบแรก" (ภาพเรียบ) ไม่ใช้แบบมีแสงเงา)
   แบ่ง: 6.9.1 ทะเล S1 · 6.9.2 ฟาร์ม S2 ป่า S3 สวน S4 · 6.9.3 ซาฟารี S5 หิมะ S6 · 6.9.4 ทะเลทราย S7 เมือง S8 → แล้วกลับไป 13.6.3e
   - [x] 6.9.1 โครงฉาก + ทะเล Stage 1 — แชททดสอบผ่าน 2026-12-31 (รอบ 2 · จำลองบทถัดไปโดยดัก API · บีบความกว้างแผนที่ ไม่ใช่มือถือจริง · บัญชีจริงไม่ได้เขียน)

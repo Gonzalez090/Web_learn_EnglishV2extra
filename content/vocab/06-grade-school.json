@@ -2897,7 +2897,7 @@
       "searchQuery": "sick person describing symptoms to doctor",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-sick-person", "look-alike-medicine", "look-alike-cough-sneeze"]
     },
     {
       "id": "swollen",
@@ -2915,7 +2915,7 @@
       "searchQuery": "swollen ankle",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-foot", "look-alike-leg"]
     },
     {
       "id": "throw-up",
@@ -2933,7 +2933,7 @@
       "searchQuery": "sick child holding bucket",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-toilet"]
     },
     {
       "id": "faint",
@@ -2947,11 +2947,11 @@
       "phrase": {"en": "I feel so hot and dizzy. I might faint.", "th": "ฉันร้อนและเวียนหัวมาก อาจจะเป็นลม", "thaiPhonetic": "ไอ-ฟีล-โซ-ฮาท-แอนด์-ดิซ-ซี่-ไอ-ไมท์-เฟนท์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Why are you sitting down? Are you OK?", "th": "ทำไมนั่งลงล่ะ หนูไหวไหมจ๊ะ", "thaiPhonetic": "วาย อาร์ ยู ซิท-ทิ่ง ดาวน์ อาร์ ยู โอ-เค", "acceptedAnswers": ["i might faint", "i think i will faint", "i'm dizzy and i might faint"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person fainting in the heat",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-lying"]
     },
     {
       "id": "cramp",
@@ -2960,16 +2960,16 @@
       "thaiMeaning": "ตะคริว",
       "thaiPhonetic": "แครมพ์",
       "ipa": "/kræmp/",
-      "exampleSentence": {"en": "The swimmer got a cramp in his leg.", "th": "นักว่ายน้ำเป็นตะคริวที่ขา"},
+      "exampleSentence": {"en": "The runner got a cramp in his leg.", "th": "นักวิ่งเป็นตะคริวที่ขา"},
       "substitutes": [],
       "phrase": {"en": "Ouch! I have a cramp in my leg.", "th": "โอ๊ย ฉันเป็นตะคริวที่ขา", "thaiPhonetic": "เอาช์-ไอ-แฮฟ-อะ-แครมพ์-อิน-มาย-เลก"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why did you stop running?", "th": "ทำไมหยุดวิ่งล่ะ", "thaiPhonetic": "วาย ดิด ยู สตาพ รัน-นิ่ง", "acceptedAnswers": ["i have a cramp", "i got a cramp in my leg", "because i have a leg cramp"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "runner holding leg cramp",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health", "look-alike-hurt"]
+      "tags": ["health", "look-alike-hurt", "look-alike-leg"]
     },
     {
       "id": "numb",
@@ -2987,7 +2987,7 @@
       "searchQuery": "person touching numb cheek after dentist",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-hurt", "look-alike-toothache"]
     },
     {
       "id": "exhausted",
@@ -2996,16 +2996,16 @@
       "thaiMeaning": "เหนื่อยหมดแรง",
       "thaiPhonetic": "อิก-ซอส-ทิด",
       "ipa": "/ɪɡˈzɔːstɪd/",
-      "exampleSentence": {"en": "The exhausted runner lay on the grass.", "th": "นักวิ่งที่หมดแรงนอนลงบนหญ้า"},
+      "exampleSentence": {"en": "The exhausted runner lay on the ground.", "th": "นักวิ่งที่หมดแรงนอนลงบนพื้น"},
       "substitutes": [],
       "phrase": {"en": "I'm exhausted because I didn't sleep last night.", "th": "ฉันหมดแรง เพราะเมื่อคืนไม่ได้นอน", "thaiPhonetic": "ไอม์-อิก-ซอส-ทิด-บี-คอส-ไอ-ดิด-เดินท์-สลีพ-แลสท์-ไนท์"},
       "rolePlay": {"characterId": "doctor-lee", "en": "How do you feel this morning?", "th": "เช้านี้รู้สึกยังไงบ้างคะ", "thaiPhonetic": "ฮาว ดู ยู ฟีล ดิส มอร์-นิ่ง", "acceptedAnswers": ["i'm exhausted", "i feel exhausted", "i'm exhausted and i can't sleep"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "exhausted runner lying on ground",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["feelings", "look-alike-yawn"]
+      "tags": ["feelings", "look-alike-yawn", "look-alike-lying"]
     },
     {
       "id": "dehydrated",
@@ -3050,7 +3050,7 @@
       "thaiMeaning": "รอยแมลงกัด",
       "thaiPhonetic": "อิน-เซ็คท์-ไบท์",
       "ipa": "/ˈɪnsekt baɪt/",
-      "exampleSentence": {"en": "Don't scratch that insect bite.", "th": "อย่าเการอยแมลงกัดนั้นนะ"},
+      "exampleSentence": {"en": "I got an insect bite on my arm.", "th": "ฉันโดนแมลงกัดที่แขน"},
       "substitutes": ["bug bite"],
       "phrase": {"en": "This insect bite is red and really itchy.", "th": "รอยแมลงกัดนี้แดงและคันมาก", "thaiPhonetic": "ดิส-อิน-เซ็คท์-ไบท์-อิซ-เร็ด-แอนด์-เรีย-ลี่-อิท-ชี่"},
       "rolePlay": {"characterId": "doctor-lee", "en": "What is that red spot on your arm?", "th": "จุดแดงที่แขนนั่นอะไรคะ", "thaiPhonetic": "วัท อิซ แดท เร็ด สปาท อาน ยัวร์ อาร์ม", "acceptedAnswers": ["it's an insect bite", "i have an insect bite", "it's an itchy insect bite"]},
@@ -3059,7 +3059,7 @@
       "searchQuery": "mosquito bite on arm",
       "stage": 6,
       "lesson": "021-what-are-your-symptoms",
-      "tags": ["health", "look-alike-arm"]
+      "tags": ["health", "look-alike-arm", "look-alike-insect", "look-alike-bug"]
     },
     {
       "id": "examine",
@@ -3077,7 +3077,7 @@
       "searchQuery": "doctor examining knee of child",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-in-hospital"]
     },
     {
       "id": "infection",
@@ -3109,11 +3109,11 @@
       "phrase": {"en": "Will the blood test hurt? I'm a little scared.", "th": "ตรวจเลือดเจ็บไหม ฉันกลัวนิดหน่อย", "thaiPhonetic": "วิล-เดอะ-บลัด-เทสท์-เฮิร์ท-ไอม์-อะ-ลิ-เดิ้ล-สแกร์ด"},
       "rolePlay": {"characterId": "doctor-lee", "en": "The nurse needs a little of your blood.", "th": "พยาบาลต้องขอเจาะเลือดนิดหน่อยนะคะ", "thaiPhonetic": "เดอะ เนิร์ส นีดส์ อะ ลิ-เดิ้ล อัฟ ยัวร์ บลัด", "acceptedAnswers": ["does a blood test hurt", "is it a blood test", "i'm scared of the blood test"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "nurse taking blood sample from arm",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-arm"]
+      "tags": ["health", "look-alike-arm", "look-alike-shot"]
     },
     {
       "id": "blood-pressure",
@@ -3131,7 +3131,7 @@
       "searchQuery": "nurse measuring blood pressure",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-arm"]
+      "tags": ["health", "look-alike-arm", "look-alike-doctor"]
     },
     {
       "id": "stitches",
@@ -3145,7 +3145,7 @@
       "phrase": {"en": "I got four stitches in my chin after I fell.", "th": "ฉันล้มแล้วต้องเย็บคางสี่เข็ม", "thaiPhonetic": "ไอ-กาท-ฟอร์-สติช-ชิส-อิน-มาย-ชิน-แอฟ-เท่อร์-ไอ-เฟล"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Wow, what happened to your chin?", "th": "โห คางเธอไปโดนอะไรมา", "thaiPhonetic": "ว้าว วัท แฮพ-เพ่นด์ ทู ยัวร์ ชิน", "acceptedAnswers": ["i got four stitches", "i fell and got stitches", "i have stitches in my chin"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "stitches on wound skin",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
@@ -3167,7 +3167,7 @@
       "searchQuery": "person taking deep breath with eyes closed",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-meditate"]
     },
     {
       "id": "surgery",
@@ -3185,7 +3185,7 @@
       "searchQuery": "surgeons in operating room",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-mask"]
     },
     {
       "id": "specialist",
@@ -3194,12 +3194,12 @@
       "thaiMeaning": "แพทย์เฉพาะทาง",
       "thaiPhonetic": "สเปช-เชอะ-ลิสท์",
       "ipa": "/ˈspeʃəlɪst/",
-      "exampleSentence": {"en": "A skin specialist looked at my rash.", "th": "หมอผิวหนังเฉพาะทางดูผื่นให้ฉัน"},
+      "exampleSentence": {"en": "An eye specialist checked my eyes.", "th": "หมอตาเฉพาะทางตรวจตาให้ฉัน"},
       "substitutes": [],
       "phrase": {"en": "Do I need to see a specialist for my eyes?", "th": "ฉันต้องไปหาหมอเฉพาะทางเรื่องตาไหม", "thaiPhonetic": "ดู-ไอ-นีด-ทู-ซี-อะ-สเปช-เชอะ-ลิสท์-ฟอร์-มาย-อายส์"},
       "rolePlay": {"characterId": "doctor-lee", "en": "I can't fix this problem with your eyes here.", "th": "ปัญหาที่ตานี้หมอรักษาที่นี่ไม่ได้ค่ะ", "thaiPhonetic": "ไอ แคนท์ ฟิกซ์ ดิส พรา-เบลิ่ม วิธ ยัวร์ อายส์ เฮียร์", "acceptedAnswers": ["should i see a specialist", "do i need a specialist", "where can i find an eye specialist"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "eye doctor with patient",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
@@ -3217,11 +3217,11 @@
       "phrase": {"en": "This hospital gown is too big for me.", "th": "ชุดคนไข้ตัวนี้ใหญ่เกินไปสำหรับฉัน", "thaiPhonetic": "ดิส-ฮาส-พิ-เทิ่ล-กาวน์-อิซ-ทู-บิ๊ก-ฟอร์-มี"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Are your new clothes comfortable?", "th": "ชุดที่เปลี่ยนใส่สบายไหมคะ", "thaiPhonetic": "อาร์ ยัวร์ นู โคลธส์ คัมฟ์-เทอะ-เบิ้ล", "acceptedAnswers": ["this hospital gown is too big", "the hospital gown is too big", "no, my hospital gown is too big"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "patient wearing hospital gown",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["clothes"]
+      "tags": ["clothes", "look-alike-in-hospital", "look-alike-doctor", "look-alike-in-bed", "look-alike-bed"]
     },
     {
       "id": "health-insurance",
@@ -3239,7 +3239,7 @@
       "searchQuery": "health insurance card and stethoscope",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-plastic-card"]
+      "tags": ["health", "look-alike-plastic-card", "look-alike-suit"]
     },
     {
       "id": "painkiller",
@@ -3343,11 +3343,11 @@
       "phrase": {"en": "My nose is stuffed up. Do you have a nasal spray?", "th": "จมูกฉันตัน มีสเปรย์พ่นจมูกไหม", "thaiPhonetic": "มาย-โนส-อิซ-สตัฟท์-อัพ-ดู-ยู-แฮฟ-อะ-เน-เซิ่ล-สเปรย์"},
       "rolePlay": {"characterId": "pharmacist-dan", "en": "Are you having trouble with your nose?", "th": "จมูกมีปัญหาเหรอครับ", "thaiPhonetic": "อาร์ ยู แฮฟ-วิ่ง ทรับ-เบิ้ล วิธ ยัวร์ โนส", "acceptedAnswers": ["yes, i need a nasal spray", "do you have a nasal spray", "can i buy a nasal spray"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person using nasal spray",
       "stage": 6,
       "lesson": "023-at-the-pharmacy",
-      "tags": ["health", "look-alike-tissue"]
+      "tags": ["health", "look-alike-tissue", "look-alike-glasses"]
     },
     {
       "id": "drowsy",
@@ -3365,7 +3365,7 @@
       "searchQuery": "drowsy person resting head on desk",
       "stage": 6,
       "lesson": "023-at-the-pharmacy",
-      "tags": ["feelings", "look-alike-yawn"]
+      "tags": ["feelings", "look-alike-yawn", "look-alike-in-bed"]
     },
     {
       "id": "empty-stomach",
@@ -3392,7 +3392,7 @@
       "thaiMeaning": "แหนบ",
       "thaiPhonetic": "ทวี-เซ่อร์ส",
       "ipa": "/ˈtwiːzərz/",
-      "exampleSentence": {"en": "She used tweezers to pick up the tiny bead.", "th": "เธอใช้แหนบคีบลูกปัดเม็ดเล็ก"},
+      "exampleSentence": {"en": "She used tweezers to pick up the tiny pill.", "th": "เธอใช้แหนบคีบยาเม็ดเล็ก"},
       "substitutes": [],
       "phrase": {"en": "Can you take it out with tweezers, please?", "th": "ช่วยเอาแหนบดึงออกให้หน่อยได้ไหม", "thaiPhonetic": "แคน-ยู-เทค-อิท-เอาท์-วิธ-ทวี-เซ่อร์ส-พลีส"},
       "rolePlay": {"characterId": "mom-emma", "en": "Oh no, there is a tiny thorn in your finger.", "th": "ตายจริง มีหนามเล็กๆ ตำนิ้วลูก", "thaiPhonetic": "โอ โน แดร์ อิซ อะ ไท-นี่ ธอร์น อิน ยัวร์ ฟิง-เกอร์", "acceptedAnswers": ["do we have tweezers", "please use the tweezers", "can you use tweezers"]},
@@ -3401,7 +3401,7 @@
       "searchQuery": "metal tweezers",
       "stage": 6,
       "lesson": "023-at-the-pharmacy",
-      "tags": ["self-care"]
+      "tags": ["self-care", "look-alike-medicine"]
     },
     {
       "id": "gauze",
@@ -3419,7 +3419,7 @@
       "searchQuery": "roll of medical gauze",
       "stage": 6,
       "lesson": "023-at-the-pharmacy",
-      "tags": ["health", "look-alike-arm-cast"]
+      "tags": ["health", "look-alike-arm-cast", "look-alike-paper-roll"]
     },
     {
       "id": "recover",
@@ -3455,7 +3455,7 @@
       "searchQuery": "sick person sneezing near others",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["health", "look-alike-cough-sneeze"]
+      "tags": ["health", "look-alike-cough-sneeze", "look-alike-doctor", "look-alike-germs", "look-alike-mask"]
     },
     {
       "id": "emergency-room",
@@ -3473,7 +3473,7 @@
       "searchQuery": "hospital emergency room entrance",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["places", "look-alike-emergency"]
+      "tags": ["places", "look-alike-emergency", "look-alike-ambulance"]
     },
     {
       "id": "visiting-hours",
@@ -3484,14 +3484,14 @@
       "ipa": "/ˈvɪzɪtɪŋ ˌaʊərz/",
       "exampleSentence": {"en": "The visiting hours end at eight.", "th": "เวลาเยี่ยมหมดตอนสองทุ่ม"},
       "substitutes": [],
-      "phrase": {"en": "What are the visiting hours? I want to see my grandma.", "th": "เวลาเยี่ยมกี่โมง ฉันอยากไปหาคุณยาย", "thaiPhonetic": "วัท-อาร์-เดอะ-วิซ-ซิ-ทิ่ง-อาว-เวอร์ส-ไอ-วานท์-ทู-ซี-มาย-แกรน-ม่า"},
-      "rolePlay": {"characterId": "receptionist-sophie", "en": "I'm sorry, you can't see your grandma right now.", "th": "ขอโทษค่ะ ตอนนี้ยังเข้าเยี่ยมคุณยายไม่ได้ค่ะ", "thaiPhonetic": "ไอม์ ซา-รี่ ยู แคนท์ ซี ยัวร์ แกรน-ม่า ไรท์ นาว", "acceptedAnswers": ["when are visiting hours", "what are the visiting hours", "when do visiting hours start"]},
+      "phrase": {"en": "What are the visiting hours? I want to see my grandpa.", "th": "เวลาเยี่ยมกี่โมง ฉันอยากไปหาคุณตา", "thaiPhonetic": "วัท-อาร์-เดอะ-วิซ-ซิ-ทิ่ง-อาว-เวอร์ส-ไอ-วานท์-ทู-ซี-มาย-แกรน-ป้า"},
+      "rolePlay": {"characterId": "receptionist-sophie", "en": "I'm sorry, you can't see your grandpa right now.", "th": "ขอโทษค่ะ ตอนนี้ยังเข้าเยี่ยมคุณตาไม่ได้ค่ะ", "thaiPhonetic": "ไอม์ ซา-รี่ ยู แคนท์ ซี ยัวร์ แกรน-ป้า ไรท์ นาว", "acceptedAnswers": ["when are visiting hours", "what are the visiting hours", "when do visiting hours start"]},
       "usage": "active",
       "voice": "male",
       "searchQuery": "family visiting patient in hospital",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["time", "look-alike-clock"]
+      "tags": ["time", "look-alike-clock", "look-alike-in-hospital", "look-alike-in-bed", "look-alike-bed"]
     },
     {
       "id": "hospital-bed",
@@ -3509,7 +3509,7 @@
       "searchQuery": "empty hospital bed",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["health", "look-alike-bed"]
+      "tags": ["health", "look-alike-bed", "look-alike-in-hospital"]
     },
     {
       "id": "sick-note",
@@ -3527,7 +3527,7 @@
       "searchQuery": "doctor writing a note",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["health", "look-alike-paper", "look-alike-doctor"]
+      "tags": ["health", "look-alike-paper", "look-alike-doctor", "look-alike-clipboard"]
     },
     {
       "id": "get-well-card",
@@ -3563,7 +3563,7 @@
       "searchQuery": "sick person resting in bed",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["health", "look-alike-in-bed"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-teddy", "look-alike-bandage"]
     },
     {
       "id": "herbal-tea",
@@ -3581,7 +3581,7 @@
       "searchQuery": "cup of herbal tea with herbs",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["food", "look-alike-drink"]
+      "tags": ["food", "look-alike-drink", "look-alike-tea"]
     },
     {
       "id": "face-mask",
@@ -3599,7 +3599,7 @@
       "searchQuery": "person wearing surgical face mask",
       "stage": 6,
       "lesson": "024-getting-better",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-mask"]
     },
     {
       "id": "departure",
@@ -3635,7 +3635,7 @@
       "searchQuery": "traveler at airport check-in counter",
       "stage": 6,
       "lesson": "026-checking-in-to-fly",
-      "tags": ["visits", "look-alike-counter"]
+      "tags": ["visits", "look-alike-counter", "look-alike-airport"]
     },
     {
       "id": "boarding-pass",
@@ -3649,11 +3649,11 @@
       "phrase": {"en": "Here is my boarding pass. Which gate is it?", "th": "นี่บัตรขึ้นเครื่องของฉัน ต้องไปประตูไหน", "thaiPhonetic": "เฮียร์-อิซ-มาย-บอร์-ดิ้ง-แพส-วิช-เกท-อิซ-อิท"},
       "rolePlay": {"characterId": "staff-ken", "en": "Can I see your papers, please?", "th": "ขอดูเอกสารหน่อยครับ", "thaiPhonetic": "แคน ไอ ซี ยัวร์ เพ-เพ่อร์ส พลีส", "acceptedAnswers": ["here is my boarding pass", "this is my boarding pass", "i have my boarding pass"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "hand holding boarding pass and passport",
       "stage": 6,
       "lesson": "026-checking-in-to-fly",
-      "tags": ["vehicles", "look-alike-card"]
+      "tags": ["vehicles", "look-alike-card", "look-alike-suitcase", "look-alike-bag", "look-alike-airport", "look-alike-passport"]
     },
     {
       "id": "carry-on",
@@ -3671,7 +3671,7 @@
       "searchQuery": "small carry-on suitcase at airport",
       "stage": 6,
       "lesson": "026-checking-in-to-fly",
-      "tags": ["vehicles", "look-alike-bag"]
+      "tags": ["vehicles", "look-alike-bag", "look-alike-airplane", "look-alike-suitcase", "look-alike-airport", "look-alike-seats", "look-alike-airport-seats"]
     },
     {
       "id": "checked-bag",
@@ -3689,7 +3689,7 @@
       "searchQuery": "large suitcase on airport scale",
       "stage": 6,
       "lesson": "026-checking-in-to-fly",
-      "tags": ["vehicles", "look-alike-bag"]
+      "tags": ["vehicles", "look-alike-bag", "look-alike-suitcase", "look-alike-airport-seats"]
     },
     {
       "id": "overweight",
@@ -3725,7 +3725,7 @@
       "searchQuery": "airplane aisle seats",
       "stage": 6,
       "lesson": "026-checking-in-to-fly",
-      "tags": ["vehicles", "look-alike-seats"]
+      "tags": ["vehicles", "look-alike-seats", "look-alike-cabin"]
     },
     {
       "id": "round-trip",
@@ -3779,7 +3779,7 @@
       "searchQuery": "airplanes parked at airport terminal",
       "stage": 6,
       "lesson": "026-checking-in-to-fly",
-      "tags": ["vehicles", "look-alike-airplane"]
+      "tags": ["vehicles", "look-alike-airplane", "look-alike-airport"]
     },
     {
       "id": "security-check",
@@ -3815,7 +3815,7 @@
       "searchQuery": "small travel bottles in clear bag",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["vehicles", "look-alike-bottle"]
+      "tags": ["vehicles", "look-alike-bottle", "look-alike-toiletries"]
     },
     {
       "id": "boarding-gate",
@@ -3833,7 +3833,7 @@
       "searchQuery": "airport boarding gate with passengers",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["places", "look-alike-seats"]
+      "tags": ["places", "look-alike-seats", "look-alike-airport", "look-alike-airport-seats"]
     },
     {
       "id": "connecting-flight",
@@ -3851,7 +3851,7 @@
       "searchQuery": "traveler running through airport",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["vehicles", "look-alike-hurry"]
+      "tags": ["vehicles", "look-alike-hurry", "look-alike-suitcase", "look-alike-bag", "look-alike-airport", "look-alike-silhouette"]
     },
     {
       "id": "duty-free",
@@ -3869,7 +3869,7 @@
       "searchQuery": "duty free shop in airport",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["shopping", "look-alike-shop"]
+      "tags": ["shopping", "look-alike-shop", "look-alike-bottle", "look-alike-perfume"]
     },
     {
       "id": "departure-board",
@@ -3887,7 +3887,7 @@
       "searchQuery": "airport departure board",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["places", "look-alike-tv"]
+      "tags": ["places", "look-alike-tv", "look-alike-airport"]
     },
     {
       "id": "moving-walkway",
@@ -3905,7 +3905,7 @@
       "searchQuery": "moving walkway in airport",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["places", "look-alike-stairs"]
+      "tags": ["places", "look-alike-stairs", "look-alike-airport", "look-alike-escalator", "look-alike-belt"]
     },
     {
       "id": "on-time",
@@ -3923,7 +3923,7 @@
       "searchQuery": "person checking wristwatch at airport",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["time", "look-alike-clock"]
+      "tags": ["time", "look-alike-clock", "look-alike-suit"]
     },
     {
       "id": "conveyor-belt",
@@ -3932,7 +3932,7 @@
       "thaiMeaning": "สายพาน",
       "thaiPhonetic": "คัน-เว-เย่อร์-เบลท์",
       "ipa": "/kənˈveɪər belt/",
-      "exampleSentence": {"en": "The bags move along the conveyor belt.", "th": "กระเป๋าเคลื่อนไปบนสายพาน"},
+      "exampleSentence": {"en": "The boxes move along the conveyor belt.", "th": "กล่องเคลื่อนไปบนสายพาน"},
       "substitutes": [],
       "phrase": {"en": "Should I put my bag on the conveyor belt?", "th": "ต้องวางกระเป๋าบนสายพานไหม", "thaiPhonetic": "ชูด-ไอ-พุท-มาย-แบ็ก-อาน-เดอะ-คัน-เว-เย่อร์-เบลท์"},
       "rolePlay": {"characterId": "staff-ken", "en": "Next, please! We need to check your bag.", "th": "เชิญคนต่อไปครับ ขอตรวจกระเป๋าหน่อยครับ", "thaiPhonetic": "เน็กซ์ พลีส วี นีด ทู เช็ค ยัวร์ แบ็ก", "acceptedAnswers": ["do i use this conveyor belt", "on the conveyor belt", "i'll put it on the conveyor belt"]},
@@ -3941,7 +3941,7 @@
       "searchQuery": "luggage on conveyor belt",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["vehicles", "look-alike-bag"]
+      "tags": ["vehicles", "look-alike-bag", "look-alike-belt"]
     },
     {
       "id": "passport-control",
@@ -3959,7 +3959,7 @@
       "searchQuery": "passport control booth",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["places", "look-alike-line"]
+      "tags": ["places", "look-alike-line", "look-alike-suitcase", "look-alike-bag", "look-alike-passport", "look-alike-airport"]
     },
     {
       "id": "flight-attendant",
@@ -3977,7 +3977,7 @@
       "searchQuery": "flight attendant serving passenger",
       "stage": 6,
       "lesson": "028-on-the-plane",
-      "tags": ["jobs", "look-alike-uniform"]
+      "tags": ["jobs", "look-alike-uniform", "look-alike-cabin", "look-alike-seats"]
     },
     {
       "id": "overhead-bin",
@@ -3995,7 +3995,7 @@
       "searchQuery": "passenger putting bag in overhead bin",
       "stage": 6,
       "lesson": "028-on-the-plane",
-      "tags": ["vehicles", "look-alike-bag"]
+      "tags": ["vehicles", "look-alike-bag", "look-alike-cabin"]
     },
     {
       "id": "turbulence",
@@ -4013,7 +4013,7 @@
       "searchQuery": "airplane wing in stormy clouds",
       "stage": 6,
       "lesson": "028-on-the-plane",
-      "tags": ["vehicles", "look-alike-airplane"]
+      "tags": ["vehicles", "look-alike-airplane", "look-alike-storm"]
     },
     {
       "id": "land",
@@ -4067,7 +4067,7 @@
       "searchQuery": "airplane seat armrest",
       "stage": 6,
       "lesson": "028-on-the-plane",
-      "tags": ["vehicles", "look-alike-seats"]
+      "tags": ["vehicles", "look-alike-seats", "look-alike-cabin", "look-alike-window-seat"]
     },
     {
       "id": "fasten",
@@ -4157,7 +4157,7 @@
       "searchQuery": "people greeting travelers at airport arrivals",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["time"]
+      "tags": ["time", "look-alike-airport", "look-alike-crowd"]
     },
     {
       "id": "immigration",
@@ -4175,7 +4175,7 @@
       "searchQuery": "immigration line at airport",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["places", "look-alike-line"]
+      "tags": ["places", "look-alike-line", "look-alike-airport", "look-alike-passport", "look-alike-silhouette"]
     },
     {
       "id": "baggage-claim",
@@ -4193,7 +4193,7 @@
       "searchQuery": "baggage claim carousel",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["places", "look-alike-bag"]
+      "tags": ["places", "look-alike-bag", "look-alike-belt"]
     },
     {
       "id": "customs",
@@ -4229,7 +4229,7 @@
       "searchQuery": "visa page in passport",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["outings", "look-alike-paper"]
+      "tags": ["outings", "look-alike-paper", "look-alike-passport", "look-alike-map"]
     },
     {
       "id": "fingerprint",
@@ -4283,7 +4283,7 @@
       "searchQuery": "airport shuttle bus",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["vehicles", "look-alike-bus"]
+      "tags": ["vehicles", "look-alike-bus", "look-alike-airport"]
     },
     {
       "id": "jet-lag",
@@ -4301,7 +4301,7 @@
       "searchQuery": "tired traveler awake at night in bed",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["health", "look-alike-in-bed"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-yawn", "look-alike-sad"]
     },
     {
       "id": "sim-card",

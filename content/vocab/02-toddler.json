@@ -4543,7 +4543,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bee.mp3",
       "stage": 2,
       "lesson": "026-what-animals-do",
-      "tags": ["animal-actions", "look-alike-bee"]
+      "tags": ["animal-actions", "look-alike-bee", "look-alike-insect"]
     },
     {
       "id": "hop",
@@ -4681,7 +4681,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bandage.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-arm-cast"]
+      "tags": ["health", "look-alike-arm-cast", "look-alike-bandage"]
     },
     {
       "id": "sick",
@@ -4704,7 +4704,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sick.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer", "look-alike-earache", "look-alike-sore-throat", "look-alike-nosebleed"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer", "look-alike-earache", "look-alike-sore-throat", "look-alike-nosebleed", "look-alike-sick-person"]
     },
     {
       "id": "medicine",
@@ -4750,7 +4750,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cough.mp3",
       "stage": 2,
       "lesson": "027-ouch",
-      "tags": ["health", "look-alike-cough-sneeze"]
+      "tags": ["health", "look-alike-cough-sneeze", "look-alike-sick-person"]
     },
     {
       "id": "sneeze",
@@ -6889,7 +6889,7 @@
       "audioPhraseSlow": "audio/phrases/slow/calm.mp3",
       "stage": 2,
       "lesson": "038-how-i-feel",
-      "tags": ["feelings", "look-alike-calm"]
+      "tags": ["feelings", "look-alike-calm", "look-alike-meditate"]
     },
     {
       "id": "sweep",

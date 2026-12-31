@@ -647,7 +647,7 @@
       "audioPhraseSlow": "audio/phrases/slow/insect.mp3",
       "stage": 4,
       "lesson": "003-science-corner",
-      "tags": ["science", "look-alike-bug"]
+      "tags": ["science", "look-alike-bug", "look-alike-insect"]
     },
     {
       "id": "inch",
@@ -5039,7 +5039,7 @@
       "audioPhraseSlow": "audio/phrases/slow/breath.mp3",
       "stage": 4,
       "lesson": "026-under-the-sea",
-      "tags": ["sea", "look-alike-swim"]
+      "tags": ["sea", "look-alike-swim", "look-alike-meditate"]
     },
     {
       "id": "kingfisher",
@@ -7679,7 +7679,7 @@
       "audioPhraseSlow": "audio/phrases/slow/perfume.mp3",
       "stage": 4,
       "lesson": "039-the-magic-flute",
-      "tags": ["stories", "look-alike-bottle"]
+      "tags": ["stories", "look-alike-bottle", "look-alike-perfume"]
     },
     {
       "id": "seat",
@@ -9167,7 +9167,7 @@
       "audioPhraseSlow": "audio/phrases/slow/delay.mp3",
       "stage": 4,
       "lesson": "048-harbor-and-airport",
-      "tags": ["places", "look-alike-turn-wait", "look-alike-airplane"]
+      "tags": ["places", "look-alike-turn-wait", "look-alike-airplane", "look-alike-airport", "look-alike-airport-seats"]
     },
     {
       "id": "bay",
@@ -13463,7 +13463,7 @@
       "audioPhraseSlow": "audio/phrases/slow/passport.mp3",
       "stage": 4,
       "lesson": "071-packing-for-a-trip",
-      "tags": ["outings", "look-alike-airplane", "look-alike-bag"]
+      "tags": ["outings", "look-alike-airplane", "look-alike-bag", "look-alike-passport"]
     },
     {
       "id": "checklist",
@@ -13703,7 +13703,7 @@
       "audioPhraseSlow": "audio/phrases/slow/airport.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["places", "look-alike-airplane"]
+      "tags": ["places", "look-alike-airplane", "look-alike-airport", "look-alike-silhouette"]
     },
     {
       "id": "cockpit",

@@ -1824,7 +1824,7 @@
       "audioRolePlay": "audio/roleplay/breathe.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-calm"]
+      "tags": ["feelings", "look-alike-calm", "look-alike-meditate"]
     },
     {
       "id": "relax",
@@ -1849,7 +1849,7 @@
       "audioRolePlay": "audio/roleplay/relax.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-screen-time"]
+      "tags": ["feelings", "look-alike-screen-time", "look-alike-lying"]
     },
     {
       "id": "frustrated",
@@ -2724,7 +2724,7 @@
       "audioRolePlay": "audio/roleplay/germs.mp3",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-germs"]
     },
     {
       "id": "cover",
@@ -2849,7 +2849,7 @@
       "audioRolePlay": "audio/roleplay/checkup.mp3",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-doctor"]
+      "tags": ["health", "look-alike-doctor", "look-alike-clipboard"]
     },
     {
       "id": "thermometer",
@@ -2899,7 +2899,7 @@
       "audioRolePlay": "audio/roleplay/fever.mp3",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-thermometer", "look-alike-sick-person"]
     },
     {
       "id": "shot",
@@ -2924,7 +2924,7 @@
       "audioRolePlay": "audio/roleplay/shot.mp3",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-arm"]
+      "tags": ["health", "look-alike-arm", "look-alike-shot"]
     },
     {
       "id": "brave",
@@ -3199,7 +3199,7 @@
       "audioRolePlay": "audio/roleplay/mask.mp3",
       "stage": 3,
       "lesson": "019-at-the-dentist",
-      "tags": ["dentist", "look-alike-doctor"]
+      "tags": ["dentist", "look-alike-doctor", "look-alike-mask"]
     },
     {
       "id": "lunch",
@@ -4424,7 +4424,7 @@
       "audioRolePlay": "audio/roleplay/shampoo.mp3",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-bath", "look-alike-towel", "look-alike-soap", "look-alike-lotion"]
+      "tags": ["bath", "look-alike-bath", "look-alike-towel", "look-alike-soap", "look-alike-lotion", "look-alike-toiletries"]
     },
     {
       "id": "washcloth",
@@ -4524,7 +4524,7 @@
       "audioRolePlay": "audio/roleplay/toilet.mp3",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-potty", "look-alike-bath", "look-alike-restroom"]
+      "tags": ["bath", "look-alike-potty", "look-alike-bath", "look-alike-restroom", "look-alike-toilet"]
     },
     {
       "id": "hair-dryer",
@@ -5499,7 +5499,7 @@
       "audioRolePlay": "audio/roleplay/beetle.mp3",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs", "look-alike-bug"]
+      "tags": ["bugs", "look-alike-bug", "look-alike-insect"]
     },
     {
       "id": "dragonfly",
@@ -5599,7 +5599,7 @@
       "audioRolePlay": "audio/roleplay/mosquito.mp3",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs", "look-alike-bug"]
+      "tags": ["bugs", "look-alike-bug", "look-alike-insect"]
     },
     {
       "id": "pond",
@@ -8874,7 +8874,7 @@
       "audioRolePlay": "audio/roleplay/ambulance.mp3",
       "stage": 3,
       "lesson": "056-vehicles-in-town",
-      "tags": ["vehicles", "look-alike-emergency"]
+      "tags": ["vehicles", "look-alike-emergency", "look-alike-ambulance"]
     },
     {
       "id": "fire-truck",
@@ -9424,7 +9424,7 @@
       "audioRolePlay": "audio/roleplay/hospital.mp3",
       "stage": 3,
       "lesson": "059-places-in-town",
-      "tags": ["places", "look-alike-doctor", "look-alike-emergency", "look-alike-police-station"]
+      "tags": ["places", "look-alike-doctor", "look-alike-emergency", "look-alike-police-station", "look-alike-ambulance"]
     },
     {
       "id": "post-office",
@@ -11724,7 +11724,7 @@
       "audioRolePlay": "audio/roleplay/escalator.mp3",
       "stage": 3,
       "lesson": "073-a-visit-to-the-city",
-      "tags": ["outings", "look-alike-stairs", "look-alike-handrail"]
+      "tags": ["outings", "look-alike-stairs", "look-alike-handrail", "look-alike-escalator"]
     },
     {
       "id": "statue",
@@ -13699,7 +13699,7 @@
       "audioRolePlay": "audio/roleplay/tea.mp3",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-drink", "look-alike-cafe"]
+      "tags": ["cafe", "look-alike-drink", "look-alike-cafe", "look-alike-tea"]
     },
     {
       "id": "coffee",
@@ -14649,7 +14649,7 @@
       "audioRolePlay": "audio/roleplay/suitcase.mp3",
       "stage": 3,
       "lesson": "092-packing-a-bag",
-      "tags": ["plans", "look-alike-bag", "look-alike-host-family"]
+      "tags": ["plans", "look-alike-bag", "look-alike-host-family", "look-alike-suitcase"]
     },
     {
       "id": "water-bottle",
@@ -15374,7 +15374,7 @@
       "audioRolePlay": "audio/roleplay/flush.mp3",
       "stage": 3,
       "lesson": "096-i-can-do-it",
-      "tags": ["self-care", "look-alike-potty"]
+      "tags": ["self-care", "look-alike-potty", "look-alike-toilet"]
     },
     {
       "id": "set",
@@ -15424,7 +15424,7 @@
       "audioRolePlay": "audio/roleplay/patient.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-turn-wait", "look-alike-swing", "look-alike-playground"]
+      "tags": ["friends", "look-alike-turn-wait", "look-alike-swing", "look-alike-playground", "look-alike-in-hospital"]
     },
     {
       "id": "swap",

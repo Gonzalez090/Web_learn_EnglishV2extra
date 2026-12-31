@@ -478,7 +478,7 @@
       "audioSentenceSlow": "audio/sentences/slow/leg.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body", "look-alike-knee"]
+      "tags": ["body", "look-alike-knee", "look-alike-leg"]
     },
     {
       "id": "finger",
@@ -518,7 +518,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toe.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body", "look-alike-blister"]
+      "tags": ["body", "look-alike-blister", "look-alike-foot"]
     },
     {
       "id": "tummy",
@@ -578,7 +578,7 @@
       "audioSentenceSlow": "audio/sentences/slow/knee.mp3",
       "stage": 1,
       "lesson": "003-my-body",
-      "tags": ["body", "look-alike-knee"]
+      "tags": ["body", "look-alike-knee", "look-alike-leg"]
     },
     {
       "id": "body",
@@ -848,7 +848,7 @@
       "audioSentenceSlow": "audio/sentences/slow/soap.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-soap", "look-alike-carve", "look-alike-lotion"]
+      "tags": ["bath", "look-alike-soap", "look-alike-carve", "look-alike-lotion", "look-alike-toiletries"]
     },
     {
       "id": "towel",
@@ -967,7 +967,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toothbrush.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-teeth", "look-alike-bath-stick"]
+      "tags": ["bath", "look-alike-teeth", "look-alike-bath-stick", "look-alike-toiletries"]
     },
     {
       "id": "splash",
@@ -2656,7 +2656,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cold.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing", "look-alike-cold", "look-alike-north"]
+      "tags": ["describing", "look-alike-cold", "look-alike-north", "look-alike-sick-person"]
     },
     {
       "id": "soft",
@@ -3095,7 +3095,7 @@
       "audioSentenceSlow": "audio/sentences/slow/nap.mp3",
       "stage": 1,
       "lesson": "019-baby-things",
-      "tags": ["baby-things", "look-alike-in-bed"]
+      "tags": ["baby-things", "look-alike-in-bed", "look-alike-lying"]
     },
     {
       "id": "lullaby",

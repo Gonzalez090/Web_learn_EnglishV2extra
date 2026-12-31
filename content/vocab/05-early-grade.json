@@ -2099,7 +2099,7 @@
       "audioRolePlay": "audio/roleplay/waiting-room.mp3",
       "stage": 5,
       "lesson": "011-at-the-train-station",
-      "tags": ["places", "look-alike-bench"]
+      "tags": ["places", "look-alike-bench", "look-alike-seats", "look-alike-airport-seats"]
     },
     {
       "id": "announcement",
@@ -2149,7 +2149,7 @@
       "audioRolePlay": "audio/roleplay/luggage.mp3",
       "stage": 5,
       "lesson": "011-at-the-train-station",
-      "tags": ["vehicles", "look-alike-bag"]
+      "tags": ["vehicles", "look-alike-bag", "look-alike-suitcase"]
     },
     {
       "id": "turnstile",
@@ -2274,7 +2274,7 @@
       "audioRolePlay": "audio/roleplay/window-seat.mp3",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["vehicles", "look-alike-window", "fill-clash-train-ask", "look-alike-tray-table", "look-alike-train"]
+      "tags": ["vehicles", "look-alike-window", "fill-clash-train-ask", "look-alike-tray-table", "look-alike-train", "look-alike-window-seat"]
     },
     {
       "id": "village",
@@ -2899,7 +2899,7 @@
       "audioRolePlay": "audio/roleplay/carsick.mp3",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["health", "look-alike-hurt", "look-alike-car", "look-alike-cough-sneeze", "look-alike-thermometer", "look-alike-in-car"]
+      "tags": ["health", "look-alike-hurt", "look-alike-car", "look-alike-cough-sneeze", "look-alike-thermometer", "look-alike-in-car", "look-alike-window-seat"]
     },
     {
       "id": "neck-pillow",
@@ -2924,7 +2924,7 @@
       "audioRolePlay": "audio/roleplay/neck-pillow.mp3",
       "stage": 5,
       "lesson": "014-road-trip-home",
-      "tags": ["vehicles", "look-alike-pillow", "fill-clash-train-ask", "look-alike-car", "look-alike-in-bed", "look-alike-grandpa", "look-alike-in-car"]
+      "tags": ["vehicles", "look-alike-pillow", "fill-clash-train-ask", "look-alike-car", "look-alike-in-bed", "look-alike-grandpa", "look-alike-in-car", "look-alike-window-seat"]
     },
     {
       "id": "diary",
@@ -5049,7 +5049,7 @@
       "audioRolePlay": "audio/roleplay/runny-nose.mp3",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-cough-sneeze", "fill-clash-cold-sick", "look-alike-tissue", "look-alike-allergic"]
+      "tags": ["health", "look-alike-cough-sneeze", "fill-clash-cold-sick", "look-alike-tissue", "look-alike-allergic", "look-alike-sick-person"]
     },
     {
       "id": "stomachache",
@@ -5099,7 +5099,7 @@
       "audioRolePlay": "audio/roleplay/toothache.mp3",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-teeth", "fill-clash-ache", "look-alike-hurt"]
+      "tags": ["health", "look-alike-teeth", "fill-clash-ache", "look-alike-hurt", "look-alike-toothache"]
     },
     {
       "id": "earache",
@@ -5399,7 +5399,7 @@
       "audioRolePlay": "audio/roleplay/vaccine.mp3",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-shot"]
     },
     {
       "id": "eye-chart",
@@ -5499,7 +5499,7 @@
       "audioRolePlay": "audio/roleplay/prescription.mp3",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health", "look-alike-paper", "look-alike-doctor"]
+      "tags": ["health", "look-alike-paper", "look-alike-doctor", "look-alike-clipboard"]
     },
     {
       "id": "pharmacy",
@@ -6049,7 +6049,7 @@
       "audioRolePlay": "audio/roleplay/iced-tea.mp3",
       "stage": 5,
       "lesson": "031-cafe-menu",
-      "tags": ["cafe", "look-alike-drink"]
+      "tags": ["cafe", "look-alike-drink", "look-alike-tea"]
     },
     {
       "id": "scone",
@@ -14799,7 +14799,7 @@
       "audioRolePlay": "audio/roleplay/information-desk.mp3",
       "stage": 5,
       "lesson": "074-out-and-about",
-      "tags": ["places", "look-alike-checkout", "look-alike-reception", "fill-clash-help-desk", "look-alike-front-counter"]
+      "tags": ["places", "look-alike-checkout", "look-alike-reception", "fill-clash-help-desk", "look-alike-front-counter", "look-alike-airport"]
     },
     {
       "id": "wet-floor-sign",
