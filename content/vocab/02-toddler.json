@@ -719,7 +719,7 @@
       "audioSentenceSlow": "audio/sentences/slow/couch.mp3",
       "stage": 2,
       "lesson": "004-around-the-house",
-      "tags": ["house", "look-alike-couch"]
+      "tags": ["house", "look-alike-couch", "look-alike-babysitter"]
     },
     {
       "id": "stairs",
@@ -1379,7 +1379,7 @@
       "audioSentenceSlow": "audio/sentences/slow/kick.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions", "look-alike-ball"]
+      "tags": ["actions", "look-alike-ball", "look-alike-soccer"]
     },
     {
       "id": "drop",
@@ -1519,7 +1519,7 @@
       "audioSentenceSlow": "audio/sentences/slow/aunt.mp3",
       "stage": 2,
       "lesson": "009-people-around-me",
-      "tags": ["people", "look-alike-woman-aunt"]
+      "tags": ["people", "look-alike-woman-aunt", "look-alike-babysitter"]
     },
     {
       "id": "uncle",
@@ -1599,7 +1599,7 @@
       "audioSentenceSlow": "audio/sentences/slow/police-officer.mp3",
       "stage": 2,
       "lesson": "009-people-around-me",
-      "tags": ["people", "look-alike-police", "look-alike-police-station"]
+      "tags": ["people", "look-alike-police", "look-alike-police-station", "look-alike-gate-guard"]
     },
     {
       "id": "yogurt",
@@ -2404,7 +2404,7 @@
       "audioPhraseSlow": "audio/phrases/slow/read.mp3",
       "stage": 2,
       "lesson": "014-who-is-doing-it",
-      "tags": ["actions", "look-alike-book"]
+      "tags": ["actions", "look-alike-book", "look-alike-babysitter"]
     },
     {
       "id": "draw",
@@ -2588,7 +2588,7 @@
       "audioPhraseSlow": "audio/phrases/slow/build.mp3",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions", "look-alike-block"]
+      "tags": ["actions", "look-alike-block", "look-alike-invent"]
     },
     {
       "id": "find",
@@ -2726,7 +2726,7 @@
       "audioPhraseSlow": "audio/phrases/slow/roll.mp3",
       "stage": 2,
       "lesson": "016-do-it",
-      "tags": ["actions", "look-alike-ball"]
+      "tags": ["actions", "look-alike-ball", "look-alike-tumble"]
     },
     {
       "id": "pick-up",
@@ -4359,7 +4359,7 @@
       "audioPhraseSlow": "audio/phrases/slow/restaurant.mp3",
       "stage": 2,
       "lesson": "024-lets-go",
-      "tags": ["places", "look-alike-table", "look-alike-reservation"]
+      "tags": ["places", "look-alike-table", "look-alike-reservation", "look-alike-total"]
     },
     {
       "id": "bark",
@@ -5026,7 +5026,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fridge.mp3",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen"]
+      "tags": ["kitchen", "look-alike-carton"]
     },
     {
       "id": "sink",
@@ -5141,7 +5141,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bedtime.mp3",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime", "look-alike-book"]
+      "tags": ["bedtime", "look-alike-book", "look-alike-babysitter", "look-alike-ghost-story"]
     },
     {
       "id": "story",
@@ -5164,7 +5164,7 @@
       "audioPhraseSlow": "audio/phrases/slow/story.mp3",
       "stage": 2,
       "lesson": "029-bedtime-routine",
-      "tags": ["bedtime", "look-alike-book", "look-alike-lamp", "look-alike-woman-aunt"]
+      "tags": ["bedtime", "look-alike-book", "look-alike-lamp", "look-alike-woman-aunt", "look-alike-babysitter", "look-alike-ghost-story"]
     },
     {
       "id": "lamp",
@@ -6475,7 +6475,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cake.mp3",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-cake"]
+      "tags": ["party", "look-alike-cake", "look-alike-bakery-cake"]
     },
     {
       "id": "candle",

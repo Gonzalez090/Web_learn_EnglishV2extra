@@ -143,7 +143,7 @@
       "searchQuery": "two friends sharing headphones",
       "stage": 6,
       "lesson": "001-nice-to-meet-you",
-      "tags": ["friends", "look-alike-guitar"]
+      "tags": ["friends", "look-alike-guitar", "look-alike-party-guitar"]
     },
     {
       "id": "get-along",
@@ -467,7 +467,7 @@
       "searchQuery": "boy sharing snacks with friends",
       "stage": 6,
       "lesson": "003-what-are-you-like",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-boys-sharing"]
     },
     {
       "id": "stubborn",
@@ -665,7 +665,7 @@
       "searchQuery": "teenage boy with headphones",
       "stage": 6,
       "lesson": "004-what-do-they-look-like",
-      "tags": ["people", "look-alike-guitar"]
+      "tags": ["people", "look-alike-guitar", "look-alike-party-guitar"]
     },
     {
       "id": "braid",
@@ -881,7 +881,7 @@
       "searchQuery": "dress code sign with suit",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["clothes", "look-alike-suit"]
+      "tags": ["clothes", "look-alike-suit", "look-alike-briefcase"]
     },
     {
       "id": "live-music",
@@ -1295,7 +1295,7 @@
       "searchQuery": "restaurant manager in suit",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["jobs", "look-alike-suit"]
+      "tags": ["jobs", "look-alike-suit", "look-alike-briefcase"]
     },
     {
       "id": "lukewarm",
@@ -1439,7 +1439,7 @@
       "searchQuery": "customer checking restaurant bill",
       "stage": 6,
       "lesson": "009-something-is-wrong",
-      "tags": ["shopping", "look-alike-paper"]
+      "tags": ["shopping", "look-alike-paper", "look-alike-total"]
     },
     {
       "id": "straight-ahead",

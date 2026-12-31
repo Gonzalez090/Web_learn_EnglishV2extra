@@ -774,7 +774,7 @@
       "audioRolePlay": "audio/roleplay/gate.mp3",
       "stage": 3,
       "lesson": "004-off-to-preschool",
-      "tags": ["school", "look-alike-door", "look-alike-fence"]
+      "tags": ["school", "look-alike-door", "look-alike-fence", "look-alike-gate-guard"]
     },
     {
       "id": "ready",
@@ -1199,7 +1199,7 @@
       "audioRolePlay": "audio/roleplay/carpet.mp3",
       "stage": 3,
       "lesson": "007-circle-time",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-wrestle"]
     },
     {
       "id": "paint",
@@ -1699,7 +1699,7 @@
       "audioRolePlay": "audio/roleplay/bored.mp3",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-angry"]
+      "tags": ["feelings", "look-alike-angry", "look-alike-substitute"]
     },
     {
       "id": "lonely",
@@ -2324,7 +2324,7 @@
       "audioRolePlay": "audio/roleplay/team.mp3",
       "stage": 3,
       "lesson": "014-making-friends",
-      "tags": ["friends", "look-alike-team"]
+      "tags": ["friends", "look-alike-team", "look-alike-soccer"]
     },
     {
       "id": "argue",
@@ -3449,7 +3449,7 @@
       "audioRolePlay": "audio/roleplay/measure.mp3",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-cookie", "look-alike-berries"]
+      "tags": ["kitchen", "look-alike-cookie", "look-alike-berries", "look-alike-tablespoon"]
     },
     {
       "id": "sprinkle",
@@ -5649,7 +5649,7 @@
       "audioRolePlay": "audio/roleplay/path.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-walk", "look-alike-tree", "look-alike-around"]
+      "tags": ["nature", "look-alike-walk", "look-alike-tree", "look-alike-around", "look-alike-forest-walk"]
     },
     {
       "id": "bridge",
@@ -5974,7 +5974,7 @@
       "audioRolePlay": "audio/roleplay/mud.mp3",
       "stage": 3,
       "lesson": "037-in-the-garden",
-      "tags": ["garden", "look-alike-puddle-boots"]
+      "tags": ["garden", "look-alike-puddle-boots", "look-alike-jungle-explorer"]
     },
     {
       "id": "grow",
@@ -7899,7 +7899,7 @@
       "audioRolePlay": "audio/roleplay/catch.mp3",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-ball", "look-alike-throw"]
+      "tags": ["play", "look-alike-ball", "look-alike-throw", "look-alike-dodge"]
     },
     {
       "id": "chase",
@@ -7949,7 +7949,7 @@
       "audioRolePlay": "audio/roleplay/win.mp3",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-win"]
+      "tags": ["play", "look-alike-win", "look-alike-trophy"]
     },
     {
       "id": "lose",
@@ -7974,7 +7974,7 @@
       "audioRolePlay": "audio/roleplay/lose.mp3",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-win", "look-alike-team"]
+      "tags": ["play", "look-alike-win", "look-alike-team", "look-alike-substitute"]
     },
     {
       "id": "rules",
@@ -8099,7 +8099,7 @@
       "audioRolePlay": "audio/roleplay/receipt.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-checkout", "look-alike-paper"]
+      "tags": ["shopping", "look-alike-checkout", "look-alike-paper", "look-alike-total"]
     },
     {
       "id": "customer",
@@ -8599,7 +8599,7 @@
       "audioRolePlay": "audio/roleplay/prize.mp3",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-proud", "look-alike-win"]
+      "tags": ["shopping", "look-alike-proud", "look-alike-win", "look-alike-trophy"]
     },
     {
       "id": "cash",
@@ -9474,7 +9474,7 @@
       "audioRolePlay": "audio/roleplay/bakery.mp3",
       "stage": 3,
       "lesson": "059-places-in-town",
-      "tags": ["places", "look-alike-bread", "look-alike-pet-shop", "look-alike-opposite"]
+      "tags": ["places", "look-alike-bread", "look-alike-pet-shop", "look-alike-opposite", "look-alike-bakery-cake"]
     },
     {
       "id": "bank",
@@ -9674,7 +9674,7 @@
       "audioRolePlay": "audio/roleplay/baker.mp3",
       "stage": 3,
       "lesson": "061-community-helpers",
-      "tags": ["jobs", "look-alike-bread"]
+      "tags": ["jobs", "look-alike-bread", "look-alike-bakery-cake"]
     },
     {
       "id": "chef",
@@ -9849,7 +9849,7 @@
       "audioRolePlay": "audio/roleplay/work.mp3",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs", "look-alike-office"]
+      "tags": ["jobs", "look-alike-office", "look-alike-briefcase"]
     },
     {
       "id": "uniform",
@@ -9874,7 +9874,7 @@
       "audioRolePlay": "audio/roleplay/uniform.mp3",
       "stage": 3,
       "lesson": "062-what-do-they-do",
-      "tags": ["jobs", "look-alike-police", "look-alike-uniform", "look-alike-police-station"]
+      "tags": ["jobs", "look-alike-police", "look-alike-uniform", "look-alike-police-station", "look-alike-gate-guard"]
     },
     {
       "id": "tool",
@@ -10349,7 +10349,7 @@
       "audioRolePlay": "audio/roleplay/waiter.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-table", "look-alike-reservation"]
+      "tags": ["jobs", "look-alike-table", "look-alike-reservation", "look-alike-total"]
     },
     {
       "id": "zookeeper",
@@ -11249,7 +11249,7 @@
       "audioRolePlay": "audio/roleplay/aquarium.mp3",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
-      "tags": ["outings", "look-alike-fish", "look-alike-pet-shop"]
+      "tags": ["outings", "look-alike-fish", "look-alike-pet-shop", "look-alike-ant-farm"]
     },
     {
       "id": "picnic",
@@ -11424,7 +11424,7 @@
       "audioRolePlay": "audio/roleplay/camping.mp3",
       "stage": 3,
       "lesson": "072-a-camping-trip",
-      "tags": ["outings", "look-alike-tent"]
+      "tags": ["outings", "look-alike-tent", "look-alike-camp-tent"]
     },
     {
       "id": "tent",
@@ -11449,7 +11449,7 @@
       "audioRolePlay": "audio/roleplay/tent.mp3",
       "stage": 3,
       "lesson": "072-a-camping-trip",
-      "tags": ["outings", "look-alike-tent"]
+      "tags": ["outings", "look-alike-tent", "look-alike-camp-tent"]
     },
     {
       "id": "campfire",
@@ -11474,7 +11474,7 @@
       "audioRolePlay": "audio/roleplay/campfire.mp3",
       "stage": 3,
       "lesson": "072-a-camping-trip",
-      "tags": ["outings", "look-alike-fire"]
+      "tags": ["outings", "look-alike-fire", "look-alike-camp-tent"]
     },
     {
       "id": "marshmallow",
@@ -11924,7 +11924,7 @@
       "audioRolePlay": "audio/roleplay/show.mp3",
       "stage": 3,
       "lesson": "074-what-happened",
-      "tags": ["feelings", "look-alike-grandma", "look-alike-grandpa", "look-alike-book", "look-alike-science-fair"]
+      "tags": ["feelings", "look-alike-grandma", "look-alike-grandpa", "look-alike-book", "look-alike-science-fair", "look-alike-babysitter"]
     },
     {
       "id": "fun",
@@ -14449,7 +14449,7 @@
       "audioRolePlay": "audio/roleplay/hiking.mp3",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-tree"]
+      "tags": ["plans", "look-alike-tree", "look-alike-forest-walk"]
     },
     {
       "id": "soccer",
@@ -14474,7 +14474,7 @@
       "audioRolePlay": "audio/roleplay/soccer.mp3",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-ball"]
+      "tags": ["plans", "look-alike-ball", "look-alike-soccer"]
     },
     {
       "id": "basketball",
@@ -14499,7 +14499,7 @@
       "audioRolePlay": "audio/roleplay/basketball.mp3",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-ball"]
+      "tags": ["plans", "look-alike-ball", "look-alike-dodge"]
     },
     {
       "id": "sleepover",
@@ -15449,7 +15449,7 @@
       "audioRolePlay": "audio/roleplay/swap.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-swap", "look-alike-robot", "look-alike-toy"]
+      "tags": ["friends", "look-alike-swap", "look-alike-robot", "look-alike-toy", "look-alike-boys-sharing"]
     },
     {
       "id": "trade",
@@ -15474,7 +15474,7 @@
       "audioRolePlay": "audio/roleplay/trade.mp3",
       "stage": 3,
       "lesson": "097-taking-turns",
-      "tags": ["friends", "look-alike-swap", "look-alike-table", "look-alike-coupon"]
+      "tags": ["friends", "look-alike-swap", "look-alike-table", "look-alike-coupon", "look-alike-opponent", "look-alike-boys-sharing"]
     },
     {
       "id": "go-ahead",

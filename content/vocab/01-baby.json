@@ -138,7 +138,7 @@
       "audioSentenceSlow": "audio/sentences/slow/brother.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family"]
+      "tags": ["family", "look-alike-wrestle"]
     },
     {
       "id": "family",
@@ -674,7 +674,7 @@
       "audioSentenceSlow": "audio/sentences/slow/duck.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals", "look-alike-duck"]
+      "tags": ["animals", "look-alike-duck", "look-alike-carve"]
     },
     {
       "id": "pig",
@@ -848,7 +848,7 @@
       "audioSentenceSlow": "audio/sentences/slow/soap.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-soap"]
+      "tags": ["bath", "look-alike-soap", "look-alike-carve"]
     },
     {
       "id": "towel",
@@ -2296,7 +2296,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hug.mp3",
       "stage": 1,
       "lesson": "014-feelings",
-      "tags": ["feelings", "look-alike-affection"]
+      "tags": ["feelings", "look-alike-affection", "look-alike-wrestle"]
     },
     {
       "id": "kiss",

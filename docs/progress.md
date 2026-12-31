@@ -3835,6 +3835,16 @@
         · tray-table (โต๊ะพับหลังเบาะรถไฟ), umbrella-stand, nickname, address, phone-number, police-station, hardware-store, pet-shop, community-center, manhole, opposite, around, across (สะพานข้ามแม่น้ำไปตลาด), north, south, west, reservation, fish-sauce, discount (ป้ายรูปกรรไกรตัดเหรียญ)
         · ครอป across, south, opposite ให้คนใหญ่ขึ้น · เบลอกล่องของเล่น/ป้ายเล็ก (discount, pet-shop, hardware-store, tray-table, manhole) · west หมุนเข็มทิศให้ชี้ซ้าย-ขวา (หันหน้าไปทางตะวันตก) · เพศตรง voice เดิมทุกคำ
         · tag ภาพคล้าย look-alike-<id ภาพ> 299 จุด (S1–S5 · รอบ 1 ไม่ผ่านเพราะขาดบางคู่ เช่น opposite กับ across → เพิ่ม 52) · needsAi 55 · ชุด 4–6 (n–p) พักไว้ก่อน รอโควตา Gemini ของผู้ใช้
+  - [x] 13.5.4n–o ภาพ AI ชุด 4–5 บท 043–067 (35/36 คำ · Gemini · รวม 2 ชุดเป็นขั้นเดียว) — แชททดสอบผ่าน 2026-12-31 (รอบ 1 + เพิ่ม tag ไม่ต้องรอบ 2 · media:check ผิดพลาด 0 · บัญชีจริงไม่ได้เขียน)
+        · total, carton, tablespoon, plenty, scoreboard (คะแนนเป็นจุดสี), dribble, dodge, shoot, tumble, wrestle, captain, champion, halftime, opponent, substitute, trading-card, action-figure, carve ·
+          invent, ant-farm, bird-watching, scavenger-hunt, husband, wife, groom, security-guard, babysitter, dog-walker, briefcase, hoodie, wristband, fish-tank, bug-spray, ghost-story, quicksand
+        · ครอป opponent, scavenger-hunt (แถบเทาด้านล่างจากภาพโหลดไม่ครบ) · เบลอ husband (เบียร์/ขวด), babysitter (บาร์โค้ด) · เพศตรง voice เดิมทุกคำ
+        · dribble: ภาพเป็นกรวย → แก้ประโยค/roleplay + บทสนทนา 047 turn 1–2 เป็น past the cones · สร้างเสียงใหม่ 5 ไฟล์ (.v2) ลบไฟล์เดิม · เรื่องสั้น 047 ไม่แก้ (แม็กซ์เลี้ยงผ่านผู้เล่น 2 คน)
+        · tablespoon: ภาพเป็นแป้ง ประโยคเป็นน้ำตาล → คงประโยคไว้ (ผูกกับเรื่องสั้น + คำถาม และ 2 ช้อนโต๊ะสมเหตุผลกับน้ำตาล)
+        · tag ภาพคล้าย 135 จุด (S1–S5 · กลุ่มใหม่ เช่น soccer, trophy, camp-tent, jungle-explorer, forest-walk)
+        · แชททดสอบรอบ 1: ภาพผ่าน 35 คำ · เพิ่ม tag คู่ที่ขาด 20+ คู่ (เช่น opponent–principal, security-guard–police-officer, total–overcharge)
+        · ของเดิมที่แชททดสอบเจอ → แก้ในขั้น 13.5.4p: self-care/tie.v4.webp แถบล่าง 77px เสีย (สแกนครบ 2,456 ภาพ เจอภาพเดียว)
+        · ค้าง: assemble (โต๊ะมีขาชี้ขึ้นเหนือหน้าโต๊ะ) → ขอผู้ใช้สร้างใหม่รวมกับชุด 6 · needsAi 31 (S5 20 · S6 11) · prompt ชุด 4–7: Downloads/ai-prompts-sets-4-7.html
   - [x] 13.5.5 สร้างเสียง Stage 5 ครบ (5,638 + cafe/the-usual 9 ไฟล์ · Kokoro CPU) + ระบบเสียงเรื่องสั้น Story Quiz — แชททดสอบผ่าน 2026-12-30 (รอบ 2 · บัญชีจริงไม่ได้เขียน)
         · `npm run audio:generate -- --stage 5`: คำศัพท์ 640 คำ × 7 = 4,480 (รวมประโยคตัวละคร roleplay 640) · บทสนทนาบทเรียน 80 บท 720 · สถานที่ 6 หัวข้อ 54 ·
           เรื่องสั้น 64 บท × 6 ประโยค = 384 (ใหม่)

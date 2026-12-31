@@ -10,24 +10,24 @@
       "kind": "character",
       "characterId": "mom-emma",
       "id": "turn-1",
-      "text": "Look at the girl with the ball. How does she get past two players?",
-      "thai": "ดูเด็กผู้หญิงที่เลี้ยงลูกบอลสิ เธอผ่านผู้เล่นสองคนไปได้ยังไง",
-      "thaiPhonetic": "ลุค แอท เดอะ เกิร์ล วิธ เดอะ บอล ฮาว ดัส ชี เก็ท แพสท์ ทู เพลย์-เย่อร์ส",
-      "audio": "audio/dialogues/05-early-grade/047-moves-in-sports/turn-1.mp3"
+      "text": "Look at the girl with the ball. How does she get past the cones?",
+      "thai": "ดูเด็กผู้หญิงที่เลี้ยงลูกบอลสิ เธอผ่านกรวยไปได้ยังไง",
+      "thaiPhonetic": "ลุค แอท เดอะ เกิร์ล วิธ เดอะ บอล ฮาว ดัส ชี เก็ท แพสท์ เดอะ โคนส์",
+      "audio": "audio/dialogues/05-early-grade/047-moves-in-sports/turn-1.v2.mp3"
     },
     {
       "kind": "learner",
       "id": "turn-2",
-      "text": "She dribbles the ball skillfully past two players.",
-      "thai": "เธอเลี้ยงลูกผ่านผู้เล่นสองคนอย่างชำนาญ",
-      "thaiPhonetic": "ชี-ดริบ-เบิ้ลส์-เดอะ-บอล-สกิล-ฟุล-ลี่-แพสท์-ทู-เพลย์-เย่อร์ส",
+      "text": "She dribbles the ball skillfully past the cones.",
+      "thai": "เธอเลี้ยงลูกผ่านกรวยอย่างชำนาญ",
+      "thaiPhonetic": "ชี-ดริบ-เบิ้ลส์-เดอะ-บอล-สกิล-ฟุล-ลี่-แพสท์-เดอะ-โคนส์",
       "acceptedAnswers": [
         "she dribbles past them",
         "she dribbles the ball skillfully",
         "skillfully she dribbles",
         "skillfully"
       ],
-      "audio": "audio/dialogues/05-early-grade/047-moves-in-sports/turn-2.mp3"
+      "audio": "audio/dialogues/05-early-grade/047-moves-in-sports/turn-2.v2.mp3"
     },
     {
       "kind": "character",
