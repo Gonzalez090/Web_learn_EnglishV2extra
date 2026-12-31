@@ -1,0 +1,121 @@
+{
+  "place": "airport-hotel",
+  "topic": "flight-check-in",
+  "residentId": "receptionist-sophie",
+  "characters": [
+    "receptionist-sophie"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Good morning! I'm helping at the airport today. Please put your suitcase here. Oh, it looks heavy!",
+      "thai": "สวัสดีตอนเช้าค่ะ วันนี้ฉันมาช่วยงานที่สนามบิน วางกระเป๋าเดินทางตรงนี้ได้เลยค่ะ โอ้ ดูหนักจังเลย",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอม์ เฮล-ปิ้ง แอท ดิ แอร์-พอร์ท ทู-เดย์ พลีส พุท ยัวร์ ซูท-เคส เฮียร์ โอ อิท ลุคส์ เฮฟ-วี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Is my bag overweight? I can take some books out.",
+      "thai": "กระเป๋าฉันน้ำหนักเกินไหม ฉันเอาหนังสือออกได้",
+      "thaiPhonetic": "อิซ-มาย-แบ็ก-โอ-เว่อร์-เวท-ไอ-แคน-เทค-ซัม-บุคส์-เอาท์",
+      "acceptedAnswers": [
+        "is my bag overweight",
+        "is it overweight",
+        "i think my bag is overweight",
+        "is it too heavy",
+        "is my bag too heavy",
+        "i can take some books out",
+        "there are many books in it",
+        "yes it is very heavy",
+        "yes it's heavy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Let me see. No, it's just right, so keep your books! Many suitcases look the same. How will you find yours later?",
+      "thai": "ขอดูก่อนนะคะ ไม่เกินค่ะ กำลังพอดี เก็บหนังสือไว้ได้เลย กระเป๋าหลายใบหน้าตาเหมือนกัน แล้วหนูจะหากระเป๋าตัวเองเจอได้ยังไงคะ",
+      "thaiPhonetic": "เล็ท มี ซี โน อิทส์ จัสท์ ไรท์ โซ คีพ ยัวร์ บุคส์ เม-นี่ ซูท-เคส-ซิซ ลุค เดอะ เซม ฮาว วิล ยู ไฟนด์ ยัวร์ส เล-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My name is on the red luggage tag.",
+      "thai": "ชื่อของฉันอยู่บนป้ายติดกระเป๋าสีแดง",
+      "thaiPhonetic": "มาย-เนม-อิซ-อาน-เดอะ-เร็ด-ลัก-กิจ-แท็ก",
+      "acceptedAnswers": [
+        "it has a red luggage tag",
+        "look for the red luggage tag",
+        "i have a red luggage tag",
+        "the red luggage tag",
+        "my name is on it",
+        "my name is on the tag",
+        "it has a red tag",
+        "i put my name on it",
+        "it has my name on it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "Great idea! And what about the little bag on your back?",
+      "thai": "ความคิดดีมากค่ะ แล้วกระเป๋าใบเล็กบนหลังหนูล่ะคะ",
+      "thaiPhonetic": "เกรท ไอ-เดีย แอนด์ วัท อะ-เบาท์ เดอะ ลิ-เดิ้ล แบ็ก อาน ยัวร์ แบ็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "This small bag is my carry-on.",
+      "thai": "กระเป๋าใบเล็กนี้ฉันถือขึ้นเครื่อง",
+      "thaiPhonetic": "ดิส-สมอล-แบ็ก-อิซ-มาย-แค-รี่-อาน",
+      "acceptedAnswers": [
+        "it's my carry-on",
+        "this is my carry-on",
+        "that's my carry-on",
+        "my carry-on",
+        "i want to keep it with me",
+        "i'll take it on the plane",
+        "it goes with me",
+        "i'll keep it with me",
+        "i will take it with me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "OK, you can take it on the plane. Is there any water or juice inside?",
+      "thai": "ได้ค่ะ เอาขึ้นเครื่องได้เลย ข้างในมีน้ำหรือน้ำผลไม้ไหมคะ",
+      "thaiPhonetic": "โอ-เค ยู แคน เทค อิท อาน เดอะ เพลน อิซ แดร์ เอ-นี่ วอ-เด้อร์ ออร์ จูส อิน-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I don't have any liquids in my bag.",
+      "thai": "ในกระเป๋าฉันไม่มีของเหลวเลย",
+      "thaiPhonetic": "ไอ-โดนท์-แฮฟ-เอ-นี่-ลิค-ควิดส์-อิน-มาย-แบ็ก",
+      "acceptedAnswers": [
+        "no liquids",
+        "there are no liquids",
+        "i don't have any liquids",
+        "no i don't have any liquids",
+        "no there isn't",
+        "no there is no water",
+        "no i drank it all",
+        "no water or juice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-9",
+      "text": "Perfect! Your plane leaves from gate twelve. Have a great flight!",
+      "thai": "เยี่ยมเลยค่ะ เครื่องบินของหนูออกที่ประตูสิบสองนะคะ เดินทางปลอดภัยค่ะ",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ยัวร์ เพลน ลีฟส์ ฟรัม เกท ทเวลฟ์ แฮฟ อะ เกรท ไฟลท์"
+    }
+  ]
+}

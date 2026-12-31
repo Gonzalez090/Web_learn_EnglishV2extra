@@ -1,0 +1,132 @@
+{
+  "place": "school",
+  "topic": "school-project",
+  "residentId": "classmate-noah",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning, class! Today, four students will make one poster together.",
+      "thai": "สวัสดีตอนเช้าจ้ะนักเรียน วันนี้ให้จับกลุ่มสี่คนทำโปสเตอร์ด้วยกันหนึ่งแผ่นนะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แคลส ทู-เดย์ ฟอร์ สตู-เดิ้นท์ส วิล เมค วัน โพส-เต้อร์ ทู-เก็ด-เธ่อร์"
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-2",
+      "text": "Two of us want to do the sea, but the other two want to do the moon. What should we do?",
+      "thai": "พวกเราสองคนอยากทำเรื่องทะเล แต่อีกสองคนอยากทำเรื่องดวงจันทร์ ทำยังไงดี",
+      "thaiPhonetic": "ทู อัฟ อัส วานท์ ทู ดู เดอะ ซี บัท ดิ อัด-เธ่อร์ ทู วานท์ ทู ดู เดอะ มูน วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-3",
+      "text": "We can't choose, so let's vote.",
+      "thai": "เราเลือกไม่ได้ งั้นโหวตกันเถอะ",
+      "thaiPhonetic": "วี-แคนท์-ชูส-โซ-เล็ทส์-โวท",
+      "acceptedAnswers": [
+        "let's vote",
+        "we should vote",
+        "we can vote",
+        "let's all vote",
+        "let's have a vote",
+        "let's choose together",
+        "let's ask the teacher",
+        "let's play rock paper scissors"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-4",
+      "text": "Good idea! Yay, the sea wins! But there is so much work to do. How can we finish it all?",
+      "thai": "ความคิดดี เย้ ทะเลชนะ แต่งานเยอะมากเลย เราจะทำให้เสร็จหมดได้ยังไง",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย เย เดอะ ซี วินส์ บัท แดร์ อิซ โซ มัช เวิร์ค ทู ดู ฮาว แคน วี ฟิน-นิช อิท ออล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Let's divide the work into four parts.",
+      "thai": "แบ่งงานเป็นสี่ส่วนกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-ดิ-ไวด์-เดอะ-เวิร์ค-อิน-ทู-ฟอร์-พาร์ทส",
+      "acceptedAnswers": [
+        "we can divide the work",
+        "we should divide the work",
+        "divide it into four parts",
+        "let's divide it",
+        "let's work together",
+        "let's share the work",
+        "we can share the work",
+        "let's help each other",
+        "we can work together",
+        "let's split the work"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-6",
+      "text": "OK! I'll write the words for our poster. What will you do?",
+      "thai": "โอเค ฉันจะเขียนข้อความในโปสเตอร์ของเรา แล้วเธอจะทำอะไร",
+      "thaiPhonetic": "โอ-เค ไอล์ ไรท์ เดอะ เวิร์ดส์ ฟอร์ อาวร์ โพส-เต้อร์ วัท วิล ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I'm in charge of the pictures for our poster.",
+      "thai": "ฉันรับผิดชอบรูปในโปสเตอร์ของเรา",
+      "thaiPhonetic": "ไอม์-อิน-ชาร์จ-อัฟ-เดอะ-พิค-เช่อร์ส-ฟอร์-อาวร์-โพส-เต้อร์",
+      "acceptedAnswers": [
+        "i'm in charge of the pictures",
+        "i'll be in charge of the pictures",
+        "i am in charge of the pictures",
+        "i'll draw the pictures",
+        "i will do the pictures",
+        "i can draw the pictures",
+        "the pictures",
+        "i'll do the pictures",
+        "i'll draw"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-8",
+      "text": "You two are working so hard! I know a lot about the sea because I go diving. How can I help you?",
+      "thai": "ตั้งใจทำงานกันมากเลยนะทั้งสองคน ครูรู้เรื่องทะเลเยอะเพราะครูชอบไปดำน้ำ ให้ครูช่วยอะไรดีจ๊ะ",
+      "thaiPhonetic": "ยู ทู อาร์ เวิร์-คิ่ง โซ ฮาร์ด ไอ โน อะ ลาท อะ-เบาท์ เดอะ ซี บี-คอส ไอ โก ได-วิ่ง ฮาว แคน ไอ เฮลพ์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Can I interview you for my school project?",
+      "thai": "ขอสัมภาษณ์สำหรับงานโรงเรียนได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-อิน-เทอร์-วิว-ยู-ฟอร์-มาย-สคูล-พรา-เจ็คท์",
+      "acceptedAnswers": [
+        "can i interview you",
+        "can we interview you",
+        "may i interview you",
+        "can i interview you for our project",
+        "i want to interview you",
+        "can i ask you some questions",
+        "can we ask you some questions",
+        "can you tell us about the sea",
+        "please tell us about the sea",
+        "tell us about the sea"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-10",
+      "text": "Of course! Come to my desk after lunch, and ask me anything.",
+      "thai": "ได้สิจ๊ะ หลังมื้อเที่ยงมาที่โต๊ะครูนะ ถามอะไรก็ได้เลย",
+      "thaiPhonetic": "อัฟ คอร์ส คัม ทู มาย เดสก์ แอฟ-เท่อร์ ลันช์ แอนด์ แอสก์ มี เอ-นี่-ธิง"
+    }
+  ]
+}

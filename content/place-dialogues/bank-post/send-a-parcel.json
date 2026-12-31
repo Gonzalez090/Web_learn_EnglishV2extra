@@ -1,0 +1,122 @@
+{
+  "place": "bank-post",
+  "topic": "send-a-parcel",
+  "residentId": "clerk-walter",
+  "characters": [
+    "clerk-walter"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-1",
+      "text": "Good morning! That's a big box. Wait, your things may fall out! What's wrong with it?",
+      "thai": "สวัสดีตอนเช้าครับ กล่องใหญ่จังเลย เดี๋ยวก่อนครับ ของอาจหล่นออกมานะ กล่องเป็นอะไรเหรอครับ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แดทส์ อะ บิ๊ก บากซ์ เวท ยัวร์ ธิงส์ เม ฟอล เอาท์ วัทส์ รอง วิธ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "The box is open. Can I borrow some packing tape?",
+      "thai": "กล่องเปิดอยู่ ขอยืมเทปปิดกล่องหน่อยได้ไหม",
+      "thaiPhonetic": "เดอะ-บากซ์-อิซ-โอ-เพิ่น-แคน-ไอ-บา-โร่ว-ซัม-แพ็ค-กิ้ง-เทป",
+      "acceptedAnswers": [
+        "can i have some packing tape",
+        "i need some packing tape",
+        "do you have any packing tape",
+        "the box is open",
+        "it's open",
+        "it is not closed",
+        "i can't close it",
+        "can i borrow some tape",
+        "do you have any tape",
+        "i need some tape"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-3",
+      "text": "Here you are. There, now it's closed! What did you put inside?",
+      "thai": "นี่ครับ เรียบร้อย ปิดสนิทแล้ว หนูใส่อะไรไว้ข้างในบ้างครับ",
+      "thaiPhonetic": "เฮียร์ ยู อาร์ แดร์ นาว อิทส์ โคลสด์ วัท ดิด ยู พุท อิน-ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The contents are only books and toys.",
+      "thai": "ของข้างในมีแค่หนังสือกับของเล่น",
+      "thaiPhonetic": "เดอะ-คาน-เท็นท์ส-อาร์-โอน-ลี่-บุคส์-แอนด์-ทอยส์",
+      "acceptedAnswers": [
+        "the contents are books and toys",
+        "the contents are only books",
+        "the contents are toys and books",
+        "only books and toys",
+        "books and toys",
+        "some books and toys",
+        "i put books and toys inside",
+        "just books and toys",
+        "toys and books"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-5",
+      "text": "How nice! And where is your box going today?",
+      "thai": "ดีจังเลยครับ แล้ววันนี้จะส่งกล่องไปที่ไหนครับ",
+      "thaiPhonetic": "ฮาว ไนซ์ แอนด์ แวร์ อิซ ยัวร์ บากซ์ โก-อิ้ง ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's going to Japan. Do I need a customs form?",
+      "thai": "จะส่งไปญี่ปุ่น ต้องใช้แบบฟอร์มศุลกากรไหม",
+      "thaiPhonetic": "อิทส์-โก-อิ้ง-ทู-เจอะ-แพน-ดู-ไอ-นีด-อะ-คัส-เติ้มส์-ฟอร์ม",
+      "acceptedAnswers": [
+        "to japan do i need a customs form",
+        "do i need a customs form",
+        "japan do i need a customs form",
+        "to japan",
+        "it's going to japan",
+        "i want to send it to japan",
+        "to my friend in japan",
+        "japan"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-7",
+      "text": "For Japan, yes. Here it is. Let me help you write it. All done! What else would you like to know?",
+      "thai": "ถ้าส่งไปญี่ปุ่นต้องใช้ครับ นี่ครับแบบฟอร์ม เดี๋ยวผมช่วยเขียน เสร็จแล้วครับ อยากรู้อะไรอีกไหมครับ",
+      "thaiPhonetic": "ฟอร์ เจอะ-แพน เยส เฮียร์ อิท อิซ เล็ท มี เฮลพ์ ยู ไรท์ อิท ออล ดัน วัท เอลส์ วูด ยู ไลค์ ทู โน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "How many days does the delivery take?",
+      "thai": "ส่งของใช้เวลากี่วัน",
+      "thaiPhonetic": "ฮาว-เม-นี่-เดย์ส-ดัส-เดอะ-ดิ-ลิฟ-เวอ-รี่-เทค",
+      "acceptedAnswers": [
+        "how long does the delivery take",
+        "how long is the delivery",
+        "when is the delivery",
+        "how many days is the delivery",
+        "how many days does it take",
+        "how long does it take",
+        "when will it get there",
+        "how long will it take",
+        "when will it arrive"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-9",
+      "text": "About seven days. Your friend will be so happy to get it!",
+      "thai": "ประมาณเจ็ดวันครับ เพื่อนของหนูต้องดีใจมากแน่ๆ ที่ได้รับ",
+      "thaiPhonetic": "อะ-เบาท์ เซฟ-เวิ่น เดย์ส ยัวร์ เฟรนด์ วิล บี โซ แฮป-ปี้ ทู เก็ท อิท"
+    }
+  ]
+}

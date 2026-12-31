@@ -1,0 +1,140 @@
+{
+  "place": "office",
+  "topic": "introduce-yourself",
+  "residentId": "boss-linda",
+  "characters": [
+    "boss-linda",
+    "coworker-ryan"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-1",
+      "text": "Good morning, and welcome to our office! I'm Linda. Where are you from?",
+      "thai": "สวัสดีตอนเช้าค่ะ ยินดีต้อนรับสู่ออฟฟิศของเรา ฉันชื่อลินดาค่ะ คุณมาจากที่ไหนคะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แอนด์ เวล-เคิ่ม ทู อาวร์ ออฟ-ฟิส ไอม์ ลิน-ด้า แวร์ อาร์ ยู ฟรัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm from Bangkok, the capital city of Thailand.",
+      "thai": "ฉันมาจากกรุงเทพฯ เมืองหลวงของไทย",
+      "thaiPhonetic": "ไอม์-ฟรัม-แบง-คาค-เดอะ-แค-พิ-เทิ่ล-ซิท-ตี้-อัฟ-ไท-แลนด์",
+      "acceptedAnswers": [
+        "bangkok the capital city of thailand",
+        "i'm from the capital city of thailand",
+        "i come from the capital city",
+        "i'm from bangkok",
+        "i'm from thailand",
+        "i come from bangkok",
+        "bangkok",
+        "from bangkok thailand",
+        "thailand",
+        "from thailand"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-3",
+      "text": "How lovely! Ryan, come and say hello to our new helper.",
+      "thai": "ดีจังเลยค่ะ ไรอัน มาทักทายผู้ช่วยคนใหม่ของเราหน่อย",
+      "thaiPhonetic": "ฮาว เลิฟ-ลี่ ไร-เอิ้น คัม แอนด์ เซย์ เฮล-โล่ว ทู อาวร์ นู เฮล-เพ่อร์"
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-4",
+      "text": "Hi, I'm Ryan! It's nice to meet you. What languages do you speak?",
+      "thai": "หวัดดีครับ ผมชื่อไรอัน ยินดีที่ได้รู้จักครับ คุณพูดภาษาอะไรได้บ้างครับ",
+      "thaiPhonetic": "ไฮ ไอม์ ไร-เอิ้น อิทส์ ไนซ์ ทู มีท ยู วัท แลง-กวิจ-จิส ดู ยู สปีค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Thai is my first language, and I'm learning English.",
+      "thai": "ภาษาไทยเป็นภาษาแม่ของฉัน และฉันกำลังเรียนอังกฤษ",
+      "thaiPhonetic": "ไท-อิซ-มาย-เฟิร์สท์-แลง-กวิจ-แอนด์-ไอม์-เลิร์น-นิ่ง-อิง-กลิช",
+      "acceptedAnswers": [
+        "my first language is thai",
+        "thai is my first language",
+        "my language is thai",
+        "my first language is thai and i'm learning english",
+        "i speak thai and english",
+        "thai and english",
+        "i speak thai and a little english",
+        "i speak thai and i'm learning english",
+        "i speak thai"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-6",
+      "text": "Your English is really good! So, what are you good at?",
+      "thai": "ภาษาอังกฤษของคุณดีมากเลยครับ แล้วคุณเก่งเรื่องอะไรครับ",
+      "thaiPhonetic": "ยัวร์ อิง-กลิช อิซ เรีย-ลี่ กู๊ด โซ วัท อาร์ ยู กู๊ด แอท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "My best skill is drawing. What's yours?",
+      "thai": "ทักษะที่ฉันเก่งที่สุดคือวาดรูป แล้วเธอล่ะ",
+      "thaiPhonetic": "มาย-เบสท์-สกิล-อิซ-ดรอ-อิ้ง-วัทส์-ยัวร์ส",
+      "acceptedAnswers": [
+        "my best skill is drawing",
+        "drawing is my best skill",
+        "my skill is drawing",
+        "i'm good at drawing",
+        "drawing",
+        "i can draw well",
+        "i'm good at drawing what about you",
+        "i can draw"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-8",
+      "text": "Me? I make very good coffee!",
+      "thai": "ผมเหรอครับ ผมชงกาแฟอร่อยมาก",
+      "thaiPhonetic": "มี ไอ เมค เว-รี่ กู๊ด คอฟ-ฟี่"
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-9",
+      "text": "Yes, he does! And have you ever had a job before?",
+      "thai": "จริงค่ะ แล้วคุณเคยทำงานมาก่อนไหมคะ",
+      "thaiPhonetic": "เยส ฮี ดัส แอนด์ แฮฟ ยู เอฟ-เว่อร์ แฮด อะ จาบ บิ-ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-10",
+      "text": "I have experience. I help at my mom's shop.",
+      "thai": "ฉันมีประสบการณ์ ฉันช่วยงานที่ร้านแม่",
+      "thaiPhonetic": "ไอ-แฮฟ-อิกซ์-เพียร์-เรียนซ์-ไอ-เฮลพ์-แอท-มาย-มามส์-ชาพ",
+      "acceptedAnswers": [
+        "yes i have experience",
+        "i have some experience",
+        "i have experience at my mom's shop",
+        "yes i help my mom",
+        "i help at my mom's shop",
+        "yes at my mom's shop",
+        "no",
+        "no this is my first job",
+        "no i haven't",
+        "this is my first job"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "boss-linda",
+      "id": "turn-11",
+      "text": "Wonderful! We're so happy to have you here. Come on, I'll show you your desk.",
+      "thai": "ยอดเยี่ยมเลยค่ะ เราดีใจมากที่ได้คุณมาร่วมงาน มาค่ะ ฉันจะพาไปดูโต๊ะของคุณ",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล เวียร์ โซ แฮป-ปี้ ทู แฮฟ ยู เฮียร์ คัม อาน ไอล์ โชว์ ยู ยัวร์ เดสก์"
+    }
+  ]
+}

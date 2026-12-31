@@ -1,0 +1,120 @@
+{
+  "place": "airport-hotel",
+  "topic": "hotel-check-in",
+  "residentId": "receptionist-sophie",
+  "characters": [
+    "receptionist-sophie"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Welcome to our hotel! Your room is ready. Please pay one thousand baht now to keep the room safe. Do you have any questions about that?",
+      "thai": "ยินดีต้อนรับสู่โรงแรมของเราค่ะ ห้องพร้อมแล้วค่ะ ตอนนี้ขอเก็บเงินหนึ่งพันบาทไว้เป็นประกันห้องก่อนนะคะ มีคำถามเรื่องนี้ไหมคะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล ยัวร์ รูม อิซ เร็ด-ดี้ พลีส เพย์ วัน เธา-เซิ่นด์ บาท นาว ทู คีพ เดอะ รูม เซฟ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์ อะ-เบาท์ แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Do I get my deposit back when I leave?",
+      "thai": "ตอนออกฉันจะได้เงินมัดจำคืนไหม",
+      "thaiPhonetic": "ดู-ไอ-เก็ท-มาย-ดิ-พา-ซิท-แบ็ค-เว็น-ไอ-ลีฟ",
+      "acceptedAnswers": [
+        "do i get my deposit back",
+        "do we get the deposit back",
+        "when do i get my deposit back",
+        "is it a deposit",
+        "do i get it back",
+        "do i get my money back",
+        "will i get it back",
+        "when do i get it back"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "You get it all back when you leave. Here is your key. I see you have a tablet with you. What do you need for it?",
+      "thai": "ได้คืนทั้งหมดตอนออกจากโรงแรมค่ะ นี่กุญแจห้องค่ะ เห็นหนูมีแท็บเล็ตมาด้วย ต้องการอะไรสำหรับแท็บเล็ตไหมคะ",
+      "thaiPhonetic": "ยู เก็ท อิท ออล แบ็ค เว็น ยู ลีฟ เฮียร์ อิซ ยัวร์ คี ไอ ซี ยู แฮฟ อะ แท็บ-เล็ท วิธ ยู วัท ดู ยู นีด ฟอร์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "What is the Wi-Fi password for this room?",
+      "thai": "รหัสไวไฟของห้องนี้คืออะไร",
+      "thaiPhonetic": "วัท-อิซ-เดอะ-ไว-ไฟ-แพส-เวิร์ด-ฟอร์-ดิส-รูม",
+      "acceptedAnswers": [
+        "what is the wi-fi password",
+        "can i have the wi-fi password",
+        "i need the wi-fi password",
+        "the wi-fi password please",
+        "do you have wi-fi",
+        "i need wi-fi",
+        "what is the password",
+        "i need the password",
+        "can i have the password"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "The Wi-Fi password is on this little card. There are some cold drinks in your room, too. What would you like to know about them?",
+      "thai": "รหัสไวไฟอยู่บนการ์ดใบเล็กนี้ค่ะ ในห้องมีเครื่องดื่มเย็นๆ ด้วยนะคะ อยากรู้อะไรเกี่ยวกับเครื่องดื่มไหมคะ",
+      "thaiPhonetic": "เดอะ ไว-ไฟ แพส-เวิร์ด อิซ อาน ดิส ลิ-เดิ้ล คาร์ด แดร์ อาร์ ซัม โคลด์ ดริงค์ส อิน ยัวร์ รูม ทู วัท วูด ยู ไลค์ ทู โน อะ-เบาท์ เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Are the drinks in the minibar free?",
+      "thai": "เครื่องดื่มในมินิบาร์ฟรีไหม",
+      "thaiPhonetic": "อาร์-เดอะ-ดริงค์ส-อิน-เดอะ-มิ-นี่-บาร์-ฟรี",
+      "acceptedAnswers": [
+        "is the minibar free",
+        "are the minibar drinks free",
+        "are they free in the minibar",
+        "are they free",
+        "are the drinks free",
+        "do i have to pay for them",
+        "how much are they"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "The water is free, but you pay for the juice. You leave very early tomorrow. How can we help you get up?",
+      "thai": "น้ำเปล่าฟรีค่ะ แต่น้ำผลไม้ต้องจ่ายเงินนะคะ พรุ่งนี้หนูออกเช้ามาก ให้เราช่วยปลุกยังไงดีคะ",
+      "thaiPhonetic": "เดอะ วอ-เด้อร์ อิซ ฟรี บัท ยู เพย์ ฟอร์ เดอะ จูส ยู ลีฟ เว-รี่ เออร์-ลี่ ทู-มา-โร่ว ฮาว แคน วี เฮลพ์ ยู เก็ท อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd like a wake-up call at six, please.",
+      "thai": "ช่วยโทรปลุกตอนหกโมงหน่อย",
+      "thaiPhonetic": "อายด์-ไลค์-อะ-เวค-อัพ-คอล-แอท-ซิกซ์-พลีส",
+      "acceptedAnswers": [
+        "a wake-up call please",
+        "i'd like a wake-up call",
+        "can i have a wake-up call at six",
+        "a wake-up call at six please",
+        "a wake-up call at six",
+        "please call me at six",
+        "can you call me at six",
+        "please wake me up at six",
+        "can you wake me up at six",
+        "wake me up at six"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-9",
+      "text": "No problem! We'll call you at six. Good night and sleep well!",
+      "thai": "ได้เลยค่ะ เราจะโทรปลุกตอนหกโมงนะคะ ราตรีสวัสดิ์ หลับฝันดีค่ะ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม วีล คอล ยู แอท ซิกซ์ กู๊ด ไนท์ แอนด์ สลีพ เวล"
+    }
+  ]
+}

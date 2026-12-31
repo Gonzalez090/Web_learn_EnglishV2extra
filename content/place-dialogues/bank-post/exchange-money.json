@@ -1,0 +1,121 @@
+{
+  "place": "bank-post",
+  "topic": "exchange-money",
+  "residentId": "clerk-walter",
+  "characters": [
+    "clerk-walter"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-1",
+      "text": "Hello! Welcome home from America! So, you want to change your dollars for baht. What would you like to know first?",
+      "thai": "สวัสดีครับ ยินดีต้อนรับกลับจากอเมริกาครับ หนูอยากแลกดอลลาร์เป็นเงินบาทสินะครับ อยากรู้อะไรก่อนดีครับ",
+      "thaiPhonetic": "เฮล-โล่ว เวล-เคิ่ม โฮม ฟรัม อะ-เม-ริ-เคอะ โซ ยู วานท์ ทู เชนจ์ ยัวร์ ดา-เล่อร์ส ฟอร์ บาท วัท วูด ยู ไลค์ ทู โน เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "How many baht can I get for one dollar?",
+      "thai": "หนึ่งดอลลาร์แลกได้กี่บาท",
+      "thaiPhonetic": "ฮาว-เม-นี่-บาท-แคน-ไอ-เก็ท-ฟอร์-วัน-ดา-เล่อร์",
+      "acceptedAnswers": [
+        "how many baht for one dollar",
+        "how much is one dollar",
+        "how many baht is one dollar",
+        "how much is a dollar in baht",
+        "how many baht can i get",
+        "how much can i get",
+        "what is the exchange rate",
+        "what is the rate today"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-3",
+      "text": "You can get thirty-two baht today. Wow, you still have fifty dollars! How do you save so much money?",
+      "thai": "วันนี้แลกได้สามสิบสองบาทครับ โอ้โห หนูยังเหลือตั้งห้าสิบดอลลาร์ เก็บเงินเก่งขนาดนี้ได้ยังไงครับ",
+      "thaiPhonetic": "ยู แคน เก็ท เธอร์-ตี้-ทู บาท ทู-เดย์ ว้าว ยู สติล แฮฟ ฟิฟ-ตี้ ดา-เล่อร์ส ฮาว ดู ยู เซฟ โซ มัช มัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I save half of my allowance every week.",
+      "thai": "ฉันเก็บค่าขนมครึ่งหนึ่งทุกสัปดาห์",
+      "thaiPhonetic": "ไอ-เซฟ-แฮฟ-อัฟ-มาย-อะ-ลาว-เอิ้นซ์-เอฟ-วรี-วีค",
+      "acceptedAnswers": [
+        "i save my allowance",
+        "i save half of my allowance",
+        "i save my allowance every week",
+        "i save some of my allowance",
+        "i save half every week",
+        "i save some money every week",
+        "i save money every week",
+        "i save every week",
+        "i save my money"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-5",
+      "text": "That's very smart! Now, here is your baht. What kind of bills would you like?",
+      "thai": "ฉลาดมากครับ ทีนี้ก็เงินบาทของหนู อยากได้แบงก์แบบไหนครับ",
+      "thaiPhonetic": "แดทส์ เว-รี่ สมาร์ท นาว เฮียร์ อิซ ยัวร์ บาท วัท ไคนด์ อัฟ บิลส์ วูด ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Can I have small bills, please? Twenties are good.",
+      "thai": "ขอแบงก์ย่อยได้ไหม แบงก์ยี่สิบก็ดี",
+      "thaiPhonetic": "แคน-ไอ-แฮฟ-สมอล-บิลส์-พลีส-ทเวน-ตี้ส์-อาร์-กู๊ด",
+      "acceptedAnswers": [
+        "small bills please",
+        "can i have small bills",
+        "i'd like small bills",
+        "small bills",
+        "can i get small bills",
+        "twenties please",
+        "i want small bills",
+        "can i have twenties",
+        "small ones please",
+        "twenties"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-7",
+      "text": "Here you go! Next time, you can change your money at this machine. It's very fast. Do you have any questions?",
+      "thai": "นี่ครับ คราวหน้าหนูแลกเงินที่ตู้นี้ก็ได้นะครับ เร็วมากเลย มีคำถามไหมครับ",
+      "thaiPhonetic": "เฮียร์ ยู โก เน็กซ์ ไทม์ ยู แคน เชนจ์ ยัวร์ มัน-นี่ แอท ดิส มะ-ชีน อิทส์ เว-รี่ แฟสท์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Is there a fee if I use this machine?",
+      "thai": "ใช้ตู้นี้เสียค่าธรรมเนียมไหม",
+      "thaiPhonetic": "อิซ-แดร์-อะ-ฟี-อิฟ-ไอ-ยูส-ดิส-มะ-ชีน",
+      "acceptedAnswers": [
+        "is there a fee",
+        "is there a fee for this machine",
+        "do i pay a fee",
+        "how much is the fee",
+        "is it free",
+        "do i have to pay",
+        "is the machine free",
+        "do i have to pay to use it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-9",
+      "text": "It's free to use! Put your money in your bag now, and get home safely.",
+      "thai": "ใช้ฟรีครับ เก็บเงินใส่กระเป๋าให้เรียบร้อยนะครับ แล้วกลับบ้านดีๆ ครับ",
+      "thaiPhonetic": "อิทส์ ฟรี ทู ยูส พุท ยัวร์ มัน-นี่ อิน ยัวร์ แบ็ก นาว แอนด์ เก็ท โฮม เซฟ-ลี่"
+    }
+  ]
+}
