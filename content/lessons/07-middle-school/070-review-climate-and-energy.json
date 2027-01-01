@@ -1,0 +1,13 @@
+{
+  "slug": "070-review-climate-and-energy",
+  "stage": 7,
+  "number": 70,
+  "kind": "review",
+  "title": {"th": "ทบทวน: โลกร้อนและพลังงาน", "en": "Review: climate and energy"},
+  "situation": {"th": "โรงเรียนจัดวันประหยัดพลังงาน ทบทวนคำเรื่องโลกร้อน ก๊าซ ไฟฟ้า และการรักษ์โลก", "en": "The school has a save-energy day and reviews words about warming, gases, power and green living."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["climate-change", "global-warming", "heat-wave", "environment", "urgent", "smog", "cause", "effect", "lead-to", "get-worse", "carbon-dioxide", "greenhouse-gas", "atmosphere", "carbon-footprint", "emission", "sea-level", "fossil-fuel", "natural-disaster", "typhoon", "flash-flood", "electricity", "fuel", "coal", "natural-gas", "nuclear-power", "power-plant", "solar-power", "resource", "generator", "renewable", "eco-friendly", "reusable", "single-use", "public-transportation", "carpool", "unplug", "throw-away", "food-waste", "litter", "do-my-part"],
+  "reviewOf": ["066-a-warming-world", "067-the-science-of-climate", "068-where-power-comes-from", "069-living-green"],
+  "games": ["listen-and-pick-scene", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "fill-in-the-blank"]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "055-review-movies-and-books",
+  "stage": 7,
+  "number": 55,
+  "kind": "review",
+  "title": {"th": "ทบทวน: หนังและหนังสือ", "en": "Review: movies and books"},
+  "situation": {"th": "โรงเรียนจัดเทศกาลหนังสั้นและหนังสือ ทบทวนคำเรื่องหนัง หนังสือ รีวิว และเบื้องหลัง", "en": "The school holds a short film and book fair and reviews words about movies, books, reviews and film crews."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["scene", "subtitles", "plot-twist", "ending", "main-character", "villain", "comedy", "horror-movie", "special-effects", "based-on", "chapter", "author", "series", "fantasy", "mystery", "fairy-tale", "poem", "page-turner", "imagination", "bestseller", "review", "predictable", "realistic", "original", "dull", "entertaining", "waste-of-time", "worth", "on-the-edge-of-my-seat", "creepy", "director", "script", "role", "stunt", "makeup-artist", "film-crew", "behind-the-scenes", "soundtrack", "green-screen", "documentary"],
+  "reviewOf": ["051-at-the-movies", "052-lost-in-a-book", "053-my-honest-review", "054-how-movies-are-made"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "answer-the-question", "dictation"]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "056-healthy-habits",
+  "stage": 7,
+  "number": 56,
+  "kind": "lesson",
+  "title": {"th": "ดูแลร่างกายให้แข็งแรง", "en": "Getting into shape"},
+  "situation": {"th": "ลุงเบนเดินขึ้นบันไดแล้วหอบ เลยวางแผนดูแลสุขภาพตัวเองหนึ่งเดือน", "en": "Uncle Ben gets tired on the stairs, so he makes a plan to get healthy in one month."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["stay-up-late", "sleep-in", "well-rested", "energetic", "posture", "balanced-diet", "protein", "lose-weight", "hydrated", "out-of-shape"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"],
+  "listening": {
+    "title": {"th": "ลุงเบนกับบันได", "en": "Uncle Ben and the Stairs"},
+    "sentences": [
+      {"en": "Uncle Ben could not climb the stairs without a rest.", "th": "ลุงเบนขึ้นบันไดโดยไม่หยุดพักไม่ไหว", "thaiPhonetic": "อัง-เคิ่ล เบน คูด นาท ไคลมบ์ เดอะ สแตร์ส วิ-เดาท์ อะ เรสท์"},
+      {"en": "He was out of shape, so he made a plan.", "th": "ร่างกายลุงไม่ฟิต ลุงเลยวางแผน", "thaiPhonetic": "ฮี วัซ เอาท์ อัฟ เชพ โซ ฮี เมด อะ แพลน"},
+      {"en": "He stopped eating chips and started a balanced diet.", "th": "ลุงเลิกกินมันฝรั่งทอดแล้วเริ่มกินอาหารครบหมู่", "thaiPhonetic": "ฮี สตาพท์ อี-ทิ่ง ชิพส์ แอนด์ สตาร์-ทิด อะ แบ-เลินซ์ท์ ได-เอิท"},
+      {"en": "He put a water bottle on his desk to stay hydrated.", "th": "ลุงวางขวดน้ำไว้บนโต๊ะ ร่างกายจะได้ไม่ขาดน้ำ", "thaiPhonetic": "ฮี พุท อะ วอ-เด้อร์ บา-เดิ้ล อาน ฮิส เดสก์ ทู สเตย์ ไฮ-เดร-ทิด"},
+      {"en": "He did not stay up late to watch soccer.", "th": "ลุงไม่นอนดึกเพื่อดูฟุตบอลแล้ว", "thaiPhonetic": "ฮี ดิด นาท สเตย์ อัพ เลท ทู วาช ซาค-เก้อร์"},
+      {"en": "After one month, he was well-rested and happy.", "th": "ผ่านไปหนึ่งเดือน ลุงพักผ่อนเต็มที่และมีความสุข", "thaiPhonetic": "แอฟ-เท่อร์ วัน มันธ์ ฮี วัซ เวล-เรส-ทิด แอนด์ แฮป-ปี้"},
+      {"en": "He felt so energetic that he danced in the kitchen.", "th": "ลุงมีพลังมากจนเต้นอยู่ในครัว", "thaiPhonetic": "ฮี เฟลท์ โซ เอ-เนอร์-เจ-ทิค แดท ฮี แดนซ์ท์ อิน เดอะ คิ-เชิ่น"},
+      {"en": "Then he raced Max up the stairs.", "th": "แล้วลุงก็วิ่งแข่งขึ้นบันไดกับแม็กซ์", "thaiPhonetic": "เด็น ฮี เรซท์ แม็กซ์ อัพ เดอะ สแตร์ส"},
+      {"en": "Max won, but only by one step.", "th": "แม็กซ์ชนะ แต่ชนะแค่ขั้นเดียว", "thaiPhonetic": "แม็กซ์ วัน บัท โอน-ลี่ บาย วัน สเต็พ"},
+      {"en": "On Sunday, they both wanted to sleep in.", "th": "วันอาทิตย์ทั้งคู่อยากนอนตื่นสาย", "thaiPhonetic": "อาน ซัน-เดย์ เดย์ โบธ วาน-ทิด ทู สลีพ อิน"}
+    ],
+    "questions": [
+      {"word": "balanced-diet", "question": {"th": "ลุงเบนเลิกกินอะไรเพื่อกินอาหารให้ครบหมู่", "en": "What did Uncle Ben stop eating for his balanced diet?"}, "options": ["Eggs", "Chips", "Rice"], "answer": 1, "evidence": 2},
+      {"word": "hydrated", "question": {"th": "ลุงวางอะไรบนโต๊ะเพื่อไม่ให้ร่างกายขาดน้ำ", "en": "What did he put on his desk to stay hydrated?"}, "options": ["A water bottle", "A big plant", "A bowl of soup"], "answer": 0, "evidence": 3},
+      {"word": "energetic", "question": {"th": "พอรู้สึกมีพลัง ลุงทำอะไร", "en": "What did he do when he felt energetic?"}, "options": ["He cooked", "He sang", "He danced"], "answer": 2, "evidence": 6},
+      {"word": "sleep-in", "question": {"th": "พวกเขาอยากนอนตื่นสายวันไหน", "en": "When did they want to sleep in?"}, "options": ["On Monday", "On Sunday", "On Friday"], "answer": 1, "evidence": 9}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องนิสัยดีต่อสุขภาพของเธอ เธอทำอะไรให้ร่างกายสดชื่น", "en": "Write about your healthy habits. What do you do to feel good?"},
+    "words": ["hydrated", "stay-up-late"],
+    "sample": [
+      {"en": "I drink a lot of water to stay hydrated.", "th": "ฉันดื่มน้ำเยอะๆ เพื่อไม่ให้ร่างกายขาดน้ำ", "thaiPhonetic": "ไอ ดริงค์ อะ ลาท อัฟ วอ-เด้อร์ ทู สเตย์ ไฮ-เดร-ทิด"},
+      {"en": "I don't stay up late on school nights.", "th": "คืนก่อนไปโรงเรียนฉันไม่นอนดึก", "thaiPhonetic": "ไอ โดนท์ สเตย์ อัพ เลท อาน สคูล ไนท์ส"},
+      {"en": "On weekends, I ride my bike with my dad.", "th": "วันหยุดฉันปั่นจักรยานกับพ่อ", "thaiPhonetic": "อาน วีค-เอ็นดส์ ไอ ไรด์ มาย ไบค์ วิธ มาย แดด"}
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "067-the-science-of-climate",
+  "stage": 7,
+  "number": 67,
+  "kind": "lesson",
+  "title": {"th": "วิทยาศาสตร์ของภูมิอากาศ", "en": "The science of climate"},
+  "situation": {"th": "ลิลลี่ใช้ผ้าห่มหลายผืนอธิบายให้แม็กซ์เข้าใจว่าทำไมโลกร้อนขึ้น", "en": "Lily uses a pile of blankets to show Max why the Earth is getting warmer."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["carbon-dioxide", "greenhouse-gas", "atmosphere", "carbon-footprint", "emission", "sea-level", "fossil-fuel", "natural-disaster", "typhoon", "flash-flood"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ผ้าห่มของโลก", "en": "The Earth's Blanket"},
+    "sentences": [
+      {"en": "Lily had to explain climate science to her little brother, Max.", "th": "ลิลลี่ต้องอธิบายวิทยาศาสตร์ภูมิอากาศให้แม็กซ์น้องชายฟัง", "thaiPhonetic": "ลิล-ลี่ แฮด ทู เอ็กซ์-เพลน ไคล-เมิท ไซ-เอินส์ ทู เฮอร์ ลิ-เดิ้ล บรา-เธ่อร์ แม็กซ์"},
+      {"en": "She told him that he was the Earth.", "th": "เธอบอกว่าเขาคือโลก", "thaiPhonetic": "ชี โทลด์ ฮิม แดท ฮี วัซ ดิ เอิร์ธ"},
+      {"en": "She used a thin blanket for the atmosphere.", "th": "เธอใช้ผ้าห่มบางๆ แทนชั้นบรรยากาศ", "thaiPhonetic": "ชี ยูสด์ อะ ธิน แบลง-คิท ฟอร์ ดิ แอท-เมิส-เฟียร์"},
+      {"en": "Max was warm and happy.", "th": "แม็กซ์อุ่นสบายและมีความสุข", "thaiPhonetic": "แม็กซ์ วัซ วอร์ม แอนด์ แฮป-ปี้"},
+      {"en": "Then she added a thick blanket for carbon dioxide.", "th": "จากนั้นเธอเพิ่มผ้าห่มหนาๆ แทนคาร์บอนไดออกไซด์", "thaiPhonetic": "เด็น ชี แอ-ดิด อะ ธิค แบลง-คิท ฟอร์ คาร์-เบิ้น ได-อาก-ไซด์"},
+      {"en": "The next one was a greenhouse gas from cows.", "th": "ผืนต่อไปคือก๊าซเรือนกระจกจากวัว", "thaiPhonetic": "เดอะ เน็กซ์ วัน วัซ อะ กรีน-เฮาส์ แก๊ส ฟรัม คาวส์"},
+      {"en": "Now Max's face was red.", "th": "ตอนนี้หน้าแม็กซ์แดงแล้ว", "thaiPhonetic": "นาว แม็กซ์-ซิซ เฟส วัซ เร็ด"},
+      {"en": "Lily said the ice was melting and the sea level was going up.", "th": "ลิลลี่บอกว่าน้ำแข็งกำลังละลายและระดับน้ำทะเลกำลังสูงขึ้น", "thaiPhonetic": "ลิล-ลี่ เซด ดิ ไอซ์ วัซ เมล-ทิ่ง แอนด์ เดอะ ซี เล-เวิ่ล วัซ โก-อิ้ง อัพ"},
+      {"en": "Max jumped out and opened the window.", "th": "แม็กซ์กระโดดออกมาแล้วเปิดหน้าต่าง", "thaiPhonetic": "แม็กซ์ จัมพ์ท์ เอาท์ แอนด์ โอ-เพิ่นด์ เดอะ วิน-โดว์"},
+      {"en": "Now he wants a smaller carbon footprint and no more blankets.", "th": "ตอนนี้เขาอยากลดรอยเท้าคาร์บอน และไม่เอาผ้าห่มอีกแล้ว", "thaiPhonetic": "นาว ฮี วานท์ส อะ สมอล-เล่อร์ คาร์-เบิ้น ฟุต-พรินท์ แอนด์ โน มอร์ แบลง-คิทส์"}
+    ],
+    "questions": [
+      {"word": "atmosphere", "question": {"th": "ลิลลี่ใช้อะไรแทนชั้นบรรยากาศ", "en": "What did Lily use for the atmosphere?"}, "options": ["A blue ball", "A big window", "A thin blanket"], "answer": 2, "evidence": 2},
+      {"word": "carbon-dioxide", "question": {"th": "เธอเพิ่มอะไรแทนคาร์บอนไดออกไซด์", "en": "What did she add for carbon dioxide?"}, "options": ["A thick blanket", "A hot drink", "A small fire"], "answer": 0, "evidence": 4},
+      {"word": "greenhouse-gas", "question": {"th": "ก๊าซเรือนกระจกมาจากไหน", "en": "Where did the greenhouse gas come from?"}, "options": ["Cars", "Cows", "Trees"], "answer": 1, "evidence": 5},
+      {"word": "sea-level", "question": {"th": "ทำไมระดับน้ำทะเลถึงสูงขึ้น", "en": "Why was the sea level going up?"}, "options": ["It was raining", "The boats were heavy", "The ice was melting"], "answer": 2, "evidence": 7}
+    ]
+  }
+}

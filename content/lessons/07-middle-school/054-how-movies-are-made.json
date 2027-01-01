@@ -1,0 +1,33 @@
+{
+  "slug": "054-how-movies-are-made",
+  "stage": 7,
+  "number": 54,
+  "kind": "lesson",
+  "title": {"th": "กว่าจะเป็นหนังสักเรื่อง", "en": "How movies are made"},
+  "situation": {"th": "กองถ่ายหนังมาที่ถนนหน้าบ้าน แม็กซ์เลยได้เล่นเป็นกบในหนัง", "en": "A film crew comes to Max's street, and he gets to play a frog in a movie."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["director", "script", "role", "stunt", "makeup-artist", "film-crew", "behind-the-scenes", "soundtrack", "green-screen", "documentary"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "fill-in-the-blank", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "แม็กซ์เจ้ากบ", "en": "Max the Frog"},
+    "sentences": [
+      {"en": "A film crew came to Max's street last Saturday.", "th": "วันเสาร์ที่แล้ว ทีมงานถ่ายหนังมาที่ถนนบ้านแม็กซ์", "thaiPhonetic": "อะ ฟิล์ม ครู เคม ทู แม็กซ์-ซิซ สตรีท แลสท์ แซท-เท่อร์-เดย์"},
+      {"en": "The director needed a boy for a small role.", "th": "ผู้กำกับต้องการเด็กผู้ชายมาเล่นบทเล็กๆ", "thaiPhonetic": "เดอะ เดอะ-เร็ค-เท่อร์ นีด-ดิด อะ บอย ฟอร์ อะ สมอล โรล"},
+      {"en": "Max said yes before he read the script.", "th": "แม็กซ์ตอบตกลงก่อนอ่านบท", "thaiPhonetic": "แม็กซ์ เซด เยส บิ-ฟอร์ ฮี เร็ด เดอะ สคริพท์"},
+      {"en": "The makeup artist painted his face green.", "th": "ช่างแต่งหน้าทาหน้าเขาเป็นสีเขียว", "thaiPhonetic": "เดอะ เมค-อัพ อาร์-ทิสท์ เพน-ทิด ฮิส เฟส กรีน"},
+      {"en": "He was going to be a frog!", "th": "เขาจะได้เล่นเป็นกบ", "thaiPhonetic": "ฮี วัซ โก-อิ้ง ทู บี อะ ฟราก"},
+      {"en": "His big stunt was a jump over a puddle.", "th": "ฉากผาดโผนของเขาคือกระโดดข้ามแอ่งน้ำ", "thaiPhonetic": "ฮิส บิ๊ก สตันท์ วัซ อะ จัมพ์ โอ-เว่อร์ อะ พัด-เดิ้ล"},
+      {"en": "But he jumped in front of a green screen.", "th": "แต่เขากระโดดหน้าฉากเขียว", "thaiPhonetic": "บัท ฮี จัมพ์ท์ อิน ฟรันท์ อัฟ อะ กรีน สกรีน"},
+      {"en": "On the computer, his green face disappeared.", "th": "ในคอมพิวเตอร์ หน้าสีเขียวของเขาหายไปเลย", "thaiPhonetic": "อาน เดอะ คัม-พิว-เด้อร์ ฮิส กรีน เฟส ดิส-อะ-เพียร์ด"},
+      {"en": "Everyone behind the scenes laughed.", "th": "ทุกคนที่อยู่เบื้องหลังหัวเราะ", "thaiPhonetic": "เอฟ-วรี-วัน บิ-ไฮนด์ เดอะ ซีนส์ แลฟท์"},
+      {"en": "In the end, Max was a blue frog.", "th": "สุดท้ายแม็กซ์เลยได้เป็นกบสีฟ้า", "thaiPhonetic": "อิน ดิ เอนด์ แม็กซ์ วัซ อะ บลู ฟราก"}
+    ],
+    "questions": [
+      {"word": "role", "question": {"th": "ผู้กำกับต้องการใครมาเล่นบทนี้", "en": "Who did the director need for the role?"}, "options": ["A boy", "A dog", "An old man"], "answer": 0, "evidence": 1},
+      {"word": "makeup-artist", "question": {"th": "ช่างแต่งหน้าทาสีตรงไหน", "en": "What did the makeup artist paint?"}, "options": ["His shoes", "The wall", "His face"], "answer": 2, "evidence": 3},
+      {"word": "stunt", "question": {"th": "ฉากผาดโผนของแม็กซ์คืออะไร", "en": "What was Max's big stunt?"}, "options": ["A ride on a horse", "A jump over a puddle", "A fall from a roof"], "answer": 1, "evidence": 5},
+      {"word": "behind-the-scenes", "question": {"th": "ทุกคนที่อยู่เบื้องหลังทำอะไร", "en": "What did everyone behind the scenes do?"}, "options": ["They laughed", "They cried", "They went home"], "answer": 0, "evidence": 8}
+    ]
+  }
+}

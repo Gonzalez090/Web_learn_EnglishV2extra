@@ -1,0 +1,39 @@
+{
+  "slug": "061-amazing-wild-animals",
+  "stage": 7,
+  "number": 61,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ป่าสุดทึ่ง", "en": "Amazing wild animals"},
+  "situation": {"th": "ทั้งห้องนั่งรถชมสัตว์ตอนกลางคืน แล้วได้ยินเสียงคำรามดังลั่นในความมืด", "en": "The class takes a bus to see animals at night and hears a loud roar in the dark."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["predator", "prey", "herd", "claw", "roar", "camouflage", "venomous", "nocturnal", "mammal", "reptile"],
+  "games": ["mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เสียงคำรามในความมืด", "en": "A Roar in the Dark"},
+    "sentences": [
+      {"en": "Our class took a bus through the zoo at night.", "th": "ห้องเรานั่งรถชมสวนสัตว์ตอนกลางคืน", "thaiPhonetic": "อาวร์ แคลส ทุค อะ บัส ธรู เดอะ ซู แอท ไนท์"},
+      {"en": "The nocturnal animals were wide awake.", "th": "สัตว์ที่ออกหากินกลางคืนตื่นเต็มตา", "thaiPhonetic": "เดอะ นาก-เทอร์-เนิ่ล แอ-นิ-เมิ่ลส์ เวอร์ ไวด์ อะ-เวค"},
+      {"en": "First, we saw a herd of deer by the water.", "th": "ตอนแรกเราเห็นฝูงกวางอยู่ริมน้ำ", "thaiPhonetic": "เฟิร์สท์ วี ซอ อะ เฮิร์ด อัฟ เดียร์ บาย เดอะ วอ-เด้อร์"},
+      {"en": "A tiger was watching its prey from the grass.", "th": "เสือตัวหนึ่งกำลังมองเหยื่อจากพงหญ้า", "thaiPhonetic": "อะ ไท-เก้อร์ วัซ วา-ชิ่ง อิทส์ เพรย์ ฟรัม เดอะ แกรส"},
+      {"en": "Its camouflage was so good that only Mali saw it.", "th": "มันพรางตัวเก่งมากจนมีแค่มาลีที่เห็น", "thaiPhonetic": "อิทส์ แค-เมอะ-ฟลาช วัซ โซ กู๊ด แดท โอน-ลี่ มา-ลี ซอ อิท"},
+      {"en": "Suddenly, we heard a loud roar.", "th": "ทันใดนั้นเราได้ยินเสียงคำรามดังลั่น", "thaiPhonetic": "ซัด-เดิ้น-ลี่ วี เฮิร์ด อะ เลาด์ รอร์"},
+      {"en": "Everybody screamed and held hands.", "th": "ทุกคนกรี๊ดแล้วจับมือกัน", "thaiPhonetic": "เอฟ-วรี-บา-ดี้ สกรีมด์ แอนด์ เฮลด์ แฮนด์ส"},
+      {"en": "But the big predator was quiet.", "th": "แต่สัตว์ผู้ล่าตัวใหญ่เงียบอยู่", "thaiPhonetic": "บัท เดอะ บิ๊ก เพร-เดอะ-เท่อร์ วัซ ไคว-เอ็ท"},
+      {"en": "The roar came from Max's stomach!", "th": "เสียงคำรามมาจากท้องของแม็กซ์", "thaiPhonetic": "เดอะ รอร์ เคม ฟรัม แม็กซ์-ซิซ สตัม-เมิค"},
+      {"en": "He forgot to eat dinner.", "th": "เขาลืมกินมื้อเย็น", "thaiPhonetic": "ฮี เฟอร์-กาท ทู อีท ดิน-เน่อร์"}
+    ],
+    "questions": [
+      {"word": "nocturnal", "question": {"th": "สัตว์ที่ออกหากินกลางคืนเป็นอย่างไร", "en": "How were the nocturnal animals?"}, "options": ["Very tired", "Very hungry", "Wide awake"], "answer": 2, "evidence": 1},
+      {"word": "herd", "question": {"th": "ฝูงกวางอยู่ที่ไหน", "en": "Where was the herd of deer?"}, "options": ["By the water", "In the cave", "Under a tree"], "answer": 0, "evidence": 2},
+      {"word": "camouflage", "question": {"th": "ใครมองเห็นเสือที่พรางตัวอยู่", "en": "Who saw the tiger through its camouflage?"}, "options": ["Max", "Mali", "The driver"], "answer": 1, "evidence": 4},
+      {"word": "roar", "question": {"th": "เสียงคำรามมาจากไหน", "en": "Where did the roar come from?"}, "options": ["The tiger", "A lion", "Max's stomach"], "answer": 2, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "venomous", "question": {"th": "งูมีพิษเป็นสัตว์ไม่ดีไหม", "en": "Are venomous snakes bad animals?"}, "sample": {"en": "I don't think venomous snakes are bad because they eat rats.", "th": "ฉันไม่คิดว่างูมีพิษไม่ดี เพราะมันช่วยกินหนู", "thaiPhonetic": "ไอ โดนท์ ธิงค์ เว-เนอะ-เมิส สเนคส์ อาร์ แบด บี-คอส เดย์ อีท แรทส์"}},
+      {"word": "nocturnal", "question": {"th": "เธออยากใช้ชีวิตตอนกลางคืนเหมือนสัตว์หากินกลางคืนไหม", "en": "Would you like to be nocturnal?"}, "sample": {"en": "I would love to be nocturnal because the night is quiet.", "th": "ฉันอยากใช้ชีวิตตอนกลางคืน เพราะกลางคืนเงียบดี", "thaiPhonetic": "ไอ วูด เลิฟ ทู บี นาก-เทอร์-เนิ่ล บี-คอส เดอะ ไนท์ อิซ ไคว-เอ็ท"}}
+    ]
+  }
+}

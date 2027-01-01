@@ -1,0 +1,39 @@
+{
+  "slug": "058-a-healthy-mind",
+  "stage": 7,
+  "number": 58,
+  "kind": "lesson",
+  "title": {"th": "ใจที่แข็งแรง", "en": "A healthy mind"},
+  "situation": {"th": "คืนก่อนสอบสามวิชา ลิลลี่เครียดจนหาหนังสือไม่เจอ พ่อชวนออกไปเดินเล่นให้หัวโล่ง", "en": "The night before three tests, Lily is too stressed to find her book, so Dad takes her for a walk."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["stressed-out", "mental-health", "calm-down", "meditate", "clear-my-head", "talk-it-out", "take-it-easy", "panic", "positive", "unwind"],
+  "games": ["answer-the-question", "sentence-order", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "คืนก่อนสอบ", "en": "The Night Before the Tests"},
+    "sentences": [
+      {"en": "Lily had three tests the next day, and she was stressed out.", "th": "วันรุ่งขึ้นลิลลี่จะมีสอบสามวิชา เธอเลยเครียดมาก", "thaiPhonetic": "ลิล-ลี่ แฮด ธรี เทสท์ส เดอะ เน็กซ์ เดย์ แอนด์ ชี วัซ สเตรสท์ เอาท์"},
+      {"en": "Her notes were all over the floor.", "th": "สมุดจดของเธอกระจายเต็มพื้น", "thaiPhonetic": "เฮอร์ โนทส์ เวอร์ ออล โอ-เว่อร์ เดอะ ฟลอร์"},
+      {"en": "She started to panic when her math book was missing.", "th": "เธอเริ่มตื่นตระหนกเมื่อหนังสือเลขหายไป", "thaiPhonetic": "ชี สตาร์-ทิด ทู แพ-นิค เว็น เฮอร์ แมธ บุค วัซ มิส-ซิ่ง"},
+      {"en": "Dad told her to calm down and breathe slowly.", "th": "พ่อบอกให้เธอใจเย็นและหายใจช้าๆ", "thaiPhonetic": "แดด โทลด์ เฮอร์ ทู คาม ดาวน์ แอนด์ บรีธ สโลว์-ลี่"},
+      {"en": "Then they went for a walk in the cool air.", "th": "จากนั้นพวกเขาออกไปเดินเล่นรับลมเย็น", "thaiPhonetic": "เด็น เดย์ เว็นท์ ฟอร์ อะ วอล์ค อิน เดอะ คูล แอร์"},
+      {"en": "They talked about funny things to unwind.", "th": "พวกเขาคุยเรื่องตลกๆ เพื่อผ่อนคลาย", "thaiPhonetic": "เดย์ ทอล์คท์ อะ-เบาท์ ฟัน-นี่ ธิงส์ ทู อัน-ไวนด์"},
+      {"en": "At home, Lily tried to meditate for ten minutes.", "th": "พอถึงบ้าน ลิลลี่ลองนั่งสมาธิสิบนาที", "thaiPhonetic": "แอท โฮม ลิล-ลี่ ทรายด์ ทู เม-ดิ-เทท ฟอร์ เท็น มิ-นิทส์"},
+      {"en": "She fell asleep after two!", "th": "ผ่านไปสองนาทีเธอก็หลับ", "thaiPhonetic": "ชี เฟล อะ-สลีพ แอฟ-เท่อร์ ทู"},
+      {"en": "In the morning, she felt positive and ready.", "th": "ตอนเช้าเธอคิดบวกและพร้อมแล้ว", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง ชี เฟลท์ พา-เซอะ-ทิฟ แอนด์ เร็ด-ดี้"},
+      {"en": "Her math book was under her pillow all night.", "th": "หนังสือเลขอยู่ใต้หมอนเธอทั้งคืน", "thaiPhonetic": "เฮอร์ แมธ บุค วัซ อัน-เด้อร์ เฮอร์ พิล-โล่ว ออล ไนท์"}
+    ],
+    "questions": [
+      {"word": "panic", "question": {"th": "อะไรหายไปตอนที่ลิลลี่เริ่มตื่นตระหนก", "en": "What was missing when Lily started to panic?"}, "options": ["A school bag", "A red pen", "A math book"], "answer": 2, "evidence": 2},
+      {"word": "calm-down", "question": {"th": "พ่อบอกให้เธอทำอะไรเพื่อให้ใจเย็นลง", "en": "What did Dad tell her to do to calm down?"}, "options": ["Drink some milk", "Breathe slowly", "Watch TV"], "answer": 1, "evidence": 3},
+      {"word": "unwind", "question": {"th": "พวกเขาคุยเรื่องอะไรเพื่อผ่อนคลาย", "en": "What did they talk about to unwind?"}, "options": ["Funny things", "The math test", "The weather"], "answer": 0, "evidence": 5},
+      {"word": "positive", "question": {"th": "ลิลลี่รู้สึกคิดบวกตอนไหน", "en": "When did Lily feel positive?"}, "options": ["After lunch", "At midnight", "In the morning"], "answer": 2, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "mental-health", "question": {"th": "อะไรดีต่อสุขภาพจิตของเธอ", "en": "What is good for your mental health?"}, "sample": {"en": "I think talking to my friends is good for my mental health.", "th": "ฉันคิดว่าการคุยกับเพื่อนดีต่อสุขภาพจิตของฉัน", "thaiPhonetic": "ไอ ธิงค์ ทอล์ค-กิ้ง ทู มาย เฟรนด์ส อิซ กู๊ด ฟอร์ มาย เมน-เทิ่ล เฮลธ์"}},
+      {"word": "unwind", "question": {"th": "หลังเลิกเรียนเธอชอบผ่อนคลายแบบไหน", "en": "How do you like to unwind after school?"}, "sample": {"en": "I like to unwind with a good book and a cup of tea.", "th": "ฉันชอบผ่อนคลายด้วยหนังสือดีๆ กับชาสักแก้ว", "thaiPhonetic": "ไอ ไลค์ ทู อัน-ไวนด์ วิธ อะ กู๊ด บุค แอนด์ อะ คัพ อัฟ ที"}}
+    ]
+  }
+}

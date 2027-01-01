@@ -1,0 +1,39 @@
+{
+  "slug": "051-at-the-movies",
+  "stage": 7,
+  "number": 51,
+  "kind": "lesson",
+  "title": {"th": "คืนดูหนัง", "en": "Movie night"},
+  "situation": {"th": "ลีโอกับมาลีดูหนังผีด้วยกันคืนวันศุกร์ ลีโอกลัวจนไม่กล้ามองจอ", "en": "Leo and Mali watch a horror movie on Friday night, and Leo is too scared to look at the screen."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["scene", "subtitles", "plot-twist", "ending", "main-character", "villain", "comedy", "horror-movie", "special-effects", "based-on"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "answer-the-question", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เสียงในห้องครัว", "en": "The Noise in the Kitchen"},
+    "sentences": [
+      {"en": "On Friday, Leo and Mali watched a horror movie.", "th": "วันศุกร์ ลีโอกับมาลีดูหนังสยองขวัญ", "thaiPhonetic": "อาน ฟราย-เดย์ ลี-โอ แอนด์ มา-ลี วาชท์ อะ ฮอ-เร่อร์ มู-วี่"},
+      {"en": "It was based on a true story about an old hotel.", "th": "มันสร้างจากเรื่องจริงเกี่ยวกับโรงแรมเก่า", "thaiPhonetic": "อิท วัซ เบสท์ อาน อะ ทรู สตอ-รี่ อะ-เบาท์ แอน โอลด์ โฮ-เท็ล"},
+      {"en": "The main character was a cook who lived there alone.", "th": "ตัวเอกเป็นพ่อครัวที่อยู่ที่นั่นคนเดียว", "thaiPhonetic": "เดอะ เมน แค-เริค-เท่อร์ วัซ อะ คุก ฮู ลิฟด์ แดร์ อะ-โลน"},
+      {"en": "Every night, he heard a strange noise in the kitchen.", "th": "ทุกคืนเขาได้ยินเสียงแปลกๆ ในห้องครัว", "thaiPhonetic": "เอฟ-วรี ไนท์ ฮี เฮิร์ด อะ สเตรนจ์ นอยซ์ อิน เดอะ คิ-เชิ่น"},
+      {"en": "In the scariest scene, the kitchen door opened slowly.", "th": "ในฉากที่น่ากลัวที่สุด ประตูครัวค่อยๆ เปิดออก", "thaiPhonetic": "อิน เดอะ สแก-รี-เอิสท์ ซีน เดอะ คิ-เชิ่น ดอร์ โอ-เพิ่นด์ สโลว์-ลี่"},
+      {"en": "Leo covered his eyes and asked Mali to read the subtitles.", "th": "ลีโอปิดตาแล้วขอให้มาลีอ่านซับให้ฟัง", "thaiPhonetic": "ลี-โอ คัฟ-เว่อร์ด ฮิส อายส์ แอนด์ แอสก์ท มา-ลี ทู รีด เดอะ ซับ-ไท-เทิ่ลส์"},
+      {"en": "Then came the plot twist.", "th": "แล้วจุดหักมุมก็มาถึง", "thaiPhonetic": "เด็น เคม เดอะ พลาท ทวิสท์"},
+      {"en": "The villain was a hungry cat!", "th": "ตัวร้ายคือแมวหิวตัวหนึ่ง", "thaiPhonetic": "เดอะ วิล-เลิ่น วัซ อะ ฮัง-กรี้ แคท"},
+      {"en": "The ending was so funny that they both laughed.", "th": "ตอนจบตลกมากจนทั้งคู่หัวเราะ", "thaiPhonetic": "ดิ เอน-ดิ้ง วัซ โซ ฟัน-นี่ แดท เดย์ โบธ แลฟท์"},
+      {"en": "Next time, Leo wants to watch a comedy.", "th": "คราวหน้าลีโออยากดูหนังตลก", "thaiPhonetic": "เน็กซ์ ไทม์ ลี-โอ วานท์ส ทู วาช อะ คา-เมอะ-ดี้"}
+    ],
+    "questions": [
+      {"word": "based-on", "question": {"th": "หนังสร้างจากอะไร", "en": "What was the movie based on?"}, "options": ["A true story", "A famous book", "A video game"], "answer": 0, "evidence": 1},
+      {"word": "main-character", "question": {"th": "ตัวเอกทำงานอะไร", "en": "What was the main character's job?"}, "options": ["A doctor", "A cook", "A driver"], "answer": 1, "evidence": 2},
+      {"word": "villain", "question": {"th": "ตัวร้ายคือใคร", "en": "Who was the villain?"}, "options": ["An old man", "A ghost", "A hungry cat"], "answer": 2, "evidence": 7},
+      {"word": "comedy", "question": {"th": "คราวหน้าลีโออยากดูอะไร", "en": "What does Leo want to watch next time?"}, "options": ["A comedy", "A cartoon", "A sad movie"], "answer": 0, "evidence": 9}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "villain", "question": {"th": "ดูพระเอกหรือดูตัวร้ายสนุกกว่ากัน", "en": "Who is more fun to watch, the hero or the villain?"}, "sample": {"en": "I think the villain is more fun because he always has a crazy plan.", "th": "ฉันคิดว่าตัวร้ายสนุกกว่า เพราะเขามีแผนบ้าๆ เสมอ", "thaiPhonetic": "ไอ ธิงค์ เดอะ วิล-เลิ่น อิซ มอร์ ฟัน บี-คอส ฮี ออล-เวย์ส แฮส อะ เคร-ซี่ แพลน"}},
+      {"word": "subtitles", "question": {"th": "ซับช่วยให้เธอเรียนภาษาอังกฤษได้ไหม", "en": "Do subtitles help you learn English?"}, "sample": {"en": "I think subtitles help me because I can read and listen together.", "th": "ฉันคิดว่าซับช่วยได้ เพราะได้อ่านและฟังไปพร้อมกัน", "thaiPhonetic": "ไอ ธิงค์ ซับ-ไท-เทิ่ลส์ เฮลพ์ มี บี-คอส ไอ แคน รีด แอนด์ ลิ-เซิ่น ทู-เก็ด-เธ่อร์"}}
+    ]
+  }
+}

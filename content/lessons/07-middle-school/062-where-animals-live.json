@@ -1,0 +1,33 @@
+{
+  "slug": "062-where-animals-live",
+  "stage": 7,
+  "number": 62,
+  "kind": "lesson",
+  "title": {"th": "บ้านของสัตว์", "en": "Where animals live"},
+  "situation": {"th": "ห่านน้อยชวนเพื่อนบินลงใต้หนีหนาว แต่เพื่อนแต่ละตัวมีที่อยู่ของตัวเอง", "en": "A young goose asks her friends to fly south for the winter, but each friend has its own home."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["habitat", "ecosystem", "food-chain", "species", "coral-reef", "grassland", "wetland", "burrow", "hibernate", "migrate"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "พิปบินลงใต้", "en": "Pip Flies South"},
+    "sentences": [
+      {"en": "Every winter, a young goose named Pip has to migrate south.", "th": "ทุกฤดูหนาว ห่านน้อยชื่อพิปต้องอพยพลงใต้", "thaiPhonetic": "เอฟ-วรี วิน-เท่อร์ อะ ยัง กูส เนมด์ พิพ แฮส ทู ไม-เกรท เซาธ์"},
+      {"en": "This year, she asked her friends to come.", "th": "ปีนี้เธอชวนเพื่อนๆ ไปด้วย", "thaiPhonetic": "ดิส เยียร์ ชี แอสก์ท เฮอร์ เฟรนด์ส ทู คัม"},
+      {"en": "The bear said no, because he had to hibernate.", "th": "หมีบอกว่าไม่ไป เพราะต้องจำศีล", "thaiPhonetic": "เดอะ แบร์ เซด โน บี-คอส ฮี แฮด ทู ไฮ-เบอร์-เนท"},
+      {"en": "The rabbit said no, because her burrow was warm.", "th": "กระต่ายบอกว่าไม่ไป เพราะโพรงของเธออุ่นดี", "thaiPhonetic": "เดอะ แร-บิท เซด โน บี-คอส เฮอร์ เบอร์-โร วัซ วอร์ม"},
+      {"en": "The little fish could not leave the coral reef.", "th": "ปลาตัวน้อยออกจากแนวปะการังไม่ได้", "thaiPhonetic": "เดอะ ลิ-เดิ้ล ฟิช คูด นาท ลีฟ เดอะ คอ-เริ่ล รีฟ"},
+      {"en": "So Pip flew alone over the wide grassland.", "th": "พิปเลยบินข้ามทุ่งหญ้ากว้างตัวเดียว", "thaiPhonetic": "โซ พิพ ฟลู อะ-โลน โอ-เว่อร์ เดอะ ไวด์ แกรส-แลนด์"},
+      {"en": "After nine days, she landed in a quiet wetland.", "th": "ผ่านไปเก้าวัน เธอก็ร่อนลงที่พื้นที่ชุ่มน้ำอันเงียบสงบ", "thaiPhonetic": "แอฟ-เท่อร์ ไนน์ เดย์ส ชี แลน-ดิด อิน อะ ไคว-เอ็ท เว็ท-แลนด์"},
+      {"en": "Birds of many species were already there.", "th": "นกหลายชนิดอยู่ที่นั่นแล้ว", "thaiPhonetic": "เบิร์ดส์ อัฟ เม-นี่ สปี-ชี่ส์ เวอร์ ออล-เร-ดี้ แดร์"},
+      {"en": "They saved her a place by the water.", "th": "พวกนกเก็บที่ริมน้ำไว้ให้เธอ", "thaiPhonetic": "เดย์ เซฟด์ เฮอร์ อะ เพลส บาย เดอะ วอ-เด้อร์"},
+      {"en": "Pip was far from home, but she was not lonely.", "th": "พิปอยู่ไกลบ้าน แต่เธอไม่เหงาเลย", "thaiPhonetic": "พิพ วัซ ฟาร์ ฟรัม โฮม บัท ชี วัซ นาท โลน-ลี่"}
+    ],
+    "questions": [
+      {"word": "hibernate", "question": {"th": "ใครต้องจำศีล", "en": "Who had to hibernate?"}, "options": ["The rabbit", "The bear", "The fish"], "answer": 1, "evidence": 2},
+      {"word": "burrow", "question": {"th": "โพรงของกระต่ายเป็นอย่างไร", "en": "What was the rabbit's burrow like?"}, "options": ["Warm", "Wet", "Very dark"], "answer": 0, "evidence": 3},
+      {"word": "grassland", "question": {"th": "พิปบินข้ามทุ่งหญ้าอย่างไร", "en": "How did Pip fly over the grassland?"}, "options": ["With her mother", "With the bear", "Alone"], "answer": 2, "evidence": 5},
+      {"word": "wetland", "question": {"th": "พิปไปถึงพื้นที่ชุ่มน้ำเมื่อไร", "en": "When did Pip land in the wetland?"}, "options": ["After two hours", "After nine days", "The next morning"], "answer": 1, "evidence": 6}
+    ]
+  }
+}

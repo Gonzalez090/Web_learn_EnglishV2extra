@@ -1,0 +1,48 @@
+{
+  "slug": "063-protecting-wildlife",
+  "stage": 7,
+  "number": 63,
+  "kind": "lesson",
+  "title": {"th": "ปกป้องสัตว์ป่า", "en": "Protecting wildlife"},
+  "situation": {"th": "ห้องของลิลลี่ไปปล่อยลูกเต่าทะเล แต่เต่าของเธอเดินช้าที่สุด", "en": "Lily's class helps baby sea turtles reach the sea, but her turtle is the slowest one."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["wildlife", "endangered", "extinct", "protect", "national-park", "release", "raise-awareness", "make-a-difference", "in-the-wild", "adopt"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "dictation", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เต่าชื่อจรวด", "en": "A Turtle Named Rocket"},
+    "sentences": [
+      {"en": "Lily's class spent a day at the beach with sea turtles.", "th": "ห้องของลิลลี่ใช้เวลาหนึ่งวันที่ชายหาดกับเต่าทะเล", "thaiPhonetic": "ลิล-ลี่ส์ แคลส สเปนท์ อะ เดย์ แอท เดอะ บีช วิธ ซี เทอร์-เทิ่ลส์"},
+      {"en": "These turtles are endangered, so each baby is important.", "th": "เต่าพวกนี้ใกล้สูญพันธุ์ ลูกเต่าทุกตัวจึงสำคัญ", "thaiPhonetic": "ดีส เทอร์-เทิ่ลส์ อาร์ อิน-เดน-เจิ้ร์ด โซ อีช เบ-บี้ อิซ อิม-พอร์-เทินท์"},
+      {"en": "The wildlife team gave each student one baby turtle.", "th": "ทีมสัตว์ป่าให้ลูกเต่านักเรียนคนละตัว", "thaiPhonetic": "เดอะ ไวลด์-ไลฟ์ ทีม เกฟ อีช สตู-เดิ้นท์ วัน เบ-บี้ เทอร์-เทิ่ล"},
+      {"en": "At sunset, it was time to release them.", "th": "พอพระอาทิตย์ตกก็ถึงเวลาปล่อยเต่า", "thaiPhonetic": "แอท ซัน-เซ็ท อิท วัซ ไทม์ ทู ริ-ลีส เด็ม"},
+      {"en": "Lily named her turtle Rocket, but he was very slow.", "th": "ลิลลี่ตั้งชื่อเต่าว่าจรวด แต่มันเดินช้ามาก", "thaiPhonetic": "ลิล-ลี่ เนมด์ เฮอร์ เทอร์-เทิ่ล รา-เคิท บัท ฮี วัซ เว-รี่ สโลว์"},
+      {"en": "All the other turtles were already in the sea.", "th": "เต่าตัวอื่นลงทะเลไปหมดแล้ว", "thaiPhonetic": "ออล ดิ อัด-เธ่อร์ เทอร์-เทิ่ลส์ เวอร์ ออล-เร-ดี้ อิน เดอะ ซี"},
+      {"en": "Lily stayed to protect him from a hungry bird.", "th": "ลิลลี่อยู่ปกป้องมันจากนกหิวตัวหนึ่ง", "thaiPhonetic": "ลิล-ลี่ สเตย์ด์ ทู โพร-เท็คท์ ฮิม ฟรัม อะ ฮัง-กรี้ เบิร์ด"},
+      {"en": "Ten minutes later, a wave carried Rocket away.", "th": "สิบนาทีต่อมา คลื่นก็พาจรวดไป", "thaiPhonetic": "เท็น มิ-นิทส์ เล-เด้อร์ อะ เวฟ แค-รี่ด รา-เคิท อะ-เวย์"},
+      {"en": "Life in the wild is hard for a small turtle.", "th": "ชีวิตในธรรมชาติยากสำหรับเต่าตัวเล็ก", "thaiPhonetic": "ไลฟ์ อิน เดอะ ไวลด์ อิซ ฮาร์ด ฟอร์ อะ สมอล เทอร์-เทิ่ล"},
+      {"en": "But Lily believes that one turtle can make a difference.", "th": "แต่ลิลลี่เชื่อว่าเต่าหนึ่งตัวก็สร้างความเปลี่ยนแปลงได้", "thaiPhonetic": "บัท ลิล-ลี่ บิ-ลีฟส์ แดท วัน เทอร์-เทิ่ล แคน เมค อะ ดิฟ-เฟอ-เริ่นส์"}
+    ],
+    "questions": [
+      {"word": "wildlife", "question": {"th": "ทีมสัตว์ป่าให้อะไรนักเรียนแต่ละคน", "en": "What did the wildlife team give each student?"}, "options": ["A baby turtle", "A warm hat", "A bottle of water"], "answer": 0, "evidence": 2},
+      {"word": "release", "question": {"th": "พวกเขาปล่อยเต่าตอนไหน", "en": "When did they release the turtles?"}, "options": ["At noon", "At sunset", "In the morning"], "answer": 1, "evidence": 3},
+      {"word": "protect", "question": {"th": "ลิลลี่ปกป้องจรวดจากอะไร", "en": "What did Lily protect Rocket from?"}, "options": ["A big dog", "A crab", "A hungry bird"], "answer": 2, "evidence": 6},
+      {"word": "make-a-difference", "question": {"th": "อะไรสร้างความเปลี่ยนแปลงได้", "en": "What can make a difference?"}, "options": ["One turtle", "A lot of money", "A new law"], "answer": 0, "evidence": 9}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "in-the-wild", "question": {"th": "ดูสัตว์ในธรรมชาติหรือในสวนสัตว์ดีกว่า", "en": "Is it better to see animals in the wild or in a zoo?"}, "sample": {"en": "I think animals are happier in the wild because they are free.", "th": "ฉันคิดว่าสัตว์มีความสุขกว่าในธรรมชาติ เพราะมันเป็นอิสระ", "thaiPhonetic": "ไอ ธิงค์ แอ-นิ-เมิ่ลส์ อาร์ แฮป-ปี้-เอ้อร์ อิน เดอะ ไวลด์ บี-คอส เดย์ อาร์ ฟรี"}},
+      {"word": "adopt", "question": {"th": "รับสัตว์มาเลี้ยงหรือซื้อดีกว่า", "en": "Is it better to adopt a pet or buy one?"}, "sample": {"en": "I believe we should adopt pets because many animals need a home.", "th": "ฉันเชื่อว่าเราควรรับสัตว์มาเลี้ยง เพราะสัตว์หลายตัวต้องการบ้าน", "thaiPhonetic": "ไอ บิ-ลีฟ วี ชูด อะ-ดาพท์ เพ็ทส์ บี-คอส เม-นี่ แอ-นิ-เมิ่ลส์ นีด อะ โฮม"}}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนข้อความสั้นๆ สำหรับโปสเตอร์ช่วยชีวิตสัตว์", "en": "Write a short message for a poster about saving animals."},
+    "words": ["endangered", "protect"],
+    "sample": [
+      {"en": "Sea turtles are endangered.", "th": "เต่าทะเลใกล้สูญพันธุ์", "thaiPhonetic": "ซี เทอร์-เทิ่ลส์ อาร์ อิน-เดน-เจิ้ร์ด"},
+      {"en": "We must protect the beach where they live.", "th": "เราต้องปกป้องชายหาดที่พวกมันอยู่", "thaiPhonetic": "วี มัสท์ โพร-เท็คท์ เดอะ บีช แวร์ เดย์ ลิฟ"},
+      {"en": "Please take your trash home with you.", "th": "โปรดนำขยะกลับบ้านไปด้วย", "thaiPhonetic": "พลีส เทค ยัวร์ แทรช โฮม วิธ ยู"}
+    ]
+  }
+}

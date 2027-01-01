@@ -1,0 +1,38 @@
+{
+  "slug": "066-a-warming-world",
+  "stage": 7,
+  "number": 66,
+  "kind": "lesson",
+  "title": {"th": "โลกที่ร้อนขึ้น", "en": "A warming world"},
+  "situation": {"th": "อากาศร้อนจัดจนไอศกรีมของโนอาห์ละลายก่อนได้กิน ทั้งห้องเลยคุยกันว่าจะช่วยโลกอย่างไร", "en": "It is so hot that Noah's ice cream melts before he eats it, so the class talks about how to help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["climate-change", "global-warming", "heat-wave", "environment", "urgent", "smog", "cause", "effect", "lead-to", "get-worse"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "mini-role-play", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ต้นไม้ชื่อไอศกรีม", "en": "A Tree Named Ice Cream"},
+    "sentences": [
+      {"en": "There was a heat wave in our city last April.", "th": "เมษายนปีที่แล้วเมืองเราเจอคลื่นความร้อน", "thaiPhonetic": "แดร์ วัซ อะ ฮีท เวฟ อิน อาวร์ ซิท-ตี้ แลสท์ เอ-พริล"},
+      {"en": "Noah's ice cream melted before he could eat it.", "th": "ไอศกรีมของโนอาห์ละลายก่อนที่เขาจะได้กิน", "thaiPhonetic": "โน-อาห์ส ไอซ์ ครีม เมล-ทิด บิ-ฟอร์ ฮี คูด อีท อิท"},
+      {"en": "The smog was bad too, so nobody played outside.", "th": "หมอกควันก็แย่ด้วย เลยไม่มีใครออกไปเล่นข้างนอก", "thaiPhonetic": "เดอะ สมาก วัซ แบด ทู โซ โน-บา-ดี้ เพลย์ด์ เอาท์-ไซด์"},
+      {"en": "At school, our teacher asked about the cause.", "th": "ที่โรงเรียน ครูถามว่าสาเหตุคืออะไร", "thaiPhonetic": "แอท สคูล อาวร์ ที-เช่อร์ แอสก์ท อะ-เบาท์ เดอะ คอส"},
+      {"en": "Mali said that global warming makes hot days even hotter.", "th": "มาลีบอกว่าภาวะโลกร้อนทำให้วันที่ร้อนยิ่งร้อนขึ้น", "thaiPhonetic": "มา-ลี เซด แดท โกล-เบิ้ล วอร์ม-มิ่ง เมคส์ ฮาท เดย์ส อี-เวิ่น ฮา-เท่อร์"},
+      {"en": "The teacher agreed and said the problem was urgent.", "th": "ครูเห็นด้วยและบอกว่าปัญหานี้เร่งด่วน", "thaiPhonetic": "เดอะ ที-เช่อร์ อะ-กรีด แอนด์ เซด เดอะ พรา-เบลิ่ม วัซ เออร์-เจิ้นท์"},
+      {"en": "So we planted twenty trees to help the environment.", "th": "พวกเราเลยปลูกต้นไม้ยี่สิบต้นเพื่อช่วยสิ่งแวดล้อม", "thaiPhonetic": "โซ วี แพลน-ทิด ทเวน-ตี้ ทรีส์ ทู เฮลพ์ ดิ อิน-ไว-เริ่น-เมิ่นท์"},
+      {"en": "Noah named his tree Ice Cream.", "th": "โนอาห์ตั้งชื่อต้นไม้ของเขาว่าไอศกรีม", "thaiPhonetic": "โน-อาห์ เนมด์ ฮิส ทรี ไอซ์ ครีม"},
+      {"en": "He hopes that this one will not melt.", "th": "เขาหวังว่าอันนี้จะไม่ละลาย", "thaiPhonetic": "ฮี โฮพส์ แดท ดิส วัน วิล นาท เมลท์"}
+    ],
+    "questions": [
+      {"word": "heat-wave", "question": {"th": "คลื่นความร้อนเกิดเมื่อไร", "en": "When was the heat wave?"}, "options": ["Last April", "Last night", "Last December"], "answer": 0, "evidence": 0},
+      {"word": "smog", "question": {"th": "เกิดอะไรขึ้นเพราะหมอกควัน", "en": "What happened because of the smog?"}, "options": ["The school closed", "Everyone got lost", "Nobody played outside"], "answer": 2, "evidence": 2},
+      {"word": "global-warming", "question": {"th": "ภาวะโลกร้อนทำให้เกิดอะไร", "en": "What does global warming do?"}, "options": ["It makes the sea colder", "It makes hot days hotter", "It stops the rain"], "answer": 1, "evidence": 4},
+      {"word": "environment", "question": {"th": "ทั้งห้องทำอะไรเพื่อสิ่งแวดล้อม", "en": "What did the class do for the environment?"}, "options": ["They planted trees", "They sold ice cream", "They cleaned the beach"], "answer": 0, "evidence": 6}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "climate-change", "question": {"th": "เธอกังวลเรื่องการเปลี่ยนแปลงสภาพภูมิอากาศไหม", "en": "Are you worried about climate change?"}, "sample": {"en": "I think climate change is scary, but we can still help.", "th": "ฉันคิดว่าการเปลี่ยนแปลงสภาพภูมิอากาศน่ากลัว แต่เรายังช่วยได้", "thaiPhonetic": "ไอ ธิงค์ ไคล-เมิท เชนจ์ อิซ สแก-รี่ บัท วี แคน สติล เฮลพ์"}},
+      {"word": "environment", "question": {"th": "วิธีช่วยสิ่งแวดล้อมที่ดีที่สุดคืออะไร", "en": "What is the best way to help the environment?"}, "sample": {"en": "I believe we can help the environment when we use less plastic.", "th": "ฉันเชื่อว่าเราช่วยสิ่งแวดล้อมได้เมื่อใช้พลาสติกน้อยลง", "thaiPhonetic": "ไอ บิ-ลีฟ วี แคน เฮลพ์ ดิ อิน-ไว-เริ่น-เมิ่นท์ เว็น วี ยูส เลส แพลส-ทิค"}}
+    ]
+  }
+}

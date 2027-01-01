@@ -1,0 +1,33 @@
+{
+  "slug": "068-where-power-comes-from",
+  "stage": 7,
+  "number": 68,
+  "kind": "lesson",
+  "title": {"th": "ไฟฟ้ามาจากไหน", "en": "Where power comes from"},
+  "situation": {"th": "พายุทำให้ไฟดับทั้งหมู่บ้าน เหลือบ้านเดียวที่ยังมีไฟสว่าง", "en": "A storm cuts the power to the whole village, but one house still has its lights on."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["electricity", "fuel", "coal", "natural-gas", "nuclear-power", "power-plant", "solar-power", "resource", "generator", "renewable"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "หน้าต่างบานเดียวที่สว่าง", "en": "One Bright Window"},
+    "sentences": [
+      {"en": "A big storm stopped the electricity in our village.", "th": "พายุใหญ่ทำให้ไฟฟ้าในหมู่บ้านเราดับ", "thaiPhonetic": "อะ บิ๊ก สตอร์ม สตาพท์ ดิ อิ-เล็ค-ทริ-เซอะ-ที่ อิน อาวร์ วิล-ลิจ"},
+      {"en": "The power plant was forty kilometers away, so we had to wait.", "th": "โรงไฟฟ้าอยู่ห่างไปสี่สิบกิโลเมตร เราเลยต้องรอ", "thaiPhonetic": "เดอะ พาว-เว่อร์ แพลนท์ วัซ ฟอร์-ตี้ คิ-ลา-มิ-เท่อร์ส อะ-เวย์ โซ วี แฮด ทู เวท"},
+      {"en": "Dad started the old generator in the yard.", "th": "พ่อเปิดเครื่องปั่นไฟเก่าในสนาม", "thaiPhonetic": "แดด สตาร์-ทิด ดิ โอลด์ เจน-เนอ-เร-เท่อร์ อิน เดอะ ยาร์ด"},
+      {"en": "It was loud, and it used all its fuel in one hour.", "th": "มันเสียงดัง และใช้น้ำมันหมดในหนึ่งชั่วโมง", "thaiPhonetic": "อิท วัซ เลาด์ แอนด์ อิท ยูสด์ ออล อิทส์ ฟิว-เอิ่ล อิน วัน อาว-เว่อร์"},
+      {"en": "Then we saw one bright window across the street.", "th": "แล้วเราก็เห็นหน้าต่างบานหนึ่งสว่างอยู่ฝั่งตรงข้าม", "thaiPhonetic": "เด็น วี ซอ วัน ไบรท์ วิน-โดว์ อะ-ครอส เดอะ สตรีท"},
+      {"en": "Our neighbor Mrs. Kim has solar power and a big battery.", "th": "คุณนายคิมเพื่อนบ้านเรามีพลังงานแสงอาทิตย์กับแบตเตอรี่ใหญ่", "thaiPhonetic": "อาวร์ เน-เบ้อร์ มิส-ซิซ คิม แฮส โซ-เล่อร์ พาว-เว่อร์ แอนด์ อะ บิ๊ก แบท-เทอ-รี่"},
+      {"en": "Soon, the whole street was in her living room.", "th": "ไม่นานคนทั้งถนนก็มาอยู่ในห้องนั่งเล่นของเธอ", "thaiPhonetic": "ซูน เดอะ โฮล สตรีท วัซ อิน เฮอร์ ลิฟ-วิ่ง รูม"},
+      {"en": "We charged our phones and ate her hot soup.", "th": "เราชาร์จโทรศัพท์และกินซุปร้อนๆ ของเธอ", "thaiPhonetic": "วี ชาร์จด์ อาวร์ โฟนส์ แอนด์ เอท เฮอร์ ฮาท ซูพ"},
+      {"en": "Now Dad wants renewable energy, too.", "th": "ตอนนี้พ่อก็อยากได้พลังงานหมุนเวียนด้วย", "thaiPhonetic": "นาว แดด วานท์ส ริ-นู-เออะ-เบิ้ล เอ็น-เนอร์-จี้ ทู"},
+      {"en": "I think he just wants more soup.", "th": "ฉันว่าพ่อแค่อยากกินซุปอีก", "thaiPhonetic": "ไอ ธิงค์ ฮี จัสท์ วานท์ส มอร์ ซูพ"}
+    ],
+    "questions": [
+      {"word": "power-plant", "question": {"th": "โรงไฟฟ้าอยู่ไกลแค่ไหน", "en": "How far away was the power plant?"}, "options": ["Two kilometers", "Forty kilometers", "Ten meters"], "answer": 1, "evidence": 1},
+      {"word": "fuel", "question": {"th": "เครื่องปั่นไฟใช้น้ำมันหมดเร็วแค่ไหน", "en": "How fast did the generator use its fuel?"}, "options": ["In one hour", "In one week", "In ten minutes"], "answer": 0, "evidence": 3},
+      {"word": "solar-power", "question": {"th": "ใครมีพลังงานแสงอาทิตย์", "en": "Who has solar power?"}, "options": ["Dad", "The teacher", "Mrs. Kim"], "answer": 2, "evidence": 5},
+      {"word": "renewable", "question": {"th": "ตอนนี้พ่ออยากได้อะไร", "en": "What does Dad want now?"}, "options": ["A new generator", "Renewable energy", "A bigger house"], "answer": 1, "evidence": 8}
+    ]
+  }
+}

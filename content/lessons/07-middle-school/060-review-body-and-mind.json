@@ -1,0 +1,13 @@
+{
+  "slug": "060-review-body-and-mind",
+  "stage": 7,
+  "number": 60,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สุขภาพกายและใจ", "en": "Review: body and mind"},
+  "situation": {"th": "ห้องพยาบาลจัดสัปดาห์สุขภาพดี ทบทวนคำเรื่องนิสัย อาการป่วย ใจ และอวัยวะ", "en": "The school nurse runs a healthy week and reviews words about habits, sickness, feelings and the body."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["stay-up-late", "sleep-in", "well-rested", "energetic", "posture", "balanced-diet", "protein", "lose-weight", "hydrated", "out-of-shape", "under-the-weather", "come-down-with", "get-over", "sore", "ache", "allergic-to", "stuffy-nose", "migraine", "heal", "limp", "stressed-out", "mental-health", "calm-down", "meditate", "clear-my-head", "talk-it-out", "take-it-easy", "panic", "positive", "unwind", "brain", "lungs", "liver", "kidney", "pulse", "nerve", "bacteria", "immune-system", "disease", "cure"],
+  "reviewOf": ["056-healthy-habits", "057-not-feeling-well", "058-a-healthy-mind", "059-inside-your-body"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "answer-the-question", "dictation", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

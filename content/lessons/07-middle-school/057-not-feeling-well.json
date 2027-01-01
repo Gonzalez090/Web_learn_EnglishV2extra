@@ -1,0 +1,43 @@
+{
+  "slug": "057-not-feeling-well",
+  "stage": 7,
+  "number": 57,
+  "kind": "lesson",
+  "title": {"th": "ไม่ค่อยสบายเลย", "en": "Not feeling well"},
+  "situation": {"th": "ลีโอคัดจมูกทุกครั้งที่อยู่บ้าน แต่พอไปโรงเรียนกลับหาย คุณหมอลีจึงช่วยหาสาเหตุ", "en": "Leo has a stuffy nose at home but feels fine at school, so Dr. Lee helps him learn why."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["under-the-weather", "come-down-with", "get-over", "sore", "ache", "allergic-to", "stuffy-nose", "migraine", "heal", "limp"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "หวัดประหลาดของลีโอ", "en": "Leo's Strange Cold"},
+    "sentences": [
+      {"en": "Leo felt under the weather on Monday.", "th": "วันจันทร์ลีโอรู้สึกไม่ค่อยสบาย", "thaiPhonetic": "ลี-โอ เฟลท์ อัน-เด้อร์ เดอะ เว็ด-เธ่อร์ อาน มัน-เดย์"},
+      {"en": "He had a stuffy nose and red eyes.", "th": "เขาคัดจมูกและตาแดง", "thaiPhonetic": "ฮี แฮด อะ สตัฟ-ฟี่ โนส แอนด์ เร็ด อายส์"},
+      {"en": "His head ached, and his throat was sore.", "th": "เขาปวดหัวและเจ็บคอ", "thaiPhonetic": "ฮิส เฮด เอคท์ แอนด์ ฮิส โธรท วัซ ซอร์"},
+      {"en": "Mom thought he was coming down with a cold.", "th": "แม่คิดว่าเขากำลังจะเป็นหวัด", "thaiPhonetic": "มาม ธอท ฮี วัซ คัม-มิ่ง ดาวน์ วิธ อะ โคลด์"},
+      {"en": "So he stayed in bed with his new kitten, Coco.", "th": "เขาเลยนอนอยู่บนเตียงกับโคโค่ ลูกแมวตัวใหม่", "thaiPhonetic": "โซ ฮี สเตย์ด์ อิน เบ็ด วิธ ฮิส นู คิท-เทิ่น โค-โค่"},
+      {"en": "The next day, he felt fine at school.", "th": "วันต่อมาที่โรงเรียนเขารู้สึกสบายดี", "thaiPhonetic": "เดอะ เน็กซ์ เดย์ ฮี เฟลท์ ไฟน์ แอท สคูล"},
+      {"en": "But at home, he could not breathe well again.", "th": "แต่พอกลับบ้านก็หายใจไม่สะดวกอีก", "thaiPhonetic": "บัท แอท โฮม ฮี คูด นาท บรีธ เวล อะ-เกน"},
+      {"en": "Dr. Lee asked him about his pets.", "th": "คุณหมอลีถามเขาเรื่องสัตว์เลี้ยง", "thaiPhonetic": "ดาก-เท่อร์ ลี แอสก์ท ฮิม อะ-เบาท์ ฮิส เพ็ทส์"},
+      {"en": "Leo was not sick, but he was allergic to his kitten!", "th": "ลีโอไม่ได้ป่วย แต่เขาแพ้ลูกแมวของตัวเอง", "thaiPhonetic": "ลี-โอ วัซ นาท ซิค บัท ฮี วัซ อะ-เลอร์-จิค ทู ฮิส คิท-เทิ่น"},
+      {"en": "Now Coco lives with Grandma.", "th": "ตอนนี้โคโค่อยู่กับคุณยาย", "thaiPhonetic": "นาว โค-โค่ ลิฟว์ส วิธ แกรน-ม่า"},
+      {"en": "Leo visits them every week with a big box of tissues.", "th": "ลีโอไปเยี่ยมทุกสัปดาห์พร้อมทิชชูกล่องใหญ่", "thaiPhonetic": "ลี-โอ วิซ-ซิทส์ เด็ม เอฟ-วรี วีค วิธ อะ บิ๊ก บากซ์ อัฟ ทิ-ชูส์"}
+    ],
+    "questions": [
+      {"word": "under-the-weather", "question": {"th": "ลีโอเริ่มรู้สึกไม่สบายวันไหน", "en": "When did Leo first feel under the weather?"}, "options": ["On Monday", "On Sunday", "On Friday"], "answer": 0, "evidence": 0},
+      {"word": "stuffy-nose", "question": {"th": "นอกจากคัดจมูก ลีโอมีอาการอะไร", "en": "What did Leo have with his stuffy nose?"}, "options": ["A cut finger", "Red eyes", "A bad tooth"], "answer": 1, "evidence": 1},
+      {"word": "come-down-with", "question": {"th": "แม่คิดว่าเขากำลังจะเป็นอะไร", "en": "What did Mom think he was coming down with?"}, "options": ["The flu", "A migraine", "A cold"], "answer": 2, "evidence": 3},
+      {"word": "allergic-to", "question": {"th": "ลีโอแพ้อะไร", "en": "What was Leo allergic to?"}, "options": ["His kitten", "Shrimp", "Flowers"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องตอนที่เธอป่วย เธอทำอย่างไรถึงหาย", "en": "Write about a time you were sick. What did you do to get better?"},
+    "words": ["sore", "get-over"],
+    "sample": [
+      {"en": "Last month, I had a cold and a sore throat.", "th": "เดือนที่แล้วฉันเป็นหวัดและเจ็บคอ", "thaiPhonetic": "แลสท์ มันธ์ ไอ แฮด อะ โคลด์ แอนด์ อะ ซอร์ โธรท"},
+      {"en": "I stayed in bed and ate warm soup.", "th": "ฉันนอนพักและกินซุปอุ่นๆ", "thaiPhonetic": "ไอ สเตย์ด์ อิน เบ็ด แอนด์ เอท วอร์ม ซูพ"},
+      {"en": "It took me five days to get over it.", "th": "ฉันใช้เวลาห้าวันกว่าจะหาย", "thaiPhonetic": "อิท ทุค มี ไฟว์ เดย์ส ทู เก็ท โอ-เว่อร์ อิท"}
+    ]
+  }
+}

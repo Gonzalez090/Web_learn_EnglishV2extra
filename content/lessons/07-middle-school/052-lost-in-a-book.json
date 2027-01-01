@@ -1,0 +1,42 @@
+{
+  "slug": "052-lost-in-a-book",
+  "stage": 7,
+  "number": 52,
+  "kind": "lesson",
+  "title": {"th": "หลงอยู่ในหนังสือ", "en": "Lost in a book"},
+  "situation": {"th": "คุณยายให้หนังสือเก่าที่ไม่มีปก มาลีอ่านจนดึกแล้วพบว่าหน้าสุดท้ายหายไป", "en": "Grandma gives Mali an old book with no cover, and Mali reads late into the night until she finds the last page is gone."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["chapter", "author", "series", "fantasy", "mystery", "fairy-tale", "poem", "page-turner", "imagination", "bestseller"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "sentence-order", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "หน้าที่หายไป", "en": "The Missing Page"},
+    "sentences": [
+      {"en": "Grandma gave Mali an old book with no cover.", "th": "คุณยายให้หนังสือเก่าที่ไม่มีปกกับมาลี", "thaiPhonetic": "แกรน-ม่า เกฟ มา-ลี แอน โอลด์ บุค วิธ โน คัฟ-เว่อร์"},
+      {"en": "It was a mystery about a missing ring.", "th": "มันเป็นเรื่องลึกลับเกี่ยวกับแหวนที่หายไป", "thaiPhonetic": "อิท วัซ อะ มิส-เทอ-รี่ อะ-เบาท์ อะ มิส-ซิ่ง ริง"},
+      {"en": "Mali read the first chapter after dinner.", "th": "มาลีอ่านบทแรกหลังมื้อเย็น", "thaiPhonetic": "มา-ลี เร็ด เดอะ เฟิร์สท์ แชพ-เท่อร์ แอฟ-เท่อร์ ดิน-เน่อร์"},
+      {"en": "It was a real page-turner, so she kept reading in bed.", "th": "มันสนุกจนวางไม่ลง เธอเลยอ่านต่อบนเตียง", "thaiPhonetic": "อิท วัซ อะ เรียล เพจ-เทอร์-เน่อร์ โซ ชี เค็พท์ รี-ดิ้ง อิน เบ็ด"},
+      {"en": "At midnight, she wanted to read the last page.", "th": "ตอนเที่ยงคืน เธออยากอ่านหน้าสุดท้าย", "thaiPhonetic": "แอท มิด-ไนท์ ชี วาน-ทิด ทู รีด เดอะ แลสท์ เพจ"},
+      {"en": "But the last page was not there!", "th": "แต่หน้าสุดท้ายไม่อยู่แล้ว", "thaiPhonetic": "บัท เดอะ แลสท์ เพจ วัซ นาท แดร์"},
+      {"en": "Mali used her imagination and wrote her own ending.", "th": "มาลีใช้จินตนาการแล้วเขียนตอนจบเอง", "thaiPhonetic": "มา-ลี ยูสด์ เฮอร์ อิ-แม-จิ-เน-ชั่น แอนด์ โรท เฮอร์ โอน เอน-ดิ้ง"},
+      {"en": "In the morning, she showed it to Grandma.", "th": "ตอนเช้าเธอเอาไปให้คุณยายดู", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง ชี โชว์ด์ อิท ทู แกรน-ม่า"},
+      {"en": "Grandma smiled, because she was the author of the book.", "th": "คุณยายยิ้ม เพราะคุณยายคือคนเขียนหนังสือเล่มนี้", "thaiPhonetic": "แกรน-ม่า สไมล์ด์ บี-คอส ชี วัซ ดิ ออ-เธ่อร์ อัฟ เดอะ บุค"},
+      {"en": "There are six more books in the series, and Mali wants them all.", "th": "ชุดนี้ยังมีอีกหกเล่ม และมาลีอยากอ่านทุกเล่ม", "thaiPhonetic": "แดร์ อาร์ ซิกซ์ มอร์ บุคส์ อิน เดอะ เซีย-รี่ส์ แอนด์ มา-ลี วานท์ส เด็ม ออล"}
+    ],
+    "questions": [
+      {"word": "mystery", "question": {"th": "เรื่องลึกลับนี้เกี่ยวกับอะไร", "en": "What was the mystery about?"}, "options": ["A lost dog", "A dark house", "A missing ring"], "answer": 2, "evidence": 1},
+      {"word": "chapter", "question": {"th": "มาลีอ่านบทแรกตอนไหน", "en": "When did Mali read the first chapter?"}, "options": ["Before school", "After dinner", "At lunch"], "answer": 1, "evidence": 2},
+      {"word": "imagination", "question": {"th": "มาลีใช้จินตนาการทำอะไร", "en": "What did Mali do with her imagination?"}, "options": ["She wrote an ending", "She drew the cover", "She made a song"], "answer": 0, "evidence": 6},
+      {"word": "author", "question": {"th": "ใครเป็นคนเขียนหนังสือเล่มนี้", "en": "Who was the author of the book?"}, "options": ["Mali", "Her teacher", "Grandma"], "answer": 2, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนถึงหนังสือหรือเรื่องที่เธอชอบมาก มันเกี่ยวกับอะไร", "en": "Write about a book or a story you love. What is it about?"},
+    "words": ["fantasy", "author"],
+    "sample": [
+      {"en": "My favorite book is a fantasy about a young dragon.", "th": "หนังสือเล่มโปรดของฉันเป็นแนวแฟนตาซีเรื่องมังกรน้อย", "thaiPhonetic": "มาย เฟ-เว่อ-ริท บุค อิซ อะ แฟน-เทอะ-ซี่ อะ-เบาท์ อะ ยัง แดร็ก-เกิ่น"},
+      {"en": "The author is very funny.", "th": "ผู้เขียนตลกมาก", "thaiPhonetic": "ดิ ออ-เธ่อร์ อิซ เว-รี่ ฟัน-นี่"},
+      {"en": "I read it again every summer.", "th": "ฉันอ่านซ้ำทุกฤดูร้อน", "thaiPhonetic": "ไอ รีด อิท อะ-เกน เอฟ-วรี ซัม-เม่อร์"}
+    ]
+  }
+}

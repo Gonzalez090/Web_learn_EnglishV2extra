@@ -1,0 +1,13 @@
+{
+  "slug": "065-review-wild-world",
+  "stage": 7,
+  "number": 65,
+  "kind": "review",
+  "title": {"th": "ทบทวน: สัตว์ป่าและการอนุรักษ์", "en": "Review: saving wild animals"},
+  "situation": {"th": "นักเรียนจัดนิทรรศการช่วยสัตว์ป่า ทบทวนคำเรื่องสัตว์ ถิ่นที่อยู่ และภัยที่คุกคาม", "en": "Students set up a show to help wild animals and review words about animals, their homes and their dangers."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["predator", "prey", "herd", "claw", "roar", "camouflage", "venomous", "nocturnal", "mammal", "reptile", "habitat", "ecosystem", "food-chain", "species", "coral-reef", "grassland", "wetland", "burrow", "hibernate", "migrate", "wildlife", "endangered", "extinct", "protect", "national-park", "release", "raise-awareness", "make-a-difference", "in-the-wild", "adopt", "poacher", "ivory", "deforestation", "destroy", "hunter", "trap", "oil-spill", "overfishing", "threat", "wipe-out"],
+  "reviewOf": ["061-amazing-wild-animals", "062-where-animals-live", "063-protecting-wildlife", "064-animals-in-danger"],
+  "games": ["read-and-pick-picture", "fill-in-the-blank", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

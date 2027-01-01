@@ -1,0 +1,33 @@
+{
+  "slug": "064-animals-in-danger",
+  "stage": 7,
+  "number": 64,
+  "kind": "lesson",
+  "title": {"th": "สัตว์ตกอยู่ในอันตราย", "en": "Animals in danger"},
+  "situation": {"th": "นีน่าทำงานดูแลป่า เช้าวันหนึ่งเธอเจอลูกช้างติดกับดัก", "en": "Nina takes care of a forest, and one morning she finds a young elephant caught in a trap."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["poacher", "ivory", "deforestation", "destroy", "hunter", "trap", "oil-spill", "overfishing", "threat", "wipe-out"],
+  "games": ["listen-and-pick-scene", "fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "นีน่ากับช้างน้อย", "en": "Nina and the Elephant"},
+    "sentences": [
+      {"en": "Nina works in a big forest, and her job is to stop poachers.", "th": "นีน่าทำงานในป่าใหญ่ หน้าที่ของเธอคือหยุดพรานลักลอบล่าสัตว์", "thaiPhonetic": "นี-น่า เวิร์คส์ อิน อะ บิ๊ก ฟอ-เร็สท์ แอนด์ เฮอร์ จาบ อิซ ทู สตาพ โพ-เช่อร์ส"},
+      {"en": "One morning, she found a trap under some leaves.", "th": "เช้าวันหนึ่งเธอเจอกับดักอยู่ใต้ใบไม้", "thaiPhonetic": "วัน มอร์-นิ่ง ชี ฟาวนด์ อะ แทรพ อัน-เด้อร์ ซัม ลีฟส์"},
+      {"en": "A young elephant could not move its foot.", "th": "ช้างตัวน้อยขยับเท้าไม่ได้", "thaiPhonetic": "อะ ยัง เอ-ละ-เฟิ่นท์ คูด นาท มูฟ อิทส์ ฟุต"},
+      {"en": "Nina called an animal doctor, and they worked for hours.", "th": "นีน่าโทรเรียกหมอสัตว์ แล้วช่วยกันอยู่หลายชั่วโมง", "thaiPhonetic": "นี-น่า คอลด์ แอน แอ-นิ-เมิ่ล ดาก-เท่อร์ แอนด์ เดย์ เวิร์คท์ ฟอร์ อาว-เวอร์ส"},
+      {"en": "At last, the elephant was free.", "th": "ในที่สุดช้างก็เป็นอิสระ", "thaiPhonetic": "แอท แลสท์ ดิ เอ-ละ-เฟิ่นท์ วัซ ฟรี"},
+      {"en": "That week, the police caught a poacher with a bag of ivory.", "th": "สัปดาห์นั้นตำรวจจับพรานได้พร้อมงาช้างหนึ่งถุง", "thaiPhonetic": "แดท วีค เดอะ พะ-ลีส คอท อะ โพ-เช่อร์ วิธ อะ แบ็ก อัฟ ไอ-เวอะ-รี่"},
+      {"en": "But Nina says that hunters are not the only threat.", "th": "แต่นีน่าบอกว่านายพรานไม่ใช่ภัยคุกคามอย่างเดียว", "thaiPhonetic": "บัท นี-น่า เซส แดท ฮัน-เท่อร์ส อาร์ นาท ดิ โอน-ลี่ เธรท"},
+      {"en": "Deforestation can destroy the elephants' home.", "th": "การตัดไม้ทำลายป่าทำลายบ้านของช้างได้", "thaiPhonetic": "ดี-ฟอ-ริส-เต-ชั่น แคน ดิส-ทรอย ดิ เอ-ละ-เฟิ่นท์ส โฮม"},
+      {"en": "Now the young elephant often waits for Nina by the road.", "th": "ตอนนี้ช้างน้อยมักมารอนีน่าที่ริมถนน", "thaiPhonetic": "นาว เดอะ ยัง เอ-ละ-เฟิ่นท์ ออฟ-เฟิ่น เวทส์ ฟอร์ นี-น่า บาย เดอะ โรด"},
+      {"en": "She thinks it wants to say thank you.", "th": "เธอคิดว่ามันอยากขอบคุณ", "thaiPhonetic": "ชี ธิงค์ส อิท วานท์ส ทู เซย์ แธงค์ ยู"}
+    ],
+    "questions": [
+      {"word": "poacher", "question": {"th": "งานของนีน่าคืออะไร", "en": "What is Nina's job?"}, "options": ["To feed elephants", "To plant trees", "To stop poachers"], "answer": 2, "evidence": 0},
+      {"word": "trap", "question": {"th": "กับดักอยู่ที่ไหน", "en": "Where was the trap?"}, "options": ["In the river", "Under some leaves", "Behind a rock"], "answer": 1, "evidence": 1},
+      {"word": "ivory", "question": {"th": "ในถุงของพรานมีอะไร", "en": "What was in the poacher's bag?"}, "options": ["Ivory", "Gold", "Meat"], "answer": 0, "evidence": 5},
+      {"word": "deforestation", "question": {"th": "การตัดไม้ทำลายป่าทำลายอะไรได้", "en": "What can deforestation destroy?"}, "options": ["The police station", "Nina's car", "The elephants' home"], "answer": 2, "evidence": 7}
+    ]
+  }
+}

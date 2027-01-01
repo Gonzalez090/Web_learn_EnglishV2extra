@@ -1,0 +1,33 @@
+{
+  "slug": "074-great-discoveries",
+  "stage": 7,
+  "number": 74,
+  "kind": "lesson",
+  "title": {"th": "การค้นพบครั้งยิ่งใหญ่", "en": "Great discoveries"},
+  "situation": {"th": "แม็กซ์อ่านเรื่องยาที่ถูกค้นพบจากจานสกปรก เลยมีข้ออ้างไม่ล้างจาน", "en": "Max reads how a dirty dish led to a great medicine, so he has a new reason not to wash up."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["inventor", "chemist", "dna", "evolution", "archaeologist", "penicillin", "by-accident", "laser", "nobel-prize", "prototype"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "จานสกปรกนำโชค", "en": "A Lucky Dirty Dish"},
+    "sentences": [
+      {"en": "About a hundred years ago, Alexander Fleming went on vacation.", "th": "ราวหนึ่งร้อยปีก่อน อเล็กซานเดอร์ เฟลมมิงไปพักร้อน", "thaiPhonetic": "อะ-เบาท์ อะ ฮัน-เดร็ด เยียร์ส อะ-โก อะ-เล็ก-แซน-เด้อร์ เฟลม-มิ่ง เว็นท์ อาน เว-เค-ชั่น"},
+      {"en": "He left some dishes of bacteria in his laboratory.", "th": "เขาทิ้งจานเลี้ยงแบคทีเรียไว้ในห้องแล็บ", "thaiPhonetic": "ฮี เล็ฟท์ ซัม ดิช-ชิส อัฟ แบค-เทีย-เรีย อิน ฮิส แล-บระ-ทอ-รี่"},
+      {"en": "When he came back, something green was growing in one dish.", "th": "พอกลับมา มีอะไรเขียวๆ ขึ้นอยู่ในจานหนึ่ง", "thaiPhonetic": "เว็น ฮี เคม แบ็ค ซัม-ธิง กรีน วัซ โกรว์-อิ้ง อิน วัน ดิช"},
+      {"en": "The bacteria around it were dead!", "th": "แบคทีเรียรอบๆ มันตายหมด", "thaiPhonetic": "เดอะ แบค-เทีย-เรีย อะ-ราวนด์ อิท เวอร์ เด็ด"},
+      {"en": "He had found penicillin by accident.", "th": "เขาค้นพบเพนิซิลลินโดยบังเอิญ", "thaiPhonetic": "ฮี แฮด ฟาวนด์ เพ-นิ-ซิล-ลิน บาย แอ็ค-ซิ-เดิ้นท์"},
+      {"en": "Years later, chemists and doctors turned it into a real medicine.", "th": "หลายปีต่อมา นักเคมีและหมอทำให้มันเป็นยาจริงๆ", "thaiPhonetic": "เยียร์ส เล-เด้อร์ เค-มิสท์ส แอนด์ ดาก-เท่อร์ส เทิร์นด์ อิท อิน-ทู อะ เรียล เม-ดิ-ซิน"},
+      {"en": "Fleming shared the Nobel Prize with two other men.", "th": "เฟลมมิงได้รางวัลโนเบลร่วมกับผู้ชายอีกสองคน", "thaiPhonetic": "เฟลม-มิ่ง แชร์ด เดอะ โน-เบล ไพรซ์ วิธ ทู อัด-เธ่อร์ เม็น"},
+      {"en": "Max read this story and looked at his dirty plates.", "th": "แม็กซ์อ่านเรื่องนี้แล้วมองจานสกปรกของตัวเอง", "thaiPhonetic": "แม็กซ์ เร็ด ดิส สตอ-รี่ แอนด์ ลุคท์ แอท ฮิส เดอร์-ดี้ เพลทส์"},
+      {"en": "He told Mom that he was a great inventor.", "th": "เขาบอกแม่ว่าเขาเป็นนักประดิษฐ์ผู้ยิ่งใหญ่", "thaiPhonetic": "ฮี โทลด์ มาม แดท ฮี วัซ อะ เกรท อิน-เว็น-เท่อร์"},
+      {"en": "Mom told the inventor to wash the dishes.", "th": "แม่เลยบอกให้นักประดิษฐ์ไปล้างจาน", "thaiPhonetic": "มาม โทลด์ ดิ อิน-เว็น-เท่อร์ ทู วาช เดอะ ดิช-ชิส"}
+    ],
+    "questions": [
+      {"word": "penicillin", "question": {"th": "เฟลมมิงค้นพบเพนิซิลลินอย่างไร", "en": "How did Fleming find penicillin?"}, "options": ["In a book", "By accident", "With a laser"], "answer": 1, "evidence": 4},
+      {"word": "chemist", "question": {"th": "นักเคมีและหมอทำให้มันกลายเป็นอะไร", "en": "What did chemists and doctors turn it into?"}, "options": ["A real medicine", "A green drink", "A kind of soap"], "answer": 0, "evidence": 5},
+      {"word": "nobel-prize", "question": {"th": "ใครได้รางวัลโนเบลร่วมกับเฟลมมิง", "en": "Who shared the Nobel Prize with Fleming?"}, "options": ["His wife", "His brother", "Two other men"], "answer": 2, "evidence": 6},
+      {"word": "inventor", "question": {"th": "แม่บอกให้นักประดิษฐ์ทำอะไร", "en": "What did Mom tell the inventor to do?"}, "options": ["Write a book", "Wash the dishes", "Go on vacation"], "answer": 1, "evidence": 9}
+    ]
+  }
+}

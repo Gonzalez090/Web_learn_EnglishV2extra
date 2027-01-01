@@ -1,0 +1,39 @@
+{
+  "slug": "053-my-honest-review",
+  "stage": 7,
+  "number": 53,
+  "kind": "lesson",
+  "title": {"th": "รีวิวแบบตรงไปตรงมา", "en": "My honest review"},
+  "situation": {"th": "โนอาห์เขียนรีวิวหนังแมงมุมยักษ์ลงเว็บโรงเรียน โดยบอกทั้งข้อดีและข้อเสีย", "en": "Noah writes about a giant spider movie for the school website and tells both the good and the bad."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["review", "predictable", "realistic", "original", "dull", "entertaining", "waste-of-time", "worth", "on-the-edge-of-my-seat", "creepy"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "dictation", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "สามดาวให้แมงมุม", "en": "Three Stars for the Spider"},
+    "sentences": [
+      {"en": "My name is Noah, and this is my movie review.", "th": "ผมชื่อโนอาห์ และนี่คือรีวิวหนังของผม", "thaiPhonetic": "มาย เนม อิซ โน-อาห์ แอนด์ ดิส อิซ มาย มู-วี่ ริ-วิว"},
+      {"en": "Last week, I watched a film about a giant spider.", "th": "สัปดาห์ที่แล้วผมดูหนังเรื่องแมงมุมยักษ์", "thaiPhonetic": "แลสท์ วีค ไอ วาชท์ อะ ฟิล์ม อะ-เบาท์ อะ ไจ-เอิ่นท์ สไป-เด้อร์"},
+      {"en": "The first half was dull, and I almost fell asleep.", "th": "ครึ่งแรกน่าเบื่อจนผมเกือบหลับ", "thaiPhonetic": "เดอะ เฟิร์สท์ แฮฟ วัซ ดัล แอนด์ ไอ ออล-โมสท์ เฟล อะ-สลีพ"},
+      {"en": "The story was predictable, too.", "th": "เนื้อเรื่องก็เดาทางได้ด้วย", "thaiPhonetic": "เดอะ สตอ-รี่ วัซ พรี-ดิค-เทอะ-เบิ้ล ทู"},
+      {"en": "But the spider looked very realistic.", "th": "แต่แมงมุมดูสมจริงมาก", "thaiPhonetic": "บัท เดอะ สไป-เด้อร์ ลุคท์ เว-รี่ เรีย-ลิส-ทิค"},
+      {"en": "The last ten minutes were really creepy.", "th": "สิบนาทีสุดท้ายน่าขนลุกจริงๆ", "thaiPhonetic": "เดอะ แลสท์ เท็น มิ-นิทส์ เวอร์ เรีย-ลี่ ครี-ปี้"},
+      {"en": "I was on the edge of my seat.", "th": "ผมลุ้นจนนั่งไม่ติด", "thaiPhonetic": "ไอ วัซ อาน ดิ เอ็จ อัฟ มาย ซีท"},
+      {"en": "Then something touched my neck, and I screamed.", "th": "แล้วมีอะไรบางอย่างแตะคอผม ผมเลยร้องลั่น", "thaiPhonetic": "เด็น ซัม-ธิง ทัชท์ มาย เน็ค แอนด์ ไอ สกรีมด์"},
+      {"en": "It was only my little sister's hand.", "th": "มันเป็นแค่มือน้องสาวผมเอง", "thaiPhonetic": "อิท วัซ โอน-ลี่ มาย ลิ-เดิ้ล ซิส-เติ่ร์ส แฮนด์"},
+      {"en": "It was an entertaining night, so I give the film three stars.", "th": "คืนนั้นสนุกมาก ผมเลยให้หนังเรื่องนี้สามดาว", "thaiPhonetic": "อิท วัซ แอน เอ็น-เท่อร์-เท-นิ่ง ไนท์ โซ ไอ กิฟ เดอะ ฟิล์ม ธรี สตาร์ส"}
+    ],
+    "questions": [
+      {"word": "dull", "question": {"th": "ช่วงไหนน่าเบื่อ", "en": "Which part was dull?"}, "options": ["The ending", "The first half", "The music"], "answer": 1, "evidence": 2},
+      {"word": "realistic", "question": {"th": "อะไรดูสมจริง", "en": "What looked realistic?"}, "options": ["The city", "The fire", "The spider"], "answer": 2, "evidence": 4},
+      {"word": "creepy", "question": {"th": "ช่วงไหนน่าขนลุก", "en": "Which part was creepy?"}, "options": ["The last ten minutes", "The first scene", "The title"], "answer": 0, "evidence": 5},
+      {"word": "entertaining", "question": {"th": "หลังคืนที่แสนสนุก โนอาห์ให้กี่ดาว", "en": "How many stars did Noah give after his entertaining night?"}, "options": ["Five stars", "Three stars", "One star"], "answer": 1, "evidence": 9}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "review", "question": {"th": "เธออ่านรีวิวก่อนดูหนังไหม", "en": "Do you read reviews before you watch a movie?"}, "sample": {"en": "I like to read a review first because tickets are expensive.", "th": "ฉันชอบอ่านรีวิวก่อน เพราะตั๋วแพง", "thaiPhonetic": "ไอ ไลค์ ทู รีด อะ ริ-วิว เฟิร์สท์ บี-คอส ทิค-เก็ทส์ อาร์ เอ็กซ์-เพ็น-ซีฟ"}},
+      {"word": "waste-of-time", "question": {"th": "เธอคิดว่าอะไรเสียเวลาเปล่า", "en": "What do you think is a waste of time?"}, "sample": {"en": "I think watching the same show again is a waste of time.", "th": "ฉันคิดว่าการดูรายการเดิมซ้ำเสียเวลาเปล่า", "thaiPhonetic": "ไอ ธิงค์ วา-ชิ่ง เดอะ เซม โชว์ อะ-เกน อิซ อะ เวสท์ อัฟ ไทม์"}}
+    ]
+  }
+}

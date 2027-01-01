@@ -1,0 +1,42 @@
+{
+  "slug": "071-in-the-science-lab",
+  "stage": 7,
+  "number": 71,
+  "kind": "lesson",
+  "title": {"th": "ในห้องแล็บวิทยาศาสตร์", "en": "In the science lab"},
+  "situation": {"th": "วันแรกในห้องแล็บ แขนเสื้อกาวน์ของลีโอยาวเกินไปจนเกิดเรื่องวุ่น", "en": "On the first day in the lab, Leo's long sleeves cause a big, soft mess."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["laboratory", "test-tube", "beaker", "lab-coat", "chemical", "magnifying-glass", "mixture", "lab-partner", "explode", "sample"],
+  "games": ["sentence-order", "answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "โฟมสีม่วง", "en": "Purple Foam"},
+    "sentences": [
+      {"en": "It was our first day in the laboratory.", "th": "มันเป็นวันแรกของเราในห้องแล็บ", "thaiPhonetic": "อิท วัซ อาวร์ เฟิร์สท์ เดย์ อิน เดอะ แล-บระ-ทอ-รี่"},
+      {"en": "Leo was my lab partner, and his lab coat was too big.", "th": "ลีโอเป็นคู่ทำแล็บของฉัน และเสื้อกาวน์ของเขาใหญ่เกินไป", "thaiPhonetic": "ลี-โอ วัซ มาย แล็บ พาร์ท-เน่อร์ แอนด์ ฮิส แล็บ โค้ท วัซ ทู บิ๊ก"},
+      {"en": "We had to mix two safe chemicals in a beaker.", "th": "เราต้องผสมสารเคมีที่ปลอดภัยสองอย่างในบีกเกอร์", "thaiPhonetic": "วี แฮด ทู มิกซ์ ทู เซฟ เค-มิ-เคิ่ลส์ อิน อะ บี-เค่อร์"},
+      {"en": "But Leo's long sleeve hit the bottle.", "th": "แต่แขนเสื้อยาวๆ ของลีโอไปโดนขวด", "thaiPhonetic": "บัท ลี-โอส์ ลอง สลีฟว์ ฮิท เดอะ บา-เดิ้ล"},
+      {"en": "Too much of it fell in.", "th": "สารเลยหกลงไปเยอะเกิน", "thaiPhonetic": "ทู มัช อัฟ อิท เฟล อิน"},
+      {"en": "The mixture turned purple and started to grow.", "th": "ส่วนผสมกลายเป็นสีม่วงและเริ่มพองขึ้น", "thaiPhonetic": "เดอะ มิกซ์-เช่อร์ เทิร์นด์ เพอร์-เพิ้ล แอนด์ สตาร์-ทิด ทู โกรว์"},
+      {"en": "I hid behind a chair.", "th": "ฉันหลบหลังเก้าอี้", "thaiPhonetic": "ไอ ฮิด บิ-ไฮนด์ อะ แชร์"},
+      {"en": "It did not explode, but it made a mountain of foam.", "th": "มันไม่ระเบิด แต่กลายเป็นภูเขาโฟม", "thaiPhonetic": "อิท ดิด นาท อิคส์-โพลด บัท อิท เมด อะ เมาน์-เทิ่น อัฟ โฟม"},
+      {"en": "The foam covered the table, the floor and Leo's shoes.", "th": "โฟมคลุมโต๊ะ พื้น และรองเท้าของลีโอ", "thaiPhonetic": "เดอะ โฟม คัฟ-เว่อร์ด เดอะ เท-เบิ้ล เดอะ ฟลอร์ แอนด์ ลี-โอส์ ชูส์"},
+      {"en": "Our teacher gave us a good grade and a mop.", "th": "ครูให้คะแนนดีพร้อมไม้ถูพื้น", "thaiPhonetic": "อาวร์ ที-เช่อร์ เกฟ อัส อะ กู๊ด เกรด แอนด์ อะ มาพ"}
+    ],
+    "questions": [
+      {"word": "lab-coat", "question": {"th": "เสื้อกาวน์ของลีโอมีปัญหาอะไร", "en": "What was wrong with Leo's lab coat?"}, "options": ["It was dirty", "It was too big", "It was too short"], "answer": 1, "evidence": 1},
+      {"word": "chemical", "question": {"th": "พวกเขาผสมสารเคมีในอะไร", "en": "Where did they mix the chemicals?"}, "options": ["In a test tube", "In a bowl", "In a beaker"], "answer": 2, "evidence": 2},
+      {"word": "mixture", "question": {"th": "ส่วนผสมกลายเป็นสีอะไร", "en": "What color did the mixture turn?"}, "options": ["Purple", "Green", "Yellow"], "answer": 0, "evidence": 5},
+      {"word": "explode", "question": {"th": "มันไม่ระเบิด แล้วมันกลายเป็นอะไร", "en": "It did not explode, so what did it make?"}, "options": ["A loud noise", "A mountain of foam", "A big fire"], "answer": 1, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนกฎสามข้อสำหรับห้องแล็บที่ปลอดภัย", "en": "Write three rules for a safe science lab."},
+    "words": ["lab-coat", "chemical"],
+    "sample": [
+      {"en": "Always wear a lab coat.", "th": "ใส่เสื้อกาวน์ทุกครั้ง", "thaiPhonetic": "ออล-เวย์ส แวร์ อะ แล็บ โค้ท"},
+      {"en": "Do not touch a chemical with your hands.", "th": "อย่าใช้มือจับสารเคมี", "thaiPhonetic": "ดู นาท ทัช อะ เค-มิ-เคิ่ล วิธ ยัวร์ แฮนด์ส"},
+      {"en": "Never eat or drink in the lab.", "th": "ห้ามกินหรือดื่มในห้องแล็บ", "thaiPhonetic": "เน-เว่อร์ อีท ออร์ ดริงค์ อิน เดอะ แล็บ"}
+    ]
+  }
+}

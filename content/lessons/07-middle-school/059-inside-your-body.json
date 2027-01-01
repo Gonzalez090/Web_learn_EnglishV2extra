@@ -1,0 +1,33 @@
+{
+  "slug": "059-inside-your-body",
+  "stage": 7,
+  "number": 59,
+  "kind": "lesson",
+  "title": {"th": "ข้างในร่างกายเรา", "en": "Inside your body"},
+  "situation": {"th": "แม็กซ์หลับในคาบวิทย์ แล้วฝันว่าตัวจิ๋วเข้าไปเที่ยวในร่างกายตัวเอง", "en": "Max falls asleep in science class and dreams that he is tiny and traveling inside his own body."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["brain", "lungs", "liver", "kidney", "pulse", "nerve", "bacteria", "immune-system", "disease", "cure"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "แม็กซ์ตัวจิ๋ว", "en": "Tiny Max"},
+    "sentences": [
+      {"en": "Max fell asleep in science class and had a strange dream.", "th": "แม็กซ์หลับในคาบวิทย์แล้วฝันประหลาด", "thaiPhonetic": "แม็กซ์ เฟล อะ-สลีพ อิน ไซ-เอินส์ แคลส แอนด์ แฮด อะ สเตรนจ์ ดรีม"},
+      {"en": "He was very small, and he was inside his own body!", "th": "เขาตัวเล็กมาก และอยู่ในร่างกายของตัวเอง", "thaiPhonetic": "ฮี วัซ เว-รี่ สมอล แอนด์ ฮี วัซ อิน-ไซด์ ฮิส โอน บา-ดี้"},
+      {"en": "First, a strong wind pulled him into his lungs.", "th": "ตอนแรกลมแรงดูดเขาเข้าไปในปอด", "thaiPhonetic": "เฟิร์สท์ อะ สตรอง วินด์ พูลด์ ฮิม อิน-ทู ฮิส ลังส์"},
+      {"en": "Then he rode a little boat down a red river.", "th": "จากนั้นเขานั่งเรือลำเล็กล่องไปตามแม่น้ำสีแดง", "thaiPhonetic": "เด็น ฮี โรด อะ ลิ-เดิ้ล โบท ดาวน์ อะ เร็ด ริฟ-เว่อร์"},
+      {"en": "His pulse was loud, like a drum.", "th": "ชีพจรของเขาดังเหมือนเสียงกลอง", "thaiPhonetic": "ฮิส พัลส์ วัซ เลาด์ ไลค์ อะ ดรัม"},
+      {"en": "Some angry bacteria started to chase him.", "th": "แบคทีเรียขี้โมโหเริ่มไล่ตามเขา", "thaiPhonetic": "ซัม แอง-กรี้ แบค-เทีย-เรีย สตาร์-ทิด ทู เชส ฮิม"},
+      {"en": "Luckily, his immune system came to help.", "th": "โชคดีที่ระบบภูมิคุ้มกันมาช่วย", "thaiPhonetic": "ลัค-คิ-ลี่ ฮิส อิม-มิวน์ ซิส-เติ้ม เคม ทู เฮลพ์"},
+      {"en": "It ate the bacteria like popcorn.", "th": "มันกินแบคทีเรียเหมือนกินป๊อปคอร์น", "thaiPhonetic": "อิท เอท เดอะ แบค-เทีย-เรีย ไลค์ พาพ-คอร์น"},
+      {"en": "At last, he found his brain.", "th": "ในที่สุดเขาก็เจอสมองของตัวเอง", "thaiPhonetic": "แอท แลสท์ ฮี ฟาวนด์ ฮิส เบรน"},
+      {"en": "His brain was busy with a movie about lunch.", "th": "สมองของเขากำลังยุ่งกับหนังเรื่องมื้อเที่ยง", "thaiPhonetic": "ฮิส เบรน วัซ บิ-ซี่ วิธ อะ มู-วี่ อะ-เบาท์ ลันช์"}
+    ],
+    "questions": [
+      {"word": "lungs", "question": {"th": "อะไรดูดแม็กซ์เข้าไปในปอด", "en": "What pulled Max into his lungs?"}, "options": ["A big fish", "A strong wind", "A long rope"], "answer": 1, "evidence": 2},
+      {"word": "pulse", "question": {"th": "ชีพจรของเขาเหมือนอะไร", "en": "What was his pulse like?"}, "options": ["A clock", "A bell", "A drum"], "answer": 2, "evidence": 4},
+      {"word": "bacteria", "question": {"th": "แบคทีเรียเริ่มทำอะไร", "en": "What did the bacteria start to do?"}, "options": ["They chased him", "They helped him", "They sang a song"], "answer": 0, "evidence": 5},
+      {"word": "brain", "question": {"th": "หนังในสมองของเขาเกี่ยวกับอะไร", "en": "What was the movie in his brain about?"}, "options": ["Soccer", "Lunch", "Science"], "answer": 1, "evidence": 9}
+    ]
+  }
+}

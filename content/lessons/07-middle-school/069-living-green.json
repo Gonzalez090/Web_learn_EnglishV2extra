@@ -1,0 +1,42 @@
+{
+  "slug": "069-living-green",
+  "stage": 7,
+  "number": 69,
+  "kind": "lesson",
+  "title": {"th": "ใช้ชีวิตรักษ์โลก", "en": "Living green"},
+  "situation": {"th": "มาลีชวนเพื่อนไปปิกนิกริมทะเลสาบแบบไม่ทิ้งขยะเลยสักชิ้น", "en": "Mali invites her friends to a picnic by the lake where nobody makes any trash."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["eco-friendly", "reusable", "single-use", "public-transportation", "carpool", "unplug", "throw-away", "food-waste", "litter", "do-my-part"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "answer-the-question", "say-it"],
+  "listening": {
+    "title": {"th": "ปิกนิกไร้ขยะ", "en": "The Picnic With No Trash"},
+    "sentences": [
+      {"en": "Mali planned an eco-friendly picnic by the lake.", "th": "มาลีวางแผนปิกนิกรักษ์โลกริมทะเลสาบ", "thaiPhonetic": "มา-ลี แพลนด์ แอน อี-โค-เฟรนด์-ลี่ พิค-นิค บาย เดอะ เลค"},
+      {"en": "Her friends decided to carpool, so six people sat in one van.", "th": "เพื่อนๆ ตกลงนั่งรถไปด้วยกัน หกคนเลยอยู่ในรถตู้คันเดียว", "thaiPhonetic": "เฮอร์ เฟรนด์ส ดิ-ไซ-ดิด ทู คาร์-พูล โซ ซิกซ์ พี-เพิ่ล แซท อิน วัน แวน"},
+      {"en": "Everyone had to bring a reusable cup.", "th": "ทุกคนต้องเอาแก้วที่ใช้ซ้ำได้มา", "thaiPhonetic": "เอฟ-วรี-วัน แฮด ทู บริง อะ รี-ยู-ซะ-เบิ้ล คัพ"},
+      {"en": "Leo forgot, so he drank from an old jam jar.", "th": "ลีโอลืม เขาเลยดื่มจากขวดแยมเก่า", "thaiPhonetic": "ลี-โอ เฟอร์-กาท โซ ฮี แดรงค์ ฟรัม แอน โอลด์ แจม จาร์"},
+      {"en": "They ate everything, so there was no food waste.", "th": "พวกเขากินหมดทุกอย่าง เลยไม่มีขยะอาหาร", "thaiPhonetic": "เดย์ เอท เอฟ-วรี-ธิง โซ แดร์ วัซ โน ฟูด เวสท์"},
+      {"en": "Only the ants were sad.", "th": "มีแค่พวกมดที่เศร้า", "thaiPhonetic": "โอน-ลี่ ดิ แอนท์ส เวอร์ แซด"},
+      {"en": "But other people often litter near the lake.", "th": "แต่คนอื่นมักทิ้งขยะแถวทะเลสาบ", "thaiPhonetic": "บัท อัด-เธ่อร์ พี-เพิ่ล ออฟ-เฟิ่น ลิท-เท่อร์ เนียร์ เดอะ เลค"},
+      {"en": "The friends filled four bags with bottles and single-use cups.", "th": "เพื่อนๆ เก็บขวดและแก้วใช้ครั้งเดียวได้สี่ถุง", "thaiPhonetic": "เดอะ เฟรนด์ส ฟิลด์ ฟอร์ แบ็กส์ วิธ บา-เดิ้ลส์ แอนด์ ซิง-เกิ้ล-ยูส คัพส์"},
+      {"en": "At home, Leo did not throw away the jam jar.", "th": "พอถึงบ้าน ลีโอไม่ได้ทิ้งขวดแยม", "thaiPhonetic": "แอท โฮม ลี-โอ ดิด นาท โธรว์ อะ-เวย์ เดอะ แจม จาร์"},
+      {"en": "Now it is his favorite cup.", "th": "ตอนนี้มันเป็นแก้วใบโปรดของเขา", "thaiPhonetic": "นาว อิท อิซ ฮิส เฟ-เว่อ-ริท คัพ"}
+    ],
+    "questions": [
+      {"word": "carpool", "question": {"th": "มีกี่คนนั่งรถตู้ไปด้วยกัน", "en": "How many people were in the carpool van?"}, "options": ["Six", "Two", "Ten"], "answer": 0, "evidence": 1},
+      {"word": "reusable", "question": {"th": "ทุกคนต้องเอาของใช้ซ้ำอะไรมา", "en": "What reusable thing did everyone have to bring?"}, "options": ["A bag", "A cup", "A plate"], "answer": 1, "evidence": 2},
+      {"word": "food-waste", "question": {"th": "ทำไมไม่มีขยะอาหาร", "en": "Why was there no food waste?"}, "options": ["They cooked nothing", "They gave it to dogs", "They ate everything"], "answer": 2, "evidence": 4},
+      {"word": "throw-away", "question": {"th": "ลีโอไม่ได้ทิ้งอะไร", "en": "What did Leo not throw away?"}, "options": ["The jam jar", "The van", "The flowers"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เธอทำอะไรเพื่อช่วยโลกบ้าง เขียนเรื่องนิสัยรักษ์โลกของเธอ", "en": "What do you do to help the planet? Write about your green habits."},
+    "words": ["do-my-part", "reusable"],
+    "sample": [
+      {"en": "I want to do my part for the planet.", "th": "ฉันอยากทำหน้าที่ในส่วนของฉันเพื่อโลก", "thaiPhonetic": "ไอ วานท์ ทู ดู มาย พาร์ท ฟอร์ เดอะ แพลน-เน็ท"},
+      {"en": "I carry a reusable bottle to school.", "th": "ฉันพกขวดน้ำใช้ซ้ำไปโรงเรียน", "thaiPhonetic": "ไอ แค-รี่ อะ รี-ยู-ซะ-เบิ้ล บา-เดิ้ล ทู สคูล"},
+      {"en": "At home, I turn off the lights and the fan.", "th": "ที่บ้านฉันปิดไฟและพัดลม", "thaiPhonetic": "แอท โฮม ไอ เทิร์น ออฟ เดอะ ไลท์ส แอนด์ เดอะ แฟน"}
+    ]
+  }
+}

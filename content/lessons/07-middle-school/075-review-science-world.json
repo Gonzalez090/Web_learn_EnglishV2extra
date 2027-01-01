@@ -1,0 +1,13 @@
+{
+  "slug": "075-review-science-world",
+  "stage": 7,
+  "number": 75,
+  "kind": "review",
+  "title": {"th": "ทบทวน: วิทยาศาสตร์และการทดลอง", "en": "Review: science and experiments"},
+  "situation": {"th": "โรงเรียนจัดงานสัปดาห์วิทยาศาสตร์ ทบทวนคำเรื่องห้องแล็บ การทดลอง สสาร และการค้นพบ", "en": "The school holds a science fair and reviews words about the lab, experiments, matter and discoveries."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["laboratory", "test-tube", "beaker", "lab-coat", "chemical", "magnifying-glass", "mixture", "lab-partner", "explode", "sample", "hypothesis", "result", "prove", "find-out", "trial-and-error", "turn-into", "success", "curiosity", "method", "theory", "solid", "gas", "atom", "molecule", "oxygen", "gravity", "friction", "evaporate", "metal", "static-electricity", "inventor", "chemist", "dna", "evolution", "archaeologist", "penicillin", "by-accident", "laser", "nobel-prize", "prototype"],
+  "reviewOf": ["071-in-the-science-lab", "072-lets-do-an-experiment", "073-what-things-are-made-of", "074-great-discoveries"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "answer-the-question", "dictation", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

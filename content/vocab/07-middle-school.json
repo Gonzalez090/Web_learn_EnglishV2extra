@@ -262,8 +262,8 @@
       "ipa": "/soʊ fɑːr/",
       "exampleSentence": {"en": "We have sold fifty tickets so far.", "th": "จนถึงตอนนี้เราขายตั๋วได้ห้าสิบใบ"},
       "substitutes": [],
-      "phrase": {"en": "I have read three books this month so far.", "th": "เดือนนี้จนถึงตอนนี้ฉันอ่านไปสามเล่มแล้ว", "thaiPhonetic": "ไอ-แฮฟ-รีด-ธรี-บุคส์-ดิส-มันธ์-โซ-ฟาร์"},
-      "rolePlay": {"characterId": "grandma-rose", "en": "How many books have you read this month?", "th": "เดือนนี้หลานอ่านหนังสือไปกี่เล่มแล้วจ๊ะ", "thaiPhonetic": "ฮาว เม-นี่ บุคส์ แฮฟ ยู รีด ดิส มันธ์", "acceptedAnswers": ["three so far", "so far, i have read three", "three books so far"]},
+      "phrase": {"en": "I have read three books this month so far.", "th": "เดือนนี้จนถึงตอนนี้ฉันอ่านไปสามเล่มแล้ว", "thaiPhonetic": "ไอ-แฮฟ-เร็ด-ธรี-บุคส์-ดิส-มันธ์-โซ-ฟาร์"},
+      "rolePlay": {"characterId": "grandma-rose", "en": "How many books have you read this month?", "th": "เดือนนี้หลานอ่านหนังสือไปกี่เล่มแล้วจ๊ะ", "thaiPhonetic": "ฮาว เม-นี่ บุคส์ แฮฟ ยู เร็ด ดิส มันธ์", "acceptedAnswers": ["three so far", "so far, i have read three", "three books so far"]},
       "usage": "active",
       "voice": "female",
       "searchQuery": "stack of three books finished",
@@ -8855,7 +8855,7 @@
       "searchQuery": "pond ecosystem plants fish",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-pond"]
+      "tags": ["nature", "look-alike-pond", "fill-clash-eco"]
     },
     {
       "id": "food-chain",
@@ -8873,7 +8873,7 @@
       "searchQuery": "food chain diagram animals",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-chart"]
+      "tags": ["nature", "look-alike-chart", "fill-clash-eco"]
     },
     {
       "id": "species",

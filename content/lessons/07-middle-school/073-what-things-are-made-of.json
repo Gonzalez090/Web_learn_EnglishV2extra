@@ -1,0 +1,32 @@
+{
+  "slug": "073-what-things-are-made-of",
+  "stage": 7,
+  "number": 73,
+  "kind": "lesson",
+  "title": {"th": "สิ่งต่างๆ ทำจากอะไร", "en": "What things are made of"},
+  "situation": {"th": "นักวิทยาศาสตร์มาโชว์การทดลองสนุกๆ ที่โรงเรียน ผมของลีโอเลยชี้ฟู", "en": "A scientist brings a fun show to school, and Leo's hair ends up standing on end."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["solid", "gas", "atom", "molecule", "oxygen", "gravity", "friction", "evaporate", "metal", "static-electricity"],
+  "games": ["read-and-pick-picture", "memory-cards", "fill-in-the-blank", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "โชว์วิทยาศาสตร์", "en": "The Science Show"},
+    "sentences": [
+      {"en": "A scientist came to our school with a big box.", "th": "นักวิทยาศาสตร์คนหนึ่งมาที่โรงเรียนพร้อมกล่องใบใหญ่", "thaiPhonetic": "อะ ไซ-เอ็น-ทิสท์ เคม ทู อาวร์ สคูล วิธ อะ บิ๊ก บากซ์"},
+      {"en": "First, she rubbed a balloon on Leo's head.", "th": "ก่อนอื่น เธอเอาลูกโป่งถูหัวลีโอ", "thaiPhonetic": "เฟิร์สท์ ชี รับด์ อะ บะ-ลูน อาน ลี-โอส์ เฮด"},
+      {"en": "Static electricity made his hair stand up like grass.", "th": "ไฟฟ้าสถิตทำให้ผมเขาชี้ตั้งเหมือนต้นหญ้า", "thaiPhonetic": "สแต-ทิค อิ-เล็ค-ทริ-เซอะ-ที่ เมด ฮิส แฮร์ สแตนด์ อัพ ไลค์ แกรส"},
+      {"en": "Next, she dropped a big ball and a small ball.", "th": "ต่อไป เธอปล่อยลูกบอลใหญ่กับลูกบอลเล็ก", "thaiPhonetic": "เน็กซ์ ชี ดราพท์ อะ บิ๊ก บอล แอนด์ อะ สมอล บอล"},
+      {"en": "Gravity pulled them down at the same speed.", "th": "แรงโน้มถ่วงดึงทั้งสองลูกลงมาด้วยความเร็วเท่ากัน", "thaiPhonetic": "แกร-เวอะ-ที่ พูลด์ เด็ม ดาวน์ แอท เดอะ เซม สปีด"},
+      {"en": "Then she showed us dry ice, a very cold solid.", "th": "แล้วเธอก็ให้เราดูน้ำแข็งแห้ง ซึ่งเป็นของแข็งที่เย็นจัด", "thaiPhonetic": "เด็น ชี โชว์ด์ อัส ดราย ไอซ์ อะ เว-รี่ โคลด์ ซา-ลิด"},
+      {"en": "It turned into a gas, and the table was never wet.", "th": "มันกลายเป็นแก๊ส และโต๊ะไม่เปียกเลย", "thaiPhonetic": "อิท เทิร์นด์ อิน-ทู อะ แก๊ส แอนด์ เดอะ เท-เบิ้ล วัซ เน-เว่อร์ เว็ท"},
+      {"en": "Max asked her to make his homework evaporate.", "th": "แม็กซ์ขอให้เธอทำให้การบ้านของเขาระเหยไป", "thaiPhonetic": "แม็กซ์ แอสก์ท เฮอร์ ทู เมค ฮิส โฮม-เวิร์ค อิ-แวป-เพอะ-เรท"},
+      {"en": "She said that science can't do everything.", "th": "เธอบอกว่าวิทยาศาสตร์ทำไม่ได้ทุกอย่างหรอก", "thaiPhonetic": "ชี เซด แดท ไซ-เอินส์ แคนท์ ดู เอฟ-วรี-ธิง"}
+    ],
+    "questions": [
+      {"word": "static-electricity", "question": {"th": "ไฟฟ้าสถิตทำอะไรกับผมของลีโอ", "en": "What did static electricity do to Leo's hair?"}, "options": ["It made it blue", "It made it wet", "It made it stand up"], "answer": 2, "evidence": 2},
+      {"word": "gravity", "question": {"th": "แรงโน้มถ่วงดึงลูกบอลลงมาอย่างไร", "en": "How did gravity pull the balls down?"}, "options": ["At the same speed", "At different times", "Very slowly"], "answer": 0, "evidence": 4},
+      {"word": "solid", "question": {"th": "ของแข็งที่เย็นจัดคืออะไร", "en": "What was the very cold solid?"}, "options": ["Wet sand", "Dry ice", "Old metal"], "answer": 1, "evidence": 5},
+      {"word": "evaporate", "question": {"th": "แม็กซ์อยากให้อะไรระเหยไป", "en": "What did Max want to evaporate?"}, "options": ["The rain", "The balloon", "His homework"], "answer": 2, "evidence": 7}
+    ]
+  }
+}

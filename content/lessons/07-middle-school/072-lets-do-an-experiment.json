@@ -1,0 +1,39 @@
+{
+  "slug": "072-lets-do-an-experiment",
+  "stage": 7,
+  "number": 72,
+  "kind": "lesson",
+  "title": {"th": "มาทดลองกัน", "en": "Let's do an experiment"},
+  "situation": {"th": "มาลีทดลองว่าต้นไม้ชอบเพลงร็อกไหม แต่คุณตาทำให้ผลออกมาผิด", "en": "Mali tests whether plants like rock music, but Grandpa changes the result without knowing it."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["hypothesis", "result", "prove", "find-out", "trial-and-error", "turn-into", "success", "curiosity", "method", "theory"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ต้นไม้ชอบเพลงร็อกไหม", "en": "Do Plants Like Rock Music?"},
+    "sentences": [
+      {"en": "Mali wanted to find out if plants like music.", "th": "มาลีอยากรู้ว่าต้นไม้ชอบเพลงไหม", "thaiPhonetic": "มา-ลี วาน-ทิด ทู ไฟนด์ เอาท์ อิฟ แพลนท์ส ไลค์ มิว-สิค"},
+      {"en": "Her hypothesis was that rock music helps plants grow.", "th": "สมมติฐานของเธอคือเพลงร็อกช่วยให้ต้นไม้โต", "thaiPhonetic": "เฮอร์ ไฮ-พา-เธอะ-ซิส วัซ แดท ราค มิว-สิค เฮลพ์ส แพลนท์ส โกรว์"},
+      {"en": "Her method was simple.", "th": "วิธีการของเธอง่ายมาก", "thaiPhonetic": "เฮอร์ เม-เธิด วัซ ซิม-เพิ่ล"},
+      {"en": "One plant had loud music, and the other had a quiet room.", "th": "ต้นหนึ่งได้ฟังเพลงดังๆ อีกต้นอยู่ในห้องเงียบๆ", "thaiPhonetic": "วัน แพลนท์ แฮด เลาด์ มิว-สิค แอนด์ ดิ อัด-เธ่อร์ แฮด อะ ไคว-เอ็ท รูม"},
+      {"en": "After three weeks, she checked the result.", "th": "ผ่านไปสามสัปดาห์ เธอก็มาดูผลลัพธ์", "thaiPhonetic": "แอฟ-เท่อร์ ธรี วีคส์ ชี เช็คท์ เดอะ ริ-ซัลท์"},
+      {"en": "The plant with music was much taller!", "th": "ต้นที่ได้ฟังเพลงสูงกว่ามาก", "thaiPhonetic": "เดอะ แพลนท์ วิธ มิว-สิค วัซ มัช ทอล-เล่อร์"},
+      {"en": "But Grandpa visited that plant every day.", "th": "แต่คุณตาแวะไปหาต้นนั้นทุกวัน", "thaiPhonetic": "บัท แกรน-ป้า วิซ-ซิ-ทิด แดท แพลนท์ เอฟ-วรี เดย์"},
+      {"en": "He danced there and gave it extra water.", "th": "คุณตาเต้นอยู่ตรงนั้นแล้วรดน้ำเพิ่มให้มัน", "thaiPhonetic": "ฮี แดนซ์ท์ แดร์ แอนด์ เกฟ อิท เอ็กซ์-ทร่า วอ-เด้อร์"},
+      {"en": "So Mali could not prove anything.", "th": "มาลีเลยพิสูจน์อะไรไม่ได้", "thaiPhonetic": "โซ มา-ลี คูด นาท พรูฟ เอ-นี่-ธิง"},
+      {"en": "Now she has a new theory that Grandpa likes rock music.", "th": "ตอนนี้เธอมีทฤษฎีใหม่ว่าคุณตาชอบเพลงร็อก", "thaiPhonetic": "นาว ชี แฮส อะ นู เธีย-รี่ แดท แกรน-ป้า ไลคส์ ราค มิว-สิค"}
+    ],
+    "questions": [
+      {"word": "find-out", "question": {"th": "มาลีอยากรู้เรื่องอะไร", "en": "What did Mali want to find out?"}, "options": ["If plants like music", "If fish can hear", "If cats have dreams"], "answer": 0, "evidence": 0},
+      {"word": "hypothesis", "question": {"th": "สมมติฐานของเธอบอกว่าเพลงร็อกเป็นอย่างไร", "en": "What did her hypothesis say about rock music?"}, "options": ["It makes plants sleep", "It kills plants", "It helps plants grow"], "answer": 2, "evidence": 1},
+      {"word": "result", "question": {"th": "เธอมาดูผลลัพธ์เมื่อไร", "en": "When did she check the result?"}, "options": ["After one day", "After three weeks", "After two months"], "answer": 1, "evidence": 4},
+      {"word": "theory", "question": {"th": "ทฤษฎีใหม่ของมาลีคืออะไร", "en": "What is Mali's new theory?"}, "options": ["Grandpa likes rock music", "Plants hate water", "Dancing helps plants"], "answer": 0, "evidence": 9}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "curiosity", "question": {"th": "ทำไมความอยากรู้อยากเห็นจึงสำคัญ", "en": "Why is curiosity important?"}, "sample": {"en": "I think curiosity is important because it helps us learn new things.", "th": "ฉันคิดว่าความอยากรู้อยากเห็นสำคัญ เพราะช่วยให้เราได้เรียนรู้สิ่งใหม่", "thaiPhonetic": "ไอ ธิงค์ เคียว-รี-อา-เซอะ-ที่ อิซ อิม-พอร์-เทินท์ บี-คอส อิท เฮลพ์ส อัส เลิร์น นู ธิงส์"}},
+      {"word": "trial-and-error", "question": {"th": "การลองผิดลองถูกเป็นวิธีเรียนที่ดีไหม", "en": "Is trial and error a good way to learn?"}, "sample": {"en": "I believe trial and error is good because we remember our mistakes.", "th": "ฉันเชื่อว่าการลองผิดลองถูกดี เพราะเราจำความผิดพลาดได้", "thaiPhonetic": "ไอ บิ-ลีฟ ทราย-เอิ่ล แอนด์ เออ-เร่อร์ อิซ กู๊ด บี-คอส วี รี-เมม-เบ้อร์ อาวร์ มิส-เทคส์"}}
+    ]
+  }
+}
