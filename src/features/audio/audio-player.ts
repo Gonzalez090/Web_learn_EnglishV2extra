@@ -29,6 +29,8 @@ export type PlayOptions = {
   rate?: number;
   /** คงระดับเสียงเมื่อเปลี่ยน rate (ค่าเริ่มต้น true) */
   preservesPitch?: boolean;
+  /** เล่นจนจบไฟล์เอง (ไม่เรียกเมื่อถูกหยุด/เปลี่ยนเสียง/error) — เรื่องฟังยาวใช้เล่นประโยคถัดไป (13.7.0) */
+  onEnded?: () => void;
 };
 
 /** สิ่งที่ตัวเล่นต้องใช้จาก <audio> — แยกไว้ให้ทดสอบด้วยตัวปลอมได้ */
@@ -69,6 +71,8 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
   let generation = 0;
   /** src ของเสียงปัจจุบัน (URL เต็มตามที่ el.src คืน) — event จากไฟล์อื่นที่มาช้าจะไม่ถูกนับ */
   let activeSrc = "";
+  /** onEnded ของเสียงปัจจุบัน */
+  let activeOnEnded: (() => void) | undefined;
   const listeners = new Set<() => void>();
 
   function setState(next: AudioState) {
@@ -101,7 +105,12 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
       if (state.status === "playing" || state.status === "loading") setState(IDLE);
     });
     el.addEventListener("ended", () => {
-      if (state.status === "playing" || state.status === "loading") setState(IDLE);
+      // el.ended = false → event ของไฟล์เก่าที่มาถึงหลังเปลี่ยนเสียงแล้ว
+      if (!el.ended || (state.status !== "playing" && state.status !== "loading")) return;
+      const onEnded = activeOnEnded;
+      activeOnEnded = undefined;
+      setState(IDLE);
+      onEnded?.();
     });
     el.addEventListener("error", () => {
       // หลัง stop()/เปลี่ยนเสียง เราลบ src ทิ้ง — error ของไฟล์เก่าไม่ใช่ error ของเสียงปัจจุบัน
@@ -128,11 +137,12 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
     },
 
     /** หยุดเสียงเดิม (ถ้ามี) แล้วเล่นไฟล์นี้ตั้งแต่ต้น — กดปุ่มเดิมซ้ำ = เล่นใหม่ตั้งแต่ต้น */
-    async play(src: string, { id = src, rate = 1, preservesPitch = true }: PlayOptions = {}): Promise<void> {
+    async play(src: string, { id = src, rate = 1, preservesPitch = true, onEnded }: PlayOptions = {}): Promise<void> {
       for (const listener of [...beforePlayListeners]) listener();
       const el = getElement();
       const current = ++generation;
       halt(el);
+      activeOnEnded = onEnded;
       setState({ status: "loading", id });
       el.src = src;
       activeSrc = el.src;
@@ -164,6 +174,7 @@ export function createAudioPlayer(createElement: () => AudioElementLike = () => 
     stop(): void {
       generation++;
       activeSrc = "";
+      activeOnEnded = undefined;
       if (element) halt(element);
       if (state.status !== "idle") setState(IDLE);
     },

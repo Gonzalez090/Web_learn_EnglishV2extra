@@ -339,6 +339,9 @@ phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอ�
 - Stage 7–8 (พูดคล่อง):
   Listening Comprehension (ฟังบทยาวแล้วตอบ), Phrasal Verb Match, Speed Tap,
   Free Role-play (ตอบได้หลายแบบ), Opinion Speaking (พูดแสดงความเห็นสั้นๆ), Short Writing
+  · Listening Comprehension (ผู้ใช้เลือก 2027-01-01): บทสอนทุกบทของ Stage 7 มี listening ในไฟล์บท (แทน story/reading) = เรื่องฟังยาว 8–12 ประโยค (en + th + คำอ่านไทย)
+    + คำถามเลือกตอบ 4–5 ข้อ · เล่นต่อเนื่องทีละประโยค หยุด/ย้อน/ข้าม/ฟังช้าได้ · บทพูดเปิดดูได้หลังฟังจบ 1 รอบ · เสียงใช้ audio/stories/<stage-slug>/<lesson-slug>/<n>.mp3 แบบ Story Quiz
+  · Phrasal Verb Match + Free Role-play ทำใน Stage 8 (ผู้ใช้เลือก 2027-01-01) · Opinion Speaking + Short Writing ตรวจจากคำสำคัญ/รูปประโยค ไม่ใช้ AI
 - เกมเฉพาะสถานที่ (เช่น Speed Order ในร้านสะดวกซื้อ) ใช้ minStage ตาม speakStage ของสถานที่
 - คำ passive ใช้เฉพาะเกมฟัง/อ่าน ไม่ใช้เกมพูด
 

@@ -27,6 +27,9 @@ export const STORY_MIN_STAGE = 5;
 /** สิ่งที่อ่านจริง (ป้าย เมนู แชท …) + เกม Read the Situation ในบทสอน เริ่ม Stage 6 แทน story (spec "เกม" · 13.6.0) */
 export const READING_MIN_STAGE = 6;
 
+/** เรื่องฟังยาว + เกม Listening Comprehension ในบทสอน เริ่ม Stage 7 แทน reading (spec "เกม" · 13.7.0) */
+export const LISTENING_MIN_STAGE = 7;
+
 /** ความยาวบทเรียน (นาที) */
 export const LESSON_MINUTES_MIN = 5;
 export const LESSON_MINUTES_MAX = 8;

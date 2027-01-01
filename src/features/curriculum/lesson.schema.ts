@@ -11,6 +11,7 @@ import {
   stageNumberSchema,
 } from "./content.schema";
 import {
+  LISTENING_MIN_STAGE,
   READING_MIN_STAGE,
   STORY_MIN_STAGE,
   LESSON_MINUTES_MAX,
@@ -28,7 +29,7 @@ const storySentenceSchema = z.strictObject({
   audio: audioPathSchema.optional(),
 });
 
-/** คำถามเลือกตอบของ story / reading */
+/** คำถามเลือกตอบของ story / reading / listening */
 const textQuestionSchema = z.strictObject({
   /** คำของบท (lesson.vocab) ที่ข้อนี้ทดสอบ = itemId ของผลเกม (ตอบผิด → คำนี้เข้าทบทวนพรุ่งนี้) · ไม่ซ้ำกันในบทเดียว */
   word: contentIdSchema,
@@ -76,7 +77,26 @@ export const lessonReadingSchema = z.strictObject({
 
 export type LessonReading = z.infer<typeof lessonReadingSchema>;
 
-/** ปัญหาของคำถาม 3 ข้อ (ใช้ร่วม story / reading) — lineCount = จำนวนประโยค/บรรทัดที่ evidence ชี้ได้ */
+/** เรื่องฟังยาวของบทสอน Stage 7–8 (ผู้ใช้เลือก 2027-01-01): 8–12 ประโยค + คำถามเลือกตอบ 4–5 ข้อ → เกม Listening Comprehension (ฟังก่อน ตัวหนังสือเปิดดูทีหลัง) */
+export const lessonListeningSchema = z.strictObject({
+  title: localizedTextSchema,
+  sentences: z.array(storySentenceSchema).min(8).max(12),
+  questions: z.array(textQuestionSchema).min(4).max(5),
+});
+
+export type LessonListening = z.infer<typeof lessonListeningSchema>;
+
+/** เสียงอ่านต้องเป็นไฟล์ของบทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท) — ใช้ร่วม story / listening */
+function sentenceAudioProblems(sentences: readonly { audio?: string }[], slug: string): string[] {
+  return sentences.flatMap((sentence, i) => {
+    if (!sentence.audio) return [];
+    const [, folder, , lessonSlug, file, ...rest] = sentence.audio.split("/");
+    const ok = folder === "stories" && lessonSlug === slug && rest.length === 0 && file?.split(".")[0] === String(i + 1);
+    return ok ? [] : [`ประโยค ${i + 1}: audio ต้องเป็น audio/stories/<stage-slug>/${slug}/${i + 1}.mp3`];
+  });
+}
+
+/** ปัญหาของคำถาม (ใช้ร่วม story / reading / listening) — lineCount = จำนวนประโยค/บรรทัดที่ evidence ชี้ได้ */
 function textQuestionProblems(questions: readonly z.infer<typeof textQuestionSchema>[], vocab: readonly string[], lineCount: number): string[] {
   const problems: string[] = [];
   const repeated = findDuplicates(questions.map((question) => question.word));
@@ -118,6 +138,8 @@ export const lessonSchema = z
     story: lessonStorySchema.optional(),
     /** สิ่งที่อ่านจริง + คำถาม (เฉพาะบทสอน Stage 6+ · ใช้แทน story · เกม Read the Situation เล่นต่อจากเกมของบท) */
     reading: lessonReadingSchema.optional(),
+    /** เรื่องฟังยาว + คำถาม (เฉพาะบทสอน Stage 7+ · ใช้แทน story/reading · เกม Listening Comprehension เล่นต่อจากเกมของบท) */
+    listening: lessonListeningSchema.optional(),
   })
   .superRefine((lesson, ctx) => {
     const issue = (path: string, message: string) => ctx.addIssue({ code: "custom", path: [path], message });
@@ -145,13 +167,7 @@ export const lessonSchema = z
       const { story } = lesson;
       if (lesson.kind !== "lesson") issue("story", "story ใช้ได้เฉพาะบทสอน (kind = lesson)");
       if (lesson.stage < STORY_MIN_STAGE) issue("story", `story ใช้ได้ตั้งแต่ Stage ${STORY_MIN_STAGE}`);
-      // เสียงอ่านต้องเป็นไฟล์ของบทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท)
-      story.sentences.forEach((sentence, i) => {
-        if (!sentence.audio) return;
-        const [, folder, , lessonSlug, file, ...rest] = sentence.audio.split("/");
-        const ok = folder === "stories" && lessonSlug === lesson.slug && rest.length === 0 && file?.split(".")[0] === String(i + 1);
-        if (!ok) issue("story", `ประโยค ${i + 1}: audio ต้องเป็น audio/stories/<stage-slug>/${lesson.slug}/${i + 1}.mp3`);
-      });
+      for (const problem of sentenceAudioProblems(story.sentences, lesson.slug)) issue("story", problem);
       for (const problem of textQuestionProblems(story.questions, lesson.vocab, story.sentences.length)) issue("story", problem);
     }
 
@@ -170,6 +186,15 @@ export const lessonSchema = z
         }
       });
       for (const problem of textQuestionProblems(reading.questions, lesson.vocab, reading.lines.length)) issue("reading", problem);
+    }
+
+    if (lesson.listening) {
+      const { listening } = lesson;
+      if (lesson.kind !== "lesson") issue("listening", "listening ใช้ได้เฉพาะบทสอน (kind = lesson)");
+      if (lesson.stage < LISTENING_MIN_STAGE) issue("listening", `listening ใช้ได้ตั้งแต่ Stage ${LISTENING_MIN_STAGE}`);
+      if (lesson.story || lesson.reading) issue("listening", "บทเดียวมีได้อย่างเดียว: story, reading หรือ listening");
+      for (const problem of sentenceAudioProblems(listening.sentences, lesson.slug)) issue("listening", problem);
+      for (const problem of textQuestionProblems(listening.questions, lesson.vocab, listening.sentences.length)) issue("listening", problem);
     }
 
     for (const [path, values] of [

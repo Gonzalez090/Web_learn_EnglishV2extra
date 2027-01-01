@@ -17,7 +17,7 @@ import { routing } from "@/i18n/routing";
  * ยังไม่บังคับ login: ผลของคนที่ยังไม่ login เก็บใน localStorage แล้วรวมเข้าบัญชีตอน login (features/progress)
  * 7.2.4: เกมของบท (lesson.games) + คำของบทนี้และบทก่อนหน้า (ตัวหลอกของเกมรูป)
  * 8.3: บทสนทนาของบท (content/dialogues — ไม่มีไฟล์ = ข้ามไปเกม)
- * 13.5.0b: เรื่องสั้นของบท (lesson.story) → Story Quiz ท้ายเกมของบท · 13.6.0: lesson.reading → Read the Situation
+ * 13.5.0b: เรื่องสั้นของบท (lesson.story) → Story Quiz ท้ายเกมของบท · 13.6.0: lesson.reading → Read the Situation · 13.7.0: lesson.listening → Listening Comprehension
  */
 
 type Props = PageProps<"/[locale]/stage/[stageSlug]/lesson/[lessonSlug]">;
@@ -71,6 +71,7 @@ export default async function LessonPage({ params }: Props) {
       gamePool={loadVocabCards(stageSlug, listVocabUpToLesson(stageSlug, lessonSlug))}
       story={lesson.story}
       reading={lesson.reading}
+      listening={lesson.listening}
       dialogue={loadLessonDialogue(stageSlug, lessonSlug) ?? undefined}
       unlock={unlockContextFor(stageSlug) ?? undefined}
       mapHref={`/stage/${stageSlug}`}

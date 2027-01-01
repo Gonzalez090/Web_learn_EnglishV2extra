@@ -4,11 +4,10 @@ import { BookOpenTextIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useId } from "react";
 
-import { AudioButton } from "@/features/audio/audio-button";
 import type { LessonStory } from "@/features/curriculum/lesson.schema";
-import { cn } from "@/lib/utils";
 
 import { type GameAnswer, STORY_QUIZ_GAME_ID } from "../shared/game-scoring";
+import { SentenceList } from "../shared/sentence-list";
 import { TextQuiz } from "../shared/text-quiz";
 
 /**
@@ -52,34 +51,7 @@ export function StoryQuiz({
             </div>
             {translationButton}
           </div>
-          <ol className="flex flex-col gap-2">
-            {story.sentences.map((sentence, i) => {
-              const marked = evidence === i;
-              return (
-                <li
-                  key={i}
-                  className={cn(
-                    "flex items-start gap-3 rounded-xl border-2 px-2 py-1.5 transition-colors motion-reduce:transition-none",
-                    marked ? "border-warning bg-warning-soft" : "border-transparent",
-                  )}
-                >
-                  <AudioButton path={sentence.audio} speed="normal" label={t("storySentence", { n: i + 1 })} className="shrink-0" />
-                  <div className="min-w-0 pt-2">
-                    {marked && <span className="sr-only">{t("storyEvidence")}: </span>}
-                    <p lang="en" className="text-lg leading-relaxed">
-                      {sentence.en}
-                    </p>
-                    {showTranslation && (
-                      <>
-                        <p className="text-sm text-muted-foreground">{sentence.thaiPhonetic}</p>
-                        <p className="text-base">{sentence.th}</p>
-                      </>
-                    )}
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+          <SentenceList sentences={story.sentences} evidence={evidence} showTranslation={showTranslation} />
         </section>
       )}
     </TextQuiz>

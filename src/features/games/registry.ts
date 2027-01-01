@@ -72,6 +72,9 @@ export const GAMES = [
   { id: "dictation", skills: ["LISTEN", "WRITE"], minStage: 6, needsImages: false, needsAudio: "example", timed: false, allowsPassiveWords: true },
   // Answer the Question (13.6.0b): ตัวละครพูด (rolePlay) → ผู้เรียนเลือกพูดหรือพิมพ์ตอบ · ภาพ = ใบ้เรื่องที่ตอบ
   { id: "answer-the-question", skills: ["SPEAK", "WRITE"], minStage: 6, needsImages: true, needsRolePlay: true, timed: false, allowsPassiveWords: false },
+  // Stage 7 — Listening Comprehension (13.7.0): ฟังเรื่องยาวของบท (lesson.listening) แล้วตอบ 4–5 ข้อ — แบบเดียวกับ Story Quiz (ไม่อยู่ใน PLAYABLE_GAME_IDS)
+  // ไม่ใส่ needsAudio: ใช้เสียงของเรื่อง ไม่ใช่เสียงของคำ · เรื่องที่ยังไม่มีเสียงครบ = เปิดอ่านบทพูดแทนได้
+  { id: "listening-comprehension", skills: ["LISTEN"], minStage: 7, needsImages: false, timed: false, allowsPassiveWords: true },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];

@@ -10,6 +10,7 @@ import { Dictation } from "@/features/games/dictation/dictation";
 import { FillInTheBlank } from "@/features/games/fill-in-the-blank/fill-in-the-blank";
 import { ListenAndPickPicture } from "@/features/games/listen-and-pick-picture/listen-and-pick-picture";
 import { ListenAndPickScene } from "@/features/games/listen-and-pick-scene/listen-and-pick-scene";
+import { ListeningComprehension } from "@/features/games/listening-comprehension/listening-comprehension";
 import { MemoryCards } from "@/features/games/memory-cards/memory-cards";
 import { MiniRolePlay } from "@/features/games/mini-role-play/mini-role-play";
 import { PhonicsSound } from "@/features/games/phonics-sound/phonics-sound";
@@ -28,6 +29,7 @@ import { WordBuilder } from "@/features/games/word-builder/word-builder";
 import { type GameAnswer, summarizeAnswers } from "@/features/games/shared/game-scoring";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
+import { SAMPLE_LISTENING } from "./sample-listening";
 import { SAMPLE_READINGS } from "./sample-reading";
 import { SAMPLE_STORY } from "./sample-story";
 
@@ -42,7 +44,7 @@ export type PreviewLesson = { slug: string; title: string; vocab: string[] };
 // เกมพูด (Stage 2) ยังไม่มีเนื้อหา Stage 2 → ลองด้วยคำของ Stage 1 · "พูดสองคำ" ใช้วลีสองคำของ Stage 1 (teddy bear, good night, …) ไม่ขึ้นกับบทที่เลือก
 // บทบาทสมมติสั้น (13.3.6a) ใช้การ์ด Stage 1 + ประโยคตัวอย่าง 4 ใบ (milk ball dog cat) ไม่ขึ้นกับบทที่เลือก
 // ฟังเสียงแล้วเลือกตัวอักษร (13.4.0) ยังไม่มีคำ Stage 4 → การ์ดของบทที่เลือก + phonicsFocus ตัวอย่าง = ตัวอักษรแรกของคำ
-const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "phonics-sound", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation", "story-quiz", "read-the-situation", "answer-the-question"] as const;
+const PREVIEW_GAMES = ["listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "two-word-talk", "listen-and-pick-scene", "say-the-sentence", "mini-role-play", "phonics-sound", "read-and-pick-picture", "memory-cards", "word-builder", "type-the-word", "fill-in-the-blank", "sentence-order", "dictation", "story-quiz", "read-the-situation", "answer-the-question", "listening-comprehension"] as const;
 type PreviewGameId = (typeof PREVIEW_GAMES)[number];
 
 export function RealGamePreview({ lessons, cards, textMode }: { lessons: PreviewLesson[]; cards: VocabCardData[]; textMode: VocabTextMode }) {
@@ -184,6 +186,8 @@ export function RealGamePreview({ lessons, cards, textMode }: { lessons: Preview
           <StoryQuiz key={`${gameId}-${run}`} story={SAMPLE_STORY} onFinish={finish} />
         ) : gameId === "read-the-situation" ? (
           sampleReading && <ReadTheSituation key={`${gameId}-${lessonSlug}-${run}`} reading={sampleReading} onFinish={finish} />
+        ) : gameId === "listening-comprehension" ? (
+          <ListeningComprehension key={`${gameId}-${run}`} listening={SAMPLE_LISTENING} onFinish={finish} />
         ) : gameId === "dictation" ? (
           <Dictation key={`${gameId}-${lessonSlug}-${run}`} words={words} onFinish={finish} />
         ) : gameId === "sentence-order" ? (

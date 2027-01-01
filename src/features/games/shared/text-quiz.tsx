@@ -9,13 +9,13 @@ import { stopAllAudio } from "@/features/audio/audio-player";
 import type { LessonStory } from "@/features/curriculum/lesson.schema";
 import { cn } from "@/lib/utils";
 
-import type { GameAnswer, READ_SITUATION_GAME_ID, STORY_QUIZ_GAME_ID } from "./game-scoring";
+import type { GameAnswer, LISTENING_GAME_ID, READ_SITUATION_GAME_ID, STORY_QUIZ_GAME_ID } from "./game-scoring";
 import { AUTO_ADVANCE_MS, type GameFeedback, GameShell } from "./game-shell";
 import { shuffle } from "./picture-rounds";
 
 /**
- * โครงคำถามเลือกตอบของเกมอ่าน (Story Quiz 13.5.0 · Read the Situation 13.6.0) — ไม่จับเวลา · ผู้เรียกวาดสิ่งที่อ่านผ่าน children
- * คำถาม 3 ข้อตามลำดับ · ตัวเลือกสลับตอน mount · ผิด → ตัวเลือกนั้นกากบาท เลือกใหม่ได้ (retried) + กล่องตัวช่วยแสดงบรรทัดที่มีคำตอบ (evidence)
+ * โครงคำถามเลือกตอบของเกมอ่าน (Story Quiz 13.5.0 · Read the Situation 13.6.0 · Listening Comprehension 13.7.0) — ไม่จับเวลา · ผู้เรียกวาดสิ่งที่อ่านผ่าน children
+ * คำถามตามลำดับ · ตัวเลือกสลับตอน mount · ผิด → ตัวเลือกนั้นกากบาท เลือกใหม่ได้ (retried) + กล่องตัวช่วยแสดงบรรทัดที่มีคำตอบ (evidence)
  * ถูก → ไปข้อถัดไปเอง · itemId = question.word (คำของบท — ผิดแล้วคำนั้นเข้าทบทวน)
  */
 
@@ -44,18 +44,24 @@ export function TextQuiz({
   questions,
   hint,
   lineText,
+  hintAction,
+  keepAudio = false,
   game,
   exitHref,
   onFinish,
   children,
 }: {
-  gameId: typeof STORY_QUIZ_GAME_ID | typeof READ_SITUATION_GAME_ID;
+  gameId: typeof STORY_QUIZ_GAME_ID | typeof READ_SITUATION_GAME_ID | typeof LISTENING_GAME_ID;
   icon: React.ReactNode;
   questions: readonly TextQuizQuestion[];
   /** ข้อความนำของกล่องตัวช่วยหลังตอบผิด */
   hint: string;
   /** ข้อความอังกฤษของบรรทัด (แสดงซ้ำในกล่องตัวช่วย) */
   lineText: (index: number) => string;
+  /** ปุ่มในกล่องตัวช่วย เช่น ฟังประโยคที่มีคำตอบ (Listening Comprehension) */
+  hintAction?: (index: number) => React.ReactNode;
+  /** true = ไปข้อถัดไปแล้วเสียงที่ฟังอยู่เล่นต่อ (ฟังเรื่องยาวไปตอบไป) · จบเกมหยุดเสมอ */
+  keepAudio?: boolean;
   game?: { current: number; total: number };
   exitHref?: string;
   onFinish: (answers: GameAnswer[]) => void;
@@ -85,7 +91,7 @@ export function TextQuiz({
   useEffect(() => {
     if (!done) return;
     const id = window.setTimeout(() => {
-      stopAllAudio();
+      if (last || !keepAudio) stopAllAudio();
       if (last) {
         onFinishRef.current(answers);
         return;
@@ -95,7 +101,7 @@ export function TextQuiz({
       setDone(false);
     }, ADVANCE_MS);
     return () => window.clearTimeout(id);
-  }, [done, last, answers]);
+  }, [done, last, answers, keepAudio]);
 
   // ตอบผิด → เลื่อนให้เห็นกล่องตัวช่วยใต้ตัวเลือก (เห็นอยู่แล้ว = ไม่เลื่อน)
   useEffect(() => {
@@ -199,9 +205,12 @@ export function TextQuiz({
         {evidence !== null && (
           <>
             <p>{hint}</p>
-            <p lang="en" className="text-lg font-semibold">
-              {lineText(evidence)}
-            </p>
+            <div className="flex items-center gap-3">
+              {hintAction?.(evidence)}
+              <p lang="en" className="min-w-0 text-lg font-semibold">
+                {lineText(evidence)}
+              </p>
+            </div>
           </>
         )}
       </div>
