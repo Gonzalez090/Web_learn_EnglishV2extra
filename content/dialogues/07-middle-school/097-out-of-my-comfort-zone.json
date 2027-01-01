@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "097-out-of-my-comfort-zone",
+  "characters": [
+    "sister-lily",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "My teacher asked me to sing on stage! But I only sing in my room! Should I do it?",
+      "thai": "คุณครูชวนหนูขึ้นไปร้องเพลงบนเวที แต่หนูร้องแค่ในห้องตัวเอง หนูควรทำไหม",
+      "thaiPhonetic": "มาย ที-เช่อร์ แอสก์ท มี ทู ซิง อาน สเตจ บัท ไอ โอน-ลี่ ซิง อิน มาย รูม ชูด ไอ ดู อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You have a great voice, so go for it!",
+      "thai": "เธอเสียงดีมาก เอาเลย",
+      "thaiPhonetic": "ยู-แฮฟ-อะ-เกรท-วอยซ์-โซ-โก-ฟอร์-อิท",
+      "acceptedAnswers": [
+        "go for it",
+        "yes go for it",
+        "just go for it",
+        "of course go for it",
+        "yes you should",
+        "yes you should do it",
+        "yes do it",
+        "of course",
+        "yes you sing so well"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Okay, I'll try! But I get so shy! What helps you when you feel shy?",
+      "thai": "โอเค หนูจะลอง แต่หนูขี้อายมากเลย ตอนพี่อาย อะไรช่วยพี่ได้บ้าง",
+      "thaiPhonetic": "โอ-เค ไอล์ ทราย บัท ไอ เก็ท โซ ชาย วัท เฮลพ์ส ยู เว็น ยู ฟีล ชาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Dancing gives me confidence when I feel shy.",
+      "thai": "การเต้นทำให้ฉันมั่นใจเวลารู้สึกอาย",
+      "thaiPhonetic": "แดน-ซิ่ง-กิฟส์-มี-คาน-ฟิ-เดิ้นส์-เว็น-ไอ-ฟีล-ชาย",
+      "acceptedAnswers": [
+        "dancing gives me confidence",
+        "music gives me confidence",
+        "singing gives me confidence",
+        "my friends give me confidence",
+        "dancing",
+        "dancing helps me",
+        "music",
+        "music helps me",
+        "my friends help me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Lily will be great! You know, we have a dance club and a music club. Which one do you want to join?",
+      "thai": "ลิลลี่ต้องทำได้ดีแน่ รู้ไหม เรามีชมรมเต้นกับชมรมดนตรี หนูอยากเข้าชมรมไหนจ๊ะ",
+      "thaiPhonetic": "ลิล-ลี่ วิล บี เกรท ยู โน วี แฮฟ อะ แดนซ์ คลับ แอนด์ อะ มิว-สิค คลับ วิช วัน ดู ยู วานท์ ทู จอยน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I need more time to make up my mind.",
+      "thai": "ฉันขอเวลาตัดสินใจอีกหน่อย",
+      "thaiPhonetic": "ไอ-นีด-มอร์-ไทม์-ทู-เมค-อัพ-มาย-ไมนด์",
+      "acceptedAnswers": [
+        "i can't make up my mind",
+        "i need to make up my mind",
+        "let me make up my mind first",
+        "i need time to make up my mind",
+        "i need more time",
+        "i'm not sure",
+        "i'm not sure yet",
+        "i don't know yet",
+        "can i tell you tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Of course, take your time! And why do you want to join a club?",
+      "thai": "ได้เลยจ้ะ ค่อยๆ คิดนะ แล้วทำไมหนูถึงอยากเข้าชมรมจ๊ะ",
+      "thaiPhonetic": "อัฟ คอร์ส เทค ยัวร์ ไทม์ แอนด์ วาย ดู ยู วานท์ ทู จอยน์ อะ คลับ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to leave my comfort zone and try new things.",
+      "thai": "ฉันอยากออกจากพื้นที่ปลอดภัยไปลองสิ่งใหม่ๆ",
+      "thaiPhonetic": "ไอ-วานท์-ทู-ลีฟ-มาย-คัม-เฟิร์ท-โซน-แอนด์-ทราย-นู-ธิงส์",
+      "acceptedAnswers": [
+        "to leave my comfort zone",
+        "i want to leave my comfort zone",
+        "to get out of my comfort zone",
+        "i want to get out of my comfort zone",
+        "to try new things",
+        "i want to try new things",
+        "i want to try something new",
+        "to make new friends",
+        "i want to make new friends"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Me too! On Friday, I'm going to sing in front of everyone!",
+      "thai": "หนูก็เหมือนกัน วันศุกร์นี้หนูจะร้องเพลงต่อหน้าทุกคนเลย",
+      "thaiPhonetic": "มี ทู อาน ฟราย-เดย์ ไอม์ โก-อิ้ง ทู ซิง อิน ฟรันท์ อัฟ เอฟ-วรี-วัน"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "090-review-money-and-shopping",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Welcome to my play shop! This paper laptop is only fifty dollars! Do you want to buy it now?",
+      "thai": "ยินดีต้อนรับสู่ร้านสมมติของฉัน แล็ปท็อปกระดาษนี่แค่ห้าสิบดอลลาร์เอง ซื้อเลยไหม",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย เพลย์ ชาพ ดิส เพ-เพ่อร์ แลพ-ทาพ อิซ โอน-ลี่ ฟิฟ-ตี้ ดา-เล่อร์ส ดู ยู วานท์ ทู บาย อิท นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want to shop around before I buy a laptop.",
+      "thai": "ฉันอยากเทียบราคาหลายร้านก่อนซื้อแล็ปท็อป",
+      "thaiPhonetic": "ไอ-วานท์-ทู-ชาพ-อะ-ราวนด์-บิ-ฟอร์-ไอ-บาย-อะ-แลพ-ทาพ",
+      "acceptedAnswers": [
+        "i want to shop around first",
+        "not yet i want to shop around",
+        "no i want to shop around",
+        "i'll shop around first",
+        "not yet",
+        "not now",
+        "no not yet",
+        "maybe later",
+        "i want to look at other shops"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Okay, take your time! I also have this hat. It's a limited edition! Who would you give it to?",
+      "thai": "โอเค ตามสบายเลย ฉันมีหมวกใบนี้ด้วย รุ่นจำนวนจำกัดเลยนะ เธอจะให้ใคร",
+      "thaiPhonetic": "โอ-เค เทค ยัวร์ ไทม์ ไอ ออล-โซ แฮฟ ดิส แฮท อิทส์ อะ ลิ-มิ-ทิด อิ-ดิช-ชั่น ฮู วูด ยู กิฟ อิท ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I would give it to my dad.",
+      "thai": "ฉันจะให้พ่อ",
+      "thaiPhonetic": "ไอ-วูด-กิฟ-อิท-ทู-มาย-แดด",
+      "acceptedAnswers": [
+        "my dad",
+        "to my dad",
+        "my mom",
+        "to my mom",
+        "i would give it to my mom",
+        "my grandpa",
+        "to my grandpa",
+        "my brother",
+        "my best friend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "How kind! Now, come to my play bank! You can get a loan here. What do you need the money for?",
+      "thai": "ใจดีจังเลย ทีนี้มาที่ธนาคารสมมติของครูนะ หนูกู้เงินที่นี่ได้ จะเอาเงินไปทำอะไรจ๊ะ",
+      "thaiPhonetic": "ฮาว ไคนด์ นาว คัม ทู มาย เพลย์ แบงค์ ยู แคน เก็ท อะ โลน เฮียร์ วัท ดู ยู นีด เดอะ มัน-นี่ ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want to open a bakery.",
+      "thai": "ฉันอยากเปิดร้านเบเกอรี่",
+      "thaiPhonetic": "ไอ-วานท์-ทู-โอ-เพิ่น-อะ-เบ-เค่อ-รี่",
+      "acceptedAnswers": [
+        "a bakery",
+        "to open a bakery",
+        "i want to open a shop",
+        "to open a shop",
+        "a house",
+        "i want to buy a house",
+        "to buy a house",
+        "a car",
+        "i want to buy a car"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Good luck! Oh, it's raining, so let's run inside! Wait, why are you taking off your shoes?",
+      "thai": "โชคดีนะจ๊ะ อุ๊ย ฝนตกแล้ว วิ่งเข้าข้างในกันเถอะ เดี๋ยวก่อน ทำไมหนูถอดรองเท้าล่ะจ๊ะ",
+      "thaiPhonetic": "กู๊ด ลัค โอ อิทส์ เรน-นิ่ง โซ เล็ทส์ รัน อิน-ไซด์ เวท วาย อาร์ ยู เท-คิ่ง ออฟ ยัวร์ ชูส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "They cost a fortune, so I don't want them to get wet.",
+      "thai": "มันแพงมาก ฉันเลยไม่อยากให้เปียก",
+      "thaiPhonetic": "เดย์-คอสท์-อะ-ฟอร์-เชิ่น-โซ-ไอ-โดนท์-วานท์-เด็ม-ทู-เก็ท-เว็ท",
+      "acceptedAnswers": [
+        "they cost a fortune",
+        "because they cost a fortune",
+        "these shoes cost a fortune",
+        "my shoes cost a fortune",
+        "they're new",
+        "because they're new",
+        "they will get wet",
+        "i don't want them to get wet",
+        "they were expensive"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Ha ha! Now your shoes are dry, but your feet are wet!",
+      "thai": "ฮ่าๆ ทีนี้รองเท้าแห้ง แต่เท้าหนูเปียกแทนนะ",
+      "thaiPhonetic": "ฮา ฮา นาว ยัวร์ ชูส์ อาร์ ดราย บัท ยัวร์ ฟีท อาร์ เว็ท"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "085-review-history-and-culture",
+  "characters": [
+    "friend-leo",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Welcome to back-in-time day! I love your clothes! Why did you choose them?",
+      "thai": "ยินดีต้อนรับสู่วันย้อนเวลา ฉันชอบชุดเธอจัง ทำไมถึงเลือกชุดนี้ล่ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู แบ็ค-อิน-ไทม์ เดย์ ไอ เลิฟ ยัวร์ โคลธส์ วาย ดิด ยู ชูส เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want to be brave like a warrior.",
+      "thai": "ฉันอยากกล้าหาญเหมือนนักรบ",
+      "thaiPhonetic": "ไอ-วานท์-ทู-บี-เบรฟ-ไลค์-อะ-วอ-รี-เย่อร์",
+      "acceptedAnswers": [
+        "i'm a warrior",
+        "i'm a brave warrior",
+        "i want to be a warrior",
+        "i want to look like a warrior",
+        "i want to be brave",
+        "i want to look brave",
+        "i want to look strong",
+        "they look cool",
+        "because they look cool"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Cool! I'm a gladiator, and this is my shield! I made it from an old box! How does it look?",
+      "thai": "เท่มาก ฉันเป็นกลาดิเอเตอร์ และนี่คือโล่ของฉัน ทำจากกล่องเก่าเอง ดูเป็นยังไงบ้าง",
+      "thaiPhonetic": "คูล ไอม์ อะ แกล-ดี-เอ-เท่อร์ แอนด์ ดิส อิซ มาย ชีลด์ ไอ เมด อิท ฟรัม แอน โอลด์ บากซ์ ฮาว ดัส อิท ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It looks so real!",
+      "thai": "ดูเหมือนของจริงเลย",
+      "thaiPhonetic": "อิท-ลุคส์-โซ-เรียล",
+      "acceptedAnswers": [
+        "it looks real",
+        "it looks very real",
+        "it looks great",
+        "it looks good",
+        "it's great",
+        "it's so cool",
+        "it's really good",
+        "it's amazing",
+        "i like it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Good work, Leo! Now, this old lamp comes from a kingdom in the north. What did people use it for?",
+      "thai": "ทำได้ดีมากลีโอ ทีนี้ ตะเกียงเก่าอันนี้มาจากอาณาจักรทางเหนือ คนสมัยก่อนใช้มันทำอะไรจ๊ะ",
+      "thaiPhonetic": "กู๊ด เวิร์ค ลี-โอ นาว ดิส โอลด์ แลมพ์ คัมส์ ฟรัม อะ คิง-เดิ้ม อิน เดอะ นอร์ธ วัท ดิด พี-เพิ่ล ยูส อิท ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "They used it to see at night.",
+      "thai": "เขาใช้ส่องให้เห็นตอนกลางคืน",
+      "thaiPhonetic": "เดย์-ยูสด์-อิท-ทู-ซี-แอท-ไนท์",
+      "acceptedAnswers": [
+        "to see at night",
+        "to see in the dark",
+        "they used it to see in the dark",
+        "for light",
+        "they used it for light",
+        "to make light",
+        "to read at night",
+        "they used it to read at night",
+        "they used it at night"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "That's right! Many families do something special every year, too. What does your family do?",
+      "thai": "ถูกต้องจ้ะ หลายครอบครัวก็มีสิ่งพิเศษที่ทำกันทุกปีด้วย ครอบครัวหนูทำอะไรจ๊ะ",
+      "thaiPhonetic": "แดทส์ ไรท์ เม-นี่ แฟม-มะ-ลี่ส์ ดู ซัม-ธิง สเปช-เชิ่ล เอฟ-วรี เยียร์ ทู วัท ดัส ยัวร์ แฟม-มะ-ลี่ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We bring food to honor our ancestors every year.",
+      "thai": "เรานำอาหารไปไหว้บรรพบุรุษทุกปี",
+      "thaiPhonetic": "วี-บริง-ฟูด-ทู-อา-เน่อร์-อาวร์-แอน-เซส-เท่อร์ส-เอฟ-วรี-เยียร์",
+      "acceptedAnswers": [
+        "we honor our ancestors",
+        "we bring food for our ancestors",
+        "we bring food to our ancestors",
+        "we remember our ancestors",
+        "we go to the temple",
+        "we go to the temple together",
+        "we have a big dinner",
+        "we visit my grandparents",
+        "we visit my grandma"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's wonderful! Thank you for telling us!",
+      "thai": "ดีมากเลยจ้ะ ขอบใจที่เล่าให้พวกเราฟังนะ",
+      "thaiPhonetic": "แดทส์ วัน-เดอร์-ฟุล แธงค์ ยู ฟอร์ เทล-ลิ่ง อัส"
+    }
+  ]
+}

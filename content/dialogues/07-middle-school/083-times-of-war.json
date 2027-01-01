@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "083-times-of-war",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "This is war! Lily took my cookies! I'm a samurai, and my pillow is my weapon! Are you on my team?",
+      "thai": "นี่คือสงคราม ลิลลี่เอาคุกกี้ผมไป ผมเป็นซามูไร หมอนคืออาวุธของผม พี่อยู่ทีมผมไหม",
+      "thaiPhonetic": "ดิส อิซ วอร์ ลิล-ลี่ ทุค มาย คุก-กี้ส์ ไอม์ อะ แซ-เมอะ-ไร แอนด์ มาย พิล-โล่ว อิซ มาย เว-เพิ่น อาร์ ยู อาน มาย ทีม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yes, I'm on your team!",
+      "thai": "อยู่สิ ฉันอยู่ทีมเธอ",
+      "thaiPhonetic": "เยส-ไอม์-อาน-ยัวร์-ทีม",
+      "acceptedAnswers": [
+        "yes i am",
+        "i'm on your team",
+        "okay i'm on your team",
+        "no i'm on lily's team",
+        "i'm on lily's team",
+        "no i'm not",
+        "no i don't want to fight",
+        "i don't want to fight",
+        "okay let's go"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "I'm not scared! I have a shield, and I'll win this battle! But where should I hide first?",
+      "thai": "หนูไม่กลัวหรอก หนูมีโล่ แล้วหนูจะชนะศึกนี้ แต่หนูซ่อนตรงไหนก่อนดี",
+      "thaiPhonetic": "ไอม์ นาท สแกร์ด ไอ แฮฟ อะ ชีลด์ แอนด์ ไอล์ วิน ดิส แบ-เดิ้ล บัท แวร์ ชูด ไอ ไฮด์ เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Hide behind the sofa.",
+      "thai": "ซ่อนหลังโซฟาสิ",
+      "thaiPhonetic": "ไฮด์-บิ-ไฮนด์-เดอะ-โซ-ฟา",
+      "acceptedAnswers": [
+        "behind the sofa",
+        "under the table",
+        "hide under the table",
+        "under the bed",
+        "hide under the bed",
+        "behind the door",
+        "hide behind the door",
+        "behind the chair",
+        "in the kitchen"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "I found you! Victory is mine! Oh no, my pillow broke! It's so messy in here! What do we do now?",
+      "thai": "เจอตัวแล้ว ชัยชนะเป็นของผม แย่แล้ว หมอนขาด ห้องเละหมดเลย ทำยังไงดี",
+      "thaiPhonetic": "ไอ ฟาวนด์ ยู วิค-เทอะ-รี่ อิซ ไมน์ โอ โน มาย พิล-โล่ว โบรค อิทส์ โซ เม็ส-ซี่ อิน เฮียร์ วัท ดู วี ดู นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's clean up before Mom comes.",
+      "thai": "รีบเก็บก่อนแม่มาเถอะ",
+      "thaiPhonetic": "เล็ทส์-คลีน-อัพ-บิ-ฟอร์-มาม-คัมส์",
+      "acceptedAnswers": [
+        "clean up",
+        "let's clean up",
+        "let's clean it up",
+        "we should clean up",
+        "clean the room",
+        "let's clean the room",
+        "we have to clean up",
+        "clean it up",
+        "we should clean the room"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Okay, soldiers, let's work together! Phew, all done! But there is only one cookie left. Who should get it?",
+      "thai": "โอเค เหล่าทหาร มาช่วยกันเถอะ เฮ้อ เสร็จแล้ว แต่เหลือคุกกี้ชิ้นเดียวเอง ใครควรได้ดี",
+      "thaiPhonetic": "โอ-เค โซล-เจ้อร์ส เล็ทส์ เวิร์ค ทู-เก็ด-เธ่อร์ ฟิว ออล ดัน บัท แดร์ อิซ โอน-ลี่ วัน คุก-กี้ เล็ฟท์ ฮู ชูด เก็ท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You two should share it.",
+      "thai": "เธอสองคนแบ่งกันสิ",
+      "thaiPhonetic": "ยู-ทู-ชูด-แชร์-อิท",
+      "acceptedAnswers": [
+        "share it",
+        "you should share it",
+        "let's share it",
+        "we can share it",
+        "both of you",
+        "cut it in half",
+        "cut it in two",
+        "give it to me",
+        "i should get it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "Okay! The war is over! Let's ask Mom for more cookies!",
+      "thai": "โอเค สงครามจบแล้ว ไปขอคุกกี้แม่เพิ่มกันเถอะ",
+      "thaiPhonetic": "โอ-เค เดอะ วอร์ อิซ โอ-เว่อร์ เล็ทส์ แอสก์ มาม ฟอร์ มอร์ คุก-กี้ส์"
+    }
+  ]
+}

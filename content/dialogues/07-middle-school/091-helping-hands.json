@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "091-helping-hands",
+  "characters": [
+    "jogger-olivia",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "Hi! There are so many cakes on this table! What is this for?",
+      "thai": "สวัสดีจ้ะ บนโต๊ะนี้มีเค้กเยอะมากเลย ทำไปทำไมเหรอ",
+      "thaiPhonetic": "ไฮ แดร์ อาร์ โซ เม-นี่ เค้กส์ อาน ดิส เท-เบิ้ล วัท อิซ ดิส ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We're having a fundraiser for the animal shelter.",
+      "thai": "เรากำลังจัดงานระดมทุนให้สถานสงเคราะห์สัตว์",
+      "thaiPhonetic": "เวียร์-แฮฟ-วิ่ง-อะ-ฟันด์-เร-เซ่อร์-ฟอร์-ดิ-แอ-นิ-เมิ่ล-เชล-เท่อร์",
+      "acceptedAnswers": [
+        "it's a fundraiser",
+        "it's for a fundraiser",
+        "this is our fundraiser",
+        "it's a fundraiser for the animal shelter",
+        "it's for the animal shelter",
+        "for the animal shelter",
+        "to help animals",
+        "it's to help animals",
+        "we want to help animals"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "You're doing a wonderful job! Here is twenty dollars for you!",
+      "thai": "พวกเธอทำดีมากเลยนะ นี่ฉันให้ยี่สิบดอลลาร์",
+      "thaiPhonetic": "ยัวร์ ดู-อิ้ง อะ วัน-เดอร์-ฟุล จาบ เฮียร์ อิซ ทเวน-ตี้ ดา-เล่อร์ส ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Thank you, I really appreciate your kind words.",
+      "thai": "ขอบคุณ ฉันซาบซึ้งกับคำพูดดีๆ จริงๆ",
+      "thaiPhonetic": "แธงค์-ยู-ไอ-เรีย-ลี่-อะ-พรี-ชี-เอท-ยัวร์-ไคนด์-เวิร์ดส์",
+      "acceptedAnswers": [
+        "thank you i appreciate it",
+        "i really appreciate it",
+        "i appreciate it",
+        "we really appreciate it",
+        "thank you",
+        "thank you so much",
+        "thank you very much",
+        "that's so kind",
+        "you're so kind"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "You're welcome! You really love animals! What do you do on weekends?",
+      "thai": "ยินดีจ้ะ เธอรักสัตว์มากจริงๆ วันเสาร์อาทิตย์เธอทำอะไรบ้าง",
+      "thaiPhonetic": "ยัวร์ เวล-เคิ่ม ยู เรีย-ลี่ เลิฟ แอ-นิ-เมิ่ลส์ วัท ดู ยู ดู อาน วีค-เอ็นดส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I walk dogs at the shelter in my spare time.",
+      "thai": "เวลาว่างฉันไปพาหมาที่สถานสงเคราะห์เดินเล่น",
+      "thaiPhonetic": "ไอ-วอล์ค-ด็อกส์-แอท-เดอะ-เชล-เท่อร์-อิน-มาย-สแปร์-ไทม์",
+      "acceptedAnswers": [
+        "i walk dogs in my spare time",
+        "i help dogs in my spare time",
+        "in my spare time i walk dogs",
+        "i help animals in my spare time",
+        "i walk dogs",
+        "i walk dogs at the shelter",
+        "i help at the shelter",
+        "i play with the dogs",
+        "i take care of the dogs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "That's so nice! On Sunday, our class will clean the beach. Do you want to come?",
+      "thai": "ดีจังเลย วันอาทิตย์นี้ห้องเราจะไปเก็บขยะชายหาด เธออยากไปด้วยไหม",
+      "thaiPhonetic": "แดทส์ โซ ไนซ์ อาน ซัน-เดย์ อาวร์ แคลส วิล คลีน เดอะ บีช ดู ยู วานท์ ทู คัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd like to sign up for the beach cleanup.",
+      "thai": "ฉันอยากลงชื่อไปเก็บขยะชายหาด",
+      "thaiPhonetic": "อายด์-ไลค์-ทู-ไซน์-อัพ-ฟอร์-เดอะ-บีช-คลีน-อัพ",
+      "acceptedAnswers": [
+        "yes i want to sign up",
+        "i want to sign up",
+        "yes where do i sign up",
+        "yes can i sign up now",
+        "yes i do",
+        "yes please",
+        "yes i'd love to",
+        "i'd love to",
+        "yes i want to come"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Great! I'll write your name here. Don't forget your hat!",
+      "thai": "เยี่ยม เดี๋ยวฉันเขียนชื่อเธอตรงนี้ให้ อย่าลืมหมวกนะ",
+      "thaiPhonetic": "เกรท ไอล์ ไรท์ ยัวร์ เนม เฮียร์ โดนท์ ฟอร์-เก็ท ยัวร์ แฮท"
+    }
+  ]
+}

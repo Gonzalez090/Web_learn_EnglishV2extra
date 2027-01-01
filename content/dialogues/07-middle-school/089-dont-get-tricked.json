@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "089-dont-get-tricked",
+  "characters": [
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Look at my new watch! The man said it was genuine, and it was only five dollars! What do you think?",
+      "thai": "ดูนาฬิกาใหม่ฉันสิ คนขายบอกว่าของแท้ แค่ห้าดอลลาร์เอง เธอว่าไง",
+      "thaiPhonetic": "ลุค แอท มาย นู วาช เดอะ แมน เซด อิท วัซ เจ็น-ยู-อิน แอนด์ อิท วัซ โอน-ลี่ ไฟว์ ดา-เล่อร์ส วัท ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I think it's too cheap.",
+      "thai": "ฉันว่ามันถูกเกินไป",
+      "thaiPhonetic": "ไอ-ธิงค์-อิทส์-ทู-ชีพ",
+      "acceptedAnswers": [
+        "it's too cheap",
+        "that's too cheap",
+        "it's very cheap",
+        "that's very cheap",
+        "is it real",
+        "is it really real",
+        "i don't think it's real",
+        "i think it's fake",
+        "it looks fake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Hmm, the name on it is wrong, so it's a knockoff! And now it doesn't work! What should I do?",
+      "thai": "อืม ชื่อบนนาฬิกาก็ผิด งั้นมันเป็นของก๊อป แล้วตอนนี้ก็เสียแล้วด้วย ฉันควรทำยังไงดี",
+      "thaiPhonetic": "อืมม์ เดอะ เนม อาน อิท อิซ รอง โซ อิทส์ อะ นาค-ออฟ แอนด์ นาว อิท ดัส-เซินท์ เวิร์ค วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Take it back to the shop.",
+      "thai": "เอาไปคืนที่ร้านสิ",
+      "thaiPhonetic": "เทค-อิท-แบ็ค-ทู-เดอะ-ชาพ",
+      "acceptedAnswers": [
+        "take it back",
+        "you should take it back",
+        "go back to the shop",
+        "you should go back to the shop",
+        "ask for your money back",
+        "you should ask for your money back",
+        "talk to the man",
+        "you should talk to the man",
+        "tell your mom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Sorry, Leo. That man has no money-back guarantee. How do you choose a good shop?",
+      "thai": "เสียใจด้วยนะลีโอ ร้านนั้นไม่รับประกันคืนเงินจ้ะ แล้วลูกเลือกร้านดีๆ ยังไงจ๊ะ",
+      "thaiPhonetic": "ซา-รี่ ลี-โอ แดท แมน แฮส โน มัน-นี่-แบ็ค แก-เริน-ที ฮาว ดู ยู ชูส อะ กู๊ด ชาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I ask my friends first.",
+      "thai": "ฉันถามเพื่อนก่อน",
+      "thaiPhonetic": "ไอ-แอสก์-มาย-เฟรนด์ส-เฟิร์สท์",
+      "acceptedAnswers": [
+        "i ask my friends",
+        "ask my friends",
+        "ask my friends first",
+        "i ask my parents",
+        "i ask you",
+        "i ask you first",
+        "i look online",
+        "i look online first",
+        "i read about it online"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good! Always ask about any hidden cost, too. And at the market, you can haggle! What do you like to buy there?",
+      "thai": "ดีมากจ้ะ ถามเรื่องค่าใช้จ่ายแฝงด้วยทุกครั้งนะ ส่วนที่ตลาดลูกต่อราคาได้ ลูกชอบซื้ออะไรที่นั่นจ๊ะ",
+      "thaiPhonetic": "กู๊ด ออล-เวย์ส แอสก์ อะ-เบาท์ เอ-นี่ ฮิด-เดิ้น คอสท์ ทู แอนด์ แอท เดอะ มาร์-เก็ท ยู แคน แฮก-เกิ้ล วัท ดู ยู ไลค์ ทู บาย แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I like to buy fruit.",
+      "thai": "ฉันชอบซื้อผลไม้",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-บาย-ฟรูท",
+      "acceptedAnswers": [
+        "fruit",
+        "i buy fruit",
+        "food",
+        "i like to buy food",
+        "snacks",
+        "i like to buy snacks",
+        "clothes",
+        "i like to buy clothes",
+        "toys"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Me too! And my watch isn't worthless. My cat loves to play with it!",
+      "thai": "ฉันก็เหมือนกัน แล้วนาฬิกาฉันก็ไม่ได้ไร้ค่าหรอกนะ แมวฉันชอบเอาไปเล่นมาก",
+      "thaiPhonetic": "มี ทู แอนด์ มาย วาช อิซ-เซินท์ เวิร์ธ-เลิส มาย แคท เลิฟส์ ทู เพลย์ วิธ อิท"
+    }
+  ]
+}

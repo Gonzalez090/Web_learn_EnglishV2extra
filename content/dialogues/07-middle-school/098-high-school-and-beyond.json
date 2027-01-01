@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "098-high-school-and-beyond",
+  "characters": [
+    "barista-chloe",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Welcome to my campus! I live in that tall dorm with two friends. Would you like to live with your friends?",
+      "thai": "ยินดีต้อนรับสู่มหาวิทยาลัยของพี่ พี่อยู่หอพักสูงๆ นั่นกับเพื่อนสองคน น้องอยากอยู่กับเพื่อนไหม",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย แคม-เพิส ไอ ลิฟ อิน แดท ทอล ดอร์ม วิธ ทู เฟรนด์ส วูด ยู ไลค์ ทู ลิฟ วิธ ยัวร์ เฟรนด์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yes, it sounds like fun!",
+      "thai": "อยากอยู่ น่าสนุกดี",
+      "thaiPhonetic": "เยส-อิท-ซาวนด์ส-ไลค์-ฟัน",
+      "acceptedAnswers": [
+        "yes i would",
+        "yes it sounds fun",
+        "it sounds like fun",
+        "that sounds fun",
+        "yes i'd love to",
+        "no i like my own room",
+        "i like my own room",
+        "no i want my own room",
+        "maybe one day"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "I see! Now, let's visit a real class. The professor is coming! Where should we sit?",
+      "thai": "อ๋อ ทีนี้ไปดูห้องเรียนจริงกัน อาจารย์กำลังมาแล้ว นั่งตรงไหนดี",
+      "thaiPhonetic": "ไอ ซี นาว เล็ทส์ วิซ-ซิท อะ เรียล แคลส เดอะ เพรอะ-เฟส-เซ่อร์ อิซ คัม-มิ่ง แวร์ ชูด วี ซิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's sit at the front.",
+      "thai": "นั่งข้างหน้ากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-ซิท-แอท-เดอะ-ฟรันท์",
+      "acceptedAnswers": [
+        "at the front",
+        "in the front",
+        "let's sit in the front",
+        "at the back",
+        "in the back",
+        "let's sit at the back",
+        "near the window",
+        "let's sit near the window",
+        "by the door"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Okay! Wow, this room is so big! What do you want to study at a school like this?",
+      "thai": "โอเค โอ้โห ห้องนี้ใหญ่มากเลย ถ้าได้เรียนที่แบบนี้ พี่อยากเรียนอะไร",
+      "thaiPhonetic": "โอ-เค ว้าว ดิส รูม อิซ โซ บิ๊ก วัท ดู ยู วานท์ ทู สตัด-ดี้ แอท อะ สคูล ไลค์ ดิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want to study science.",
+      "thai": "ฉันอยากเรียนวิทยาศาสตร์",
+      "thaiPhonetic": "ไอ-วานท์-ทู-สตัด-ดี้-ไซ-เอินส์",
+      "acceptedAnswers": [
+        "science",
+        "i'd like to study science",
+        "art",
+        "i want to study art",
+        "english",
+        "i want to study english",
+        "math",
+        "i want to study math",
+        "i want to study music"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "You can get a degree in that here! I have a long essay to write tonight, but I'm so sleepy! What should I do?",
+      "thai": "ที่นี่เรียนจนได้ปริญญาด้านนั้นได้นะ คืนนี้พี่ต้องเขียนเรียงความยาวมาก แต่ง่วงสุดๆ ทำยังไงดี",
+      "thaiPhonetic": "ยู แคน เก็ท อะ ดิ-กรี อิน แดท เฮียร์ ไอ แฮฟ อะ ลอง เอ-เซ ทู ไรท์ ทู-ไนท์ บัท ไอม์ โซ สลี-ปี้ วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Take a short break first.",
+      "thai": "พักสั้นๆ ก่อนสิ",
+      "thaiPhonetic": "เทค-อะ-ชอร์ท-เบรค-เฟิร์สท์",
+      "acceptedAnswers": [
+        "take a break",
+        "take a short break",
+        "you should take a break",
+        "take a short nap",
+        "you should take a nap",
+        "drink some water",
+        "drink some cold water",
+        "go for a short walk",
+        "wash your face"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-9",
+      "text": "I'll try that! Thank you! A good career starts with good habits!",
+      "thai": "พี่จะลองดู ขอบใจนะ อาชีพที่ดีเริ่มจากนิสัยที่ดี",
+      "thaiPhonetic": "ไอล์ ทราย แดท แธงค์ ยู อะ กู๊ด เคอะ-เรียร์ สตาร์ทส์ วิธ กู๊ด แฮ-บิทส์"
+    }
+  ]
+}

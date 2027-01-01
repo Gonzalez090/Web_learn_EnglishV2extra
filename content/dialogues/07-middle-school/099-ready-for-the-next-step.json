@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "099-ready-for-the-next-step",
+  "characters": [
+    "classmate-noah",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Wow, your English sounds so good now! Can you say everything in English?",
+      "thai": "ว้าว ตอนนี้ภาษาอังกฤษเธอฟังดูดีมากเลย พูดได้ทุกอย่างเลยไหม",
+      "thaiPhonetic": "ว้าว ยัวร์ อิง-กลิช ซาวนด์ส โซ กู๊ด นาว แคน ยู เซย์ เอฟ-วรี-ธิง อิน อิง-กลิช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm not fluent yet, but I can talk to people.",
+      "thai": "ฉันยังไม่คล่อง แต่คุยกับคนได้แล้ว",
+      "thaiPhonetic": "ไอม์-นาท-ฟลู-เอิ่นท์-เย็ท-บัท-ไอ-แคน-ทอล์ค-ทู-พี-เพิ่ล",
+      "acceptedAnswers": [
+        "i'm not fluent yet",
+        "no i'm not fluent yet",
+        "not yet but i want to be fluent",
+        "no but i'm almost fluent",
+        "not yet",
+        "no not yet",
+        "not everything",
+        "i'm still learning",
+        "no i'm still learning"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "You're still doing great! How do you practice at home?",
+      "thai": "แค่นี้ก็เก่งมากแล้ว อยู่บ้านเธอฝึกยังไงเหรอ",
+      "thaiPhonetic": "ยัวร์ สติล ดู-อิ้ง เกรท ฮาว ดู ยู แพร็ค-ทิส แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I talk with a native speaker online every week.",
+      "thai": "ฉันคุยกับเจ้าของภาษาออนไลน์ทุกสัปดาห์",
+      "thaiPhonetic": "ไอ-ทอล์ค-วิธ-อะ-เน-ทิฟ-สปี-เก้อร์-อาน-ไลน์-เอฟ-วรี-วีค",
+      "acceptedAnswers": [
+        "i talk with a native speaker",
+        "i talk to a native speaker",
+        "i talk to a native speaker online",
+        "with a native speaker",
+        "i talk with my friend online",
+        "i talk to my friend in canada",
+        "i talk with my friend in canada",
+        "i talk to people online",
+        "with my friend in canada"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Oh, I heard your friend on the computer! He said it was raining cats and dogs! Where are the cats?",
+      "thai": "อ้อ ยายได้ยินเพื่อนหลานพูดในคอมพิวเตอร์ เขาบอกว่าฝนตกเป็นแมวเป็นหมา แมวอยู่ไหนล่ะจ๊ะ",
+      "thaiPhonetic": "โอ ไอ เฮิร์ด ยัวร์ เฟรนด์ อาน เดอะ คัม-พิว-เด้อร์ ฮี เซด อิท วัซ เรน-นิ่ง แคทส์ แอนด์ ด็อกส์ แวร์ อาร์ เดอะ แคทส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's an idiom, so don't think about real cats!",
+      "thai": "มันเป็นสำนวน อย่าไปนึกถึงแมวจริงๆ",
+      "thaiPhonetic": "อิทส์-แอน-อิ-เดียม-โซ-โดนท์-ธิงค์-อะ-เบาท์-เรียล-แคทส์",
+      "acceptedAnswers": [
+        "it's an idiom",
+        "it's just an idiom",
+        "that's an idiom",
+        "it's an idiom grandma",
+        "there are no cats",
+        "there are no real cats",
+        "it means heavy rain",
+        "it means a lot of rain",
+        "it means it's raining a lot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Ha ha, I see! English is so hard! I make mistakes every day. Maybe I should stop.",
+      "thai": "ฮ่าๆ อย่างนี้นี่เอง ภาษาอังกฤษยากจัง ยายพูดผิดทุกวันเลย เลิกเรียนดีไหมนะ",
+      "thaiPhonetic": "ฮา ฮา ไอ ซี อิง-กลิช อิซ โซ ฮาร์ด ไอ เมค มิส-เทคส์ เอฟ-วรี เดย์ เมย์-บี ไอ ชูด สตาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Don't give up! Practice makes perfect, you know.",
+      "thai": "อย่ายอมแพ้ ยิ่งฝึกยิ่งเก่งนะ รู้ไหม",
+      "thaiPhonetic": "โดนท์-กิฟ-อัพ-แพร็ค-ทิส-เมคส์-เพอร์-เฟ็คท์-ยู-โน",
+      "acceptedAnswers": [
+        "practice makes perfect",
+        "no practice makes perfect",
+        "don't worry practice makes perfect",
+        "don't stop practice makes perfect",
+        "don't give up",
+        "no don't give up",
+        "don't stop",
+        "no don't stop",
+        "you can do it grandma"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "You're right, dear! Let's practice together every evening!",
+      "thai": "จริงของหลาน มาฝึกด้วยกันทุกเย็นนะจ๊ะ",
+      "thaiPhonetic": "ยัวร์ ไรท์ เดียร์ เล็ทส์ แพร็ค-ทิส ทู-เก็ด-เธ่อร์ เอฟ-วรี อีฟ-นิ่ง"
+    }
+  ]
+}

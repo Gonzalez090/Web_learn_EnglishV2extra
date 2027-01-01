@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "079-science-fiction-dreams",
+  "characters": [
+    "friend-leo",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "I'm writing a science fiction story! My hero lives in a colony on Mars. What does he eat there?",
+      "thai": "ฉันกำลังเขียนนิยายวิทยาศาสตร์ พระเอกอยู่ในนิคมบนดาวอังคาร เขากินอะไรที่นั่นดี",
+      "thaiPhonetic": "ไอม์ ไร-ทิ่ง อะ ไซ-เอินส์ ฟิค-ชั่น สตอ-รี่ มาย ฮี-โร่ ลิฟว์ส อิน อะ คา-เลอะ-นี่ อาน มาร์ส วัท ดัส ฮี อีท แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "He eats space pizza!",
+      "thai": "เขากินพิซซ่าอวกาศ",
+      "thaiPhonetic": "ฮี-อีทส์-สเปซ-พีท-ซ่า",
+      "acceptedAnswers": [
+        "pizza",
+        "space pizza",
+        "he eats pizza",
+        "noodles",
+        "he eats noodles",
+        "potatoes",
+        "he eats potatoes",
+        "he eats rice",
+        "he eats fruit"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Yum! But one day, all the food is gone! Where does he go to find more?",
+      "thai": "น่าอร่อย แต่วันหนึ่งอาหารหมดเกลี้ยงเลย เขาไปหาเพิ่มที่ไหนดี",
+      "thaiPhonetic": "ยัม บัท วัน เดย์ ออล เดอะ ฟูด อิซ กอน แวร์ ดัส ฮี โก ทู ไฟนด์ มอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He goes back to Earth.",
+      "thai": "เขากลับไปที่โลก",
+      "thaiPhonetic": "ฮี-โกส์-แบ็ค-ทู-เอิร์ธ",
+      "acceptedAnswers": [
+        "to earth",
+        "he goes to earth",
+        "back to earth",
+        "he flies to earth",
+        "he flies back to earth",
+        "to the moon",
+        "he goes to the moon",
+        "he flies to the moon",
+        "to another planet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "He can use his jet pack! I want to be in the story, too! Who can I be?",
+      "thai": "เขาใช้เป้ไอพ่นไปได้ หนูอยากอยู่ในเรื่องด้วย หนูเป็นใครดี",
+      "thaiPhonetic": "ฮี แคน ยูส ฮิส เจ็ท แพ็ค ไอ วานท์ ทู บี อิน เดอะ สตอ-รี่ ทู ฮู แคน ไอ บี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You can be his best friend.",
+      "thai": "เป็นเพื่อนสนิทของเขาสิ",
+      "thaiPhonetic": "ยู-แคน-บี-ฮิส-เบสท์-เฟรนด์",
+      "acceptedAnswers": [
+        "his friend",
+        "his best friend",
+        "you can be his friend",
+        "his sister",
+        "you can be his sister",
+        "a doctor",
+        "you can be a doctor",
+        "a robot",
+        "you can be a robot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Yay! Then I live in a futuristic house, and I can teleport! What special power do you want?",
+      "thai": "เย้ งั้นหนูอยู่บ้านล้ำยุค แล้วก็วาร์ปได้ด้วย พี่อยากมีพลังพิเศษอะไร",
+      "thaiPhonetic": "เย เด็น ไอ ลิฟ อิน อะ ฟิว-เชอะ-ริส-ทิค เฮาส์ แอนด์ ไอ แคน เท-เลอะ-พอร์ท วัท สเปช-เชิ่ล พาว-เว่อร์ ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to talk to animals.",
+      "thai": "ฉันอยากคุยกับสัตว์ได้",
+      "thaiPhonetic": "ไอ-วานท์-ทู-ทอล์ค-ทู-แอ-นิ-เมิ่ลส์",
+      "acceptedAnswers": [
+        "to talk to animals",
+        "talking to animals",
+        "i want to speak to animals",
+        "i want to fly",
+        "i want to be very strong",
+        "i want to be strong",
+        "i want to run very fast",
+        "i want to run fast",
+        "i want to see the future"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Great idea! I'll give that power to the cyborg in my story!",
+      "thai": "ความคิดดีมาก ฉันจะให้ไซบอร์กในเรื่องของฉันมีพลังนั้น",
+      "thaiPhonetic": "เกรท ไอ-เดีย ไอล์ กิฟ แดท พาว-เว่อร์ ทู เดอะ ไซ-บอร์ก อิน มาย สตอ-รี่"
+    }
+  ]
+}

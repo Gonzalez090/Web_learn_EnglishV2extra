@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "096-set-a-goal",
+  "characters": [
+    "friend-leo",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "I want to swim across the lake this summer! What do you want to do this year?",
+      "thai": "หน้าร้อนนี้ฉันอยากว่ายน้ำข้ามทะเลสาบ ปีนี้เธออยากทำอะไร",
+      "thaiPhonetic": "ไอ วานท์ ทู สวิม อะ-ครอส เดอะ เลค ดิส ซัม-เม่อร์ วัท ดู ยู วานท์ ทู ดู ดิส เยียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I set a goal to read one English book a month.",
+      "thai": "ฉันตั้งเป้าอ่านหนังสืออังกฤษเดือนละเล่ม",
+      "thaiPhonetic": "ไอ-เซ็ท-อะ-โกล-ทู-รีด-วัน-อิง-กลิช-บุค-อะ-มันธ์",
+      "acceptedAnswers": [
+        "i set a goal to read more",
+        "i set a goal to read more books",
+        "i set a goal to read every day",
+        "i set a goal to speak english well",
+        "i want to read more",
+        "i want to read more books",
+        "i want to read one book a month",
+        "i want to read english books",
+        "i want to speak english well"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "That's a great plan! And now you're in my swimming class, too! Why did you join?",
+      "thai": "แผนดีมากเลย แล้วตอนนี้เธอก็มาอยู่ห้องเรียนว่ายน้ำกับฉันด้วย ทำไมถึงมาเรียนล่ะ",
+      "thaiPhonetic": "แดทส์ อะ เกรท แพลน แอนด์ นาว ยัวร์ อิน มาย สวิม-มิ่ง แคลส ทู วาย ดิด ยู จอยน์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I want to overcome my fear of water.",
+      "thai": "ฉันอยากเอาชนะความกลัวน้ำ",
+      "thaiPhonetic": "ไอ-วานท์-ทู-โอ-เว่อร์-คัม-มาย-เฟียร์-อัฟ-วอ-เด้อร์",
+      "acceptedAnswers": [
+        "to overcome my fear",
+        "to overcome my fear of water",
+        "i want to overcome my fear",
+        "i need to overcome my fear of water",
+        "i'm afraid of water",
+        "i'm scared of water",
+        "because i'm scared of water",
+        "i can't swim",
+        "i want to learn to swim"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "We can practice together! Look, I'm swimming! Oh, but I'm so tired! I want to stop!",
+      "thai": "เรามาฝึกด้วยกันได้ ดูสิ ฉันว่ายอยู่ โอย แต่เหนื่อยมาก ฉันอยากหยุดแล้ว",
+      "thaiPhonetic": "วี แคน แพร็ค-ทิส ทู-เก็ด-เธ่อร์ ลุค ไอม์ สวิม-มิ่ง โอ บัท ไอม์ โซ ไท-เอิร์ด ไอ วานท์ ทู สตาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You're almost there! Just keep going!",
+      "thai": "ใกล้ถึงแล้ว ไปต่ออีกนิดเดียว",
+      "thaiPhonetic": "ยัวร์-ออล-โมสท์-แดร์-จัสท์-คีพ-โก-อิ้ง",
+      "acceptedAnswers": [
+        "keep going",
+        "just keep going",
+        "no keep going",
+        "keep going you can do it",
+        "don't stop",
+        "no don't stop",
+        "you can do it",
+        "you're almost there",
+        "don't give up"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Well done, you two! I made a big chocolate cake! Who wants some?",
+      "thai": "เก่งมากทั้งสองคน พ่อทำเค้กช็อกโกแลตก้อนใหญ่มาด้วย ใครเอาบ้าง",
+      "thaiPhonetic": "เวล ดัน ยู ทู ไอ เมด อะ บิ๊ก ชาค-เลิท เค้ก ฮู วานท์ส ซัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "No cake for me! I have to stick to my diet.",
+      "thai": "ฉันไม่กินเค้ก ต้องคุมอาหารตามแผน",
+      "thaiPhonetic": "โน-เค้ก-ฟอร์-มี-ไอ-แฮฟ-ทู-สติค-ทู-มาย-ได-เอิท",
+      "acceptedAnswers": [
+        "no i have to stick to my diet",
+        "sorry i have to stick to my diet",
+        "i need to stick to my diet",
+        "no thanks i have to stick to my diet",
+        "no thank you",
+        "no thanks",
+        "not for me",
+        "no cake for me",
+        "no cake for me please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Okay! Then how about some fresh fruit?",
+      "thai": "โอเค งั้นเอาผลไม้สดไหม",
+      "thaiPhonetic": "โอ-เค เด็น ฮาว อะ-เบาท์ ซัม เฟรช ฟรูท"
+    }
+  ]
+}

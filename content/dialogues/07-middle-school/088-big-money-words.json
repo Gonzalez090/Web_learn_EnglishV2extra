@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "088-big-money-words",
+  "characters": [
+    "mom-emma",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Mrs. Kim wants to open a noodle shop! But a new kitchen can cost an arm and a leg! Where can she get the money?",
+      "thai": "คุณนายคิมอยากเปิดร้านก๋วยเตี๋ยว แต่ครัวใหม่แพงหูฉี่เลย เขาจะหาเงินจากไหนดีจ๊ะ",
+      "thaiPhonetic": "มิส-ซิซ คิม วานท์ส ทู โอ-เพิ่น อะ นู-เดิ้ล ชาพ บัท อะ นู คิ-เชิ่น แคน คอสท์ แอน อาร์ม แอนด์ อะ เลก แวร์ แคน ชี เก็ท เดอะ มัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "She can ask the bank.",
+      "thai": "เธอขอจากธนาคารได้",
+      "thaiPhonetic": "ชี-แคน-แอสก์-เดอะ-แบงค์",
+      "acceptedAnswers": [
+        "from the bank",
+        "the bank",
+        "at the bank",
+        "she can go to the bank",
+        "from a bank",
+        "from her family",
+        "she can ask her family",
+        "from her friends",
+        "she can ask her friends"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Well, a bank gave her a loan with a low interest rate! What food should she sell first?",
+      "thai": "ธนาคารให้เขากู้แล้วจ้ะ ดอกเบี้ยต่ำด้วย เขาควรขายอะไรก่อนดี",
+      "thaiPhonetic": "เวล อะ แบงค์ เกฟ เฮอร์ อะ โลน วิธ อะ โลว์ อิน-เทรสท์ เรท วัท ฟูด ชูด ชี เซล เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She should sell chicken noodles.",
+      "thai": "เธอควรขายก๋วยเตี๋ยวไก่",
+      "thaiPhonetic": "ชี-ชูด-เซล-ชิก-เค่น-นู-เดิ้ลส์",
+      "acceptedAnswers": [
+        "chicken noodles",
+        "noodle soup",
+        "she should sell noodle soup",
+        "beef noodles",
+        "she should sell beef noodles",
+        "spicy noodles",
+        "she should sell spicy noodles",
+        "chicken soup",
+        "she should sell chicken soup"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Yum! I want to invest every penny I have in her shop! How else can we help her?",
+      "thai": "น่าอร่อย ผมอยากเอาเงินทุกเหรียญที่มีไปลงทุนกับร้านเขา เราช่วยอะไรเขาได้อีกบ้าง",
+      "thaiPhonetic": "ยัม ไอ วานท์ ทู อิน-เวสท์ เอฟ-วรี เพน-นี่ ไอ แฮฟ อิน เฮอร์ ชาพ ฮาว เอลส์ แคน วี เฮลพ์ เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We can tell our friends about it.",
+      "thai": "เราบอกเพื่อนๆ ได้",
+      "thaiPhonetic": "วี-แคน-เทล-อาวร์-เฟรนด์ส-อะ-เบาท์-อิท",
+      "acceptedAnswers": [
+        "tell our friends",
+        "we can tell our friends",
+        "we can tell everyone",
+        "tell everyone about it",
+        "we can eat there",
+        "we can make a sign",
+        "make a sign",
+        "we can clean the tables",
+        "we can wash the dishes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "She'll love that! She also has an emergency fund, because we should all save for a rainy day. What do you save money for?",
+      "thai": "เขาต้องชอบแน่ เขามีเงินสำรองฉุกเฉินด้วยนะ เพราะเราทุกคนควรเก็บเงินไว้ใช้ยามจำเป็น ลูกเก็บเงินไว้ทำอะไรจ๊ะ",
+      "thaiPhonetic": "ชีล เลิฟ แดท ชี ออล-โซ แฮส แอน อิ-เมอร์-เจิ้น-ซี่ ฟันด์ บี-คอส วี ชูด ออล เซฟ ฟอร์ อะ เรน-นี่ เดย์ วัท ดู ยู เซฟ มัน-นี่ ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I save money for a new bike.",
+      "thai": "ฉันเก็บเงินซื้อจักรยานใหม่",
+      "thaiPhonetic": "ไอ-เซฟ-มัน-นี่-ฟอร์-อะ-นู-ไบค์",
+      "acceptedAnswers": [
+        "a new bike",
+        "for a new bike",
+        "a bike",
+        "for a bike",
+        "a new phone",
+        "for a new phone",
+        "i save money for a new phone",
+        "for a trip",
+        "i save money for a trip"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "I save money for noodles! Let's go and eat!",
+      "thai": "ผมเก็บเงินไว้กินก๋วยเตี๋ยว ไปกินกันเถอะ",
+      "thaiPhonetic": "ไอ เซฟ มัน-นี่ ฟอร์ นู-เดิ้ลส์ เล็ทส์ โก แอนด์ อีท"
+    }
+  ]
+}

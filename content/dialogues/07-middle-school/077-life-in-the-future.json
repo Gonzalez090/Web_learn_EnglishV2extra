@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "077-life-in-the-future",
+  "characters": [
+    "grandma-rose",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Hello, dear! It's so dark in your new house. How do I turn on the light?",
+      "thai": "สวัสดีจ้ะหลาน บ้านใหม่ของหลานมืดจัง ยายเปิดไฟยังไงจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ อิทส์ โซ ดาร์ค อิน ยัวร์ นู เฮาส์ ฮาว ดู ไอ เทิร์น อาน เดอะ ไลท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We live in a smart home, so I just ask for light.",
+      "thai": "เราอยู่บ้านอัจฉริยะ แค่พูดขอไฟก็ติด",
+      "thaiPhonetic": "วี-ลิฟ-อิน-อะ-สมาร์ท-โฮม-โซ-ไอ-จัสท์-แอสก์-ฟอร์-ไลท์",
+      "acceptedAnswers": [
+        "this is a smart home",
+        "it's a smart home",
+        "it's a smart home just ask",
+        "we have a smart home",
+        "just ask for light",
+        "just ask",
+        "you can just ask",
+        "just say it",
+        "ask for light"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Light, please! Oh my, it works! Here is some money for the bus tomorrow. Do you need it?",
+      "thai": "ขอไฟหน่อยจ้ะ ตายจริง ติดด้วย นี่เงินค่ารถเมล์พรุ่งนี้ หลานเอาไหมจ๊ะ",
+      "thaiPhonetic": "ไลท์ พลีส โอ มาย อิท เวิร์คส์ เฮียร์ อิซ ซัม มัน-นี่ ฟอร์ เดอะ บัส ทู-มา-โร่ว ดู ยู นีด อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I no longer use cash because I pay by phone.",
+      "thai": "ฉันไม่ใช้เงินสดแล้ว เพราะจ่ายด้วยมือถือ",
+      "thaiPhonetic": "ไอ-โน-ลอง-เก้อร์-ยูส-แคช-บี-คอส-ไอ-เพย์-บาย-โฟน",
+      "acceptedAnswers": [
+        "no i no longer use cash",
+        "i no longer use cash",
+        "i no longer need cash",
+        "no i no longer need it",
+        "no i pay by phone",
+        "i pay by phone",
+        "no thank you i pay by phone",
+        "no i use my phone",
+        "i can pay by phone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Hi! I have big news! My birthday party is on Saturday! Can you come?",
+      "thai": "หวัดดี ฉันมีข่าวใหญ่ งานวันเกิดฉันวันเสาร์นี้ เธอมาได้ไหม",
+      "thaiPhonetic": "ไฮ ไอ แฮฟ บิ๊ก นูซ มาย เบิร์ธ-เดย์ พาร์-ตี้ อิซ อาน แซท-เท่อร์-เดย์ แคน ยู คัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I will definitely come to your birthday party!",
+      "thai": "ฉันไปงานวันเกิดเธอแน่นอน",
+      "thaiPhonetic": "ไอ-วิล-เดฟ-เฟอะ-นิท-ลี่-คัม-ทู-ยัวร์-เบิร์ธ-เดย์-พาร์-ตี้",
+      "acceptedAnswers": [
+        "definitely",
+        "yes definitely",
+        "i'll definitely come",
+        "i will definitely be there",
+        "yes i can",
+        "of course",
+        "i'll be there",
+        "yes i'll be there",
+        "yes i can come"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Great! Let me ask you a fun question. If you could go to any time, what would you do?",
+      "thai": "เยี่ยมเลย ฉันขอถามคำถามสนุกๆ หน่อย ถ้าไปช่วงเวลาไหนก็ได้ เธอจะทำอะไร",
+      "thaiPhonetic": "เกรท เล็ท มี แอสก์ ยู อะ ฟัน เควส-ชั่น อิฟ ยู คูด โก ทู เอ-นี่ ไทม์ วัท วูด ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "If I had a time machine, I would meet a dinosaur.",
+      "thai": "ถ้ามีเครื่องย้อนเวลา ฉันจะไปเจอไดโนเสาร์",
+      "thaiPhonetic": "อิฟ-ไอ-แฮด-อะ-ไทม์-มะ-ชีน-ไอ-วูด-มีท-อะ-ได-เนอะ-ซอร์",
+      "acceptedAnswers": [
+        "if i had a time machine i would meet a dinosaur",
+        "with a time machine i would meet a dinosaur",
+        "i would use a time machine to meet a dinosaur",
+        "i would build a time machine",
+        "i would meet a dinosaur",
+        "i'd meet a dinosaur",
+        "i would see dinosaurs",
+        "meet a dinosaur",
+        "i would see the future"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "That sounds amazing! Please take me with you!",
+      "thai": "ฟังดูสุดยอดไปเลย พาฉันไปด้วยนะ",
+      "thaiPhonetic": "แดท ซาวนด์ส อะ-เม-ซิ่ง พลีส เทค มี วิธ ยู"
+    }
+  ]
+}

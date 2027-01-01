@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "087-shop-smart",
+  "characters": [
+    "dad-tom",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Look at this toaster! It can talk, and it's only two hundred dollars! Should I get it?",
+      "thai": "ดูเครื่องปิ้งขนมปังนี่สิ มันพูดได้ด้วย แค่สองร้อยดอลลาร์เอง พ่อซื้อดีไหม",
+      "thaiPhonetic": "ลุค แอท ดิส โทส-เท่อร์ อิท แคน ทอล์ค แอนด์ อิทส์ โอน-ลี่ ทู ฮัน-เดร็ด ดา-เล่อร์ส ชูด ไอ เก็ท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Don't buy it here. It's a rip-off!",
+      "thai": "อย่าซื้อที่นี่ มันแพงเกินจริง",
+      "thaiPhonetic": "โดนท์-บาย-อิท-เฮียร์-อิทส์-อะ-ริพ-ออฟ",
+      "acceptedAnswers": [
+        "it's a rip-off",
+        "no it's a rip-off",
+        "no that's a rip-off",
+        "what a rip-off",
+        "it's too expensive",
+        "no it's too expensive",
+        "don't buy it",
+        "no don't buy it",
+        "no we don't need it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Okay, okay, I'll put it back. Did you find your new shoes?",
+      "thai": "โอเคๆ พ่อเอาไปคืนก็ได้ แล้วลูกเจอรองเท้าใหม่ไหม",
+      "thaiPhonetic": "โอ-เค โอ-เค ไอล์ พุท อิท แบ็ค ดิด ยู ไฟนด์ ยัวร์ นู ชูส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My size was out of stock, so I ordered online.",
+      "thai": "ไซซ์ฉันหมด เลยสั่งออนไลน์",
+      "thaiPhonetic": "มาย-ไซซ์-วัซ-เอาท์-อัฟ-สตาค-โซ-ไอ-ออร์-เด้อร์ด-อาน-ไลน์",
+      "acceptedAnswers": [
+        "no my size was out of stock",
+        "my size was out of stock",
+        "they were out of stock",
+        "no they were out of stock",
+        "no they didn't have my size",
+        "they didn't have my size",
+        "no i ordered them online",
+        "i ordered them online",
+        "no i'll buy them online"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "That's okay! But you have three new shirts in your bag! Why so many?",
+      "thai": "ไม่เป็นไรจ้ะ แต่ในถุงลูกมีเสื้อใหม่ตั้งสามตัว ทำไมเยอะจัง",
+      "thaiPhonetic": "แดทส์ โอ-เค บัท ยู แฮฟ ธรี นู เชิ้ร์ทส์ อิน ยัวร์ แบ็ก วาย โซ เม-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I got three shirts because they were on sale.",
+      "thai": "ฉันซื้อเสื้อมาสามตัวเพราะมันลดราคา",
+      "thaiPhonetic": "ไอ-กาท-ธรี-เชิ้ร์ทส์-บี-คอส-เดย์-เวอร์-อาน-เซล",
+      "acceptedAnswers": [
+        "they were on sale",
+        "because they were on sale",
+        "the shirts were on sale",
+        "everything was on sale",
+        "they were cheap",
+        "they were so cheap",
+        "because they were cheap",
+        "they were only five dollars",
+        "they were half price"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Nice! Now, I'm ordering the milk on my phone. It says ten bottles! Is that right?",
+      "thai": "ดีเลยจ้ะ ทีนี้แม่กำลังสั่งนมในมือถือ มันขึ้นว่าสิบขวด ถูกไหมเนี่ย",
+      "thaiPhonetic": "ไนซ์ นาว ไอม์ ออร์-เด้อ-ริ่ง เดอะ มิลค์ อาน มาย โฟน อิท เซส เท็น บา-เดิ้ลส์ อิซ แดท ไรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Please check the quantity because we only need two.",
+      "thai": "ช่วยเช็กจำนวนหน่อย เพราะเราต้องการแค่สอง",
+      "thaiPhonetic": "พลีส-เช็ค-เดอะ-ควาน-เทอะ-ตี้-บี-คอส-วี-โอน-ลี่-นีด-ทู",
+      "acceptedAnswers": [
+        "no the quantity is wrong",
+        "the quantity is wrong",
+        "please check the quantity",
+        "no check the quantity",
+        "no we only need two",
+        "we only need two",
+        "that's too many",
+        "no that's too many",
+        "no just two"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Oops! Thank you! We can't drink that much milk!",
+      "thai": "อุ๊ย ขอบใจจ้ะ เราดื่มนมเยอะขนาดนั้นไม่ไหวหรอก",
+      "thaiPhonetic": "อุ๊พส์ แธงค์ ยู วี แคนท์ ดริงค์ แดท มัช มิลค์"
+    }
+  ]
+}

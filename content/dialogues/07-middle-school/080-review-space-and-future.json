@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "080-review-space-and-future",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the star center! Everyone brought something for our show. What did you make?",
+      "thai": "ยินดีต้อนรับสู่ศูนย์ดูดาวจ้ะ ทุกคนเอาของมาโชว์กัน หนูทำอะไรมาจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ สตาร์ เซ็น-เท่อร์ เอฟ-วรี-วัน บรอท ซัม-ธิง ฟอร์ อาวร์ โชว์ วัท ดิด ยู เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I made a model of the solar system with balls.",
+      "thai": "ฉันทำแบบจำลองระบบสุริยะจากลูกบอล",
+      "thaiPhonetic": "ไอ-เมด-อะ-มา-เดิ้ล-อัฟ-เดอะ-โซ-เล่อร์-ซิส-เติ้ม-วิธ-บอลส์",
+      "acceptedAnswers": [
+        "a model of the solar system",
+        "i made a model of the solar system",
+        "i made the solar system",
+        "it's the solar system",
+        "the planets",
+        "i made the planets",
+        "a model of the planets",
+        "the sun and the planets",
+        "i made the sun and the planets"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "That's so cool! Come and look at the sky with me! I found the Milky Way! What can you see?",
+      "thai": "เท่มากเลย มาดูท้องฟ้ากับฉันสิ ฉันเจอทางช้างเผือกแล้ว เธอเห็นอะไรบ้าง",
+      "thaiPhonetic": "แดทส์ โซ คูล คัม แอนด์ ลุค แอท เดอะ สกาย วิธ มี ไอ ฟาวนด์ เดอะ มิล-คี่ เวย์ วัท แคน ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can see a lot of stars.",
+      "thai": "ฉันเห็นดาวเยอะมาก",
+      "thaiPhonetic": "ไอ-แคน-ซี-อะ-ลาท-อัฟ-สตาร์ส",
+      "acceptedAnswers": [
+        "stars",
+        "many stars",
+        "a lot of stars",
+        "i see a lot of stars",
+        "i can see many stars",
+        "the moon",
+        "i can see the moon",
+        "i see the moon",
+        "a bright star"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "It's beautiful! After this, we can watch a science fiction movie! What snack should we get?",
+      "thai": "สวยจังเลย เสร็จแล้วเราไปดูหนังไซไฟกันได้นะ ซื้อขนมอะไรดี",
+      "thaiPhonetic": "อิทส์ บิว-ที-ฟูล แอฟ-เท่อร์ ดิส วี แคน วาช อะ ไซ-เอินส์ ฟิค-ชั่น มู-วี่ วัท สแน็ค ชูด วี เก็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's get some popcorn.",
+      "thai": "ซื้อป๊อปคอร์นกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เก็ท-ซัม-พาพ-คอร์น",
+      "acceptedAnswers": [
+        "popcorn",
+        "some popcorn",
+        "let's get popcorn",
+        "ice cream",
+        "some ice cream",
+        "let's get ice cream",
+        "cookies",
+        "some cookies",
+        "let's get some cookies"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Good idea! You know, my dream is to live on the moon! Do you want to go to space, too?",
+      "thai": "ความคิดดี รู้ไหม ฉันฝันอยากไปอยู่บนดวงจันทร์ เธออยากไปอวกาศด้วยไหม",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ยู โน มาย ดรีม อิซ ทู ลิฟ อาน เดอะ มูน ดู ยู วานท์ ทู โก ทู สเปซ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I hope I can visit Mars someday.",
+      "thai": "ฉันหวังว่าจะได้ไปดาวอังคารสักวัน",
+      "thaiPhonetic": "ไอ-โฮพ-ไอ-แคน-วิซ-ซิท-มาร์ส-ซัม-เดย์",
+      "acceptedAnswers": [
+        "yes someday",
+        "yes i want to go someday",
+        "i want to visit mars someday",
+        "i hope i can go someday",
+        "yes i do",
+        "yes i want to visit mars",
+        "yes i want to go to mars",
+        "yes i'd love to",
+        "of course i do"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Then let's go together! I'll bring the snacks!",
+      "thai": "งั้นไปด้วยกันนะ เดี๋ยวฉันเอาขนมไปเอง",
+      "thaiPhonetic": "เด็น เล็ทส์ โก ทู-เก็ด-เธ่อร์ ไอล์ บริง เดอะ สแน็คส์"
+    }
+  ]
+}

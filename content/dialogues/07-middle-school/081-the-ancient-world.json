@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "081-the-ancient-world",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the museum! We can learn about many old countries here. Which one do you like best?",
+      "thai": "ยินดีต้อนรับสู่พิพิธภัณฑ์จ้ะ ที่นี่เราได้เรียนรู้เรื่องดินแดนโบราณหลายแห่ง หนูชอบที่ไหนที่สุดจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ มิว-เซียม วี แคน เลิร์น อะ-เบาท์ เม-นี่ โอลด์ คัน-ทรี่ส์ เฮียร์ วิช วัน ดู ยู ไลค์ เบสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My favorite old civilization is Egypt.",
+      "thai": "อารยธรรมโบราณที่ฉันชอบที่สุดคืออียิปต์",
+      "thaiPhonetic": "มาย-เฟ-เว่อ-ริท-โอลด์-ซิ-เวอะ-เลอะ-เซ-ชั่น-อิซ-อี-จิพท์",
+      "acceptedAnswers": [
+        "my favorite civilization is egypt",
+        "the civilization of egypt",
+        "i love the civilization of egypt",
+        "egypt is my favorite civilization",
+        "egypt",
+        "i like egypt",
+        "i like egypt best",
+        "i love egypt",
+        "egypt is my favorite"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I love it, too! Look, there is a small dark room over there! Let's go in!",
+      "thai": "ฉันก็ชอบเหมือนกัน ดูสิ ตรงนั้นมีห้องมืดเล็กๆ ด้วย เข้าไปกันเถอะ",
+      "thaiPhonetic": "ไอ เลิฟ อิท ทู ลุค แดร์ อิซ อะ สมอล ดาร์ค รูม โอ-เว่อร์ แดร์ เล็ทส์ โก อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Don't go in! It's the tomb of an old king.",
+      "thai": "อย่าเข้าไปนะ นั่นสุสานของกษัตริย์โบราณ",
+      "thaiPhonetic": "โดนท์-โก-อิน-อิทส์-เดอะ-ทูม-อัฟ-แอน-โอลด์-คิง",
+      "acceptedAnswers": [
+        "no it's a tomb",
+        "don't go in it's a tomb",
+        "wait it's a tomb",
+        "that's a king's tomb",
+        "don't go in",
+        "no don't go in",
+        "wait don't go in",
+        "no it's too dark",
+        "no i'm scared"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Stay with me, please! Okay, now we're back on the bus. Why did you scream in the museum?",
+      "thai": "อยู่กับครูนะจ๊ะ โอเค ทีนี้เรากลับมาบนรถบัสแล้ว เมื่อกี้หนูกรี๊ดในพิพิธภัณฑ์ทำไมจ๊ะ",
+      "thaiPhonetic": "สเตย์ วิธ มี พลีส โอ-เค นาว เวียร์ แบ็ค อาน เดอะ บัส วาย ดิด ยู สกรีม อิน เดอะ มิว-เซียม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I was scared when I saw the mummy in the museum.",
+      "thai": "ฉันกลัวตอนเห็นมัมมี่ในพิพิธภัณฑ์",
+      "thaiPhonetic": "ไอ-วัซ-สแกร์ด-เว็น-ไอ-ซอ-เดอะ-มัม-มี่-อิน-เดอะ-มิว-เซียม",
+      "acceptedAnswers": [
+        "the mummy scared me",
+        "i saw a mummy",
+        "because of the mummy",
+        "i was scared of the mummy",
+        "i was scared",
+        "i was so scared",
+        "something scared me",
+        "the mummy was scary",
+        "the mummy was so scary"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Ha ha! Did you hear a strange sound, too? That was only me! I was hungry! So, who will you be at my costume party?",
+      "thai": "ฮ่าๆ แล้วเธอได้ยินเสียงแปลกๆ ด้วยไหม นั่นฉันเอง ฉันหิวน่ะ ว่าแต่ เธอจะแต่งเป็นใครมางานปาร์ตี้แฟนซีของฉัน",
+      "thaiPhonetic": "ฮา ฮา ดิด ยู เฮียร์ อะ สเตรนจ์ ซาวนด์ ทู แดท วัซ โอน-ลี่ มี ไอ วัซ ฮัง-กรี้ โซ ฮู วิล ยู บี แอท มาย คาส-ทูม พาร์-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm dressing up as a pharaoh for the party.",
+      "thai": "ฉันจะแต่งตัวเป็นฟาโรห์ไปงานปาร์ตี้",
+      "thaiPhonetic": "ไอม์-เดรส-ซิ่ง-อัพ-แอซ-อะ-แฟ-โร่-ฟอร์-เดอะ-พาร์-ตี้",
+      "acceptedAnswers": [
+        "a pharaoh",
+        "i'll be a pharaoh",
+        "i want to be a pharaoh",
+        "i'm going to be a pharaoh",
+        "a king",
+        "i'll be a king",
+        "a queen",
+        "i'll be a queen",
+        "an old king"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Great! Then I'll be a mummy!",
+      "thai": "เยี่ยม งั้นฉันจะเป็นมัมมี่",
+      "thaiPhonetic": "เกรท เด็น ไอล์ บี อะ มัม-มี่"
+    }
+  ]
+}

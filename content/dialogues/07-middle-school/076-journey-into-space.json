@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "076-journey-into-space",
+  "characters": [
+    "brother-max",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Welcome to my rocket! I'm the captain, and we're going to the moon! What will we do there?",
+      "thai": "ยินดีต้อนรับสู่จรวดของผม ผมเป็นกัปตัน เรากำลังจะไปดวงจันทร์ ไปทำอะไรที่นั่นดี",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย รา-เคิท ไอม์ เดอะ แคพ-เทิ่น แอนด์ เวียร์ โก-อิ้ง ทู เดอะ มูน วัท วิล วี ดู แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Our mission is to find water on the moon.",
+      "thai": "ภารกิจของเราคือหาน้ำบนดวงจันทร์",
+      "thaiPhonetic": "อาวร์-มิช-ชั่น-อิซ-ทู-ไฟนด์-วอ-เด้อร์-อาน-เดอะ-มูน",
+      "acceptedAnswers": [
+        "our mission is to find water",
+        "it's a secret mission",
+        "we have an important mission",
+        "our mission is to find new rocks",
+        "find water",
+        "we will find water",
+        "to find water",
+        "look for water",
+        "we will look for water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Yes! But Grandpa is still in the kitchen! What should we tell him?",
+      "thai": "ได้เลย แต่ปู่ยังอยู่ในครัวอยู่เลย เราบอกปู่ว่าอะไรดี",
+      "thaiPhonetic": "เยส บัท แกรน-ป้า อิซ สติล อิน เดอะ คิ-เชิ่น วัท ชูด วี เทล ฮิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Hurry, the rocket will blast off in one minute!",
+      "thai": "เร็วเข้า จรวดจะพุ่งขึ้นในอีกหนึ่งนาที",
+      "thaiPhonetic": "เฮอ-รี่-เดอะ-รา-เคิท-วิล-แบลสท์-ออฟ-อิน-วัน-มิน-นิท",
+      "acceptedAnswers": [
+        "the rocket will blast off",
+        "the rocket will blast off soon",
+        "we will blast off in one minute",
+        "hurry we will blast off soon",
+        "hurry up",
+        "hurry up grandpa",
+        "come quickly",
+        "we're leaving soon",
+        "we're leaving now"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "I'm here, I'm here! Three, two, one, go! Wow, we're in space! Why can't I walk?",
+      "thai": "ปู่มาแล้วๆ สาม สอง หนึ่ง ไป โอ้โห เราอยู่ในอวกาศแล้ว ทำไมปู่เดินไม่ได้ล่ะ",
+      "thaiPhonetic": "ไอม์ เฮียร์ ไอม์ เฮียร์ ธรี ทู วัน โก ว้าว เวียร์ อิน สเปซ วาย แคนท์ ไอ วอล์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You can't walk in zero gravity, so you just float.",
+      "thai": "ในสภาพไร้น้ำหนักเดินไม่ได้ ก็เลยลอยไปมา",
+      "thaiPhonetic": "ยู-แคนท์-วอล์ค-อิน-ซี-โร่-แกร-เวอะ-ที่-โซ-ยู-จัสท์-โฟลท",
+      "acceptedAnswers": [
+        "because of zero gravity",
+        "we're in zero gravity",
+        "it's zero gravity",
+        "you float in zero gravity",
+        "you're floating",
+        "you can only float",
+        "we're floating",
+        "because you're floating",
+        "you have to float"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "This is fun! And what is that bright light? It's moving so fast!",
+      "thai": "สนุกจัง แล้วแสงสว่างนั่นคืออะไร เคลื่อนที่เร็วมากเลย",
+      "thaiPhonetic": "ดิส อิซ ฟัน แอนด์ วัท อิซ แดท ไบรท์ ไลท์ อิทส์ มู-วิ่ง โซ แฟสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Look, a shooting star! Let's make a wish.",
+      "thai": "ดูสิ ดาวตก มาอธิษฐานกันเถอะ",
+      "thaiPhonetic": "ลุค-อะ-ชู-ทิ่ง-สตาร์-เล็ทส์-เมค-อะ-วิช",
+      "acceptedAnswers": [
+        "a shooting star",
+        "it's a shooting star",
+        "i think it's a shooting star",
+        "that's a shooting star",
+        "a star",
+        "it's a star",
+        "i think it's a star",
+        "let's make a wish",
+        "make a wish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "I wish for a real rocket! And some cookies, please!",
+      "thai": "ผมขอให้มีจรวดของจริง แล้วก็ขอคุกกี้ด้วย",
+      "thaiPhonetic": "ไอ วิช ฟอร์ อะ เรียล รา-เคิท แอนด์ ซัม คุก-กี้ส์ พลีส"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "095-review-community",
+  "characters": [
+    "teacher-anna",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning! Our whole school will clean the town today! Why did you come so early?",
+      "thai": "อรุณสวัสดิ์จ้ะ วันนี้ทั้งโรงเรียนจะช่วยกันทำความสะอาดเมือง ทำไมหนูมาเช้าจังจ๊ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง อาวร์ โฮล สคูล วิล คลีน เดอะ ทาวน์ ทู-เดย์ วาย ดิด ยู คัม โซ เออร์-ลี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want to do something good for my community.",
+      "thai": "ฉันอยากทำอะไรดีๆ ให้ชุมชนของฉัน",
+      "thaiPhonetic": "ไอ-วานท์-ทู-ดู-ซัม-ธิง-กู๊ด-ฟอร์-มาย-เคอะ-มิว-นิ-ตี้",
+      "acceptedAnswers": [
+        "i want to help my community",
+        "to help my community",
+        "i love my community",
+        "i want to do something for my community",
+        "i want to help",
+        "to help",
+        "i want to do something good",
+        "i love this town",
+        "i want to clean the town"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Good for you! I'm going to paint this old wall, but it's so long! It will take me all day!",
+      "thai": "ดีมากเลยหลาน ปู่จะทาสีกำแพงเก่านี่ แต่มันยาวมาก คงใช้เวลาทั้งวันแน่",
+      "thaiPhonetic": "กู๊ด ฟอร์ ยู ไอม์ โก-อิ้ง ทู เพนท์ ดิส โอลด์ วอลล์ บัท อิทส์ โซ ลอง อิท วิล เทค มี ออล เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's team up and paint the old wall together.",
+      "thai": "มาร่วมทีมกันทาสีกำแพงเก่าเถอะ",
+      "thaiPhonetic": "เล็ทส์-ทีม-อัพ-แอนด์-เพนท์-ดิ-โอลด์-วอลล์-ทู-เก็ด-เธ่อร์",
+      "acceptedAnswers": [
+        "let's team up",
+        "we can team up",
+        "we should team up",
+        "let's team up and paint it",
+        "i can help you",
+        "let me help you",
+        "i'll help you",
+        "let's do it together",
+        "we can do it together"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Thank you! Look, that woman is giving food to all the cats! Do you know her?",
+      "thai": "ขอบใจนะ ดูสิ ผู้หญิงคนนั้นกำลังให้อาหารแมวทุกตัวเลย หลานรู้จักเขาไหม",
+      "thaiPhonetic": "แธงค์ ยู ลุค แดท วู-เมิ่น อิซ กิฟ-วิ่ง ฟูด ทู ออล เดอะ แคทส์ ดู ยู โน เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "She's our local hero because she feeds stray cats.",
+      "thai": "เธอเป็นฮีโร่ของชุมชนเราเพราะให้อาหารแมวจร",
+      "thaiPhonetic": "ชีส-อาวร์-โล-เคิ่ล-ฮี-โร่-บี-คอส-ชี-ฟีดส์-สเตรย์-แคทส์",
+      "acceptedAnswers": [
+        "she's our local hero",
+        "yes she's our local hero",
+        "she's a local hero",
+        "yes she's a local hero",
+        "yes i do",
+        "yes i know her",
+        "yes she's so kind",
+        "yes she's very nice",
+        "yes everyone knows her"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "She's wonderful! She also has a campaign to stop hunger in our town. What can we bring for her?",
+      "thai": "เขาเป็นคนที่ยอดเยี่ยมมาก เขารณรงค์เพื่อหยุดความหิวโหยในเมืองเราด้วย เราเอาอะไรไปให้เขาดีจ๊ะ",
+      "thaiPhonetic": "ชีส วัน-เดอร์-ฟุล ชี ออล-โซ แฮส อะ แคม-เพน ทู สตาพ ฮัง-เก้อร์ อิน อาวร์ ทาวน์ วัท แคน วี บริง ฟอร์ เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We can bring some rice.",
+      "thai": "เราเอาข้าวสารไปให้ได้",
+      "thaiPhonetic": "วี-แคน-บริง-ซัม-ไร้ซ์",
+      "acceptedAnswers": [
+        "rice",
+        "some rice",
+        "we can bring rice",
+        "food",
+        "some food",
+        "we can bring some food",
+        "fruit",
+        "some fruit",
+        "we can bring some fruit"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Perfect! Let's all bring some tomorrow!",
+      "thai": "เยี่ยมเลยจ้ะ พรุ่งนี้เราทุกคนเอามากันนะ",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ เล็ทส์ ออล บริง ซัม ทู-มา-โร่ว"
+    }
+  ]
+}

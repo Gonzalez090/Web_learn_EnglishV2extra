@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "086-smart-with-money",
+  "characters": [
+    "friend-leo",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "There is a new movie today! Do you want to go and see it with me?",
+      "thai": "วันนี้มีหนังใหม่เข้า ไปดูกับฉันไหม",
+      "thaiPhonetic": "แดร์ อิซ อะ นู มู-วี่ ทู-เดย์ ดู ยู วานท์ ทู โก แอนด์ ซี อิท วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Sorry, I can't go out because I'm broke.",
+      "thai": "ขอโทษนะ ฉันออกไปไม่ได้เพราะถังแตก",
+      "thaiPhonetic": "ซา-รี่-ไอ-แคนท์-โก-เอาท์-บี-คอส-ไอม์-โบรค",
+      "acceptedAnswers": [
+        "sorry i'm broke",
+        "i can't i'm broke",
+        "i want to but i'm broke",
+        "no i'm broke",
+        "i have no money",
+        "sorry i have no money",
+        "i can't i have no money",
+        "i don't have any money",
+        "yes but i have no money"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Don't worry! Here is ten dollars for your ticket!",
+      "thai": "ไม่ต้องห่วง นี่สิบดอลลาร์ เอาไปซื้อตั๋วนะ",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ เฮียร์ อิซ เท็น ดา-เล่อร์ส ฟอร์ ยัวร์ ทิค-เก็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I promise to pay back the money tomorrow.",
+      "thai": "ฉันสัญญาว่าจะคืนเงินพรุ่งนี้",
+      "thaiPhonetic": "ไอ-พราม-มิส-ทู-เพย์-แบ็ค-เดอะ-มัน-นี่-ทู-มา-โร่ว",
+      "acceptedAnswers": [
+        "i'll pay back the money tomorrow",
+        "i will pay back the money",
+        "i promise to pay back the money",
+        "thank you i'll pay back the money",
+        "thank you",
+        "thank you so much",
+        "thanks leo",
+        "i'll pay you back",
+        "i'll pay you back tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Hello, dear! How was the movie? You never have any money! What do you want to buy?",
+      "thai": "สวัสดีจ้ะหลาน หนังเป็นยังไงบ้าง หลานไม่เคยมีเงินเหลือเลยนะ อยากซื้ออะไรเหรอจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ ฮาว วัซ เดอะ มู-วี่ ยู เน-เว่อร์ แฮฟ เอ-นี่ มัน-นี่ วัท ดู ยู วานท์ ทู บาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I want to save up for a new guitar.",
+      "thai": "ฉันอยากเก็บเงินซื้อกีตาร์ตัวใหม่",
+      "thaiPhonetic": "ไอ-วานท์-ทู-เซฟ-อัพ-ฟอร์-อะ-นู-กี-ตาร์",
+      "acceptedAnswers": [
+        "i want to save up for a guitar",
+        "i need to save up for a guitar",
+        "i want to save up for a bike",
+        "i have to save up for a new bike",
+        "a new guitar",
+        "a guitar",
+        "i want a new guitar",
+        "i want to buy a guitar",
+        "a new bike"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "How nice! But first, you need to know where your money goes. How can you do that?",
+      "thai": "ดีจังเลย แต่ก่อนอื่นหลานต้องรู้ว่าเงินหมดไปกับอะไร จะทำยังไงดีล่ะจ๊ะ",
+      "thaiPhonetic": "ฮาว ไนซ์ บัท เฟิร์สท์ ยู นีด ทู โน แวร์ ยัวร์ มัน-นี่ โกส์ ฮาว แคน ยู ดู แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I write down every expense in this little book.",
+      "thai": "ฉันจดค่าใช้จ่ายทุกอย่างในสมุดเล่มนี้",
+      "thaiPhonetic": "ไอ-ไรท์-ดาวน์-เอฟ-วรี-อิคส์-เพนส์-อิน-ดิส-ลิ-เดิ้ล-บุค",
+      "acceptedAnswers": [
+        "i can write down every expense",
+        "i write down every expense",
+        "i can keep a list of every expense",
+        "i will check every expense",
+        "i can write it down",
+        "write it down",
+        "i can write everything down",
+        "i can use a notebook",
+        "i can use an app"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Smart! And here is a jar for your first coins!",
+      "thai": "ฉลาดมากจ้ะ แล้วนี่ขวดโหลไว้ใส่เหรียญแรกของหลาน",
+      "thaiPhonetic": "สมาร์ท แอนด์ เฮียร์ อิซ อะ จาร์ ฟอร์ ยัวร์ เฟิร์สท์ คอยนส์"
+    }
+  ]
+}

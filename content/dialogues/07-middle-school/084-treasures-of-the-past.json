@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "084-treasures-of-the-past",
+  "characters": [
+    "grandpa-joe",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Let's wait for the rain to stop in this cave. Look, there is a cave painting on the wall! What can you see?",
+      "thai": "รอฝนหยุดในถ้ำนี้กันเถอะ ดูสิ มีภาพเขียนในถ้ำบนผนังด้วย หลานเห็นอะไรบ้าง",
+      "thaiPhonetic": "เล็ทส์ เวท ฟอร์ เดอะ เรน ทู สตาพ อิน ดิส เคฟว์ ลุค แดร์ อิซ อะ เคฟว์ เพน-ติ้ง อาน เดอะ วอลล์ วัท แคน ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I can see some animals.",
+      "thai": "ฉันเห็นสัตว์หลายตัว",
+      "thaiPhonetic": "ไอ-แคน-ซี-ซัม-แอ-นิ-เมิ่ลส์",
+      "acceptedAnswers": [
+        "animals",
+        "some animals",
+        "an animal",
+        "i can see an animal",
+        "a horse",
+        "i can see a horse",
+        "people",
+        "i can see people",
+        "i can see some people"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "Amazing! It may date back to the Stone Age! Why do you think people drew on the walls?",
+      "thai": "น่าทึ่งมาก มันอาจมีมาตั้งแต่ยุคหินเลยนะ หลานว่าทำไมคนถึงวาดรูปบนผนังล่ะ",
+      "thaiPhonetic": "อะ-เม-ซิ่ง อิท เม เดท แบ็ค ทู เดอะ สโตน เอจ วาย ดู ยู ธิงค์ พี-เพิ่ล ดรู อาน เดอะ วอลล์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "They wanted to tell a story.",
+      "thai": "พวกเขาอยากเล่าเรื่อง",
+      "thaiPhonetic": "เดย์-วาน-ทิด-ทู-เทล-อะ-สตอ-รี่",
+      "acceptedAnswers": [
+        "to tell a story",
+        "to tell stories",
+        "they wanted to tell stories",
+        "for fun",
+        "they had no paper",
+        "because they had no paper",
+        "they liked to draw",
+        "because they liked to draw",
+        "they liked art"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Maybe you're right! I think a whole tribe lived here! How did they stay warm at night?",
+      "thai": "อาจจริงก็ได้ หนูว่ามีชนเผ่าทั้งเผ่าเคยอยู่ที่นี่ ตอนกลางคืนพวกเขาทำยังไงให้อุ่น",
+      "thaiPhonetic": "เมย์-บี ยัวร์ ไรท์ ไอ ธิงค์ อะ โฮล ไทรบ์ ลิฟด์ เฮียร์ ฮาว ดิด เดย์ สเตย์ วอร์ม แอท ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "They made a fire.",
+      "thai": "พวกเขาก่อไฟ",
+      "thaiPhonetic": "เดย์-เมด-อะ-ไฟร์",
+      "acceptedAnswers": [
+        "a fire",
+        "with a fire",
+        "they had a fire",
+        "they used fire",
+        "they made a big fire",
+        "they sat by the fire",
+        "they slept near the fire",
+        "they slept by the fire",
+        "they slept close together"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "That sounds nice! Oh, I found an old stone tool! Is it a real artifact? Can I take it home?",
+      "thai": "ฟังดูดีจัง โอ๊ะ หนูเจอเครื่องมือหินเก่าๆ นี่โบราณวัตถุจริงหรือเปล่า หนูเอากลับบ้านได้ไหม",
+      "thaiPhonetic": "แดท ซาวนด์ส ไนซ์ โอ ไอ ฟาวนด์ แอน โอลด์ สโตน ทูล อิซ อิท อะ เรียล อาร์-เทอะ-แฟคท์ แคน ไอ เทค อิท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "No, we should leave it here.",
+      "thai": "ไม่ได้ เราควรวางไว้ที่นี่",
+      "thaiPhonetic": "โน-วี-ชูด-ลีฟ-อิท-เฮียร์",
+      "acceptedAnswers": [
+        "no you can't",
+        "leave it here",
+        "no leave it here",
+        "please leave it here",
+        "you should leave it here",
+        "no it's not ours",
+        "it's not ours",
+        "no we should tell someone",
+        "no put it back"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "I agree. It's part of our heritage, so we must keep it safe for everyone.",
+      "thai": "ปู่เห็นด้วย มันเป็นส่วนหนึ่งของมรดกของเรา เราต้องรักษาไว้ให้ทุกคน",
+      "thaiPhonetic": "ไอ อะ-กรี อิทส์ พาร์ท อัฟ อาวร์ เฮ-เรอะ-ทิจ โซ วี มัสท์ คีพ อิท เซฟ ฟอร์ เอฟ-วรี-วัน"
+    }
+  ]
+}

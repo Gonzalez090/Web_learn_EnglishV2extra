@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "082-cultures-around-the-world",
+  "characters": [
+    "jogger-olivia",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-1",
+      "text": "Hi! This is my first time in Thailand! What should I eat here?",
+      "thai": "สวัสดีค่ะ ฉันเพิ่งมาเมืองไทยครั้งแรก ควรกินอะไรดีคะ",
+      "thaiPhonetic": "ไฮ ดิส อิซ มาย เฟิร์สท์ ไทม์ อิน ไท-แลนด์ วัท ชูด ไอ อีท เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You should try Thai cuisine, but it's spicy!",
+      "thai": "คุณควรลองอาหารไทย แต่มันเผ็ดนะ",
+      "thaiPhonetic": "ยู-ชูด-ทราย-ไท-ควิ-ซีน-บัท-อิทส์-สไป-ซี่",
+      "acceptedAnswers": [
+        "try thai cuisine",
+        "you should try thai cuisine",
+        "thai cuisine is the best",
+        "you will love thai cuisine",
+        "thai food",
+        "try thai food",
+        "you should try thai food",
+        "try some noodles",
+        "try mango and sticky rice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "I can't wait! And I see elephants on bags, shirts, and walls! Why are they everywhere?",
+      "thai": "อยากกินแล้วค่ะ แล้วฉันก็เห็นรูปช้างบนกระเป๋า เสื้อ และกำแพง ทำไมมีอยู่ทุกที่เลยคะ",
+      "thaiPhonetic": "ไอ แคนท์ เวท แอนด์ ไอ ซี เอ-ละ-เฟิ่นท์ส อาน แบ็กส์ เชิ้ร์ทส์ แอนด์ วอลล์ส วาย อาร์ เดย์ เอฟ-วรี-แวร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The elephant is a symbol of my country.",
+      "thai": "ช้างเป็นสัญลักษณ์ของประเทศฉัน",
+      "thaiPhonetic": "ดิ-เอ-ละ-เฟิ่นท์-อิซ-อะ-ซิม-เบิ้ล-อัฟ-มาย-คัน-ทรี่",
+      "acceptedAnswers": [
+        "it's a symbol of thailand",
+        "it's a symbol of my country",
+        "elephants are a symbol of my country",
+        "the elephant is our symbol",
+        "we love elephants",
+        "because we love elephants",
+        "thai people love elephants",
+        "elephants are special here",
+        "they are special to us"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "I love them, too! Oh, it's raining outside! I'll open my umbrella now.",
+      "thai": "ฉันก็ชอบค่ะ อ้าว ข้างนอกฝนตก ฉันกางร่มตรงนี้เลยนะคะ",
+      "thaiPhonetic": "ไอ เลิฟ เด็ม ทู โอ อิทส์ เรน-นิ่ง เอาท์-ไซด์ ไอล์ โอ-เพิ่น มาย อัม-เบรล-ล่า นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Don't open it inside! It's bad luck.",
+      "thai": "อย่ากางในบ้านนะ มันโชคร้าย",
+      "thaiPhonetic": "โดนท์-โอ-เพิ่น-อิท-อิน-ไซด์-อิทส์-แบด-ลัค",
+      "acceptedAnswers": [
+        "no it's bad luck",
+        "wait it's bad luck",
+        "that's bad luck",
+        "it's bad luck to open it inside",
+        "don't open it inside",
+        "no not inside",
+        "wait don't open it",
+        "open it outside",
+        "please open it outside"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Ha ha, I always say that, too! Please try our soup before you go! Dear, tell her why it's special.",
+      "thai": "ฮ่าๆ ยายก็พูดแบบนั้นตลอด ชิมซุปของเราก่อนไปนะจ๊ะ หลานบอกเขาหน่อยว่าทำไมมันถึงพิเศษ",
+      "thaiPhonetic": "ฮา ฮา ไอ ออล-เวย์ส เซย์ แดท ทู พลีส ทราย อาวร์ ซูพ บิ-ฟอร์ ยู โก เดียร์ เทล เฮอร์ วาย อิทส์ สเปช-เชิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We pass down this recipe in my family.",
+      "thai": "บ้านเราส่งต่อสูตรนี้กันมาในครอบครัว",
+      "thaiPhonetic": "วี-แพส-ดาวน์-ดิส-เร-เซอะ-พี่-อิน-มาย-แฟม-มะ-ลี่",
+      "acceptedAnswers": [
+        "it's a recipe we pass down",
+        "we pass down the recipe",
+        "we pass down this recipe",
+        "we pass down our recipes",
+        "it's a family recipe",
+        "it's our family recipe",
+        "it's a very old recipe",
+        "it's an old family recipe",
+        "it's grandma's recipe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-9",
+      "text": "It's delicious! Now I want to learn how to make it!",
+      "thai": "อร่อยมากเลยค่ะ ตอนนี้ฉันอยากเรียนทำบ้างแล้ว",
+      "thaiPhonetic": "อิทส์ ดิ-ลิช-ชัส นาว ไอ วานท์ ทู เลิร์น ฮาว ทู เมค อิท"
+    }
+  ]
+}

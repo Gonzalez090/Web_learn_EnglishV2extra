@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "100-review-my-goals",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "It's the last day of school! Next year, you'll be in high school! How do you feel?",
+      "thai": "วันนี้เรียนวันสุดท้ายแล้ว ปีหน้าหนูก็จะขึ้นมัธยมปลายแล้ว รู้สึกยังไงจ๊ะ",
+      "thaiPhonetic": "อิทส์ เดอะ แลสท์ เดย์ อัฟ สคูล เน็กซ์ เยียร์ ยูล บี อิน ไฮ สคูล ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm ready to start a new chapter in my life.",
+      "thai": "ฉันพร้อมเริ่มบทใหม่ในชีวิตแล้ว",
+      "thaiPhonetic": "ไอม์-เร็ด-ดี้-ทู-สตาร์ท-อะ-นู-แชพ-เท่อร์-อิน-มาย-ไลฟ์",
+      "acceptedAnswers": [
+        "i'm ready for a new chapter",
+        "it's a new chapter for me",
+        "i'm excited about my new chapter",
+        "i can't wait to start a new chapter",
+        "i'm ready",
+        "i'm excited",
+        "i'm so excited",
+        "i feel excited",
+        "i can't wait"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Me too! But everything will be new, and the tests will be hard! Aren't you scared?",
+      "thai": "ฉันก็เหมือนกัน แต่ทุกอย่างจะใหม่หมด แล้วข้อสอบก็ยากด้วย เธอไม่กลัวเหรอ",
+      "thaiPhonetic": "มี ทู บัท เอฟ-วรี-ธิง วิล บี นู แอนด์ เดอะ เทสท์ส วิล บี ฮาร์ด อาร์นท์ ยู สแกร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I believe in myself, so I'm not scared anymore.",
+      "thai": "ฉันเชื่อมั่นในตัวเอง เลยไม่กลัวอีกแล้ว",
+      "thaiPhonetic": "ไอ-บิ-ลีฟ-อิน-มาย-เซลฟ์-โซ-ไอม์-นาท-สแกร์ด-เอ-นี่-มอร์",
+      "acceptedAnswers": [
+        "i believe in myself",
+        "no i believe in myself",
+        "a little but i believe in myself",
+        "not anymore i believe in myself",
+        "no i'm not",
+        "no i'm not scared",
+        "i'm not scared",
+        "not anymore",
+        "no not anymore"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "You're so brave! In my letter to myself, I wrote about my dream career. What did you write about?",
+      "thai": "เธอกล้ามากเลย ในจดหมายถึงตัวเอง ฉันเขียนเรื่องอาชีพในฝัน เธอเขียนเรื่องอะไร",
+      "thaiPhonetic": "ยัวร์ โซ เบรฟ อิน มาย เล็ท-เท่อร์ ทู มาย-เซลฟ์ ไอ โรท อะ-เบาท์ มาย ดรีม เคอะ-เรียร์ วัท ดิด ยู ไรท์ อะ-เบาท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I wrote about my family.",
+      "thai": "ฉันเขียนเรื่องครอบครัว",
+      "thaiPhonetic": "ไอ-โรท-อะ-เบาท์-มาย-แฟม-มะ-ลี่",
+      "acceptedAnswers": [
+        "my family",
+        "about my family",
+        "my friends",
+        "about my friends",
+        "i wrote about my friends",
+        "my dream",
+        "about my dream",
+        "i wrote about my dream",
+        "i wrote about my dreams"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "How nice! Oh, look at the tomatoes in our class garden! They're still so small! What should I do?",
+      "thai": "ดีจังเลย อ๊ะ ดูมะเขือเทศในสวนของห้องเราสิ ยังลูกเล็กอยู่เลย ฉันควรทำยังไงดี",
+      "thaiPhonetic": "ฮาว ไนซ์ โอ ลุค แอท เดอะ ทะ-เม-โด่วส์ อิน อาวร์ แคลส การ์-เดิ่น เดย์ร์ สติล โซ สมอล วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You need a lot of patience to grow a garden.",
+      "thai": "ปลูกสวนต้องใช้ความอดทนมาก",
+      "thaiPhonetic": "ยู-นีด-อะ-ลาท-อัฟ-เพ-เชิ่นส์-ทู-โกรว์-อะ-การ์-เดิ่น",
+      "acceptedAnswers": [
+        "you need patience",
+        "you need more patience",
+        "have some patience",
+        "you just need patience",
+        "give them time",
+        "give them more time",
+        "just wait",
+        "they need more time",
+        "wait a little longer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's true for plants and for people! I'm so proud of you all!",
+      "thai": "เรื่องนี้จริงทั้งกับต้นไม้และกับคนจ้ะ ครูภูมิใจในตัวหนูทุกคนมากเลย",
+      "thaiPhonetic": "แดทส์ ทรู ฟอร์ แพลนท์ส แอนด์ ฟอร์ พี-เพิ่ล ไอม์ โซ พราวด์ อัฟ ยู ออล"
+    }
+  ]
+}

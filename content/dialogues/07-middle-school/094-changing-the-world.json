@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "094-changing-the-world",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Because of poverty, some students have no breakfast. Hunger makes it hard to learn. How do you feel when you're hungry?",
+      "thai": "เพราะความยากจน นักเรียนบางคนไม่มีข้าวเช้ากิน ความหิวทำให้เรียนยาก ตอนหิวหนูรู้สึกยังไงจ๊ะ",
+      "thaiPhonetic": "บี-คอส อัฟ พา-เวอร์-ตี้ ซัม สตู-เดิ้นท์ส แฮฟ โน เบร็ค-ฟัสท์ ฮัง-เก้อร์ เมคส์ อิท ฮาร์ด ทู เลิร์น ฮาว ดู ยู ฟีล เว็น ยัวร์ ฮัง-กรี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I feel tired and weak.",
+      "thai": "ฉันรู้สึกเหนื่อยและไม่มีแรง",
+      "thaiPhonetic": "ไอ-ฟีล-ไท-เอิร์ด-แอนด์-วีค",
+      "acceptedAnswers": [
+        "tired",
+        "i feel tired",
+        "weak",
+        "i feel weak",
+        "sad",
+        "i feel sad",
+        "i can't think",
+        "i can't think well",
+        "i feel bad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Me too! Sara started a campaign for free breakfast at our school. What food should we give the students?",
+      "thai": "ฉันก็เหมือนกัน ซาร่าเริ่มรณรงค์เรื่องข้าวเช้าฟรีที่โรงเรียนเรา เราควรให้อาหารอะไรดี",
+      "thaiPhonetic": "มี ทู แซ-ร่า สตาร์-ทิด อะ แคม-เพน ฟอร์ ฟรี เบร็ค-ฟัสท์ แอท อาวร์ สคูล วัท ฟูด ชูด วี กิฟ เดอะ สตู-เดิ้นท์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We should give them rice and eggs.",
+      "thai": "เราควรให้ข้าวกับไข่",
+      "thaiPhonetic": "วี-ชูด-กิฟ-เด็ม-ไร้ซ์-แอนด์-เอ็กส์",
+      "acceptedAnswers": [
+        "rice and eggs",
+        "eggs",
+        "rice",
+        "milk",
+        "bread and milk",
+        "milk and fruit",
+        "fruit",
+        "we should give them milk",
+        "we should give them fruit"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Good choice! Here is our petition. We need five hundred names! Where can we find more people?",
+      "thai": "เลือกได้ดี นี่คือใบล่ารายชื่อของเรา เราต้องการห้าร้อยชื่อ ไปหาคนเพิ่มที่ไหนดี",
+      "thaiPhonetic": "กู๊ด ชอยส์ เฮียร์ อิซ อาวร์ เพอะ-ทิช-ชั่น วี นีด ไฟว์ ฮัน-เดร็ด เนมส์ แวร์ แคน วี ไฟนด์ มอร์ พี-เพิ่ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We can go to the market.",
+      "thai": "เราไปที่ตลาดได้",
+      "thaiPhonetic": "วี-แคน-โก-ทู-เดอะ-มาร์-เก็ท",
+      "acceptedAnswers": [
+        "the market",
+        "at the market",
+        "let's go to the market",
+        "at the park",
+        "in the park",
+        "we can go to the park",
+        "let's go to the park",
+        "at the bus station",
+        "online"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Great idea! And a nonprofit will help us with the food. What job do you want to do?",
+      "thai": "ความคิดดีมากจ้ะ แล้วก็มีองค์กรไม่แสวงหากำไรมาช่วยเรื่องอาหารด้วย หนูอยากทำหน้าที่อะไรจ๊ะ",
+      "thaiPhonetic": "เกรท ไอ-เดีย แอนด์ อะ นาน-พรา-ฟิท วิล เฮลพ์ อัส วิธ เดอะ ฟูด วัท จาบ ดู ยู วานท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to cook the food.",
+      "thai": "ฉันอยากทำอาหาร",
+      "thaiPhonetic": "ไอ-วานท์-ทู-คุก-เดอะ-ฟูด",
+      "acceptedAnswers": [
+        "i want to cook",
+        "i can cook",
+        "i can help cook",
+        "i want to help cook",
+        "i can wash the dishes",
+        "i want to wash the dishes",
+        "i can clean the tables",
+        "i want to clean the tables",
+        "i can carry the boxes"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Thank you! All children have human rights, and food is one of them!",
+      "thai": "ขอบใจมากจ้ะ เด็กทุกคนมีสิทธิมนุษยชน และอาหารก็เป็นหนึ่งในนั้น",
+      "thaiPhonetic": "แธงค์ ยู ออล ชิล-เดร็น แฮฟ ฮิว-เมิ่น ไรท์ส แอนด์ ฟูด อิซ วัน อัฟ เด็ม"
+    }
+  ]
+}

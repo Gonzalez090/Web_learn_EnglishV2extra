@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "092-a-kinder-neighborhood",
+  "characters": [
+    "receptionist-sophie",
+    "clerk-walter"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Hello! I'm Sophie, and I live next door now. Is this a nice place to live?",
+      "thai": "สวัสดีค่ะ ฉันโซฟี เพิ่งย้ายมาอยู่บ้านข้างๆ แถวนี้น่าอยู่ไหมคะ",
+      "thaiPhonetic": "เฮล-โล่ว ไอม์ โซ-ฟี่ แอนด์ ไอ ลิฟ เน็กซ์ ดอร์ นาว อิซ ดิส อะ ไนซ์ เพลส ทู ลิฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I love my neighborhood because everyone says hello.",
+      "thai": "ฉันรักละแวกบ้านฉันเพราะทุกคนทักทายกัน",
+      "thaiPhonetic": "ไอ-เลิฟ-มาย-เน-เบอร์-ฮุด-บี-คอส-เอฟ-วรี-วัน-เซส-เฮล-โล่ว",
+      "acceptedAnswers": [
+        "yes it's a nice neighborhood",
+        "yes it's a friendly neighborhood",
+        "i love this neighborhood",
+        "it's a quiet neighborhood",
+        "yes it is",
+        "yes everyone is nice",
+        "everyone says hello",
+        "yes everyone says hello",
+        "yes people are friendly"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "That's good to hear! I made some soup today, and this bowl is for you!",
+      "thai": "ได้ยินแบบนี้ก็ดีใจค่ะ วันนี้ฉันทำซุป ชามนี้ให้เธอนะคะ",
+      "thaiPhonetic": "แดทส์ กู๊ด ทู เฮียร์ ไอ เมด ซัม ซูพ ทู-เดย์ แอนด์ ดิส โบวล์ อิซ ฟอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "You made me soup? That's so thoughtful of you!",
+      "thai": "ทำซุปให้ฉันเหรอ ใส่ใจกันมากเลย",
+      "thaiPhonetic": "ยู-เมด-มี-ซูพ-แดทส์-โซ-ธอท-เฟิ่ล-อัฟ-ยู",
+      "acceptedAnswers": [
+        "that's so thoughtful",
+        "you're so thoughtful",
+        "how thoughtful of you",
+        "that's very thoughtful of you",
+        "thank you",
+        "thank you so much",
+        "that's so kind",
+        "you're so kind",
+        "wow thank you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "You're welcome! Why are there so many toys in front of your house today?",
+      "thai": "ยินดีค่ะ ทำไมวันนี้หน้าบ้านเธอมีของเล่นเยอะจังคะ",
+      "thaiPhonetic": "ยัวร์ เวล-เคิ่ม วาย อาร์ แดร์ โซ เม-นี่ ทอยส์ อิน ฟรันท์ อัฟ ยัวร์ เฮาส์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We're having a yard sale to sell our old toys.",
+      "thai": "เรากำลังเปิดบ้านขายของเล่นเก่า",
+      "thaiPhonetic": "เวียร์-แฮฟ-วิ่ง-อะ-ยาร์ด-เซล-ทู-เซล-อาวร์-โอลด์-ทอยส์",
+      "acceptedAnswers": [
+        "it's a yard sale",
+        "we're having a yard sale",
+        "it's for our yard sale",
+        "we have a yard sale today",
+        "we're selling our old toys",
+        "we want to sell them",
+        "we want to sell our old toys",
+        "we're selling them",
+        "they're for sale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-walter",
+      "id": "turn-7",
+      "text": "Good morning! I brought some old books for you to sell! Where can I put them?",
+      "thai": "อรุณสวัสดิ์ ฉันเอาหนังสือเก่ามาให้ขายด้วย วางตรงไหนดีล่ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ไอ บรอท ซัม โอลด์ บุคส์ ฟอร์ ยู ทู เซล แวร์ แคน ไอ พุท เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can you help me set up the tables?",
+      "thai": "ช่วยฉันจัดโต๊ะหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-เฮลพ์-มี-เซ็ท-อัพ-เดอะ-เท-เบิ้ลส์",
+      "acceptedAnswers": [
+        "help me set up a table",
+        "let's set up a table",
+        "we need to set up a table",
+        "can you help me set up a table",
+        "on the table",
+        "on this table",
+        "on the table please",
+        "right here",
+        "over there please"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-9",
+      "text": "I can help, too! Let's get ready together!",
+      "thai": "ฉันช่วยด้วยค่ะ มาเตรียมของด้วยกันนะคะ",
+      "thaiPhonetic": "ไอ แคน เฮลพ์ ทู เล็ทส์ เก็ท เร็ด-ดี้ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

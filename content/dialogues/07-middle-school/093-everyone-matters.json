@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "093-everyone-matters",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "We need one more player for our game! Who should we ask?",
+      "thai": "เกมเราขาดผู้เล่นอีกคน ชวนใครดี",
+      "thaiPhonetic": "วี นีด วัน มอร์ เพลย์-เย่อร์ ฟอร์ อาวร์ เกม ฮู ชูด วี แอสก์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's include Mia, so she won't feel lonely.",
+      "thai": "ให้มีอามาเล่นด้วยเถอะ เธอจะได้ไม่เหงา",
+      "thaiPhonetic": "เล็ทส์-อิน-คลูด-มี-อา-โซ-ชี-โวนท์-ฟีล-โลน-ลี่",
+      "acceptedAnswers": [
+        "let's include mia",
+        "we should include mia",
+        "we can include mia",
+        "let's include mia in our game",
+        "mia",
+        "let's ask mia",
+        "we should ask mia",
+        "ask mia",
+        "how about mia"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Good idea! But one boy said this game isn't for girls! What do you think?",
+      "thai": "ความคิดดี แต่มีเด็กผู้ชายคนหนึ่งบอกว่าเกมนี้ไม่ใช่ของผู้หญิง เธอว่าไง",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย บัท วัน บอย เซด ดิส เกม อิซ-เซินท์ ฟอร์ เกิร์ลส์ วัท ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Boys and girls are equal, so we all can play.",
+      "thai": "เด็กชายหญิงเท่าเทียมกัน เราทุกคนเล่นได้",
+      "thaiPhonetic": "บอยส์-แอนด์-เกิร์ลส์-อาร์-อี-เควิ่ล-โซ-วี-ออล-แคน-เพลย์",
+      "acceptedAnswers": [
+        "boys and girls are equal",
+        "we're all equal",
+        "everyone is equal",
+        "no we're all equal",
+        "that's not true",
+        "that's not fair",
+        "girls can play too",
+        "everyone can play",
+        "we all can play"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "You're right! I'll tell him that! Hey, what are you doing with your hands? It looks cool!",
+      "thai": "จริงด้วย เดี๋ยวฉันไปบอกเขา เอ๊ะ เธอทำอะไรกับมือน่ะ ดูเท่ดี",
+      "thaiPhonetic": "ยัวร์ ไรท์ ไอล์ เทล ฮิม แดท เฮ วัท อาร์ ยู ดู-อิ้ง วิธ ยัวร์ แฮนด์ส อิท ลุคส์ คูล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My friend is deaf, so I'm learning sign language.",
+      "thai": "เพื่อนฉันหูหนวก ฉันเลยเรียนภาษามือ",
+      "thaiPhonetic": "มาย-เฟรนด์-อิซ-เดฟ-โซ-ไอม์-เลิร์น-นิ่ง-ไซน์-แลง-กวิจ",
+      "acceptedAnswers": [
+        "it's for my deaf friend",
+        "my friend is deaf",
+        "i'm talking to my deaf friend",
+        "i can talk to my deaf friend",
+        "sign language",
+        "it's sign language",
+        "this is sign language",
+        "i'm learning sign language",
+        "i'm using sign language"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "That's wonderful! And you two finished all the posters already! How did you do it so fast?",
+      "thai": "ยอดเยี่ยมมากจ้ะ แล้วหนูสองคนก็ทำโปสเตอร์เสร็จหมดแล้วด้วย ทำไมเร็วจังเลยจ๊ะ",
+      "thaiPhonetic": "แดทส์ วัน-เดอร์-ฟุล แอนด์ ยู ทู ฟิน-นิชท์ ออล เดอะ โพส-เต้อร์ส ออล-เร-ดี้ ฮาว ดิด ยู ดู อิท โซ แฟสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We work side by side, so we finish faster.",
+      "thai": "เราทำงานเคียงข้างกัน เลยเสร็จเร็วขึ้น",
+      "thaiPhonetic": "วี-เวิร์ค-ไซด์-บาย-ไซด์-โซ-วี-ฟิน-นิช-แฟส-เท่อร์",
+      "acceptedAnswers": [
+        "we worked side by side",
+        "we work side by side",
+        "we did it side by side",
+        "side by side like a team",
+        "we worked together",
+        "we did it together",
+        "we helped each other",
+        "noah helped me",
+        "we are a good team"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's the best way to work! I'm so proud of you!",
+      "thai": "นั่นเป็นวิธีทำงานที่ดีที่สุดเลย ครูภูมิใจในตัวหนูมากจ้ะ",
+      "thaiPhonetic": "แดทส์ เดอะ เบสท์ เวย์ ทู เวิร์ค ไอม์ โซ พราวด์ อัฟ ยู"
+    }
+  ]
+}
