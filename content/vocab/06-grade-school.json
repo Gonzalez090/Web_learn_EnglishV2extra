@@ -1249,7 +1249,7 @@
       "audioRolePlay": "audio/roleplay/live-music.mp3",
       "stage": 6,
       "lesson": "006-booking-a-table",
-      "tags": ["music", "look-alike-concert", "look-alike-party-lights"]
+      "tags": ["music", "look-alike-concert", "look-alike-party-lights", "look-alike-laser-show"]
     },
     {
       "id": "ingredient",
@@ -2774,7 +2774,7 @@
       "audioRolePlay": "audio/roleplay/downtown.mp3",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-city", "look-alike-crosswalk"]
+      "tags": ["places", "look-alike-city", "look-alike-crosswalk", "look-alike-future-city"]
     },
     {
       "id": "convenience-store",
@@ -3299,7 +3299,7 @@
       "audioRolePlay": "audio/roleplay/light-bulb.mp3",
       "stage": 6,
       "lesson": "017-things-for-the-home",
-      "tags": ["home", "look-alike-lamp", "look-alike-light-bulb"]
+      "tags": ["home", "look-alike-lamp", "look-alike-light-bulb", "look-alike-crumpled-idea"]
     },
     {
       "id": "toilet-paper",
@@ -4324,7 +4324,7 @@
       "audioRolePlay": "audio/roleplay/blood-test.mp3",
       "stage": 6,
       "lesson": "022-seeing-the-doctor",
-      "tags": ["health", "look-alike-arm", "look-alike-shot"]
+      "tags": ["health", "look-alike-arm", "look-alike-shot", "look-alike-blood-tube"]
     },
     {
       "id": "blood-pressure",
@@ -6449,7 +6449,7 @@
       "audioRolePlay": "audio/roleplay/kettle.mp3",
       "stage": 6,
       "lesson": "032-in-your-hotel-room",
-      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-white-machine"]
+      "tags": ["kitchen", "look-alike-pot-pan", "look-alike-white-machine", "look-alike-kettle-steam"]
     },
     {
       "id": "wi-fi",
@@ -8474,7 +8474,7 @@
       "audioRolePlay": "audio/roleplay/main-idea.mp3",
       "stage": 6,
       "lesson": "042-giving-a-presentation",
-      "tags": ["school", "look-alike-lamp", "look-alike-idea", "look-alike-sticky-notes"]
+      "tags": ["school", "look-alike-lamp", "look-alike-idea", "look-alike-sticky-notes", "look-alike-crumpled-idea"]
     },
     {
       "id": "podium",
@@ -8599,7 +8599,7 @@
       "audioRolePlay": "audio/roleplay/percent.mp3",
       "stage": 6,
       "lesson": "043-facts-and-charts",
-      "tags": ["numbers", "look-alike-numbers", "look-alike-percent-sign"]
+      "tags": ["numbers", "look-alike-numbers", "look-alike-percent-sign", "look-alike-percent"]
     },
     {
       "id": "article",
@@ -10124,7 +10124,7 @@
       "audioRolePlay": "audio/roleplay/dial.mp3",
       "stage": 6,
       "lesson": "051-on-the-phone",
-      "tags": ["my-things", "look-alike-phone-number", "look-alike-phone", "look-alike-typing"]
+      "tags": ["my-things", "look-alike-phone-number", "look-alike-phone", "look-alike-typing", "look-alike-desk-phone"]
     },
     {
       "id": "signal",
@@ -11174,7 +11174,7 @@
       "audioRolePlay": "audio/roleplay/bleed.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt", "look-alike-blood"]
+      "tags": ["health", "look-alike-hurt", "look-alike-blood", "look-alike-blood-tube"]
     },
     {
       "id": "burn",
@@ -11199,7 +11199,7 @@
       "audioRolePlay": "audio/roleplay/burn.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt", "look-alike-sink"]
+      "tags": ["health", "look-alike-hurt", "look-alike-sink", "look-alike-match-flame"]
     },
     {
       "id": "choke",
@@ -12524,7 +12524,7 @@
       "audioRolePlay": "audio/roleplay/coworker.mp3",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["people", "look-alike-office", "look-alike-computer", "look-alike-table-meeting"]
+      "tags": ["people", "look-alike-office", "look-alike-computer", "look-alike-table-meeting", "look-alike-team-screen"]
     },
     {
       "id": "meeting-room",
@@ -12674,7 +12674,7 @@
       "audioRolePlay": "audio/roleplay/work-from-home.mp3",
       "stage": 6,
       "lesson": "063-at-the-office",
-      "tags": ["jobs", "look-alike-computer", "look-alike-couch"]
+      "tags": ["jobs", "look-alike-computer", "look-alike-couch", "look-alike-success-laptop"]
     },
     {
       "id": "night-shift",
@@ -13149,7 +13149,7 @@
       "audioRolePlay": "audio/roleplay/measuring-cup.mp3",
       "stage": 6,
       "lesson": "066-kitchen-tools",
-      "tags": ["kitchen", "look-alike-measure", "look-alike-oil"]
+      "tags": ["kitchen", "look-alike-measure", "look-alike-oil", "look-alike-measure-glass"]
     },
     {
       "id": "colander",
@@ -14099,7 +14099,7 @@
       "audioRolePlay": "audio/roleplay/halloween.mp3",
       "stage": 6,
       "lesson": "071-festivals-around-the-world",
-      "tags": ["party", "look-alike-costume", "look-alike-halloween-scene"]
+      "tags": ["party", "look-alike-costume", "look-alike-halloween-scene", "look-alike-vampire"]
     },
     {
       "id": "haunted-house",
@@ -14274,7 +14274,7 @@
       "audioRolePlay": "audio/roleplay/tradition.mp3",
       "stage": 6,
       "lesson": "072-thai-festivals",
-      "tags": ["party", "look-alike-family", "look-alike-kitchen", "look-alike-grandma", "look-alike-cooking", "look-alike-dumpling"]
+      "tags": ["party", "look-alike-family", "look-alike-kitchen", "look-alike-grandma", "look-alike-cooking", "look-alike-dumpling", "look-alike-women-family"]
     },
     {
       "id": "ceremony",
@@ -14324,7 +14324,7 @@
       "audioRolePlay": "audio/roleplay/celebrate.mp3",
       "stage": 6,
       "lesson": "072-thai-festivals",
-      "tags": ["party", "look-alike-party", "look-alike-champagne", "look-alike-fist-up"]
+      "tags": ["party", "look-alike-party", "look-alike-champagne", "look-alike-fist-up", "look-alike-success-laptop"]
     },
     {
       "id": "songkran",
@@ -14974,7 +14974,7 @@
       "audioRolePlay": "audio/roleplay/dance-floor.mp3",
       "stage": 6,
       "lesson": "074-special-days",
-      "tags": ["party", "look-alike-dance", "look-alike-party", "look-alike-party-lights"]
+      "tags": ["party", "look-alike-dance", "look-alike-party", "look-alike-party-lights", "look-alike-laser-show"]
     },
     {
       "id": "guest-list",
@@ -15274,7 +15274,7 @@
       "audioRolePlay": "audio/roleplay/solution.mp3",
       "stage": 6,
       "lesson": "077-solving-problems",
-      "tags": ["school", "look-alike-puzzle", "look-alike-idea", "look-alike-light-bulb"]
+      "tags": ["school", "look-alike-puzzle", "look-alike-idea", "look-alike-light-bulb", "look-alike-crumpled-idea"]
     },
     {
       "id": "decision",
@@ -15524,7 +15524,7 @@
       "audioRolePlay": "audio/roleplay/future.mp3",
       "stage": 6,
       "lesson": "078-dreams-and-goals",
-      "tags": ["time", "look-alike-thinking", "look-alike-city"]
+      "tags": ["time", "look-alike-thinking", "look-alike-city", "look-alike-future-city"]
     },
     {
       "id": "dream-job",
@@ -15824,7 +15824,7 @@
       "audioRolePlay": "audio/roleplay/history.mp3",
       "stage": 6,
       "lesson": "079-goodbye-grade-school",
-      "tags": ["school", "look-alike-book", "look-alike-building", "look-alike-city-sight"]
+      "tags": ["school", "look-alike-book", "look-alike-building", "look-alike-city-sight", "look-alike-desert-dig"]
     },
     {
       "id": "geography",
@@ -15874,7 +15874,7 @@
       "audioRolePlay": "audio/roleplay/biology.mp3",
       "stage": 6,
       "lesson": "079-goodbye-grade-school",
-      "tags": ["school", "look-alike-science-test"]
+      "tags": ["school", "look-alike-science-test", "look-alike-lab-people"]
     },
     {
       "id": "yearbook",

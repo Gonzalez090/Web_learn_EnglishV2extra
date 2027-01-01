@@ -89,7 +89,7 @@
       "searchQuery": "bungee jumping from bridge",
       "stage": 7,
       "lesson": "001-have-you-ever",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-mid-air"]
     },
     {
       "id": "backpacker",
@@ -179,7 +179,7 @@
       "searchQuery": "northern lights traveler",
       "stage": 7,
       "lesson": "001-have-you-ever",
-      "tags": ["outings", "look-alike-star", "look-alike-sunset-silhouette"]
+      "tags": ["outings", "look-alike-star", "look-alike-sunset-silhouette", "look-alike-night-stars"]
     },
     {
       "id": "already",
@@ -485,7 +485,7 @@
       "searchQuery": "magician making rabbit disappear",
       "stage": 7,
       "lesson": "003-telling-a-story",
-      "tags": ["actions", "look-alike-magic", "look-alike-suit"]
+      "tags": ["actions", "look-alike-magic", "look-alike-suit", "look-alike-headless"]
     },
     {
       "id": "trip-over",
@@ -755,7 +755,7 @@
       "searchQuery": "sad man thinking rain window",
       "stage": 7,
       "lesson": "006-what-are-you-like",
-      "tags": ["describing", "look-alike-sad", "look-alike-rain", "look-alike-umbrella"]
+      "tags": ["describing", "look-alike-sad", "look-alike-rain", "look-alike-umbrella", "look-alike-dark-clouds"]
     },
     {
       "id": "introvert",
@@ -1385,7 +1385,7 @@
       "searchQuery": "person spilled coffee broken cup",
       "stage": 7,
       "lesson": "009-strong-and-weak-points",
-      "tags": ["describing", "look-alike-broken", "look-alike-drink"]
+      "tags": ["describing", "look-alike-broken", "look-alike-drink", "look-alike-spill"]
     },
     {
       "id": "open-minded",
@@ -2285,7 +2285,7 @@
       "searchQuery": "person with telescope night sky",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["science", "look-alike-star", "look-alike-space"]
+      "tags": ["science", "look-alike-star", "look-alike-space", "look-alike-night-stars"]
     },
     {
       "id": "cosplay",
@@ -2447,7 +2447,7 @@
       "searchQuery": "child genius with equations on blackboard",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["people", "look-alike-numbers", "look-alike-grandpa"]
+      "tags": ["people", "look-alike-numbers", "look-alike-grandpa", "look-alike-einstein"]
     },
     {
       "id": "show-off",
@@ -3887,7 +3887,7 @@
       "searchQuery": "vintage rotary telephone",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["describing", "look-alike-phone-number", "look-alike-old-player"]
+      "tags": ["describing", "look-alike-phone-number", "look-alike-old-player", "look-alike-old-phone"]
     },
     {
       "id": "automatic",
@@ -4103,7 +4103,7 @@
       "searchQuery": "kids with idea building robot",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["actions", "look-alike-idea", "look-alike-sticky-notes"]
+      "tags": ["actions", "look-alike-idea", "look-alike-sticky-notes", "look-alike-crumpled-idea"]
     },
     {
       "id": "respond",
@@ -4139,7 +4139,7 @@
       "searchQuery": "human face and robot face",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["people", "look-alike-robot"]
+      "tags": ["people", "look-alike-robot", "look-alike-ape", "look-alike-cyborg", "look-alike-team-screen"]
     },
     {
       "id": "data",
@@ -4193,7 +4193,7 @@
       "searchQuery": "robot studying learning books",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science", "look-alike-robot", "look-alike-brain-model"]
+      "tags": ["science", "look-alike-robot", "look-alike-brain-model", "look-alike-cyborg"]
     },
     {
       "id": "facial-recognition",
@@ -4337,7 +4337,7 @@
       "searchQuery": "social media icons on phone",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-app-icons"]
     },
     {
       "id": "post",
@@ -4589,7 +4589,7 @@
       "searchQuery": "person in hoodie face hidden with laptop",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["describing", "look-alike-hoodie", "look-alike-computer", "look-alike-code-screen", "look-alike-hood", "look-alike-computer-dark"]
+      "tags": ["describing", "look-alike-hoodie", "look-alike-computer", "look-alike-code-screen", "look-alike-hood", "look-alike-computer-dark", "look-alike-question-head"]
     },
     {
       "id": "overshare",
@@ -6461,7 +6461,7 @@
       "searchQuery": "woman with backpack looking at horizon",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["feelings", "look-alike-tourist", "look-alike-window-seat", "look-alike-cabin"]
+      "tags": ["feelings", "look-alike-tourist", "look-alike-window-seat", "look-alike-cabin", "look-alike-look-out-window"]
     },
     {
       "id": "coastline",
@@ -9305,7 +9305,7 @@
       "searchQuery": "oil spill beach cleanup",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["sea", "look-alike-beach", "look-alike-sand", "look-alike-bend-down"]
+      "tags": ["sea", "look-alike-beach", "look-alike-sand", "look-alike-bend-down", "look-alike-barrel"]
     },
     {
       "id": "overfishing",
@@ -9593,7 +9593,7 @@
       "searchQuery": "earth atmosphere from space",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-space", "look-alike-sunset", "look-alike-globe", "look-alike-sun"]
+      "tags": ["science", "look-alike-space", "look-alike-sunset", "look-alike-globe", "look-alike-sun", "look-alike-earth-view"]
     },
     {
       "id": "carbon-footprint",
@@ -9755,7 +9755,7 @@
       "searchQuery": "filling car fuel gas station",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["vehicles", "look-alike-car", "fill-clash-burn-fuel", "look-alike-gas"]
+      "tags": ["vehicles", "look-alike-car", "fill-clash-burn-fuel", "look-alike-gas", "look-alike-barrel"]
     },
     {
       "id": "coal",
@@ -10088,7 +10088,7 @@
       "thaiMeaning": "ห้องปฏิบัติการ / ห้องแล็บ",
       "thaiPhonetic": "แล-บระ-ทอ-รี่",
       "ipa": "/ˈlæbrətɔːri/",
-      "exampleSentence": {"en": "The scientists work in a clean, white laboratory.", "th": "นักวิทยาศาสตร์ทำงานในห้องแล็บสีขาวสะอาด"},
+      "exampleSentence": {"en": "The scientist works in a laboratory full of glass bottles.", "th": "นักวิทยาศาสตร์คนนี้ทำงานในห้องแล็บที่เต็มไปด้วยขวดแก้ว"},
       "substitutes": ["lab"],
       "phrase": {"en": "We can't eat or drink in the laboratory.", "th": "เรากินหรือดื่มในห้องแล็บไม่ได้", "thaiPhonetic": "วี-แคนท์-อีท-ออร์-ดริงค์-อิน-เดอะ-แล-บระ-ทอ-รี่"},
       "rolePlay": {"characterId": "brother-max", "en": "I'm thirsty! Can I drink my juice in here?", "th": "หิวน้ำจัง ดื่มน้ำผลไม้ในนี้ได้ไหม", "thaiPhonetic": "ไอม์ เธิร์ส-ตี้ แคน ไอ ดริงค์ มาย จูส อิน เฮียร์", "acceptedAnswers": ["no, this is a laboratory", "not in the laboratory", "you can't drink in the laboratory"]},
@@ -10097,7 +10097,7 @@
       "searchQuery": "school science laboratory",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["places", "look-alike-science-test"]
+      "tags": ["places", "look-alike-science-test", "look-alike-lab-people", "look-alike-blood-tube"]
     },
     {
       "id": "test-tube",
@@ -10106,7 +10106,7 @@
       "thaiMeaning": "หลอดทดลอง",
       "thaiPhonetic": "เทสท์-ทูบ",
       "ipa": "/ˈtest tuːb/",
-      "exampleSentence": {"en": "The blue water in the test tube turned red.", "th": "น้ำสีฟ้าในหลอดทดลองกลายเป็นสีแดง"},
+      "exampleSentence": {"en": "The water in each test tube is a different color.", "th": "น้ำในหลอดทดลองแต่ละหลอดมีสีไม่เหมือนกัน"},
       "substitutes": [],
       "phrase": {"en": "Can you hold this test tube for me?", "th": "ช่วยถือหลอดทดลองนี้ให้หน่อยได้ไหม", "thaiPhonetic": "แคน-ยู-โฮลด์-ดิส-เทสท์-ทูบ-ฟอร์-มี"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I want to help! What can I do?", "th": "ฉันอยากช่วย ให้ทำอะไรได้บ้าง", "thaiPhonetic": "ไอ วานท์ ทู เฮลพ์ วัท แคน ไอ ดู", "acceptedAnswers": ["please hold this test tube", "wash the test tubes, please", "you can fill the test tube"]},
@@ -10115,7 +10115,7 @@
       "searchQuery": "test tube with colored liquid",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["science", "look-alike-science-test"]
+      "tags": ["science", "look-alike-science-test", "look-alike-lab-people", "look-alike-blood-tube"]
     },
     {
       "id": "beaker",
@@ -10124,7 +10124,7 @@
       "thaiMeaning": "บีกเกอร์",
       "thaiPhonetic": "บี-เค่อร์",
       "ipa": "/ˈbiːkər/",
-      "exampleSentence": {"en": "She filled the beaker with hot water.", "th": "เธอเติมน้ำร้อนลงในบีกเกอร์"},
+      "exampleSentence": {"en": "She filled the beaker with clean water.", "th": "เธอเติมน้ำสะอาดลงในบีกเกอร์"},
       "substitutes": [],
       "phrase": {"en": "I'm sorry, but I broke a beaker.", "th": "ขอโทษจริงๆ ฉันทำบีกเกอร์แตก", "thaiPhonetic": "ไอม์-ซา-รี่-บัท-ไอ-โบรค-อะ-บี-เค่อร์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "I heard a loud noise! What happened?", "th": "ครูได้ยินเสียงดัง เกิดอะไรขึ้นจ๊ะ", "thaiPhonetic": "ไอ เฮิร์ด อะ เลาด์ นอยซ์ วัท แฮพ-เพ่นด์", "acceptedAnswers": ["i dropped a beaker", "the beaker broke", "sorry, i broke the beaker"]},
@@ -10133,7 +10133,7 @@
       "searchQuery": "glass beaker lab",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["science", "look-alike-science-test"]
+      "tags": ["science", "look-alike-science-test", "look-alike-lab-people", "look-alike-measure-glass"]
     },
     {
       "id": "lab-coat",
@@ -10142,16 +10142,16 @@
       "thaiMeaning": "เสื้อกาวน์ห้องแล็บ",
       "thaiPhonetic": "แล็บ-โค้ท",
       "ipa": "/ˈlæb koʊt/",
-      "exampleSentence": {"en": "A long white lab coat keeps your clothes clean.", "th": "เสื้อกาวน์ขาวตัวยาวช่วยให้เสื้อผ้าไม่เปื้อน"},
+      "exampleSentence": {"en": "A long white lab coat keeps my clothes clean.", "th": "เสื้อกาวน์สีขาวตัวยาวช่วยให้เสื้อผ้าของฉันไม่เปื้อน"},
       "substitutes": [],
       "phrase": {"en": "I look like a real scientist in this lab coat.", "th": "ใส่เสื้อกาวน์ตัวนี้แล้วฉันดูเหมือนนักวิทยาศาสตร์จริงๆ", "thaiPhonetic": "ไอ-ลุค-ไลค์-อะ-เรียล-ไซ-เอ็น-ทิสท์-อิน-ดิส-แล็บ-โค้ท"},
       "rolePlay": {"characterId": "mom-emma", "en": "Look at you! What are you wearing today?", "th": "ดูลูกสิ วันนี้ใส่อะไรมาเนี่ย", "thaiPhonetic": "ลุค แอท ยู วัท อาร์ ยู แวร์-ริ่ง ทู-เดย์", "acceptedAnswers": ["it's my lab coat", "a lab coat for science class", "i have a new lab coat"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "student wearing white lab coat",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["clothes", "look-alike-doctor"]
+      "tags": ["clothes", "look-alike-doctor", "look-alike-lab-people"]
     },
     {
       "id": "chemical",
@@ -10160,7 +10160,7 @@
       "thaiMeaning": "สารเคมี",
       "thaiPhonetic": "เค-มิ-เคิ่ล",
       "ipa": "/ˈkemɪkəl/",
-      "exampleSentence": {"en": "Bleach is a strong chemical that can burn your skin.", "th": "น้ำยาฟอกขาวเป็นสารเคมีแรงที่กัดผิวได้"},
+      "exampleSentence": {"en": "Be careful! The chemical in this barrel can catch fire.", "th": "ระวังนะ! สารเคมีในถังนี้ติดไฟได้"},
       "substitutes": [],
       "phrase": {"en": "Don't touch that chemical without gloves.", "th": "อย่าจับสารเคมีนั้นถ้าไม่ใส่ถุงมือ", "thaiPhonetic": "โดนท์-ทัช-แดท-เค-มิ-เคิ่ล-วิ-เดาท์-กลัฟส์"},
       "rolePlay": {"characterId": "friend-leo", "en": "What is in this bottle? Can I open it?", "th": "ในขวดนี้คืออะไร ฉันเปิดได้ไหม", "thaiPhonetic": "วัท อิซ อิน ดิส บา-เดิ้ล แคน ไอ โอ-เพิ่น อิท", "acceptedAnswers": ["no, it's a chemical", "be careful, it's a dangerous chemical", "don't open it, it's a chemical"]},
@@ -10169,7 +10169,7 @@
       "searchQuery": "chemical bottle warning label",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["science", "look-alike-bottle", "fill-clash-lab-stuff"]
+      "tags": ["science", "look-alike-bottle", "fill-clash-lab-stuff", "look-alike-barrel"]
     },
     {
       "id": "magnifying-glass",
@@ -10178,7 +10178,7 @@
       "thaiMeaning": "แว่นขยาย",
       "thaiPhonetic": "แมก-นิ-ไฟ-อิ้ง-แกลส",
       "ipa": "/ˈmæɡnɪfaɪɪŋ ɡlæs/",
-      "exampleSentence": {"en": "The detective looked at the hair with a magnifying glass.", "th": "นักสืบส่องเส้นผมด้วยแว่นขยาย"},
+      "exampleSentence": {"en": "We looked at the globe with a magnifying glass.", "th": "เราส่องดูลูกโลกด้วยแว่นขยาย"},
       "substitutes": [],
       "phrase": {"en": "You can see the ant's legs with a magnifying glass.", "th": "ใช้แว่นขยายแล้วจะเห็นขามดได้", "thaiPhonetic": "ยู-แคน-ซี-ดิ-แอนท์ส-เล็กส์-วิธ-อะ-แมก-นิ-ไฟ-อิ้ง-แกลส"},
       "rolePlay": {"characterId": "sister-lily", "en": "I can't see its legs. This ant is too small!", "th": "ฉันมองไม่เห็นขามันเลย มดตัวนี้เล็กเกินไป", "thaiPhonetic": "ไอ แคนท์ ซี อิทส์ เล็กส์ ดิส แอนท์ อิซ ทู สมอล", "acceptedAnswers": ["use a magnifying glass", "try this magnifying glass", "you need a magnifying glass"]},
@@ -10187,7 +10187,7 @@
       "searchQuery": "child with magnifying glass",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["science", "look-alike-magnifier"]
+      "tags": ["science", "look-alike-magnifier", "look-alike-microscope-kid", "look-alike-globe"]
     },
     {
       "id": "mixture",
@@ -10196,7 +10196,7 @@
       "thaiMeaning": "ส่วนผสม",
       "thaiPhonetic": "มิกซ์-เช่อร์",
       "ipa": "/ˈmɪkstʃər/",
-      "exampleSentence": {"en": "The mixture turned into pink foam.", "th": "ส่วนผสมกลายเป็นฟองสีชมพู"},
+      "exampleSentence": {"en": "She stirred the paint until the mixture turned pink.", "th": "เธอคนสีจนส่วนผสมกลายเป็นสีชมพู"},
       "substitutes": [],
       "phrase": {"en": "Our mixture smells terrible! What did you put in it?", "th": "ส่วนผสมของเราเหม็นมาก เธอใส่อะไรลงไป", "thaiPhonetic": "อาวร์-มิกซ์-เช่อร์-สเมลส์-เท-เรอะ-เบิ้ล-วัท-ดิด-ยู-พุท-อิน-อิท"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Why are you holding your nose?", "th": "ทำไมเธอบีบจมูกอยู่ล่ะ", "thaiPhonetic": "วาย อาร์ ยู โฮล-ดิ้ง ยัวร์ โนส", "acceptedAnswers": ["the mixture smells bad", "what a terrible mixture", "now the mixture is green"]},
@@ -10205,7 +10205,7 @@
       "searchQuery": "colorful chemical mixture flask",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["science", "look-alike-stir-mix", "fill-clash-lab-stuff"]
+      "tags": ["science", "look-alike-stir-mix", "fill-clash-lab-stuff", "look-alike-pink-paint"]
     },
     {
       "id": "lab-partner",
@@ -10214,16 +10214,16 @@
       "thaiMeaning": "คู่ทำแล็บ",
       "thaiPhonetic": "แล็บ-พาร์ท-เน่อร์",
       "ipa": "/ˈlæb ˌpɑːrtnər/",
-      "exampleSentence": {"en": "My lab partner writes while I measure.", "th": "คู่ทำแล็บของฉันจดขณะที่ฉันวัด"},
+      "exampleSentence": {"en": "My lab partner points at the screen while I type.", "th": "คู่ทำแล็บของฉันชี้ที่หน้าจอ ส่วนฉันเป็นคนพิมพ์"},
       "substitutes": [],
       "phrase": {"en": "Do you want to be my lab partner today?", "th": "วันนี้มาเป็นคู่ทำแล็บกับฉันไหม", "thaiPhonetic": "ดู-ยู-วานท์-ทู-บี-มาย-แล็บ-พาร์ท-เน่อร์-ทู-เดย์"},
       "rolePlay": {"characterId": "friend-leo", "en": "I don't have anyone to work with today.", "th": "วันนี้ฉันไม่มีใครทำงานด้วยเลย", "thaiPhonetic": "ไอ โดนท์ แฮฟ เอ-นี่-วัน ทู เวิร์ค วิธ ทู-เดย์", "acceptedAnswers": ["you can be my lab partner", "i need a lab partner too", "let's be lab partners"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "two students science experiment together",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["people", "look-alike-science-test"]
+      "tags": ["people", "look-alike-science-test", "look-alike-team-screen", "look-alike-code-screen"]
     },
     {
       "id": "explode",
@@ -10232,7 +10232,7 @@
       "thaiMeaning": "ระเบิด",
       "thaiPhonetic": "อิคส์-โพลด",
       "ipa": "/ɪkˈsploʊd/",
-      "exampleSentence": {"en": "The balloon will explode if it gets too hot.", "th": "ลูกโป่งจะระเบิดถ้าร้อนเกินไป"},
+      "exampleSentence": {"en": "I saw the gas tank explode!", "th": "ฉันเห็นถังแก๊สระเบิด!"},
       "substitutes": ["blow up"],
       "phrase": {"en": "Will it explode if I add more?", "th": "ถ้าฉันใส่เพิ่ม มันจะระเบิดไหม", "thaiPhonetic": "วิล-อิท-อิคส์-โพลด-อิฟ-ไอ-แอด-มอร์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Be careful! Only add one spoon of powder.", "th": "ระวังนะจ๊ะ ใส่ผงแค่ช้อนเดียวพอ", "thaiPhonetic": "บี แคร์-ฟุล โอน-ลี่ แอด วัน สปูน อัฟ พาว-เด้อร์", "acceptedAnswers": ["is it going to explode", "i don't want it to explode", "could it explode"]},
@@ -10241,7 +10241,7 @@
       "searchQuery": "explosion science experiment smoke",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["actions", "look-alike-fire"]
+      "tags": ["actions", "look-alike-fire", "look-alike-big-fire"]
     },
     {
       "id": "sample",
@@ -10259,7 +10259,7 @@
       "searchQuery": "water sample collecting river",
       "stage": 7,
       "lesson": "071-in-the-science-lab",
-      "tags": ["science", "look-alike-water", "fill-clash-lab-stuff"]
+      "tags": ["science", "look-alike-water", "fill-clash-lab-stuff", "look-alike-blood-tube"]
     },
     {
       "id": "hypothesis",
@@ -10268,7 +10268,7 @@
       "thaiMeaning": "สมมติฐาน",
       "thaiPhonetic": "ไฮ-พา-เธอะ-ซิส",
       "ipa": "/haɪˈpɑːθəsɪs/",
-      "exampleSentence": {"en": "First, write a hypothesis, and then test it.", "th": "ก่อนอื่นเขียนสมมติฐาน แล้วค่อยทดสอบ"},
+      "exampleSentence": {"en": "I have a question, so first I need a hypothesis to test.", "th": "ฉันมีคำถาม เพราะฉะนั้นอย่างแรกต้องมีสมมติฐานไว้ทดสอบ"},
       "substitutes": [],
       "phrase": {"en": "My hypothesis is that plants grow faster with music.", "th": "สมมติฐานของฉันคือพืชโตเร็วขึ้นเมื่อฟังเพลง", "thaiPhonetic": "มาย-ไฮ-พา-เธอะ-ซิส-อิซ-แดท-แพลนท์ส-โกรว์-แฟส-เท่อร์-วิธ-มิว-สิค"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What do you think will happen to the plants?", "th": "หนูคิดว่าต้นไม้จะเป็นยังไงจ๊ะ", "thaiPhonetic": "วัท ดู ยู ธิงค์ วิล แฮพ-เพ่น ทู เดอะ แพลนท์ส", "acceptedAnswers": ["my hypothesis is that they will grow", "here is my hypothesis", "i have a hypothesis about that"]},
@@ -10277,7 +10277,7 @@
       "searchQuery": "student writing science notebook plants",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-thinking"]
+      "tags": ["science", "look-alike-thinking", "look-alike-question-mark", "look-alike-question-head"]
     },
     {
       "id": "result",
@@ -10286,7 +10286,7 @@
       "thaiMeaning": "ผลลัพธ์",
       "thaiPhonetic": "ริ-ซัลท์",
       "ipa": "/rɪˈzʌlt/",
-      "exampleSentence": {"en": "The doctor will call you with the result tomorrow.", "th": "หมอจะโทรแจ้งผลพรุ่งนี้"},
+      "exampleSentence": {"en": "I got the result of my test, and it was one hundred percent!", "th": "ผมได้ผลสอบแล้ว ได้เต็มร้อยเลย!"},
       "substitutes": [],
       "phrase": {"en": "We did it twice and got the same result.", "th": "เราทำสองครั้งและได้ผลเหมือนเดิม", "thaiPhonetic": "วี-ดิด-อิท-ทไวซ์-แอนด์-กาท-เดอะ-เซม-ริ-ซัลท์"},
       "rolePlay": {"characterId": "boss-linda", "en": "Are you sure your answer is right?", "th": "แน่ใจเหรอคะว่าคำตอบถูก", "thaiPhonetic": "อาร์ ยู ชัวร์ ยัวร์ แอน-เซ่อร์ อิซ ไรท์", "acceptedAnswers": ["yes, we got the same result", "yes, the result is clear", "look at the result"]},
@@ -10295,7 +10295,7 @@
       "searchQuery": "student recording experiment results",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-chart"]
+      "tags": ["science", "look-alike-chart", "look-alike-percent"]
     },
     {
       "id": "prove",
@@ -10304,7 +10304,7 @@
       "thaiMeaning": "พิสูจน์",
       "thaiPhonetic": "พรูฟ",
       "ipa": "/pruːv/",
-      "exampleSentence": {"en": "He can prove that he was at home last night.", "th": "เขาพิสูจน์ได้ว่าเมื่อคืนอยู่บ้าน"},
+      "exampleSentence": {"en": "This fingerprint can prove that he was in the room.", "th": "ลายนิ้วมือนี้พิสูจน์ได้ว่าเขาเคยอยู่ในห้องนั้น"},
       "substitutes": [],
       "phrase": {"en": "I can prove that ice floats on water.", "th": "ฉันพิสูจน์ได้ว่าน้ำแข็งลอยน้ำ", "thaiPhonetic": "ไอ-แคน-พรูฟ-แดท-ไอซ์-โฟลทส์-อาน-วอ-เด้อร์"},
       "rolePlay": {"characterId": "brother-max", "en": "I don't believe you! Ice is heavy!", "th": "ไม่เชื่อหรอก น้ำแข็งมันหนักนะ", "thaiPhonetic": "ไอ โดนท์ บิ-ลีฟ ยู ไอซ์ อิซ เฮฟ-วี่", "acceptedAnswers": ["i can prove it", "let me prove it", "watch, i will prove it to you"]},
@@ -10313,7 +10313,7 @@
       "searchQuery": "ice floating in glass of water",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-ice"]
+      "tags": ["science", "look-alike-ice", "look-alike-fingerprint"]
     },
     {
       "id": "find-out",
@@ -10322,7 +10322,7 @@
       "thaiMeaning": "ค้นหาจนรู้คำตอบ",
       "thaiPhonetic": "ไฟนด์-เอาท์",
       "ipa": "/faɪnd ˈaʊt/",
-      "exampleSentence": {"en": "She wants to find out who sent the flowers.", "th": "เธออยากรู้ให้ได้ว่าใครส่งดอกไม้มา"},
+      "exampleSentence": {"en": "He wants to find out what the leaf looks like up close.", "th": "เขาอยากรู้ให้ได้ว่าใบไม้ดูใกล้ๆ แล้วหน้าตาเป็นยังไง"},
       "substitutes": [],
       "phrase": {"en": "Let's try it and find out what happens.", "th": "ลองดูแล้วมาดูกันว่าจะเกิดอะไรขึ้น", "thaiPhonetic": "เล็ทส์-ทราย-อิท-แอนด์-ไฟนด์-เอาท์-วัท-แฮพ-เพ่นส์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "What happens if we put soap in the milk?", "th": "ถ้าใส่สบู่ลงในนม จะเกิดอะไรขึ้น", "thaiPhonetic": "วัท แฮพ-เพ่นส์ อิฟ วี พุท โซพ อิน เดอะ มิลค์", "acceptedAnswers": ["let's find out", "i don't know, let's find out", "we can find out right now"]},
@@ -10331,7 +10331,7 @@
       "searchQuery": "kids doing science experiment curious",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["actions", "look-alike-experiment"]
+      "tags": ["actions", "look-alike-experiment", "look-alike-microscope-kid", "look-alike-fingerprint"]
     },
     {
       "id": "trial-and-error",
@@ -10340,7 +10340,7 @@
       "thaiMeaning": "ลองผิดลองถูก",
       "thaiPhonetic": "ทราย-เอิ่ล-แอนด์-เออ-เร่อร์",
       "ipa": "/ˌtraɪəl ən ˈerər/",
-      "exampleSentence": {"en": "The cook found the perfect soup by trial and error.", "th": "พ่อครัวได้ซุปที่ลงตัวจากการลองผิดลองถูก"},
+      "exampleSentence": {"en": "She threw away many ideas and found the best one by trial and error.", "th": "เธอทิ้งไปหลายไอเดีย แล้วเจออันที่ดีที่สุดจากการลองผิดลองถูก"},
       "substitutes": [],
       "phrase": {"en": "I learned to fix bikes by trial and error.", "th": "ฉันซ่อมจักรยานเป็นจากการลองผิดลองถูก", "thaiPhonetic": "ไอ-เลิร์นด์-ทู-ฟิกซ์-ไบคส์-บาย-ทราย-เอิ่ล-แอนด์-เออ-เร่อร์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Who taught you to fix bikes?", "th": "ใครสอนเธอซ่อมจักรยาน", "thaiPhonetic": "ฮู ทอท ยู ทู ฟิกซ์ ไบคส์", "acceptedAnswers": ["nobody, just trial and error", "i learned by trial and error", "it was trial and error"]},
@@ -10349,7 +10349,7 @@
       "searchQuery": "person fixing bicycle trying",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-bike"]
+      "tags": ["science", "look-alike-bike", "look-alike-crumpled-idea"]
     },
     {
       "id": "turn-into",
@@ -10367,7 +10367,7 @@
       "searchQuery": "water freezing into ice",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["actions", "look-alike-ice"]
+      "tags": ["actions", "look-alike-ice", "look-alike-cocoon"]
     },
     {
       "id": "success",
@@ -10376,7 +10376,7 @@
       "thaiMeaning": "ความสำเร็จ",
       "thaiPhonetic": "เซิค-เซส",
       "ipa": "/səkˈses/",
-      "exampleSentence": {"en": "The party was a big success, and everyone had fun.", "th": "งานปาร์ตี้สำเร็จมาก ทุกคนสนุก"},
+      "exampleSentence": {"en": "Yes! My first online sale was a big success!", "th": "เย้! การขายออนไลน์ครั้งแรกของฉันประสบความสำเร็จมาก!"},
       "substitutes": [],
       "phrase": {"en": "Our rocket flew! The test was a success.", "th": "จรวดของเราบินได้ การทดสอบสำเร็จ", "thaiPhonetic": "อาวร์-รา-เคิท-ฟลู-เดอะ-เทสท์-วัซ-อะ-เซิค-เซส"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "How did your rocket test go?", "th": "ทดสอบจรวดเป็นยังไงบ้างหลาน", "thaiPhonetic": "ฮาว ดิด ยัวร์ รา-เคิท เทสท์ โก", "acceptedAnswers": ["it was a success", "a big success, grandpa", "our test was a success"]},
@@ -10385,7 +10385,7 @@
       "searchQuery": "kids celebrating model rocket",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-rocket"]
+      "tags": ["science", "look-alike-rocket", "look-alike-success-laptop"]
     },
     {
       "id": "curiosity",
@@ -10394,7 +10394,7 @@
       "thaiMeaning": "ความอยากรู้อยากเห็น",
       "thaiPhonetic": "เคียว-รี-อา-เซอะ-ที่",
       "ipa": "/ˌkjʊriˈɑːsəti/",
-      "exampleSentence": {"en": "The cat's curiosity got it stuck in a box.", "th": "ความอยากรู้ของแมวทำให้มันติดอยู่ในกล่อง"},
+      "exampleSentence": {"en": "The cat looked through the fence out of curiosity.", "th": "แมวมองลอดรั้วมาเพราะความอยากรู้อยากเห็น"},
       "substitutes": [],
       "phrase": {"en": "I opened the box out of curiosity.", "th": "ฉันเปิดกล่องเพราะความอยากรู้", "thaiPhonetic": "ไอ-โอ-เพิ่นด์-เดอะ-บากซ์-เอาท์-อัฟ-เคียว-รี-อา-เซอะ-ที่"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why did you open my box?", "th": "ทำไมเปิดกล่องของพ่อล่ะ", "thaiPhonetic": "วาย ดิด ยู โอ-เพิ่น มาย บากซ์", "acceptedAnswers": ["out of curiosity", "sorry, it was just curiosity", "my curiosity was too strong"]},
@@ -10403,7 +10403,7 @@
       "searchQuery": "curious cat looking in box",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["feelings", "look-alike-box"]
+      "tags": ["feelings", "look-alike-box", "look-alike-cat-peek"]
     },
     {
       "id": "method",
@@ -10412,7 +10412,7 @@
       "thaiMeaning": "วิธีการ",
       "thaiPhonetic": "เม-เธิด",
       "ipa": "/ˈmeθəd/",
-      "exampleSentence": {"en": "Her method for learning words is to sing them.", "th": "วิธีจำคำศัพท์ของเธอคือร้องเป็นเพลง"},
+      "exampleSentence": {"en": "Grandma taught me an easy method for making a warm scarf.", "th": "คุณยายสอนวิธีง่ายๆ ในการถักผ้าพันคออุ่นๆ ให้ฉัน"},
       "substitutes": [],
       "phrase": {"en": "This method is too slow, so let's try another one.", "th": "วิธีนี้ช้าเกินไป ลองวิธีอื่นกันเถอะ", "thaiPhonetic": "ดิส-เม-เธิด-อิซ-ทู-สโลว์-โซ-เล็ทส์-ทราย-อะ-นะ-เธ่อร์-วัน"},
       "rolePlay": {"characterId": "classmate-noah", "en": "We only finished two, and it took an hour!", "th": "เราทำเสร็จแค่สองอัน ใช้เวลาไปตั้งชั่วโมง", "thaiPhonetic": "วี โอน-ลี่ ฟิน-นิชท์ ทู แอนด์ อิท ทุค แอน อาว-เว่อร์", "acceptedAnswers": ["we need a new method", "let's try a different method", "this method is too slow"]},
@@ -10421,7 +10421,7 @@
       "searchQuery": "steps plan on whiteboard",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-list"]
+      "tags": ["science", "look-alike-list", "look-alike-knit"]
     },
     {
       "id": "theory",
@@ -10439,7 +10439,7 @@
       "searchQuery": "person thinking theory blackboard",
       "stage": 7,
       "lesson": "072-lets-do-an-experiment",
-      "tags": ["science", "look-alike-thinking"]
+      "tags": ["science", "look-alike-thinking", "look-alike-einstein"]
     },
     {
       "id": "solid",
@@ -10457,7 +10457,7 @@
       "searchQuery": "ice cubes solid",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-ice"]
+      "tags": ["science", "look-alike-ice", "look-alike-ice-block"]
     },
     {
       "id": "gas",
@@ -10466,7 +10466,7 @@
       "thaiMeaning": "แก๊ส / ก๊าซ",
       "thaiPhonetic": "แก๊ส",
       "ipa": "/ɡæs/",
-      "exampleSentence": {"en": "Water becomes a gas when it boils.", "th": "น้ำกลายเป็นก๊าซเมื่อเดือด"},
+      "exampleSentence": {"en": "The gas in these balloons makes them float.", "th": "แก๊สในลูกโป่งพวกนี้ทำให้มันลอยได้"},
       "substitutes": [],
       "phrase": {"en": "We put gas in the balloon to make it fly.", "th": "เราใส่แก๊สในลูกโป่งให้มันลอย", "thaiPhonetic": "วี-พุท-แก๊ส-อิน-เดอะ-บะ-ลูน-ทู-เมค-อิท-ฟลาย"},
       "rolePlay": {"characterId": "sister-lily", "en": "How does this balloon stay up?", "th": "ลูกโป่งลอยอยู่ได้ยังไง", "thaiPhonetic": "ฮาว ดัส ดิส บะ-ลูน สเตย์ อัพ", "acceptedAnswers": ["there is gas inside", "it's full of gas", "the gas makes it fly"]},
@@ -10529,7 +10529,7 @@
       "searchQuery": "scuba diver oxygen tank",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-tree"]
+      "tags": ["science", "look-alike-tree", "look-alike-diver", "look-alike-deep-dive"]
     },
     {
       "id": "gravity",
@@ -10538,7 +10538,7 @@
       "thaiMeaning": "แรงโน้มถ่วง",
       "thaiPhonetic": "แกร-เวอะ-ที่",
       "ipa": "/ˈɡrævəti/",
-      "exampleSentence": {"en": "Gravity pulls everything down to the ground.", "th": "แรงโน้มถ่วงดึงทุกอย่างลงพื้น"},
+      "exampleSentence": {"en": "Gravity pulls the skydivers down to the ground.", "th": "แรงโน้มถ่วงดึงนักกระโดดร่มลงสู่พื้นดิน"},
       "substitutes": [],
       "phrase": {"en": "I didn't drop my phone. Gravity did it!", "th": "ฉันไม่ได้ทำโทรศัพท์ตก แรงโน้มถ่วงต่างหาก", "thaiPhonetic": "ไอ-ดิด-เดินท์-ดราพ-มาย-โฟน-แกร-เวอะ-ที่-ดิด-อิท"},
       "rolePlay": {"characterId": "mom-emma", "en": "Did you drop your phone again?", "th": "ทำโทรศัพท์ตกอีกแล้วเหรอลูก", "thaiPhonetic": "ดิด ยู ดราพ ยัวร์ โฟน อะ-เกน", "acceptedAnswers": ["no, gravity did it", "it was gravity, mom", "blame gravity, not me"]},
@@ -10547,7 +10547,7 @@
       "searchQuery": "apple falling from tree",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-apple"]
+      "tags": ["science", "look-alike-apple", "look-alike-skydive", "look-alike-mid-air"]
     },
     {
       "id": "friction",
@@ -10556,7 +10556,7 @@
       "thaiMeaning": "แรงเสียดทาน",
       "thaiPhonetic": "ฟริค-ชั่น",
       "ipa": "/ˈfrɪkʃən/",
-      "exampleSentence": {"en": "Friction makes a rolling ball slow down.", "th": "แรงเสียดทานทำให้ลูกบอลที่กลิ้งช้าลง"},
+      "exampleSentence": {"en": "Friction makes the match catch fire.", "th": "แรงเสียดทานทำให้ไม้ขีดติดไฟ"},
       "substitutes": [],
       "phrase": {"en": "Rub your hands together, and friction makes them warm.", "th": "ถูมือเข้าด้วยกัน แล้วแรงเสียดทานจะทำให้อุ่น", "thaiPhonetic": "รับ-ยัวร์-แฮนด์ส-ทู-เก็ด-เธ่อร์-แอนด์-ฟริค-ชั่น-เมคส์-เด็ม-วอร์ม"},
       "rolePlay": {"characterId": "brother-max", "en": "My hands are so cold! What can I do?", "th": "มือฉันเย็นมากเลย ทำยังไงดี", "thaiPhonetic": "มาย แฮนด์ส อาร์ โซ โคลด์ วัท แคน ไอ ดู", "acceptedAnswers": ["use friction, rub your hands", "friction will make them warm", "rub them, friction makes heat"]},
@@ -10565,7 +10565,7 @@
       "searchQuery": "rubbing hands together warm",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-hand"]
+      "tags": ["science", "look-alike-hand", "look-alike-match-flame"]
     },
     {
       "id": "evaporate",
@@ -10574,7 +10574,7 @@
       "thaiMeaning": "ระเหย",
       "thaiPhonetic": "อิ-แวป-เพอะ-เรท",
       "ipa": "/ɪˈvæpəreɪt/",
-      "exampleSentence": {"en": "The sun makes the puddles evaporate.", "th": "แดดทำให้แอ่งน้ำระเหยไป"},
+      "exampleSentence": {"en": "When you boil water, it starts to evaporate.", "th": "เวลาต้มน้ำ น้ำจะเริ่มระเหย"},
       "substitutes": [],
       "phrase": {"en": "The water will evaporate, so we don't need a towel.", "th": "เดี๋ยวน้ำก็ระเหย เราไม่ต้องใช้ผ้าเช็ด", "thaiPhonetic": "เดอะ-วอ-เด้อร์-วิล-อิ-แวป-เพอะ-เรท-โซ-วี-โดนท์-นีด-อะ-ทาว-เอิ่ล"},
       "rolePlay": {"characterId": "staff-ken", "en": "There is water on the table! Do you need a towel?", "th": "มีน้ำบนโต๊ะ เอาผ้าเช็ดไหมครับ", "thaiPhonetic": "แดร์ อิซ วอ-เด้อร์ อาน เดอะ เท-เบิ้ล ดู ยู นีด อะ ทาว-เอิ่ล", "acceptedAnswers": ["no, it will evaporate", "it's hot, so it will evaporate", "don't worry, it'll evaporate soon"]},
@@ -10583,7 +10583,7 @@
       "searchQuery": "puddle drying in sun",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-puddle-boots"]
+      "tags": ["science", "look-alike-puddle-boots", "look-alike-kettle-steam"]
     },
     {
       "id": "metal",
@@ -10592,7 +10592,7 @@
       "thaiMeaning": "โลหะ",
       "thaiPhonetic": "เม-เทิ่ล",
       "ipa": "/ˈmetəl/",
-      "exampleSentence": {"en": "The gate is made of heavy metal.", "th": "ประตูรั้วทำจากโลหะหนัก"},
+      "exampleSentence": {"en": "The pipe and the tools are all made of metal.", "th": "ท่อกับเครื่องมือทั้งหมดทำจากโลหะ"},
       "substitutes": [],
       "phrase": {"en": "Don't put metal in the microwave, or it will spark.", "th": "อย่าใส่โลหะในไมโครเวฟ ไม่งั้นจะเกิดประกายไฟ", "thaiPhonetic": "โดนท์-พุท-เม-เทิ่ล-อิน-เดอะ-ไม-โคร-เวฟ-ออร์-อิท-วิล-สปาร์ค"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Can I heat my soup with the spoon in it?", "th": "อุ่นซุปทั้งที่มีช้อนอยู่ข้างในได้ไหม", "thaiPhonetic": "แคน ไอ ฮีท มาย ซูพ วิธ เดอะ สปูน อิน อิท", "acceptedAnswers": ["no, the spoon is metal", "you can't heat metal", "take it out, it's metal"]},
@@ -10601,7 +10601,7 @@
       "searchQuery": "metal spoon and fork",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-cutlery"]
+      "tags": ["science", "look-alike-cutlery", "look-alike-wrench"]
     },
     {
       "id": "static-electricity",
@@ -10610,7 +10610,7 @@
       "thaiMeaning": "ไฟฟ้าสถิต",
       "thaiPhonetic": "สแต-ทิค-อิ-เล็ค-ทริ-เซอะ-ที่",
       "ipa": "/ˌstætɪk ɪˌlekˈtrɪsəti/",
-      "exampleSentence": {"en": "The balloon stuck to the wall with static electricity.", "th": "ลูกโป่งติดผนังด้วยไฟฟ้าสถิต"},
+      "exampleSentence": {"en": "Static electricity made her hair stand up.", "th": "ไฟฟ้าสถิตทำให้ผมของเธอชี้ตั้ง"},
       "substitutes": [],
       "phrase": {"en": "My hair is standing up because of static electricity.", "th": "ผมฉันตั้งเพราะไฟฟ้าสถิต", "thaiPhonetic": "มาย-แฮร์-อิซ-สแตน-ดิ้ง-อัพ-บี-คอส-อัฟ-สแต-ทิค-อิ-เล็ค-ทริ-เซอะ-ที่"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Ha ha! What happened to your hair?", "th": "ฮ่าๆ ผมเธอเป็นอะไรไป", "thaiPhonetic": "ฮา ฮา วัท แฮพ-เพ่นด์ ทู ยัวร์ แฮร์", "acceptedAnswers": ["it's static electricity", "static electricity did this", "i have static electricity in my hair"]},
@@ -10619,7 +10619,7 @@
       "searchQuery": "static electricity hair balloon",
       "stage": 7,
       "lesson": "073-what-things-are-made-of",
-      "tags": ["science", "look-alike-balloon"]
+      "tags": ["science", "look-alike-balloon", "look-alike-hair-up"]
     },
     {
       "id": "inventor",
@@ -10628,7 +10628,7 @@
       "thaiMeaning": "นักประดิษฐ์",
       "thaiPhonetic": "อิน-เว็น-เท่อร์",
       "ipa": "/ɪnˈventər/",
-      "exampleSentence": {"en": "The inventor of the telephone was Alexander Bell.", "th": "นักประดิษฐ์โทรศัพท์คืออเล็กซานเดอร์ เบลล์"},
+      "exampleSentence": {"en": "Thomas Edison was a famous American inventor.", "th": "โทมัส เอดิสันเป็นนักประดิษฐ์ชาวอเมริกันที่มีชื่อเสียง"},
       "substitutes": [],
       "phrase": {"en": "I want to be an inventor and build flying shoes.", "th": "ฉันอยากเป็นนักประดิษฐ์และสร้างรองเท้าบินได้", "thaiPhonetic": "ไอ-วานท์-ทู-บี-แอน-อิน-เว็น-เท่อร์-แอนด์-บิลด์-ฟลาย-อิ้ง-ชูส์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "What do you want to be when you grow up?", "th": "โตขึ้นหลานอยากเป็นอะไร", "thaiPhonetic": "วัท ดู ยู วานท์ ทู บี เว็น ยู โกรว์ อัพ", "acceptedAnswers": ["i want to be an inventor", "an inventor, grandpa", "a famous inventor"]},
@@ -10637,7 +10637,7 @@
       "searchQuery": "inventor in workshop",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["jobs", "look-alike-workshop"]
+      "tags": ["jobs", "look-alike-workshop", "look-alike-einstein"]
     },
     {
       "id": "chemist",
@@ -10646,16 +10646,16 @@
       "thaiMeaning": "นักเคมี",
       "thaiPhonetic": "เค-มิสท์",
       "ipa": "/ˈkemɪst/",
-      "exampleSentence": {"en": "The chemist mixed two powders to make a new color.", "th": "นักเคมีผสมผงสองชนิดให้เกิดสีใหม่"},
+      "exampleSentence": {"en": "The chemist is checking the color of the red liquid.", "th": "นักเคมีกำลังตรวจสีของของเหลวสีแดง"},
       "substitutes": [],
       "phrase": {"en": "My aunt is a chemist who makes new perfumes.", "th": "ป้าของฉันเป็นนักเคมีที่คิดน้ำหอมใหม่ๆ", "thaiPhonetic": "มาย-แอนท์-อิซ-อะ-เค-มิสท์-ฮู-เมคส์-นู-เพอร์-ฟิวม์ส"},
       "rolePlay": {"characterId": "barista-chloe", "en": "You smell so nice! Where did you get that perfume?", "th": "กลิ่นหอมจังเลยค่ะ ได้น้ำหอมมาจากไหนคะ", "thaiPhonetic": "ยู สเมล โซ ไนซ์ แวร์ ดิด ยู เก็ท แดท เพอร์-ฟิวม์", "acceptedAnswers": ["my aunt is a chemist", "a chemist made it for me", "from my aunt, she's a chemist"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "chemist working in lab",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["jobs", "look-alike-science-test"]
+      "tags": ["jobs", "look-alike-science-test", "look-alike-lab-people"]
     },
     {
       "id": "dna",
@@ -10682,7 +10682,7 @@
       "thaiMeaning": "วิวัฒนาการ",
       "thaiPhonetic": "เอ-เวอะ-ลู-ชั่น",
       "ipa": "/ˌevəˈluːʃən/",
-      "exampleSentence": {"en": "Evolution gave the giraffe its long neck.", "th": "วิวัฒนาการทำให้ยีราฟมีคอยาว"},
+      "exampleSentence": {"en": "Evolution is a slow change that takes millions of years.", "th": "วิวัฒนาการคือการเปลี่ยนแปลงช้าๆ ที่ใช้เวลาหลายล้านปี"},
       "substitutes": [],
       "phrase": {"en": "We learned about evolution in science class today.", "th": "วันนี้เราเรียนเรื่องวิวัฒนาการในวิชาวิทยาศาสตร์", "thaiPhonetic": "วี-เลิร์นด์-อะ-เบาท์-เอ-เวอะ-ลู-ชั่น-อิน-ไซ-เอินส์-แคลส-ทู-เดย์"},
       "rolePlay": {"characterId": "mom-emma", "en": "What did you learn at school today?", "th": "วันนี้เรียนอะไรที่โรงเรียนลูก", "thaiPhonetic": "วัท ดิด ยู เลิร์น แอท สคูล ทู-เดย์", "acceptedAnswers": ["we learned about evolution", "all about evolution", "evolution, it was so cool"]},
@@ -10691,7 +10691,7 @@
       "searchQuery": "human evolution silhouettes",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["science", "look-alike-silhouette"]
+      "tags": ["science", "look-alike-silhouette", "look-alike-ape"]
     },
     {
       "id": "archaeologist",
@@ -10700,16 +10700,16 @@
       "thaiMeaning": "นักโบราณคดี",
       "thaiPhonetic": "อาร์-คี-อา-เลอะ-จิสท์",
       "ipa": "/ˌɑːrkiˈɑːlədʒɪst/",
-      "exampleSentence": {"en": "The archaeologist found an old pot under the sand.", "th": "นักโบราณคดีพบหม้อเก่าใต้ผืนทราย"},
+      "exampleSentence": {"en": "The archaeologist is drawing the old walls he found under the sand.", "th": "นักโบราณคดีกำลังวาดกำแพงเก่าที่เขาพบใต้ทราย"},
       "substitutes": [],
       "phrase": {"en": "I love old things, so I want to be an archaeologist.", "th": "ฉันชอบของเก่า เลยอยากเป็นนักโบราณคดี", "thaiPhonetic": "ไอ-เลิฟ-โอลด์-ธิงส์-โซ-ไอ-วานท์-ทู-บี-แอน-อาร์-คี-อา-เลอะ-จิสท์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "You really love my old coins, don't you?", "th": "หนูชอบเหรียญเก่าของลุงจริงๆ ใช่ไหม", "thaiPhonetic": "ยู เรีย-ลี่ เลิฟ มาย โอลด์ คอยนส์ โดนท์ ยู", "acceptedAnswers": ["yes, i want to be an archaeologist", "i will be an archaeologist one day", "yes, my mom is an archaeologist"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "archaeologist digging site",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["jobs", "look-alike-sand"]
+      "tags": ["jobs", "look-alike-sand", "look-alike-desert-dig"]
     },
     {
       "id": "penicillin",
@@ -10727,7 +10727,7 @@
       "searchQuery": "penicillin medicine pills",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["health", "look-alike-medicine"]
+      "tags": ["health", "look-alike-medicine", "look-alike-capsule"]
     },
     {
       "id": "by-accident",
@@ -10736,7 +10736,7 @@
       "thaiMeaning": "โดยบังเอิญ / ไม่ได้ตั้งใจ",
       "thaiPhonetic": "บาย-แอ็ค-ซิ-เดิ้นท์",
       "ipa": "/baɪ ˈæksədənt/",
-      "exampleSentence": {"en": "He found the cave by accident while he was hiking.", "th": "เขาเจอถ้ำโดยบังเอิญตอนเดินป่า"},
+      "exampleSentence": {"en": "I knocked over the glass by accident.", "th": "ฉันทำแก้วล้มโดยไม่ได้ตั้งใจ"},
       "substitutes": ["accidentally"],
       "phrase": {"en": "I deleted your photo by accident. I'm so sorry!", "th": "ฉันลบรูปเธอโดยไม่ตั้งใจ ขอโทษจริงๆ", "thaiPhonetic": "ไอ-ดิ-ลี-ทิด-ยัวร์-โฟ-โต้-บาย-แอ็ค-ซิ-เดิ้นท์-ไอม์-โซ-ซา-รี่"},
       "rolePlay": {"characterId": "sister-lily", "en": "Where is my photo? Did you delete it?", "th": "รูปฉันหายไปไหน เธอลบเหรอ", "thaiPhonetic": "แวร์ อิซ มาย โฟ-โต้ ดิด ยู ดิ-ลีท อิท", "acceptedAnswers": ["sorry, it was by accident", "i did it by accident", "yes, but by accident"]},
@@ -10745,7 +10745,7 @@
       "searchQuery": "sorry person holding phone",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["describing", "look-alike-apologize"]
+      "tags": ["describing", "look-alike-apologize", "look-alike-spill"]
     },
     {
       "id": "laser",
@@ -10754,7 +10754,7 @@
       "thaiMeaning": "เลเซอร์",
       "thaiPhonetic": "เล-เซ่อร์",
       "ipa": "/ˈleɪzər/",
-      "exampleSentence": {"en": "The doctor used a laser to fix her eyes.", "th": "หมอใช้เลเซอร์รักษาตาให้เธอ"},
+      "exampleSentence": {"en": "The laser show filled the dark room with color.", "th": "การแสดงแสงเลเซอร์ทำให้ห้องมืดเต็มไปด้วยสีสัน"},
       "substitutes": [],
       "phrase": {"en": "My cat loves to chase the red laser.", "th": "แมวของฉันชอบไล่จับแสงเลเซอร์สีแดง", "thaiPhonetic": "มาย-แคท-เลิฟส์-ทู-เชส-เดอะ-เร็ด-เล-เซ่อร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why is your cat running up the wall?", "th": "ทำไมแมวเธอวิ่งขึ้นกำแพง", "thaiPhonetic": "วาย อิซ ยัวร์ แคท รัน-นิ่ง อัพ เดอะ วอลล์", "acceptedAnswers": ["it's chasing the laser", "she loves the laser", "i'm playing with a laser"]},
@@ -10763,7 +10763,7 @@
       "searchQuery": "cat chasing red laser dot",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["science", "look-alike-cat"]
+      "tags": ["science", "look-alike-cat", "look-alike-laser-show", "look-alike-light-beam"]
     },
     {
       "id": "nobel-prize",
@@ -10772,7 +10772,7 @@
       "thaiMeaning": "รางวัลโนเบล",
       "thaiPhonetic": "โน-เบล-ไพรซ์",
       "ipa": "/noʊˌbel ˈpraɪz/",
-      "exampleSentence": {"en": "Marie Curie won the Nobel Prize two times.", "th": "มารี คูรี ได้รางวัลโนเบลสองครั้ง"},
+      "exampleSentence": {"en": "This gold medal is given to people who win the Nobel Prize.", "th": "เหรียญทองนี้มอบให้คนที่ได้รับรางวัลโนเบล"},
       "substitutes": [],
       "phrase": {"en": "My dream is to win a Nobel Prize for science.", "th": "ความฝันของฉันคือได้รางวัลโนเบลด้านวิทยาศาสตร์", "thaiPhonetic": "มาย-ดรีม-อิซ-ทู-วิน-อะ-โน-เบล-ไพรซ์-ฟอร์-ไซ-เอินส์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You work so hard in science! What is your dream?", "th": "หนูตั้งใจเรียนวิทย์มากเลย ความฝันคืออะไรจ๊ะ", "thaiPhonetic": "ยู เวิร์ค โซ ฮาร์ด อิน ไซ-เอินส์ วัท อิซ ยัวร์ ดรีม", "acceptedAnswers": ["i want to win a nobel prize", "a nobel prize", "to get the nobel prize one day"]},
@@ -10781,7 +10781,7 @@
       "searchQuery": "gold medal nobel prize",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["science", "look-alike-trophy"]
+      "tags": ["science", "look-alike-trophy", "look-alike-gold-medal"]
     },
     {
       "id": "prototype",
@@ -10790,7 +10790,7 @@
       "thaiMeaning": "ต้นแบบ",
       "thaiPhonetic": "โพร-เทอะ-ไทพ์",
       "ipa": "/ˈproʊtətaɪp/",
-      "exampleSentence": {"en": "The first prototype of the car had only three wheels.", "th": "รถต้นแบบคันแรกมีแค่สามล้อ"},
+      "exampleSentence": {"en": "This is the first prototype of our robot car.", "th": "นี่คือต้นแบบคันแรกของรถหุ่นยนต์ของเรา"},
       "substitutes": [],
       "phrase": {"en": "This is just a prototype, so it doesn't look pretty.", "th": "นี่เป็นแค่ต้นแบบ เลยยังไม่สวย", "thaiPhonetic": "ดิส-อิซ-จัสท์-อะ-โพร-เทอะ-ไทพ์-โซ-อิท-ดัส-เซินท์-ลุค-พริ-ดี้"},
       "rolePlay": {"characterId": "boss-linda", "en": "Your robot is made of old boxes! Is it finished?", "th": "หุ่นยนต์ทำจากกล่องเก่านี่คะ เสร็จแล้วเหรอ", "thaiPhonetic": "ยัวร์ โร-บาท อิซ เมด อัฟ โอลด์ บาก-ซิซ อิซ อิท ฟิน-นิชท์", "acceptedAnswers": ["no, it's a prototype", "it's only a prototype", "not yet, this is the prototype"]},
@@ -10817,7 +10817,7 @@
       "searchQuery": "satellite orbiting earth",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-space"]
+      "tags": ["science", "look-alike-space", "look-alike-planets"]
     },
     {
       "id": "solar-system",
@@ -10835,7 +10835,7 @@
       "searchQuery": "solar system model planets",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-balloon"]
+      "tags": ["science", "look-alike-balloon", "look-alike-planets"]
     },
     {
       "id": "blast-off",
@@ -10853,7 +10853,7 @@
       "searchQuery": "rocket launch fire smoke",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-rocket"]
+      "tags": ["science", "look-alike-rocket", "look-alike-shuttle"]
     },
     {
       "id": "mission",
@@ -10862,7 +10862,7 @@
       "thaiMeaning": "ภารกิจ",
       "thaiPhonetic": "มิช-ชั่น",
       "ipa": "/ˈmɪʃən/",
-      "exampleSentence": {"en": "The team's mission is to bring rocks back from Mars.", "th": "ภารกิจของทีมคือนำหินกลับมาจากดาวอังคาร"},
+      "exampleSentence": {"en": "Their mission is to explore Mars.", "th": "ภารกิจของพวกเขาคือสำรวจดาวอังคาร"},
       "substitutes": [],
       "phrase": {"en": "Our mission is to find water on the moon.", "th": "ภารกิจของเราคือหาน้ำบนดวงจันทร์", "thaiPhonetic": "อาวร์-มิช-ชั่น-อิซ-ทู-ไฟนด์-วอ-เด้อร์-อาน-เดอะ-มูน"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Captain, why are we going to the moon?", "th": "กัปตัน เราไปดวงจันทร์ทำไมครับ", "thaiPhonetic": "แคพ-เทิ่น วาย อาร์ วี โก-อิ้ง ทู เดอะ มูน", "acceptedAnswers": ["our mission is to find water", "it's a secret mission", "we have an important mission"]},
@@ -10871,7 +10871,7 @@
       "searchQuery": "astronaut team walking",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-space", "fill-clash-first-moon"]
+      "tags": ["science", "look-alike-space", "fill-clash-first-moon", "look-alike-astronaut", "look-alike-mars-land"]
     },
     {
       "id": "outer-space",
@@ -10889,7 +10889,7 @@
       "searchQuery": "earth seen from space",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-space", "fill-clash-in-space"]
+      "tags": ["science", "look-alike-space", "fill-clash-in-space", "look-alike-earth-view", "look-alike-space-clouds"]
     },
     {
       "id": "zero-gravity",
@@ -10898,7 +10898,7 @@
       "thaiMeaning": "สภาพไร้น้ำหนัก",
       "thaiPhonetic": "ซี-โร่-แกร-เวอะ-ที่",
       "ipa": "/ˌzɪroʊ ˈɡrævəti/",
-      "exampleSentence": {"en": "In zero gravity, water floats like little balls.", "th": "ในสภาพไร้น้ำหนัก น้ำจะลอยเป็นลูกกลมเล็กๆ"},
+      "exampleSentence": {"en": "In zero gravity, an astronaut can float like a balloon.", "th": "ในสภาพไร้น้ำหนัก นักบินอวกาศลอยได้เหมือนลูกโป่ง"},
       "substitutes": [],
       "phrase": {"en": "You can't walk in zero gravity, so you just float.", "th": "ในสภาพไร้น้ำหนักเดินไม่ได้ ก็เลยลอยไปมา", "thaiPhonetic": "ยู-แคนท์-วอล์ค-อิน-ซี-โร่-แกร-เวอะ-ที่-โซ-ยู-จัสท์-โฟลท"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why don't astronauts walk in their spaceship?", "th": "ทำไมนักบินอวกาศไม่เดินในยาน", "thaiPhonetic": "วาย โดนท์ แอส-เทรอะ-นอทส์ วอล์ค อิน แดร์ สเปซ-ชิพ", "acceptedAnswers": ["because of zero gravity", "they're in zero gravity", "they float in zero gravity"]},
@@ -10907,7 +10907,7 @@
       "searchQuery": "astronaut floating inside spacecraft",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-space", "fill-clash-in-space"]
+      "tags": ["science", "look-alike-space", "fill-clash-in-space", "look-alike-astronaut"]
     },
     {
       "id": "shooting-star",
@@ -10925,7 +10925,7 @@
       "searchQuery": "shooting star night sky",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["nature", "look-alike-star"]
+      "tags": ["nature", "look-alike-star", "look-alike-night-stars"]
     },
     {
       "id": "eclipse",
@@ -10943,7 +10943,7 @@
       "searchQuery": "solar eclipse",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["nature", "look-alike-sun"]
+      "tags": ["nature", "look-alike-sun", "look-alike-planets", "look-alike-moon-phases"]
     },
     {
       "id": "moon-landing",
@@ -10961,7 +10961,7 @@
       "searchQuery": "astronaut on moon flag",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["science", "look-alike-moon", "fill-clash-first-moon"]
+      "tags": ["science", "look-alike-moon", "fill-clash-first-moon", "look-alike-astronaut"]
     },
     {
       "id": "surface",
@@ -10970,7 +10970,7 @@
       "thaiMeaning": "พื้นผิว",
       "thaiPhonetic": "เซอร์-ฟิส",
       "ipa": "/ˈsɜːrfɪs/",
-      "exampleSentence": {"en": "The surface of the moon is covered with dust.", "th": "พื้นผิวดวงจันทร์ปกคลุมด้วยฝุ่น"},
+      "exampleSentence": {"en": "The surface of Mars is covered with red dust and rocks.", "th": "พื้นผิวดาวอังคารปกคลุมไปด้วยฝุ่นและหินสีแดง"},
       "substitutes": [],
       "phrase": {"en": "You can see big holes on the surface of the moon.", "th": "เธอมองเห็นหลุมใหญ่ๆ บนพื้นผิวดวงจันทร์ได้", "thaiPhonetic": "ยู-แคน-ซี-บิ๊ก-โฮลส์-อาน-เดอะ-เซอร์-ฟิส-อัฟ-เดอะ-มูน"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "What can I see with this telescope?", "th": "กล้องนี้ส่องเห็นอะไรได้บ้าง", "thaiPhonetic": "วัท แคน ไอ ซี วิธ ดิส เท-ละ-สโคป", "acceptedAnswers": ["the surface of the moon", "you can see the moon's surface", "holes on its surface"]},
@@ -10979,7 +10979,7 @@
       "searchQuery": "moon surface close up",
       "stage": 7,
       "lesson": "076-journey-into-space",
-      "tags": ["nature", "look-alike-moon"]
+      "tags": ["nature", "look-alike-moon", "look-alike-mars-land"]
     },
     {
       "id": "in-the-future",
@@ -10988,7 +10988,7 @@
       "thaiMeaning": "ในอนาคต",
       "thaiPhonetic": "อิน-เดอะ-ฟิว-เช่อร์",
       "ipa": "/ɪn ðə ˈfjuːtʃər/",
-      "exampleSentence": {"en": "What do you want to be in the future?", "th": "ในอนาคตเธออยากเป็นอะไร"},
+      "exampleSentence": {"en": "What will our city look like in the future?", "th": "ในอนาคต เมืองของเราจะหน้าตาเป็นยังไงนะ"},
       "substitutes": [],
       "phrase": {"en": "In the future, I want to live by the sea.", "th": "ในอนาคต ฉันอยากอยู่ริมทะเล", "thaiPhonetic": "อิน-เดอะ-ฟิว-เช่อร์-ไอ-วานท์-ทู-ลิฟ-บาย-เดอะ-ซี"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Do you like living in this busy city?", "th": "เธอชอบอยู่ในเมืองวุ่นวายนี้ไหม", "thaiPhonetic": "ดู ยู ไลค์ ลิฟ-วิ่ง อิน ดิส บิ-ซี่ ซิท-ตี้", "acceptedAnswers": ["yes, but in the future i'll move", "in the future, i'll live by the sea", "i want a beach house in the future"]},
@@ -10997,7 +10997,7 @@
       "searchQuery": "futuristic city skyline",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["time", "look-alike-city", "fill-clash-how-sure"]
+      "tags": ["time", "look-alike-city", "fill-clash-how-sure", "look-alike-future-city"]
     },
     {
       "id": "probably",
@@ -11006,16 +11006,16 @@
       "thaiMeaning": "น่าจะ / คงจะ",
       "thaiPhonetic": "พรา-เบอะ-บลี่",
       "ipa": "/ˈprɑːbəbli/",
-      "exampleSentence": {"en": "It's getting dark and windy, so it will probably rain.", "th": "ฟ้ามืดและลมแรง ฝนคงจะตก"},
+      "exampleSentence": {"en": "Look at those dark clouds. It will probably rain.", "th": "ดูเมฆดำๆ พวกนั้นสิ ฝนน่าจะตก"},
       "substitutes": [],
       "phrase": {"en": "I'll probably be a little late for dinner.", "th": "ฉันน่าจะไปกินข้าวเย็นช้านิดหน่อย", "thaiPhonetic": "ไอล์-พรา-เบอะ-บลี่-บี-อะ-ลิ-เดิ้ล-เลท-ฟอร์-ดิน-เน่อร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Will you be home by six?", "th": "ลูกจะถึงบ้านก่อนหกโมงไหม", "thaiPhonetic": "วิล ยู บี โฮม บาย ซิกซ์", "acceptedAnswers": ["i'll probably be late", "probably not, mom", "probably, if the bus is fast"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person checking watch in traffic",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["describing", "look-alike-hurry", "fill-clash-how-sure"]
+      "tags": ["describing", "look-alike-hurry", "fill-clash-how-sure", "look-alike-dark-clouds", "look-alike-gray-sky"]
     },
     {
       "id": "definitely",
@@ -11024,7 +11024,7 @@
       "thaiMeaning": "แน่นอน",
       "thaiPhonetic": "เดฟ-เฟอะ-นิท-ลี่",
       "ipa": "/ˈdefənətli/",
-      "exampleSentence": {"en": "This is definitely my bag because my name is on it.", "th": "นี่กระเป๋าฉันแน่นอน เพราะมีชื่อฉันติดอยู่"},
+      "exampleSentence": {"en": "Yes! I will definitely come to your party!", "th": "ได้เลย! ฉันจะไปงานปาร์ตี้ของเธอแน่นอน!"},
       "substitutes": [],
       "phrase": {"en": "I will definitely come to your birthday party!", "th": "ฉันไปงานวันเกิดเธอแน่นอน", "thaiPhonetic": "ไอ-วิล-เดฟ-เฟอะ-นิท-ลี่-คัม-ทู-ยัวร์-เบิร์ธ-เดย์-พาร์-ตี้"},
       "rolePlay": {"characterId": "sister-lily", "en": "Are you coming to my party on Sunday?", "th": "วันอาทิตย์เธอจะมางานปาร์ตี้ฉันไหม", "thaiPhonetic": "อาร์ ยู คัม-มิ่ง ทู มาย พาร์-ตี้ อาน ซัน-เดย์", "acceptedAnswers": ["yes, definitely", "i'm definitely coming", "definitely, i can't wait"]},
@@ -11042,7 +11042,7 @@
       "thaiMeaning": "เป็นไปไม่ได้",
       "thaiPhonetic": "อิม-พา-เซอะ-เบิ้ล",
       "ipa": "/ɪmˈpɑːsəbəl/",
-      "exampleSentence": {"en": "It is impossible to be in two places at once.", "th": "เป็นไปไม่ได้ที่จะอยู่สองที่พร้อมกัน"},
+      "exampleSentence": {"en": "It is impossible to build this triangle in real life.", "th": "เป็นไปไม่ได้ที่จะสร้างสามเหลี่ยมนี้ขึ้นมาจริงๆ"},
       "substitutes": [],
       "phrase": {"en": "It's impossible to finish all this homework tonight.", "th": "ไม่มีทางทำการบ้านทั้งหมดนี้เสร็จคืนนี้ได้", "thaiPhonetic": "อิทส์-อิม-พา-เซอะ-เบิ้ล-ทู-ฟิน-นิช-ออล-ดิส-โฮม-เวิร์ค-ทู-ไนท์"},
       "rolePlay": {"characterId": "brother-max", "en": "Can you play after you finish your homework?", "th": "ทำการบ้านเสร็จแล้วมาเล่นได้ไหม", "thaiPhonetic": "แคน ยู เพลย์ แอฟ-เท่อร์ ยู ฟิน-นิช ยัวร์ โฮม-เวิร์ค", "acceptedAnswers": ["sorry, it's impossible tonight", "that's impossible, i have too much", "no, it's impossible to finish"]},
@@ -11051,7 +11051,7 @@
       "searchQuery": "student with huge pile of books",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["describing", "look-alike-homework"]
+      "tags": ["describing", "look-alike-homework", "look-alike-triangle"]
     },
     {
       "id": "someday",
@@ -11060,7 +11060,7 @@
       "thaiMeaning": "สักวันหนึ่ง",
       "thaiPhonetic": "ซัม-เดย์",
       "ipa": "/ˈsʌmdeɪ/",
-      "exampleSentence": {"en": "He is still young, but someday he will be a great singer.", "th": "เขายังเด็ก แต่สักวันเขาจะเป็นนักร้องที่เก่งมาก"},
+      "exampleSentence": {"en": "He is still young, but someday he will be a pilot.", "th": "เขายังเด็ก แต่สักวันหนึ่งเขาจะเป็นนักบิน"},
       "substitutes": ["one day"],
       "phrase": {"en": "I hope I can visit Mars someday.", "th": "ฉันหวังว่าจะได้ไปดาวอังคารสักวัน", "thaiPhonetic": "ไอ-โฮพ-ไอ-แคน-วิซ-ซิท-มาร์ส-ซัม-เดย์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You love space! What is your big dream?", "th": "หนูชอบอวกาศมาก ความฝันใหญ่คืออะไรจ๊ะ", "thaiPhonetic": "ยู เลิฟ สเปซ วัท อิซ ยัวร์ บิ๊ก ดรีม", "acceptedAnswers": ["i'll go to mars someday", "someday i'll be an astronaut", "i want to fly a rocket someday"]},
@@ -11069,7 +11069,7 @@
       "searchQuery": "child looking at stars",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["time", "look-alike-sky", "fill-clash-how-sure"]
+      "tags": ["time", "look-alike-sky", "fill-clash-how-sure", "look-alike-toy-plane"]
     },
     {
       "id": "no-longer",
@@ -11078,7 +11078,7 @@
       "thaiMeaning": "ไม่...อีกต่อไป",
       "thaiPhonetic": "โน-ลอง-เก้อร์",
       "ipa": "/ˌnoʊ ˈlɔːŋɡər/",
-      "exampleSentence": {"en": "The shop is closed, so we can no longer buy its cakes.", "th": "ร้านปิดไปแล้ว เราเลยซื้อเค้กร้านนี้ไม่ได้อีกต่อไป"},
+      "exampleSentence": {"en": "Most people no longer use phones like these.", "th": "คนส่วนใหญ่ไม่ใช้โทรศัพท์แบบนี้อีกต่อไปแล้ว"},
       "substitutes": ["not anymore"],
       "phrase": {"en": "I no longer use cash because I pay by phone.", "th": "ฉันไม่ใช้เงินสดแล้ว เพราะจ่ายด้วยมือถือ", "thaiPhonetic": "ไอ-โน-ลอง-เก้อร์-ยูส-แคช-บี-คอส-ไอ-เพย์-บาย-โฟน"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Don't you have any coins in your pocket?", "th": "ในกระเป๋าไม่มีเหรียญเลยเหรอหนู", "thaiPhonetic": "โดนท์ ยู แฮฟ เอ-นี่ คอยนส์ อิน ยัวร์ พา-เคิท", "acceptedAnswers": ["no, i no longer use cash", "i no longer carry coins", "sorry, i no longer need them"]},
@@ -11087,7 +11087,7 @@
       "searchQuery": "paying with smartphone at shop",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["time", "look-alike-smartphone"]
+      "tags": ["time", "look-alike-smartphone", "look-alike-old-phone", "look-alike-desk-phone"]
     },
     {
       "id": "time-machine",
@@ -11105,7 +11105,7 @@
       "searchQuery": "time machine fantasy clock",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["stories", "look-alike-clock"]
+      "tags": ["stories", "look-alike-clock", "look-alike-old-machine"]
     },
     {
       "id": "smart-home",
@@ -11114,16 +11114,16 @@
       "thaiMeaning": "บ้านอัจฉริยะ",
       "thaiPhonetic": "สมาร์ท-โฮม",
       "ipa": "/ˌsmɑːrt ˈhoʊm/",
-      "exampleSentence": {"en": "In a smart home, the lights turn on when you speak.", "th": "ในบ้านอัจฉริยะ ไฟจะเปิดเมื่อเราพูด"},
+      "exampleSentence": {"en": "In a smart home, you can turn on the lights with your phone.", "th": "ในบ้านอัจฉริยะ เราเปิดไฟด้วยโทรศัพท์ได้"},
       "substitutes": [],
       "phrase": {"en": "We live in a smart home, so I just ask for light.", "th": "เราอยู่บ้านอัจฉริยะ แค่พูดขอไฟก็ติด", "thaiPhonetic": "วี-ลิฟ-อิน-อะ-สมาร์ท-โฮม-โซ-ไอ-จัสท์-แอสก์-ฟอร์-ไลท์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Who turned on the lights? Nobody moved!", "th": "ใครเปิดไฟน่ะ ไม่มีใครขยับเลย", "thaiPhonetic": "ฮู เทิร์นด์ อาน เดอะ ไลท์ส โน-บา-ดี้ มูฟด์", "acceptedAnswers": ["it's a smart home, grandma", "i did, this is a smart home", "our smart home did it"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "smart home control tablet",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["home", "look-alike-tablet"]
+      "tags": ["home", "look-alike-tablet", "look-alike-phone-house", "look-alike-app-icons"]
     },
     {
       "id": "high-tech",
@@ -11132,7 +11132,7 @@
       "thaiMeaning": "ไฮเทค / ล้ำสมัย",
       "thaiPhonetic": "ไฮ-เทค",
       "ipa": "/ˌhaɪ ˈtek/",
-      "exampleSentence": {"en": "The high-tech hospital uses robots to carry medicine.", "th": "โรงพยาบาลไฮเทคใช้หุ่นยนต์ขนยา"},
+      "exampleSentence": {"en": "This high-tech car has six big wheels.", "th": "รถไฮเทคคันนี้มีล้อใหญ่หกล้อ"},
       "substitutes": [],
       "phrase": {"en": "My new school is so high-tech that robots clean it.", "th": "โรงเรียนใหม่ของฉันไฮเทคมากจนมีหุ่นยนต์ทำความสะอาด", "thaiPhonetic": "มาย-นู-สคูล-อิซ-โซ-ไฮ-เทค-แดท-โร-บาทส์-คลีน-อิท"},
       "rolePlay": {"characterId": "dad-tom", "en": "What is your new school like?", "th": "โรงเรียนใหม่เป็นยังไงบ้างลูก", "thaiPhonetic": "วัท อิซ ยัวร์ นู สคูล ไลค์", "acceptedAnswers": ["it's very high-tech", "so high-tech, dad", "it's a high-tech school"]},
@@ -11141,7 +11141,7 @@
       "searchQuery": "robot cleaning modern hallway",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["describing", "look-alike-robot"]
+      "tags": ["describing", "look-alike-robot", "look-alike-future-car"]
     },
     {
       "id": "invisible",
@@ -11150,7 +11150,7 @@
       "thaiMeaning": "มองไม่เห็น / ล่องหน",
       "thaiPhonetic": "อิน-วิ-เซอะ-เบิ้ล",
       "ipa": "/ɪnˈvɪzəbəl/",
-      "exampleSentence": {"en": "Air is invisible, but we can feel it on our skin.", "th": "อากาศมองไม่เห็น แต่เรารู้สึกได้ที่ผิว"},
+      "exampleSentence": {"en": "You can see his hat and shirt, but the man is invisible!", "th": "เห็นแค่หมวกกับเสื้อ แต่ตัวเขาล่องหน!"},
       "substitutes": [],
       "phrase": {"en": "I wish I were invisible right now.", "th": "ตอนนี้ฉันอยากล่องหนได้จัง", "thaiPhonetic": "ไอ-วิช-ไอ-เวอร์-อิน-วิ-เซอะ-เบิ้ล-ไรท์-นาว"},
       "rolePlay": {"characterId": "friend-leo", "en": "Everyone saw you fall! Are you okay?", "th": "ทุกคนเห็นเธอล้มหมดเลย เป็นไรไหม", "thaiPhonetic": "เอฟ-วรี-วัน ซอ ยู ฟอล อาร์ ยู โอ-เค", "acceptedAnswers": ["i want to be invisible", "i wish i was invisible", "make me invisible, please"]},
@@ -11159,7 +11159,7 @@
       "searchQuery": "person hiding face embarrassed",
       "stage": 7,
       "lesson": "077-life-in-the-future",
-      "tags": ["describing", "look-alike-hide"]
+      "tags": ["describing", "look-alike-hide", "look-alike-no-head", "look-alike-headless"]
     },
     {
       "id": "universe",
@@ -11177,7 +11177,7 @@
       "searchQuery": "person looking at starry universe",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["science", "look-alike-star", "fill-clash-many-stars"]
+      "tags": ["science", "look-alike-star", "fill-clash-many-stars", "look-alike-planets", "look-alike-night-stars", "look-alike-space-clouds"]
     },
     {
       "id": "milky-way",
@@ -11195,7 +11195,7 @@
       "searchQuery": "milky way over tent",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["nature", "look-alike-star", "fill-clash-many-stars"]
+      "tags": ["nature", "look-alike-star", "fill-clash-many-stars", "look-alike-night-stars", "look-alike-space-clouds"]
     },
     {
       "id": "black-hole",
@@ -11213,7 +11213,7 @@
       "searchQuery": "black hole space illustration",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["science", "look-alike-space"]
+      "tags": ["science", "look-alike-space", "look-alike-planets"]
     },
     {
       "id": "light-year",
@@ -11222,7 +11222,7 @@
       "thaiMeaning": "ปีแสง",
       "thaiPhonetic": "ไลท์-เยียร์",
       "ipa": "/ˈlaɪt jɪr/",
-      "exampleSentence": {"en": "A light-year is how far light travels in one year.", "th": "หนึ่งปีแสงคือระยะทางที่แสงเดินทางในหนึ่งปี"},
+      "exampleSentence": {"en": "A light-year is how far light travels in one year, so those stars are very far away.", "th": "ปีแสงคือระยะทางที่แสงเดินทางในหนึ่งปี ดาวพวกนั้นจึงอยู่ไกลมาก"},
       "substitutes": [],
       "phrase": {"en": "That star is only four light-years away from us.", "th": "ดาวดวงนั้นอยู่ห่างจากเราแค่สี่ปีแสง", "thaiPhonetic": "แดท-สตาร์-อิซ-โอน-ลี่-ฟอร์-ไลท์-เยียร์ส-อะ-เวย์-ฟรัม-อัส"},
       "rolePlay": {"characterId": "brother-max", "en": "How far away is the closest star?", "th": "ดาวที่ใกล้ที่สุดอยู่ไกลแค่ไหน", "thaiPhonetic": "ฮาว ฟาร์ อะ-เวย์ อิซ เดอะ โคลส-ซิสท์ สตาร์", "acceptedAnswers": ["about four light-years", "it's four light-years away", "many light-years from here"]},
@@ -11231,7 +11231,7 @@
       "searchQuery": "bright star in space",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["numbers", "look-alike-star"]
+      "tags": ["numbers", "look-alike-star", "look-alike-night-stars"]
     },
     {
       "id": "asteroid",
@@ -11240,7 +11240,7 @@
       "thaiMeaning": "ดาวเคราะห์น้อย",
       "thaiPhonetic": "แอส-เทอะ-รอยด์",
       "ipa": "/ˈæstərɔɪd/",
-      "exampleSentence": {"en": "A huge asteroid hit Earth long ago and killed the dinosaurs.", "th": "นานมาแล้วดาวเคราะห์น้อยยักษ์พุ่งชนโลก ทำให้ไดโนเสาร์ตาย"},
+      "exampleSentence": {"en": "An asteroid is a big rock that flies around the sun.", "th": "ดาวเคราะห์น้อยคือหินก้อนใหญ่ที่โคจรรอบดวงอาทิตย์"},
       "substitutes": [],
       "phrase": {"en": "I think a giant asteroid hit the Earth.", "th": "ฉันคิดว่าดาวเคราะห์น้อยยักษ์พุ่งชนโลก", "thaiPhonetic": "ไอ-ธิงค์-อะ-ไจ-เอิ่นท์-แอส-เทอะ-รอยด์-ฮิท-ดิ-เอิร์ธ"},
       "rolePlay": {"characterId": "classmate-noah", "en": "What happened to all the dinosaurs?", "th": "เกิดอะไรขึ้นกับไดโนเสาร์ทั้งหมด", "thaiPhonetic": "วัท แฮพ-เพ่นด์ ทู ออล เดอะ ได-เนอะ-ซอร์ส", "acceptedAnswers": ["a big asteroid hit them", "it was an asteroid", "an asteroid killed them"]},
@@ -11258,7 +11258,7 @@
       "thaiMeaning": "อุกกาบาต",
       "thaiPhonetic": "มี-เทีย-ไรท์",
       "ipa": "/ˈmiːtiəraɪt/",
-      "exampleSentence": {"en": "The farmer found a meteorite that fell into his field.", "th": "ชาวนาเจออุกกาบาตที่ตกลงมาในทุ่งของเขา"},
+      "exampleSentence": {"en": "This meteorite fell from space and is now in a museum.", "th": "อุกกาบาตก้อนนี้ตกลงมาจากอวกาศ ตอนนี้อยู่ในพิพิธภัณฑ์"},
       "substitutes": [],
       "phrase": {"en": "It's a meteorite, and it came from space!", "th": "มันเป็นอุกกาบาต มาจากอวกาศเลยนะ", "thaiPhonetic": "อิทส์-อะ-มี-เทีย-ไรท์-แอนด์-อิท-เคม-ฟรัม-สเปซ"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why is this ugly rock in a glass box?", "th": "ทำไมหินขี้เหร่ก้อนนี้อยู่ในตู้กระจก", "thaiPhonetic": "วาย อิซ ดิส อัก-ลี่ ราค อิน อะ แกลส บากซ์", "acceptedAnswers": ["it's a real meteorite", "because it's a meteorite", "don't touch, it's a meteorite"]},
@@ -11285,7 +11285,7 @@
       "searchQuery": "mars rover on red planet",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["vehicles", "look-alike-robot"]
+      "tags": ["vehicles", "look-alike-robot", "look-alike-mars-land", "look-alike-future-car"]
     },
     {
       "id": "lunar",
@@ -11294,7 +11294,7 @@
       "thaiMeaning": "เกี่ยวกับดวงจันทร์ / ทางจันทรคติ",
       "thaiPhonetic": "ลู-เน่อร์",
       "ipa": "/ˈluːnər/",
-      "exampleSentence": {"en": "The lunar new year starts on a different day every year.", "th": "ปีใหม่ทางจันทรคติเริ่มไม่ตรงวันกันในแต่ละปี"},
+      "exampleSentence": {"en": "A lunar month follows the changing shape of the moon.", "th": "เดือนทางจันทรคตินับตามรูปร่างของดวงจันทร์ที่เปลี่ยนไป"},
       "substitutes": [],
       "phrase": {"en": "We get red envelopes at the lunar new year.", "th": "เราได้อั่งเปาตอนปีใหม่ตามจันทรคติ", "thaiPhonetic": "วี-เก็ท-เร็ด-เอ็น-เว-โลพส์-แอท-เดอะ-ลู-เน่อร์-นู-เยียร์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Why is your family celebrating in February?", "th": "ทำไมครอบครัวคุณฉลองกันเดือนกุมภาพันธ์คะ", "thaiPhonetic": "วาย อิซ ยัวร์ แฟม-มะ-ลี่ เซ-เลอะ-เบร-ทิ่ง อิน เฟบ-บิว-เอ-รี่", "acceptedAnswers": ["it's the lunar new year", "for the lunar new year", "we follow the lunar calendar"]},
@@ -11303,7 +11303,7 @@
       "searchQuery": "lunar new year lanterns",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["describing", "look-alike-moon"]
+      "tags": ["describing", "look-alike-moon", "look-alike-moon-phases"]
     },
     {
       "id": "ufo",
@@ -11312,7 +11312,7 @@
       "thaiMeaning": "ยูเอฟโอ / จานบิน",
       "thaiPhonetic": "ยู-เอฟ-โอ",
       "ipa": "/ˌjuː ef ˈoʊ/",
-      "exampleSentence": {"en": "The man said a UFO landed behind his house.", "th": "ชายคนนั้นบอกว่ามียูเอฟโอลงจอดหลังบ้านเขา"},
+      "exampleSentence": {"en": "She said a UFO flew over the field last night.", "th": "เธอบอกว่ามียูเอฟโอบินเหนือทุ่งเมื่อคืนนี้"},
       "substitutes": [],
       "phrase": {"en": "I saw a UFO last night, but nobody believes me.", "th": "เมื่อคืนฉันเห็นยูเอฟโอ แต่ไม่มีใครเชื่อ", "thaiPhonetic": "ไอ-ซอ-อะ-ยู-เอฟ-โอ-แลสท์-ไนท์-บัท-โน-บา-ดี้-บิ-ลีฟส์-มี"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "You look scared. What did you see last night?", "th": "ดูกลัวๆ นะ เมื่อคืนเห็นอะไรมา", "thaiPhonetic": "ยู ลุค สแกร์ด วัท ดิด ยู ซี แลสท์ ไนท์", "acceptedAnswers": ["i saw a ufo", "it was a real ufo", "a ufo over my house"]},
@@ -11321,7 +11321,7 @@
       "searchQuery": "ufo flying saucer night",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["stories", "look-alike-sky", "fill-clash-space-rock"]
+      "tags": ["stories", "look-alike-sky", "fill-clash-space-rock", "look-alike-ufo", "look-alike-light-beam"]
     },
     {
       "id": "spacewalk",
@@ -11330,7 +11330,7 @@
       "thaiMeaning": "การเดินในอวกาศ",
       "thaiPhonetic": "สเปซ-วอล์ค",
       "ipa": "/ˈspeɪswɔːk/",
-      "exampleSentence": {"en": "The astronaut went on a spacewalk to fix the broken panel.", "th": "นักบินอวกาศออกไปเดินในอวกาศเพื่อซ่อมแผงที่เสีย"},
+      "exampleSentence": {"en": "Two astronauts went on a spacewalk to fix the station.", "th": "นักบินอวกาศสองคนออกไปเดินในอวกาศเพื่อซ่อมสถานี"},
       "substitutes": [],
       "phrase": {"en": "I would be too scared to go on a spacewalk.", "th": "ฉันคงกลัวเกินกว่าจะออกไปเดินในอวกาศ", "thaiPhonetic": "ไอ-วูด-บี-ทู-สแกร์ด-ทู-โก-อาน-อะ-สเปซ-วอล์ค"},
       "rolePlay": {"characterId": "boss-linda", "en": "Would you like to work outside a space station?", "th": "อยากทำงานนอกสถานีอวกาศไหมคะ", "thaiPhonetic": "วูด ยู ไลค์ ทู เวิร์ค เอาท์-ไซด์ อะ สเปซ สเต-ชั่น", "acceptedAnswers": ["no, a spacewalk is too scary", "yes, i want to try a spacewalk", "a spacewalk sounds amazing"]},
@@ -11339,7 +11339,7 @@
       "searchQuery": "astronaut spacewalk",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["science", "look-alike-space"]
+      "tags": ["science", "look-alike-space", "look-alike-astronaut", "look-alike-earth-view"]
     },
     {
       "id": "science-fiction",
@@ -11348,7 +11348,7 @@
       "thaiMeaning": "นิยายวิทยาศาสตร์ / ไซไฟ",
       "thaiPhonetic": "ไซ-เอินส์-ฟิค-ชั่น",
       "ipa": "/ˌsaɪəns ˈfɪkʃən/",
-      "exampleSentence": {"en": "Books about robots and aliens are called science fiction.", "th": "หนังสือเกี่ยวกับหุ่นยนต์และเอเลียนเรียกว่านิยายวิทยาศาสตร์"},
+      "exampleSentence": {"en": "Stories about robots and aliens are called science fiction.", "th": "เรื่องราวเกี่ยวกับหุ่นยนต์และมนุษย์ต่างดาวเรียกว่านิยายวิทยาศาสตร์"},
       "substitutes": ["sci-fi"],
       "phrase": {"en": "I love science fiction because it makes me think.", "th": "ฉันชอบไซไฟเพราะมันทำให้ฉันได้คิด", "thaiPhonetic": "ไอ-เลิฟ-ไซ-เอินส์-ฟิค-ชั่น-บี-คอส-อิท-เมคส์-มี-ธิงค์"},
       "rolePlay": {"characterId": "barista-chloe", "en": "What kind of stories do you read?", "th": "ชอบอ่านเรื่องแนวไหนคะ", "thaiPhonetic": "วัท ไคนด์ อัฟ สตอ-รี่ส์ ดู ยู รีด", "acceptedAnswers": ["i read science fiction", "mostly science fiction", "science fiction is my favorite"]},
@@ -11357,7 +11357,7 @@
       "searchQuery": "science fiction book robot",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["stories", "look-alike-open-book"]
+      "tags": ["stories", "look-alike-open-book", "look-alike-ufo", "look-alike-cyborg"]
     },
     {
       "id": "cyborg",
@@ -11366,16 +11366,16 @@
       "thaiMeaning": "ไซบอร์ก / มนุษย์กึ่งหุ่นยนต์",
       "thaiPhonetic": "ไซ-บอร์ก",
       "ipa": "/ˈsaɪbɔːrɡ/",
-      "exampleSentence": {"en": "The cyborg is half human and half robot.", "th": "ไซบอร์กเป็นคนครึ่งหนึ่ง หุ่นยนต์ครึ่งหนึ่ง"},
+      "exampleSentence": {"en": "The cyborg is half human and half robot.", "th": "ไซบอร์กเป็นมนุษย์ครึ่งหนึ่ง หุ่นยนต์ครึ่งหนึ่ง"},
       "substitutes": [],
       "phrase": {"en": "He isn't a robot. He's a cyborg with a human heart.", "th": "เขาไม่ใช่หุ่นยนต์ เขาเป็นไซบอร์กที่มีหัวใจมนุษย์", "thaiPhonetic": "ฮี-อิซ-เซินท์-อะ-โร-บาท-ฮีส์-อะ-ไซ-บอร์ก-วิธ-อะ-ฮิว-เมิ่น-ฮาร์ท"},
       "rolePlay": {"characterId": "brother-max", "en": "Is the man in this movie a robot?", "th": "ผู้ชายในหนังเรื่องนี้เป็นหุ่นยนต์เหรอ", "thaiPhonetic": "อิซ เดอะ แมน อิน ดิส มู-วี่ อะ โร-บาท", "acceptedAnswers": ["no, he's a cyborg", "i think he's a cyborg", "not really, he's a cyborg"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "cyborg face half robot",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["people", "look-alike-robot"]
+      "tags": ["people", "look-alike-robot", "look-alike-cyborg"]
     },
     {
       "id": "teleport",
@@ -11384,7 +11384,7 @@
       "thaiMeaning": "เคลื่อนย้ายพริบตา / วาร์ป",
       "thaiPhonetic": "เท-เลอะ-พอร์ท",
       "ipa": "/ˈteləpɔːrt/",
-      "exampleSentence": {"en": "The hero can teleport from Paris to Tokyo in one second.", "th": "ฮีโร่วาร์ปจากปารีสไปโตเกียวได้ในหนึ่งวินาที"},
+      "exampleSentence": {"en": "If we could teleport, I could shake your hand from another country.", "th": "ถ้าเราวาร์ปได้ ฉันคงจับมือเธอจากอีกประเทศได้เลย"},
       "substitutes": [],
       "phrase": {"en": "I wish I could teleport to school every morning.", "th": "ฉันอยากวาร์ปไปโรงเรียนได้ทุกเช้า", "thaiPhonetic": "ไอ-วิช-ไอ-คูด-เท-เลอะ-พอร์ท-ทู-สคูล-เอฟ-วรี-มอร์-นิ่ง"},
       "rolePlay": {"characterId": "mom-emma", "en": "Hurry up! The school bus is leaving!", "th": "เร็วเข้าลูก รถโรงเรียนจะไปแล้ว", "thaiPhonetic": "เฮอ-รี่ อัพ เดอะ สคูล บัส อิซ ลีฟ-วิ่ง", "acceptedAnswers": ["i wish i could teleport", "if only i could teleport", "can i just teleport there"]},
@@ -11393,7 +11393,7 @@
       "searchQuery": "person disappearing in light",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["actions", "look-alike-magic"]
+      "tags": ["actions", "look-alike-magic", "look-alike-handshake", "look-alike-shake-hands"]
     },
     {
       "id": "immortal",
@@ -11402,16 +11402,16 @@
       "thaiMeaning": "เป็นอมตะ / ไม่มีวันตาย",
       "thaiPhonetic": "อิม-มอร์-เทิ่ล",
       "ipa": "/ɪˈmɔːrtəl/",
-      "exampleSentence": {"en": "The immortal king has lived for two thousand years.", "th": "ราชาอมตะมีชีวิตมาแล้วสองพันปี"},
+      "exampleSentence": {"en": "I am an immortal vampire. I have lived for five hundred years!", "th": "ข้าคือแวมไพร์อมตะ ข้ามีชีวิตมาห้าร้อยปีแล้ว!"},
       "substitutes": [],
       "phrase": {"en": "I wouldn't want to be immortal without my friends.", "th": "ฉันไม่อยากเป็นอมตะถ้าไม่มีเพื่อนๆ", "thaiPhonetic": "ไอ-วูด-เดิ้นท์-วานท์-ทู-บี-อิม-มอร์-เทิ่ล-วิ-เดาท์-มาย-เฟรนด์ส"},
       "rolePlay": {"characterId": "friend-leo", "en": "Would you like to live forever?", "th": "เธออยากมีชีวิตอยู่ตลอดไปไหม", "thaiPhonetic": "วูด ยู ไลค์ ทู ลิฟ ฟอร์-เอฟ-เว่อร์", "acceptedAnswers": ["yes, i want to be immortal", "no, being immortal is sad", "being immortal sounds lonely"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "ancient immortal king fantasy",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["describing", "look-alike-old-man"]
+      "tags": ["describing", "look-alike-old-man", "look-alike-vampire", "look-alike-red-cape"]
     },
     {
       "id": "futuristic",
@@ -11420,7 +11420,7 @@
       "thaiMeaning": "ล้ำยุค / เหมือนโลกอนาคต",
       "thaiPhonetic": "ฟิว-เชอะ-ริส-ทิค",
       "ipa": "/ˌfjuːtʃəˈrɪstɪk/",
-      "exampleSentence": {"en": "The futuristic building looks like a glass spaceship.", "th": "ตึกล้ำยุคหลังนั้นดูเหมือนยานอวกาศแก้ว"},
+      "exampleSentence": {"en": "The futuristic building looks like a giant spaceship.", "th": "ตึกล้ำยุคหลังนี้ดูเหมือนยานอวกาศยักษ์"},
       "substitutes": [],
       "phrase": {"en": "Your silver jacket looks so futuristic!", "th": "แจ็กเก็ตสีเงินของเธอดูล้ำยุคมาก", "thaiPhonetic": "ยัวร์-ซิล-เว่อร์-แจ็ค-เก็ท-ลุคส์-โซ-ฟิว-เชอะ-ริส-ทิค"},
       "rolePlay": {"characterId": "sister-lily", "en": "What do you think of my new silver jacket?", "th": "เธอว่าแจ็กเก็ตสีเงินตัวใหม่ของฉันเป็นไง", "thaiPhonetic": "วัท ดู ยู ธิงค์ อัฟ มาย นู ซิล-เว่อร์ แจ็ค-เก็ท", "acceptedAnswers": ["it's very futuristic", "wow, so futuristic", "you look futuristic"]},
@@ -11447,7 +11447,7 @@
       "searchQuery": "mars colony domes",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["places", "look-alike-city", "fill-clash-new-world"]
+      "tags": ["places", "look-alike-city", "fill-clash-new-world", "look-alike-mars-land"]
     },
     {
       "id": "jet-pack",
@@ -11456,7 +11456,7 @@
       "thaiMeaning": "เป้ไอพ่น",
       "thaiPhonetic": "เจ็ท-แพ็ค",
       "ipa": "/ˈdʒet pæk/",
-      "exampleSentence": {"en": "He put the jet pack on his back and flew over the river.", "th": "เขาสะพายเป้ไอพ่นไว้ข้างหลังแล้วบินข้ามแม่น้ำ"},
+      "exampleSentence": {"en": "He flies to work with a jet pack on his back.", "th": "เขาบินไปทำงานโดยมีเป้ไอพ่นอยู่บนหลัง"},
       "substitutes": [],
       "phrase": {"en": "With a jet pack, I would never be stuck in traffic.", "th": "ถ้ามีเป้ไอพ่น ฉันคงไม่ต้องรถติดอีกเลย", "thaiPhonetic": "วิธ-อะ-เจ็ท-แพ็ค-ไอ-วูด-เน-เว่อร์-บี-สตัค-อิน-แทร็ฟ-ฟิค"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "How would you like to get to work?", "th": "เธออยากไปทำงานด้วยอะไร", "thaiPhonetic": "ฮาว วูด ยู ไลค์ ทู เก็ท ทู เวิร์ค", "acceptedAnswers": ["by jet pack", "i want to use a jet pack", "i'd love to fly a jet pack"]},
@@ -11465,7 +11465,7 @@
       "searchQuery": "man flying jet pack",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["vehicles", "look-alike-rocket"]
+      "tags": ["vehicles", "look-alike-rocket", "look-alike-fly-pack", "look-alike-hero-fly"]
     },
     {
       "id": "space-tourism",
@@ -11474,16 +11474,16 @@
       "thaiMeaning": "การท่องเที่ยวอวกาศ",
       "thaiPhonetic": "สเปซ-ทัว-ริ-ซึ่ม",
       "ipa": "/ˈspeɪs ˌtʊrɪzəm/",
-      "exampleSentence": {"en": "Space tourism lets rich people take a short trip to the stars.", "th": "การท่องเที่ยวอวกาศให้คนรวยได้เที่ยวไปใกล้ดวงดาวสั้นๆ"},
+      "exampleSentence": {"en": "With space tourism, more people could see Earth from up here.", "th": "ถ้ามีการท่องเที่ยวอวกาศ คนก็จะได้เห็นโลกจากบนนี้มากขึ้น"},
       "substitutes": [],
       "phrase": {"en": "Space tourism is still too expensive for me.", "th": "การท่องเที่ยวอวกาศยังแพงเกินไปสำหรับฉัน", "thaiPhonetic": "สเปซ-ทัว-ริ-ซึ่ม-อิซ-สติล-ทู-เอ็กซ์-เพ็น-ซีฟ-ฟอร์-มี"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Would you like a holiday above the clouds?", "th": "สนใจไปพักร้อนเหนือเมฆไหมคะ", "thaiPhonetic": "วูด ยู ไลค์ อะ ฮาล-ลิ-เดย์ อะ-บัฟ เดอะ คลาวด์ส", "acceptedAnswers": ["space tourism costs too much", "i love space tourism", "yes, space tourism is my dream"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "tourists in space capsule window",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["outings", "look-alike-space"]
+      "tags": ["outings", "look-alike-space", "look-alike-earth-view", "look-alike-look-out-window"]
     },
     {
       "id": "utopia",
@@ -11492,7 +11492,7 @@
       "thaiMeaning": "โลกในอุดมคติ / ยูโทเปีย",
       "thaiPhonetic": "ยู-โท-เพีย",
       "ipa": "/juːˈtoʊpiə/",
-      "exampleSentence": {"en": "In a utopia, nobody is hungry and nobody fights.", "th": "ในโลกอุดมคติ ไม่มีใครหิวและไม่มีใครทะเลาะกัน"},
+      "exampleSentence": {"en": "In this utopia, the city is clean and nobody is hungry.", "th": "ในโลกอุดมคตินี้ เมืองสะอาดและไม่มีใครหิวโหย"},
       "substitutes": [],
       "phrase": {"en": "My utopia is a place with no homework at all.", "th": "โลกในอุดมคติของฉันคือที่ที่ไม่มีการบ้านเลย", "thaiPhonetic": "มาย-ยู-โท-เพีย-อิซ-อะ-เพลส-วิธ-โน-โฮม-เวิร์ค-แอท-ออล"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "What would your perfect world look like?", "th": "โลกที่สมบูรณ์แบบของหลานเป็นยังไง", "thaiPhonetic": "วัท วูด ยัวร์ เพอร์-เฟ็คท์ เวิร์ลด์ ลุค ไลค์", "acceptedAnswers": ["a utopia with no homework", "my utopia has no school", "in my utopia, everyone is kind"]},
@@ -11501,7 +11501,7 @@
       "searchQuery": "perfect green city nature",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["places", "look-alike-city", "fill-clash-new-world"]
+      "tags": ["places", "look-alike-city", "fill-clash-new-world", "look-alike-future-city", "look-alike-green-river"]
     },
     {
       "id": "generation",
@@ -11510,16 +11510,16 @@
       "thaiMeaning": "รุ่น (คน)",
       "thaiPhonetic": "เจ็น-เนอ-เร-ชั่น",
       "ipa": "/ˌdʒenəˈreɪʃən/",
-      "exampleSentence": {"en": "My grandparents' generation grew up without the internet.", "th": "คนรุ่นปู่ย่าของฉันโตมาโดยไม่มีอินเทอร์เน็ต"},
+      "exampleSentence": {"en": "Each generation in my family has different stories to tell.", "th": "คนแต่ละรุ่นในครอบครัวฉันมีเรื่องเล่าไม่เหมือนกัน"},
       "substitutes": [],
       "phrase": {"en": "We must save the planet for the next generation.", "th": "เราต้องรักษาโลกไว้ให้คนรุ่นต่อไป", "thaiPhonetic": "วี-มัสท์-เซฟ-เดอะ-แพลน-เน็ท-ฟอร์-เดอะ-เน็กซ์-เจ็น-เนอ-เร-ชั่น"},
       "rolePlay": {"characterId": "staff-ken", "en": "Why do you care so much about trees?", "th": "ทำไมถึงใส่ใจต้นไม้ขนาดนี้ครับ", "thaiPhonetic": "วาย ดู ยู แคร์ โซ มัช อะ-เบาท์ ทรีส์", "acceptedAnswers": ["for the next generation", "i think about the next generation", "the next generation needs them"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "three generations family",
       "stage": 7,
       "lesson": "079-science-fiction-dreams",
-      "tags": ["people", "look-alike-grandma"]
+      "tags": ["people", "look-alike-grandma", "look-alike-women-family"]
     },
     {
       "id": "ancient",

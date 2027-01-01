@@ -78,7 +78,7 @@
       "audioSentenceSlow": "audio/sentences/slow/grandma.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-grandma", "look-alike-handrail"]
+      "tags": ["family", "look-alike-grandma", "look-alike-handrail", "look-alike-women-family"]
     },
     {
       "id": "grandpa",
@@ -158,7 +158,7 @@
       "audioSentenceSlow": "audio/sentences/slow/family.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-reservation", "look-alike-kid-parents", "look-alike-host-family", "look-alike-family-group"]
+      "tags": ["family", "look-alike-reservation", "look-alike-kid-parents", "look-alike-host-family", "look-alike-family-group", "look-alike-women-family"]
     },
     {
       "id": "hello",
@@ -318,7 +318,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hair.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face", "look-alike-hair-tools"]
+      "tags": ["face", "look-alike-hair-tools", "look-alike-hair-up"]
     },
     {
       "id": "head",
@@ -636,7 +636,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cat.mp3",
       "stage": 1,
       "lesson": "004-animal-sounds",
-      "tags": ["animals", "look-alike-hide", "look-alike-cat"]
+      "tags": ["animals", "look-alike-hide", "look-alike-cat", "look-alike-cat-peek"]
     },
     {
       "id": "cow",
@@ -1281,7 +1281,7 @@
       "audioSentenceSlow": "audio/sentences/slow/car.mp3",
       "stage": 1,
       "lesson": "008-toy-time",
-      "tags": ["toys", "look-alike-car", "look-alike-police-station", "look-alike-toy-turns"]
+      "tags": ["toys", "look-alike-car", "look-alike-police-station", "look-alike-toy-turns", "look-alike-future-car"]
     },
     {
       "id": "doll",
@@ -1478,7 +1478,7 @@
       "audioSentenceSlow": "audio/sentences/slow/moon.mp3",
       "stage": 1,
       "lesson": "009-sleepy-time",
-      "tags": ["bedtime", "look-alike-moon"]
+      "tags": ["bedtime", "look-alike-moon", "look-alike-moon-phases"]
     },
     {
       "id": "star",
@@ -1678,7 +1678,7 @@
       "audioSentenceSlow": "audio/sentences/slow/hat.mp3",
       "stage": 1,
       "lesson": "011-getting-dressed",
-      "tags": ["clothes", "look-alike-hat", "look-alike-north", "look-alike-hat-shop"]
+      "tags": ["clothes", "look-alike-hat", "look-alike-north", "look-alike-hat-shop", "look-alike-no-head"]
     },
     {
       "id": "diaper",
@@ -1836,7 +1836,7 @@
       "audioSentenceSlow": "audio/sentences/slow/phone.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-phone", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk", "look-alike-smartphone"]
+      "tags": ["home", "look-alike-phone", "look-alike-phone-number", "look-alike-phone-game", "look-alike-phone-talk", "look-alike-smartphone", "look-alike-old-phone", "look-alike-phone-house"]
     },
     {
       "id": "clock",
@@ -1856,7 +1856,7 @@
       "audioSentenceSlow": "audio/sentences/slow/clock.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-clock"]
+      "tags": ["home", "look-alike-clock", "look-alike-old-machine"]
     },
     {
       "id": "bell",
@@ -2016,7 +2016,7 @@
       "audioSentenceSlow": "audio/sentences/slow/rain.mp3",
       "stage": 1,
       "lesson": "013-going-outside",
-      "tags": ["nature", "look-alike-rain", "look-alike-umbrella-stand"]
+      "tags": ["nature", "look-alike-rain", "look-alike-umbrella-stand", "look-alike-dark-clouds"]
     },
     {
       "id": "tree",
@@ -2656,7 +2656,7 @@
       "audioSentenceSlow": "audio/sentences/slow/cold.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing", "look-alike-cold", "look-alike-north", "look-alike-sick-person"]
+      "tags": ["describing", "look-alike-cold", "look-alike-north", "look-alike-sick-person", "look-alike-ice-block"]
     },
     {
       "id": "soft",

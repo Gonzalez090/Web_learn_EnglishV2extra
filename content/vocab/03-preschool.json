@@ -1224,7 +1224,7 @@
       "audioRolePlay": "audio/roleplay/paint.mp3",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art", "look-alike-art", "look-alike-community-center"]
+      "tags": ["art", "look-alike-art", "look-alike-community-center", "look-alike-pink-paint"]
     },
     {
       "id": "paintbrush",
@@ -1249,7 +1249,7 @@
       "audioRolePlay": "audio/roleplay/paintbrush.mp3",
       "stage": 3,
       "lesson": "008-art-time",
-      "tags": ["art", "look-alike-art"]
+      "tags": ["art", "look-alike-art", "look-alike-pink-paint"]
     },
     {
       "id": "glitter",
@@ -2299,7 +2299,7 @@
       "audioRolePlay": "audio/roleplay/ask.mp3",
       "stage": 3,
       "lesson": "014-making-friends",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-question-mark"]
     },
     {
       "id": "team",
@@ -2949,7 +2949,7 @@
       "audioRolePlay": "audio/roleplay/brave.mp3",
       "stage": 3,
       "lesson": "018-at-the-doctor",
-      "tags": ["health", "look-alike-strong", "look-alike-costume"]
+      "tags": ["health", "look-alike-strong", "look-alike-costume", "look-alike-hero-fly"]
     },
     {
       "id": "heartbeat",
@@ -4549,7 +4549,7 @@
       "audioRolePlay": "audio/roleplay/hair-dryer.mp3",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-hair-tools"]
+      "tags": ["bath", "look-alike-hair-tools", "look-alike-hair-up"]
     },
     {
       "id": "rubber-duck",
@@ -5274,7 +5274,7 @@
       "audioRolePlay": "audio/roleplay/kitten.mp3",
       "stage": 3,
       "lesson": "033-pets",
-      "tags": ["pets", "look-alike-hide"]
+      "tags": ["pets", "look-alike-hide", "look-alike-cat-peek"]
     },
     {
       "id": "hamster",
@@ -5449,7 +5449,7 @@
       "audioRolePlay": "audio/roleplay/caterpillar.mp3",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs", "look-alike-worm"]
+      "tags": ["bugs", "look-alike-worm", "look-alike-cocoon"]
     },
     {
       "id": "grasshopper",
@@ -5799,7 +5799,7 @@
       "audioRolePlay": "audio/roleplay/fence.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-fence"]
+      "tags": ["nature", "look-alike-fence", "look-alike-cat-peek"]
     },
     {
       "id": "seed",
@@ -6024,7 +6024,7 @@
       "audioRolePlay": "audio/roleplay/ocean.mp3",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea", "look-alike-sand", "look-alike-ocean-wave", "look-alike-south", "look-alike-west", "look-alike-big-wave"]
+      "tags": ["sea", "look-alike-sand", "look-alike-ocean-wave", "look-alike-south", "look-alike-west", "look-alike-big-wave", "look-alike-diver"]
     },
     {
       "id": "shell",
@@ -6274,7 +6274,7 @@
       "audioRolePlay": "audio/roleplay/planet.mp3",
       "stage": 3,
       "lesson": "039-the-sky-at-night",
-      "tags": ["sky", "look-alike-space"]
+      "tags": ["sky", "look-alike-space", "look-alike-planets"]
     },
     {
       "id": "astronaut",
@@ -6299,7 +6299,7 @@
       "audioRolePlay": "audio/roleplay/astronaut.mp3",
       "stage": 3,
       "lesson": "039-the-sky-at-night",
-      "tags": ["sky", "look-alike-space"]
+      "tags": ["sky", "look-alike-space", "look-alike-astronaut"]
     },
     {
       "id": "telescope",
@@ -6499,7 +6499,7 @@
       "audioRolePlay": "audio/roleplay/cloudy.mp3",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather", "look-alike-sky", "look-alike-grass", "look-alike-storm-field"]
+      "tags": ["weather", "look-alike-sky", "look-alike-grass", "look-alike-storm-field", "look-alike-dark-clouds", "look-alike-no-head"]
     },
     {
       "id": "windy",
@@ -7174,7 +7174,7 @@
       "audioRolePlay": "audio/roleplay/vest.mp3",
       "stage": 3,
       "lesson": "044-what-to-wear",
-      "tags": ["clothes", "look-alike-sweater-shirt"]
+      "tags": ["clothes", "look-alike-sweater-shirt", "look-alike-no-head"]
     },
     {
       "id": "tights",
@@ -7374,7 +7374,7 @@
       "audioRolePlay": "audio/roleplay/race-car.mp3",
       "stage": 3,
       "lesson": "046-my-toys",
-      "tags": ["toys", "look-alike-car", "look-alike-toy", "look-alike-toy-turns"]
+      "tags": ["toys", "look-alike-car", "look-alike-toy", "look-alike-toy-turns", "look-alike-future-car"]
     },
     {
       "id": "magnet",
@@ -7449,7 +7449,7 @@
       "audioRolePlay": "audio/roleplay/costume.mp3",
       "stage": 3,
       "lesson": "047-pretend-play",
-      "tags": ["play", "look-alike-costume", "look-alike-dinosaur", "look-alike-nickname", "look-alike-folk-costume"]
+      "tags": ["play", "look-alike-costume", "look-alike-dinosaur", "look-alike-nickname", "look-alike-folk-costume", "look-alike-vampire"]
     },
     {
       "id": "superhero",
@@ -8074,7 +8074,7 @@
       "audioRolePlay": "audio/roleplay/coin.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-discount", "look-alike-coin-pile", "look-alike-coins"]
+      "tags": ["shopping", "look-alike-money", "look-alike-price", "look-alike-discount", "look-alike-coin-pile", "look-alike-coins", "look-alike-gold-medal"]
     },
     {
       "id": "receipt",
@@ -10024,7 +10024,7 @@
       "audioRolePlay": "audio/roleplay/fire.mp3",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-fire"]
+      "tags": ["jobs", "look-alike-fire", "look-alike-match-flame", "look-alike-big-fire"]
     },
     {
       "id": "smoke",
@@ -10224,7 +10224,7 @@
       "audioRolePlay": "audio/roleplay/pilot.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-airplane", "look-alike-uniform", "look-alike-bag"]
+      "tags": ["jobs", "look-alike-airplane", "look-alike-uniform", "look-alike-bag", "look-alike-toy-plane"]
     },
     {
       "id": "scientist",
@@ -10249,7 +10249,7 @@
       "audioRolePlay": "audio/roleplay/scientist.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-science-test", "look-alike-doctor"]
+      "tags": ["jobs", "look-alike-science-test", "look-alike-doctor", "look-alike-lab-people"]
     },
     {
       "id": "artist",
@@ -11599,7 +11599,7 @@
       "audioRolePlay": "audio/roleplay/river.mp3",
       "stage": 3,
       "lesson": "072-a-camping-trip",
-      "tags": ["outings", "look-alike-river", "look-alike-around", "look-alike-across"]
+      "tags": ["outings", "look-alike-river", "look-alike-around", "look-alike-across", "look-alike-green-river"]
     },
     {
       "id": "city",
@@ -11624,7 +11624,7 @@
       "audioRolePlay": "audio/roleplay/city.mp3",
       "stage": 3,
       "lesson": "073-a-visit-to-the-city",
-      "tags": ["outings", "look-alike-city", "look-alike-opposite"]
+      "tags": ["outings", "look-alike-city", "look-alike-opposite", "look-alike-future-city"]
     },
     {
       "id": "apartment",
@@ -11674,7 +11674,7 @@
       "audioRolePlay": "audio/roleplay/skyscraper.mp3",
       "stage": 3,
       "lesson": "073-a-visit-to-the-city",
-      "tags": ["outings", "look-alike-city"]
+      "tags": ["outings", "look-alike-city", "look-alike-future-city"]
     },
     {
       "id": "elevator",
@@ -12074,7 +12074,7 @@
       "audioRolePlay": "audio/roleplay/triangle.mp3",
       "stage": 3,
       "lesson": "076-shapes",
-      "tags": ["shapes"]
+      "tags": ["shapes", "look-alike-triangle"]
     },
     {
       "id": "rectangle",
@@ -12399,7 +12399,7 @@
       "audioRolePlay": "audio/roleplay/deep.mp3",
       "stage": 3,
       "lesson": "077-big-and-small",
-      "tags": ["describing", "look-alike-swim"]
+      "tags": ["describing", "look-alike-swim", "look-alike-deep-dive"]
     },
     {
       "id": "smooth",
@@ -12999,7 +12999,7 @@
       "audioRolePlay": "audio/roleplay/idea.mp3",
       "stage": 3,
       "lesson": "081-question-words",
-      "tags": ["question-words", "look-alike-lamp", "look-alike-idea", "look-alike-light-bulb"]
+      "tags": ["question-words", "look-alike-lamp", "look-alike-idea", "look-alike-light-bulb", "look-alike-crumpled-idea"]
     },
     {
       "id": "curious",
@@ -13024,7 +13024,7 @@
       "audioRolePlay": "audio/roleplay/curious.mp3",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions", "look-alike-thinking", "look-alike-magnifier", "look-alike-bug"]
+      "tags": ["questions", "look-alike-thinking", "look-alike-magnifier", "look-alike-bug", "look-alike-microscope-kid", "look-alike-cat-peek"]
     },
     {
       "id": "wonder",
@@ -13224,7 +13224,7 @@
       "audioRolePlay": "audio/roleplay/machine.mp3",
       "stage": 3,
       "lesson": "083-how-does-it-work",
-      "tags": ["questions", "look-alike-gears"]
+      "tags": ["questions", "look-alike-gears", "look-alike-old-machine"]
     },
     {
       "id": "switch",
@@ -14774,7 +14774,7 @@
       "audioRolePlay": "audio/roleplay/snorkel.mp3",
       "stage": 3,
       "lesson": "092-packing-a-bag",
-      "tags": ["plans", "look-alike-swim"]
+      "tags": ["plans", "look-alike-swim", "look-alike-diver"]
     },
     {
       "id": "travel",
@@ -14974,7 +14974,7 @@
       "audioRolePlay": "audio/roleplay/trampoline.mp3",
       "stage": 3,
       "lesson": "093-fun-at-the-park",
-      "tags": ["playground", "look-alike-jump", "look-alike-playground"]
+      "tags": ["playground", "look-alike-jump", "look-alike-playground", "look-alike-hair-up"]
     },
     {
       "id": "jungle-gym",
@@ -15149,7 +15149,7 @@
       "audioRolePlay": "audio/roleplay/ring.mp3",
       "stage": 3,
       "lesson": "094-visiting-friends",
-      "tags": ["visits", "look-alike-door", "look-alike-ring", "look-alike-bell"]
+      "tags": ["visits", "look-alike-door", "look-alike-ring", "look-alike-bell", "look-alike-old-phone"]
     },
     {
       "id": "invitation",

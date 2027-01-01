@@ -215,7 +215,7 @@
       "audioPhraseSlow": "audio/phrases/slow/computer.mp3",
       "stage": 4,
       "lesson": "001-my-kindergarten-room",
-      "tags": ["school", "look-alike-computer", "look-alike-phone"]
+      "tags": ["school", "look-alike-computer", "look-alike-phone", "look-alike-success-laptop", "look-alike-team-screen"]
     },
     {
       "id": "copy",
@@ -935,7 +935,7 @@
       "audioPhraseSlow": "audio/phrases/slow/mistake.mp3",
       "stage": 4,
       "lesson": "004-classroom-jobs",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-crumpled-idea"]
     },
     {
       "id": "middle",
@@ -1799,7 +1799,7 @@
       "audioPhraseSlow": "audio/phrases/slow/winner.mp3",
       "stage": 4,
       "lesson": "009-move-and-wiggle",
-      "tags": ["sports", "look-alike-win", "look-alike-trophy", "look-alike-medal"]
+      "tags": ["sports", "look-alike-win", "look-alike-trophy", "look-alike-medal", "look-alike-success-laptop"]
     },
     {
       "id": "yoga",
@@ -3455,7 +3455,7 @@
       "audioPhraseSlow": "audio/phrases/slow/pill.mp3",
       "stage": 4,
       "lesson": "018-feeling-sick",
-      "tags": ["health", "look-alike-medicine"]
+      "tags": ["health", "look-alike-medicine", "look-alike-capsule"]
     },
     {
       "id": "clinic",
@@ -4559,7 +4559,7 @@
       "audioPhraseSlow": "audio/phrases/slow/jungle.mp3",
       "stage": 4,
       "lesson": "023-little-creatures",
-      "tags": ["nature", "look-alike-tree", "look-alike-jungle-explorer"]
+      "tags": ["nature", "look-alike-tree", "look-alike-jungle-explorer", "look-alike-green-river"]
     },
     {
       "id": "octopus",
@@ -6791,7 +6791,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cape.mp3",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-costume"]
+      "tags": ["stories", "look-alike-costume", "look-alike-red-cape"]
     },
     {
       "id": "flame",
@@ -6815,7 +6815,7 @@
       "audioPhraseSlow": "audio/phrases/slow/flame.mp3",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-fire", "look-alike-candle"]
+      "tags": ["stories", "look-alike-fire", "look-alike-candle", "look-alike-match-flame"]
     },
     {
       "id": "maze",
@@ -7079,7 +7079,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dive.mp3",
       "stage": 4,
       "lesson": "037-magic-forest",
-      "tags": ["actions", "look-alike-swim"]
+      "tags": ["actions", "look-alike-swim", "look-alike-diver"]
     },
     {
       "id": "lime",
@@ -7583,7 +7583,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dune.mp3",
       "stage": 4,
       "lesson": "039-the-magic-flute",
-      "tags": ["nature", "look-alike-sand"]
+      "tags": ["nature", "look-alike-sand", "look-alike-desert-dig", "look-alike-mars-land"]
     },
     {
       "id": "cube",
@@ -7727,7 +7727,7 @@
       "audioPhraseSlow": "audio/phrases/slow/speed.mp3",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["sky", "look-alike-space"]
+      "tags": ["sky", "look-alike-space", "look-alike-shuttle"]
     },
     {
       "id": "steam",
@@ -7751,7 +7751,7 @@
       "audioPhraseSlow": "audio/phrases/slow/steam.mp3",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["kitchen", "look-alike-hot", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-hot", "look-alike-pot-pan", "look-alike-kettle-steam"]
     },
     {
       "id": "beam",
@@ -7775,7 +7775,7 @@
       "audioPhraseSlow": "audio/phrases/slow/beam.mp3",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["sky", "look-alike-lamp"]
+      "tags": ["sky", "look-alike-lamp", "look-alike-light-beam"]
     },
     {
       "id": "leap",
@@ -7823,7 +7823,7 @@
       "audioPhraseSlow": "audio/phrases/slow/peek.mp3",
       "stage": 4,
       "lesson": "041-rocket-trip",
-      "tags": ["actions", "look-alike-peekaboo", "look-alike-window"]
+      "tags": ["actions", "look-alike-peekaboo", "look-alike-window", "look-alike-cat-peek"]
     },
     {
       "id": "greet",
@@ -8375,7 +8375,7 @@
       "audioPhraseSlow": "audio/phrases/slow/creep.mp3",
       "stage": 4,
       "lesson": "043-at-night",
-      "tags": ["animals", "look-alike-cat", "look-alike-sneak"]
+      "tags": ["animals", "look-alike-cat", "look-alike-sneak", "look-alike-cat-peek"]
     },
     {
       "id": "queen",
@@ -8831,7 +8831,7 @@
       "audioPhraseSlow": "audio/phrases/slow/gray.mp3",
       "stage": 4,
       "lesson": "046-city-streets",
-      "tags": ["colors", "look-alike-rain", "look-alike-sky", "look-alike-foggy-scene"]
+      "tags": ["colors", "look-alike-rain", "look-alike-sky", "look-alike-foggy-scene", "look-alike-gray-sky"]
     },
     {
       "id": "railway",
@@ -9095,7 +9095,7 @@
       "audioPhraseSlow": "audio/phrases/slow/stain.mp3",
       "stage": 4,
       "lesson": "047-busy-workers",
-      "tags": ["chores", "look-alike-clean-dirty"]
+      "tags": ["chores", "look-alike-clean-dirty", "look-alike-spill"]
     },
     {
       "id": "cloak",
@@ -9119,7 +9119,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cloak.mp3",
       "stage": 4,
       "lesson": "047-busy-workers",
-      "tags": ["clothes", "look-alike-costume", "look-alike-dress"]
+      "tags": ["clothes", "look-alike-costume", "look-alike-dress", "look-alike-red-cape"]
     },
     {
       "id": "runway",
@@ -10247,7 +10247,7 @@
       "audioPhraseSlow": "audio/phrases/slow/perfect.mp3",
       "stage": 4,
       "lesson": "053-fixing-clothes",
-      "tags": ["clothes", "look-alike-smiling", "look-alike-dress", "look-alike-mirror", "look-alike-thumbs"]
+      "tags": ["clothes", "look-alike-smiling", "look-alike-dress", "look-alike-mirror", "look-alike-thumbs", "look-alike-percent"]
     },
     {
       "id": "sport",
@@ -10487,7 +10487,7 @@
       "audioPhraseSlow": "audio/phrases/slow/concert.mp3",
       "stage": 4,
       "lesson": "054-the-school-show",
-      "tags": ["music", "look-alike-concert", "look-alike-community-center"]
+      "tags": ["music", "look-alike-concert", "look-alike-community-center", "look-alike-laser-show"]
     },
     {
       "id": "harmonica",
@@ -11471,7 +11471,7 @@
       "audioPhraseSlow": "audio/phrases/slow/watercolor.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["art", "look-alike-art", "look-alike-compliment"]
+      "tags": ["art", "look-alike-art", "look-alike-compliment", "look-alike-pink-paint"]
     },
     {
       "id": "spotlight",
@@ -11495,7 +11495,7 @@
       "audioPhraseSlow": "audio/phrases/slow/spotlight.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-lamp", "look-alike-concert", "look-alike-singing", "look-alike-on-stage"]
+      "tags": ["music", "look-alike-lamp", "look-alike-concert", "look-alike-singing", "look-alike-on-stage", "look-alike-laser-show"]
     },
     {
       "id": "applause",
@@ -11543,7 +11543,7 @@
       "audioPhraseSlow": "audio/phrases/slow/boil.mp3",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-pot-pan"]
+      "tags": ["science", "look-alike-pot-pan", "look-alike-kettle-steam"]
     },
     {
       "id": "fizz",
@@ -12167,7 +12167,7 @@
       "audioPhraseSlow": "audio/phrases/slow/observe.mp3",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-magnifier", "look-alike-worm"]
+      "tags": ["science", "look-alike-magnifier", "look-alike-worm", "look-alike-microscope-kid"]
     },
     {
       "id": "attract",
@@ -13511,7 +13511,7 @@
       "audioPhraseSlow": "audio/phrases/slow/laptop.mp3",
       "stage": 4,
       "lesson": "071-packing-for-a-trip",
-      "tags": ["my-things", "look-alike-computer"]
+      "tags": ["my-things", "look-alike-computer", "look-alike-success-laptop"]
     },
     {
       "id": "headband",
@@ -13751,7 +13751,7 @@
       "audioPhraseSlow": "audio/phrases/slow/skyline.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["places", "look-alike-city", "look-alike-rooftop-view"]
+      "tags": ["places", "look-alike-city", "look-alike-rooftop-view", "look-alike-future-city"]
     },
     {
       "id": "hot-air-balloon",
@@ -13799,7 +13799,7 @@
       "audioPhraseSlow": "audio/phrases/slow/seaplane.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["vehicles", "look-alike-airplane", "look-alike-boat"]
+      "tags": ["vehicles", "look-alike-airplane", "look-alike-boat", "look-alike-toy-plane"]
     },
     {
       "id": "spaceship",
@@ -13823,7 +13823,7 @@
       "audioPhraseSlow": "audio/phrases/slow/spaceship.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["sky", "look-alike-space"]
+      "tags": ["sky", "look-alike-space", "look-alike-shuttle", "look-alike-ufo"]
     },
     {
       "id": "airship",
@@ -13871,7 +13871,7 @@
       "audioPhraseSlow": "audio/phrases/slow/skydiver.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["sports", "look-alike-sky"]
+      "tags": ["sports", "look-alike-sky", "look-alike-skydive"]
     },
     {
       "id": "hang-glider",
@@ -13919,7 +13919,7 @@
       "audioPhraseSlow": "audio/phrases/slow/jetpack.mp3",
       "stage": 4,
       "lesson": "072-up-in-the-air",
-      "tags": ["stories", "look-alike-space", "look-alike-sky"]
+      "tags": ["stories", "look-alike-space", "look-alike-sky", "look-alike-skydive", "look-alike-fly-pack"]
     },
     {
       "id": "windshield",
@@ -15095,7 +15095,7 @@
       "audioPhraseSlow": "audio/phrases/slow/experiment.mp3",
       "stage": 4,
       "lesson": "078-school-day",
-      "tags": ["science", "look-alike-science-test", "look-alike-experiment"]
+      "tags": ["science", "look-alike-science-test", "look-alike-experiment", "look-alike-lab-people"]
     },
     {
       "id": "graduate",
@@ -15263,7 +15263,7 @@
       "audioPhraseSlow": "audio/phrases/slow/excellent.mp3",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["describing", "look-alike-thumbs", "look-alike-star", "look-alike-teacher"]
+      "tags": ["describing", "look-alike-thumbs", "look-alike-star", "look-alike-teacher", "look-alike-percent"]
     },
     {
       "id": "focus",
