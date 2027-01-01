@@ -4278,6 +4278,13 @@
         · ตรวจ: check-dialogues-07 (001–100) ผิด 0 · คำอ่าน 0/0 · media:check ผิดพลาด 0 · tsc + eslint ผ่าน · เครื่องมือ scratchpad 066790270728/dlg7/dialogues-07d.mjs (EXTRA +4 คำ · verify.sh ใส่ data a b c d)
         · รอบ 1 ไม่ผ่าน 2 (ข้อความ): 081 เทิร์น 7 พูดถึงเสียงที่ผู้เรียนยังไม่ได้เล่า → ให้ลีโอเปิดเรื่องเอง + ตัดคำตอบเรื่องเสียง (รอบ 2) · 092 คำแปลการ์ด thoughtful ตัด "เธอ" (vocab S7) · ข้อเสนอ: 078 billions · 084 ตัด slept together · คำอ่าน battle → แบ-เดิ้ล (vocab + เรื่องฟัง 083) (fix-d1.py)
         · ต่อไป: 13.7.3e สถานที่ 3 หัวข้อ (delays · make-an-appointment · lost-luggage)
+  - [x] 13.7.3e บทสนทนาสถานที่ที่เปิดใน Stage 7 (เนื้อหา · 3 หัวข้อ · minStage 7) — แชททดสอบผ่าน 2027-01-01 (รอบ 1 + แก้ข้อความ ไม่ต้องรอบ 2 · เล่นจบทั้ง 3 บทผ่าน ui-preview (ไมค์จำลอง) · บัญชีจริงไม่ได้เขียน)
+        · station/delays (เคน) · hospital/make-an-appointment (แดน+หมอลี) · airport-hotel/lost-luggage (โซฟี) · ผู้เรียน 4 เทิร์นต่อหัวข้อ · ยังไม่มีเสียง (13.7.5)
+        · เทิร์นผู้เรียน = ประโยคการ์ด S7 10 ใบที่ยังไม่เคยใช้ในบทสนทนาบท + ประโยคใหม่ 2 ประโยคใน lost-luggage (แจ้งกระเป๋าไม่มา · บอกลักษณะกระเป๋า — ไม่มีการ์ดตรง)
+        · ตรวจ: check-place-07 30 ไฟล์ 4,550 เคส ไม่ผ่าน 0 · คำตอบผิดความหมาย 28 แบบไม่ผ่านเกณฑ์ครบ · คำอ่าน 0/0 · media:check ผิดพลาด 0 · tsc + eslint ผ่าน
+        · เครื่องมือ scratchpad 277214885023/place7: places-07e.mjs · gen-places-07.mjs · check-place-07.ts · neg.ts
+        · ข้อเสนอที่ทำ: lost-luggage "supposed to arrive" · นัดหมอ "No problem!" · delays รับคำตอบ dad/family is waiting
+        · ต่อไป: 13.7.4 ภาพคำศัพท์ Stage 7
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec

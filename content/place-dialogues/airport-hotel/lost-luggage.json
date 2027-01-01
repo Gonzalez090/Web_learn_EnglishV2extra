@@ -1,0 +1,125 @@
+{
+  "place": "airport-hotel",
+  "topic": "lost-luggage",
+  "residentId": "receptionist-sophie",
+  "characters": [
+    "receptionist-sophie"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Good morning, and welcome to our hotel! You were supposed to arrive last night. What happened?",
+      "thai": "สวัสดีตอนเช้าค่ะ ยินดีต้อนรับสู่โรงแรมของเรา จริงๆ หนูต้องมาถึงตั้งแต่เมื่อคืน เกิดอะไรขึ้นคะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง แอนด์ เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล ยู เวอร์ เซอะ-โพสด์ ทู อะ-ไรฟ์ แลสท์ ไนท์ วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We were stranded at the airport all night.",
+      "thai": "เราติดค้างอยู่ที่สนามบินทั้งคืน",
+      "thaiPhonetic": "วี-เวอร์-สแตรน-ดิด-แอท-ดิ-แอร์-พอร์ท-ออล-ไนท์",
+      "acceptedAnswers": [
+        "we were stranded at the airport",
+        "i was stranded at the airport",
+        "we were stranded all night",
+        "i was stranded at the airport all night",
+        "our flight was late",
+        "my flight was late",
+        "our plane was late",
+        "we slept at the airport",
+        "we were at the airport all night"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "Oh no, you must be so tired! Your room is ready now. But where is your suitcase?",
+      "thai": "ตายจริง หนูคงเหนื่อยมากเลย ห้องพร้อมแล้วค่ะ แต่กระเป๋าเดินทางของหนูอยู่ไหนคะ",
+      "thaiPhonetic": "โอ โน ยู มัสท์ บี โซ ไท-เอิร์ด ยัวร์ รูม อิซ เร็ด-ดี้ นาว บัท แวร์ อิซ ยัวร์ ซูท-เคส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My suitcase didn't arrive.",
+      "thai": "กระเป๋าเดินทางของฉันมาไม่ถึง",
+      "thaiPhonetic": "มาย-ซูท-เคส-ดิด-เดินท์-อะ-ไรฟ์",
+      "acceptedAnswers": [
+        "it didn't arrive",
+        "it didn't come",
+        "my suitcase didn't come",
+        "my suitcase is lost",
+        "it's lost",
+        "i lost my suitcase",
+        "i can't find it",
+        "i can't find my suitcase",
+        "the airport lost it",
+        "i don't know where it is"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "Don't worry! I'll call the airport for you right now. What does your suitcase look like?",
+      "thai": "ไม่ต้องห่วงนะคะ เดี๋ยวฉันโทรหาสนามบินให้ตอนนี้เลย กระเป๋าของหนูหน้าตาเป็นยังไงคะ",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ ไอล์ คอล ดิ แอร์-พอร์ท ฟอร์ ยู ไรท์ นาว วัท ดัส ยัวร์ ซูท-เคส ลุค ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It's a big blue suitcase.",
+      "thai": "เป็นกระเป๋าเดินทางใบใหญ่สีฟ้า",
+      "thaiPhonetic": "อิทส์-อะ-บิ๊ก-บลู-ซูท-เคส",
+      "acceptedAnswers": [
+        "it's big and blue",
+        "it's blue",
+        "a big blue suitcase",
+        "it's a blue suitcase",
+        "it's black",
+        "it's a big black suitcase",
+        "it's red",
+        "it's a small red suitcase",
+        "it's big",
+        "it's small"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "Good news! They found one just like that! There is a pretty little bag on it, too. Did you make it yourself?",
+      "thai": "ข่าวดีค่ะ เขาเจอใบที่เหมือนแบบนั้นเลย มีถุงใบเล็กน่ารักห้อยอยู่ด้วย หนูทำเองหรือเปล่าคะ",
+      "thaiPhonetic": "กู๊ด นูซ เดย์ ฟาวนด์ วัน จัสท์ ไลค์ แดท แดร์ อิซ อะ พริ-ดี้ ลิ-เดิ้ล แบ็ก อาน อิท ทู ดิด ยู เมค อิท ยัวร์-เซลฟ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My grandma taught me how to crochet a bag.",
+      "thai": "คุณยายสอนฉันถักกระเป๋าโครเชต์",
+      "thaiPhonetic": "มาย-แกรน-ม่า-ทอท-มี-ฮาว-ทู-โคร-เชย์-อะ-แบ็ก",
+      "acceptedAnswers": [
+        "my grandma taught me how to crochet",
+        "my grandma taught me to crochet",
+        "yes i can crochet",
+        "yes i love to crochet",
+        "yes i did",
+        "yes i made it",
+        "yes i made it myself",
+        "yes my grandma taught me",
+        "i made it with my grandma",
+        "no my grandma made it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-9",
+      "text": "It's so cute! Then that's your suitcase! A driver will bring it here before lunch. Now go and get some sleep!",
+      "thai": "น่ารักมากเลยค่ะ งั้นก็เป็นกระเป๋าของหนูแน่นอน คนขับรถจะเอามาส่งที่นี่ก่อนเที่ยงค่ะ ตอนนี้ไปนอนพักก่อนนะคะ",
+      "thaiPhonetic": "อิทส์ โซ คิวท์ เด็น แดทส์ ยัวร์ ซูท-เคส อะ ดราย-เว่อร์ วิล บริง อิท เฮียร์ บิ-ฟอร์ ลันช์ นาว โก แอนด์ เก็ท ซัม สลีพ"
+    }
+  ]
+}

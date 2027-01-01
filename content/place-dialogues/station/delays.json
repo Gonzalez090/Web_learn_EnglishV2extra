@@ -1,0 +1,124 @@
+{
+  "place": "station",
+  "topic": "delays",
+  "residentId": "staff-ken",
+  "characters": [
+    "staff-ken"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Good afternoon! Because of the heavy rain, the four o'clock train won't leave until five o'clock! Did you understand all of that?",
+      "thai": "สวัสดีตอนบ่ายครับ เพราะฝนตกหนัก รถไฟรอบสี่โมงจะออกตอนห้าโมงแทนครับ ฟังทันหมดไหมครับ",
+      "thaiPhonetic": "กู๊ด แอฟ-เท่อร์-นูน บี-คอส อัฟ เดอะ เฮฟ-วี่ เรน เดอะ ฟอร์ อะ-คลาค เทรน โวนท์ ลีฟ อัน-ทิล ไฟว์ อะ-คลาค ดิด ยู อัน-เด้อร์-สแตนด์ ออล อัฟ แดท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Could you slow down, please? I'm still learning.",
+      "thai": "ช่วยพูดช้าลงหน่อยได้ไหม ฉันยังหัดอยู่",
+      "thaiPhonetic": "คูด-ยู-สโลว์-ดาวน์-พลีส-ไอม์-สติล-เลิร์น-นิ่ง",
+      "acceptedAnswers": [
+        "could you slow down",
+        "can you slow down please",
+        "please slow down",
+        "no could you slow down please",
+        "can you say that again",
+        "could you say that again please",
+        "sorry can you say that again",
+        "please say it again",
+        "can you speak more slowly",
+        "no i didn't"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "Okay, I'll say it slowly. Your train is one hour late. I'm very sorry! Is your family waiting for you at home?",
+      "thai": "โอเคครับ ผมจะพูดช้าๆ นะ รถไฟของหนูมาช้าหนึ่งชั่วโมง ต้องขอโทษจริงๆ ครับ ที่บ้านมีคนรออยู่ไหมครับ",
+      "thaiPhonetic": "โอ-เค ไอล์ เซย์ อิท สโลว์-ลี่ ยัวร์ เทรน อิซ วัน อาว-เว่อร์ เลท ไอม์ เว-รี่ ซา-รี่ อิซ ยัวร์ แฟม-มะ-ลี่ เว-ทิ่ง ฟอร์ ยู แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'll probably be a little late for dinner.",
+      "thai": "ฉันน่าจะไปกินข้าวเย็นช้านิดหน่อย",
+      "thaiPhonetic": "ไอล์-พรา-เบอะ-บลี่-บี-อะ-ลิ-เดิ้ล-เลท-ฟอร์-ดิน-เน่อร์",
+      "acceptedAnswers": [
+        "i'll probably be late",
+        "i'll probably be late for dinner",
+        "yes i'll probably be late for dinner",
+        "yes i'll probably be a little late",
+        "yes they are",
+        "yes my mom is waiting for me",
+        "yes my dad is waiting for me",
+        "yes my family is waiting",
+        "i'll be late for dinner",
+        "yes i'll be late for dinner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "Then you should call home and tell them. You know, some people get angry when a train is late, but you're so calm! How do you do it?",
+      "thai": "งั้นหนูโทรบอกที่บ้านก่อนดีกว่าครับ รู้ไหมครับ บางคนโมโหเวลารถไฟมาช้า แต่หนูใจเย็นมาก ทำได้ยังไงครับ",
+      "thaiPhonetic": "เด็น ยู ชูด คอล โฮม แอนด์ เทล เด็ม ยู โน ซัม พี-เพิ่ล เก็ท แอง-กรี้ เว็น อะ เทรน อิซ เลท บัท ยัวร์ โซ คาม ฮาว ดู ยู ดู อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I try to stay positive when things go wrong.",
+      "thai": "ฉันพยายามคิดบวกเวลาที่เจอเรื่องแย่ๆ",
+      "thaiPhonetic": "ไอ-ทราย-ทู-สเตย์-พา-เซอะ-ทิฟ-เว็น-ธิงส์-โก-รอง",
+      "acceptedAnswers": [
+        "i stay positive",
+        "i try to stay positive",
+        "i just try to stay positive",
+        "i always try to stay positive",
+        "i take a deep breath",
+        "i just take a deep breath",
+        "i listen to music",
+        "i read a book",
+        "i think about good things"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "I should try that, too! I saw you get off the slow train this morning. Why didn't you take the fast bus?",
+      "thai": "ผมต้องลองบ้างแล้วครับ เมื่อเช้าผมเห็นหนูลงจากรถไฟขบวนที่วิ่งช้า ทำไมไม่นั่งรถบัสที่เร็วกว่าล่ะครับ",
+      "thaiPhonetic": "ไอ ชูด ทราย แดท ทู ไอ ซอ ยู เก็ท ออฟ เดอะ สโลว์ เทรน ดิส มอร์-นิ่ง วาย ดิด-เดินท์ ยู เทค เดอะ แฟสท์ บัส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I took the train because I love the scenery.",
+      "thai": "ฉันนั่งรถไฟเพราะชอบทิวทัศน์",
+      "thaiPhonetic": "ไอ-ทุค-เดอะ-เทรน-บี-คอส-ไอ-เลิฟ-เดอะ-ซี-เนอะ-รี่",
+      "acceptedAnswers": [
+        "i love the scenery",
+        "because i love the scenery",
+        "the scenery is beautiful",
+        "i wanted to see the scenery",
+        "i love trains",
+        "because i love trains",
+        "i like trains more",
+        "the train is more fun",
+        "i like to look out the window"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "I feel the same way! Oh, good news! The rain stopped, so your train is coming now. Enjoy the ride!",
+      "thai": "ผมก็รู้สึกเหมือนกันครับ อ๊ะ ข่าวดีครับ ฝนหยุดแล้ว รถไฟของหนูกำลังมาแล้ว เดินทางให้สนุกนะครับ",
+      "thaiPhonetic": "ไอ ฟีล เดอะ เซม เวย์ โอ กู๊ด นูซ เดอะ เรน สตาพท์ โซ ยัวร์ เทรน อิซ คัม-มิ่ง นาว เอ็น-จอย เดอะ ไรด์"
+    }
+  ]
+}

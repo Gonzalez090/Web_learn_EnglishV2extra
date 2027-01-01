@@ -1,0 +1,133 @@
+{
+  "place": "hospital",
+  "topic": "make-an-appointment",
+  "residentId": "pharmacist-dan",
+  "characters": [
+    "pharmacist-dan",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-1",
+      "text": "Hello, this is Dan! Dr. Lee is busy right now, but I can help you make an appointment. What's wrong?",
+      "thai": "สวัสดีครับ แดนพูดครับ ตอนนี้คุณหมอลีติดคนไข้อยู่ แต่ผมช่วยนัดหมอให้ได้ครับ หนูเป็นอะไรมาครับ",
+      "thaiPhonetic": "เฮล-โล่ว ดิส อิซ แดน ดาก-เท่อร์ ลี อิซ บิ-ซี่ ไรท์ นาว บัท ไอ แคน เฮลพ์ ยู เมค แอน อะ-พอยนท์-เมินท์ วัทส์ รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I think I hurt a muscle in my leg.",
+      "thai": "ฉันว่ากล้ามเนื้อขาฉันเจ็บ",
+      "thaiPhonetic": "ไอ-ธิงค์-ไอ-เฮิร์ท-อะ-มัส-เซิ่ล-อิน-มาย-เลก",
+      "acceptedAnswers": [
+        "i hurt a muscle in my leg",
+        "i hurt a muscle",
+        "i think i hurt a muscle",
+        "i hurt my leg muscle",
+        "i hurt my leg",
+        "i think i hurt my leg",
+        "my leg hurts",
+        "my leg hurts a lot",
+        "my leg is sore"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-3",
+      "text": "Oh, I'm sorry to hear that! Please don't run or play sports this week. Can you come to see Dr. Lee on Saturday?",
+      "thai": "โอ๊ะ แย่เลยครับ อาทิตย์นี้อย่าเพิ่งวิ่งหรือเล่นกีฬานะครับ วันเสาร์หนูมาหาคุณหมอลีได้ไหมครับ",
+      "thaiPhonetic": "โอ ไอม์ ซา-รี่ ทู เฮียร์ แดท พลีส โดนท์ รัน ออร์ เพลย์ สปอร์ทส์ ดิส วีค แคน ยู คัม ทู ซี ดาก-เท่อร์ ลี อาน แซท-เท่อร์-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My cousin's wedding is on Saturday, so I can't come.",
+      "thai": "งานแต่งลูกพี่ลูกน้องฉันวันเสาร์ ฉันเลยไปไม่ได้",
+      "thaiPhonetic": "มาย-คัซ-เซิ่นส์-เว็ด-ดิ้ง-อิซ-อาน-แซท-เท่อร์-เดย์-โซ-ไอ-แคนท์-คัม",
+      "acceptedAnswers": [
+        "no my cousin's wedding is on saturday",
+        "my cousin's wedding is on saturday",
+        "sorry i have a wedding on saturday",
+        "i have to go to a wedding on saturday",
+        "sorry i can't come on saturday",
+        "i can't come on saturday",
+        "no i'm busy on saturday",
+        "sorry i'm busy on saturday",
+        "can i come on friday"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-5",
+      "text": "That's okay! You can come on Friday at four. Do you need any help when you talk to the doctor?",
+      "thai": "ไม่เป็นไรครับ มาวันศุกร์ตอนสี่โมงได้ครับ ตอนคุยกับคุณหมอ หนูอยากให้ช่วยอะไรไหมครับ",
+      "thaiPhonetic": "แดทส์ โอ-เค ยู แคน คัม อาน ฟราย-เดย์ แอท ฟอร์ ดู ยู นีด เอ-นี่ เฮลพ์ เว็น ยู ทอล์ค ทู เดอะ ดาก-เท่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I need an interpreter to talk to the doctor.",
+      "thai": "ฉันต้องมีล่ามเพื่อคุยกับหมอ",
+      "thaiPhonetic": "ไอ-นีด-แอน-อิน-เทอร์-พริ-เท่อร์-ทู-ทอล์ค-ทู-เดอะ-ดาก-เท่อร์",
+      "acceptedAnswers": [
+        "i need an interpreter",
+        "yes i need an interpreter",
+        "yes i need an interpreter please",
+        "can i have an interpreter",
+        "do you have an interpreter",
+        "i need help with english",
+        "yes i need help with english",
+        "my english isn't very good",
+        "can someone speak thai",
+        "does anyone speak thai"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "pharmacist-dan",
+      "id": "turn-7",
+      "text": "No problem! A nurse who speaks Thai will help you. Oh, Dr. Lee is here now. She wants to say hello!",
+      "thai": "ไม่มีปัญหาครับ จะมีพยาบาลที่พูดไทยได้มาช่วยครับ อ้อ คุณหมอลีมาพอดี คุณหมออยากทักทายหนูครับ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม อะ เนิร์ส ฮู สปีคส์ ไท วิล เฮลพ์ ยู โอ ดาก-เท่อร์ ลี อิซ เฮียร์ นาว ชี วานท์ส ทู เซย์ เฮล-โล่ว"
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-8",
+      "text": "Hello! Please rest your leg until Friday. I can't talk for long. I work every day, and I haven't even had lunch yet!",
+      "thai": "สวัสดีจ้ะ พักขาไว้จนถึงวันศุกร์นะ หมอคุยนานไม่ได้ หมอทำงานทุกวันเลย ข้าวเที่ยงก็ยังไม่ได้กินเลยจ้ะ",
+      "thaiPhonetic": "เฮล-โล่ว พลีส เรสท์ ยัวร์ เลก อัน-ทิล ฟราย-เดย์ ไอ แคนท์ ทอล์ค ฟอร์ ลอง ไอ เวิร์ค เอฟ-วรี เดย์ แอนด์ ไอ แฮฟ-เวิ่นท์ อี-เวิ่น แฮด ลันช์ เย็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "You work too hard. Take it easy this weekend.",
+      "thai": "คุณทำงานหนักไป สุดสัปดาห์นี้พักบ้างนะ",
+      "thaiPhonetic": "ยู-เวิร์ค-ทู-ฮาร์ด-เทค-อิท-อี-ซี่-ดิส-วีค-เอ็นด์",
+      "acceptedAnswers": [
+        "take it easy",
+        "please take it easy",
+        "take it easy doctor",
+        "you should take it easy",
+        "take it easy this weekend",
+        "you work too hard",
+        "you should rest too",
+        "you need to rest too",
+        "please get some rest",
+        "you should eat something"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-10",
+      "text": "Ha ha, now you sound like a doctor! Thank you, dear. See you on Friday!",
+      "thai": "ฮ่าๆ ทีนี้หนูพูดเหมือนเป็นหมอเองเลย ขอบใจนะจ๊ะ แล้วเจอกันวันศุกร์จ้ะ",
+      "thaiPhonetic": "ฮา ฮา นาว ยู ซาวนด์ ไลค์ อะ ดาก-เท่อร์ แธงค์ ยู เดียร์ ซี ยู อาน ฟราย-เดย์"
+    }
+  ]
+}
