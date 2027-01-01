@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 
 import { cn } from "@/lib/utils";
 
+import { desertScene } from "./stage-scene-desert";
 import { farmScene } from "./stage-scene-farm";
 import { forestScene } from "./stage-scene-forest";
 import { gardenScene } from "./stage-scene-garden";
@@ -26,6 +27,7 @@ export const STAGE_SCENES: Partial<Record<string, StageScene>> = {
   "04-kindergarten": gardenScene,
   "05-early-grade": savannaScene,
   "06-grade-school": snowScene,
+  "07-middle-school": desertScene,
 };
 
 export function SceneScenery({
@@ -51,6 +53,7 @@ export function SceneScenery({
         const y = yOf(index);
         const centered = x === 50;
         const onLeft = centered || x > 50;
+        const hasSmall = index % 4 === 2 && index !== currentIndex && index + 1 !== currentIndex;
         // อีกฝั่งของป้าย: วงห่างขอบไม่เกิน 32% + ป้ายกว้างสุด 17.75rem → ที่เหลือ 68% - 17.75rem (เว้นขอบ 4%)
         // กลางจอ: กว้างไม่เกินที่ว่างซ้ายของเกาะ (เกาะบทถัดไปกว้างครึ่งละ ~4.4rem)
         const style: CSSProperties = centered
@@ -59,7 +62,7 @@ export function SceneScenery({
         const delay = { animationDelay: `${-(index % 5) * 0.7}s` };
         return (
           <span key={index}>
-            <Place style={{ left: x <= 50 ? "84%" : "12%", top: `${y + 2.25}rem` }} className={!centered && !scene.textureUnderAnimals ? "@min-[34rem]:hidden" : undefined}>
+            <Place style={{ left: x <= 50 ? "84%" : "12%", top: `${y + 2.25}rem` }} className={centered || scene.textureUnderAnimals ? undefined : hasSmall ? "@min-[17rem]:hidden" : "@min-[34rem]:hidden"}>
               <scene.Texture />
             </Place>
             <Place style={style} className={cn("-translate-y-1/2", centered ? "-translate-x-1/2" : "hidden @min-[34rem]:block")}>
@@ -69,7 +72,7 @@ export function SceneScenery({
                 </span>
               </span>
             </Place>
-            {index % 4 === 2 && index !== currentIndex && index + 1 !== currentIndex && (
+            {hasSmall && (
               <Place
                 style={{ left: onLeft ? "12%" : "86%", top: `${y + 3.75}rem`, width: "2.5rem" }}
                 className="hidden -translate-x-1/2 -translate-y-1/2 @min-[17rem]:block @min-[34rem]:hidden"

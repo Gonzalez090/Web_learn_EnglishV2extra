@@ -10,10 +10,10 @@ function SavannaHorizon() {
       <svg viewBox="0 0 100 40" preserveAspectRatio="none" className="absolute bottom-0 left-0 h-16 w-full fill-[#d9a877] dark:fill-[#5b3f34]">
         <path d="M-4 40 L12 10 Q17 5 24 10 L40 40Z M62 40 L82 4 L102 26 V40Z" />
       </svg>
-      <Place style={{ left: "13%", bottom: "0.25rem", width: "6.5rem" }} className="-translate-x-1/2">
+      <Place style={{ left: "max(13%, 3.25rem)", bottom: "0.25rem", width: "6.5rem" }} className="-translate-x-1/2">
         <Acacia />
       </Place>
-      <Place style={{ left: "88%", bottom: "0.25rem", width: "7.5rem" }} className="-translate-x-1/2">
+      <Place style={{ left: "min(88%, calc(100% - 3.75rem))", bottom: "0.25rem", width: "7.5rem" }} className="-translate-x-1/2">
         <Acacia />
       </Place>
     </Sky>
