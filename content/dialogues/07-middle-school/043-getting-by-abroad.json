@@ -1,0 +1,128 @@
+{
+  "stage": 7,
+  "lesson": "043-getting-by-abroad",
+  "characters": [
+    "receptionist-sophie",
+    "waiter-carlos"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-1",
+      "text": "Hello! You look lost. Is everything okay?",
+      "thai": "สวัสดีค่ะ ดูเหมือนคุณจะหลงทาง ทุกอย่างโอเคไหมคะ",
+      "thaiPhonetic": "เฮล-โล่ว ยู ลุค ลอสท์ อิซ เอฟ-วรี-ธิง โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can you help me look for my hotel?",
+      "thai": "ช่วยฉันหาโรงแรมหน่อยได้ไหม",
+      "thaiPhonetic": "แคน-ยู-เฮลพ์-มี-ลุค-ฟอร์-มาย-โฮ-เท็ล",
+      "acceptedAnswers": [
+        "please help me look for my hotel",
+        "i have to look for my hotel",
+        "i need to look for my hotel",
+        "can you look for my hotel",
+        "i can't find my hotel",
+        "where is my hotel",
+        "do you know my hotel",
+        "no i can't find my hotel"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-3",
+      "text": "I know that place! Go down Bank Street, turn left at the park, then right at the museum.",
+      "thai": "ฉันรู้จักที่นั่นค่ะ เดินไปตามถนนแบงก์ เลี้ยวซ้ายที่สวน แล้วเลี้ยวขวาที่พิพิธภัณฑ์",
+      "thaiPhonetic": "ไอ โน แดท เพลส โก ดาวน์ แบงค์ สตรีท เทิร์น เล็ฟท์ แอท เดอะ พาร์ค เด็น ไรท์ แอท เดอะ มิว-เซียม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Could you write down the address for me?",
+      "thai": "ช่วยจดที่อยู่ให้ฉันหน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-ไรท์-ดาวน์-ดิ-แอด-เดรส-ฟอร์-มี",
+      "acceptedAnswers": [
+        "can you write down the address",
+        "please write down the address",
+        "can you write down the name",
+        "could you write down the street name",
+        "can you say that again",
+        "sorry can you say that again",
+        "can you show me on the map",
+        "can you write it down"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-5",
+      "text": "Of course! I'll write everything on this map for you. Do you speak English well?",
+      "thai": "ได้เลยค่ะ เดี๋ยวฉันเขียนทุกอย่างลงในแผนที่นี้ให้นะคะ คุณพูดอังกฤษเก่งไหมคะ",
+      "thaiPhonetic": "อัฟ คอร์ส ไอล์ ไรท์ เอฟ-วรี-ธิง อาน ดิส แม็พ ฟอร์ ยู ดู ยู สปีค อิง-กลิช เวล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My English isn't perfect, but I can get by.",
+      "thai": "ภาษาอังกฤษฉันไม่เพอร์เฟกต์ แต่พอเอาตัวรอดได้",
+      "thaiPhonetic": "มาย-อิง-กลิช-อิซ-เซินท์-เพอร์-เฟ็คท์-บัท-ไอ-แคน-เก็ท-บาย",
+      "acceptedAnswers": [
+        "i can get by",
+        "not really but i can get by",
+        "yes i can get by",
+        "i know enough to get by",
+        "a little",
+        "yes a little",
+        "not very well",
+        "not really",
+        "my english isn't perfect"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "receptionist-sophie",
+      "id": "turn-7",
+      "text": "I understand you very well! Have a nice trip!",
+      "thai": "ฉันฟังคุณเข้าใจดีเลยค่ะ เที่ยวให้สนุกนะคะ",
+      "thaiPhonetic": "ไอ อัน-เด้อร์-สแตนด์ ยู เว-รี่ เวล แฮฟ อะ ไนซ์ ทริป"
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-8",
+      "text": "Welcome to our hotel! You found us! Wow, that suitcase looks very heavy.",
+      "thai": "ยินดีต้อนรับสู่โรงแรมของเราครับ หาเราเจอแล้ว โห กระเป๋าใบนั้นดูหนักมากเลยนะครับ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ โฮ-เท็ล ยู ฟาวนด์ อัส ว้าว แดท ซูท-เคส ลุคส์ เว-รี่ เฮฟ-วี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Could you lend a hand with this heavy suitcase?",
+      "thai": "ช่วยยกกระเป๋าหนักใบนี้หน่อยได้ไหม",
+      "thaiPhonetic": "คูด-ยู-เล็นด์-อะ-แฮนด์-วิธ-ดิส-เฮฟ-วี่-ซูท-เคส",
+      "acceptedAnswers": [
+        "could you lend a hand",
+        "can you lend a hand",
+        "please lend a hand",
+        "yes could you lend a hand",
+        "yes it is",
+        "yes can you help me",
+        "can you help me",
+        "yes please help me",
+        "it's very heavy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "waiter-carlos",
+      "id": "turn-10",
+      "text": "No problem! I'll take it to your room.",
+      "thai": "ไม่มีปัญหาครับ เดี๋ยวผมยกไปที่ห้องให้",
+      "thaiPhonetic": "โน พรา-เบลิ่ม ไอล์ เทค อิท ทู ยัวร์ รูม"
+    }
+  ]
+}

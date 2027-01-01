@@ -1,0 +1,128 @@
+{
+  "stage": 7,
+  "lesson": "045-review-travel-stories",
+  "characters": [
+    "staff-ken",
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-1",
+      "text": "Welcome to the tour guide game! I'm your guide today. Do you have any questions?",
+      "thai": "ยินดีต้อนรับสู่เกมไกด์นำเที่ยวครับ วันนี้ผมเป็นไกด์ของคุณ มีคำถามไหมครับ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ทัวร์ ไกด์ เกม ไอม์ ยัวร์ ไกด์ ทู-เดย์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "What is the best tourist attraction in this city?",
+      "thai": "แหล่งท่องเที่ยวที่ดีที่สุดในเมืองนี้คืออะไร",
+      "thaiPhonetic": "วัท-อิซ-เดอะ-เบสท์-ทัว-ริสท์-อะ-แทรค-ชั่น-อิน-ดิส-ซิท-ตี้",
+      "acceptedAnswers": [
+        "what is the best tourist attraction",
+        "is there a tourist attraction near here",
+        "where is the best tourist attraction",
+        "where is the biggest tourist attraction",
+        "where should we go first",
+        "what should i see",
+        "what should i see first",
+        "where should i go",
+        "what is famous here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "You must see our long beach! The landscape is beautiful there. How do you want to go?",
+      "thai": "ต้องไปดูชายหาดยาวของเราเลยครับ ทิวทัศน์ที่นั่นสวยมาก อยากไปยังไงครับ",
+      "thaiPhonetic": "ยู มัสท์ ซี อาวร์ ลอง บีช เดอะ แลนด์-สเคพ อิซ บิว-ที-ฟูล แดร์ ฮาว ดู ยู วานท์ ทู โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's go by bus.",
+      "thai": "ไปรถเมล์กันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โก-บาย-บัส",
+      "acceptedAnswers": [
+        "by bus",
+        "by car",
+        "by train",
+        "by boat",
+        "let's take the bus",
+        "let's take a boat",
+        "let's walk",
+        "on foot",
+        "we can walk"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Wait! It's raining hard, and the beach is closed now! What should we do?",
+      "thai": "เดี๋ยวค่ะ ฝนตกหนักมาก แล้วตอนนี้หาดก็ปิด เราทำยังไงดีคะ",
+      "thaiPhonetic": "เวท อิทส์ เรน-นิ่ง ฮาร์ด แอนด์ เดอะ บีช อิซ โคลสด์ นาว วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The beach is closed, so we need a plan B.",
+      "thai": "ชายหาดปิด เราต้องมีแผนสำรอง",
+      "thaiPhonetic": "เดอะ-บีช-อิซ-โคลสด์-โซ-วี-นีด-อะ-แพลน-บี",
+      "acceptedAnswers": [
+        "we need a plan b",
+        "let's make a plan b",
+        "do we have a plan b",
+        "don't worry i have a plan b",
+        "let's go somewhere else",
+        "let's find another place",
+        "we can go tomorrow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-7",
+      "text": "No problem! Let's visit the old temple today. This way, please!",
+      "thai": "ไม่มีปัญหาครับ วันนี้ไปเที่ยววัดเก่ากัน เชิญทางนี้ครับ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม เล็ทส์ วิซ-ซิท ดิ โอลด์ เท็ม-เพิ่ล ทู-เดย์ ดิส เวย์ พลีส"
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-8",
+      "text": "We walked for an hour, but I can't see a temple! Are you sure this is the right road?",
+      "thai": "เดินมาชั่วโมงหนึ่งแล้ว แต่ฉันไม่เห็นวัดเลยค่ะ แน่ใจเหรอคะว่าถนนนี้ถูก",
+      "thaiPhonetic": "วี วอล์คท์ ฟอร์ แอน อาว-เว่อร์ บัท ไอ แคนท์ ซี อะ เท็ม-เพิ่ล อาร์ ยู ชัวร์ ดิส อิซ เดอะ ไรท์ โรด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I think we went the wrong way. Let's go back.",
+      "thai": "ฉันว่าเรามาผิดทาง กลับกันเถอะ",
+      "thaiPhonetic": "ไอ-ธิงค์-วี-เว็นท์-เดอะ-รอง-เวย์-เล็ทส์-โก-แบ็ค",
+      "acceptedAnswers": [
+        "i think we went the wrong way",
+        "no we went the wrong way",
+        "maybe we went the wrong way",
+        "this is the wrong way",
+        "no i'm not sure",
+        "no i think we're lost",
+        "we are lost",
+        "let's go back",
+        "i think we're lost"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-10",
+      "text": "Oh, the temple is behind us! Next time, you can be the guide!",
+      "thai": "อ้าว วัดอยู่ข้างหลังเรานี่เอง คราวหน้าคุณเป็นไกด์แทนเลยครับ",
+      "thaiPhonetic": "โอ เดอะ เท็ม-เพิ่ล อิซ บิ-ไฮนด์ อัส เน็กซ์ ไทม์ ยู แคน บี เดอะ ไกด์"
+    }
+  ]
+}

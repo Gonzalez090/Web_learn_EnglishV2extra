@@ -1,0 +1,130 @@
+{
+  "stage": 7,
+  "lesson": "036-in-the-news",
+  "characters": [
+    "coworker-ryan",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-1",
+      "text": "Hi, it's Ryan! Everyone on my street is talking and running! What's happening?",
+      "thai": "ฮัลโหล พี่ไรอันนะ คนในซอยพี่ทั้งคุยทั้งวิ่งกันใหญ่เลย เกิดอะไรขึ้นเหรอ",
+      "thaiPhonetic": "ไฮ อิทส์ ไร-เอิ้น เอฟ-วรี-วัน อาน มาย สตรีท อิซ ทอล์ค-กิ้ง แอนด์ รัน-นิ่ง วัทส์ แฮพ-เพ่น-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Turn on the TV! There is breaking news!",
+      "thai": "เปิดทีวีเร็ว มีข่าวด่วน",
+      "thaiPhonetic": "เทิร์น-อาน-เดอะ-ที-วี-แดร์-อิซ-เบรค-กิ้ง-นูซ",
+      "acceptedAnswers": [
+        "there is breaking news",
+        "it's breaking news",
+        "there is breaking news on tv",
+        "breaking news",
+        "turn on the tv",
+        "look at the tv",
+        "watch the news",
+        "something big happened",
+        "look at the news"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-3",
+      "text": "Wow, an elephant ran away from the zoo! It's near the park. Is anything happening there tonight?",
+      "thai": "โห ช้างหนีออกจากสวนสัตว์ ตอนนี้อยู่ใกล้สวนสาธารณะแล้ว คืนนี้ที่นั่นมีอะไรไหม",
+      "thaiPhonetic": "ว้าว แอน เอ-ละ-เฟิ่นท์ แรน อะ-เวย์ ฟรัม เดอะ ซู อิทส์ เนียร์ เดอะ พาร์ค อิซ เอ-นี่-ธิง แฮพ-เพ่น-นิ่ง แดร์ ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "There is a big event in the park tonight.",
+      "thai": "คืนนี้มีงานใหญ่ในสวน",
+      "thaiPhonetic": "แดร์-อิซ-อะ-บิ๊ก-อิ-เว็นท์-อิน-เดอะ-พาร์ค-ทู-ไนท์",
+      "acceptedAnswers": [
+        "yes there is a big event",
+        "there is an event tonight",
+        "yes they have an event tonight",
+        "a big event",
+        "yes a concert",
+        "there is a concert",
+        "yes there is a party",
+        "yes many people will be there",
+        "yes there is a big show"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-5",
+      "text": "Oh no! I'll call the park and tell them right now!",
+      "thai": "แย่แล้ว พี่จะโทรบอกที่สวนเดี๋ยวนี้เลย",
+      "thaiPhonetic": "โอ โน ไอล์ คอล เดอะ พาร์ค แอนด์ เทล เด็ม ไรท์ นาว"
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-6",
+      "text": "What a day! Are you going out? Why are you taking an umbrella? It's sunny!",
+      "thai": "วันนี้วุ่นวายจริงๆ จะออกไปข้างนอกเหรอ ทำไมเอาร่มไปด้วย แดดออกอยู่เลยนะ",
+      "thaiPhonetic": "วัท อะ เดย์ อาร์ ยู โก-อิ้ง เอาท์ วาย อาร์ ยู เท-คิ่ง แอน อัม-เบรล-ล่า อิทส์ ซัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "According to the news, a storm is coming.",
+      "thai": "ตามข่าวบอกว่าพายุกำลังมา",
+      "thaiPhonetic": "อะ-คอร์-ดิ้ง-ทู-เดอะ-นูซ-อะ-สตอร์ม-อิซ-คัม-มิ่ง",
+      "acceptedAnswers": [
+        "according to the news it will rain",
+        "according to the news a storm is coming",
+        "it will rain according to the news",
+        "according to my phone it will rain",
+        "it will rain",
+        "a storm is coming",
+        "it's going to rain",
+        "the news says it will rain",
+        "because it will rain"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-8",
+      "text": "Then I'll take one, too! You always know the news. Why do you read it every morning?",
+      "thai": "งั้นพ่อเอาไปด้วยดีกว่า ลูกรู้ข่าวตลอดเลยนะ ทำไมถึงอ่านข่าวทุกเช้าล่ะ",
+      "thaiPhonetic": "เด็น ไอล์ เทค วัน ทู ยู ออล-เวย์ส โน เดอะ นูซ วาย ดู ยู รีด อิท เอฟ-วรี มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I read every morning to keep up with the news.",
+      "thai": "ฉันอ่านทุกเช้าเพื่อตามข่าวให้ทัน",
+      "thaiPhonetic": "ไอ-รีด-เอฟ-วรี-มอร์-นิ่ง-ทู-คีพ-อัพ-วิธ-เดอะ-นูซ",
+      "acceptedAnswers": [
+        "to keep up with the news",
+        "i want to keep up with the news",
+        "i like to keep up with the news",
+        "i want to keep up with the world",
+        "i like the news",
+        "because it's interesting",
+        "i want to know everything",
+        "it's fun",
+        "i want to know the news"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-10",
+      "text": "Good for you! Oh, look! They found the elephant, and everyone is safe!",
+      "thai": "ดีมากเลยลูก อ้าว ดูสิ เจอช้างแล้ว ทุกคนปลอดภัย",
+      "thaiPhonetic": "กู๊ด ฟอร์ ยู โอ ลุค เดย์ ฟาวนด์ ดิ เอ-ละ-เฟิ่นท์ แอนด์ เอฟ-วรี-วัน อิซ เซฟ"
+    }
+  ]
+}

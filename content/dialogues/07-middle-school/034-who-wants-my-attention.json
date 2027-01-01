@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "034-who-wants-my-attention",
+  "characters": [
+    "sister-lily",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "I want this cream! A celebrity uses it, and her skin is perfect. Do you think it really works?",
+      "thai": "หนูอยากได้ครีมนี้ คนดังใช้ด้วย ผิวเขาสวยเป๊ะเลย พี่ว่ามันได้ผลจริงไหม",
+      "thaiPhonetic": "ไอ วานท์ ดิส ครีม อะ เซอะ-เล-เบรอะ-ตี้ ยู-ซิซ อิท แอนด์ เฮอร์ สกิน อิซ เพอร์-เฟ็คท์ ดู ยู ธิงค์ อิท เรีย-ลี่ เวิร์คส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I don't think so. It looks fake.",
+      "thai": "ไม่น่านะ มันดูปลอม",
+      "thaiPhonetic": "ไอ-โดนท์-ธิงค์-โซ-อิท-ลุคส์-เฟค",
+      "acceptedAnswers": [
+        "i don't think so",
+        "no i don't",
+        "no i don't think so",
+        "it looks fake",
+        "maybe not",
+        "i'm not sure",
+        "maybe",
+        "i don't know",
+        "no it's fake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Look here. The video is sponsored. Why does she talk about this brand?",
+      "thai": "ดูตรงนี้สิ วิดีโอนี้มีคนจ่ายเงินให้ทำนะ ทำไมเขาถึงพูดถึงแบรนด์นี้ล่ะ",
+      "thaiPhonetic": "ลุค เฮียร์ เดอะ วิ-ดี-โอ อิซ สปาน-เซิ่ร์ด วาย ดัส ชี ทอล์ค อะ-เบาท์ ดิส แบรนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Because they pay her.",
+      "thai": "เพราะเขาจ่ายเงินให้เธอ",
+      "thaiPhonetic": "บี-คอส-เดย์-เพย์-เฮอร์",
+      "acceptedAnswers": [
+        "they pay her",
+        "they paid her",
+        "because they paid her",
+        "they gave her money",
+        "for money",
+        "because she gets money",
+        "because she wants money",
+        "because it's her job",
+        "she gets money"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Oh! And she uses a filter, so her skin is unrealistic! What should I do before I buy something?",
+      "thai": "อ๋อ แล้วเขาก็ใช้ฟิลเตอร์ด้วย ผิวเลยสวยเกินจริง ก่อนซื้ออะไรหนูควรทำยังไงดี",
+      "thaiPhonetic": "โอ แอนด์ ชี ยู-ซิซ อะ ฟิล-เท่อร์ โซ เฮอร์ สกิน อิซ อัน-เรีย-ลิส-ทิค วัท ชูด ไอ ดู บิ-ฟอร์ ไอ บาย ซัม-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You should ask Mom first.",
+      "thai": "เธอควรถามแม่ก่อน",
+      "thaiPhonetic": "ยู-ชูด-แอสก์-มาม-เฟิร์สท์",
+      "acceptedAnswers": [
+        "ask mom",
+        "ask mom first",
+        "you should ask mom",
+        "think first",
+        "think about it first",
+        "you should think first",
+        "read about it",
+        "read about it first",
+        "look at the price"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Yes! That is critical thinking. Ads try to manipulate us. What would you do with the money for that cream?",
+      "thai": "ใช่เลย นั่นแหละคือการคิดวิเคราะห์ โฆษณาพยายามชักจูงเรา ถ้าลูกมีเงินเท่าค่าครีมนั้น ลูกจะเอาไปทำอะไร",
+      "thaiPhonetic": "เยส แดท อิซ คริ-ทิ-เคิ่ล ธิง-กิ้ง แอดส์ ทราย ทู เมอะ-นิ-พิว-เลท อัส วัท วูด ยู ดู วิธ เดอะ มัน-นี่ ฟอร์ แดท ครีม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I would save it for a trip.",
+      "thai": "ฉันจะเก็บไว้ไปเที่ยว",
+      "thaiPhonetic": "ไอ-วูด-เซฟ-อิท-ฟอร์-อะ-ทริป",
+      "acceptedAnswers": [
+        "i would save it",
+        "save it",
+        "i'd save it",
+        "save it for a trip",
+        "i would buy a book",
+        "buy a book",
+        "i would buy some food",
+        "i would go to the movies",
+        "i would buy a game"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "That sounds better! I don't need that cream. I like my face!",
+      "thai": "ฟังดูดีกว่าเยอะเลย หนูไม่ต้องใช้ครีมนั้นหรอก หนูชอบหน้าตัวเอง",
+      "thaiPhonetic": "แดท ซาวนด์ส เบ-เด้อร์ ไอ โดนท์ นีด แดท ครีม ไอ ไลค์ มาย เฟส"
+    }
+  ]
+}

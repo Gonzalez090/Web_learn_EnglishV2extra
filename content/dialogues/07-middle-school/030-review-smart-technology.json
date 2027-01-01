@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "030-review-smart-technology",
+  "characters": [
+    "grandma-rose",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Hello, dear! I'm here for the invention show. How do I open this glass door?",
+      "thai": "สวัสดีจ้ะหลาน ยายมาดูงานโชว์สิ่งประดิษฐ์ ประตูกระจกบานนี้เปิดยังไงจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ ไอม์ เฮียร์ ฟอร์ ดิ อิน-เวน-ชั่น โชว์ ฮาว ดู ไอ โอ-เพิ่น ดิส แกลส ดอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Don't touch the door. It's automatic!",
+      "thai": "ไม่ต้องจับประตูนะ มันเปิดเอง",
+      "thaiPhonetic": "โดนท์-ทัช-เดอะ-ดอร์-อิทส์-ออ-โท-แม-ทิค",
+      "acceptedAnswers": [
+        "it's automatic",
+        "just walk it's automatic",
+        "it's an automatic door",
+        "the door is automatic",
+        "don't touch it",
+        "just walk",
+        "it opens by itself",
+        "you don't need to touch it",
+        "just walk in"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Welcome! My robot has a sensor, and it can find lost things. What do you always lose at home?",
+      "thai": "ยินดีต้อนรับครับ หุ่นยนต์ของฉันมีเซ็นเซอร์ หาของหายได้ด้วย อยู่บ้านเธอทำอะไรหายบ่อยๆ",
+      "thaiPhonetic": "เวล-เคิ่ม มาย โร-บาท แฮส อะ เซ็น-เซ่อร์ แอนด์ อิท แคน ไฟนด์ ลอสท์ ธิงส์ วัท ดู ยู ออล-เวย์ส ลูซ แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I always lose my keys.",
+      "thai": "ฉันทำกุญแจหายตลอด",
+      "thaiPhonetic": "ไอ-ออล-เวย์ส-ลูซ-มาย-คีส์",
+      "acceptedAnswers": [
+        "my keys",
+        "i lose my keys",
+        "my phone",
+        "i always lose my phone",
+        "my glasses",
+        "my socks",
+        "i always lose my socks",
+        "my pen",
+        "i always lose my pen"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "No problem! My robot can help you. Now it's your turn. What does your new app do?",
+      "thai": "ไม่มีปัญหา หุ่นยนต์ของฉันช่วยได้ ทีนี้ถึงตาเธอแล้ว แอปใหม่ของเธอทำอะไรได้บ้าง",
+      "thaiPhonetic": "โน พรา-เบลิ่ม มาย โร-บาท แคน เฮลพ์ ยู นาว อิทส์ ยัวร์ เทิร์น วัท ดัส ยัวร์ นู แอพ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "This app can generate a song in one minute.",
+      "thai": "แอปนี้สร้างเพลงได้ในหนึ่งนาที",
+      "thaiPhonetic": "ดิส-แอพ-แคน-เจ็น-เนอ-เรท-อะ-ซอง-อิน-วัน-มิน-นิท",
+      "acceptedAnswers": [
+        "it can generate songs",
+        "it can generate a song",
+        "it generates songs",
+        "you can generate a song with it",
+        "it makes songs",
+        "it can make a song",
+        "it can make music",
+        "it makes music",
+        "it writes songs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I love it! But wait, why is your phone so slow today?",
+      "thai": "ชอบเลย แต่เดี๋ยวนะ ทำไมวันนี้โทรศัพท์เธอช้าจัง",
+      "thaiPhonetic": "ไอ เลิฟ อิท บัท เวท วาย อิซ ยัวร์ โฟน โซ สโลว์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I need to update my phone tonight.",
+      "thai": "คืนนี้ฉันต้องอัปเดตโทรศัพท์",
+      "thaiPhonetic": "ไอ-นีด-ทู-อัพ-เดท-มาย-โฟน-ทู-ไนท์",
+      "acceptedAnswers": [
+        "i need to update it",
+        "i need to update my phone",
+        "i didn't update it",
+        "i forgot to update it",
+        "it's very old",
+        "it's old",
+        "my phone is old",
+        "i don't know",
+        "it's full"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Don't worry, dear. My phone is even slower than yours!",
+      "thai": "ไม่ต้องห่วงจ้ะ โทรศัพท์ของยายช้ากว่าของหลานอีก",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ เดียร์ มาย โฟน อิซ อี-เวิ่น สโลว์-เว่อร์ แดน ยัวร์ส"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "049-the-worlds-biggest-games",
+  "characters": [
+    "sister-lily",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Wake up! It's three in the morning, and the Olympics are on TV! Do you want to watch gymnastics with me?",
+      "thai": "ตื่นๆ ตีสามแล้ว โอลิมปิกมาแล้วในทีวี อยากดูยิมนาสติกกับหนูไหม",
+      "thaiPhonetic": "เวค อัพ อิทส์ ธรี อิน เดอะ มอร์-นิ่ง แอนด์ ดิ โอ-ลิม-พิคส์ อาร์ อาน ที-วี ดู ยู วานท์ ทู วาช จิม-แนส-ติคส์ วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yes, but I'm so sleepy!",
+      "thai": "ดูสิ แต่ง่วงมากเลย",
+      "thaiPhonetic": "เยส-บัท-ไอม์-โซ-สลี-ปี้",
+      "acceptedAnswers": [
+        "yes i do",
+        "yes please",
+        "sure",
+        "yes i'm coming",
+        "i'm so sleepy",
+        "okay",
+        "yes but i'm sleepy",
+        "five more minutes",
+        "okay i'm coming"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "I made hot chocolate for everyone! Look, the marathon starts now. How far will they run?",
+      "thai": "พ่อทำช็อกโกแลตร้อนมาให้ทุกคน ดูสิ มาราธอนเริ่มแล้ว พวกเขาต้องวิ่งไกลแค่ไหนนะ",
+      "thaiPhonetic": "ไอ เมด ฮาท ชาค-เลิท ฟอร์ เอฟ-วรี-วัน ลุค เดอะ แม-เรอะ-ธาน สตาร์ทส์ นาว ฮาว ฟาร์ วิล เดย์ รัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "About forty-two kilometers.",
+      "thai": "ประมาณสี่สิบสองกิโลเมตร",
+      "thaiPhonetic": "อะ-เบาท์-ฟอร์-ตี้-ทู-คิ-ลา-มิ-เท่อร์ส",
+      "acceptedAnswers": [
+        "forty-two kilometers",
+        "42 kilometers",
+        "about 42 kilometers",
+        "42 km",
+        "forty kilometers",
+        "about forty kilometers",
+        "very far",
+        "i don't know",
+        "a very long way",
+        "i'm not sure"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Wow, it's over forty kilometers! And the winner has a new world record! But who is that at the back?",
+      "thai": "โห ตั้งสี่สิบกว่ากิโล แล้วคนชนะก็ทำสถิติโลกใหม่ด้วย แต่คนที่อยู่ข้างหลังนั่นใครน่ะ",
+      "thaiPhonetic": "ว้าว อิทส์ โอ-เว่อร์ ฟอร์-ตี้ คิ-ลา-มิ-เท่อร์ส แอนด์ เดอะ วิน-เน่อร์ แฮส อะ นู เวิร์ลด์ เร็ค-เคิร์ด บัท ฮู อิซ แดท แอท เดอะ แบ็ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "That's the last runner.",
+      "thai": "นั่นนักวิ่งคนสุดท้าย",
+      "thaiPhonetic": "แดทส์-เดอะ-แลสท์-รัน-เน่อร์",
+      "acceptedAnswers": [
+        "the last runner",
+        "it's the last runner",
+        "she is still running",
+        "a slow runner",
+        "the last one",
+        "she is the last one",
+        "she is the last runner",
+        "someone is still running",
+        "a very tired runner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "She is so tired, but she wants to represent her country well. What should we say to her?",
+      "thai": "เธอเหนื่อยมาก แต่เธออยากเป็นตัวแทนประเทศให้ดีที่สุด เราพูดอะไรกับเธอดี",
+      "thaiPhonetic": "ชี อิซ โซ ไท-เอิร์ด บัท ชี วานท์ส ทู เร-พริ-เซนท์ เฮอร์ คัน-ทรี่ เวล วัท ชูด วี เซย์ ทู เฮอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Keep going! You can do it!",
+      "thai": "ไปต่อเลย คุณทำได้",
+      "thaiPhonetic": "คีพ-โก-อิ้ง-ยู-แคน-ดู-อิท",
+      "acceptedAnswers": [
+        "you can do it",
+        "go go go",
+        "don't stop",
+        "keep going",
+        "don't give up",
+        "you're almost there",
+        "keep running",
+        "never give up",
+        "just keep going"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "She finished! Everyone is clapping for her! I want to be like her one day.",
+      "thai": "เธอถึงเส้นชัยแล้ว ทุกคนปรบมือให้เธอเลย สักวันหนูอยากเป็นแบบเธอ",
+      "thaiPhonetic": "ชี ฟิน-นิชท์ เอฟ-วรี-วัน อิซ แคลพ-ปิ้ง ฟอร์ เฮอร์ ไอ วานท์ ทู บี ไลค์ เฮอร์ วัน เดย์"
+    }
+  ]
+}

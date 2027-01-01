@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "046-game-day",
+  "characters": [
+    "friend-leo",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Come and sit down! The big soccer game starts soon, and I never miss one!",
+      "thai": "มานั่งเร็ว บอลนัดใหญ่ใกล้เริ่มแล้ว ฉันไม่เคยพลาดสักนัด",
+      "thaiPhonetic": "คัม แอนด์ ซิท ดาวน์ เดอะ บิ๊ก ซาค-เก้อร์ เกม สตาร์ทส์ ซูน แอนด์ ไอ เน-เว่อร์ มิส วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Which team do you root for?",
+      "thai": "เธอเชียร์ทีมไหน",
+      "thaiPhonetic": "วิช-ทีม-ดู-ยู-รูท-ฟอร์",
+      "acceptedAnswers": [
+        "who do you root for",
+        "do you root for the red team",
+        "which team do you root for leo",
+        "do you root for the blue team",
+        "which team do you like",
+        "who do you like",
+        "who is playing",
+        "who will win",
+        "do you like the red team"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "The little red team! Nobody thinks they can win, but I love them. Do you like them, too?",
+      "thai": "ทีมแดงเล็กๆ ไง ไม่มีใครคิดว่าจะชนะ แต่ฉันรักทีมนี้ เธอชอบด้วยไหม",
+      "thaiPhonetic": "เดอะ ลิ-เดิ้ล เร็ด ทีม โน-บา-ดี้ ธิงค์ส เดย์ แคน วิน บัท ไอ เลิฟ เด็ม ดู ยู ไลค์ เด็ม ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I always cheer when the underdog wins.",
+      "thai": "ฉันดีใจทุกครั้งที่ทีมรองชนะ",
+      "thaiPhonetic": "ไอ-ออล-เวย์ส-เชียร์-เว็น-ดิ-อัน-เด้อร์-ด็อก-วินส์",
+      "acceptedAnswers": [
+        "yes i like the underdog",
+        "yes i love the underdog",
+        "yes because they are the underdog",
+        "everyone loves an underdog",
+        "yes i do",
+        "yes i like them",
+        "yes i hope they win",
+        "me too",
+        "yes i love them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "I'm home! The red team was losing, and now it's three to two! What happened?",
+      "thai": "กลับมาแล้ว เมื่อกี้ทีมแดงยังแพ้อยู่เลย ตอนนี้สามต่อสองแล้ว เกิดอะไรขึ้น",
+      "thaiPhonetic": "ไอม์ โฮม เดอะ เร็ด ทีม วัซ ลู-ซิ่ง แอนด์ นาว อิทส์ ธรี ทู ทู วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We were losing, but we made a great comeback!",
+      "thai": "เรากำลังแพ้อยู่ แต่พลิกกลับมาได้สุดยอดเลย",
+      "thaiPhonetic": "วี-เวอร์-ลู-ซิ่ง-บัท-วี-เมด-อะ-เกรท-คัม-แบ็ค",
+      "acceptedAnswers": [
+        "they made a comeback",
+        "we made a comeback",
+        "it was a great comeback",
+        "what a comeback",
+        "they scored three goals",
+        "we scored three goals",
+        "they played so well",
+        "they didn't give up",
+        "they are winning now"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "And it's over! The red team wins! What happens next?",
+      "thai": "จบเกมแล้ว ทีมแดงชนะ แล้วต่อไปจะเป็นยังไง",
+      "thaiPhonetic": "แอนด์ อิทส์ โอ-เว่อร์ เดอะ เร็ด ทีม วินส์ วัท แฮพ-เพ่นส์ เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We won today, so we are in the final!",
+      "thai": "วันนี้เราชนะ เลยได้เข้าชิง",
+      "thaiPhonetic": "วี-วัน-ทู-เดย์-โซ-วี-อาร์-อิน-เดอะ-ไฟ-เนิ่ล",
+      "acceptedAnswers": [
+        "we are in the final",
+        "they are in the final",
+        "they play in the final",
+        "we play in the final",
+        "one more game",
+        "one more match",
+        "they play again",
+        "they play next week",
+        "we play again next week"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "Let's watch the next game together! I'll bring the popcorn!",
+      "thai": "นัดหน้ามาดูด้วยกันนะ ผมจะเอาป๊อปคอร์นมาเอง",
+      "thaiPhonetic": "เล็ทส์ วาช เดอะ เน็กซ์ เกม ทู-เก็ด-เธ่อร์ ไอล์ บริง เดอะ พาพ-คอร์น"
+    }
+  ]
+}

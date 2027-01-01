@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "047-training-hard",
+  "characters": [
+    "classmate-noah",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Come on, you two! Why did you stop running?",
+      "thai": "เร็วเข้าทั้งสองคน หยุดวิ่งทำไมล่ะ",
+      "thaiPhonetic": "คัม อาน ยู ทู วาย ดิด ยู สตาพ รัน-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Wait for me! I'm out of breath!",
+      "thai": "รอด้วย ฉันหอบแล้ว",
+      "thaiPhonetic": "เวท-ฟอร์-มี-ไอม์-เอาท์-อัฟ-เบรธ",
+      "acceptedAnswers": [
+        "i'm out of breath",
+        "sorry i'm out of breath",
+        "i'm so out of breath",
+        "we are out of breath",
+        "wait for me",
+        "i'm so tired",
+        "i'm tired",
+        "i can't run anymore",
+        "i need some water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Me too! And our five-kilometer race is in two months! What do you need for a long race?",
+      "thai": "แม่ก็เหมือนกัน อีกสองเดือนเราจะแข่งวิ่งห้ากิโลแล้วนะ วิ่งไกลๆ ลูกต้องมีอะไรบ้าง",
+      "thaiPhonetic": "มี ทู แอนด์ อาวร์ ไฟว์-คิ-ลา-มิ-เท่อร์ เรซ อิซ อิน ทู มันธ์ส วัท ดู ยู นีด ฟอร์ อะ ลอง เรซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I need more stamina to run a long race.",
+      "thai": "ฉันต้องอึดกว่านี้ถึงจะวิ่งระยะไกลได้",
+      "thaiPhonetic": "ไอ-นีด-มอร์-สแต-มิ-น่า-ทู-รัน-อะ-ลอง-เรซ",
+      "acceptedAnswers": [
+        "i need more stamina",
+        "we need more stamina",
+        "more stamina",
+        "i need a lot of stamina",
+        "i need to practice more",
+        "more practice",
+        "running shoes",
+        "we need to practice more",
+        "i need to run every day",
+        "we should run every day"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Two months later, here we are! We finished the race! Can I sit down now?",
+      "thai": "ผ่านไปสองเดือน เราทำได้แล้ว วิ่งเข้าเส้นชัยกันหมดเลย นั่งได้หรือยัง",
+      "thaiPhonetic": "ทู มันธ์ส เล-เด้อร์ เฮียร์ วี อาร์ วี ฟิน-นิชท์ เดอะ เรซ แคน ไอ ซิท ดาวน์ นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's walk slowly to cool down after the run.",
+      "thai": "หลังวิ่งแล้วมาเดินช้าๆ ให้ร่างกายผ่อนลงกัน",
+      "thaiPhonetic": "เล็ทส์-วอล์ค-สโลว์-ลี่-ทู-คูล-ดาวน์-แอฟ-เท่อร์-เดอะ-รัน",
+      "acceptedAnswers": [
+        "no let's cool down first",
+        "let's cool down first",
+        "we have to cool down",
+        "we need to cool down first",
+        "let's walk slowly",
+        "let's walk first",
+        "no let's walk a little"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Good idea, my legs need it! You didn't win, but you are smiling. Why are you so happy?",
+      "thai": "ดีเลย ขาแม่ก็ต้องการแบบนั้น ลูกไม่ได้ที่หนึ่งแต่ยิ้มใหญ่เลย ทำไมดีใจขนาดนั้นล่ะ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย มาย เล็กส์ นีด อิท ยู ดิด-เดินท์ วิน บัท ยู อาร์ สไม-ลิ่ง วาย อาร์ ยู โซ แฮป-ปี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I didn't win, but it was my personal best!",
+      "thai": "ฉันไม่ชนะ แต่เป็นสถิติที่ดีที่สุดของฉัน",
+      "thaiPhonetic": "ไอ-ดิด-เดินท์-วิน-บัท-อิท-วัซ-มาย-เพอร์-เซอะ-เนิ่ล-เบสท์",
+      "acceptedAnswers": [
+        "it's my personal best",
+        "it was a personal best",
+        "because it's my personal best",
+        "i got my personal best",
+        "i ran so fast",
+        "i'm proud of myself",
+        "i finished the race",
+        "because i finished",
+        "that was my best time"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "I'm so proud of us! Let's go and have a big breakfast!",
+      "thai": "แม่ภูมิใจในพวกเรามากเลย ไปกินมื้อเช้าชุดใหญ่กันเถอะ",
+      "thaiPhonetic": "ไอม์ โซ พราวด์ อัฟ อัส เล็ทส์ โก แอนด์ แฮฟ อะ บิ๊ก เบร็ค-ฟัสท์"
+    }
+  ]
+}

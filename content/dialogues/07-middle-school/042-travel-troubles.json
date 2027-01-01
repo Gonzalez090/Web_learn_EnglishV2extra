@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "042-travel-troubles",
+  "characters": [
+    "dad-tom",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "The mountain road is long, and it's getting dark. There is a gas station. Should I stop?",
+      "thai": "ทางขึ้นเขายังอีกไกล แล้วก็เริ่มมืดแล้ว มีปั๊มน้ำมันอยู่ พ่อจอดดีไหม",
+      "thaiPhonetic": "เดอะ เมาน์-เทิ่น โรด อิซ ลอง แอนด์ อิทส์ เก็ท-ทิ่ง ดาร์ค แดร์ อิซ อะ แก๊ส สเต-ชั่น ชูด ไอ สตาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Stop here before we run out of gas.",
+      "thai": "แวะตรงนี้ก่อนที่น้ำมันเราจะหมด",
+      "thaiPhonetic": "สตาพ-เฮียร์-บิ-ฟอร์-วี-รัน-เอาท์-อัฟ-แก๊ส",
+      "acceptedAnswers": [
+        "yes before we run out of gas",
+        "yes we will run out of gas",
+        "stop before we run out of gas",
+        "yes or we'll run out of gas",
+        "yes please stop",
+        "yes please",
+        "stop here",
+        "yes we need gas",
+        "we need gas"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Okay, we have enough gas now. Oh no, what was that sound? We have a flat tire!",
+      "thai": "โอเค น้ำมันพอแล้ว ตายแล้ว เสียงอะไรน่ะ ยางแบนซะแล้ว",
+      "thaiPhonetic": "โอ-เค วี แฮฟ อิ-นัฟ แก๊ส นาว โอ โน วัท วัซ แดท ซาวนด์ วี แฮฟ อะ แฟลท ไท-เอ้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Don't worry. We have a spare tire in the back.",
+      "thai": "ไม่ต้องห่วง เรามียางอะไหล่อยู่ท้ายรถ",
+      "thaiPhonetic": "โดนท์-เวอ-รี่-วี-แฮฟ-อะ-สแปร์-ไท-เอ้อร์-อิน-เดอะ-แบ็ค",
+      "acceptedAnswers": [
+        "don't worry we have a spare tire",
+        "we have a spare tire",
+        "there is a spare tire in the back",
+        "use the spare tire",
+        "don't worry",
+        "we can change it",
+        "let's change it",
+        "look in the back",
+        "i can help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Good, we changed the tire! But now the car won't start! Who can we call?",
+      "thai": "ดีเลย เปลี่ยนยางเสร็จแล้ว แต่ตอนนี้รถสตาร์ตไม่ติด เราโทรหาใครได้บ้าง",
+      "thaiPhonetic": "กู๊ด วี เชนจ์ด เดอะ ไท-เอ้อร์ บัท นาว เดอะ คาร์ โวนท์ สตาร์ท ฮู แคน วี คอล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Our car won't start. Let's call a tow truck.",
+      "thai": "รถเราสตาร์ตไม่ติด เรียกรถลากกันเถอะ",
+      "thaiPhonetic": "อาวร์-คาร์-โวนท์-สตาร์ท-เล็ทส์-คอล-อะ-โท-ทรัค",
+      "acceptedAnswers": [
+        "call a tow truck",
+        "let's call a tow truck",
+        "we need a tow truck",
+        "a tow truck",
+        "call for help",
+        "call a mechanic",
+        "let's call for help",
+        "call someone for help",
+        "let's call mom",
+        "call mom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Dad called, but help will take two hours! I'm cold and hungry! What do we do now?",
+      "thai": "พ่อโทรแล้ว แต่ต้องรอตั้งสองชั่วโมงกว่าจะมีคนมาช่วย ผมทั้งหนาวทั้งหิว เราทำยังไงกันดี",
+      "thaiPhonetic": "แดด คอลด์ บัท เฮลพ์ วิล เทค ทู อาว-เวอร์ส ไอม์ โคลด์ แอนด์ ฮัง-กรี้ วัท ดู วี ดู นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Stay calm. We can figure out what to do.",
+      "thai": "ใจเย็นๆ เราคิดหาทางออกได้",
+      "thaiPhonetic": "สเตย์-คาม-วี-แคน-ฟิก-เกียร์-เอาท์-วัท-ทู-ดู",
+      "acceptedAnswers": [
+        "let's figure out what to do",
+        "we can figure out something",
+        "we will figure out a plan",
+        "we can figure out a plan",
+        "stay calm",
+        "let's eat some snacks",
+        "let's wait in the car",
+        "let's sing a song",
+        "we can figure it out"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "That's the spirit! One day, we will laugh about this night!",
+      "thai": "ต้องอย่างนี้สิ สักวันเราจะหัวเราะกับคืนนี้",
+      "thaiPhonetic": "แดทส์ เดอะ สเปีย-ริท วัน เดย์ วี วิล แลฟ อะ-เบาท์ ดิส ไนท์"
+    }
+  ]
+}

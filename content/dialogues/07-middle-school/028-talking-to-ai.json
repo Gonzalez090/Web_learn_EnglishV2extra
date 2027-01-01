@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "028-talking-to-ai",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I want to speak English better! Who do you practice with at home?",
+      "thai": "ฉันอยากพูดอังกฤษให้เก่งขึ้น อยู่บ้านเธอฝึกกับใครเหรอ",
+      "thaiPhonetic": "ไอ วานท์ ทู สปีค อิง-กลิช เบ-เด้อร์ ฮู ดู ยู แพร็ค-ทิส วิธ แอท โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I practice English with a chatbot every night.",
+      "thai": "ฉันฝึกภาษาอังกฤษกับแชตบอตทุกคืน",
+      "thaiPhonetic": "ไอ-แพร็ค-ทิส-อิง-กลิช-วิธ-อะ-แชท-บาท-เอฟ-วรี-ไนท์",
+      "acceptedAnswers": [
+        "with a chatbot",
+        "i practice with a chatbot",
+        "i talk to a chatbot",
+        "i use a chatbot",
+        "with my mom",
+        "with my sister",
+        "with my family",
+        "i use an app",
+        "my mom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I should try that! An AI helped me with my math homework. It's a computer, so it must be right!",
+      "thai": "ฉันน่าจะลองบ้าง AI ช่วยฉันทำการบ้านเลขด้วยนะ มันเป็นคอมพิวเตอร์ เพราะงั้นต้องถูกแน่",
+      "thaiPhonetic": "ไอ ชูด ทราย แดท แอน เอ-ไอ เฮลพ์ท์ มี วิธ มาย แมธ โฮม-เวิร์ค อิทส์ อะ คัม-พิว-เด้อร์ โซ อิท มัสท์ บี ไรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "AI answers are not always accurate, so be careful.",
+      "thai": "คำตอบของ AI ไม่ได้ถูกต้องเสมอไป ระวังด้วย",
+      "thaiPhonetic": "เอ-ไอ-แอน-เซ่อร์ส-อาร์-นาท-ออล-เวย์ส-แอ-คิว-เริท-โซ-บี-แคร์-ฟุล",
+      "acceptedAnswers": [
+        "no it's not always accurate",
+        "it's not always accurate",
+        "maybe it's not accurate",
+        "not always accurate",
+        "no not always",
+        "no it's not",
+        "not always",
+        "no be careful",
+        "no it can be wrong",
+        "it can be wrong"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Yes, be careful, Noah! Number three is wrong. What do you do before you hand in your homework?",
+      "thai": "ใช่จ้ะ ระวังนะโนอาห์ ข้อสามผิด แล้วหนูล่ะ ก่อนส่งการบ้านหนูทำอะไรจ๊ะ",
+      "thaiPhonetic": "เยส บี แคร์-ฟุล โน-อาห์ นัม-เบ้อร์ ธรี อิซ รอง วัท ดู ยู ดู บิ-ฟอร์ ยู แฮนด์ อิน ยัวร์ โฮม-เวิร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I always double-check my answers before I hand them in.",
+      "thai": "ฉันตรวจคำตอบอีกรอบเสมอก่อนส่ง",
+      "thaiPhonetic": "ไอ-ออล-เวย์ส-ดับ-เบิ้ล-เช็ค-มาย-แอน-เซ่อร์ส-บิ-ฟอร์-ไอ-แฮนด์-เด็ม-อิน",
+      "acceptedAnswers": [
+        "i double-check my answers",
+        "i double-check everything",
+        "i always double-check it",
+        "double-check my answers",
+        "i read it again",
+        "i check my answers",
+        "i look at it again",
+        "i check it again",
+        "check my answers"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I'll do that, too! Look, our class robot is ready! What should we do next?",
+      "thai": "ฉันจะทำแบบนั้นบ้าง ดูสิ หุ่นยนต์ของห้องเราเสร็จแล้ว ทำอะไรต่อดี",
+      "thaiPhonetic": "ไอล์ ดู แดท ทู ลุค อาวร์ แคลส โร-บาท อิซ เร็ด-ดี้ วัท ชูด วี ดู เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's come up with a name for our robot.",
+      "thai": "มาคิดชื่อให้หุ่นยนต์ของเรากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-คัม-อัพ-วิธ-อะ-เนม-ฟอร์-อาวร์-โร-บาท",
+      "acceptedAnswers": [
+        "let's come up with a name",
+        "we need to come up with a name",
+        "we should come up with a name",
+        "come up with a name",
+        "give it a name",
+        "let's give it a name",
+        "let's name it",
+        "let's play with it",
+        "let's show it to everyone"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Great idea! Let's do it right now!",
+      "thai": "ความคิดดีมาก ทำกันตอนนี้เลย",
+      "thaiPhonetic": "เกรท ไอ-เดีย เล็ทส์ ดู อิท ไรท์ นาว"
+    }
+  ]
+}

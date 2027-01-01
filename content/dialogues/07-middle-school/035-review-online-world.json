@@ -1,0 +1,125 @@
+{
+  "stage": 7,
+  "lesson": "035-review-online-world",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's make posters about the online world! First, can strangers see the photos on your page?",
+      "thai": "มาทำโปสเตอร์เรื่องโลกออนไลน์กันเถอะ ก่อนอื่น คนแปลกหน้าเห็นรูปในหน้าของหนูไหมจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เมค โพส-เต้อร์ส อะ-เบาท์ ดิ อาน-ไลน์ เวิร์ลด์ เฟิร์สท์ แคน สเตรน-เจ้อร์ส ซี เดอะ โฟ-โต้ส์ อาน ยัวร์ เพจ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My page is public, so anyone can see it.",
+      "thai": "เพจของฉันเป็นสาธารณะ ใครก็เห็นได้",
+      "thaiPhonetic": "มาย-เพจ-อิซ-พับ-ลิค-โซ-เอ-นี่-วัน-แคน-ซี-อิท",
+      "acceptedAnswers": [
+        "yes it's public",
+        "yes my page is public",
+        "no it isn't public",
+        "no my page isn't public",
+        "yes they can",
+        "yes anyone can",
+        "no they can't",
+        "no it's private",
+        "yes anyone can see it",
+        "no only my friends"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I need to check my page, too! My poster is about sponsored videos. What should I write on it?",
+      "thai": "ฉันต้องไปเช็กหน้าของฉันบ้างแล้ว โปสเตอร์ของฉันเป็นเรื่องวิดีโอที่มีคนจ่ายเงินให้ทำ เขียนอะไรดี",
+      "thaiPhonetic": "ไอ นีด ทู เช็ค มาย เพจ ทู มาย โพส-เต้อร์ อิซ อะ-เบาท์ สปาน-เซิ่ร์ด วิ-ดี-โอส์ วัท ชูด ไอ ไรท์ อาน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Write this: Think before you buy!",
+      "thai": "เขียนว่า คิดก่อนซื้อ",
+      "thaiPhonetic": "ไรท์-ดิส-ธิงค์-บิ-ฟอร์-ยู-บาย",
+      "acceptedAnswers": [
+        "think before you buy",
+        "think first",
+        "think before you click",
+        "stop and think",
+        "be smart online",
+        "be smart",
+        "don't believe everything",
+        "don't buy everything you see",
+        "be careful"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Perfect! Oh, and I saw a ghost in my room last night! You believe me, right?",
+      "thai": "เพอร์เฟกต์ อ้อ เมื่อคืนฉันเห็นผีในห้องด้วยนะ เธอเชื่อฉันใช่ไหม",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ โอ แอนด์ ไอ ซอ อะ โกสท์ อิน มาย รูม แลสท์ ไนท์ ยู บิ-ลีฟ มี ไรท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I won't believe it until I see some proof.",
+      "thai": "ฉันจะไม่เชื่อจนกว่าจะเห็นข้อพิสูจน์",
+      "thaiPhonetic": "ไอ-โวนท์-บิ-ลีฟ-อิท-อัน-ทิล-ไอ-ซี-ซัม-พรูฟ",
+      "acceptedAnswers": [
+        "do you have proof",
+        "show me some proof",
+        "where is the proof",
+        "no i need proof",
+        "no i don't",
+        "no i don't believe you",
+        "i don't believe you",
+        "ghosts are not real",
+        "did you take a photo",
+        "show me a photo"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Ha! Leo, that was your white shirt! Now look, I took a photo of you two with your posters!",
+      "thai": "ฮ่าๆ ลีโอ นั่นเสื้อเชิ้ตสีขาวของหนูต่างหาก ดูนี่สิ ครูถ่ายรูปหนูสองคนกับโปสเตอร์ไว้ด้วย",
+      "thaiPhonetic": "ฮา ลี-โอ แดท วัซ ยัวร์ ไวท์ เชิ้ร์ท นาว ลุค ไอ ทุค อะ โฟ-โต้ อัฟ ยู ทู วิธ ยัวร์ โพส-เต้อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Can I post this photo of us?",
+      "thai": "ฉันโพสต์รูปคู่ของเรานี้ได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-โพสท์-ดิส-โฟ-โต้-อัฟ-อัส",
+      "acceptedAnswers": [
+        "can i post it",
+        "can i post this photo",
+        "i want to post it",
+        "let's post it",
+        "please post it",
+        "can i have it",
+        "can you send it to me",
+        "i love it",
+        "it's a great photo",
+        "we look great"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "You both look great! Remember, always ask your friends before you share a photo.",
+      "thai": "หนูดูดีทั้งคู่เลยจ้ะ จำไว้นะ ถามเพื่อนก่อนแชร์รูปทุกครั้ง",
+      "thaiPhonetic": "ยู โบธ ลุค เกรท รี-เมม-เบ้อร์ ออล-เวย์ส แอสก์ ยัวร์ เฟรนด์ส บิ-ฟอร์ ยู แชร์ อะ โฟ-โต้"
+    }
+  ]
+}

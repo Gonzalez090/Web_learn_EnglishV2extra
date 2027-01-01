@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "040-review-the-news",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Good morning! We are making a class newspaper, and page one is empty. Is there any big news?",
+      "thai": "อรุณสวัสดิ์ เรากำลังทำหนังสือพิมพ์ของห้อง แต่หน้าแรกยังว่างอยู่เลย มีข่าวใหญ่อะไรบ้างไหม",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง วี อาร์ เม-คิ่ง อะ แคลส นูซ-เพ-เพ่อร์ แอนด์ เพจ วัน อิซ เอ็มพ์-ตี้ อิซ แดร์ เอ-นี่ บิ๊ก นูซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Did you hear about the lion that ran away?",
+      "thai": "ได้ยินเรื่องสิงโตที่หนีออกมาไหม",
+      "thaiPhonetic": "ดิด-ยู-เฮียร์-อะ-เบาท์-เดอะ-ไล-เอิ่น-แดท-แรน-อะ-เวย์",
+      "acceptedAnswers": [
+        "did you hear about the lion",
+        "did you hear about the storm",
+        "did you hear about the elephant",
+        "yes did you hear about the lion",
+        "yes a lion ran away",
+        "a lion ran away",
+        "a lion ran away from the zoo",
+        "yes a storm is coming"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Wow, that's perfect for page one! Page two is about a small crime. Somebody took our teacher's chair! Where should we look?",
+      "thai": "ว้าว เหมาะกับหน้าแรกเลย หน้าสองเป็นคดีเล็กๆ มีคนเอาเก้าอี้ครูไป เราไปหาที่ไหนดี",
+      "thaiPhonetic": "ว้าว แดทส์ เพอร์-เฟ็คท์ ฟอร์ เพจ วัน เพจ ทู อิซ อะ-เบาท์ อะ สมอล ไครม์ ซัม-บา-ดี้ ทุค อาวร์ ที-เช่อร์ส แชร์ แวร์ ชูด วี ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's look in the music room.",
+      "thai": "ไปดูที่ห้องดนตรีกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-ลุค-อิน-เดอะ-มิว-สิค-รูม",
+      "acceptedAnswers": [
+        "in the music room",
+        "the music room",
+        "in the library",
+        "let's look in the library",
+        "in the next room",
+        "in the gym",
+        "let's look in the gym",
+        "in the other rooms",
+        "in every room"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "I'll go and look there! Page three is about the class election. What do students want the most?",
+      "thai": "เดี๋ยวครูไปดูให้จ้ะ หน้าสามเป็นเรื่องเลือกตั้งของห้อง นักเรียนอยากได้อะไรมากที่สุดจ๊ะ",
+      "thaiPhonetic": "ไอล์ โก แอนด์ ลุค แดร์ เพจ ธรี อิซ อะ-เบาท์ เดอะ แคลส อิ-เล็ค-ชั่น วัท ดู สตู-เดิ้นท์ส วานท์ เดอะ โมสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "They want a longer lunch.",
+      "thai": "พวกเขาอยากพักเที่ยงนานขึ้น",
+      "thaiPhonetic": "เดย์-วานท์-อะ-ลอง-เก้อร์-ลันช์",
+      "acceptedAnswers": [
+        "a longer lunch",
+        "more free time",
+        "they want more free time",
+        "less homework",
+        "they want less homework",
+        "no homework",
+        "better food",
+        "they want better food",
+        "a longer lunch break"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I want that, too! The last page is a heartwarming story. Who always helps you?",
+      "thai": "ฉันก็อยากได้เหมือนกัน หน้าสุดท้ายเป็นเรื่องอบอุ่นหัวใจ ใครช่วยเธออยู่เสมอ",
+      "thaiPhonetic": "ไอ วานท์ แดท ทู เดอะ แลสท์ เพจ อิซ อะ ฮาร์ท-วอร์-มิ่ง สตอ-รี่ ฮู ออล-เวย์ส เฮลพ์ส ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My mom always helps me.",
+      "thai": "แม่ช่วยฉันเสมอ",
+      "thaiPhonetic": "มาย-มาม-ออล-เวย์ส-เฮลพ์ส-มี",
+      "acceptedAnswers": [
+        "my mom",
+        "my dad",
+        "my grandma",
+        "my grandpa",
+        "my best friend",
+        "my dad always helps me",
+        "my sister",
+        "my teacher",
+        "my mom and dad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "What a beautiful answer! Our newspaper is ready. And I found my chair!",
+      "thai": "เป็นคำตอบที่งดงามมาก หนังสือพิมพ์ของเราเสร็จแล้ว แล้วครูก็เจอเก้าอี้แล้วด้วย",
+      "thaiPhonetic": "วัท อะ บิว-ที-ฟูล แอน-เซ่อร์ อาวร์ นูซ-เพ-เพ่อร์ อิซ เร็ด-ดี้ แอนด์ ไอ ฟาวนด์ มาย แชร์"
+    }
+  ]
+}

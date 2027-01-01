@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "027-life-before-the-internet",
+  "characters": [
+    "mom-emma",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "The power is out, and there is no internet! Why does Max look so sad?",
+      "thai": "ไฟดับ อินเทอร์เน็ตก็ไม่มี ทำไมแม็กซ์ดูเศร้าจังเลย",
+      "thaiPhonetic": "เดอะ พาว-เว่อร์ อิซ เอาท์ แอนด์ แดร์ อิซ โน อิน-เท่อร์-เน็ท วาย ดัส แม็กซ์ ลุค โซ แซด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My brother is addicted to video games.",
+      "thai": "น้องชายของฉันติดเกม",
+      "thaiPhonetic": "มาย-บรา-เธ่อร์-อิซ-อะ-ดิค-ทิด-ทู-วิ-ดี-โอ-เกมส์",
+      "acceptedAnswers": [
+        "he is addicted to games",
+        "he's addicted to video games",
+        "he is addicted to his phone",
+        "max is addicted to video games",
+        "he can't play games",
+        "he can't play his game",
+        "he wants to play games",
+        "he misses his games",
+        "no games tonight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Okay, that's true! But you always have your phone with you, too! What do you need it for?",
+      "thai": "โอเค ก็จริง แต่พี่ก็พกโทรศัพท์ตลอดเหมือนกัน พี่เอาไว้ทำอะไรล่ะ",
+      "thaiPhonetic": "โอ-เค แดทส์ ทรู บัท ยู ออล-เวย์ส แฮฟ ยัวร์ โฟน วิธ ยู ทู วัท ดู ยู นีด อิท ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I rely on my phone to wake me up.",
+      "thai": "ฉันพึ่งโทรศัพท์ปลุกทุกเช้า",
+      "thaiPhonetic": "ไอ-ริ-ลาย-อาน-มาย-โฟน-ทู-เวค-มี-อัพ",
+      "acceptedAnswers": [
+        "i rely on it to wake me up",
+        "i rely on my phone every day",
+        "i rely on it for school",
+        "i rely on it for music",
+        "to wake me up",
+        "it wakes me up",
+        "to talk to my friends",
+        "for school",
+        "to listen to music"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "I see! When I was young, we had no phones and no computers. What makes our lives easier today?",
+      "thai": "อ๋อ ตอนแม่เด็กๆ ไม่มีทั้งมือถือและคอมพิวเตอร์ ทุกวันนี้อะไรทำให้ชีวิตเราง่ายขึ้นจ๊ะ",
+      "thaiPhonetic": "ไอ ซี เว็น ไอ วัซ ยัง วี แฮด โน โฟนส์ แอนด์ โน คัม-พิว-เด้อร์ส วัท เมคส์ อาวร์ ลิฟว์ส อี-ซี่-เอ้อร์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think technology makes our lives easier.",
+      "thai": "ฉันคิดว่าเทคโนโลยีทำให้ชีวิตเราง่ายขึ้น",
+      "thaiPhonetic": "ไอ-ธิงค์-เทค-นา-เลอะ-จี้-เมคส์-อาวร์-ไลฟ์ส-อี-ซี่-เอ้อร์",
+      "acceptedAnswers": [
+        "technology",
+        "technology does",
+        "i think it's technology",
+        "new technology makes life easier",
+        "technology makes our lives easier",
+        "phones",
+        "our phones",
+        "the internet",
+        "computers",
+        "i think it's the internet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "I think so, too. But a quiet night is also nice! What do you want to change this month?",
+      "thai": "แม่ก็คิดแบบนั้น แต่คืนเงียบๆ ก็ดีเหมือนกันนะ เดือนนี้ลูกอยากเปลี่ยนอะไรบ้าง",
+      "thaiPhonetic": "ไอ ธิงค์ โซ ทู บัท อะ ไคว-เอ็ท ไนท์ อิซ ออล-โซ ไนซ์ วัท ดู ยู วานท์ ทู เชนจ์ ดิส มันธ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to cut down on screen time this month.",
+      "thai": "เดือนนี้ฉันอยากลดเวลาเล่นหน้าจอ",
+      "thaiPhonetic": "ไอ-วานท์-ทู-คัท-ดาวน์-อาน-สกรีน-ไทม์-ดิส-มันธ์",
+      "acceptedAnswers": [
+        "i want to cut down on screen time",
+        "i will cut down on screen time",
+        "i'll cut down on games",
+        "i need to cut down on tv",
+        "less screen time",
+        "i want to use my phone less",
+        "i will play outside more",
+        "i want to read more",
+        "i want to sleep early"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That's a great plan! Now, who wants to play a board game?",
+      "thai": "เป็นแผนที่ดีมากเลย เอาละ ใครอยากเล่นบอร์ดเกมบ้าง",
+      "thaiPhonetic": "แดทส์ อะ เกรท แพลน นาว ฮู วานท์ส ทู เพลย์ อะ บอร์ด เกม"
+    }
+  ]
+}

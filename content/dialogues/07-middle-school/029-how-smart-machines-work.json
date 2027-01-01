@@ -1,0 +1,119 @@
+{
+  "stage": 7,
+  "lesson": "029-how-smart-machines-work",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "This museum has a 3D printer, virtual reality games, and a self-driving car! What do you want to see first?",
+      "thai": "พิพิธภัณฑ์นี้มีเครื่องพิมพ์สามมิติ เกมโลกเสมือนจริง และรถขับเองได้ด้วย หนูอยากดูอะไรก่อนจ๊ะ",
+      "thaiPhonetic": "ดิส มิว-เซียม แฮส อะ ธรี-ดี พริน-เท่อร์ เวอร์-ชวล รี-แอ-ลิ-ตี้ เกมส์ แอนด์ อะ เซลฟ์-ไดร-วิ่ง คาร์ วัท ดู ยู วานท์ ทู ซี เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want to see the car first.",
+      "thai": "ฉันอยากดูรถก่อน",
+      "thaiPhonetic": "ไอ-วานท์-ทู-ซี-เดอะ-คาร์-เฟิร์สท์",
+      "acceptedAnswers": [
+        "the car",
+        "the car first",
+        "i want to see the car",
+        "the games",
+        "the games first",
+        "i want to play the games",
+        "the printer",
+        "i want to see the printer"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I want to see everything! Look, the self-driving car is leaving now! Do you want to ride in it?",
+      "thai": "ฉันอยากดูทุกอย่างเลย ดูสิ รถขับเองได้กำลังจะออกแล้ว เธออยากนั่งไหม",
+      "thaiPhonetic": "ไอ วานท์ ทู ซี เอฟ-วรี-ธิง ลุค เดอะ เซลฟ์-ไดร-วิ่ง คาร์ อิซ ลีฟ-วิ่ง นาว ดู ยู วานท์ ทู ไรด์ อิน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Yes, but is it safe?",
+      "thai": "อยากนั่ง แต่มันปลอดภัยไหม",
+      "thaiPhonetic": "เยส-บัท-อิซ-อิท-เซฟ",
+      "acceptedAnswers": [
+        "yes please",
+        "yes i do",
+        "sure",
+        "yes let's go",
+        "is it safe",
+        "yes is it safe",
+        "i'm a little scared",
+        "of course"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "It's very safe. There is a sensor on every side. What does the car do when it sees a person?",
+      "thai": "ปลอดภัยมากจ้ะ มีเซ็นเซอร์ทุกด้านเลย หนูว่าพอรถเห็นคน มันจะทำยังไงจ๊ะ",
+      "thaiPhonetic": "อิทส์ เว-รี่ เซฟ แดร์ อิซ อะ เซ็น-เซ่อร์ อาน เอฟ-วรี ไซด์ วัท ดัส เดอะ คาร์ ดู เว็น อิท ซีส์ อะ เพอร์-เซิ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It stops and waits.",
+      "thai": "มันหยุดแล้วรอ",
+      "thaiPhonetic": "อิท-สตาพส์-แอนด์-เวทส์",
+      "acceptedAnswers": [
+        "it stops",
+        "it will stop",
+        "it slows down",
+        "it stops right away",
+        "it waits",
+        "stop",
+        "it will stop and wait",
+        "stop and wait"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "So smart! Some people think robots will take over our jobs. What job can a robot never do?",
+      "thai": "ฉลาดมาก บางคนคิดว่าหุ่นยนต์จะมาแย่งงานเรา เธอว่างานไหนที่หุ่นยนต์ไม่มีทางทำได้",
+      "thaiPhonetic": "โซ สมาร์ท ซัม พี-เพิ่ล ธิงค์ โร-บาทส์ วิล เทค โอ-เว่อร์ อาวร์ จาบส์ วัท จาบ แคน อะ โร-บาท เน-เว่อร์ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "A robot can never be a good teacher.",
+      "thai": "หุ่นยนต์เป็นครูที่ดีไม่ได้หรอก",
+      "thaiPhonetic": "อะ-โร-บาท-แคน-เน-เว่อร์-บี-อะ-กู๊ด-ที-เช่อร์",
+      "acceptedAnswers": [
+        "a teacher",
+        "a doctor",
+        "a robot can't be a teacher",
+        "a robot can't be a doctor",
+        "a robot can never be a teacher",
+        "a robot can never be a doctor",
+        "an artist",
+        "a nurse",
+        "a robot can't be an artist"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "I agree! Robots can learn from data, but only people can really care.",
+      "thai": "ครูเห็นด้วยจ้ะ หุ่นยนต์เรียนรู้จากข้อมูลได้ แต่มีแค่คนเท่านั้นที่ใส่ใจกันจริงๆ",
+      "thaiPhonetic": "ไอ อะ-กรี โร-บาทส์ แคน เลิร์น ฟรัม เด-ต้า บัท โอน-ลี่ พี-เพิ่ล แคน เรีย-ลี่ แคร์"
+    }
+  ]
+}

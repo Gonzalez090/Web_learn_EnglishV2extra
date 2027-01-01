@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "033-is-it-real",
+  "characters": [
+    "friend-leo",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Did you hear? There is a crocodile in the school pool!",
+      "thai": "ได้ข่าวไหม มีจระเข้อยู่ในสระว่ายน้ำโรงเรียน",
+      "thaiPhonetic": "ดิด ยู เฮียร์ แดร์ อิซ อะ คราค-โค-ไดล์ อิน เดอะ สคูล พูล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Where did you read it? What is your source?",
+      "thai": "เธออ่านมาจากไหน แหล่งที่มาคืออะไร",
+      "thaiPhonetic": "แวร์-ดิด-ยู-รีด-อิท-วัท-อิซ-ยัวร์-ซอร์ส",
+      "acceptedAnswers": [
+        "what is your source",
+        "do you have a source",
+        "where is your source",
+        "is that a good source",
+        "where did you read it",
+        "where did you read that",
+        "who told you that",
+        "who said that",
+        "how do you know"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Somebody wrote it online! Come on, let's tell everyone!",
+      "thai": "มีคนเขียนไว้ในเน็ต มาเร็ว ไปบอกทุกคนกันเถอะ",
+      "thaiPhonetic": "ซัม-บา-ดี้ โรท อิท อาน-ไลน์ คัม อาน เล็ทส์ เทล เอฟ-วรี-วัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's fact-check this before we tell anyone.",
+      "thai": "มาตรวจสอบข้อเท็จจริงก่อนบอกใครกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-แฟ็คท์-เช็ค-ดิส-บิ-ฟอร์-วี-เทล-เอ-นี่-วัน",
+      "acceptedAnswers": [
+        "let's fact-check it first",
+        "we should fact-check it",
+        "we should fact-check it first",
+        "let's fact-check this first",
+        "no let's check it first",
+        "let's check first",
+        "wait is it true",
+        "let's look at the pool first",
+        "let's go and see"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I was at the pool this morning. There was only a toy crocodile! So what was that story?",
+      "thai": "เมื่อเช้าฉันอยู่ที่สระ มีแค่จระเข้ของเล่นเอง แล้วเรื่องนั้นมันคืออะไรกัน",
+      "thaiPhonetic": "ไอ วัซ แอท เดอะ พูล ดิส มอร์-นิ่ง แดร์ วัซ โอน-ลี่ อะ ทอย คราค-โค-ไดล์ โซ วัท วัซ แดท สตอ-รี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Everyone believed it, but it was a hoax.",
+      "thai": "ทุกคนเชื่อ แต่มันเป็นเรื่องกุขึ้นมา",
+      "thaiPhonetic": "เอฟ-วรี-วัน-บิ-ลีฟด์-อิท-บัท-อิท-วัซ-อะ-โฮคส์",
+      "acceptedAnswers": [
+        "it was a hoax",
+        "it's a hoax",
+        "that was just a hoax",
+        "the story was a hoax",
+        "it wasn't true",
+        "it was a joke",
+        "it was just a joke",
+        "it was fake",
+        "it was fake news",
+        "it wasn't real"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Oh no! I was so scared that I waited outside for ten hours!",
+      "thai": "ไม่จริงน่า ฉันกลัวจนรออยู่ข้างนอกตั้งสิบชั่วโมง",
+      "thaiPhonetic": "โอ โน ไอ วัซ โซ สแกร์ด แดท ไอ เว-ทิด เอาท์-ไซด์ ฟอร์ เท็น อาว-เวอร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Don't exaggerate. You didn't wait for ten hours!",
+      "thai": "อย่าพูดเกินจริงน่า เธอไม่ได้รอสิบชั่วโมงสักหน่อย",
+      "thaiPhonetic": "โดนท์-อิก-แซ-เจอะ-เรท-ยู-ดิด-เดินท์-เวท-ฟอร์-เท็น-อาว-เวอร์ส",
+      "acceptedAnswers": [
+        "don't exaggerate",
+        "you always exaggerate",
+        "please don't exaggerate",
+        "you are exaggerating",
+        "ten hours no way",
+        "no you didn't",
+        "it wasn't ten hours",
+        "that's too long",
+        "really ten hours"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Ha! Okay, maybe it was only ten minutes!",
+      "thai": "ฮ่าๆ ก็ได้ อาจจะแค่สิบนาทีเอง",
+      "thaiPhonetic": "ฮา โอ-เค เมย์-บี อิท วัซ โอน-ลี่ เท็น มิ-นิทส์"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "stage": 7,
+  "lesson": "026-my-digital-life",
+  "characters": [
+    "sister-lily",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "Oh no! My laptop is stuck again! What should I do?",
+      "thai": "แย่แล้ว แล็ปท็อปของหนูค้างอีกแล้ว ทำยังไงดี",
+      "thaiPhonetic": "โอ โน มาย แลพ-ทาพ อิซ สตัค อะ-เกน วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Just restart your laptop and try again.",
+      "thai": "แค่เปิดแล็ปท็อปใหม่แล้วลองอีกที",
+      "thaiPhonetic": "จัสท์-รี-สตาร์ท-ยัวร์-แลพ-ทาพ-แอนด์-ทราย-อะ-เกน",
+      "acceptedAnswers": [
+        "restart it",
+        "just restart it",
+        "try to restart it",
+        "restart your laptop",
+        "turn it off and on",
+        "turn it off and on again",
+        "turn it off",
+        "turn it off first",
+        "try again"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "It works now! Thank you! Can you help Grandpa, too?",
+      "thai": "ใช้ได้แล้ว ขอบคุณนะ ช่วยปู่ด้วยได้ไหม",
+      "thaiPhonetic": "อิท เวิร์คส์ นาว แธงค์ ยู แคน ยู เฮลพ์ แกรน-ป้า ทู"
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-4",
+      "text": "This is my first tablet, and it's so loud! How do I turn off the sound?",
+      "thai": "นี่แท็บเล็ตเครื่องแรกของปู่เลยนะ เสียงดังมาก ปิดเสียงยังไงล่ะ",
+      "thaiPhonetic": "ดิส อิซ มาย เฟิร์สท์ แท็บ-เล็ท แอนด์ อิทส์ โซ เลาด์ ฮาว ดู ไอ เทิร์น ออฟ เดอะ ซาวนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-5",
+      "text": "Go to the settings and turn off the sound.",
+      "thai": "ไปที่การตั้งค่าแล้วปิดเสียง",
+      "thaiPhonetic": "โก-ทู-เดอะ-เซท-ทิ่งส์-แอนด์-เทิร์น-ออฟ-เดอะ-ซาวนด์",
+      "acceptedAnswers": [
+        "go to the settings",
+        "open the settings",
+        "you can do it in the settings",
+        "in the settings",
+        "push this button",
+        "push the button here",
+        "i can show you",
+        "let me show you",
+        "let me help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-6",
+      "text": "Ah, now it's quiet! I want to play chess on this app. Is it hard to use?",
+      "thai": "อ้า เงียบแล้ว ปู่อยากเล่นหมากรุกในแอปนี้ มันใช้ยากไหม",
+      "thaiPhonetic": "อา นาว อิทส์ ไคว-เอ็ท ไอ วานท์ ทู เพลย์ เช็ส อาน ดิส แอพ อิซ อิท ฮาร์ด ทู ยูส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "This app is so user-friendly that my grandma uses it.",
+      "thai": "แอปนี้ใช้ง่ายมากจนยายของฉันยังใช้เลย",
+      "thaiPhonetic": "ดิส-แอพ-อิซ-โซ-ยู-เซ่อร์-เฟรนด์-ลี่-แดท-มาย-แกรน-ม่า-ยู-ซิซ-อิท",
+      "acceptedAnswers": [
+        "no it's user-friendly",
+        "it's very user-friendly",
+        "no it's very user-friendly",
+        "it's so user-friendly",
+        "no it's easy",
+        "no it's very easy",
+        "it's easy to use",
+        "my grandma uses it",
+        "no grandma uses it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-8",
+      "text": "Then I can do it, too! Now, let's take a photo together with your phone!",
+      "thai": "งั้นปู่ก็ทำได้เหมือนกัน เอาละ มาถ่ายรูปด้วยกันด้วยโทรศัพท์หลานเถอะ",
+      "thaiPhonetic": "เด็น ไอ แคน ดู อิท ทู นาว เล็ทส์ เทค อะ โฟ-โต้ ทู-เก็ด-เธ่อร์ วิธ ยัวร์ โฟน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I can't take photos because my storage is full.",
+      "thai": "ฉันถ่ายรูปไม่ได้เพราะพื้นที่เก็บข้อมูลเต็ม",
+      "thaiPhonetic": "ไอ-แคนท์-เทค-โฟ-โต้ส์-บี-คอส-มาย-สตอ-ริจ-อิซ-ฟูล",
+      "acceptedAnswers": [
+        "my storage is full",
+        "i can't my storage is full",
+        "sorry my storage is full",
+        "i have no storage left",
+        "i can't take photos",
+        "sorry i can't",
+        "my phone is full",
+        "my phone is too full",
+        "let's use your tablet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-10",
+      "text": "No problem! We can use my new tablet. Smile!",
+      "thai": "ไม่เป็นไร ใช้แท็บเล็ตใหม่ของปู่ก็ได้ ยิ้มหน่อย",
+      "thaiPhonetic": "โน พรา-เบลิ่ม วี แคน ยูส มาย นู แท็บ-เล็ท สไมล์"
+    }
+  ]
+}

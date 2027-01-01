@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "032-staying-safe-online",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Wow! This message says I won a big prize! I just need to click here. Should I do it?",
+      "thai": "ว้าว ข้อความนี้บอกว่าผมได้รางวัลใหญ่ แค่กดตรงนี้เอง กดดีไหม",
+      "thaiPhonetic": "ว้าว ดิส เม-ซิจ เซส ไอ วัน อะ บิ๊ก ไพรซ์ ไอ จัสท์ นีด ทู คลิก เฮียร์ ชูด ไอ ดู อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Don't click on a link from a stranger.",
+      "thai": "อย่ากดลิงก์จากคนแปลกหน้า",
+      "thaiPhonetic": "โดนท์-คลิก-อาน-อะ-ลิงค์-ฟรัม-อะ-สเตรน-เจ้อร์",
+      "acceptedAnswers": [
+        "don't click on the link",
+        "don't click the link",
+        "don't open that link",
+        "no that link is fake",
+        "no don't click it",
+        "don't click it",
+        "no it's fake",
+        "it's a scam",
+        "no you shouldn't",
+        "no it's a trick"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Phew! Thank you! It wants my password, too, and I use one password for everything!",
+      "thai": "เฮ้อ ขอบคุณนะ มันขอรหัสผ่านผมด้วย ผมใช้รหัสเดียวกับทุกอย่างเลย",
+      "thaiPhonetic": "ฟิว แธงค์ ยู อิท วานท์ส มาย แพส-เวิร์ด ทู แอนด์ ไอ ยูส วัน แพส-เวิร์ด ฟอร์ เอฟ-วรี-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's risky to use the same password everywhere.",
+      "thai": "ใช้รหัสผ่านเดียวกันทุกที่มันเสี่ยงนะ",
+      "thaiPhonetic": "อิทส์-ริส-กี้-ทู-ยูส-เดอะ-เซม-แพส-เวิร์ด-เอฟ-วรี-แวร์",
+      "acceptedAnswers": [
+        "that's risky",
+        "that is too risky",
+        "that's very risky",
+        "it's risky",
+        "that's dangerous",
+        "that's not safe",
+        "it's not safe",
+        "change your password",
+        "you should change it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Max, let's make a new password now! And why are you so angry at your computer?",
+      "thai": "แม็กซ์ มาตั้งรหัสใหม่กันเดี๋ยวนี้เลย แล้วพี่ล่ะ ทำไมโมโหคอมพิวเตอร์ขนาดนั้น",
+      "thaiPhonetic": "แม็กซ์ เล็ทส์ เมค อะ นู แพส-เวิร์ด นาว แอนด์ วาย อาร์ ยู โซ แอง-กรี้ แอท ยัวร์ คัม-พิว-เด้อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "How do I close this annoying pop-up?",
+      "thai": "ปิดป๊อปอัปน่ารำคาญนี้ยังไง",
+      "thaiPhonetic": "ฮาว-ดู-ไอ-โคลส-ดิส-อะ-นอย-อิ้ง-พาพ-อัพ",
+      "acceptedAnswers": [
+        "it's this pop-up",
+        "this pop-up won't close",
+        "i hate this pop-up",
+        "i can't close this pop-up",
+        "i can't close this",
+        "it won't close",
+        "this thing won't close",
+        "how do i close this",
+        "this ad won't close"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Let me help. There, it's gone! How can we stay safe on the internet?",
+      "thai": "เดี๋ยวหนูช่วย นี่ไง หายไปแล้ว เราจะใช้อินเทอร์เน็ตให้ปลอดภัยได้ยังไงดี",
+      "thaiPhonetic": "เล็ท มี เฮลพ์ แดร์ อิทส์ กอน ฮาว แคน วี สเตย์ เซฟ อาน ดิ อิน-เท่อร์-เน็ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I stay away from websites that look strange.",
+      "thai": "ฉันอยู่ห่างๆ เว็บไซต์ที่ดูแปลก",
+      "thaiPhonetic": "ไอ-สเตย์-อะ-เวย์-ฟรัม-เว็บ-ไซท์ส-แดท-ลุค-สเตรนจ์",
+      "acceptedAnswers": [
+        "stay away from strange websites",
+        "i stay away from strange websites",
+        "i stay away from bad sites",
+        "we should stay away from strange websites",
+        "don't talk to strangers",
+        "use a good password",
+        "be careful",
+        "don't click on everything",
+        "ask mom or dad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "I'll remember that! No big prize for me today!",
+      "thai": "ผมจะจำไว้ วันนี้อดได้รางวัลใหญ่เลย",
+      "thaiPhonetic": "ไอล์ รี-เมม-เบ้อร์ แดท โน บิ๊ก ไพรซ์ ฟอร์ มี ทู-เดย์"
+    }
+  ]
+}

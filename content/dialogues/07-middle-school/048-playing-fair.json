@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "048-playing-fair",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I scored a goal, but the ball hit my hand! It was a foul, and the referee didn't see it. What should I do?",
+      "thai": "ฉันยิงประตูได้ แต่ลูกบอลโดนมือฉัน มันฟาวล์นะ แต่กรรมการไม่เห็น ฉันควรทำยังไงดี",
+      "thaiPhonetic": "ไอ สกอร์ด อะ โกล บัท เดอะ บอล ฮิท มาย แฮนด์ อิท วัซ อะ ฟาวล์ แอนด์ เดอะ เร-เฟอะ-รี ดิด-เดินท์ ซี อิท วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You should tell the referee.",
+      "thai": "เธอควรบอกกรรมการ",
+      "thaiPhonetic": "ยู-ชูด-เทล-เดอะ-เร-เฟอะ-รี",
+      "acceptedAnswers": [
+        "tell the referee",
+        "you should tell him",
+        "tell him",
+        "tell the truth",
+        "you should tell the truth",
+        "be honest",
+        "you should be honest",
+        "just tell him the truth"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "You're right. I don't want to cheat. But if we lose, will you be angry with me?",
+      "thai": "จริงด้วย ฉันไม่อยากโกง แต่ถ้าเราแพ้ เธอจะโกรธฉันไหม",
+      "thaiPhonetic": "ยัวร์ ไรท์ ไอ โดนท์ วานท์ ทู ชีท บัท อิฟ วี ลูซ วิล ยู บี แอง-กรี้ วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "No, I'll be proud of you.",
+      "thai": "ไม่หรอก ฉันจะภูมิใจในตัวเธอ",
+      "thaiPhonetic": "โน-ไอล์-บี-พราวด์-อัฟ-ยู",
+      "acceptedAnswers": [
+        "no i won't",
+        "no never",
+        "of course not",
+        "no i will be proud",
+        "i'll be proud of you",
+        "no i won't be angry",
+        "no you are my friend",
+        "no it's okay",
+        "not at all"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Noah told the referee! What great sportsmanship! But the other team won. How do you feel?",
+      "thai": "โนอาห์ไปบอกกรรมการแล้ว น้ำใจนักกีฬาเยี่ยมมาก แต่อีกทีมชนะนะ หนูรู้สึกยังไงจ๊ะ",
+      "thaiPhonetic": "โน-อาห์ โทลด์ เดอะ เร-เฟอะ-รี วัท เกรท สปอร์ทส-เมิ่น-ชิพ บัท ดิ อัด-เธ่อร์ ทีม วัน ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm sad, but I'm proud of him.",
+      "thai": "ฉันเศร้า แต่ก็ภูมิใจในตัวเขา",
+      "thaiPhonetic": "ไอม์-แซด-บัท-ไอม์-พราวด์-อัฟ-ฮิม",
+      "acceptedAnswers": [
+        "i'm sad",
+        "a little sad",
+        "sad but proud",
+        "i'm proud",
+        "i'm proud of him",
+        "i'm okay",
+        "i feel okay",
+        "sad but okay",
+        "i'm a little sad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I'm not a sore loser. I can shake it off! When can we play again?",
+      "thai": "ฉันไม่ใช่คนแพ้แล้วพาลนะ เดี๋ยวฉันก็หายเซ็ง เราเล่นกันอีกเมื่อไหร่ดี",
+      "thaiPhonetic": "ไอม์ นาท อะ ซอร์ ลู-เซ่อร์ ไอ แคน เชค อิท ออฟ เว็น แคน วี เพลย์ อะ-เกน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's play again next Saturday.",
+      "thai": "เสาร์หน้ามาเล่นกันอีกนะ",
+      "thaiPhonetic": "เล็ทส์-เพลย์-อะ-เกน-เน็กซ์-แซท-เท่อร์-เดย์",
+      "acceptedAnswers": [
+        "next saturday",
+        "next week",
+        "on saturday",
+        "tomorrow",
+        "let's play again tomorrow",
+        "let's play next week",
+        "next weekend",
+        "let's play again next week",
+        "after school"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Good! Just do your best and have fun!",
+      "thai": "ดีจ้ะ แค่ทำให้ดีที่สุดแล้วก็สนุกกับมันนะ",
+      "thaiPhonetic": "กู๊ด จัสท์ ดู ยัวร์ เบสท์ แอนด์ แฮฟ ฟัน"
+    }
+  ]
+}

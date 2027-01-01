@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "041-planning-a-trip",
+  "characters": [
+    "mom-emma",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "We're going to Chiang Mai tomorrow! It's a long drive. What time should we leave?",
+      "thai": "พรุ่งนี้เราจะไปเชียงใหม่กันแล้ว ขับรถไกลนะ ออกกี่โมงดี",
+      "thaiPhonetic": "เวียร์ โก-อิ้ง ทู เชียง ใหม่ ทู-มา-โร่ว อิทส์ อะ ลอง ไดรฟ์ วัท ไทม์ ชูด วี ลีฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We should set off early to miss the traffic.",
+      "thai": "เราควรออกเดินทางแต่เช้าจะได้ไม่เจอรถติด",
+      "thaiPhonetic": "วี-ชูด-เซ็ท-ออฟ-เออร์-ลี่-ทู-มิส-เดอะ-แทร็ฟ-ฟิค",
+      "acceptedAnswers": [
+        "we should set off early",
+        "let's set off early",
+        "let's set off at six",
+        "we should set off at six",
+        "early",
+        "at six",
+        "very early",
+        "early in the morning",
+        "six in the morning"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Okay! I'm so excited! Where are we going on the first day?",
+      "thai": "โอเค หนูตื่นเต้นมากเลย วันแรกเราจะไปไหนกัน",
+      "thaiPhonetic": "โอ-เค ไอม์ โซ อิก-ไซ-ดิด แวร์ อาร์ วี โก-อิ้ง อาน เดอะ เฟิร์สท์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let me check the itinerary for tomorrow.",
+      "thai": "ขอฉันเช็กแผนเที่ยวของพรุ่งนี้ก่อน",
+      "thaiPhonetic": "เล็ท-มี-เช็ค-ดิ-ไอ-ทิ-เนอะ-เร-รี่-ฟอร์-ทู-มา-โร่ว",
+      "acceptedAnswers": [
+        "let me check the itinerary",
+        "look at the itinerary",
+        "it's in the itinerary",
+        "i will check the itinerary",
+        "let me check",
+        "to the temple",
+        "we're going to the temple",
+        "let me look",
+        "i will check"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "I can't wait! And where should we go in the evening?",
+      "thai": "รอไม่ไหวแล้ว แล้วตอนเย็นเราไปไหนกันดี",
+      "thaiPhonetic": "ไอ แคนท์ เวท แอนด์ แวร์ ชูด วี โก อิน ดิ อีฟ-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The night market is a must-see, so don't miss it!",
+      "thai": "ตลาดกลางคืนเป็นที่ที่ต้องไป ห้ามพลาดเลย",
+      "thaiPhonetic": "เดอะ-ไนท์-มาร์-เก็ท-อิซ-อะ-มัสท์-ซี-โซ-โดนท์-มิส-อิท",
+      "acceptedAnswers": [
+        "the night market is a must-see",
+        "the market is a must-see",
+        "the old market is a must-see",
+        "the night market it's a must-see",
+        "the night market",
+        "to the night market",
+        "let's go to the night market",
+        "we can go to the night market",
+        "don't miss the night market"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "I love shopping there! My three bags are ready. Is that small bag all you have?",
+      "thai": "แม่ชอบช้อปปิ้งที่นั่นมาก แม่จัดกระเป๋าสามใบเสร็จแล้ว ลูกมีแค่ใบเล็กใบนั้นเหรอ",
+      "thaiPhonetic": "ไอ เลิฟ ชาพ-ปิ้ง แดร์ มาย ธรี แบ็กส์ อาร์ เร็ด-ดี้ อิซ แดท สมอล แบ็ก ออล ยู แฮฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I always travel light with just one backpack.",
+      "thai": "ฉันเดินทางของน้อยเสมอ มีแค่เป้ใบเดียว",
+      "thaiPhonetic": "ไอ-ออล-เวย์ส-แทร็ฟ-เวิ่ล-ไลท์-วิธ-จัสท์-วัน-แบค-แพค",
+      "acceptedAnswers": [
+        "yes i travel light",
+        "i like to travel light",
+        "yes i always travel light",
+        "i want to travel light",
+        "yes it is",
+        "yes just one backpack",
+        "yes just this one",
+        "just one backpack",
+        "yes that's all"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "I should learn from you! Now, off to bed, everyone!",
+      "thai": "แม่ควรเอาอย่างลูกบ้าง เอาละ ไปนอนกันได้แล้วทุกคน",
+      "thaiPhonetic": "ไอ ชูด เลิร์น ฟรัม ยู นาว ออฟ ทู เบ็ด เอฟ-วรี-วัน"
+    }
+  ]
+}

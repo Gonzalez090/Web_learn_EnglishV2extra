@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "031-on-social-media",
+  "characters": [
+    "friend-leo",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Your cat can dance! I watched your video five times! Do you think more people will see it?",
+      "thai": "แมวเธอเต้นได้ด้วย ฉันดูวิดีโอเธอไปห้ารอบแล้ว เธอว่าจะมีคนดูเพิ่มอีกไหม",
+      "thaiPhonetic": "ยัวร์ แคท แคน แดนซ์ ไอ วาชท์ ยัวร์ วิ-ดี-โอ ไฟว์ ไทม์ส ดู ยู ธิงค์ มอร์ พี-เพิ่ล วิล ซี อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I hope my dancing cat video will go viral!",
+      "thai": "หวังว่าวิดีโอแมวเต้นของฉันจะเป็นไวรัล",
+      "thaiPhonetic": "ไอ-โฮพ-มาย-แดน-ซิ่ง-แคท-วิ-ดี-โอ-วิล-โก-ไว-เริ่ล",
+      "acceptedAnswers": [
+        "yes it will go viral",
+        "i hope it will go viral",
+        "i think it will go viral",
+        "i want it to go viral",
+        "yes i hope so",
+        "i hope so",
+        "yes i think so",
+        "i think so",
+        "yes many people"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I hope so, too! Will you be online at eight tonight?",
+      "thai": "ฉันก็หวังแบบนั้น คืนนี้สองทุ่มเธอจะออนไลน์ไหม",
+      "thaiPhonetic": "ไอ โฮพ โซ ทู วิล ยู บี อาน-ไลน์ แอท เอท ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Come and watch my livestream at eight tonight!",
+      "thai": "คืนนี้สองทุ่มมาดูไลฟ์สดของฉันนะ",
+      "thaiPhonetic": "คัม-แอนด์-วาช-มาย-ไลฟ์-สตรีม-แอท-เอท-ทู-ไนท์",
+      "acceptedAnswers": [
+        "yes i have a livestream",
+        "yes i will do a livestream",
+        "yes watch my livestream",
+        "i have a livestream at eight",
+        "yes i will",
+        "yes come and watch me",
+        "come and watch me",
+        "yes you can watch me",
+        "yes i'll be online"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "I'll be there! But nobody clicks on my videos. What should I change?",
+      "thai": "ฉันจะเข้าไปดูแน่ แต่ไม่มีใครกดดูวิดีโอของฉันเลย ฉันควรเปลี่ยนอะไรดี",
+      "thaiPhonetic": "ไอล์ บี แดร์ บัท โน-บา-ดี้ คลิคส์ อาน มาย วิ-ดี-โอส์ วัท ชูด ไอ เชนจ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "A bright thumbnail makes me want to click.",
+      "thai": "ภาพปกสีสดทำให้ฉันอยากกดดู",
+      "thaiPhonetic": "อะ-ไบรท์-ธัม-เนล-เมคส์-มี-วานท์-ทู-คลิก",
+      "acceptedAnswers": [
+        "change the thumbnail",
+        "make a better thumbnail",
+        "you need a bright thumbnail",
+        "use a bright thumbnail",
+        "your thumbnail is too dark",
+        "change the picture",
+        "use a better picture",
+        "use a bright picture",
+        "make it brighter",
+        "change the title"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Dinner is ready! Oh, you look so tired. Why did you go to bed so late last night?",
+      "thai": "ข้าวเย็นเสร็จแล้ว อ้าว ลูกดูเหนื่อยมากเลย เมื่อคืนทำไมนอนดึกจัง",
+      "thaiPhonetic": "ดิน-เน่อร์ อิซ เร็ด-ดี้ โอ ยู ลุค โซ ไท-เอิร์ด วาย ดิด ยู โก ทู เบ็ด โซ เลท แลสท์ ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I spend too much time on social media.",
+      "thai": "ฉันใช้เวลากับโซเชียลมีเดียมากเกินไป",
+      "thaiPhonetic": "ไอ-สเปนด์-ทู-มัช-ไทม์-อาน-โซ-เชิ่ล-มี-เดีย",
+      "acceptedAnswers": [
+        "i was on social media",
+        "i was looking at social media",
+        "too much social media mom",
+        "i was on social media all night",
+        "i was on my phone",
+        "i watched videos",
+        "i was online",
+        "i was making a video",
+        "sorry mom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Tonight, let's all put our phones away at nine, okay?",
+      "thai": "คืนนี้สามทุ่มเราทุกคนวางโทรศัพท์กันนะ โอเคไหม",
+      "thaiPhonetic": "ทู-ไนท์ เล็ทส์ ออล พุท อาวร์ โฟนส์ อะ-เวย์ แอท ไนน์ โอ-เค"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "038-how-a-country-works",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's make our own little country! Should it be on an island or on a mountain?",
+      "thai": "มาสร้างประเทศเล็กๆ ของเรากันเถอะ อยู่บนเกาะหรือบนภูเขาดีจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ โอน ลิ-เดิ้ล คัน-ทรี่ ชูด อิท บี อาน แอน ไอ-แลนด์ ออร์ อาน อะ เมาน์-เทิ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It should be on an island.",
+      "thai": "ควรอยู่บนเกาะ",
+      "thaiPhonetic": "อิท-ชูด-บี-อาน-แอน-ไอ-แลนด์",
+      "acceptedAnswers": [
+        "on an island",
+        "an island",
+        "on a mountain",
+        "a mountain",
+        "it should be on a mountain",
+        "i like the island",
+        "i like the mountain",
+        "i want an island",
+        "i want a mountain"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Cool! We need a president, so let's have an election! I'm a candidate. Will you vote for me?",
+      "thai": "เจ๋ง เราต้องมีประธานาธิบดี มาจัดเลือกตั้งกันเถอะ ฉันเป็นผู้สมัครนะ เธอจะโหวตให้ฉันไหม",
+      "thaiPhonetic": "คูล วี นีด อะ เพร-ซิ-เดินท์ โซ เล็ทส์ แฮฟ แอน อิ-เล็ค-ชั่น ไอม์ อะ แคน-ดิ-เดท วิล ยู โวท ฟอร์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Yes, if you give us more holidays!",
+      "thai": "โหวตสิ ถ้าเธอเพิ่มวันหยุดให้พวกเรา",
+      "thaiPhonetic": "เยส-อิฟ-ยู-กิฟ-อัส-มอร์-ฮาล-ลิ-เดย์ส",
+      "acceptedAnswers": [
+        "yes i will",
+        "of course",
+        "sure",
+        "yes of course",
+        "maybe",
+        "i will vote for you",
+        "yes i'll vote for you",
+        "yes if you give us holidays",
+        "no i won't"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Ha! A government needs money, too, so every citizen pays tax. What should we build with the money?",
+      "thai": "ฮ่าๆ รัฐบาลก็ต้องใช้เงินด้วย ประชาชนทุกคนเลยต้องจ่ายภาษี เราเอาเงินไปสร้างอะไรดีจ๊ะ",
+      "thaiPhonetic": "ฮา อะ กัฟ-เวิร์น-เมินท์ นีดส์ มัน-นี่ ทู โซ เอฟ-วรี ซิ-ทิ-เซิ่น เพย์ส แท็กซ์ วัท ชูด วี บิลด์ วิธ เดอะ มัน-นี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We should build schools and hospitals.",
+      "thai": "เราควรสร้างโรงเรียนกับโรงพยาบาล",
+      "thaiPhonetic": "วี-ชูด-บิลด์-สคูลส์-แอนด์-ฮาส-พิ-เทิ่ลส์",
+      "acceptedAnswers": [
+        "schools",
+        "hospitals",
+        "schools and hospitals",
+        "a hospital",
+        "we should build schools",
+        "we should build a hospital",
+        "roads",
+        "we should build roads",
+        "a park",
+        "we should build a park"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Good plan! Now we need one important rule for everyone. What should it be?",
+      "thai": "แผนดีมาก ทีนี้เราต้องมีกฎสำคัญหนึ่งข้อสำหรับทุกคน เอาเป็นอะไรดี",
+      "thaiPhonetic": "กู๊ด แพลน นาว วี นีด วัน อิม-พอร์-เทินท์ รูล ฟอร์ เอฟ-วรี-วัน วัท ชูด อิท บี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Be kind to everyone.",
+      "thai": "ใจดีกับทุกคน",
+      "thaiPhonetic": "บี-ไคนด์-ทู-เอฟ-วรี-วัน",
+      "acceptedAnswers": [
+        "be kind",
+        "be nice",
+        "be kind to each other",
+        "help each other",
+        "no fighting",
+        "don't fight",
+        "don't litter",
+        "be nice to everyone",
+        "always be kind"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "I love that rule! Now our little country can live in peace.",
+      "thai": "ครูชอบกฎข้อนี้จัง ทีนี้ประเทศเล็กๆ ของเราก็อยู่กันอย่างสงบสุขแล้ว",
+      "thaiPhonetic": "ไอ เลิฟ แดท รูล นาว อาวร์ ลิ-เดิ้ล คัน-ทรี่ แคน ลิฟ อิน พีซ"
+    }
+  ]
+}

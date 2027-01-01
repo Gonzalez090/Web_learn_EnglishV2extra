@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "050-review-sports-world",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to sports day! All the players go this way. Are you playing today?",
+      "thai": "ยินดีต้อนรับสู่วันกีฬาสีจ้ะ ผู้เล่นทุกคนไปทางนี้นะ วันนี้หนูลงแข่งไหมจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู สปอร์ทส์ เดย์ ออล เดอะ เพลย์-เย่อร์ส โก ดิส เวย์ อาร์ ยู เพลย์-อิ้ง ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm not playing today. I'm just a spectator.",
+      "thai": "วันนี้ฉันไม่ได้เล่น เป็นแค่ผู้ชม",
+      "thaiPhonetic": "ไอม์-นาท-เพลย์-อิ้ง-ทู-เดย์-ไอม์-จัสท์-อะ-สเป็ค-เท-เท่อร์",
+      "acceptedAnswers": [
+        "no i'm a spectator",
+        "no i'm just a spectator",
+        "i'm just a spectator",
+        "i'm only a spectator",
+        "no i'm not",
+        "no not today",
+        "no i'm just watching",
+        "i'm just watching",
+        "no i'm here to watch"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Then you can watch my race! I'll do my best, but what should I do if I fall?",
+      "thai": "งั้นเธอดูฉันแข่งได้เลย ฉันจะทำให้ดีที่สุด แต่ถ้าล้มฉันควรทำยังไง",
+      "thaiPhonetic": "เด็น ยู แคน วาช มาย เรซ ไอล์ ดู มาย เบสท์ บัท วัท ชูด ไอ ดู อิฟ ไอ ฟอล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Just get up and keep running!",
+      "thai": "ก็แค่ลุกขึ้นแล้ววิ่งต่อ",
+      "thaiPhonetic": "จัสท์-เก็ท-อัพ-แอนด์-คีพ-รัน-นิ่ง",
+      "acceptedAnswers": [
+        "get up",
+        "just get up",
+        "get up and run",
+        "get up and keep running",
+        "keep running",
+        "keep going",
+        "get up again",
+        "get up and try again",
+        "don't stop"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "I did it! I felt like I was in the Olympics! What sport do you like to watch?",
+      "thai": "ฉันทำได้แล้ว รู้สึกเหมือนอยู่ในโอลิมปิกเลย เธอชอบดูกีฬาอะไร",
+      "thaiPhonetic": "ไอ ดิด อิท ไอ เฟลท์ ไลค์ ไอ วัซ อิน ดิ โอ-ลิม-พิคส์ วัท สปอร์ท ดู ยู ไลค์ ทู วาช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I like to watch swimming.",
+      "thai": "ฉันชอบดูว่ายน้ำ",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-วาช-สวิม-มิ่ง",
+      "acceptedAnswers": [
+        "swimming",
+        "soccer",
+        "i like soccer",
+        "i like swimming",
+        "i like to watch soccer",
+        "basketball",
+        "i like basketball",
+        "tennis",
+        "i like to watch tennis"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "That's fun to watch! You look so happy today. Did you do something special this morning?",
+      "thai": "ดูสนุกดีนะ วันนี้หนูดูสดใสมากเลย เมื่อเช้าทำอะไรพิเศษมาหรือเปล่าจ๊ะ",
+      "thaiPhonetic": "แดทส์ ฟัน ทู วาช ยู ลุค โซ แฮป-ปี้ ทู-เดย์ ดิด ยู ดู ซัม-ธิง สเปช-เชิ่ล ดิส มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I feel great after a morning workout.",
+      "thai": "ฉันรู้สึกดีมากหลังออกกำลังกายตอนเช้า",
+      "thaiPhonetic": "ไอ-ฟีล-เกรท-แอฟ-เท่อร์-อะ-มอร์-นิ่ง-เวิร์ค-เอาท์",
+      "acceptedAnswers": [
+        "yes i had a workout",
+        "i had a good workout",
+        "i did my workout",
+        "yes i did a morning workout",
+        "yes i exercised",
+        "i went for a run",
+        "yes i went running",
+        "yes i did yoga",
+        "i rode my bike"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Great! Next year, let's run in the race together!",
+      "thai": "เยี่ยมเลย ปีหน้าเรามาลงแข่งวิ่งด้วยกันนะ",
+      "thaiPhonetic": "เกรท เน็กซ์ เยียร์ เล็ทส์ รัน อิน เดอะ เรซ ทู-เก็ด-เธ่อร์"
+    }
+  ]
+}

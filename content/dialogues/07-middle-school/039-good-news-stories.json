@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "039-good-news-stories",
+  "characters": [
+    "mom-emma",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Listen to this heartwarming story! A lost dog walked thousands of kilometers to get home! How long did it take, do you think?",
+      "thai": "ฟังเรื่องอบอุ่นหัวใจนี่สิ หมาหลงตัวหนึ่งเดินหลายพันกิโลกลับบ้าน ลูกว่ามันใช้เวลานานแค่ไหน",
+      "thaiPhonetic": "ลิ-เซิ่น ทู ดิส ฮาร์ท-วอร์-มิ่ง สตอ-รี่ อะ ลอสท์ ด็อก วอล์คท์ เธา-เซิ่นด์ส อัฟ คิ-ลา-มิ-เท่อร์ส ทู เก็ท โฮม ฮาว ลอง ดิด อิท เทค ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Maybe one year.",
+      "thai": "อาจจะหนึ่งปี",
+      "thaiPhonetic": "เมย์-บี-วัน-เยียร์",
+      "acceptedAnswers": [
+        "one year",
+        "two years",
+        "maybe two years",
+        "a year",
+        "a long time",
+        "six months",
+        "maybe six months",
+        "i think one year",
+        "i think two years"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "It says two years! It's a miracle! What did the family do when they saw the dog?",
+      "thai": "ในข่าวบอกว่าสองปีเลย ปาฏิหาริย์มาก พี่ว่าครอบครัวทำยังไงตอนเห็นหมา",
+      "thaiPhonetic": "อิท เซส ทู เยียร์ส อิทส์ อะ มิ-เรอะ-เคิ่ล วัท ดิด เดอะ แฟม-มะ-ลี่ ดู เว็น เดย์ ซอ เดอะ ด็อก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I think they cried.",
+      "thai": "ฉันว่าพวกเขาร้องไห้",
+      "thaiPhonetic": "ไอ-ธิงค์-เดย์-ครายด์",
+      "acceptedAnswers": [
+        "they cried",
+        "they were so happy",
+        "they hugged the dog",
+        "they hugged it",
+        "i think they were happy",
+        "they gave it a big hug",
+        "they were very happy",
+        "i think they hugged it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-5",
+      "text": "Yes! They were speechless! Now they want to raise money for other lost dogs. How can we help?",
+      "thai": "ใช่เลย พวกเขาพูดไม่ออกเลย ตอนนี้เขาอยากหาเงินช่วยหมาหลงตัวอื่นๆ ด้วย เราช่วยยังไงได้บ้าง",
+      "thaiPhonetic": "เยส เดย์ เวอร์ สปีช-เลิส นาว เดย์ วานท์ ทู เรซ มัน-นี่ ฟอร์ อัด-เธ่อร์ ลอสท์ ด็อกส์ ฮาว แคน วี เฮลพ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We can sell cookies at school.",
+      "thai": "เราขายคุกกี้ที่โรงเรียนได้",
+      "thaiPhonetic": "วี-แคน-เซล-คุก-กี้ส์-แอท-สคูล",
+      "acceptedAnswers": [
+        "we can sell cookies",
+        "sell cookies",
+        "let's sell cookies",
+        "we can give some money",
+        "give some money",
+        "we can make a poster",
+        "let's make a poster",
+        "we can sell our old toys",
+        "let's sell our old toys"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Yes! Then every lost dog will have a hero! When should we start?",
+      "thai": "ใช่ แบบนี้หมาหลงทุกตัวก็จะมีฮีโร่แล้ว เราเริ่มเมื่อไหร่ดี",
+      "thaiPhonetic": "เยส เด็น เอฟ-วรี ลอสท์ ด็อก วิล แฮฟ อะ ฮี-โร่ เว็น ชูด วี สตาร์ท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's start this weekend.",
+      "thai": "เริ่มสุดสัปดาห์นี้กันเถอะ",
+      "thaiPhonetic": "เล็ทส์-สตาร์ท-ดิส-วีค-เอ็นด์",
+      "acceptedAnswers": [
+        "right now",
+        "let's start today",
+        "this weekend",
+        "tomorrow",
+        "let's start tomorrow",
+        "on saturday",
+        "let's start now",
+        "let's start on saturday",
+        "today"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "I'm so proud of you both! I'll help you, too.",
+      "thai": "แม่ภูมิใจในตัวลูกทั้งสองมากเลย แม่จะช่วยด้วยนะ",
+      "thaiPhonetic": "ไอม์ โซ พราวด์ อัฟ ยู โบธ ไอล์ เฮลพ์ ยู ทู"
+    }
+  ]
+}

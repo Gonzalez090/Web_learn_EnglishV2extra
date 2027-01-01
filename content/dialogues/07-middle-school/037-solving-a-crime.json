@@ -1,0 +1,119 @@
+{
+  "stage": 7,
+  "lesson": "037-solving-a-crime",
+  "characters": [
+    "barista-chloe",
+    "staff-ken"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Help! Did somebody break into my bakery? The wedding cake is gone! What should I do?",
+      "thai": "ช่วยด้วย มีคนบุกเข้าร้านเบเกอรี่ของฉันหรือเปล่า เค้กแต่งงานหายไปแล้ว ทำยังไงดี",
+      "thaiPhonetic": "เฮลพ์ ดิด ซัม-บา-ดี้ เบรค อิน-ทู มาย เบ-เค่อ-รี่ เดอะ เว็ด-ดิ้ง เค้ก อิซ กอน วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You should call the police.",
+      "thai": "เธอควรโทรหาตำรวจ",
+      "thaiPhonetic": "ยู-ชูด-คอล-เดอะ-พะ-ลีส",
+      "acceptedAnswers": [
+        "call the police",
+        "let's call the police",
+        "call the police now",
+        "tell the police",
+        "you should tell the police",
+        "we should call the police",
+        "call them now",
+        "call for help"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-3",
+      "text": "Hello, I'm a police officer. I'm here to investigate the crime. When did you last see the cake?",
+      "thai": "สวัสดีครับ ผมเป็นตำรวจ มาสืบสวนคดีนี้ครับ เห็นเค้กครั้งสุดท้ายเมื่อไหร่ครับ",
+      "thaiPhonetic": "เฮล-โล่ว ไอม์ อะ พะ-ลีส ออฟ-ฟิ-เซ่อร์ ไอม์ เฮียร์ ทู อิน-เวส-ทิ-เกท เดอะ ไครม์ เว็น ดิด ยู แลสท์ ซี เดอะ เค้ก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I saw it at eight this morning.",
+      "thai": "ฉันเห็นมันตอนแปดโมงเช้านี้",
+      "thaiPhonetic": "ไอ-ซอ-อิท-แอท-เอท-ดิส-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "at eight",
+        "this morning",
+        "at eight this morning",
+        "at eight o'clock",
+        "i saw it this morning",
+        "i saw it at eight",
+        "an hour ago",
+        "i saw it an hour ago"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-5",
+      "text": "I see. And I think we have a suspect. Look at that dog! What is on its nose?",
+      "thai": "อ๋อครับ แล้วผมว่าเรามีผู้ต้องสงสัยแล้ว ดูหมาตัวนั้นสิ อะไรติดอยู่ที่จมูกมันครับ",
+      "thaiPhonetic": "ไอ ซี แอนด์ ไอ ธิงค์ วี แฮฟ อะ ซัส-เป็คท์ ลุค แอท แดท ด็อก วัท อิซ อาน อิทส์ โนส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "There is cream on its nose!",
+      "thai": "มีครีมติดอยู่ที่จมูกมัน",
+      "thaiPhonetic": "แดร์-อิซ-ครีม-อาน-อิทส์-โนส",
+      "acceptedAnswers": [
+        "cream",
+        "it's cream",
+        "some cream",
+        "cake",
+        "it's cake",
+        "there is some cake",
+        "white cream",
+        "there is cream",
+        "some cake"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "That's my dog! He isn't innocent, but please don't arrest him! What should we do with him?",
+      "thai": "นั่นหมาของฉันเอง มันผิดจริงแหละ แต่อย่าจับมันเลยนะ เราทำยังไงกับมันดี",
+      "thaiPhonetic": "แดทส์ มาย ด็อก ฮี อิซ-เซินท์ อิ-เนอะ-เซิ่นท์ บัท พลีส โดนท์ อะ-เรสท์ ฮิม วัท ชูด วี ดู วิธ ฮิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's give him a bath.",
+      "thai": "อาบน้ำให้มันกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-กิฟ-ฮิม-อะ-แบธ",
+      "acceptedAnswers": [
+        "give him a bath",
+        "take him home",
+        "let's take him home",
+        "give him a hug",
+        "wash him",
+        "let's wash him",
+        "clean his nose",
+        "forgive him"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "staff-ken",
+      "id": "turn-9",
+      "text": "Ha! No prison for this dog. Now, let's all make a new wedding cake!",
+      "thai": "ฮ่าๆ หมาตัวนี้ไม่ต้องติดคุกครับ เอาละ มาช่วยกันทำเค้กแต่งงานใหม่เถอะ",
+      "thaiPhonetic": "ฮา โน พริ-เซิ่น ฟอร์ ดิส ด็อก นาว เล็ทส์ ออล เมค อะ นู เว็ด-ดิ้ง เค้ก"
+    }
+  ]
+}

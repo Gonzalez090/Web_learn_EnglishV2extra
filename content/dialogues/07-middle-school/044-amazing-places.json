@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "044-amazing-places",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Last summer, I went on a cruise to some tropical islands. Look at this photo! What can you see?",
+      "thai": "หน้าร้อนที่แล้ว ครูไปล่องเรือสำราญเที่ยวเกาะเขตร้อนมา ดูรูปนี้สิ หนูเห็นอะไรบ้างจ๊ะ",
+      "thaiPhonetic": "แลสท์ ซัม-เม่อร์ ไอ เว็นท์ อาน อะ ครูซ ทู ซัม ทรา-พิ-เคิ่ล ไอ-แลนด์ส ลุค แอท ดิส โฟ-โต้ วัท แคน ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I can see white sand and blue water.",
+      "thai": "ฉันเห็นทรายขาวกับน้ำสีฟ้า",
+      "thaiPhonetic": "ไอ-แคน-ซี-ไวท์-แซนด์-แอนด์-บลู-วอ-เด้อร์",
+      "acceptedAnswers": [
+        "the sea",
+        "a beach",
+        "i can see the sea",
+        "i can see a beach",
+        "white sand",
+        "blue water",
+        "an island",
+        "i can see an island",
+        "white sand and blue water"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "It looks like paradise! And look at this exotic fruit! Would you eat it?",
+      "thai": "เหมือนสวรรค์เลย แล้วดูผลไม้แปลกๆ จากต่างแดนนี่สิ เธอจะกินไหม",
+      "thaiPhonetic": "อิท ลุคส์ ไลค์ แพ-เรอะ-ไดส์ แอนด์ ลุค แอท ดิส อิก-ซา-ทิค ฟรูท วูด ยู อีท อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Yes, it looks sweet!",
+      "thai": "กินสิ ดูน่าจะหวาน",
+      "thaiPhonetic": "เยส-อิท-ลุคส์-สวีท",
+      "acceptedAnswers": [
+        "yes i would",
+        "sure",
+        "yes it looks good",
+        "yes of course",
+        "no thank you",
+        "no it looks strange",
+        "no i wouldn't",
+        "maybe",
+        "yes why not"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "It was very sweet! And the view from the ship was breathtaking. What do you think I did every morning?",
+      "thai": "มันหวานมากเลยจ้ะ แล้ววิวจากบนเรือก็สวยจนแทบลืมหายใจ หนูว่าทุกเช้าครูทำอะไรจ๊ะ",
+      "thaiPhonetic": "อิท วัซ เว-รี่ สวีท แอนด์ เดอะ วิว ฟรัม เดอะ ชิพ วัซ เบรธ-เท-คิ่ง วัท ดู ยู ธิงค์ ไอ ดิด เอฟ-วรี มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think you swam in the sea.",
+      "thai": "ฉันว่าครูว่ายน้ำในทะเล",
+      "thaiPhonetic": "ไอ-ธิงค์-ยู-สแวม-อิน-เดอะ-ซี",
+      "acceptedAnswers": [
+        "you swam",
+        "you swam in the sea",
+        "you took photos",
+        "i think you took photos",
+        "you watched the sunrise",
+        "you walked on the beach",
+        "i think you walked on the beach",
+        "you went swimming",
+        "i think you went swimming"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "That sounds like so much fun! Now I have wanderlust! Where do you want to go one day?",
+      "thai": "ฟังดูสนุกมากเลย ตอนนี้ฉันอยากออกเดินทางบ้างแล้ว สักวันเธออยากไปไหน",
+      "thaiPhonetic": "แดท ซาวนด์ส ไลค์ โซ มัช ฟัน นาว ไอ แฮฟ วาน-เด้อร์-ลัสท์ แวร์ ดู ยู วานท์ ทู โก วัน เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to go to Japan.",
+      "thai": "ฉันอยากไปญี่ปุ่น",
+      "thaiPhonetic": "ไอ-วานท์-ทู-โก-ทู-เจอะ-แพน",
+      "acceptedAnswers": [
+        "to japan",
+        "japan",
+        "i'd like to go to japan",
+        "to london",
+        "i want to go to london",
+        "to korea",
+        "korea",
+        "i want to go to korea",
+        "i want to go to an island"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "I hope you can go! And always thank people for their hospitality.",
+      "thai": "ครูขอให้หนูได้ไปนะ แล้วอย่าลืมขอบคุณผู้คนที่ต้อนรับเราอย่างอบอุ่นเสมอ",
+      "thaiPhonetic": "ไอ โฮพ ยู แคน โก แอนด์ ออล-เวย์ส แธงค์ พี-เพิ่ล ฟอร์ แดร์ ฮาส-พิ-แท-ลิ-ตี้"
+    }
+  ]
+}
