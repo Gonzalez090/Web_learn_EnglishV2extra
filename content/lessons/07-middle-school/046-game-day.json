@@ -1,0 +1,41 @@
+{
+  "slug": "046-game-day",
+  "stage": 7,
+  "number": 46,
+  "kind": "lesson",
+  "title": {"th": "วันแข่งใหญ่", "en": "Game day"},
+  "situation": {"th": "ทีมฟุตบอลโรงเรียนที่ไม่มีใครคิดว่าจะชนะได้เข้าชิงกับแชมป์เก่า", "en": "A school soccer team that nobody believes in plays the champions in the final."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["match", "league", "rival", "final", "root-for", "underdog", "comeback", "undefeated", "neck-and-neck", "spectator"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "mini-role-play", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ทีมเล็ก", "en": "The Little Team"},
+    "sentences": [
+      {"en": "Our school team reached the final this year.", "th": "ปีนี้ทีมโรงเรียนเราเข้าถึงรอบชิง", "thaiPhonetic": "อาวร์ สคูล ทีม รีชท์ เดอะ ไฟ-เนิ่ล ดิส เยียร์"},
+      {"en": "Our rival was undefeated for three years.", "th": "คู่แข่งของเราไม่เคยแพ้ใครมาสามปี", "thaiPhonetic": "อาวร์ ไร-เวิ่ล วัซ อัน-ดิ-ฟี-ทิด ฟอร์ ธรี เยียร์ส"},
+      {"en": "We were the underdog, but Grandma rooted for us.", "th": "เราเป็นรองก็จริง แต่คุณยายเชียร์เรา", "thaiPhonetic": "วี เวอร์ ดิ อัน-เด้อร์-ด็อก บัท แกรน-ม่า รูท-ทิด ฟอร์ อัส"},
+      {"en": "At halftime, we were losing by two goals.", "th": "พักครึ่ง เราตามอยู่สองประตู", "thaiPhonetic": "แอท แฮฟ-ไทม์ วี เวอร์ ลู-ซิ่ง บาย ทู โกลส์"},
+      {"en": "Then it started to rain, and our comeback began.", "th": "แล้วฝนก็เริ่มตก และเราก็เริ่มไล่ตาม", "thaiPhonetic": "เด็น อิท สตาร์-ทิด ทู เรน แอนด์ อาวร์ คัม-แบ็ค บิ-แกน"},
+      {"en": "Max scored with his head, and Leo scored with his knee.", "th": "แม็กซ์โหม่งเข้าประตู ส่วนลีโอใช้เข่ายิงเข้า", "thaiPhonetic": "แม็กซ์ สกอร์ด วิธ ฮิส เฮด แอนด์ ลี-โอ สกอร์ด วิธ ฮิส นี"},
+      {"en": "The teams were neck and neck in the last minute.", "th": "สองทีมสูสีกันมากในนาทีสุดท้าย", "thaiPhonetic": "เดอะ ทีมส์ เวอร์ เน็ค แอนด์ เน็ค อิน เดอะ แลสท์ มิน-นิท"},
+      {"en": "One spectator was so loud that the goalkeeper looked up.", "th": "ผู้ชมคนหนึ่งเสียงดังจนผู้รักษาประตูหันมองขึ้นไป", "thaiPhonetic": "วัน สเป็ค-เท-เท่อร์ วัซ โซ เลาด์ แดท เดอะ โกล-คี-เพ่อร์ ลุคท์ อัพ"},
+      {"en": "It was Grandma, and the ball went in.", "th": "คนนั้นคือคุณยาย แล้วลูกบอลก็เข้าประตู", "thaiPhonetic": "อิท วัซ แกรน-ม่า แอนด์ เดอะ บอล เว็นท์ อิน"}
+    ],
+    "questions": [
+      {"word": "undefeated", "question": {"th": "คู่แข่งไม่แพ้ใครมานานแค่ไหน", "en": "How long was the rival undefeated?"}, "options": ["Two months", "Ten years", "Three years"], "answer": 2, "evidence": 1},
+      {"word": "comeback", "question": {"th": "ตอนเริ่มไล่ตาม อากาศเป็นอย่างไร", "en": "What was the weather like when the comeback began?"}, "options": ["It was snowing", "It started to rain", "It was sunny"], "answer": 1, "evidence": 4},
+      {"word": "neck-and-neck", "question": {"th": "สองทีมสูสีกันตอนไหน", "en": "When were the teams neck and neck?"}, "options": ["In the last minute", "At halftime", "In the morning"], "answer": 0, "evidence": 6},
+      {"word": "spectator", "question": {"th": "ใครหันมองขึ้นไปเพราะผู้ชมที่เสียงดัง", "en": "Who looked up because of the loud spectator?"}, "options": ["The coach", "The dog", "The goalkeeper"], "answer": 2, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องการแข่งที่เธอเคยดูหรือเคยเล่น เธอเชียร์ใคร", "en": "Write about a match you watched or played. Who did you root for?"},
+    "words": ["match", "root-for"],
+    "sample": [
+      {"en": "I watched a big match with my dad last night.", "th": "เมื่อคืนฉันดูการแข่งนัดใหญ่กับพ่อ", "thaiPhonetic": "ไอ วาชท์ อะ บิ๊ก แมทช์ วิธ มาย แดด แลสท์ ไนท์"},
+      {"en": "We always root for the same team.", "th": "เราเชียร์ทีมเดียวกันเสมอ", "thaiPhonetic": "วี ออล-เวย์ส รูท ฟอร์ เดอะ เซม ทีม"},
+      {"en": "They lost, but we had a great time.", "th": "พวกเขาแพ้ แต่เราสนุกมาก", "thaiPhonetic": "เดย์ ลอสท์ บัท วี แฮด อะ เกรท ไทม์"}
+    ]
+  }
+}

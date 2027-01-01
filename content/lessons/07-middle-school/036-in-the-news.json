@@ -1,0 +1,38 @@
+{
+  "slug": "036-in-the-news",
+  "stage": 7,
+  "number": 36,
+  "kind": "lesson",
+  "title": {"th": "ข่าววันนี้", "en": "In the news"},
+  "situation": {"th": "โนอาห์ไปช่วยงานข่าวท้องถิ่นหนึ่งวัน แล้วต้องรายงานข่าวช้างหลุดเอง", "en": "Noah helps at a local news station for a day and has to report on a runaway elephant himself."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["breaking-news", "reporter", "broadcast", "local", "international", "event", "take-place", "according-to", "hear-about", "keep-up-with"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "mini-role-play", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "โนอาห์อ่านข่าว", "en": "Noah Reads the News"},
+    "sentences": [
+      {"en": "Noah spent a day at the local news station.", "th": "โนอาห์ไปอยู่ที่สถานีข่าวท้องถิ่นหนึ่งวัน", "thaiPhonetic": "โน-อาห์ สเปนท์ อะ เดย์ แอท เดอะ โล-เคิ่ล นูซ สเต-ชั่น"},
+      {"en": "At noon, there was breaking news.", "th": "ตอนเที่ยงมีข่าวด่วน", "thaiPhonetic": "แอท นูน แดร์ วัซ เบรค-กิ้ง นูซ"},
+      {"en": "According to the police, an elephant was walking downtown.", "th": "ตำรวจบอกว่ามีช้างเดินอยู่ในตัวเมือง", "thaiPhonetic": "อะ-คอร์-ดิ้ง ทู เดอะ พะ-ลีส แอน เอ-ละ-เฟิ่นท์ วัซ วอล์ค-กิ้ง ดาวน์-ทาวน์"},
+      {"en": "The reporter was sick, so they needed some help.", "th": "นักข่าวป่วย พวกเขาเลยต้องการคนช่วย", "thaiPhonetic": "เดอะ รี-พอร์-เท่อร์ วัซ ซิค โซ เดย์ นีด-ดิด ซัม เฮลพ์"},
+      {"en": "Noah put on a big tie and stood by the camera.", "th": "โนอาห์ผูกเนกไทใหญ่แล้วไปยืนข้างกล้อง", "thaiPhonetic": "โน-อาห์ พุท อาน อะ บิ๊ก ไท แอนด์ สตุด บาย เดอะ แคม-เมอ-ร่า"},
+      {"en": "His first broadcast was only one minute long.", "th": "การออกอากาศครั้งแรกของเขายาวแค่หนึ่งนาที", "thaiPhonetic": "ฮิส เฟิร์สท์ บรอด-แคสท์ วัซ โอน-ลี่ วัน มิน-นิท ลอง"},
+      {"en": "The elephant was going to a banana event at the market.", "th": "ช้างกำลังไปงานกล้วยที่ตลาด", "thaiPhonetic": "ดิ เอ-ละ-เฟิ่นท์ วัซ โก-อิ้ง ทู อะ บะ-แนน-น่า อิ-เว็นท์ แอท เดอะ มาร์-เก็ท"},
+      {"en": "It takes place there every April.", "th": "งานนี้จัดที่นั่นทุกเดือนเมษายน", "thaiPhonetic": "อิท เทคส์ เพลส แดร์ เอฟ-วรี เอ-พริล"},
+      {"en": "Even his grandma in Canada heard about it.", "th": "แม้แต่คุณยายที่แคนาดาก็ได้ยินเรื่องนี้", "thaiPhonetic": "อี-เวิ่น ฮิส แกรน-ม่า อิน แคน-เนอะ-ด้า เฮิร์ด อะ-เบาท์ อิท"}
+    ],
+    "questions": [
+      {"word": "according-to", "question": {"th": "ตำรวจบอกว่าช้างอยู่ที่ไหน", "en": "Where was the elephant, according to the police?"}, "options": ["Downtown", "At the zoo", "On the beach"], "answer": 0, "evidence": 2},
+      {"word": "broadcast", "question": {"th": "การออกอากาศครั้งแรกของโนอาห์ยาวเท่าไร", "en": "How long was Noah's first broadcast?"}, "options": ["One hour", "Ten minutes", "One minute"], "answer": 2, "evidence": 5},
+      {"word": "take-place", "question": {"th": "งานจัดขึ้นเมื่อไร", "en": "When does the event take place?"}, "options": ["Every Friday", "Every April", "Every winter"], "answer": 1, "evidence": 7},
+      {"word": "hear-about", "question": {"th": "ใครที่แคนาดาได้ยินเรื่องนี้", "en": "Who heard about it in Canada?"}, "options": ["His grandma", "His teacher", "His cousin"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "keep-up-with", "question": {"th": "การติดตามข่าวสำคัญไหม", "en": "Is it important to keep up with the news?"}, "sample": {"en": "I think we should keep up with the news to understand the world.", "th": "ฉันคิดว่าเราควรติดตามข่าวเพื่อเข้าใจโลก", "thaiPhonetic": "ไอ ธิงค์ วี ชูด คีพ อัพ วิธ เดอะ นูซ ทู อัน-เด้อร์-สแตนด์ เดอะ เวิร์ลด์"}},
+      {"word": "local", "question": {"th": "เธอชอบข่าวท้องถิ่นหรือข่าวโลกมากกว่า", "en": "Do you like local news or world news more?"}, "sample": {"en": "I prefer local news because it is about people I know.", "th": "ฉันชอบข่าวท้องถิ่นมากกว่า เพราะเป็นเรื่องของคนที่ฉันรู้จัก", "thaiPhonetic": "ไอ พริ-เฟอร์ โล-เคิ่ล นูซ บี-คอส อิท อิซ อะ-เบาท์ พี-เพิ่ล ไอ โน"}}
+    ]
+  }
+}

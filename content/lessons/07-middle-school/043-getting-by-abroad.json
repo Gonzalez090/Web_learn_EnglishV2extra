@@ -1,0 +1,41 @@
+{
+  "slug": "043-getting-by-abroad",
+  "stage": 7,
+  "number": 43,
+  "kind": "lesson",
+  "title": {"th": "เอาตัวรอดในต่างแดน", "en": "Getting by abroad"},
+  "situation": {"th": "โนอาห์กับพ่อหาร้านราเมนที่ญี่ปุ่นโดยพูดญี่ปุ่นไม่ได้ เลยต้องใช้ทั้งท่าทางและรูปวาด", "en": "Noah and his dad look for a noodle shop in Japan with no Japanese, so they use their hands and drawings."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["look-for", "slow-down", "write-down", "phrasebook", "interpreter", "gesture", "language-barrier", "get-by", "lend-a-hand", "the-wrong-way"],
+  "games": ["dictation", "answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "หลงทางในญี่ปุ่น", "en": "Lost in Japan"},
+    "sentences": [
+      {"en": "Dad and I were looking for a noodle shop in Japan.", "th": "พ่อกับฉันกำลังหาร้านก๋วยเตี๋ยวที่ญี่ปุ่น", "thaiPhonetic": "แดด แอนด์ ไอ เวอร์ ลุค-กิ้ง ฟอร์ อะ นู-เดิ้ล ชาพ อิน เจอะ-แพน"},
+      {"en": "We walked the wrong way for thirty minutes.", "th": "เราเดินผิดทางไปสามสิบนาที", "thaiPhonetic": "วี วอล์คท์ เดอะ รอง เวย์ ฟอร์ เธอร์-ตี้ มิ-นิทส์"},
+      {"en": "Dad opened his old phrasebook and asked a woman for help.", "th": "พ่อเปิดหนังสือรวมประโยคเล่มเก่าแล้วขอให้ผู้หญิงคนหนึ่งช่วย", "thaiPhonetic": "แดด โอ-เพิ่นด์ ฮิส โอลด์ เฟรซ-บุค แอนด์ แอสก์ท อะ วู-เมิ่น ฟอร์ เฮลพ์"},
+      {"en": "She spoke very fast, and he asked her to slow down.", "th": "เธอพูดเร็วมาก พ่อเลยขอให้เธอพูดช้าลง", "thaiPhonetic": "ชี สโปค เว-รี่ แฟสท์ แอนด์ ฮี แอสก์ท เฮอร์ ทู สโลว์ ดาวน์"},
+      {"en": "The language barrier was still too big.", "th": "แต่กำแพงภาษาก็ยังสูงเกินไป", "thaiPhonetic": "เดอะ แลง-กวิจ แบ-รี่-เอ้อร์ วัซ สติล ทู บิ๊ก"},
+      {"en": "So I made a gesture for eating noodles.", "th": "ฉันเลยทำท่ากินก๋วยเตี๋ยว", "thaiPhonetic": "โซ ไอ เมด อะ เจส-เช่อร์ ฟอร์ อี-ทิ่ง นู-เดิ้ลส์"},
+      {"en": "She laughed and wrote down the name of a street.", "th": "เธอหัวเราะแล้วจดชื่อถนนให้", "thaiPhonetic": "ชี แลฟท์ แอนด์ โรท ดาวน์ เดอะ เนม อัฟ อะ สตรีท"},
+      {"en": "Her son lent a hand and walked there with us.", "th": "ลูกชายของเธอช่วยเหลือด้วยการเดินไปส่งเรา", "thaiPhonetic": "เฮอร์ ซัน เล็นท์ อะ แฮนด์ แอนด์ วอล์คท์ แดร์ วิธ อัส"},
+      {"en": "It was the best soup of the trip.", "th": "มันเป็นซุปที่อร่อยที่สุดของทริปนี้", "thaiPhonetic": "อิท วัซ เดอะ เบสท์ ซูพ อัฟ เดอะ ทริป"}
+    ],
+    "questions": [
+      {"word": "the-wrong-way", "question": {"th": "พวกเขาเดินผิดทางนานแค่ไหน", "en": "How long did they walk the wrong way?"}, "options": ["Three hours", "Two days", "Thirty minutes"], "answer": 2, "evidence": 1},
+      {"word": "slow-down", "question": {"th": "ทำไมพ่อขอให้เธอพูดช้าลง", "en": "Why did Dad ask her to slow down?"}, "options": ["She spoke very fast", "She walked too far", "She was driving"], "answer": 0, "evidence": 3},
+      {"word": "write-down", "question": {"th": "เธอจดอะไรให้", "en": "What did she write down?"}, "options": ["Her phone number", "The name of a street", "The price of soup"], "answer": 1, "evidence": 6},
+      {"word": "lend-a-hand", "question": {"th": "ใครช่วยเหลือพวกเขา", "en": "Who lent a hand?"}, "options": ["A police officer", "A taxi driver", "Her son"], "answer": 2, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เธออยู่ในประเทศที่พูดภาษาเขาไม่ได้ เธอจะทำอย่างไร", "en": "You are in a country where you can't speak the language. What do you do?"},
+    "words": ["language-barrier", "get-by"],
+    "sample": [
+      {"en": "A language barrier can be scary at first.", "th": "กำแพงภาษาอาจน่ากลัวในตอนแรก", "thaiPhonetic": "อะ แลง-กวิจ แบ-รี่-เอ้อร์ แคน บี สแก-รี่ แอท เฟิร์สท์"},
+      {"en": "I can get by with a smile and a few words.", "th": "ฉันพอเอาตัวรอดได้ด้วยรอยยิ้มกับคำไม่กี่คำ", "thaiPhonetic": "ไอ แคน เก็ท บาย วิธ อะ สไมล์ แอนด์ อะ ฟิว เวิร์ดส์"},
+      {"en": "I also use a map on my phone.", "th": "ฉันใช้แผนที่ในมือถือด้วย", "thaiPhonetic": "ไอ ออล-โซ ยูส อะ แม็พ อาน มาย โฟน"}
+    ]
+  }
+}

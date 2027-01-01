@@ -1,0 +1,47 @@
+{
+  "slug": "033-is-it-real",
+  "stage": 7,
+  "number": 33,
+  "kind": "lesson",
+  "title": {"th": "จริงหรือปลอม", "en": "Is it real?"},
+  "situation": {"th": "มีข่าวว่าเจอจระเข้ในสระของโรงเรียน มาลีกับโนอาห์ช่วยกันหาความจริง", "en": "A story says there is a crocodile in the school pool, and Mali and Noah look for the truth."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["fake-news", "source", "fact-check", "clickbait", "hoax", "fall-for", "believe-it-or-not", "make-sure", "proof", "exaggerate"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "จระเข้ในโรงเรียน", "en": "A Crocodile at School"},
+    "sentences": [
+      {"en": "Believe it or not, people saw a crocodile in our pool.", "th": "เชื่อหรือไม่ มีคนเห็นจระเข้ในสระของเรา", "thaiPhonetic": "บิ-ลีฟ อิท ออร์ นาท พี-เพิ่ล ซอ อะ คราค-โค-ไดล์ อิน อาวร์ พูล"},
+      {"en": "At least, that was the story online.", "th": "อย่างน้อยเรื่องในเน็ตก็ว่าอย่างนั้น", "thaiPhonetic": "แอท ลีสท์ แดท วัซ เดอะ สตอ-รี่ อาน-ไลน์"},
+      {"en": "Half of the class fell for it and stayed home.", "th": "ครึ่งห้องหลงเชื่อแล้วหยุดอยู่บ้าน", "thaiPhonetic": "แฮฟ อัฟ เดอะ แคลส เฟล ฟอร์ อิท แอนด์ สเตย์ด์ โฮม"},
+      {"en": "Mali wanted to fact-check the story first.", "th": "มาลีอยากตรวจสอบข้อเท็จจริงก่อน", "thaiPhonetic": "มา-ลี วาน-ทิด ทู แฟ็คท์-เช็ค เดอะ สตอ-รี่ เฟิร์สท์"},
+      {"en": "The only source was a boy in first grade.", "th": "แหล่งข่าวเดียวคือเด็กผู้ชายชั้น ป.หนึ่ง", "thaiPhonetic": "ดิ โอน-ลี่ ซอร์ส วัซ อะ บอย อิน เฟิร์สท์ เกรด"},
+      {"en": "Noah went to the pool to look for proof.", "th": "โนอาห์ไปที่สระเพื่อหาหลักฐาน", "thaiPhonetic": "โน-อาห์ เว็นท์ ทู เดอะ พูล ทู ลุค ฟอร์ พรูฟ"},
+      {"en": "He found a green plastic toy in the water.", "th": "เขาเจอของเล่นพลาสติกสีเขียวอยู่ในน้ำ", "thaiPhonetic": "ฮี ฟาวนด์ อะ กรีน แพลส-ทิค ทอย อิน เดอะ วอ-เด้อร์"},
+      {"en": "The boy did not want to start a hoax.", "th": "เด็กคนนั้นไม่ได้ตั้งใจปล่อยข่าวลวง", "thaiPhonetic": "เดอะ บอย ดิด นาท วานท์ ทู สตาร์ท อะ โฮคส์"},
+      {"en": "He just likes to exaggerate.", "th": "เขาแค่ชอบพูดเกินจริง", "thaiPhonetic": "ฮี จัสท์ ไลคส์ ทู อิก-แซ-เจอะ-เรท"}
+    ],
+    "questions": [
+      {"word": "fall-for", "question": {"th": "ใครหลงเชื่อเรื่องนี้", "en": "Who fell for the story?"}, "options": ["Half of the class", "All the teachers", "Mali's parents"], "answer": 0, "evidence": 2},
+      {"word": "source", "question": {"th": "แหล่งข่าวของเรื่องนี้คือใคร", "en": "Who was the source of the story?"}, "options": ["A swimming teacher", "A boy in first grade", "A news reporter"], "answer": 1, "evidence": 4},
+      {"word": "proof", "question": {"th": "โนอาห์ไปหาหลักฐานที่ไหน", "en": "Where did Noah look for proof?"}, "options": ["At the library", "At the zoo", "At the pool"], "answer": 2, "evidence": 5},
+      {"word": "exaggerate", "question": {"th": "เด็กคนนั้นชอบทำอะไร", "en": "What does the boy like to do?"}, "options": ["Exaggerate", "Swim at night", "Draw animals"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "fake-news", "question": {"th": "ทำไมคนถึงแชร์ข่าวปลอม", "en": "Why do people share fake news?"}, "sample": {"en": "I think people share fake news because they don't check it first.", "th": "ฉันคิดว่าคนแชร์ข่าวปลอมเพราะไม่ได้ตรวจก่อน", "thaiPhonetic": "ไอ ธิงค์ พี-เพิ่ล แชร์ เฟค นูซ บี-คอส เดย์ โดนท์ เช็ค อิท เฟิร์สท์"}},
+      {"word": "source", "question": {"th": "แหล่งข่าวที่ดีเป็นอย่างไร", "en": "What makes a good source of news?"}, "sample": {"en": "I believe a good source shows real facts and names.", "th": "ฉันเชื่อว่าแหล่งข่าวที่ดีต้องมีข้อเท็จจริงและชื่อคนจริง", "thaiPhonetic": "ไอ บิ-ลีฟ อะ กู๊ด ซอร์ส โชว์ส เรียล แฟ็คท์ส แอนด์ เนมส์"}}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เพื่อนเชื่อเรื่องแปลกๆ ในเน็ต เธอจะบอกเพื่อนว่าอะไร", "en": "Your friend believes a strange story online. What will you tell them?"},
+    "words": ["make-sure", "fake-news"],
+    "sample": [
+      {"en": "I think this story is fake news.", "th": "ฉันคิดว่าเรื่องนี้เป็นข่าวปลอม", "thaiPhonetic": "ไอ ธิงค์ ดิส สตอ-รี่ อิซ เฟค นูซ"},
+      {"en": "Please make sure it is true before you share it.", "th": "ช่วยเช็กให้แน่ใจว่าจริงก่อนแชร์นะ", "thaiPhonetic": "พลีส เมค ชัวร์ อิท อิซ ทรู บิ-ฟอร์ ยู แชร์ อิท"},
+      {"en": "You can ask a teacher or read another website.", "th": "ถามครูหรืออ่านเว็บอื่นดูก็ได้", "thaiPhonetic": "ยู แคน แอสก์ อะ ที-เช่อร์ ออร์ รีด อะ-นะ-เธ่อร์ เว็บ-ไซท์"}
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "034-who-wants-my-attention",
+  "stage": 7,
+  "number": 34,
+  "kind": "lesson",
+  "title": {"th": "ใครอยากให้ฉันสนใจ", "en": "Who wants my attention?"},
+  "situation": {"th": "ลิลลี่อยากได้ครีมที่ดาราโฆษณา แม่ชวนดูว่าโฆษณาทำให้เราอยากซื้อได้อย่างไร", "en": "Lily wants a cream that a star advertises, and Mom shows her how ads make us want to buy things."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["sponsored", "brand", "celebrity", "slogan", "promote", "filter", "unrealistic", "manipulate", "critical-thinking", "credible"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "listen-and-pick-scene", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ครีมวิเศษ", "en": "The Magic Cream"},
+    "sentences": [
+      {"en": "Lily saw a video of a celebrity with perfect skin.", "th": "ลิลลี่เห็นวิดีโอดาราที่ผิวสวยไร้ที่ติ", "thaiPhonetic": "ลิล-ลี่ ซอ อะ วิ-ดี-โอ อัฟ อะ เซอะ-เล-เบรอะ-ตี้ วิธ เพอร์-เฟ็คท์ สกิน"},
+      {"en": "She was promoting a new face cream.", "th": "เธอกำลังโปรโมตครีมทาหน้าตัวใหม่", "thaiPhonetic": "ชี วัซ โพร-โม-ทิ่ง อะ นู เฟส ครีม"},
+      {"en": "The slogan was easy to remember.", "th": "สโลแกนจำง่ายมาก", "thaiPhonetic": "เดอะ สโล-เกิ้น วัซ อี-ซี่ ทู รี-เมม-เบ้อร์"},
+      {"en": "Lily wanted to buy three bottles.", "th": "ลิลลี่อยากซื้อสามขวด", "thaiPhonetic": "ลิล-ลี่ วาน-ทิด ทู บาย ธรี บา-เดิ้ลส์"},
+      {"en": "Mom pointed at one small word, sponsored.", "th": "แม่ชี้ไปที่คำเล็กๆ คำหนึ่งว่า ได้รับการสนับสนุน", "thaiPhonetic": "มาม พอยน์-ทิด แอท วัน สมอล เวิร์ด สปาน-เซิ่ร์ด"},
+      {"en": "It means that the brand paid her to say it.", "th": "แปลว่าแบรนด์จ่ายเงินให้เธอพูด", "thaiPhonetic": "อิท มีนส์ แดท เดอะ แบรนด์ เพด เฮอร์ ทู เซย์ อิท"},
+      {"en": "The video also used a filter to hide her spots.", "th": "วิดีโอยังใช้ฟิลเตอร์ปิดสิวของเธอด้วย", "thaiPhonetic": "เดอะ วิ-ดี-โอ ออล-โซ ยูสด์ อะ ฟิล-เท่อร์ ทู ไฮด์ เฮอร์ สปาทส์"},
+      {"en": "That kind of skin is unrealistic.", "th": "ผิวแบบนั้นไม่มีอยู่จริงหรอก", "thaiPhonetic": "แดท ไคนด์ อัฟ สกิน อิซ อัน-เรีย-ลิส-ทิค"},
+      {"en": "Lily used her critical thinking and bought ice cream instead.", "th": "ลิลลี่ใช้การคิดวิเคราะห์ แล้วซื้อไอศกรีมแทน", "thaiPhonetic": "ลิล-ลี่ ยูสด์ เฮอร์ คริ-ทิ-เคิ่ล ธิง-กิ้ง แอนด์ บอท ไอซ์ ครีม อิน-สเต็ด"}
+    ],
+    "questions": [
+      {"word": "promote", "question": {"th": "ดารากำลังโปรโมตอะไร", "en": "What was the celebrity promoting?"}, "options": ["A new movie", "A soft drink", "A face cream"], "answer": 2, "evidence": 1},
+      {"word": "brand", "question": {"th": "แบรนด์ทำอะไร", "en": "What did the brand do?"}, "options": ["It made a movie", "It paid her", "It closed the shop"], "answer": 1, "evidence": 5},
+      {"word": "filter", "question": {"th": "ทำไมวิดีโอใช้ฟิลเตอร์", "en": "Why did the video use a filter?"}, "options": ["To hide her spots", "To change her hair", "To make her taller"], "answer": 0, "evidence": 6},
+      {"word": "critical-thinking", "question": {"th": "สุดท้ายลิลลี่ซื้ออะไร", "en": "What did Lily buy in the end?"}, "options": ["Face cream", "A magazine", "Ice cream"], "answer": 2, "evidence": 8}
+    ]
+  }
+}

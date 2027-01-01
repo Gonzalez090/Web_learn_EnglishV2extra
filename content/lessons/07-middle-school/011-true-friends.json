@@ -20,7 +20,7 @@
       {"en": "I look up to her because she is so brave.", "th": "ฉันนับถือเธอเพราะเธอกล้าหาญมาก", "thaiPhonetic": "ไอ ลุค อัพ ทู เฮอร์ บี-คอส ชี อิซ โซ เบรฟ"},
       {"en": "I confide in her when I have a problem at school.", "th": "ฉันเล่าให้เธอฟังเวลามีปัญหาที่โรงเรียน", "thaiPhonetic": "ไอ เคิน-ไฟด์ อิน เฮอร์ เว็น ไอ แฮฟ อะ พรา-เบลิ่ม แอท สคูล"},
       {"en": "She is supportive, and she never laughs at me.", "th": "เธอให้กำลังใจเสมอ และไม่เคยหัวเราะเยาะฉัน", "thaiPhonetic": "ชี อิซ เซอะ-พอร์-ทิฟ แอนด์ ชี เน-เว่อร์ ลาฟส์ แอท มี"},
-      {"en": "I trust her with all my secrets.", "th": "ฉันไว้ใจเล่าความลับทั้งหมดให้เธอฟัง", "thaiPhonetic": "ไอ ทรัสท์ เฮอร์ วิธ ออล มาย ซี-เคร็ทส"}
+      {"en": "I trust her with all my secrets.", "th": "ฉันไว้ใจเล่าความลับทั้งหมดให้เธอฟัง", "thaiPhonetic": "ไอ ทรัสท์ เฮอร์ วิธ ออล มาย ซี-เคร็ทส์"}
     ],
     "questions": [
       {"word": "inside-joke", "question": {"th": "มุกที่รู้กันสองคนเป็นเรื่องอะไร", "en": "What is their inside joke about?"}, "options": ["Storms", "Towels", "Tents"], "answer": 1, "evidence": 2},
@@ -32,7 +32,7 @@
   "opinion": {
     "questions": [
       {"word": "loyal", "question": {"th": "เพื่อนแบบไหนที่เรียกว่าซื่อสัตย์", "en": "What makes a friend loyal?"}, "sample": {"en": "I think a loyal friend stays with you when life is hard.", "th": "ฉันคิดว่าเพื่อนที่ซื่อสัตย์จะอยู่กับเราตอนที่ชีวิตลำบาก", "thaiPhonetic": "ไอ ธิงค์ อะ ลอย-เอิ้ล เฟรนด์ สเตย์ส วิธ ยู เว็น ไลฟ์ อิซ ฮาร์ด"}},
-      {"word": "trust", "question": {"th": "เธอไว้ใจใครมากที่สุด เพราะอะไร", "en": "Who do you trust the most? Why?"}, "sample": {"en": "I feel I can trust my mom the most because she always listens.", "th": "ฉันรู้สึกว่าไว้ใจแม่ได้มากที่สุด เพราะแม่รับฟังเสมอ", "thaiPhonetic": "ไอ ฟีล ไอ แคน ทรัสท์ มาย มาม เดอะ โมสท์ บี-คอส ชี ออล-เวย์ส ลิ-เซิ่นส"}}
+      {"word": "trust", "question": {"th": "เธอไว้ใจใครมากที่สุด เพราะอะไร", "en": "Who do you trust the most? Why?"}, "sample": {"en": "I feel I can trust my mom the most because she always listens.", "th": "ฉันรู้สึกว่าไว้ใจแม่ได้มากที่สุด เพราะแม่รับฟังเสมอ", "thaiPhonetic": "ไอ ฟีล ไอ แคน ทรัสท์ มาย มาม เดอะ โมสท์ บี-คอส ชี ออล-เวย์ส ลิ-เซิ่นส์"}}
     ]
   }
 }

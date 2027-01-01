@@ -1,0 +1,13 @@
+{
+  "slug": "035-review-online-world",
+  "stage": 7,
+  "number": 35,
+  "kind": "review",
+  "title": {"th": "ทบทวน: โลกออนไลน์", "en": "Review: the online world"},
+  "situation": {"th": "นักเรียนทำโปสเตอร์เตือนภัยออนไลน์ติดทั่วโรงเรียน ทบทวนคำเรื่องโซเชียลและข่าวปลอม", "en": "Students make posters about the online world for the school halls and review words about social media and fake news."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["social-media", "post", "hashtag", "go-viral", "influencer", "content-creator", "livestream", "trending", "channel", "thumbnail", "risky", "virus", "link", "pop-up", "anonymous", "overshare", "digital-footprint", "think-twice", "public", "stay-away-from", "fake-news", "source", "fact-check", "clickbait", "hoax", "fall-for", "believe-it-or-not", "make-sure", "proof", "exaggerate", "sponsored", "brand", "celebrity", "slogan", "promote", "filter", "unrealistic", "manipulate", "critical-thinking", "credible"],
+  "reviewOf": ["031-on-social-media", "032-staying-safe-online", "033-is-it-real", "034-who-wants-my-attention"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "answer-the-question", "dictation", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

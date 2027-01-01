@@ -1,0 +1,32 @@
+{
+  "slug": "048-playing-fair",
+  "stage": 7,
+  "number": 48,
+  "kind": "lesson",
+  "title": {"th": "เล่นแฟร์ๆ", "en": "Playing fair"},
+  "situation": {"th": "กัปตันทีมบอกกรรมการว่าลูกที่ได้ประตูไปโดนมือเขา แม้ทีมจะต้องแพ้", "en": "A team captain tells the referee that his own goal was a handball, even though his team will lose."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["cheat", "foul", "red-card", "disqualified", "sore-loser", "good-sport", "sportsmanship", "free-kick", "shake-it-off", "do-my-best"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "กัปตันที่ซื่อสัตย์", "en": "The Honest Captain"},
+    "sentences": [
+      {"en": "It was the last minute of the big game.", "th": "มันเป็นนาทีสุดท้ายของเกมใหญ่", "thaiPhonetic": "อิท วัซ เดอะ แลสท์ มิน-นิท อัฟ เดอะ บิ๊ก เกม"},
+      {"en": "Another player made a foul, so Ben got a free kick.", "th": "ผู้เล่นอีกฝ่ายทำฟาวล์ เบนเลยได้ฟรีคิก", "thaiPhonetic": "อะ-นะ-เธ่อร์ เพลย์-เย่อร์ เมด อะ ฟาวล์ โซ เบน กาท อะ ฟรี คิค"},
+      {"en": "The ball came back, hit his hand and went in.", "th": "ลูกเด้งกลับมาโดนมือเขาแล้วเข้าประตู", "thaiPhonetic": "เดอะ บอล เคม แบ็ค ฮิท ฮิส แฮนด์ แอนด์ เว็นท์ อิน"},
+      {"en": "The referee did not see it.", "th": "กรรมการไม่เห็น", "thaiPhonetic": "เดอะ เร-เฟอะ-รี ดิด นาท ซี อิท"},
+      {"en": "But Ben did not want to cheat, so he told the truth.", "th": "แต่เบนไม่อยากโกง เขาเลยบอกความจริง", "thaiPhonetic": "บัท เบน ดิด นาท วานท์ ทู ชีท โซ ฮี โทลด์ เดอะ ทรูธ"},
+      {"en": "His team lost the game by one goal.", "th": "ทีมเขาแพ้ไปหนึ่งประตู", "thaiPhonetic": "ฮิส ทีม ลอสท์ เดอะ เกม บาย วัน โกล"},
+      {"en": "One sore loser kicked his water bottle.", "th": "คนขี้แพ้ชวนตีคนหนึ่งเตะขวดน้ำของตัวเอง", "thaiPhonetic": "วัน ซอร์ ลู-เซ่อร์ คิคท์ ฮิส วอ-เด้อร์ บา-เดิ้ล"},
+      {"en": "The other players shook it off and smiled.", "th": "ผู้เล่นคนอื่นปล่อยมันไปแล้วยิ้ม", "thaiPhonetic": "ดิ อัด-เธ่อร์ เพลย์-เย่อร์ส ชุค อิท ออฟ แอนด์ สไมล์ด์"},
+      {"en": "Ben won a special prize for his sportsmanship.", "th": "เบนได้รางวัลพิเศษเรื่องน้ำใจนักกีฬา", "thaiPhonetic": "เบน วัน อะ สเปช-เชิ่ล ไพรซ์ ฟอร์ ฮิส สปอร์ทส-เมิ่น-ชิพ"}
+    ],
+    "questions": [
+      {"word": "free-kick", "question": {"th": "ใครได้ฟรีคิก", "en": "Who got a free kick?"}, "options": ["Ben", "The goalkeeper", "The coach"], "answer": 0, "evidence": 1},
+      {"word": "cheat", "question": {"th": "เบนทำอะไรเพราะไม่อยากโกง", "en": "What did Ben do because he did not want to cheat?"}, "options": ["He left the field", "He hid the ball", "He told the truth"], "answer": 2, "evidence": 4},
+      {"word": "sore-loser", "question": {"th": "คนขี้แพ้เตะอะไร", "en": "What did the sore loser kick?"}, "options": ["A chair", "His water bottle", "The referee's bag"], "answer": 1, "evidence": 6},
+      {"word": "sportsmanship", "question": {"th": "เบนได้อะไรจากน้ำใจนักกีฬา", "en": "What did Ben get for his sportsmanship?"}, "options": ["A special prize", "A red card", "A new ball"], "answer": 0, "evidence": 8}
+    ]
+  }
+}

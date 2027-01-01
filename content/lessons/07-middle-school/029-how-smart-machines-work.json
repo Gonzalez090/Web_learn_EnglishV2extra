@@ -1,0 +1,33 @@
+{
+  "slug": "029-how-smart-machines-work",
+  "stage": 7,
+  "number": 29,
+  "kind": "lesson",
+  "title": {"th": "เครื่องจักรฉลาดทำงานอย่างไร", "en": "How smart machines work"},
+  "situation": {"th": "ห้องเรียนไปทัศนศึกษาที่พิพิธภัณฑ์เทคโนโลยี และได้ลองนั่งรถที่ขับเองได้", "en": "The class visits a technology museum and rides in a car that drives itself."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["data", "algorithm", "machine-learning", "facial-recognition", "sensor", "self-driving-car", "3d-printer", "virtual-reality", "software", "take-over"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "รถที่ไม่มีคนขับ", "en": "A Car With No Driver"},
+    "sentences": [
+      {"en": "Our class went to a technology museum on Friday.", "th": "วันศุกร์ห้องเราไปพิพิธภัณฑ์เทคโนโลยี", "thaiPhonetic": "อาวร์ แคลส เว็นท์ ทู อะ เทค-นา-เลอะ-จี้ มิว-เซียม อาน ฟราย-เดย์"},
+      {"en": "The door opened with facial recognition, not a key.", "th": "ประตูเปิดด้วยระบบจดจำใบหน้า ไม่ใช่กุญแจ", "thaiPhonetic": "เดอะ ดอร์ โอ-เพิ่นด์ วิธ เฟ-เชิ่ล เร-เคิก-นิ-ชั่น นาท อะ คี"},
+      {"en": "Then we sat in a self-driving car.", "th": "จากนั้นเราก็ได้นั่งรถไร้คนขับ", "thaiPhonetic": "เด็น วี แซท อิน อะ เซลฟ์-ไดร-วิ่ง คาร์"},
+      {"en": "Each sensor on the car works like an eye.", "th": "เซ็นเซอร์แต่ละตัวบนรถทำงานเหมือนดวงตา", "thaiPhonetic": "อีช เซ็น-เซ่อร์ อาน เดอะ คาร์ เวิร์คส์ ไลค์ แอน อาย"},
+      {"en": "The software reads the data and turns the wheel.", "th": "ซอฟต์แวร์อ่านข้อมูลแล้วหมุนพวงมาลัย", "thaiPhonetic": "เดอะ ซอฟท์-แวร์ รีดส์ เดอะ เด-ต้า แอนด์ เทิร์นส์ เดอะ วีล"},
+      {"en": "With machine learning, the car gets better every day.", "th": "ด้วยการเรียนรู้ของเครื่อง รถจึงเก่งขึ้นทุกวัน", "thaiPhonetic": "วิธ มะ-ชีน เลิร์น-นิ่ง เดอะ คาร์ เก็ทส์ เบ-เด้อร์ เอฟ-วรี เดย์"},
+      {"en": "Suddenly, a duck walked across the road.", "th": "ทันใดนั้น เป็ดตัวหนึ่งเดินข้ามถนน", "thaiPhonetic": "ซัด-เดิ้น-ลี่ อะ ดั๊ค วอล์คท์ อะ-ครอส เดอะ โรด"},
+      {"en": "The car stopped, and everyone clapped.", "th": "รถหยุด แล้วทุกคนก็ปรบมือ", "thaiPhonetic": "เดอะ คาร์ สตาพท์ แอนด์ เอฟ-วรี-วัน แคลพท์"},
+      {"en": "Max asked if robots will take over the world.", "th": "แม็กซ์ถามว่าหุ่นยนต์จะยึดครองโลกไหม", "thaiPhonetic": "แม็กซ์ แอสก์ท อิฟ โร-บาทส์ วิล เทค โอ-เว่อร์ เดอะ เวิร์ลด์"},
+      {"en": "The guide said not before lunch.", "th": "ไกด์ตอบว่าคงไม่ใช่ก่อนมื้อเที่ยง", "thaiPhonetic": "เดอะ ไกด์ เซด นาท บิ-ฟอร์ ลันช์"}
+    ],
+    "questions": [
+      {"word": "facial-recognition", "question": {"th": "อะไรเปิดด้วยระบบจดจำใบหน้า", "en": "What opened with facial recognition?"}, "options": ["The window", "The door", "The box"], "answer": 1, "evidence": 1},
+      {"word": "sensor", "question": {"th": "เซ็นเซอร์แต่ละตัวเหมือนอะไร", "en": "What is each sensor like?"}, "options": ["A hand", "An ear", "An eye"], "answer": 2, "evidence": 3},
+      {"word": "machine-learning", "question": {"th": "การเรียนรู้ของเครื่องทำให้เกิดอะไร", "en": "What happens with machine learning?"}, "options": ["The car gets better", "The car goes slower", "The car makes more noise"], "answer": 0, "evidence": 5},
+      {"word": "take-over", "question": {"th": "แม็กซ์ถามเรื่องอะไร", "en": "What did Max ask about?"}, "options": ["Ducks", "Robots", "Lunch"], "answer": 1, "evidence": 8}
+    ]
+  }
+}

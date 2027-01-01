@@ -1,0 +1,38 @@
+{
+  "slug": "027-life-before-the-internet",
+  "stage": 7,
+  "number": 27,
+  "kind": "lesson",
+  "title": {"th": "ชีวิตก่อนมีอินเทอร์เน็ต", "en": "Life before the internet"},
+  "situation": {"th": "ไฟดับทั้งบ้านและไม่มีอินเทอร์เน็ต แม่เลยเล่าว่าสมัยแม่เด็กๆ ใช้ชีวิตกันอย่างไร", "en": "The power goes out and there is no internet, so Mom tells the kids how people lived when she was young."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["technology", "nowadays", "rely-on", "addicted-to", "convenient", "old-fashioned", "automatic", "used-to", "face-to-face", "cut-down-on"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "mini-role-play", "say-it"],
+  "listening": {
+    "title": {"th": "หนึ่งคืนที่ไม่มีไวไฟ", "en": "One Night Without Wi-Fi"},
+    "sentences": [
+      {"en": "Last night, the internet stopped working at our house.", "th": "เมื่อคืนอินเทอร์เน็ตที่บ้านเราใช้ไม่ได้", "thaiPhonetic": "แลสท์ ไนท์ ดิ อิน-เท่อร์-เน็ท สตาพท์ เวิร์-คิ่ง แอท อาวร์ เฮาส์"},
+      {"en": "My brother is addicted to online games, so he was very sad.", "th": "น้องชายฉันติดเกมออนไลน์ เขาเลยเศร้ามาก", "thaiPhonetic": "มาย บรา-เธ่อร์ อิซ อะ-ดิค-ทิด ทู อาน-ไลน์ เกมส์ โซ ฮี วัซ เว-รี่ แซด"},
+      {"en": "Mom laughed and told us about her old life.", "th": "แม่หัวเราะแล้วเล่าชีวิตสมัยก่อนให้ฟัง", "thaiPhonetic": "มาม แลฟท์ แอนด์ โทลด์ อัส อะ-เบาท์ เฮอร์ โอลด์ ไลฟ์"},
+      {"en": "She used to write letters to her best friend.", "th": "เมื่อก่อนแม่เคยเขียนจดหมายหาเพื่อนสนิท", "thaiPhonetic": "ชี ยูสด์ ทู ไรท์ เล็ท-เท่อร์ส ทู เฮอร์ เบสท์ เฟรนด์"},
+      {"en": "People had to rely on paper maps in the car.", "th": "คนต้องพึ่งแผนที่กระดาษเวลาขับรถ", "thaiPhonetic": "พี-เพิ่ล แฮด ทู ริ-ลาย อาน เพ-เพ่อร์ แม็พส์ อิน เดอะ คาร์"},
+      {"en": "Her phone was old-fashioned and stayed on the wall.", "th": "โทรศัพท์ของแม่เป็นแบบโบราณและติดอยู่บนผนัง", "thaiPhonetic": "เฮอร์ โฟน วัซ โอลด์-แฟ-เชิ่นด์ แอนด์ สเตย์ด์ อาน เดอะ วอลล์"},
+      {"en": "Nowadays, everything is fast and convenient.", "th": "ทุกวันนี้ทุกอย่างรวดเร็วและสะดวก", "thaiPhonetic": "นาว-อะ-เดย์ส เอฟ-วรี-ธิง อิซ แฟสท์ แอนด์ เคิน-วี-เนียนท์"},
+      {"en": "But that night, we talked face to face for three hours.", "th": "แต่คืนนั้น เราคุยกันต่อหน้าตั้งสามชั่วโมง", "thaiPhonetic": "บัท แดท ไนท์ วี ทอล์คท์ เฟส ทู เฟส ฟอร์ ธรี อาว-เวอร์ส"},
+      {"en": "It was the best night of the week.", "th": "มันเป็นคืนที่ดีที่สุดของสัปดาห์", "thaiPhonetic": "อิท วัซ เดอะ เบสท์ ไนท์ อัฟ เดอะ วีค"}
+    ],
+    "questions": [
+      {"word": "addicted-to", "question": {"th": "น้องชายติดอะไร", "en": "What is the brother addicted to?"}, "options": ["Online games", "Funny videos", "Candy"], "answer": 0, "evidence": 1},
+      {"word": "used-to", "question": {"th": "เมื่อก่อนแม่เคยทำอะไร", "en": "What did Mom use to do?"}, "options": ["Play online games", "Write letters", "Draw maps"], "answer": 1, "evidence": 3},
+      {"word": "old-fashioned", "question": {"th": "โทรศัพท์แบบโบราณของแม่อยู่ที่ไหน", "en": "Where was Mom's old-fashioned phone?"}, "options": ["In the kitchen", "In her bag", "On the wall"], "answer": 2, "evidence": 5},
+      {"word": "face-to-face", "question": {"th": "พวกเขาคุยกันต่อหน้านานแค่ไหน", "en": "How long did they talk face to face?"}, "options": ["Three hours", "Ten minutes", "All week"], "answer": 0, "evidence": 7}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "technology", "question": {"th": "เทคโนโลยีทำให้ชีวิตดีขึ้นไหม", "en": "Does technology make life better?"}, "sample": {"en": "I think technology makes life better because we can learn anything online.", "th": "ฉันคิดว่าเทคโนโลยีทำให้ชีวิตดีขึ้น เพราะเราเรียนอะไรก็ได้ทางออนไลน์", "thaiPhonetic": "ไอ ธิงค์ เทค-นา-เลอะ-จี้ เมคส์ ไลฟ์ เบ-เด้อร์ บี-คอส วี แคน เลิร์น เอ-นี่-ธิง อาน-ไลน์"}},
+      {"word": "face-to-face", "question": {"th": "คุยออนไลน์หรือคุยต่อหน้าดีกว่า", "en": "Is it better to talk online or face to face?"}, "sample": {"en": "I prefer talking face to face because I can see my friend smile.", "th": "ฉันชอบคุยต่อหน้ามากกว่า เพราะได้เห็นเพื่อนยิ้ม", "thaiPhonetic": "ไอ พริ-เฟอร์ ทอล์ค-กิ้ง เฟส ทู เฟส บี-คอส ไอ แคน ซี มาย เฟรนด์ สไมล์"}}
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "038-how-a-country-works",
+  "stage": 7,
+  "number": 38,
+  "kind": "lesson",
+  "title": {"th": "บ้านเมืองทำงานอย่างไร", "en": "How a country works"},
+  "situation": {"th": "ห้องเรียนจำลองประเทศเล็กๆ ขึ้นมา มีการเลือกตั้ง เก็บภาษี และตั้งกฎของตัวเอง", "en": "The class makes its own tiny country with an election, taxes and rules."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["government", "election", "candidate", "president", "tax", "citizen", "protest", "population", "economy", "peace"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ประเทศห้องเจ็ด", "en": "The Country of Room Seven"},
+    "sentences": [
+      {"en": "Our class made a small country for one week.", "th": "ห้องเราตั้งประเทศเล็กๆ ขึ้นมาหนึ่งสัปดาห์", "thaiPhonetic": "อาวร์ แคลส เมด อะ สมอล คัน-ทรี่ ฟอร์ วัน วีค"},
+      {"en": "It had a population of thirty students.", "th": "มีประชากรเป็นนักเรียนสามสิบคน", "thaiPhonetic": "อิท แฮด อะ พา-พิว-เล-ชั่น อัฟ เธอร์-ตี้ สตู-เดิ้นท์ส"},
+      {"en": "On Monday, we had an election.", "th": "วันจันทร์เราจัดการเลือกตั้ง", "thaiPhonetic": "อาน มัน-เดย์ วี แฮด แอน อิ-เล็ค-ชั่น"},
+      {"en": "Each candidate gave a short speech.", "th": "ผู้สมัครแต่ละคนพูดปราศรัยสั้นๆ", "thaiPhonetic": "อีช แคน-ดิ-เดท เกฟ อะ ชอร์ท สปีช"},
+      {"en": "Mali became president because she promised more music.", "th": "มาลีได้เป็นประธานาธิบดี เพราะสัญญาว่าจะเปิดเพลงมากขึ้น", "thaiPhonetic": "มา-ลี บี-เคม เพร-ซิ-เดินท์ บี-คอส ชี พราม-มิสท์ มอร์ มิว-สิค"},
+      {"en": "Every citizen paid a tax of one cookie.", "th": "พลเมืองทุกคนจ่ายภาษีเป็นคุกกี้หนึ่งชิ้น", "thaiPhonetic": "เอฟ-วรี ซิ-ทิ-เซิ่น เพด อะ แท็กซ์ อัฟ วัน คุก-กี้"},
+      {"en": "On Wednesday, there was a protest about the cookies.", "th": "วันพุธมีการประท้วงเรื่องคุกกี้", "thaiPhonetic": "อาน เว้นส์-เดย์ แดร์ วัซ อะ โพร-เทสท์ อะ-เบาท์ เดอะ คุก-กี้ส์"},
+      {"en": "The government listened and gave half of them back.", "th": "รัฐบาลรับฟังแล้วคืนคุกกี้ให้ครึ่งหนึ่ง", "thaiPhonetic": "เดอะ กัฟ-เวิร์น-เมินท์ ลิ-เซิ่นด์ แอนด์ เกฟ แฮฟ อัฟ เด็ม แบ็ค"},
+      {"en": "After that, there was peace in Room Seven.", "th": "หลังจากนั้นห้องเจ็ดก็มีความสงบสุข", "thaiPhonetic": "แอฟ-เท่อร์ แดท แดร์ วัซ พีซ อิน รูม เซฟ-เวิ่น"}
+    ],
+    "questions": [
+      {"word": "population", "question": {"th": "ประเทศนี้มีประชากรเท่าไร", "en": "What was the population of the country?"}, "options": ["Seven students", "Thirty students", "One hundred people"], "answer": 1, "evidence": 1},
+      {"word": "president", "question": {"th": "ทำไมมาลีได้เป็นประธานาธิบดี", "en": "Why did Mali become president?"}, "options": ["She promised more music", "She baked a cake", "She was the oldest"], "answer": 0, "evidence": 4},
+      {"word": "tax", "question": {"th": "ภาษีคืออะไร", "en": "What was the tax?"}, "options": ["One dollar", "Two pencils", "One cookie"], "answer": 2, "evidence": 5},
+      {"word": "government", "question": {"th": "รัฐบาลทำอะไร", "en": "What did the government do?"}, "options": ["It ate all the cookies", "It gave half back", "It closed the school"], "answer": 1, "evidence": 7}
+    ]
+  }
+}

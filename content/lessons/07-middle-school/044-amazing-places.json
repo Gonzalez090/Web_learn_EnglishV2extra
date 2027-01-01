@@ -1,0 +1,32 @@
+{
+  "slug": "044-amazing-places",
+  "stage": 7,
+  "number": 44,
+  "kind": "lesson",
+  "title": {"th": "ที่สวยจนลืมหายใจ", "en": "Amazing places"},
+  "situation": {"th": "ครูแอนนาอ่านบันทึกการล่องเรือรอบเกาะเขตร้อนของเธอให้นักเรียนฟัง", "en": "Ms. Anna reads her students the diary of her cruise around some tropical islands."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["cruise", "expedition", "breathtaking", "tropical", "paradise", "exotic", "landscape", "hospitality", "wanderlust", "coastline"],
+  "games": ["fill-in-the-blank", "listen-and-pick-scene", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "บันทึกเที่ยวเกาะของครูแอนนา", "en": "Ms. Anna's Island Diary"},
+    "sentences": [
+      {"en": "Last year, I took a cruise around ten small islands.", "th": "ปีที่แล้ว ฉันล่องเรือสำราญรอบเกาะเล็กๆ สิบเกาะ", "thaiPhonetic": "แลสท์ เยียร์ ไอ ทุค อะ ครูซ อะ-ราวนด์ เท็น สมอล ไอ-แลนด์ส"},
+      {"en": "I have wanderlust, so I can't stay home for long.", "th": "ฉันเป็นคนหลงใหลการเดินทาง เลยอยู่บ้านนานๆ ไม่ได้", "thaiPhonetic": "ไอ แฮฟ วาน-เด้อร์-ลัสท์ โซ ไอ แคนท์ สเตย์ โฮม ฟอร์ ลอง"},
+      {"en": "The first island was a tropical paradise.", "th": "เกาะแรกเป็นสวรรค์ในเขตร้อน", "thaiPhonetic": "เดอะ เฟิร์สท์ ไอ-แลนด์ วัซ อะ ทรา-พิ-เคิ่ล แพ-เรอะ-ไดส์"},
+      {"en": "There were exotic birds in every tree.", "th": "มีนกแปลกตาอยู่บนต้นไม้ทุกต้น", "thaiPhonetic": "แดร์ เวอร์ อิก-ซา-ทิค เบิร์ดส์ อิน เอฟ-วรี ทรี"},
+      {"en": "One morning, we joined an expedition to a volcano.", "th": "เช้าวันหนึ่ง เราร่วมคณะสำรวจไปที่ภูเขาไฟ", "thaiPhonetic": "วัน มอร์-นิ่ง วี จอยน์ด์ แอน เอ็ก-สเปอะ-ดิ-ชั่น ทู อะ วาล-เค-โน"},
+      {"en": "The climb was hard, but the view was breathtaking.", "th": "ปีนขึ้นไปลำบาก แต่วิวสวยจนแทบลืมหายใจ", "thaiPhonetic": "เดอะ ไคลมบ์ วัซ ฮาร์ด บัท เดอะ วิว วัซ เบรธ-เท-คิ่ง"},
+      {"en": "We could see the whole coastline from the top.", "th": "เราเห็นแนวชายฝั่งทั้งหมดจากยอดเขา", "thaiPhonetic": "วี คูด ซี เดอะ โฮล โคสท์-ไลน์ ฟรัม เดอะ ทาพ"},
+      {"en": "I will never forget the hospitality of the people.", "th": "ฉันจะไม่มีวันลืมน้ำใจต้อนรับของผู้คน", "thaiPhonetic": "ไอ วิล เน-เว่อร์ ฟอร์-เก็ท เดอะ ฮาส-พิ-แท-ลิ-ตี้ อัฟ เดอะ พี-เพิ่ล"},
+      {"en": "One family gave me fresh fish and a bed for the night.", "th": "ครอบครัวหนึ่งให้ปลาสดและที่นอนหนึ่งคืน", "thaiPhonetic": "วัน แฟม-มะ-ลี่ เกฟ มี เฟรช ฟิช แอนด์ อะ เบ็ด ฟอร์ เดอะ ไนท์"}
+    ],
+    "questions": [
+      {"word": "exotic", "question": {"th": "นกแปลกตาอยู่ที่ไหน", "en": "Where were the exotic birds?"}, "options": ["On the ship", "In every tree", "In a cage"], "answer": 1, "evidence": 3},
+      {"word": "expedition", "question": {"th": "คณะสำรวจไปที่ไหน", "en": "Where did the expedition go?"}, "options": ["To a volcano", "To a cave", "To a desert"], "answer": 0, "evidence": 4},
+      {"word": "breathtaking", "question": {"th": "อะไรสวยจนแทบลืมหายใจ", "en": "What was breathtaking?"}, "options": ["The food", "The hotel", "The view"], "answer": 2, "evidence": 5},
+      {"word": "coastline", "question": {"th": "จากยอดเขาเห็นอะไร", "en": "What could they see from the top?"}, "options": ["A big city", "The whole coastline", "Another ship"], "answer": 1, "evidence": 6}
+    ]
+  }
+}

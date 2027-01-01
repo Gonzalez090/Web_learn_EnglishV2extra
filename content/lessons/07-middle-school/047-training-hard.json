@@ -1,0 +1,38 @@
+{
+  "slug": "047-training-hard",
+  "stage": 7,
+  "number": 47,
+  "kind": "lesson",
+  "title": {"th": "ซ้อมหนัก", "en": "Training hard"},
+  "situation": {"th": "แม่เริ่มวิ่งตอนเช้าเพื่อลงแข่งห้ากิโลเมตร โนอาห์ไปวิ่งเป็นเพื่อน", "en": "Mom starts running in the mornings for a five-kilometer race, and Noah runs with her."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["athlete", "workout", "stamina", "muscle", "flexible", "personal-best", "out-of-breath", "stay-in-shape", "push-myself", "cool-down"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "mini-role-play", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "แม่เริ่มวิ่ง", "en": "Mom Starts Running"},
+    "sentences": [
+      {"en": "Mom wanted to stay in shape, so she started running.", "th": "แม่อยากรักษาหุ่นให้ฟิต เลยเริ่มวิ่ง", "thaiPhonetic": "มาม วาน-ทิด ทู สเตย์ อิน เชพ โซ ชี สตาร์-ทิด รัน-นิ่ง"},
+      {"en": "On the first day, she was out of breath at the corner.", "th": "วันแรกแม่หอบตั้งแต่หัวมุมถนน", "thaiPhonetic": "อาน เดอะ เฟิร์สท์ เดย์ ชี วัซ เอาท์ อัฟ เบรธ แอท เดอะ คอร์-เน่อร์"},
+      {"en": "Every muscle hurt the next morning.", "th": "เช้าวันต่อมากล้ามเนื้อปวดไปหมดทุกส่วน", "thaiPhonetic": "เอฟ-วรี มัส-เซิ่ล เฮิร์ท เดอะ เน็กซ์ มอร์-นิ่ง"},
+      {"en": "I made her a workout plan for six weeks.", "th": "ฉันทำแผนออกกำลังกายหกสัปดาห์ให้แม่", "thaiPhonetic": "ไอ เมด เฮอร์ อะ เวิร์ค-เอาท์ แพลน ฟอร์ ซิกซ์ วีคส์"},
+      {"en": "We ran slowly and always cooled down with a walk.", "th": "เราวิ่งช้าๆ และคูลดาวน์ด้วยการเดินเสมอ", "thaiPhonetic": "วี แรน สโลว์-ลี่ แอนด์ ออล-เวย์ส คูลด์ ดาวน์ วิธ อะ วอล์ค"},
+      {"en": "Little by little, her stamina got better.", "th": "ความอึดของแม่ค่อยๆ ดีขึ้นทีละนิด", "thaiPhonetic": "ลิ-เดิ้ล บาย ลิ-เดิ้ล เฮอร์ สแต-มิ-น่า กาท เบ-เด้อร์"},
+      {"en": "On race day, she passed an athlete half her age.", "th": "วันแข่ง แม่แซงนักกีฬาที่อายุน้อยกว่าครึ่งหนึ่ง", "thaiPhonetic": "อาน เรซ เดย์ ชี แพสท์ แอน แอธ-ลีท แฮฟ เฮอร์ เอจ"},
+      {"en": "It was her personal best by four minutes.", "th": "แม่ทำสถิติดีที่สุดของตัวเอง เร็วขึ้นสี่นาที", "thaiPhonetic": "อิท วัซ เฮอร์ เพอร์-เซอะ-เนิ่ล เบสท์ บาย ฟอร์ มิ-นิทส์"},
+      {"en": "Now she wakes me up at five every day.", "th": "ตอนนี้แม่ปลุกฉันตอนตีห้าทุกวัน", "thaiPhonetic": "นาว ชี เวคส์ มี อัพ แอท ไฟว์ เอฟ-วรี เดย์"}
+    ],
+    "questions": [
+      {"word": "out-of-breath", "question": {"th": "วันแรกแม่หอบตรงไหน", "en": "Where was Mom out of breath on the first day?"}, "options": ["At the park", "At the corner", "On the stairs"], "answer": 1, "evidence": 1},
+      {"word": "workout", "question": {"th": "แผนออกกำลังกายนานแค่ไหน", "en": "How long was the workout plan?"}, "options": ["Two days", "One year", "Six weeks"], "answer": 2, "evidence": 3},
+      {"word": "cool-down", "question": {"th": "พวกเขาคูลดาวน์อย่างไร", "en": "How did they cool down?"}, "options": ["With a walk", "With a cold shower", "With ice cream"], "answer": 0, "evidence": 4},
+      {"word": "personal-best", "question": {"th": "แม่ทำเวลาดีกว่าเดิมเท่าไร", "en": "By how much did she beat her personal best?"}, "options": ["Ten seconds", "Four minutes", "One hour"], "answer": 1, "evidence": 7}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "workout", "question": {"th": "คนไม่ค่อยมีเวลาออกกำลังกายแบบไหนดีที่สุด", "en": "What is the best workout for busy people?"}, "sample": {"en": "I think a short workout at home is best for busy people.", "th": "ฉันคิดว่าการออกกำลังกายสั้นๆ ที่บ้านดีที่สุดสำหรับคนไม่มีเวลา", "thaiPhonetic": "ไอ ธิงค์ อะ ชอร์ท เวิร์ค-เอาท์ แอท โฮม อิซ เบสท์ ฟอร์ บิ-ซี่ พี-เพิ่ล"}},
+      {"word": "push-myself", "question": {"th": "การผลักดันตัวเองทุกวันดีไหม", "en": "Is it good to push yourself every day?"}, "sample": {"en": "I like to push myself, but I also need a rest day.", "th": "ฉันชอบผลักดันตัวเอง แต่ก็ต้องมีวันพักด้วย", "thaiPhonetic": "ไอ ไลค์ ทู พุช มาย-เซลฟ์ บัท ไอ ออล-โซ นีด อะ เรสท์ เดย์"}}
+    ]
+  }
+}

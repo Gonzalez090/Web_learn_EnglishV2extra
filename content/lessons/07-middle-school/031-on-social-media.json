@@ -1,0 +1,38 @@
+{
+  "slug": "031-on-social-media",
+  "stage": 7,
+  "number": 31,
+  "kind": "lesson",
+  "title": {"th": "โลกโซเชียล", "en": "On social media"},
+  "situation": {"th": "วิดีโอแมวของมาลีดังชั่วข้ามคืน เธอเลยได้รู้ว่าชีวิตคนทำคอนเทนต์เป็นอย่างไร", "en": "Mali's cat video becomes famous overnight, and she learns what life as a creator is like."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["social-media", "post", "hashtag", "go-viral", "influencer", "content-creator", "livestream", "trending", "channel", "thumbnail"],
+  "games": ["answer-the-question", "dictation", "sentence-order", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "แมวดัง", "en": "The Famous Cat"},
+    "sentences": [
+      {"en": "Mali made a funny post about her cat, Mochi.", "th": "มาลีลงโพสต์ตลกเรื่องแมวของเธอชื่อโมจิ", "thaiPhonetic": "มา-ลี เมด อะ ฟัน-นี่ โพสท์ อะ-เบาท์ เฮอร์ แคท โม-จิ"},
+      {"en": "She added one simple hashtag and went to bed.", "th": "เธอใส่แฮชแท็กง่ายๆ อันเดียวแล้วเข้านอน", "thaiPhonetic": "ชี แอ-ดิด วัน ซิม-เพิ่ล แฮช-แท็ก แอนด์ เว็นท์ ทู เบ็ด"},
+      {"en": "In the morning, the video had gone viral.", "th": "พอถึงเช้า วิดีโอก็กลายเป็นไวรัลไปแล้ว", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง เดอะ วิ-ดี-โอ แฮด กอน ไว-เริ่ล"},
+      {"en": "It was trending in five countries.", "th": "มันติดเทรนด์ในห้าประเทศ", "thaiPhonetic": "อิท วัซ เทรน-ดิ้ง อิน ไฟว์ คัน-ทรี่ส์"},
+      {"en": "A famous influencer wanted to meet Mochi.", "th": "อินฟลูเอนเซอร์ชื่อดังอยากเจอโมจิ", "thaiPhonetic": "อะ เฟ-เมิส อิน-ฟลู-เอิน-เซ่อร์ วาน-ทิด ทู มีท โม-จิ"},
+      {"en": "So Mali started a channel for him.", "th": "มาลีเลยเปิดช่องให้โมจิ", "thaiPhonetic": "โซ มา-ลี สตาร์-ทิด อะ แชน-เนิ่ล ฟอร์ ฮิม"},
+      {"en": "On Saturday, they did their first livestream.", "th": "วันเสาร์ พวกเขาไลฟ์สดครั้งแรก", "thaiPhonetic": "อาน แซท-เท่อร์-เดย์ เดย์ ดิด แดร์ เฟิร์สท์ ไลฟ์-สตรีม"},
+      {"en": "Mochi slept for the whole hour.", "th": "โมจิหลับตลอดทั้งชั่วโมง", "thaiPhonetic": "โม-จิ สเล็พท์ ฟอร์ เดอะ โฮล อาว-เว่อร์"},
+      {"en": "Everybody loved it.", "th": "ทุกคนชอบมาก", "thaiPhonetic": "เอฟ-วรี-บา-ดี้ เลิฟด์ อิท"}
+    ],
+    "questions": [
+      {"word": "hashtag", "question": {"th": "หลังใส่แฮชแท็กแล้ว มาลีทำอะไร", "en": "What did Mali do after she added the hashtag?"}, "options": ["She fed her cat", "She called a friend", "She went to bed"], "answer": 2, "evidence": 1},
+      {"word": "trending", "question": {"th": "วิดีโอติดเทรนด์ที่ไหน", "en": "Where was the video trending?"}, "options": ["In five countries", "In one school", "In two cities"], "answer": 0, "evidence": 3},
+      {"word": "influencer", "question": {"th": "อินฟลูเอนเซอร์อยากทำอะไร", "en": "What did the influencer want to do?"}, "options": ["Buy the video", "Meet Mochi", "Sing a song"], "answer": 1, "evidence": 4},
+      {"word": "livestream", "question": {"th": "ไลฟ์สดครั้งแรกคือวันไหน", "en": "When was the first livestream?"}, "options": ["On Monday", "On Friday", "On Saturday"], "answer": 2, "evidence": 6}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "social-media", "question": {"th": "โซเชียลมีเดียดีหรือไม่ดีสำหรับวัยรุ่น", "en": "Is social media good or bad for teens?"}, "sample": {"en": "I think social media is fun, but too much of it is bad for sleep.", "th": "ฉันคิดว่าโซเชียลมีเดียสนุก แต่ใช้มากไปก็เสียการนอน", "thaiPhonetic": "ไอ ธิงค์ โซ-เชิ่ล มี-เดีย อิซ ฟัน บัท ทู มัช อัฟ อิท อิซ แบด ฟอร์ สลีพ"}},
+      {"word": "channel", "question": {"th": "เธออยากเปิดช่องแบบไหน", "en": "What kind of channel would you like to start?"}, "sample": {"en": "I would love to start a cooking channel with my mom.", "th": "ฉันอยากเปิดช่องทำอาหารกับแม่", "thaiPhonetic": "ไอ วูด เลิฟ ทู สตาร์ท อะ คุก-กิ้ง แชน-เนิ่ล วิธ มาย มาม"}}
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "039-good-news-stories",
+  "stage": 7,
+  "number": 39,
+  "kind": "lesson",
+  "title": {"th": "ข่าวดีที่อุ่นใจ", "en": "Good news stories"},
+  "situation": {"th": "ครอบครัวอ่านข่าวหมาที่หายไปสองปีแล้วได้กลับบ้าน จนทุกคนน้ำตาซึม", "en": "The family reads about a dog that comes home after two years, and everyone almost cries."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["hero", "miracle", "heartwarming", "raise-money", "reunite", "come-true", "speechless", "thousands-of", "breakthrough", "honor"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ลัคกี้กลับบ้าน", "en": "Lucky Comes Home"},
+    "sentences": [
+      {"en": "This is a heartwarming story about a dog named Lucky.", "th": "นี่คือเรื่องอบอุ่นหัวใจของหมาชื่อลัคกี้", "thaiPhonetic": "ดิส อิซ อะ ฮาร์ท-วอร์-มิ่ง สตอ-รี่ อะ-เบาท์ อะ ด็อก เนมด์ ลัค-กี้"},
+      {"en": "Two years ago, he got lost in a storm.", "th": "สองปีก่อนเขาหลงทางตอนพายุเข้า", "thaiPhonetic": "ทู เยียร์ส อะ-โก ฮี กาท ลอสท์ อิน อะ สตอร์ม"},
+      {"en": "His owner, Sam, looked for him every weekend.", "th": "แซมเจ้าของออกตามหาทุกสุดสัปดาห์", "thaiPhonetic": "ฮิส โอน-เน่อร์ แซม ลุคท์ ฟอร์ ฮิม เอฟ-วรี วีค-เอ็นด์"},
+      {"en": "Thousands of people shared his photo.", "th": "ผู้คนหลายพันคนช่วยแชร์รูปของเขา", "thaiPhonetic": "เธา-เซิ่นด์ส อัฟ พี-เพิ่ล แชร์ด ฮิส โฟ-โต้"},
+      {"en": "Last week, a truck driver found him at a gas station.", "th": "สัปดาห์ที่แล้ว คนขับรถบรรทุกเจอเขาที่ปั๊มน้ำมัน", "thaiPhonetic": "แลสท์ วีค อะ ทรัค ดราย-เว่อร์ ฟาวนด์ ฮิม แอท อะ แก๊ส สเต-ชั่น"},
+      {"en": "It was a miracle that he was healthy.", "th": "ปาฏิหาริย์มากที่เขายังแข็งแรงดี", "thaiPhonetic": "อิท วัซ อะ มิ-เรอะ-เคิ่ล แดท ฮี วัซ เฮล-ธี่"},
+      {"en": "Sam and Lucky were reunited at the airport.", "th": "แซมกับลัคกี้ได้กลับมาพบกันที่สนามบิน", "thaiPhonetic": "แซม แอนด์ ลัค-กี้ เวอร์ รี-ยู-ไน-ทิด แอท ดิ แอร์-พอร์ท"},
+      {"en": "Sam was speechless and just hugged him.", "th": "แซมพูดไม่ออก ได้แต่กอดเขา", "thaiPhonetic": "แซม วัซ สปีช-เลิส แอนด์ จัสท์ ฮักด์ ฮิม"},
+      {"en": "His wish had come true.", "th": "ความปรารถนาของเขาเป็นจริงแล้ว", "thaiPhonetic": "ฮิส วิช แฮด คัม ทรู"}
+    ],
+    "questions": [
+      {"word": "thousands-of", "question": {"th": "ผู้คนหลายพันคนแชร์อะไร", "en": "What did thousands of people share?"}, "options": ["His photo", "His food", "A song"], "answer": 0, "evidence": 3},
+      {"word": "miracle", "question": {"th": "เรื่องอะไรคือปาฏิหาริย์", "en": "What was a miracle?"}, "options": ["He could talk", "He was healthy", "He won a race"], "answer": 1, "evidence": 5},
+      {"word": "reunite", "question": {"th": "แซมกับลัคกี้ได้กลับมาพบกันที่ไหน", "en": "Where were Sam and Lucky reunited?"}, "options": ["At a gas station", "At the park", "At the airport"], "answer": 2, "evidence": 6},
+      {"word": "speechless", "question": {"th": "ตอนพูดไม่ออก แซมทำอะไร", "en": "What did Sam do when he was speechless?"}, "options": ["He hugged him", "He shouted", "He took a photo"], "answer": 0, "evidence": 7}
+    ]
+  }
+}

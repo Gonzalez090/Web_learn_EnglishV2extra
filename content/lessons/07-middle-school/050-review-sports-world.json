@@ -1,0 +1,13 @@
+{
+  "slug": "050-review-sports-world",
+  "stage": 7,
+  "number": 50,
+  "kind": "review",
+  "title": {"th": "ทบทวน: โลกของกีฬา", "en": "Review: the world of sports"},
+  "situation": {"th": "โรงเรียนจัดกีฬาสีประจำปี ทบทวนคำเรื่องการแข่ง การซ้อม และน้ำใจนักกีฬา", "en": "The school holds its sports day and reviews words about matches, training and playing fair."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["match", "league", "rival", "final", "root-for", "underdog", "comeback", "undefeated", "neck-and-neck", "spectator", "athlete", "workout", "stamina", "muscle", "flexible", "personal-best", "out-of-breath", "stay-in-shape", "push-myself", "cool-down", "cheat", "foul", "red-card", "disqualified", "sore-loser", "good-sport", "sportsmanship", "free-kick", "shake-it-off", "do-my-best", "olympics", "paralympics", "world-cup", "triathlon", "marathon", "gymnastics", "fencing", "world-record", "represent", "e-sports"],
+  "reviewOf": ["046-game-day", "047-training-hard", "048-playing-fair", "049-the-worlds-biggest-games"],
+  "games": ["fill-in-the-blank", "listen-and-pick-scene", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

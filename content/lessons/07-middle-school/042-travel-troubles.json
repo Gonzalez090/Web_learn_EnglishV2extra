@@ -1,0 +1,41 @@
+{
+  "slug": "042-travel-troubles",
+  "stage": 7,
+  "number": 42,
+  "kind": "lesson",
+  "title": {"th": "ปัญหาระหว่างทาง", "en": "Travel troubles"},
+  "situation": {"th": "รถของครอบครัวเสียกลางทางบนภูเขาตอนค่ำ ทุกคนต้องช่วยกันหาทางออก", "en": "The family's car stops working on a mountain road in the evening, and everyone has to help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["break-down", "run-out-of", "stranded", "overbooked", "leave-behind", "plan-b", "tow-truck", "spare-tire", "misplace", "figure-out"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "sentence-order"],
+  "listening": {
+    "title": {"th": "ติดอยู่บนเขา", "en": "Stuck on the Mountain"},
+    "sentences": [
+      {"en": "Our car broke down on a mountain road.", "th": "รถเราเสียบนถนนขึ้นเขา", "thaiPhonetic": "อาวร์ คาร์ โบรค ดาวน์ อาน อะ เมาน์-เทิ่น โรด"},
+      {"en": "It was getting dark, and we were stranded.", "th": "ฟ้าเริ่มมืด และเราก็ติดอยู่ตรงนั้น", "thaiPhonetic": "อิท วัซ เก็ท-ทิ่ง ดาร์ค แอนด์ วี เวอร์ สแตรน-ดิด"},
+      {"en": "First, Dad looked for the spare tire.", "th": "ก่อนอื่น พ่อหายางอะไหล่", "thaiPhonetic": "เฟิร์สท์ แดด ลุคท์ ฟอร์ เดอะ สแปร์ ไท-เอ้อร์"},
+      {"en": "He had left it behind in the garage.", "th": "พ่อลืมมันไว้ในโรงรถ", "thaiPhonetic": "ฮี แฮด เล็ฟท์ อิท บิ-ไฮนด์ อิน เดอะ กะ-ราจ"},
+      {"en": "Mom called a tow truck, but it was two hours away.", "th": "แม่โทรเรียกรถยก แต่กว่าจะมาถึงต้องรอสองชั่วโมง", "thaiPhonetic": "มาม คอลด์ อะ โท ทรัค บัท อิท วัซ ทู อาว-เวอร์ส อะ-เวย์"},
+      {"en": "Then we ran out of snacks.", "th": "แล้วขนมเราก็หมด", "thaiPhonetic": "เด็น วี แรน เอาท์ อัฟ สแน็คส์"},
+      {"en": "Plan B was to sing songs and count the stars.", "th": "แผนสำรองคือร้องเพลงและนับดาว", "thaiPhonetic": "แพลน บี วัซ ทู ซิง ซองส์ แอนด์ เคานท์ เดอะ สตาร์ส"},
+      {"en": "A farmer heard us and brought hot soup.", "th": "ชาวนาคนหนึ่งได้ยินเราเลยเอาซุปร้อนๆ มาให้", "thaiPhonetic": "อะ ฟาร์-เม่อร์ เฮิร์ด อัส แอนด์ บรอท ฮาท ซูพ"},
+      {"en": "He also figured out the problem in five minutes.", "th": "เขายังหาต้นเหตุเจอภายในห้านาทีด้วย", "thaiPhonetic": "ฮี ออล-โซ ฟิก-เกียร์ด เอาท์ เดอะ พรา-เบลิ่ม อิน ไฟว์ มิ-นิทส์"}
+    ],
+    "questions": [
+      {"word": "break-down", "question": {"th": "รถเสียที่ไหน", "en": "Where did the car break down?"}, "options": ["On a mountain road", "In front of a school", "In the garage"], "answer": 0, "evidence": 0},
+      {"word": "tow-truck", "question": {"th": "รถยกต้องใช้เวลานานแค่ไหนกว่าจะมาถึง", "en": "How far away was the tow truck?"}, "options": ["Five minutes", "One day", "Two hours"], "answer": 2, "evidence": 4},
+      {"word": "run-out-of", "question": {"th": "อะไรของพวกเขาหมด", "en": "What did they run out of?"}, "options": ["Gas", "Snacks", "Water"], "answer": 1, "evidence": 5},
+      {"word": "figure-out", "question": {"th": "ชาวนาใช้เวลานานแค่ไหนในการหาต้นเหตุ", "en": "How long did it take the farmer to figure out the problem?"}, "options": ["Five minutes", "Two hours", "All night"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องปัญหาระหว่างเที่ยว เกิดอะไรขึ้น แล้วเธอทำอย่างไร", "en": "Write about a problem on a trip. What happened? What did you do?"},
+    "words": ["run-out-of", "plan-b"],
+    "sample": [
+      {"en": "It is easy to run out of water on a long walk.", "th": "เดินไกลๆ น้ำหมดได้ง่ายมาก", "thaiPhonetic": "อิท อิซ อี-ซี่ ทู รัน เอาท์ อัฟ วอ-เด้อร์ อาน อะ ลอง วอล์ค"},
+      {"en": "That happened to us last summer.", "th": "เรื่องนั้นเกิดกับเราเมื่อหน้าร้อนที่แล้ว", "thaiPhonetic": "แดท แฮพ-เพ่นด์ ทู อัส แลสท์ ซัม-เม่อร์"},
+      {"en": "Our plan B was to buy coconuts on the beach.", "th": "แผนสำรองของเราคือซื้อมะพร้าวที่ชายหาด", "thaiPhonetic": "อาวร์ แพลน บี วัซ ทู บาย โค-โค-นัทส์ อาน เดอะ บีช"}
+    ]
+  }
+}

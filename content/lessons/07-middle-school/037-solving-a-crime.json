@@ -1,0 +1,32 @@
+{
+  "slug": "037-solving-a-crime",
+  "stage": 7,
+  "number": 37,
+  "kind": "lesson",
+  "title": {"th": "ไขคดี", "en": "Solving a crime"},
+  "situation": {"th": "เค้กแต่งงานหายไปจากร้านขนม นักสืบค่อยๆ ตามหาตัวคนร้าย", "en": "A wedding cake disappears from a bakery, and a detective slowly finds out who took it."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["crime", "suspect", "arrest", "court", "innocent", "prison", "victim", "investigate", "illegal", "break-into"],
+  "games": ["read-and-pick-picture", "fill-in-the-blank", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "เค้กที่หายไป", "en": "The Missing Cake"},
+    "sentences": [
+      {"en": "Someone broke into the bakery on Sunday night.", "th": "คืนวันอาทิตย์มีคนบุกเข้าไปในร้านขนม", "thaiPhonetic": "ซัม-วัน โบรค อิน-ทู เดอะ เบ-เค่อ-รี่ อาน ซัน-เดย์ ไนท์"},
+      {"en": "They did not take any money, only a wedding cake.", "th": "ไม่ได้เอาเงินไป เอาไปแค่เค้กแต่งงาน", "thaiPhonetic": "เดย์ ดิด นาท เทค เอ-นี่ มัน-นี่ โอน-ลี่ อะ เว็ด-ดิ้ง เค้ก"},
+      {"en": "Detective Kim came to investigate the crime.", "th": "นักสืบคิมมาสืบคดีนี้", "thaiPhonetic": "ดิ-เท็ค-ทิฟ คิม เคม ทู อิน-เวส-ทิ-เกท เดอะ ไครม์"},
+      {"en": "The first suspect was the baker's neighbor.", "th": "ผู้ต้องสงสัยคนแรกคือเพื่อนบ้านของคนทำขนม", "thaiPhonetic": "เดอะ เฟิร์สท์ ซัส-เป็คท์ วัซ เดอะ เบ-เก้อร์ส เน-เบ้อร์"},
+      {"en": "But he was innocent because he was at the hospital.", "th": "แต่เขาบริสุทธิ์ เพราะตอนนั้นเขาอยู่โรงพยาบาล", "thaiPhonetic": "บัท ฮี วัซ อิ-เนอะ-เซิ่นท์ บี-คอส ฮี วัซ แอท เดอะ ฮาส-พิ-เทิ่ล"},
+      {"en": "Then Kim saw white cream on the back window.", "th": "แล้วคิมก็เห็นครีมสีขาวที่หน้าต่างด้านหลัง", "thaiPhonetic": "เด็น คิม ซอ ไวท์ ครีม อาน เดอะ แบ็ค วิน-โดว์"},
+      {"en": "There were small paw prints under it.", "th": "ใต้หน้าต่างมีรอยเท้าสัตว์เล็กๆ", "thaiPhonetic": "แดร์ เวอร์ สมอล พอ พรินท์ส อัน-เด้อร์ อิท"},
+      {"en": "She could not arrest three fat raccoons.", "th": "เธอจับกุมแรคคูนอ้วนสามตัวไม่ได้", "thaiPhonetic": "ชี คูด นาท อะ-เรสท์ ธรี แฟท แรค-คูนส์"},
+      {"en": "Nobody went to prison that day.", "th": "วันนั้นไม่มีใครต้องเข้าคุก", "thaiPhonetic": "โน-บา-ดี้ เว็นท์ ทู พริ-เซิ่น แดท เดย์"}
+    ],
+    "questions": [
+      {"word": "break-into", "question": {"th": "มีคนบุกเข้าร้านขนมเมื่อไร", "en": "When did someone break into the bakery?"}, "options": ["On Friday morning", "At lunchtime", "On Sunday night"], "answer": 2, "evidence": 0},
+      {"word": "suspect", "question": {"th": "ผู้ต้องสงสัยคนแรกคือใคร", "en": "Who was the first suspect?"}, "options": ["The baker's neighbor", "The bride", "The bus driver"], "answer": 0, "evidence": 3},
+      {"word": "innocent", "question": {"th": "ชายที่บริสุทธิ์อยู่ที่ไหน", "en": "Where was the innocent man?"}, "options": ["At the bakery", "At the hospital", "At a wedding"], "answer": 1, "evidence": 4},
+      {"word": "arrest", "question": {"th": "เธอจับกุมใครไม่ได้", "en": "Who could she not arrest?"}, "options": ["Two thieves", "The baker", "Three raccoons"], "answer": 2, "evidence": 7}
+    ]
+  }
+}

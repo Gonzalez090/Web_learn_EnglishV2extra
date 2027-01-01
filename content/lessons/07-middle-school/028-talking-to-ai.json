@@ -1,0 +1,38 @@
+{
+  "slug": "028-talking-to-ai",
+  "stage": 7,
+  "number": 28,
+  "kind": "lesson",
+  "title": {"th": "คุยกับเอไอ", "en": "Talking to AI"},
+  "situation": {"th": "โนอาห์ใช้แชตบอตช่วยทำการบ้าน แต่คำตอบผิด ครูจึงสอนวิธีใช้ให้ฉลาด", "en": "Noah uses a chatbot for homework, but its answer is wrong, so his teacher shows him how to use it wisely."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["artificial-intelligence", "chatbot", "prompt", "generate", "accurate", "double-check", "voice-assistant", "come-up-with", "respond", "human"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "answer-the-question"],
+  "listening": {
+    "title": {"th": "แชตบอตตอบผิด", "en": "The Chatbot's Mistake"},
+    "sentences": [
+      {"en": "Noah had to write a report about penguins.", "th": "โนอาห์ต้องเขียนรายงานเรื่องเพนกวิน", "thaiPhonetic": "โน-อาห์ แฮด ทู ไรท์ อะ รี-พอร์ท อะ-เบาท์ เพ็ง-กวินส์"},
+      {"en": "He typed a short prompt into a chatbot.", "th": "เขาพิมพ์คำสั่งสั้นๆ ให้แชตบอต", "thaiPhonetic": "ฮี ไทพ์ท์ อะ ชอร์ท พรามพ์ท อิน-ทู อะ แชท-บาท"},
+      {"en": "It responded in two seconds with a long story.", "th": "มันตอบกลับภายในสองวินาทีเป็นเรื่องยาว", "thaiPhonetic": "อิท ริ-สปาน-ดิด อิน ทู เซ็ค-คั่นส์ วิธ อะ ลอง สตอ-รี่"},
+      {"en": "The chatbot said that penguins live at the North Pole.", "th": "แชตบอตบอกว่าเพนกวินอยู่ที่ขั้วโลกเหนือ", "thaiPhonetic": "เดอะ แชท-บาท เซด แดท เพ็ง-กวินส์ ลิฟ แอท เดอะ นอร์ธ โพล"},
+      {"en": "Noah did not double-check it with a book.", "th": "โนอาห์ไม่ได้ตรวจซ้ำกับหนังสือ", "thaiPhonetic": "โน-อาห์ ดิด นาท ดับ-เบิ้ล-เช็ค อิท วิธ อะ บุค"},
+      {"en": "The next day, his teacher smiled and shook her head.", "th": "วันต่อมา ครูยิ้มแล้วส่ายหน้า", "thaiPhonetic": "เดอะ เน็กซ์ เดย์ ฮิส ที-เช่อร์ สไมล์ด์ แอนด์ ชุค เฮอร์ เฮด"},
+      {"en": "She said that artificial intelligence is not always accurate.", "th": "ครูบอกว่าปัญญาประดิษฐ์ไม่ได้ถูกต้องเสมอไป", "thaiPhonetic": "ชี เซด แดท อาร์-ทิ-ฟิ-เชิ่ล อิน-เทล-ลิ-เจิ้นส์ อิซ นาท ออล-เวย์ส แอ-คิว-เริท"},
+      {"en": "A human should always check the facts.", "th": "มนุษย์ควรตรวจข้อเท็จจริงเสมอ", "thaiPhonetic": "อะ ฮิว-เมิ่น ชูด ออล-เวย์ส เช็ค เดอะ แฟ็คท์ส"},
+      {"en": "Now Noah uses it only to come up with ideas.", "th": "ตอนนี้โนอาห์ใช้มันแค่ช่วยคิดไอเดีย", "thaiPhonetic": "นาว โน-อาห์ ยู-ซิซ อิท โอน-ลี่ ทู คัม อัพ วิธ ไอ-เดียส์"}
+    ],
+    "questions": [
+      {"word": "respond", "question": {"th": "แชตบอตตอบกลับเร็วแค่ไหน", "en": "How fast did the chatbot respond?"}, "options": ["In two hours", "The next day", "In two seconds"], "answer": 2, "evidence": 2},
+      {"word": "double-check", "question": {"th": "โนอาห์ไม่ได้ใช้อะไรตรวจคำตอบซ้ำ", "en": "What did Noah not use to double-check the answer?"}, "options": ["A phone", "A book", "A map"], "answer": 1, "evidence": 4},
+      {"word": "human", "question": {"th": "มนุษย์ควรทำอะไรเสมอ", "en": "What should a human always do?"}, "options": ["Check the facts", "Write long stories", "Trust the chatbot"], "answer": 0, "evidence": 7},
+      {"word": "come-up-with", "question": {"th": "ตอนนี้โนอาห์ใช้มันทำอะไร", "en": "What does Noah use it for now?"}, "options": ["To write his reports", "To play games", "To come up with ideas"], "answer": 2, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "artificial-intelligence", "question": {"th": "นักเรียนควรใช้ปัญญาประดิษฐ์ทำการบ้านไหม", "en": "Should students use artificial intelligence for homework?"}, "sample": {"en": "I think artificial intelligence is helpful, but we should do our own work.", "th": "ฉันคิดว่าปัญญาประดิษฐ์ช่วยได้ แต่เราควรทำงานของเราเอง", "thaiPhonetic": "ไอ ธิงค์ อาร์-ทิ-ฟิ-เชิ่ล อิน-เทล-ลิ-เจิ้นส์ อิซ เฮลพ์-ฟุล บัท วี ชูด ดู อาวร์ โอน เวิร์ค"}},
+      {"word": "human", "question": {"th": "หุ่นยนต์เป็นครูที่ดีกว่ามนุษย์ได้ไหม", "en": "Can a robot be a better teacher than a human?"}, "sample": {"en": "I believe a human teacher is better because people understand feelings.", "th": "ฉันเชื่อว่าครูที่เป็นมนุษย์ดีกว่า เพราะคนเข้าใจความรู้สึก", "thaiPhonetic": "ไอ บิ-ลีฟ อะ ฮิว-เมิ่น ที-เช่อร์ อิซ เบ-เด้อร์ บี-คอส พี-เพิ่ล อัน-เด้อร์-สแตนด์ ฟี-ลิ่งส์"}}
+    ]
+  }
+}

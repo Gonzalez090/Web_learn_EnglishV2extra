@@ -1,0 +1,13 @@
+{
+  "slug": "040-review-the-news",
+  "stage": 7,
+  "number": 40,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ข่าวและบ้านเมือง", "en": "Review: the news and the country"},
+  "situation": {"th": "ห้องเรียนทำหนังสือพิมพ์ฉบับพิเศษ ทบทวนคำเรื่องข่าว คดี และบ้านเมือง", "en": "The class makes a special newspaper and reviews words about the news, crime and how a country works."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["breaking-news", "reporter", "broadcast", "local", "international", "event", "take-place", "according-to", "hear-about", "keep-up-with", "crime", "suspect", "arrest", "court", "innocent", "prison", "victim", "investigate", "illegal", "break-into", "government", "election", "candidate", "president", "tax", "citizen", "protest", "population", "economy", "peace", "hero", "miracle", "heartwarming", "raise-money", "reunite", "come-true", "speechless", "thousands-of", "breakthrough", "honor"],
+  "reviewOf": ["036-in-the-news", "037-solving-a-crime", "038-how-a-country-works", "039-good-news-stories"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "listen-and-pick-scene", "tap-the-picture"]
+}

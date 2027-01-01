@@ -1,0 +1,13 @@
+{
+  "slug": "030-review-smart-technology",
+  "stage": 7,
+  "number": 30,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เทคโนโลยีและเอไอ", "en": "Review: technology and AI"},
+  "situation": {"th": "ทั้งห้องจัดงานโชว์สิ่งประดิษฐ์ ทบทวนคำเรื่องอุปกรณ์ อินเทอร์เน็ต และเอไอ", "en": "The class holds an invention show and reviews words about gadgets, the internet and AI."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["gadget", "install", "update", "restart", "touchscreen", "wireless", "settings", "back-up", "storage", "user-friendly", "technology", "nowadays", "rely-on", "addicted-to", "convenient", "old-fashioned", "automatic", "used-to", "face-to-face", "cut-down-on", "artificial-intelligence", "chatbot", "prompt", "generate", "accurate", "double-check", "voice-assistant", "come-up-with", "respond", "human", "data", "algorithm", "machine-learning", "facial-recognition", "sensor", "self-driving-car", "3d-printer", "virtual-reality", "software", "take-over"],
+  "reviewOf": ["026-my-digital-life", "027-life-before-the-internet", "028-talking-to-ai", "029-how-smart-machines-work"],
+  "games": ["mini-role-play", "answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

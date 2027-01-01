@@ -1,0 +1,41 @@
+{
+  "slug": "032-staying-safe-online",
+  "stage": 7,
+  "number": 32,
+  "kind": "lesson",
+  "title": {"th": "คิดก่อนคลิก", "en": "Think before you click"},
+  "situation": {"th": "แม็กซ์ได้ข้อความบอกว่าชนะรางวัลใหญ่ ลิลลี่ช่วยดูว่าควรกดหรือไม่", "en": "Max gets a message saying he has won a big prize, and Lily helps him decide whether to click."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["risky", "virus", "link", "pop-up", "anonymous", "overshare", "digital-footprint", "think-twice", "public", "stay-away-from"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "dictation", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "คุณได้รับรางวัล", "en": "You Won a Prize!"},
+    "sentences": [
+      {"en": "A bright pop-up appeared on Max's screen.", "th": "หน้าต่างสีสดเด้งขึ้นมาบนจอของแม็กซ์", "thaiPhonetic": "อะ ไบรท์ พาพ-อัพ อะ-เพียร์ด อาน แม็กซ์-ซิซ สกรีน"},
+      {"en": "It said that he had won a new bike.", "th": "มันบอกว่าเขาได้จักรยานคันใหม่", "thaiPhonetic": "อิท เซด แดท ฮี แฮด วัน อะ นู ไบค์"},
+      {"en": "There was a blue link under the picture.", "th": "ใต้รูปมีลิงก์สีฟ้า", "thaiPhonetic": "แดร์ วัซ อะ บลู ลิงค์ อัน-เด้อร์ เดอะ พิค-เช่อร์"},
+      {"en": "His sister Lily told him to think twice.", "th": "ลิลลี่พี่สาวบอกให้เขาคิดให้ดีก่อน", "thaiPhonetic": "ฮิส ซิส-เติ่ร์ ลิล-ลี่ โทลด์ ฮิม ทู ธิงค์ ทไวซ์"},
+      {"en": "The message was from an anonymous person.", "th": "ข้อความมาจากคนที่ไม่เปิดเผยชื่อ", "thaiPhonetic": "เดอะ เม-ซิจ วัซ ฟรัม แอน อะ-นา-นิ-เมิส เพอร์-เซิ่น"},
+      {"en": "It also asked for his home address.", "th": "มันยังถามที่อยู่บ้านของเขาด้วย", "thaiPhonetic": "อิท ออล-โซ แอสก์ท ฟอร์ ฮิส โฮม แอด-เดรส"},
+      {"en": "Lily said it was too risky to share that.", "th": "ลิลลี่บอกว่าการให้ข้อมูลนั้นเสี่ยงเกินไป", "thaiPhonetic": "ลิล-ลี่ เซด อิท วัซ ทู ริส-กี้ ทู แชร์ แดท"},
+      {"en": "A virus could also break his computer.", "th": "ไวรัสอาจทำให้คอมพิวเตอร์ของเขาพังด้วย", "thaiPhonetic": "อะ ไว-เริส คูด ออล-โซ เบรค ฮิส คัม-พิว-เด้อร์"},
+      {"en": "Max closed the page and rode his old bike to the park.", "th": "แม็กซ์ปิดหน้านั้นแล้วขี่จักรยานคันเก่าไปสวน", "thaiPhonetic": "แม็กซ์ โคลสด์ เดอะ เพจ แอนด์ โรด ฮิส โอลด์ ไบค์ ทู เดอะ พาร์ค"}
+    ],
+    "questions": [
+      {"word": "pop-up", "question": {"th": "หน้าต่างเด้งขึ้นมาที่ไหน", "en": "Where did the pop-up appear?"}, "options": ["On Lily's phone", "On Max's screen", "On the TV"], "answer": 1, "evidence": 0},
+      {"word": "link", "question": {"th": "ลิงก์สีอะไร", "en": "What color was the link?"}, "options": ["Blue", "Red", "Green"], "answer": 0, "evidence": 2},
+      {"word": "anonymous", "question": {"th": "ข้อความมาจากใคร", "en": "Who was the message from?"}, "options": ["A bike shop", "His best friend", "An anonymous person"], "answer": 2, "evidence": 4},
+      {"word": "virus", "question": {"th": "ไวรัสทำอะไรได้", "en": "What could a virus do?"}, "options": ["Take his bike", "Break his computer", "Call his mom"], "answer": 1, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "ให้คำแนะนำเพื่อนเรื่องการใช้เน็ตให้ปลอดภัย", "en": "Give a friend some tips for staying safe online."},
+    "words": ["think-twice", "link"],
+    "sample": [
+      {"en": "Always think twice before you post a photo.", "th": "คิดให้ดีก่อนโพสต์รูปเสมอ", "thaiPhonetic": "ออล-เวย์ส ธิงค์ ทไวซ์ บิ-ฟอร์ ยู โพสท์ อะ โฟ-โต้"},
+      {"en": "Do not click a link from a stranger.", "th": "อย่ากดลิงก์จากคนแปลกหน้า", "thaiPhonetic": "ดู นาท คลิก อะ ลิงค์ ฟรัม อะ สเตรน-เจ้อร์"},
+      {"en": "Ask your parents if you are not sure.", "th": "ถ้าไม่แน่ใจให้ถามพ่อแม่", "thaiPhonetic": "แอสก์ ยัวร์ แพ-เรินท์ส อิฟ ยู อาร์ นาท ชัวร์"}
+    ]
+  }
+}

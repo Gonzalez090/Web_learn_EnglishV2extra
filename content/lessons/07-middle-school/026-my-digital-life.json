@@ -1,0 +1,41 @@
+{
+  "slug": "026-my-digital-life",
+  "stage": 7,
+  "number": 26,
+  "kind": "lesson",
+  "title": {"th": "ชีวิตดิจิทัลของฉัน", "en": "My digital life"},
+  "situation": {"th": "คุณตาได้แท็บเล็ตเครื่องแรก ลิลลี่ช่วยตั้งค่าและสอนใช้ทีละอย่าง", "en": "Grandpa gets his first tablet, and Lily helps him set it up and learn it step by step."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["gadget", "install", "update", "restart", "touchscreen", "wireless", "settings", "back-up", "storage", "user-friendly"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "dictation", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "แท็บเล็ตใหม่ของคุณตา", "en": "Grandpa's New Tablet"},
+    "sentences": [
+      {"en": "Grandpa got a new gadget for his birthday.", "th": "คุณตาได้อุปกรณ์ไฮเทคชิ้นใหม่เป็นของขวัญวันเกิด", "thaiPhonetic": "แกรน-ป้า กาท อะ นู แก็ด-เจ็ท ฟอร์ ฮิส เบิร์ธ-เดย์"},
+      {"en": "It was a tablet with a big touchscreen.", "th": "มันคือแท็บเล็ตที่มีหน้าจอสัมผัสใหญ่", "thaiPhonetic": "อิท วัซ อะ แท็บ-เล็ท วิธ อะ บิ๊ก ทัช-สกรีน"},
+      {"en": "First, Lily changed the settings and made the words bigger.", "th": "ก่อนอื่น ลิลลี่เปลี่ยนการตั้งค่าและทำให้ตัวหนังสือใหญ่ขึ้น", "thaiPhonetic": "เฟิร์สท์ ลิล-ลี่ เชนจ์ด เดอะ เซท-ทิ่งส์ แอนด์ เมด เดอะ เวิร์ดส์ บิ๊ก-เก้อร์"},
+      {"en": "Then she helped him install a chess game.", "th": "จากนั้นเธอช่วยคุณตาติดตั้งเกมหมากรุก", "thaiPhonetic": "เด็น ชี เฮลพ์ท์ ฮิม อิน-สตอล อะ เช็ส เกม"},
+      {"en": "The tablet needed an update, so they drank some tea.", "th": "แท็บเล็ตต้องอัปเดต พวกเขาเลยนั่งดื่มชารอ", "thaiPhonetic": "เดอะ แท็บ-เล็ท นีด-ดิด แอน อัพ-เดท โซ เดย์ แดรงค์ ซัม ที"},
+      {"en": "After that, the screen was black.", "th": "หลังจากนั้นหน้าจอก็ดำ", "thaiPhonetic": "แอฟ-เท่อร์ แดท เดอะ สกรีน วัซ แบล็ก"},
+      {"en": "Lily told him to restart it, and it worked.", "th": "ลิลลี่บอกให้คุณตาเปิดเครื่องใหม่ แล้วมันก็ใช้ได้", "thaiPhonetic": "ลิล-ลี่ โทลด์ ฮิม ทู รี-สตาร์ท อิท แอนด์ อิท เวิร์คท์"},
+      {"en": "Grandpa took fifty photos of his cat that night.", "th": "คืนนั้นคุณตาถ่ายรูปแมวห้าสิบรูป", "thaiPhonetic": "แกรน-ป้า ทุค ฟิฟ-ตี้ โฟ-โต้ส์ อัฟ ฮิส แคท แดท ไนท์"},
+      {"en": "Now he has no storage left!", "th": "ตอนนี้พื้นที่เก็บข้อมูลของคุณตาเต็มแล้ว", "thaiPhonetic": "นาว ฮี แฮส โน สตอ-ริจ เล็ฟท์"}
+    ],
+    "questions": [
+      {"word": "settings", "question": {"th": "ลิลลี่ทำอะไรในการตั้งค่า", "en": "What did Lily do in the settings?"}, "options": ["She changed the music", "She made the words bigger", "She turned off the sound"], "answer": 1, "evidence": 2},
+      {"word": "install", "question": {"th": "พวกเขาติดตั้งอะไร", "en": "What did they install?"}, "options": ["A chess game", "A music app", "A map"], "answer": 0, "evidence": 3},
+      {"word": "update", "question": {"th": "ระหว่างอัปเดต พวกเขาทำอะไร", "en": "What did they do during the update?"}, "options": ["They played chess", "They went for a walk", "They drank tea"], "answer": 2, "evidence": 4},
+      {"word": "restart", "question": {"th": "ลิลลี่บอกให้คุณตาทำอะไร", "en": "What did Lily tell Grandpa to do?"}, "options": ["Call the store", "Restart it", "Buy a new one"], "answer": 1, "evidence": 6}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องอุปกรณ์ที่เธอใช้ทุกวัน เธอชอบอะไรในเครื่องนั้น", "en": "Write about a gadget you use every day. What do you like about it?"},
+    "words": ["gadget", "user-friendly"],
+    "sample": [
+      {"en": "My favorite gadget is my tablet.", "th": "อุปกรณ์ที่ฉันชอบที่สุดคือแท็บเล็ต", "thaiPhonetic": "มาย เฟ-เว่อ-ริท แก็ด-เจ็ท อิซ มาย แท็บ-เล็ท"},
+      {"en": "It is light and very user-friendly.", "th": "มันเบาและใช้ง่ายมาก", "thaiPhonetic": "อิท อิซ ไลท์ แอนด์ เว-รี่ ยู-เซ่อร์-เฟรนด์-ลี่"},
+      {"en": "I read books on it every night.", "th": "ฉันใช้อ่านหนังสือทุกคืน", "thaiPhonetic": "ไอ รีด บุคส์ อาน อิท เอฟ-วรี ไนท์"}
+    ]
+  }
+}

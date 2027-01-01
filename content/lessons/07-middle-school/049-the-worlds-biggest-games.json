@@ -1,0 +1,32 @@
+{
+  "slug": "049-the-worlds-biggest-games",
+  "stage": 7,
+  "number": 49,
+  "kind": "lesson",
+  "title": {"th": "มหกรรมกีฬาระดับโลก", "en": "The world's biggest games"},
+  "situation": {"th": "ครอบครัวลิลลี่ตื่นตีสามมาดูกีฬาโอลิมปิก และเชียร์นักวิ่งคนสุดท้าย", "en": "Lily's family gets up at three in the morning to watch the Olympics and cheers for the very last runner."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["olympics", "paralympics", "world-cup", "triathlon", "marathon", "gymnastics", "fencing", "world-record", "represent", "e-sports"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene"],
+  "listening": {
+    "title": {"th": "นักวิ่งคนสุดท้าย", "en": "The Last Runner"},
+    "sentences": [
+      {"en": "We got up at three in the morning for the Olympics.", "th": "เราตื่นตีสามมาดูโอลิมปิก", "thaiPhonetic": "วี กาท อัพ แอท ธรี อิน เดอะ มอร์-นิ่ง ฟอร์ ดิ โอ-ลิม-พิคส์"},
+      {"en": "First, we watched gymnastics, and nobody fell.", "th": "ตอนแรกเราดูยิมนาสติก ไม่มีใครล้มเลย", "thaiPhonetic": "เฟิร์สท์ วี วาชท์ จิม-แนส-ติคส์ แอนด์ โน-บา-ดี้ เฟล"},
+      {"en": "Lily loves fencing because the swords are fast.", "th": "ลิลลี่ชอบฟันดาบเพราะดาบเร็วมาก", "thaiPhonetic": "ลิล-ลี่ เลิฟส์ เฟ็น-ซิ่ง บี-คอส เดอะ ซอร์ดส์ อาร์ แฟสท์"},
+      {"en": "Then it was time for the marathon.", "th": "จากนั้นก็ถึงเวลามาราธอน", "thaiPhonetic": "เด็น อิท วัซ ไทม์ ฟอร์ เดอะ แม-เรอะ-ธาน"},
+      {"en": "The winner broke the world record by one second.", "th": "ผู้ชนะทำลายสถิติโลกไปหนึ่งวินาที", "thaiPhonetic": "เดอะ วิน-เน่อร์ โบรค เดอะ เวิร์ลด์ เร็ค-เคิร์ด บาย วัน เซ็ค-เคิ่นด์"},
+      {"en": "But my favorite runner came in last.", "th": "แต่นักวิ่งคนโปรดของฉันเข้าเส้นชัยเป็นคนสุดท้าย", "thaiPhonetic": "บัท มาย เฟ-เว่อ-ริท รัน-เน่อร์ เคม อิน แลสท์"},
+      {"en": "He represented a tiny island with no running track.", "th": "เขาเป็นตัวแทนของเกาะเล็กๆ ที่ไม่มีลู่วิ่ง", "thaiPhonetic": "ฮี เร-พริ-เซน-ทิด อะ ไท-นี่ ไอ-แลนด์ วิธ โน รัน-นิ่ง แทร็ค"},
+      {"en": "He used to train on the beach with goats.", "th": "เขาเคยซ้อมบนชายหาดกับแพะ", "thaiPhonetic": "ฮี ยูสด์ ทู เทรน อาน เดอะ บีช วิธ โกทส์"},
+      {"en": "The whole stadium stood up and clapped for him.", "th": "ทั้งสนามลุกขึ้นปรบมือให้เขา", "thaiPhonetic": "เดอะ โฮล สเต-ดี้-เอิ่ม สตุด อัพ แอนด์ แคลพท์ ฟอร์ ฮิม"}
+    ],
+    "questions": [
+      {"word": "olympics", "question": {"th": "พวกเขาตื่นมาดูโอลิมปิกกี่โมง", "en": "What time did they get up for the Olympics?"}, "options": ["At six in the evening", "At noon", "At three in the morning"], "answer": 2, "evidence": 0},
+      {"word": "fencing", "question": {"th": "ทำไมลิลลี่ชอบฟันดาบ", "en": "Why does Lily love fencing?"}, "options": ["The swords are fast", "The clothes are white", "The music is loud"], "answer": 0, "evidence": 2},
+      {"word": "world-record", "question": {"th": "ผู้ชนะทำลายสถิติโลกไปเท่าไร", "en": "By how much did the winner break the world record?"}, "options": ["One hour", "One second", "Ten minutes"], "answer": 1, "evidence": 4},
+      {"word": "represent", "question": {"th": "นักวิ่งคนสุดท้ายเป็นตัวแทนของอะไร", "en": "What did the last runner represent?"}, "options": ["A big city", "A farm", "A tiny island"], "answer": 2, "evidence": 6}
+    ]
+  }
+}

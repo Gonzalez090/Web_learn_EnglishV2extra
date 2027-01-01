@@ -1,0 +1,38 @@
+{
+  "slug": "041-planning-a-trip",
+  "stage": 7,
+  "number": 41,
+  "kind": "lesson",
+  "title": {"th": "วางแผนทริป", "en": "Planning a trip"},
+  "situation": {"th": "ครอบครัวมาลีวางแผนไปเชียงใหม่ แต่ทุกคนอยากไปคนละที่", "en": "Mali's family plans a trip to Chiang Mai, but everyone wants to see something different."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["itinerary", "sightseeing", "tourist-attraction", "must-see", "peak-season", "travel-light", "set-off", "day-trip", "scenery", "off-the-beaten-path"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "answer-the-question", "say-it"],
+  "listening": {
+    "title": {"th": "สามวันในภาคเหนือ", "en": "Three Days in the North"},
+    "sentences": [
+      {"en": "My family is planning a trip to Chiang Mai.", "th": "ครอบครัวฉันกำลังวางแผนไปเชียงใหม่", "thaiPhonetic": "มาย แฟม-มะ-ลี่ อิซ แพลน-นิ่ง อะ ทริป ทู เชียง ใหม่"},
+      {"en": "Dad wrote a long itinerary with every hour on it.", "th": "พ่อเขียนแผนการเดินทางยาวเหยียด ละเอียดทุกชั่วโมง", "thaiPhonetic": "แดด โรท อะ ลอง ไอ-ทิ-เนอะ-เร-รี่ วิธ เอฟ-วรี อาว-เว่อร์ อาน อิท"},
+      {"en": "December is the peak season, so hotels are expensive.", "th": "ธันวาคมเป็นช่วงที่คนเที่ยวเยอะ โรงแรมเลยแพง", "thaiPhonetic": "ดี-เซม-เบอร์ อิซ เดอะ พีค ซี-ซั่น โซ โฮ-เท็ลส์ อาร์ เอ็กซ์-เพ็น-ซีฟ"},
+      {"en": "We will go in June because it is cheaper.", "th": "เราจะไปเดือนมิถุนายนเพราะถูกกว่า", "thaiPhonetic": "วี วิล โก อิน จูน บี-คอส อิท อิซ ชีพ-เพ่อร์"},
+      {"en": "Mom wants to go sightseeing at the old temples.", "th": "แม่อยากไปเที่ยวชมวัดเก่าแก่", "thaiPhonetic": "มาม วานท์ส ทู โก ไซท์-ซี-อิ้ง แอท ดิ โอลด์ เท็ม-เพิ่ลส์"},
+      {"en": "I found a waterfall that is off the beaten path.", "th": "ฉันเจอน้ำตกที่ไม่ค่อยมีใครรู้จัก", "thaiPhonetic": "ไอ ฟาวนด์ อะ วอ-เด้อร์-ฟอล แดท อิซ ออฟ เดอะ บีท-เทิ่น แพธ"},
+      {"en": "We can visit it on a day trip.", "th": "เราไปเที่ยวแบบเช้าไปเย็นกลับได้", "thaiPhonetic": "วี แคน วิซ-ซิท อิท อาน อะ เดย์ ทริป"},
+      {"en": "Everyone promised to travel light.", "th": "ทุกคนสัญญาว่าจะเอาของไปน้อยๆ", "thaiPhonetic": "เอฟ-วรี-วัน พราม-มิสท์ ทู แทร็ฟ-เวิ่ล ไลท์"},
+      {"en": "Then my sister packed six pairs of shoes.", "th": "แล้วพี่สาวฉันก็จัดรองเท้าไปหกคู่", "thaiPhonetic": "เด็น มาย ซิส-เติ่ร์ แพ็คท์ ซิกซ์ แพร์ส อัฟ ชูส์"}
+    ],
+    "questions": [
+      {"word": "itinerary", "question": {"th": "ใครเขียนแผนการเดินทาง", "en": "Who wrote the itinerary?"}, "options": ["Mom", "Dad", "A travel agent"], "answer": 1, "evidence": 1},
+      {"word": "peak-season", "question": {"th": "ช่วงที่คนเที่ยวเยอะคือเมื่อไร", "en": "When is the peak season?"}, "options": ["June", "April", "December"], "answer": 2, "evidence": 2},
+      {"word": "sightseeing", "question": {"th": "แม่อยากไปเที่ยวชมที่ไหน", "en": "Where does Mom want to go sightseeing?"}, "options": ["At the old temples", "At the night market", "At the zoo"], "answer": 0, "evidence": 4},
+      {"word": "off-the-beaten-path", "question": {"th": "อะไรที่ไม่ค่อยมีใครรู้จัก", "en": "What is off the beaten path?"}, "options": ["A beach", "A waterfall", "A cafe"], "answer": 1, "evidence": 5}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "must-see", "question": {"th": "ที่ไหนในไทยที่ต้องไปให้ได้", "en": "What is a must-see place in Thailand?"}, "sample": {"en": "I think the Grand Palace is a must-see place for every visitor.", "th": "ฉันคิดว่าพระบรมมหาราชวังเป็นที่ที่นักท่องเที่ยวทุกคนต้องไป", "thaiPhonetic": "ไอ ธิงค์ เดอะ แกรนด์ แพ-เลิส อิซ อะ มัสท์-ซี เพลส ฟอร์ เอฟ-วรี วิซ-ซิ-เท่อร์"}},
+      {"word": "travel-light", "question": {"th": "เอาของไปน้อยหรือเอาไปเยอะดีกว่า", "en": "Is it better to travel light or bring many things?"}, "sample": {"en": "I'd rather travel light because heavy bags make me tired.", "th": "ฉันขอเอาของไปน้อยๆ ดีกว่า เพราะกระเป๋าหนักทำให้เหนื่อย", "thaiPhonetic": "อายด์ แร-เธ่อร์ แทร็ฟ-เวิ่ล ไลท์ บี-คอส เฮฟ-วี่ แบ็กส์ เมค มี ไท-เอิร์ด"}}
+    ]
+  }
+}

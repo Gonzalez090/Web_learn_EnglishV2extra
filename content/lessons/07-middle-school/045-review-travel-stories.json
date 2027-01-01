@@ -1,0 +1,13 @@
+{
+  "slug": "045-review-travel-stories",
+  "stage": 7,
+  "number": 45,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เที่ยวทั่วโลก", "en": "Review: traveling the world"},
+  "situation": {"th": "นักเรียนแบ่งทีมเล่นเกมไกด์นำเที่ยว ทบทวนคำเรื่องการเดินทางและการแก้ปัญหา", "en": "Student teams play a tour guide game and review words about traveling and solving problems."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["itinerary", "sightseeing", "tourist-attraction", "must-see", "peak-season", "travel-light", "set-off", "day-trip", "scenery", "off-the-beaten-path", "break-down", "run-out-of", "stranded", "overbooked", "leave-behind", "plan-b", "tow-truck", "spare-tire", "misplace", "figure-out", "look-for", "slow-down", "write-down", "phrasebook", "interpreter", "gesture", "language-barrier", "get-by", "lend-a-hand", "the-wrong-way", "cruise", "expedition", "breathtaking", "tropical", "paradise", "exotic", "landscape", "hospitality", "wanderlust", "coastline"],
+  "reviewOf": ["041-planning-a-trip", "042-travel-troubles", "043-getting-by-abroad", "044-amazing-places"],
+  "games": ["say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "mini-role-play", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
