@@ -1,0 +1,125 @@
+{
+  "stage": 7,
+  "lesson": "023-give-me-a-reason",
+  "characters": [
+    "friend-leo",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Our report says school should start later, but it looks a little weak. What does it need?",
+      "thai": "รายงานของเราบอกว่าโรงเรียนควรเข้าสายกว่านี้ แต่มันดูไม่ค่อยน่าเชื่อ มันขาดอะไรนะ",
+      "thaiPhonetic": "อาวร์ รี-พอร์ท เซส สคูล ชูด สตาร์ท เล-เด้อร์ บัท อิท ลุคส์ อะ ลิ-เดิ้ล วีค วัท ดัส อิท นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's add some statistics to our report.",
+      "thai": "ใส่สถิติลงในรายงานของเราหน่อยเถอะ",
+      "thaiPhonetic": "เล็ทส์-แอด-ซัม-สเตอะ-ทิส-ติคส์-ทู-อาวร์-รี-พอร์ท",
+      "acceptedAnswers": [
+        "it needs statistics",
+        "it needs some statistics",
+        "we need statistics",
+        "let's add some statistics",
+        "more statistics",
+        "more facts",
+        "it needs more facts",
+        "we need more facts",
+        "some numbers",
+        "let's add some numbers"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Good idea! I'll write, a week has eight days, and students are tired every day.",
+      "thai": "ความคิดดี ฉันจะเขียนว่า หนึ่งสัปดาห์มีแปดวัน และนักเรียนเหนื่อยทุกวัน",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ไอล์ ไรท์ อะ วีค แฮส เอท เดย์ส แอนด์ สตู-เดิ้นท์ส อาร์ ไท-เอิร์ด เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Can I point out one small problem?",
+      "thai": "ขอฉันชี้ให้เห็นปัญหาเล็กๆ ข้อหนึ่งได้ไหม",
+      "thaiPhonetic": "แคน-ไอ-พอยท์-เอาท์-วัน-สมอล-พรา-เบลิ่ม",
+      "acceptedAnswers": [
+        "can i point out a problem",
+        "can i point out one problem",
+        "can i point out a mistake",
+        "i want to point out a mistake",
+        "can i point out one thing",
+        "that's not right",
+        "i think that's wrong",
+        "that's a mistake",
+        "a week has seven days",
+        "no seven days"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Oops! Seven days. I'm sleepy, too! You went to bed late. Did you finish your homework?",
+      "thai": "อุ๊ย เจ็ดวันสิ ฉันก็ง่วงเหมือนกัน เมื่อคืนเธอนอนดึกนี่ ทำการบ้านเสร็จไหม",
+      "thaiPhonetic": "อุ๊พส์ เซฟ-เวิ่น เดย์ส ไอม์ สลี-ปี้ ทู ยู เว็นท์ ทู เบ็ด เลท ดิด ยู ฟิน-นิช ยัวร์ โฮม-เวิร์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Although I was tired, I finished my homework.",
+      "thai": "ถึงแม้จะเหนื่อย ฉันก็ทำการบ้านจนเสร็จ",
+      "thaiPhonetic": "ออล-โธ-ไอ-วัซ-ไท-เอิร์ด-ไอ-ฟิน-นิชท์-มาย-โฮม-เวิร์ค",
+      "acceptedAnswers": [
+        "yes although i was tired",
+        "although i was tired i finished it",
+        "i did it although i was tired",
+        "yes i finished it although i was tired",
+        "yes i did",
+        "yes i finished it",
+        "i finished it",
+        "yes but i was tired",
+        "i finished my homework",
+        "yes but it was hard"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "You are amazing! Let's see a movie tonight. Do you want to come?",
+      "thai": "เธอสุดยอดมาก คืนนี้ไปดูหนังกันเถอะ ไปด้วยกันไหม",
+      "thaiPhonetic": "ยู อาร์ อะ-เม-ซิ่ง เล็ทส์ ซี อะ มู-วี่ ทู-ไนท์ ดู ยู วานท์ ทู คัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I have a test, and therefore I can't go out.",
+      "thai": "ฉันมีสอบ ดังนั้นฉันออกไปไม่ได้",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-เทสท์-แอนด์-แธร์-ฟอร์-ไอ-แคนท์-โก-เอาท์",
+      "acceptedAnswers": [
+        "i have a test therefore i can't",
+        "i have a test therefore i can't go",
+        "no i have a test therefore i can't go",
+        "i'm tired therefore i can't go",
+        "sorry i can't",
+        "i can't go out",
+        "i have a test",
+        "sorry i have a test",
+        "no i have to study"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's a smart choice! And I love your report. Let's show it to the principal!",
+      "thai": "ตัดสินใจได้ดีมากจ้ะ แล้วครูชอบรายงานของหนูมาก เอาไปให้ครูใหญ่ดูกันเถอะ",
+      "thaiPhonetic": "แดทส์ อะ สมาร์ท ชอยส์ แอนด์ ไอ เลิฟ ยัวร์ รี-พอร์ท เล็ทส์ โชว์ อิท ทู เดอะ พริน-ซิ-เพิ่ล"
+    }
+  ]
+}

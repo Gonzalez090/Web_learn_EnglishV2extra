@@ -1,0 +1,117 @@
+{
+  "stage": 7,
+  "lesson": "003-telling-a-story",
+  "characters": [
+    "mom-emma",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Oh my, you two are all wet! What happened?",
+      "thai": "ตายแล้ว เปียกกันทั้งคู่เลย เกิดอะไรขึ้นจ๊ะ",
+      "thaiPhonetic": "โอ มาย ยู ทู อาร์ ออล เว็ท วัท แฮพ-เพ่นด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We were walking home when it suddenly rained.",
+      "thai": "เรากำลังเดินกลับบ้านอยู่ ทันใดนั้นฝนก็ตก",
+      "thaiPhonetic": "วี-เวอร์-วอล์ค-กิ้ง-โฮม-เว็น-อิท-ซัด-เดิ้น-ลี่-เรนด์",
+      "acceptedAnswers": [
+        "it suddenly rained",
+        "suddenly it rained",
+        "it suddenly started to rain",
+        "the rain came suddenly",
+        "it rained",
+        "it was raining",
+        "we got wet in the rain",
+        "it started to rain"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Poor you! Here is a towel. Max says you lost your wallet, too. Is that true?",
+      "thai": "น่าสงสารจัง เอาผ้าขนหนูไปนะ แม็กซ์บอกว่าลูกทำกระเป๋าเงินหายด้วย จริงเหรอ",
+      "thaiPhonetic": "พัวร์ ยู เฮียร์ อิซ อะ ทาว-เอิ่ล แม็กซ์ เซส ยู ลอสท์ ยัวร์ วา-ลิท ทู อิซ แดท ทรู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I lost my wallet, but luckily a girl found it.",
+      "thai": "ฉันทำกระเป๋าเงินหาย แต่โชคดีที่เด็กผู้หญิงคนหนึ่งเจอ",
+      "thaiPhonetic": "ไอ-ลอสท์-มาย-วา-ลิท-บัท-ลัค-คิ-ลี่-อะ-เกิร์ล-ฟาวนด์-อิท",
+      "acceptedAnswers": [
+        "yes but luckily a girl found it",
+        "luckily a girl found it",
+        "luckily someone found it",
+        "yes but luckily i got it back",
+        "yes but a girl found it",
+        "a girl found it",
+        "yes but i got it back",
+        "yes but i have it now"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "I have dry clothes for you in this big box, but I can't see the floor!",
+      "thai": "ผมเอาเสื้อผ้าแห้งใส่กล่องใหญ่มาให้ แต่ผมมองไม่เห็นพื้นเลย",
+      "thaiPhonetic": "ไอ แฮฟ ดราย โคลธส์ ฟอร์ ยู อิน ดิส บิ๊ก บากซ์ บัท ไอ แคนท์ ซี เดอะ ฟลอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Watch out! Don't trip over the cat!",
+      "thai": "ระวัง อย่าสะดุดแมวนะ",
+      "thaiPhonetic": "วาช-เอาท์-โดนท์-ทริป-โอ-เว่อร์-เดอะ-แคท",
+      "acceptedAnswers": [
+        "don't trip over the cat",
+        "be careful don't trip over the cat",
+        "you will trip over the cat",
+        "don't trip over your shoes",
+        "watch out",
+        "be careful",
+        "watch out for the cat",
+        "look out"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Phew, the cat is fine! Let's go out for dinner. Do you want to try somewhere new?",
+      "thai": "เฮ้อ แมวไม่เป็นไร ไปกินมื้อเย็นข้างนอกกันเถอะ อยากลองร้านใหม่ไหม",
+      "thaiPhonetic": "ฟิว เดอะ แคท อิซ ไฟน์ เล็ทส์ โก เอาท์ ฟอร์ ดิน-เน่อร์ ดู ยู วานท์ ทู ทราย ซัม-แวร์ นู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We always end up at the same pizza place.",
+      "thai": "สุดท้ายเราก็ลงเอยที่ร้านพิซซ่าร้านเดิมทุกที",
+      "thaiPhonetic": "วี-ออล-เวย์ส-เอนด์-อัพ-แอท-เดอะ-เซม-พีท-ซ่า-เพลส",
+      "acceptedAnswers": [
+        "we always end up at the pizza place",
+        "we always end up at the same place",
+        "we will end up at the pizza place",
+        "let's go to the pizza place",
+        "pizza please",
+        "i want pizza",
+        "no let's have pizza"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Ha! That's true. Okay, pizza again!",
+      "thai": "ฮ่าๆ จริงด้วย งั้นก็พิซซ่าอีกแล้วนะ",
+      "thaiPhonetic": "ฮา แดทส์ ทรู โอ-เค พีท-ซ่า อะ-เกน"
+    }
+  ]
+}

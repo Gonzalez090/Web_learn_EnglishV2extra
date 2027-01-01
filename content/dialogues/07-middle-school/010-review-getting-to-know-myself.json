@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "010-review-getting-to-know-myself",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Let's take a fun quiz! Question one: You watch a very sad movie. What do you do?",
+      "thai": "มาทำแบบทดสอบสนุกๆ กัน ข้อหนึ่ง หนูดูหนังเศร้ามากๆ หนูทำยังไงจ๊ะ",
+      "thaiPhonetic": "เล็ทส์ เทค อะ ฟัน ควิซ เควส-ชั่น วัน ยู วาช อะ เว-รี่ แซด มู-วี่ วัท ดู ยู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm very sensitive, so I cry at sad movies.",
+      "thai": "ฉันอ่อนไหวง่าย เลยร้องไห้ตอนดูหนังเศร้า",
+      "thaiPhonetic": "ไอม์-เว-รี่-เซ็น-เซอะ-ทิฟ-โซ-ไอ-คราย-แอท-แซด-มู-วี่ส์",
+      "acceptedAnswers": [
+        "i cry because i'm sensitive",
+        "i'm very sensitive",
+        "i'm sensitive so i cry",
+        "i cry i'm very sensitive",
+        "i cry",
+        "i always cry",
+        "i cry a lot",
+        "i cry at sad movies"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Me too! I feel miserable after sad movies. Question two: Do you like to work alone or in a team?",
+      "thai": "ฉันก็เหมือนกัน ดูหนังเศร้าจบแล้วหดหู่มาก ข้อสอง เธอชอบทำงานคนเดียวหรือเป็นทีม",
+      "thaiPhonetic": "มี ทู ไอ ฟีล มิส-เซอะ-เรอะ-เบิ้ล แอฟ-เท่อร์ แซด มู-วี่ส์ เควส-ชั่น ทู ดู ยู ไลค์ ทู เวิร์ค อะ-โลน ออร์ อิน อะ ทีม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I like to work in a team.",
+      "thai": "ฉันชอบทำงานเป็นทีม",
+      "thaiPhonetic": "ไอ-ไลค์-ทู-เวิร์ค-อิน-อะ-ทีม",
+      "acceptedAnswers": [
+        "in a team",
+        "alone",
+        "i like to work alone",
+        "i like working in a team",
+        "with a team",
+        "i like both",
+        "both",
+        "i like to work with friends"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "I do, too! But my weakness is that I always procrastinate. What should I do?",
+      "thai": "ฉันก็เหมือนกัน แต่จุดอ่อนของฉันคือชอบผัดวันประกันพรุ่ง ฉันควรทำยังไงดี",
+      "thaiPhonetic": "ไอ ดู ทู บัท มาย วีค-เนิส อิซ แดท ไอ ออล-เวย์ส โพร-แครส-ทิ-เนท วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You should write a list every morning.",
+      "thai": "เธอควรเขียนรายการที่ต้องทำทุกเช้า",
+      "thaiPhonetic": "ยู-ชูด-ไรท์-อะ-ลิสท์-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "write a list",
+        "you should write a list",
+        "make a list",
+        "you should make a list",
+        "set an alarm",
+        "you should start early",
+        "start early",
+        "just start now",
+        "do a little every day"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "That's good advice! The quiz is over, and you are smiling a lot! How do you feel?",
+      "thai": "คำแนะนำดีมากจ้ะ หมดข้อแล้ว หนูยิ้มใหญ่เลยนะ รู้สึกยังไงบ้าง",
+      "thaiPhonetic": "แดทส์ กู๊ด แอด-ไวซ์ เดอะ ควิซ อิซ โอ-เว่อร์ แอนด์ ยู อาร์ สไม-ลิ่ง อะ ลาท ฮาว ดู ยู ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm in a great mood today! Let's go out!",
+      "thai": "วันนี้ฉันอารมณ์ดีมาก ออกไปเที่ยวกันเถอะ",
+      "thaiPhonetic": "ไอม์-อิน-อะ-เกรท-มูด-ทู-เดย์-เล็ทส์-โก-เอาท์",
+      "acceptedAnswers": [
+        "i'm in a great mood",
+        "i'm in a good mood",
+        "i feel in a good mood",
+        "i'm in a good mood today",
+        "i'm happy",
+        "i'm so happy today",
+        "i feel great",
+        "i feel happy",
+        "very happy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Yes, let's go! I want some ice cream!",
+      "thai": "ไปกันเลย ฉันอยากกินไอศกรีม",
+      "thaiPhonetic": "เยส เล็ทส์ โก ไอ วานท์ ซัม ไอซ์ ครีม"
+    }
+  ]
+}

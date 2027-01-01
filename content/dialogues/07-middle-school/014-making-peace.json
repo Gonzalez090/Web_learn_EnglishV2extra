@@ -1,0 +1,124 @@
+{
+  "stage": 7,
+  "lesson": "014-making-peace",
+  "characters": [
+    "sister-lily",
+    "brother-max",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "I want burgers for dinner, but you want pizza! What should we do?",
+      "thai": "หนูอยากกินเบอร์เกอร์เป็นมื้อเย็น แต่พี่อยากกินพิซซ่า ทำยังไงดี",
+      "thaiPhonetic": "ไอ วานท์ เบอร์-เก้อร์ส ฟอร์ ดิน-เน่อร์ บัท ยู วานท์ พีท-ซ่า วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's compromise. Pizza today, burgers tomorrow!",
+      "thai": "พบกันครึ่งทางไหม วันนี้พิซซ่า พรุ่งนี้เบอร์เกอร์",
+      "thaiPhonetic": "เล็ทส์-คาม-เพรอะ-ไมส์-พีท-ซ่า-ทู-เดย์-เบอร์-เก้อร์ส-ทู-มา-โร่ว",
+      "acceptedAnswers": [
+        "let's compromise",
+        "we can compromise",
+        "we should compromise",
+        "we need to compromise",
+        "pizza today burgers tomorrow",
+        "burgers today pizza tomorrow",
+        "let's have both",
+        "we can have both",
+        "let's get both"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Okay! But Lily and I both want the bed by the window. What now?",
+      "thai": "ก็ได้ แต่ผมกับลิลลี่อยากได้เตียงข้างหน้าต่างเหมือนกัน ทีนี้ทำยังไงล่ะ",
+      "thaiPhonetic": "โอ-เค บัท ลิล-ลี่ แอนด์ ไอ โบธ วานท์ เดอะ เบ็ด บาย เดอะ วิน-โดว์ วัท นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We have a problem, but we can work it out.",
+      "thai": "เรามีปัญหากัน แต่เราหาทางออกร่วมกันได้",
+      "thaiPhonetic": "วี-แฮฟ-อะ-พรา-เบลิ่ม-บัท-วี-แคน-เวิร์ค-อิท-เอาท์",
+      "acceptedAnswers": [
+        "we can work it out",
+        "let's work it out",
+        "don't worry we can work it out",
+        "you can work it out",
+        "you can share it",
+        "share it",
+        "you can take turns",
+        "don't worry",
+        "take turns"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Oh dear, now they are shouting at each other! Who can help them talk?",
+      "thai": "ตายจริง ตอนนี้ตะโกนใส่กันแล้ว ใครช่วยให้สองคนนี้คุยกันดีๆ ได้บ้างนะ",
+      "thaiPhonetic": "โอ เดียร์ นาว เดย์ อาร์ ชาว-ทิ่ง แอท อีช อัด-เธ่อร์ ฮู แคน เฮลพ์ เด็ม ทอล์ค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I can be the mediator. They both listen to me.",
+      "thai": "ฉันเป็นคนกลางให้ได้ สองคนนั้นฟังฉัน",
+      "thaiPhonetic": "ไอ-แคน-บี-เดอะ-มี-ดิ-เอ-เท่อร์-เดย์-โบธ-ลิ-เซิ่น-ทู-มี",
+      "acceptedAnswers": [
+        "i can be the mediator",
+        "i will be the mediator",
+        "they need a mediator",
+        "i want to be the mediator",
+        "i can",
+        "i can help",
+        "i can help them",
+        "i can talk to them",
+        "i'll help them",
+        "let me help"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Thank you! And I broke your pen yesterday. I'm really, really sorry! Do you forgive me?",
+      "thai": "ขอบคุณนะ แล้วเมื่อวานผมทำปากกาของพี่พัง ขอโทษจริงๆ นะ พี่ยกโทษให้ผมไหม",
+      "thaiPhonetic": "แธงค์ ยู แอนด์ ไอ โบรค ยัวร์ เพ็น เยส-เท่อร์-เดย์ ไอม์ เรีย-ลี่ เรีย-ลี่ ซา-รี่ ดู ยู เฟอร์-กิฟ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I know you are sincere, so I forgive you.",
+      "thai": "ฉันรู้ว่าเธอจริงใจ ฉันเลยยกโทษให้",
+      "thaiPhonetic": "ไอ-โน-ยู-อาร์-ซิน-เซียร์-โซ-ไอ-เฟอร์-กิฟ-ยู",
+      "acceptedAnswers": [
+        "i know you are sincere",
+        "yes i know you are sincere",
+        "yes you sound sincere",
+        "you look sincere",
+        "yes i forgive you",
+        "i forgive you",
+        "yes it's okay",
+        "it's okay",
+        "of course i do"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "That's better! Who wants some warm cookies?",
+      "thai": "แบบนี้ค่อยยังชั่ว ใครอยากกินคุกกี้อุ่นๆ บ้าง",
+      "thaiPhonetic": "แดทส์ เบ-เด้อร์ ฮู วานท์ส ซัม วอร์ม คุก-กี้ส์"
+    }
+  ]
+}

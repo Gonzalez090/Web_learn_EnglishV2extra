@@ -1,0 +1,119 @@
+{
+  "stage": 7,
+  "lesson": "011-true-friends",
+  "characters": [
+    "mom-emma",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "You and Noah are always together! How did you two become friends?",
+      "thai": "ลูกกับโนอาห์อยู่ด้วยกันตลอดเลย เป็นเพื่อนกันได้ยังไงจ๊ะ",
+      "thaiPhonetic": "ยู แอนด์ โน-อาห์ อาร์ ออล-เวย์ส ทู-เก็ด-เธ่อร์ ฮาว ดิด ยู ทู บี-คัม เฟรนด์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We met at camp and hit it off right away.",
+      "thai": "เราเจอกันที่ค่ายและถูกคอกันทันที",
+      "thaiPhonetic": "วี-เมท-แอท-แคมพ์-แอนด์-ฮิท-อิท-ออฟ-ไรท์-อะ-เวย์",
+      "acceptedAnswers": [
+        "we hit it off at camp",
+        "we hit it off right away",
+        "we met at camp and hit it off",
+        "we just hit it off",
+        "we met at camp",
+        "at camp",
+        "at summer camp",
+        "we met at summer camp"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "That was a great summer! You told me a big secret on the first night. Why did you tell me?",
+      "thai": "หน้าร้อนนั้นสนุกมาก คืนแรกเธอก็เล่าความลับเรื่องใหญ่ให้ฉันฟังเลย ทำไมถึงบอกฉันล่ะ",
+      "thaiPhonetic": "แดท วัซ อะ เกรท ซัม-เม่อร์ ยู โทลด์ มี อะ บิ๊ก ซี-เคร็ท อาน เดอะ เฟิร์สท์ ไนท์ วาย ดิด ยู เทล มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I can tell you my secret because I trust you.",
+      "thai": "ฉันบอกความลับเธอได้เพราะฉันไว้ใจเธอ",
+      "thaiPhonetic": "ไอ-แคน-เทล-ยู-มาย-ซี-เคร็ท-บี-คอส-ไอ-ทรัสท์-ยู",
+      "acceptedAnswers": [
+        "because i trust you",
+        "i trust you",
+        "i trust you noah",
+        "because i trusted you",
+        "because you are my friend",
+        "you are my best friend",
+        "because you are nice",
+        "because you can keep a secret"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "I'll never tell anyone! But I'm sad today. My dog is very sick, and I'm so scared.",
+      "thai": "ฉันจะไม่บอกใครเลย แต่วันนี้ฉันเศร้านะ หมาของฉันป่วยหนัก ฉันกลัวมากเลย",
+      "thaiPhonetic": "ไอล์ เน-เว่อร์ เทล เอ-นี่-วัน บัท ไอม์ แซด ทู-เดย์ มาย ด็อก อิซ เว-รี่ ซิค แอนด์ ไอม์ โซ สแกร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Call me any time. I will always be there for you.",
+      "thai": "โทรมาได้ทุกเวลา ฉันจะอยู่เคียงข้างเธอเสมอ",
+      "thaiPhonetic": "คอล-มี-เอ-นี่-ไทม์-ไอ-วิล-ออล-เวย์ส-บี-แดร์-ฟอร์-ยู",
+      "acceptedAnswers": [
+        "i will be there for you",
+        "i'll be there for you",
+        "i'll always be there for you",
+        "i'm here for you",
+        "i'm so sorry",
+        "call me any time",
+        "don't worry",
+        "you can call me any time"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "You are such a good friend! Who do you want to be like when you grow up?",
+      "thai": "ลูกเป็นเพื่อนที่ดีมากเลยนะ โตขึ้นลูกอยากเป็นเหมือนใครจ๊ะ",
+      "thaiPhonetic": "ยู อาร์ ซัช อะ กู๊ด เฟรนด์ ฮู ดู ยู วานท์ ทู บี ไลค์ เว็น ยู โกรว์ อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I look up to my older sister. She is so smart.",
+      "thai": "ฉันนับถือพี่สาว เธอฉลาดมาก",
+      "thaiPhonetic": "ไอ-ลุค-อัพ-ทู-มาย-โอล-เด้อร์-ซิส-เติ่ร์-ชี-อิซ-โซ-สมาร์ท",
+      "acceptedAnswers": [
+        "i look up to my sister",
+        "i look up to my older sister",
+        "i look up to you mom",
+        "i look up to my mom",
+        "my sister",
+        "my older sister",
+        "like my sister",
+        "i want to be like my sister",
+        "i want to be like you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "How sweet! Come on, let's go and visit Noah's dog.",
+      "thai": "น่ารักจัง มาเถอะ ไปเยี่ยมหมาของโนอาห์กัน",
+      "thaiPhonetic": "ฮาว สวีท คัม อาน เล็ทส์ โก แอนด์ วิซ-ซิท โน-อาห์ส ด็อก"
+    }
+  ]
+}

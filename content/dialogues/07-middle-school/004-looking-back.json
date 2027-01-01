@@ -1,0 +1,116 @@
+{
+  "stage": 7,
+  "lesson": "004-looking-back",
+  "characters": [
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "Come and watch our old camping video! It makes me so nostalgic. Do you remember this trip?",
+      "thai": "มาดูวิดีโอตั้งแคมป์เก่าๆ ของเรากัน พ่อดูแล้วคิดถึงวันเก่าๆ มากเลย จำทริปนี้ได้ไหม",
+      "thaiPhonetic": "คัม แอนด์ วาช อาวร์ โอลด์ แคม-ปิ้ง วิ-ดี-โอ อิท เมคส์ มี โซ นา-สแตล-จิค ดู ยู รี-เมม-เบ้อร์ ดิส ทริป"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yes, I remember. It rained all night!",
+      "thai": "จำได้ ฝนตกทั้งคืนเลย",
+      "thaiPhonetic": "เยส-ไอ-รี-เมม-เบ้อร์-อิท-เรนด์-ออล-ไนท์",
+      "acceptedAnswers": [
+        "yes i do",
+        "yes i remember",
+        "yes it rained all night",
+        "it rained all night",
+        "i remember it",
+        "of course i do",
+        "no i don't remember",
+        "yes it rained a lot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Look, the tent fell on Dad's head! It's hilarious! What was he doing?",
+      "thai": "ดูสิ เต็นท์หล่นใส่หัวพ่อ ตลกมากเลย พ่อกำลังทำอะไรอยู่นะ",
+      "thaiPhonetic": "ลุค เดอะ เท้นท์ เฟล อาน แดดส์ เฮด อิทส์ ฮิ-แล-เรียส วัท วัซ ฮี ดู-อิ้ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He was trying to fix the tent.",
+      "thai": "พ่อกำลังพยายามซ่อมเต็นท์",
+      "thaiPhonetic": "ฮี-วัซ-ทราย-อิ้ง-ทู-ฟิกซ์-เดอะ-เท้นท์",
+      "acceptedAnswers": [
+        "he was fixing the tent",
+        "fixing the tent",
+        "trying to fix the tent",
+        "he wanted to fix the tent",
+        "he was sleeping",
+        "i think he was sleeping",
+        "he was putting up the tent"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "What a disaster! And then we saw a snake. It was terrifying! Where was it?",
+      "thai": "วุ่นวายไปหมดเลย แล้วเราก็เจองู น่ากลัวสุดๆ มันอยู่ตรงไหนนะ",
+      "thaiPhonetic": "วัท อะ ดิ-แซส-เต้อร์ แอนด์ เด็น วี ซอ อะ สเนค อิท วัซ เท-เรอะ-ฟาย-อิ้ง แวร์ วัซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It was under the table.",
+      "thai": "มันอยู่ใต้โต๊ะ",
+      "thaiPhonetic": "อิท-วัซ-อัน-เด้อร์-เดอะ-เท-เบิ้ล",
+      "acceptedAnswers": [
+        "under the table",
+        "it was near our tent",
+        "near the tent",
+        "it was behind a tree",
+        "behind a tree",
+        "it was in the grass",
+        "in the grass",
+        "by the river"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "I screamed so loud! But we survived, and now I love to look back on it. Should we go camping again?",
+      "thai": "หนูกรี๊ดลั่นเลย แต่เราก็รอดมาได้ ตอนนี้หนูชอบนึกถึงวันนั้นมาก เราไปตั้งแคมป์กันอีกไหม",
+      "thaiPhonetic": "ไอ สกรีมด์ โซ เลาด์ บัท วี เซอร์-ไวฟด์ แอนด์ นาว ไอ เลิฟ ทู ลุค แบ็ค อาน อิท ชูด วี โก แคม-ปิ้ง อะ-เกน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Yes, but let's check the weather first!",
+      "thai": "ไปสิ แต่ดูพยากรณ์อากาศก่อนนะ",
+      "thaiPhonetic": "เยส-บัท-เล็ทส์-เช็ค-เดอะ-เว็ด-เธ่อร์-เฟิร์สท์",
+      "acceptedAnswers": [
+        "yes but let's check the weather",
+        "yes let's go again",
+        "yes let's go",
+        "yes i want to go again",
+        "yes but not in the rain",
+        "yes but no snakes please",
+        "yes i'd love to"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Good idea! And this time, I'll buy a better tent.",
+      "thai": "ความคิดดี แล้วคราวนี้พ่อจะซื้อเต็นท์ที่ดีกว่าเดิม",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย แอนด์ ดิส ไทม์ ไอล์ บาย อะ เบ-เด้อร์ เท้นท์"
+    }
+  ]
+}

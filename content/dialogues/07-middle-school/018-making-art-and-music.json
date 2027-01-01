@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "018-making-art-and-music",
+  "characters": [
+    "clerk-jake",
+    "barista-chloe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-1",
+      "text": "This old wall is full of graffiti. Let's paint a mural on it! What should we paint?",
+      "thai": "กำแพงเก่านี้มีแต่รอยพ่นสีเต็มไปหมด มาวาดภาพใหญ่บนกำแพงกันเถอะ เราวาดอะไรดี",
+      "thaiPhonetic": "ดิส โอลด์ วอลล์ อิซ ฟูล อัฟ เกรอะ-ฟี-ตี้ เล็ทส์ เพนท์ อะ มิว-เริ่ล อาน อิท วัท ชูด วี เพนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's paint the sea and some fish.",
+      "thai": "วาดทะเลกับปลากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เพนท์-เดอะ-ซี-แอนด์-ซัม-ฟิช",
+      "acceptedAnswers": [
+        "the sea",
+        "let's paint the sea",
+        "some fish",
+        "let's paint a big tree",
+        "let's paint flowers",
+        "flowers",
+        "animals",
+        "let's paint some animals",
+        "the sea and some fish"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "Beautiful! And I want to compose a song for our video. What kind of music do you like?",
+      "thai": "สวยเลย แล้วฉันอยากแต่งเพลงใส่วิดีโอของเราด้วย เธอชอบเพลงแนวไหน",
+      "thaiPhonetic": "บิว-ที-ฟูล แอนด์ ไอ วานท์ ทู เคิม-โพส อะ ซอง ฟอร์ อาวร์ วิ-ดี-โอ วัท ไคนด์ อัฟ มิว-สิค ดู ยู ไลค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I like happy music with drums.",
+      "thai": "ฉันชอบเพลงสนุกๆ ที่มีกลอง",
+      "thaiPhonetic": "ไอ-ไลค์-แฮป-ปี้-มิว-สิค-วิธ-ดรัมส์",
+      "acceptedAnswers": [
+        "happy music",
+        "i like happy music",
+        "pop music",
+        "i like pop music",
+        "rock music",
+        "i like rock music",
+        "something fast",
+        "i like fast songs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-5",
+      "text": "Me too! Chloe will write the lyrics, and I have some easy choreography. Can you dance?",
+      "thai": "ฉันก็ชอบ โคลอี้จะเขียนเนื้อเพลง ส่วนฉันมีท่าเต้นง่ายๆ เธอเต้นได้ไหม",
+      "thaiPhonetic": "มี ทู โคล-อี้ วิล ไรท์ เดอะ ลิ-ริคส์ แอนด์ ไอ แฮฟ ซัม อี-ซี่ คอ-รี-อา-เกรอะ-ฟี่ แคน ยู แดนซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Not very well, but I can try.",
+      "thai": "ไม่ค่อยเก่ง แต่ลองดูได้",
+      "thaiPhonetic": "นาท-เว-รี่-เวล-บัท-ไอ-แคน-ทราย",
+      "acceptedAnswers": [
+        "not very well",
+        "a little",
+        "yes i can",
+        "no i can't",
+        "yes a little",
+        "no but i can try",
+        "i can try",
+        "yes i love dancing",
+        "no i'm not good at dancing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-7",
+      "text": "We can practice together! Jake can edit the video tonight. Who should see it first?",
+      "thai": "เดี๋ยวเราซ้อมด้วยกันนะ คืนนี้เจคตัดต่อวิดีโอได้ ใครควรได้ดูเป็นคนแรกดี",
+      "thaiPhonetic": "วี แคน แพร็ค-ทิส ทู-เก็ด-เธ่อร์ เจค แคน เอ-ดิท เดอะ วิ-ดี-โอ ทู-ไนท์ ฮู ชูด ซี อิท เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's show it to our friends at school.",
+      "thai": "เอาไปให้เพื่อนๆ ที่โรงเรียนดูกัน",
+      "thaiPhonetic": "เล็ทส์-โชว์-อิท-ทู-อาวร์-เฟรนด์ส-แอท-สคูล",
+      "acceptedAnswers": [
+        "our friends",
+        "my friends",
+        "let's show our friends",
+        "let's show it to our friends",
+        "my family",
+        "our teachers",
+        "my mom",
+        "let's show it to my mom",
+        "everyone at school",
+        "our friends at school"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "clerk-jake",
+      "id": "turn-9",
+      "text": "Yes! Maybe it will inspire them to make art, too!",
+      "thai": "ใช่เลย มันอาจเป็นแรงบันดาลใจให้พวกเขาทำงานศิลปะด้วย",
+      "thaiPhonetic": "เยส เมย์-บี อิท วิล อิน-สไป-เอ้อร์ เด็ม ทู เมค อาร์ท ทู"
+    }
+  ]
+}

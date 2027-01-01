@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "013-fitting-in",
+  "characters": [
+    "classmate-noah",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I'm in a new class, and I feel left out at lunch. Can I sit here?",
+      "thai": "ฉันเพิ่งย้ายห้องมาใหม่ ตอนพักเที่ยงรู้สึกเหมือนไม่มีใครเอาเข้ากลุ่มเลย นั่งตรงนี้ได้ไหม",
+      "thaiPhonetic": "ไอม์ อิน อะ นู แคลส แอนด์ ไอ ฟีล เล็ฟท์ เอาท์ แอท ลันช์ แคน ไอ ซิท เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Of course! Sit here with us.",
+      "thai": "ได้สิ นั่งกับพวกเราตรงนี้เลย",
+      "thaiPhonetic": "อัฟ-คอร์ส-ซิท-เฮียร์-วิธ-อัส",
+      "acceptedAnswers": [
+        "sure",
+        "of course",
+        "yes you can",
+        "yes of course",
+        "sure sit here",
+        "yes please sit down",
+        "sit with us",
+        "come and sit with us",
+        "yes sit here"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Thanks! Some popular boys dare me to jump off the high wall. Should I do it to fit in?",
+      "thai": "ขอบใจนะ พวกเด็กดังท้าให้ฉันกระโดดลงจากกำแพงสูง ฉันควรทำไหม จะได้เข้ากลุ่มได้",
+      "thaiPhonetic": "แธงค์ส ซัม พา-พิว-เล่อร์ บอยส์ แดร์ มี ทู จัมพ์ ออฟ เดอะ ไฮ วอลล์ ชูด ไอ ดู อิท ทู ฟิท อิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "No, don't do it. It's dangerous!",
+      "thai": "อย่าทำนะ มันอันตราย",
+      "thaiPhonetic": "โน-โดนท์-ดู-อิท-อิทส์-เดน-เจอ-เริส",
+      "acceptedAnswers": [
+        "no don't do it",
+        "don't do it",
+        "no it's dangerous",
+        "it's too dangerous",
+        "no you shouldn't",
+        "no you will get hurt",
+        "you could get hurt",
+        "no please don't",
+        "no it's not safe"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "You're right. But they tease me every day. Who can I talk to?",
+      "thai": "จริงด้วย แต่พวกเขาล้อฉันทุกวันเลย ฉันคุยกับใครได้บ้าง",
+      "thaiPhonetic": "ยัวร์ ไรท์ บัท เดย์ ทีส มี เอฟ-วรี เดย์ ฮู แคน ไอ ทอล์ค ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's tell Ms. Anna together.",
+      "thai": "ไปบอกครูแอนนาด้วยกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เทล-มิซ-แอน-นา-ทู-เก็ด-เธ่อร์",
+      "acceptedAnswers": [
+        "ms anna",
+        "tell ms anna",
+        "let's tell ms anna",
+        "you can talk to ms anna",
+        "talk to the teacher",
+        "you can talk to the teacher",
+        "tell a teacher",
+        "let's tell the teacher"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Thank you for telling me. I will stop those bullies. You were not just a bystander! Why did you help Noah?",
+      "thai": "ขอบใจที่มาบอกครูนะ ครูจะจัดการเด็กที่ชอบรังแกพวกนั้นเอง หนูไม่ได้แค่ยืนดูเฉยๆ ทำไมหนูถึงช่วยโนอาห์จ๊ะ",
+      "thaiPhonetic": "แธงค์ ยู ฟอร์ เทล-ลิ่ง มี ไอ วิล สตาพ โดส บุล-ลี่ส์ ยู เวอร์ นาท จัสท์ อะ บาย-สแตน-เด้อร์ วาย ดิด ยู เฮลพ์ โน-อาห์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Because he is my friend.",
+      "thai": "เพราะเขาเป็นเพื่อนฉัน",
+      "thaiPhonetic": "บี-คอส-ฮี-อิซ-มาย-เฟรนด์",
+      "acceptedAnswers": [
+        "he is my friend",
+        "because he's nice",
+        "because it was the right thing to do",
+        "it was the right thing to do",
+        "because he was alone",
+        "because he was sad",
+        "i wanted to help",
+        "because i wanted to help him"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Thank you! Nobody ever stood up for me before.",
+      "thai": "ขอบใจนะ ไม่เคยมีใครปกป้องฉันแบบนี้มาก่อนเลย",
+      "thaiPhonetic": "แธงค์ ยู โน-บา-ดี้ เอฟ-เว่อร์ สตุด อัพ ฟอร์ มี บิ-ฟอร์"
+    }
+  ]
+}

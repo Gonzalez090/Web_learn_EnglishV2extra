@@ -1,0 +1,130 @@
+{
+  "stage": 7,
+  "lesson": "008-handling-your-feelings",
+  "characters": [
+    "doctor-lee",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-1",
+      "text": "Hello! You look upset today. Do you want to talk about it?",
+      "thai": "สวัสดีจ้ะ วันนี้หนูดูไม่สบายใจนะ อยากเล่าให้หมอฟังไหม",
+      "thaiPhonetic": "เฮล-โล่ว ยู ลุค อัพ-เซ็ท ทู-เดย์ ดู ยู วานท์ ทู ทอล์ค อะ-เบาท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Can I vent for a minute? I had a bad day.",
+      "thai": "ขอระบายสักนาทีได้ไหม วันนี้แย่มาก",
+      "thaiPhonetic": "แคน-ไอ-เวนท์-ฟอร์-อะ-มิน-นิท-ไอ-แฮด-อะ-แบด-เดย์",
+      "acceptedAnswers": [
+        "yes can i vent",
+        "can i vent",
+        "i need to vent",
+        "yes i need to vent",
+        "can i vent to you",
+        "yes please",
+        "yes i had a bad day",
+        "i had a bad day",
+        "it was a bad day"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Of course! I'm here to listen. What do you do when you feel stressed?",
+      "thai": "ได้สิจ๊ะ หมอพร้อมฟังเสมอ เวลาเครียดหนูทำยังไงจ๊ะ",
+      "thaiPhonetic": "อัฟ คอร์ส ไอม์ เฮียร์ ทู ลิ-เซิ่น วัท ดู ยู ดู เว็น ยู ฟีล สเตรสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I listen to music to cope with stress.",
+      "thai": "ฉันฟังเพลงเพื่อรับมือกับความเครียด",
+      "thaiPhonetic": "ไอ-ลิ-เซิ่น-ทู-มิว-สิค-ทู-โคพ-วิธ-สเตรส",
+      "acceptedAnswers": [
+        "music helps me cope with stress",
+        "i cope with it by running",
+        "i listen to music to cope with it",
+        "i cope with stress by listening to music",
+        "i listen to music",
+        "music",
+        "listening to music",
+        "music helps me",
+        "i go for a run"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-5",
+      "text": "That's a healthy way! Try it tonight when you get home.",
+      "thai": "เป็นวิธีที่ดีเลยจ้ะ คืนนี้กลับถึงบ้านแล้วลองทำดูนะ",
+      "thaiPhonetic": "แดทส์ อะ เฮล-ธี่ เวย์ ทราย อิท ทู-ไนท์ เว็น ยู เก็ท โฮม"
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-6",
+      "text": "You're home! Hey, look at this funny video! Look, look!",
+      "thai": "กลับมาแล้ว นี่ๆ ดูวิดีโอตลกนี่สิ ดูสิดูสิ",
+      "thaiPhonetic": "ยัวร์ โฮม เฮ ลุค แอท ดิส ฟัน-นี่ วิ-ดี-โอ ลุค ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "Please don't distract me. I'm doing my homework.",
+      "thai": "อย่ากวนสมาธิฉันนะ ฉันทำการบ้านอยู่",
+      "thaiPhonetic": "พลีส-โดนท์-ดิส-แทรคท์-มี-ไอม์-ดู-อิ้ง-มาย-โฮม-เวิร์ค",
+      "acceptedAnswers": [
+        "don't distract me",
+        "please don't distract me",
+        "not now you distract me",
+        "max don't distract me",
+        "not now",
+        "i'm doing my homework",
+        "not now max",
+        "i'm busy now",
+        "later max"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-8",
+      "text": "Sorry! I have homework, too, and I'm so tired! What should we do?",
+      "thai": "ขอโทษ ผมก็มีการบ้านเหมือนกัน เหนื่อยมากเลย เราทำยังไงกันดี",
+      "thaiPhonetic": "ซา-รี่ ไอ แฮฟ โฮม-เวิร์ค ทู แอนด์ ไอม์ โซ ไท-เอิร์ด วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "We have worked all day. Let's take a break!",
+      "thai": "เราทำงานมาทั้งวันแล้ว พักกันหน่อยเถอะ",
+      "thaiPhonetic": "วี-แฮฟ-เวิร์คท์-ออล-เดย์-เล็ทส์-เทค-อะ-เบรค",
+      "acceptedAnswers": [
+        "let's take a break",
+        "we should take a break",
+        "we can take a break",
+        "we need to take a break",
+        "let's rest",
+        "let's get a snack",
+        "let's watch your video",
+        "we should rest",
+        "let's play a game"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-10",
+      "text": "Yes! Now we can watch my funny video!",
+      "thai": "เย้ ทีนี้ก็ดูวิดีโอตลกของผมได้แล้ว",
+      "thaiPhonetic": "เยส นาว วี แคน วาช มาย ฟัน-นี่ วิ-ดี-โอ"
+    }
+  ]
+}

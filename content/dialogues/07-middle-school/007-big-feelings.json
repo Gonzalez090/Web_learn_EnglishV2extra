@@ -1,0 +1,119 @@
+{
+  "stage": 7,
+  "lesson": "007-big-feelings",
+  "characters": [
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "We moved to our new house yesterday. It was bittersweet. I miss my old room! Did you ever move house?",
+      "thai": "เมื่อวานบ้านฉันย้ายไปบ้านใหม่ ทั้งสุขทั้งเศร้าเลย คิดถึงห้องเก่าจัง เธอเคยย้ายบ้านไหม",
+      "thaiPhonetic": "วี มูฟด์ ทู อาวร์ นู เฮาส์ เยส-เท่อร์-เดย์ อิท วัซ บิท-เท่อร์-สวีท ไอ มิส มาย โอลด์ รูม ดิด ยู เอฟ-เว่อร์ มูฟ เฮาส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yes, I moved when I was six.",
+      "thai": "เคย ฉันย้ายตอนหกขวบ",
+      "thaiPhonetic": "เยส-ไอ-มูฟด์-เว็น-ไอ-วัซ-ซิกซ์",
+      "acceptedAnswers": [
+        "yes i did",
+        "no i didn't",
+        "no never",
+        "yes when i was six",
+        "when i was six",
+        "yes two years ago",
+        "yes last year",
+        "no i live in the same house"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I see! I'm anxious about my new school, too. What should I do on the first day?",
+      "thai": "อ๋อ ฉันกังวลเรื่องโรงเรียนใหม่ด้วย วันแรกฉันควรทำยังไงดี",
+      "thaiPhonetic": "ไอ ซี ไอม์ แองค์-เชิส อะ-เบาท์ มาย นู สคูล ทู วัท ชูด ไอ ดู อาน เดอะ เฟิร์สท์ เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Smile and say hi to everyone.",
+      "thai": "ยิ้มแล้วทักทายทุกคน",
+      "thaiPhonetic": "สไมล์-แอนด์-เซย์-ไฮ-ทู-เอฟ-วรี-วัน",
+      "acceptedAnswers": [
+        "just smile",
+        "just say hi",
+        "say hi to everyone",
+        "smile and say hi",
+        "be yourself",
+        "just be yourself",
+        "ask someone for help",
+        "try to talk to people",
+        "make a new friend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Thanks! My best friend at my old school was heartbroken. How can I stay close to him?",
+      "thai": "ขอบใจนะ เพื่อนสนิทที่โรงเรียนเก่าของฉันใจสลายเลย ฉันจะสนิทกับเขาเหมือนเดิมได้ยังไง",
+      "thaiPhonetic": "แธงค์ส มาย เบสท์ เฟรนด์ แอท มาย โอลด์ สคูล วัซ ฮาร์ท-โบร-เคิ่น ฮาว แคน ไอ สเตย์ โคลส ทู ฮิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "You can call him every weekend.",
+      "thai": "เธอโทรหาเขาทุกสุดสัปดาห์ก็ได้",
+      "thaiPhonetic": "ยู-แคน-คอล-ฮิม-เอฟ-วรี-วีค-เอ็นด์",
+      "acceptedAnswers": [
+        "call him every week",
+        "you can call him",
+        "call him often",
+        "you can send him messages",
+        "send him a message",
+        "you can visit him",
+        "play games online with him",
+        "invite him to your house"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Great idea! I feel delighted now! Do you want to see my new room?",
+      "thai": "ความคิดดีมาก ตอนนี้ฉันดีใจสุดๆ เลย อยากมาดูห้องใหม่ของฉันไหม",
+      "thaiPhonetic": "เกรท ไอ-เดีย ไอ ฟีล ดิ-ไล-ทิด นาว ดู ยู วานท์ ทู ซี มาย นู รูม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Sure! Can I come on Saturday?",
+      "thai": "เอาสิ ไปวันเสาร์ได้ไหม",
+      "thaiPhonetic": "ชัวร์-แคน-ไอ-คัม-อาน-แซท-เท่อร์-เดย์",
+      "acceptedAnswers": [
+        "yes please",
+        "yes i'd love to",
+        "sure",
+        "sure let's go",
+        "yes can i come on saturday",
+        "can i come on saturday",
+        "i'd love to see it",
+        "yes when can i come",
+        "of course"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Yes! But there are boxes everywhere. I feel overwhelmed! Can you help me open them?",
+      "thai": "ได้เลย แต่กล่องเต็มไปหมดเลยนะ เยอะจนรับมือไม่ไหวแล้ว มาช่วยฉันเปิดกล่องหน่อยนะ",
+      "thaiPhonetic": "เยส บัท แดร์ อาร์ บาก-ซิซ เอฟ-วรี-แวร์ ไอ ฟีล โอ-เว่อร์-เวลมด์ แคน ยู เฮลพ์ มี โอ-เพิ่น เด็ม"
+    }
+  ]
+}

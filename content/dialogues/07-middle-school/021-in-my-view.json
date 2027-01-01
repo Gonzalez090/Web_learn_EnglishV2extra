@@ -1,0 +1,124 @@
+{
+  "stage": 7,
+  "lesson": "021-in-my-view",
+  "characters": [
+    "friend-leo",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Two hours in line, and now we have our noodles! You tried them. What do you think?",
+      "thai": "ต่อแถวสองชั่วโมง ในที่สุดก็ได้ก๋วยเตี๋ยวแล้ว เธอชิมแล้วนี่ เป็นยังไงบ้าง",
+      "thaiPhonetic": "ทู อาว-เวอร์ส อิน ไลน์ แอนด์ นาว วี แฮฟ อาวร์ นู-เดิ้ลส์ ยู ทรายด์ เด็ม วัท ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We waited two hours, but it was worth it.",
+      "thai": "เรารอสองชั่วโมง แต่มันก็คุ้ม",
+      "thaiPhonetic": "วี-เว-ทิด-ทู-อาว-เวอร์ส-บัท-อิท-วัซ-เวิร์ธ-อิท",
+      "acceptedAnswers": [
+        "it was worth it",
+        "yes it was worth it",
+        "they were worth it",
+        "i think it was worth it",
+        "no it wasn't worth it",
+        "they are so good",
+        "they're delicious",
+        "i love them",
+        "they taste great",
+        "very good"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I think so, too! Oh no, look! A bottle of water here is ten dollars!",
+      "thai": "ฉันก็ว่างั้น ตายแล้วดูสิ น้ำขวดหนึ่งที่นี่สิบดอลลาร์",
+      "thaiPhonetic": "ไอ ธิงค์ โซ ทู โอ โน ลุค อะ บา-เดิ้ล อัฟ วอ-เด้อร์ เฮียร์ อิซ เท็น ดา-เล่อร์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Ten dollars for water? That's ridiculous!",
+      "thai": "น้ำขวดละสิบดอลลาร์ ไร้สาระมาก",
+      "thaiPhonetic": "เท็น-ดา-เล่อร์ส-ฟอร์-วอ-เด้อร์-แดทส์-ริ-ดิค-คิว-เลิส",
+      "acceptedAnswers": [
+        "that's ridiculous",
+        "what a ridiculous price",
+        "ten dollars is ridiculous",
+        "that price is ridiculous",
+        "that's too expensive",
+        "that's so expensive",
+        "it's too expensive",
+        "ten dollars for water",
+        "are you serious"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "I like school uniforms, but Leo hates them. Who is right, Leo or me?",
+      "thai": "หนูชอบชุดนักเรียน แต่พี่ลีโอเกลียดมาก ใครถูก พี่ลีโอหรือหนู",
+      "thaiPhonetic": "ไอ ไลค์ สคูล ยู-นิ-ฟอร์มส์ บัท ลี-โอ เฮทส์ เด็ม ฮู อิซ ไรท์ ลี-โอ ออร์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Don't ask me to choose. I want to stay neutral.",
+      "thai": "อย่าให้ฉันเลือกเลย ฉันขอเป็นกลาง",
+      "thaiPhonetic": "โดนท์-แอสก์-มี-ทู-ชูส-ไอ-วานท์-ทู-สเตย์-นู-เทริ่ล",
+      "acceptedAnswers": [
+        "i'm neutral",
+        "i want to stay neutral",
+        "sorry i'm neutral",
+        "i'm neutral about it",
+        "you are both right",
+        "both of you",
+        "don't ask me",
+        "i can't choose",
+        "i don't want to choose",
+        "don't ask me to choose"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Ha! Then here is an easy question. Do you think it will rain today?",
+      "thai": "ฮ่าๆ งั้นถามง่ายๆ ก็ได้ เธอว่าวันนี้ฝนจะตกไหม",
+      "thaiPhonetic": "ฮา เด็น เฮียร์ อิซ แอน อี-ซี่ เควส-ชั่น ดู ยู ธิงค์ อิท วิล เรน ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I doubt it will rain. The sky is so blue.",
+      "thai": "ฉันว่าฝนไม่น่าจะตก ฟ้าใสขนาดนี้",
+      "thaiPhonetic": "ไอ-เดาท์-อิท-วิล-เรน-เดอะ-สกาย-อิซ-โซ-บลู",
+      "acceptedAnswers": [
+        "i doubt it",
+        "no i doubt it",
+        "i doubt it will rain",
+        "i really doubt it",
+        "i don't think so",
+        "no i don't think so",
+        "no it won't rain",
+        "no the sky is blue",
+        "no look at the sky"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Good! Then let's walk home.",
+      "thai": "ดีเลย งั้นเดินกลับบ้านกันเถอะ",
+      "thaiPhonetic": "กู๊ด เด็น เล็ทส์ วอล์ค โฮม"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "017-what-are-you-good-at",
+  "characters": [
+    "classmate-noah",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "The talent show is tomorrow! I drew this picture of you for it. Do you like it?",
+      "thai": "พรุ่งนี้มีงานโชว์ความสามารถแล้ว ฉันวาดรูปเธอไว้โชว์ด้วย เธอชอบไหม",
+      "thaiPhonetic": "เดอะ แท-เลิ่นท์ โชว์ อิซ ทู-มา-โร่ว ไอ ดรู ดิส พิค-เช่อร์ อัฟ ยู ฟอร์ อิท ดู ยู ไลค์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You have a real talent for drawing!",
+      "thai": "เธอมีพรสวรรค์ด้านวาดรูปจริงๆ",
+      "thaiPhonetic": "ยู-แฮฟ-อะ-เรียล-แท-เลิ่นท์-ฟอร์-ดรอ-อิ้ง",
+      "acceptedAnswers": [
+        "yes you have a real talent",
+        "yes you have talent",
+        "you have a talent for drawing",
+        "i love it you have talent",
+        "yes i love it",
+        "i love it",
+        "it's beautiful",
+        "yes it's great",
+        "it looks like me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Thanks! We also need snacks for the show. Can you cook something?",
+      "thai": "ขอบใจนะ เราต้องมีของว่างในงานด้วย เธอทำอะไรมาได้ไหม",
+      "thaiPhonetic": "แธงค์ส วี ออล-โซ นีด สแน็คส์ ฟอร์ เดอะ โชว์ แคน ยู คุก ซัม-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm terrible at cooking. I even burn toast!",
+      "thai": "ฉันทำอาหารแย่มาก ปิ้งขนมปังยังไหม้เลย",
+      "thaiPhonetic": "ไอม์-เท-เรอะ-เบิ้ล-แอท-คุก-กิ้ง-ไอ-อี-เวิ่น-เบิร์น-โทสท์",
+      "acceptedAnswers": [
+        "no i'm terrible at cooking",
+        "i'm terrible at cooking",
+        "sorry i'm terrible at cooking",
+        "i'm terrible at it",
+        "no i can't cook",
+        "i can't cook",
+        "no i can't",
+        "sorry i can't cook",
+        "i burn everything",
+        "no i even burn toast"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Look at me! I'm riding with no hands! I'll do this in the show!",
+      "thai": "ดูผมสิ ผมขี่จักรยานแบบปล่อยมือ ผมจะโชว์แบบนี้ในงาน",
+      "thaiPhonetic": "ลุค แอท มี ไอม์ ไร-ดิ้ง วิธ โน แฮนด์ส ไอล์ ดู ดิส อิน เดอะ โชว์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Be careful! You don't need to show off.",
+      "thai": "ระวังนะ ไม่ต้องอวดหรอก",
+      "thaiPhonetic": "บี-แคร์-ฟุล-ยู-โดนท์-นีด-ทู-โชว์-ออฟ",
+      "acceptedAnswers": [
+        "don't show off",
+        "stop don't show off",
+        "you don't need to show off",
+        "be careful don't show off",
+        "be careful",
+        "be careful max",
+        "that's dangerous",
+        "stop it max",
+        "use your hands"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Okay, okay! Then I'll show this puzzle. Look, I finished it in one minute!",
+      "thai": "ก็ได้ๆ งั้นผมโชว์ต่อปริศนาอันนี้แทน ดูสิ ผมทำเสร็จในหนึ่งนาที",
+      "thaiPhonetic": "โอ-เค โอ-เค เด็น ไอล์ โชว์ ดิส พัซ-เซิ่ล ลุค ไอ ฟิน-นิชท์ อิท อิน วัน มิน-นิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You solved it in one minute! You're a genius!",
+      "thai": "เธอแก้ได้ในนาทีเดียว เธอนี่อัจฉริยะเลย",
+      "thaiPhonetic": "ยู-ซาลฟ์ด-อิท-อิน-วัน-มิน-นิท-ยัวร์-อะ-จี-เนียส",
+      "acceptedAnswers": [
+        "you're a genius",
+        "wow you're a genius",
+        "max you're a genius",
+        "what a genius",
+        "wow that's fast",
+        "that was fast",
+        "you're so smart",
+        "wow you're so fast",
+        "that's amazing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Everyone will love it, Max! See you on the stage!",
+      "thai": "ทุกคนต้องชอบแน่เลยแม็กซ์ เจอกันบนเวทีนะ",
+      "thaiPhonetic": "เอฟ-วรี-วัน วิล เลิฟ อิท แม็กซ์ ซี ยู อาน เดอะ สเตจ"
+    }
+  ]
+}

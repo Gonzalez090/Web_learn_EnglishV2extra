@@ -3430,7 +3430,7 @@
       "ipa": "/dɪˈbeɪt/",
       "exampleSentence": {"en": "Our class had a debate about homework.", "th": "ห้องเราจัดโต้วาทีเรื่องการบ้าน"},
       "substitutes": [],
-      "phrase": {"en": "We won the school debate about school uniforms!", "th": "เราชนะโต้วาทีของโรงเรียนเรื่องชุดนักเรียน", "thaiPhonetic": "วี-วัน-เดอะ-สคูล-ดิ-เบท-อะ-เบาท์-สคูล-ยู-นิ-ฟอร์มส"},
+      "phrase": {"en": "We won the school debate about school uniforms!", "th": "เราชนะโต้วาทีของโรงเรียนเรื่องชุดนักเรียน", "thaiPhonetic": "วี-วัน-เดอะ-สคูล-ดิ-เบท-อะ-เบาท์-สคูล-ยู-นิ-ฟอร์มส์"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why are you so happy today?", "th": "ทำไมวันนี้ดีใจจังลูก", "thaiPhonetic": "วาย อาร์ ยู โซ แฮป-ปี้ ทู-เดย์", "acceptedAnswers": ["we won the debate", "my team won the debate", "our debate was great"]},
       "usage": "passive",
       "voice": "male",

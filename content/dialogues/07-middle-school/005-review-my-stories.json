@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "005-review-my-stories",
+  "characters": [
+    "grandpa-joe",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Welcome to story night! Sit by the fire. You went to the jungle last month. How was it?",
+      "thai": "ยินดีต้อนรับสู่คืนเล่าเรื่อง มานั่งข้างกองไฟสิ เดือนที่แล้วหลานไปป่ามา เป็นยังไงบ้าง",
+      "thaiPhonetic": "เวล-เคิ่ม ทู สตอ-รี่ ไนท์ ซิท บาย เดอะ ไฟร์ ยู เว็นท์ ทู เดอะ จัง-เกิ้ล แลสท์ มันธ์ ฮาว วัซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Our trip to the jungle was a real adventure.",
+      "thai": "ทริปเข้าป่าของเราเป็นการผจญภัยจริงๆ",
+      "thaiPhonetic": "อาวร์-ทริป-ทู-เดอะ-จัง-เกิ้ล-วัซ-อะ-เรียล-แอด-เวน-เช่อร์",
+      "acceptedAnswers": [
+        "it was an adventure",
+        "it was a real adventure",
+        "it was a big adventure",
+        "a real adventure",
+        "what an adventure",
+        "it was great",
+        "it was so fun",
+        "it was fun",
+        "it was amazing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Wow! Was your hotel in the jungle easy to find?",
+      "thai": "ว้าว แล้วโรงแรมในป่าหาง่ายไหม",
+      "thaiPhonetic": "ว้าว วัซ ยัวร์ โฮ-เท็ล อิน เดอะ จัง-เกิ้ล อี-ซี่ ทู ไฟนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We got lost, but we eventually found the hotel.",
+      "thai": "เราหลงทาง แต่ในที่สุดก็หาโรงแรมเจอ",
+      "thaiPhonetic": "วี-กาท-ลอสท์-บัท-วี-อิ-เวน-ชวล-ลี่-ฟาวนด์-เดอะ-โฮ-เท็ล",
+      "acceptedAnswers": [
+        "no but we eventually found it",
+        "we eventually found it",
+        "no we got lost but eventually we found it",
+        "we found it eventually",
+        "no we got lost",
+        "no it was hard to find",
+        "no it wasn't easy",
+        "not really"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "When I was young, I saw a crocodile in the river! It was terrifying, but I survived. What do you think I did?",
+      "thai": "ตอนหนุ่มๆ ปู่เจอจระเข้ในแม่น้ำ น่ากลัวสุดๆ แต่ปู่ก็รอดมาได้ หลานคิดว่าปู่ทำยังไง",
+      "thaiPhonetic": "เว็น ไอ วัซ ยัง ไอ ซอ อะ คราค-โค-ไดล์ อิน เดอะ ริฟ-เว่อร์ อิท วัซ เท-เรอะ-ฟาย-อิ้ง บัท ไอ เซอร์-ไวฟด์ วัท ดู ยู ธิงค์ ไอ ดิด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think you swam away very fast!",
+      "thai": "ฉันคิดว่าปู่ว่ายน้ำหนีเร็วมาก",
+      "thaiPhonetic": "ไอ-ธิงค์-ยู-สแวม-อะ-เวย์-เว-รี่-แฟสท์",
+      "acceptedAnswers": [
+        "you swam away",
+        "you swam very fast",
+        "you ran away",
+        "i think you ran away",
+        "did you run away",
+        "you climbed a tree",
+        "you screamed",
+        "did you swim away",
+        "i think you swam away"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Ha! You have the best stories, Grandpa Joe! My life is so boring. What's new with you?",
+      "thai": "ฮ่าๆ ปู่โจเรื่องสนุกที่สุดเลย ชีวิตผมน่าเบื่อจัง แล้วเธอล่ะ มีอะไรใหม่บ้าง",
+      "thaiPhonetic": "ฮา ยู แฮฟ เดอะ เบสท์ สตอ-รี่ส์ แกรน-ป้า โจ มาย ไลฟ์ อิซ โซ บอร์-ริ่ง วัทส์ นู วิธ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I recently started learning the guitar.",
+      "thai": "เมื่อเร็วๆ นี้ฉันเพิ่งเริ่มเรียนกีตาร์",
+      "thaiPhonetic": "ไอ-รี-เซิ่นท์-ลี่-สตาร์-ทิด-เลิร์น-นิ่ง-เดอะ-กี-ตาร์",
+      "acceptedAnswers": [
+        "i recently started guitar",
+        "i recently started learning guitar",
+        "i recently started to play the guitar",
+        "i'm learning the guitar",
+        "i play the guitar now",
+        "i started playing the guitar",
+        "i have a guitar",
+        "i started learning the guitar"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Cool! Next time, bring it and play us a song!",
+      "thai": "เจ๋งเลย คราวหน้าเอามาเล่นเพลงให้พวกเราฟังด้วยนะ",
+      "thaiPhonetic": "คูล เน็กซ์ ไทม์ บริง อิท แอนด์ เพลย์ อัส อะ ซอง"
+    }
+  ]
+}

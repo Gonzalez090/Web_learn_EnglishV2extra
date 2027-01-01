@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "025-review-sharing-opinions",
+  "characters": [
+    "coworker-ryan",
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-1",
+      "text": "Hello, you're on the radio! Here is our first question: Should everyone learn to swim?",
+      "thai": "สวัสดีครับ คุณอยู่ในรายการวิทยุแล้ว คำถามแรกของเราคือ ทุกคนควรเรียนว่ายน้ำไหม",
+      "thaiPhonetic": "เฮล-โล่ว ยัวร์ อาน เดอะ เร-ดี-โอ เฮียร์ อิซ อาวร์ เฟิร์สท์ เควส-ชั่น ชูด เอฟ-วรี-วัน เลิร์น ทู สวิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I believe everyone should learn to swim.",
+      "thai": "ฉันเชื่อว่าทุกคนควรหัดว่ายน้ำ",
+      "thaiPhonetic": "ไอ-บิ-ลีฟ-เอฟ-วรี-วัน-ชูด-เลิร์น-ทู-สวิม",
+      "acceptedAnswers": [
+        "yes i believe so",
+        "i believe so",
+        "i believe everyone should swim",
+        "yes i believe they should",
+        "i believe everyone should learn",
+        "yes they should",
+        "yes everyone should",
+        "yes it's important",
+        "everyone should learn to swim"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-3",
+      "text": "I agree! Next question: Is expensive food always better than cheap food?",
+      "thai": "เห็นด้วยค่ะ คำถามต่อไป อาหารแพงดีกว่าอาหารถูกเสมอไหมคะ",
+      "thaiPhonetic": "ไอ อะ-กรี เน็กซ์ เควส-ชั่น อิซ เอ็กซ์-เพ็น-ซีฟ ฟูด ออล-เวย์ส เบ-เด้อร์ แดน ชีพ ฟูด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Not necessarily. Cheap food can be good too.",
+      "thai": "ไม่เสมอไปหรอก อาหารถูกก็อร่อยได้",
+      "thaiPhonetic": "นาท-เน-เซอะ-แซ-เรอะ-ลี่-ชีพ-ฟูด-แคน-บี-กู๊ด-ทู",
+      "acceptedAnswers": [
+        "not necessarily",
+        "no not necessarily",
+        "not necessarily better",
+        "no it isn't",
+        "not always",
+        "no not always",
+        "cheap food can be good",
+        "cheap food is good too"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-5",
+      "text": "Good answer! Now, a controversial one: Should students have phones in class?",
+      "thai": "ตอบได้ดีครับ ทีนี้เป็นเรื่องที่คนเห็นต่างกันมาก นักเรียนควรมีโทรศัพท์ในห้องเรียนไหม",
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ นาว อะ คาน-เทรอะ-เวอร์-เชิ่ล วัน ชูด สตู-เดิ้นท์ส แฮฟ โฟนส์ อิน แคลส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "No. Students should listen to the teacher.",
+      "thai": "ไม่ควร นักเรียนควรฟังครู",
+      "thaiPhonetic": "โน-สตู-เดิ้นท์ส-ชูด-ลิ-เซิ่น-ทู-เดอะ-ที-เช่อร์",
+      "acceptedAnswers": [
+        "no they shouldn't",
+        "no they should listen to the teacher",
+        "yes for learning",
+        "yes we can learn with them",
+        "no phones in class",
+        "yes but only for learning",
+        "only for learning",
+        "no they will play games"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "Interesting! Here is the last one. Many people run every morning. Why do you run?",
+      "thai": "น่าสนใจค่ะ คำถามสุดท้ายแล้ว หลายคนวิ่งทุกเช้า แล้วคุณวิ่งเพราะอะไรคะ",
+      "thaiPhonetic": "อิน-เทรส-ติ้ง เฮียร์ อิซ เดอะ แลสท์ วัน เม-นี่ พี-เพิ่ล รัน เอฟ-วรี มอร์-นิ่ง วาย ดู ยู รัน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "The main reason I run is to stay healthy.",
+      "thai": "เหตุผลหลักที่ฉันวิ่งคือเพื่อสุขภาพดี",
+      "thaiPhonetic": "เดอะ-เมน-รี-เซิ่น-ไอ-รัน-อิซ-ทู-สเตย์-เฮล-ธี่",
+      "acceptedAnswers": [
+        "the main reason is my health",
+        "the main reason is to stay healthy",
+        "my reason is my health",
+        "the reason is my health",
+        "to stay healthy",
+        "because it's fun",
+        "i want to be healthy",
+        "for my health",
+        "i run to stay healthy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-9",
+      "text": "Great answers! Thank you for calling. Now let's play a song!",
+      "thai": "ตอบได้เยี่ยมครับ ขอบคุณที่โทรมา ทีนี้มาฟังเพลงกัน",
+      "thaiPhonetic": "เกรท แอน-เซ่อร์ส แธงค์ ยู ฟอร์ คอล-ลิ่ง นาว เล็ทส์ เพลย์ อะ ซอง"
+    }
+  ]
+}

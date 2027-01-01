@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "024-a-friendly-debate",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to our debate! I'm the moderator. Which is the better pet, a cat or a dog?",
+      "thai": "ยินดีต้อนรับสู่การโต้วาทีจ้ะ ครูเป็นผู้ดำเนินรายการ สัตว์เลี้ยงแบบไหนดีกว่ากัน แมวหรือหมา",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ดิ-เบท ไอม์ เดอะ มา-เดอะ-เร-เท่อร์ วิช อิซ เดอะ เบ-เด้อร์ เพ็ท อะ แคท ออร์ อะ ด็อก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I think a dog is better.",
+      "thai": "ฉันคิดว่าหมาดีกว่า",
+      "thaiPhonetic": "ไอ-ธิงค์-อะ-ด็อก-อิซ-เบ-เด้อร์",
+      "acceptedAnswers": [
+        "a dog",
+        "a dog is better",
+        "a cat",
+        "i think dogs are better",
+        "i think cats are better",
+        "dogs are better",
+        "cats are better",
+        "i think a cat is better",
+        "dogs",
+        "cats"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "I have two cats, so maybe I'm biased! Why do you think so?",
+      "thai": "ฉันมีแมวสองตัว เลยอาจจะลำเอียงนะ ทำไมเธอถึงคิดแบบนั้นล่ะ",
+      "thaiPhonetic": "ไอ แฮฟ ทู แคทส์ โซ เมย์-บี ไอม์ ไบ-เอิสท์ วาย ดู ยู ธิงค์ โซ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Because they are friendly and fun.",
+      "thai": "เพราะพวกมันเป็นมิตรและสนุก",
+      "thaiPhonetic": "บี-คอส-เดย์-อาร์-เฟรนด์-ลี่-แอนด์-ฟัน",
+      "acceptedAnswers": [
+        "because they are friendly",
+        "they are friendly",
+        "because they're cute",
+        "they are cute",
+        "because they are fun",
+        "they are fun to play with",
+        "because they are clean",
+        "because they are quiet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "That sounds logical. On the other hand, a pet is a lot of work. What does it need every day?",
+      "thai": "ฟังดูมีเหตุผล แต่อีกมุมหนึ่ง เลี้ยงสัตว์ก็เหนื่อยนะ ทุกวันมันต้องการอะไรบ้าง",
+      "thaiPhonetic": "แดท ซาวนด์ส ลา-จิ-เคิ่ล อาน ดิ อัด-เธ่อร์ แฮนด์ อะ เพ็ท อิซ อะ ลาท อัฟ เวิร์ค วัท ดัส อิท นีด เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It needs food, water, and a walk.",
+      "thai": "มันต้องการอาหาร น้ำ และต้องพาไปเดินเล่น",
+      "thaiPhonetic": "อิท-นีดส์-ฟูด-วอ-เด้อร์-แอนด์-อะ-วอล์ค",
+      "acceptedAnswers": [
+        "food and water",
+        "it needs food and water",
+        "food",
+        "it needs a walk",
+        "food and a walk",
+        "it needs love",
+        "it needs food",
+        "food and love",
+        "water and food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Now we've heard both sides, and we can vote. The majority says dogs! Are you happy?",
+      "thai": "ตอนนี้เราฟังทั้งสองฝ่ายแล้ว มาโหวตกันได้ เสียงส่วนใหญ่เลือกหมาจ้ะ หนูดีใจไหม",
+      "thaiPhonetic": "นาว วีฟ เฮิร์ด โบธ ไซด์ส แอนด์ วี แคน โวท เดอะ เมอะ-จอ-ริ-ตี้ เซส ด็อกส์ อาร์ ยู แฮป-ปี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Yes! Now I want to get a puppy!",
+      "thai": "ดีใจสิ ตอนนี้ฉันอยากได้ลูกหมาแล้ว",
+      "thaiPhonetic": "เยส-นาว-ไอ-วานท์-ทู-เก็ท-อะ-พัพ-ปี้",
+      "acceptedAnswers": [
+        "yes i am",
+        "yes i'm happy",
+        "yes very happy",
+        "i'm so happy",
+        "no i'm not",
+        "no i like cats more",
+        "i want a puppy",
+        "yes i want a puppy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "That was a fun debate! I think you can persuade anyone!",
+      "thai": "โต้วาทีสนุกมากเลย ฉันว่าเธอโน้มน้าวใครก็ได้ทั้งนั้น",
+      "thaiPhonetic": "แดท วัซ อะ ฟัน ดิ-เบท ไอ ธิงค์ ยู แคน เพอร์-สเวด เอ-นี่-วัน"
+    }
+  ]
+}

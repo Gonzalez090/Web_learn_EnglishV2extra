@@ -1,0 +1,127 @@
+{
+  "stage": 7,
+  "lesson": "001-have-you-ever",
+  "characters": [
+    "friend-leo",
+    "coworker-ryan"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "I went to the sea last summer, and I saw so many dolphins! Do you have any questions for me?",
+      "thai": "ฉันไปทะเลมาเมื่อหน้าร้อน เห็นโลมาเยอะมากเลย มีอะไรจะถามฉันไหม",
+      "thaiPhonetic": "ไอ เว็นท์ ทู เดอะ ซี แลสท์ ซัม-เม่อร์ แอนด์ ไอ ซอ โซ เม-นี่ ดาล-ฟินส์ ดู ยู แฮฟ เอ-นี่ เควส-ชั่นส์ ฟอร์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Have you ever seen a whale in the sea?",
+      "thai": "เธอเคยเห็นวาฬในทะเลไหม",
+      "thaiPhonetic": "แฮฟ-ยู-เอฟ-เว่อร์-ซีน-อะ-เวล-อิน-เดอะ-ซี",
+      "acceptedAnswers": [
+        "have you ever seen a whale",
+        "have you ever seen a shark",
+        "have you ever seen a big shark",
+        "have you ever been on a boat",
+        "did you see a whale",
+        "did you see any whales",
+        "did you see a big whale"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "No, but I really want to! What about you? Is there anything you want to see one day?",
+      "thai": "ไม่เคย แต่อยากเห็นมากเลย แล้วเธอล่ะ มีอะไรที่อยากเห็นสักครั้งไหม",
+      "thaiPhonetic": "โน บัท ไอ เรีย-ลี่ วานท์ ทู วัท อะ-เบาท์ ยู อิซ แดร์ เอ-นี่-ธิง ยู วานท์ ทู ซี วัน เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I have never seen snow in my life.",
+      "thai": "ฉันไม่เคยเห็นหิมะมาก่อนเลยในชีวิต",
+      "thaiPhonetic": "ไอ-แฮฟ-เน-เว่อร์-ซีน-สโนว์-อิน-มาย-ไลฟ์",
+      "acceptedAnswers": [
+        "i have never seen snow",
+        "yes i have never seen snow",
+        "snow i have never seen it",
+        "i have never seen real snow",
+        "snow",
+        "yes snow",
+        "real snow",
+        "i want to see snow",
+        "yes i want to see snow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Me too! Ryan, you lived in Canada. Was there a lot of snow?",
+      "thai": "ฉันก็เหมือนกัน พี่ไรอัน พี่เคยอยู่แคนาดานี่นา หิมะเยอะไหมครับ",
+      "thaiPhonetic": "มี ทู ไร-เอิ้น ยู ลิฟด์ อิน แคน-เนอะ-ด้า วัซ แดร์ อะ ลาท อัฟ สโนว์"
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-6",
+      "text": "Yes, it snowed for months! I loved my life there. Where do you want to live one day?",
+      "thai": "เยอะสิ หิมะตกอยู่หลายเดือนเลย พี่ชอบชีวิตที่นั่นมาก แล้วเราล่ะ สักวันหนึ่งอยากไปอยู่ที่ไหน",
+      "thaiPhonetic": "เยส อิท สโนวด์ ฟอร์ มันธ์ส ไอ เลิฟด์ มาย ไลฟ์ แดร์ แวร์ ดู ยู วานท์ ทู ลิฟ วัน เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-7",
+      "text": "I want to live in a foreign country one day.",
+      "thai": "สักวันหนึ่งฉันอยากไปอยู่ต่างประเทศ",
+      "thaiPhonetic": "ไอ-วานท์-ทู-ลิฟ-อิน-อะ-ฟอ-เริ่น-คัน-ทรี่-วัน-เดย์",
+      "acceptedAnswers": [
+        "in a foreign country",
+        "i want to live in a foreign country",
+        "i'd love to live in a foreign country",
+        "in canada",
+        "in japan",
+        "in another country",
+        "i want to live in japan",
+        "i want to live in canada"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-8",
+      "text": "Guess what! My family will go to Canada to see the whales, and you can come with us! What do you say?",
+      "thai": "รู้ไหม ครอบครัวฉันจะไปดูวาฬที่แคนาดา แล้วเธอไปกับเราได้ด้วยนะ ว่าไง",
+      "thaiPhonetic": "เกส วัท มาย แฟม-มะ-ลี่ วิล โก ทู แคน-เนอะ-ด้า ทู ซี เดอะ เวลส์ แอนด์ ยู แคน คัม วิธ อัส วัท ดู ยู เซย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "Let's go! It's a once in a lifetime trip!",
+      "thai": "ไปกันเถอะ ทริปแบบนี้มีครั้งเดียวในชีวิต",
+      "thaiPhonetic": "เล็ทส์-โก-อิทส์-อะ-วันซ์-อิน-อะ-ไลฟ์-ไทม์-ทริป",
+      "acceptedAnswers": [
+        "it's a once in a lifetime trip",
+        "yes it's once in a lifetime",
+        "it's once in a lifetime",
+        "this is a once in a lifetime trip",
+        "yes let's go",
+        "let's go",
+        "yes please",
+        "of course",
+        "yes i want to go"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-10",
+      "text": "Yes! Pack a warm coat. Maybe we'll see snow, too!",
+      "thai": "เย้ เอาเสื้อโค้ตอุ่นๆ ไปด้วยนะ เราอาจได้เห็นหิมะด้วย",
+      "thaiPhonetic": "เยส แพ็ค อะ วอร์ม โค้ท เมย์-บี วีล ซี สโนว์ ทู"
+    }
+  ]
+}

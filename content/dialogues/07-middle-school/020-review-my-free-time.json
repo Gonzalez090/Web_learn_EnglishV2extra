@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "020-review-my-free-time",
+  "characters": [
+    "coworker-ryan",
+    "jogger-olivia"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-1",
+      "text": "Welcome to the hobby fair! That's a nice shelf. Where did you buy it?",
+      "thai": "ยินดีต้อนรับสู่งานแสดงงานอดิเรกครับ ชั้นวางของสวยจัง ซื้อมาจากที่ไหนครับ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ฮา-บี้ แฟร์ แดทส์ อะ ไนซ์ เชลฟ์ แวร์ ดิด ยู บาย อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "This shelf is my new DIY project. I made it!",
+      "thai": "ชั้นวางนี้เป็นงานทำเองชิ้นใหม่ ฉันทำเองเลยนะ",
+      "thaiPhonetic": "ดิส-เชลฟ์-อิซ-มาย-นู-ดี-ไอ-วาย-พรา-เจ็คท์-ไอ-เมด-อิท",
+      "acceptedAnswers": [
+        "it's my diy project",
+        "this is my diy project",
+        "it's my new diy project",
+        "i made it it's a diy project",
+        "i made it",
+        "i didn't buy it",
+        "i made it myself",
+        "i made this shelf"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "coworker-ryan",
+      "id": "turn-3",
+      "text": "Wow! I made something, too. This is my first animation. What do you think?",
+      "thai": "ว้าว ผมก็ทำอะไรมาเหมือนกัน นี่คือแอนิเมชันเรื่องแรกของผม คิดว่าเป็นยังไงครับ",
+      "thaiPhonetic": "ว้าว ไอ เมด ซัม-ธิง ทู ดิส อิซ มาย เฟิร์สท์ แอ-นิ-เม-ชั่น วัท ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's so cute! I love the cat.",
+      "thai": "น่ารักมาก ฉันชอบแมวตัวนั้น",
+      "thaiPhonetic": "อิทส์-โซ-คิวท์-ไอ-เลิฟ-เดอะ-แคท",
+      "acceptedAnswers": [
+        "it's so cute",
+        "it's cute",
+        "i love the cat",
+        "i love it",
+        "it's very funny",
+        "it's funny",
+        "it's great",
+        "it looks great"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-5",
+      "text": "Hi! My passion is yoga, and my class starts now. Is this your first time?",
+      "thai": "สวัสดีค่ะ พี่หลงใหลโยคะมาก คลาสของพี่กำลังจะเริ่มแล้ว นี่เป็นครั้งแรกของเราไหมคะ",
+      "thaiPhonetic": "ไฮ มาย แพช-ชั่น อิซ โย-ก้า แอนด์ มาย แคลส สตาร์ทส์ นาว อิซ ดิส ยัวร์ เฟิร์สท์ ไทม์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Please go slowly. I'm still a beginner.",
+      "thai": "ช้าๆ หน่อยนะ ฉันยังเป็นมือใหม่อยู่",
+      "thaiPhonetic": "พลีส-โก-สโลว์-ลี่-ไอม์-สติล-อะ-บิ-กิน-เน่อร์",
+      "acceptedAnswers": [
+        "yes i'm a beginner",
+        "i'm still a beginner",
+        "i'm a beginner",
+        "yes i'm just a beginner",
+        "yes it is",
+        "yes it's my first time",
+        "please go slowly",
+        "yes please go slowly",
+        "it's my first time"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-7",
+      "text": "You did so well! Yoga is part of my morning routine. What do you do every morning?",
+      "thai": "ทำได้ดีมากค่ะ โยคะเป็นกิจวัตรตอนเช้าของพี่ แล้วทุกเช้าเราทำอะไรบ้างคะ",
+      "thaiPhonetic": "ยู ดิด โซ เวล โย-ก้า อิซ พาร์ท อัฟ มาย มอร์-นิ่ง รู-ทีน วัท ดู ยู ดู เอฟ-วรี มอร์-นิ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I eat breakfast and walk to school.",
+      "thai": "ฉันกินข้าวเช้าแล้วเดินไปโรงเรียน",
+      "thaiPhonetic": "ไอ-อีท-เบร็ค-ฟัสท์-แอนด์-วอล์ค-ทู-สคูล",
+      "acceptedAnswers": [
+        "i eat breakfast",
+        "i walk to school",
+        "i eat breakfast and go to school",
+        "i take a shower",
+        "i brush my teeth",
+        "i get up at six",
+        "i go for a walk",
+        "i have breakfast",
+        "i go to school"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "jogger-olivia",
+      "id": "turn-9",
+      "text": "That's a good way to start the day! Come back next week!",
+      "thai": "เป็นการเริ่มวันที่ดีเลยค่ะ อาทิตย์หน้ามาอีกนะ",
+      "thaiPhonetic": "แดทส์ อะ กู๊ด เวย์ ทู สตาร์ท เดอะ เดย์ คัม แบ็ค เน็กซ์ วีค"
+    }
+  ]
+}

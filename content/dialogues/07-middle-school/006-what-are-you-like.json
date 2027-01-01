@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "006-what-are-you-like",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Today, let's learn about each other! You go first. Do you like big parties?",
+      "thai": "วันนี้มาทำความรู้จักกันดีกว่า หนูเริ่มก่อนนะ หนูชอบงานปาร์ตี้ใหญ่ๆ ไหมจ๊ะ",
+      "thaiPhonetic": "ทู-เดย์ เล็ทส์ เลิร์น อะ-เบาท์ อีช อัด-เธ่อร์ ยู โก เฟิร์สท์ ดู ยู ไลค์ บิ๊ก พาร์-ตี้ส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm an introvert, so I like to stay home and read.",
+      "thai": "ฉันเป็นคนเก็บตัว เลยชอบอยู่บ้านอ่านหนังสือ",
+      "thaiPhonetic": "ไอม์-แอน-อิน-โทร-เวิร์ท-โซ-ไอ-ไลค์-ทู-สเตย์-โฮม-แอนด์-รีด",
+      "acceptedAnswers": [
+        "no i'm an introvert",
+        "i'm an introvert",
+        "not really i'm an introvert",
+        "i think i'm an introvert",
+        "no i like to stay home",
+        "no i don't",
+        "not really",
+        "no i like to read at home",
+        "i like to stay home"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "I like quiet days, too. Now, I need help with the school fair. Who should I ask?",
+      "thai": "ครูก็ชอบวันเงียบๆ เหมือนกัน ทีนี้ครูอยากได้คนช่วยงานโรงเรียน ครูควรขอให้ใครช่วยดีจ๊ะ",
+      "thaiPhonetic": "ไอ ไลค์ ไคว-เอ็ท เดย์ส ทู นาว ไอ นีด เฮลพ์ วิธ เดอะ สคูล แฟร์ ฮู ชูด ไอ แอสก์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Ask Noah to help. He is always reliable.",
+      "thai": "ขอให้โนอาห์ช่วยสิ เขาพึ่งพาได้เสมอ",
+      "thaiPhonetic": "แอสก์-โน-อาห์-ทู-เฮลพ์-ฮี-อิซ-ออล-เวย์ส-ริ-ไล-เออะ-เบิ้ล",
+      "acceptedAnswers": [
+        "noah is reliable",
+        "ask noah he is reliable",
+        "noah he's very reliable",
+        "noah because he is reliable",
+        "noah",
+        "ask noah",
+        "you should ask noah",
+        "noah can help",
+        "you can ask noah",
+        "noah can help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Sure, I can help! I painted this for the fair, but it's not very good, is it?",
+      "thai": "ได้เลยครับ ผมช่วยได้ ฉันวาดรูปนี้ไว้สำหรับงานด้วย แต่มันไม่ค่อยสวยใช่ไหม",
+      "thaiPhonetic": "ชัวร์ ไอ แคน เฮลพ์ ไอ เพน-ทิด ดิส ฟอร์ เดอะ แฟร์ บัท อิทส์ นาท เว-รี่ กู๊ด อิซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Don't be modest! Your painting is beautiful.",
+      "thai": "ไม่ต้องถ่อมตัวหรอก ภาพวาดของเธอสวยมาก",
+      "thaiPhonetic": "โดนท์-บี-มา-ดิสท์-ยัวร์-เพน-ติ้ง-อิซ-บิว-ที-ฟูล",
+      "acceptedAnswers": [
+        "don't be modest",
+        "you are too modest",
+        "don't be so modest",
+        "you are so modest",
+        "it's beautiful",
+        "it's very good",
+        "your painting is beautiful",
+        "i love it",
+        "yes it is"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "You're so kind! Our team has a big game tomorrow. Do you think we can win?",
+      "thai": "เธอใจดีจัง พรุ่งนี้ทีมเรามีแข่งนัดใหญ่ เธอว่าเราจะชนะไหม",
+      "thaiPhonetic": "ยัวร์ โซ ไคนด์ อาวร์ ทีม แฮส อะ บิ๊ก เกม ทู-มา-โร่ว ดู ยู ธิงค์ วี แคน วิน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'm optimistic. I think we will win!",
+      "thai": "ฉันมองโลกในแง่ดี ฉันว่าเราจะชนะ",
+      "thaiPhonetic": "ไอม์-อาพ-ทิ-มิส-ติค-ไอ-ธิงค์-วี-วิล-วิน",
+      "acceptedAnswers": [
+        "yes i'm optimistic",
+        "i'm optimistic",
+        "yes i feel optimistic",
+        "i'm optimistic about it",
+        "yes we can",
+        "yes i think we will win",
+        "yes we will win",
+        "i think we can win",
+        "i think so"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "I love that! You two make a great team.",
+      "thai": "ครูชอบจัง หนูสองคนเป็นทีมที่ดีมากเลยจ้ะ",
+      "thaiPhonetic": "ไอ เลิฟ แดท ยู ทู เมค อะ เกรท ทีม"
+    }
+  ]
+}

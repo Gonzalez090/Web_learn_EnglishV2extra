@@ -1,0 +1,119 @@
+{
+  "stage": 7,
+  "lesson": "009-strong-and-weak-points",
+  "characters": [
+    "classmate-noah",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Let's make our school film! I'm a perfectionist, so I'll check everything. What do you want to do?",
+      "thai": "มาทำหนังของโรงเรียนกันเถอะ ฉันชอบให้ทุกอย่างสมบูรณ์แบบ ฉันจะคอยตรวจทุกอย่างเอง เธออยากทำอะไร",
+      "thaiPhonetic": "เล็ทส์ เมค อาวร์ สคูล ฟิล์ม ไอม์ อะ เพอร์-เฟ็ค-ชั่น-นิสท์ โซ ไอล์ เช็ค เอฟ-วรี-ธิง วัท ดู ยู วานท์ ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want to hold the camera.",
+      "thai": "ฉันอยากถือกล้อง",
+      "thaiPhonetic": "ไอ-วานท์-ทู-โฮลด์-เดอะ-แคม-เมอ-ร่า",
+      "acceptedAnswers": [
+        "i can hold the camera",
+        "hold the camera",
+        "i want to film",
+        "i want to be an actor",
+        "i can write the story",
+        "i want to write the story",
+        "i can act",
+        "i want to act"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Good, because I'm so clumsy! I dropped my phone twice today. What can I do in the film?",
+      "thai": "ดีเลย เพราะฉันซุ่มซ่ามมาก วันนี้ทำโทรศัพท์หล่นตั้งสองรอบ ฉันทำอะไรในหนังได้บ้าง",
+      "thaiPhonetic": "กู๊ด บี-คอส ไอม์ โซ คลัม-ซี่ ไอ ดราพท์ มาย โฟน ทไวซ์ ทู-เดย์ วัท แคน ไอ ดู อิน เดอะ ฟิล์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "You can be the actor. You're so funny!",
+      "thai": "เธอเป็นนักแสดงได้ เธอตลกมากเลย",
+      "thaiPhonetic": "ยู-แคน-บี-ดิ-แอค-เท่อร์-ยัวร์-โซ-ฟัน-นี่",
+      "acceptedAnswers": [
+        "you can be the actor",
+        "be the actor",
+        "you can act",
+        "you can tell jokes",
+        "you can be the star",
+        "you should be the actor",
+        "you can write the jokes",
+        "you can sing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Yes, Leo has a great sense of humor! And I'm absent-minded. What time do we meet tomorrow?",
+      "thai": "ใช่ ลีโอมีอารมณ์ขันมาก ส่วนฉันก็ขี้ลืม พรุ่งนี้เรานัดกันกี่โมงนะ",
+      "thaiPhonetic": "เยส ลี-โอ แฮส อะ เกรท เซ็นส์ อัฟ ฮิว-เม่อร์ แอนด์ ไอม์ แอบ-เซ่นท์-ไมน์-ดิด วัท ไทม์ ดู วี มีท ทู-มา-โร่ว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We meet at nine in front of the library.",
+      "thai": "เรานัดกันเก้าโมงหน้าห้องสมุด",
+      "thaiPhonetic": "วี-มีท-แอท-ไนน์-อิน-ฟรันท์-อัฟ-เดอะ-ไล-เบร-รี่",
+      "acceptedAnswers": [
+        "at nine",
+        "at nine o'clock",
+        "we meet at nine",
+        "at nine in front of the library",
+        "nine in the morning",
+        "tomorrow at nine",
+        "at ten",
+        "we meet at ten"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "I always procrastinate, but not this time! I'm determined to learn my lines tonight. Can you help me?",
+      "thai": "ฉันชอบผัดวันประกันพรุ่ง แต่ครั้งนี้ไม่แล้ว ฉันตั้งใจแน่วแน่ว่าคืนนี้จะจำบทให้ได้ เธอช่วยฉันได้ไหม",
+      "thaiPhonetic": "ไอ ออล-เวย์ส โพร-แครส-ทิ-เนท บัท นาท ดิส ไทม์ ไอม์ ดิ-เทอร์-มินด์ ทู เลิร์น มาย ไลน์ส ทู-ไนท์ แคน ยู เฮลพ์ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Sure! Let's practice after school.",
+      "thai": "ได้เลย มาซ้อมกันหลังเลิกเรียนนะ",
+      "thaiPhonetic": "ชัวร์-เล็ทส์-แพร็ค-ทิส-แอฟ-เท่อร์-สคูล",
+      "acceptedAnswers": [
+        "sure",
+        "yes i can",
+        "of course",
+        "sure let's practice",
+        "let's practice after school",
+        "yes let's practice together",
+        "let's practice together",
+        "sorry i'm busy tonight",
+        "yes i can help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Our film will be the best one in the school!",
+      "thai": "หนังของเราจะต้องดีที่สุดในโรงเรียนแน่",
+      "thaiPhonetic": "อาวร์ ฟิล์ม วิล บี เดอะ เบสท์ วัน อิน เดอะ สคูล"
+    }
+  ]
+}

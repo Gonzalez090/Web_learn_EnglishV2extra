@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "015-review-friendship",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the school advice corner! The first letter asks, what makes a good friend?",
+      "thai": "ยินดีต้อนรับสู่มุมให้คำปรึกษาของโรงเรียนจ้ะ จดหมายฉบับแรกถามว่า เพื่อนที่ดีเป็นยังไง",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ สคูล แอด-ไวซ์ คอร์-เน่อร์ เดอะ เฟิร์สท์ เล็ท-เท่อร์ แอสก์ส วัท เมคส์ อะ กู๊ด เฟรนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "A good friend is loyal and never leaves you.",
+      "thai": "เพื่อนที่ดีจะซื่อสัตย์และไม่ทิ้งเราไปไหน",
+      "thaiPhonetic": "อะ-กู๊ด-เฟรนด์-อิซ-ลอย-เอิ้ล-แอนด์-เน-เว่อร์-ลีฟส์-ยู",
+      "acceptedAnswers": [
+        "a good friend is loyal",
+        "someone loyal",
+        "a loyal person",
+        "a good friend is always loyal",
+        "someone kind",
+        "someone who is kind",
+        "a kind person",
+        "someone who helps you",
+        "a good friend helps you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Next letter! A girl says her friend started a rumor about her. What should she do?",
+      "thai": "ฉบับต่อไป มีเด็กผู้หญิงบอกว่าเพื่อนปล่อยข่าวลือเรื่องเธอ เธอควรทำยังไงดี",
+      "thaiPhonetic": "เน็กซ์ เล็ท-เท่อร์ อะ เกิร์ล เซส เฮอร์ เฟรนด์ สตาร์-ทิด อะ รู-เม่อร์ อะ-เบาท์ เฮอร์ วัท ชูด ชี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She should ask her friend why.",
+      "thai": "เธอควรถามเพื่อนว่าทำไม",
+      "thaiPhonetic": "ชี-ชูด-แอสก์-เฮอร์-เฟรนด์-วาย",
+      "acceptedAnswers": [
+        "ask her friend why",
+        "she should talk to her friend",
+        "talk to her friend",
+        "she should talk to her",
+        "she should tell a teacher",
+        "tell a teacher",
+        "she should ask why",
+        "find a new friend",
+        "she should find a new friend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "I agree. This boy feels left out, and he eats lunch alone every day. What can he do?",
+      "thai": "ครูเห็นด้วย เด็กผู้ชายคนนี้รู้สึกไม่มีใครเอาเข้ากลุ่ม กินข้าวเที่ยงคนเดียวทุกวัน เขาทำอะไรได้บ้าง",
+      "thaiPhonetic": "ไอ อะ-กรี ดิส บอย ฟีลส์ เล็ฟท์ เอาท์ แอนด์ ฮี อีทส์ ลันช์ อะ-โลน เอฟ-วรี เดย์ วัท แคน ฮี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "He can join a club after school.",
+      "thai": "เขาเข้าชมรมหลังเลิกเรียนได้",
+      "thaiPhonetic": "ฮี-แคน-จอยน์-อะ-คลับ-แอฟ-เท่อร์-สคูล",
+      "acceptedAnswers": [
+        "join a club",
+        "he can join a club",
+        "he should join a club",
+        "he can say hi to someone",
+        "say hi to someone",
+        "he can sit with us",
+        "he can eat with us",
+        "talk to someone new",
+        "he should talk to someone new"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Good answer! But you look sad. Are you still thinking about the fight with your friend?",
+      "thai": "ตอบดีมาก แต่เธอดูเศร้านะ ยังคิดเรื่องที่ทะเลาะกับเพื่อนอยู่เหรอ",
+      "thaiPhonetic": "กู๊ด แอน-เซ่อร์ บัท ยู ลุค แซด อาร์ ยู สติล ธิง-กิ้ง อะ-เบาท์ เดอะ ไฟท์ วิธ ยัวร์ เฟรนด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to patch things up with my best friend.",
+      "thai": "ฉันอยากคืนดีกับเพื่อนสนิท",
+      "thaiPhonetic": "ไอ-วานท์-ทู-แพทช์-ธิงส์-อัพ-วิธ-มาย-เบสท์-เฟรนด์",
+      "acceptedAnswers": [
+        "yes i want to patch things up",
+        "i want to patch things up",
+        "how can i patch things up",
+        "yes i need to patch things up",
+        "yes i am",
+        "yes i miss my friend",
+        "yes i feel bad",
+        "yes i want to say sorry",
+        "i want to say sorry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Then write a kind letter tonight. I'm sure it will help!",
+      "thai": "งั้นคืนนี้เขียนจดหมายดีๆ ไปหาเพื่อนนะ ครูว่าต้องช่วยได้แน่",
+      "thaiPhonetic": "เด็น ไรท์ อะ ไคนด์ เล็ท-เท่อร์ ทู-ไนท์ ไอม์ ชัวร์ อิท วิล เฮลพ์"
+    }
+  ]
+}

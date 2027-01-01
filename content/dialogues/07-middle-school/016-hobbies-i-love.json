@@ -1,0 +1,124 @@
+{
+  "stage": 7,
+  "lesson": "016-hobbies-i-love",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to club day! We have so many clubs here. What are you looking for?",
+      "thai": "ยินดีต้อนรับสู่วันชมรมจ้ะ ที่นี่มีชมรมเยอะมากเลย หนูกำลังมองหาอะไรอยู่จ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู คลับ เดย์ วี แฮฟ โซ เม-นี่ คลับส์ เฮียร์ วัท อาร์ ยู ลุค-กิ้ง ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I want to take up a new hobby this year.",
+      "thai": "ปีนี้ฉันอยากเริ่มงานอดิเรกใหม่",
+      "thaiPhonetic": "ไอ-วานท์-ทู-เทค-อัพ-อะ-นู-ฮา-บี้-ดิส-เยียร์",
+      "acceptedAnswers": [
+        "i want to take up a new hobby",
+        "i'd like to take up a hobby",
+        "i want to take up yoga",
+        "i want to take up a hobby",
+        "a new hobby",
+        "i'm looking for a new hobby",
+        "i want a new hobby",
+        "something fun",
+        "a fun club"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "There is a book club by the window. Do you read a lot?",
+      "thai": "มีชมรมหนังสืออยู่ข้างหน้าต่างนะ หนูอ่านหนังสือเยอะไหมจ๊ะ",
+      "thaiPhonetic": "แดร์ อิซ อะ บุค คลับ บาย เดอะ วิน-โดว์ ดู ยู รีด อะ ลาท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm a bookworm. I read two books a week.",
+      "thai": "ฉันเป็นหนอนหนังสือ อ่านอาทิตย์ละสองเล่ม",
+      "thaiPhonetic": "ไอม์-อะ-บุค-เวิร์ม-ไอ-รีด-ทู-บุคส์-อะ-วีค",
+      "acceptedAnswers": [
+        "yes i'm a bookworm",
+        "i'm a bookworm",
+        "yes i'm a real bookworm",
+        "i'm a big bookworm",
+        "yes i do",
+        "yes i read a lot",
+        "yes i read every day",
+        "yes i love books",
+        "yes two books a week",
+        "no not really"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Come and see my table, too! We have a big telescope. Do you like the night sky?",
+      "thai": "มาดูโต๊ะของฉันด้วยสิ เรามีกล้องดูดาวอันใหญ่ เธอชอบท้องฟ้าตอนกลางคืนไหม",
+      "thaiPhonetic": "คัม แอนด์ ซี มาย เท-เบิ้ล ทู วี แฮฟ อะ บิ๊ก เท-ละ-สโคป ดู ยู ไลค์ เดอะ ไนท์ สกาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I love astronomy. I watch the stars every night.",
+      "thai": "ฉันชอบดาราศาสตร์ ดูดาวทุกคืนเลย",
+      "thaiPhonetic": "ไอ-เลิฟ-อะ-สทรา-เนอะ-มี่-ไอ-วาช-เดอะ-สตาร์ส-เอฟ-วรี-ไนท์",
+      "acceptedAnswers": [
+        "yes i love astronomy",
+        "i love astronomy",
+        "yes astronomy is fun",
+        "astronomy is my hobby",
+        "yes i love stars",
+        "yes i love the stars",
+        "yes i watch the stars",
+        "i watch the stars every night",
+        "yes very much"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Then join our club! And I love your robot costume. Did you buy it?",
+      "thai": "งั้นมาเข้าชมรมเราสิ แล้วฉันชอบชุดหุ่นยนต์ของเธอมากเลย ซื้อมาเหรอ",
+      "thaiPhonetic": "เด็น จอยน์ อาวร์ คลับ แอนด์ ไอ เลิฟ ยัวร์ โร-บาท คาส-ทูม ดิด ยู บาย อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I made this costume for the cosplay contest.",
+      "thai": "ฉันทำชุดนี้ไว้ประกวดคอสเพลย์",
+      "thaiPhonetic": "ไอ-เมด-ดิส-คาส-ทูม-ฟอร์-เดอะ-คาส-เพลย์-คาน-เทสท์",
+      "acceptedAnswers": [
+        "no i made it for cosplay",
+        "it's for cosplay",
+        "it's for the cosplay contest",
+        "no it's my cosplay costume",
+        "no i made it",
+        "no i made it myself",
+        "i made it",
+        "i made it myself",
+        "i made this costume",
+        "no my mom helped me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Amazing! I hope you win the contest!",
+      "thai": "สุดยอดเลย ขอให้ชนะการประกวดนะ",
+      "thaiPhonetic": "อะ-เม-ซิ่ง ไอ โฮพ ยู วิน เดอะ คาน-เทสท์"
+    }
+  ]
+}

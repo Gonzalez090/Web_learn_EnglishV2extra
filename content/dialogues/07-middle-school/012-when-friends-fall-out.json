@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "012-when-friends-fall-out",
+  "characters": [
+    "friend-leo",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Noah is giving me the silent treatment! He didn't talk to me all week. What should I do?",
+      "thai": "โนอาห์ไม่ยอมพูดกับฉันเลย เงียบใส่ฉันทั้งสัปดาห์ ฉันควรทำยังไงดี",
+      "thaiPhonetic": "โน-อาห์ อิซ กิฟ-วิ่ง มี เดอะ ไซ-เลิ่นท์ ทรีท-เมินท์ ฮี ดิด-เดินท์ ทอล์ค ทู มี ออล วีค วัท ชูด ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You should talk to him first.",
+      "thai": "เธอควรไปคุยกับเขาก่อน",
+      "thaiPhonetic": "ยู-ชูด-ทอล์ค-ทู-ฮิม-เฟิร์สท์",
+      "acceptedAnswers": [
+        "talk to him",
+        "you should talk to noah",
+        "you should talk to him",
+        "just talk to him",
+        "ask him why",
+        "you should ask him why",
+        "say sorry to him",
+        "call him",
+        "you should call him",
+        "send him a message"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "There is a rumor that I called him lazy. I never said that! Do you believe me?",
+      "thai": "มีข่าวลือว่าฉันว่าเขาขี้เกียจ ฉันไม่เคยพูดแบบนั้นเลย เธอเชื่อฉันไหม",
+      "thaiPhonetic": "แดร์ อิซ อะ รู-เม่อร์ แดท ไอ คอลด์ ฮิม เล-ซี่ ไอ เน-เว่อร์ เซด แดท ดู ยู บิ-ลีฟ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Yes, I do. You are always kind to him.",
+      "thai": "เชื่อสิ เธอใจดีกับเขาตลอด",
+      "thaiPhonetic": "เยส-ไอ-ดู-ยู-อาร์-ออล-เวย์ส-ไคนด์-ทู-ฮิม",
+      "acceptedAnswers": [
+        "yes i do",
+        "yes i believe you",
+        "i believe you",
+        "of course i do",
+        "of course",
+        "of course i believe you",
+        "yes you are always kind",
+        "yes you are a good friend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Leo, I'm sorry I ignored your messages. Everyone told me that story! Who started it?",
+      "thai": "ลีโอ ขอโทษนะที่ฉันเมินข้อความของเธอ ใครๆ ก็เล่าเรื่องนั้นให้ฉันฟัง ใครเป็นคนเริ่มกันนะ",
+      "thaiPhonetic": "ลี-โอ ไอม์ ซา-รี่ ไอ อิก-นอร์ด ยัวร์ เม-ซิ-จิซ เอฟ-วรี-วัน โทลด์ มี แดท สตอ-รี่ ฮู สตาร์-ทิด อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I don't know, but it isn't true.",
+      "thai": "ไม่รู้สิ แต่มันไม่จริงนะ",
+      "thaiPhonetic": "ไอ-โดนท์-โน-บัท-อิท-อิซ-เซินท์-ทรู",
+      "acceptedAnswers": [
+        "i don't know",
+        "i have no idea",
+        "no one knows",
+        "i don't know but it's not true",
+        "it isn't true",
+        "it's not true",
+        "we don't know",
+        "i'm not sure",
+        "nobody knows"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "So it was just a misunderstanding! I don't want to hold a grudge. What should we do now?",
+      "thai": "งั้นก็แค่เข้าใจผิดกัน ฉันไม่อยากโกรธแค้นกันหรอก เราทำอะไรกันต่อดี",
+      "thaiPhonetic": "โซ อิท วัซ จัสท์ อะ มิส-อัน-เด้อร์-สแตน-ดิ้ง ไอ โดนท์ วานท์ ทู โฮลด์ อะ กรัดจ์ วัท ชูด วี ดู นาว"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Let's go and get ice cream together.",
+      "thai": "ไปกินไอศกรีมด้วยกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โก-แอนด์-เก็ท-ไอซ์-ครีม-ทู-เก็ด-เธ่อร์",
+      "acceptedAnswers": [
+        "let's get ice cream",
+        "let's go get ice cream",
+        "let's play together",
+        "let's be friends again",
+        "you can be friends again",
+        "shake hands",
+        "let's eat ice cream",
+        "let's play a game"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Great idea! And no more gossip, okay?",
+      "thai": "ความคิดดี แล้วเลิกซุบซิบนินทากันนะ โอเคไหม",
+      "thaiPhonetic": "เกรท ไอ-เดีย แอนด์ โน มอร์ กาส-ซิพ โอ-เค"
+    }
+  ]
+}

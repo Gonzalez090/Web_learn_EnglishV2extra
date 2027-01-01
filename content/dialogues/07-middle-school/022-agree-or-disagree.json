@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "022-agree-or-disagree",
+  "characters": [
+    "dad-tom",
+    "mom-emma",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "We have a holiday tomorrow! Should we go to the beach?",
+      "thai": "พรุ่งนี้เป็นวันหยุด เราไปทะเลกันดีไหม",
+      "thaiPhonetic": "วี แฮฟ อะ ฮาล-ลิ-เดย์ ทู-มา-โร่ว ชูด วี โก ทู เดอะ บีช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "It depends on the weather. If it's sunny, let's go.",
+      "thai": "แล้วแต่อากาศนะ ถ้าแดดออกก็ไปกัน",
+      "thaiPhonetic": "อิท-ดิ-เพ็นด์ส-อาน-เดอะ-เว็ด-เธ่อร์-อิฟ-อิทส์-ซัน-นี่-เล็ทส์-โก",
+      "acceptedAnswers": [
+        "it depends on the weather",
+        "it depends",
+        "maybe it depends on the weather",
+        "yes but it depends on the weather",
+        "if it's sunny",
+        "yes if it's sunny",
+        "if it's sunny let's go",
+        "maybe",
+        "let's check the weather"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "The news says it will be sunny! And if we go by train, we can sleep on the way.",
+      "thai": "ข่าวบอกว่าแดดจะออกนะ แล้วถ้านั่งรถไฟไป เราก็หลับระหว่างทางได้ด้วย",
+      "thaiPhonetic": "เดอะ นูซ เซส อิท วิล บี ซัน-นี่ แอนด์ อิฟ วี โก บาย เทรน วี แคน สลีพ อาน เดอะ เวย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "That's a good point. I didn't think of that.",
+      "thai": "ประเด็นดีนะ ฉันไม่ได้นึกถึงเลย",
+      "thaiPhonetic": "แดทส์-อะ-กู๊ด-พอยท์-ไอ-ดิด-เดินท์-ธิงค์-อัฟ-แดท",
+      "acceptedAnswers": [
+        "that's a good point",
+        "good point",
+        "oh good point",
+        "yes that's a good point",
+        "good point mom",
+        "i didn't think of that",
+        "that's true",
+        "you're right",
+        "yes let's take the train"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "They sell fried spiders at the beach market! Do you want to eat one with me?",
+      "thai": "ที่ตลาดริมทะเลมีแมงมุมทอดขายด้วย อยากกินกับผมสักตัวไหม",
+      "thaiPhonetic": "เดย์ เซล ฟรายด์ สไป-เด้อร์ส แอท เดอะ บีช มาร์-เก็ท ดู ยู วานท์ ทู อีท วัน วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "No way! I will never eat a spider!",
+      "thai": "ไม่มีทาง ฉันไม่มีวันกินแมงมุมเด็ดขาด",
+      "thaiPhonetic": "โน-เวย์-ไอ-วิล-เน-เว่อร์-อีท-อะ-สไป-เด้อร์",
+      "acceptedAnswers": [
+        "no way",
+        "no way max",
+        "no way never",
+        "no way i hate spiders",
+        "no thank you",
+        "never",
+        "i hate spiders",
+        "i will never eat a spider",
+        "no spiders for me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-7",
+      "text": "Ha! Okay, the beach it is. Now, I cooked dinner tonight, so I don't want to wash the dishes!",
+      "thai": "ฮ่าๆ ตกลงไปทะเลกัน ทีนี้คืนนี้พ่อทำกับข้าวแล้ว พ่อไม่อยากล้างจานนะ",
+      "thaiPhonetic": "ฮา โอ-เค เดอะ บีช อิท อิซ นาว ไอ คุกท์ ดิน-เน่อร์ ทู-ไนท์ โซ ไอ โดนท์ วานท์ ทู วาช เดอะ ดิช-ชิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Fair enough. You cooked, so I'll wash the dishes.",
+      "thai": "ก็แฟร์ดี เธอทำอาหาร งั้นฉันล้างจานเอง",
+      "thaiPhonetic": "แฟร์-อิ-นัฟ-ยู-คุกท์-โซ-ไอล์-วาช-เดอะ-ดิช-ชิส",
+      "acceptedAnswers": [
+        "fair enough",
+        "okay fair enough",
+        "that's fair enough",
+        "fair enough dad",
+        "okay i'll do it",
+        "i'll wash the dishes",
+        "i'll do it",
+        "okay i'll wash them",
+        "i can wash them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "Thank you! Then let's pack our bags for the beach.",
+      "thai": "ขอบใจจ้ะ งั้นไปจัดกระเป๋าไปทะเลกัน",
+      "thaiPhonetic": "แธงค์ ยู เด็น เล็ทส์ แพ็ค อาวร์ แบ็กส์ ฟอร์ เดอะ บีช"
+    }
+  ]
+}

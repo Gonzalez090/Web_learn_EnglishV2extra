@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "002-so-far-in-my-life",
+  "characters": [
+    "mom-emma",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Do your homework before you watch TV, okay?",
+      "thai": "ทำการบ้านก่อนดูทีวีนะลูก",
+      "thaiPhonetic": "ดู ยัวร์ โฮม-เวิร์ค บิ-ฟอร์ ยู วาช ที-วี โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I have already finished my homework, Mom.",
+      "thai": "หนูทำการบ้านเสร็จแล้วค่ะแม่",
+      "thaiPhonetic": "ไอ-แฮฟ-ออล-เร-ดี้-ฟิน-นิชท์-มาย-โฮม-เวิร์ค-มาม",
+      "acceptedAnswers": [
+        "i already finished it",
+        "i have already finished it",
+        "i already did it",
+        "it's already done",
+        "i have already done my homework",
+        "i finished it",
+        "i finished my homework",
+        "i did it",
+        "it's done",
+        "i'm done mom"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Well done! We leave for Grandma's house early tomorrow. Is your bag ready?",
+      "thai": "เก่งมากจ้ะ พรุ่งนี้เราจะออกไปบ้านยายแต่เช้านะ จัดกระเป๋าเสร็จหรือยัง",
+      "thaiPhonetic": "เวล ดัน วี ลีฟ ฟอร์ แกรน-ม่าส์ เฮาส์ เออร์-ลี่ ทู-มา-โร่ว อิซ ยัวร์ แบ็ก เร็ด-ดี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I haven't packed my bag for the trip yet.",
+      "thai": "ฉันยังไม่ได้จัดกระเป๋าไปเที่ยวเลย",
+      "thaiPhonetic": "ไอ-แฮฟ-เวิ่นท์-แพ็คท์-มาย-แบ็ก-ฟอร์-เดอะ-ทริป-เย็ท",
+      "acceptedAnswers": [
+        "not yet",
+        "no not yet",
+        "i haven't packed yet",
+        "i haven't packed my bag yet",
+        "it's not ready yet",
+        "no it isn't",
+        "i will do it now",
+        "i'll pack it now",
+        "i need more time"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-5",
+      "text": "Welcome, my dear! Your mom told me that you made dinner last night. Is that true?",
+      "thai": "มาแล้วเหรอหลานรัก แม่บอกยายว่าเมื่อคืนหลานทำมื้อเย็นเอง จริงเหรอจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม มาย เดียร์ ยัวร์ มาม โทลด์ มี แดท ยู เมด ดิน-เน่อร์ แลสท์ ไนท์ อิซ แดท ทรู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I cooked dinner for the first time last night.",
+      "thai": "เมื่อคืนฉันทำอาหารเย็นเป็นครั้งแรก",
+      "thaiPhonetic": "ไอ-คุกท์-ดิน-เน่อร์-ฟอร์-เดอะ-เฟิร์สท์-ไทม์-แลสท์-ไนท์",
+      "acceptedAnswers": [
+        "yes for the first time",
+        "i cooked for the first time",
+        "yes i cooked for the first time",
+        "i made dinner for the first time",
+        "yes it's true",
+        "yes i did",
+        "yes i made dinner",
+        "yes i cooked dinner"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "I'm so proud of you! And what do you want to do at school this year?",
+      "thai": "ยายภูมิใจในตัวหลานมากเลย แล้วปีนี้ที่โรงเรียนอยากทำอะไรจ๊ะ",
+      "thaiPhonetic": "ไอม์ โซ พราวด์ อัฟ ยู แอนด์ วัท ดู ยู วานท์ ทู ดู แอท สคูล ดิส เยียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to participate in the science fair this year.",
+      "thai": "ปีนี้ฉันอยากเข้าร่วมงานวิทยาศาสตร์",
+      "thaiPhonetic": "ไอ-วานท์-ทู-พาร์-ทิส-ซิ-เพท-อิน-เดอะ-ไซ-เอินส์-แฟร์-ดิส-เยียร์",
+      "acceptedAnswers": [
+        "i want to participate in the science fair",
+        "i will participate in the science fair",
+        "i'd like to participate in the science fair",
+        "the science fair",
+        "i want to join the science fair",
+        "i want to be in the science fair",
+        "i will join the science fair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Wonderful! Tell me the date. I want to be there!",
+      "thai": "ดีมากเลยจ้ะ บอกวันที่ยายด้วยนะ ยายอยากไปดู",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล เทล มี เดอะ เดท ไอ วานท์ ทู บี แดร์"
+    }
+  ]
+}

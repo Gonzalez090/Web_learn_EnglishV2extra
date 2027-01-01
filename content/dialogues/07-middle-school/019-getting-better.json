@@ -1,0 +1,119 @@
+{
+  "stage": 7,
+  "lesson": "019-getting-better",
+  "characters": [
+    "grandpa-joe",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "I'm seventy, and I want to master this skateboard! Is that a crazy idea?",
+      "thai": "ปู่อายุเจ็ดสิบแล้ว แต่อยากเล่นสเกตบอร์ดให้เก่ง ความคิดนี้บ้าไปไหม",
+      "thaiPhonetic": "ไอม์ เซ-เว่น-ตี้ แอนด์ ไอ วานท์ ทู แมส-เต้อร์ ดิส สเกท-บอร์ด อิซ แดท อะ เคร-ซี่ ไอ-เดีย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "No, Grandpa. It's a great idea!",
+      "thai": "ไม่เลยปู่ เป็นความคิดที่ดีมาก",
+      "thaiPhonetic": "โน-แกรน-ป้า-อิทส์-อะ-เกรท-ไอ-เดีย",
+      "acceptedAnswers": [
+        "no it's not",
+        "no it's a great idea",
+        "it's a great idea",
+        "no it's a good idea",
+        "it's a good idea",
+        "no it's cool",
+        "a little but i like it",
+        "not at all"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I can be your mentor, Grandpa Joe! Let's start from scratch. What does he need first?",
+      "thai": "ผมเป็นพี่เลี้ยงสอนให้ได้นะปู่โจ เริ่มจากศูนย์กันเลย ปู่ต้องมีอะไรก่อนดี",
+      "thaiPhonetic": "ไอ แคน บี ยัวร์ เมน-ทอร์ แกรน-ป้า โจ เล็ทส์ สตาร์ท ฟรัม สแครทช์ วัท ดัส ฮี นีด เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "He needs a helmet.",
+      "thai": "ปู่ต้องมีหมวกกันน็อก",
+      "thaiPhonetic": "ฮี-นีดส์-อะ-เฮล-เม็ท",
+      "acceptedAnswers": [
+        "a helmet",
+        "a helmet first",
+        "he needs a helmet first",
+        "he should wear a helmet",
+        "he must wear a helmet",
+        "he needs good shoes",
+        "good shoes",
+        "a skateboard and a helmet"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Ouch! I fell again. This is too hard. Maybe I should give up.",
+      "thai": "โอ๊ย ล้มอีกแล้ว ยากเกินไป ปู่เลิกดีไหมนะ",
+      "thaiPhonetic": "เอาช์ ไอ เฟล อะ-เกน ดิส อิซ ทู ฮาร์ด เมย์-บี ไอ ชูด กิฟ อัพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "No! Try one more time.",
+      "thai": "ไม่นะ ลองอีกครั้งสิ",
+      "thaiPhonetic": "โน-ทราย-วัน-มอร์-ไทม์",
+      "acceptedAnswers": [
+        "try again",
+        "try one more time",
+        "no try again",
+        "you can do it",
+        "keep trying",
+        "no you can do it",
+        "don't give up",
+        "no don't give up",
+        "you are getting better"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Look at him go! You will get the hang of it soon! How often should he practice?",
+      "thai": "ดูปู่ไปสิ เดี๋ยวปู่ก็จับทางได้แล้ว ปู่ควรซ้อมบ่อยแค่ไหนดี",
+      "thaiPhonetic": "ลุค แอท ฮิม โก ยู วิล เก็ท เดอะ แฮง อัฟ อิท ซูน ฮาว ออฟ-เฟิ่น ชูด ฮี แพร็ค-ทิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "He should practice every morning.",
+      "thai": "ปู่ควรซ้อมทุกเช้า",
+      "thaiPhonetic": "ฮี-ชูด-แพร็ค-ทิส-เอฟ-วรี-มอร์-นิ่ง",
+      "acceptedAnswers": [
+        "every day",
+        "every morning",
+        "he should practice every day",
+        "ten minutes every day",
+        "twice a week",
+        "every weekend",
+        "once a day",
+        "he can practice every weekend"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "That will be my new routine! You two keep me motivated.",
+      "thai": "งั้นนี่จะเป็นกิจวัตรใหม่ของปู่เลย หลานสองคนทำให้ปู่มีกำลังใจ",
+      "thaiPhonetic": "แดท วิล บี มาย นู รู-ทีน ยู ทู คีพ มี โม-ทิ-เว-ทิด"
+    }
+  ]
+}
