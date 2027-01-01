@@ -4306,7 +4306,11 @@
         · แก้ประโยคตัวอย่าง/voice ให้ตรงภาพ (S7 ยังไม่มีไฟล์เสียง) · เติม look-alike tag รวมคำเก่า ghost, accordion, record, switch, hologram · evidence ใส่พื้นขาวแทนพื้นใส
         · ตรวจ: check-vocab-07 ALL PASS · lessons 8,940 · dialogues 27,334 · คำอ่าน 0/0 · media:check ผิดพลาด 0 · lint + typecheck ผ่าน
         · ภาพ AI เสริม (ไม่บังคับ): settings (หน้าตั้งค่าบนมือถือ/รูปเฟือง)
-        · ต่อไป: 13.7.4d ภาพบท 031–034 + 4 บทสอนถัดไป
+  - [x] 13.7.4d ภาพบท 031–034 + 036–039 (80/80 คำ · ไม่มีคำที่รอ AI) — แชททดสอบ 2027-01-01 (รอบ 1: voice 4 คำ + ขาด tag 8 กลุ่ม + คำเฉลยในภาพ 3 ภาพ → แก้/เบลอแล้ว · รอบ 2 ผ่าน)
+        · แก้ประโยคตัวอย่าง/voice ให้ตรงภาพ (S7 ยังไม่มีไฟล์เสียง) · เติม look-alike tag รวมคำเก่า vote, puppet, witness, festival, announcement · promote, breakthrough, exaggerate ใส่พื้นขาวแทนพื้นใส
+        · ตรวจ: check-vocab-07 ALL PASS · lessons 8,940 · dialogues 27,334 · คำอ่าน 0/0 · media:check ผิดพลาด 0 · lint + typecheck ผ่าน
+        · เกมเลือกภาพของบทชุดนี้ถูกข้ามเพราะยังไม่มีเสียง → ทดสอบอีกครั้งหลัง 13.7.5
+        · ต่อไป: 13.7.4e ภาพ 8 บทสอนถัดไป (041–044 + 046–049)
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec

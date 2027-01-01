@@ -3853,7 +3853,7 @@
       "audioPhraseSlow": "audio/phrases/slow/puppet.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-puppet"]
     },
     {
       "id": "play-dough",
@@ -5762,7 +5762,7 @@
       "audioPhraseSlow": "audio/phrases/slow/snow.mp3",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather", "look-alike-cold", "look-alike-tree", "look-alike-north"]
+      "tags": ["weather", "look-alike-cold", "look-alike-tree", "look-alike-north", "look-alike-snow"]
     },
     {
       "id": "cloud",

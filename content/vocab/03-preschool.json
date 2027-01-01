@@ -1499,7 +1499,7 @@
       "audioRolePlay": "audio/roleplay/popcorn.mp3",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks", "look-alike-corn"]
+      "tags": ["snacks", "look-alike-corn", "look-alike-popcorn"]
     },
     {
       "id": "straw",
@@ -4924,7 +4924,7 @@
       "audioRolePlay": "audio/roleplay/goose.mp3",
       "stage": 3,
       "lesson": "031-farm-animals",
-      "tags": ["animals", "look-alike-duck", "look-alike-south"]
+      "tags": ["animals", "look-alike-duck", "look-alike-south", "look-alike-goose"]
     },
     {
       "id": "lamb",
@@ -8924,7 +8924,7 @@
       "audioRolePlay": "audio/roleplay/police-car.mp3",
       "stage": 3,
       "lesson": "056-vehicles-in-town",
-      "tags": ["vehicles", "look-alike-emergency", "look-alike-car", "look-alike-police-station"]
+      "tags": ["vehicles", "look-alike-emergency", "look-alike-car", "look-alike-police-station", "look-alike-police-tape"]
     },
     {
       "id": "garbage-truck",
@@ -10249,7 +10249,7 @@
       "audioRolePlay": "audio/roleplay/scientist.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs"]
+      "tags": ["jobs", "look-alike-science-test", "look-alike-doctor"]
     },
     {
       "id": "artist",

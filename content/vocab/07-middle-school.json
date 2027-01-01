@@ -3293,7 +3293,7 @@
       "searchQuery": "detective collecting evidence",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-magnifier", "look-alike-hand"]
+      "tags": ["questions", "look-alike-magnifier", "look-alike-hand", "look-alike-fingerprint"]
     },
     {
       "id": "however",
@@ -4328,7 +4328,7 @@
       "thaiMeaning": "โซเชียลมีเดีย",
       "thaiPhonetic": "โซ-เชิ่ล-มี-เดีย",
       "ipa": "/ˌsoʊʃəl ˈmiːdiə/",
-      "exampleSentence": {"en": "The zoo shares baby animal photos on social media.", "th": "สวนสัตว์ลงรูปลูกสัตว์ในโซเชียลมีเดีย"},
+      "exampleSentence": {"en": "I have too many social media apps on my phone.", "th": "ฉันมีแอปโซเชียลมีเดียในมือถือเยอะเกินไป"},
       "substitutes": [],
       "phrase": {"en": "I spend too much time on social media.", "th": "ฉันใช้เวลากับโซเชียลมีเดียมากเกินไป", "thaiPhonetic": "ไอ-สเปนด์-ทู-มัช-ไทม์-อาน-โซ-เชิ่ล-มี-เดีย"},
       "rolePlay": {"characterId": "mom-emma", "en": "You look tired. Why did you sleep so late?", "th": "ดูเพลียนะลูก ทำไมนอนดึกจัง", "thaiPhonetic": "ยู ลุค ไท-เอิร์ด วาย ดิด ยู สลีพ โซ เลท", "acceptedAnswers": ["i was on social media", "i was looking at social media", "too much social media, mom"]},
@@ -4346,7 +4346,7 @@
       "thaiMeaning": "โพสต์",
       "thaiPhonetic": "โพสท์",
       "ipa": "/poʊst/",
-      "exampleSentence": {"en": "They post a new recipe every Friday.", "th": "พวกเขาโพสต์สูตรอาหารใหม่ทุกวันศุกร์"},
+      "exampleSentence": {"en": "I want to post this photo of a tree.", "th": "ฉันอยากโพสต์รูปต้นไม้รูปนี้"},
       "substitutes": [],
       "phrase": {"en": "Can I post this photo of us?", "th": "ฉันโพสต์รูปคู่ของเรานี้ได้ไหม", "thaiPhonetic": "แคน-ไอ-โพสท์-ดิส-โฟ-โต้-อัฟ-อัส"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "This is a great photo of you and me!", "th": "รูปคู่เรารูปนี้สวยมากเลย", "thaiPhonetic": "ดิส อิซ อะ เกรท โฟ-โต้ อัฟ ยู แอนด์ มี", "acceptedAnswers": ["can i post it", "i want to post it", "let's post it"]},
@@ -4355,7 +4355,7 @@
       "searchQuery": "person posting photo on phone",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["actions", "look-alike-photo-card"]
+      "tags": ["actions", "look-alike-photo-card", "look-alike-smartphone", "look-alike-photo-taking"]
     },
     {
       "id": "hashtag",
@@ -4364,7 +4364,7 @@
       "thaiMeaning": "แฮชแท็ก",
       "thaiPhonetic": "แฮช-แท็ก",
       "ipa": "/ˈhæʃtæɡ/",
-      "exampleSentence": {"en": "Every photo from the trip has the same hashtag.", "th": "ทุกรูปจากทริปใช้แฮชแท็กเดียวกัน"},
+      "exampleSentence": {"en": "Someone drew a big hashtag in the sand.", "th": "มีคนวาดแฮชแท็กอันใหญ่ไว้บนทราย"},
       "substitutes": [],
       "phrase": {"en": "Let's use a funny hashtag for our class trip.", "th": "มาใช้แฮชแท็กตลกๆ สำหรับทริปของห้องเรากัน", "thaiPhonetic": "เล็ทส์-ยูส-อะ-ฟัน-นี่-แฮช-แท็ก-ฟอร์-อาวร์-แคลส-ทริป"},
       "rolePlay": {"characterId": "classmate-noah", "en": "How can we find all the photos from our trip?", "th": "จะหารูปทริปของเราทั้งหมดได้ยังไง", "thaiPhonetic": "ฮาว แคน วี ไฟนด์ ออล เดอะ โฟ-โต้ส์ ฟรัม อาวร์ ทริป", "acceptedAnswers": ["search for the hashtag", "use our hashtag", "we need a hashtag"]},
@@ -4373,7 +4373,7 @@
       "searchQuery": "hashtag symbol sign",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["my-things", "look-alike-chat"]
+      "tags": ["my-things", "look-alike-chat", "look-alike-sand", "look-alike-beach"]
     },
     {
       "id": "go-viral",
@@ -4382,7 +4382,7 @@
       "thaiMeaning": "ดังเป็นไวรัล",
       "thaiPhonetic": "โก-ไว-เริ่ล",
       "ipa": "/ɡoʊ ˈvaɪrəl/",
-      "exampleSentence": {"en": "Funny pet videos often go viral.", "th": "วิดีโอสัตว์เลี้ยงตลกๆ มักดังเป็นไวรัล"},
+      "exampleSentence": {"en": "Funny cat videos often go viral.", "th": "คลิปแมวตลกๆ มักดังเป็นไวรัล"},
       "substitutes": [],
       "phrase": {"en": "I hope my dancing cat video will go viral!", "th": "หวังว่าวิดีโอแมวเต้นของฉันจะเป็นไวรัล", "thaiPhonetic": "ไอ-โฮพ-มาย-แดน-ซิ่ง-แคท-วิ-ดี-โอ-วิล-โก-ไว-เริ่ล"},
       "rolePlay": {"characterId": "friend-leo", "en": "Your cat can dance! That video is so funny!", "th": "แมวเธอเต้นได้ด้วย วิดีโอตลกมาก", "thaiPhonetic": "ยัวร์ แคท แคน แดนซ์ แดท วิ-ดี-โอ อิซ โซ ฟัน-นี่", "acceptedAnswers": ["it will go viral", "i think it will go viral", "i want it to go viral"]},
@@ -4400,7 +4400,7 @@
       "thaiMeaning": "อินฟลูเอนเซอร์",
       "thaiPhonetic": "อิน-ฟลู-เอิน-เซ่อร์",
       "ipa": "/ˈɪnfluənsər/",
-      "exampleSentence": {"en": "The influencer has two million fans.", "th": "อินฟลูเอนเซอร์คนนี้มีแฟนๆ สองล้านคน"},
+      "exampleSentence": {"en": "The influencer takes a photo in her bedroom every night.", "th": "อินฟลูเอนเซอร์คนนี้ถ่ายรูปในห้องนอนของเธอทุกคืน"},
       "substitutes": [],
       "phrase": {"en": "My sister wants to be a travel influencer.", "th": "พี่สาวของฉันอยากเป็นอินฟลูเอนเซอร์สายเที่ยว", "thaiPhonetic": "มาย-ซิส-เติ่ร์-วานท์ส-ทู-บี-อะ-แทร็ฟ-เวิ่ล-อิน-ฟลู-เอิน-เซ่อร์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "What does your sister want to be?", "th": "พี่สาวหลานอยากเป็นอะไรล่ะ", "thaiPhonetic": "วัท ดัส ยัวร์ ซิส-เติ่ร์ วานท์ ทู บี", "acceptedAnswers": ["an influencer", "she wants to be an influencer", "a food influencer, grandma"]},
@@ -4409,7 +4409,7 @@
       "searchQuery": "influencer filming herself with phone",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["jobs", "look-alike-camera-person"]
+      "tags": ["jobs", "look-alike-camera-person", "look-alike-smartphone", "look-alike-photo-taking"]
     },
     {
       "id": "content-creator",
@@ -4418,16 +4418,16 @@
       "thaiMeaning": "คนทำคอนเทนต์",
       "thaiPhonetic": "คาน-เทนท์-ครี-เอ-เท่อร์",
       "ipa": "/ˈkɑːntent kriˌeɪtər/",
-      "exampleSentence": {"en": "A content creator needs new ideas every week.", "th": "คนทำคอนเทนต์ต้องมีไอเดียใหม่ทุกสัปดาห์"},
+      "exampleSentence": {"en": "The content creator is making a video with her phone.", "th": "คนทำคอนเทนต์คนนี้กำลังทำคลิปด้วยมือถือของเธอ"},
       "substitutes": [],
       "phrase": {"en": "I'm a content creator. I make cooking videos.", "th": "ฉันเป็นคนทำคอนเทนต์ ทำวิดีโอสอนทำอาหาร", "thaiPhonetic": "ไอม์-อะ-คาน-เทนท์-ครี-เอ-เท่อร์-ไอ-เมค-คุก-กิ้ง-วิ-ดี-โอส์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "What do you do for a living?", "th": "คุณทำงานอะไรคะ", "thaiPhonetic": "วัท ดู ยู ดู ฟอร์ อะ ลิฟ-วิ่ง", "acceptedAnswers": ["i'm a content creator", "i am a content creator", "i work as a content creator"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "man filming cooking video with camera",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["jobs", "look-alike-cooking"]
+      "tags": ["jobs", "look-alike-cooking", "look-alike-smartphone", "look-alike-photo-taking", "look-alike-camera"]
     },
     {
       "id": "livestream",
@@ -4436,7 +4436,7 @@
       "thaiMeaning": "ไลฟ์สด / การถ่ายทอดสด",
       "thaiPhonetic": "ไลฟ์-สตรีม",
       "ipa": "/ˈlaɪvstriːm/",
-      "exampleSentence": {"en": "Thousands of people joined the singer's livestream.", "th": "คนหลายพันเข้ามาดูไลฟ์สดของนักร้อง"},
+      "exampleSentence": {"en": "My friend is at the concert, and I'm watching her livestream.", "th": "เพื่อนฉันอยู่ที่คอนเสิร์ต และฉันกำลังดูไลฟ์สดของเธอ"},
       "substitutes": [],
       "phrase": {"en": "Come and watch my livestream at eight tonight!", "th": "คืนนี้สองทุ่มมาดูไลฟ์สดของฉันนะ", "thaiPhonetic": "คัม-แอนด์-วาช-มาย-ไลฟ์-สตรีม-แอท-เอท-ทู-ไนท์"},
       "rolePlay": {"characterId": "friend-leo", "en": "What are you doing at eight tonight?", "th": "คืนนี้สองทุ่มเธอทำอะไร", "thaiPhonetic": "วัท อาร์ ยู ดู-อิ้ง แอท เอท ทู-ไนท์", "acceptedAnswers": ["i have a livestream", "i'm going to watch a livestream", "i will do a livestream"]},
@@ -4445,7 +4445,7 @@
       "searchQuery": "streamer live with ring light",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["my-things", "look-alike-headset"]
+      "tags": ["my-things", "look-alike-headset", "look-alike-smartphone", "look-alike-photo-taking", "look-alike-concert"]
     },
     {
       "id": "trending",
@@ -4454,7 +4454,7 @@
       "thaiMeaning": "กำลังมาแรง / เป็นกระแส",
       "thaiPhonetic": "เทรน-ดิ้ง",
       "ipa": "/ˈtrendɪŋ/",
-      "exampleSentence": {"en": "The singer's new dance is trending this week.", "th": "ท่าเต้นใหม่ของนักร้องกำลังเป็นกระแสสัปดาห์นี้"},
+      "exampleSentence": {"en": "Blue sunglasses are trending this summer.", "th": "แว่นกันแดดสีฟ้ากำลังมาแรงในหน้าร้อนนี้"},
       "substitutes": [],
       "phrase": {"en": "This song is trending, so everyone is dancing to it.", "th": "เพลงนี้กำลังมาแรง ใครๆ ก็เต้นตาม", "thaiPhonetic": "ดิส-ซอง-อิซ-เทรน-ดิ้ง-โซ-เอฟ-วรี-วัน-อิซ-แดน-ซิ่ง-ทู-อิท"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why is everyone doing that dance?", "th": "ทำไมใครๆ ก็เต้นท่านั้นกันล่ะลูก", "thaiPhonetic": "วาย อิซ เอฟ-วรี-วัน ดู-อิ้ง แดท แดนซ์", "acceptedAnswers": ["it's trending", "because it's trending now", "that dance is trending, dad"]},
@@ -4463,7 +4463,7 @@
       "searchQuery": "teens dancing for phone video",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["describing", "look-alike-dance"]
+      "tags": ["describing", "look-alike-dance", "look-alike-chart", "look-alike-glasses", "look-alike-arrow-icon"]
     },
     {
       "id": "channel",
@@ -4472,7 +4472,7 @@
       "thaiMeaning": "ช่อง (ทีวี/วิดีโอ)",
       "thaiPhonetic": "แชน-เนิ่ล",
       "ipa": "/ˈtʃænəl/",
-      "exampleSentence": {"en": "The news is on another channel.", "th": "ข่าวอยู่อีกช่องหนึ่ง"},
+      "exampleSentence": {"en": "Can you change the channel, please?", "th": "ช่วยเปลี่ยนช่องให้หน่อยได้ไหม"},
       "substitutes": [],
       "phrase": {"en": "I started my own channel about fishing.", "th": "ฉันเปิดช่องของตัวเองเกี่ยวกับการตกปลา", "thaiPhonetic": "ไอ-สตาร์-ทิด-มาย-โอน-แชน-เนิ่ล-อะ-เบาท์-ฟิช-ชิ่ง"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Where do you put all your fishing videos?", "th": "วิดีโอตกปลาของคุณลงไว้ที่ไหนครับ", "thaiPhonetic": "แวร์ ดู ยู พุท ออล ยัวร์ ฟิช-ชิ่ง วิ-ดี-โอส์", "acceptedAnswers": ["on my channel", "i have my own channel", "they are on my channel"]},
@@ -4490,7 +4490,7 @@
       "thaiMeaning": "ภาพปกวิดีโอ",
       "thaiPhonetic": "ธัม-เนล",
       "ipa": "/ˈθʌmneɪl/",
-      "exampleSentence": {"en": "The thumbnail shows a giant burger.", "th": "ภาพปกวิดีโอเป็นเบอร์เกอร์ยักษ์"},
+      "exampleSentence": {"en": "Each thumbnail on the screen shows a different animal.", "th": "ภาพปกแต่ละภาพบนหน้าจอเป็นสัตว์คนละชนิดกัน"},
       "substitutes": [],
       "phrase": {"en": "A bright thumbnail makes me want to click.", "th": "ภาพปกสีสดทำให้ฉันอยากกดดู", "thaiPhonetic": "อะ-ไบรท์-ธัม-เนล-เมคส์-มี-วานท์-ทู-คลิก"},
       "rolePlay": {"characterId": "sister-lily", "en": "Nobody clicks on my video! What should I change?", "th": "ไม่มีใครกดดูวิดีโอฉันเลย เปลี่ยนอะไรดี", "thaiPhonetic": "โน-บา-ดี้ คลิคส์ อาน มาย วิ-ดี-โอ วัท ชูด ไอ เชนจ์", "acceptedAnswers": ["change the thumbnail", "make a better thumbnail", "your thumbnail is too dark"]},
@@ -4499,7 +4499,7 @@
       "searchQuery": "video thumbnails grid on screen",
       "stage": 7,
       "lesson": "031-on-social-media",
-      "tags": ["my-things", "look-alike-screen-share"]
+      "tags": ["my-things", "look-alike-screen-share", "look-alike-computer"]
     },
     {
       "id": "risky",
@@ -4508,7 +4508,7 @@
       "thaiMeaning": "เสี่ยง",
       "thaiPhonetic": "ริส-กี้",
       "ipa": "/ˈrɪski/",
-      "exampleSentence": {"en": "It is risky to swim in a storm.", "th": "ว่ายน้ำตอนพายุเข้าเป็นเรื่องเสี่ยง"},
+      "exampleSentence": {"en": "It is risky to walk on a rope that high.", "th": "การเดินบนเชือกที่สูงขนาดนั้นมันเสี่ยง"},
       "substitutes": [],
       "phrase": {"en": "It's risky to use the same password everywhere.", "th": "ใช้รหัสผ่านเดียวกันทุกที่มันเสี่ยงนะ", "thaiPhonetic": "อิทส์-ริส-กี้-ทู-ยูส-เดอะ-เซม-แพส-เวิร์ด-เอฟ-วรี-แวร์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I use one password for everything!", "th": "ฉันใช้รหัสผ่านเดียวกับทุกอย่างเลย", "thaiPhonetic": "ไอ ยูส วัน แพส-เวิร์ด ฟอร์ เอฟ-วรี-ธิง", "acceptedAnswers": ["that's risky", "that is too risky", "isn't that risky"]},
@@ -4535,7 +4535,7 @@
       "searchQuery": "computer virus warning screen",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["safety", "look-alike-code-screen"]
+      "tags": ["safety", "look-alike-code-screen", "look-alike-germs", "look-alike-microbe"]
     },
     {
       "id": "link",
@@ -4544,7 +4544,7 @@
       "thaiMeaning": "ลิงก์",
       "thaiPhonetic": "ลิงค์",
       "ipa": "/lɪŋk/",
-      "exampleSentence": {"en": "The teacher sent a link to the online class.", "th": "ครูส่งลิงก์เข้าเรียนออนไลน์มาให้"},
+      "exampleSentence": {"en": "Click the link to open the website.", "th": "คลิกลิงก์เพื่อเปิดเว็บไซต์"},
       "substitutes": [],
       "phrase": {"en": "Don't click on a link from a stranger.", "th": "อย่ากดลิงก์จากคนแปลกหน้า", "thaiPhonetic": "โดนท์-คลิก-อาน-อะ-ลิงค์-ฟรัม-อะ-สเตรน-เจ้อร์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "It says I won a car! What do I do?", "th": "มันบอกว่าปู่ได้รางวัลรถยนต์ ทำไงดี", "thaiPhonetic": "อิท เซส ไอ วัน อะ คาร์ วัท ดู ไอ ดู", "acceptedAnswers": ["don't click the link", "don't open that link", "that link is fake, grandpa"]},
@@ -4553,7 +4553,7 @@
       "searchQuery": "clicking link on laptop screen",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["my-things", "look-alike-email"]
+      "tags": ["my-things", "look-alike-email", "look-alike-computer", "look-alike-globe", "look-alike-webpage"]
     },
     {
       "id": "pop-up",
@@ -4562,7 +4562,7 @@
       "thaiMeaning": "หน้าต่างป๊อปอัป",
       "thaiPhonetic": "พาพ-อัพ",
       "ipa": "/ˈpɑːp ʌp/",
-      "exampleSentence": {"en": "A pop-up covered the whole screen.", "th": "หน้าต่างป๊อปอัปบังเต็มหน้าจอ"},
+      "exampleSentence": {"en": "A scary red pop-up covered the whole screen.", "th": "หน้าต่างป๊อปอัปสีแดงน่ากลัวขึ้นมาบังทั้งหน้าจอ"},
       "substitutes": [],
       "phrase": {"en": "How do I close this annoying pop-up?", "th": "ปิดป๊อปอัปน่ารำคาญนี้ยังไง", "thaiPhonetic": "ฮาว-ดู-ไอ-โคลส-ดิส-อะ-นอย-อิ้ง-พาพ-อัพ"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why are you so angry at your computer?", "th": "โมโหอะไรคอมพิวเตอร์น่ะ", "thaiPhonetic": "วาย อาร์ ยู โซ แอง-กรี้ แอท ยัวร์ คัม-พิว-เด้อร์", "acceptedAnswers": ["it's this pop-up", "the pop-up won't close", "i hate this pop-up"]},
@@ -4580,7 +4580,7 @@
       "thaiMeaning": "ไม่เปิดเผยชื่อ / นิรนาม",
       "thaiPhonetic": "อะ-นา-นิ-เมิส",
       "ipa": "/əˈnɑːnɪməs/",
-      "exampleSentence": {"en": "An anonymous person gave the school a new bus.", "th": "ผู้ไม่ประสงค์ออกนามบริจาครถโรงเรียนคันใหม่"},
+      "exampleSentence": {"en": "I got a message from an anonymous person.", "th": "ฉันได้รับข้อความจากคนที่ไม่เปิดเผยชื่อ"},
       "substitutes": [],
       "phrase": {"en": "I got an anonymous message. I don't know who sent it.", "th": "ฉันได้ข้อความนิรนาม ไม่รู้ว่าใครส่งมา", "thaiPhonetic": "ไอ-กาท-แอน-อะ-นา-นิ-เมิส-เม-ซิจ-ไอ-โดนท์-โน-ฮู-เซนท์-อิท"},
       "rolePlay": {"characterId": "mom-emma", "en": "Who sent you that message?", "th": "ใครส่งข้อความนั้นมาลูก", "thaiPhonetic": "ฮู เซนท์ ยู แดท เม-ซิจ", "acceptedAnswers": ["it was anonymous", "i don't know, it's anonymous", "it's from an anonymous person"]},
@@ -4589,7 +4589,7 @@
       "searchQuery": "person in hoodie face hidden with laptop",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["describing", "look-alike-hoodie"]
+      "tags": ["describing", "look-alike-hoodie", "look-alike-computer", "look-alike-code-screen", "look-alike-hood"]
     },
     {
       "id": "overshare",
@@ -4598,16 +4598,16 @@
       "thaiMeaning": "เปิดเผยเรื่องส่วนตัวมากไป",
       "thaiPhonetic": "โอ-เว่อร์-แชร์",
       "ipa": "/ˌoʊvərˈʃer/",
-      "exampleSentence": {"en": "Some people overshare when they feel lonely.", "th": "บางคนเล่าเรื่องส่วนตัวมากไปเวลารู้สึกเหงา"},
+      "exampleSentence": {"en": "Don't overshare. Some things should stay secret.", "th": "อย่าเปิดเผยเรื่องส่วนตัวมากไป บางเรื่องควรเก็บเป็นความลับ"},
       "substitutes": [],
       "phrase": {"en": "Be careful not to overshare on the internet.", "th": "ระวังอย่าเปิดเผยเรื่องส่วนตัวมากไปในอินเทอร์เน็ต", "thaiPhonetic": "บี-แคร์-ฟุล-นาท-ทู-โอ-เว่อร์-แชร์-อาน-ดิ-อิน-เท่อร์-เน็ท"},
       "rolePlay": {"characterId": "friend-leo", "en": "I put my home address on my page!", "th": "ฉันใส่ที่อยู่บ้านไว้ในหน้าเพจด้วย", "thaiPhonetic": "ไอ พุท มาย โฮม แอด-เดรส อาน มาย เพจ", "acceptedAnswers": ["don't overshare", "please don't overshare", "you always overshare"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person texting looking worried at phone",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["safety", "look-alike-smartphone"]
+      "tags": ["safety", "look-alike-smartphone", "look-alike-finger-lips", "look-alike-megaphone"]
     },
     {
       "id": "digital-footprint",
@@ -4625,7 +4625,7 @@
       "searchQuery": "glowing footprint digital concept",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["safety", "look-alike-footprints"]
+      "tags": ["safety", "look-alike-footprints", "look-alike-screen-touch", "look-alike-fingerprint", "look-alike-code-screen"]
     },
     {
       "id": "think-twice",
@@ -4634,7 +4634,7 @@
       "thaiMeaning": "คิดให้ดีก่อน",
       "thaiPhonetic": "ธิงค์-ทไวซ์",
       "ipa": "/θɪŋk twaɪs/",
-      "exampleSentence": {"en": "Think twice before you buy an old car.", "th": "คิดให้ดีก่อนซื้อรถเก่า"},
+      "exampleSentence": {"en": "I always think twice before I post anything.", "th": "ผมคิดให้ดีก่อนเสมอ ก่อนจะโพสต์อะไร"},
       "substitutes": [],
       "phrase": {"en": "You should think twice before you send that.", "th": "เธอควรคิดให้ดีก่อนจะส่งข้อความนั้น", "thaiPhonetic": "ยู-ชูด-ธิงค์-ทไวซ์-บิ-ฟอร์-ยู-เซนด์-แดท"},
       "rolePlay": {"characterId": "brother-max", "en": "I'm so mad! I'm going to send this to him now!", "th": "โมโหมาก ฉันจะส่งอันนี้ให้เขาเดี๋ยวนี้เลย", "thaiPhonetic": "ไอม์ โซ แมด ไอม์ โก-อิ้ง ทู เซนด์ ดิส ทู ฮิม นาว", "acceptedAnswers": ["think twice", "please think twice", "think twice before you send it"]},
@@ -4652,7 +4652,7 @@
       "thaiMeaning": "สาธารณะ / เปิดให้ทุกคนเห็น",
       "thaiPhonetic": "พับ-ลิค",
       "ipa": "/ˈpʌblɪk/",
-      "exampleSentence": {"en": "The public park is free for everyone.", "th": "สวนสาธารณะเข้าฟรีสำหรับทุกคน"},
+      "exampleSentence": {"en": "Anyone can sit here because it's a public park.", "th": "ใครๆ ก็นั่งตรงนี้ได้ เพราะเป็นสวนสาธารณะ"},
       "substitutes": [],
       "phrase": {"en": "My page is public, so anyone can see it.", "th": "เพจของฉันเป็นสาธารณะ ใครก็เห็นได้", "thaiPhonetic": "มาย-เพจ-อิซ-พับ-ลิค-โซ-เอ-นี่-วัน-แคน-ซี-อิท"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Can strangers see the photos on your page?", "th": "คนแปลกหน้าเห็นรูปในเพจเธอได้ไหม", "thaiPhonetic": "แคน สเตรน-เจ้อร์ส ซี เดอะ โฟ-โต้ส์ อาน ยัวร์ เพจ", "acceptedAnswers": ["yes, it's public", "yes, my page is public", "no, it isn't public"]},
@@ -4661,7 +4661,7 @@
       "searchQuery": "crowd in public park",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["describing", "look-alike-crowd"]
+      "tags": ["describing", "look-alike-crowd", "look-alike-bench"]
     },
     {
       "id": "stay-away-from",
@@ -4679,7 +4679,7 @@
       "searchQuery": "stay away warning stop hand",
       "stage": 7,
       "lesson": "032-staying-safe-online",
-      "tags": ["safety", "look-alike-stop"]
+      "tags": ["safety", "look-alike-stop", "look-alike-road-sign", "look-alike-bird"]
     },
     {
       "id": "fake-news",
@@ -4688,16 +4688,16 @@
       "thaiMeaning": "ข่าวปลอม",
       "thaiPhonetic": "เฟค-นูซ",
       "ipa": "/ˌfeɪk ˈnuːz/",
-      "exampleSentence": {"en": "The story about the giant snake was fake news.", "th": "เรื่องงูยักษ์เป็นข่าวปลอม"},
+      "exampleSentence": {"en": "He read the story twice and knew it was fake news.", "th": "เขาอ่านเรื่องนี้สองรอบแล้วก็รู้ว่าเป็นข่าวปลอม"},
       "substitutes": [],
       "phrase": {"en": "Don't share that story. It's fake news.", "th": "อย่าแชร์เรื่องนั้นนะ มันเป็นข่าวปลอม", "thaiPhonetic": "โดนท์-แชร์-แดท-สตอ-รี่-อิทส์-เฟค-นูซ"},
       "rolePlay": {"characterId": "grandma-rose", "en": "It says garlic can make you fly!", "th": "เขาบอกว่ากินกระเทียมแล้วจะบินได้นะหลาน", "thaiPhonetic": "อิท เซส การ์-ลิค แคน เมค ยู ฟลาย", "acceptedAnswers": ["that's fake news", "it's fake news, grandma", "i think it's fake news"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "fake news headline newspaper",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["stories", "look-alike-newspaper"]
+      "tags": ["stories", "look-alike-newspaper", "look-alike-tablet"]
     },
     {
       "id": "source",
@@ -4706,7 +4706,7 @@
       "thaiMeaning": "แหล่งที่มา",
       "thaiPhonetic": "ซอร์ส",
       "ipa": "/sɔːrs/",
-      "exampleSentence": {"en": "The river is the source of the town's water.", "th": "แม่น้ำเป็นแหล่งน้ำของเมือง"},
+      "exampleSentence": {"en": "A good newspaper is a better source than a chat group.", "th": "หนังสือพิมพ์ดีๆ เป็นแหล่งที่มาที่ดีกว่ากลุ่มแชต"},
       "substitutes": [],
       "phrase": {"en": "Where did you read it? What is your source?", "th": "เธออ่านมาจากไหน แหล่งที่มาคืออะไร", "thaiPhonetic": "แวร์-ดิด-ยู-รีด-อิท-วัท-อิซ-ยัวร์-ซอร์ส"},
       "rolePlay": {"characterId": "brother-max", "en": "Did you know that fish can talk?", "th": "รู้ไหมว่าปลาพูดได้", "thaiPhonetic": "ดิด ยู โน แดท ฟิช แคน ทอล์ค", "acceptedAnswers": ["what is your source", "do you have a source", "is that a good source"]},
@@ -4715,7 +4715,7 @@
       "searchQuery": "books and laptop research",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["questions", "look-alike-open-book"]
+      "tags": ["questions", "look-alike-open-book", "look-alike-newspaper"]
     },
     {
       "id": "fact-check",
@@ -4724,7 +4724,7 @@
       "thaiMeaning": "ตรวจสอบข้อเท็จจริง",
       "thaiPhonetic": "แฟ็คท์-เช็ค",
       "ipa": "/ˈfækt tʃek/",
-      "exampleSentence": {"en": "News teams fact-check every story.", "th": "ทีมข่าวตรวจสอบข้อเท็จจริงทุกเรื่อง"},
+      "exampleSentence": {"en": "We need to fact-check this old news story.", "th": "เราต้องตรวจสอบข้อเท็จจริงของข่าวเก่าชิ้นนี้"},
       "substitutes": [],
       "phrase": {"en": "Let's fact-check this before we tell anyone.", "th": "มาตรวจสอบข้อเท็จจริงก่อนบอกใครกันเถอะ", "thaiPhonetic": "เล็ทส์-แฟ็คท์-เช็ค-ดิส-บิ-ฟอร์-วี-เทล-เอ-นี่-วัน"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Wow, no school tomorrow! Let's tell everyone!", "th": "ว้าว พรุ่งนี้โรงเรียนหยุด ไปบอกทุกคนกัน", "thaiPhonetic": "ว้าว โน สคูล ทู-มา-โร่ว เล็ทส์ เทล เอฟ-วรี-วัน", "acceptedAnswers": ["let's fact-check it first", "we should fact-check that", "wait, did you fact-check it"]},
@@ -4733,7 +4733,7 @@
       "searchQuery": "magnifying glass over newspaper",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["questions", "look-alike-magnifier"]
+      "tags": ["questions", "look-alike-magnifier", "look-alike-newspaper"]
     },
     {
       "id": "clickbait",
@@ -4742,7 +4742,7 @@
       "thaiMeaning": "พาดหัวล่อให้กด",
       "thaiPhonetic": "คลิก-เบท",
       "ipa": "/ˈklɪkbeɪt/",
-      "exampleSentence": {"en": "The title was clickbait, and the video was boring.", "th": "ชื่อคลิปแค่ล่อให้กด วิดีโอน่าเบื่อ"},
+      "exampleSentence": {"en": "Clickbait is like cheese in a mouse trap.", "th": "พาดหัวล่อให้กดก็เหมือนชีสในกับดักหนู"},
       "substitutes": [],
       "phrase": {"en": "I don't click on it because it's just clickbait.", "th": "ฉันไม่กดหรอก เพราะมันแค่พาดหัวล่อให้กด", "thaiPhonetic": "ไอ-โดนท์-คลิก-อาน-อิท-บี-คอส-อิทส์-จัสท์-คลิก-เบท"},
       "rolePlay": {"characterId": "sister-lily", "en": "Look! You won't believe what this dog did!", "th": "ดูสิ คุณจะไม่เชื่อว่าหมาตัวนี้ทำอะไร", "thaiPhonetic": "ลุค ยู โวนท์ บิ-ลีฟ วัท ดิส ด็อก ดิด", "acceptedAnswers": ["that's clickbait", "it's just clickbait", "don't click, it's clickbait"]},
@@ -4751,7 +4751,7 @@
       "searchQuery": "shocked face looking at laptop",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["stories", "look-alike-shocked"]
+      "tags": ["stories", "look-alike-shocked", "look-alike-cheese", "look-alike-mouse", "look-alike-trap-net"]
     },
     {
       "id": "hoax",
@@ -4760,7 +4760,7 @@
       "thaiMeaning": "เรื่องหลอกลวง / เรื่องกุ",
       "thaiPhonetic": "โฮคส์",
       "ipa": "/hoʊks/",
-      "exampleSentence": {"en": "The photo of the sea monster was a hoax.", "th": "ภาพสัตว์ประหลาดทะเลเป็นเรื่องหลอก"},
+      "exampleSentence": {"en": "The photo of the lake monster was a hoax.", "th": "รูปสัตว์ประหลาดในทะเลสาบเป็นเรื่องหลอกลวง"},
       "substitutes": [],
       "phrase": {"en": "Everyone believed it, but it was a hoax.", "th": "ทุกคนเชื่อ แต่มันเป็นเรื่องกุขึ้นมา", "thaiPhonetic": "เอฟ-วรี-วัน-บิ-ลีฟด์-อิท-บัท-อิท-วัซ-อะ-โฮคส์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Did they really find a mermaid?", "th": "เขาเจอนางเงือกจริงเหรอ", "thaiPhonetic": "ดิด เดย์ เรีย-ลี่ ไฟนด์ อะ เมอร์-เมด", "acceptedAnswers": ["no, it was a hoax", "it's a hoax", "no, that was just a hoax"]},
@@ -4769,7 +4769,7 @@
       "searchQuery": "ufo hoax photo",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["stories"]
+      "tags": ["stories", "look-alike-pond", "look-alike-dinosaur"]
     },
     {
       "id": "fall-for",
@@ -4778,7 +4778,7 @@
       "thaiMeaning": "หลงเชื่อ / หลงกล",
       "thaiPhonetic": "ฟอล-ฟอร์",
       "ipa": "/fɔːl fɔːr/",
-      "exampleSentence": {"en": "Smart people can fall for a trick too.", "th": "คนฉลาดก็หลงกลได้เหมือนกัน"},
+      "exampleSentence": {"en": "I always fall for her card tricks.", "th": "ฉันหลงกลมายากลไพ่ของเธอทุกที"},
       "substitutes": [],
       "phrase": {"en": "I can't believe Mom would fall for that trick!", "th": "ไม่อยากเชื่อเลยว่าแม่จะหลงกลมุกนั้น", "thaiPhonetic": "ไอ-แคนท์-บิ-ลีฟ-มาม-วูด-ฟอล-ฟอร์-แดท-ทริค"},
       "rolePlay": {"characterId": "brother-max", "en": "I said I was sick, and Mom believed me!", "th": "ฉันบอกว่าป่วย แล้วแม่ก็เชื่อด้วย", "thaiPhonetic": "ไอ เซด ไอ วัซ ซิค แอนด์ มาม บิ-ลีฟด์ มี", "acceptedAnswers": ["did she fall for it", "i can't believe she would fall for it", "i wouldn't fall for that"]},
@@ -4787,7 +4787,7 @@
       "searchQuery": "april fools prank surprised person",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["feelings", "look-alike-funny"]
+      "tags": ["feelings", "look-alike-funny", "look-alike-magic", "look-alike-hat"]
     },
     {
       "id": "believe-it-or-not",
@@ -4805,7 +4805,7 @@
       "searchQuery": "surprised friends reading phone story",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["stories", "look-alike-shocked"]
+      "tags": ["stories", "look-alike-shocked", "look-alike-octopus"]
     },
     {
       "id": "make-sure",
@@ -4832,7 +4832,7 @@
       "thaiMeaning": "ข้อพิสูจน์",
       "thaiPhonetic": "พรูฟ",
       "ipa": "/pruːf/",
-      "exampleSentence": {"en": "The photo is proof that he was there.", "th": "รูปนี้เป็นข้อพิสูจน์ว่าเขาอยู่ที่นั่น"},
+      "exampleSentence": {"en": "These footprints are proof that someone was here.", "th": "รอยเท้าพวกนี้เป็นข้อพิสูจน์ว่ามีคนเคยมาที่นี่"},
       "substitutes": [],
       "phrase": {"en": "I won't believe it until I see some proof.", "th": "ฉันจะไม่เชื่อจนกว่าจะเห็นข้อพิสูจน์", "thaiPhonetic": "ไอ-โวนท์-บิ-ลีฟ-อิท-อัน-ทิล-ไอ-ซี-ซัม-พรูฟ"},
       "rolePlay": {"characterId": "friend-leo", "en": "I saw a ghost in my room last night!", "th": "เมื่อคืนฉันเห็นผีในห้อง", "thaiPhonetic": "ไอ ซอ อะ โกสท์ อิน มาย รูม แลสท์ ไนท์", "acceptedAnswers": ["do you have proof", "show me the proof", "where is the proof"]},
@@ -4841,7 +4841,7 @@
       "searchQuery": "detective with photo evidence",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["questions", "look-alike-magnifier"]
+      "tags": ["questions", "look-alike-magnifier", "look-alike-snow", "look-alike-footprints"]
     },
     {
       "id": "exaggerate",
@@ -4850,7 +4850,7 @@
       "thaiMeaning": "พูดเกินจริง",
       "thaiPhonetic": "อิก-แซ-เจอะ-เรท",
       "ipa": "/ɪɡˈzædʒəreɪt/",
-      "exampleSentence": {"en": "Fishermen often exaggerate about big fish.", "th": "คนตกปลามักพูดเกินจริงเรื่องปลาตัวใหญ่"},
+      "exampleSentence": {"en": "Fishermen often exaggerate. That fish was tiny!", "th": "คนตกปลามักพูดเกินจริง ปลาตัวนั้นเล็กนิดเดียวเอง"},
       "substitutes": [],
       "phrase": {"en": "Don't exaggerate. You didn't wait for ten hours!", "th": "อย่าพูดเกินจริงน่า เธอไม่ได้รอสิบชั่วโมงสักหน่อย", "thaiPhonetic": "โดนท์-อิก-แซ-เจอะ-เรท-ยู-ดิด-เดินท์-เวท-ฟอร์-เท็น-อาว-เวอร์ส"},
       "rolePlay": {"characterId": "sister-lily", "en": "I waited for you for ten hours!", "th": "ฉันรอเธอตั้งสิบชั่วโมงนะ", "thaiPhonetic": "ไอ เว-ทิด ฟอร์ ยู ฟอร์ เท็น อาว-เวอร์ส", "acceptedAnswers": ["don't exaggerate", "you always exaggerate", "please don't exaggerate"]},
@@ -4859,7 +4859,7 @@
       "searchQuery": "man showing big fish size with hands",
       "stage": 7,
       "lesson": "033-is-it-real",
-      "tags": ["stories", "look-alike-fish"]
+      "tags": ["stories", "look-alike-fish", "look-alike-fishing"]
     },
     {
       "id": "sponsored",
@@ -4868,7 +4868,7 @@
       "thaiMeaning": "ได้รับการสนับสนุน (มีคนจ่ายเงินให้)",
       "thaiPhonetic": "สปาน-เซิ่ร์ด",
       "ipa": "/ˈspɑːnsərd/",
-      "exampleSentence": {"en": "The race was sponsored by a shoe company.", "th": "งานวิ่งนี้มีบริษัทรองเท้าเป็นผู้สนับสนุน"},
+      "exampleSentence": {"en": "This race car is sponsored by many companies.", "th": "รถแข่งคันนี้มีหลายบริษัทให้การสนับสนุน"},
       "substitutes": [],
       "phrase": {"en": "She loves that juice because the video is sponsored.", "th": "เธอบอกว่าชอบน้ำผลไม้นั้น เพราะวิดีโอมีคนจ่ายเงินให้ทำ", "thaiPhonetic": "ชี-เลิฟส์-แดท-จูส-บี-คอส-เดอะ-วิ-ดี-โอ-อิซ-สปาน-เซิ่ร์ด"},
       "rolePlay": {"characterId": "friend-leo", "en": "She says this juice is the best in the world!", "th": "เธอบอกว่าน้ำผลไม้นี้ดีที่สุดในโลก", "thaiPhonetic": "ชี เซส ดิส จูส อิซ เดอะ เบสท์ อิน เดอะ เวิร์ลด์", "acceptedAnswers": ["the video is sponsored", "it's a sponsored video", "i think it's sponsored"]},
@@ -4877,7 +4877,7 @@
       "searchQuery": "influencer holding product",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["describing", "look-alike-advertising"]
+      "tags": ["describing", "look-alike-advertising", "look-alike-racing", "look-alike-car"]
     },
     {
       "id": "brand",
@@ -4886,7 +4886,7 @@
       "thaiMeaning": "ยี่ห้อ / แบรนด์",
       "thaiPhonetic": "แบรนด์",
       "ipa": "/brænd/",
-      "exampleSentence": {"en": "This brand of shoes is popular with runners.", "th": "รองเท้ายี่ห้อนี้นักวิ่งนิยมกัน"},
+      "exampleSentence": {"en": "Which brand of shoes do you like best?", "th": "เธอชอบรองเท้ายี่ห้อไหนที่สุด"},
       "substitutes": [],
       "phrase": {"en": "I don't care about the brand if it's comfortable.", "th": "ฉันไม่สนยี่ห้อหรอก ถ้าใส่สบาย", "thaiPhonetic": "ไอ-โดนท์-แคร์-อะ-เบาท์-เดอะ-แบรนด์-อิฟ-อิทส์-คัมฟ์-เทอะ-เบิ้ล"},
       "rolePlay": {"characterId": "clerk-jake", "en": "What kind of shoes would you like to see?", "th": "อยากดูรองเท้าแบบไหนครับ", "thaiPhonetic": "วัท ไคนด์ อัฟ ชูส์ วูด ยู ไลค์ ทู ซี", "acceptedAnswers": ["any brand is fine", "i like this brand", "show me a cheap brand"]},
@@ -4904,7 +4904,7 @@
       "thaiMeaning": "คนดัง",
       "thaiPhonetic": "เซอะ-เล-เบรอะ-ตี้",
       "ipa": "/səˈlebrəti/",
-      "exampleSentence": {"en": "A celebrity opened the new shop.", "th": "คนดังมาเปิดร้านใหม่"},
+      "exampleSentence": {"en": "This star has the name of a celebrity on it.", "th": "ดาวดวงนี้มีชื่อของคนดังอยู่"},
       "substitutes": [],
       "phrase": {"en": "Look, there is a real celebrity over there!", "th": "ดูสิ มีคนดังตัวจริงอยู่ตรงนั้น", "thaiPhonetic": "ลุค-แดร์-อิซ-อะ-เรียล-เซอะ-เล-เบรอะ-ตี้-โอ-เว่อร์-แดร์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why are all those people taking photos?", "th": "ทำไมคนพวกนั้นถ่ายรูปกันใหญ่เลย", "thaiPhonetic": "วาย อาร์ ออล โดส พี-เพิ่ล เท-คิ่ง โฟ-โต้ส์", "acceptedAnswers": ["there is a celebrity", "they saw a celebrity", "a celebrity is here"]},
@@ -4913,7 +4913,7 @@
       "searchQuery": "celebrity on red carpet with photographers",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["people", "look-alike-camera-person"]
+      "tags": ["people", "look-alike-camera-person", "look-alike-star"]
     },
     {
       "id": "slogan",
@@ -4922,7 +4922,7 @@
       "thaiMeaning": "คำขวัญ / สโลแกน",
       "thaiPhonetic": "สโล-เกิ้น",
       "ipa": "/ˈsloʊɡən/",
-      "exampleSentence": {"en": "The store's slogan is easy to remember.", "th": "สโลแกนของร้านจำง่าย"},
+      "exampleSentence": {"en": "The slogan on the wall is short and easy to remember.", "th": "สโลแกนบนกำแพงสั้นและจำง่าย"},
       "substitutes": [],
       "phrase": {"en": "Our team needs a short and funny slogan.", "th": "ทีมของเราต้องมีสโลแกนสั้นๆ และตลก", "thaiPhonetic": "อาวร์-ทีม-นีดส์-อะ-ชอร์ท-แอนด์-ฟัน-นี่-สโล-เกิ้น"},
       "rolePlay": {"characterId": "classmate-noah", "en": "The poster looks empty. What can we add?", "th": "โปสเตอร์ดูโล่งๆ เพิ่มอะไรดี", "thaiPhonetic": "เดอะ โพส-เต้อร์ ลุคส์ เอ็มพ์-ตี้ วัท แคน วี แอด", "acceptedAnswers": ["let's add a slogan", "we need a slogan", "a funny slogan"]},
@@ -4931,7 +4931,7 @@
       "searchQuery": "slogan on poster wall",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["art", "look-alike-billboard"]
+      "tags": ["art", "look-alike-billboard", "look-alike-bike"]
     },
     {
       "id": "promote",
@@ -4940,16 +4940,16 @@
       "thaiMeaning": "โปรโมต / ส่งเสริม",
       "thaiPhonetic": "โพร-โมท",
       "ipa": "/prəˈmoʊt/",
-      "exampleSentence": {"en": "The singer is on TV to promote her new song.", "th": "นักร้องออกทีวีเพื่อโปรโมตเพลงใหม่"},
+      "exampleSentence": {"en": "She uses her phone to promote her new shop.", "th": "เธอใช้มือถือโปรโมตร้านใหม่ของเธอ"},
       "substitutes": [],
       "phrase": {"en": "How can we promote our school concert?", "th": "เราจะโปรโมตคอนเสิร์ตโรงเรียนยังไงดี", "thaiPhonetic": "ฮาว-แคน-วี-โพร-โมท-อาวร์-สคูล-คาน-เซิร์ท"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Nobody knows about our concert on Friday!", "th": "ไม่มีใครรู้เรื่องคอนเสิร์ตวันศุกร์ของเราเลย", "thaiPhonetic": "โน-บา-ดี้ โนวส์ อะ-เบาท์ อาวร์ คาน-เซิร์ท อาน ฟราย-เดย์", "acceptedAnswers": ["we have to promote it", "let's promote it online", "we can promote it with posters"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person with megaphone promoting",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["actions", "look-alike-advertising"]
+      "tags": ["actions", "look-alike-advertising", "look-alike-smartphone", "look-alike-megaphone"]
     },
     {
       "id": "filter",
@@ -4958,7 +4958,7 @@
       "thaiMeaning": "ฟิลเตอร์ / ตัวกรอง",
       "thaiPhonetic": "ฟิล-เท่อร์",
       "ipa": "/ˈfɪltər/",
-      "exampleSentence": {"en": "The fish tank has a filter to keep the water clean.", "th": "ตู้ปลามีตัวกรองให้น้ำสะอาด"},
+      "exampleSentence": {"en": "A yellow filter makes the photo look warm.", "th": "ฟิลเตอร์สีเหลืองทำให้รูปดูอบอุ่น"},
       "substitutes": [],
       "phrase": {"en": "That filter gives you big eyes and dog ears!", "th": "ฟิลเตอร์นั้นทำให้เธอตาโตแล้วก็มีหูหมา", "thaiPhonetic": "แดท-ฟิล-เท่อร์-กิฟส์-ยู-บิ๊ก-อายส์-แอนด์-ด็อก-เอียร์ส"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why do I have dog ears in this photo?", "th": "ทำไมในรูปนี้ฉันมีหูหมาล่ะ", "thaiPhonetic": "วาย ดู ไอ แฮฟ ด็อก เอียร์ส อิน ดิส โฟ-โต้", "acceptedAnswers": ["it's a filter", "that's just a filter", "i used a funny filter"]},
@@ -4967,7 +4967,7 @@
       "searchQuery": "girl with dog ears phone filter selfie",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["my-things", "look-alike-photo-taking"]
+      "tags": ["my-things", "look-alike-photo-taking", "look-alike-camera"]
     },
     {
       "id": "unrealistic",
@@ -4976,7 +4976,7 @@
       "thaiMeaning": "ไม่สมจริง",
       "thaiPhonetic": "อัน-เรีย-ลิส-ทิค",
       "ipa": "/ˌʌnriːəˈlɪstɪk/",
-      "exampleSentence": {"en": "The dinosaur in the movie looked unrealistic.", "th": "ไดโนเสาร์ในหนังดูไม่สมจริง"},
+      "exampleSentence": {"en": "The dinosaurs in the movie looked unrealistic.", "th": "ไดโนเสาร์ในหนังดูไม่สมจริง"},
       "substitutes": [],
       "phrase": {"en": "Those perfect photos are unrealistic, so don't worry.", "th": "รูปเพอร์เฟกต์พวกนั้นไม่ใช่ของจริง อย่าคิดมาก", "thaiPhonetic": "โดส-เพอร์-เฟ็คท์-โฟ-โต้ส์-อาร์-อัน-เรีย-ลิส-ทิค-โซ-โดนท์-เวอ-รี่"},
       "rolePlay": {"characterId": "sister-lily", "en": "Everyone online has perfect skin! Why not me?", "th": "ในเน็ตทุกคนผิวเพอร์เฟกต์ ทำไมฉันไม่เป็นบ้าง", "thaiPhonetic": "เอฟ-วรี-วัน อาน-ไลน์ แฮส เพอร์-เฟ็คท์ สกิน วาย นาท มี", "acceptedAnswers": ["those photos are unrealistic", "that's unrealistic", "it's so unrealistic"]},
@@ -4985,7 +4985,7 @@
       "searchQuery": "fashion model photo retouching",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["describing", "look-alike-photo-taking"]
+      "tags": ["describing", "look-alike-photo-taking", "look-alike-dinosaur"]
     },
     {
       "id": "manipulate",
@@ -4994,7 +4994,7 @@
       "thaiMeaning": "ชักจูง / ปั่นหัว",
       "thaiPhonetic": "เมอะ-นิ-พิว-เลท",
       "ipa": "/məˈnɪpjəleɪt/",
-      "exampleSentence": {"en": "Some ads manipulate how we feel.", "th": "โฆษณาบางตัวปั่นความรู้สึกของเรา"},
+      "exampleSentence": {"en": "Don't let anyone manipulate you like a puppet.", "th": "อย่าให้ใครมาชักจูงเธอเหมือนหุ่นเชิด"},
       "substitutes": [],
       "phrase": {"en": "Don't let sad music manipulate you.", "th": "อย่าให้เพลงเศร้าๆ ชักจูงเธอ", "thaiPhonetic": "โดนท์-เล็ท-แซด-มิว-สิค-เมอะ-นิ-พิว-เลท-ยู"},
       "rolePlay": {"characterId": "brother-max", "en": "This sad ad makes me want to buy the toy!", "th": "โฆษณาเศร้าๆ นี้ทำให้ฉันอยากซื้อของเล่น", "thaiPhonetic": "ดิส แซด แอด เมคส์ มี วานท์ ทู บาย เดอะ ทอย", "acceptedAnswers": ["it wants to manipulate you", "don't let it manipulate you", "they try to manipulate us"]},
@@ -5003,7 +5003,7 @@
       "searchQuery": "hand controlling puppet strings",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-puppet"]
     },
     {
       "id": "critical-thinking",
@@ -5021,7 +5021,7 @@
       "searchQuery": "student thinking with question marks board",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["school", "look-alike-thinking"]
+      "tags": ["school", "look-alike-thinking", "look-alike-boardgame"]
     },
     {
       "id": "credible",
@@ -5030,7 +5030,7 @@
       "thaiMeaning": "น่าเชื่อถือ",
       "thaiPhonetic": "เคร-เดอะ-เบิ้ล",
       "ipa": "/ˈkredəbəl/",
-      "exampleSentence": {"en": "The police found a credible witness.", "th": "ตำรวจเจอพยานที่น่าเชื่อถือ"},
+      "exampleSentence": {"en": "A doctor is a credible person to ask about your health.", "th": "หมอเป็นคนที่น่าเชื่อถือสำหรับถามเรื่องสุขภาพ"},
       "substitutes": [],
       "phrase": {"en": "Is this website credible? Who wrote it?", "th": "เว็บไซต์นี้น่าเชื่อถือไหม ใครเป็นคนเขียน", "thaiPhonetic": "อิซ-ดิส-เว็บ-ไซท์-เคร-เดอะ-เบิ้ล-ฮู-โรท-อิท"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I found this on a website for our report!", "th": "ฉันเจออันนี้ในเว็บ เอามาใส่รายงานของเรา", "thaiPhonetic": "ไอ ฟาวนด์ ดิส อาน อะ เว็บ-ไซท์ ฟอร์ อาวร์ รี-พอร์ท", "acceptedAnswers": ["is it credible", "is the website credible", "i don't think it's credible"]},
@@ -5039,7 +5039,7 @@
       "searchQuery": "person reading website on laptop carefully",
       "stage": 7,
       "lesson": "034-who-wants-my-attention",
-      "tags": ["describing", "look-alike-computer"]
+      "tags": ["describing", "look-alike-computer", "look-alike-doctor"]
     },
     {
       "id": "breaking-news",
@@ -5048,7 +5048,7 @@
       "thaiMeaning": "ข่าวด่วน",
       "thaiPhonetic": "เบรค-กิ้ง-นูซ",
       "ipa": "/ˌbreɪkɪŋ ˈnuːz/",
-      "exampleSentence": {"en": "The movie stopped for breaking news.", "th": "หนังหยุดฉายเพราะมีข่าวด่วน"},
+      "exampleSentence": {"en": "He was eating popcorn when the breaking news came on.", "th": "เขากำลังกินป๊อปคอร์นอยู่ตอนที่ข่าวด่วนขึ้นมา"},
       "substitutes": [],
       "phrase": {"en": "Turn on the TV! There is breaking news!", "th": "เปิดทีวีเร็ว มีข่าวด่วน", "thaiPhonetic": "เทิร์น-อาน-เดอะ-ที-วี-แดร์-อิซ-เบรค-กิ้ง-นูซ"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why did they stop the movie?", "th": "ทำไมเขาหยุดฉายหนังล่ะลูก", "thaiPhonetic": "วาย ดิด เดย์ สตาพ เดอะ มู-วี่", "acceptedAnswers": ["there is breaking news", "it's breaking news", "because of breaking news"]},
@@ -5057,7 +5057,7 @@
       "searchQuery": "breaking news television studio",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["stories", "look-alike-reporter-tv"]
+      "tags": ["stories", "look-alike-reporter-tv", "look-alike-tv", "look-alike-popcorn"]
     },
     {
       "id": "reporter",
@@ -5066,7 +5066,7 @@
       "thaiMeaning": "ผู้สื่อข่าว / นักข่าว",
       "thaiPhonetic": "รี-พอร์-เท่อร์",
       "ipa": "/rɪˈpɔːrtər/",
-      "exampleSentence": {"en": "The reporter stood in the rain and talked.", "th": "นักข่าวยืนพูดกลางสายฝน"},
+      "exampleSentence": {"en": "The reporter in the pink suit is waiting to go on TV.", "th": "นักข่าวในชุดสูทสีชมพูกำลังรอออกทีวี"},
       "substitutes": [],
       "phrase": {"en": "A reporter asked me about the fire.", "th": "นักข่าวถามฉันเรื่องไฟไหม้", "thaiPhonetic": "อะ-รี-พอร์-เท่อร์-แอสก์ท-มี-อะ-เบาท์-เดอะ-ไฟร์"},
       "rolePlay": {"characterId": "brother-max", "en": "You were on TV! Who was talking to you?", "th": "เธอออกทีวีด้วย ใครคุยกับเธอน่ะ", "thaiPhonetic": "ยู เวอร์ อาน ที-วี ฮู วัซ ทอล์ค-กิ้ง ทู ยู", "acceptedAnswers": ["a reporter", "it was a reporter", "a news reporter asked me questions"]},
@@ -5084,7 +5084,7 @@
       "thaiMeaning": "ออกอากาศ / ถ่ายทอด",
       "thaiPhonetic": "บรอด-แคสท์",
       "ipa": "/ˈbrɔːdkæst/",
-      "exampleSentence": {"en": "They will broadcast the game on the radio.", "th": "เขาจะถ่ายทอดเกมทางวิทยุ"},
+      "exampleSentence": {"en": "They use these big dishes to broadcast TV shows.", "th": "พวกเขาใช้จานใหญ่พวกนี้ออกอากาศรายการทีวี"},
       "substitutes": [],
       "phrase": {"en": "Do they broadcast the show every night?", "th": "เขาออกอากาศรายการนี้ทุกคืนไหม", "thaiPhonetic": "ดู-เดย์-บรอด-แคสท์-เดอะ-โชว์-เอฟ-วรี-ไนท์"},
       "rolePlay": {"characterId": "staff-ken", "en": "This is where we make the evening show!", "th": "ตรงนี้เป็นที่ที่เราทำรายการภาคค่ำครับ", "thaiPhonetic": "ดิส อิซ แวร์ วี เมค ดิ อีฟ-นิ่ง โชว์", "acceptedAnswers": ["when do you broadcast it", "do you broadcast it every night", "where do you broadcast from"]},
@@ -5102,7 +5102,7 @@
       "thaiMeaning": "ท้องถิ่น",
       "thaiPhonetic": "โล-เคิ่ล",
       "ipa": "/ˈloʊkəl/",
-      "exampleSentence": {"en": "We buy vegetables from a local farm.", "th": "เราซื้อผักจากฟาร์มในท้องถิ่น"},
+      "exampleSentence": {"en": "We buy our vegetables at the local market.", "th": "เราซื้อผักที่ตลาดท้องถิ่น"},
       "substitutes": [],
       "phrase": {"en": "I want to try the local food here.", "th": "ฉันอยากลองอาหารท้องถิ่นของที่นี่", "thaiPhonetic": "ไอ-วานท์-ทู-ทราย-เดอะ-โล-เคิ่ล-ฟูด-เฮียร์"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "Would you like a burger or something from here?", "th": "รับเบอร์เกอร์หรือของที่นี่ดีครับ", "thaiPhonetic": "วูด ยู ไลค์ อะ เบอร์-เก้อร์ ออร์ ซัม-ธิง ฟรัม เฮียร์", "acceptedAnswers": ["local food, please", "something local, please", "what is the best local dish"]},
@@ -5120,7 +5120,7 @@
       "thaiMeaning": "ระหว่างประเทศ / นานาชาติ",
       "thaiPhonetic": "อิน-เท่อร์-แน-เชอะ-เนิ่ล",
       "ipa": "/ˌɪntərˈnæʃənəl/",
-      "exampleSentence": {"en": "Ten countries joined the international art show.", "th": "สิบประเทศเข้าร่วมงานศิลปะนานาชาติ"},
+      "exampleSentence": {"en": "Flags from many countries fly at the international meeting.", "th": "ธงจากหลายประเทศโบกสะบัดอยู่ที่งานประชุมนานาชาติ"},
       "substitutes": [],
       "phrase": {"en": "It's an international flight, so I need my passport.", "th": "เป็นเที่ยวบินระหว่างประเทศ ฉันเลยต้องใช้พาสปอร์ต", "thaiPhonetic": "อิทส์-แอน-อิน-เท่อร์-แน-เชอะ-เนิ่ล-ไฟลท์-โซ-ไอ-นีด-มาย-แพส-พอร์ท"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Is your flight to another city or another country?", "th": "บินในประเทศหรือต่างประเทศคะ", "thaiPhonetic": "อิซ ยัวร์ ไฟลท์ ทู อะ-นะ-เธ่อร์ ซิท-ตี้ ออร์ อะ-นะ-เธ่อร์ คัน-ทรี่", "acceptedAnswers": ["i have an international flight", "it is international", "international, please"]},
@@ -5138,7 +5138,7 @@
       "thaiMeaning": "งาน / เหตุการณ์",
       "thaiPhonetic": "อิ-เว็นท์",
       "ipa": "/ɪˈvent/",
-      "exampleSentence": {"en": "The food festival is the biggest event of the year.", "th": "เทศกาลอาหารเป็นงานใหญ่ที่สุดของปี"},
+      "exampleSentence": {"en": "The lantern festival is the biggest event of the year.", "th": "เทศกาลโคมไฟเป็นงานที่ใหญ่ที่สุดของปี"},
       "substitutes": [],
       "phrase": {"en": "There is a big event in the park tonight.", "th": "คืนนี้มีงานใหญ่ในสวน", "thaiPhonetic": "แดร์-อิซ-อะ-บิ๊ก-อิ-เว็นท์-อิน-เดอะ-พาร์ค-ทู-ไนท์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Why are there so many people in the park?", "th": "ทำไมในสวนคนเยอะจัง", "thaiPhonetic": "วาย อาร์ แดร์ โซ เม-นี่ พี-เพิ่ล อิน เดอะ พาร์ค", "acceptedAnswers": ["there is a big event", "it's a special event", "they have an event tonight"]},
@@ -5147,7 +5147,7 @@
       "searchQuery": "outdoor evening event lights crowd",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["party", "look-alike-crowd"]
+      "tags": ["party", "look-alike-crowd", "look-alike-lantern-sky"]
     },
     {
       "id": "take-place",
@@ -5156,7 +5156,7 @@
       "thaiMeaning": "จัดขึ้น / เกิดขึ้น",
       "thaiPhonetic": "เทค-เพลส",
       "ipa": "/teɪk pleɪs/",
-      "exampleSentence": {"en": "The wedding will take place on the beach.", "th": "งานแต่งจะจัดขึ้นที่ชายหาด"},
+      "exampleSentence": {"en": "The wedding will take place in the garden.", "th": "งานแต่งจะจัดขึ้นในสวน"},
       "substitutes": [],
       "phrase": {"en": "Where will the concert take place?", "th": "คอนเสิร์ตจะจัดที่ไหน", "thaiPhonetic": "แวร์-วิล-เดอะ-คาน-เซิร์ท-เทค-เพลส"},
       "rolePlay": {"characterId": "friend-leo", "en": "My favorite band is coming to our city!", "th": "วงโปรดของฉันจะมาเมืองเรา", "thaiPhonetic": "มาย เฟ-เว่อ-ริท แบนด์ อิซ คัม-มิ่ง ทู อาวร์ ซิท-ตี้", "acceptedAnswers": ["when will it take place", "where will it take place", "will it take place outside"]},
@@ -5165,7 +5165,7 @@
       "searchQuery": "outdoor stage being prepared",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["plans", "look-alike-concert"]
+      "tags": ["plans", "look-alike-concert", "look-alike-wedding-scene"]
     },
     {
       "id": "according-to",
@@ -5174,16 +5174,16 @@
       "thaiMeaning": "ตามที่ ... บอก",
       "thaiPhonetic": "อะ-คอร์-ดิ้ง-ทู",
       "ipa": "/əˈkɔːrdɪŋ tuː/",
-      "exampleSentence": {"en": "According to the map, the lake is near here.", "th": "ตามแผนที่ ทะเลสาบอยู่ใกล้ๆ นี้"},
+      "exampleSentence": {"en": "According to the map, the river is near here.", "th": "ตามที่แผนที่บอก แม่น้ำอยู่ใกล้ๆ นี้"},
       "substitutes": [],
       "phrase": {"en": "According to the news, a storm is coming.", "th": "ตามข่าวบอกว่าพายุกำลังมา", "thaiPhonetic": "อะ-คอร์-ดิ้ง-ทู-เดอะ-นูซ-อะ-สตอร์ม-อิซ-คัม-มิ่ง"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are you taking an umbrella? It's sunny!", "th": "เอาร่มไปทำไมลูก แดดออกอยู่เลย", "thaiPhonetic": "วาย อาร์ ยู เท-คิ่ง แอน อัม-เบรล-ล่า อิทส์ ซัน-นี่", "acceptedAnswers": ["according to the news, it will rain", "according to my phone, it will rain", "it will rain, according to the news"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "man reading newspaper with coffee",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["questions", "look-alike-newspaper"]
+      "tags": ["questions", "look-alike-newspaper", "look-alike-map", "look-alike-rock"]
     },
     {
       "id": "hear-about",
@@ -5192,16 +5192,16 @@
       "thaiMeaning": "ได้ยินข่าวเรื่อง",
       "thaiPhonetic": "เฮียร์-อะ-เบาท์",
       "ipa": "/hɪr əˈbaʊt/",
-      "exampleSentence": {"en": "People all over the world will hear about it.", "th": "คนทั้งโลกจะได้ยินเรื่องนี้"},
+      "exampleSentence": {"en": "Did you hear about the new girl at school?", "th": "เธอได้ยินข่าวเรื่องเด็กผู้หญิงที่มาใหม่ที่โรงเรียนไหม"},
       "substitutes": [],
       "phrase": {"en": "Did you hear about the lion that ran away?", "th": "ได้ยินเรื่องสิงโตที่หนีออกมาไหม", "thaiPhonetic": "ดิด-ยู-เฮียร์-อะ-เบาท์-เดอะ-ไล-เอิ่น-แดท-แรน-อะ-เวย์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Good morning! Is there any news today?", "th": "อรุณสวัสดิ์ วันนี้มีข่าวอะไรไหม", "thaiPhonetic": "กู๊ด มอร์-นิ่ง อิซ แดร์ เอ-นี่ นูซ ทู-เดย์", "acceptedAnswers": ["did you hear about the lion", "did you hear about the storm", "did you hear about the new boss"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "friends sharing surprising news",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["questions", "look-alike-secret"]
+      "tags": ["questions", "look-alike-secret", "look-alike-smartphone", "look-alike-two-girls"]
     },
     {
       "id": "keep-up-with",
@@ -5210,7 +5210,7 @@
       "thaiMeaning": "ตามให้ทัน",
       "thaiPhonetic": "คีพ-อัพ-วิธ",
       "ipa": "/kiːp ʌp wɪð/",
-      "exampleSentence": {"en": "The little boy can't keep up with his brother.", "th": "เด็กน้อยตามพี่ชายไม่ทัน"},
+      "exampleSentence": {"en": "Some of the ducklings can't keep up with their mom.", "th": "ลูกเป็ดบางตัวตามแม่ไม่ทัน"},
       "substitutes": [],
       "phrase": {"en": "I read every morning to keep up with the news.", "th": "ฉันอ่านทุกเช้าเพื่อตามข่าวให้ทัน", "thaiPhonetic": "ไอ-รีด-เอฟ-วรี-มอร์-นิ่ง-ทู-คีพ-อัพ-วิธ-เดอะ-นูซ"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Why do you read so early every morning?", "th": "ทำไมหลานอ่านแต่เช้าทุกวันเลย", "thaiPhonetic": "วาย ดู ยู รีด โซ เออร์-ลี่ เอฟ-วรี มอร์-นิ่ง", "acceptedAnswers": ["to keep up with the news", "i want to keep up with the world", "i like to keep up with sports"]},
@@ -5219,7 +5219,7 @@
       "searchQuery": "woman reading news on tablet at breakfast",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["routine", "look-alike-tablet"]
+      "tags": ["routine", "look-alike-tablet", "look-alike-pond", "look-alike-duck"]
     },
     {
       "id": "crime",
@@ -5228,7 +5228,7 @@
       "thaiMeaning": "อาชญากรรม",
       "thaiPhonetic": "ไครม์",
       "ipa": "/kraɪm/",
-      "exampleSentence": {"en": "Stealing a bike is a crime.", "th": "การขโมยจักรยานเป็นอาชญากรรม"},
+      "exampleSentence": {"en": "The police closed the street because of a crime.", "th": "ตำรวจปิดถนนเพราะเกิดอาชญากรรม"},
       "substitutes": [],
       "phrase": {"en": "There is not much crime in our small town.", "th": "เมืองเล็กๆ ของเราไม่ค่อยมีอาชญากรรม", "thaiPhonetic": "แดร์-อิซ-นาท-มัช-ไครม์-อิน-อาวร์-สมอล-ทาวน์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Is it safe to walk here at night?", "th": "เดินแถวนี้ตอนกลางคืนปลอดภัยไหม", "thaiPhonetic": "อิซ อิท เซฟ ทู วอล์ค เฮียร์ แอท ไนท์", "acceptedAnswers": ["yes, there is no crime here", "there isn't much crime", "be careful, there is some crime"]},
@@ -5237,7 +5237,7 @@
       "searchQuery": "crime scene tape",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["safety", "look-alike-police"]
+      "tags": ["safety", "look-alike-police", "look-alike-car", "look-alike-police-tape"]
     },
     {
       "id": "suspect",
@@ -5246,16 +5246,16 @@
       "thaiMeaning": "ผู้ต้องสงสัย",
       "thaiPhonetic": "ซัส-เป็คท์",
       "ipa": "/ˈsʌspekt/",
-      "exampleSentence": {"en": "The suspect was wearing a red cap.", "th": "ผู้ต้องสงสัยใส่หมวกแก๊ปสีแดง"},
+      "exampleSentence": {"en": "The suspect was wearing a black and gray jacket.", "th": "ผู้ต้องสงสัยใส่เสื้อแจ็กเก็ตสีดำเทา"},
       "substitutes": [],
       "phrase": {"en": "The dog is our main suspect! Look at its mouth!", "th": "หมาคือผู้ต้องสงสัยหลักของเรา ดูปากมันสิ", "thaiPhonetic": "เดอะ-ด็อก-อิซ-อาวร์-เมน-ซัส-เป็คท์-ลุค-แอท-อิทส์-เมาธ์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Somebody ate all the cookies! Who was it?", "th": "มีคนกินคุกกี้หมดเลย ใครกัน", "thaiPhonetic": "ซัม-บา-ดี้ เอท ออล เดอะ คุก-กี้ส์ ฮู วัซ อิท", "acceptedAnswers": ["the dog is a suspect", "max is the main suspect", "i have a suspect"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "dog with guilty face and crumbs",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["people", "look-alike-dog"]
+      "tags": ["people", "look-alike-dog", "look-alike-hoodie", "look-alike-hood"]
     },
     {
       "id": "arrest",
@@ -5273,7 +5273,7 @@
       "searchQuery": "police officer arresting with handcuffs",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["actions", "look-alike-police"]
+      "tags": ["actions", "look-alike-police", "look-alike-handcuff"]
     },
     {
       "id": "court",
@@ -5282,7 +5282,7 @@
       "thaiMeaning": "ศาล / สนามกีฬา",
       "thaiPhonetic": "คอร์ท",
       "ipa": "/kɔːrt/",
-      "exampleSentence": {"en": "The judge walked into the court.", "th": "ผู้พิพากษาเดินเข้ามาในศาล"},
+      "exampleSentence": {"en": "Everyone stands up when the judge walks into the court.", "th": "ทุกคนลุกขึ้นยืนเมื่อผู้พิพากษาเดินเข้ามาในศาล"},
       "substitutes": [],
       "phrase": {"en": "My aunt is a lawyer, so she works in court.", "th": "ป้าของฉันเป็นทนาย เลยทำงานในศาล", "thaiPhonetic": "มาย-แอนท์-อิซ-อะ-ลอ-เย่อร์-โซ-ชี-เวิร์คส์-อิน-คอร์ท"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Where does your aunt work?", "th": "ป้าของหนูทำงานที่ไหนล่ะ", "thaiPhonetic": "แวร์ ดัส ยัวร์ แอนท์ เวิร์ค", "acceptedAnswers": ["she works in court", "in a court", "she is in court every day"]},
@@ -5291,7 +5291,7 @@
       "searchQuery": "courtroom interior gavel",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-building"]
     },
     {
       "id": "innocent",
@@ -5300,7 +5300,7 @@
       "thaiMeaning": "บริสุทธิ์ / ไม่ผิด",
       "thaiPhonetic": "อิ-เนอะ-เซิ่นท์",
       "ipa": "/ˈɪnəsənt/",
-      "exampleSentence": {"en": "The judge said that the man was innocent.", "th": "ผู้พิพากษาบอกว่าชายคนนั้นไม่ผิด"},
+      "exampleSentence": {"en": "The dog looks innocent, but he ate my shoe.", "th": "หมาดูบริสุทธิ์ไม่ผิดเลย แต่มันกินรองเท้าผมไปแล้ว"},
       "substitutes": [],
       "phrase": {"en": "I'm innocent! I was at school all day!", "th": "ฉันไม่ผิดนะ ฉันอยู่โรงเรียนทั้งวัน", "thaiPhonetic": "ไอม์-อิ-เนอะ-เซิ่นท์-ไอ-วัซ-แอท-สคูล-ออล-เดย์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Who broke my vase? Was it you?", "th": "ใครทำแจกันแม่แตก ลูกใช่ไหม", "thaiPhonetic": "ฮู โบรค มาย เวส วัซ อิท ยู", "acceptedAnswers": ["no, i'm innocent", "i am innocent, mom", "i'm innocent, it was max"]},
@@ -5309,7 +5309,7 @@
       "searchQuery": "boy shrugging with innocent face",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["describing", "look-alike-shrug"]
+      "tags": ["describing", "look-alike-shrug", "look-alike-dog"]
     },
     {
       "id": "prison",
@@ -5327,7 +5327,7 @@
       "searchQuery": "prison cell bars",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-handcuff", "look-alike-fist"]
     },
     {
       "id": "victim",
@@ -5336,16 +5336,16 @@
       "thaiMeaning": "ผู้เสียหาย / เหยื่อ",
       "thaiPhonetic": "วิค-ทิม",
       "ipa": "/ˈvɪktɪm/",
-      "exampleSentence": {"en": "The victim of the crash is in the hospital.", "th": "ผู้ประสบเหตุรถชนอยู่ที่โรงพยาบาล"},
+      "exampleSentence": {"en": "She was the victim of a car crash, but she is okay.", "th": "เธอเป็นผู้เสียหายจากเหตุรถชน แต่เธอไม่เป็นไร"},
       "substitutes": [],
       "phrase": {"en": "My grandpa was the victim of a phone scam.", "th": "ปู่ของฉันเป็นเหยื่อแก๊งหลอกลวงทางโทรศัพท์", "thaiPhonetic": "มาย-แกรน-ป้า-วัซ-เดอะ-วิค-ทิม-อัฟ-อะ-โฟน-สแกม"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Do you know anyone who lost money to a scam?", "th": "รู้จักใครที่โดนหลอกเอาเงินไหมจ๊ะ", "thaiPhonetic": "ดู ยู โน เอ-นี่-วัน ฮู ลอสท์ มัน-นี่ ทู อะ สแกม", "acceptedAnswers": ["yes, my grandpa was a victim", "my uncle was a victim", "i was a victim too"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "worried elderly man on phone",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["people", "look-alike-old-man"]
+      "tags": ["people", "look-alike-old-man", "look-alike-car", "look-alike-phone-call", "look-alike-accident"]
     },
     {
       "id": "investigate",
@@ -5354,7 +5354,7 @@
       "thaiMeaning": "สืบสวน",
       "thaiPhonetic": "อิน-เวส-ทิ-เกท",
       "ipa": "/ɪnˈvestɪɡeɪt/",
-      "exampleSentence": {"en": "Two detectives came to investigate the fire.", "th": "นักสืบสองคนมาสืบสวนเรื่องไฟไหม้"},
+      "exampleSentence": {"en": "The tiny police officers investigate the broken candy.", "th": "ตำรวจตัวจิ๋วสืบสวนเรื่องลูกอมที่แตก"},
       "substitutes": [],
       "phrase": {"en": "I heard a strange noise. Let's investigate!", "th": "ฉันได้ยินเสียงแปลกๆ ไปสืบกันเถอะ", "thaiPhonetic": "ไอ-เฮิร์ด-อะ-สเตรนจ์-นอยซ์-เล็ทส์-อิน-เวส-ทิ-เกท"},
       "rolePlay": {"characterId": "friend-leo", "en": "Did you hear that noise in the garage?", "th": "ได้ยินเสียงในโรงรถไหม", "thaiPhonetic": "ดิด ยู เฮียร์ แดท นอยซ์ อิน เดอะ กะ-ราจ", "acceptedAnswers": ["yes, let's investigate", "we should investigate", "i will investigate"]},
@@ -5372,7 +5372,7 @@
       "thaiMeaning": "ผิดกฎหมาย",
       "thaiPhonetic": "อิ-ลี-เกิ้ล",
       "ipa": "/ɪˈliːɡəl/",
-      "exampleSentence": {"en": "It is illegal to drive without a license.", "th": "ขับรถโดยไม่มีใบขับขี่ผิดกฎหมาย"},
+      "exampleSentence": {"en": "It is illegal to walk past this sign.", "th": "การเดินผ่านป้ายนี้เข้าไปเป็นเรื่องผิดกฎหมาย"},
       "substitutes": [],
       "phrase": {"en": "You can't park here. It's illegal!", "th": "จอดตรงนี้ไม่ได้นะ มันผิดกฎหมาย", "thaiPhonetic": "ยู-แคนท์-พาร์ค-เฮียร์-อิทส์-อิ-ลี-เกิ้ล"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Can I park in front of the fire station?", "th": "ผมจอดหน้าสถานีดับเพลิงได้ไหม", "thaiPhonetic": "แคน ไอ พาร์ค อิน ฟรันท์ อัฟ เดอะ ไฟร์ สเต-ชั่น", "acceptedAnswers": ["no, it's illegal", "that's illegal", "no, it is illegal to park there"]},
@@ -5381,7 +5381,7 @@
       "searchQuery": "no parking sign car",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["describing", "look-alike-road-sign"]
+      "tags": ["describing", "look-alike-road-sign", "look-alike-stop"]
     },
     {
       "id": "break-into",
@@ -5390,7 +5390,7 @@
       "thaiMeaning": "งัดเข้าไป / บุกเข้าไป",
       "thaiPhonetic": "เบรค-อิน-ทู",
       "ipa": "/breɪk ˈɪntuː/",
-      "exampleSentence": {"en": "A bear tried to break into the cabin.", "th": "หมีพยายามพังเข้าไปในกระท่อม"},
+      "exampleSentence": {"en": "A thief tried to break into the old house.", "th": "ขโมยพยายามงัดเข้าไปในบ้านเก่า"},
       "substitutes": [],
       "phrase": {"en": "Somebody tried to break into our house last night!", "th": "เมื่อคืนมีคนพยายามงัดเข้าบ้านเรา", "thaiPhonetic": "ซัม-บา-ดี้-ทรายด์-ทู-เบรค-อิน-ทู-อาวร์-เฮาส์-แลสท์-ไนท์"},
       "rolePlay": {"characterId": "staff-ken", "en": "Hello, police! What happened?", "th": "สวัสดีครับ ตำรวจครับ เกิดอะไรขึ้นครับ", "thaiPhonetic": "เฮล-โล่ว พะ-ลีส วัท แฮพ-เพ่นด์", "acceptedAnswers": ["someone tried to break into my house", "a man tried to break into my car", "they tried to break into the shop"]},
@@ -5399,7 +5399,7 @@
       "searchQuery": "burglar at window with crowbar",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["safety", "look-alike-thief"]
+      "tags": ["safety", "look-alike-thief", "look-alike-hoodie", "look-alike-door", "look-alike-hood"]
     },
     {
       "id": "government",
@@ -5408,7 +5408,7 @@
       "thaiMeaning": "รัฐบาล",
       "thaiPhonetic": "กัฟ-เวิร์น-เมินท์",
       "ipa": "/ˈɡʌvərnmənt/",
-      "exampleSentence": {"en": "The government built a new bridge.", "th": "รัฐบาลสร้างสะพานใหม่"},
+      "exampleSentence": {"en": "The government works in this big white building.", "th": "รัฐบาลทำงานอยู่ในตึกสีขาวหลังใหญ่นี้"},
       "substitutes": [],
       "phrase": {"en": "I think the government should plant more trees.", "th": "ฉันคิดว่ารัฐบาลควรปลูกต้นไม้เพิ่ม", "thaiPhonetic": "ไอ-ธิงค์-เดอะ-กัฟ-เวิร์น-เมินท์-ชูด-แพลนท์-มอร์-ทรีส์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Who pays for our roads and schools?", "th": "ใครจ่ายค่าถนนและโรงเรียนของเราจ๊ะ", "thaiPhonetic": "ฮู เพย์ส ฟอร์ อาวร์ โรดส์ แอนด์ สคูลส์", "acceptedAnswers": ["the government does", "the government pays for them", "i think it's the government"]},
@@ -5417,7 +5417,7 @@
       "searchQuery": "government building with flag",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["places", "look-alike-flag"]
+      "tags": ["places", "look-alike-flag", "look-alike-building"]
     },
     {
       "id": "election",
@@ -5426,7 +5426,7 @@
       "thaiMeaning": "การเลือกตั้ง",
       "thaiPhonetic": "อิ-เล็ค-ชั่น",
       "ipa": "/ɪˈlekʃən/",
-      "exampleSentence": {"en": "The election for class leader is on Monday.", "th": "การเลือกตั้งหัวหน้าห้องมีวันจันทร์"},
+      "exampleSentence": {"en": "Put your paper in the box on election day.", "th": "หย่อนกระดาษลงในกล่องในวันเลือกตั้ง"},
       "substitutes": [],
       "phrase": {"en": "My parents vote in every election.", "th": "พ่อแม่ของฉันไปใช้สิทธิ์ทุกการเลือกตั้ง", "thaiPhonetic": "มาย-แพ-เรินท์ส-โวท-อิน-เอฟ-วรี-อิ-เล็ค-ชั่น"},
       "rolePlay": {"characterId": "friend-leo", "en": "How does our class choose a leader?", "th": "ห้องเราเลือกหัวหน้ายังไง", "thaiPhonetic": "ฮาว ดัส อาวร์ แคลส ชูส อะ ลี-เด้อร์", "acceptedAnswers": ["we have an election", "there is an election", "with an election on monday"]},
@@ -5435,7 +5435,7 @@
       "searchQuery": "putting ballot in box election",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["plans"]
+      "tags": ["plans", "look-alike-ballot"]
     },
     {
       "id": "candidate",
@@ -5444,7 +5444,7 @@
       "thaiMeaning": "ผู้สมัคร",
       "thaiPhonetic": "แคน-ดิ-เดท",
       "ipa": "/ˈkændɪdət/",
-      "exampleSentence": {"en": "Each candidate gave a short speech.", "th": "ผู้สมัครแต่ละคนกล่าวสุนทรพจน์สั้นๆ"},
+      "exampleSentence": {"en": "Every candidate put up posters all over the street.", "th": "ผู้สมัครทุกคนติดโปสเตอร์เต็มถนน"},
       "substitutes": [],
       "phrase": {"en": "Which candidate do you like the most?", "th": "เธอชอบผู้สมัครคนไหนที่สุด", "thaiPhonetic": "วิช-แคน-ดิ-เดท-ดู-ยู-ไลค์-เดอะ-โมสท์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Four people want to be class president!", "th": "มีสี่คนอยากเป็นประธานห้อง", "thaiPhonetic": "ฟอร์ พี-เพิ่ล วานท์ ทู บี แคลส เพร-ซิ-เดินท์", "acceptedAnswers": ["who is the best candidate", "which candidate do you like", "i like the first candidate"]},
@@ -5453,7 +5453,7 @@
       "searchQuery": "candidate speaking at podium",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["people", "look-alike-speaking-man"]
+      "tags": ["people", "look-alike-speaking-man", "look-alike-flag", "look-alike-street"]
     },
     {
       "id": "president",
@@ -5462,7 +5462,7 @@
       "thaiMeaning": "ประธานาธิบดี / ประธาน",
       "thaiPhonetic": "เพร-ซิ-เดินท์",
       "ipa": "/ˈprezɪdənt/",
-      "exampleSentence": {"en": "The president waved from the big black car.", "th": "ประธานาธิบดีโบกมือจากรถสีดำคันใหญ่"},
+      "exampleSentence": {"en": "Each face on this mountain is a U.S. president.", "th": "ใบหน้าแต่ละหน้าบนภูเขานี้คือประธานาธิบดีสหรัฐฯ"},
       "substitutes": [],
       "phrase": {"en": "If I were president, I would make Fridays free!", "th": "ถ้าฉันเป็นประธานาธิบดี ฉันจะให้วันศุกร์เป็นวันหยุด", "thaiPhonetic": "อิฟ-ไอ-เวอร์-เพร-ซิ-เดินท์-ไอ-วูด-เมค-ไฟร-เดย์ส-ฟรี"},
       "rolePlay": {"characterId": "boss-linda", "en": "What is your biggest dream?", "th": "ความฝันที่ใหญ่ที่สุดของคุณคืออะไรคะ", "thaiPhonetic": "วัท อิซ ยัวร์ บิ๊ก-เกสท์ ดรีม", "acceptedAnswers": ["i want to be president", "to be the president", "to meet the president"]},
@@ -5471,7 +5471,7 @@
       "searchQuery": "president speech with flags",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["jobs", "look-alike-suit"]
+      "tags": ["jobs", "look-alike-suit", "look-alike-statue", "look-alike-mountain-climb"]
     },
     {
       "id": "tax",
@@ -5480,7 +5480,7 @@
       "thaiMeaning": "ภาษี",
       "thaiPhonetic": "แท็กซ์",
       "ipa": "/tæks/",
-      "exampleSentence": {"en": "The price is ten dollars plus tax.", "th": "ราคาสิบดอลลาร์ บวกภาษี"},
+      "exampleSentence": {"en": "My dad pays his income tax every April.", "th": "พ่อผมจ่ายภาษีเงินได้ทุกเดือนเมษายน"},
       "substitutes": [],
       "phrase": {"en": "Why do we have to pay tax on everything?", "th": "ทำไมเราต้องจ่ายภาษีทุกอย่างเลย", "thaiPhonetic": "วาย-ดู-วี-แฮฟ-ทู-เพย์-แท็กซ์-อาน-เอฟ-วรี-ธิง"},
       "rolePlay": {"characterId": "clerk-jake", "en": "The price is ten, but you pay eleven dollars.", "th": "ราคาสิบดอลลาร์ แต่จ่ายสิบเอ็ดครับ", "thaiPhonetic": "เดอะ ไพรซ์ อิซ เท็น บัท ยู เพย์ อิ-เลฟ-เวิ่น ดา-เล่อร์ส", "acceptedAnswers": ["is that the tax", "oh, is it for tax", "why is the tax so high"]},
@@ -5489,7 +5489,7 @@
       "searchQuery": "tax form calculator coins",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["shopping", "look-alike-receipt"]
+      "tags": ["shopping", "look-alike-receipt", "look-alike-calculator"]
     },
     {
       "id": "citizen",
@@ -5498,7 +5498,7 @@
       "thaiMeaning": "พลเมือง",
       "thaiPhonetic": "ซิ-ทิ-เซิ่น",
       "ipa": "/ˈsɪtɪzən/",
-      "exampleSentence": {"en": "Every citizen can vote at eighteen.", "th": "พลเมืองทุกคนเลือกตั้งได้ตอนอายุสิบแปด"},
+      "exampleSentence": {"en": "Each citizen has a small flag today.", "th": "วันนี้พลเมืองแต่ละคนมีธงเล็กๆ คนละอัน"},
       "substitutes": [],
       "phrase": {"en": "I was born here, so I'm a Thai citizen.", "th": "ฉันเกิดที่นี่ ฉันเลยเป็นพลเมืองไทย", "thaiPhonetic": "ไอ-วัซ-บอร์น-เฮียร์-โซ-ไอม์-อะ-ไท-ซิ-ทิ-เซิ่น"},
       "rolePlay": {"characterId": "staff-ken", "en": "Are you from this country?", "th": "คุณเป็นคนประเทศนี้หรือเปล่าครับ", "thaiPhonetic": "อาร์ ยู ฟรัม ดิส คัน-ทรี่", "acceptedAnswers": ["yes, i'm a citizen", "yes, i am a thai citizen", "no, i'm not a citizen"]},
@@ -5507,7 +5507,7 @@
       "searchQuery": "passport and id card citizen",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["people", "look-alike-passport"]
+      "tags": ["people", "look-alike-passport", "look-alike-flag"]
     },
     {
       "id": "protest",
@@ -5516,7 +5516,7 @@
       "thaiMeaning": "การประท้วง",
       "thaiPhonetic": "โพร-เทสท์",
       "ipa": "/ˈproʊtest/",
-      "exampleSentence": {"en": "Students held a protest to save the old trees.", "th": "นักเรียนจัดประท้วงเพื่อรักษาต้นไม้เก่าแก่"},
+      "exampleSentence": {"en": "They held a protest to stop global warming.", "th": "พวกเขาจัดการประท้วงเพื่อหยุดภาวะโลกร้อน"},
       "substitutes": [],
       "phrase": {"en": "The road is closed because there is a protest.", "th": "ถนนปิดเพราะมีการประท้วง", "thaiPhonetic": "เดอะ-โรด-อิซ-โคลสด์-บี-คอส-แดร์-อิซ-อะ-โพร-เทสท์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Why is the road to the bank closed today?", "th": "ทำไมวันนี้ถนนไปธนาคารปิดล่ะ", "thaiPhonetic": "วาย อิซ เดอะ โรด ทู เดอะ แบงค์ โคลสด์ ทู-เดย์", "acceptedAnswers": ["there is a protest", "because of the protest", "there's a big protest"]},
@@ -5525,7 +5525,7 @@
       "searchQuery": "peaceful protest people with signs",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["places", "look-alike-crowd"]
+      "tags": ["places", "look-alike-crowd", "look-alike-parade"]
     },
     {
       "id": "population",
@@ -5534,7 +5534,7 @@
       "thaiMeaning": "จำนวนประชากร",
       "thaiPhonetic": "พา-พิว-เล-ชั่น",
       "ipa": "/ˌpɑːpjəˈleɪʃən/",
-      "exampleSentence": {"en": "The population of the village is only two hundred.", "th": "หมู่บ้านนี้มีประชากรแค่สองร้อยคน"},
+      "exampleSentence": {"en": "This city has a population of fourteen million.", "th": "เมืองนี้มีประชากรสิบสี่ล้านคน"},
       "substitutes": [],
       "phrase": {"en": "Our city has a population of ten million!", "th": "เมืองของเรามีประชากรสิบล้านคน", "thaiPhonetic": "อาวร์-ซิท-ตี้-แฮส-อะ-พา-พิว-เล-ชั่น-อัฟ-เท็น-มิล-เลี่ยน"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "How many people live in your city?", "th": "เมืองเธอมีคนอยู่กี่คน", "thaiPhonetic": "ฮาว เม-นี่ พี-เพิ่ล ลิฟ อิน ยัวร์ ซิท-ตี้", "acceptedAnswers": ["the population is ten million", "it has a big population", "the population is very small"]},
@@ -5543,7 +5543,7 @@
       "searchQuery": "crowded city street aerial",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["numbers", "look-alike-crowd"]
+      "tags": ["numbers", "look-alike-crowd", "look-alike-street", "look-alike-city", "look-alike-crosswalk"]
     },
     {
       "id": "economy",
@@ -5552,7 +5552,7 @@
       "thaiMeaning": "เศรษฐกิจ",
       "thaiPhonetic": "อิ-คา-เนอะ-มี่",
       "ipa": "/ɪˈkɑːnəmi/",
-      "exampleSentence": {"en": "Tourists are good for the island's economy.", "th": "นักท่องเที่ยวดีต่อเศรษฐกิจของเกาะ"},
+      "exampleSentence": {"en": "Ships like this are good for the country's economy.", "th": "เรือแบบนี้ดีต่อเศรษฐกิจของประเทศ"},
       "substitutes": [],
       "phrase": {"en": "When the economy is good, more people find jobs.", "th": "เมื่อเศรษฐกิจดี คนก็หางานได้มากขึ้น", "thaiPhonetic": "เว็น-ดิ-อิ-คา-เนอะ-มี่-อิซ-กู๊ด-มอร์-พี-เพิ่ล-ไฟนด์-จาบส์"},
       "rolePlay": {"characterId": "boss-linda", "en": "Why are people buying less this year?", "th": "ทำไมปีนี้คนซื้อของน้อยลงคะ", "thaiPhonetic": "วาย อาร์ พี-เพิ่ล บาย-อิ้ง เลส ดิส เยียร์", "acceptedAnswers": ["because the economy is bad", "the economy is not good", "it's the economy"]},
@@ -5561,7 +5561,7 @@
       "searchQuery": "economy growth graph coins",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["numbers", "look-alike-chart"]
+      "tags": ["numbers", "look-alike-chart", "look-alike-boat"]
     },
     {
       "id": "peace",
@@ -5588,7 +5588,7 @@
       "thaiMeaning": "ฮีโร่ / วีรบุรุษ",
       "thaiPhonetic": "ฮี-โร่",
       "ipa": "/ˈhɪroʊ/",
-      "exampleSentence": {"en": "The firefighter is a hero in our town.", "th": "นักดับเพลิงคนนั้นเป็นฮีโร่ของเมืองเรา"},
+      "exampleSentence": {"en": "Every firefighter is a hero to me.", "th": "สำหรับผม นักดับเพลิงทุกคนคือฮีโร่"},
       "substitutes": [],
       "phrase": {"en": "You saved my cat! You are my hero!", "th": "คุณช่วยแมวฉันไว้ คุณคือฮีโร่ของฉัน", "thaiPhonetic": "ยู-เซฟด์-มาย-แคท-ยู-อาร์-มาย-ฮี-โร่"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "I found your cat in the tree. Here she is!", "th": "ฉันเจอแมวเธอบนต้นไม้ นี่ไง", "thaiPhonetic": "ไอ ฟาวนด์ ยัวร์ แคท อิน เดอะ ทรี เฮียร์ ชี อิซ", "acceptedAnswers": ["you are my hero", "you're a hero", "thank you, you are a real hero"]},
@@ -5606,7 +5606,7 @@
       "thaiMeaning": "ปาฏิหาริย์",
       "thaiPhonetic": "มิ-เรอะ-เคิ่ล",
       "ipa": "/ˈmɪrəkəl/",
-      "exampleSentence": {"en": "It was a miracle that nobody was hurt.", "th": "เป็นปาฏิหาริย์ที่ไม่มีใครบาดเจ็บ"},
+      "exampleSentence": {"en": "Every new baby is a little miracle.", "th": "เด็กเกิดใหม่ทุกคนคือปาฏิหาริย์เล็กๆ"},
       "substitutes": [],
       "phrase": {"en": "He can walk again? It's a miracle!", "th": "ปู่เดินได้อีกแล้วเหรอ ปาฏิหาริย์ชัดๆ", "thaiPhonetic": "ฮี-แคน-วอล์ค-อะ-เกน-อิทส์-อะ-มิ-เรอะ-เคิ่ล"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Your grandpa can walk again!", "th": "คุณปู่ของคุณเดินได้อีกครั้งแล้วค่ะ", "thaiPhonetic": "ยัวร์ แกรน-ป้า แคน วอล์ค อะ-เกน", "acceptedAnswers": ["it's a miracle", "wow, that's a miracle", "this is a miracle, doctor"]},
@@ -5615,7 +5615,7 @@
       "searchQuery": "elderly man walking again with family happy",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["stories", "look-alike-old-man"]
+      "tags": ["stories", "look-alike-old-man", "look-alike-baby", "look-alike-holding-hands", "look-alike-hand"]
     },
     {
       "id": "heartwarming",
@@ -5624,7 +5624,7 @@
       "thaiMeaning": "อบอุ่นหัวใจ",
       "thaiPhonetic": "ฮาร์ท-วอร์-มิ่ง",
       "ipa": "/ˈhɑːrtwɔːrmɪŋ/",
-      "exampleSentence": {"en": "The book tells a heartwarming story about a lost dog.", "th": "หนังสือเล่าเรื่องอบอุ่นหัวใจของหมาหลงทาง"},
+      "exampleSentence": {"en": "It was heartwarming to see Grandpa hug her.", "th": "เห็นคุณปู่กอดเธอแล้วอบอุ่นหัวใจ"},
       "substitutes": [],
       "phrase": {"en": "I cried because the video was so heartwarming.", "th": "ฉันร้องไห้เพราะวิดีโออบอุ่นหัวใจมาก", "thaiPhonetic": "ไอ-ครายด์-บี-คอส-เดอะ-วิ-ดี-โอ-วัซ-โซ-ฮาร์ท-วอร์-มิ่ง"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why are you crying? Is it a sad video?", "th": "ร้องไห้ทำไม วิดีโอเศร้าเหรอ", "thaiPhonetic": "วาย อาร์ ยู ครา-ยิ่ง อิซ อิท อะ แซด วิ-ดี-โอ", "acceptedAnswers": ["no, it's heartwarming", "it's so heartwarming", "no, it is a heartwarming story"]},
@@ -5633,7 +5633,7 @@
       "searchQuery": "child hugging grandparent warm",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["feelings", "look-alike-affection"]
+      "tags": ["feelings", "look-alike-affection", "look-alike-grandpa"]
     },
     {
       "id": "raise-money",
@@ -5642,7 +5642,7 @@
       "thaiMeaning": "ระดมเงิน / หาเงินช่วย",
       "thaiPhonetic": "เรซ-มัน-นี่",
       "ipa": "/reɪz ˈmʌni/",
-      "exampleSentence": {"en": "The concert will raise money for the hospital.", "th": "คอนเสิร์ตนี้จะหาเงินช่วยโรงพยาบาล"},
+      "exampleSentence": {"en": "We put out a jar to raise money for the hospital.", "th": "เราวางโถไว้เพื่อระดมเงินช่วยโรงพยาบาล"},
       "substitutes": [],
       "phrase": {"en": "We sold cookies to raise money for street dogs.", "th": "เราขายคุกกี้เพื่อหาเงินช่วยหมาจรจัด", "thaiPhonetic": "วี-โซลด์-คุก-กี้ส์-ทู-เรซ-มัน-นี่-ฟอร์-สตรีท-ด็อกส์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Why are you kids selling cookies here?", "th": "เด็กๆ มาขายคุกกี้ตรงนี้ทำไมล่ะ", "thaiPhonetic": "วาย อาร์ ยู คิดส์ เซล-ลิ่ง คุก-กี้ส์ เฮียร์", "acceptedAnswers": ["to raise money for dogs", "we want to raise money", "we raise money for the school"]},
@@ -5651,7 +5651,7 @@
       "searchQuery": "kids charity donation jar",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["friends", "look-alike-bake-sale"]
+      "tags": ["friends", "look-alike-bake-sale", "look-alike-coins", "look-alike-jar"]
     },
     {
       "id": "reunite",
@@ -5660,7 +5660,7 @@
       "thaiMeaning": "ทำให้ได้กลับมาเจอกัน",
       "thaiPhonetic": "รี-ยู-ไนท์",
       "ipa": "/ˌriːjuːˈnaɪt/",
-      "exampleSentence": {"en": "The police helped reunite the boy with his mom.", "th": "ตำรวจช่วยให้เด็กชายได้กลับไปเจอแม่"},
+      "exampleSentence": {"en": "This plane helped reunite the soldier with his family.", "th": "เครื่องบินลำนี้ช่วยให้ทหารได้กลับมาเจอครอบครัว"},
       "substitutes": [],
       "phrase": {"en": "Let's reunite this puppy with its family.", "th": "มาพาลูกหมาตัวนี้กลับไปหาครอบครัวมันกันเถอะ", "thaiPhonetic": "เล็ทส์-รี-ยู-ไนท์-ดิส-พัพ-ปี้-วิธ-อิทส์-แฟม-มะ-ลี่"},
       "rolePlay": {"characterId": "classmate-noah", "en": "This lost puppy has a phone number on its tag!", "th": "ลูกหมาหลงตัวนี้มีเบอร์โทรอยู่ที่ป้าย", "thaiPhonetic": "ดิส ลอสท์ พัพ-ปี้ แฮส อะ โฟน นัม-เบ้อร์ อาน อิทส์ แท็ก", "acceptedAnswers": ["let's reunite it with its family", "we can reunite them", "call them and reunite the family"]},
@@ -5669,7 +5669,7 @@
       "searchQuery": "family reunion hug airport",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["family", "look-alike-affection"]
+      "tags": ["family", "look-alike-affection", "look-alike-dog", "look-alike-airplane"]
     },
     {
       "id": "come-true",
@@ -5678,7 +5678,7 @@
       "thaiMeaning": "เป็นจริง",
       "thaiPhonetic": "คัม-ทรู",
       "ipa": "/kʌm truː/",
-      "exampleSentence": {"en": "I hope all your wishes come true.", "th": "ขอให้พรทุกข้อของคุณเป็นจริง"},
+      "exampleSentence": {"en": "Blow out the candle, and your wish may come true.", "th": "เป่าเทียนสิ แล้วคำขอของเธออาจเป็นจริง"},
       "substitutes": [],
       "phrase": {"en": "Work hard, and your dream will come true.", "th": "ตั้งใจทำ แล้วความฝันของเธอจะเป็นจริง", "thaiPhonetic": "เวิร์ค-ฮาร์ด-แอนด์-ยัวร์-ดรีม-วิล-คัม-ทรู"},
       "rolePlay": {"characterId": "friend-leo", "en": "I want to be a pilot! Is it possible?", "th": "ฉันอยากเป็นนักบิน จะเป็นไปได้ไหม", "thaiPhonetic": "ไอ วานท์ ทู บี อะ ไพ-เล็ท อิซ อิท พา-เซอะ-เบิ้ล", "acceptedAnswers": ["yes, your dream will come true", "it can come true", "dreams come true"]},
@@ -5687,7 +5687,7 @@
       "searchQuery": "girl blowing birthday candles wish",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["feelings", "look-alike-blowing"]
+      "tags": ["feelings", "look-alike-blowing", "look-alike-cake", "look-alike-candle"]
     },
     {
       "id": "speechless",
@@ -5696,12 +5696,12 @@
       "thaiMeaning": "พูดไม่ออก (เพราะอึ้งหรือซึ้ง)",
       "thaiPhonetic": "สปีช-เลิส",
       "ipa": "/ˈspiːtʃləs/",
-      "exampleSentence": {"en": "The magic show left everyone speechless.", "th": "โชว์มายากลทำเอาทุกคนอึ้งพูดไม่ออก"},
+      "exampleSentence": {"en": "The news was so surprising that I was speechless.", "th": "ข่าวนั้นน่าตกใจมากจนฉันพูดไม่ออก"},
       "substitutes": [],
       "phrase": {"en": "This is the best gift ever. I'm speechless!", "th": "นี่เป็นของขวัญที่ดีที่สุดเลย ฉันพูดไม่ออก", "thaiPhonetic": "ดิส-อิซ-เดอะ-เบสท์-กิฟท์-เอฟ-เว่อร์-ไอม์-สปีช-เลิส"},
       "rolePlay": {"characterId": "dad-tom", "en": "Surprise! This new bike is for you!", "th": "เซอร์ไพรส์ จักรยานคันใหม่นี้ของลูก", "thaiPhonetic": "เซอร์-ไพรส์ ดิส นู ไบค์ อิซ ฟอร์ ยู", "acceptedAnswers": ["i'm speechless", "wow, i'm speechless", "i am speechless, dad"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "surprised person hands on mouth gift",
       "stage": 7,
       "lesson": "039-good-news-stories",
@@ -5714,7 +5714,7 @@
       "thaiMeaning": "หลายพัน / มากมาย",
       "thaiPhonetic": "เธา-เซิ่นด์ส-อัฟ",
       "ipa": "/ˈθaʊzəndz əv/",
-      "exampleSentence": {"en": "Thousands of birds fly here every winter.", "th": "นกหลายพันตัวบินมาที่นี่ทุกหน้าหนาว"},
+      "exampleSentence": {"en": "Thousands of white birds come here every winter.", "th": "นกสีขาวหลายพันตัวมาที่นี่ทุกหน้าหนาว"},
       "substitutes": [],
       "phrase": {"en": "We picked up thousands of bottles from the beach!", "th": "เราเก็บขวดจากชายหาดได้หลายพันขวด", "thaiPhonetic": "วี-พิคท์-อัพ-เธา-เซิ่นด์ส-อัฟ-บา-เดิ้ลส์-ฟรัม-เดอะ-บีช"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "How many people came to clean the beach?", "th": "มีคนมาช่วยเก็บขยะชายหาดกี่คน", "thaiPhonetic": "ฮาว เม-นี่ พี-เพิ่ล เคม ทู คลีน เดอะ บีช", "acceptedAnswers": ["thousands of people", "there were thousands of people", "thousands of kids came"]},
@@ -5723,7 +5723,7 @@
       "searchQuery": "volunteers cleaning beach plastic bottles",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["numbers", "look-alike-trash"]
+      "tags": ["numbers", "look-alike-trash", "look-alike-bird", "look-alike-duck", "look-alike-goose"]
     },
     {
       "id": "breakthrough",
@@ -5732,16 +5732,16 @@
       "thaiMeaning": "การค้นพบครั้งสำคัญ",
       "thaiPhonetic": "เบรค-ธรู",
       "ipa": "/ˈbreɪkθruː/",
-      "exampleSentence": {"en": "The new medicine is a big breakthrough.", "th": "ยาตัวใหม่เป็นการค้นพบครั้งสำคัญ"},
+      "exampleSentence": {"en": "Her work in the lab led to a big breakthrough.", "th": "งานของเธอในห้องแล็บนำไปสู่การค้นพบครั้งสำคัญ"},
       "substitutes": [],
       "phrase": {"en": "Scientists had a breakthrough, and we can help more people.", "th": "นักวิทยาศาสตร์ค้นพบสิ่งสำคัญ เราช่วยคนได้มากขึ้น", "thaiPhonetic": "ไซ-เอ็น-ทิสท์ส-แฮด-อะ-เบรค-ธรู-แอนด์-วี-แคน-เฮลพ์-มอร์-พี-เพิ่ล"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Our new medicine works! Everyone is better!", "th": "ยาใหม่ของเราได้ผล ทุกคนดีขึ้นแล้วค่ะ", "thaiPhonetic": "อาวร์ นู เม-ดิ-ซิน เวิร์คส์ เอฟ-วรี-วัน อิซ เบ-เด้อร์", "acceptedAnswers": ["what a breakthrough", "that's a breakthrough", "it's a big breakthrough"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "scientist in lab excited discovery",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["science", "look-alike-experiment"]
+      "tags": ["science", "look-alike-experiment", "look-alike-doctor", "look-alike-science-test"]
     },
     {
       "id": "honor",
@@ -5750,7 +5750,7 @@
       "thaiMeaning": "เกียรติ",
       "thaiPhonetic": "อา-เน่อร์",
       "ipa": "/ˈɑːnər/",
-      "exampleSentence": {"en": "They built a statue in honor of the brave dog.", "th": "เขาสร้างรูปปั้นเป็นเกียรติแก่หมาผู้กล้า"},
+      "exampleSentence": {"en": "They built this statue in honor of a loyal dog.", "th": "พวกเขาสร้างรูปปั้นนี้เพื่อเป็นเกียรติแก่หมาที่ซื่อสัตย์"},
       "substitutes": [],
       "phrase": {"en": "It's an honor to meet you, sir.", "th": "เป็นเกียรติมากที่ได้พบคุณ", "thaiPhonetic": "อิทส์-แอน-อา-เน่อร์-ทู-มีท-ยู-เซอร์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Hello! I was the first pilot in this town!", "th": "สวัสดี ปู่เป็นนักบินคนแรกของเมืองนี้", "thaiPhonetic": "เฮล-โล่ว ไอ วัซ เดอะ เฟิร์สท์ ไพ-เล็ท อิน ดิส ทาวน์", "acceptedAnswers": ["it's an honor to meet you", "what an honor", "it is a great honor, sir"]},
@@ -5759,7 +5759,7 @@
       "searchQuery": "handshake award ceremony respect",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["manners", "look-alike-shake-hands"]
+      "tags": ["manners", "look-alike-shake-hands", "look-alike-dog", "look-alike-statue"]
     },
     {
       "id": "itinerary",

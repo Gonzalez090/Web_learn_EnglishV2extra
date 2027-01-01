@@ -3071,7 +3071,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fist.mp3",
       "stage": 4,
       "lesson": "016-body-parts",
-      "tags": ["body", "look-alike-hand"]
+      "tags": ["body", "look-alike-hand", "look-alike-fist"]
     },
     {
       "id": "pinky",
@@ -9863,7 +9863,7 @@
       "audioPhraseSlow": "audio/phrases/slow/carnival.mp3",
       "stage": 4,
       "lesson": "052-dress-up-party",
-      "tags": ["party", "look-alike-costume"]
+      "tags": ["party", "look-alike-costume", "look-alike-parade"]
     },
     {
       "id": "mermaid",
@@ -12503,7 +12503,7 @@
       "audioPhraseSlow": "audio/phrases/slow/lantern.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["party", "look-alike-lamp"]
+      "tags": ["party", "look-alike-lamp", "look-alike-lantern-sky"]
     },
     {
       "id": "firework",
@@ -12599,7 +12599,7 @@
       "audioPhraseSlow": "audio/phrases/slow/parade.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["party", "look-alike-costume", "look-alike-drum", "look-alike-band"]
+      "tags": ["party", "look-alike-costume", "look-alike-drum", "look-alike-band", "look-alike-parade"]
     },
     {
       "id": "festival",
@@ -12623,7 +12623,7 @@
       "audioPhraseSlow": "audio/phrases/slow/festival.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["party", "look-alike-lamp", "look-alike-fireworks"]
+      "tags": ["party", "look-alike-lamp", "look-alike-fireworks", "look-alike-lantern-sky"]
     },
     {
       "id": "dumpling",

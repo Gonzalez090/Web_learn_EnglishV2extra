@@ -1956,7 +1956,7 @@
       "audioSentenceSlow": "audio/sentences/slow/loud.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-loud"]
+      "tags": ["home", "look-alike-loud", "look-alike-megaphone"]
     },
     {
       "id": "sing",

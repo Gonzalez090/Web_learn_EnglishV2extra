@@ -2124,7 +2124,7 @@
       "audioRolePlay": "audio/roleplay/announcement.mp3",
       "stage": 5,
       "lesson": "011-at-the-train-station",
-      "tags": ["places"]
+      "tags": ["places", "look-alike-megaphone"]
     },
     {
       "id": "luggage",
@@ -6424,7 +6424,7 @@
       "audioRolePlay": "audio/roleplay/tip-jar.mp3",
       "stage": 5,
       "lesson": "032-ordering-a-drink",
-      "tags": ["cafe", "look-alike-money"]
+      "tags": ["cafe", "look-alike-money", "look-alike-coins", "look-alike-jar"]
     },
     {
       "id": "cup-sleeve",
@@ -10374,7 +10374,7 @@
       "audioRolePlay": "audio/roleplay/film.mp3",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["art", "look-alike-camera", "look-alike-tv", "fill-clash-filming", "look-alike-phone-game", "look-alike-play-button"]
+      "tags": ["art", "look-alike-camera", "look-alike-tv", "fill-clash-filming", "look-alike-phone-game", "look-alike-play-button", "look-alike-concert", "look-alike-photo-taking"]
     },
     {
       "id": "record",
@@ -14299,7 +14299,7 @@
       "audioRolePlay": "audio/roleplay/charity.mp3",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["people", "look-alike-money", "fill-clash-giving", "look-alike-donation-hall"]
+      "tags": ["people", "look-alike-money", "fill-clash-giving", "look-alike-donation-hall", "look-alike-jar"]
     },
     {
       "id": "food-bank",
@@ -15049,7 +15049,7 @@
       "audioRolePlay": "audio/roleplay/website.mp3",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-webpage"]
     },
     {
       "id": "app",
@@ -15224,7 +15224,7 @@
       "audioRolePlay": "audio/roleplay/icon.mp3",
       "stage": 5,
       "lesson": "076-computer-class",
-      "tags": ["my-things", "look-alike-phone"]
+      "tags": ["my-things", "look-alike-phone", "look-alike-smartphone"]
     },
     {
       "id": "screenshot",

@@ -5899,7 +5899,7 @@
       "audioRolePlay": "audio/roleplay/fingerprint.mp3",
       "stage": 6,
       "lesson": "029-arriving-in-a-new-country",
-      "tags": ["safety", "look-alike-hand"]
+      "tags": ["safety", "look-alike-hand", "look-alike-fingerprint"]
     },
     {
       "id": "declare",
@@ -6524,7 +6524,7 @@
       "audioRolePlay": "audio/roleplay/noisy.mp3",
       "stage": 6,
       "lesson": "033-problems-with-the-room",
-      "tags": ["senses", "look-alike-in-bed", "look-alike-loud", "look-alike-noise"]
+      "tags": ["senses", "look-alike-in-bed", "look-alike-loud", "look-alike-noise", "look-alike-megaphone"]
     },
     {
       "id": "clogged",
@@ -8224,7 +8224,7 @@
       "audioRolePlay": "audio/roleplay/vote.mp3",
       "stage": 6,
       "lesson": "041-planning-a-group-project",
-      "tags": ["school", "look-alike-raise-hand"]
+      "tags": ["school", "look-alike-raise-hand", "look-alike-ballot"]
     },
     {
       "id": "in-charge",
@@ -9374,7 +9374,7 @@
       "audioRolePlay": "audio/roleplay/movie-night.mp3",
       "stage": 6,
       "lesson": "047-would-you-like-to-come",
-      "tags": ["plans", "look-alike-tv", "look-alike-corn"]
+      "tags": ["plans", "look-alike-tv", "look-alike-corn", "look-alike-popcorn"]
     },
     {
       "id": "housewarming",
@@ -10774,7 +10774,7 @@
       "audioRolePlay": "audio/roleplay/search-engine.mp3",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer", "look-alike-typing"]
+      "tags": ["school", "look-alike-computer", "look-alike-typing", "look-alike-webpage"]
     },
     {
       "id": "browser",
@@ -10799,7 +10799,7 @@
       "audioRolePlay": "audio/roleplay/browser.mp3",
       "stage": 6,
       "lesson": "054-learning-online",
-      "tags": ["school", "look-alike-computer"]
+      "tags": ["school", "look-alike-computer", "look-alike-webpage"]
     },
     {
       "id": "online-class",
@@ -11649,7 +11649,7 @@
       "audioRolePlay": "audio/roleplay/witness.mp3",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["people", "look-alike-police", "look-alike-talking"]
+      "tags": ["people", "look-alike-police", "look-alike-talking", "look-alike-police-tape"]
     },
     {
       "id": "detective",
@@ -11699,7 +11699,7 @@
       "audioRolePlay": "audio/roleplay/handcuffs.mp3",
       "stage": 6,
       "lesson": "058-lost-or-stolen",
-      "tags": ["safety", "look-alike-police", "look-alike-snow"]
+      "tags": ["safety", "look-alike-police", "look-alike-snow", "look-alike-handcuff"]
     },
     {
       "id": "license-plate",
@@ -14599,7 +14599,7 @@
       "audioRolePlay": "audio/roleplay/shadow-puppet.mp3",
       "stage": 6,
       "lesson": "073-culture-and-stories",
-      "tags": ["art", "look-alike-art", "look-alike-dragon", "look-alike-folk-costume"]
+      "tags": ["art", "look-alike-art", "look-alike-dragon", "look-alike-folk-costume", "look-alike-puppet"]
     },
     {
       "id": "silk",
