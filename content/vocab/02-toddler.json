@@ -5808,7 +5808,7 @@
       "audioPhraseSlow": "audio/phrases/slow/rainbow.mp3",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather"]
+      "tags": ["weather", "look-alike-rainbow-sky"]
     },
     {
       "id": "puddle",
@@ -6544,7 +6544,7 @@
       "audioPhraseSlow": "audio/phrases/slow/confetti.mp3",
       "stage": 2,
       "lesson": "037-birthday-party",
-      "tags": ["party", "look-alike-party"]
+      "tags": ["party", "look-alike-party", "look-alike-confetti"]
     },
     {
       "id": "crown",

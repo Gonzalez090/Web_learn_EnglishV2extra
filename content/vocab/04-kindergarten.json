@@ -1247,7 +1247,7 @@
       "audioPhraseSlow": "audio/phrases/slow/race.mp3",
       "stage": 4,
       "lesson": "007-on-your-marks",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "look-alike-race-start"]
     },
     {
       "id": "racket",
@@ -1319,7 +1319,7 @@
       "audioPhraseSlow": "audio/phrases/slow/relay.mp3",
       "stage": 4,
       "lesson": "007-on-your-marks",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "look-alike-race-start"]
     },
     {
       "id": "score",
@@ -6647,7 +6647,7 @@
       "audioPhraseSlow": "audio/phrases/slow/slippery.mp3",
       "stage": 4,
       "lesson": "034-garden-weather",
-      "tags": ["weather", "look-alike-car", "look-alike-stop"]
+      "tags": ["weather", "look-alike-car", "look-alike-stop", "look-alike-road-sign"]
     },
     {
       "id": "brook",

@@ -4285,6 +4285,18 @@
         · เครื่องมือ scratchpad 277214885023/place7: places-07e.mjs · gen-places-07.mjs · check-place-07.ts · neg.ts
         · ข้อเสนอที่ทำ: lost-luggage "supposed to arrive" · นัดหมอ "No problem!" · delays รับคำตอบ dad/family is waiting
         · ต่อไป: 13.7.4 ภาพคำศัพท์ Stage 7
+  - 13.7.4 ภาพคำศัพท์ Stage 7 (800 คำ) — หลักเดียวกับ 13.6.4 · ขั้นละ 2 หน่วย (บทสอน 8 บท = 80 คำ) · a–j → ภาพ AI (เตรียมพรอมต์เมื่อผู้ใช้ขอ)
+  - [x] 13.7.4a ภาพบท 001–004 + 006–009 (66/80 คำ · needsAi 14) — แชททดสอบ 2027-01-01 (รอบ 1 ขาด tag 6 กลุ่ม → เติมแล้ว แก้ tag อย่างเดียว ไม่ต้องรอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · เครื่องมือ scratchpad 277214885023/img7 (คัดจาก img6 · ชี้ 07-middle-school): run7a/b.sh (คำค้น) · st.mjs · needs.mjs · sent7a.cjs · tags.cjs '<json tag→คำ>' · ตัวตรวจ S7 อยู่ที่ 066790270728/s7, s7l, dlg7
+          (ห้ามรัน s7/check-all.sh หลังใส่ภาพ — มันสร้างไฟล์ vocab ใหม่ทับ tag/voice/ประโยค ให้รันตัวตรวจทีละตัว)
+        · needsAi (ค้นแล้วไม่ตรงความหมาย): ever · culture-shock · already · since · meanwhile · end-up · close-call · modest · bittersweet · personality · weakness · procrastinate · absent-minded · open-minded
+        · ปรับประโยคตัวอย่างให้ตรงภาพ ~40 คำ + เสียงตามคนในภาพ (S7 ยังไม่มีเสียง) · phrase/rolePlay ไม่เปลี่ยน
+        · ลบคำบนภาพ: so-far (CHECKLIST) · burst-into-tears (ข้อความบนหมวก)
+        · tag ภาพคล้าย S1–S5, S7 · ไม่มี tag เดี่ยวทั้งเว็บ · ตรวจ slug ที่มาทุกภาพแล้ว
+        · ตรวจ: check-vocab-07 ALL PASS 142,614 · check-lessons-07 8,940 ไม่ผ่าน 0 · check-dialogues-07 27,334 ผิด 0 · คำอ่าน 0/0 · media:check ผิดพลาด 0 · tsc + eslint ผ่าน · แผ่นรวม ca1, ca2
+        · tag ที่เติมหลังทดสอบ: face (emoji) · drink (cup, mug) · waterfall · boat · confetti · globe → ชุดต่อไปเทียบ "วัตถุเด่นในภาพ" กับคำนาม S1–S6 ก่อนส่ง
+        · ภาพ AI เสริม (ไม่บังคับ): guilty (เห็นหน้าหมาสำนึกผิดชัด) · vent (คนหนึ่งเล่า อีกคนฟัง)
+        · ต่อไป: 13.7.4b ภาพบท 011–014 + 016–019
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec

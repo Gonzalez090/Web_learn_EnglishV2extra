@@ -1924,7 +1924,7 @@
       "audioRolePlay": "audio/roleplay/scream.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-shocked", "look-alike-yell"]
+      "tags": ["feelings", "look-alike-shocked", "look-alike-yell", "look-alike-shouting-face"]
     },
     {
       "id": "stomp",

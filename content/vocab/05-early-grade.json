@@ -1599,7 +1599,7 @@
       "audioRolePlay": "audio/roleplay/photo-album.mp3",
       "stage": 5,
       "lesson": "008-at-grandmas-house",
-      "tags": ["family", "look-alike-book"]
+      "tags": ["family", "look-alike-book", "look-alike-old-photos"]
     },
     {
       "id": "barbecue",
@@ -12024,7 +12024,7 @@
       "audioRolePlay": "audio/roleplay/waterfall.mp3",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature"]
+      "tags": ["nature", "look-alike-waterfall"]
     },
     {
       "id": "canyon",
