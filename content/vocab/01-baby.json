@@ -398,7 +398,7 @@
       "audioSentenceSlow": "audio/sentences/slow/tongue.mp3",
       "stage": 1,
       "lesson": "002-my-face",
-      "tags": ["face"]
+      "tags": ["face", "look-alike-tongue"]
     },
     {
       "id": "hand",
@@ -1916,7 +1916,7 @@
       "audioSentenceSlow": "audio/sentences/slow/song.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-singing"]
+      "tags": ["home", "look-alike-singing", "look-alike-sheet-music"]
     },
     {
       "id": "quiet",

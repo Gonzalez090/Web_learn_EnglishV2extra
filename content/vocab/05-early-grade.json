@@ -5324,7 +5324,7 @@
       "audioRolePlay": "audio/roleplay/wheelchair.mp3",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-wheelchair"]
     },
     {
       "id": "crutches",
@@ -11374,7 +11374,7 @@
       "audioRolePlay": "audio/roleplay/gardener.mp3",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["jobs", "fill-clash-gate-job"]
+      "tags": ["jobs", "fill-clash-gate-job", "look-alike-watering"]
     },
     {
       "id": "babysitter",

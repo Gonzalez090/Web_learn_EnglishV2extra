@@ -4297,6 +4297,11 @@
         · tag ที่เติมหลังทดสอบ: face (emoji) · drink (cup, mug) · waterfall · boat · confetti · globe → ชุดต่อไปเทียบ "วัตถุเด่นในภาพ" กับคำนาม S1–S6 ก่อนส่ง
         · ภาพ AI เสริม (ไม่บังคับ): guilty (เห็นหน้าหมาสำนึกผิดชัด) · vent (คนหนึ่งเล่า อีกคนฟัง)
         · ต่อไป: 13.7.4b ภาพบท 011–014 + 016–019
+  - [x] 13.7.4b ภาพบท 011–014 + 016–019 (76/80 คำ · needsAi 4: peer-pressure, stand-up-for, second-chance, mediator) — แชททดสอบ 2027-01-01 (รอบ 1 ขาด tag 5 กลุ่ม → เติมแล้ว ไม่ต้องรอบ 2)
+        · แก้ประโยคตัวอย่าง/เสียงให้ตรงภาพ (S7 ยังไม่มีไฟล์เสียง) · เติม look-alike tag รวมคำเก่า tongue, wheelchair · gossip ใส่พื้นขาวแทนพื้นใส
+        · ตรวจ: check-vocab-07 ALL PASS 142,718 · lessons 8,940 · dialogues 27,334 · คำอ่าน 0/0 · media:check ผิดพลาด 0 · lint + typecheck ผ่าน
+        · ภาพ AI เสริม (ไม่บังคับ): drift-apart (สองคนเดินแยกกัน), terrible-at (ทำอาหารพังชัดๆ)
+        · ต่อไป: 13.7.4c ภาพ 8 บทสอนถัดไป
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec

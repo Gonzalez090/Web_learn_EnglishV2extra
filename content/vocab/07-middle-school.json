@@ -1448,7 +1448,7 @@
       "thaiMeaning": "ซื่อสัตย์ / ภักดี",
       "thaiPhonetic": "ลอย-เอิ้ล",
       "ipa": "/ˈlɔɪəl/",
-      "exampleSentence": {"en": "Dogs are loyal animals.", "th": "หมาเป็นสัตว์ที่ซื่อสัตย์"},
+      "exampleSentence": {"en": "My loyal dog waits for me at the gate.", "th": "หมาผู้ซื่อสัตย์ของฉันรอฉันอยู่ที่ประตูรั้ว"},
       "substitutes": [],
       "phrase": {"en": "A good friend is loyal and never leaves you.", "th": "เพื่อนที่ดีจะซื่อสัตย์และไม่ทิ้งเราไปไหน", "thaiPhonetic": "อะ-กู๊ด-เฟรนด์-อิซ-ลอย-เอิ้ล-แอนด์-เน-เว่อร์-ลีฟส์-ยู"},
       "rolePlay": {"characterId": "grandma-rose", "en": "What makes a good friend, dear?", "th": "เพื่อนที่ดีเป็นยังไงจ๊ะหลาน", "thaiPhonetic": "วัท เมคส์ อะ กู๊ด เฟรนด์ เดียร์", "acceptedAnswers": ["a good friend is loyal", "someone loyal", "a loyal person"]},
@@ -1457,7 +1457,7 @@
       "searchQuery": "loyal dog waiting for owner",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-dog"]
+      "tags": ["friends", "look-alike-dog", "look-alike-gate-guard"]
     },
     {
       "id": "trust",
@@ -1466,16 +1466,16 @@
       "thaiMeaning": "ไว้ใจ",
       "thaiPhonetic": "ทรัสท์",
       "ipa": "/trʌst/",
-      "exampleSentence": {"en": "I trust my doctor because she is honest.", "th": "ฉันไว้ใจหมอของฉันเพราะเธอซื่อตรง"},
+      "exampleSentence": {"en": "Take my hand and trust me. I won't let you fall.", "th": "จับมือฉันแล้วเชื่อใจฉันนะ ฉันไม่ปล่อยให้เธอตกหรอก"},
       "substitutes": [],
       "phrase": {"en": "I can tell you my secret because I trust you.", "th": "ฉันบอกความลับเธอได้เพราะฉันไว้ใจเธอ", "thaiPhonetic": "ไอ-แคน-เทล-ยู-มาย-ซี-เคร็ท-บี-คอส-ไอ-ทรัสท์-ยู"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Why did you tell me your secret?", "th": "ทำไมเธอบอกความลับฉันล่ะ", "thaiPhonetic": "วาย ดิด ยู เทล มี ยัวร์ ซี-เคร็ท", "acceptedAnswers": ["because i trust you", "i trust you", "i trust you, noah"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "two friends sharing secret",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-secret"]
+      "tags": ["friends", "look-alike-secret", "look-alike-rock", "look-alike-hand", "look-alike-holding-hands", "look-alike-mountain-climb"]
     },
     {
       "id": "supportive",
@@ -1484,16 +1484,16 @@
       "thaiMeaning": "คอยสนับสนุน / ให้กำลังใจ",
       "thaiPhonetic": "เซอะ-พอร์-ทิฟ",
       "ipa": "/səˈpɔːrtɪv/",
-      "exampleSentence": {"en": "My supportive parents come to every game.", "th": "พ่อแม่คอยให้กำลังใจฉันและมาดูทุกแมตช์"},
+      "exampleSentence": {"en": "My supportive friends always cheer me up.", "th": "เพื่อนๆ ที่คอยให้กำลังใจทำให้ฉันร่าเริงขึ้นเสมอ"},
       "substitutes": [],
       "phrase": {"en": "My friends are supportive when I have a hard time.", "th": "เพื่อนๆ คอยให้กำลังใจเวลาฉันลำบาก", "thaiPhonetic": "มาย-เฟรนด์ส-อาร์-เซอะ-พอร์-ทิฟ-เว็น-ไอ-แฮฟ-อะ-ฮาร์ด-ไทม์"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Do your friends help you when you are sad?", "th": "เวลาเศร้า เพื่อนๆ ช่วยคุณไหมคะ", "thaiPhonetic": "ดู ยัวร์ เฟรนด์ส เฮลพ์ ยู เว็น ยู อาร์ แซด", "acceptedAnswers": ["yes, they are supportive", "my friends are very supportive", "yes, they're so supportive"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "friends comforting and supporting",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-affection"]
+      "tags": ["friends", "look-alike-affection", "look-alike-two-girls"]
     },
     {
       "id": "confide-in",
@@ -1502,7 +1502,7 @@
       "thaiMeaning": "เล่าความลับให้ฟัง / ปรึกษาเรื่องส่วนตัว",
       "thaiPhonetic": "เคิน-ไฟด์-อิน",
       "ipa": "/kənˈfaɪd ɪn/",
-      "exampleSentence": {"en": "Many girls confide in their sisters.", "th": "เด็กผู้หญิงหลายคนเล่าความลับให้พี่สาวน้องสาวฟัง"},
+      "exampleSentence": {"en": "She likes to confide in her dog.", "th": "เธอชอบเล่าความลับให้หมาของเธอฟัง"},
       "substitutes": [],
       "phrase": {"en": "You can always confide in me. I won't tell anyone.", "th": "เล่าให้ฉันฟังได้เสมอ ฉันไม่บอกใครหรอก", "thaiPhonetic": "ยู-แคน-ออล-เวย์ส-เคิน-ไฟด์-อิน-มี-ไอ-โวนท์-เทล-เอ-นี่-วัน"},
       "rolePlay": {"characterId": "sister-lily", "en": "I have a problem. Can you keep a secret?", "th": "ฉันมีปัญหา เธอเก็บความลับได้ไหม", "thaiPhonetic": "ไอ แฮฟ อะ พรา-เบลิ่ม แคน ยู คีพ อะ ซี-เคร็ท", "acceptedAnswers": ["you can confide in me", "confide in me", "you can always confide in me"]},
@@ -1511,7 +1511,7 @@
       "searchQuery": "girl whispering to sister",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-secret"]
+      "tags": ["friends", "look-alike-secret", "look-alike-friends-sitting", "look-alike-dog", "look-alike-pond"]
     },
     {
       "id": "inside-joke",
@@ -1525,11 +1525,11 @@
       "phrase": {"en": "Sorry, it's an inside joke between me and Leo.", "th": "โทษที มันเป็นมุกที่รู้กันแค่ฉันกับลีโอ", "thaiPhonetic": "ซา-รี่-อิทส์-แอน-อิน-ไซด์-โจ๊ค-บี-ทวีน-มี-แอนด์-ลี-โอ"},
       "rolePlay": {"characterId": "brother-max", "en": "I don't get it. Why are you two laughing?", "th": "ฉันไม่เข้าใจ สองคนนี้ขำอะไรกัน", "thaiPhonetic": "ไอ โดนท์ เก็ท อิท วาย อาร์ ยู ทู แลฟ-ฟิ่ง", "acceptedAnswers": ["it's an inside joke", "sorry, it's an inside joke", "it's our inside joke"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "two friends laughing together privately",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-funny"]
+      "tags": ["friends", "look-alike-funny", "look-alike-friends-sitting", "look-alike-hat"]
     },
     {
       "id": "look-up-to",
@@ -1538,16 +1538,16 @@
       "thaiMeaning": "นับถือ / ยึดเป็นแบบอย่าง",
       "thaiPhonetic": "ลุค-อัพ-ทู",
       "ipa": "/lʊk ʌp tuː/",
-      "exampleSentence": {"en": "Young players look up to the team captain.", "th": "ผู้เล่นรุ่นเด็กนับถือกัปตันทีม"},
+      "exampleSentence": {"en": "Many boys look up to their dads.", "th": "เด็กผู้ชายหลายคนนับถือพ่อเป็นแบบอย่าง"},
       "substitutes": ["admire"],
       "phrase": {"en": "I look up to my older sister. She is so smart.", "th": "ฉันนับถือพี่สาว เธอฉลาดมาก", "thaiPhonetic": "ไอ-ลุค-อัพ-ทู-มาย-โอล-เด้อร์-ซิส-เติ่ร์-ชี-อิซ-โซ-สมาร์ท"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Who do you want to be like?", "th": "หนูอยากเป็นเหมือนใครจ๊ะ", "thaiPhonetic": "ฮู ดู ยู วานท์ ทู บี ไลค์", "acceptedAnswers": ["i look up to my sister", "i look up to my mom", "i look up to you"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "child looking up at coach",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-coach-talk"]
+      "tags": ["friends", "look-alike-coach-talk", "look-alike-man-uncle", "look-alike-tree"]
     },
     {
       "id": "be-there-for",
@@ -1556,7 +1556,7 @@
       "thaiMeaning": "อยู่เคียงข้าง (ยามลำบาก)",
       "thaiPhonetic": "บี-แดร์-ฟอร์",
       "ipa": "/biː ðer fɔːr/",
-      "exampleSentence": {"en": "Real friends will be there for you in hard times.", "th": "เพื่อนแท้จะอยู่เคียงข้างคุณในยามลำบาก"},
+      "exampleSentence": {"en": "A good friend will be there for you when you are sad.", "th": "เพื่อนที่ดีจะอยู่เคียงข้างเธอเวลาเธอเศร้า"},
       "substitutes": [],
       "phrase": {"en": "Call me any time. I will always be there for you.", "th": "โทรมาได้ทุกเวลา ฉันจะอยู่เคียงข้างเธอเสมอ", "thaiPhonetic": "คอล-มี-เอ-นี่-ไทม์-ไอ-วิล-ออล-เวย์ส-บี-แดร์-ฟอร์-ยู"},
       "rolePlay": {"characterId": "friend-leo", "en": "My dog is very sick. I'm so scared!", "th": "หมาฉันป่วยหนัก ฉันกลัวมากเลย", "thaiPhonetic": "มาย ด็อก อิซ เว-รี่ ซิค ไอม์ โซ สแกร์ด", "acceptedAnswers": ["i will be there for you", "i'll be there for you", "i'll always be there for you"]},
@@ -1574,7 +1574,7 @@
       "thaiMeaning": "ความผูกพัน",
       "thaiPhonetic": "บานด์",
       "ipa": "/bɑːnd/",
-      "exampleSentence": {"en": "The boy and his horse have a strong bond.", "th": "เด็กชายกับม้าของเขาผูกพันกันมาก"},
+      "exampleSentence": {"en": "The girl and her horse have a strong bond.", "th": "เด็กหญิงกับม้าของเธอมีสายสัมพันธ์ที่แน่นแฟ้น"},
       "substitutes": [],
       "phrase": {"en": "My grandma and I have a special bond.", "th": "ฉันกับคุณยายมีความผูกพันพิเศษ", "thaiPhonetic": "มาย-แกรน-ม่า-แอนด์-ไอ-แฮฟ-อะ-สเปช-เชิ่ล-บานด์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "You call your grandma every day!", "th": "คุณโทรหาคุณยายทุกวันเลยนะ", "thaiPhonetic": "ยู คอล ยัวร์ แกรน-ม่า เอฟ-วรี เดย์", "acceptedAnswers": ["yes, we have a special bond", "we have a strong bond", "our bond is very strong"]},
@@ -1583,7 +1583,7 @@
       "searchQuery": "boy hugging horse",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-grandma"]
+      "tags": ["friends", "look-alike-grandma", "look-alike-affection", "look-alike-horse"]
     },
     {
       "id": "hit-it-off",
@@ -1601,7 +1601,7 @@
       "searchQuery": "two new friends laughing at camp",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-friends-sitting"]
+      "tags": ["friends", "look-alike-friends-sitting", "look-alike-dog"]
     },
     {
       "id": "stick-together",
@@ -1610,7 +1610,7 @@
       "thaiMeaning": "เกาะกลุ่ม / ไม่ทิ้งกัน",
       "thaiPhonetic": "สติค-ทู-เก็ด-เธ่อร์",
       "ipa": "/stɪk təˈɡeðər/",
-      "exampleSentence": {"en": "The ducklings stick together near their mom.", "th": "ลูกเป็ดเกาะกลุ่มกันใกล้แม่"},
+      "exampleSentence": {"en": "Penguins stick together when it is cold.", "th": "เพนกวินเกาะกลุ่มกันเวลาอากาศหนาว"},
       "substitutes": [],
       "phrase": {"en": "Don't be scared. Let's stick together!", "th": "ไม่ต้องกลัว เกาะกลุ่มกันไว้นะ", "thaiPhonetic": "โดนท์-บี-สแกร์ด-เล็ทส์-สติค-ทู-เก็ด-เธ่อร์"},
       "rolePlay": {"characterId": "brother-max", "en": "This old house is so dark! I'm scared!", "th": "บ้านเก่าหลังนี้มืดมาก ฉันกลัว", "thaiPhonetic": "ดิส โอลด์ เฮาส์ อิซ โซ ดาร์ค ไอม์ สแกร์ด", "acceptedAnswers": ["let's stick together", "we should stick together", "don't worry, we'll stick together"]},
@@ -1619,7 +1619,7 @@
       "searchQuery": "friends exploring dark house together flashlight",
       "stage": 7,
       "lesson": "011-true-friends",
-      "tags": ["friends", "look-alike-friends-sitting"]
+      "tags": ["friends", "look-alike-friends-sitting", "look-alike-penguin"]
     },
     {
       "id": "misunderstanding",
@@ -1646,16 +1646,16 @@
       "thaiMeaning": "ข่าวลือ",
       "thaiPhonetic": "รู-เม่อร์",
       "ipa": "/ˈruːmər/",
-      "exampleSentence": {"en": "The rumor about the school closing was not true.", "th": "ข่าวลือเรื่องโรงเรียนจะปิดไม่เป็นความจริง"},
+      "exampleSentence": {"en": "She told her friend a funny rumor.", "th": "เธอเล่าข่าวลือตลกๆ ให้เพื่อนฟัง"},
       "substitutes": [],
       "phrase": {"en": "Don't listen to that rumor. It's not true.", "th": "อย่าไปฟังข่าวลือนั้นเลย มันไม่จริง", "thaiPhonetic": "โดนท์-ลิ-เซิ่น-ทู-แดท-รู-เม่อร์-อิทส์-นาท-ทรู"},
       "rolePlay": {"characterId": "friend-leo", "en": "I heard our teacher is leaving! Is it true?", "th": "ได้ยินว่าครูเราจะลาออก จริงหรือเปล่า", "thaiPhonetic": "ไอ เฮิร์ด อาวร์ ที-เช่อร์ อิซ ลีฟ-วิ่ง อิซ อิท ทรู", "acceptedAnswers": ["no, it's just a rumor", "that's only a rumor", "it's a rumor"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "students whispering in hallway",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-secret"]
+      "tags": ["friends", "look-alike-secret", "look-alike-two-girls"]
     },
     {
       "id": "gossip",
@@ -1664,7 +1664,7 @@
       "thaiMeaning": "นินทา",
       "thaiPhonetic": "กาส-ซิพ",
       "ipa": "/ˈɡɑːsɪp/",
-      "exampleSentence": {"en": "Some people gossip at lunch every day.", "th": "บางคนนินทากันตอนพักเที่ยงทุกวัน"},
+      "exampleSentence": {"en": "The two women gossip over tea every day.", "th": "ผู้หญิงสองคนนั่งซุบซิบนินทากันตอนดื่มชาทุกวัน"},
       "substitutes": [],
       "phrase": {"en": "I don't like to gossip about my friends.", "th": "ฉันไม่ชอบนินทาเพื่อน", "thaiPhonetic": "ไอ-โดนท์-ไลค์-ทู-กาส-ซิพ-อะ-เบาท์-มาย-เฟรนด์ส"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Did you hear about Jake and his girlfriend?", "th": "ได้ยินเรื่องเจคกับแฟนเขาไหม", "thaiPhonetic": "ดิด ยู เฮียร์ อะ-เบาท์ เจค แอนด์ ฮิส เกิร์ล-เฟรนด์", "acceptedAnswers": ["let's not gossip", "i don't like to gossip", "please don't gossip"]},
@@ -1673,7 +1673,7 @@
       "searchQuery": "coworkers gossiping office",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-secret"]
+      "tags": ["friends", "look-alike-secret", "look-alike-friends-sitting", "look-alike-talking", "look-alike-tea", "look-alike-chat"]
     },
     {
       "id": "betray",
@@ -1682,7 +1682,7 @@
       "thaiMeaning": "หักหลัง",
       "thaiPhonetic": "บิ-เทรย์",
       "ipa": "/bɪˈtreɪ/",
-      "exampleSentence": {"en": "In the movie, the king's brother will betray him.", "th": "ในหนัง น้องชายของพระราชาจะหักหลังเขา"},
+      "exampleSentence": {"en": "The wolf looks like a friend, but he will betray the sheep.", "th": "หมาป่าดูเหมือนเพื่อน แต่มันจะหักหลังแกะ"},
       "substitutes": [],
       "phrase": {"en": "A true friend will never betray you.", "th": "เพื่อนแท้จะไม่มีวันหักหลังเธอ", "thaiPhonetic": "อะ-ทรู-เฟรนด์-วิล-เน-เว่อร์-บิ-เทรย์-ยู"},
       "rolePlay": {"characterId": "sister-lily", "en": "She told my secret to everyone!", "th": "เธอเอาความลับฉันไปบอกทุกคนเลย", "thaiPhonetic": "ชี โทลด์ มาย ซี-เคร็ท ทู เอฟ-วรี-วัน", "acceptedAnswers": ["a friend should never betray you", "how could she betray you", "i will never betray you"]},
@@ -1691,7 +1691,7 @@
       "searchQuery": "sad person after friend betrayal",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-sad"]
+      "tags": ["friends", "look-alike-sad", "look-alike-dog", "look-alike-sheep"]
     },
     {
       "id": "ignore",
@@ -1700,7 +1700,7 @@
       "thaiMeaning": "เมิน / ไม่สนใจ",
       "thaiPhonetic": "อิก-นอร์",
       "ipa": "/ɪɡˈnɔːr/",
-      "exampleSentence": {"en": "Don't ignore the red light on the machine.", "th": "อย่าเมินไฟแดงบนเครื่องนะ"},
+      "exampleSentence": {"en": "She tried to ignore the loud noise.", "th": "เธอพยายามไม่สนใจเสียงดัง"},
       "substitutes": [],
       "phrase": {"en": "Why do you ignore my messages? Are you mad at me?", "th": "ทำไมเธอเมินข้อความฉัน โกรธฉันเหรอ", "thaiPhonetic": "วาย-ดู-ยู-อิก-นอร์-มาย-เม-ซิ-จิซ-อาร์-ยู-แมด-แอท-มี"},
       "rolePlay": {"characterId": "friend-leo", "en": "I saw your ten messages yesterday.", "th": "เมื่อวานฉันเห็นข้อความเธอตั้งสิบข้อความ", "thaiPhonetic": "ไอ ซอ ยัวร์ เท็น เม-ซิ-จิซ เยส-เท่อร์-เดย์", "acceptedAnswers": ["so why did you ignore me", "did you ignore me", "please don't ignore my messages"]},
@@ -1709,7 +1709,7 @@
       "searchQuery": "person ignoring friend on phone",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-smartphone"]
+      "tags": ["friends", "look-alike-smartphone", "look-alike-loud", "look-alike-noise"]
     },
     {
       "id": "blame",
@@ -1718,7 +1718,7 @@
       "thaiMeaning": "โทษ (ว่าเป็นความผิด)",
       "thaiPhonetic": "เบลม",
       "ipa": "/bleɪm/",
-      "exampleSentence": {"en": "The players blame the rain for the bad game.", "th": "ผู้เล่นโทษฝนที่ทำให้เล่นไม่ดี"},
+      "exampleSentence": {"en": "When something goes wrong, people blame each other.", "th": "พอมีอะไรผิดพลาด คนก็โทษกันไปมา"},
       "substitutes": [],
       "phrase": {"en": "Don't blame me! The dog ate your homework!", "th": "อย่ามาโทษฉันนะ หมากินการบ้านเธอต่างหาก", "thaiPhonetic": "โดนท์-เบลม-มี-เดอะ-ด็อก-เอท-ยัวร์-โฮม-เวิร์ค"},
       "rolePlay": {"characterId": "sister-lily", "en": "My homework is gone! Did you take it?", "th": "การบ้านฉันหายไป เธอเอาไปหรือเปล่า", "thaiPhonetic": "มาย โฮม-เวิร์ค อิซ กอน ดิด ยู เทค อิท", "acceptedAnswers": ["don't blame me", "no, blame the dog", "you can't blame me"]},
@@ -1727,7 +1727,7 @@
       "searchQuery": "dog with chewed homework paper",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-dog"]
+      "tags": ["friends", "look-alike-dog", "look-alike-pointing"]
     },
     {
       "id": "rude",
@@ -1736,16 +1736,16 @@
       "thaiMeaning": "หยาบคาย / เสียมารยาท",
       "thaiPhonetic": "รูด",
       "ipa": "/ruːd/",
-      "exampleSentence": {"en": "It is rude to talk with your mouth full.", "th": "พูดตอนมีอาหารเต็มปากเสียมารยาทนะ"},
+      "exampleSentence": {"en": "It is rude to stick out your tongue at people.", "th": "การแลบลิ้นใส่คนอื่นเป็นเรื่องหยาบคาย"},
       "substitutes": ["impolite"],
       "phrase": {"en": "That man was so rude to you. I'm sorry!", "th": "ผู้ชายคนนั้นเสียมารยาทกับคุณมาก เสียใจด้วยนะ", "thaiPhonetic": "แดท-แมน-วัซ-โซ-รูด-ทู-ยู-ไอม์-ซา-รี่"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "That man yelled at me for no reason!", "th": "ผู้ชายคนนั้นตะโกนใส่ผมโดยไม่มีเหตุผล", "thaiPhonetic": "แดท แมน เยลด์ แอท มี ฟอร์ โน รี-เซิ่น", "acceptedAnswers": ["he was so rude", "that was very rude", "i'm sorry, he is rude"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "rude customer yelling at waiter",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-waiter-table"]
+      "tags": ["friends", "look-alike-waiter-table", "look-alike-tongue", "look-alike-shouting-face"]
     },
     {
       "id": "insult",
@@ -1754,7 +1754,7 @@
       "thaiMeaning": "ดูถูก / ด่าว่า",
       "thaiPhonetic": "อิน-ซัลท์",
       "ipa": "/ɪnˈsʌlt/",
-      "exampleSentence": {"en": "Good players never insult the other team.", "th": "ผู้เล่นที่ดีไม่เคยดูถูกอีกทีม"},
+      "exampleSentence": {"en": "They were so angry that they started to insult each other.", "th": "พวกเขาโกรธมากจนเริ่มด่าว่ากัน"},
       "substitutes": [],
       "phrase": {"en": "I didn't mean to insult your cooking. I'm sorry!", "th": "ฉันไม่ได้ตั้งใจดูถูกฝีมือทำอาหารของเธอ ขอโทษนะ", "thaiPhonetic": "ไอ-ดิด-เดินท์-มีน-ทู-อิน-ซัลท์-ยัวร์-คุก-กิ้ง-ไอม์-ซา-รี่"},
       "rolePlay": {"characterId": "dad-tom", "en": "You said my soup tastes like water!", "th": "ลูกบอกว่าซุปของพ่อรสชาติเหมือนน้ำเปล่า", "thaiPhonetic": "ยู เซด มาย ซูพ เทสท์ส ไลค์ วอ-เด้อร์", "acceptedAnswers": ["i didn't mean to insult you", "sorry, i didn't want to insult your soup", "i would never insult your cooking"]},
@@ -1763,7 +1763,7 @@
       "searchQuery": "offended person in argument",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends", "look-alike-angry"]
+      "tags": ["friends", "look-alike-angry", "look-alike-shouting-face"]
     },
     {
       "id": "grudge",
@@ -1772,7 +1772,7 @@
       "thaiMeaning": "ความแค้นฝังใจ",
       "thaiPhonetic": "กรัดจ์",
       "ipa": "/ɡrʌdʒ/",
-      "exampleSentence": {"en": "He still has a grudge about a game from last year.", "th": "เขายังแค้นฝังใจเรื่องเกมเมื่อปีที่แล้ว"},
+      "exampleSentence": {"en": "She still has a grudge about a game from last year.", "th": "เธอยังผูกใจเจ็บเรื่องเกมเมื่อปีที่แล้ว"},
       "substitutes": [],
       "phrase": {"en": "It was ten years ago! Don't hold a grudge.", "th": "มันตั้งสิบปีแล้วนะ อย่าแค้นฝังใจเลย", "thaiPhonetic": "อิท-วัซ-เท็น-เยียร์ส-อะ-โก-โดนท์-โฮลด์-อะ-กรัดจ์"},
       "rolePlay": {"characterId": "brother-max", "en": "She took my cookie when I was five!", "th": "เขาแย่งคุกกี้ฉันตอนห้าขวบ", "thaiPhonetic": "ชี ทุค มาย คุก-กี้ เว็น ไอ วัซ ไฟว์", "acceptedAnswers": ["don't hold a grudge", "you still have a grudge", "wow, that's a long grudge"]},
@@ -1790,7 +1790,7 @@
       "thaiMeaning": "การเงียบใส่ / งอนไม่พูดด้วย",
       "thaiPhonetic": "ไซ-เลิ่นท์-ทรีท-เมินท์",
       "ipa": "/ˌsaɪlənt ˈtriːtmənt/",
-      "exampleSentence": {"en": "The silent treatment can hurt more than words.", "th": "การเงียบใส่กันอาจเจ็บกว่าคำพูด"},
+      "exampleSentence": {"en": "The brothers are giving each other the silent treatment.", "th": "พี่น้องสองคนนี้กำลังงอนไม่พูดกัน"},
       "substitutes": [],
       "phrase": {"en": "My sister is giving me the silent treatment.", "th": "พี่สาวกำลังเงียบใส่ฉัน", "thaiPhonetic": "มาย-ซิส-เติ่ร์-อิซ-กิฟ-วิ่ง-มี-เดอะ-ไซ-เลิ่นท์-ทรีท-เมินท์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why is your sister not talking to you?", "th": "ทำไมพี่สาวไม่คุยกับลูกล่ะ", "thaiPhonetic": "วาย อิซ ยัวร์ ซิส-เติ่ร์ นาท ทอล์ค-กิ้ง ทู ยู", "acceptedAnswers": ["it's the silent treatment", "i'm getting the silent treatment", "she's giving me the silent treatment"]},
@@ -1799,7 +1799,7 @@
       "searchQuery": "siblings back to back not talking",
       "stage": 7,
       "lesson": "012-when-friends-fall-out",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-angry"]
     },
     {
       "id": "peer-pressure",
@@ -1826,7 +1826,7 @@
       "thaiMeaning": "คนชอบรังแกคนอื่น",
       "thaiPhonetic": "บุล-ลี่",
       "ipa": "/ˈbʊli/",
-      "exampleSentence": {"en": "The bully took the small boy's lunch.", "th": "เด็กเกเรแย่งข้าวกลางวันของเด็กตัวเล็ก"},
+      "exampleSentence": {"en": "The bully pushed the boy against the wall.", "th": "เด็กเกเรผลักเด็กชายไปติดกำแพง"},
       "substitutes": [],
       "phrase": {"en": "If a bully bothers you, tell your teacher.", "th": "ถ้ามีคนมารังแกเธอ ให้บอกครูนะ", "thaiPhonetic": "อิฟ-อะ-บุล-ลี่-บา-เธ่อร์ส-ยู-เทล-ยัวร์-ที-เช่อร์"},
       "rolePlay": {"characterId": "brother-max", "en": "A big boy took my lunch money again!", "th": "เด็กตัวโตแย่งเงินค่าข้าวฉันอีกแล้ว", "thaiPhonetic": "อะ บิ๊ก บอย ทุค มาย ลันช์ มัน-นี่ อะ-เกน", "acceptedAnswers": ["he is a bully", "that boy is a bully", "let's tell the teacher about that bully"]},
@@ -1835,7 +1835,7 @@
       "searchQuery": "school bully pushing boy",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["school"]
+      "tags": ["school", "look-alike-angry", "look-alike-wall"]
     },
     {
       "id": "fit-in",
@@ -1844,7 +1844,7 @@
       "thaiMeaning": "เข้ากับกลุ่มได้",
       "thaiPhonetic": "ฟิท-อิน",
       "ipa": "/fɪt ɪn/",
-      "exampleSentence": {"en": "New students often want to fit in.", "th": "นักเรียนใหม่มักอยากเข้ากับกลุ่มให้ได้"},
+      "exampleSentence": {"en": "The white duck wants to fit in with the brown ducks.", "th": "เป็ดสีขาวอยากเข้ากับกลุ่มเป็ดสีน้ำตาลให้ได้"},
       "substitutes": [],
       "phrase": {"en": "You don't have to change to fit in.", "th": "เธอไม่ต้องเปลี่ยนตัวเองเพื่อให้เข้ากับใครหรอก", "thaiPhonetic": "ยู-โดนท์-แฮฟ-ทู-เชนจ์-ทู-ฟิท-อิน"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Should I buy the same shoes as everyone else?", "th": "ฉันควรซื้อรองเท้าเหมือนคนอื่นๆ ไหม", "thaiPhonetic": "ชูด ไอ บาย เดอะ เซม ชูส์ แอซ เอฟ-วรี-วัน เอลส์", "acceptedAnswers": ["no, you don't need that to fit in", "you already fit in", "no, you fit in already"]},
@@ -1853,7 +1853,7 @@
       "searchQuery": "new student joining group of classmates",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["school", "look-alike-classroom-group"]
+      "tags": ["school", "look-alike-classroom-group", "look-alike-pond", "look-alike-duck"]
     },
     {
       "id": "left-out",
@@ -1862,16 +1862,16 @@
       "thaiMeaning": "ถูกทิ้งให้อยู่นอกกลุ่ม",
       "thaiPhonetic": "เล็ฟท์-เอาท์",
       "ipa": "/left aʊt/",
-      "exampleSentence": {"en": "The new girl felt left out at lunch.", "th": "เด็กใหม่รู้สึกเหมือนถูกทิ้งตอนพักเที่ยง"},
+      "exampleSentence": {"en": "She felt left out when the other girls laughed.", "th": "เธอรู้สึกถูกกีดกันตอนที่เด็กผู้หญิงคนอื่นหัวเราะกัน"},
       "substitutes": [],
       "phrase": {"en": "I felt left out when they didn't invite me.", "th": "ฉันรู้สึกถูกทิ้งตอนพวกเขาไม่ชวนฉัน", "thaiPhonetic": "ไอ-เฟลท์-เล็ฟท์-เอาท์-เว็น-เดย์-ดิด-เดินท์-อิน-ไวท์-มี"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You look sad. Did something happen at lunch?", "th": "ดูเศร้าจัง ตอนพักเที่ยงมีอะไรหรือเปล่าจ๊ะ", "thaiPhonetic": "ยู ลุค แซด ดิด ซัม-ธิง แฮพ-เพ่น แอท ลันช์", "acceptedAnswers": ["i felt left out", "yes, i feel left out", "i always feel left out"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "student sitting alone while others chat",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["feelings", "look-alike-sad"]
+      "tags": ["feelings", "look-alike-sad", "look-alike-two-girls"]
     },
     {
       "id": "stand-up-for",
@@ -1898,16 +1898,16 @@
       "thaiMeaning": "แซว / ล้อเลียน",
       "thaiPhonetic": "ทีส",
       "ipa": "/tiːz/",
-      "exampleSentence": {"en": "My brothers tease me about my big ears.", "th": "พี่ๆ ล้อฉันเรื่องหูกาง"},
+      "exampleSentence": {"en": "My brother sticks out his tongue to tease me.", "th": "พี่ชายแลบลิ้นเพื่อล้อฉัน"},
       "substitutes": [],
       "phrase": {"en": "Please don't tease me about my haircut!", "th": "อย่าแซวทรงผมฉันเลยนะ", "thaiPhonetic": "พลีส-โดนท์-ทีส-มี-อะ-เบาท์-มาย-แฮร์-คัท"},
       "rolePlay": {"characterId": "brother-max", "en": "Your new hair looks like a mushroom!", "th": "ผมทรงใหม่เธอเหมือนเห็ดเลย", "thaiPhonetic": "ยัวร์ นู แฮร์ ลุคส์ ไลค์ อะ มัช-รูม", "acceptedAnswers": ["don't tease me", "please don't tease me", "you always tease me"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "brother teasing sister",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["friends", "look-alike-hairstyle"]
+      "tags": ["friends", "look-alike-hairstyle", "look-alike-tongue"]
     },
     {
       "id": "clique",
@@ -1916,7 +1916,7 @@
       "thaiMeaning": "กลุ่มเพื่อนที่ไม่ค่อยรับคนนอก",
       "thaiPhonetic": "คลีค",
       "ipa": "/kliːk/",
-      "exampleSentence": {"en": "The popular girls have their own clique.", "th": "สาวป๊อปกลุ่มนั้นมีแก๊งของตัวเอง"},
+      "exampleSentence": {"en": "Those girls have their own clique.", "th": "เด็กผู้หญิงพวกนั้นมีก๊วนของตัวเอง"},
       "substitutes": [],
       "phrase": {"en": "That clique never talks to us at lunch.", "th": "แก๊งนั้นไม่เคยคุยกับเราตอนพักเที่ยง", "thaiPhonetic": "แดท-คลีค-เน-เว่อร์-ทอล์คส์-ทู-อัส-แอท-ลันช์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Who are those girls at the big table?", "th": "เด็กผู้หญิงโต๊ะใหญ่นั่นใครน่ะ", "thaiPhonetic": "ฮู อาร์ โดส เกิร์ลส์ แอท เดอะ บิ๊ก เท-เบิ้ล", "acceptedAnswers": ["it's a clique", "they are a clique", "that clique never talks to us"]},
@@ -1925,7 +1925,7 @@
       "searchQuery": "group of girls in school hallway",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["school", "look-alike-hallway"]
+      "tags": ["school", "look-alike-hallway", "look-alike-two-girls"]
     },
     {
       "id": "bystander",
@@ -1934,7 +1934,7 @@
       "thaiMeaning": "คนที่ยืนดูเฉยๆ",
       "thaiPhonetic": "บาย-สแตน-เด้อร์",
       "ipa": "/ˈbaɪstændər/",
-      "exampleSentence": {"en": "A bystander called the police after the crash.", "th": "คนที่ยืนดูอยู่โทรแจ้งตำรวจหลังรถชน"},
+      "exampleSentence": {"en": "Every bystander looked up at the tall building.", "th": "คนที่ยืนดูอยู่ทุกคนเงยหน้ามองตึกสูง"},
       "substitutes": [],
       "phrase": {"en": "I won't just be a bystander. I will get help.", "th": "ฉันจะไม่เป็นแค่คนยืนดูเฉยๆ ฉันจะไปตามคนมาช่วย", "thaiPhonetic": "ไอ-โวนท์-จัสท์-บี-อะ-บาย-สแตน-เด้อร์-ไอ-วิล-เก็ท-เฮลพ์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You saw the fight. What should you do next time?", "th": "หนูเห็นเขาทะเลาะกัน คราวหน้าควรทำยังไงจ๊ะ", "thaiPhonetic": "ยู ซอ เดอะ ไฟท์ วัท ชูด ยู ดู เน็กซ์ ไทม์", "acceptedAnswers": ["not just be a bystander", "help, not be a bystander", "i won't be a bystander"]},
@@ -1952,7 +1952,7 @@
       "thaiMeaning": "เป็นที่นิยม / ป๊อป",
       "thaiPhonetic": "พา-พิว-เล่อร์",
       "ipa": "/ˈpɑːpjələr/",
-      "exampleSentence": {"en": "This is the most popular song this year.", "th": "นี่เป็นเพลงที่ดังที่สุดในปีนี้"},
+      "exampleSentence": {"en": "The actress was very popular with her fans.", "th": "นักแสดงหญิงคนนี้เป็นที่นิยมมากในหมู่แฟนๆ"},
       "substitutes": [],
       "phrase": {"en": "He is popular because he is nice to everyone.", "th": "เขาป๊อปเพราะใจดีกับทุกคน", "thaiPhonetic": "ฮี-อิซ-พา-พิว-เล่อร์-บี-คอส-ฮี-อิซ-ไนซ์-ทู-เอฟ-วรี-วัน"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why does everybody know that boy?", "th": "ทำไมใครๆ ก็รู้จักเด็กคนนั้น", "thaiPhonetic": "วาย ดัส เอฟ-วรี-บา-ดี้ โน แดท บอย", "acceptedAnswers": ["he is popular", "because he's popular", "he is very popular at school"]},
@@ -1961,7 +1961,7 @@
       "searchQuery": "student surrounded by friends",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["describing", "look-alike-friends-sitting"]
+      "tags": ["describing", "look-alike-friends-sitting", "look-alike-crowd", "look-alike-concert", "look-alike-on-stage"]
     },
     {
       "id": "dare",
@@ -1970,16 +1970,16 @@
       "thaiMeaning": "ท้า (ให้ทำ)",
       "thaiPhonetic": "แดร์",
       "ipa": "/der/",
-      "exampleSentence": {"en": "I dare you to touch the spider.", "th": "ฉันท้าให้เธอแตะแมงมุม"},
+      "exampleSentence": {"en": "I dare you to hold the spider.", "th": "ฉันท้าให้เธอจับแมงมุม"},
       "substitutes": [],
       "phrase": {"en": "I dare you to eat this whole chili!", "th": "ฉันท้าให้เธอกินพริกเม็ดนี้ทั้งเม็ด", "thaiPhonetic": "ไอ-แดร์-ยู-ทู-อีท-ดิส-โฮล-ชิล-ลี่"},
       "rolePlay": {"characterId": "friend-leo", "en": "I'm not afraid of anything spicy!", "th": "ของเผ็ดแค่ไหนฉันก็ไม่กลัว", "thaiPhonetic": "ไอม์ นาท อะ-เฟรด อัฟ เอ-นี่-ธิง สไป-ซี่", "acceptedAnswers": ["i dare you to eat this chili", "then i dare you to eat it", "i dare you"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person eating hot chili dare",
       "stage": 7,
       "lesson": "013-fitting-in",
-      "tags": ["friends", "look-alike-pepper"]
+      "tags": ["friends", "look-alike-pepper", "look-alike-spider"]
     },
     {
       "id": "conflict",
@@ -1988,7 +1988,7 @@
       "thaiMeaning": "ความขัดแย้ง",
       "thaiPhonetic": "คาน-ฟลิคท์",
       "ipa": "/ˈkɑːnflɪkt/",
-      "exampleSentence": {"en": "The two countries had a long conflict.", "th": "สองประเทศมีความขัดแย้งกันมานาน"},
+      "exampleSentence": {"en": "The two goats had a conflict over food.", "th": "แพะสองตัวขัดแย้งกันเรื่องอาหาร"},
       "substitutes": [],
       "phrase": {"en": "We had a small conflict, but we are okay now.", "th": "เรามีเรื่องขัดแย้งกันนิดหน่อย แต่ตอนนี้โอเคแล้ว", "thaiPhonetic": "วี-แฮด-อะ-สมอล-คาน-ฟลิคท์-บัท-วี-อาร์-โอ-เค-นาว"},
       "rolePlay": {"characterId": "boss-linda", "en": "Did you and Ryan have a problem?", "th": "คุณกับไรอันมีปัญหากันเหรอคะ", "thaiPhonetic": "ดิด ยู แอนด์ ไร-เอิ้น แฮฟ อะ พรา-เบลิ่ม", "acceptedAnswers": ["it was a small conflict", "yes, but the conflict is over", "we had a small conflict"]},
@@ -1997,7 +1997,7 @@
       "searchQuery": "two coworkers arguing",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["friends", "look-alike-angry"]
+      "tags": ["friends", "look-alike-angry", "look-alike-sheep"]
     },
     {
       "id": "compromise",
@@ -2006,7 +2006,7 @@
       "thaiMeaning": "ประนีประนอม / พบกันครึ่งทาง",
       "thaiPhonetic": "คาม-เพรอะ-ไมส์",
       "ipa": "/ˈkɑːmprəmaɪz/",
-      "exampleSentence": {"en": "Both sides must compromise to stop the fight.", "th": "ทั้งสองฝ่ายต้องพบกันครึ่งทางเพื่อเลิกทะเลาะ"},
+      "exampleSentence": {"en": "After a long talk, both sides agreed to compromise.", "th": "หลังคุยกันนาน ทั้งสองฝ่ายก็ตกลงประนีประนอม"},
       "substitutes": ["meet halfway"],
       "phrase": {"en": "Let's compromise. Pizza today, burgers tomorrow!", "th": "พบกันครึ่งทางไหม วันนี้พิซซ่า พรุ่งนี้เบอร์เกอร์", "thaiPhonetic": "เล็ทส์-คาม-เพรอะ-ไมส์-พีท-ซ่า-ทู-เดย์-เบอร์-เก้อร์ส-ทู-มา-โร่ว"},
       "rolePlay": {"characterId": "sister-lily", "en": "I want burgers, but you want pizza!", "th": "ฉันอยากกินเบอร์เกอร์ แต่เธออยากกินพิซซ่า", "thaiPhonetic": "ไอ วานท์ เบอร์-เก้อร์ส บัท ยู วานท์ พีท-ซ่า", "acceptedAnswers": ["let's compromise", "we can compromise", "we should compromise"]},
@@ -2015,7 +2015,7 @@
       "searchQuery": "two people negotiating friendly",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["friends", "look-alike-shake-hands"]
+      "tags": ["friends", "look-alike-shake-hands", "look-alike-table-meeting"]
     },
     {
       "id": "sincere",
@@ -2033,7 +2033,7 @@
       "searchQuery": "sincere apology hand on heart",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["describing", "look-alike-apologize"]
+      "tags": ["describing", "look-alike-apologize", "look-alike-smiling"]
     },
     {
       "id": "second-chance",
@@ -2065,7 +2065,7 @@
       "phrase": {"en": "I want to patch things up with my best friend.", "th": "ฉันอยากคืนดีกับเพื่อนสนิท", "thaiPhonetic": "ไอ-วานท์-ทู-แพทช์-ธิงส์-อัพ-วิธ-มาย-เบสท์-เฟรนด์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Are you still sad about the fight with your friend?", "th": "ยังเศร้าเรื่องที่ทะเลาะกับเพื่อนอยู่เหรอลูก", "thaiPhonetic": "อาร์ ยู สติล แซด อะ-เบาท์ เดอะ ไฟท์ วิธ ยัวร์ เฟรนด์", "acceptedAnswers": ["i want to patch things up", "how can i patch things up", "can we patch things up"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "friends hugging after fight",
       "stage": 7,
       "lesson": "014-making-peace",
@@ -2087,7 +2087,7 @@
       "searchQuery": "two friends serious talk at table",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["friends", "look-alike-talking"]
+      "tags": ["friends", "look-alike-talking", "look-alike-table-meeting", "look-alike-chat"]
     },
     {
       "id": "work-it-out",
@@ -2096,7 +2096,7 @@
       "thaiMeaning": "หาทางออกร่วมกัน",
       "thaiPhonetic": "เวิร์ค-อิท-เอาท์",
       "ipa": "/wɜːrk ɪt aʊt/",
-      "exampleSentence": {"en": "Don't fight. I'm sure you can work it out.", "th": "อย่าทะเลาะกันเลย ฉันเชื่อว่าหาทางออกได้"},
+      "exampleSentence": {"en": "They have different pieces, but they can work it out together.", "th": "พวกเขามีชิ้นส่วนต่างกัน แต่ช่วยกันหาทางออกได้"},
       "substitutes": [],
       "phrase": {"en": "We have a problem, but we can work it out.", "th": "เรามีปัญหากัน แต่เราหาทางออกร่วมกันได้", "thaiPhonetic": "วี-แฮฟ-อะ-พรา-เบลิ่ม-บัท-วี-แคน-เวิร์ค-อิท-เอาท์"},
       "rolePlay": {"characterId": "sister-lily", "en": "We both want the big room! What now?", "th": "เราสองคนอยากได้ห้องใหญ่ทั้งคู่ เอาไงดี", "thaiPhonetic": "วี โบธ วานท์ เดอะ บิ๊ก รูม วัท นาว", "acceptedAnswers": ["we can work it out", "let's work it out", "don't worry, we'll work it out"]},
@@ -2105,7 +2105,7 @@
       "searchQuery": "friends discussing at table solving",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["friends", "look-alike-table-meeting"]
+      "tags": ["friends", "look-alike-table-meeting", "look-alike-puzzle"]
     },
     {
       "id": "drift-apart",
@@ -2119,11 +2119,11 @@
       "phrase": {"en": "Let's talk every week so we don't drift apart.", "th": "มาคุยกันทุกอาทิตย์นะ จะได้ไม่ห่างกันไป", "thaiPhonetic": "เล็ทส์-ทอล์ค-เอฟ-วรี-วีค-โซ-วี-โดนท์-ดริฟท์-อะ-พาร์ท"},
       "rolePlay": {"characterId": "friend-leo", "en": "I'm moving to another city next month!", "th": "เดือนหน้าฉันจะย้ายไปอีกเมืองแล้ว", "thaiPhonetic": "ไอม์ มู-วิ่ง ทู อะ-นะ-เธ่อร์ ซิท-ตี้ เน็กซ์ มันธ์", "acceptedAnswers": ["i don't want to drift apart", "let's not drift apart", "we won't drift apart"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "two people walking away from each other",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["friends", "look-alike-two-paths"]
+      "tags": ["friends", "look-alike-two-paths", "look-alike-two-girls"]
     },
     {
       "id": "empathy",
@@ -2141,7 +2141,7 @@
       "searchQuery": "nurse holding patient's hand",
       "stage": 7,
       "lesson": "014-making-peace",
-      "tags": ["feelings", "look-alike-holding-hands"]
+      "tags": ["feelings", "look-alike-holding-hands", "look-alike-doctor"]
     },
     {
       "id": "mediator",
@@ -2177,7 +2177,7 @@
       "searchQuery": "beginner yoga class",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["plans", "look-alike-meditate"]
+      "tags": ["plans", "look-alike-meditate", "look-alike-mat", "look-alike-workout"]
     },
     {
       "id": "pastime",
@@ -2195,7 +2195,7 @@
       "searchQuery": "man fishing relaxed by lake",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["outings", "look-alike-fish"]
+      "tags": ["outings", "look-alike-fish", "look-alike-pond", "look-alike-fishing"]
     },
     {
       "id": "diy-project",
@@ -2204,7 +2204,7 @@
       "thaiMeaning": "งานทำเอง (ประดิษฐ์/ซ่อมเอง)",
       "thaiPhonetic": "ดี-ไอ-วาย-พรา-เจ็คท์",
       "ipa": "/ˌdiː aɪ ˈwaɪ ˌprɑːdʒekt/",
-      "exampleSentence": {"en": "Our first DIY project was a small table.", "th": "งานทำเองชิ้นแรกของเราคือโต๊ะเล็ก"},
+      "exampleSentence": {"en": "Her first DIY project is a long wooden table.", "th": "งานประดิษฐ์ทำเองชิ้นแรกของเธอคือโต๊ะไม้ตัวยาว"},
       "substitutes": [],
       "phrase": {"en": "This shelf is my new DIY project. I made it!", "th": "ชั้นวางนี้เป็นงานทำเองชิ้นใหม่ ฉันทำเองเลยนะ", "thaiPhonetic": "ดิส-เชลฟ์-อิซ-มาย-นู-ดี-ไอ-วาย-พรา-เจ็คท์-ไอ-เมด-อิท"},
       "rolePlay": {"characterId": "dad-tom", "en": "Nice shelf! Where did you buy it?", "th": "ชั้นวางสวยนี่ ซื้อมาจากไหนลูก", "thaiPhonetic": "ไนซ์ เชลฟ์ แวร์ ดิด ยู บาย อิท", "acceptedAnswers": ["it's my diy project", "i made it, it's a diy project", "this is my new diy project"]},
@@ -2222,16 +2222,16 @@
       "thaiMeaning": "หนอนหนังสือ",
       "thaiPhonetic": "บุค-เวิร์ม",
       "ipa": "/ˈbʊkwɜːrm/",
-      "exampleSentence": {"en": "The little bookworm reads under her blanket at night.", "th": "หนอนหนังสือตัวน้อยอ่านหนังสือใต้ผ้าห่มตอนกลางคืน"},
+      "exampleSentence": {"en": "The little bookworm reads on the sofa all day.", "th": "หนอนหนังสือตัวน้อยอ่านหนังสือบนโซฟาทั้งวัน"},
       "substitutes": [],
       "phrase": {"en": "I'm a bookworm. I read two books a week.", "th": "ฉันเป็นหนอนหนังสือ อ่านอาทิตย์ละสองเล่ม", "thaiPhonetic": "ไอม์-อะ-บุค-เวิร์ม-ไอ-รีด-ทู-บุคส์-อะ-วีค"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You are in the library every day!", "th": "หนูอยู่ห้องสมุดทุกวันเลยนะ", "thaiPhonetic": "ยู อาร์ อิน เดอะ ไล-เบร-รี่ เอฟ-วรี เดย์", "acceptedAnswers": ["i'm a bookworm", "yes, i'm a real bookworm", "because i'm a bookworm"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person reading surrounded by books",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["people", "look-alike-book"]
+      "tags": ["people", "look-alike-book", "look-alike-couch"]
     },
     {
       "id": "binge-watch",
@@ -2240,7 +2240,7 @@
       "thaiMeaning": "ดูซีรีส์รวดเดียวหลายตอน",
       "thaiPhonetic": "บินจ์-วาช",
       "ipa": "/ˈbɪndʒ wɑːtʃ/",
-      "exampleSentence": {"en": "They binge-watch cartoons on rainy days.", "th": "พวกเขาดูการ์ตูนรวดเดียวหลายตอนในวันฝนตก"},
+      "exampleSentence": {"en": "They binge-watch scary shows all night.", "th": "พวกเขาดูซีรีส์สยองขวัญรวดเดียวทั้งคืน"},
       "substitutes": [],
       "phrase": {"en": "Let's binge-watch the whole show this weekend!", "th": "เสาร์อาทิตย์นี้มาดูซีรีส์รวดเดียวให้จบกันเถอะ", "thaiPhonetic": "เล็ทส์-บินจ์-วาช-เดอะ-โฮล-โชว์-ดิส-วีค-เอ็นด์"},
       "rolePlay": {"characterId": "friend-leo", "en": "It's raining all weekend! What should we do?", "th": "ฝนตกทั้งเสาร์อาทิตย์ ทำอะไรกันดี", "thaiPhonetic": "อิทส์ เรน-นิ่ง ออล วีค-เอ็นด์ วัท ชูด วี ดู", "acceptedAnswers": ["let's binge-watch a show", "we can binge-watch something", "let's binge-watch movies"]},
@@ -2249,7 +2249,7 @@
       "searchQuery": "friends watching tv series on couch",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["home", "look-alike-tv"]
+      "tags": ["home", "look-alike-tv", "look-alike-couch"]
     },
     {
       "id": "crochet",
@@ -2258,7 +2258,7 @@
       "thaiMeaning": "ถักโครเชต์",
       "thaiPhonetic": "โคร-เชย์",
       "ipa": "/kroʊˈʃeɪ/",
-      "exampleSentence": {"en": "My aunt can crochet a hat in one day.", "th": "ป้าของฉันถักหมวกโครเชต์ได้ในวันเดียว"},
+      "exampleSentence": {"en": "You need a hook and yarn to crochet a hat.", "th": "การถักโครเชต์หมวกต้องใช้เข็มกับไหมพรม"},
       "substitutes": [],
       "phrase": {"en": "My grandma taught me how to crochet a bag.", "th": "คุณยายสอนฉันถักกระเป๋าโครเชต์", "thaiPhonetic": "มาย-แกรน-ม่า-ทอท-มี-ฮาว-ทู-โคร-เชย์-อะ-แบ็ก"},
       "rolePlay": {"characterId": "barista-chloe", "en": "I love your bag! Did you make it?", "th": "กระเป๋าสวยจังเลยค่ะ ทำเองเหรอคะ", "thaiPhonetic": "ไอ เลิฟ ยัวร์ แบ็ก ดิด ยู เมค อิท", "acceptedAnswers": ["yes, i can crochet", "yes, i love to crochet", "my grandma taught me to crochet"]},
@@ -2285,7 +2285,7 @@
       "searchQuery": "person with telescope night sky",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["science", "look-alike-star"]
+      "tags": ["science", "look-alike-star", "look-alike-space"]
     },
     {
       "id": "cosplay",
@@ -2294,12 +2294,12 @@
       "thaiMeaning": "คอสเพลย์ (แต่งเป็นตัวละคร)",
       "thaiPhonetic": "คาส-เพลย์",
       "ipa": "/ˈkɑːzpleɪ/",
-      "exampleSentence": {"en": "She made a dragon costume for cosplay.", "th": "เธอทำชุดมังกรไว้คอสเพลย์"},
+      "exampleSentence": {"en": "She dressed as a warrior for cosplay.", "th": "เธอแต่งตัวเป็นนักรบเพื่อคอสเพลย์"},
       "substitutes": [],
       "phrase": {"en": "I made this costume for the cosplay contest.", "th": "ฉันทำชุดนี้ไว้ประกวดคอสเพลย์", "thaiPhonetic": "ไอ-เมด-ดิส-คาส-ทูม-ฟอร์-เดอะ-คาส-เพลย์-คาน-เทสท์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Wow! Why are you dressed like a robot?", "th": "โห ทำไมแต่งตัวเป็นหุ่นยนต์ล่ะ", "thaiPhonetic": "ว้าว วาย อาร์ ยู เดรส-ท์ ไลค์ อะ โร-บาท", "acceptedAnswers": ["it's for cosplay", "i love cosplay", "it's for the cosplay contest"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "cosplay costume at convention",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
@@ -2321,7 +2321,7 @@
       "searchQuery": "person filming vlog with selfie camera",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["art", "look-alike-camera"]
+      "tags": ["art", "look-alike-camera", "look-alike-smartphone"]
     },
     {
       "id": "parkour",
@@ -2330,7 +2330,7 @@
       "thaiMeaning": "ปาร์กัวร์ (กระโดดข้ามสิ่งกีดขวาง)",
       "thaiPhonetic": "พาร์-คัวร์",
       "ipa": "/pɑːrˈkʊr/",
-      "exampleSentence": {"en": "He jumped over the wall like in parkour.", "th": "เขากระโดดข้ามกำแพงเหมือนเล่นปาร์กัวร์"},
+      "exampleSentence": {"en": "He does parkour and jumps from roof to roof.", "th": "เขาเล่นพาร์กัวร์และกระโดดจากหลังคาหนึ่งไปอีกหลังคา"},
       "substitutes": [],
       "phrase": {"en": "Parkour looks cool, but I'm scared to try it.", "th": "ปาร์กัวร์ดูเท่ แต่ฉันกลัวที่จะลอง", "thaiPhonetic": "พาร์-คัวร์-ลุคส์-คูล-บัท-ไอม์-สแกร์ด-ทู-ทราย-อิท"},
       "rolePlay": {"characterId": "brother-max", "en": "Look! That man is jumping from wall to wall!", "th": "ดูสิ ผู้ชายคนนั้นกระโดดจากกำแพงไปกำแพง", "thaiPhonetic": "ลุค แดท แมน อิซ จัมพ์-ปิ้ง ฟรัม วอลล์ ทู วอลล์", "acceptedAnswers": ["that's parkour", "wow, he is doing parkour", "it's called parkour"]},
@@ -2339,7 +2339,7 @@
       "searchQuery": "parkour jump between walls",
       "stage": 7,
       "lesson": "016-hobbies-i-love",
-      "tags": ["sports", "look-alike-jump"]
+      "tags": ["sports", "look-alike-jump", "look-alike-city"]
     },
     {
       "id": "talent",
@@ -2357,7 +2357,7 @@
       "searchQuery": "young musician performing on stage",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["art", "look-alike-on-stage"]
+      "tags": ["art", "look-alike-on-stage", "look-alike-piano"]
     },
     {
       "id": "good-at",
@@ -2375,7 +2375,7 @@
       "searchQuery": "student solving math on board confident",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["school", "look-alike-numbers"]
+      "tags": ["school", "look-alike-numbers", "look-alike-fish", "look-alike-jump"]
     },
     {
       "id": "terrible-at",
@@ -2384,7 +2384,7 @@
       "thaiMeaning": "ทำ (อะไร) ได้แย่มาก",
       "thaiPhonetic": "เท-เรอะ-เบิ้ล-แอท",
       "ipa": "/ˈterəbəl æt/",
-      "exampleSentence": {"en": "My dad is terrible at singing.", "th": "พ่อฉันร้องเพลงแย่มาก"},
+      "exampleSentence": {"en": "I'm terrible at making toast.", "th": "ฉันทำขนมปังปิ้งห่วยมาก"},
       "substitutes": [],
       "phrase": {"en": "I'm terrible at cooking. I even burn toast!", "th": "ฉันทำอาหารแย่มาก ปิ้งขนมปังยังไหม้เลย", "thaiPhonetic": "ไอม์-เท-เรอะ-เบิ้ล-แอท-คุก-กิ้ง-ไอ-อี-เวิ่น-เบิร์น-โทสท์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Can you cook dinner for us tonight?", "th": "คืนนี้ทำอาหารเย็นให้พวกเราหน่อยได้ไหม", "thaiPhonetic": "แคน ยู คุก ดิน-เน่อร์ ฟอร์ อัส ทู-ไนท์", "acceptedAnswers": ["no, i'm terrible at cooking", "i'm terrible at it", "sorry, i'm terrible at cooking"]},
@@ -2393,7 +2393,7 @@
       "searchQuery": "burnt toast in toaster",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["kitchen", "look-alike-bread"]
+      "tags": ["kitchen", "look-alike-bread", "look-alike-cake", "look-alike-knife"]
     },
     {
       "id": "beginner",
@@ -2411,7 +2411,7 @@
       "searchQuery": "beginner on ski slope learning",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["people"]
+      "tags": ["people", "look-alike-swim"]
     },
     {
       "id": "expert",
@@ -2420,16 +2420,16 @@
       "thaiMeaning": "ผู้เชี่ยวชาญ",
       "thaiPhonetic": "เอ็กซ์-เพิร์ท",
       "ipa": "/ˈekspɜːrt/",
-      "exampleSentence": {"en": "The snake expert picked up the cobra.", "th": "ผู้เชี่ยวชาญเรื่องงูหยิบงูเห่าขึ้นมา"},
+      "exampleSentence": {"en": "The snake expert is not afraid of the cobra.", "th": "ผู้เชี่ยวชาญเรื่องงูไม่กลัวงูเห่า"},
       "substitutes": [],
       "phrase": {"en": "Ask my brother. He is an expert on computers.", "th": "ถามพี่ชายฉันสิ เขาเป็นผู้เชี่ยวชาญคอมพิวเตอร์", "thaiPhonetic": "แอสก์-มาย-บรา-เธ่อร์-ฮี-อิซ-แอน-เอ็กซ์-เพิร์ท-อาน-คัม-พิว-เด้อร์ส"},
       "rolePlay": {"characterId": "grandma-rose", "en": "My computer is broken. Who can fix it?", "th": "คอมพิวเตอร์ย่าเสีย ใครซ่อมได้บ้าง", "thaiPhonetic": "มาย คัม-พิว-เด้อร์ อิซ โบร-เคิ่น ฮู แคน ฟิกซ์ อิท", "acceptedAnswers": ["max can, he's an expert", "my brother is an expert", "ask max, he is a computer expert"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "computer expert repairing computer",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["people", "look-alike-computer"]
+      "tags": ["people", "look-alike-computer", "look-alike-reptile"]
     },
     {
       "id": "genius",
@@ -2438,7 +2438,7 @@
       "thaiMeaning": "อัจฉริยะ",
       "thaiPhonetic": "จี-เนียส",
       "ipa": "/ˈdʒiːniəs/",
-      "exampleSentence": {"en": "The little genius reads college books.", "th": "อัจฉริยะตัวน้อยอ่านหนังสือของมหาวิทยาลัย"},
+      "exampleSentence": {"en": "Einstein was a genius in science.", "th": "ไอน์สไตน์เป็นอัจฉริยะด้านวิทยาศาสตร์"},
       "substitutes": [],
       "phrase": {"en": "You solved it in one minute! You're a genius!", "th": "เธอแก้ได้ในนาทีเดียว เธอนี่อัจฉริยะเลย", "thaiPhonetic": "ยู-ซาลฟ์ด-อิท-อิน-วัน-มิน-นิท-ยัวร์-อะ-จี-เนียส"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I finished the puzzle in one minute!", "th": "ฉันต่อจิ๊กซอว์เสร็จในนาทีเดียว", "thaiPhonetic": "ไอ ฟิน-นิชท์ เดอะ พัซ-เซิ่ล อิน วัน มิน-นิท", "acceptedAnswers": ["you're a genius", "wow, you are a genius", "what a genius"]},
@@ -2447,7 +2447,7 @@
       "searchQuery": "child genius with equations on blackboard",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["people", "look-alike-numbers"]
+      "tags": ["people", "look-alike-numbers", "look-alike-grandpa"]
     },
     {
       "id": "show-off",
@@ -2465,7 +2465,7 @@
       "searchQuery": "boy doing bike trick",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["actions", "look-alike-bike"]
+      "tags": ["actions", "look-alike-bike", "look-alike-bird", "look-alike-feather"]
     },
     {
       "id": "bilingual",
@@ -2474,7 +2474,7 @@
       "thaiMeaning": "พูดได้สองภาษา",
       "thaiPhonetic": "ไบ-ลิง-กวัล",
       "ipa": "/ˌbaɪˈlɪŋɡwəl/",
-      "exampleSentence": {"en": "The bilingual sign is in Thai and English.", "th": "ป้ายสองภาษามีทั้งไทยและอังกฤษ"},
+      "exampleSentence": {"en": "The bilingual sign is in Japanese and English.", "th": "ป้ายสองภาษานี้เขียนเป็นภาษาญี่ปุ่นและภาษาอังกฤษ"},
       "substitutes": [],
       "phrase": {"en": "I'm bilingual. I speak Thai and English.", "th": "ฉันพูดได้สองภาษา ทั้งไทยและอังกฤษ", "thaiPhonetic": "ไอม์-ไบ-ลิง-กวัล-ไอ-สปีค-ไท-แอนด์-อิง-กลิช"},
       "rolePlay": {"characterId": "boss-linda", "en": "Who here can speak Thai and English?", "th": "ที่นี่ใครพูดได้ทั้งไทยและอังกฤษบ้างคะ", "thaiPhonetic": "ฮู เฮียร์ แคน สปีค ไท แอนด์ อิง-กลิช", "acceptedAnswers": ["i'm bilingual", "i can help, i'm bilingual", "great, i am bilingual"]},
@@ -2483,7 +2483,7 @@
       "searchQuery": "bilingual sign Thai English",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["describing", "look-alike-translate"]
+      "tags": ["describing", "look-alike-translate", "look-alike-stop", "look-alike-sign"]
     },
     {
       "id": "amateur",
@@ -2492,16 +2492,16 @@
       "thaiMeaning": "มือสมัครเล่น",
       "thaiPhonetic": "แอ-มะ-เช่อร์",
       "ipa": "/ˈæmətʃər/",
-      "exampleSentence": {"en": "The amateur took a better photo than the expert.", "th": "มือสมัครเล่นถ่ายรูปได้ดีกว่าผู้เชี่ยวชาญ"},
+      "exampleSentence": {"en": "The amateur takes great photos with his phone.", "th": "มือสมัครเล่นคนนี้ถ่ายรูปสวยมากด้วยมือถือ"},
       "substitutes": [],
       "phrase": {"en": "I'm only an amateur, but I love taking photos.", "th": "ฉันแค่มือสมัครเล่น แต่ชอบถ่ายรูปมาก", "thaiPhonetic": "ไอม์-โอน-ลี่-แอน-แอ-มะ-เช่อร์-บัท-ไอ-เลิฟ-เท-คิ่ง-โฟ-โต้ส์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Great photo! Is photography your job?", "th": "รูปสวยมาก คุณเป็นช่างภาพเหรอ", "thaiPhonetic": "เกรท โฟ-โต้ อิซ เฟอะ-ทา-เกรอะ-ฟี่ ยัวร์ จาบ", "acceptedAnswers": ["no, i'm an amateur", "no, i'm just an amateur", "thanks, i'm only an amateur"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "amateur photographer in park",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["people", "look-alike-camera-person"]
+      "tags": ["people", "look-alike-camera-person", "look-alike-camera", "look-alike-smartphone"]
     },
     {
       "id": "stand-up-comedy",
@@ -2519,7 +2519,7 @@
       "searchQuery": "stand-up comedian on stage microphone",
       "stage": 7,
       "lesson": "017-what-are-you-good-at",
-      "tags": ["art", "look-alike-on-stage"]
+      "tags": ["art", "look-alike-on-stage", "look-alike-singing"]
     },
     {
       "id": "lyrics",
@@ -2528,7 +2528,7 @@
       "thaiMeaning": "เนื้อเพลง",
       "thaiPhonetic": "ลิ-ริคส์",
       "ipa": "/ˈlɪrɪks/",
-      "exampleSentence": {"en": "He wrote the lyrics on a napkin.", "th": "เขาเขียนเนื้อเพลงลงบนกระดาษเช็ดปาก"},
+      "exampleSentence": {"en": "She wrote the lyrics in her notebook.", "th": "เธอเขียนเนื้อเพลงลงในสมุด"},
       "substitutes": [],
       "phrase": {"en": "I know all the lyrics to this song!", "th": "ฉันจำเนื้อเพลงนี้ได้หมดเลย", "thaiPhonetic": "ไอ-โน-ออล-เดอะ-ลิ-ริคส์-ทู-ดิส-ซอง"},
       "rolePlay": {"characterId": "friend-leo", "en": "I love this song! Can you sing it with me?", "th": "ฉันชอบเพลงนี้มาก ร้องด้วยกันได้ไหม", "thaiPhonetic": "ไอ เลิฟ ดิส ซอง แคน ยู ซิง อิท วิธ มี", "acceptedAnswers": ["yes, i know the lyrics", "i know all the lyrics", "no, i don't know the lyrics"]},
@@ -2537,7 +2537,7 @@
       "searchQuery": "handwritten song lyrics notebook",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["music", "look-alike-form-writing"]
+      "tags": ["music", "look-alike-form-writing", "look-alike-guitar"]
     },
     {
       "id": "compose",
@@ -2546,7 +2546,7 @@
       "thaiMeaning": "แต่งเพลง",
       "thaiPhonetic": "เคิม-โพส",
       "ipa": "/kəmˈpoʊz/",
-      "exampleSentence": {"en": "She can compose music on her computer.", "th": "เธอแต่งเพลงบนคอมพิวเตอร์ได้"},
+      "exampleSentence": {"en": "He used this pen to compose the music.", "th": "เขาใช้ปากกาด้ามนี้แต่งเพลง"},
       "substitutes": [],
       "phrase": {"en": "I want to compose a song for my mom.", "th": "ฉันอยากแต่งเพลงให้แม่", "thaiPhonetic": "ไอ-วานท์-ทู-เคิม-โพส-อะ-ซอง-ฟอร์-มาย-มาม"},
       "rolePlay": {"characterId": "grandma-rose", "en": "What will you give your mom for her birthday?", "th": "หลานจะให้อะไรแม่เป็นของขวัญวันเกิดจ๊ะ", "thaiPhonetic": "วัท วิล ยู กิฟ ยัวร์ มาม ฟอร์ เฮอร์ เบิร์ธ-เดย์", "acceptedAnswers": ["i will compose a song for her", "i want to compose a song", "i'll compose some music"]},
@@ -2555,7 +2555,7 @@
       "searchQuery": "musician composing at piano sheet music",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["music", "look-alike-piano"]
+      "tags": ["music", "look-alike-piano", "look-alike-writing", "look-alike-sheet-music"]
     },
     {
       "id": "choreography",
@@ -2573,7 +2573,7 @@
       "searchQuery": "dance group rehearsing in studio",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["music", "look-alike-dance"]
+      "tags": ["music", "look-alike-dance", "look-alike-concert", "look-alike-on-stage"]
     },
     {
       "id": "graffiti",
@@ -2591,7 +2591,7 @@
       "searchQuery": "graffiti wall spray paint",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["art", "look-alike-wall"]
+      "tags": ["art", "look-alike-wall", "look-alike-art"]
     },
     {
       "id": "mural",
@@ -2600,7 +2600,7 @@
       "thaiMeaning": "ภาพวาดบนผนัง",
       "thaiPhonetic": "มิว-เริ่ล",
       "ipa": "/ˈmjʊrəl/",
-      "exampleSentence": {"en": "The students painted a mural of the sea.", "th": "นักเรียนวาดภาพทะเลบนผนัง"},
+      "exampleSentence": {"en": "The woman painted a huge mural of a face.", "th": "ผู้หญิงคนนั้นวาดภาพจิตรกรรมฝาผนังรูปใบหน้าขนาดใหญ่"},
       "substitutes": [],
       "phrase": {"en": "Let's paint a big mural of the sea on it!", "th": "มาวาดภาพทะเลใหญ่ๆ บนผนังกันเถอะ", "thaiPhonetic": "เล็ทส์-เพนท์-อะ-บิ๊ก-มิว-เริ่ล-อัฟ-เดอะ-ซี-อาน-อิท"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What should we do with this plain white wall?", "th": "เราทำอะไรกับผนังขาวโล่งๆ นี่ดีจ๊ะ", "thaiPhonetic": "วัท ชูด วี ดู วิธ ดิส เพลน ไวท์ วอลล์", "acceptedAnswers": ["let's paint a mural", "we can paint a mural", "how about a mural"]},
@@ -2609,7 +2609,7 @@
       "searchQuery": "students painting wall mural",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["art", "look-alike-wall"]
+      "tags": ["art", "look-alike-wall", "look-alike-art", "look-alike-face"]
     },
     {
       "id": "edit",
@@ -2636,7 +2636,7 @@
       "thaiMeaning": "แอนิเมชัน",
       "thaiPhonetic": "แอ-นิ-เม-ชั่น",
       "ipa": "/ˌænɪˈmeɪʃən/",
-      "exampleSentence": {"en": "The animation shows how a volcano works.", "th": "แอนิเมชันนี้แสดงการทำงานของภูเขาไฟ"},
+      "exampleSentence": {"en": "The animation is about a funny chicken.", "th": "แอนิเมชันเรื่องนี้เกี่ยวกับไก่ตัวตลก"},
       "substitutes": [],
       "phrase": {"en": "I drew two hundred pictures for this animation.", "th": "ฉันวาดตั้งสองร้อยภาพเพื่อทำแอนิเมชันนี้", "thaiPhonetic": "ไอ-ดรู-ทู-ฮัน-เดร็ด-พิค-เช่อร์ส-ฟอร์-ดิส-แอ-นิ-เม-ชั่น"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "This cartoon is so cute! Who made it?", "th": "การ์ตูนนี่น่ารักจัง ใครทำ", "thaiPhonetic": "ดิส คาร์-ทูน อิซ โซ คิวท์ ฮู เมด อิท", "acceptedAnswers": ["i did, it's my animation", "it's my first animation", "i made this animation"]},
@@ -2645,7 +2645,7 @@
       "searchQuery": "animator drawing on tablet",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["art", "look-alike-tablet"]
+      "tags": ["art", "look-alike-tablet", "look-alike-tv", "look-alike-chicken"]
     },
     {
       "id": "podcast",
@@ -2654,7 +2654,7 @@
       "thaiMeaning": "พอดแคสต์",
       "thaiPhonetic": "พาด-แคสท์",
       "ipa": "/ˈpɑːdkæst/",
-      "exampleSentence": {"en": "He records a podcast about space every week.", "th": "เขาอัดพอดแคสต์เรื่องอวกาศทุกอาทิตย์"},
+      "exampleSentence": {"en": "They record a podcast about movies every week.", "th": "พวกเขาอัดพอดแคสต์เรื่องหนังทุกสัปดาห์"},
       "substitutes": [],
       "phrase": {"en": "I listen to an English podcast on the bus.", "th": "ฉันฟังพอดแคสต์ภาษาอังกฤษบนรถบัส", "thaiPhonetic": "ไอ-ลิ-เซิ่น-ทู-แอน-อิง-กลิช-พาด-แคสท์-อาน-เดอะ-บัส"},
       "rolePlay": {"characterId": "sister-lily", "en": "What are you listening to?", "th": "ฟังอะไรอยู่น่ะ", "thaiPhonetic": "วัท อาร์ ยู ลิ-เซิ่น-นิ่ง ทู", "acceptedAnswers": ["a podcast", "an english podcast", "i'm listening to a podcast"]},
@@ -2663,7 +2663,7 @@
       "searchQuery": "people recording podcast microphones",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["music", "look-alike-headset"]
+      "tags": ["music", "look-alike-headset", "look-alike-singing"]
     },
     {
       "id": "embroidery",
@@ -2672,7 +2672,7 @@
       "thaiMeaning": "งานปักผ้า",
       "thaiPhonetic": "เอ็ม-บรอย-เดอ-รี่",
       "ipa": "/ɪmˈbrɔɪdəri/",
-      "exampleSentence": {"en": "The embroidery on this dress is beautiful.", "th": "งานปักบนชุดนี้สวยมาก"},
+      "exampleSentence": {"en": "The embroidery shows a tree with purple flowers.", "th": "งานปักนี้เป็นรูปต้นไม้ที่มีดอกไม้สีม่วง"},
       "substitutes": [],
       "phrase": {"en": "Embroidery is slow work, but it helps me relax.", "th": "งานปักผ้าใช้เวลานาน แต่ช่วยให้ฉันผ่อนคลาย", "thaiPhonetic": "เอ็ม-บรอย-เดอ-รี่-อิซ-สโลว์-เวิร์ค-บัท-อิท-เฮลพ์ส-มี-รี-แล็กซ์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Who made these little flowers on your bag?", "th": "ใครทำดอกไม้เล็กๆ บนกระเป๋าหลานจ๊ะ", "thaiPhonetic": "ฮู เมด ดีส ลิ-เดิ้ล ฟลาว-เวอร์ส อาน ยัวร์ แบ็ก", "acceptedAnswers": ["i did, it's embroidery", "i love embroidery", "it's my embroidery"]},
@@ -2681,7 +2681,7 @@
       "searchQuery": "embroidery hoop flowers hand stitching",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["art", "look-alike-knit"]
+      "tags": ["art", "look-alike-knit", "look-alike-flower"]
     },
     {
       "id": "inspire",
@@ -2699,7 +2699,7 @@
       "searchQuery": "girl writing poem in notebook inspired",
       "stage": 7,
       "lesson": "018-making-art-and-music",
-      "tags": ["feelings", "look-alike-writing"]
+      "tags": ["feelings", "look-alike-writing", "look-alike-sunset", "look-alike-wheelchair"]
     },
     {
       "id": "give-up",
@@ -2717,7 +2717,7 @@
       "searchQuery": "tired runner encouraged by friend",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "look-alike-mountain-climb", "look-alike-cold"]
     },
     {
       "id": "get-the-hang-of",
@@ -2726,7 +2726,7 @@
       "thaiMeaning": "เริ่มจับทางได้ / เริ่มคล่อง",
       "thaiPhonetic": "เก็ท-เดอะ-แฮง-อัฟ",
       "ipa": "/ɡet ðə hæŋ əv/",
-      "exampleSentence": {"en": "You will get the hang of skiing in a few days.", "th": "ไม่กี่วันเธอก็จะเริ่มเล่นสกีคล่อง"},
+      "exampleSentence": {"en": "He will get the hang of riding a bike soon.", "th": "อีกไม่นานเขาก็จะจับทางขี่จักรยานได้"},
       "substitutes": [],
       "phrase": {"en": "Keep trying! You will get the hang of it.", "th": "ลองต่อไปนะ เดี๋ยวเธอก็จับทางได้", "thaiPhonetic": "คีพ-ทราย-อิ้ง-ยู-วิล-เก็ท-เดอะ-แฮง-อัฟ-อิท"},
       "rolePlay": {"characterId": "friend-leo", "en": "I fell off my skateboard ten times today!", "th": "วันนี้ฉันตกสเกตบอร์ดตั้งสิบรอบ", "thaiPhonetic": "ไอ เฟล ออฟ มาย สเกท-บอร์ด เท็น ไทม์ส ทู-เดย์", "acceptedAnswers": ["you will get the hang of it", "you'll get the hang of it", "don't worry, you'll get the hang of it"]},
@@ -2735,7 +2735,7 @@
       "searchQuery": "learning to skateboard with help",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["sports", "look-alike-coach-talk"]
+      "tags": ["sports", "look-alike-coach-talk", "look-alike-bike"]
     },
     {
       "id": "motivated",
@@ -2744,7 +2744,7 @@
       "thaiMeaning": "มีแรงจูงใจ / ฮึดสู้",
       "thaiPhonetic": "โม-ทิ-เว-ทิด",
       "ipa": "/ˈmoʊtɪveɪtɪd/",
-      "exampleSentence": {"en": "Motivated students study without being told.", "th": "นักเรียนที่มีแรงจูงใจอ่านหนังสือเองโดยไม่ต้องบอก"},
+      "exampleSentence": {"en": "She is motivated to get strong.", "th": "เธอมีแรงจูงใจที่จะแข็งแรงขึ้น"},
       "substitutes": [],
       "phrase": {"en": "Music keeps me motivated when I run.", "th": "เพลงทำให้ฉันมีแรงฮึดตอนวิ่ง", "thaiPhonetic": "มิว-สิค-คีพส์-มี-โม-ทิ-เว-ทิด-เว็น-ไอ-รัน"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "How can you run so far every day?", "th": "เธอวิ่งไกลขนาดนี้ทุกวันได้ยังไง", "thaiPhonetic": "ฮาว แคน ยู รัน โซ ฟาร์ เอฟ-วรี เดย์", "acceptedAnswers": ["music keeps me motivated", "my friends keep me motivated", "i'm very motivated"]},
@@ -2753,7 +2753,7 @@
       "searchQuery": "runner with earphones motivated",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["feelings", "look-alike-run"]
+      "tags": ["feelings", "look-alike-run", "look-alike-workout", "look-alike-strong"]
     },
     {
       "id": "passion",
@@ -2762,7 +2762,7 @@
       "thaiMeaning": "ความหลงใหล / สิ่งที่รักมาก",
       "thaiPhonetic": "แพช-ชั่น",
       "ipa": "/ˈpæʃən/",
-      "exampleSentence": {"en": "The chef talks about food with passion.", "th": "เชฟพูดเรื่องอาหารด้วยความหลงใหล"},
+      "exampleSentence": {"en": "The dancer moves with passion.", "th": "นักเต้นเคลื่อนไหวด้วยความหลงใหล"},
       "substitutes": [],
       "phrase": {"en": "Dancing is my passion. I do it every day.", "th": "การเต้นคือสิ่งที่ฉันรักมาก ฉันเต้นทุกวัน", "thaiPhonetic": "แดน-ซิ่ง-อิซ-มาย-แพช-ชั่น-ไอ-ดู-อิท-เอฟ-วรี-เดย์"},
       "rolePlay": {"characterId": "doctor-lee", "en": "You dance for three hours every day? Why?", "th": "คุณเต้นวันละสามชั่วโมงเลยเหรอคะ ทำไมล่ะ", "thaiPhonetic": "ยู แดนซ์ ฟอร์ ธรี อาว-เวอร์ส เอฟ-วรี เดย์ วาย", "acceptedAnswers": ["it's my passion", "because dancing is my passion", "dancing is my passion"]},
@@ -2771,7 +2771,7 @@
       "searchQuery": "passionate dancer in studio",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["feelings", "look-alike-dance"]
+      "tags": ["feelings", "look-alike-dance", "look-alike-on-stage", "look-alike-jump"]
     },
     {
       "id": "mentor",
@@ -2780,16 +2780,16 @@
       "thaiMeaning": "พี่เลี้ยง / ผู้ให้คำแนะนำ",
       "thaiPhonetic": "เมน-ทอร์",
       "ipa": "/ˈmentɔːr/",
-      "exampleSentence": {"en": "Every new worker has a mentor.", "th": "พนักงานใหม่ทุกคนมีพี่เลี้ยง"},
+      "exampleSentence": {"en": "Our mentor helps us understand old books.", "th": "พี่เลี้ยงของเราช่วยให้เราเข้าใจหนังสือเก่า"},
       "substitutes": [],
       "phrase": {"en": "My mentor taught me everything about this job.", "th": "พี่เลี้ยงสอนฉันทุกอย่างเกี่ยวกับงานนี้", "thaiPhonetic": "มาย-เมน-ทอร์-ทอท-มี-เอฟ-วรี-ธิง-อะ-เบาท์-ดิส-จาบ"},
       "rolePlay": {"characterId": "boss-linda", "en": "You learned the job so fast! Who helped you?", "th": "เรียนรู้งานเร็วมาก ใครช่วยคุณคะ", "thaiPhonetic": "ยู เลิร์นด์ เดอะ จาบ โซ แฟสท์ ฮู เฮลพ์ท์ ยู", "acceptedAnswers": ["my mentor helped me", "ryan is my mentor", "i have a great mentor"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "mentor teaching young employee",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["people", "look-alike-table-meeting"]
+      "tags": ["people", "look-alike-table-meeting", "look-alike-book", "look-alike-library-room"]
     },
     {
       "id": "tutorial",
@@ -2798,7 +2798,7 @@
       "thaiMeaning": "คลิปสอน / บทสอนทีละขั้น",
       "thaiPhonetic": "ทู-ทอ-เรียล",
       "ipa": "/tuːˈtɔːriəl/",
-      "exampleSentence": {"en": "This tutorial shows how to fix a bike.", "th": "คลิปสอนนี้แสดงวิธีซ่อมจักรยาน"},
+      "exampleSentence": {"en": "He is watching a tutorial on his laptop.", "th": "เขากำลังดูคลิปสอนในแล็ปท็อป"},
       "substitutes": [],
       "phrase": {"en": "I learned to tie a tie from a tutorial.", "th": "ฉันหัดผูกเนกไทจากคลิปสอน", "thaiPhonetic": "ไอ-เลิร์นด์-ทู-ไท-อะ-ไท-ฟรัม-อะ-ทู-ทอ-เรียล"},
       "rolePlay": {"characterId": "dad-tom", "en": "Who taught you to tie a tie?", "th": "ใครสอนลูกผูกเนกไท", "thaiPhonetic": "ฮู ทอท ยู ทู ไท อะ ไท", "acceptedAnswers": ["i watched a tutorial", "i learned it from a tutorial", "an online tutorial"]},
@@ -2807,7 +2807,7 @@
       "searchQuery": "person following online tutorial laptop",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["school", "look-alike-screen-share"]
+      "tags": ["school", "look-alike-screen-share", "look-alike-computer"]
     },
     {
       "id": "master",
@@ -2821,11 +2821,11 @@
       "phrase": {"en": "I want to master English before college.", "th": "ฉันอยากเก่งอังกฤษให้เชี่ยวชาญก่อนเข้ามหาวิทยาลัย", "thaiPhonetic": "ไอ-วานท์-ทู-แมส-เต้อร์-อิง-กลิช-บิ-ฟอร์-คา-ลิจ"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What is your big goal for the next few years?", "th": "เป้าหมายใหญ่ของหนูในอีกไม่กี่ปีคืออะไรจ๊ะ", "thaiPhonetic": "วัท อิซ ยัวร์ บิ๊ก โกล ฟอร์ เดอะ เน็กซ์ ฟิว เยียร์ส", "acceptedAnswers": ["i want to master english", "to master english", "i will master the piano"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "violinist practicing",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["school", "look-alike-strings"]
+      "tags": ["school", "look-alike-strings", "look-alike-costume"]
     },
     {
       "id": "from-scratch",
@@ -2834,7 +2834,7 @@
       "thaiMeaning": "ทำเองตั้งแต่ต้น / เริ่มจากศูนย์",
       "thaiPhonetic": "ฟรัม-สแครทช์",
       "ipa": "/frəm skrætʃ/",
-      "exampleSentence": {"en": "He built the house from scratch.", "th": "เขาสร้างบ้านเองตั้งแต่ต้น"},
+      "exampleSentence": {"en": "We made the pizza from scratch.", "th": "พวกเราทำพิซซ่าเองตั้งแต่เริ่มต้น"},
       "substitutes": [],
       "phrase": {"en": "I made this pizza from scratch, even the dough!", "th": "ฉันทำพิซซ่านี้เองตั้งแต่ต้น แม้แต่แป้ง", "thaiPhonetic": "ไอ-เมด-ดิส-พีท-ซ่า-ฟรัม-สแครทช์-อี-เวิ่น-เดอะ-โด"},
       "rolePlay": {"characterId": "mom-emma", "en": "This pizza is great! Did you buy it?", "th": "พิซซ่านี่อร่อยมาก ซื้อมาเหรอลูก", "thaiPhonetic": "ดิส พีท-ซ่า อิซ เกรท ดิด ยู บาย อิท", "acceptedAnswers": ["no, i made it from scratch", "it's from scratch", "i made it from scratch, mom"]},
@@ -2843,7 +2843,7 @@
       "searchQuery": "making pizza dough from scratch",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["kitchen", "look-alike-dough"]
+      "tags": ["kitchen", "look-alike-dough", "look-alike-pizza"]
     },
     {
       "id": "routine",
@@ -2861,7 +2861,7 @@
       "searchQuery": "morning routine coffee by window",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["routine", "look-alike-coffee"]
+      "tags": ["routine", "look-alike-coffee", "look-alike-teeth"]
     },
     {
       "id": "consistent",
@@ -2875,11 +2875,11 @@
       "phrase": {"en": "Be consistent. Ten minutes every day is enough.", "th": "ทำให้สม่ำเสมอ วันละสิบนาทีก็พอ", "thaiPhonetic": "บี-เคิน-ซิส-เทิ่นท์-เท็น-มิ-นิทส์-เอฟ-วรี-เดย์-อิซ-อิ-นัฟ"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Your English is so good now! What's the secret?", "th": "เดี๋ยวนี้เธอเก่งอังกฤษมาก มีเคล็ดลับอะไร", "thaiPhonetic": "ยัวร์ อิง-กลิช อิซ โซ กู๊ด นาว วัทส์ เดอะ ซี-เคร็ท", "acceptedAnswers": ["be consistent", "i'm consistent, i study every day", "you have to be consistent"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "calendar with daily check marks",
       "stage": 7,
       "lesson": "019-getting-better",
-      "tags": ["describing", "look-alike-calendar"]
+      "tags": ["describing", "look-alike-calendar", "look-alike-flower", "look-alike-sprout", "look-alike-watering"]
     },
     {
       "id": "if-you-ask-me",
