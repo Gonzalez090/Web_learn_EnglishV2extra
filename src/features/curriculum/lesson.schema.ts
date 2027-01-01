@@ -12,12 +12,14 @@ import {
 } from "./content.schema";
 import {
   LISTENING_MIN_STAGE,
+  OPINION_MIN_STAGE,
   READING_MIN_STAGE,
   STORY_MIN_STAGE,
   LESSON_MINUTES_MAX,
   LESSON_MINUTES_MIN,
   MIN_GAMES_PER_LESSON,
   REVIEW_LESSON_INTERVAL,
+  STAGE_SLUGS,
 } from "./curriculum.constants";
 
 /** ประโยคของเรื่องสั้น (Story Quiz · 13.5.0) — คำอ่านไทยตามเสียงอเมริกัน (spec "ข้อมูลคำศัพท์") */
@@ -86,13 +88,33 @@ export const lessonListeningSchema = z.strictObject({
 
 export type LessonListening = z.infer<typeof lessonListeningSchema>;
 
-/** เสียงอ่านต้องเป็นไฟล์ของบทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท) — ใช้ร่วม story / listening */
-function sentenceAudioProblems(sentences: readonly { audio?: string }[], slug: string): string[] {
-  return sentences.flatMap((sentence, i) => {
-    if (!sentence.audio) return [];
-    const [, folder, , lessonSlug, file, ...rest] = sentence.audio.split("/");
-    const ok = folder === "stories" && lessonSlug === slug && rest.length === 0 && file?.split(".")[0] === String(i + 1);
-    return ok ? [] : [`ประโยค ${i + 1}: audio ต้องเป็น audio/stories/<stage-slug>/${slug}/${i + 1}.mp3`];
+/**
+ * คำถามความเห็นของบท Stage 7–8 (13.7.0b): ผู้เรียนตอบเองอย่างอิสระ → เกม Opinion Speaking
+ * ตรวจจากรูปประโยค ไม่ใช้ AI: มีคำบอกความเห็น (I think …) + ใช้คำ word + ยาวพอ (features/speech/open-answer.ts) · ไม่ตรวจว่าเห็นด้วยหรือไม่
+ */
+export const lessonOpinionSchema = z.strictObject({
+  questions: z
+    .array(
+      z.strictObject({
+        /** คำของบทที่ต้องใช้ในคำตอบ = itemId ของผลเกม */
+        word: contentIdSchema,
+        question: localizedTextSchema,
+        /** คำตอบตัวอย่าง (เปิดดูได้หลังตอบ) — ต้องผ่านเกณฑ์ตรวจเอง */
+        sample: storySentenceSchema,
+      }),
+    )
+    .min(2)
+    .max(3),
+});
+
+export type LessonOpinion = z.infer<typeof lessonOpinionSchema>;
+
+/** เสียงอ่านต้องเป็นไฟล์ของ stage/บทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท) — story / listening = audio/stories · opinion = audio/opinions */
+function sentenceAudioProblems(sentences: readonly { audio?: string }[], lesson: { stage: number; slug: string }, folder: "stories" | "opinions" = "stories"): string[] {
+  const base = `audio/${folder}/${STAGE_SLUGS[lesson.stage - 1]}/${lesson.slug}`;
+  return sentences.flatMap(({ audio }, i) => {
+    const ok = !audio || audio.replace(/(?:\.v\d+)?\.mp3$/, "") === `${base}/${i + 1}`;
+    return ok ? [] : [`ประโยค ${i + 1}: audio ต้องเป็น ${base}/${i + 1}.mp3`];
   });
 }
 
@@ -140,6 +162,8 @@ export const lessonSchema = z
     reading: lessonReadingSchema.optional(),
     /** เรื่องฟังยาว + คำถาม (เฉพาะบทสอน Stage 7+ · ใช้แทน story/reading · เกม Listening Comprehension เล่นต่อจากเกมของบท) */
     listening: lessonListeningSchema.optional(),
+    /** คำถามความเห็น (เฉพาะบทสอน Stage 7+ ที่มีทักษะพูด · มีพร้อม listening ได้ · เกม Opinion Speaking เล่นท้ายสุด) */
+    opinion: lessonOpinionSchema.optional(),
   })
   .superRefine((lesson, ctx) => {
     const issue = (path: string, message: string) => ctx.addIssue({ code: "custom", path: [path], message });
@@ -167,7 +191,7 @@ export const lessonSchema = z
       const { story } = lesson;
       if (lesson.kind !== "lesson") issue("story", "story ใช้ได้เฉพาะบทสอน (kind = lesson)");
       if (lesson.stage < STORY_MIN_STAGE) issue("story", `story ใช้ได้ตั้งแต่ Stage ${STORY_MIN_STAGE}`);
-      for (const problem of sentenceAudioProblems(story.sentences, lesson.slug)) issue("story", problem);
+      for (const problem of sentenceAudioProblems(story.sentences, lesson)) issue("story", problem);
       for (const problem of textQuestionProblems(story.questions, lesson.vocab, story.sentences.length)) issue("story", problem);
     }
 
@@ -193,8 +217,19 @@ export const lessonSchema = z
       if (lesson.kind !== "lesson") issue("listening", "listening ใช้ได้เฉพาะบทสอน (kind = lesson)");
       if (lesson.stage < LISTENING_MIN_STAGE) issue("listening", `listening ใช้ได้ตั้งแต่ Stage ${LISTENING_MIN_STAGE}`);
       if (lesson.story || lesson.reading) issue("listening", "บทเดียวมีได้อย่างเดียว: story, reading หรือ listening");
-      for (const problem of sentenceAudioProblems(listening.sentences, lesson.slug)) issue("listening", problem);
+      for (const problem of sentenceAudioProblems(listening.sentences, lesson)) issue("listening", problem);
       for (const problem of textQuestionProblems(listening.questions, lesson.vocab, listening.sentences.length)) issue("listening", problem);
+    }
+
+    if (lesson.opinion) {
+      const { questions } = lesson.opinion;
+      if (lesson.kind !== "lesson") issue("opinion", "opinion ใช้ได้เฉพาะบทสอน (kind = lesson)");
+      if (lesson.stage < OPINION_MIN_STAGE) issue("opinion", `opinion ใช้ได้ตั้งแต่ Stage ${OPINION_MIN_STAGE}`);
+      if (!lesson.skills.includes("SPEAK")) issue("opinion", "opinion ใช้ได้เฉพาะบทที่มีทักษะ SPEAK");
+      const repeated = findDuplicates(questions.map((question) => question.word));
+      if (repeated.length > 0) issue("opinion", `คำของคำถามห้ามซ้ำ: ${repeated.join(", ")}`);
+      for (const { word } of questions) if (!lesson.vocab.includes(word)) issue("opinion", `"${word}" ไม่อยู่ใน vocab ของบท`);
+      for (const problem of sentenceAudioProblems(questions.map((question) => question.sample), lesson, "opinions")) issue("opinion", problem);
     }
 
     for (const [path, values] of [

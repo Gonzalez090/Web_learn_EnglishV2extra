@@ -77,7 +77,10 @@ export const READ_SITUATION_GAME_ID = "read-the-situation";
 /** Listening Comprehension (13.7.0) — แบบเดียวกับ Story Quiz แต่ข้อมาจาก lesson.listening (ฟังเรื่องยาวก่อนตอบ) */
 export const LISTENING_GAME_ID = "listening-comprehension";
 
-/** itemId ที่ Story Quiz / Read the Situation / Listening Comprehension ต้องตอบครบพอดี = คำของคำถามตามลำดับ (schema บังคับไม่ซ้ำ + อยู่ใน vocab ของบท) — server ใช้ตรวจ (13.5.0b) */
+/** Opinion Speaking (13.7.0b) — ข้อมาจาก lesson.opinion (ตอบอิสระ พูดหรือพิมพ์) */
+export const OPINION_GAME_ID = "opinion-speaking";
+
+/** itemId ที่ Story Quiz / Read the Situation / Listening Comprehension / Opinion Speaking ต้องตอบครบพอดี = คำของคำถามตามลำดับ (schema บังคับไม่ซ้ำ + อยู่ใน vocab ของบท) — server ใช้ตรวจ (13.5.0b) */
 export function textQuizItemIds(text: { questions: readonly { word: string }[] }): string[] {
   return text.questions.map((question) => question.word);
 }

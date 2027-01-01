@@ -13,7 +13,7 @@ const SLOW_RATE = 0.85;
 
 /**
  * เล่นเรื่องยาวต่อเนื่องทีละประโยค (1 ประโยค = 1 ไฟล์) ผ่านตัวเล่นกลางของเว็บ
- * หยุด/เสียงอื่นแทรก = ค้างที่ประโยคเดิม กดเล่นต่อได้ · จบเรื่อง = กลับไปประโยคแรก + heard = true
+ * หยุด/เสียงอื่นแทรก = ค้างที่ประโยคเดิม กดเล่นต่อได้ · จบเรื่อง = กลับไปประโยคแรก · heard = ฟังจบครบทุกประโยคแล้ว (ข้ามไม่นับ)
  */
 export function usePassagePlayer(paths: readonly (string | undefined)[]) {
   const { state, play, stop } = useAudioPlayer();
@@ -21,7 +21,9 @@ export function usePassagePlayer(paths: readonly (string | undefined)[]) {
   const [position, setPosition] = useState(0);
   const [waiting, setWaiting] = useState(false);
   const [slow, setSlow] = useState(false);
-  const [heard, setHeard] = useState(false);
+  /** เริ่มฟังรอบนี้แล้ว (หยุดกลางประโยคแรก = "ฟังต่อ") */
+  const [started, setStarted] = useState(false);
+  const [finished, setFinished] = useState<ReadonlySet<number>>(() => new Set());
   const timer = useRef<number | null>(null);
 
   const clearGap = useCallback(() => {
@@ -46,14 +48,16 @@ export function usePassagePlayer(paths: readonly (string | undefined)[]) {
     const src = mediaUrl(paths[index]);
     if (!src) return;
     setPosition(index);
+    setStarted(true);
     void play(src, {
       id,
       rate: rateSlow ? SLOW_RATE : 1,
       onEnded: () => {
+        setFinished((done) => new Set(done).add(index));
         const next = index + 1;
         if (next >= paths.length) {
           setPosition(0);
-          setHeard(true);
+          setStarted(false);
           return;
         }
         setPosition(next);
@@ -67,7 +71,8 @@ export function usePassagePlayer(paths: readonly (string | undefined)[]) {
     position,
     active,
     slow,
-    heard,
+    started: started || position > 0,
+    heard: finished.size >= paths.length,
     error: mine?.status === "error" ? mine.error : null,
     toggle() {
       if (!active) return playFrom(position, slow);
@@ -76,7 +81,8 @@ export function usePassagePlayer(paths: readonly (string | undefined)[]) {
     },
     /** ไปประโยคอื่น — กำลังเล่นอยู่ = เล่นจากประโยคนั้นต่อ · หยุดอยู่ = แค่ย้ายตำแหน่ง */
     move(step: 1 | -1) {
-      const next = Math.min(paths.length - 1, Math.max(0, position + step));
+      const next = position + step;
+      if (next < 0 || next >= paths.length) return;
       if (active) playFrom(next, slow);
       else setPosition(next);
     },

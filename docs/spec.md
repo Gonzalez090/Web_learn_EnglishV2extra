@@ -340,7 +340,9 @@ phonicsFocus (ไม่บังคับ — Stage 4 · 13.4.0): ตัวอ�
   Listening Comprehension (ฟังบทยาวแล้วตอบ), Phrasal Verb Match, Speed Tap,
   Free Role-play (ตอบได้หลายแบบ), Opinion Speaking (พูดแสดงความเห็นสั้นๆ), Short Writing
   · Listening Comprehension (ผู้ใช้เลือก 2027-01-01): บทสอนทุกบทของ Stage 7 มี listening ในไฟล์บท (แทน story/reading) = เรื่องฟังยาว 8–12 ประโยค (en + th + คำอ่านไทย)
-    + คำถามเลือกตอบ 4–5 ข้อ · เล่นต่อเนื่องทีละประโยค หยุด/ย้อน/ข้าม/ฟังช้าได้ · บทพูดเปิดดูได้หลังฟังจบ 1 รอบ · เสียงใช้ audio/stories/<stage-slug>/<lesson-slug>/<n>.mp3 แบบ Story Quiz
+    + คำถามเลือกตอบ 4–5 ข้อ · เล่นต่อเนื่องทีละประโยค หยุด/ย้อน/ข้าม/ฟังช้าได้ · บทพูดเปิดดูได้หลังฟังครบทุกประโยค · เสียงใช้ audio/stories/<stage-slug>/<lesson-slug>/<n>.mp3 แบบ Story Quiz
+  · Opinion Speaking (13.7.0b): บทสอนที่มีทักษะพูดใส่ opinion ในไฟล์บทได้ (มีพร้อม listening ได้) = คำถามความเห็น 2–3 ข้อ + คำตอบตัวอย่าง · ตอบอิสระ พูดหรือพิมพ์ ·
+    ผ่าน = มีคำบอกความเห็น (I think …) + ใช้คำของบท + อย่างน้อย 6 คำไม่ซ้ำ · ไม่ผ่านบอกข้อที่ขาด · ครบ 3 ครั้ง/ข้าม = ทบทวนพรุ่งนี้ · เสียงตัวอย่าง audio/opinions/<stage-slug>/<lesson-slug>/<n>.mp3
   · Phrasal Verb Match + Free Role-play ทำใน Stage 8 (ผู้ใช้เลือก 2027-01-01) · Opinion Speaking + Short Writing ตรวจจากคำสำคัญ/รูปประโยค ไม่ใช้ AI
 - เกมเฉพาะสถานที่ (เช่น Speed Order ในร้านสะดวกซื้อ) ใช้ minStage ตาม speakStage ของสถานที่
 - คำ passive ใช้เฉพาะเกมฟัง/อ่าน ไม่ใช้เกมพูด

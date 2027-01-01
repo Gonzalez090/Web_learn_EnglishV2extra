@@ -380,6 +380,13 @@ function pairScore(heard: Normalized, target: Normalized, required: ReadonlySet<
   return target.words.length > 1 ? sentenceScore(heard, target, required) : singleWordScore(heard, target);
 }
 
+/** ข้อความมีคำ/วลีนี้ครบทุกคำไหม (รูปคำ s/ed/ing และคำพ้องเสียงนับได้ · ลำดับ/คำคั่นไม่สน: "figure it out" มี figure out) — คำตอบอิสระ (13.7.0b) */
+export function mentionsPhrase(text: string, phrase: string): boolean {
+  const target = toNormalized(spokenWords(phrase));
+  if (!target.text) return false;
+  return heardVariants(text).some((heard) => !missesRequired(heard, target, new Set(target.words)));
+}
+
 export type SpeechMatch = {
   /** 0–100 (ปัดเป็นจำนวนเต็ม) */
   score: number;

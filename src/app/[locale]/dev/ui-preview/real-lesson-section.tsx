@@ -99,6 +99,7 @@ export async function RealLessonSection({
           story={loaded.lesson.story}
           reading={loaded.lesson.reading}
           listening={loaded.lesson.listening}
+          opinion={loaded.lesson.opinion}
           dialogue={loadLessonDialogue(stageSlug, lessonSlug) ?? undefined}
           mapHref={stageHref(stageSlug)}
           exitHref={stageHref(stageSlug)}

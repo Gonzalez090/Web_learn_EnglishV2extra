@@ -12,7 +12,10 @@ import { SentenceList } from "../shared/sentence-list";
 import type { TextQuizView } from "../shared/text-quiz";
 import { usePassagePlayer } from "./use-passage-player";
 
-/** กล่องฟังเรื่อง: เล่น/หยุด · ย้อน/ข้าม 1 ประโยค · ฟังช้า · บทพูด (เปิดได้เมื่อฟังจบ 1 รอบ หรือเสียงมีไม่ครบ/เล่นไม่ได้) */
+/** สุดทางแล้ว: aria-disabled ไม่ใช่ disabled — ปุ่ม disabled ทำโฟกัสคีย์บอร์ดหลุดไป <body> (แชททดสอบ 13.7.0a) */
+const EDGE_BUTTON = "aria-disabled:cursor-not-allowed aria-disabled:opacity-40";
+
+/** กล่องฟังเรื่อง: เล่น/หยุด · ย้อน/ข้าม 1 ประโยค · ฟังช้า · บทพูด (เปิดได้เมื่อฟังครบทุกประโยค หรือเสียงมีไม่ครบ/เล่นไม่ได้) */
 export function PassagePlayer({ listening, evidence, showTranslation, translationButton }: { listening: LessonListening } & TextQuizView) {
   const t = useTranslations("game");
   const tAudio = useTranslations("audio");
@@ -22,7 +25,7 @@ export function PassagePlayer({ listening, evidence, showTranslation, translatio
   const player = usePassagePlayer(sentences.map((sentence) => sentence.audio));
   const complete = sentences.every((sentence) => mediaUrl(sentence.audio));
   const canRead = player.heard || !complete || player.error !== null || showTranscript;
-  const playLabel = player.active ? "listeningPause" : player.position > 0 ? "listeningResume" : player.heard ? "listeningAgain" : "listeningPlay";
+  const playLabel = player.active ? "listeningPause" : player.started ? "listeningResume" : player.heard ? "listeningAgain" : "listeningPlay";
 
   return (
     <section aria-labelledby={titleId} className="surface flex flex-col gap-4 px-4 py-4">
@@ -37,7 +40,7 @@ export function PassagePlayer({ listening, evidence, showTranslation, translatio
       {complete ? (
         <div className="flex flex-col gap-3">
           <div className="flex items-center justify-center gap-3">
-            <Button variant="outline" size="icon" aria-label={t("listeningPrevious")} title={t("listeningPrevious")} disabled={player.position === 0} onClick={() => player.move(-1)}>
+            <Button variant="outline" size="icon" aria-label={t("listeningPrevious")} title={t("listeningPrevious")} aria-disabled={player.position === 0} className={EDGE_BUTTON} onClick={() => player.move(-1)}>
               <SkipBackIcon aria-hidden />
             </Button>
             <Button size="lg" className="min-w-40" onClick={player.toggle}>
@@ -49,7 +52,8 @@ export function PassagePlayer({ listening, evidence, showTranslation, translatio
               size="icon"
               aria-label={t("listeningNext")}
               title={t("listeningNext")}
-              disabled={player.position === sentences.length - 1}
+              aria-disabled={player.position === sentences.length - 1}
+              className={EDGE_BUTTON}
               onClick={() => player.move(1)}
             >
               <SkipForwardIcon aria-hidden />
@@ -57,7 +61,7 @@ export function PassagePlayer({ listening, evidence, showTranslation, translatio
           </div>
           <div className="flex gap-1" aria-hidden>
             {sentences.map((_, i) => (
-              <span key={i} className={i <= player.position && (player.active || player.position > 0) ? "h-2 flex-1 rounded-full bg-primary" : "h-2 flex-1 rounded-full bg-muted"} />
+              <span key={i} className={i <= player.position && player.started ? "h-2 flex-1 rounded-full bg-primary" : "h-2 flex-1 rounded-full bg-muted-foreground/50"} />
             ))}
           </div>
           <div className="flex flex-wrap items-center justify-between gap-2">

@@ -30,6 +30,9 @@ export const READING_MIN_STAGE = 6;
 /** เรื่องฟังยาว + เกม Listening Comprehension ในบทสอน เริ่ม Stage 7 แทน reading (spec "เกม" · 13.7.0) */
 export const LISTENING_MIN_STAGE = 7;
 
+/** คำถามความเห็น + เกม Opinion Speaking เริ่ม Stage 7 (spec "เกม" · 13.7.0b) */
+export const OPINION_MIN_STAGE = 7;
+
 /** ความยาวบทเรียน (นาที) */
 export const LESSON_MINUTES_MIN = 5;
 export const LESSON_MINUTES_MAX = 8;

@@ -75,6 +75,8 @@ export const GAMES = [
   // Stage 7 — Listening Comprehension (13.7.0): ฟังเรื่องยาวของบท (lesson.listening) แล้วตอบ 4–5 ข้อ — แบบเดียวกับ Story Quiz (ไม่อยู่ใน PLAYABLE_GAME_IDS)
   // ไม่ใส่ needsAudio: ใช้เสียงของเรื่อง ไม่ใช่เสียงของคำ · เรื่องที่ยังไม่มีเสียงครบ = เปิดอ่านบทพูดแทนได้
   { id: "listening-comprehension", skills: ["LISTEN"], minStage: 7, needsImages: false, timed: false, allowsPassiveWords: true },
+  // Opinion Speaking (13.7.0b): ตอบคำถามความเห็นของบท (lesson.opinion) อย่างอิสระ 2–3 ข้อ — ตรวจจากรูปประโยค + คำของบท (ไม่อยู่ใน PLAYABLE_GAME_IDS) · ไมค์ใช้ไม่ได้ = พิมพ์
+  { id: "opinion-speaking", skills: ["SPEAK"], minStage: 7, needsImages: false, timed: false, allowsPassiveWords: false },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];

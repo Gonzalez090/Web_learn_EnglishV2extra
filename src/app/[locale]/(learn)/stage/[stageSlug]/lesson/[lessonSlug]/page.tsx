@@ -72,6 +72,7 @@ export default async function LessonPage({ params }: Props) {
       story={lesson.story}
       reading={lesson.reading}
       listening={lesson.listening}
+      opinion={lesson.opinion}
       dialogue={loadLessonDialogue(stageSlug, lessonSlug) ?? undefined}
       unlock={unlockContextFor(stageSlug) ?? undefined}
       mapHref={`/stage/${stageSlug}`}
