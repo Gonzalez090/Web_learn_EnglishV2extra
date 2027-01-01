@@ -2897,7 +2897,7 @@
       "searchQuery": "friends discussing movie",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["questions", "look-alike-chat"]
+      "tags": ["questions", "look-alike-chat", "look-alike-cold"]
     },
     {
       "id": "believe",
@@ -2915,7 +2915,7 @@
       "searchQuery": "child looking at ghost story wonder",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-costume", "look-alike-ghost"]
     },
     {
       "id": "point-of-view",
@@ -2924,16 +2924,16 @@
       "thaiMeaning": "มุมมอง",
       "thaiPhonetic": "พอยท์-อัฟ-วิว",
       "ipa": "/ˌpɔɪnt əv ˈvjuː/",
-      "exampleSentence": {"en": "The story is told from a dog's point of view.", "th": "เรื่องนี้เล่าจากมุมมองของหมา"},
+      "exampleSentence": {"en": "A camera lens gives you a new point of view.", "th": "เลนส์กล้องทำให้เราเห็นในมุมมองใหม่"},
       "substitutes": ["perspective"],
       "phrase": {"en": "Try to see it from my point of view.", "th": "ลองมองจากมุมมองของฉันบ้างสิ", "thaiPhonetic": "ทราย-ทู-ซี-อิท-ฟรัม-มาย-พอยท์-อัฟ-วิว"},
       "rolePlay": {"characterId": "brother-max", "en": "Why are you so angry? It was just a joke!", "th": "โกรธอะไรขนาดนั้น แค่ล้อเล่นเอง", "thaiPhonetic": "วาย อาร์ ยู โซ แอง-กรี้ อิท วัซ จัสท์ อะ โจ๊ค", "acceptedAnswers": ["see it from my point of view", "try my point of view", "think from my point of view"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "two people looking at number from different sides",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["questions", "look-alike-opposite"]
+      "tags": ["questions", "look-alike-opposite", "look-alike-camera"]
     },
     {
       "id": "doubt",
@@ -2942,7 +2942,7 @@
       "thaiMeaning": "สงสัย / ไม่ค่อยเชื่อ",
       "thaiPhonetic": "เดาท์",
       "ipa": "/daʊt/",
-      "exampleSentence": {"en": "Scientists doubt that the photo is real.", "th": "นักวิทยาศาสตร์ไม่เชื่อว่าภาพนี้เป็นของจริง"},
+      "exampleSentence": {"en": "He doubts that the story is true.", "th": "เขาสงสัยว่าเรื่องนี้ไม่น่าจะจริง"},
       "substitutes": [],
       "phrase": {"en": "I doubt it will rain. The sky is so blue.", "th": "ฉันว่าฝนไม่น่าจะตก ฟ้าใสขนาดนี้", "thaiPhonetic": "ไอ-เดาท์-อิท-วิล-เรน-เดอะ-สกาย-อิซ-โซ-บลู"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Do you think it will rain today?", "th": "เธอว่าวันนี้ฝนจะตกไหม", "thaiPhonetic": "ดู ยู ธิงค์ อิท วิล เรน ทู-เดย์", "acceptedAnswers": ["i doubt it", "no, i doubt it", "i doubt it will rain"]},
@@ -2960,7 +2960,7 @@
       "thaiMeaning": "มั่นใจ / ปักใจเชื่อ",
       "thaiPhonetic": "เคิน-วินซ์ท",
       "ipa": "/kənˈvɪnst/",
-      "exampleSentence": {"en": "She is convinced that her cat can talk.", "th": "เธอปักใจเชื่อว่าแมวของเธอพูดได้"},
+      "exampleSentence": {"en": "She is convinced that her idea will work.", "th": "เธอมั่นใจว่าไอเดียของเธอจะได้ผล"},
       "substitutes": [],
       "phrase": {"en": "I'm convinced that this is the right answer.", "th": "ฉันมั่นใจว่านี่คือคำตอบที่ถูก", "thaiPhonetic": "ไอม์-เคิน-วินซ์ท-แดท-ดิส-อิซ-เดอะ-ไรท์-แอน-เซ่อร์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Are you sure the answer is ten?", "th": "แน่ใจเหรอว่าคำตอบคือสิบ", "thaiPhonetic": "อาร์ ยู ชัวร์ ดิ แอน-เซ่อร์ อิซ เท็น", "acceptedAnswers": ["yes, i'm convinced", "i'm convinced it's ten", "i am convinced"]},
@@ -2978,7 +2978,7 @@
       "thaiMeaning": "ถูกยกย่องเกินจริง",
       "thaiPhonetic": "โอ-เว่อร์-เร-ทิด",
       "ipa": "/ˌoʊvərˈreɪtɪd/",
-      "exampleSentence": {"en": "Many people think that famous cafe is overrated.", "th": "หลายคนคิดว่าคาเฟ่ดังนั้นไม่ได้ดีขนาดนั้น"},
+      "exampleSentence": {"en": "Some people think that this famous painting is overrated.", "th": "บางคนคิดว่าภาพวาดชื่อดังภาพนี้ถูกยกย่องเกินจริง"},
       "substitutes": [],
       "phrase": {"en": "This cafe is overrated. The coffee tastes bad.", "th": "คาเฟ่นี้ไม่ได้ดีขนาดที่เขาว่า กาแฟไม่อร่อย", "thaiPhonetic": "ดิส-แค-เฟ-อิซ-โอ-เว่อร์-เร-ทิด-เดอะ-คอฟ-ฟี่-เทสท์ส-แบด"},
       "rolePlay": {"characterId": "sister-lily", "en": "Everyone loves this cafe! Do you like it?", "th": "ใครๆ ก็ชอบคาเฟ่นี้ เธอชอบไหม", "thaiPhonetic": "เอฟ-วรี-วัน เลิฟส์ ดิส แค-เฟ ดู ยู ไลค์ อิท", "acceptedAnswers": ["no, it's overrated", "i think it's overrated", "this cafe is overrated"]},
@@ -2987,7 +2987,7 @@
       "searchQuery": "disappointed person drinking coffee",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["describing", "look-alike-coffee-shop"]
+      "tags": ["describing", "look-alike-coffee-shop", "look-alike-camera", "look-alike-photo-taking", "look-alike-art"]
     },
     {
       "id": "underrated",
@@ -2996,16 +2996,16 @@
       "thaiMeaning": "ดีกว่าที่คนคิด (ถูกมองข้าม)",
       "thaiPhonetic": "อัน-เด้อร์-เร-ทิด",
       "ipa": "/ˌʌndərˈreɪtɪd/",
-      "exampleSentence": {"en": "Our small town is underrated by tourists.", "th": "เมืองเล็กๆ ของเราดีกว่าที่นักท่องเที่ยวคิด"},
+      "exampleSentence": {"en": "The street musician is great, but he is underrated.", "th": "นักดนตรีข้างถนนคนนี้เก่งมาก แต่คนมองข้าม"},
       "substitutes": [],
       "phrase": {"en": "This singer is so underrated. She's amazing!", "th": "นักร้องคนนี้เก่งกว่าที่คนคิดเยอะ สุดยอดเลย", "thaiPhonetic": "ดิส-ซิง-เงอร์-อิซ-โซ-อัน-เด้อร์-เร-ทิด-ชีส-อะ-เม-ซิ่ง"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Wow, she sings so well! Why is she not famous?", "th": "โห ร้องเพลงดีมาก ทำไมไม่ดังล่ะ", "thaiPhonetic": "ว้าว ชี ซิงส์ โซ เวล วาย อิซ ชี นาท เฟ-เมิส", "acceptedAnswers": ["she is underrated", "she's so underrated", "i know, she's really underrated"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "street singer with small audience",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["describing", "look-alike-singing"]
+      "tags": ["describing", "look-alike-singing", "look-alike-accordion"]
     },
     {
       "id": "worth-it",
@@ -3019,11 +3019,11 @@
       "phrase": {"en": "We waited two hours, but it was worth it.", "th": "เรารอสองชั่วโมง แต่มันก็คุ้ม", "thaiPhonetic": "วี-เว-ทิด-ทู-อาว-เวอร์ส-บัท-อิท-วัซ-เวิร์ธ-อิท"},
       "rolePlay": {"characterId": "clerk-jake", "en": "You waited two hours for noodles! Was it good?", "th": "รอก๋วยเตี๋ยวตั้งสองชั่วโมง อร่อยไหมครับ", "thaiPhonetic": "ยู เว-ทิด ทู อาว-เวอร์ส ฟอร์ นู-เดิ้ลส์ วัซ อิท กู๊ด", "acceptedAnswers": ["yes, it was worth it", "it was worth it", "no, it wasn't worth it"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "long queue outside restaurant",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["shopping", "look-alike-line"]
+      "tags": ["shopping", "look-alike-line", "look-alike-mountain-climb"]
     },
     {
       "id": "neutral",
@@ -3050,7 +3050,7 @@
       "thaiMeaning": "ไร้สาระ / น่าขัน",
       "thaiPhonetic": "ริ-ดิค-คิว-เลิส",
       "ipa": "/rɪˈdɪkjələs/",
-      "exampleSentence": {"en": "He looked ridiculous in his tiny hat.", "th": "เขาดูน่าขันในหมวกใบจิ๋ว"},
+      "exampleSentence": {"en": "He looked ridiculous with a banana in his hand.", "th": "เขาดูน่าขันตอนถือกล้วยอยู่ในมือ"},
       "substitutes": [],
       "phrase": {"en": "Ten dollars for water? That's ridiculous!", "th": "น้ำขวดละสิบดอลลาร์ ไร้สาระมาก", "thaiPhonetic": "เท็น-ดา-เล่อร์ส-ฟอร์-วอ-เด้อร์-แดทส์-ริ-ดิค-คิว-เลิส"},
       "rolePlay": {"characterId": "staff-ken", "en": "This bottle of water is ten dollars.", "th": "น้ำขวดนี้สิบดอลลาร์ครับ", "thaiPhonetic": "ดิส บา-เดิ้ล อัฟ วอ-เด้อร์ อิซ เท็น ดา-เล่อร์ส", "acceptedAnswers": ["that's ridiculous", "what a ridiculous price", "ten dollars is ridiculous"]},
@@ -3059,7 +3059,7 @@
       "searchQuery": "man with ridiculous tiny hat",
       "stage": 7,
       "lesson": "021-in-my-view",
-      "tags": ["describing", "look-alike-hat"]
+      "tags": ["describing", "look-alike-hat", "look-alike-banana"]
     },
     {
       "id": "exactly",
@@ -3068,7 +3068,7 @@
       "thaiMeaning": "ใช่เลย / พอดีเป๊ะ",
       "thaiPhonetic": "อิก-แซ็คท์-ลี่",
       "ipa": "/ɪɡˈzæktli/",
-      "exampleSentence": {"en": "The bus leaves at exactly nine o'clock.", "th": "รถบัสออกเก้าโมงตรงเป๊ะ"},
+      "exampleSentence": {"en": "The arrow hit exactly in the middle.", "th": "ลูกธนูปักตรงกลางพอดีเป๊ะ"},
       "substitutes": [],
       "phrase": {"en": "Exactly! That is what I want to say.", "th": "ใช่เลย นั่นแหละที่ฉันอยากพูด", "thaiPhonetic": "อิก-แซ็คท์-ลี่-แดท-อิซ-วัท-ไอ-วานท์-ทู-เซย์"},
       "rolePlay": {"characterId": "friend-leo", "en": "So we need more time, not more money?", "th": "งั้นเราต้องการเวลาเพิ่ม ไม่ใช่เงินเพิ่มใช่ไหม", "thaiPhonetic": "โซ วี นีด มอร์ ไทม์ นาท มอร์ มัน-นี่", "acceptedAnswers": ["exactly", "yes, exactly", "that's exactly right"]},
@@ -3077,7 +3077,7 @@
       "searchQuery": "person pointing finger agreeing",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-pointing"]
+      "tags": ["questions", "look-alike-pointing", "look-alike-target", "look-alike-throw"]
     },
     {
       "id": "absolutely",
@@ -3086,7 +3086,7 @@
       "thaiMeaning": "แน่นอนที่สุด",
       "thaiPhonetic": "แอบ-เซอะ-ลูท-ลี่",
       "ipa": "/ˌæbsəˈluːtli/",
-      "exampleSentence": {"en": "The cake was absolutely perfect.", "th": "เค้กสมบูรณ์แบบที่สุด"},
+      "exampleSentence": {"en": "Your plan is absolutely great!", "th": "แผนของเธอยอดเยี่ยมที่สุดเลย"},
       "substitutes": [],
       "phrase": {"en": "You are absolutely right. We should go early.", "th": "เธอพูดถูกที่สุด เราควรไปแต่เช้า", "thaiPhonetic": "ยู-อาร์-แอบ-เซอะ-ลูท-ลี่-ไรท์-วี-ชูด-โก-เออร์-ลี่"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "We should leave early, before the traffic!", "th": "เราควรออกแต่เช้า ก่อนรถติดนะ", "thaiPhonetic": "วี ชูด ลีฟ เออร์-ลี่ บิ-ฟอร์ เดอะ แทร็ฟ-ฟิค", "acceptedAnswers": ["absolutely", "yes, absolutely", "you are absolutely right"]},
@@ -3095,7 +3095,7 @@
       "searchQuery": "person giving thumbs up enthusiastic",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-thumbs"]
+      "tags": ["questions", "look-alike-thumbs", "look-alike-hat"]
     },
     {
       "id": "partly",
@@ -3122,16 +3122,16 @@
       "thaiMeaning": "สมเหตุสมผล / เข้าใจได้",
       "thaiPhonetic": "เมค-เซ็นส์",
       "ipa": "/meɪk sens/",
-      "exampleSentence": {"en": "These two answers don't make sense together.", "th": "สองคำตอบนี้ไม่สมเหตุสมผลเมื่ออยู่ด้วยกัน"},
+      "exampleSentence": {"en": "This question doesn't make sense to her.", "th": "คำถามนี้ไม่สมเหตุสมผลสำหรับเธอเลย"},
       "substitutes": [],
       "phrase": {"en": "This map doesn't make sense! Where are we?", "th": "แผนที่นี้ดูไม่รู้เรื่องเลย เราอยู่ตรงไหน", "thaiPhonetic": "ดิส-แม็พ-ดัส-เซินท์-เมค-เซ็นส์-แวร์-อาร์-วี"},
       "rolePlay": {"characterId": "dad-tom", "en": "Turn left, then left, then left again!", "th": "เลี้ยวซ้าย แล้วซ้าย แล้วก็ซ้ายอีกที", "thaiPhonetic": "เทิร์น เล็ฟท์ เด็น เล็ฟท์ เด็น เล็ฟท์ อะ-เกน", "acceptedAnswers": ["that doesn't make sense", "it doesn't make sense", "does that make sense"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "confused tourist reading map",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-map"]
+      "tags": ["questions", "look-alike-map", "look-alike-question-mark", "look-alike-thinking"]
     },
     {
       "id": "good-point",
@@ -3149,7 +3149,7 @@
       "searchQuery": "woman speaking in meeting others nodding",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-table-meeting"]
+      "tags": ["questions", "look-alike-table-meeting", "look-alike-talking"]
     },
     {
       "id": "no-way",
@@ -3158,7 +3158,7 @@
       "thaiMeaning": "ไม่มีทาง / ไม่จริงน่า",
       "thaiPhonetic": "โน-เวย์",
       "ipa": "/ˌnoʊ ˈweɪ/",
-      "exampleSentence": {"en": "There is no way to cross this river.", "th": "ไม่มีทางข้ามแม่น้ำนี้ได้เลย"},
+      "exampleSentence": {"en": "No way! I can't believe we won!", "th": "ไม่จริงน่า! ไม่อยากเชื่อเลยว่าเราชนะ"},
       "substitutes": [],
       "phrase": {"en": "No way! I will never eat a spider!", "th": "ไม่มีทาง ฉันไม่มีวันกินแมงมุมเด็ดขาด", "thaiPhonetic": "โน-เวย์-ไอ-วิล-เน-เว่อร์-อีท-อะ-สไป-เด้อร์"},
       "rolePlay": {"characterId": "brother-max", "en": "Would you eat this fried spider?", "th": "เธอจะกินแมงมุมทอดนี่ไหม", "thaiPhonetic": "วูด ยู อีท ดิส ฟรายด์ สไป-เด้อร์", "acceptedAnswers": ["no way", "no way, never", "no way, i hate spiders"]},
@@ -3167,7 +3167,7 @@
       "searchQuery": "person refusing food with hands",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-stop"]
+      "tags": ["questions", "look-alike-stop", "look-alike-shocked"]
     },
     {
       "id": "it-depends",
@@ -3176,7 +3176,7 @@
       "thaiMeaning": "แล้วแต่ / ขึ้นอยู่กับ",
       "thaiPhonetic": "อิท-ดิ-เพ็นด์ส",
       "ipa": "/ɪt dɪˈpendz/",
-      "exampleSentence": {"en": "Is it a good price? It depends on the quality.", "th": "ราคานี้ดีไหม ขึ้นอยู่กับคุณภาพ"},
+      "exampleSentence": {"en": "Is this a good idea? It depends.", "th": "นี่เป็นความคิดที่ดีไหม แล้วแต่นะ"},
       "substitutes": [],
       "phrase": {"en": "It depends on the weather. If it's sunny, let's go.", "th": "แล้วแต่อากาศนะ ถ้าแดดออกก็ไปกัน", "thaiPhonetic": "อิท-ดิ-เพ็นด์ส-อาน-เดอะ-เว็ด-เธ่อร์-อิฟ-อิทส์-ซัน-นี่-เล็ทส์-โก"},
       "rolePlay": {"characterId": "friend-leo", "en": "Should we go to the beach tomorrow?", "th": "พรุ่งนี้เราไปทะเลกันดีไหม", "thaiPhonetic": "ชูด วี โก ทู เดอะ บีช ทู-มา-โร่ว", "acceptedAnswers": ["it depends on the weather", "it depends", "maybe, it depends on the rain"]},
@@ -3185,7 +3185,7 @@
       "searchQuery": "person thinking looking at weather",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-thinking"]
+      "tags": ["questions", "look-alike-thinking", "look-alike-question-mark", "look-alike-shrug"]
     },
     {
       "id": "not-necessarily",
@@ -3221,7 +3221,7 @@
       "searchQuery": "team meeting around table agreement",
       "stage": 7,
       "lesson": "022-agree-or-disagree",
-      "tags": ["questions", "look-alike-table-meeting"]
+      "tags": ["questions", "look-alike-table-meeting", "look-alike-office", "look-alike-team", "look-alike-palm"]
     },
     {
       "id": "fair-enough",
@@ -3248,7 +3248,7 @@
       "thaiMeaning": "เหตุผล",
       "thaiPhonetic": "รี-เซิ่น",
       "ipa": "/ˈriːzən/",
-      "exampleSentence": {"en": "Nobody knows the reason for the fire.", "th": "ไม่มีใครรู้สาเหตุของไฟไหม้"},
+      "exampleSentence": {"en": "He wants to know the reason why.", "th": "เขาอยากรู้เหตุผลว่าทำไม"},
       "substitutes": [],
       "phrase": {"en": "The main reason I run is to stay healthy.", "th": "เหตุผลหลักที่ฉันวิ่งคือเพื่อสุขภาพดี", "thaiPhonetic": "เดอะ-เมน-รี-เซิ่น-ไอ-รัน-อิซ-ทู-สเตย์-เฮล-ธี่"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Why did you start to run every day?", "th": "ทำไมคุณถึงเริ่มวิ่งทุกวันคะ", "thaiPhonetic": "วาย ดิด ยู สตาร์ท ทู รัน เอฟ-วรี เดย์", "acceptedAnswers": ["the main reason is my health", "my reason is my health", "the reason is simple, it's fun"]},
@@ -3257,7 +3257,7 @@
       "searchQuery": "person jogging healthy morning",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-run"]
+      "tags": ["questions", "look-alike-run", "look-alike-sky", "look-alike-question-mark"]
     },
     {
       "id": "for-example",
@@ -3275,7 +3275,7 @@
       "searchQuery": "table of thai food dishes",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-big-meal"]
+      "tags": ["questions", "look-alike-big-meal", "look-alike-penguin"]
     },
     {
       "id": "evidence",
@@ -3284,7 +3284,7 @@
       "thaiMeaning": "หลักฐาน",
       "thaiPhonetic": "เอ-วิ-เดิ้นซ์",
       "ipa": "/ˈevɪdəns/",
-      "exampleSentence": {"en": "The police found evidence under the bed.", "th": "ตำรวจพบหลักฐานใต้เตียง"},
+      "exampleSentence": {"en": "The police found evidence on the glass.", "th": "ตำรวจพบหลักฐานบนกระจก"},
       "substitutes": [],
       "phrase": {"en": "Do you have any evidence that he took it?", "th": "เธอมีหลักฐานไหมว่าเขาเอาไป", "thaiPhonetic": "ดู-ยู-แฮฟ-เอ-นี่-เอ-วิ-เดิ้นซ์-แดท-ฮี-ทุค-อิท"},
       "rolePlay": {"characterId": "sister-lily", "en": "Max ate my cake! I know it was him!", "th": "แม็กซ์กินเค้กฉัน ฉันรู้ว่าเป็นเขา", "thaiPhonetic": "แม็กซ์ เอท มาย เค้ก ไอ โน อิท วัซ ฮิม", "acceptedAnswers": ["do you have evidence", "where is your evidence", "you need evidence"]},
@@ -3293,7 +3293,7 @@
       "searchQuery": "detective collecting evidence",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-magnifier"]
+      "tags": ["questions", "look-alike-magnifier", "look-alike-hand"]
     },
     {
       "id": "however",
@@ -3302,7 +3302,7 @@
       "thaiMeaning": "อย่างไรก็ตาม",
       "thaiPhonetic": "ฮาว-เอฟ-เว่อร์",
       "ipa": "/haʊˈevər/",
-      "exampleSentence": {"en": "The hotel is small. However, it is very clean.", "th": "โรงแรมเล็ก อย่างไรก็ตาม สะอาดมาก"},
+      "exampleSentence": {"en": "The house is small. However, it has a great view.", "th": "บ้านหลังนี้เล็ก อย่างไรก็ตาม วิวสวยมาก"},
       "substitutes": [],
       "phrase": {"en": "I like the city. However, it is too noisy for me.", "th": "ฉันชอบเมืองนะ แต่มันเสียงดังเกินไปสำหรับฉัน", "thaiPhonetic": "ไอ-ไลค์-เดอะ-ซิท-ตี้-ฮาว-เอฟ-เว่อร์-อิท-อิซ-ทู-นอย-ซี่-ฟอร์-มี"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Do you like living in the big city?", "th": "คุณชอบอยู่เมืองใหญ่ไหม", "thaiPhonetic": "ดู ยู ไลค์ ลิฟ-วิ่ง อิน เดอะ บิ๊ก ซิท-ตี้", "acceptedAnswers": ["yes, however, it is noisy", "i do, however, it's too noisy", "it's fun, however, it's expensive"]},
@@ -3311,7 +3311,7 @@
       "searchQuery": "noisy city traffic person covering ears",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-city"]
+      "tags": ["questions", "look-alike-city", "look-alike-flower", "look-alike-house-outside"]
     },
     {
       "id": "although",
@@ -3320,7 +3320,7 @@
       "thaiMeaning": "ถึงแม้ว่า",
       "thaiPhonetic": "ออล-โธ",
       "ipa": "/ɔːlˈðoʊ/",
-      "exampleSentence": {"en": "Although it was cold, the boys swam in the lake.", "th": "ถึงแม้จะหนาว เด็กๆ ก็ว่ายน้ำในทะเลสาบ"},
+      "exampleSentence": {"en": "Although the water was cold, he jumped in.", "th": "ถึงแม้น้ำจะเย็น เขาก็กระโดดลงไป"},
       "substitutes": ["even though"],
       "phrase": {"en": "Although I was tired, I finished my homework.", "th": "ถึงแม้จะเหนื่อย ฉันก็ทำการบ้านจนเสร็จ", "thaiPhonetic": "ออล-โธ-ไอ-วัซ-ไท-เอิร์ด-ไอ-ฟิน-นิชท์-มาย-โฮม-เวิร์ค"},
       "rolePlay": {"characterId": "mom-emma", "en": "You were so tired! Did you do your homework?", "th": "ลูกเหนื่อยมากเลยนี่ ทำการบ้านหรือเปล่า", "thaiPhonetic": "ยู เวอร์ โซ ไท-เอิร์ด ดิด ยู ดู ยัวร์ โฮม-เวิร์ค", "acceptedAnswers": ["yes, although i was tired", "although i was tired, i did it", "i did it, although i was sleepy"]},
@@ -3329,7 +3329,7 @@
       "searchQuery": "tired student finishing homework at night",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-study-tired"]
+      "tags": ["questions", "look-alike-study-tired", "look-alike-jump", "look-alike-swim"]
     },
     {
       "id": "therefore",
@@ -3347,7 +3347,7 @@
       "searchQuery": "road closed sign",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-road-sign"]
+      "tags": ["questions", "look-alike-road-sign", "look-alike-stop"]
     },
     {
       "id": "besides",
@@ -3365,7 +3365,7 @@
       "searchQuery": "person at home looking at rain window",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-window"]
+      "tags": ["questions", "look-alike-window", "look-alike-open-sign"]
     },
     {
       "id": "statistics",
@@ -3401,7 +3401,7 @@
       "searchQuery": "two people explaining conversation",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-talking"]
+      "tags": ["questions", "look-alike-talking", "look-alike-tired-heat", "look-alike-yawn", "look-alike-office", "look-alike-in-bed"]
     },
     {
       "id": "point-out",
@@ -3410,16 +3410,16 @@
       "thaiMeaning": "ชี้ให้เห็น",
       "thaiPhonetic": "พอยท์-เอาท์",
       "ipa": "/pɔɪnt aʊt/",
-      "exampleSentence": {"en": "The guide will point out the old temples.", "th": "ไกด์จะชี้ให้ดูวัดเก่า"},
+      "exampleSentence": {"en": "The guide likes to point out small things in the painting.", "th": "ไกด์ชอบชี้ให้เห็นรายละเอียดเล็กๆ ในภาพวาด"},
       "substitutes": [],
       "phrase": {"en": "Can I point out one small problem?", "th": "ขอฉันชี้ให้เห็นปัญหาเล็กๆ ข้อหนึ่งได้ไหม", "thaiPhonetic": "แคน-ไอ-พอยท์-เอาท์-วัน-สมอล-พรา-เบลิ่ม"},
       "rolePlay": {"characterId": "boss-linda", "en": "This is our new plan. Any questions?", "th": "นี่คือแผนใหม่ของเรา มีคำถามไหมคะ", "thaiPhonetic": "ดิส อิซ อาวร์ นู แพลน เอ-นี่ เควส-ชั่นส์", "acceptedAnswers": ["can i point out a problem", "i want to point out one thing", "may i point out a mistake"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "woman pointing at chart in meeting",
       "stage": 7,
       "lesson": "023-give-me-a-reason",
-      "tags": ["questions", "look-alike-pointing"]
+      "tags": ["questions", "look-alike-pointing", "look-alike-art", "look-alike-tourist"]
     },
     {
       "id": "debate",
@@ -3433,11 +3433,11 @@
       "phrase": {"en": "We won the school debate about school uniforms!", "th": "เราชนะโต้วาทีของโรงเรียนเรื่องชุดนักเรียน", "thaiPhonetic": "วี-วัน-เดอะ-สคูล-ดิ-เบท-อะ-เบาท์-สคูล-ยู-นิ-ฟอร์มส์"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why are you so happy today?", "th": "ทำไมวันนี้ดีใจจังลูก", "thaiPhonetic": "วาย อาร์ ยู โซ แฮป-ปี้ ทู-เดย์", "acceptedAnswers": ["we won the debate", "my team won the debate", "our debate was great"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "students debate podium classroom",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["school", "look-alike-class-talk"]
+      "tags": ["school", "look-alike-class-talk", "look-alike-classroom-group"]
     },
     {
       "id": "pros-and-cons",
@@ -3446,7 +3446,7 @@
       "thaiMeaning": "ข้อดีและข้อเสีย",
       "thaiPhonetic": "โพรส-แอนด์-คานส์",
       "ipa": "/ˌproʊz ən ˈkɑːnz/",
-      "exampleSentence": {"en": "Make a list of the pros and cons first.", "th": "ลองเขียนข้อดีข้อเสียก่อนนะ"},
+      "exampleSentence": {"en": "Think about the pros and cons before you choose.", "th": "คิดถึงข้อดีและข้อเสียก่อนตัดสินใจเลือก"},
       "substitutes": [],
       "phrase": {"en": "Let's list the pros and cons of this plan.", "th": "มาเขียนข้อดีข้อเสียของแผนนี้กันเถอะ", "thaiPhonetic": "เล็ทส์-ลิสท์-เดอะ-โพรส-แอนด์-คานส์-อัฟ-ดิส-แพลน"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Should we move to a bigger office?", "th": "เราควรย้ายไปออฟฟิศใหญ่กว่านี้ไหม", "thaiPhonetic": "ชูด วี มูฟ ทู อะ บิ๊ก-เก้อร์ ออฟ-ฟิส", "acceptedAnswers": ["let's think about the pros and cons", "there are pros and cons", "let's list the pros and cons"]},
@@ -3455,7 +3455,7 @@
       "searchQuery": "pros and cons list on paper",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["questions", "look-alike-list"]
+      "tags": ["questions", "look-alike-list", "look-alike-question-mark", "look-alike-scale"]
     },
     {
       "id": "persuade",
@@ -3464,7 +3464,7 @@
       "thaiMeaning": "โน้มน้าว",
       "thaiPhonetic": "เพอร์-สเวด",
       "ipa": "/pərˈsweɪd/",
-      "exampleSentence": {"en": "She tried to persuade her dad to buy a dog.", "th": "เธอพยายามโน้มน้าวพ่อให้ซื้อหมา"},
+      "exampleSentence": {"en": "He tried to persuade her to buy a new sofa.", "th": "เขาพยายามโน้มน้าวให้เธอซื้อโซฟาใหม่"},
       "substitutes": [],
       "phrase": {"en": "Help me persuade Mom to get a puppy!", "th": "ช่วยฉันโน้มน้าวแม่ให้เลี้ยงลูกหมาหน่อย", "thaiPhonetic": "เฮลพ์-มี-เพอร์-สเวด-มาม-ทู-เก็ท-อะ-พัพ-ปี้"},
       "rolePlay": {"characterId": "sister-lily", "en": "Mom said we can't have a puppy!", "th": "แม่บอกว่าเลี้ยงลูกหมาไม่ได้", "thaiPhonetic": "มาม เซด วี แคนท์ แฮฟ อะ พัพ-ปี้", "acceptedAnswers": ["let's persuade her", "we can persuade mom", "we have to persuade her"]},
@@ -3473,7 +3473,7 @@
       "searchQuery": "child asking parent with puppy",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["actions", "look-alike-kid-parents"]
+      "tags": ["actions", "look-alike-kid-parents", "look-alike-couch", "look-alike-computer"]
     },
     {
       "id": "both-sides",
@@ -3491,7 +3491,7 @@
       "searchQuery": "judge listening in courtroom",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-scale"]
     },
     {
       "id": "controversial",
@@ -3500,7 +3500,7 @@
       "thaiMeaning": "เป็นที่ถกเถียง",
       "thaiPhonetic": "คาน-เทรอะ-เวอร์-เชิ่ล",
       "ipa": "/ˌkɑːntrəˈvɜːrʃəl/",
-      "exampleSentence": {"en": "The new school rule is very controversial.", "th": "กฎใหม่ของโรงเรียนเป็นที่ถกเถียงมาก"},
+      "exampleSentence": {"en": "Fruit on pizza is very controversial.", "th": "การใส่ผลไม้บนพิซซ่าเป็นเรื่องที่ถกเถียงกันมาก"},
       "substitutes": [],
       "phrase": {"en": "Pineapple on pizza is a controversial topic!", "th": "สับปะรดบนพิซซ่าเป็นเรื่องที่ถกเถียงกันมาก", "thaiPhonetic": "ไพน์-แอป-เปิ้ล-อาน-พีท-ซ่า-อิซ-อะ-คาน-เทรอะ-เวอร์-เชิ่ล-ทา-พิค"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "Would you like pineapple on your pizza?", "th": "รับสับปะรดบนพิซซ่าไหมครับ", "thaiPhonetic": "วูด ยู ไลค์ ไพน์-แอป-เปิ้ล อาน ยัวร์ พีท-ซ่า", "acceptedAnswers": ["oh, that's controversial", "that is a controversial question", "pineapple is controversial"]},
@@ -3518,16 +3518,16 @@
       "thaiMeaning": "ลำเอียง",
       "thaiPhonetic": "ไบ-เอิสท์",
       "ipa": "/ˈbaɪəst/",
-      "exampleSentence": {"en": "That news story is biased.", "th": "ข่าวนั้นลำเอียง"},
+      "exampleSentence": {"en": "He thinks that news story is biased.", "th": "เขาคิดว่าข่าวนั้นลำเอียง"},
       "substitutes": [],
       "phrase": {"en": "He is very cute, but I think you are biased!", "th": "เขาน่ารักมาก แต่หนูว่ายายลำเอียงนะ", "thaiPhonetic": "ฮี-อิซ-เว-รี่-คิวท์-บัท-ไอ-ธิงค์-ยู-อาร์-ไบ-เอิสท์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "My grandson is the cutest boy in the world!", "th": "หลานชายยายน่ารักที่สุดในโลก", "thaiPhonetic": "มาย แกรน-ซัน อิซ เดอะ คิว-ทิสท์ บอย อิน เดอะ เวิร์ลด์", "acceptedAnswers": ["you are biased, grandma", "i think you're biased", "you're a little biased"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "proud parent cheering child",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["describing", "look-alike-cheer"]
+      "tags": ["describing", "look-alike-cheer", "look-alike-newspaper"]
     },
     {
       "id": "moderator",
@@ -3536,7 +3536,7 @@
       "thaiMeaning": "ผู้ดำเนินรายการ / ผู้คุมการอภิปราย",
       "thaiPhonetic": "มา-เดอะ-เร-เท่อร์",
       "ipa": "/ˈmɑːdəreɪtər/",
-      "exampleSentence": {"en": "The moderator told the speakers to stop.", "th": "ผู้ดำเนินรายการบอกให้ผู้พูดหยุด"},
+      "exampleSentence": {"en": "The moderator asked the next question.", "th": "ผู้ดำเนินรายการถามคำถามต่อไป"},
       "substitutes": [],
       "phrase": {"en": "I want to be the moderator and keep the time.", "th": "ฉันอยากเป็นผู้ดำเนินรายการและคอยจับเวลา", "thaiPhonetic": "ไอ-วานท์-ทู-บี-เดอะ-มา-เดอะ-เร-เท่อร์-แอนด์-คีพ-เดอะ-ไทม์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Who wants to keep the time in our debate?", "th": "ใครอยากจับเวลาในการโต้วาทีของเราจ๊ะ", "thaiPhonetic": "ฮู วานท์ส ทู คีพ เดอะ ไทม์ อิน อาวร์ ดิ-เบท", "acceptedAnswers": ["i can be the moderator", "i want to be the moderator", "noah is the moderator"]},
@@ -3545,7 +3545,7 @@
       "searchQuery": "moderator with microphone panel discussion",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["people", "look-alike-on-stage"]
+      "tags": ["people", "look-alike-on-stage", "look-alike-speaking-man"]
     },
     {
       "id": "on-the-other-hand",
@@ -3563,7 +3563,7 @@
       "searchQuery": "small cozy house",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["questions", "look-alike-house-outside"]
+      "tags": ["questions", "look-alike-house-outside", "look-alike-car"]
     },
     {
       "id": "majority",
@@ -3572,7 +3572,7 @@
       "thaiMeaning": "เสียงส่วนใหญ่",
       "thaiPhonetic": "เมอะ-จอ-ริ-ตี้",
       "ipa": "/məˈdʒɔːrəti/",
-      "exampleSentence": {"en": "The majority of students walk to school.", "th": "นักเรียนส่วนใหญ่เดินมาโรงเรียน"},
+      "exampleSentence": {"en": "The majority of the students raised their hands.", "th": "นักเรียนส่วนใหญ่ยกมือ"},
       "substitutes": [],
       "phrase": {"en": "The majority of our class wants to go to the zoo.", "th": "เพื่อนส่วนใหญ่ในห้องเราอยากไปสวนสัตว์", "thaiPhonetic": "เดอะ-เมอะ-จอ-ริ-ตี้-อัฟ-อาวร์-แคลส-วานท์ส-ทู-โก-ทู-เดอะ-ซู"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Twenty for the zoo, and five for the museum!", "th": "สวนสัตว์ยี่สิบเสียง พิพิธภัณฑ์ห้าเสียงจ้ะ", "thaiPhonetic": "ทเวน-ตี้ ฟอร์ เดอะ ซู แอนด์ ไฟว์ ฟอร์ เดอะ มิว-เซียม", "acceptedAnswers": ["the majority wants the zoo", "the zoo has the majority", "the majority wins"]},
@@ -3581,7 +3581,7 @@
       "searchQuery": "students raising hands vote",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["numbers", "look-alike-raise-hand"]
+      "tags": ["numbers", "look-alike-raise-hand", "look-alike-classroom-group"]
     },
     {
       "id": "logical",
@@ -3590,7 +3590,7 @@
       "thaiMeaning": "มีเหตุผลตามตรรกะ",
       "thaiPhonetic": "ลา-จิ-เคิ่ล",
       "ipa": "/ˈlɑːdʒɪkəl/",
-      "exampleSentence": {"en": "There must be a logical answer to this mystery.", "th": "ต้องมีคำตอบที่มีเหตุผลสำหรับเรื่องลึกลับนี้"},
+      "exampleSentence": {"en": "You need logical thinking to solve this cube.", "th": "การแก้ลูกบาศก์นี้ต้องใช้ความคิดที่เป็นเหตุเป็นผล"},
       "substitutes": [],
       "phrase": {"en": "Your plan sounds logical. Let's try it!", "th": "แผนของเธอฟังดูมีเหตุผล ลองกันเถอะ", "thaiPhonetic": "ยัวร์-แพลน-ซาวนด์ส-ลา-จิ-เคิ่ล-เล็ทส์-ทราย-อิท"},
       "rolePlay": {"characterId": "friend-leo", "en": "Let's do the hard part first, then rest!", "th": "ทำส่วนที่ยากก่อน แล้วค่อยพักกัน", "thaiPhonetic": "เล็ทส์ ดู เดอะ ฮาร์ด พาร์ท เฟิร์สท์ เด็น เรสท์", "acceptedAnswers": ["that sounds logical", "that's logical", "good, that is a logical plan"]},
@@ -3599,7 +3599,7 @@
       "searchQuery": "person playing chess thinking",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["describing", "look-alike-boardgame"]
+      "tags": ["describing", "look-alike-boardgame", "look-alike-puzzle"]
     },
     {
       "id": "gadget",
@@ -3608,7 +3608,7 @@
       "thaiMeaning": "อุปกรณ์ไฮเทคชิ้นเล็ก",
       "thaiPhonetic": "แก็ด-เจ็ท",
       "ipa": "/ˈɡædʒɪt/",
-      "exampleSentence": {"en": "This kitchen gadget can peel an apple in seconds.", "th": "อุปกรณ์ครัวชิ้นนี้ปอกแอปเปิลได้ในไม่กี่วินาที"},
+      "exampleSentence": {"en": "A smart watch is a very useful gadget.", "th": "นาฬิกาอัจฉริยะเป็นอุปกรณ์ไฮเทคที่มีประโยชน์มาก"},
       "substitutes": [],
       "phrase": {"en": "My dad loves every new gadget he sees.", "th": "พ่อของฉันชอบอุปกรณ์ไฮเทคใหม่ๆ ทุกชิ้นที่เห็น", "thaiPhonetic": "มาย-แดด-เลิฟส์-เอฟ-วรี-นู-แก็ด-เจ็ท-ฮี-ซีส์"},
       "rolePlay": {"characterId": "clerk-jake", "en": "What should we get your dad for his birthday?", "th": "ซื้ออะไรเป็นของขวัญวันเกิดพ่อคุณดีครับ", "thaiPhonetic": "วัท ชูด วี เก็ท ยัวร์ แดด ฟอร์ ฮิส เบิร์ธ-เดย์", "acceptedAnswers": ["a new gadget", "he wants a new gadget", "let's get him a gadget"]},
@@ -3617,7 +3617,7 @@
       "searchQuery": "tech gadgets on desk flat lay",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-wristwatch", "look-alike-phone"]
     },
     {
       "id": "install",
@@ -3635,7 +3635,7 @@
       "searchQuery": "person installing app on laptop",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["actions", "look-alike-computer"]
+      "tags": ["actions", "look-alike-computer", "look-alike-white-machine"]
     },
     {
       "id": "update",
@@ -3644,7 +3644,7 @@
       "thaiMeaning": "อัปเดต / ทำให้เป็นปัจจุบัน",
       "thaiPhonetic": "อัพ-เดท",
       "ipa": "/ˌʌpˈdeɪt/",
-      "exampleSentence": {"en": "They update the bus timetable every month.", "th": "เขาอัปเดตตารางรถเมล์ทุกเดือน"},
+      "exampleSentence": {"en": "It takes a long time to update this computer.", "th": "การอัปเดตคอมพิวเตอร์เครื่องนี้ใช้เวลานาน"},
       "substitutes": [],
       "phrase": {"en": "I need to update my phone tonight.", "th": "คืนนี้ฉันต้องอัปเดตโทรศัพท์", "thaiPhonetic": "ไอ-นีด-ทู-อัพ-เดท-มาย-โฟน-ทู-ไนท์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why is your phone so slow?", "th": "ทำไมโทรศัพท์เธอช้าจัง", "thaiPhonetic": "วาย อิซ ยัวร์ โฟน โซ สโลว์", "acceptedAnswers": ["i need to update it", "i didn't update it", "i forgot to update my phone"]},
@@ -3653,7 +3653,7 @@
       "searchQuery": "phone system update progress screen",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["actions", "look-alike-smartphone"]
+      "tags": ["actions", "look-alike-smartphone", "look-alike-computer"]
     },
     {
       "id": "restart",
@@ -3662,7 +3662,7 @@
       "thaiMeaning": "เปิดเครื่องใหม่ / เริ่มใหม่",
       "thaiPhonetic": "รี-สตาร์ท",
       "ipa": "/ˌriːˈstɑːrt/",
-      "exampleSentence": {"en": "The computer will restart in five minutes.", "th": "คอมพิวเตอร์จะเปิดเครื่องใหม่ในอีกห้านาที"},
+      "exampleSentence": {"en": "Press this button to restart the computer.", "th": "กดปุ่มนี้เพื่อเปิดเครื่องคอมพิวเตอร์ใหม่"},
       "substitutes": ["reboot"],
       "phrase": {"en": "Just restart your laptop and try again.", "th": "แค่เปิดแล็ปท็อปใหม่แล้วลองอีกที", "thaiPhonetic": "จัสท์-รี-สตาร์ท-ยัวร์-แลพ-ทาพ-แอนด์-ทราย-อะ-เกน"},
       "rolePlay": {"characterId": "sister-lily", "en": "Oh no! My laptop is stuck. What should I do?", "th": "แย่แล้ว แล็ปท็อปค้าง ทำยังไงดี", "thaiPhonetic": "โอ โน มาย แลพ-ทาพ อิซ สตัค วัท ชูด ไอ ดู", "acceptedAnswers": ["restart it", "just restart it", "try to restart your laptop"]},
@@ -3680,7 +3680,7 @@
       "thaiMeaning": "หน้าจอสัมผัส",
       "thaiPhonetic": "ทัช-สกรีน",
       "ipa": "/ˈtʌtʃskriːn/",
-      "exampleSentence": {"en": "You can order food on the touchscreen.", "th": "คุณสั่งอาหารที่หน้าจอสัมผัสได้"},
+      "exampleSentence": {"en": "You can use your finger on the touchscreen.", "th": "คุณใช้นิ้วแตะหน้าจอสัมผัสได้เลย"},
       "substitutes": [],
       "phrase": {"en": "The touchscreen doesn't work when my hands are wet.", "th": "หน้าจอสัมผัสใช้ไม่ได้ตอนมือฉันเปียก", "thaiPhonetic": "เดอะ-ทัช-สกรีน-ดัส-เซินท์-เวิร์ค-เว็น-มาย-แฮนด์ส-อาร์-เว็ท"},
       "rolePlay": {"characterId": "staff-ken", "en": "Is there a problem with your new tablet?", "th": "แท็บเล็ตเครื่องใหม่มีปัญหาหรือเปล่าครับ", "thaiPhonetic": "อิซ แดร์ อะ พรา-เบลิ่ม วิธ ยัวร์ นู แท็บ-เล็ท", "acceptedAnswers": ["yes, the touchscreen doesn't work", "the touchscreen is broken", "there is a crack in the touchscreen"]},
@@ -3707,7 +3707,7 @@
       "searchQuery": "wireless headphones on table",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["describing", "look-alike-headset"]
+      "tags": ["describing", "look-alike-headset", "look-alike-phone-game"]
     },
     {
       "id": "settings",
@@ -3716,7 +3716,7 @@
       "thaiMeaning": "การตั้งค่า",
       "thaiPhonetic": "เซท-ทิ่งส์",
       "ipa": "/ˈsetɪŋz/",
-      "exampleSentence": {"en": "You can make the letters bigger in the settings.", "th": "คุณปรับตัวหนังสือให้ใหญ่ขึ้นได้ในการตั้งค่า"},
+      "exampleSentence": {"en": "You can turn off the sound in the settings.", "th": "คุณปิดเสียงได้ในการตั้งค่า"},
       "substitutes": [],
       "phrase": {"en": "Go to the settings and turn off the sound.", "th": "ไปที่การตั้งค่าแล้วปิดเสียง", "thaiPhonetic": "โก-ทู-เดอะ-เซท-ทิ่งส์-แอนด์-เทิร์น-ออฟ-เดอะ-ซาวนด์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "How do I turn off the sound on my phone?", "th": "ปิดเสียงโทรศัพท์ยังไงล่ะหลาน", "thaiPhonetic": "ฮาว ดู ไอ เทิร์น ออฟ เดอะ ซาวนด์ อาน มาย โฟน", "acceptedAnswers": ["go to the settings", "you can do it in the settings", "open the settings first"]},
@@ -3725,7 +3725,7 @@
       "searchQuery": "phone settings gear icon",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-screen-touch"]
     },
     {
       "id": "back-up",
@@ -3734,7 +3734,7 @@
       "thaiMeaning": "สำรองข้อมูล",
       "thaiPhonetic": "แบ็ค-อัพ",
       "ipa": "/bæk ʌp/",
-      "exampleSentence": {"en": "Always back up your work before you go home.", "th": "สำรองงานไว้เสมอก่อนกลับบ้าน"},
+      "exampleSentence": {"en": "Use this drive to back up your photos.", "th": "ใช้ไดรฟ์นี้สำรองข้อมูลรูปภาพของคุณ"},
       "substitutes": [],
       "phrase": {"en": "I should back up my photos before I lose them.", "th": "ฉันควรสำรองรูปไว้ก่อนที่มันจะหาย", "thaiPhonetic": "ไอ-ชูด-แบ็ค-อัพ-มาย-โฟ-โต้ส์-บิ-ฟอร์-ไอ-ลูซ-เด็ม"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I lost all my photos when my phone broke!", "th": "โทรศัพท์พัง รูปของฉันหายหมดเลย", "thaiPhonetic": "ไอ ลอสท์ ออล มาย โฟ-โต้ส์ เว็น มาย โฟน โบรค", "acceptedAnswers": ["did you back up your phone", "you should always back up your photos", "i always back up my photos"]},
@@ -3752,7 +3752,7 @@
       "thaiMeaning": "พื้นที่เก็บ (ข้อมูล/ของ)",
       "thaiPhonetic": "สตอ-ริจ",
       "ipa": "/ˈstɔːrɪdʒ/",
-      "exampleSentence": {"en": "We keep the old chairs in the storage room.", "th": "เราเก็บเก้าอี้เก่าไว้ในห้องเก็บของ"},
+      "exampleSentence": {"en": "We keep the old boxes in the storage room.", "th": "เราเก็บกล่องเก่าไว้ในห้องเก็บของ"},
       "substitutes": [],
       "phrase": {"en": "I can't take photos because my storage is full.", "th": "ฉันถ่ายรูปไม่ได้เพราะพื้นที่เก็บข้อมูลเต็ม", "thaiPhonetic": "ไอ-แคนท์-เทค-โฟ-โต้ส์-บี-คอส-มาย-สตอ-ริจ-อิซ-ฟูล"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why did you delete so many games?", "th": "ทำไมลบเกมไปเยอะจังลูก", "thaiPhonetic": "วาย ดิด ยู ดิ-ลีท โซ เม-นี่ เกมส์", "acceptedAnswers": ["my storage is full", "i need more storage", "i have no storage left"]},
@@ -3761,7 +3761,7 @@
       "searchQuery": "memory cards and hard drive storage",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["my-things", "look-alike-smartphone"]
+      "tags": ["my-things", "look-alike-smartphone", "look-alike-box", "look-alike-binders"]
     },
     {
       "id": "user-friendly",
@@ -3770,7 +3770,7 @@
       "thaiMeaning": "ใช้งานง่าย",
       "thaiPhonetic": "ยู-เซ่อร์-เฟรนด์-ลี่",
       "ipa": "/ˌjuːzər ˈfrendli/",
-      "exampleSentence": {"en": "The new ticket machine is very user-friendly.", "th": "ตู้ขายตั๋วเครื่องใหม่ใช้งานง่ายมาก"},
+      "exampleSentence": {"en": "My grandma likes this tablet because it is user-friendly.", "th": "ยายชอบแท็บเล็ตเครื่องนี้เพราะใช้งานง่าย"},
       "substitutes": ["easy to use"],
       "phrase": {"en": "This app is so user-friendly that my grandma uses it.", "th": "แอปนี้ใช้ง่ายมากจนยายของฉันยังใช้เลย", "thaiPhonetic": "ดิส-แอพ-อิซ-โซ-ยู-เซ่อร์-เฟรนด์-ลี่-แดท-มาย-แกรน-ม่า-ยู-ซิซ-อิท"},
       "rolePlay": {"characterId": "boss-linda", "en": "Do you like the new app? Is it hard to use?", "th": "ชอบแอปใหม่ไหมคะ ใช้ยากหรือเปล่า", "thaiPhonetic": "ดู ยู ไลค์ เดอะ นู แอพ อิซ อิท ฮาร์ด ทู ยูส", "acceptedAnswers": ["no, it's user-friendly", "it's very user-friendly", "yes, it's so user-friendly"]},
@@ -3779,7 +3779,7 @@
       "searchQuery": "grandmother using smartphone happily",
       "stage": 7,
       "lesson": "026-my-digital-life",
-      "tags": ["describing", "look-alike-grandma"]
+      "tags": ["describing", "look-alike-grandma", "look-alike-tablet", "look-alike-elderly"]
     },
     {
       "id": "technology",
@@ -3797,7 +3797,7 @@
       "searchQuery": "modern technology laptop phone tablet",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["science", "look-alike-computer"]
+      "tags": ["science", "look-alike-computer", "look-alike-screen-touch", "look-alike-hologram"]
     },
     {
       "id": "nowadays",
@@ -3806,16 +3806,16 @@
       "thaiMeaning": "ทุกวันนี้ / สมัยนี้",
       "thaiPhonetic": "นาว-อะ-เดย์ส",
       "ipa": "/ˈnaʊədeɪz/",
-      "exampleSentence": {"en": "Nowadays, many people work from home.", "th": "ทุกวันนี้หลายคนทำงานจากบ้าน"},
+      "exampleSentence": {"en": "Nowadays, people look at their phones all the time.", "th": "ทุกวันนี้ผู้คนก้มมองมือถือกันตลอดเวลา"},
       "substitutes": ["these days"],
       "phrase": {"en": "Nowadays, we can talk to anyone in the world.", "th": "สมัยนี้เราคุยกับใครก็ได้ในโลก", "thaiPhonetic": "นาว-อะ-เดย์ส-วี-แคน-ทอล์ค-ทู-เอ-นี่-วัน-อิน-เดอะ-เวิร์ลด์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "When I was young, we only wrote letters!", "th": "สมัยปู่หนุ่มๆ มีแต่เขียนจดหมายกัน", "thaiPhonetic": "เว็น ไอ วัซ ยัง วี โอน-ลี่ โรท เล็ท-เท่อร์ส", "acceptedAnswers": ["nowadays, we send messages", "nowadays, we use phones", "we use email nowadays"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "people using phones on subway",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["time", "look-alike-smartphone"]
+      "tags": ["time", "look-alike-smartphone", "look-alike-train", "look-alike-phone"]
     },
     {
       "id": "rely-on",
@@ -3833,7 +3833,7 @@
       "searchQuery": "person checking phone alarm in bed",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["actions", "look-alike-in-bed"]
+      "tags": ["actions", "look-alike-in-bed", "look-alike-farm", "look-alike-rain", "look-alike-rice-field"]
     },
     {
       "id": "addicted-to",
@@ -3851,7 +3851,7 @@
       "searchQuery": "boy playing video game late at night",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["feelings", "look-alike-phone-game"]
+      "tags": ["feelings", "look-alike-phone-game", "look-alike-drink", "look-alike-cafe"]
     },
     {
       "id": "convenient",
@@ -3860,7 +3860,7 @@
       "thaiMeaning": "สะดวก",
       "thaiPhonetic": "เคิน-วี-เนียนท์",
       "ipa": "/kənˈviːniənt/",
-      "exampleSentence": {"en": "The bus stop is convenient for the school.", "th": "ป้ายรถเมล์อยู่สะดวกสำหรับไปโรงเรียน"},
+      "exampleSentence": {"en": "It is convenient to pay with your phone.", "th": "การจ่ายเงินด้วยมือถือสะดวกดี"},
       "substitutes": [],
       "phrase": {"en": "It's so convenient to pay with my phone.", "th": "จ่ายด้วยโทรศัพท์สะดวกมากเลย", "thaiPhonetic": "อิทส์-โซ-เคิน-วี-เนียนท์-ทู-เพย์-วิธ-มาย-โฟน"},
       "rolePlay": {"characterId": "barista-chloe", "en": "Do you like paying with your phone?", "th": "ชอบจ่ายเงินด้วยโทรศัพท์ไหมคะ", "thaiPhonetic": "ดู ยู ไลค์ เพย์-อิ้ง วิธ ยัวร์ โฟน", "acceptedAnswers": ["yes, it's convenient", "it's so convenient", "yes, it is very convenient for me"]},
@@ -3869,7 +3869,7 @@
       "searchQuery": "paying with smartphone at counter",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["describing", "look-alike-smartphone"]
+      "tags": ["describing", "look-alike-smartphone", "look-alike-code", "look-alike-phone"]
     },
     {
       "id": "old-fashioned",
@@ -3878,7 +3878,7 @@
       "thaiMeaning": "แบบสมัยก่อน / ล้าสมัย",
       "thaiPhonetic": "โอลด์-แฟ-เชิ่นด์",
       "ipa": "/ˌoʊld ˈfæʃənd/",
-      "exampleSentence": {"en": "They live in an old-fashioned wooden house.", "th": "พวกเขาอยู่ในบ้านไม้แบบสมัยก่อน"},
+      "exampleSentence": {"en": "My grandpa plays music on this old-fashioned machine.", "th": "ปู่เปิดเพลงด้วยเครื่องเล่นแบบสมัยก่อนเครื่องนี้"},
       "substitutes": [],
       "phrase": {"en": "My grandma still uses her old-fashioned phone.", "th": "ยายของฉันยังใช้โทรศัพท์รุ่นโบราณอยู่", "thaiPhonetic": "มาย-แกรน-ม่า-สติล-ยู-ซิซ-เฮอร์-โอลด์-แฟ-เชิ่นด์-โฟน"},
       "rolePlay": {"characterId": "friend-leo", "en": "Wow, what is that funny old phone?", "th": "โห โทรศัพท์เก่าตลกๆ นั่นอะไรน่ะ", "thaiPhonetic": "ว้าว วัท อิซ แดท ฟัน-นี่ โอลด์ โฟน", "acceptedAnswers": ["it's an old-fashioned phone", "it is old-fashioned, but it works", "my grandma likes old-fashioned things"]},
@@ -3887,7 +3887,7 @@
       "searchQuery": "vintage rotary telephone",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["describing", "look-alike-phone-number"]
+      "tags": ["describing", "look-alike-phone-number", "look-alike-old-player"]
     },
     {
       "id": "automatic",
@@ -3896,7 +3896,7 @@
       "thaiMeaning": "อัตโนมัติ",
       "thaiPhonetic": "ออ-โท-แม-ทิค",
       "ipa": "/ˌɔːtəˈmætɪk/",
-      "exampleSentence": {"en": "The automatic doors opened in front of us.", "th": "ประตูอัตโนมัติเปิดออกตรงหน้าเรา"},
+      "exampleSentence": {"en": "The automatic vacuum cleans the floor by itself.", "th": "เครื่องดูดฝุ่นอัตโนมัติทำความสะอาดพื้นได้เอง"},
       "substitutes": [],
       "phrase": {"en": "Don't touch the door. It's automatic!", "th": "ไม่ต้องจับประตูนะ มันเปิดเอง", "thaiPhonetic": "โดนท์-ทัช-เดอะ-ดอร์-อิทส์-ออ-โท-แม-ทิค"},
       "rolePlay": {"characterId": "grandma-rose", "en": "How do I open this glass door?", "th": "ประตูกระจกนี้เปิดยังไงล่ะหลาน", "thaiPhonetic": "ฮาว ดู ไอ โอ-เพิ่น ดิส แกลส ดอร์", "acceptedAnswers": ["it's automatic", "just walk, it's automatic", "it is an automatic door"]},
@@ -3905,7 +3905,7 @@
       "searchQuery": "automatic glass sliding doors",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["describing", "look-alike-door"]
+      "tags": ["describing", "look-alike-door", "look-alike-vacuum", "look-alike-round-device"]
     },
     {
       "id": "used-to",
@@ -3914,7 +3914,7 @@
       "thaiMeaning": "เคย (ทำเป็นประจำในอดีต)",
       "thaiPhonetic": "ยูสด์-ทู",
       "ipa": "/ˈjuːst tuː/",
-      "exampleSentence": {"en": "This mall used to be a rice field.", "th": "ห้างนี้เคยเป็นนาข้าวมาก่อน"},
+      "exampleSentence": {"en": "A big family used to live in this house.", "th": "เคยมีครอบครัวใหญ่อาศัยอยู่ในบ้านหลังนี้"},
       "substitutes": [],
       "phrase": {"en": "We used to play outside all day.", "th": "เมื่อก่อนเราเคยเล่นข้างนอกกันทั้งวัน", "thaiPhonetic": "วี-ยูสด์-ทู-เพลย์-เอาท์-ไซด์-ออล-เดย์"},
       "rolePlay": {"characterId": "sister-lily", "en": "What did kids do before the internet?", "th": "ก่อนมีอินเทอร์เน็ต เด็กๆ ทำอะไรกัน", "thaiPhonetic": "วัท ดิด คิดส์ ดู บิ-ฟอร์ ดิ อิน-เท่อร์-เน็ท", "acceptedAnswers": ["they used to play outside", "we used to ride our bikes", "they used to read books"]},
@@ -3923,7 +3923,7 @@
       "searchQuery": "old photo children playing outside",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["stories", "look-alike-album"]
+      "tags": ["stories", "look-alike-album", "look-alike-house-outside", "look-alike-old-broken"]
     },
     {
       "id": "face-to-face",
@@ -3932,7 +3932,7 @@
       "thaiMeaning": "ต่อหน้า / เจอตัวกัน",
       "thaiPhonetic": "เฟส-ทู-เฟส",
       "ipa": "/ˌfeɪs tə ˈfeɪs/",
-      "exampleSentence": {"en": "The two boys stood face to face.", "th": "เด็กชายสองคนยืนประจันหน้ากัน"},
+      "exampleSentence": {"en": "The two sheep stood face to face.", "th": "แกะสองตัวยืนหันหน้าเข้าหากัน"},
       "substitutes": ["in person"],
       "phrase": {"en": "I would rather talk to you face to face.", "th": "ฉันอยากคุยกับเธอต่อหน้ามากกว่า", "thaiPhonetic": "ไอ-วูด-แร-เธ่อร์-ทอล์ค-ทู-ยู-เฟส-ทู-เฟส"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Should we have a video call about this?", "th": "เราวิดีโอคอลคุยเรื่องนี้กันไหม", "thaiPhonetic": "ชูด วี แฮฟ อะ วิ-ดี-โอ คอล อะ-เบาท์ ดิส", "acceptedAnswers": ["let's talk face to face", "no, i want to meet face to face", "face to face is better"]},
@@ -3941,7 +3941,7 @@
       "searchQuery": "two people talking at cafe table",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["friends", "look-alike-talking"]
+      "tags": ["friends", "look-alike-talking", "look-alike-sheep"]
     },
     {
       "id": "cut-down-on",
@@ -3959,7 +3959,7 @@
       "searchQuery": "putting phone away in drawer",
       "stage": 7,
       "lesson": "027-life-before-the-internet",
-      "tags": ["routine", "look-alike-screen-time"]
+      "tags": ["routine", "look-alike-screen-time", "look-alike-pepper"]
     },
     {
       "id": "artificial-intelligence",
@@ -3968,7 +3968,7 @@
       "thaiMeaning": "ปัญญาประดิษฐ์ (AI)",
       "thaiPhonetic": "อาร์-ทิ-ฟิ-เชิ่ล-อิน-เทล-ลิ-เจิ้นส์",
       "ipa": "/ˌɑːrtɪˌfɪʃəl ɪnˈtelɪdʒəns/",
-      "exampleSentence": {"en": "Artificial intelligence can beat people at chess.", "th": "ปัญญาประดิษฐ์เล่นหมากรุกชนะคนได้"},
+      "exampleSentence": {"en": "Artificial intelligence is like a brain inside a computer.", "th": "ปัญญาประดิษฐ์เหมือนสมองที่อยู่ในคอมพิวเตอร์"},
       "substitutes": ["AI"],
       "phrase": {"en": "I want to study artificial intelligence in college.", "th": "ฉันอยากเรียนเรื่องปัญญาประดิษฐ์ในมหาวิทยาลัย", "thaiPhonetic": "ไอ-วานท์-ทู-สตัด-ดี้-อาร์-ทิ-ฟิ-เชิ่ล-อิน-เทล-ลิ-เจิ้นส์-อิน-คา-ลิจ"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What do you want to study in the future?", "th": "ในอนาคตหนูอยากเรียนอะไรจ๊ะ", "thaiPhonetic": "วัท ดู ยู วานท์ ทู สตัด-ดี้ อิน เดอะ ฟิว-เช่อร์", "acceptedAnswers": ["artificial intelligence", "i want to study artificial intelligence", "something about artificial intelligence"]},
@@ -3977,7 +3977,7 @@
       "searchQuery": "robot hand touching human hand",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["science", "look-alike-robot"]
+      "tags": ["science", "look-alike-robot", "look-alike-brain-model"]
     },
     {
       "id": "chatbot",
@@ -3986,16 +3986,16 @@
       "thaiMeaning": "แชตบอต (โปรแกรมคุยโต้ตอบ)",
       "thaiPhonetic": "แชท-บาท",
       "ipa": "/ˈtʃætbɑːt/",
-      "exampleSentence": {"en": "The bank has a chatbot that answers questions.", "th": "ธนาคารมีแชตบอตคอยตอบคำถาม"},
+      "exampleSentence": {"en": "He asked the chatbot a question.", "th": "เขาถามคำถามกับแชตบอต"},
       "substitutes": [],
       "phrase": {"en": "I practice English with a chatbot every night.", "th": "ฉันฝึกภาษาอังกฤษกับแชตบอตทุกคืน", "thaiPhonetic": "ไอ-แพร็ค-ทิส-อิง-กลิช-วิธ-อะ-แชท-บาท-เอฟ-วรี-ไนท์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Who do you practice English with at home?", "th": "อยู่บ้านเธอฝึกภาษาอังกฤษกับใคร", "thaiPhonetic": "ฮู ดู ยู แพร็ค-ทิส อิง-กลิช วิธ แอท โฮม", "acceptedAnswers": ["with a chatbot", "i talk to a chatbot", "i use a chatbot"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "chatbot conversation on phone screen",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["science", "look-alike-chat"]
+      "tags": ["science", "look-alike-chat", "look-alike-thinking", "look-alike-computer", "look-alike-robot"]
     },
     {
       "id": "prompt",
@@ -4013,7 +4013,7 @@
       "searchQuery": "typing text on laptop ai",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["science", "look-alike-typing"]
+      "tags": ["science", "look-alike-typing", "look-alike-computer"]
     },
     {
       "id": "generate",
@@ -4031,7 +4031,7 @@
       "searchQuery": "ai generating art on computer screen",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["science", "look-alike-computer"]
+      "tags": ["science", "look-alike-computer", "look-alike-wind"]
     },
     {
       "id": "accurate",
@@ -4040,7 +4040,7 @@
       "thaiMeaning": "ถูกต้องแม่นยำ",
       "thaiPhonetic": "แอ-คิว-เริท",
       "ipa": "/ˈækjərət/",
-      "exampleSentence": {"en": "This old clock is not very accurate.", "th": "นาฬิกาเก่าเรือนนี้ไม่ค่อยตรง"},
+      "exampleSentence": {"en": "The player's throw was very accurate.", "th": "ผู้เล่นปาได้แม่นยำมาก"},
       "substitutes": [],
       "phrase": {"en": "AI answers are not always accurate, so be careful.", "th": "คำตอบของ AI ไม่ได้ถูกต้องเสมอไป ระวังด้วย", "thaiPhonetic": "เอ-ไอ-แอน-เซ่อร์ส-อาร์-นาท-ออล-เวย์ส-แอ-คิว-เริท-โซ-บี-แคร์-ฟุล"},
       "rolePlay": {"characterId": "friend-leo", "en": "The AI said it, so it must be true, right?", "th": "AI บอกมา ก็ต้องจริงสิ ใช่ไหม", "thaiPhonetic": "ดิ เอ-ไอ เซด อิท โซ อิท มัสท์ บี ทรู ไรท์", "acceptedAnswers": ["no, it's not always accurate", "it is not always accurate", "maybe it's not accurate"]},
@@ -4049,7 +4049,7 @@
       "searchQuery": "dart in bullseye accurate",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["describing", "look-alike-target"]
+      "tags": ["describing", "look-alike-target", "look-alike-throw"]
     },
     {
       "id": "double-check",
@@ -4058,7 +4058,7 @@
       "thaiMeaning": "ตรวจซ้ำอีกรอบ",
       "thaiPhonetic": "ดับ-เบิ้ล-เช็ค",
       "ipa": "/ˌdʌbəl ˈtʃek/",
-      "exampleSentence": {"en": "Please double-check the address before you send it.", "th": "กรุณาตรวจที่อยู่อีกรอบก่อนส่ง"},
+      "exampleSentence": {"en": "Please double-check your work before you send it.", "th": "ช่วยตรวจงานซ้ำอีกรอบก่อนส่งนะ"},
       "substitutes": [],
       "phrase": {"en": "I always double-check my answers before I hand them in.", "th": "ฉันตรวจคำตอบอีกรอบเสมอก่อนส่ง", "thaiPhonetic": "ไอ-ออล-เวย์ส-ดับ-เบิ้ล-เช็ค-มาย-แอน-เซ่อร์ส-บิ-ฟอร์-ไอ-แฮนด์-เด็ม-อิน"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You have five minutes left! What should you do?", "th": "เหลืออีกห้านาทีจ้ะ ควรทำอะไรดี", "thaiPhonetic": "ยู แฮฟ ไฟว์ มิ-นิทส์ เล็ฟท์ วัท ชูด ยู ดู", "acceptedAnswers": ["double-check my answers", "i should double-check everything", "i will double-check my work"]},
@@ -4067,7 +4067,7 @@
       "searchQuery": "student checking paper with pencil",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["school", "look-alike-test-paper"]
+      "tags": ["school", "look-alike-test-paper", "look-alike-writing"]
     },
     {
       "id": "voice-assistant",
@@ -4076,7 +4076,7 @@
       "thaiMeaning": "ผู้ช่วยสั่งงานด้วยเสียง",
       "thaiPhonetic": "วอยซ์-อะ-ซิส-เทิ่นท์",
       "ipa": "/ˈvɔɪs əˌsɪstənt/",
-      "exampleSentence": {"en": "The voice assistant turned on the lights.", "th": "ผู้ช่วยสั่งงานด้วยเสียงเปิดไฟให้"},
+      "exampleSentence": {"en": "Ask the voice assistant to play some music.", "th": "บอกผู้ช่วยสั่งงานด้วยเสียงให้เปิดเพลงสิ"},
       "substitutes": [],
       "phrase": {"en": "I asked the voice assistant to play some music.", "th": "ฉันบอกผู้ช่วยสั่งงานด้วยเสียงให้เปิดเพลง", "thaiPhonetic": "ไอ-แอสก์ท-เดอะ-วอยซ์-อะ-ซิส-เทิ่นท์-ทู-เพลย์-ซัม-มิว-สิค"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Who are you talking to? Nobody is here!", "th": "คุยกับใครน่ะหลาน ไม่มีใครอยู่เลย", "thaiPhonetic": "ฮู อาร์ ยู ทอล์ค-กิ้ง ทู โน-บา-ดี้ อิซ เฮียร์", "acceptedAnswers": ["i'm talking to the voice assistant", "it's my voice assistant", "the voice assistant, grandma"]},
@@ -4085,7 +4085,7 @@
       "searchQuery": "smart speaker on kitchen counter",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["science", "look-alike-buzzer"]
+      "tags": ["science", "look-alike-buzzer", "look-alike-round-device"]
     },
     {
       "id": "come-up-with",
@@ -4094,7 +4094,7 @@
       "thaiMeaning": "คิด (ไอเดีย) ขึ้นมาได้",
       "thaiPhonetic": "คัม-อัพ-วิธ",
       "ipa": "/kʌm ʌp wɪð/",
-      "exampleSentence": {"en": "The team must come up with a new plan.", "th": "ทีมต้องคิดแผนใหม่ขึ้นมา"},
+      "exampleSentence": {"en": "She can always come up with great ideas.", "th": "เธอคิดไอเดียดีๆ ขึ้นมาได้เสมอ"},
       "substitutes": ["think of"],
       "phrase": {"en": "Let's come up with a name for our robot.", "th": "มาคิดชื่อให้หุ่นยนต์ของเรากันเถอะ", "thaiPhonetic": "เล็ทส์-คัม-อัพ-วิธ-อะ-เนม-ฟอร์-อาวร์-โร-บาท"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Our robot is done! What is next?", "th": "หุ่นยนต์ของเราเสร็จแล้ว ทำอะไรต่อดี", "thaiPhonetic": "อาวร์ โร-บาท อิซ ดัน วัท อิซ เน็กซ์", "acceptedAnswers": ["let's come up with a name", "we need to come up with a name", "can you come up with a cool name"]},
@@ -4103,7 +4103,7 @@
       "searchQuery": "kids with idea building robot",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["actions", "look-alike-idea"]
+      "tags": ["actions", "look-alike-idea", "look-alike-sticky-notes"]
     },
     {
       "id": "respond",
@@ -4112,7 +4112,7 @@
       "thaiMeaning": "ตอบสนอง / ตอบกลับ",
       "thaiPhonetic": "ริ-สปานด์",
       "ipa": "/rɪˈspɑːnd/",
-      "exampleSentence": {"en": "The dog didn't respond when I called it.", "th": "หมาไม่ตอบสนองตอนฉันเรียก"},
+      "exampleSentence": {"en": "He smiled and responded to her message.", "th": "เขายิ้มแล้วตอบข้อความของเธอ"},
       "substitutes": [],
       "phrase": {"en": "I asked a question, but the chatbot didn't respond.", "th": "ฉันถามไปแล้ว แต่แชตบอตไม่ตอบ", "thaiPhonetic": "ไอ-แอสก์ท-อะ-เควส-ชั่น-บัท-เดอะ-แชท-บาท-ดิด-เดินท์-ริ-สปานด์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Did the chatbot answer your question?", "th": "แชตบอตตอบคำถามเธอไหม", "thaiPhonetic": "ดิด เดอะ แชท-บาท แอน-เซ่อร์ ยัวร์ เควส-ชั่น", "acceptedAnswers": ["no, it didn't respond", "it didn't respond to me", "it responds very slowly"]},
@@ -4121,7 +4121,7 @@
       "searchQuery": "waiting for message reply phone",
       "stage": 7,
       "lesson": "028-talking-to-ai",
-      "tags": ["actions", "look-alike-smartphone"]
+      "tags": ["actions", "look-alike-smartphone", "look-alike-phone"]
     },
     {
       "id": "human",
@@ -4148,7 +4148,7 @@
       "thaiMeaning": "ข้อมูล",
       "thaiPhonetic": "เด-ต้า",
       "ipa": "/ˈdeɪtə/",
-      "exampleSentence": {"en": "The scientist collected data about the weather.", "th": "นักวิทยาศาสตร์เก็บข้อมูลเกี่ยวกับอากาศ"},
+      "exampleSentence": {"en": "The screen is full of data.", "th": "หน้าจอเต็มไปด้วยข้อมูล"},
       "substitutes": [],
       "phrase": {"en": "We need more data before we can decide.", "th": "เราต้องมีข้อมูลมากกว่านี้ก่อนตัดสินใจ", "thaiPhonetic": "วี-นีด-มอร์-เด-ต้า-บิ-ฟอร์-วี-แคน-ดิ-ไซด์"},
       "rolePlay": {"characterId": "boss-linda", "en": "Can we choose the best plan today?", "th": "วันนี้เราเลือกแผนที่ดีที่สุดได้ไหมคะ", "thaiPhonetic": "แคน วี ชูส เดอะ เบสท์ แพลน ทู-เดย์", "acceptedAnswers": ["no, we need more data", "let's look at the data first", "the data is not ready"]},
@@ -4157,7 +4157,7 @@
       "searchQuery": "data charts on computer screen",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science", "look-alike-chart"]
+      "tags": ["science", "look-alike-chart", "look-alike-numbers", "look-alike-code-screen"]
     },
     {
       "id": "algorithm",
@@ -4166,7 +4166,7 @@
       "thaiMeaning": "อัลกอริทึม (ขั้นตอนคิดของคอมพิวเตอร์)",
       "thaiPhonetic": "แอล-เกอะ-ริ-ทึ่ม",
       "ipa": "/ˈælɡərɪðəm/",
-      "exampleSentence": {"en": "An algorithm decides which video comes next.", "th": "อัลกอริทึมเป็นตัวเลือกว่าวิดีโอไหนจะขึ้นต่อไป"},
+      "exampleSentence": {"en": "An algorithm shows the computer each step.", "th": "อัลกอริทึมบอกคอมพิวเตอร์ทีละขั้น"},
       "substitutes": [],
       "phrase": {"en": "The algorithm knows that I love cat videos.", "th": "อัลกอริทึมรู้ว่าฉันชอบวิดีโอแมว", "thaiPhonetic": "ดิ-แอล-เกอะ-ริ-ทึ่ม-โนวส์-แดท-ไอ-เลิฟ-แคท-วิ-ดี-โอส์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why do you only see cat videos?", "th": "ทำไมเธอเห็นแต่วิดีโอแมว", "thaiPhonetic": "วาย ดู ยู โอน-ลี่ ซี แคท วิ-ดี-โอส์", "acceptedAnswers": ["it's the algorithm", "the algorithm knows me", "the algorithm shows me cats"]},
@@ -4175,7 +4175,7 @@
       "searchQuery": "flowchart diagram algorithm",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science", "look-alike-code-screen"]
+      "tags": ["science", "look-alike-code-screen", "look-alike-writing"]
     },
     {
       "id": "machine-learning",
@@ -4193,7 +4193,7 @@
       "searchQuery": "robot studying learning books",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science", "look-alike-robot"]
+      "tags": ["science", "look-alike-robot", "look-alike-brain-model"]
     },
     {
       "id": "facial-recognition",
@@ -4202,16 +4202,16 @@
       "thaiMeaning": "ระบบจดจำใบหน้า",
       "thaiPhonetic": "เฟ-เชิ่ล-เร-เคิก-นิ-ชั่น",
       "ipa": "/ˌfeɪʃəl ˌrekəɡˈnɪʃən/",
-      "exampleSentence": {"en": "The airport uses facial recognition at the gate.", "th": "สนามบินใช้ระบบจดจำใบหน้าที่ประตู"},
+      "exampleSentence": {"en": "The camera uses facial recognition to find his name.", "th": "กล้องใช้ระบบจดจำใบหน้าเพื่อหาชื่อของเขา"},
       "substitutes": [],
       "phrase": {"en": "My phone opens with facial recognition.", "th": "โทรศัพท์ของฉันปลดล็อกด้วยการจดจำใบหน้า", "thaiPhonetic": "มาย-โฟน-โอ-เพิ่นส์-วิธ-เฟ-เชิ่ล-เร-เคิก-นิ-ชั่น"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "How did your phone open without a password?", "th": "โทรศัพท์หลานเปิดได้ยังไงไม่ต้องใส่รหัส", "thaiPhonetic": "ฮาว ดิด ยัวร์ โฟน โอ-เพิ่น วิ-เดาท์ อะ แพส-เวิร์ด", "acceptedAnswers": ["it has facial recognition", "it uses facial recognition", "with facial recognition, grandpa"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "face scan facial recognition phone",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science", "look-alike-smartphone"]
+      "tags": ["science", "look-alike-smartphone", "look-alike-face"]
     },
     {
       "id": "sensor",
@@ -4229,7 +4229,7 @@
       "searchQuery": "motion sensor on wall",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science"]
+      "tags": ["science", "look-alike-light-switch"]
     },
     {
       "id": "self-driving-car",
@@ -4256,7 +4256,7 @@
       "thaiMeaning": "เครื่องพิมพ์สามมิติ",
       "thaiPhonetic": "ธรี-ดี-พริน-เท่อร์",
       "ipa": "/ˌθriː ˌdiː ˈprɪntər/",
-      "exampleSentence": {"en": "The 3D printer made a small plastic dinosaur.", "th": "เครื่องพิมพ์สามมิติทำไดโนเสาร์พลาสติกตัวเล็ก"},
+      "exampleSentence": {"en": "He made this white vase with a 3D printer.", "th": "เขาทำแจกันสีขาวใบนี้ด้วยเครื่องพิมพ์สามมิติ"},
       "substitutes": [],
       "phrase": {"en": "We made this toy with a 3D printer.", "th": "เราทำของเล่นชิ้นนี้ด้วยเครื่องพิมพ์สามมิติ", "thaiPhonetic": "วี-เมด-ดิส-ทอย-วิธ-อะ-ธรี-ดี-พริน-เท่อร์"},
       "rolePlay": {"characterId": "sister-lily", "en": "This toy is so cool! How did you make it?", "th": "ของเล่นนี้เท่มาก ทำยังไงน่ะ", "thaiPhonetic": "ดิส ทอย อิซ โซ คูล ฮาว ดิด ยู เมค อิท", "acceptedAnswers": ["with a 3d printer", "i used a 3d printer", "my school has a 3d printer"]},
@@ -4274,12 +4274,12 @@
       "thaiMeaning": "ความจริงเสมือน (VR)",
       "thaiPhonetic": "เวอร์-ชวล-รี-แอ-ลิ-ตี้",
       "ipa": "/ˌvɜːrtʃuəl riˈæləti/",
-      "exampleSentence": {"en": "Pilots can practice in virtual reality.", "th": "นักบินฝึกบินในโลกเสมือนจริงได้"},
+      "exampleSentence": {"en": "He can visit other countries in virtual reality.", "th": "เขาไปเที่ยวประเทศอื่นได้ในความจริงเสมือน"},
       "substitutes": ["VR"],
       "phrase": {"en": "I walked on the moon in virtual reality!", "th": "ฉันได้เดินบนดวงจันทร์ในโลกเสมือนจริงมา", "thaiPhonetic": "ไอ-วอล์คท์-อาน-เดอะ-มูน-อิน-เวอร์-ชวล-รี-แอ-ลิ-ตี้"},
       "rolePlay": {"characterId": "brother-max", "en": "You walked on the moon? That's not true!", "th": "เธอไปเดินบนดวงจันทร์มาเหรอ ไม่จริงน่า", "thaiPhonetic": "ยู วอล์คท์ อาน เดอะ มูน แดทส์ นาท ทรู", "acceptedAnswers": ["it was virtual reality", "in virtual reality, silly", "i did it in virtual reality"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "person wearing vr headset",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
@@ -4301,7 +4301,7 @@
       "searchQuery": "software design on monitor",
       "stage": 7,
       "lesson": "029-how-smart-machines-work",
-      "tags": ["science", "look-alike-code-screen"]
+      "tags": ["science", "look-alike-code-screen", "look-alike-computer"]
     },
     {
       "id": "take-over",
@@ -4310,7 +4310,7 @@
       "thaiMeaning": "เข้ามาแทนที่ / เข้าควบคุม",
       "thaiPhonetic": "เทค-โอ-เว่อร์",
       "ipa": "/teɪk ˈoʊvər/",
-      "exampleSentence": {"en": "My sister will take over the family shop.", "th": "พี่สาวจะเข้ามาดูแลร้านของครอบครัวต่อ"},
+      "exampleSentence": {"en": "Will robots take over our jobs one day?", "th": "วันหนึ่งหุ่นยนต์จะเข้ามาแทนที่งานของเราไหม"},
       "substitutes": [],
       "phrase": {"en": "Do you think robots will take over our jobs?", "th": "เธอคิดว่าหุ่นยนต์จะมาแย่งงานเราไหม", "thaiPhonetic": "ดู-ยู-ธิงค์-โร-บาทส์-วิล-เทค-โอ-เว่อร์-อาวร์-จาบส์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Robots can cook, drive, and clean now!", "th": "เดี๋ยวนี้หุ่นยนต์ทำอาหาร ขับรถ ทำความสะอาดได้แล้วนะ", "thaiPhonetic": "โร-บาทส์ แคน คุก ไดรฟ์ แอนด์ คลีน นาว", "acceptedAnswers": ["will they take over the world", "maybe they will take over our jobs", "i hope they don't take over"]},

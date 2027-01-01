@@ -2399,7 +2399,7 @@
       "audioRolePlay": "audio/roleplay/fair.mp3",
       "stage": 3,
       "lesson": "014-making-friends",
-      "tags": ["friends"]
+      "tags": ["friends", "look-alike-scale"]
     },
     {
       "id": "shoulder",
@@ -7999,7 +7999,7 @@
       "audioRolePlay": "audio/roleplay/rules.mp3",
       "stage": 3,
       "lesson": "049-games-we-play",
-      "tags": ["play", "look-alike-boardgame"]
+      "tags": ["play", "look-alike-boardgame", "look-alike-whistle"]
     },
     {
       "id": "buy",
@@ -13249,7 +13249,7 @@
       "audioRolePlay": "audio/roleplay/switch.mp3",
       "stage": 3,
       "lesson": "083-how-does-it-work",
-      "tags": ["questions", "look-alike-lamp"]
+      "tags": ["questions", "look-alike-lamp", "look-alike-light-switch"]
     },
     {
       "id": "battery",
@@ -13399,7 +13399,7 @@
       "audioRolePlay": "audio/roleplay/screen.mp3",
       "stage": 3,
       "lesson": "083-how-does-it-work",
-      "tags": ["questions", "look-alike-tv"]
+      "tags": ["questions", "look-alike-tv", "look-alike-tablet"]
     },
     {
       "id": "guess",
@@ -14449,7 +14449,7 @@
       "audioRolePlay": "audio/roleplay/hiking.mp3",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-tree", "look-alike-forest-walk"]
+      "tags": ["plans", "look-alike-tree", "look-alike-forest-walk", "look-alike-mountain-climb"]
     },
     {
       "id": "soccer",

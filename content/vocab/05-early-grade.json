@@ -2424,7 +2424,7 @@
       "audioRolePlay": "audio/roleplay/rice-field.mp3",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["nature", "look-alike-grass"]
+      "tags": ["nature", "look-alike-grass", "look-alike-rice-field"]
     },
     {
       "id": "view",
@@ -10399,7 +10399,7 @@
       "audioRolePlay": "audio/roleplay/record.mp3",
       "stage": 5,
       "lesson": "052-making-things",
-      "tags": ["music", "look-alike-singing", "fill-clash-filming", "look-alike-phone-talk"]
+      "tags": ["music", "look-alike-singing", "fill-clash-filming", "look-alike-phone-talk", "look-alike-old-player"]
     },
     {
       "id": "code",
@@ -15999,7 +15999,7 @@
       "audioRolePlay": "audio/roleplay/hologram.mp3",
       "stage": 5,
       "lesson": "079-robots-and-the-future",
-      "tags": ["science"]
+      "tags": ["science", "look-alike-hologram"]
     }
   ]
 }

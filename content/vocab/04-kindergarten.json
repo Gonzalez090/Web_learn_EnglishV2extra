@@ -1583,7 +1583,7 @@
       "audioPhraseSlow": "audio/phrases/slow/target.mp3",
       "stage": 4,
       "lesson": "008-team-games",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-target"]
     },
     {
       "id": "track",
@@ -10751,7 +10751,7 @@
       "audioPhraseSlow": "audio/phrases/slow/accordion.mp3",
       "stage": 4,
       "lesson": "056-music-class",
-      "tags": ["music"]
+      "tags": ["music", "look-alike-accordion"]
     },
     {
       "id": "banjo",
@@ -13247,7 +13247,7 @@
       "audioPhraseSlow": "audio/phrases/slow/ghost.mp3",
       "stage": 4,
       "lesson": "069-autumn-and-winter",
-      "tags": ["party", "look-alike-costume", "look-alike-towel"]
+      "tags": ["party", "look-alike-costume", "look-alike-towel", "look-alike-ghost"]
     },
     {
       "id": "patch",

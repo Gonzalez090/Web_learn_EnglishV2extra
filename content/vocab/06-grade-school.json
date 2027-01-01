@@ -11374,7 +11374,7 @@
       "audioRolePlay": "audio/roleplay/smoke-detector.mp3",
       "stage": 6,
       "lesson": "057-fire-safety",
-      "tags": ["house", "look-alike-fire-gear"]
+      "tags": ["house", "look-alike-fire-gear", "look-alike-round-device"]
     },
     {
       "id": "fire-escape",
