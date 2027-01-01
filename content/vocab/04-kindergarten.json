@@ -671,7 +671,7 @@
       "audioPhraseSlow": "audio/phrases/slow/inch.mp3",
       "stage": 4,
       "lesson": "003-science-corner",
-      "tags": ["science", "look-alike-measure"]
+      "tags": ["science", "look-alike-measure", "look-alike-measuring-tape"]
     },
     {
       "id": "jar",
@@ -1607,7 +1607,7 @@
       "audioPhraseSlow": "audio/phrases/slow/track.mp3",
       "stage": 4,
       "lesson": "008-team-games",
-      "tags": ["sports", "look-alike-run", "look-alike-around"]
+      "tags": ["sports", "look-alike-run", "look-alike-around", "look-alike-track-star"]
     },
     {
       "id": "upside-down",
@@ -1823,7 +1823,7 @@
       "audioPhraseSlow": "audio/phrases/slow/yoga.mp3",
       "stage": 4,
       "lesson": "009-move-and-wiggle",
-      "tags": ["sports", "look-alike-workout", "look-alike-calm", "look-alike-mat", "look-alike-community-center"]
+      "tags": ["sports", "look-alike-workout", "look-alike-calm", "look-alike-mat", "look-alike-community-center", "look-alike-meditate"]
     },
     {
       "id": "yell",
@@ -3815,7 +3815,7 @@
       "audioPhraseSlow": "audio/phrases/slow/energy.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-jump", "look-alike-strong", "look-alike-sunset"]
+      "tags": ["self-care", "look-alike-jump", "look-alike-strong", "look-alike-sunset", "look-alike-sunset-silhouette"]
     },
     {
       "id": "grin",
@@ -9503,7 +9503,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sprain.mp3",
       "stage": 4,
       "lesson": "049-city-park",
-      "tags": ["health", "look-alike-hurt", "look-alike-foot"]
+      "tags": ["health", "look-alike-hurt", "look-alike-foot", "look-alike-crutches-legs"]
     },
     {
       "id": "hooray",
@@ -11111,7 +11111,7 @@
       "audioPhraseSlow": "audio/phrases/slow/sketch.mp3",
       "stage": 4,
       "lesson": "058-art-studio",
-      "tags": ["art", "look-alike-crayon", "look-alike-tray-table"]
+      "tags": ["art", "look-alike-crayon", "look-alike-tray-table", "look-alike-drawing-hand"]
     },
     {
       "id": "stencil",

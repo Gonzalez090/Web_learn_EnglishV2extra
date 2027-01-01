@@ -1699,7 +1699,7 @@
       "audioRolePlay": "audio/roleplay/bored.mp3",
       "stage": 3,
       "lesson": "011-how-do-you-feel",
-      "tags": ["feelings", "look-alike-angry", "look-alike-substitute"]
+      "tags": ["feelings", "look-alike-angry", "look-alike-substitute", "look-alike-bored-face"]
     },
     {
       "id": "lonely",
@@ -1874,7 +1874,7 @@
       "audioRolePlay": "audio/roleplay/frustrated.mp3",
       "stage": 3,
       "lesson": "012-calming-down",
-      "tags": ["feelings", "look-alike-angry", "look-alike-hide", "look-alike-peekaboo", "look-alike-crying"]
+      "tags": ["feelings", "look-alike-angry", "look-alike-hide", "look-alike-peekaboo", "look-alike-crying", "look-alike-cover-face"]
     },
     {
       "id": "mad",
@@ -2774,7 +2774,7 @@
       "audioRolePlay": "audio/roleplay/rest.mp3",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health", "look-alike-in-bed", "look-alike-screen-time"]
+      "tags": ["health", "look-alike-in-bed", "look-alike-screen-time", "look-alike-couch", "look-alike-cafe"]
     },
     {
       "id": "sweat",
@@ -6224,7 +6224,7 @@
       "audioRolePlay": "audio/roleplay/sunset.mp3",
       "stage": 3,
       "lesson": "039-the-sky-at-night",
-      "tags": ["sky", "look-alike-sunset", "look-alike-sun", "look-alike-west"]
+      "tags": ["sky", "look-alike-sunset", "look-alike-sun", "look-alike-west", "look-alike-sunset-silhouette"]
     },
     {
       "id": "sunrise",
@@ -13074,7 +13074,7 @@
       "audioRolePlay": "audio/roleplay/shadow.mp3",
       "stage": 3,
       "lesson": "082-why-questions",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-shadow-walk"]
     },
     {
       "id": "echo",

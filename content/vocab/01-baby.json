@@ -58,7 +58,7 @@
       "audioSentenceSlow": "audio/sentences/slow/baby.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-baby", "look-alike-nickname", "look-alike-sleeping-baby"]
+      "tags": ["family", "look-alike-baby", "look-alike-nickname", "look-alike-sleeping-baby", "look-alike-newborn-baby"]
     },
     {
       "id": "grandma",
@@ -1896,7 +1896,7 @@
       "audioSentenceSlow": "audio/sentences/slow/music.mp3",
       "stage": 1,
       "lesson": "012-sounds-at-home",
-      "tags": ["home", "look-alike-singing"]
+      "tags": ["home", "look-alike-singing", "look-alike-headset"]
     },
     {
       "id": "song",
@@ -3015,7 +3015,7 @@
       "audioSentenceSlow": "audio/sentences/slow/bib.mp3",
       "stage": 1,
       "lesson": "019-baby-things",
-      "tags": ["baby-things"]
+      "tags": ["baby-things", "look-alike-baby", "look-alike-newborn-baby"]
     },
     {
       "id": "crib",

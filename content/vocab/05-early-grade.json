@@ -374,7 +374,7 @@
       "audioRolePlay": "audio/roleplay/memorize.mp3",
       "stage": 5,
       "lesson": "002-busy-in-class",
-      "tags": ["school", "look-alike-thinking", "fill-clash-word-study", "look-alike-hurt", "look-alike-homework"]
+      "tags": ["school", "look-alike-thinking", "fill-clash-word-study", "look-alike-hurt", "look-alike-homework", "look-alike-head-on-hand"]
     },
     {
       "id": "pronounce",
@@ -2449,7 +2449,7 @@
       "audioRolePlay": "audio/roleplay/view.mp3",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["nature", "fill-clash-scenery", "look-alike-mountain-view"]
+      "tags": ["nature", "fill-clash-scenery", "look-alike-mountain-view", "look-alike-hiker-view"]
     },
     {
       "id": "bunk-bed",
@@ -5149,7 +5149,7 @@
       "audioRolePlay": "audio/roleplay/headache.mp3",
       "stage": 5,
       "lesson": "026-feeling-unwell",
-      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-sun-sick", "look-alike-rest-sick"]
+      "tags": ["health", "look-alike-hurt", "fill-clash-ache", "fill-clash-sun-sick", "look-alike-rest-sick", "look-alike-stressed-face"]
     },
     {
       "id": "rash",
@@ -5349,7 +5349,7 @@
       "audioRolePlay": "audio/roleplay/crutches.mp3",
       "stage": 5,
       "lesson": "027-at-the-clinic",
-      "tags": ["health"]
+      "tags": ["health", "look-alike-crutches-legs"]
     },
     {
       "id": "cast",
@@ -8224,7 +8224,7 @@
       "audioRolePlay": "audio/roleplay/steak.mp3",
       "stage": 5,
       "lesson": "041-ordering-food",
-      "tags": ["food", "fill-clash-six-people", "look-alike-steak"]
+      "tags": ["food", "fill-clash-six-people", "look-alike-steak", "look-alike-plate-of-food"]
     },
     {
       "id": "side-dish",
@@ -11099,7 +11099,7 @@
       "audioRolePlay": "audio/roleplay/newborn.mp3",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-baby", "look-alike-sleeping-baby"]
+      "tags": ["family", "look-alike-baby", "look-alike-sleeping-baby", "look-alike-newborn-baby"]
     },
     {
       "id": "family-reunion",
@@ -12449,7 +12449,7 @@
       "audioRolePlay": "audio/roleplay/wolf.mp3",
       "stage": 5,
       "lesson": "062-in-the-forest",
-      "tags": ["animals", "look-alike-dog"]
+      "tags": ["animals", "look-alike-dog", "look-alike-wolf-animal"]
     },
     {
       "id": "raccoon",
@@ -13124,7 +13124,7 @@
       "audioRolePlay": "audio/roleplay/walking-stick.mp3",
       "stage": 5,
       "lesson": "066-camping-trip",
-      "tags": ["outings", "look-alike-stick", "look-alike-hiking", "look-alike-on-bus", "look-alike-handrail"]
+      "tags": ["outings", "look-alike-stick", "look-alike-hiking", "look-alike-on-bus", "look-alike-handrail", "look-alike-crutches-legs"]
     },
     {
       "id": "firewood",

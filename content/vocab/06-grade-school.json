@@ -10649,7 +10649,7 @@
       "audioRolePlay": "audio/roleplay/hacker.mp3",
       "stage": 6,
       "lesson": "053-staying-safe-online",
-      "tags": ["safety", "look-alike-computer", "look-alike-typing", "look-alike-hoodie", "look-alike-code-screen"]
+      "tags": ["safety", "look-alike-computer", "look-alike-typing", "look-alike-hoodie", "look-alike-code-screen", "look-alike-computer-dark"]
     },
     {
       "id": "cyberbullying",
@@ -11099,7 +11099,7 @@
       "audioRolePlay": "audio/roleplay/injured.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt", "look-alike-soccer", "look-alike-accident", "look-alike-injured-player"]
+      "tags": ["health", "look-alike-hurt", "look-alike-soccer", "look-alike-accident", "look-alike-injured-player", "look-alike-lying"]
     },
     {
       "id": "unconscious",
@@ -14399,7 +14399,7 @@
       "audioRolePlay": "audio/roleplay/monk.mp3",
       "stage": 6,
       "lesson": "072-thai-festivals",
-      "tags": ["people", "look-alike-thai-roof"]
+      "tags": ["people", "look-alike-thai-roof", "look-alike-monk-robe"]
     },
     {
       "id": "elder",
@@ -15174,7 +15174,7 @@
       "audioRolePlay": "audio/roleplay/stressed.mp3",
       "stage": 6,
       "lesson": "076-how-do-you-really-feel",
-      "tags": ["feelings", "look-alike-worried", "look-alike-homework", "look-alike-cover-face", "look-alike-study-tired"]
+      "tags": ["feelings", "look-alike-worried", "look-alike-homework", "look-alike-cover-face", "look-alike-study-tired", "look-alike-stressed-face"]
     },
     {
       "id": "homesick",
@@ -15599,7 +15599,7 @@
       "audioRolePlay": "audio/roleplay/achieve.mp3",
       "stage": 6,
       "lesson": "078-dreams-and-goals",
-      "tags": ["school", "look-alike-win", "look-alike-mountain-climb", "look-alike-fist-up", "look-alike-flag"]
+      "tags": ["school", "look-alike-win", "look-alike-mountain-climb", "look-alike-fist-up", "look-alike-flag", "look-alike-hiker-view"]
     },
     {
       "id": "progress",
