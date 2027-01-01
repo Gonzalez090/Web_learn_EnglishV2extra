@@ -1,0 +1,48 @@
+{
+  "slug": "099-ready-for-the-next-step",
+  "stage": 7,
+  "number": 99,
+  "kind": "lesson",
+  "title": {"th": "พร้อมก้าวต่อไป", "en": "Ready for the next step"},
+  "situation": {"th": "มาลีคุยออนไลน์กับเพื่อนชาวแคนาดา แล้วงงว่าทำไมข้อสอบถึงเป็นเค้ก", "en": "Mali talks online with a friend from Canada and wonders why he calls a test a cake."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["make-progress", "fluent", "vocabulary", "pronunciation", "slang", "idiom", "native-speaker", "brush-up-on", "practice-makes-perfect", "new-chapter"],
+  "games": ["mini-role-play", "answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เค้กหนึ่งชิ้น", "en": "A Piece of Cake"},
+    "sentences": [
+      {"en": "Mali talks with a native speaker online every Sunday.", "th": "มาลีคุยกับเจ้าของภาษาทางออนไลน์ทุกวันอาทิตย์", "thaiPhonetic": "มา-ลี ทอล์คส์ วิธ อะ เน-ทิฟ สปี-เก้อร์ อาน-ไลน์ เอฟ-วรี ซัน-เดย์"},
+      {"en": "His name is Jack, and he lives in Canada.", "th": "เขาชื่อแจ็ค อยู่ที่แคนาดา", "thaiPhonetic": "ฮิส เนม อิซ แจ็ค แอนด์ ฮี ลิฟว์ส อิน แคน-เนอะ-ด้า"},
+      {"en": "One day, he said that his test was a piece of cake.", "th": "วันหนึ่งเขาบอกว่าข้อสอบของเขาเป็นเค้กหนึ่งชิ้น", "thaiPhonetic": "วัน เดย์ ฮี เซด แดท ฮิส เทสท์ วัซ อะ พีซ อัฟ เค้ก"},
+      {"en": "Mali asked what kind of cake it was.", "th": "มาลีถามว่าเป็นเค้กแบบไหน", "thaiPhonetic": "มา-ลี แอสก์ท วัท ไคนด์ อัฟ เค้ก อิท วัซ"},
+      {"en": "Jack laughed and said the idiom means very easy.", "th": "แจ็คหัวเราะแล้วบอกว่าสำนวนนี้แปลว่าง่ายมาก", "thaiPhonetic": "แจ็ค แลฟท์ แอนด์ เซด ดิ อิ-เดียม มีนส์ เว-รี่ อี-ซี่"},
+      {"en": "Mali wrote it in her vocabulary book.", "th": "มาลีจดมันลงในสมุดคำศัพท์", "thaiPhonetic": "มา-ลี โรท อิท อิน เฮอร์ โว-แคบ-ยะ-เล-รี่ บุค"},
+      {"en": "Then she taught him some Thai slang.", "th": "แล้วเธอก็สอนคำสแลงไทยให้เขา", "thaiPhonetic": "เด็น ชี ทอท ฮิม ซัม ไท สแลง"},
+      {"en": "Her pronunciation gets better every week.", "th": "การออกเสียงของเธอดีขึ้นทุกสัปดาห์", "thaiPhonetic": "เฮอร์ เพรอะ-นัน-ซี-เอ-ชั่น เก็ทส์ เบ-เด้อร์ เอฟ-วรี วีค"},
+      {"en": "She is not fluent yet, but she is not afraid to talk.", "th": "เธอยังพูดไม่คล่อง แต่เธอไม่กลัวที่จะพูด", "thaiPhonetic": "ชี อิซ นาท ฟลู-เอิ่นท์ เย็ท บัท ชี อิซ นาท อะ-เฟรด ทู ทอล์ค"},
+      {"en": "Now Jack is learning Thai, and it is not a piece of cake!", "th": "ตอนนี้แจ็คกำลังเรียนภาษาไทย และมันไม่ง่ายเลย", "thaiPhonetic": "นาว แจ็ค อิซ เลิร์น-นิ่ง ไท แอนด์ อิท อิซ นาท อะ พีซ อัฟ เค้ก"}
+    ],
+    "questions": [
+      {"word": "native-speaker", "question": {"th": "มาลีคุยกับเจ้าของภาษาเมื่อไร", "en": "When does Mali talk with a native speaker?"}, "options": ["Every Sunday", "Every morning", "Once a year"], "answer": 0, "evidence": 0},
+      {"word": "idiom", "question": {"th": "สำนวนนี้แปลว่าอะไร", "en": "What does the idiom mean?"}, "options": ["Very sweet", "Very easy", "Very hungry"], "answer": 1, "evidence": 4},
+      {"word": "slang", "question": {"th": "มาลีสอนอะไรเขา", "en": "What did Mali teach him?"}, "options": ["A Thai song", "A French word", "Some Thai slang"], "answer": 2, "evidence": 6},
+      {"word": "pronunciation", "question": {"th": "การออกเสียงของเธอดีขึ้นบ่อยแค่ไหน", "en": "How often does her pronunciation get better?"}, "options": ["Every week", "Every year", "Once a month"], "answer": 0, "evidence": 7}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "fluent", "question": {"th": "ทำอย่างไรเราถึงจะพูดภาษาอังกฤษคล่อง", "en": "How can we become fluent in English?"}, "sample": {"en": "I think we can become fluent if we speak a little every day.", "th": "ฉันคิดว่าเราจะพูดคล่องได้ถ้าพูดวันละนิดทุกวัน", "thaiPhonetic": "ไอ ธิงค์ วี แคน บี-คัม ฟลู-เอิ่นท์ อิฟ วี สปีค อะ ลิ-เดิ้ล เอฟ-วรี เดย์"}},
+      {"word": "slang", "question": {"th": "เราควรเรียนคำสแลงในห้องเรียนไหม", "en": "Should we learn slang in class?"}, "sample": {"en": "I think slang is fun, but we should learn it from friends.", "th": "ฉันคิดว่าคำสแลงสนุก แต่เราควรเรียนจากเพื่อน", "thaiPhonetic": "ไอ ธิงค์ สแลง อิซ ฟัน บัท วี ชูด เลิร์น อิท ฟรัม เฟรนด์ส"}}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เธอใกล้จบด่านนี้แล้ว ตอนนี้เธอทำอะไรได้บ้าง และจะทำอะไรต่อ", "en": "You are almost at the end of this stage. What can you do now, and what is next?"},
+    "words": ["make-progress", "new-chapter"],
+    "sample": [
+      {"en": "I make progress every week.", "th": "ฉันพัฒนาขึ้นทุกสัปดาห์", "thaiPhonetic": "ไอ เมค พรา-เกรส เอฟ-วรี วีค"},
+      {"en": "Now I can tell a story in English.", "th": "ตอนนี้ฉันเล่าเรื่องเป็นภาษาอังกฤษได้", "thaiPhonetic": "นาว ไอ แคน เทล อะ สตอ-รี่ อิน อิง-กลิช"},
+      {"en": "I am ready for a new chapter.", "th": "ฉันพร้อมสำหรับบทใหม่แล้ว", "thaiPhonetic": "ไอ แอม เร็ด-ดี้ ฟอร์ อะ นู แชพ-เท่อร์"}
+    ]
+  }
+}

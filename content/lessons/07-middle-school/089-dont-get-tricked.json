@@ -1,0 +1,33 @@
+{
+  "slug": "089-dont-get-tricked",
+  "stage": 7,
+  "number": 89,
+  "kind": "lesson",
+  "title": {"th": "อย่าให้ใครหลอก", "en": "Don't get tricked"},
+  "situation": {"th": "ลีโอต่อราคานาฬิกาที่ตลาดนัดได้ถูกมาก แต่พอกลับบ้านก็เจอเรื่องแปลก", "en": "Leo gets a very cheap watch at the night market, but at home he sees something strange."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["genuine", "knockoff", "hidden-cost", "subscription", "consumer", "money-back-guarantee", "limited-edition", "value", "worthless", "haggle"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "listen-and-pick-scene", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "นาฬิกาถูกๆ ของลีโอ", "en": "Leo's Cheap Watch"},
+    "sentences": [
+      {"en": "Leo saw a gold watch at the night market.", "th": "ลีโอเห็นนาฬิกาสีทองที่ตลาดนัดกลางคืน", "thaiPhonetic": "ลี-โอ ซอ อะ โกลด์ วาช แอท เดอะ ไนท์ มาร์-เก็ท"},
+      {"en": "The seller said that it was genuine.", "th": "คนขายบอกว่าเป็นของแท้", "thaiPhonetic": "เดอะ เซล-เล่อร์ เซด แดท อิท วัซ เจ็น-ยู-อิน"},
+      {"en": "Leo likes to haggle, so he paid only two hundred baht.", "th": "ลีโอชอบต่อราคา เขาเลยจ่ายแค่สองร้อยบาท", "thaiPhonetic": "ลี-โอ ไลคส์ ทู แฮก-เกิ้ล โซ ฮี เพด โอน-ลี่ ทู ฮัน-เดร็ด บาท"},
+      {"en": "At home, he looked at the back of the watch.", "th": "ที่บ้านเขาดูด้านหลังของนาฬิกา", "thaiPhonetic": "แอท โฮม ฮี ลุคท์ แอท เดอะ แบ็ค อัฟ เดอะ วาช"},
+      {"en": "The letters in the name were wrong, so it was a knockoff!", "th": "ตัวอักษรในชื่อยี่ห้อผิด มันเลยเป็นของก๊อป", "thaiPhonetic": "เดอะ เล็ท-เท่อร์ส อิน เดอะ เนม เวอร์ รอง โซ อิท วัซ อะ นาค-ออฟ"},
+      {"en": "The next day, the watch stopped.", "th": "วันต่อมานาฬิกาก็หยุดเดิน", "thaiPhonetic": "เดอะ เน็กซ์ เดย์ เดอะ วาช สตาพท์"},
+      {"en": "There was no money-back guarantee, of course.", "th": "แน่นอนว่าไม่มีการรับประกันคืนเงิน", "thaiPhonetic": "แดร์ วัซ โน มัน-นี่-แบ็ค แก-เริน-ที อัฟ คอร์ส"},
+      {"en": "Leo thought that it was worthless.", "th": "ลีโอคิดว่ามันไม่มีค่าเลย", "thaiPhonetic": "ลี-โอ ธอท แดท อิท วัซ เวิร์ธ-เลิส"},
+      {"en": "But Grandpa said that the lesson had great value.", "th": "แต่คุณตาบอกว่าบทเรียนนี้มีค่ามาก", "thaiPhonetic": "บัท แกรน-ป้า เซด แดท เดอะ เล็ส-เซิ่น แฮด เกรท แวล-ยู"},
+      {"en": "And the watch is still right two times a day.", "th": "แถมนาฬิกาก็ยังบอกเวลาถูกวันละสองครั้ง", "thaiPhonetic": "แอนด์ เดอะ วาช อิซ สติล ไรท์ ทู ไทม์ส อะ เดย์"}
+    ],
+    "questions": [
+      {"word": "haggle", "question": {"th": "หลังต่อราคา ลีโอจ่ายเท่าไร", "en": "How much did Leo pay after he haggled?"}, "options": ["Twenty baht", "Two hundred baht", "One thousand baht"], "answer": 1, "evidence": 2},
+      {"word": "knockoff", "question": {"th": "ของก๊อปชิ้นนี้ผิดตรงไหน", "en": "What was wrong with the knockoff?"}, "options": ["It was too big", "It had no numbers", "The letters were wrong"], "answer": 2, "evidence": 4},
+      {"word": "worthless", "question": {"th": "ลีโอคิดอย่างไรกับนาฬิกา", "en": "What did Leo think about the watch?"}, "options": ["It was worthless", "It was beautiful", "It was funny"], "answer": 0, "evidence": 7},
+      {"word": "value", "question": {"th": "อะไรมีค่ามาก", "en": "What had great value?"}, "options": ["The watch", "The lesson", "The gold"], "answer": 1, "evidence": 8}
+    ]
+  }
+}

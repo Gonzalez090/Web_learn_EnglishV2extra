@@ -1,0 +1,32 @@
+{
+  "slug": "079-science-fiction-dreams",
+  "stage": 7,
+  "number": 79,
+  "kind": "lesson",
+  "title": {"th": "ฝันแบบไซไฟ", "en": "Science fiction dreams"},
+  "situation": {"th": "ลีโอแต่งเรื่องไซไฟส่งครู เรื่องของฮีโร่บนดาวอังคารที่ชอบของกิน", "en": "Leo writes a science fiction story for class about a hero on Mars who loves food."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["science-fiction", "cyborg", "teleport", "immortal", "futuristic", "colony", "jet-pack", "space-tourism", "utopia", "generation"],
+  "games": ["fill-in-the-blank", "listen-and-pick-scene", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ราชากับก๋วยเตี๋ยว", "en": "The King and the Noodles"},
+    "sentences": [
+      {"en": "Leo is writing a science fiction story for class.", "th": "ลีโอกำลังแต่งเรื่องไซไฟส่งครู", "thaiPhonetic": "ลี-โอ อิซ ไร-ทิ่ง อะ ไซ-เอินส์ ฟิค-ชั่น สตอ-รี่ ฟอร์ แคลส"},
+      {"en": "His hero, Zoe, lives in a colony on Mars.", "th": "ฮีโร่ของเขาชื่อโซอี้ อยู่ในอาณานิคมบนดาวอังคาร", "thaiPhonetic": "ฮิส ฮี-โร่ โซ-อี้ ลิฟว์ส อิน อะ คา-เลอะ-นี่ อาน มาร์ส"},
+      {"en": "She wears a futuristic red suit with a jet pack.", "th": "เธอใส่ชุดสีแดงล้ำยุคพร้อมเป้ไอพ่น", "thaiPhonetic": "ชี แวร์ส อะ ฟิว-เชอะ-ริส-ทิค เร็ด ซูท วิธ อะ เจ็ท แพ็ค"},
+      {"en": "One day, she meets an immortal king.", "th": "วันหนึ่งเธอเจอราชาที่เป็นอมตะ", "thaiPhonetic": "วัน เดย์ ชี มีทส์ แอน อิม-มอร์-เทิ่ล คิง"},
+      {"en": "The immortal king is a thousand years old, and he is very lonely.", "th": "ราชาอมตะอายุหนึ่งพันปีและเหงามาก", "thaiPhonetic": "ดิ อิม-มอร์-เทิ่ล คิง อิซ อะ เธา-เซิ่นด์ เยียร์ส โอลด์ แอนด์ ฮี อิซ เว-รี่ โลน-ลี่"},
+      {"en": "So they teleport to a noodle shop in Bangkok.", "th": "พวกเขาเลยวาร์ปไปร้านก๋วยเตี๋ยวในกรุงเทพฯ", "thaiPhonetic": "โซ เดย์ เท-เลอะ-พอร์ท ทู อะ นู-เดิ้ล ชาพ อิน แบง-คาค"},
+      {"en": "The king eats five bowls and smiles at last.", "th": "ราชากินไปห้าชามแล้วก็ยิ้มได้ในที่สุด", "thaiPhonetic": "เดอะ คิง อีทส์ ไฟว์ โบวล์ส แอนด์ สไมล์ส แอท แลสท์"},
+      {"en": "Leo's teacher loved the story.", "th": "ครูของลีโอชอบเรื่องนี้มาก", "thaiPhonetic": "ลี-โอส์ ที-เช่อร์ เลิฟด์ เดอะ สตอ-รี่"},
+      {"en": "But now the whole class is hungry.", "th": "แต่ตอนนี้ทั้งห้องหิวแล้ว", "thaiPhonetic": "บัท นาว เดอะ โฮล แคลส อิซ ฮัง-กรี้"}
+    ],
+    "questions": [
+      {"word": "colony", "question": {"th": "อาณานิคมของโซอี้อยู่ที่ไหน", "en": "Where is Zoe's colony?"}, "options": ["On the moon", "Under the sea", "On Mars"], "answer": 2, "evidence": 1},
+      {"word": "futuristic", "question": {"th": "ชุดล้ำยุคสีอะไร", "en": "What color is the futuristic suit?"}, "options": ["Red", "Blue", "Silver"], "answer": 0, "evidence": 2},
+      {"word": "immortal", "question": {"th": "ราชาอมตะอายุเท่าไร", "en": "How old is the immortal king?"}, "options": ["Fifty years old", "A thousand years old", "Nine years old"], "answer": 1, "evidence": 4},
+      {"word": "teleport", "question": {"th": "พวกเขาวาร์ปไปที่ไหน", "en": "Where do they teleport to?"}, "options": ["A big palace", "A school", "A noodle shop"], "answer": 2, "evidence": 5}
+    ]
+  }
+}

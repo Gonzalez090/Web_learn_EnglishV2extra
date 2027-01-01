@@ -1,0 +1,13 @@
+{
+  "slug": "100-review-my-goals",
+  "stage": 7,
+  "number": 100,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เป้าหมายและก้าวใหม่", "en": "Review: my goals and the next step"},
+  "situation": {"th": "วันสุดท้ายของเทอม ทุกคนเขียนจดหมายถึงตัวเองในอนาคต แล้วทบทวนคำเรื่องเป้าหมายและการเรียน", "en": "On the last day of term, everyone writes a letter to their future self and reviews words about goals and study."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["set-a-goal", "priority", "to-do-list", "plan-ahead", "stick-to", "obstacle", "overcome", "keep-going", "believe-in-myself", "opportunity", "comfort-zone", "confidence", "self-esteem", "take-risks", "go-for-it", "potential", "patience", "setback", "make-up-my-mind", "willpower", "career", "degree", "diploma", "campus", "dorm", "internship", "gap-year", "tuition", "essay", "professor", "make-progress", "fluent", "vocabulary", "pronunciation", "slang", "idiom", "native-speaker", "brush-up-on", "practice-makes-perfect", "new-chapter"],
+  "reviewOf": ["096-set-a-goal", "097-out-of-my-comfort-zone", "098-high-school-and-beyond", "099-ready-for-the-next-step"],
+  "games": ["read-and-pick-picture", "fill-in-the-blank", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

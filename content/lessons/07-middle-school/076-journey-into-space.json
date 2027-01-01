@@ -1,0 +1,42 @@
+{
+  "slug": "076-journey-into-space",
+  "stage": 7,
+  "number": 76,
+  "kind": "lesson",
+  "title": {"th": "เดินทางสู่อวกาศ", "en": "Journey into space"},
+  "situation": {"th": "แม็กซ์สร้างจรวดจากกล่องกระดาษ แล้วออกเดินทางไปดวงจันทร์ในห้องนั่งเล่น", "en": "Max builds a rocket from boxes and flies to the moon without leaving the living room."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["orbit", "solar-system", "blast-off", "mission", "outer-space", "zero-gravity", "shooting-star", "eclipse", "moon-landing", "surface"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "dictation", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ภารกิจดวงจันทร์ของแม็กซ์", "en": "Max's Moon Mission"},
+    "sentences": [
+      {"en": "Max built a rocket from two big boxes.", "th": "แม็กซ์สร้างจรวดจากกล่องใหญ่สองใบ", "thaiPhonetic": "แม็กซ์ บิลท์ อะ รา-เคิท ฟรัม ทู บิ๊ก บาก-ซิซ"},
+      {"en": "His mission was to land on the moon before dinner.", "th": "ภารกิจของเขาคือลงจอดบนดวงจันทร์ก่อนมื้อเย็น", "thaiPhonetic": "ฮิส มิช-ชั่น วัซ ทู แลนด์ อาน เดอะ มูน บิ-ฟอร์ ดิน-เน่อร์"},
+      {"en": "Lily counted to three, and the rocket was ready to blast off.", "th": "ลิลลี่นับถึงสาม แล้วจรวดก็พร้อมพุ่งทะยาน", "thaiPhonetic": "ลิล-ลี่ เคาน์-ทิด ทู ธรี แอนด์ เดอะ รา-เคิท วัซ เร็ด-ดี้ ทู แบลสท์ ออฟ"},
+      {"en": "Max closed his eyes and flew into outer space.", "th": "แม็กซ์หลับตาแล้วบินเข้าสู่อวกาศ", "thaiPhonetic": "แม็กซ์ โคลสด์ ฮิส อายส์ แอนด์ ฟลู อิน-ทู เอา-เท่อร์ สเปซ"},
+      {"en": "He jumped on the sofa to show zero gravity.", "th": "เขากระโดดบนโซฟาเพื่อแสดงสภาพไร้น้ำหนัก", "thaiPhonetic": "ฮี จัมพ์ท์ อาน เดอะ โซ-ฟา ทู โชว์ ซี-โร่ แกร-เวอะ-ที่"},
+      {"en": "The surface of the moon was Grandpa's gray blanket.", "th": "พื้นผิวดวงจันทร์คือผ้าห่มสีเทาของคุณตา", "thaiPhonetic": "เดอะ เซอร์-ฟิส อัฟ เดอะ มูน วัซ แกรน-ป้าส์ เกรย์ แบลง-คิท"},
+      {"en": "Suddenly, the moon moved!", "th": "ทันใดนั้นดวงจันทร์ก็ขยับ", "thaiPhonetic": "ซัด-เดิ้น-ลี่ เดอะ มูน มูฟด์"},
+      {"en": "Grandpa was under it, and he was not sleeping anymore.", "th": "คุณตาอยู่ข้างใต้ และไม่ได้หลับอีกแล้ว", "thaiPhonetic": "แกรน-ป้า วัซ อัน-เด้อร์ อิท แอนด์ ฮี วัซ นาท สลี-ปิ้ง เอ-นี่-มอร์"},
+      {"en": "Grandpa told Max about the first moon landing.", "th": "คุณตาเล่าเรื่องการลงจอดบนดวงจันทร์ครั้งแรกให้แม็กซ์ฟัง", "thaiPhonetic": "แกรน-ป้า โทลด์ แม็กซ์ อะ-เบาท์ เดอะ เฟิร์สท์ มูน แลน-ดิ้ง"},
+      {"en": "He watched it on TV when he was a boy.", "th": "คุณตาได้ดูทางทีวีตอนเป็นเด็ก", "thaiPhonetic": "ฮี วาชท์ อิท อาน ที-วี เว็น ฮี วัซ อะ บอย"}
+    ],
+    "questions": [
+      {"word": "mission", "question": {"th": "แม็กซ์อยากทำภารกิจให้เสร็จเมื่อไร", "en": "When did Max want to finish his mission?"}, "options": ["After school", "At midnight", "Before dinner"], "answer": 2, "evidence": 1},
+      {"word": "zero-gravity", "question": {"th": "แม็กซ์กระโดดบนอะไรเพื่อแสดงสภาพไร้น้ำหนัก", "en": "Where did Max jump to show zero gravity?"}, "options": ["On the bed", "On the sofa", "On the grass"], "answer": 1, "evidence": 4},
+      {"word": "surface", "question": {"th": "พื้นผิวดวงจันทร์คืออะไร", "en": "What was the surface of the moon?"}, "options": ["A gray blanket", "A white box", "The kitchen floor"], "answer": 0, "evidence": 5},
+      {"word": "moon-landing", "question": {"th": "ใครเล่าเรื่องการลงจอดบนดวงจันทร์ครั้งแรกให้แม็กซ์ฟัง", "en": "Who told Max about the first moon landing?"}, "options": ["Lily", "His teacher", "Grandpa"], "answer": 2, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "ลองนึกว่าเธอได้ไปอวกาศ เธอจะเห็นและทำอะไรบ้าง", "en": "Imagine a trip to outer space. What will you see and do?"},
+    "words": ["outer-space", "zero-gravity"],
+    "sample": [
+      {"en": "I am going to outer space with my best friend.", "th": "ฉันกำลังจะไปอวกาศกับเพื่อนสนิท", "thaiPhonetic": "ไอ แอม โก-อิ้ง ทู เอา-เท่อร์ สเปซ วิธ มาย เบสท์ เฟรนด์"},
+      {"en": "We will float in zero gravity and eat noodles.", "th": "เราจะลอยในสภาพไร้น้ำหนักและกินก๋วยเตี๋ยว", "thaiPhonetic": "วี วิล โฟลท อิน ซี-โร่ แกร-เวอะ-ที่ แอนด์ อีท นู-เดิ้ลส์"},
+      {"en": "I want to see the Earth from my window.", "th": "ฉันอยากเห็นโลกจากหน้าต่างของฉัน", "thaiPhonetic": "ไอ วานท์ ทู ซี ดิ เอิร์ธ ฟรัม มาย วิน-โดว์"}
+    ]
+  }
+}

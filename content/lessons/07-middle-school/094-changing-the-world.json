@@ -1,0 +1,33 @@
+{
+  "slug": "094-changing-the-world",
+  "stage": 7,
+  "number": 94,
+  "kind": "lesson",
+  "title": {"th": "เปลี่ยนโลกด้วยมือเรา", "en": "Changing the world"},
+  "situation": {"th": "ซาร่าเห็นเพื่อนมาโรงเรียนโดยไม่ได้กินข้าวเช้า เธอเลยเริ่มรณรงค์เรื่องอาหารเช้าฟรี", "en": "Sara sees students who come to school without breakfast, so she starts to ask for change."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["campaign", "petition", "human-rights", "poverty", "hunger", "refugee", "orphan", "justice", "nonprofit", "discrimination"],
+  "games": ["read-and-pick-picture", "memory-cards", "fill-in-the-blank", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "อาหารเช้าสำหรับทุกคน", "en": "Breakfast for Everyone"},
+    "sentences": [
+      {"en": "Sara came to our town as a refugee two years ago.", "th": "ซาร่ามาเมืองเราในฐานะผู้ลี้ภัยเมื่อสองปีก่อน", "thaiPhonetic": "แซ-ร่า เคม ทู อาวร์ ทาวน์ แอซ อะ เรฟ-ฟิว-จี ทู เยียร์ส อะ-โก"},
+      {"en": "Her father works for a nonprofit that gives food to families.", "th": "พ่อของเธอทำงานให้องค์กรไม่แสวงหากำไรที่แจกอาหารให้ครอบครัวต่างๆ", "thaiPhonetic": "เฮอร์ ฟา-เธ่อร์ เวิร์คส์ ฟอร์ อะ นาน-พรา-ฟิท แดท กิฟส์ ฟูด ทู แฟม-มะ-ลี่ส์"},
+      {"en": "Sara knows that hunger makes it hard to learn.", "th": "ซาร่ารู้ว่าความหิวทำให้เรียนยาก", "thaiPhonetic": "แซ-ร่า โนวส์ แดท ฮัง-เก้อร์ เมคส์ อิท ฮาร์ด ทู เลิร์น"},
+      {"en": "Some of her classmates never ate in the morning.", "th": "เพื่อนร่วมห้องบางคนไม่เคยได้กินตอนเช้า", "thaiPhonetic": "ซัม อัฟ เฮอร์ แคลส-เมทส์ เน-เว่อร์ เอท อิน เดอะ มอร์-นิ่ง"},
+      {"en": "So she started a campaign for free breakfast.", "th": "เธอเลยเริ่มรณรงค์เรื่องอาหารเช้าฟรี", "thaiPhonetic": "โซ ชี สตาร์-ทิด อะ แคม-เพน ฟอร์ ฟรี เบร็ค-ฟัสท์"},
+      {"en": "Her petition had nine names on the first day.", "th": "วันแรกการล่ารายชื่อของเธอได้เก้าชื่อ", "thaiPhonetic": "เฮอร์ เพอะ-ทิช-ชั่น แฮด ไนน์ เนมส์ อาน เดอะ เฟิร์สท์ เดย์"},
+      {"en": "After one month, it had two thousand.", "th": "ผ่านไปหนึ่งเดือนก็ได้สองพันชื่อ", "thaiPhonetic": "แอฟ-เท่อร์ วัน มันธ์ อิท แฮด ทู เธา-เซิ่นด์"},
+      {"en": "Now every student can eat before class.", "th": "ตอนนี้นักเรียนทุกคนได้กินก่อนเข้าเรียน", "thaiPhonetic": "นาว เอฟ-วรี สตู-เดิ้นท์ แคน อีท บิ-ฟอร์ แคลส"},
+      {"en": "Sara says that food is one of our human rights.", "th": "ซาร่าบอกว่าอาหารเป็นหนึ่งในสิทธิมนุษยชนของเรา", "thaiPhonetic": "แซ-ร่า เซส แดท ฟูด อิซ วัน อัฟ อาวร์ ฮิว-เมิ่น ไรท์ส"},
+      {"en": "She also says that the eggs need more salt.", "th": "เธอยังบอกด้วยว่าไข่ต้องใส่เกลือเพิ่ม", "thaiPhonetic": "ชี ออล-โซ เซส แดท ดิ เอ็กส์ นีด มอร์ ซอลท์"}
+    ],
+    "questions": [
+      {"word": "nonprofit", "question": {"th": "องค์กรไม่แสวงหากำไรให้อะไรกับครอบครัวต่างๆ", "en": "What does the nonprofit give to families?"}, "options": ["Toys", "Houses", "Food"], "answer": 2, "evidence": 1},
+      {"word": "campaign", "question": {"th": "ซาร่ารณรงค์เรื่องอะไร", "en": "What was Sara's campaign for?"}, "options": ["A new gym", "Free breakfast", "Longer holidays"], "answer": 1, "evidence": 4},
+      {"word": "petition", "question": {"th": "วันแรกได้รายชื่อกี่ชื่อ", "en": "How many names did the petition have on the first day?"}, "options": ["Nine", "Two thousand", "Fifty"], "answer": 0, "evidence": 5},
+      {"word": "human-rights", "question": {"th": "ซาร่าพูดถึงสิทธิมนุษยชนว่าอย่างไร", "en": "What does Sara say about human rights?"}, "options": ["Only adults have them", "Eggs are not important", "Food is one of them"], "answer": 2, "evidence": 8}
+    ]
+  }
+}

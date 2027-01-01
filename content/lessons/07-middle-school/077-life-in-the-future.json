@@ -1,0 +1,38 @@
+{
+  "slug": "077-life-in-the-future",
+  "stage": 7,
+  "number": 77,
+  "kind": "lesson",
+  "title": {"th": "ชีวิตในอนาคต", "en": "Life in the future"},
+  "situation": {"th": "ลุงเบนย้ายเข้าห้องที่สั่งงานด้วยเสียงได้ แต่บ้านดันฟังเขาร้องเพลงผิดไป", "en": "Uncle Ben moves into a home that listens to his voice, but it does not understand his singing."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["in-the-future", "probably", "definitely", "impossible", "someday", "no-longer", "time-machine", "smart-home", "high-tech", "invisible"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "mini-role-play", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "บ้านที่คอยฟัง", "en": "The House That Listened"},
+    "sentences": [
+      {"en": "Uncle Ben moved into a high-tech apartment last month.", "th": "เดือนที่แล้วลุงเบนย้ายเข้าอพาร์ตเมนต์สุดไฮเทค", "thaiPhonetic": "อัง-เคิ่ล เบน มูฟด์ อิน-ทู อะ ไฮ-เทค อะ-พาร์ท-เม้นท์ แลสท์ มันธ์"},
+      {"en": "It is a smart home, so it listens to his voice.", "th": "มันเป็นบ้านอัจฉริยะ เลยคอยฟังเสียงของลุง", "thaiPhonetic": "อิท อิซ อะ สมาร์ท โฮม โซ อิท ลิ-เซิ่นส์ ทู ฮิส วอยซ์"},
+      {"en": "The lights turn on when he says good morning.", "th": "ไฟเปิดเองเมื่อลุงพูดว่าอรุณสวัสดิ์", "thaiPhonetic": "เดอะ ไลท์ส เทิร์น อาน เว็น ฮี เซส กู๊ด มอร์-นิ่ง"},
+      {"en": "He no longer needs a key for the front door.", "th": "ลุงไม่ต้องใช้กุญแจเปิดประตูหน้าอีกต่อไป", "thaiPhonetic": "ฮี โน ลอง-เก้อร์ นีดส์ อะ คี ฟอร์ เดอะ ฟรันท์ ดอร์"},
+      {"en": "One night, he sang very loudly in the shower.", "th": "คืนหนึ่งลุงร้องเพลงเสียงดังมากตอนอาบน้ำ", "thaiPhonetic": "วัน ไนท์ ฮี แซง เว-รี่ เลาด์-ลี่ อิน เดอะ ชาว-เว่อร์"},
+      {"en": "The house thought that he needed help.", "th": "บ้านคิดว่าลุงต้องการความช่วยเหลือ", "thaiPhonetic": "เดอะ เฮาส์ ธอท แดท ฮี นีด-ดิด เฮลพ์"},
+      {"en": "Ten minutes later, three firefighters were at the door.", "th": "สิบนาทีต่อมา นักดับเพลิงสามคนก็มาอยู่หน้าประตู", "thaiPhonetic": "เท็น มิ-นิทส์ เล-เด้อร์ ธรี ไฟ-เออร์-ไฟ-เด้อร์ส เวอร์ แอท เดอะ ดอร์"},
+      {"en": "Uncle Ben wanted to be invisible.", "th": "ลุงเบนอยากล่องหนไปเลย", "thaiPhonetic": "อัง-เคิ่ล เบน วาน-ทิด ทู บี อิน-วิ-เซอะ-เบิ้ล"},
+      {"en": "In the future, he will definitely sing in the car.", "th": "ในอนาคตลุงจะไปร้องเพลงในรถแน่นอน", "thaiPhonetic": "อิน เดอะ ฟิว-เช่อร์ ฮี วิล เดฟ-เฟอะ-นิท-ลี่ ซิง อิน เดอะ คาร์"}
+    ],
+    "questions": [
+      {"word": "high-tech", "question": {"th": "ลุงเบนย้ายเข้าอพาร์ตเมนต์ไฮเทคเมื่อไร", "en": "When did Uncle Ben move into his high-tech apartment?"}, "options": ["Last year", "Last month", "Two weeks ago"], "answer": 1, "evidence": 0},
+      {"word": "smart-home", "question": {"th": "บ้านอัจฉริยะคอยฟังอะไร", "en": "What does the smart home listen to?"}, "options": ["The radio", "The neighbors", "His voice"], "answer": 2, "evidence": 1},
+      {"word": "no-longer", "question": {"th": "ลุงไม่ต้องใช้อะไรอีกต่อไป", "en": "What does he no longer need?"}, "options": ["A key", "A phone", "A bed"], "answer": 0, "evidence": 3},
+      {"word": "in-the-future", "question": {"th": "ในอนาคตลุงจะร้องเพลงที่ไหน", "en": "Where will he sing in the future?"}, "options": ["In the kitchen", "In the car", "At work"], "answer": 1, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "time-machine", "question": {"th": "ถ้ามีเครื่องย้อนเวลา เธอจะไปที่ไหน", "en": "Where would you go in a time machine?"}, "sample": {"en": "I would love to use a time machine to meet my grandma as a child.", "th": "ฉันอยากใช้เครื่องย้อนเวลาไปเจอคุณยายตอนเด็ก", "thaiPhonetic": "ไอ วูด เลิฟ ทู ยูส อะ ไทม์ มะ-ชีน ทู มีท มาย แกรน-ม่า แอซ อะ ไชลด์"}},
+      {"word": "in-the-future", "question": {"th": "ในอนาคตหุ่นยนต์จะทำงานแทนเราทั้งหมดไหม", "en": "Will robots do all our work in the future?"}, "sample": {"en": "I think robots will help us in the future, but people will still work.", "th": "ฉันคิดว่าในอนาคตหุ่นยนต์จะช่วยเรา แต่คนก็ยังทำงานอยู่", "thaiPhonetic": "ไอ ธิงค์ โร-บาทส์ วิล เฮลพ์ อัส อิน เดอะ ฟิว-เช่อร์ บัท พี-เพิ่ล วิล สติล เวิร์ค"}}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "085-review-history-and-culture",
+  "stage": 7,
+  "number": 85,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ประวัติศาสตร์และวัฒนธรรม", "en": "Review: history and culture"},
+  "situation": {"th": "โรงเรียนจัดวันย้อนเวลา ทุกคนแต่งตัวเป็นคนสมัยก่อน แล้วทบทวนคำประวัติศาสตร์และวัฒนธรรม", "en": "The school has a back-in-time day, and everyone dresses up and reviews words about history and culture."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ancient", "pharaoh", "empire", "warrior", "pyramid", "emperor", "mummy", "tomb", "century", "civilization", "traditional", "cuisine", "symbol", "ancestor", "superstition", "bad-luck", "wedding", "folktale", "pass-down", "etiquette", "war", "soldier", "battle", "weapon", "shield", "gladiator", "victory", "samurai", "invade", "independence", "heritage", "religion", "artifact", "kingdom", "stone-age", "cave-painting", "diversity", "tribe", "mother-tongue", "date-back-to"],
+  "reviewOf": ["081-the-ancient-world", "082-cultures-around-the-world", "083-times-of-war", "084-treasures-of-the-past"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

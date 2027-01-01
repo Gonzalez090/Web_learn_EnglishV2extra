@@ -1,0 +1,32 @@
+{
+  "slug": "088-big-money-words",
+  "stage": 7,
+  "number": 88,
+  "kind": "lesson",
+  "title": {"th": "คำศัพท์การเงินขั้นสูง", "en": "Big money words"},
+  "situation": {"th": "คุณนายคิมอยากเปิดร้านก๋วยเตี๋ยว เลยต้องคิดเรื่องเงินกู้และเงินสำรอง", "en": "Mrs. Kim wants to open a noodle shop, so she has to think about the bank and her savings."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["loan", "invest", "interest-rate", "financial", "emergency-fund", "cost-an-arm-and-a-leg", "save-for-a-rainy-day", "pay-off", "penny", "luxury"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ร้านก๋วยเตี๋ยวของคุณนายคิม", "en": "Mrs. Kim's Noodle Shop"},
+    "sentences": [
+      {"en": "Mrs. Kim wanted to open a noodle shop.", "th": "คุณนายคิมอยากเปิดร้านก๋วยเตี๋ยว", "thaiPhonetic": "มิส-ซิซ คิม วาน-ทิด ทู โอ-เพิ่น อะ นู-เดิ้ล ชาพ"},
+      {"en": "But a new kitchen can cost an arm and a leg.", "th": "แต่ครัวใหม่แพงหูฉี่", "thaiPhonetic": "บัท อะ นู คิ-เชิ่น แคน คอสท์ แอน อาร์ม แอนด์ อะ เลก"},
+      {"en": "The bank gave her a loan with a low interest rate.", "th": "ธนาคารให้เงินกู้กับเธอในอัตราดอกเบี้ยต่ำ", "thaiPhonetic": "เดอะ แบงค์ เกฟ เฮอร์ อะ โลน วิธ อะ โลว์ อิน-เทรสท์ เรท"},
+      {"en": "In the first month, only five people came.", "th": "เดือนแรกมีลูกค้ามาแค่ห้าคน", "thaiPhonetic": "อิน เดอะ เฟิร์สท์ มันธ์ โอน-ลี่ ไฟว์ พี-เพิ่ล เคม"},
+      {"en": "She used her emergency fund to pay the rent.", "th": "เธอใช้เงินสำรองฉุกเฉินจ่ายค่าเช่า", "thaiPhonetic": "ชี ยูสด์ เฮอร์ อิ-เมอร์-เจิ้น-ซี่ ฟันด์ ทู เพย์ เดอะ เร็นท์"},
+      {"en": "Then a famous singer tried her soup.", "th": "แล้วนักร้องดังก็มาลองซุปของเธอ", "thaiPhonetic": "เด็น อะ เฟ-เมิส ซิง-เงอร์ ทรายด์ เฮอร์ ซูพ"},
+      {"en": "The next day, there was a long line outside.", "th": "วันต่อมามีคนต่อแถวยาวหน้าร้าน", "thaiPhonetic": "เดอะ เน็กซ์ เดย์ แดร์ วัซ อะ ลอง ไลน์ เอาท์-ไซด์"},
+      {"en": "After two years, she paid off the loan.", "th": "ผ่านไปสองปี เธอจ่ายหนี้เงินกู้จนหมด", "thaiPhonetic": "แอฟ-เท่อร์ ทู เยียร์ส ชี เพด ออฟ เดอะ โลน"},
+      {"en": "Now her only luxury is a nap after lunch.", "th": "ตอนนี้ความหรูหราอย่างเดียวของเธอคืองีบหลังมื้อเที่ยง", "thaiPhonetic": "นาว เฮอร์ โอน-ลี่ ลัค-เชอะ-รี่ อิซ อะ แนพ แอฟ-เท่อร์ ลันช์"}
+    ],
+    "questions": [
+      {"word": "loan", "question": {"th": "ใครให้เงินกู้คุณนายคิม", "en": "Who gave Mrs. Kim a loan?"}, "options": ["Her sister", "A rich friend", "The bank"], "answer": 2, "evidence": 2},
+      {"word": "emergency-fund", "question": {"th": "เธอใช้เงินสำรองฉุกเฉินจ่ายค่าอะไร", "en": "What did she pay with her emergency fund?"}, "options": ["A holiday", "The rent", "A new car"], "answer": 1, "evidence": 4},
+      {"word": "pay-off", "question": {"th": "เธอจ่ายหนี้หมดเมื่อไร", "en": "When did she pay off the loan?"}, "options": ["After two years", "After five years", "After one month"], "answer": 0, "evidence": 7},
+      {"word": "luxury", "question": {"th": "ความหรูหราอย่างเดียวของเธอคืออะไร", "en": "What is her only luxury?"}, "options": ["A gold watch", "A big house", "A nap after lunch"], "answer": 2, "evidence": 8}
+    ]
+  }
+}

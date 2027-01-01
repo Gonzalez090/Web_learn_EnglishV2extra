@@ -1,0 +1,41 @@
+{
+  "slug": "081-the-ancient-world",
+  "stage": 7,
+  "number": 81,
+  "kind": "lesson",
+  "title": {"th": "โลกยุคโบราณ", "en": "The ancient world"},
+  "situation": {"th": "ทั้งห้องไปพิพิธภัณฑ์อียิปต์ แล้วได้ยินเสียงแปลกๆ ในห้องมัมมี่", "en": "The class visits an Egypt museum and hears a strange sound in the mummy room."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ancient", "pharaoh", "empire", "warrior", "pyramid", "emperor", "mummy", "tomb", "century", "civilization"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "answer-the-question", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เสียงในห้องมัมมี่", "en": "A Sound in the Mummy Room"},
+    "sentences": [
+      {"en": "Our class visited a museum about ancient Egypt.", "th": "ห้องเราไปพิพิธภัณฑ์เรื่องอียิปต์โบราณ", "thaiPhonetic": "อาวร์ แคลส วิซ-ซิ-ทิด อะ มิว-เซียม อะ-เบาท์ เอน-เชิ่นท์ อี-จิพท์"},
+      {"en": "It was a great civilization, and there was so much to see.", "th": "มันเป็นอารยธรรมที่ยิ่งใหญ่ และมีของให้ดูเยอะมาก", "thaiPhonetic": "อิท วัซ อะ เกรท ซิ-เวอะ-เลอะ-เซ-ชั่น แอนด์ แดร์ วัซ โซ มัช ทู ซี"},
+      {"en": "We saw the gold mask of a young pharaoh.", "th": "เราเห็นหน้ากากทองของฟาโรห์หนุ่ม", "thaiPhonetic": "วี ซอ เดอะ โกลด์ แมสก์ อัฟ อะ ยัง แฟ-โร่"},
+      {"en": "The next room looked like a dark tomb.", "th": "ห้องต่อไปดูเหมือนสุสานมืดๆ", "thaiPhonetic": "เดอะ เน็กซ์ รูม ลุคท์ ไลค์ อะ ดาร์ค ทูม"},
+      {"en": "There was a mummy in a glass box.", "th": "มีมัมมี่อยู่ในกล่องแก้ว", "thaiPhonetic": "แดร์ วัซ อะ มัม-มี่ อิน อะ แกลส บากซ์"},
+      {"en": "Then we heard a long, low sound.", "th": "แล้วเราก็ได้ยินเสียงต่ำๆ ยาวๆ", "thaiPhonetic": "เด็น วี เฮิร์ด อะ ลอง โลว์ ซาวนด์"},
+      {"en": "Max said the mummy was hungry, and everybody ran.", "th": "แม็กซ์บอกว่ามัมมี่หิว ทุกคนเลยวิ่งหนี", "thaiPhonetic": "แม็กซ์ เซด เดอะ มัม-มี่ วัซ ฮัง-กรี้ แอนด์ เอฟ-วรี-บา-ดี้ แรน"},
+      {"en": "But a guard was asleep behind the model of a pyramid.", "th": "แต่ที่จริงยามหลับอยู่หลังแบบจำลองพีระมิด", "thaiPhonetic": "บัท อะ การ์ด วัซ อะ-สลีพ บิ-ไฮนด์ เดอะ มา-เดิ้ล อัฟ อะ พิ-เรอะ-มิด"},
+      {"en": "He said sorry and gave us free tickets.", "th": "เขาขอโทษแล้วให้ตั๋วฟรีกับเรา", "thaiPhonetic": "ฮี เซด ซา-รี่ แอนด์ เกฟ อัส ฟรี ทิค-เก็ทส์"}
+    ],
+    "questions": [
+      {"word": "pharaoh", "question": {"th": "หน้ากากของฟาโรห์หนุ่มทำจากอะไร", "en": "What was the young pharaoh's mask made of?"}, "options": ["Gold", "Silver", "Wood"], "answer": 0, "evidence": 2},
+      {"word": "tomb", "question": {"th": "อะไรดูเหมือนสุสาน", "en": "What looked like a tomb?"}, "options": ["The school bus", "The next room", "The gift shop"], "answer": 1, "evidence": 3},
+      {"word": "mummy", "question": {"th": "มัมมี่อยู่ที่ไหน", "en": "Where was the mummy?"}, "options": ["On a long table", "Under the floor", "In a glass box"], "answer": 2, "evidence": 4},
+      {"word": "pyramid", "question": {"th": "ใครอยู่หลังแบบจำลองพีระมิด", "en": "Who was behind the model of a pyramid?"}, "options": ["A guard", "A teacher", "A cat"], "answer": 0, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เธอเจอสุสานเก่า ข้างในมีอะไร เขียนเป็นเรื่องสั้นๆ", "en": "You find an old tomb. What is inside? Write a short story."},
+    "words": ["ancient", "tomb"],
+    "sample": [
+      {"en": "I found an ancient door under my school.", "th": "ฉันเจอประตูโบราณใต้โรงเรียน", "thaiPhonetic": "ไอ ฟาวนด์ แอน เอน-เชิ่นท์ ดอร์ อัน-เด้อร์ มาย สคูล"},
+      {"en": "Behind it was the tomb of a king.", "th": "ข้างหลังเป็นสุสานของราชา", "thaiPhonetic": "บิ-ไฮนด์ อิท วัซ เดอะ ทูม อัฟ อะ คิง"},
+      {"en": "There was a lot of gold and one very old sandwich.", "th": "มีทองเยอะแยะ กับแซนด์วิชเก่ามากหนึ่งชิ้น", "thaiPhonetic": "แดร์ วัซ อะ ลาท อัฟ โกลด์ แอนด์ วัน เว-รี่ โอลด์ แซน-วิช"}
+    ]
+  }
+}

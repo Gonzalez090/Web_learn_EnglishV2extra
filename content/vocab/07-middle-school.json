@@ -6821,7 +6821,7 @@
       "searchQuery": "man training hard gym effort",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["feelings", "look-alike-strong"]
+      "tags": ["feelings", "look-alike-strong", "fill-clash-self"]
     },
     {
       "id": "cool-down",
@@ -9125,7 +9125,7 @@
       "searchQuery": "students holding environment posters",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["actions", "look-alike-sign"]
+      "tags": ["actions", "look-alike-sign", "fill-clash-brave-act"]
     },
     {
       "id": "make-a-difference",
@@ -9143,7 +9143,7 @@
       "searchQuery": "volunteers picking up trash together",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["actions", "look-alike-give-help"]
+      "tags": ["actions", "look-alike-give-help", "fill-clash-brave-act"]
     },
     {
       "id": "in-the-wild",
@@ -13841,7 +13841,7 @@
       "searchQuery": "confident girl mirror",
       "stage": 7,
       "lesson": "096-set-a-goal",
-      "tags": ["feelings", "look-alike-mirror"]
+      "tags": ["feelings", "look-alike-mirror", "fill-clash-self"]
     },
     {
       "id": "opportunity",
@@ -13931,7 +13931,7 @@
       "searchQuery": "man on edge of cliff",
       "stage": 7,
       "lesson": "097-out-of-my-comfort-zone",
-      "tags": ["actions", "look-alike-hill", "fill-clash-be-brave"]
+      "tags": ["actions", "look-alike-hill", "fill-clash-be-brave", "fill-clash-brave-act"]
     },
     {
       "id": "go-for-it",

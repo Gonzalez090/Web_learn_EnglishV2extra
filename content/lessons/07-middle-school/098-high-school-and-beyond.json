@@ -1,0 +1,32 @@
+{
+  "slug": "098-high-school-and-beyond",
+  "stage": 7,
+  "number": 98,
+  "kind": "lesson",
+  "title": {"th": "มัธยมปลายและก้าวต่อไป", "en": "High school and beyond"},
+  "situation": {"th": "ลิลลี่กับแม็กซ์ไปเที่ยวมหาวิทยาลัยของพี่เคท และได้ลองนั่งเรียนในห้องจริง", "en": "Lily and Max visit their cousin Kate at her university and sit in a real class."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["career", "degree", "diploma", "campus", "dorm", "internship", "gap-year", "tuition", "essay", "professor"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene"],
+  "listening": {
+    "title": {"th": "หนึ่งวันในมหาวิทยาลัย", "en": "A Day at the University"},
+    "sentences": [
+      {"en": "Our cousin Kate is studying for a degree in science.", "th": "พี่เคทลูกพี่ลูกน้องของเรากำลังเรียนปริญญาด้านวิทยาศาสตร์", "thaiPhonetic": "อาวร์ คัซ-เซิ่น เคท อิซ สตัด-ดี้-อิ้ง ฟอร์ อะ ดิ-กรี อิน ไซ-เอินส์"},
+      {"en": "The campus was so big that we rode bikes.", "th": "มหาวิทยาลัยกว้างมากจนเราต้องปั่นจักรยาน", "thaiPhonetic": "เดอะ แคม-เพิส วัซ โซ บิ๊ก แดท วี โรด ไบคส์"},
+      {"en": "Her dorm room was smaller than our kitchen.", "th": "ห้องพักในหอของพี่เขาเล็กกว่าครัวบ้านเรา", "thaiPhonetic": "เฮอร์ ดอร์ม รูม วัซ สมอล-เล่อร์ แดน อาวร์ คิ-เชิ่น"},
+      {"en": "She works in a cafe to pay her tuition.", "th": "พี่เขาทำงานในร้านกาแฟเพื่อจ่ายค่าเล่าเรียน", "thaiPhonetic": "ชี เวิร์คส์ อิน อะ แค-เฟ ทู เพย์ เฮอร์ ทู-อิช-ชั่น"},
+      {"en": "We even sat in a real class.", "th": "เรายังได้นั่งเรียนในห้องจริงด้วย", "thaiPhonetic": "วี อี-เวิ่น แซท อิน อะ เรียล แคลส"},
+      {"en": "The professor asked a question about the moon.", "th": "อาจารย์ถามคำถามเรื่องดวงจันทร์", "thaiPhonetic": "เดอะ เพรอะ-เฟส-เซ่อร์ แอสก์ท อะ เควส-ชั่น อะ-เบาท์ เดอะ มูน"},
+      {"en": "Only Max put up his hand, and he was right!", "th": "มีแค่แม็กซ์ที่ยกมือ และเขาตอบถูก", "thaiPhonetic": "โอน-ลี่ แม็กซ์ พุท อัพ ฮิส แฮนด์ แอนด์ ฮี วัซ ไรท์"},
+      {"en": "The professor told him to come back in ten years.", "th": "อาจารย์บอกให้เขากลับมาใหม่ในอีกสิบปี", "thaiPhonetic": "เดอะ เพรอะ-เฟส-เซ่อร์ โทลด์ ฮิม ทู คัม แบ็ค อิน เท็น เยียร์ส"},
+      {"en": "Max is already looking for a bike.", "th": "ตอนนี้แม็กซ์เริ่มหาจักรยานแล้ว", "thaiPhonetic": "แม็กซ์ อิซ ออล-เร-ดี้ ลุค-กิ้ง ฟอร์ อะ ไบค์"}
+    ],
+    "questions": [
+      {"word": "degree", "question": {"th": "พี่เคทเรียนปริญญาด้านอะไร", "en": "What is Kate's degree in?"}, "options": ["Music", "Science", "Art"], "answer": 1, "evidence": 0},
+      {"word": "campus", "question": {"th": "พวกเขาเดินทางในมหาวิทยาลัยอย่างไร", "en": "How did they get around the campus?"}, "options": ["They rode bikes", "They took a bus", "They walked"], "answer": 0, "evidence": 1},
+      {"word": "tuition", "question": {"th": "พี่เคททำงานที่ไหนเพื่อจ่ายค่าเล่าเรียน", "en": "Where does Kate work to pay her tuition?"}, "options": ["In a library", "At a hotel", "In a cafe"], "answer": 2, "evidence": 3},
+      {"word": "professor", "question": {"th": "อาจารย์ถามเรื่องอะไร", "en": "What did the professor ask about?"}, "options": ["The sea", "The moon", "Dinosaurs"], "answer": 1, "evidence": 5}
+    ]
+  }
+}

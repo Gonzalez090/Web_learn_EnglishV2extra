@@ -1,0 +1,39 @@
+{
+  "slug": "097-out-of-my-comfort-zone",
+  "stage": 7,
+  "number": 97,
+  "kind": "lesson",
+  "title": {"th": "ออกจากพื้นที่ปลอดภัย", "en": "Out of my comfort zone"},
+  "situation": {"th": "ลิลลี่ชอบร้องเพลงแต่ร้องแค่ในห้องตัวเอง จนครูดนตรีชวนขึ้นเวที", "en": "Lily loves to sing but only in her room, until her music teacher asks her to go on stage."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["comfort-zone", "confidence", "self-esteem", "take-risks", "go-for-it", "potential", "patience", "setback", "make-up-my-mind", "willpower"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "mini-role-play", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เพลงสำคัญของลิลลี่", "en": "Lily's Big Song"},
+    "sentences": [
+      {"en": "Lily loves to sing, but only in her room.", "th": "ลิลลี่ชอบร้องเพลง แต่ร้องแค่ในห้องตัวเอง", "thaiPhonetic": "ลิล-ลี่ เลิฟส์ ทู ซิง บัท โอน-ลี่ อิน เฮอร์ รูม"},
+      {"en": "A singing contest was far out of her comfort zone.", "th": "การประกวดร้องเพลงอยู่นอกพื้นที่ปลอดภัยของเธอไปไกล", "thaiPhonetic": "อะ ซิง-กิ้ง คาน-เทสท์ วัซ ฟาร์ เอาท์ อัฟ เฮอร์ คัม-เฟิร์ท โซน"},
+      {"en": "But her music teacher saw her potential.", "th": "แต่ครูดนตรีเห็นศักยภาพของเธอ", "thaiPhonetic": "บัท เฮอร์ มิว-สิค ที-เช่อร์ ซอ เฮอร์ เพอะ-เทน-เชิ่ล"},
+      {"en": "Lily thought about it for a week.", "th": "ลิลลี่คิดอยู่หนึ่งสัปดาห์", "thaiPhonetic": "ลิล-ลี่ ธอท อะ-เบาท์ อิท ฟอร์ อะ วีค"},
+      {"en": "Grandma told her to go for it.", "th": "คุณยายบอกให้เธอลุยเลย", "thaiPhonetic": "แกรน-ม่า โทลด์ เฮอร์ ทู โก ฟอร์ อิท"},
+      {"en": "On the big day, there was a small setback.", "th": "พอถึงวันสำคัญก็มีอุปสรรคเล็กน้อย", "thaiPhonetic": "อาน เดอะ บิ๊ก เดย์ แดร์ วัซ อะ สมอล เซ็ท-แบ็ค"},
+      {"en": "The music stopped in the middle of her song.", "th": "ดนตรีหยุดกลางเพลงของเธอ", "thaiPhonetic": "เดอะ มิว-สิค สตาพท์ อิน เดอะ มิด-เดิ้ล อัฟ เฮอร์ ซอง"},
+      {"en": "Lily smiled and kept singing with confidence.", "th": "ลิลลี่ยิ้มแล้วร้องต่อด้วยความมั่นใจ", "thaiPhonetic": "ลิล-ลี่ สไมล์ด์ แอนด์ เค็พท์ ซิง-กิ้ง วิธ คาน-ฟิ-เดิ้นส์"},
+      {"en": "Soon, the whole room was singing with her.", "th": "ไม่นานคนทั้งห้องก็ร้องไปกับเธอ", "thaiPhonetic": "ซูน เดอะ โฮล รูม วัซ ซิง-กิ้ง วิธ เฮอร์"},
+      {"en": "She did not win, but she wants to do it again.", "th": "เธอไม่ชนะ แต่เธออยากทำอีก", "thaiPhonetic": "ชี ดิด นาท วิน บัท ชี วานท์ส ทู ดู อิท อะ-เกน"}
+    ],
+    "questions": [
+      {"word": "comfort-zone", "question": {"th": "อะไรอยู่นอกพื้นที่ปลอดภัยของลิลลี่", "en": "What was out of Lily's comfort zone?"}, "options": ["A math test", "A long trip", "A singing contest"], "answer": 2, "evidence": 1},
+      {"word": "potential", "question": {"th": "ใครเห็นศักยภาพของลิลลี่", "en": "Who saw Lily's potential?"}, "options": ["Her music teacher", "Her neighbor", "A famous actor"], "answer": 0, "evidence": 2},
+      {"word": "go-for-it", "question": {"th": "ใครบอกให้เธอลุยเลย", "en": "Who told her to go for it?"}, "options": ["Max", "Grandma", "Her best friend"], "answer": 1, "evidence": 4},
+      {"word": "confidence", "question": {"th": "ลิลลี่ทำอะไรด้วยความมั่นใจ", "en": "What did Lily do with confidence?"}, "options": ["She ran away", "She started to cry", "She kept singing"], "answer": 2, "evidence": 7}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "take-risks", "question": {"th": "การกล้าเสี่ยงเป็นเรื่องดีไหม", "en": "Is it good to take risks?"}, "sample": {"en": "I think we should take risks sometimes because that is how we learn.", "th": "ฉันคิดว่าบางครั้งเราควรกล้าเสี่ยง เพราะเราเรียนรู้จากสิ่งนั้น", "thaiPhonetic": "ไอ ธิงค์ วี ชูด เทค ริสค์ส ซัม-ไทม์ส บี-คอส แดท อิซ ฮาว วี เลิร์น"}},
+      {"word": "comfort-zone", "question": {"th": "อะไรอยู่นอกพื้นที่ปลอดภัยของเธอ", "en": "What is out of your comfort zone?"}, "sample": {"en": "I feel that dancing in public is out of my comfort zone.", "th": "ฉันรู้สึกว่าการเต้นต่อหน้าคนเยอะๆ อยู่นอกพื้นที่ปลอดภัยของฉัน", "thaiPhonetic": "ไอ ฟีล แดท แดน-ซิ่ง อิน พับ-ลิค อิซ เอาท์ อัฟ มาย คัม-เฟิร์ท โซน"}}
+    ]
+  }
+}

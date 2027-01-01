@@ -1,0 +1,38 @@
+{
+  "slug": "093-everyone-matters",
+  "stage": 7,
+  "number": 93,
+  "kind": "lesson",
+  "title": {"th": "ทุกคนสำคัญ", "en": "Everyone matters"},
+  "situation": {"th": "มีอานั่งรถเข็นและเข้าห้องสมุดไม่ได้เพราะมีบันได โนอาห์เลยชวนเพื่อนๆ ช่วยกัน", "en": "Mia uses a wheelchair and can't get into the library, so Noah asks the class to help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["blind", "deaf", "disabled", "accessible", "include", "equal", "speak-up", "local-hero", "selfless", "side-by-side"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "บันไดสามขั้น", "en": "Three Small Steps"},
+    "sentences": [
+      {"en": "Mia uses a wheelchair, and she is the fastest girl in our class.", "th": "มีอานั่งรถเข็น และเธอเป็นเด็กผู้หญิงที่เร็วที่สุดในห้องเรา", "thaiPhonetic": "มี-อา ยู-ซิซ อะ วีล-แชร์ แอนด์ ชี อิซ เดอะ แฟส-เทสท์ เกิร์ล อิน อาวร์ แคลส"},
+      {"en": "But our library was not accessible because it had three steps.", "th": "แต่มีอาเข้าห้องสมุดของเราไม่ได้ เพราะมีบันไดสามขั้น", "thaiPhonetic": "บัท อาวร์ ไล-เบร-รี่ วัซ นาท แอค-เซ-เซอะ-เบิ้ล บี-คอส อิท แฮด ธรี สเต็พส์"},
+      {"en": "Noah wanted to include everyone, so he decided to speak up.", "th": "โนอาห์อยากให้ทุกคนมีส่วนร่วม เขาเลยกล้าพูดออกมา", "thaiPhonetic": "โน-อาห์ วาน-ทิด ทู อิน-คลูด เอฟ-วรี-วัน โซ ฮี ดิ-ไซ-ดิด ทู สปีค อัพ"},
+      {"en": "The school had no money for a ramp.", "th": "โรงเรียนไม่มีเงินทำทางลาด", "thaiPhonetic": "เดอะ สคูล แฮด โน มัน-นี่ ฟอร์ อะ แรมพ์"},
+      {"en": "So we worked side by side for two weekends.", "th": "พวกเราเลยช่วยกันทำเคียงข้างกันสองสุดสัปดาห์", "thaiPhonetic": "โซ วี เวิร์คท์ ไซด์ บาย ไซด์ ฟอร์ ทู วีค-เอ็นดส์"},
+      {"en": "We built a strong ramp out of wood.", "th": "เราสร้างทางลาดไม้ที่แข็งแรง", "thaiPhonetic": "วี บิลท์ อะ สตรอง แรมพ์ เอาท์ อัฟ วูด"},
+      {"en": "Mia went up first and told us to hurry.", "th": "มีอาขึ้นไปคนแรกแล้วบอกให้เรารีบตามมา", "thaiPhonetic": "มี-อา เว็นท์ อัพ เฟิร์สท์ แอนด์ โทลด์ อัส ทู เฮอ-รี่"},
+      {"en": "Now disabled visitors come from all over town.", "th": "ตอนนี้ผู้พิการมาใช้ห้องสมุดจากทั่วเมือง", "thaiPhonetic": "นาว ดิส-เซ-เบิ้ลด์ วิซ-ซิ-เท่อร์ส คัม ฟรัม ออล โอ-เว่อร์ ทาวน์"},
+      {"en": "Noah is our local hero, but he still can't beat Mia.", "th": "โนอาห์เป็นฮีโร่ของชุมชน แต่เขายังเอาชนะมีอาไม่ได้", "thaiPhonetic": "โน-อาห์ อิซ อาวร์ โล-เคิ่ล ฮี-โร่ บัท ฮี สติล แคนท์ บีท มี-อา"}
+    ],
+    "questions": [
+      {"word": "accessible", "question": {"th": "ทำไมห้องสมุดจึงเข้าถึงได้ยาก", "en": "Why was the library not accessible?"}, "options": ["It had three steps", "It was too dark", "It was closed"], "answer": 0, "evidence": 1},
+      {"word": "include", "question": {"th": "โนอาห์อยากให้ใครมีส่วนร่วม", "en": "Who did Noah want to include?"}, "options": ["Only boys", "Everyone", "His brother"], "answer": 1, "evidence": 2},
+      {"word": "side-by-side", "question": {"th": "พวกเขาช่วยกันทำนานแค่ไหน", "en": "How long did they work side by side?"}, "options": ["One hour", "Three months", "Two weekends"], "answer": 2, "evidence": 4},
+      {"word": "local-hero", "question": {"th": "ใครเป็นฮีโร่ของชุมชน", "en": "Who is the local hero?"}, "options": ["Noah", "The teacher", "Leo"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "equal", "question": {"th": "เราทำให้โรงเรียนเท่าเทียมกันมากขึ้นได้อย่างไร", "en": "How can we make school more equal?"}, "sample": {"en": "I think school is more equal when everyone can join every game.", "th": "ฉันคิดว่าโรงเรียนจะเท่าเทียมขึ้นเมื่อทุกคนเล่นได้ทุกเกม", "thaiPhonetic": "ไอ ธิงค์ สคูล อิซ มอร์ อี-เควิ่ล เว็น เอฟ-วรี-วัน แคน จอยน์ เอฟ-วรี เกม"}},
+      {"word": "speak-up", "question": {"th": "เวลามีเรื่องไม่ถูกต้อง การกล้าพูดยากไหม", "en": "Is it hard to speak up when something is wrong?"}, "sample": {"en": "I think it is hard to speak up, but it helps other people.", "th": "ฉันคิดว่าการกล้าพูดยาก แต่มันช่วยคนอื่นได้", "thaiPhonetic": "ไอ ธิงค์ อิท อิซ ฮาร์ด ทู สปีค อัพ บัท อิท เฮลพ์ส อัด-เธ่อร์ พี-เพิ่ล"}}
+    ]
+  }
+}

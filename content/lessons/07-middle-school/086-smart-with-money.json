@@ -1,0 +1,39 @@
+{
+  "slug": "086-smart-with-money",
+  "stage": 7,
+  "number": 86,
+  "kind": "lesson",
+  "title": {"th": "ใช้เงินอย่างฉลาด", "en": "Smart with money"},
+  "situation": {"th": "แม็กซ์เงินหมดทุกกลางสัปดาห์ คุณยายเลยให้ขวดโหลสามใบมาฝึกแบ่งเงิน", "en": "Max has no money left by the middle of each week, so Grandma gives him three jars to help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["save-up", "income", "expense", "debt", "pay-back", "broke", "wealthy", "millionaire", "set-aside", "fortune"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "mini-role-play", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ขวดโหลสามใบ", "en": "Three Jars"},
+    "sentences": [
+      {"en": "Max was always broke by Wednesday.", "th": "แม็กซ์ถังแตกทุกวันพุธ", "thaiPhonetic": "แม็กซ์ วัซ ออล-เวย์ส โบรค บาย เว้นส์-เดย์"},
+      {"en": "He also had a debt of sixty baht to his sister.", "th": "เขายังเป็นหนี้พี่สาวหกสิบบาทด้วย", "thaiPhonetic": "ฮี ออล-โซ แฮด อะ เด็ท อัฟ ซิกซ์-ตี้ บาท ทู ฮิส ซิส-เติ่ร์"},
+      {"en": "So Grandma gave him three empty jars.", "th": "คุณยายเลยให้ขวดโหลเปล่าสามใบ", "thaiPhonetic": "โซ แกรน-ม่า เกฟ ฮิม ธรี เอ็มพ์-ตี้ จาร์ส"},
+      {"en": "The first jar was for things he needed.", "th": "ใบแรกสำหรับของที่จำเป็น", "thaiPhonetic": "เดอะ เฟิร์สท์ จาร์ วัซ ฟอร์ ธิงส์ ฮี นีด-ดิด"},
+      {"en": "The second jar was for fun.", "th": "ใบที่สองไว้ใช้สนุก", "thaiPhonetic": "เดอะ เซ็ค-เคิ่นด์ จาร์ วัซ ฟอร์ ฟัน"},
+      {"en": "The last one was to save up for a skateboard.", "th": "ใบสุดท้ายไว้เก็บเงินซื้อสเกตบอร์ด", "thaiPhonetic": "เดอะ แลสท์ วัน วัซ ทู เซฟ อัพ ฟอร์ อะ สเกท-บอร์ด"},
+      {"en": "Every Monday, he set aside twenty baht.", "th": "ทุกวันจันทร์เขากันเงินไว้ยี่สิบบาท", "thaiPhonetic": "เอฟ-วรี มัน-เดย์ ฮี เซ็ท อะ-ไซด์ ทเวน-ตี้ บาท"},
+      {"en": "First, he paid back his sister.", "th": "อย่างแรก เขาคืนเงินพี่สาว", "thaiPhonetic": "เฟิร์สท์ ฮี เพด แบ็ค ฮิส ซิส-เติ่ร์"},
+      {"en": "After a year, he bought the skateboard with his own money.", "th": "ผ่านไปหนึ่งปี เขาซื้อสเกตบอร์ดด้วยเงินตัวเอง", "thaiPhonetic": "แอฟ-เท่อร์ อะ เยียร์ ฮี บอท เดอะ สเกท-บอร์ด วิธ ฮิส โอน มัน-นี่"},
+      {"en": "Now his sister wants to borrow money from him!", "th": "ตอนนี้พี่สาวอยากยืมเงินเขาแทน", "thaiPhonetic": "นาว ฮิส ซิส-เติ่ร์ วานท์ส ทู บา-โร่ว มัน-นี่ ฟรัม ฮิม"}
+    ],
+    "questions": [
+      {"word": "debt", "question": {"th": "แม็กซ์เป็นหนี้เท่าไร", "en": "How much was Max's debt?"}, "options": ["Six baht", "Sixty baht", "Two hundred baht"], "answer": 1, "evidence": 1},
+      {"word": "save-up", "question": {"th": "แม็กซ์เก็บเงินซื้ออะไร", "en": "What did Max save up for?"}, "options": ["A skateboard", "A new phone", "A trip"], "answer": 0, "evidence": 5},
+      {"word": "set-aside", "question": {"th": "เขากันเงินไว้เมื่อไร", "en": "When did he set aside some money?"}, "options": ["Every night", "Once a year", "Every Monday"], "answer": 2, "evidence": 6},
+      {"word": "pay-back", "question": {"th": "เขาคืนเงินใครก่อน", "en": "Who did he pay back first?"}, "options": ["His teacher", "His sister", "His uncle"], "answer": 1, "evidence": 7}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "wealthy", "question": {"th": "คนรวยมีความสุขเสมอไหม", "en": "Are wealthy people always happy?"}, "sample": {"en": "I don't think wealthy people are always happy because money can't buy friends.", "th": "ฉันไม่คิดว่าคนรวยมีความสุขเสมอไป เพราะเงินซื้อเพื่อนไม่ได้", "thaiPhonetic": "ไอ โดนท์ ธิงค์ เวล-ธี่ พี-เพิ่ล อาร์ ออล-เวย์ส แฮป-ปี้ บี-คอส มัน-นี่ แคนท์ บาย เฟรนด์ส"}},
+      {"word": "save-up", "question": {"th": "เธออยากเก็บเงินเพื่ออะไร", "en": "What do you want to save up for?"}, "sample": {"en": "I would love to save up for a trip to Japan with my family.", "th": "ฉันอยากเก็บเงินไปเที่ยวญี่ปุ่นกับครอบครัว", "thaiPhonetic": "ไอ วูด เลิฟ ทู เซฟ อัพ ฟอร์ อะ ทริป ทู เจอะ-แพน วิธ มาย แฟม-มะ-ลี่"}}
+    ]
+  }
+}

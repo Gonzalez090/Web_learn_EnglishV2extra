@@ -1,0 +1,32 @@
+{
+  "slug": "084-treasures-of-the-past",
+  "stage": 7,
+  "number": 84,
+  "kind": "lesson",
+  "title": {"th": "สมบัติจากอดีต", "en": "Treasures of the past"},
+  "situation": {"th": "มาลีกับลุงเบนหลบฝนเข้าไปในถ้ำ แล้วเจอภาพวาดเก่าแก่บนผนัง", "en": "Mali and Uncle Ben hide from the rain in a cave and find very old pictures on the wall."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["heritage", "religion", "artifact", "kingdom", "stone-age", "cave-painting", "diversity", "tribe", "mother-tongue", "date-back-to"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene"],
+  "listening": {
+    "title": {"th": "มือเล็กๆ สีแดง", "en": "The Little Red Hand"},
+    "sentences": [
+      {"en": "Mali and Uncle Ben were walking near a small village.", "th": "มาลีกับลุงเบนกำลังเดินอยู่ใกล้หมู่บ้านเล็กๆ", "thaiPhonetic": "มา-ลี แอนด์ อัง-เคิ่ล เบน เวอร์ วอล์ค-กิ้ง เนียร์ อะ สมอล วิล-ลิจ"},
+      {"en": "It started to rain, so they ran into a cave.", "th": "ฝนเริ่มตก พวกเขาเลยวิ่งเข้าไปในถ้ำ", "thaiPhonetic": "อิท สตาร์-ทิด ทู เรน โซ เดย์ แรน อิน-ทู อะ เคฟว์"},
+      {"en": "Mali turned on her light and saw a cave painting.", "th": "มาลีเปิดไฟแล้วเห็นภาพเขียนในถ้ำ", "thaiPhonetic": "มา-ลี เทิร์นด์ อาน เฮอร์ ไลท์ แอนด์ ซอ อะ เคฟว์ เพน-ติ้ง"},
+      {"en": "There were red hands and a big fish on the wall.", "th": "บนผนังมีรูปมือสีแดงกับปลาตัวใหญ่", "thaiPhonetic": "แดร์ เวอร์ เร็ด แฮนด์ส แอนด์ อะ บิ๊ก ฟิช อาน เดอะ วอลล์"},
+      {"en": "A scientist said that they date back to the Stone Age.", "th": "นักวิทยาศาสตร์บอกว่ามันมีมาตั้งแต่ยุคหิน", "thaiPhonetic": "อะ ไซ-เอ็น-ทิสท์ เซด แดท เดย์ เดท แบ็ค ทู เดอะ สโตน เอจ"},
+      {"en": "The cave is part of the village's heritage.", "th": "ถ้ำนี้เป็นส่วนหนึ่งของมรดกของหมู่บ้าน", "thaiPhonetic": "เดอะ เคฟว์ อิซ พาร์ท อัฟ เดอะ วิล-ลิจ-จิซ เฮ-เรอะ-ทิจ"},
+      {"en": "Now every artifact from there is in a small museum.", "th": "ตอนนี้โบราณวัตถุทุกชิ้นจากที่นั่นอยู่ในพิพิธภัณฑ์เล็กๆ", "thaiPhonetic": "นาว เอฟ-วรี อาร์-เทอะ-แฟคท์ ฟรัม แดร์ อิซ อิน อะ สมอล มิว-เซียม"},
+      {"en": "Mali's favorite picture is a tiny red hand near the floor.", "th": "ภาพที่มาลีชอบที่สุดคือมือสีแดงเล็กจิ๋วใกล้พื้น", "thaiPhonetic": "มา-ลีส์ เฟ-เว่อ-ริท พิค-เช่อร์ อิซ อะ ไท-นี่ เร็ด แฮนด์ เนียร์ เดอะ ฟลอร์"},
+      {"en": "A child made it thousands of years ago.", "th": "เด็กคนหนึ่งทำมันไว้เมื่อหลายพันปีก่อน", "thaiPhonetic": "อะ ไชลด์ เมด อิท เธา-เซิ่นด์ส อัฟ เยียร์ส อะ-โก"}
+    ],
+    "questions": [
+      {"word": "cave-painting", "question": {"th": "ในภาพเขียนถ้ำมีอะไร", "en": "What was in the cave painting?"}, "options": ["Red hands and a fish", "Two black horses", "A king and a boat"], "answer": 0, "evidence": 3},
+      {"word": "date-back-to", "question": {"th": "ภาพเหล่านี้มีมาตั้งแต่สมัยไหน", "en": "What time do they date back to?"}, "options": ["The last century", "The time of pharaohs", "The Stone Age"], "answer": 2, "evidence": 4},
+      {"word": "heritage", "question": {"th": "ถ้ำเป็นมรดกของใคร", "en": "Whose heritage is the cave part of?"}, "options": ["The king's", "The village's", "Uncle Ben's"], "answer": 1, "evidence": 5},
+      {"word": "artifact", "question": {"th": "ตอนนี้โบราณวัตถุทุกชิ้นอยู่ที่ไหน", "en": "Where is every artifact now?"}, "options": ["In a small museum", "In Mali's bag", "At a school"], "answer": 0, "evidence": 6}
+    ]
+  }
+}

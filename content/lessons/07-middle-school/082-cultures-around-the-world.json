@@ -1,0 +1,39 @@
+{
+  "slug": "082-cultures-around-the-world",
+  "stage": 7,
+  "number": 82,
+  "kind": "lesson",
+  "title": {"th": "วัฒนธรรมรอบโลก", "en": "Cultures around the world"},
+  "situation": {"th": "ฝนตกกลางงานแต่งงาน ป้ากลัวว่าจะโชคร้าย แต่คุณยายชาวอิตาลีกลับดีใจ", "en": "It rains at a wedding, and one aunt worries about it, but a grandmother from Italy is happy."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["traditional", "cuisine", "symbol", "ancestor", "superstition", "bad-luck", "wedding", "folktale", "pass-down", "etiquette"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "sentence-order", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ฝนตกในงานแต่ง", "en": "Rain at the Wedding"},
+    "sentences": [
+      {"en": "My cousin's wedding was last Saturday.", "th": "งานแต่งงานของลูกพี่ลูกน้องฉันคือวันเสาร์ที่แล้ว", "thaiPhonetic": "มาย คัซ-เซิ่นส์ เว็ด-ดิ้ง วัซ แลสท์ แซท-เท่อร์-เดย์"},
+      {"en": "She wore a traditional Thai dress made of gold silk.", "th": "เธอใส่ชุดไทยดั้งเดิมที่ทำจากผ้าไหมสีทอง", "thaiPhonetic": "ชี วอร์ อะ ทระ-ดิ-ชั่น-เนิ่ล ไท เดรส เมด อัฟ โกลด์ ซิลค์"},
+      {"en": "Her husband is from Italy, so we had food from both countries.", "th": "สามีของเธอมาจากอิตาลี เราเลยมีอาหารจากทั้งสองประเทศ", "thaiPhonetic": "เฮอร์ ฮัซ-เบินด์ อิซ ฟรัม อิ-เทอะ-ลี่ โซ วี แฮด ฟูด ฟรัม โบธ คัน-ทรี่ส์"},
+      {"en": "In the afternoon, it started to rain.", "th": "ตอนบ่ายฝนเริ่มตก", "thaiPhonetic": "อิน ดิ แอฟ-เท่อร์-นูน อิท สตาร์-ทิด ทู เรน"},
+      {"en": "My aunt was afraid that rain was bad luck.", "th": "ป้าของฉันกลัวว่าฝนจะเป็นโชคร้าย", "thaiPhonetic": "มาย แอนท์ วัซ อะ-เฟรด แดท เรน วัซ แบด ลัค"},
+      {"en": "But his grandmother was very happy.", "th": "แต่คุณยายของเขาดีใจมาก", "thaiPhonetic": "บัท ฮิส แกรน-มา-เธ่อร์ วัซ เว-รี่ แฮป-ปี้"},
+      {"en": "In Italy, rain on that day is a symbol of good luck.", "th": "ที่อิตาลี ฝนในวันนั้นเป็นสัญลักษณ์ของโชคดี", "thaiPhonetic": "อิน อิ-เทอะ-ลี่ เรน อาน แดท เดย์ อิซ อะ ซิม-เบิ้ล อัฟ กู๊ด ลัค"},
+      {"en": "My aunt laughed about her old superstition.", "th": "ป้าหัวเราะความเชื่อโชคลางเก่าๆ ของตัวเอง", "thaiPhonetic": "มาย แอนท์ แลฟท์ อะ-เบาท์ เฮอร์ โอลด์ ซู-เพอร์-สติ-ชั่น"},
+      {"en": "Then everyone danced in the rain.", "th": "แล้วทุกคนก็เต้นรำกลางสายฝน", "thaiPhonetic": "เด็น เอฟ-วรี-วัน แดนซ์ท์ อิน เดอะ เรน"},
+      {"en": "Now we have a new story to pass down.", "th": "ตอนนี้เรามีเรื่องใหม่ไว้เล่าต่อรุ่นลูกหลานแล้ว", "thaiPhonetic": "นาว วี แฮฟ อะ นู สตอ-รี่ ทู แพส ดาวน์"}
+    ],
+    "questions": [
+      {"word": "traditional", "question": {"th": "ชุดดั้งเดิมทำจากอะไร", "en": "What was the traditional dress made of?"}, "options": ["White cotton", "Blue paper", "Gold silk"], "answer": 2, "evidence": 1},
+      {"word": "bad-luck", "question": {"th": "ป้าคิดว่าอะไรเป็นโชคร้าย", "en": "What did the aunt think was bad luck?"}, "options": ["Snow", "Rain", "A black cat"], "answer": 1, "evidence": 4},
+      {"word": "symbol", "question": {"th": "ที่อิตาลีฝนเป็นสัญลักษณ์ของอะไร", "en": "What is rain a symbol of in Italy?"}, "options": ["Good luck", "Hard work", "A long trip"], "answer": 0, "evidence": 6},
+      {"word": "pass-down", "question": {"th": "ตอนนี้ครอบครัวมีอะไรส่งต่อให้ลูกหลาน", "en": "What can the family pass down now?"}, "options": ["A gold ring", "A family recipe", "A new story"], "answer": 2, "evidence": 9}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "cuisine", "question": {"th": "เธอชอบอาหารชาติไหนที่สุด", "en": "Which cuisine do you like best?"}, "sample": {"en": "I like Thai cuisine best because it is spicy and sweet.", "th": "ฉันชอบอาหารไทยที่สุด เพราะทั้งเผ็ดทั้งหวาน", "thaiPhonetic": "ไอ ไลค์ ไท ควิ-ซีน เบสท์ บี-คอส อิท อิซ สไป-ซี่ แอนด์ สวีท"}},
+      {"word": "superstition", "question": {"th": "เธอเชื่อโชคลางเรื่องไหนบ้างไหม", "en": "Do you believe in any superstition?"}, "sample": {"en": "I don't think any superstition is true, but the stories are fun.", "th": "ฉันไม่คิดว่าความเชื่อโชคลางเป็นจริง แต่เรื่องเล่าก็สนุกดี", "thaiPhonetic": "ไอ โดนท์ ธิงค์ เอ-นี่ ซู-เพอร์-สติ-ชั่น อิซ ทรู บัท เดอะ สตอ-รี่ส์ อาร์ ฟัน"}}
+    ]
+  }
+}

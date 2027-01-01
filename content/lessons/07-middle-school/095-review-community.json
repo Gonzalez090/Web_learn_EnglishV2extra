@@ -1,0 +1,13 @@
+{
+  "slug": "095-review-community",
+  "stage": 7,
+  "number": 95,
+  "kind": "review",
+  "title": {"th": "ทบทวน: ชุมชนและการช่วยเหลือ", "en": "Review: community and helping"},
+  "situation": {"th": "ทั้งโรงเรียนออกไปทำความสะอาดชุมชนหนึ่งวัน แล้วทบทวนคำเรื่องอาสา เพื่อนบ้าน และความเท่าเทียม", "en": "The whole school cleans up the town for a day and reviews words about helping, neighbors and fairness."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["fundraiser", "homeless", "community", "in-need", "sign-up", "pitch-in", "elderly", "hand-out", "spare-time", "appreciate", "neighborhood", "newcomer", "look-after", "thoughtful", "team-up", "contribute", "duty", "yard-sale", "make-my-day", "set-up", "blind", "deaf", "disabled", "accessible", "include", "equal", "speak-up", "local-hero", "selfless", "side-by-side", "campaign", "petition", "human-rights", "poverty", "hunger", "refugee", "orphan", "justice", "nonprofit", "discrimination"],
+  "reviewOf": ["091-helping-hands", "092-a-kinder-neighborhood", "093-everyone-matters", "094-changing-the-world"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "fill-in-the-blank", "listen-and-pick-scene", "sound-memory", "tap-the-picture"]
+}

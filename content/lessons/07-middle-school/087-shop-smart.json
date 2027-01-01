@@ -1,0 +1,39 @@
+{
+  "slug": "087-shop-smart",
+  "stage": 7,
+  "number": 87,
+  "kind": "lesson",
+  "title": {"th": "ช้อปอย่างฉลาด", "en": "Shop smart"},
+  "situation": {"th": "พ่อออกไปซื้อนม แต่กลับมาพร้อมเครื่องปิ้งขนมปังพูดได้", "en": "Dad goes out for milk but comes home with a toaster that can talk."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["rip-off", "good-deal", "brand-new", "out-of-stock", "on-sale", "shop-around", "impulse-buy", "quantity", "free-trial", "reasonable"],
+  "games": ["answer-the-question", "mini-role-play", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เครื่องปิ้งขนมปังพูดได้", "en": "The Talking Toaster"},
+    "sentences": [
+      {"en": "Dad went to the store to buy some milk.", "th": "พ่อไปร้านเพื่อซื้อนม", "thaiPhonetic": "แดด เว็นท์ ทู เดอะ สตอร์ ทู บาย ซัม มิลค์"},
+      {"en": "He came home with a talking toaster.", "th": "แต่กลับบ้านมาพร้อมเครื่องปิ้งขนมปังพูดได้", "thaiPhonetic": "ฮี เคม โฮม วิธ อะ ทอล์ค-กิ้ง โทส-เท่อร์"},
+      {"en": "The toaster was on sale, and it was an impulse buy.", "th": "เครื่องปิ้งลดราคา พ่อเลยซื้อตามใจอยาก", "thaiPhonetic": "เดอะ โทส-เท่อร์ วัซ อาน เซล แอนด์ อิท วัซ แอน อิม-พัลส์ บาย"},
+      {"en": "Dad said that it was a good deal.", "th": "พ่อบอกว่ามันคุ้มมาก", "thaiPhonetic": "แดด เซด แดท อิท วัซ อะ กู๊ด ดีล"},
+      {"en": "But two other stores had it for half the price.", "th": "แต่อีกสองร้านขายถูกกว่าครึ่งหนึ่ง", "thaiPhonetic": "บัท ทู อัด-เธ่อร์ สตอร์ส แฮด อิท ฟอร์ แฮฟ เดอะ ไพรซ์"},
+      {"en": "Mom called it a rip-off.", "th": "แม่บอกว่านี่มันโก่งราคาชัดๆ", "thaiPhonetic": "มาม คอลด์ อิท อะ ริพ-ออฟ"},
+      {"en": "Then the brand-new toaster started to sing at four in the morning.", "th": "แล้วเครื่องปิ้งใหม่เอี่ยมก็เริ่มร้องเพลงตอนตีสี่", "thaiPhonetic": "เด็น เดอะ แบรนด์-นู โทส-เท่อร์ สตาร์-ทิด ทู ซิง แอท ฟอร์ อิน เดอะ มอร์-นิ่ง"},
+      {"en": "Dad took it back to the store.", "th": "พ่อเอามันไปคืนร้าน", "thaiPhonetic": "แดด ทุค อิท แบ็ค ทู เดอะ สตอร์"},
+      {"en": "Next time, he will shop around first.", "th": "คราวหน้าพ่อจะเดินเทียบราคาก่อน", "thaiPhonetic": "เน็กซ์ ไทม์ ฮี วิล ชาพ อะ-ราวนด์ เฟิร์สท์"},
+      {"en": "And we still have no milk.", "th": "ส่วนเราก็ยังไม่มีนมอยู่ดี", "thaiPhonetic": "แอนด์ วี สติล แฮฟ โน มิลค์"}
+    ],
+    "questions": [
+      {"word": "impulse-buy", "question": {"th": "พ่อซื้ออะไรมาตามใจอยาก", "en": "What was Dad's impulse buy?"}, "options": ["The toaster", "The milk", "A lamp"], "answer": 0, "evidence": 2},
+      {"word": "good-deal", "question": {"th": "พ่อพูดถึงเครื่องปิ้งขนมปังว่าอย่างไร", "en": "What did Dad say about the toaster?"}, "options": ["It was too loud", "It was a good deal", "It was very old"], "answer": 1, "evidence": 3},
+      {"word": "brand-new", "question": {"th": "เครื่องปิ้งใหม่เอี่ยมเริ่มร้องเพลงตอนไหน", "en": "When did the brand-new toaster start to sing?"}, "options": ["At lunch", "After dinner", "At four in the morning"], "answer": 2, "evidence": 6},
+      {"word": "shop-around", "question": {"th": "คราวหน้าพ่อจะทำอะไร", "en": "What will Dad do next time?"}, "options": ["Shop around first", "Buy two toasters", "Stay at home"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "free-trial", "question": {"th": "การทดลองใช้ฟรีเป็นความคิดที่ดีไหม", "en": "Is a free trial a good idea?"}, "sample": {"en": "I think a free trial is a good idea because you can test it first.", "th": "ฉันคิดว่าการทดลองใช้ฟรีเป็นความคิดที่ดี เพราะได้ลองก่อน", "thaiPhonetic": "ไอ ธิงค์ อะ ฟรี ทราย-เอิ่ล อิซ อะ กู๊ด ไอ-เดีย บี-คอส ยู แคน เทสท์ อิท เฟิร์สท์"}},
+      {"word": "on-sale", "question": {"th": "เราควรซื้อของแค่เพราะลดราคาไหม", "en": "Should we buy things just because they are on sale?"}, "sample": {"en": "I don't think we should buy things just because they are on sale.", "th": "ฉันไม่คิดว่าเราควรซื้อของแค่เพราะลดราคา", "thaiPhonetic": "ไอ โดนท์ ธิงค์ วี ชูด บาย ธิงส์ จัสท์ บี-คอส เดย์ อาร์ อาน เซล"}}
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "096-set-a-goal",
+  "stage": 7,
+  "number": 96,
+  "kind": "lesson",
+  "title": {"th": "ตั้งเป้าหมาย", "en": "Set a goal"},
+  "situation": {"th": "ลีโออยากว่ายน้ำข้ามทะเลสาบให้ได้ แต่เขากลัวน้ำลึก", "en": "Leo wants to swim across the lake, but he is afraid of deep water."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["set-a-goal", "priority", "to-do-list", "plan-ahead", "stick-to", "obstacle", "overcome", "keep-going", "believe-in-myself", "opportunity"],
+  "games": ["answer-the-question", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "dictation", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ข้ามทะเลสาบ", "en": "Across the Lake"},
+    "sentences": [
+      {"en": "In January, Leo set a goal to swim across the lake.", "th": "เดือนมกราคม ลีโอตั้งเป้าหมายว่าจะว่ายน้ำข้ามทะเลสาบ", "thaiPhonetic": "อิน แจน-ยู-เอ-รี่ ลี-โอ เซ็ท อะ โกล ทู สวิม อะ-ครอส เดอะ เลค"},
+      {"en": "His biggest obstacle was deep water.", "th": "อุปสรรคใหญ่ที่สุดของเขาคือน้ำลึก", "thaiPhonetic": "ฮิส บิ๊ก-เกสท์ อาบ-สตะ-เคิ่ล วัซ ดีพ วอ-เด้อร์"},
+      {"en": "He put swimming at the top of his to-do list.", "th": "เขาใส่การว่ายน้ำไว้บนสุดของรายการสิ่งที่ต้องทำ", "thaiPhonetic": "ฮี พุท สวิม-มิ่ง แอท เดอะ ทาพ อัฟ ฮิส ทู-ดู ลิสท์"},
+      {"en": "Every Tuesday, he practiced with his dad.", "th": "ทุกวันอังคารเขาซ้อมกับพ่อ", "thaiPhonetic": "เอฟ-วรี ทิวส์-เดย์ ฮี แพร็ค-ทิสท์ วิธ ฮิส แดด"},
+      {"en": "In March, he was tired and wanted to stop.", "th": "พอถึงเดือนมีนาคม เขาเหนื่อยและอยากเลิก", "thaiPhonetic": "อิน มาร์ช ฮี วัซ ไท-เอิร์ด แอนด์ วาน-ทิด ทู สตาพ"},
+      {"en": "His dad told him to keep going.", "th": "พ่อบอกให้เขาไปต่อ", "thaiPhonetic": "ฮิส แดด โทลด์ ฮิม ทู คีพ โก-อิ้ง"},
+      {"en": "Leo stuck to his plan, and his fear got smaller.", "th": "ลีโอทำตามแผนต่อไป แล้วความกลัวก็เล็กลง", "thaiPhonetic": "ลี-โอ สตัค ทู ฮิส แพลน แอนด์ ฮิส เฟียร์ กาท สมอล-เล่อร์"},
+      {"en": "In July, he swam across the lake in twenty minutes!", "th": "เดือนกรกฎาคม เขาว่ายข้ามทะเลสาบได้ในยี่สิบนาที", "thaiPhonetic": "อิน จู-ไล ฮี สแวม อะ-ครอส เดอะ เลค อิน ทเวน-ตี้ มิ-นิทส์"},
+      {"en": "Then he had a new goal, to get back home.", "th": "แล้วเขาก็มีเป้าหมายใหม่ คือหาทางกลับบ้าน", "thaiPhonetic": "เด็น ฮี แฮด อะ นู โกล ทู เก็ท แบ็ค โฮม"}
+    ],
+    "questions": [
+      {"word": "set-a-goal", "question": {"th": "ลีโอตั้งเป้าหมายเมื่อไร", "en": "When did Leo set a goal?"}, "options": ["In January", "In March", "On his birthday"], "answer": 0, "evidence": 0},
+      {"word": "obstacle", "question": {"th": "อุปสรรคใหญ่ที่สุดของเขาคืออะไร", "en": "What was his biggest obstacle?"}, "options": ["Cold weather", "Old shoes", "Deep water"], "answer": 2, "evidence": 1},
+      {"word": "keep-going", "question": {"th": "ใครบอกให้เขาไปต่อ", "en": "Who told him to keep going?"}, "options": ["His coach", "His dad", "His sister"], "answer": 1, "evidence": 5},
+      {"word": "stick-to", "question": {"th": "พอลีโอทำตามแผน เกิดอะไรขึ้น", "en": "What happened when Leo stuck to his plan?"}, "options": ["His fear got smaller", "He lost his bag", "He hurt his foot"], "answer": 0, "evidence": 6}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องเป้าหมายปีนี้ของเธอ เธอจะทำให้สำเร็จอย่างไร", "en": "Write about your goal for this year. How will you reach it?"},
+    "words": ["set-a-goal", "keep-going"],
+    "sample": [
+      {"en": "I set a goal to speak English every day.", "th": "ฉันตั้งเป้าหมายว่าจะพูดภาษาอังกฤษทุกวัน", "thaiPhonetic": "ไอ เซ็ท อะ โกล ทู สปีค อิง-กลิช เอฟ-วรี เดย์"},
+      {"en": "I will talk to my sister at breakfast.", "th": "ฉันจะคุยกับพี่สาวตอนมื้อเช้า", "thaiPhonetic": "ไอ วิล ทอล์ค ทู มาย ซิส-เติ่ร์ แอท เบร็ค-ฟัสท์"},
+      {"en": "When it is hard, I will keep going.", "th": "เวลายากฉันก็จะไปต่อ", "thaiPhonetic": "เว็น อิท อิซ ฮาร์ด ไอ วิล คีพ โก-อิ้ง"}
+    ]
+  }
+}

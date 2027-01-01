@@ -1,0 +1,13 @@
+{
+  "slug": "080-review-space-and-future",
+  "stage": 7,
+  "number": 80,
+  "kind": "review",
+  "title": {"th": "ทบทวน: อวกาศและอนาคต", "en": "Review: space and the future"},
+  "situation": {"th": "นักเรียนค้างคืนที่หอดูดาว ทบทวนคำเรื่องอวกาศ อนาคต จักรวาล และไซไฟ", "en": "Students spend a night at a star center and review words about space, the future, the universe and science fiction."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["orbit", "solar-system", "blast-off", "mission", "outer-space", "zero-gravity", "shooting-star", "eclipse", "moon-landing", "surface", "in-the-future", "probably", "definitely", "impossible", "someday", "no-longer", "time-machine", "smart-home", "high-tech", "invisible", "universe", "milky-way", "black-hole", "light-year", "asteroid", "meteorite", "rover", "lunar", "ufo", "spacewalk", "science-fiction", "cyborg", "teleport", "immortal", "futuristic", "colony", "jet-pack", "space-tourism", "utopia", "generation"],
+  "reviewOf": ["076-journey-into-space", "077-life-in-the-future", "078-secrets-of-the-universe", "079-science-fiction-dreams"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "answer-the-question", "dictation", "sound-memory", "tap-the-picture", "say-it"]
+}

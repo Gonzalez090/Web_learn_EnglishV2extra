@@ -1,0 +1,41 @@
+{
+  "slug": "091-helping-hands",
+  "stage": 7,
+  "number": 91,
+  "kind": "lesson",
+  "title": {"th": "มือที่คอยช่วย", "en": "Helping hands"},
+  "situation": {"th": "นักเรียนจัดงานระดมทุน แต่ไม่มีใครมาเลย เพราะโปสเตอร์เขียนวันผิด", "en": "Students hold a fundraiser, but nobody comes because there is a mistake on the poster."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["fundraiser", "homeless", "community", "in-need", "sign-up", "pitch-in", "elderly", "hand-out", "spare-time", "appreciate"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "mini-role-play", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ผิดวัน", "en": "The Wrong Day"},
+    "sentences": [
+      {"en": "Our school had a fundraiser for people in need.", "th": "โรงเรียนเราจัดงานระดมทุนเพื่อคนที่เดือดร้อน", "thaiPhonetic": "อาวร์ สคูล แฮด อะ ฟันด์-เร-เซ่อร์ ฟอร์ พี-เพิ่ล อิน นีด"},
+      {"en": "Noah signed up to make the posters.", "th": "โนอาห์ลงชื่อทำโปสเตอร์", "thaiPhonetic": "โน-อาห์ ไซนด์ อัพ ทู เมค เดอะ โพส-เต้อร์ส"},
+      {"en": "Leo and Mali baked fifty small cakes.", "th": "ลีโอกับมาลีอบเค้กชิ้นเล็กห้าสิบชิ้น", "thaiPhonetic": "ลี-โอ แอนด์ มา-ลี เบคท์ ฟิฟ-ตี้ สมอล เค้กส์"},
+      {"en": "Everyone pitched in, and the hall was ready by noon.", "th": "ทุกคนช่วยกันคนละไม้ละมือ ห้องโถงเลยพร้อมตอนเที่ยง", "thaiPhonetic": "เอฟ-วรี-วัน พิชท์ อิน แอนด์ เดอะ ฮอล วัซ เร็ด-ดี้ บาย นูน"},
+      {"en": "But nobody came.", "th": "แต่ไม่มีใครมาเลย", "thaiPhonetic": "บัท โน-บา-ดี้ เคม"},
+      {"en": "Noah looked at his poster and saw the wrong day!", "th": "โนอาห์มองโปสเตอร์แล้วเห็นว่าเขียนวันผิด", "thaiPhonetic": "โน-อาห์ ลุคท์ แอท ฮิส โพส-เต้อร์ แอนด์ ซอ เดอะ รอง เดย์"},
+      {"en": "So they handed out free cakes to elderly people in the park.", "th": "พวกเขาเลยแจกเค้กฟรีให้ผู้สูงอายุในสวน", "thaiPhonetic": "โซ เดย์ แฮน-ดิด เอาท์ ฟรี เค้กส์ ทู เอล-เด้อร์-ลี่ พี-เพิ่ล อิน เดอะ พาร์ค"},
+      {"en": "The people appreciated it and told all their friends.", "th": "คนเหล่านั้นซาบซึ้งใจและไปบอกเพื่อนๆ ทุกคน", "thaiPhonetic": "เดอะ พี-เพิ่ล อะ-พรี-ชี-เอ-ทิด อิท แอนด์ โทลด์ ออล แดร์ เฟรนด์ส"},
+      {"en": "The next day, the hall was full.", "th": "วันต่อมาห้องโถงก็เต็ม", "thaiPhonetic": "เดอะ เน็กซ์ เดย์ เดอะ ฮอล วัซ ฟูล"}
+    ],
+    "questions": [
+      {"word": "sign-up", "question": {"th": "โนอาห์ลงชื่อทำอะไร", "en": "What did Noah sign up to do?"}, "options": ["Bake the cakes", "Clean the hall", "Make the posters"], "answer": 2, "evidence": 1},
+      {"word": "pitch-in", "question": {"th": "ทุกคนช่วยกัน ห้องโถงเลยพร้อมตอนไหน", "en": "Everyone pitched in, so when was the hall ready?"}, "options": ["By noon", "By midnight", "By Friday"], "answer": 0, "evidence": 3},
+      {"word": "hand-out", "question": {"th": "พวกเขาแจกอะไรในสวน", "en": "What did they hand out in the park?"}, "options": ["Old books", "Free cakes", "Warm coats"], "answer": 1, "evidence": 6},
+      {"word": "appreciate", "question": {"th": "คนเหล่านั้นทำอะไรเพราะซาบซึ้งใจ", "en": "What did the people do to show that they appreciated it?"}, "options": ["They went home", "They asked for more", "They told their friends"], "answer": 2, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เธอช่วยคนในชุมชนได้อย่างไรบ้าง", "en": "How can you help people in your community?"},
+    "words": ["community", "spare-time"],
+    "sample": [
+      {"en": "I want to help my community.", "th": "ฉันอยากช่วยชุมชนของฉัน", "thaiPhonetic": "ไอ วานท์ ทู เฮลพ์ มาย เคอะ-มิว-นิ-ตี้"},
+      {"en": "In my spare time, I can read to children at the library.", "th": "เวลาว่างฉันอ่านหนังสือให้เด็กๆ ฟังที่ห้องสมุดได้", "thaiPhonetic": "อิน มาย สแปร์ ไทม์ ไอ แคน รีด ทู ชิล-เดร็น แอท เดอะ ไล-เบร-รี่"},
+      {"en": "My friends and I can also clean the park.", "th": "ฉันกับเพื่อนๆ ช่วยกันทำความสะอาดสวนได้ด้วย", "thaiPhonetic": "มาย เฟรนด์ส แอนด์ ไอ แคน ออล-โซ คลีน เดอะ พาร์ค"}
+    ]
+  }
+}

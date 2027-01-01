@@ -1,0 +1,13 @@
+{
+  "slug": "090-review-money-and-shopping",
+  "stage": 7,
+  "number": 90,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เงินและการซื้อของ", "en": "Review: money and shopping"},
+  "situation": {"th": "นักเรียนเปิดตลาดจำลองในห้อง ใช้เงินกระดาษซื้อขาย แล้วทบทวนคำเรื่องเงินและการซื้อของ", "en": "Students open a play market in class with paper money and review words about money and shopping."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["save-up", "income", "expense", "debt", "pay-back", "broke", "wealthy", "millionaire", "set-aside", "fortune", "rip-off", "good-deal", "brand-new", "out-of-stock", "on-sale", "shop-around", "impulse-buy", "quantity", "free-trial", "reasonable", "loan", "invest", "interest-rate", "financial", "emergency-fund", "cost-an-arm-and-a-leg", "save-for-a-rainy-day", "pay-off", "penny", "luxury", "genuine", "knockoff", "hidden-cost", "subscription", "consumer", "money-back-guarantee", "limited-edition", "value", "worthless", "haggle"],
+  "reviewOf": ["086-smart-with-money", "087-shop-smart", "088-big-money-words", "089-dont-get-tricked"],
+  "games": ["fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "mini-role-play"]
+}

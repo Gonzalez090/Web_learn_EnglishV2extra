@@ -1,0 +1,41 @@
+{
+  "slug": "092-a-kinder-neighborhood",
+  "stage": 7,
+  "number": 92,
+  "kind": "lesson",
+  "title": {"th": "ละแวกบ้านที่ใจดีขึ้น", "en": "A kinder neighborhood"},
+  "situation": {"th": "คุณนายเบลล์เพิ่งย้ายมาและไม่เคยยิ้ม จนวันหนึ่งเธอเห็นเปียโนเก่าที่งานขายของมือสอง", "en": "Mrs. Bell is new here and never smiles, until she sees an old piano at a yard sale."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["neighborhood", "newcomer", "look-after", "thoughtful", "team-up", "contribute", "duty", "yard-sale", "make-my-day", "set-up"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "answer-the-question", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เปียโนเก่า", "en": "The Old Piano"},
+    "sentences": [
+      {"en": "A newcomer moved into our neighborhood last week.", "th": "สัปดาห์ที่แล้วมีคนใหม่ย้ายมาอยู่แถวบ้านเรา", "thaiPhonetic": "อะ นู-คัม-เม่อร์ มูฟด์ อิน-ทู อาวร์ เน-เบอร์-ฮุด แลสท์ วีค"},
+      {"en": "Her name was Mrs. Bell, and she never smiled.", "th": "เธอชื่อคุณนายเบลล์ และไม่เคยยิ้มเลย", "thaiPhonetic": "เฮอร์ เนม วัซ มิส-ซิซ เบลล์ แอนด์ ชี เน-เว่อร์ สไมล์ด์"},
+      {"en": "On Saturday, we set up tables for a yard sale.", "th": "วันเสาร์เราจัดโต๊ะเปิดบ้านขายของมือสอง", "thaiPhonetic": "อาน แซท-เท่อร์-เดย์ วี เซ็ท อัพ เท-เบิ้ลส์ ฟอร์ อะ ยาร์ด เซล"},
+      {"en": "Mrs. Bell stopped in front of an old piano.", "th": "คุณนายเบลล์หยุดอยู่หน้าเปียโนเก่า", "thaiPhonetic": "มิส-ซิซ เบลล์ สตาพท์ อิน ฟรันท์ อัฟ แอน โอลด์ พี-แอ-โน่"},
+      {"en": "She sat down and played a beautiful song.", "th": "เธอนั่งลงแล้วเล่นเพลงเพราะมาก", "thaiPhonetic": "ชี แซท ดาวน์ แอนด์ เพลย์ด์ อะ บิว-ที-ฟูล ซอง"},
+      {"en": "She said that she had to sell her own piano.", "th": "เธอบอกว่าเธอต้องขายเปียโนของตัวเองไป", "thaiPhonetic": "ชี เซด แดท ชี แฮด ทู เซล เฮอร์ โอน พี-แอ-โน่"},
+      {"en": "So the neighbors teamed up and carried this piano to her house.", "th": "เพื่อนบ้านเลยช่วยกันยกเปียโนตัวนี้ไปบ้านเธอ", "thaiPhonetic": "โซ เดอะ เน-เบ้อร์ส ทีมด์ อัพ แอนด์ แค-รี่ด ดิส พี-แอ-โน่ ทู เฮอร์ เฮาส์"},
+      {"en": "It was a gift, and Mrs. Bell smiled at last.", "th": "มันเป็นของขวัญ และในที่สุดคุณนายเบลล์ก็ยิ้ม", "thaiPhonetic": "อิท วัซ อะ กิฟท์ แอนด์ มิส-ซิซ เบลล์ สไมล์ด์ แอท แลสท์"},
+      {"en": "Now our thoughtful neighbor plays for us every evening.", "th": "ตอนนี้เพื่อนบ้านผู้มีน้ำใจเล่นเพลงให้เราฟังทุกเย็น", "thaiPhonetic": "นาว อาวร์ ธอท-เฟิ่ล เน-เบ้อร์ เพลย์ส ฟอร์ อัส เอฟ-วรี อีฟ-นิ่ง"}
+    ],
+    "questions": [
+      {"word": "newcomer", "question": {"th": "คนใหม่ย้ายมาเมื่อไร", "en": "When did the newcomer move in?"}, "options": ["Last year", "Last week", "Yesterday"], "answer": 1, "evidence": 0},
+      {"word": "yard-sale", "question": {"th": "พวกเขาจัดเตรียมอะไรสำหรับงานขายของมือสอง", "en": "What did they set up for the yard sale?"}, "options": ["Tables", "Lights", "A tent"], "answer": 0, "evidence": 2},
+      {"word": "team-up", "question": {"th": "เพื่อนบ้านช่วยกันยกอะไร", "en": "What did the neighbors carry when they teamed up?"}, "options": ["A sofa", "A bed", "A piano"], "answer": 2, "evidence": 6},
+      {"word": "thoughtful", "question": {"th": "เพื่อนบ้านผู้มีน้ำใจเล่นเพลงตอนไหน", "en": "When does the thoughtful neighbor play?"}, "options": ["Every morning", "Every evening", "Once a month"], "answer": 1, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "มีครอบครัวใหม่ย้ายมาอยู่ข้างบ้าน เธอจะทำอะไรให้พวกเขา", "en": "A new family moves in next door. What will you do for them?"},
+    "words": ["newcomer", "neighborhood"],
+    "sample": [
+      {"en": "I will say hello to each newcomer.", "th": "ฉันจะทักทายคนที่ย้ายมาใหม่ทุกคน", "thaiPhonetic": "ไอ วิล เซย์ เฮล-โล่ว ทู อีช นู-คัม-เม่อร์"},
+      {"en": "I will show them our neighborhood and the best noodle shop.", "th": "ฉันจะพาไปดูละแวกบ้านและร้านก๋วยเตี๋ยวที่อร่อยที่สุด", "thaiPhonetic": "ไอ วิล โชว์ เด็ม อาวร์ เน-เบอร์-ฮุด แอนด์ เดอะ เบสท์ นู-เดิ้ล ชาพ"},
+      {"en": "We can play together after school.", "th": "เราเล่นด้วยกันหลังเลิกเรียนได้", "thaiPhonetic": "วี แคน เพลย์ ทู-เก็ด-เธ่อร์ แอฟ-เท่อร์ สคูล"}
+    ]
+  }
+}
