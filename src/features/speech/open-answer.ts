@@ -10,8 +10,8 @@ export const OPINION_MIN_WORDS = 6;
 /** ตัวอย่างคำขึ้นต้นที่แสดงให้ผู้เรียน (ทุกตัวผ่าน OPINION_PHRASES) */
 export const OPINION_STARTERS = ["I think", "I believe", "In my opinion,", "I agree that", "I don't think", "I'd rather"] as const;
 
-/** คำแทรกระหว่าง I กับกริยาความเห็น (I really think / I do not agree) */
-const FILLERS = "(?:(?:do|did|not|really|honestly|also|still|strongly|totally|completely|personally|would|just|can|always|never) )*";
+/** คำแทรกระหว่าง I กับกริยาความเห็น (I really think / I partly agree / I do not agree) */
+const FILLERS = "(?:(?:do|did|not|really|honestly|also|still|strongly|totally|completely|absolutely|definitely|partly|mostly|personally|would|just|can|always|never) )*";
 const OPINION_PHRASES = new RegExp(
   `\\b(?:i ${FILLERS}(?:think|believe|feel|agree|disagree|prefer|like|love|enjoy|hate|guess|suppose|rather)|i would say|id (?:rather|say|prefer|love|like)|i am (?:not )?(?:sure|for|against)|in my (?:opinion|view)|personally|to me|for me|if you ask me)\\b`,
 );

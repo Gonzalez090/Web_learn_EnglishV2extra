@@ -1,0 +1,38 @@
+{
+  "slug": "021-in-my-view",
+  "stage": 7,
+  "number": 21,
+  "kind": "lesson",
+  "title": {"th": "ในมุมมองของฉัน", "en": "In my view"},
+  "situation": {"th": "โรงเรียนจะเลิกใช้ชุดนักเรียน เพื่อนๆ คุยกันว่าแต่ละคนคิดอย่างไร", "en": "The school may stop using uniforms, and friends share what they think about it."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["if-you-ask-me", "believe", "point-of-view", "doubt", "convinced", "overrated", "underrated", "worth-it", "neutral", "ridiculous"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "answer-the-question", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เลิกใส่ชุดนักเรียนดีไหม", "en": "No More Uniforms?"},
+    "sentences": [
+      {"en": "Our school may stop using uniforms next year.", "th": "ปีหน้าโรงเรียนเราอาจเลิกใช้ชุดนักเรียน", "thaiPhonetic": "อาวร์ สคูล เม สตาพ ยู-ซิ่ง ยู-นิ-ฟอร์มส เน็กซ์ เยียร์"},
+      {"en": "Mali believes uniforms save time in the morning.", "th": "มาลีเชื่อว่าชุดนักเรียนช่วยประหยัดเวลาตอนเช้า", "thaiPhonetic": "มา-ลี บิ-ลีฟส์ ยู-นิ-ฟอร์มส เซฟ ไทม์ อิน เดอะ มอร์-นิ่ง"},
+      {"en": "Max thinks they are ridiculous because they are hot.", "th": "แม็กซ์คิดว่ามันไร้สาระเพราะใส่แล้วร้อน", "thaiPhonetic": "แม็กซ์ ธิงค์ส เดย์ อาร์ ริ-ดิค-คิว-เลิส บี-คอส เดย์ อาร์ ฮาท"},
+      {"en": "Noah is convinced that new clothes cost too much.", "th": "โนอาห์มั่นใจว่าเสื้อผ้าใหม่แพงเกินไป", "thaiPhonetic": "โน-อาห์ อิซ เคิน-วินซ์ท แดท นู โคลธส์ คอสท์ ทู มัช"},
+      {"en": "Leo says uniforms are underrated and look cool.", "th": "ลีโอบอกว่าคนมองข้ามชุดนักเรียนไป จริงๆ แล้วมันเท่", "thaiPhonetic": "ลี-โอ เซส ยู-นิ-ฟอร์มส อาร์ อัน-เด้อร์-เร-ทิด แอนด์ ลุค คูล"},
+      {"en": "Lily doubts that the school will change anything.", "th": "ลิลลี่ไม่ค่อยเชื่อว่าโรงเรียนจะเปลี่ยนอะไร", "thaiPhonetic": "ลิล-ลี่ เดาท์ส แดท เดอะ สคูล วิล เชนจ์ เอ-นี่-ธิง"},
+      {"en": "Ms. Anna stays neutral and just writes on the board.", "th": "ครูแอนนาเป็นกลางและแค่เขียนบนกระดาน", "thaiPhonetic": "มิซ แอน-นา สเตย์ส นู-เทริ่ล แอนด์ จัสท์ ไรท์ส อาน เดอะ บอร์ด"},
+      {"en": "From her point of view, every idea is important.", "th": "ในมุมมองของครู ทุกความคิดสำคัญ", "thaiPhonetic": "ฟรัม เฮอร์ พอยท์ อัฟ วิว เอฟ-วรี ไอ-เดีย อิซ อิม-พอร์-เทินท์"},
+      {"en": "If you ask me, we should wear uniforms on Mondays only.", "th": "ถ้าถามฉันนะ เราควรใส่ชุดนักเรียนแค่วันจันทร์", "thaiPhonetic": "อิฟ ยู แอสก์ มี วี ชูด แวร์ ยู-นิ-ฟอร์มส อาน มัน-เดย์ส โอน-ลี่"}
+    ],
+    "questions": [
+      {"word": "believe", "question": {"th": "มาลีเชื่อว่าชุดนักเรียนช่วยประหยัดอะไร", "en": "What does Mali believe uniforms save?"}, "options": ["Time", "Water", "Money"], "answer": 0, "evidence": 1},
+      {"word": "ridiculous", "question": {"th": "ทำไมแม็กซ์คิดว่าชุดนักเรียนไร้สาระ", "en": "Why does Max think uniforms are ridiculous?"}, "options": ["They are old", "They are hot", "They are small"], "answer": 1, "evidence": 2},
+      {"word": "neutral", "question": {"th": "ครูแอนนาที่เป็นกลางทำอะไร", "en": "What does neutral Ms. Anna do?"}, "options": ["She asks the parents", "She wears a uniform", "She writes on the board"], "answer": 2, "evidence": 6},
+      {"word": "if-you-ask-me", "question": {"th": "ผู้เล่าอยากใส่ชุดนักเรียนวันไหน", "en": "When does the writer want to wear uniforms?"}, "options": ["On Mondays", "Every day", "On Fridays"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "overrated", "question": {"th": "เธอคิดว่าอะไรดังเกินจริง", "en": "What do you think is overrated?"}, "sample": {"en": "I think expensive shoes are overrated because cheap ones work well.", "th": "ฉันคิดว่ารองเท้าแพงๆ ถูกยกย่องเกินจริง เพราะคู่ถูกๆ ก็ใช้ได้ดี", "thaiPhonetic": "ไอ ธิงค์ เอ็กซ์-เพ็น-ซีฟ ชูส์ อาร์ โอ-เว่อร์-เร-ทิด บี-คอส ชีพ วันส์ เวิร์ค เวล"}},
+      {"word": "worth-it", "question": {"th": "ต่อแถวยาวเพื่อกินของอร่อยคุ้มไหม", "en": "Is it worth it to wait in a long line for good food?"}, "sample": {"en": "In my opinion, it is worth it when the food is really good.", "th": "ในความเห็นของฉัน มันคุ้มถ้าอาหารอร่อยจริง", "thaiPhonetic": "อิน มาย อะ-พิน-เนียน อิท อิซ เวิร์ธ อิท เว็น เดอะ ฟูด อิซ เรีย-ลี่ กู๊ด"}}
+    ]
+  }
+}

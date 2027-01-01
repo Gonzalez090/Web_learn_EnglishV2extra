@@ -1,0 +1,32 @@
+{
+  "slug": "004-looking-back",
+  "stage": 7,
+  "number": 4,
+  "kind": "lesson",
+  "title": {"th": "มองย้อนกลับไป", "en": "Looking back"},
+  "situation": {"th": "ครอบครัวนั่งดูวิดีโอเก่าๆ แล้วหัวเราะกับวันที่ตั้งแคมป์จนทุกอย่างพัง", "en": "The family watches old videos and laughs about a camping trip where everything went wrong."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["look-back-on", "turning-point", "nostalgic", "hilarious", "awkward", "terrifying", "survive", "incredible", "close-call", "disaster"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "fill-in-the-blank", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ทริปแคมป์ที่แย่ที่สุด", "en": "The Worst Camping Trip"},
+    "sentences": [
+      {"en": "My family loves to look back on our first camping trip.", "th": "ครอบครัวฉันชอบนึกย้อนไปถึงทริปแคมป์ครั้งแรก", "thaiPhonetic": "มาย แฟม-มะ-ลี่ เลิฟส์ ทู ลุค แบ็ค อาน อาวร์ เฟิร์สท์ แคม-ปิ้ง ทริป"},
+      {"en": "That trip was a disaster from the start.", "th": "ทริปนั้นพังไม่เป็นท่าตั้งแต่เริ่ม", "thaiPhonetic": "แดท ทริป วัซ อะ ดิ-แซส-เต้อร์ ฟรัม เดอะ สตาร์ท"},
+      {"en": "Dad forgot the tent, so we slept in the car.", "th": "พ่อลืมเต็นท์ เราเลยต้องนอนในรถ", "thaiPhonetic": "แดด เฟอร์-กาท เดอะ เท้นท์ โซ วี สเล็พท์ อิน เดอะ คาร์"},
+      {"en": "At midnight, we heard a terrifying sound outside.", "th": "ตอนเที่ยงคืน เราได้ยินเสียงน่ากลัวมากข้างนอก", "thaiPhonetic": "แอท มิด-ไนท์ วี เฮิร์ด อะ เท-เรอะ-ฟาย-อิ้ง ซาวนด์ เอาท์-ไซด์"},
+      {"en": "Mom said it was a tiger.", "th": "แม่บอกว่าเป็นเสือ", "thaiPhonetic": "มาม เซด อิท วัซ อะ ไท-เก้อร์"},
+      {"en": "Dad looked out and saw a fat cat.", "th": "พ่อมองออกไปแล้วเห็นแมวอ้วนตัวหนึ่ง", "thaiPhonetic": "แดด ลุคท์ เอาท์ แอนด์ ซอ อะ แฟท แคท"},
+      {"en": "It was so hilarious that nobody could sleep.", "th": "มันตลกมากจนไม่มีใครนอนหลับ", "thaiPhonetic": "อิท วัซ โซ ฮิ-แล-เรียส แดท โน-บา-ดี้ คูด สลีพ"},
+      {"en": "In the morning, we saw an incredible sunrise.", "th": "ตอนเช้า เราเห็นพระอาทิตย์ขึ้นที่สวยเหลือเชื่อ", "thaiPhonetic": "อิน เดอะ มอร์-นิ่ง วี ซอ แอน อิน-เคร-เดอะ-เบิ้ล ซัน-ไรส์"},
+      {"en": "Now I feel nostalgic when I see that old car.", "th": "ตอนนี้ฉันคิดถึงวันเก่าๆ ทุกครั้งที่เห็นรถคันนั้น", "thaiPhonetic": "นาว ไอ ฟีล นา-สแตล-จิค เว็น ไอ ซี แดท โอลด์ คาร์"}
+    ],
+    "questions": [
+      {"word": "look-back-on", "question": {"th": "ครอบครัวนี้ชอบนึกย้อนไปถึงอะไร", "en": "What does the family look back on?"}, "options": ["A birthday party", "A school play", "A camping trip"], "answer": 2, "evidence": 0},
+      {"word": "terrifying", "question": {"th": "พวกเขาได้ยินเสียงน่ากลัวตอนไหน", "en": "When did they hear a terrifying sound?"}, "options": ["In the morning", "At midnight", "At dinner"], "answer": 1, "evidence": 3},
+      {"word": "incredible", "question": {"th": "ตอนเช้าอะไรสวยเหลือเชื่อ", "en": "What was incredible in the morning?"}, "options": ["The sunrise", "The breakfast", "The cat"], "answer": 0, "evidence": 7},
+      {"word": "nostalgic", "question": {"th": "อะไรทำให้ผู้เล่าคิดถึงวันเก่าๆ", "en": "What makes the writer feel nostalgic?"}, "options": ["The tent", "The old house", "The old car"], "answer": 2, "evidence": 8}
+    ]
+  }
+}

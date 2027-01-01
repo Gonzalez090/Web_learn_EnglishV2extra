@@ -1,0 +1,32 @@
+{
+  "slug": "009-strong-and-weak-points",
+  "stage": 7,
+  "number": 9,
+  "kind": "lesson",
+  "title": {"th": "จุดแข็งจุดอ่อน", "en": "Strong and weak points"},
+  "situation": {"th": "ทีมทำหนังสั้นของโรงเรียนแบ่งหน้าที่กันตามจุดแข็งและจุดอ่อนของแต่ละคน", "en": "A school film team shares out the jobs by looking at everyone's strong and weak points."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["personality", "weakness", "disciplined", "perfectionist", "procrastinate", "absent-minded", "clumsy", "open-minded", "determined", "sense-of-humor"],
+  "games": ["read-and-pick-picture", "fill-in-the-blank", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "ทีมทำหนัง", "en": "The Film Team"},
+    "sentences": [
+      {"en": "Four friends want to make a short film for school.", "th": "เพื่อนสี่คนอยากทำหนังสั้นส่งโรงเรียน", "thaiPhonetic": "ฟอร์ เฟรนด์ส วานท์ ทู เมค อะ ชอร์ท ฟิล์ม ฟอร์ สคูล"},
+      {"en": "Each person has a different personality.", "th": "แต่ละคนนิสัยไม่เหมือนกัน", "thaiPhonetic": "อีช เพอร์-เซิ่น แฮส อะ ดิฟ-เฟอ-เร้นท์ เพอร์-เซอะ-แนล-ลิ-ตี้"},
+      {"en": "Mali is disciplined, so she makes the plan.", "th": "มาลีมีวินัย เธอเลยเป็นคนวางแผน", "thaiPhonetic": "มา-ลี อิซ ดิส-เซอะ-พลินด์ โซ ชี เมคส์ เดอะ แพลน"},
+      {"en": "Max has a great sense of humor, so he writes the jokes.", "th": "แม็กซ์มีอารมณ์ขัน เขาเลยเขียนมุกตลก", "thaiPhonetic": "แม็กซ์ แฮส อะ เกรท เซ็นส์ อัฟ ฮิว-เม่อร์ โซ ฮี ไรท์ส เดอะ โจ๊คส์"},
+      {"en": "Noah is a perfectionist and films every scene five times.", "th": "โนอาห์ต้องเป๊ะทุกอย่าง เลยถ่ายทุกฉากห้ารอบ", "thaiPhonetic": "โน-อาห์ อิซ อะ เพอร์-เฟ็ค-ชั่น-นิสท์ แอนด์ ฟิล์มส เอฟ-วรี ซีน ไฟว์ ไทม์ส"},
+      {"en": "Leo is clumsy, so he does not carry the camera.", "th": "ลีโอซุ่มซ่าม เขาเลยไม่ได้ถือกล้อง", "thaiPhonetic": "ลี-โอ อิซ คลัม-ซี่ โซ ฮี ดัส นาท แค-รี่ เดอะ แคม-เมอ-ร่า"},
+      {"en": "His job is to bring the snacks.", "th": "หน้าที่ของเขาคือเอาขนมมา", "thaiPhonetic": "ฮิส จาบ อิซ ทู บริง เดอะ สแน็คส์"},
+      {"en": "They procrastinate for a week and play games.", "th": "พวกเขาผัดวันไปหนึ่งสัปดาห์แล้วเล่นเกมกัน", "thaiPhonetic": "เดย์ โพร-แครส-ทิ-เนท ฟอร์ อะ วีค แอนด์ เพลย์ เกมส์"},
+      {"en": "Now they are determined to finish by Friday.", "th": "ตอนนี้พวกเขามุ่งมั่นจะทำให้เสร็จภายในวันศุกร์", "thaiPhonetic": "นาว เดย์ อาร์ ดิ-เทอร์-มินด์ ทู ฟิน-นิช บาย ฟราย-เดย์"}
+    ],
+    "questions": [
+      {"word": "disciplined", "question": {"th": "มาลีที่มีวินัยทำอะไร", "en": "What does disciplined Mali do?"}, "options": ["She makes the plan", "She brings the snacks", "She writes the jokes"], "answer": 0, "evidence": 2},
+      {"word": "sense-of-humor", "question": {"th": "หน้าที่ของแม็กซ์คืออะไร", "en": "What is Max's job?"}, "options": ["He carries the camera", "He writes the jokes", "He buys the snacks"], "answer": 1, "evidence": 3},
+      {"word": "clumsy", "question": {"th": "ลีโอที่ซุ่มซ่ามไม่ได้ถืออะไร", "en": "What does clumsy Leo not carry?"}, "options": ["The snacks", "The chairs", "The camera"], "answer": 2, "evidence": 5},
+      {"word": "determined", "question": {"th": "พวกเขาอยากทำเสร็จเมื่อไร", "en": "When do they want to finish?"}, "options": ["By Friday", "By Monday", "Next month"], "answer": 0, "evidence": 8}
+    ]
+  }
+}

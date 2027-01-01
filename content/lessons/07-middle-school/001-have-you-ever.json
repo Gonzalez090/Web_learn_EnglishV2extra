@@ -1,0 +1,38 @@
+{
+  "slug": "001-have-you-ever",
+  "stage": 7,
+  "number": 1,
+  "kind": "lesson",
+  "title": {"th": "เธอเคย... ไหม", "en": "Have you ever...?"},
+  "situation": {"th": "มาลีฟังลุงเบนเล่าเรื่องสมัยแบกเป้เที่ยวรอบโลก แล้วคุยกันว่าใครเคยทำอะไรมาบ้าง", "en": "Mali listens to Uncle Ben's stories about travelling the world with a backpack, and they talk about things they have and haven't done."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ever", "never", "adventure", "foreign", "bungee-jumping", "backpacker", "culture-shock", "thrilling", "unforgettable", "once-in-a-lifetime"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ทริปใหญ่ของลุงเบน", "en": "Uncle Ben's Big Trip"},
+    "sentences": [
+      {"en": "Uncle Ben was a backpacker when he was twenty.", "th": "ลุงเบนเป็นนักเดินทางแบกเป้ตอนอายุยี่สิบ", "thaiPhonetic": "อัง-เคิ่ล เบน วัซ อะ แบค-แพค-เค่อร์ เว็น ฮี วัซ ทเวน-ตี้"},
+      {"en": "He wanted to see every foreign country on his map.", "th": "ลุงอยากเห็นทุกประเทศที่อยู่ในแผนที่ของลุง", "thaiPhonetic": "ฮี วาน-ทิด ทู ซี เอฟ-วรี ฟอ-เริ่น คัน-ทรี่ อาน ฮิส แม็พ"},
+      {"en": "First, he flew to India and had culture shock.", "th": "ที่แรก ลุงบินไปอินเดียและรู้สึกช็อกกับวัฒนธรรมที่ไม่คุ้นเคย", "thaiPhonetic": "เฟิร์สท์ ฮี ฟลู ทู อิน-เดีย แอนด์ แฮด คัล-เช่อร์ ชาค"},
+      {"en": "The streets were loud, and the food was very spicy.", "th": "ถนนเสียงดังมาก และอาหารก็เผ็ดมาก", "thaiPhonetic": "เดอะ สตรีทส เวอร์ เลาด์ แอนด์ เดอะ ฟูด วัซ เว-รี่ สไป-ซี่"},
+      {"en": "After one week, he loved everything there.", "th": "ผ่านไปหนึ่งสัปดาห์ ลุงก็รักทุกอย่างที่นั่น", "thaiPhonetic": "แอฟ-เท่อร์ วัน วีค ฮี เลิฟด์ เอฟ-วรี-ธิง แดร์"},
+      {"en": "Next, he tried bungee jumping from a bridge in New Zealand.", "th": "ต่อมา ลุงลองกระโดดบันจี้จัมป์จากสะพานที่นิวซีแลนด์", "thaiPhonetic": "เน็กซ์ ฮี ทรายด์ บัน-จี้ จัมพ์-ปิ้ง ฟรัม อะ บริดจ์ อิน นู ซี-เลิ่นด์"},
+      {"en": "It was thrilling, but he closed his eyes the whole time.", "th": "มันตื่นเต้นเร้าใจ แต่ลุงหลับตาตลอดเวลา", "thaiPhonetic": "อิท วัซ ธริล-ลิ่ง บัท ฮี โคลสด์ ฮิส อายส์ เดอะ โฮล ไทม์"},
+      {"en": "His most unforgettable night was in the desert.", "th": "คืนที่ลุงลืมไม่ลงที่สุดคือคืนในทะเลทราย", "thaiPhonetic": "ฮิส โมสท์ อัน-ฟอร์-เก็ท-เทอะ-เบิ้ล ไนท์ วัซ อิน เดอะ เด-เซิร์ท"},
+      {"en": "He has never seen so many stars since.", "th": "ลุงไม่เคยเห็นดาวมากมายขนาดนั้นอีกเลย", "thaiPhonetic": "ฮี แฮส เน-เว่อร์ ซีน โซ เม-นี่ สตาร์ส ซินซ์"}
+    ],
+    "questions": [
+      {"word": "backpacker", "question": {"th": "ตอนเป็นนักเดินทางแบกเป้ ลุงเบนอายุเท่าไร", "en": "How old was Uncle Ben when he was a backpacker?"}, "options": ["Twelve", "Thirty", "Twenty"], "answer": 2, "evidence": 0},
+      {"word": "culture-shock", "question": {"th": "ลุงรู้สึกช็อกกับวัฒนธรรมที่ไหน", "en": "Where did he have culture shock?"}, "options": ["In India", "In New Zealand", "In the desert"], "answer": 0, "evidence": 2},
+      {"word": "thrilling", "question": {"th": "ตอนกระโดดที่ตื่นเต้น ลุงทำอะไร", "en": "What did he do during the thrilling jump?"}, "options": ["He took photos", "He closed his eyes", "He sang a song"], "answer": 1, "evidence": 6},
+      {"word": "unforgettable", "question": {"th": "คืนที่ลืมไม่ลงที่สุดของลุงอยู่ที่ไหน", "en": "Where was his most unforgettable night?"}, "options": ["On a bridge", "On a plane", "In the desert"], "answer": 2, "evidence": 7}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "adventure", "question": {"th": "เธออยากผจญภัยแบบไหน", "en": "What kind of adventure do you want to have?"}, "sample": {"en": "I think a jungle adventure would be fun because I love animals.", "th": "ฉันคิดว่าการผจญภัยในป่าน่าสนุก เพราะฉันรักสัตว์", "thaiPhonetic": "ไอ ธิงค์ อะ จัง-เกิ้ล แอด-เวน-เช่อร์ วูด บี ฟัน บี-คอส ไอ เลิฟ แอ-นิ-เมิ่ลส์"}},
+      {"word": "foreign", "question": {"th": "เธออยากไปอยู่ต่างประเทศไหม", "en": "Would you like to live in a foreign country?"}, "sample": {"en": "I would love to live in a foreign country and learn a new language.", "th": "ฉันอยากไปอยู่ต่างประเทศและเรียนภาษาใหม่", "thaiPhonetic": "ไอ วูด เลิฟ ทู ลิฟ อิน อะ ฟอ-เริ่น คัน-ทรี่ แอนด์ เลิร์น อะ นู แลง-กวิจ"}}
+    ]
+  }
+}

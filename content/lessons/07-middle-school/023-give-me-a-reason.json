@@ -1,0 +1,47 @@
+{
+  "slug": "023-give-me-a-reason",
+  "stage": 7,
+  "number": 23,
+  "kind": "lesson",
+  "title": {"th": "ขอเหตุผลหน่อย", "en": "Give me a reason"},
+  "situation": {"th": "มาลีอยากให้โรงเรียนเริ่มเรียนสายขึ้น เธอหาเหตุผลและหลักฐานไปพูดกับครูใหญ่", "en": "Mali wants school to start later, so she gathers reasons and evidence to show the principal."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["reason", "for-example", "evidence", "however", "although", "therefore", "besides", "statistics", "in-other-words", "point-out"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "sentence-order", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เริ่มเรียนสายขึ้นดีไหม", "en": "A Later School Day"},
+    "sentences": [
+      {"en": "Mali wants school to start at nine o'clock.", "th": "มาลีอยากให้โรงเรียนเริ่มตอนเก้าโมง", "thaiPhonetic": "มา-ลี วานท์ส สคูล ทู สตาร์ท แอท ไนน์ อะ-คลาค"},
+      {"en": "Her main reason is that students need more sleep.", "th": "เหตุผลหลักของเธอคือนักเรียนต้องนอนมากขึ้น", "thaiPhonetic": "เฮอร์ เมน รี-เซิ่น อิซ แดท สตู-เดิ้นท์ส นีด มอร์ สลีพ"},
+      {"en": "She found statistics from a hospital.", "th": "เธอหาสถิติจากโรงพยาบาลแห่งหนึ่งมาได้", "thaiPhonetic": "ชี ฟาวนด์ สเตอะ-ทิส-ติคส์ ฟรัม อะ ฮาส-พิ-เทิ่ล"},
+      {"en": "They show that teens sleep only six hours.", "th": "สถิติบอกว่าวัยรุ่นนอนแค่หกชั่วโมง", "thaiPhonetic": "เดย์ โชว์ แดท ทีนส สลีพ โอน-ลี่ ซิกซ์ อาว-เวอร์ส"},
+      {"en": "She also has evidence from her own class.", "th": "เธอยังมีหลักฐานจากห้องของเธอเองด้วย", "thaiPhonetic": "ชี ออล-โซ แฮส เอ-วิ-เดิ้นซ์ ฟรัม เฮอร์ โอน แคลส"},
+      {"en": "For example, three boys fell asleep in math today.", "th": "ตัวอย่างเช่น วันนี้เด็กผู้ชายสามคนหลับในวิชาเลข", "thaiPhonetic": "ฟอร์ อิก-แซม-เพิ่ล ธรี บอยส์ เฟล อะ-สลีพ อิน แมธ ทู-เดย์"},
+      {"en": "However, the principal worries about the buses.", "th": "อย่างไรก็ตาม ครูใหญ่กังวลเรื่องรถโรงเรียน", "thaiPhonetic": "ฮาว-เอฟ-เว่อร์ เดอะ พริน-ซิ-เพิ่ล เวอร์-รี่ส์ อะ-เบาท์ เดอะ บัส-ซิส"},
+      {"en": "Besides, many parents start work at eight.", "th": "นอกจากนี้ พ่อแม่หลายคนเริ่มงานแปดโมง", "thaiPhonetic": "บิ-ไซด์ส เม-นี่ แพ-เรินท์ส สตาร์ท เวิร์ค แอท เอท"},
+      {"en": "Therefore, they will try it for one month first.", "th": "ดังนั้น พวกเขาจะลองดูหนึ่งเดือนก่อน", "thaiPhonetic": "แธร์-ฟอร์ เดย์ วิล ทราย อิท ฟอร์ วัน มันธ์ เฟิร์สท์"}
+    ],
+    "questions": [
+      {"word": "reason", "question": {"th": "เหตุผลหลักของมาลีคืออะไร", "en": "What is Mali's main reason?"}, "options": ["Students hate math", "Students need more sleep", "The buses are late"], "answer": 1, "evidence": 1},
+      {"word": "statistics", "question": {"th": "สถิติมาจากไหน", "en": "Where are the statistics from?"}, "options": ["A newspaper", "A bus company", "A hospital"], "answer": 2, "evidence": 2},
+      {"word": "however", "question": {"th": "ครูใหญ่กังวลเรื่องอะไร", "en": "What does the principal worry about?"}, "options": ["The buses", "The food", "The tests"], "answer": 0, "evidence": 6},
+      {"word": "therefore", "question": {"th": "พวกเขาจะลองนานแค่ไหน", "en": "How long will they try it?"}, "options": ["One year", "One month", "One week"], "answer": 1, "evidence": 8}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "reason", "question": {"th": "เหตุผลดีๆ ที่ควรเรียนภาษาอังกฤษคืออะไร", "en": "What is a good reason to learn English?"}, "sample": {"en": "I think the best reason is that I can talk to people everywhere.", "th": "ฉันคิดว่าเหตุผลที่ดีที่สุดคือฉันคุยกับคนได้ทุกที่", "thaiPhonetic": "ไอ ธิงค์ เดอะ เบสท์ รี-เซิ่น อิซ แดท ไอ แคน ทอล์ค ทู พี-เพิ่ล เอฟ-วรี-แวร์"}},
+      {"word": "for-example", "question": {"th": "วิชาไหนมีประโยชน์ที่สุด", "en": "Which school subject is the most useful?"}, "sample": {"en": "I think math is useful, for example, when we go shopping.", "th": "ฉันคิดว่าเลขมีประโยชน์ ตัวอย่างเช่น ตอนไปซื้อของ", "thaiPhonetic": "ไอ ธิงค์ แมธ อิซ ยูส-ฟุล ฟอร์ อิก-แซม-เพิ่ล เว็น วี โก ชาพ-ปิ้ง"}}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "นักเรียนควรมีโทรศัพท์ที่โรงเรียนไหม เขียนความเห็นและเหตุผล", "en": "Should students have phones at school? Write your idea and give a reason."},
+    "words": ["reason", "however"],
+    "sample": [
+      {"en": "I think students can have phones at school.", "th": "ฉันคิดว่านักเรียนมีโทรศัพท์ที่โรงเรียนได้", "thaiPhonetic": "ไอ ธิงค์ สตู-เดิ้นท์ส แคน แฮฟ โฟนส์ แอท สคูล"},
+      {"en": "The main reason is that they can call their parents.", "th": "เหตุผลหลักคือโทรหาพ่อแม่ได้", "thaiPhonetic": "เดอะ เมน รี-เซิ่น อิซ แดท เดย์ แคน คอล แดร์ แพ-เรินท์ส"},
+      {"en": "However, they should not use them in class.", "th": "อย่างไรก็ตาม ไม่ควรใช้ในห้องเรียน", "thaiPhonetic": "ฮาว-เอฟ-เว่อร์ เดย์ ชูด นาท ยูส เด็ม อิน แคลส"}
+    ]
+  }
+}

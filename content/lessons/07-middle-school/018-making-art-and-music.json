@@ -1,0 +1,32 @@
+{
+  "slug": "018-making-art-and-music",
+  "stage": 7,
+  "number": 18,
+  "kind": "lesson",
+  "title": {"th": "สร้างงานศิลป์และดนตรี", "en": "Making art and music"},
+  "situation": {"th": "กลุ่มวัยรุ่นช่วยกันเปลี่ยนกำแพงเก่าให้เป็นงานศิลปะ และทำวิดีโอประกอบเพลงของตัวเอง", "en": "A group of teens turn an old wall into art and make a video with their own song."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["lyrics", "compose", "choreography", "graffiti", "mural", "edit", "animation", "podcast", "embroidery", "inspire"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "กำแพงเก่า", "en": "The Old Wall"},
+    "sentences": [
+      {"en": "There was ugly graffiti on the wall near our school.", "th": "มีกราฟฟิตีน่าเกลียดบนกำแพงใกล้โรงเรียนเรา", "thaiPhonetic": "แดร์ วัซ อัก-ลี่ เกรอะ-ฟี-ตี้ อาน เดอะ วอลล์ เนียร์ อาวร์ สคูล"},
+      {"en": "Our art club painted a mural of the sea over it.", "th": "ชมรมศิลปะวาดภาพทะเลทับลงไป", "thaiPhonetic": "อาวร์ อาร์ท คลับ เพน-ทิด อะ มิว-เริ่ล อัฟ เดอะ ซี โอ-เว่อร์ อิท"},
+      {"en": "May can compose music, so she wrote a song about it.", "th": "เมย์แต่งเพลงได้ เธอเลยเขียนเพลงเกี่ยวกับเรื่องนี้", "thaiPhonetic": "เม แคน เคิม-โพส มิว-สิค โซ ชี โรท อะ ซอง อะ-เบาท์ อิท"},
+      {"en": "The lyrics were about a little whale.", "th": "เนื้อเพลงเป็นเรื่องวาฬตัวน้อย", "thaiPhonetic": "เดอะ ลิ-ริคส์ เวอร์ อะ-เบาท์ อะ ลิ-เดิ้ล เวล"},
+      {"en": "Her brother made an animation of the whale on his computer.", "th": "พี่ชายเธอทำแอนิเมชันวาฬในคอมพิวเตอร์", "thaiPhonetic": "เฮอร์ บรา-เธ่อร์ เมด แอน แอ-นิ-เม-ชั่น อัฟ เดอะ เวล อาน ฮิส คัม-พิว-เด้อร์"},
+      {"en": "The dance club did the choreography in one day.", "th": "ชมรมเต้นคิดท่าเต้นเสร็จในวันเดียว", "thaiPhonetic": "เดอะ แดนซ์ คลับ ดิด เดอะ คอ-รี-อา-เกรอะ-ฟี่ อิน วัน เดย์"},
+      {"en": "It took two weeks to edit the video.", "th": "ใช้เวลาสองสัปดาห์ตัดต่อวิดีโอ", "thaiPhonetic": "อิท ทุค ทู วีคส์ ทู เอ-ดิท เดอะ วิ-ดี-โอ"},
+      {"en": "Now a famous podcast wants to talk to them.", "th": "ตอนนี้พอดแคสต์ชื่อดังอยากคุยกับพวกเขา", "thaiPhonetic": "นาว อะ เฟ-เมิส พาด-แคสท์ วานท์ส ทู ทอล์ค ทู เด็ม"},
+      {"en": "They hope to inspire other schools.", "th": "พวกเขาหวังจะสร้างแรงบันดาลใจให้โรงเรียนอื่น", "thaiPhonetic": "เดย์ โฮพ ทู อิน-สไป-เอ้อร์ อัด-เธ่อร์ สคูลส์"}
+    ],
+    "questions": [
+      {"word": "mural", "question": {"th": "ภาพบนกำแพงเป็นรูปอะไร", "en": "What did the mural show?"}, "options": ["The sea", "The city", "The mountains"], "answer": 0, "evidence": 1},
+      {"word": "lyrics", "question": {"th": "เนื้อเพลงเป็นเรื่องอะไร", "en": "What were the lyrics about?"}, "options": ["An old wall", "A sad boy", "A little whale"], "answer": 2, "evidence": 3},
+      {"word": "edit", "question": {"th": "ตัดต่อวิดีโอนานแค่ไหน", "en": "How long did it take to edit the video?"}, "options": ["Three days", "Two weeks", "Two months"], "answer": 1, "evidence": 6},
+      {"word": "inspire", "question": {"th": "พวกเขาหวังจะสร้างแรงบันดาลใจให้ใคร", "en": "Who do they hope to inspire?"}, "options": ["Other schools", "Their parents", "Famous singers"], "answer": 0, "evidence": 8}
+    ]
+  }
+}

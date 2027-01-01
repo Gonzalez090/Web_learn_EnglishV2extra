@@ -1,0 +1,33 @@
+{
+  "slug": "019-getting-better",
+  "stage": 7,
+  "number": 19,
+  "kind": "lesson",
+  "title": {"th": "เก่งขึ้นทีละนิด", "en": "Getting better at it"},
+  "situation": {"th": "คุณตาโจอายุเจ็ดสิบเริ่มหัดเล่นสเกตบอร์ด และไม่ยอมแพ้ง่ายๆ", "en": "Grandpa Joe is seventy, and he starts learning to skateboard and does not give up."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["give-up", "get-the-hang-of", "motivated", "passion", "mentor", "tutorial", "master", "from-scratch", "routine", "consistent"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "fill-in-the-blank", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "สเกตบอร์ดของคุณตา", "en": "Grandpa's Skateboard"},
+    "sentences": [
+      {"en": "Grandpa Joe is seventy, and his new passion is skateboarding.", "th": "คุณตาโจอายุเจ็ดสิบ และสิ่งที่คุณตาหลงใหลใหม่คือสเกตบอร์ด", "thaiPhonetic": "แกรน-ป้า โจ อิซ เซ-เว่น-ตี้ แอนด์ ฮิส นู แพช-ชั่น อิซ สเกท-บอร์-ดิ้ง"},
+      {"en": "He watched a tutorial on his phone.", "th": "คุณตาดูคลิปสอนในมือถือ", "thaiPhonetic": "ฮี วาชท์ อะ ทู-ทอ-เรียล อาน ฮิส โฟน"},
+      {"en": "On the first day, he fell ten times.", "th": "วันแรกคุณตาล้มสิบครั้ง", "thaiPhonetic": "อาน เดอะ เฟิร์สท์ เดย์ ฮี เฟล เท็น ไทม์ส"},
+      {"en": "He did not give up, and he bought a helmet.", "th": "คุณตาไม่ยอมแพ้ แล้วก็ไปซื้อหมวกกันน็อก", "thaiPhonetic": "ฮี ดิด นาท กิฟ อัพ แอนด์ ฮี บอท อะ เฮล-เม็ท"},
+      {"en": "A ten-year-old girl became his mentor.", "th": "เด็กผู้หญิงอายุสิบขวบกลายเป็นพี่เลี้ยงของคุณตา", "thaiPhonetic": "อะ เท็น-เยียร์-โอลด์ เกิร์ล บี-เคม ฮิส เมน-ทอร์"},
+      {"en": "She told him to be consistent and practice daily.", "th": "เธอบอกให้คุณตาฝึกสม่ำเสมอทุกวัน", "thaiPhonetic": "ชี โทลด์ ฮิม ทู บี เคิน-ซิส-เทิ่นท์ แอนด์ แพร็ค-ทิส เด-ลี่"},
+      {"en": "Skating became part of his morning routine.", "th": "การเล่นสเกตกลายเป็นกิจวัตรตอนเช้าของคุณตา", "thaiPhonetic": "สเก-ทิ่ง บี-เคม พาร์ท อัฟ ฮิส มอร์-นิ่ง รู-ทีน"},
+      {"en": "After a month, he started to get the hang of it.", "th": "ผ่านไปหนึ่งเดือน คุณตาเริ่มจับทางได้", "thaiPhonetic": "แอฟ-เท่อร์ อะ มันธ์ ฮี สตาร์-ทิด ทู เก็ท เดอะ แฮง อัฟ อิท"},
+      {"en": "Now he wants to master a big jump.", "th": "ตอนนี้คุณตาอยากฝึกท่ากระโดดสูงให้เชี่ยวชาญ", "thaiPhonetic": "นาว ฮี วานท์ส ทู แมส-เต้อร์ อะ บิ๊ก จัมพ์"},
+      {"en": "Grandma can't watch.", "th": "คุณยายไม่กล้าดู", "thaiPhonetic": "แกรน-ม่า แคนท์ วาช"}
+    ],
+    "questions": [
+      {"word": "passion", "question": {"th": "สิ่งที่คุณตาหลงใหลใหม่คืออะไร", "en": "What is Grandpa's new passion?"}, "options": ["Cooking", "Fishing", "Skateboarding"], "answer": 2, "evidence": 0},
+      {"word": "give-up", "question": {"th": "ตอนที่ไม่ยอมแพ้ คุณตาซื้ออะไร", "en": "What did he buy when he did not give up?"}, "options": ["A helmet", "A phone", "New shoes"], "answer": 0, "evidence": 3},
+      {"word": "mentor", "question": {"th": "ใครเป็นพี่เลี้ยงของคุณตา", "en": "Who was his mentor?"}, "options": ["A tall man", "A ten-year-old girl", "His wife"], "answer": 1, "evidence": 4},
+      {"word": "get-the-hang-of", "question": {"th": "คุณตาจับทางได้เมื่อไร", "en": "When did he get the hang of it?"}, "options": ["After a year", "On the first day", "After a month"], "answer": 2, "evidence": 7}
+    ]
+  }
+}

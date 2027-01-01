@@ -1,0 +1,42 @@
+{
+  "slug": "002-so-far-in-my-life",
+  "stage": 7,
+  "number": 2,
+  "kind": "lesson",
+  "title": {"th": "ชีวิตของฉันจนถึงวันนี้", "en": "So far in my life"},
+  "situation": {"th": "แม่กับโนอาห์ทำสมุดภาพชีวิต แล้วคุยกันว่าตั้งแต่เด็กจนถึงตอนนี้มีก้าวสำคัญอะไรบ้าง", "en": "Mom and Noah make a photo book of Noah's life and talk about the big steps from childhood to now."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["already", "yet", "since", "recently", "so-far", "childhood", "attempt", "participate", "milestone", "for-the-first-time"],
+  "games": ["answer-the-question", "sentence-order", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "สมุดภาพของฉัน", "en": "My Photo Book"},
+    "sentences": [
+      {"en": "Mom and I recently started a photo book.", "th": "เมื่อเร็วๆ นี้แม่กับฉันเริ่มทำสมุดภาพ", "thaiPhonetic": "มาม แอนด์ ไอ รี-เซิ่นท์-ลี่ สตาร์-ทิด อะ โฟ-โต้ บุค"},
+      {"en": "We have filled twenty pages so far.", "th": "จนถึงตอนนี้เราทำไปแล้วยี่สิบหน้า", "thaiPhonetic": "วี แฮฟ ฟิลด์ ทเวน-ตี้ เพ-จิส โซ ฟาร์"},
+      {"en": "The first page is about my childhood by the sea.", "th": "หน้าแรกเป็นเรื่องวัยเด็กของฉันที่ริมทะเล", "thaiPhonetic": "เดอะ เฟิร์สท์ เพจ อิซ อะ-เบาท์ มาย ไชลด์-ฮุด บาย เดอะ ซี"},
+      {"en": "In one photo, I am walking for the first time.", "th": "ในรูปหนึ่ง ฉันกำลังเดินเป็นครั้งแรก", "thaiPhonetic": "อิน วัน โฟ-โต้ ไอ แอม วอล์ค-กิ้ง ฟอร์ เดอะ เฟิร์สท์ ไทม์"},
+      {"en": "Mom says that was her favorite milestone.", "th": "แม่บอกว่านั่นเป็นก้าวสำคัญที่แม่ชอบที่สุด", "thaiPhonetic": "มาม เซส แดท วัซ เฮอร์ เฟ-เว่อ-ริท ไมล์-สโตน"},
+      {"en": "There is also a photo of my first bike.", "th": "มีรูปจักรยานคันแรกของฉันด้วย", "thaiPhonetic": "แดร์ อิซ ออล-โซ อะ โฟ-โต้ อัฟ มาย เฟิร์สท์ ไบค์"},
+      {"en": "I fell down on every attempt that day.", "th": "วันนั้นฉันพยายามกี่ครั้งก็ล้มทุกครั้ง", "thaiPhonetic": "ไอ เฟล ดาวน์ อาน เอฟ-วรี อะ-เทมพ์ท แดท เดย์"},
+      {"en": "I have loved riding since I was six.", "th": "ฉันชอบขี่จักรยานมาตั้งแต่หกขวบ", "thaiPhonetic": "ไอ แฮฟ เลิฟด์ ไร-ดิ้ง ซินซ์ ไอ วัซ ซิกซ์"},
+      {"en": "The last page is still empty.", "th": "หน้าสุดท้ายยังว่างอยู่", "thaiPhonetic": "เดอะ แลสท์ เพจ อิซ สติล เอ็มพ์-ตี้"},
+      {"en": "We have not chosen a photo for it yet.", "th": "เรายังไม่ได้เลือกรูปสำหรับหน้านั้นเลย", "thaiPhonetic": "วี แฮฟ นาท โช-เซิ่น อะ โฟ-โต้ ฟอร์ อิท เย็ท"}
+    ],
+    "questions": [
+      {"word": "so-far", "question": {"th": "จนถึงตอนนี้ทำไปแล้วกี่หน้า", "en": "How many pages have they filled so far?"}, "options": ["Two", "Twenty", "Ten"], "answer": 1, "evidence": 1},
+      {"word": "childhood", "question": {"th": "ผู้เล่าใช้ชีวิตวัยเด็กที่ไหน", "en": "Where did the writer spend his childhood?"}, "options": ["By the sea", "On a farm", "In a big city"], "answer": 0, "evidence": 2},
+      {"word": "attempt", "question": {"th": "ทุกครั้งที่พยายาม เกิดอะไรขึ้น", "en": "What happened on every attempt?"}, "options": ["He won a prize", "He lost his bike", "He fell down"], "answer": 2, "evidence": 6},
+      {"word": "since", "question": {"th": "เขาชอบขี่จักรยานตั้งแต่เมื่อไร", "en": "Since when has he loved riding?"}, "options": ["Since last week", "Since he was six", "Since he was ten"], "answer": 1, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องช่วงเวลาสำคัญในชีวิตของเธอ เกิดขึ้นเมื่อไร รู้สึกอย่างไร", "en": "Write about a big moment in your life. When was it? How did you feel?"},
+    "words": ["milestone", "for-the-first-time"],
+    "sample": [
+      {"en": "Learning to swim was a big milestone for me.", "th": "การหัดว่ายน้ำได้ถือเป็นก้าวสำคัญของฉัน", "thaiPhonetic": "เลิร์น-นิ่ง ทู สวิม วัซ อะ บิ๊ก ไมล์-สโตน ฟอร์ มี"},
+      {"en": "I swam alone for the first time when I was eight.", "th": "ฉันว่ายน้ำคนเดียวเป็นครั้งแรกตอนอายุแปดขวบ", "thaiPhonetic": "ไอ สแวม อะ-โลน ฟอร์ เดอะ เฟิร์สท์ ไทม์ เว็น ไอ วัซ เอท"},
+      {"en": "I was so proud!", "th": "ฉันภูมิใจมาก", "thaiPhonetic": "ไอ วัซ โซ พราวด์"}
+    ]
+  }
+}

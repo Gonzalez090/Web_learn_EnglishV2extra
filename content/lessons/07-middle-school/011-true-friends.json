@@ -1,0 +1,38 @@
+{
+  "slug": "011-true-friends",
+  "stage": 7,
+  "number": 11,
+  "kind": "lesson",
+  "title": {"th": "เพื่อนแท้", "en": "True friends"},
+  "situation": {"th": "มาลีเขียนถึงเพื่อนสนิทที่เจอกันในค่าย และเหตุผลที่ทั้งคู่ไว้ใจกันมาก", "en": "Mali talks about her best friend from camp and why they trust each other so much."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["loyal", "trust", "supportive", "confide-in", "inside-joke", "look-up-to", "be-there-for", "bond", "hit-it-off", "stick-together"],
+  "games": ["mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "เพื่อนจากค่าย", "en": "My Camp Friend"},
+    "sentences": [
+      {"en": "I met my friend Ploy at summer camp.", "th": "ฉันเจอพลอยเพื่อนของฉันที่ค่ายฤดูร้อน", "thaiPhonetic": "ไอ เมท มาย เฟรนด์ พลอย แอท ซัม-เม่อร์ แคมพ์"},
+      {"en": "We both forgot our towels, and we hit it off right away.", "th": "เราสองคนลืมผ้าเช็ดตัวเหมือนกัน เลยถูกคอกันทันที", "thaiPhonetic": "วี โบธ เฟอร์-กาท อาวร์ ทาว-เอิ่ลส์ แอนด์ วี ฮิท อิท ออฟ ไรท์ อะ-เวย์"},
+      {"en": "Towels are still our inside joke.", "th": "ผ้าเช็ดตัวยังเป็นมุกที่รู้กันแค่เราสองคน", "thaiPhonetic": "ทาว-เอิ่ลส์ อาร์ สติล อาวร์ อิน-ไซด์ โจ๊ค"},
+      {"en": "On the last night, there was a big storm.", "th": "คืนสุดท้ายมีพายุใหญ่", "thaiPhonetic": "อาน เดอะ แลสท์ ไนท์ แดร์ วัซ อะ บิ๊ก สตอร์ม"},
+      {"en": "Ploy told everyone to stick together in the kitchen.", "th": "พลอยบอกให้ทุกคนเกาะกลุ่มกันในห้องครัว", "thaiPhonetic": "พลอย โทลด์ เอฟ-วรี-วัน ทู สติค ทู-เก็ด-เธ่อร์ อิน เดอะ คิ-เชิ่น"},
+      {"en": "I look up to her because she is so brave.", "th": "ฉันนับถือเธอเพราะเธอกล้าหาญมาก", "thaiPhonetic": "ไอ ลุค อัพ ทู เฮอร์ บี-คอส ชี อิซ โซ เบรฟ"},
+      {"en": "I confide in her when I have a problem at school.", "th": "ฉันเล่าให้เธอฟังเวลามีปัญหาที่โรงเรียน", "thaiPhonetic": "ไอ เคิน-ไฟด์ อิน เฮอร์ เว็น ไอ แฮฟ อะ พรา-เบลิ่ม แอท สคูล"},
+      {"en": "She is supportive, and she never laughs at me.", "th": "เธอให้กำลังใจเสมอ และไม่เคยหัวเราะเยาะฉัน", "thaiPhonetic": "ชี อิซ เซอะ-พอร์-ทิฟ แอนด์ ชี เน-เว่อร์ ลาฟส์ แอท มี"},
+      {"en": "I trust her with all my secrets.", "th": "ฉันไว้ใจเล่าความลับทั้งหมดให้เธอฟัง", "thaiPhonetic": "ไอ ทรัสท์ เฮอร์ วิธ ออล มาย ซี-เคร็ทส"}
+    ],
+    "questions": [
+      {"word": "inside-joke", "question": {"th": "มุกที่รู้กันสองคนเป็นเรื่องอะไร", "en": "What is their inside joke about?"}, "options": ["Storms", "Towels", "Tents"], "answer": 1, "evidence": 2},
+      {"word": "stick-together", "question": {"th": "พวกเขาเกาะกลุ่มกันที่ไหน", "en": "Where did they stick together?"}, "options": ["In a tent", "In the car", "In the kitchen"], "answer": 2, "evidence": 4},
+      {"word": "look-up-to", "question": {"th": "ทำไมผู้เล่านับถือพลอย", "en": "Why does the writer look up to Ploy?"}, "options": ["She is brave", "She is rich", "She is funny"], "answer": 0, "evidence": 5},
+      {"word": "confide-in", "question": {"th": "ผู้เล่าปรึกษาพลอยเมื่อไร", "en": "When does the writer confide in Ploy?"}, "options": ["When she is hungry", "When she has a problem", "When she wins a game"], "answer": 1, "evidence": 6}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "loyal", "question": {"th": "เพื่อนแบบไหนที่เรียกว่าซื่อสัตย์", "en": "What makes a friend loyal?"}, "sample": {"en": "I think a loyal friend stays with you when life is hard.", "th": "ฉันคิดว่าเพื่อนที่ซื่อสัตย์จะอยู่กับเราตอนที่ชีวิตลำบาก", "thaiPhonetic": "ไอ ธิงค์ อะ ลอย-เอิ้ล เฟรนด์ สเตย์ส วิธ ยู เว็น ไลฟ์ อิซ ฮาร์ด"}},
+      {"word": "trust", "question": {"th": "เธอไว้ใจใครมากที่สุด เพราะอะไร", "en": "Who do you trust the most? Why?"}, "sample": {"en": "I feel I can trust my mom the most because she always listens.", "th": "ฉันรู้สึกว่าไว้ใจแม่ได้มากที่สุด เพราะแม่รับฟังเสมอ", "thaiPhonetic": "ไอ ฟีล ไอ แคน ทรัสท์ มาย มาม เดอะ โมสท์ บี-คอส ชี ออล-เวย์ส ลิ-เซิ่นส"}}
+    ]
+  }
+}

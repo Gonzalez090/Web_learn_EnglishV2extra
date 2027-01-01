@@ -1,0 +1,13 @@
+{
+  "slug": "010-review-getting-to-know-myself",
+  "stage": 7,
+  "number": 10,
+  "kind": "review",
+  "title": {"th": "ทบทวน: รู้จักตัวเอง", "en": "Review: getting to know myself"},
+  "situation": {"th": "ทบทวนคำจากบท 6–9 ผ่านแบบทดสอบนิสัยที่ทุกคนในห้องทำแล้วเอามาเทียบกัน", "en": "Review words from lessons 6–9 with a personality quiz that the whole class takes and compares."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["optimistic", "pessimistic", "introvert", "extrovert", "sensitive", "ambitious", "reliable", "arrogant", "modest", "impulsive", "anxious", "bittersweet", "overwhelmed", "furious", "heartbroken", "guilty", "stunned", "miserable", "delighted", "insecure", "mood", "cope-with", "let-it-go", "vent", "overthink", "burst-into-tears", "bottle-up", "lose-my-temper", "take-a-break", "distract", "personality", "weakness", "disciplined", "perfectionist", "procrastinate", "absent-minded", "clumsy", "open-minded", "determined", "sense-of-humor"],
+  "reviewOf": ["006-what-are-you-like", "007-big-feelings", "008-handling-your-feelings", "009-strong-and-weak-points"],
+  "games": ["read-and-pick-picture", "memory-cards", "fill-in-the-blank", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

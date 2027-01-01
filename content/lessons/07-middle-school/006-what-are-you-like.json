@@ -1,0 +1,38 @@
+{
+  "slug": "006-what-are-you-like",
+  "stage": 7,
+  "number": 6,
+  "kind": "lesson",
+  "title": {"th": "นิสัยแบบไหนคือเธอ", "en": "What kind of person are you?"},
+  "situation": {"th": "ครูแอนนาให้นักเรียนจับคู่ที่นิสัยต่างกันมาทำงานด้วยกัน แล้วเล่าว่าเพื่อนเป็นคนแบบไหน", "en": "Ms. Anna puts very different students together in pairs, and they describe what each other is like."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["optimistic", "pessimistic", "introvert", "extrovert", "sensitive", "ambitious", "reliable", "arrogant", "modest", "impulsive"],
+  "games": ["answer-the-question", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "mini-role-play", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "พี่น้องที่ต่างกัน", "en": "Two Different Sisters"},
+    "sentences": [
+      {"en": "Nina and Joy are sisters, but they are very different.", "th": "นีน่ากับจอยเป็นพี่น้องกัน แต่ต่างกันมาก", "thaiPhonetic": "นี-น่า แอนด์ จอย อาร์ ซิส-เติ่ร์ส บัท เดย์ อาร์ เว-รี่ ดิฟ-เฟอ-เร้นท์"},
+      {"en": "Nina is an extrovert and has a party every month.", "th": "นีน่าชอบเข้าสังคมและจัดปาร์ตี้ทุกเดือน", "thaiPhonetic": "นี-น่า อิซ แอน เอ็กซ์-โทร-เวิร์ท แอนด์ แฮส อะ พาร์-ตี้ เอฟ-วรี มันธ์"},
+      {"en": "Joy is an introvert, so she stays in her room with a book.", "th": "จอยเป็นคนชอบอยู่เงียบๆ เลยอยู่ในห้องกับหนังสือ", "thaiPhonetic": "จอย อิซ แอน อิน-โทร-เวิร์ท โซ ชี สเตย์ส อิน เฮอร์ รูม วิธ อะ บุค"},
+      {"en": "Nina is impulsive and buys things too fast.", "th": "นีน่าหุนหันและซื้อของเร็วเกินไป", "thaiPhonetic": "นี-น่า อิซ อิม-พัล-สิฟ แอนด์ ไบส์ ธิงส์ ทู แฟสท์"},
+      {"en": "Last week, she bought a guitar, but she can't play it.", "th": "สัปดาห์ที่แล้วเธอซื้อกีตาร์ แต่เล่นไม่เป็น", "thaiPhonetic": "แลสท์ วีค ชี บอท อะ กี-ตาร์ บัท ชี แคนท์ เพลย์ อิท"},
+      {"en": "Joy is reliable and never forgets a birthday.", "th": "จอยพึ่งพาได้และไม่เคยลืมวันเกิดใคร", "thaiPhonetic": "จอย อิซ ริ-ไล-เออะ-เบิ้ล แอนด์ เน-เว่อร์ ฟอร์-เก็ทส อะ เบิร์ธ-เดย์"},
+      {"en": "She is also modest about her good grades.", "th": "เธอถ่อมตัวเรื่องผลการเรียนที่ดีด้วย", "thaiPhonetic": "ชี อิซ ออล-โซ มา-ดิสท์ อะ-เบาท์ เฮอร์ กู๊ด เกรดส"},
+      {"en": "When it rains, Nina is optimistic and says the sun will come.", "th": "เวลาฝนตก นีน่ามองโลกในแง่ดีและบอกว่าเดี๋ยวแดดก็ออก", "thaiPhonetic": "เว็น อิท เรนส์ นี-น่า อิซ อาพ-ทิ-มิส-ติค แอนด์ เซส เดอะ ซัน วิล คัม"},
+      {"en": "Joy just smiles and brings an umbrella.", "th": "จอยแค่ยิ้มแล้วหยิบร่มมา", "thaiPhonetic": "จอย จัสท์ สไมล์ส แอนด์ บริงส์ แอน อัม-เบรล-ล่า"}
+    ],
+    "questions": [
+      {"word": "extrovert", "question": {"th": "นีน่าที่ชอบเข้าสังคมทำอะไรทุกเดือน", "en": "What does Nina, the extrovert, do every month?"}, "options": ["She has a party", "She reads a book", "She buys a guitar"], "answer": 0, "evidence": 1},
+      {"word": "introvert", "question": {"th": "จอยที่ชอบอยู่เงียบๆ มักอยู่ที่ไหน", "en": "Where does Joy, the introvert, stay?"}, "options": ["In the park", "At the library", "In her room"], "answer": 2, "evidence": 2},
+      {"word": "reliable", "question": {"th": "จอยไม่เคยลืมอะไร", "en": "What does Joy never forget?"}, "options": ["An umbrella", "A birthday", "Her homework"], "answer": 1, "evidence": 5},
+      {"word": "modest", "question": {"th": "จอยถ่อมตัวเรื่องอะไร", "en": "What is Joy modest about?"}, "options": ["Her good grades", "Her guitar", "Her nice clothes"], "answer": 0, "evidence": 6}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "optimistic", "question": {"th": "มองโลกในแง่ดีดีกว่าไหม เพราะอะไร", "en": "Is it better to be optimistic? Why?"}, "sample": {"en": "I think it is better to be optimistic because it makes me happy.", "th": "ฉันคิดว่ามองโลกในแง่ดีดีกว่า เพราะทำให้ฉันมีความสุข", "thaiPhonetic": "ไอ ธิงค์ อิท อิซ เบ-เด้อร์ ทู บี อาพ-ทิ-มิส-ติค บี-คอส อิท เมคส์ มี แฮป-ปี้"}},
+      {"word": "reliable", "question": {"th": "มีเพื่อนที่พึ่งพาได้ดีอย่างไร", "en": "Why is it good to have reliable friends?"}, "sample": {"en": "I believe reliable friends are the best because they always help you.", "th": "ฉันเชื่อว่าเพื่อนที่พึ่งพาได้ดีที่สุด เพราะเขาช่วยเราเสมอ", "thaiPhonetic": "ไอ บิ-ลีฟ ริ-ไล-เออะ-เบิ้ล เฟรนด์ส อาร์ เดอะ เบสท์ บี-คอส เดย์ ออล-เวย์ส เฮลพ์ ยู"}}
+    ]
+  }
+}

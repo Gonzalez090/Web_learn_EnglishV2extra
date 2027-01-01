@@ -1,0 +1,41 @@
+{
+  "slug": "016-hobbies-i-love",
+  "stage": 7,
+  "number": 16,
+  "kind": "lesson",
+  "title": {"th": "งานอดิเรกที่ฉันรัก", "en": "Hobbies I love"},
+  "situation": {"th": "โรงเรียนจัดวันชมรม นักเรียนเดินดูแต่ละโต๊ะแล้วเลือกงานอดิเรกใหม่", "en": "It is club day at school, and students visit each table to choose a new hobby."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["take-up", "pastime", "diy-project", "bookworm", "binge-watch", "crochet", "astronomy", "cosplay", "vlog", "parkour"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "วันชมรม", "en": "Club Day"},
+    "sentences": [
+      {"en": "Today is club day, and I want to take up something new.", "th": "วันนี้เป็นวันชมรม และฉันอยากเริ่มทำอะไรใหม่ๆ", "thaiPhonetic": "ทู-เดย์ อิซ คลับ เดย์ แอนด์ ไอ วานท์ ทู เทค อัพ ซัม-ธิง นู"},
+      {"en": "The first table is for bookworms.", "th": "โต๊ะแรกเป็นของหนอนหนังสือ", "thaiPhonetic": "เดอะ เฟิร์สท์ เท-เบิ้ล อิซ ฟอร์ บุค-เวิร์มส"},
+      {"en": "They read one book every week and drink tea.", "th": "พวกเขาอ่านหนังสือสัปดาห์ละเล่มและดื่มชา", "thaiPhonetic": "เดย์ รีด วัน บุค เอฟ-วรี วีค แอนด์ ดริงค์ ที"},
+      {"en": "At the next table, a boy is learning to crochet a blue hat.", "th": "โต๊ะถัดไป เด็กผู้ชายคนหนึ่งกำลังหัดถักหมวกสีฟ้า", "thaiPhonetic": "แอท เดอะ เน็กซ์ เท-เบิ้ล อะ บอย อิซ เลิร์น-นิ่ง ทู โคร-เชย์ อะ บลู แฮท"},
+      {"en": "The astronomy club meets on the roof at night.", "th": "ชมรมดาราศาสตร์นัดเจอกันบนดาดฟ้าตอนกลางคืน", "thaiPhonetic": "ดิ อะ-สทรา-เนอะ-มี่ คลับ มีทส อาน เดอะ รูฟ แอท ไนท์"},
+      {"en": "The cosplay club is the loudest, and everyone looks like a dragon.", "th": "ชมรมคอสเพลย์เสียงดังที่สุด และทุกคนดูเหมือนมังกร", "thaiPhonetic": "เดอะ คาส-เพลย์ คลับ อิซ เดอะ เลาด์-เดสท์ แอนด์ เอฟ-วรี-วัน ลุคส์ ไลค์ อะ แดร็ก-เกิ่น"},
+      {"en": "My friend Leo films it all for his vlog.", "th": "ลีโอเพื่อนฉันถ่ายทุกอย่างลงวล็อกของเขา", "thaiPhonetic": "มาย เฟรนด์ ลี-โอ ฟิล์มส อิท ออล ฟอร์ ฮิส วลาก"},
+      {"en": "Parkour looks fun, but my mom will say no.", "th": "ปาร์กัวร์ดูสนุก แต่แม่ต้องไม่ให้แน่", "thaiPhonetic": "พาร์-คัวร์ ลุคส์ ฟัน บัท มาย มาม วิล เซย์ โน"},
+      {"en": "In the end, I choose the stars.", "th": "สุดท้าย ฉันเลือกดูดาว", "thaiPhonetic": "อิน ดิ เอนด์ ไอ ชูส เดอะ สตาร์ส"}
+    ],
+    "questions": [
+      {"word": "crochet", "question": {"th": "เด็กผู้ชายกำลังหัดถักอะไร", "en": "What is the boy learning to crochet?"}, "options": ["A red bag", "A small dragon", "A blue hat"], "answer": 2, "evidence": 3},
+      {"word": "astronomy", "question": {"th": "ชมรมดาราศาสตร์เจอกันที่ไหน", "en": "Where does the astronomy club meet?"}, "options": ["In the library", "On the roof", "In the gym"], "answer": 1, "evidence": 4},
+      {"word": "cosplay", "question": {"th": "นักเรียนชมรมคอสเพลย์ดูเหมือนอะไร", "en": "What do the cosplay students look like?"}, "options": ["A dragon", "A robot", "A king"], "answer": 0, "evidence": 5},
+      {"word": "vlog", "question": {"th": "ใครทำวล็อก", "en": "Who is making a vlog?"}, "options": ["Mom", "The teacher", "Leo"], "answer": 2, "evidence": 6}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องงานอดิเรกที่ชอบ ทำตอนไหน ชอบเพราะอะไร", "en": "Write about your favorite hobby. When do you do it? Why do you like it?"},
+    "words": ["pastime", "take-up"],
+    "sample": [
+      {"en": "Drawing is my favorite pastime.", "th": "การวาดรูปเป็นกิจกรรมยามว่างที่ฉันชอบที่สุด", "thaiPhonetic": "ดรอ-อิ้ง อิซ มาย เฟ-เว่อ-ริท แพส-ไทม์"},
+      {"en": "I draw animals every evening.", "th": "ฉันวาดรูปสัตว์ทุกเย็น", "thaiPhonetic": "ไอ ดรอ แอ-นิ-เมิ่ลส์ เอฟ-วรี อีฟ-นิ่ง"},
+      {"en": "Next year, I want to take up painting too.", "th": "ปีหน้า ฉันอยากเริ่มระบายสีด้วย", "thaiPhonetic": "เน็กซ์ เยียร์ ไอ วานท์ ทู เทค อัพ เพน-ติ้ง ทู"}
+    ]
+  }
+}

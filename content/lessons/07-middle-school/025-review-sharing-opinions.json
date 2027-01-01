@@ -1,0 +1,13 @@
+{
+  "slug": "025-review-sharing-opinions",
+  "stage": 7,
+  "number": 25,
+  "kind": "review",
+  "title": {"th": "ทบทวน: แสดงความเห็น", "en": "Review: sharing opinions"},
+  "situation": {"th": "ทบทวนคำจากบท 21–24 ในรายการวิทยุของโรงเรียนที่ให้ทุกคนโทรเข้ามาแสดงความเห็น", "en": "Review words from lessons 21–24 on a school radio show where listeners call in with their opinions."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["if-you-ask-me", "believe", "point-of-view", "doubt", "convinced", "overrated", "underrated", "worth-it", "neutral", "ridiculous", "exactly", "absolutely", "partly", "make-sense", "good-point", "no-way", "it-depends", "not-necessarily", "on-the-same-page", "fair-enough", "reason", "for-example", "evidence", "however", "although", "therefore", "besides", "statistics", "in-other-words", "point-out", "debate", "pros-and-cons", "persuade", "both-sides", "controversial", "biased", "moderator", "on-the-other-hand", "majority", "logical"],
+  "reviewOf": ["021-in-my-view", "022-agree-or-disagree", "023-give-me-a-reason", "024-a-friendly-debate"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "answer-the-question", "dictation", "tap-the-picture", "say-it"]
+}

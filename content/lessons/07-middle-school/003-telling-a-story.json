@@ -1,0 +1,42 @@
+{
+  "slug": "003-telling-a-story",
+  "stage": 7,
+  "number": 3,
+  "kind": "lesson",
+  "title": {"th": "เล่าเรื่องให้สนุก", "en": "Telling a good story"},
+  "situation": {"th": "โนอาห์เล่าเรื่องวันที่หลงทางในตลาดให้เพื่อนฟัง โดยเรียงเหตุการณ์ตั้งแต่ต้นจนจบ", "en": "Noah tells his friends about the day he got lost at a market, putting the events in order from start to finish."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["suddenly", "luckily", "eventually", "meanwhile", "at-first", "realize", "disappear", "trip-over", "run-into", "end-up"],
+  "games": ["answer-the-question", "mini-role-play", "dictation", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "หลงทางในตลาด", "en": "Lost at the Market"},
+    "sentences": [
+      {"en": "Noah went to the night market with his dad.", "th": "โนอาห์ไปตลาดกลางคืนกับพ่อ", "thaiPhonetic": "โน-อาห์ เว็นท์ ทู เดอะ ไนท์ มาร์-เก็ท วิธ ฮิส แดด"},
+      {"en": "At first, he walked next to his dad.", "th": "ตอนแรกเขาเดินอยู่ข้างๆ พ่อ", "thaiPhonetic": "แอท เฟิร์สท์ ฮี วอล์คท์ เน็กซ์ ทู ฮิส แดด"},
+      {"en": "Then he stopped to look at some toys.", "th": "แล้วเขาก็หยุดดูของเล่น", "thaiPhonetic": "เด็น ฮี สตาพท์ ทู ลุค แอท ซัม ทอยส์"},
+      {"en": "Suddenly, he could not see his dad.", "th": "ทันใดนั้น เขาก็มองไม่เห็นพ่อ", "thaiPhonetic": "ซัด-เดิ้น-ลี่ ฮี คูด นาท ซี ฮิส แดด"},
+      {"en": "It was easy to disappear in the big crowd.", "th": "ในฝูงชนมากมาย หายตัวไปได้ง่ายมาก", "thaiPhonetic": "อิท วัซ อี-ซี่ ทู ดิส-อะ-เพียร์ อิน เดอะ บิ๊ก คราวด์"},
+      {"en": "Meanwhile, his dad was looking for him everywhere.", "th": "ในขณะเดียวกัน พ่อก็ตามหาเขาไปทั่ว", "thaiPhonetic": "มีน-ไวล์ ฮิส แดด วัซ ลุค-กิ้ง ฟอร์ ฮิม เอฟ-วรี-แวร์"},
+      {"en": "Luckily, a kind noodle seller helped Noah.", "th": "โชคดีที่คนขายก๋วยเตี๋ยวใจดีช่วยโนอาห์ไว้", "thaiPhonetic": "ลัค-คิ-ลี่ อะ ไคนด์ นู-เดิ้ล เซล-เล่อร์ เฮลพ์ท์ โน-อาห์"},
+      {"en": "She let him stand on her chair.", "th": "เธอให้เขายืนบนเก้าอี้ของเธอ", "thaiPhonetic": "ชี เล็ท ฮิม สแตนด์ อาน เฮอร์ แชร์"},
+      {"en": "Eventually, Dad saw his red hat.", "th": "ในที่สุด พ่อก็เห็นหมวกสีแดงของเขา", "thaiPhonetic": "อิ-เวน-ชวล-ลี่ แดด ซอ ฮิส เร็ด แฮท"},
+      {"en": "They did not want to end up lost again, so they held hands.", "th": "พวกเขาไม่อยากลงเอยด้วยการหลงกันอีก เลยจับมือกัน", "thaiPhonetic": "เดย์ ดิด นาท วานท์ ทู เอนด์ อัพ ลอสท์ อะ-เกน โซ เดย์ เฮลด์ แฮนด์ส"}
+    ],
+    "questions": [
+      {"word": "at-first", "question": {"th": "ตอนแรกโนอาห์อยู่ที่ไหน", "en": "Where was Noah at first?"}, "options": ["Next to his dad", "On a chair", "At the toy shop"], "answer": 0, "evidence": 1},
+      {"word": "meanwhile", "question": {"th": "ในขณะเดียวกัน พ่อกำลังทำอะไร", "en": "What was Dad doing meanwhile?"}, "options": ["Eating noodles", "Looking for him", "Buying a hat"], "answer": 1, "evidence": 5},
+      {"word": "luckily", "question": {"th": "ใครช่วยโนอาห์", "en": "Who helped Noah?"}, "options": ["A police officer", "A toy seller", "A noodle seller"], "answer": 2, "evidence": 6},
+      {"word": "eventually", "question": {"th": "ในที่สุดพ่อเห็นอะไร", "en": "What did Dad see eventually?"}, "options": ["A red hat", "A blue shirt", "A big toy"], "answer": 0, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เขียนเรื่องสั้นเกี่ยวกับเรื่องที่ไม่คาดคิด ตอนเริ่มกับตอนจบเกิดอะไรขึ้น", "en": "Write a short story about a surprise. What happened at the start and at the end?"},
+    "words": ["suddenly", "luckily"],
+    "sample": [
+      {"en": "We were having a picnic in the park.", "th": "เรากำลังปิกนิกกันในสวน", "thaiPhonetic": "วี เวอร์ แฮฟ-วิ่ง อะ พิค-นิค อิน เดอะ พาร์ค"},
+      {"en": "Suddenly, a dog took my sandwich.", "th": "ทันใดนั้น หมาก็คาบแซนด์วิชของฉันไป", "thaiPhonetic": "ซัด-เดิ้น-ลี่ อะ ด็อก ทุค มาย แซน-วิช"},
+      {"en": "Luckily, my friend had two.", "th": "โชคดีที่เพื่อนฉันมีสองชิ้น", "thaiPhonetic": "ลัค-คิ-ลี่ มาย เฟรนด์ แฮด ทู"}
+    ]
+  }
+}

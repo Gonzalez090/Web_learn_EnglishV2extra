@@ -1,0 +1,32 @@
+{
+  "slug": "007-big-feelings",
+  "stage": 7,
+  "number": 7,
+  "kind": "lesson",
+  "title": {"th": "ความรู้สึกที่ใหญ่มาก", "en": "Big feelings"},
+  "situation": {"th": "มาลีเล่าวันที่ต้องย้ายบ้าน มีทั้งความตื่นเต้น เสียใจ และดีใจปนกัน", "en": "Mali tells about the day her family moved house, when she felt excited, sad and happy all at once."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["anxious", "bittersweet", "overwhelmed", "furious", "heartbroken", "guilty", "stunned", "miserable", "delighted", "insecure"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "listen-and-pick-scene"],
+  "listening": {
+    "title": {"th": "วันย้ายบ้าน", "en": "Moving Day"},
+    "sentences": [
+      {"en": "Today my family moved to a new house.", "th": "วันนี้ครอบครัวฉันย้ายไปบ้านใหม่", "thaiPhonetic": "ทู-เดย์ มาย แฟม-มะ-ลี่ มูฟด์ ทู อะ นู เฮาส์"},
+      {"en": "I felt anxious and woke up at four in the morning.", "th": "ฉันกังวลจนตื่นตอนตีสี่", "thaiPhonetic": "ไอ เฟลท์ แองค์-เชิส แอนด์ โวค อัพ แอท ฟอร์ อิน เดอะ มอร์-นิ่ง"},
+      {"en": "Mom was overwhelmed by all the boxes.", "th": "แม่รับมือกับกล่องทั้งหมดแทบไม่ไหว", "thaiPhonetic": "มาม วัซ โอ-เว่อร์-เวลมด์ บาย ออล เดอะ บาก-ซิซ"},
+      {"en": "My brother broke a lamp and looked guilty.", "th": "น้องชายทำโคมไฟแตกแล้วทำหน้ารู้สึกผิด", "thaiPhonetic": "มาย บรา-เธ่อร์ โบรค อะ แลมพ์ แอนด์ ลุคท์ กิล-ตี้"},
+      {"en": "Dad was not furious, and he just laughed.", "th": "พ่อไม่ได้โกรธเลย แค่หัวเราะ", "thaiPhonetic": "แดด วัซ นาท ฟิว-เรียส แอนด์ ฮี จัสท์ แลฟท์"},
+      {"en": "Saying goodbye to my neighbor was bittersweet.", "th": "การบอกลาเพื่อนบ้านทำให้ทั้งสุขทั้งเศร้า", "thaiPhonetic": "เซย์-อิ้ง กู๊ด-บาย ทู มาย เน-เบ้อร์ วัซ บิท-เท่อร์-สวีท"},
+      {"en": "She gave me a small plant for my new room.", "th": "เธอให้ต้นไม้เล็กๆ ไว้ในห้องใหม่ของฉัน", "thaiPhonetic": "ชี เกฟ มี อะ สมอล แพลนท์ ฟอร์ มาย นู รูม"},
+      {"en": "I was miserable in the car for an hour.", "th": "ฉันเศร้าอยู่ในรถหนึ่งชั่วโมง", "thaiPhonetic": "ไอ วัซ มิส-เซอะ-เรอะ-เบิ้ล อิน เดอะ คาร์ ฟอร์ แอน อาว-เว่อร์"},
+      {"en": "Then I saw the new garden, and I was delighted.", "th": "พอเห็นสวนใหม่ ฉันก็ดีใจมาก", "thaiPhonetic": "เด็น ไอ ซอ เดอะ นู การ์-เดิ่น แอนด์ ไอ วัซ ดิ-ไล-ทิด"}
+    ],
+    "questions": [
+      {"word": "anxious", "question": {"th": "เด็กที่กังวลทำอะไร", "en": "What did the anxious girl do?"}, "options": ["She broke a lamp", "She ate two breakfasts", "She woke up at four"], "answer": 2, "evidence": 1},
+      {"word": "guilty", "question": {"th": "ทำไมน้องชายทำหน้ารู้สึกผิด", "en": "Why did her brother look guilty?"}, "options": ["He broke a lamp", "He lost a box", "He was late"], "answer": 0, "evidence": 3},
+      {"word": "bittersweet", "question": {"th": "เรื่องอะไรที่ทั้งสุขทั้งเศร้า", "en": "What was bittersweet?"}, "options": ["Eating lunch", "Saying goodbye", "Opening boxes"], "answer": 1, "evidence": 5},
+      {"word": "delighted", "question": {"th": "อะไรทำให้เธอดีใจมาก", "en": "What made her delighted?"}, "options": ["The long drive", "The big lamp", "The new garden"], "answer": 2, "evidence": 8}
+    ]
+  }
+}

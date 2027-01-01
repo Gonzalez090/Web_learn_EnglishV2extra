@@ -1,0 +1,32 @@
+{
+  "slug": "024-a-friendly-debate",
+  "stage": 7,
+  "number": 24,
+  "kind": "lesson",
+  "title": {"th": "โต้วาทีแบบเพื่อน", "en": "A friendly debate"},
+  "situation": {"th": "ห้องเรียนโต้วาทีว่าแมวหรือหมาเป็นสัตว์เลี้ยงที่ดีกว่า โดยมีคนคุมเวลาและผู้ฟังโหวต", "en": "The class debates whether cats or dogs make better pets, with a moderator and a final vote."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["debate", "pros-and-cons", "persuade", "both-sides", "controversial", "biased", "moderator", "on-the-other-hand", "majority", "logical"],
+  "games": ["fill-in-the-blank", "read-and-pick-picture", "listen-and-pick-scene", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "แมวปะทะหมา", "en": "Cats Against Dogs"},
+    "sentences": [
+      {"en": "Our class had a debate about cats and dogs.", "th": "ห้องเราโต้วาทีเรื่องแมวกับหมา", "thaiPhonetic": "อาวร์ แคลส แฮด อะ ดิ-เบท อะ-เบาท์ แคทส์ แอนด์ ด็อกส์"},
+      {"en": "The moderator gave each team three minutes.", "th": "ผู้ดำเนินรายการให้เวลาทีมละสามนาที", "thaiPhonetic": "เดอะ มา-เดอะ-เร-เท่อร์ เกฟ อีช ทีม ธรี มิ-นิทส์"},
+      {"en": "The dog team tried to persuade us with cute photos.", "th": "ทีมหมาพยายามโน้มน้าวเราด้วยรูปน่ารักๆ", "thaiPhonetic": "เดอะ ด็อก ทีม ทรายด์ ทู เพอร์-สเวด อัส วิธ คิวท์ โฟ-โต้ส์"},
+      {"en": "The cat team had a logical list of pros and cons.", "th": "ทีมแมวมีรายการข้อดีข้อเสียที่เป็นเหตุเป็นผล", "thaiPhonetic": "เดอะ แคท ทีม แฮด อะ ลา-จิ-เคิ่ล ลิสท์ อัฟ โพรส แอนด์ คานส์"},
+      {"en": "Cats are clean and quiet.", "th": "แมวสะอาดและเงียบ", "thaiPhonetic": "แคทส์ อาร์ คลีน แอนด์ ไคว-เอ็ท"},
+      {"en": "On the other hand, dogs can keep your house safe.", "th": "ในอีกแง่หนึ่ง หมาช่วยเฝ้าบ้านให้ปลอดภัยได้", "thaiPhonetic": "อาน ดิ อัด-เธ่อร์ แฮนด์ ด็อกส์ แคน คีพ ยัวร์ เฮาส์ เซฟ"},
+      {"en": "Ms. Anna was biased because she has five cats.", "th": "ครูแอนนาลำเอียงเพราะครูมีแมวห้าตัว", "thaiPhonetic": "มิซ แอน-นา วัซ ไบ-เอิสท์ บี-คอส ชี แฮส ไฟว์ แคทส์"},
+      {"en": "I listened to both sides before I voted.", "th": "ฉันฟังทั้งสองฝ่ายก่อนโหวต", "thaiPhonetic": "ไอ ลิ-เซิ่นด์ ทู โบธ ไซด์ส บิ-ฟอร์ ไอ โวท-ทิด"},
+      {"en": "The majority of the class voted for dogs.", "th": "คนส่วนใหญ่ในห้องโหวตให้หมา", "thaiPhonetic": "เดอะ เมอะ-จอ-ริ-ตี้ อัฟ เดอะ แคลส โวท-ทิด ฟอร์ ด็อกส์"}
+    ],
+    "questions": [
+      {"word": "moderator", "question": {"th": "ผู้ดำเนินรายการให้เวลาทีมละเท่าไร", "en": "How long did the moderator give each team?"}, "options": ["Three minutes", "Ten minutes", "One hour"], "answer": 0, "evidence": 1},
+      {"word": "persuade", "question": {"th": "ทีมหมาใช้อะไรโน้มน้าวเพื่อน", "en": "What did the dog team use to persuade the class?"}, "options": ["Free snacks", "A real puppy", "Cute photos"], "answer": 2, "evidence": 2},
+      {"word": "biased", "question": {"th": "ทำไมครูแอนนาลำเอียง", "en": "Why was Ms. Anna biased?"}, "options": ["She hates dogs", "She has five cats", "She was tired"], "answer": 1, "evidence": 6},
+      {"word": "majority", "question": {"th": "เสียงส่วนใหญ่โหวตให้อะไร", "en": "What did the majority vote for?"}, "options": ["Dogs", "Cats", "Birds"], "answer": 0, "evidence": 8}
+    ]
+  }
+}

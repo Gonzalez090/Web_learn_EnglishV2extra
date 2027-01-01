@@ -1,0 +1,32 @@
+{
+  "slug": "013-fitting-in",
+  "stage": 7,
+  "number": 13,
+  "kind": "lesson",
+  "title": {"th": "เข้ากับเพื่อนในกลุ่ม", "en": "Fitting in"},
+  "situation": {"th": "นักเรียนใหม่โดนท้าให้ทำเรื่องอันตราย แล้วมีเพื่อนคนหนึ่งกล้าออกหน้าช่วย", "en": "A new student is dared to do something dangerous, and one classmate is brave enough to help."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["peer-pressure", "bully", "fit-in", "left-out", "stand-up-for", "tease", "clique", "bystander", "popular", "dare"],
+  "games": ["read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "fill-in-the-blank", "tap-the-picture"],
+  "listening": {
+    "title": {"th": "เด็กใหม่", "en": "The New Boy"},
+    "sentences": [
+      {"en": "Tan was new, and he wanted to fit in.", "th": "แทนเป็นเด็กใหม่ และเขาอยากเข้ากับเพื่อนได้", "thaiPhonetic": "แทน วัซ นู แอนด์ ฮี วาน-ทิด ทู ฟิท อิน"},
+      {"en": "He felt left out when nobody sat with him.", "th": "เขารู้สึกถูกทิ้งเมื่อไม่มีใครมานั่งด้วย", "thaiPhonetic": "ฮี เฟลท์ เล็ฟท์ เอาท์ เว็น โน-บา-ดี้ แซท วิธ ฮิม"},
+      {"en": "A popular boy came and smiled at him.", "th": "เด็กผู้ชายที่ใครๆ ก็ชอบเดินมายิ้มให้เขา", "thaiPhonetic": "อะ พา-พิว-เล่อร์ บอย เคม แอนด์ สไมล์ด์ แอท ฮิม"},
+      {"en": "He said, \"I dare you to climb on the roof.\"", "th": "เขาพูดว่า \"ฉันท้าให้นายปีนขึ้นหลังคา\"", "thaiPhonetic": "ฮี เซด ไอ แดร์ ยู ทู ไคลมบ์ อาน เดอะ รูฟ"},
+      {"en": "It was peer pressure, and Tan was scared.", "th": "มันคือแรงกดดันจากเพื่อน และแทนก็กลัว", "thaiPhonetic": "อิท วัซ เพียร์ เพร-เช่อร์ แอนด์ แทน วัซ สแกร์ด"},
+      {"en": "Many bystanders watched and said nothing.", "th": "คนที่ยืนดูหลายคนมองอยู่แต่ไม่พูดอะไร", "thaiPhonetic": "เม-นี่ บาย-สแตน-เด้อร์ส วาชท์ แอนด์ เซด นัธ-ธิง"},
+      {"en": "Then Mali came to stand up for him.", "th": "แล้วมาลีก็เข้ามาออกหน้าปกป้องเขา", "thaiPhonetic": "เด็น มา-ลี เคม ทู สแตนด์ อัพ ฟอร์ ฮิม"},
+      {"en": "She told the boys not to tease new students.", "th": "เธอบอกเด็กพวกนั้นว่าอย่าแกล้งล้อนักเรียนใหม่", "thaiPhonetic": "ชี โทลด์ เดอะ บอยส์ นาท ทู ทีส นู สตู-เดิ้นท์ส"},
+      {"en": "Now Tan eats lunch with Mali every day.", "th": "ตอนนี้แทนกินข้าวกลางวันกับมาลีทุกวัน", "thaiPhonetic": "นาว แทน อีทส์ ลันช์ วิธ มา-ลี เอฟ-วรี เดย์"}
+    ],
+    "questions": [
+      {"word": "left-out", "question": {"th": "ทำไมแทนรู้สึกถูกทิ้ง", "en": "Why did Tan feel left out?"}, "options": ["He lost his lunch", "He failed a test", "Nobody sat with him"], "answer": 2, "evidence": 1},
+      {"word": "dare", "question": {"th": "เด็กคนนั้นท้าให้แทนทำอะไร", "en": "What did the boy dare Tan to do?"}, "options": ["Climb on the roof", "Jump in the pool", "Eat a chili"], "answer": 0, "evidence": 3},
+      {"word": "bystander", "question": {"th": "คนที่ยืนดูพูดว่าอะไร", "en": "What did the bystanders say?"}, "options": ["Stop it", "Nothing", "Good job"], "answer": 1, "evidence": 5},
+      {"word": "stand-up-for", "question": {"th": "ใครออกหน้าปกป้องแทน", "en": "Who stood up for Tan?"}, "options": ["A teacher", "His brother", "Mali"], "answer": 2, "evidence": 6}
+    ]
+  }
+}

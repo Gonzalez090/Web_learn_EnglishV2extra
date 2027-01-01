@@ -1,0 +1,13 @@
+{
+  "slug": "020-review-my-free-time",
+  "stage": 7,
+  "number": 20,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เวลาว่างของฉัน", "en": "Review: my free time"},
+  "situation": {"th": "ทบทวนคำจากบท 16–19 ในงานโชว์ผลงานอดิเรกที่ทุกคนเอาของมาอวดกัน", "en": "Review words from lessons 16–19 at a hobby fair where everyone brings something to show."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["take-up", "pastime", "diy-project", "bookworm", "binge-watch", "crochet", "astronomy", "cosplay", "vlog", "parkour", "talent", "good-at", "terrible-at", "beginner", "expert", "genius", "show-off", "bilingual", "amateur", "stand-up-comedy", "lyrics", "compose", "choreography", "graffiti", "mural", "edit", "animation", "podcast", "embroidery", "inspire", "give-up", "get-the-hang-of", "motivated", "passion", "mentor", "tutorial", "master", "from-scratch", "routine", "consistent"],
+  "reviewOf": ["016-hobbies-i-love", "017-what-are-you-good-at", "018-making-art-and-music", "019-getting-better"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "answer-the-question", "dictation", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}

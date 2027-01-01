@@ -1,0 +1,38 @@
+{
+  "slug": "022-agree-or-disagree",
+  "stage": 7,
+  "number": 22,
+  "kind": "lesson",
+  "title": {"th": "เห็นด้วยหรือไม่เห็นด้วย", "en": "Agree or disagree?"},
+  "situation": {"th": "ครอบครัวเลือกที่เที่ยววันหยุด ทุกคนมีความเห็นไม่ตรงกันแต่คุยกันจนลงตัว", "en": "The family chooses a place for the holiday, and everyone disagrees until they talk it through."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ"],
+  "vocab": ["exactly", "absolutely", "partly", "make-sense", "good-point", "no-way", "it-depends", "not-necessarily", "on-the-same-page", "fair-enough"],
+  "games": ["fill-in-the-blank", "mini-role-play", "say-the-sentence", "read-and-pick-picture", "memory-cards", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ทะเลหรือภูเขา", "en": "Beach or Mountains?"},
+    "sentences": [
+      {"en": "Dad asked the family about the next holiday.", "th": "พ่อถามทุกคนในบ้านเรื่องวันหยุดครั้งหน้า", "thaiPhonetic": "แดด แอสก์ท เดอะ แฟม-มะ-ลี่ อะ-เบาท์ เดอะ เน็กซ์ ฮาล-ลิ-เดย์"},
+      {"en": "Lily said the beach is absolutely the best place.", "th": "ลิลลี่บอกว่าทะเลคือที่ที่ดีที่สุดแน่นอน", "thaiPhonetic": "ลิล-ลี่ เซด เดอะ บีช อิซ แอบ-เซอะ-ลูท-ลี่ เดอะ เบสท์ เพลส"},
+      {"en": "Max said no way because he hates sand.", "th": "แม็กซ์บอกว่าไม่มีทาง เพราะเขาเกลียดทราย", "thaiPhonetic": "แม็กซ์ เซด โน เวย์ บี-คอส ฮี เฮทส แซนด์"},
+      {"en": "Mom partly agreed with both of them.", "th": "แม่เห็นด้วยกับทั้งสองคนบางส่วน", "thaiPhonetic": "มาม พาร์ท-ลี่ อะ-กรีด วิธ โบธ อัฟ เด็ม"},
+      {"en": "Then Grandpa made a good point about the rain.", "th": "แล้วคุณตาก็พูดประเด็นที่ดีเรื่องฝน", "thaiPhonetic": "เด็น แกรน-ป้า เมด อะ กู๊ด พอยท์ อะ-เบาท์ เดอะ เรน"},
+      {"en": "In July, it depends on the weather.", "th": "ในเดือนกรกฎาคม มันขึ้นอยู่กับอากาศ", "thaiPhonetic": "อิน จู-ไล อิท ดิ-เพ็นด์ส อาน เดอะ เว็ด-เธ่อร์"},
+      {"en": "A hotel with a big pool made sense to everyone.", "th": "โรงแรมที่มีสระใหญ่ฟังดูเข้าท่าสำหรับทุกคน", "thaiPhonetic": "อะ โฮ-เท็ล วิธ อะ บิ๊ก พูล เมด เซ็นส์ ทู เอฟ-วรี-วัน"},
+      {"en": "Max said fair enough and smiled.", "th": "แม็กซ์บอกว่าก็มีเหตุผล แล้วยิ้ม", "thaiPhonetic": "แม็กซ์ เซด แฟร์ อิ-นัฟ แอนด์ สไมล์ด์"},
+      {"en": "Now the whole family is on the same page.", "th": "ตอนนี้ทั้งครอบครัวเข้าใจตรงกันแล้ว", "thaiPhonetic": "นาว เดอะ โฮล แฟม-มะ-ลี่ อิซ อาน เดอะ เซม เพจ"}
+    ],
+    "questions": [
+      {"word": "absolutely", "question": {"th": "ที่ที่ดีที่สุดแน่นอนของลิลลี่คือที่ไหน", "en": "What is absolutely the best place for Lily?"}, "options": ["The mountain", "The city", "The beach"], "answer": 2, "evidence": 1},
+      {"word": "no-way", "question": {"th": "ทำไมแม็กซ์บอกว่าไม่มีทาง", "en": "Why did Max say no way?"}, "options": ["He can't swim", "He hates sand", "He is tired"], "answer": 1, "evidence": 2},
+      {"word": "good-point", "question": {"th": "ประเด็นที่ดีของคุณตาเป็นเรื่องอะไร", "en": "What was Grandpa's good point about?"}, "options": ["The rain", "The food", "The price"], "answer": 0, "evidence": 4},
+      {"word": "make-sense", "question": {"th": "อะไรที่ทุกคนเห็นว่าเข้าท่า", "en": "What made sense to everyone?"}, "options": ["A tent by the sea", "A house in the city", "A hotel with a pool"], "answer": 2, "evidence": 6}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "it-depends", "question": {"th": "เที่ยวคนเดียวหรือเที่ยวกับเพื่อนดีกว่า", "en": "Is it better to travel alone or with friends?"}, "sample": {"en": "I think it depends on the place, but friends make it more fun.", "th": "ฉันคิดว่าแล้วแต่สถานที่ แต่มีเพื่อนสนุกกว่า", "thaiPhonetic": "ไอ ธิงค์ อิท ดิ-เพ็นด์ส อาน เดอะ เพลส บัท เฟรนด์ส เมค อิท มอร์ ฟัน"}},
+      {"word": "partly", "question": {"th": "บางคนบอกว่าการบ้านไม่ดี เธอเห็นด้วยไหม", "en": "Some people say homework is bad. Do you agree?"}, "sample": {"en": "I partly agree, but a little homework helps me remember.", "th": "ฉันเห็นด้วยบางส่วน แต่การบ้านนิดหน่อยช่วยให้ฉันจำได้", "thaiPhonetic": "ไอ พาร์ท-ลี่ อะ-กรี บัท อะ ลิ-เดิ้ล โฮม-เวิร์ค เฮลพ์ส มี รี-เมม-เบ้อร์"}}
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "008-handling-your-feelings",
+  "stage": 7,
+  "number": 8,
+  "kind": "lesson",
+  "title": {"th": "ดูแลใจตัวเอง", "en": "Taking care of your feelings"},
+  "situation": {"th": "ลีโอโมโหเพราะสอบตก คุณหมอลีสอนวิธีรับมือกับอารมณ์แบบง่ายๆ", "en": "Leo is upset about a bad test, and Dr. Lee teaches him simple ways to handle his feelings."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["mood", "cope-with", "let-it-go", "vent", "overthink", "burst-into-tears", "bottle-up", "lose-my-temper", "take-a-break", "distract"],
+  "games": ["dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "answer-the-question", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "วันแย่ๆ ของลีโอ", "en": "Leo's Bad Day"},
+    "sentences": [
+      {"en": "Leo came home in a bad mood.", "th": "ลีโอกลับบ้านมาด้วยอารมณ์ไม่ดี", "thaiPhonetic": "ลี-โอ เคม โฮม อิน อะ แบด มูด"},
+      {"en": "He failed his math test, and then it rained on him.", "th": "เขาสอบเลขตก แล้วก็ยังโดนฝนอีก", "thaiPhonetic": "ฮี เฟลด์ ฮิส แมธ เทสท์ แอนด์ เด็น อิท เรนด์ อาน ฮิม"},
+      {"en": "He did not want to lose his temper at dinner.", "th": "เขาไม่อยากโมโหใส่ใครตอนกินข้าวเย็น", "thaiPhonetic": "ฮี ดิด นาท วานท์ ทู ลูซ ฮิส เทม-เพ่อร์ แอท ดิน-เน่อร์"},
+      {"en": "His sister asked him not to bottle up his feelings.", "th": "พี่สาวขอให้เขาอย่าเก็บกดความรู้สึก", "thaiPhonetic": "ฮิส ซิส-เติ่ร์ แอสก์ท ฮิม นาท ทู บา-เดิ้ล อัพ ฮิส ฟี-ลิ่งส์"},
+      {"en": "So he started to vent about the test.", "th": "เขาเลยเริ่มระบายเรื่องสอบ", "thaiPhonetic": "โซ ฮี สตาร์-ทิด ทู เวนท์ อะ-เบาท์ เดอะ เทสท์"},
+      {"en": "She told him to take a break and walk the dog.", "th": "พี่บอกให้เขาพักสักหน่อยแล้วพาหมาไปเดินเล่น", "thaiPhonetic": "ชี โทลด์ ฮิม ทู เทค อะ เบรค แอนด์ วอล์ค เดอะ ด็อก"},
+      {"en": "Walking is how she copes with stress.", "th": "การเดินคือวิธีที่พี่รับมือกับความเครียด", "thaiPhonetic": "วอล์ค-กิ้ง อิซ ฮาว ชี โคพส วิธ สเตรส"},
+      {"en": "The happy dog helped to distract him from the test.", "th": "เจ้าหมาร่าเริงช่วยให้เขาเลิกคิดเรื่องสอบ", "thaiPhonetic": "เดอะ แฮป-ปี้ ด็อก เฮลพ์ท์ ทู ดิส-แทรคท์ ฮิม ฟรัม เดอะ เทสท์"},
+      {"en": "After an hour, Leo could let it go.", "th": "ผ่านไปหนึ่งชั่วโมง ลีโอก็ปล่อยวางได้", "thaiPhonetic": "แอฟ-เท่อร์ แอน อาว-เว่อร์ ลี-โอ คูด เล็ท อิท โก"}
+    ],
+    "questions": [
+      {"word": "vent", "question": {"th": "ลีโอระบายเรื่องอะไร", "en": "What did Leo vent about?"}, "options": ["The rain", "The test", "The dinner"], "answer": 1, "evidence": 4},
+      {"word": "take-a-break", "question": {"th": "ตอนพัก เขาทำอะไร", "en": "What did he do when he took a break?"}, "options": ["Walk the dog", "Watch a show", "Eat some cake"], "answer": 0, "evidence": 5},
+      {"word": "cope-with", "question": {"th": "พี่สาวรับมือกับความเครียดยังไง", "en": "How does his sister cope with stress?"}, "options": ["Singing", "Cooking", "Walking"], "answer": 2, "evidence": 6},
+      {"word": "let-it-go", "question": {"th": "ลีโอปล่อยวางได้เมื่อไร", "en": "When could Leo let it go?"}, "options": ["After two days", "After an hour", "Before dinner"], "answer": 1, "evidence": 8}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "วันแย่ๆ เธอทำให้ตัวเองรู้สึกดีขึ้นยังไง เขียนคำแนะนำให้เพื่อน", "en": "How do you feel better on a bad day? Give some advice to a friend."},
+    "words": ["mood", "take-a-break"],
+    "sample": [
+      {"en": "When I am in a bad mood, I listen to music.", "th": "เวลาอารมณ์ไม่ดี ฉันฟังเพลง", "thaiPhonetic": "เว็น ไอ แอม อิน อะ แบด มูด ไอ ลิ-เซิ่น ทู มิว-สิค"},
+      {"en": "You should take a break and go for a walk.", "th": "เธอควรพักสักหน่อยแล้วไปเดินเล่น", "thaiPhonetic": "ยู ชูด เทค อะ เบรค แอนด์ โก ฟอร์ อะ วอล์ค"},
+      {"en": "Tomorrow will be better.", "th": "พรุ่งนี้จะดีขึ้น", "thaiPhonetic": "ทู-มา-โร่ว วิล บี เบ-เด้อร์"}
+    ]
+  }
+}

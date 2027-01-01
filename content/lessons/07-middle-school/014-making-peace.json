@@ -1,0 +1,41 @@
+{
+  "slug": "014-making-peace",
+  "stage": 7,
+  "number": 14,
+  "kind": "lesson",
+  "title": {"th": "คืนดีกันนะ", "en": "Making peace"},
+  "situation": {"th": "ลิลลี่กับแม็กซ์ทะเลาะกันเรื่องห้องนอน คุณยายช่วยเป็นคนกลางให้ทั้งคู่ตกลงกัน", "en": "Lily and Max fight about their bedroom, and Grandma helps them reach an agreement."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["conflict", "compromise", "sincere", "second-chance", "patch-things-up", "clear-the-air", "work-it-out", "drift-apart", "empathy", "mediator"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it", "sentence-order"],
+  "listening": {
+    "title": {"th": "คุณยายช่วยไกล่เกลี่ย", "en": "Grandma Helps"},
+    "sentences": [
+      {"en": "Lily and Max had a conflict about their room.", "th": "ลิลลี่กับแม็กซ์ขัดแย้งกันเรื่องห้องนอน", "thaiPhonetic": "ลิล-ลี่ แอนด์ แม็กซ์ แฮด อะ คาน-ฟลิคท์ อะ-เบาท์ แดร์ รูม"},
+      {"en": "Lily wanted it quiet, but Max wanted loud music.", "th": "ลิลลี่อยากให้เงียบ แต่แม็กซ์อยากเปิดเพลงดังๆ", "thaiPhonetic": "ลิล-ลี่ วาน-ทิด อิท ไคว-เอ็ท บัท แม็กซ์ วาน-ทิด เลาด์ มิว-สิค"},
+      {"en": "Grandma was the mediator and made some tea.", "th": "คุณยายเป็นคนกลางและชงชามาให้", "thaiPhonetic": "แกรน-ม่า วัซ เดอะ มี-ดิ-เอ-เท่อร์ แอนด์ เมด ซัม ที"},
+      {"en": "She asked them to clear the air at the kitchen table.", "th": "คุณยายให้พวกเขามาปรับความเข้าใจกันที่โต๊ะในครัว", "thaiPhonetic": "ชี แอสก์ท เด็ม ทู เคลียร์ ดิ แอร์ แอท เดอะ คิ-เชิ่น เท-เบิ้ล"},
+      {"en": "With empathy, they listened to each other.", "th": "พวกเขารับฟังกันด้วยความเห็นอกเห็นใจ", "thaiPhonetic": "วิธ เอ็ม-เพอะ-ธี่ เดย์ ลิ-เซิ่นด์ ทู อีช อัด-เธ่อร์"},
+      {"en": "Their compromise was music until seven o'clock.", "th": "ข้อตกลงที่พบกันครึ่งทางคือเปิดเพลงได้ถึงหนึ่งทุ่ม", "thaiPhonetic": "แดร์ คาม-เพรอะ-ไมส์ วัซ มิว-สิค อัน-ทิล เซฟ-เวิ่น อะ-คลาค"},
+      {"en": "Max was sincere when he said sorry.", "th": "แม็กซ์ขอโทษอย่างจริงใจ", "thaiPhonetic": "แม็กซ์ วัซ ซิน-เซียร์ เว็น ฮี เซด ซา-รี่"},
+      {"en": "Lily gave him a second chance and a cookie.", "th": "ลิลลี่ให้โอกาสเขาอีกครั้งพร้อมคุกกี้หนึ่งชิ้น", "thaiPhonetic": "ลิล-ลี่ เกฟ ฮิม อะ เซ็ค-เคิ่นด์ แชนซ์ แอนด์ อะ คุก-กี้"},
+      {"en": "Grandma was happy that they could work it out.", "th": "คุณยายดีใจที่พวกเขาหาทางออกร่วมกันได้", "thaiPhonetic": "แกรน-ม่า วัซ แฮป-ปี้ แดท เดย์ คูด เวิร์ค อิท เอาท์"}
+    ],
+    "questions": [
+      {"word": "conflict", "question": {"th": "ความขัดแย้งเป็นเรื่องอะไร", "en": "What was the conflict about?"}, "options": ["Their homework", "Their room", "Their dog"], "answer": 1, "evidence": 0},
+      {"word": "mediator", "question": {"th": "คนกลางทำอะไรมาให้", "en": "What did the mediator make?"}, "options": ["Some tea", "Some soup", "A cake"], "answer": 0, "evidence": 2},
+      {"word": "compromise", "question": {"th": "ข้อตกลงครึ่งทางคืออะไร", "en": "What was the compromise?"}, "options": ["No music at all", "Music all night", "Music until seven"], "answer": 2, "evidence": 5},
+      {"word": "second-chance", "question": {"th": "ลิลลี่ให้อะไรแม็กซ์พร้อมโอกาสอีกครั้ง", "en": "What did Lily give Max with a second chance?"}, "options": ["A book", "A cookie", "A hug"], "answer": 1, "evidence": 7}
+    ]
+  },
+  "writing": {
+    "prompt": {"th": "เธอทะเลาะกับเพื่อน เขียนข้อความขอโทษเพื่อน", "en": "You had a fight with a friend. Write a message to say sorry."},
+    "words": ["second-chance", "work-it-out"],
+    "sample": [
+      {"en": "I am really sorry about yesterday.", "th": "ฉันขอโทษจริงๆ เรื่องเมื่อวาน", "thaiPhonetic": "ไอ แอม เรีย-ลี่ ซา-รี่ อะ-เบาท์ เยส-เท่อร์-เดย์"},
+      {"en": "Please give me a second chance.", "th": "ให้โอกาสฉันอีกครั้งนะ", "thaiPhonetic": "พลีส กิฟ มี อะ เซ็ค-เคิ่นด์ แชนซ์"},
+      {"en": "I know we can work it out.", "th": "ฉันรู้ว่าเราหาทางออกร่วมกันได้", "thaiPhonetic": "ไอ โน วี แคน เวิร์ค อิท เอาท์"}
+    ]
+  }
+}

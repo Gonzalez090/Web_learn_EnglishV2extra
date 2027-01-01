@@ -1,0 +1,38 @@
+{
+  "slug": "017-what-are-you-good-at",
+  "stage": 7,
+  "number": 17,
+  "kind": "lesson",
+  "title": {"th": "เธอเก่งเรื่องอะไร", "en": "What are you good at?"},
+  "situation": {"th": "โรงเรียนจัดประกวดความสามารถ มือใหม่ขี้อายคนหนึ่งทำให้ทุกคนหัวเราะทั้งห้อง", "en": "At the school talent show, one shy beginner makes the whole room laugh."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["talent", "good-at", "terrible-at", "beginner", "expert", "genius", "show-off", "bilingual", "amateur", "stand-up-comedy"],
+  "games": ["answer-the-question", "dictation", "mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"],
+  "listening": {
+    "title": {"th": "ประกวดความสามารถ", "en": "The Talent Show"},
+    "sentences": [
+      {"en": "Our school has a talent show every December.", "th": "โรงเรียนเรามีประกวดความสามารถทุกเดือนธันวาคม", "thaiPhonetic": "อาวร์ สคูล แฮส อะ แท-เลิ่นท์ โชว์ เอฟ-วรี ดี-เซม-เบอร์"},
+      {"en": "Kim is good at magic, and her cards can fly.", "th": "คิมเก่งมายากล ไพ่ของเธอลอยได้", "thaiPhonetic": "คิม อิซ กู๊ด แอท แมจ-จิค แอนด์ เฮอร์ คาร์ดส์ แคน ฟลาย"},
+      {"en": "Two bilingual brothers sang in Thai and French.", "th": "พี่น้องที่พูดได้สองภาษาร้องเพลงภาษาไทยกับฝรั่งเศส", "thaiPhonetic": "ทู ไบ-ลิง-กวัล บรา-เด้อร์ส แซง อิน ไท แอนด์ เฟรนช์"},
+      {"en": "One boy wanted to show off and fell off the stage.", "th": "เด็กผู้ชายคนหนึ่งอยากอวดเลยตกเวที", "thaiPhonetic": "วัน บอย วาน-ทิด ทู โชว์ ออฟ แอนด์ เฟล ออฟ เดอะ สเตจ"},
+      {"en": "He was okay, but his face was red.", "th": "เขาไม่เป็นไร แต่หน้าแดงเลย", "thaiPhonetic": "ฮี วัซ โอ-เค บัท ฮิส เฟส วัซ เร็ด"},
+      {"en": "The last person was Art, and he was only a beginner.", "th": "คนสุดท้ายคืออาร์ต และเขาเป็นแค่มือใหม่", "thaiPhonetic": "เดอะ แลสท์ เพอร์-เซิ่น วัซ อาร์ท แอนด์ ฮี วัซ โอน-ลี่ อะ บิ-กิน-เน่อร์"},
+      {"en": "He did stand-up comedy about his lazy cat.", "th": "เขาเล่นเดี่ยวไมโครโฟนเรื่องแมวขี้เกียจของเขา", "thaiPhonetic": "ฮี ดิด สแตนด์-อัพ คา-เมอะ-ดี้ อะ-เบาท์ ฮิส เล-ซี่ แคท"},
+      {"en": "Even the teachers laughed until they cried.", "th": "แม้แต่ครูก็หัวเราะจนน้ำตาไหล", "thaiPhonetic": "อี-เวิ่น เดอะ ที-เช่อร์ส แลฟท์ อัน-ทิล เดย์ ครายด์"},
+      {"en": "Everyone said he was a genius.", "th": "ทุกคนบอกว่าเขาเป็นอัจฉริยะ", "thaiPhonetic": "เอฟ-วรี-วัน เซด ฮี วัซ อะ จี-เนียส"}
+    ],
+    "questions": [
+      {"word": "good-at", "question": {"th": "คิมเก่งเรื่องอะไร", "en": "What is Kim good at?"}, "options": ["Dancing", "Magic", "Painting"], "answer": 1, "evidence": 1},
+      {"word": "bilingual", "question": {"th": "ใครร้องเพลงสองภาษา", "en": "Who sang in two languages?"}, "options": ["Two teachers", "Two sisters", "Two brothers"], "answer": 2, "evidence": 2},
+      {"word": "show-off", "question": {"th": "เกิดอะไรขึ้นกับเด็กที่อยากอวด", "en": "What happened to the boy who wanted to show off?"}, "options": ["He fell off the stage", "He won a prize", "He forgot his song"], "answer": 0, "evidence": 3},
+      {"word": "stand-up-comedy", "question": {"th": "เดี่ยวไมโครโฟนเป็นเรื่องอะไร", "en": "What was the stand-up comedy about?"}, "options": ["A funny teacher", "A lazy cat", "A flying card"], "answer": 1, "evidence": 6}
+    ]
+  },
+  "opinion": {
+    "questions": [
+      {"word": "talent", "question": {"th": "เธออยากมีพรสวรรค์ด้านไหน", "en": "What talent would you like to have?"}, "sample": {"en": "I would love to have a talent for singing because music is beautiful.", "th": "ฉันอยากมีพรสวรรค์ด้านการร้องเพลง เพราะดนตรีไพเราะ", "thaiPhonetic": "ไอ วูด เลิฟ ทู แฮฟ อะ แท-เลิ่นท์ ฟอร์ ซิง-กิ้ง บี-คอส มิว-สิค อิซ บิว-ที-ฟูล"}},
+      {"word": "beginner", "question": {"th": "เป็นมือใหม่แล้วทำผิดได้ไหม", "en": "Is it okay to make mistakes as a beginner?"}, "sample": {"en": "I believe every beginner makes mistakes, and that is how we learn.", "th": "ฉันเชื่อว่ามือใหม่ทุกคนทำผิดพลาด และนั่นคือวิธีที่เราเรียนรู้", "thaiPhonetic": "ไอ บิ-ลีฟ เอฟ-วรี บิ-กิน-เน่อร์ เมคส์ มิส-เทคส์ แอนด์ แดท อิซ ฮาว วี เลิร์น"}}
+    ]
+  }
+}

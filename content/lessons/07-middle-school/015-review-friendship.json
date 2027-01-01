@@ -1,0 +1,13 @@
+{
+  "slug": "015-review-friendship",
+  "stage": 7,
+  "number": 15,
+  "kind": "review",
+  "title": {"th": "ทบทวน: มิตรภาพ", "en": "Review: friendship"},
+  "situation": {"th": "ทบทวนคำจากบท 11–14 ผ่านจดหมายถามปัญหาเพื่อนที่ส่งมาที่มุมให้คำปรึกษาของโรงเรียน", "en": "Review words from lessons 11–14 with letters about friend problems sent to the school advice corner."},
+  "minutes": 8,
+  "skills": ["LISTEN", "READ"],
+  "vocab": ["loyal", "trust", "supportive", "confide-in", "inside-joke", "look-up-to", "be-there-for", "bond", "hit-it-off", "stick-together", "misunderstanding", "rumor", "gossip", "betray", "ignore", "blame", "rude", "insult", "grudge", "silent-treatment", "peer-pressure", "bully", "fit-in", "left-out", "stand-up-for", "tease", "clique", "bystander", "popular", "dare", "conflict", "compromise", "sincere", "second-chance", "patch-things-up", "clear-the-air", "work-it-out", "drift-apart", "empathy", "mediator"],
+  "reviewOf": ["011-true-friends", "012-when-friends-fall-out", "013-fitting-in", "014-making-peace"],
+  "games": ["fill-in-the-blank", "listen-and-pick-scene", "read-and-pick-picture", "memory-cards", "listen-and-pick-picture", "sound-memory", "tap-the-picture"]
+}

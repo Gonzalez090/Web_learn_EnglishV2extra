@@ -1,0 +1,13 @@
+{
+  "slug": "005-review-my-stories",
+  "stage": 7,
+  "number": 5,
+  "kind": "review",
+  "title": {"th": "ทบทวน: เรื่องเล่าของฉัน", "en": "Review: my stories"},
+  "situation": {"th": "ทบทวนคำจากบท 1–4 ในคืนเล่าเรื่องรอบกองไฟ ทุกคนผลัดกันเล่าประสบการณ์ของตัวเอง", "en": "Review words from lessons 1–4 on a story night around the fire, where everyone shares an experience."},
+  "minutes": 8,
+  "skills": ["LISTEN", "SPEAK", "READ", "WRITE"],
+  "vocab": ["ever", "never", "adventure", "foreign", "bungee-jumping", "backpacker", "culture-shock", "thrilling", "unforgettable", "once-in-a-lifetime", "already", "yet", "since", "recently", "so-far", "childhood", "attempt", "participate", "milestone", "for-the-first-time", "suddenly", "luckily", "eventually", "meanwhile", "at-first", "realize", "disappear", "trip-over", "run-into", "end-up", "look-back-on", "turning-point", "nostalgic", "hilarious", "awkward", "terrifying", "survive", "incredible", "close-call", "disaster"],
+  "reviewOf": ["001-have-you-ever", "002-so-far-in-my-life", "003-telling-a-story", "004-looking-back"],
+  "games": ["mini-role-play", "fill-in-the-blank", "sentence-order", "say-the-sentence", "answer-the-question", "dictation", "read-and-pick-picture", "memory-cards", "word-builder", "listen-and-pick-scene", "listen-and-pick-picture", "sound-memory", "tap-the-picture", "say-it"]
+}
