@@ -4195,6 +4195,15 @@
         · ตรวจ: คำซ้ำ S1–6 + ความครบ + พูดคำตอบเอง/ข้ามการ์ด 35,595 กรณีผ่าน · คำอ่านทั้งเว็บ 0 คำที่เขียนหลายแบบ · media:check ผิดพลาด 0 · lint + typecheck ผ่าน
         · รอบ 1 แก้: phrase 13 ใบไม่ตอบคำถาม rolePlay (ผิดบุรุษ/ไม่ตรงเหตุการณ์) + ข้อเสนอ 4 ข้อ · คำอ่าน adventure/treasure/nature → -เช่อร์ ทั้งเว็บ (S3/S5 เฉพาะคำอ่าน) · however → ฮาว-เอฟ-เว่อร์
           ตั้งใจให้มี backpacker/perfectionist แม้มี backpack/perfect แล้ว (ความหมายต่างกัน) · กติกาชุดต่อไป: phrase ต้องตอบตัวละครใน rolePlay ได้ตรงๆ
+  - [x] 13.7.1b คำศัพท์ Stage 7 บท 026–050 (200 คำ · บทสอน 20 × 10 · รวม 400 คำ) — แชททดสอบผ่าน 2027-01-01 (รอบ 2 · บัญชีจริงไม่ได้เขียน)
+        · 026–029 เทคโนโลยี/AI · 031–034 โซเชียล/ข่าวปลอม/โฆษณา · 036–039 ข่าว/คดี/บ้านเมือง/ข่าวดี · 041–044 ท่องเที่ยว/ปัญหาระหว่างทาง/เอาตัวรอดต่างแดน · 046–049 กีฬา/การแข่งขัน
+        · active 120 / passive 80 (ทั้งบท: 029 034 037 038 039 044 048 049) → 13.7.2 บท passive ห้ามใส่ SPEAK · รวม a+b = active 240 / passive 160
+        · กติกาเดียวกับ 13.7.1a · ยังไม่มีภาพ/เสียง · เครื่องมือ scratchpad 597720365941/s7 (gen-vocab-07b-data.cjs, check-all.sh)
+        · แก้ของเก่า (เฉพาะตัวหนังสือ เสียงไม่เปลี่ยน): คำอ่าน pencil/eraser/changed ที่เขียน 2 แบบใน S4–S5 → แบบเดียว (6 ไฟล์) · 13.7.1a Dr. Lee เป็นผู้หญิง "ครับ" → "คะ" (8 การ์ด)
+        · ไม่ใช้ "too good to be true" เพราะตัวตรวจเสียงนับ to แทน too ได้ (พูดขาด too ก็ผ่าน) → ใช้ believe it or not
+        · รอบ 1 แก้: phrase 8 ใบไม่ตอบประโยคตัวละคร (respond local international tropical exotic miracle celebrity fall for) · คำอ่านตามความหมาย: lives (ชีวิต) ไลฟ์ส / record (สถิติ) เร็ค-เคิร์ด · figure ฟิก-เกียร์ เหมือน S5 · คำแปล 3 ใบ
+        · ค้าง → 13.7.4: คำอ่านเก่า S2–S4 ที่ตัวตรวจจับไม่ได้ (ในคำประสม/phrase): travel (S4 motorhome) · answer (S4 repeat/test) · dirty (S4 windshield) · opens (S4 crab, skydiver) · rice (S4 jasmine-rice) · oven (S3 oven-mitt) · police (S2–S3) · roller (S3)
+        · ตรวจ: check-vocab-07 71,232 กรณีผ่าน · คำอ่านทั้งเว็บ 0 คำที่เขียนหลายแบบ · media:check ผิดพลาด 0 · lint + typecheck ผ่าน
 - [ ] 13.8 Stage 8
 
 ## บันทึกการแก้ spec

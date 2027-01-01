@@ -63,7 +63,7 @@
       "id": "turn-6",
       "text": "My pencil breaks, so I need a sharpener.",
       "thai": "ดินสอของฉันหัก ฉันเลยต้องใช้กบเหลาดินสอ",
-      "thaiPhonetic": "มาย-เพ็น-ซิ่ล-เบรคส์-โซ-ไอ-นีด-อะ-ชาร์พ-เพ็น-เน่อร์",
+      "thaiPhonetic": "มาย-เพ็น-ซิล-เบรคส์-โซ-ไอ-นีด-อะ-ชาร์พ-เพ็น-เน่อร์",
       "acceptedAnswers": [
         "sharpener",
         "i need a sharpener",
@@ -77,7 +77,7 @@
       "id": "turn-7",
       "text": "Where do your pencils and eraser go?",
       "thai": "ดินสอกับยางลบของหนูเก็บไว้ไหนจ๊ะ",
-      "thaiPhonetic": "แวร์ ดู ยัวร์ เพ็น-ซิ่ลส์ แอนด์ อี-เร-เซ่อร์ โก",
+      "thaiPhonetic": "แวร์ ดู ยัวร์ เพ็น-ซิลส์ แอนด์ อี-เร-เซ่อร์ โก",
       "audio": "audio/dialogues/04-kindergarten/077-my-school-bag/turn-7.mp3"
     },
     {
@@ -85,7 +85,7 @@
       "id": "turn-8",
       "text": "I open my pencil case, but my eraser is gone.",
       "thai": "ฉันเปิดกล่องดินสอ แต่ยางลบหายไป",
-      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-เพ็น-ซิ่ล-เคส-บัท-มาย-อี-เร-เซอร์-อิซ-กอน",
+      "thaiPhonetic": "ไอ-โอ-เพิ่น-มาย-เพ็น-ซิล-เคส-บัท-มาย-อี-เร-เซ่อร์-อิซ-กอน",
       "acceptedAnswers": [
         "pencil case",
         "in my pencil case",

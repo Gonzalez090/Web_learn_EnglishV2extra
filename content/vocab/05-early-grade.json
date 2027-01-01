@@ -2985,7 +2985,7 @@
       "ipa": "/ˌflæt ˈtaɪər/",
       "exampleSentence": {"en": "Dad changes the flat tire on the side of the road.", "th": "พ่อเปลี่ยนยางแบนข้างถนน"},
       "substitutes": [],
-      "phrase": {"en": "Our car got a flat tire, so Dad changed it.", "th": "รถเรายางแบน พ่อเลยเปลี่ยนยาง", "thaiPhonetic": "อาวร์-คาร์-กาท-อะ-แฟลท-ไท-เอ้อร์-โซ-แดด-เชนจ์ด์-อิท"},
+      "phrase": {"en": "Our car got a flat tire, so Dad changed it.", "th": "รถเรายางแบน พ่อเลยเปลี่ยนยาง", "thaiPhonetic": "อาวร์-คาร์-กาท-อะ-แฟลท-ไท-เอ้อร์-โซ-แดด-เชนจ์ด-อิท"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Why did you stop on the road?", "th": "ทำไมหยุดรถกลางทาง", "thaiPhonetic": "วาย ดิด ยู สตาพ อาน เดอะ โรด", "acceptedAnswers": ["we got a flat tire", "a flat tire", "our car got a flat tire"]},
       "usage": "active",
       "voice": "male",
