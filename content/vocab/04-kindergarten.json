@@ -1247,7 +1247,7 @@
       "audioPhraseSlow": "audio/phrases/slow/race.mp3",
       "stage": 4,
       "lesson": "007-on-your-marks",
-      "tags": ["sports", "look-alike-run", "look-alike-race-start"]
+      "tags": ["sports", "look-alike-run", "look-alike-race-start", "look-alike-race-start2", "look-alike-track-star"]
     },
     {
       "id": "racket",
@@ -1295,7 +1295,7 @@
       "audioPhraseSlow": "audio/phrases/slow/referee.mp3",
       "stage": 4,
       "lesson": "007-on-your-marks",
-      "tags": ["sports", "look-alike-whistle"]
+      "tags": ["sports", "look-alike-whistle", "look-alike-american-football"]
     },
     {
       "id": "relay",
@@ -1367,7 +1367,7 @@
       "audioPhraseSlow": "audio/phrases/slow/somersault.mp3",
       "stage": 4,
       "lesson": "007-on-your-marks",
-      "tags": ["sports", "look-alike-mat", "look-alike-tumble", "look-alike-wrestle"]
+      "tags": ["sports", "look-alike-mat", "look-alike-tumble", "look-alike-wrestle", "look-alike-gymnast"]
     },
     {
       "id": "sit-up",
@@ -1631,7 +1631,7 @@
       "audioPhraseSlow": "audio/phrases/slow/upside-down.mp3",
       "stage": 4,
       "lesson": "008-team-games",
-      "tags": ["actions", "look-alike-climb"]
+      "tags": ["actions", "look-alike-climb", "look-alike-gymnast"]
     },
     {
       "id": "uphill",
@@ -1703,7 +1703,7 @@
       "audioPhraseSlow": "audio/phrases/slow/warm-up.mp3",
       "stage": 4,
       "lesson": "009-move-and-wiggle",
-      "tags": ["sports", "look-alike-workout", "look-alike-community-center"]
+      "tags": ["sports", "look-alike-workout", "look-alike-community-center", "look-alike-gymnast"]
     },
     {
       "id": "wobble",
@@ -1799,7 +1799,7 @@
       "audioPhraseSlow": "audio/phrases/slow/winner.mp3",
       "stage": 4,
       "lesson": "009-move-and-wiggle",
-      "tags": ["sports", "look-alike-win", "look-alike-trophy"]
+      "tags": ["sports", "look-alike-win", "look-alike-trophy", "look-alike-medal"]
     },
     {
       "id": "yoga",
@@ -2279,7 +2279,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dragon-fruit.mp3",
       "stage": 4,
       "lesson": "012-fruit-bowl",
-      "tags": ["fruits-veggies"]
+      "tags": ["fruits-veggies", "look-alike-dragon-fruit"]
     },
     {
       "id": "passion-fruit",
@@ -3719,7 +3719,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chin-up.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-workout", "look-alike-strong"]
+      "tags": ["self-care", "look-alike-workout", "look-alike-strong", "look-alike-muscles"]
     },
     {
       "id": "bend",
@@ -3767,7 +3767,7 @@
       "audioPhraseSlow": "audio/phrases/slow/flex.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-strong"]
+      "tags": ["self-care", "look-alike-strong", "look-alike-muscles"]
     },
     {
       "id": "step",
@@ -11423,7 +11423,7 @@
       "audioPhraseSlow": "audio/phrases/slow/ballet.mp3",
       "stage": 4,
       "lesson": "059-art-show",
-      "tags": ["music", "look-alike-dance", "look-alike-community-center"]
+      "tags": ["music", "look-alike-dance", "look-alike-community-center", "look-alike-gymnast"]
     },
     {
       "id": "audience",
@@ -12095,7 +12095,7 @@
       "audioPhraseSlow": "audio/phrases/slow/explore.mp3",
       "stage": 4,
       "lesson": "063-science-lab",
-      "tags": ["science", "look-alike-tree", "look-alike-lamp", "look-alike-forest-walk"]
+      "tags": ["science", "look-alike-tree", "look-alike-lamp", "look-alike-forest-walk", "look-alike-hiking"]
     },
     {
       "id": "magnify",
@@ -14615,7 +14615,7 @@
       "audioPhraseSlow": "audio/phrases/slow/crossing-guard.mp3",
       "stage": 4,
       "lesson": "076-first-day-of-school",
-      "tags": ["safety", "look-alike-stop", "look-alike-street", "look-alike-gate-guard"]
+      "tags": ["safety", "look-alike-stop", "look-alike-street", "look-alike-gate-guard", "look-alike-crossing"]
     },
     {
       "id": "exit",

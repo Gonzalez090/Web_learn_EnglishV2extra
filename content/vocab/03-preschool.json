@@ -2574,7 +2574,7 @@
       "audioRolePlay": "audio/roleplay/thumb.mp3",
       "stage": 3,
       "lesson": "016-my-body",
-      "tags": ["body", "look-alike-thumbs", "look-alike-hand"]
+      "tags": ["body", "look-alike-thumbs", "look-alike-hand", "look-alike-hand-sign"]
     },
     {
       "id": "eyebrow",
@@ -2699,7 +2699,7 @@
       "audioRolePlay": "audio/roleplay/strong.mp3",
       "stage": 3,
       "lesson": "017-staying-healthy",
-      "tags": ["health", "look-alike-strong"]
+      "tags": ["health", "look-alike-strong", "look-alike-muscles"]
     },
     {
       "id": "germs",
@@ -5774,7 +5774,7 @@
       "audioRolePlay": "audio/roleplay/hill.mp3",
       "stage": 3,
       "lesson": "036-at-the-park",
-      "tags": ["nature", "look-alike-grass", "look-alike-tree"]
+      "tags": ["nature", "look-alike-grass", "look-alike-tree", "look-alike-mountain-view"]
     },
     {
       "id": "fence",
@@ -6199,7 +6199,7 @@
       "audioRolePlay": "audio/roleplay/island.mp3",
       "stage": 3,
       "lesson": "038-at-the-sea",
-      "tags": ["sea", "look-alike-sand", "look-alike-boat", "look-alike-south"]
+      "tags": ["sea", "look-alike-sand", "look-alike-boat", "look-alike-south", "look-alike-palm", "look-alike-island"]
     },
     {
       "id": "sunset",
@@ -9224,7 +9224,7 @@
       "audioRolePlay": "audio/roleplay/crosswalk.mp3",
       "stage": 3,
       "lesson": "058-road-safety",
-      "tags": ["safety", "look-alike-street", "look-alike-crosswalk"]
+      "tags": ["safety", "look-alike-street", "look-alike-crosswalk", "look-alike-crossing"]
     },
     {
       "id": "traffic-light",
@@ -9574,7 +9574,7 @@
       "audioRolePlay": "audio/roleplay/gas-station.mp3",
       "stage": 3,
       "lesson": "059-places-in-town",
-      "tags": ["places", "look-alike-car"]
+      "tags": ["places", "look-alike-car", "look-alike-gas"]
     },
     {
       "id": "swimming-pool",
@@ -10324,7 +10324,7 @@
       "audioRolePlay": "audio/roleplay/dancer.mp3",
       "stage": 3,
       "lesson": "064-grown-up-jobs",
-      "tags": ["jobs", "look-alike-dance", "look-alike-community-center"]
+      "tags": ["jobs", "look-alike-dance", "look-alike-community-center", "look-alike-gymnast"]
     },
     {
       "id": "waiter",
@@ -11274,7 +11274,7 @@
       "audioRolePlay": "audio/roleplay/picnic.mp3",
       "stage": 3,
       "lesson": "071-a-fun-day-out",
-      "tags": ["outings", "look-alike-grass", "look-alike-friends-sitting"]
+      "tags": ["outings", "look-alike-grass", "look-alike-friends-sitting", "look-alike-picnic"]
     },
     {
       "id": "trip",
@@ -11424,7 +11424,7 @@
       "audioRolePlay": "audio/roleplay/camping.mp3",
       "stage": 3,
       "lesson": "072-a-camping-trip",
-      "tags": ["outings", "look-alike-tent", "look-alike-camp-tent"]
+      "tags": ["outings", "look-alike-tent", "look-alike-camp-tent", "look-alike-picnic"]
     },
     {
       "id": "tent",
@@ -14449,7 +14449,7 @@
       "audioRolePlay": "audio/roleplay/hiking.mp3",
       "stage": 3,
       "lesson": "091-weekend-plans",
-      "tags": ["plans", "look-alike-tree", "look-alike-forest-walk", "look-alike-mountain-climb"]
+      "tags": ["plans", "look-alike-tree", "look-alike-forest-walk", "look-alike-mountain-climb", "look-alike-hiking", "look-alike-mountain-view"]
     },
     {
       "id": "soccer",

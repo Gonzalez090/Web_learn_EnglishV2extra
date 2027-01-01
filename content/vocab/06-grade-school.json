@@ -424,7 +424,7 @@
       "audioRolePlay": "audio/roleplay/capital-city.mp3",
       "stage": 6,
       "lesson": "002-where-are-you-from",
-      "tags": ["places", "look-alike-city"]
+      "tags": ["places", "look-alike-city", "look-alike-city-sight"]
     },
     {
       "id": "abroad",
@@ -2824,7 +2824,7 @@
       "audioRolePlay": "audio/roleplay/monument.mp3",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-statue"]
+      "tags": ["places", "look-alike-statue", "look-alike-city-sight", "look-alike-rings-sign"]
     },
     {
       "id": "embassy",
@@ -11099,7 +11099,7 @@
       "audioRolePlay": "audio/roleplay/injured.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["health", "look-alike-hurt", "look-alike-soccer", "look-alike-accident"]
+      "tags": ["health", "look-alike-hurt", "look-alike-soccer", "look-alike-accident", "look-alike-injured-player"]
     },
     {
       "id": "unconscious",
@@ -11999,7 +11999,7 @@
       "audioRolePlay": "audio/roleplay/life-raft.mp3",
       "stage": 6,
       "lesson": "059-natural-disasters",
-      "tags": ["vehicles", "look-alike-boat"]
+      "tags": ["vehicles", "look-alike-boat", "look-alike-raft"]
     },
     {
       "id": "lawyer",
@@ -14699,7 +14699,7 @@
       "audioRolePlay": "audio/roleplay/muay-thai.mp3",
       "stage": 6,
       "lesson": "073-culture-and-stories",
-      "tags": ["sports", "look-alike-strong"]
+      "tags": ["sports", "look-alike-strong", "look-alike-boxers"]
     },
     {
       "id": "folk-dance",
@@ -15399,7 +15399,7 @@
       "audioRolePlay": "audio/roleplay/encourage.mp3",
       "stage": 6,
       "lesson": "077-solving-problems",
-      "tags": ["friends", "look-alike-cheer", "look-alike-run"]
+      "tags": ["friends", "look-alike-cheer", "look-alike-run", "look-alike-race-start2"]
     },
     {
       "id": "succeed",
@@ -15824,7 +15824,7 @@
       "audioRolePlay": "audio/roleplay/history.mp3",
       "stage": 6,
       "lesson": "079-goodbye-grade-school",
-      "tags": ["school", "look-alike-book", "look-alike-building"]
+      "tags": ["school", "look-alike-book", "look-alike-building", "look-alike-city-sight"]
     },
     {
       "id": "geography",

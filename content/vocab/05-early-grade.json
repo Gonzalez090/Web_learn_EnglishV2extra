@@ -674,7 +674,7 @@
       "audioRolePlay": "audio/roleplay/bleachers.mp3",
       "stage": 5,
       "lesson": "003-around-the-school",
-      "tags": ["school", "look-alike-cheer", "look-alike-seats", "look-alike-scoreboard"]
+      "tags": ["school", "look-alike-cheer", "look-alike-seats", "look-alike-scoreboard", "look-alike-stadium"]
     },
     {
       "id": "teachers-lounge",
@@ -849,7 +849,7 @@
       "audioRolePlay": "audio/roleplay/karate.mp3",
       "stage": 5,
       "lesson": "004-after-school-clubs",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-boxers", "look-alike-mask-sport"]
     },
     {
       "id": "badminton",
@@ -974,7 +974,7 @@
       "audioRolePlay": "audio/roleplay/cartwheel.mp3",
       "stage": 5,
       "lesson": "004-after-school-clubs",
-      "tags": ["sports", "look-alike-workout", "look-alike-tumble"]
+      "tags": ["sports", "look-alike-workout", "look-alike-tumble", "look-alike-gymnast"]
     },
     {
       "id": "board-game",
@@ -2399,7 +2399,7 @@
       "audioRolePlay": "audio/roleplay/countryside.mp3",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["nature", "look-alike-grass", "fill-clash-scenery"]
+      "tags": ["nature", "look-alike-grass", "fill-clash-scenery", "look-alike-mountain-view"]
     },
     {
       "id": "rice-field",
@@ -2449,7 +2449,7 @@
       "audioRolePlay": "audio/roleplay/view.mp3",
       "stage": 5,
       "lesson": "012-on-the-train",
-      "tags": ["nature", "fill-clash-scenery"]
+      "tags": ["nature", "fill-clash-scenery", "look-alike-mountain-view"]
     },
     {
       "id": "bunk-bed",
@@ -2524,7 +2524,7 @@
       "audioRolePlay": "audio/roleplay/temple.mp3",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places", "look-alike-thai-roof", "fill-clash-historic", "fill-clash-town-place"]
+      "tags": ["places", "look-alike-thai-roof", "fill-clash-historic", "fill-clash-town-place", "look-alike-city-sight"]
     },
     {
       "id": "palace",
@@ -2549,7 +2549,7 @@
       "audioRolePlay": "audio/roleplay/palace.mp3",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["places", "look-alike-castle", "look-alike-thai-roof", "fill-clash-historic"]
+      "tags": ["places", "look-alike-castle", "look-alike-thai-roof", "fill-clash-historic", "look-alike-city-sight"]
     },
     {
       "id": "tram",
@@ -2699,7 +2699,7 @@
       "audioRolePlay": "audio/roleplay/guidebook.mp3",
       "stage": 5,
       "lesson": "013-a-day-in-the-city",
-      "tags": ["outings", "look-alike-book", "look-alike-map"]
+      "tags": ["outings", "look-alike-book", "look-alike-map", "look-alike-guidebook"]
     },
     {
       "id": "canal",
@@ -5999,7 +5999,7 @@
       "audioRolePlay": "audio/roleplay/dumbbell.mp3",
       "stage": 5,
       "lesson": "029-healthy-choices",
-      "tags": ["sports", "look-alike-workout"]
+      "tags": ["sports", "look-alike-workout", "look-alike-weights"]
     },
     {
       "id": "bubble-tea",
@@ -7674,7 +7674,7 @@
       "audioRolePlay": "audio/roleplay/landmark.mp3",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["places", "fill-clash-historic", "look-alike-statue"]
+      "tags": ["places", "fill-clash-historic", "look-alike-statue", "look-alike-city-sight"]
     },
     {
       "id": "north",
@@ -7799,7 +7799,7 @@
       "audioRolePlay": "audio/roleplay/stadium.mp3",
       "stage": 5,
       "lesson": "039-a-map-of-my-town",
-      "tags": ["sports", "look-alike-soccer"]
+      "tags": ["sports", "look-alike-soccer", "look-alike-stadium"]
     },
     {
       "id": "harbor",
@@ -9024,7 +9024,7 @@
       "audioRolePlay": "audio/roleplay/baseball.mp3",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-ball", "look-alike-throw"]
+      "tags": ["sports", "look-alike-ball", "look-alike-throw", "look-alike-baseball"]
     },
     {
       "id": "hockey",
@@ -9124,7 +9124,7 @@
       "audioRolePlay": "audio/roleplay/hurdle.mp3",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-jump"]
+      "tags": ["sports", "look-alike-jump", "look-alike-hurdle"]
     },
     {
       "id": "archery",
@@ -9199,7 +9199,7 @@
       "audioRolePlay": "audio/roleplay/medal.mp3",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-proud", "look-alike-trophy"]
+      "tags": ["sports", "look-alike-proud", "look-alike-trophy", "look-alike-medal"]
     },
     {
       "id": "scoreboard",
@@ -9224,7 +9224,7 @@
       "audioRolePlay": "audio/roleplay/scoreboard.mp3",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-score", "look-alike-soccer", "look-alike-scoreboard"]
+      "tags": ["sports", "look-alike-score", "look-alike-soccer", "look-alike-scoreboard", "look-alike-stadium"]
     },
     {
       "id": "finish-line",
@@ -9449,7 +9449,7 @@
       "audioRolePlay": "audio/roleplay/tackle.mp3",
       "stage": 5,
       "lesson": "047-moves-in-sports",
-      "tags": ["sports", "look-alike-team", "fill-clash-ball-action", "fill-clash-chase-ball"]
+      "tags": ["sports", "look-alike-team", "fill-clash-ball-action", "fill-clash-chase-ball", "look-alike-american-football"]
     },
     {
       "id": "volley",
@@ -9724,7 +9724,7 @@
       "audioRolePlay": "audio/roleplay/opponent.mp3",
       "stage": 5,
       "lesson": "048-the-big-game",
-      "tags": ["sports", "look-alike-holding-hands", "fill-clash-player", "look-alike-opponent", "look-alike-host-family"]
+      "tags": ["sports", "look-alike-holding-hands", "fill-clash-player", "look-alike-opponent", "look-alike-host-family", "look-alike-shake-hands"]
     },
     {
       "id": "substitute",
@@ -9849,7 +9849,7 @@
       "audioRolePlay": "audio/roleplay/raft.mp3",
       "stage": 5,
       "lesson": "049-water-and-snow-sports",
-      "tags": ["sports", "look-alike-boat", "look-alike-paddle"]
+      "tags": ["sports", "look-alike-boat", "look-alike-paddle", "look-alike-raft"]
     },
     {
       "id": "snowboard",
@@ -12074,7 +12074,7 @@
       "audioRolePlay": "audio/roleplay/cliff.mp3",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-rock", "fill-clash-landform", "look-alike-hill"]
+      "tags": ["nature", "look-alike-rock", "fill-clash-landform", "look-alike-hill", "look-alike-cliff-sea"]
     },
     {
       "id": "valley",
@@ -12099,7 +12099,7 @@
       "audioRolePlay": "audio/roleplay/valley.mp3",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-grass", "fill-clash-scenery", "fill-clash-landform"]
+      "tags": ["nature", "look-alike-grass", "fill-clash-scenery", "fill-clash-landform", "look-alike-mountain-view"]
     },
     {
       "id": "volcano",
@@ -12149,7 +12149,7 @@
       "audioRolePlay": "audio/roleplay/glacier.mp3",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-ice", "look-alike-north"]
+      "tags": ["nature", "look-alike-ice", "look-alike-north", "look-alike-ice-sea"]
     },
     {
       "id": "iceberg",
@@ -12174,7 +12174,7 @@
       "audioRolePlay": "audio/roleplay/iceberg.mp3",
       "stage": 5,
       "lesson": "061-mountains-and-valleys",
-      "tags": ["nature", "look-alike-ice"]
+      "tags": ["nature", "look-alike-ice", "look-alike-ice-sea"]
     },
     {
       "id": "summit",
@@ -12974,7 +12974,7 @@
       "audioRolePlay": "audio/roleplay/palm-tree.mp3",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-tree", "look-alike-south"]
+      "tags": ["nature", "look-alike-tree", "look-alike-south", "look-alike-palm"]
     },
     {
       "id": "orchid",
@@ -14424,7 +14424,7 @@
       "audioRolePlay": "audio/roleplay/sign-language.mp3",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["people", "look-alike-hand"]
+      "tags": ["people", "look-alike-hand", "look-alike-hand-sign"]
     },
     {
       "id": "handrail",
@@ -14674,7 +14674,7 @@
       "audioRolePlay": "audio/roleplay/handshake.mp3",
       "stage": 5,
       "lesson": "073-good-manners",
-      "tags": ["manners", "look-alike-holding-hands", "fill-clash-kind-gift", "look-alike-host-family", "look-alike-introduce", "look-alike-shake-hands"]
+      "tags": ["manners", "look-alike-holding-hands", "fill-clash-kind-gift", "look-alike-host-family", "look-alike-introduce", "look-alike-shake-hands", "look-alike-arm-wrestle"]
     },
     {
       "id": "take-turns",

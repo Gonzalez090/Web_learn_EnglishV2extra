@@ -107,7 +107,7 @@
       "searchQuery": "backpacker with big backpack at train station",
       "stage": 7,
       "lesson": "001-have-you-ever",
-      "tags": ["people", "look-alike-tourist", "look-alike-walk"]
+      "tags": ["people", "look-alike-tourist", "look-alike-walk", "look-alike-hiking"]
     },
     {
       "id": "culture-shock",
@@ -3599,7 +3599,7 @@
       "searchQuery": "person playing chess thinking",
       "stage": 7,
       "lesson": "024-a-friendly-debate",
-      "tags": ["describing", "look-alike-boardgame", "look-alike-puzzle"]
+      "tags": ["describing", "look-alike-boardgame", "look-alike-puzzle", "look-alike-cube"]
     },
     {
       "id": "gadget",
@@ -5768,7 +5768,7 @@
       "thaiMeaning": "แผนการเดินทาง (วันต่อวัน)",
       "thaiPhonetic": "ไอ-ทิ-เนอะ-เร-รี่",
       "ipa": "/aɪˈtɪnəreri/",
-      "exampleSentence": {"en": "The guide gave us the itinerary for three days.", "th": "ไกด์ให้แผนการเดินทางสามวันกับเรา"},
+      "exampleSentence": {"en": "I wrote our itinerary in the blue notebook.", "th": "ผมเขียนแผนการเดินทางของเราไว้ในสมุดสีน้ำเงิน"},
       "substitutes": ["travel plan"],
       "phrase": {"en": "Let me check the itinerary for tomorrow.", "th": "ขอฉันเช็กแผนเที่ยวของพรุ่งนี้ก่อน", "thaiPhonetic": "เล็ท-มี-เช็ค-ดิ-ไอ-ทิ-เนอะ-เร-รี่-ฟอร์-ทู-มา-โร่ว"},
       "rolePlay": {"characterId": "sister-lily", "en": "Where are we going tomorrow morning?", "th": "พรุ่งนี้เช้าเราจะไปไหนกัน", "thaiPhonetic": "แวร์ อาร์ วี โก-อิ้ง ทู-มา-โร่ว มอร์-นิ่ง", "acceptedAnswers": ["let me check the itinerary", "look at the itinerary", "the itinerary says the temple"]},
@@ -5777,7 +5777,7 @@
       "searchQuery": "travel itinerary notebook with map",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["plans", "look-alike-checklist"]
+      "tags": ["plans", "look-alike-checklist", "look-alike-map"]
     },
     {
       "id": "sightseeing",
@@ -5786,7 +5786,7 @@
       "thaiMeaning": "การเที่ยวชมสถานที่",
       "thaiPhonetic": "ไซท์-ซี-อิ้ง",
       "ipa": "/ˈsaɪtsiːɪŋ/",
-      "exampleSentence": {"en": "They went sightseeing on a red bus.", "th": "พวกเขานั่งรถบัสสีแดงเที่ยวชมเมือง"},
+      "exampleSentence": {"en": "We went sightseeing on a big red bus.", "th": "เราไปเที่ยวชมเมืองด้วยรถบัสสีแดงคันใหญ่"},
       "substitutes": [],
       "phrase": {"en": "We have one free day to go sightseeing.", "th": "เรามีวันว่างหนึ่งวันไว้เที่ยวชมเมือง", "thaiPhonetic": "วี-แฮฟ-วัน-ฟรี-เดย์-ทู-โก-ไซท์-ซี-อิ้ง"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "What are your plans for today?", "th": "วันนี้มีแผนจะทำอะไรคะ", "thaiPhonetic": "วัท อาร์ ยัวร์ แพลนส์ ฟอร์ ทู-เดย์", "acceptedAnswers": ["we're going sightseeing", "i want to go sightseeing", "sightseeing in the old town"]},
@@ -5795,7 +5795,7 @@
       "searchQuery": "sightseeing open top bus tourists",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["outings", "look-alike-tourist"]
+      "tags": ["outings", "look-alike-tourist", "look-alike-bus", "look-alike-city-sight"]
     },
     {
       "id": "tourist-attraction",
@@ -5804,7 +5804,7 @@
       "thaiMeaning": "แหล่งท่องเที่ยว",
       "thaiPhonetic": "ทัว-ริสท์-อะ-แทรค-ชั่น",
       "ipa": "/ˈtʊrɪst əˌtrækʃən/",
-      "exampleSentence": {"en": "The old palace is a famous tourist attraction.", "th": "พระราชวังเก่าเป็นแหล่งท่องเที่ยวชื่อดัง"},
+      "exampleSentence": {"en": "This tower is the most famous tourist attraction in Paris.", "th": "หอคอยนี้เป็นแหล่งท่องเที่ยวที่ดังที่สุดในปารีส"},
       "substitutes": [],
       "phrase": {"en": "What is the best tourist attraction in this city?", "th": "แหล่งท่องเที่ยวที่ดีที่สุดในเมืองนี้คืออะไร", "thaiPhonetic": "วัท-อิซ-เดอะ-เบสท์-ทัว-ริสท์-อะ-แทรค-ชั่น-อิน-ดิส-ซิท-ตี้"},
       "rolePlay": {"characterId": "staff-ken", "en": "Welcome to our city! Can I help you?", "th": "ยินดีต้อนรับสู่เมืองของเราครับ ให้ช่วยอะไรไหม", "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ซิท-ตี้ แคน ไอ เฮลพ์ ยู", "acceptedAnswers": ["what is the best tourist attraction", "is there a tourist attraction near here", "where is the biggest tourist attraction"]},
@@ -5813,7 +5813,7 @@
       "searchQuery": "famous landmark with tourists",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["places", "look-alike-tourist"]
+      "tags": ["places", "look-alike-tourist", "look-alike-city-sight", "look-alike-crowd"]
     },
     {
       "id": "must-see",
@@ -5822,7 +5822,7 @@
       "thaiMeaning": "ที่ที่ต้องไปดูให้ได้",
       "thaiPhonetic": "มัสท์-ซี",
       "ipa": "/ˈmʌst siː/",
-      "exampleSentence": {"en": "The floating market is a must-see.", "th": "ตลาดน้ำเป็นที่ที่ต้องไปดูให้ได้"},
+      "exampleSentence": {"en": "If you go to India, this white building is a must-see.", "th": "ถ้าไปอินเดีย อาคารสีขาวหลังนี้คือที่ที่ต้องไปดูให้ได้"},
       "substitutes": [],
       "phrase": {"en": "The night market is a must-see, so don't miss it!", "th": "ตลาดกลางคืนเป็นที่ที่ต้องไป ห้ามพลาดเลย", "thaiPhonetic": "เดอะ-ไนท์-มาร์-เก็ท-อิซ-อะ-มัสท์-ซี-โซ-โดนท์-มิส-อิท"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "I have one day in your city. Where should I go?", "th": "ฉันมีเวลาหนึ่งวันในเมืองเธอ ไปไหนดี", "thaiPhonetic": "ไอ แฮฟ วัน เดย์ อิน ยัวร์ ซิท-ตี้ แวร์ ชูด ไอ โก", "acceptedAnswers": ["the temple is a must-see", "the old market is a must-see", "our beach is a must-see"]},
@@ -5831,7 +5831,7 @@
       "searchQuery": "night market colorful lights asia",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["outings", "look-alike-market"]
+      "tags": ["outings", "look-alike-market", "look-alike-city-sight", "look-alike-building"]
     },
     {
       "id": "peak-season",
@@ -5840,7 +5840,7 @@
       "thaiMeaning": "ช่วงที่คนเที่ยวเยอะที่สุด",
       "thaiPhonetic": "พีค-ซี-ซั่น",
       "ipa": "/ˌpiːk ˈsiːzən/",
-      "exampleSentence": {"en": "Hotels cost more in peak season.", "th": "โรงแรมแพงขึ้นในช่วงหน้าท่องเที่ยว"},
+      "exampleSentence": {"en": "The beach is full of people in peak season.", "th": "ชายหาดเต็มไปด้วยผู้คนในช่วงที่คนเที่ยวเยอะที่สุด"},
       "substitutes": ["high season"],
       "phrase": {"en": "Let's not go in peak season. It's too crowded.", "th": "อย่าไปช่วงหน้าท่องเที่ยวเลย คนเยอะเกินไป", "thaiPhonetic": "เล็ทส์-นาท-โก-อิน-พีค-ซี-ซั่น-อิทส์-ทู-คราว-ดิด"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Why is this hotel so expensive in December?", "th": "ทำไมโรงแรมนี้เดือนธันวาแพงจัง", "thaiPhonetic": "วาย อิซ ดิส โฮ-เท็ล โซ เอ็กซ์-เพ็น-ซีฟ อิน ดี-เซม-เบอร์", "acceptedAnswers": ["it's peak season", "because it's peak season", "december is peak season"]},
@@ -5849,7 +5849,7 @@
       "searchQuery": "crowded beach summer umbrellas",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["time", "look-alike-crowd"]
+      "tags": ["time", "look-alike-crowd", "look-alike-beach"]
     },
     {
       "id": "travel-light",
@@ -5858,16 +5858,16 @@
       "thaiMeaning": "เดินทางแบบของน้อย",
       "thaiPhonetic": "แทร็ฟ-เวิ่ล-ไลท์",
       "ipa": "/ˈtrævəl laɪt/",
-      "exampleSentence": {"en": "People who travel light move fast.", "th": "คนที่เดินทางของน้อยไปได้เร็ว"},
+      "exampleSentence": {"en": "I travel light, so I only need one backpack.", "th": "ผมเดินทางแบบของน้อย เลยใช้เป้แค่ใบเดียว"},
       "substitutes": [],
       "phrase": {"en": "I always travel light with just one backpack.", "th": "ฉันเดินทางของน้อยเสมอ มีแค่เป้ใบเดียว", "thaiPhonetic": "ไอ-ออล-เวย์ส-แทร็ฟ-เวิ่ล-ไลท์-วิธ-จัสท์-วัน-แบค-แพค"},
       "rolePlay": {"characterId": "staff-ken", "en": "Is this small bag all you have?", "th": "มีกระเป๋าเล็กใบเดียวเองเหรอครับ", "thaiPhonetic": "อิซ ดิส สมอล แบ็ก ออล ยู แฮฟ", "acceptedAnswers": ["yes, i travel light", "i like to travel light", "yes, we always travel light"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "traveler with one small backpack",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["outings", "look-alike-suitcase"]
+      "tags": ["outings", "look-alike-suitcase", "look-alike-hiking"]
     },
     {
       "id": "set-off",
@@ -5876,7 +5876,7 @@
       "thaiMeaning": "ออกเดินทาง",
       "thaiPhonetic": "เซ็ท-ออฟ",
       "ipa": "/set ɔːf/",
-      "exampleSentence": {"en": "The hikers set off before sunrise.", "th": "นักเดินป่าออกเดินทางก่อนพระอาทิตย์ขึ้น"},
+      "exampleSentence": {"en": "We set off early to miss the traffic.", "th": "เราออกเดินทางแต่เช้าเพื่อเลี่ยงรถติด"},
       "substitutes": ["head out"],
       "phrase": {"en": "We should set off early to miss the traffic.", "th": "เราควรออกเดินทางแต่เช้าจะได้ไม่เจอรถติด", "thaiPhonetic": "วี-ชูด-เซ็ท-ออฟ-เออร์-ลี่-ทู-มิส-เดอะ-แทร็ฟ-ฟิค"},
       "rolePlay": {"characterId": "mom-emma", "en": "It's a long drive. What time should we leave?", "th": "ขับรถไกลนะลูก ออกกี่โมงดี", "thaiPhonetic": "อิทส์ อะ ลอง ไดรฟ์ วัท ไทม์ ชูด วี ลีฟ", "acceptedAnswers": ["let's set off at six", "we should set off early", "let's set off after breakfast"]},
@@ -5885,7 +5885,7 @@
       "searchQuery": "car leaving home early morning road trip",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["outings", "look-alike-drive"]
+      "tags": ["outings", "look-alike-drive", "look-alike-car"]
     },
     {
       "id": "day-trip",
@@ -5894,7 +5894,7 @@
       "thaiMeaning": "ทริปไปเช้าเย็นกลับ",
       "thaiPhonetic": "เดย์-ทริป",
       "ipa": "/ˈdeɪ trɪp/",
-      "exampleSentence": {"en": "The class took a day trip to the farm.", "th": "ห้องเราไปทริปเช้าเย็นกลับที่ฟาร์ม"},
+      "exampleSentence": {"en": "We took a day trip to the lake by bike.", "th": "เราปั่นจักรยานไปเที่ยวทะเลสาบแบบไปเช้าเย็นกลับ"},
       "substitutes": [],
       "phrase": {"en": "Let's take a day trip to the island on Sunday.", "th": "วันอาทิตย์ไปเกาะแบบเช้าเย็นกลับกันเถอะ", "thaiPhonetic": "เล็ทส์-เทค-อะ-เดย์-ทริป-ทู-ดิ-ไอ-แลนด์-อาน-ซัน-เดย์"},
       "rolePlay": {"characterId": "friend-leo", "en": "We only have Sunday free. What can we do?", "th": "เราว่างแค่วันอาทิตย์ ทำอะไรดี", "thaiPhonetic": "วี โอน-ลี่ แฮฟ ซัน-เดย์ ฟรี วัท แคน วี ดู", "acceptedAnswers": ["let's take a day trip", "we can go on a day trip", "a day trip to the beach"]},
@@ -5903,7 +5903,7 @@
       "searchQuery": "friends on ferry day trip island",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["outings", "look-alike-boat"]
+      "tags": ["outings", "look-alike-boat", "look-alike-picnic", "look-alike-pond", "look-alike-bike"]
     },
     {
       "id": "scenery",
@@ -5912,7 +5912,7 @@
       "thaiMeaning": "ทิวทัศน์",
       "thaiPhonetic": "ซี-เนอะ-รี่",
       "ipa": "/ˈsiːnəri/",
-      "exampleSentence": {"en": "The train went slowly through mountain scenery.", "th": "รถไฟวิ่งช้าๆ ผ่านทิวทัศน์ภูเขา"},
+      "exampleSentence": {"en": "We stopped the car to enjoy the mountain scenery.", "th": "เราจอดรถเพื่อชมทิวทัศน์ภูเขา"},
       "substitutes": [],
       "phrase": {"en": "I took the train because I love the scenery.", "th": "ฉันนั่งรถไฟเพราะชอบทิวทัศน์", "thaiPhonetic": "ไอ-ทุค-เดอะ-เทรน-บี-คอส-ไอ-เลิฟ-เดอะ-ซี-เนอะ-รี่"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Why did you take the slow train?", "th": "ทำไมนั่งรถไฟขบวนช้าล่ะหลาน", "thaiPhonetic": "วาย ดิด ยู เทค เดอะ สโลว์ เทรน", "acceptedAnswers": ["for the scenery", "i love the scenery", "the scenery is beautiful"]},
@@ -5921,7 +5921,7 @@
       "searchQuery": "mountain scenery from train window",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["nature", "look-alike-window-seat"]
+      "tags": ["nature", "look-alike-window-seat", "look-alike-mountain-view"]
     },
     {
       "id": "off-the-beaten-path",
@@ -5930,7 +5930,7 @@
       "thaiMeaning": "ที่ที่คนไม่ค่อยไป",
       "thaiPhonetic": "ออฟ-เดอะ-บีท-เทิ่น-แพธ",
       "ipa": "/ɔːf ðə ˌbiːtən ˈpæθ/",
-      "exampleSentence": {"en": "The quiet village is off the beaten path.", "th": "หมู่บ้านเงียบๆ นี้คนไม่ค่อยไป"},
+      "exampleSentence": {"en": "This small village by the sea is off the beaten path.", "th": "หมู่บ้านเล็กๆ ริมทะเลแห่งนี้เป็นที่ที่คนไม่ค่อยไป"},
       "substitutes": [],
       "phrase": {"en": "I like places that are off the beaten path.", "th": "ฉันชอบที่ที่คนไม่ค่อยไปกัน", "thaiPhonetic": "ไอ-ไลค์-เพล-ซิซ-แดท-อาร์-ออฟ-เดอะ-บีท-เทิ่น-แพธ"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Do you like big, famous cities?", "th": "เธอชอบเมืองใหญ่ๆ ดังๆ ไหม", "thaiPhonetic": "ดู ยู ไลค์ บิ๊ก เฟ-เมิส ซิท-ตี้ส์", "acceptedAnswers": ["no, i like to go off the beaten path", "i like places off the beaten path", "somewhere off the beaten path is better"]},
@@ -5939,7 +5939,7 @@
       "searchQuery": "hidden quiet trail in forest",
       "stage": 7,
       "lesson": "041-planning-a-trip",
-      "tags": ["outings", "look-alike-forest-walk"]
+      "tags": ["outings", "look-alike-forest-walk", "look-alike-beach", "look-alike-mountain-view", "look-alike-cliff-sea", "look-alike-waterfall"]
     },
     {
       "id": "break-down",
@@ -5948,7 +5948,7 @@
       "thaiMeaning": "เสีย (รถ/เครื่อง)",
       "thaiPhonetic": "เบรค-ดาวน์",
       "ipa": "/breɪk daʊn/",
-      "exampleSentence": {"en": "Old buses often break down in the heat.", "th": "รถเมล์เก่ามักเสียตอนอากาศร้อน"},
+      "exampleSentence": {"en": "Old cars often break down on long trips.", "th": "รถเก่ามักเสียตอนเดินทางไกล"},
       "substitutes": [],
       "phrase": {"en": "I hope the car doesn't break down in the mountains.", "th": "หวังว่ารถจะไม่เสียบนภูเขานะ", "thaiPhonetic": "ไอ-โฮพ-เดอะ-คาร์-ดัส-เซินท์-เบรค-ดาวน์-อิน-เดอะ-เมาน์-เทิ่นส์"},
       "rolePlay": {"characterId": "dad-tom", "en": "We will drive my old car to the mountains!", "th": "เราจะขับรถเก่าของพ่อไปเที่ยวภูเขากัน", "thaiPhonetic": "วี วิล ไดรฟ์ มาย โอลด์ คาร์ ทู เดอะ เมาน์-เทิ่นส์", "acceptedAnswers": ["will it break down", "it may break down", "i hope it doesn't break down"]},
@@ -5957,7 +5957,7 @@
       "searchQuery": "broken down car smoke on road",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["vehicles", "look-alike-broken"]
+      "tags": ["vehicles", "look-alike-broken", "look-alike-car", "look-alike-toy"]
     },
     {
       "id": "run-out-of",
@@ -5966,7 +5966,7 @@
       "thaiMeaning": "หมด (ของที่ใช้อยู่)",
       "thaiPhonetic": "รัน-เอาท์-อัฟ",
       "ipa": "/rʌn aʊt əv/",
-      "exampleSentence": {"en": "The cafe will run out of cake by noon.", "th": "คาเฟ่เค้กจะหมดก่อนเที่ยง"},
+      "exampleSentence": {"en": "We will run out of gas soon.", "th": "อีกไม่นานน้ำมันของเราจะหมด"},
       "substitutes": [],
       "phrase": {"en": "Stop here before we run out of gas.", "th": "แวะตรงนี้ก่อนที่น้ำมันเราจะหมด", "thaiPhonetic": "สตาพ-เฮียร์-บิ-ฟอร์-วี-รัน-เอาท์-อัฟ-แก๊ส"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "There is a gas station. Should I stop?", "th": "มีปั๊มน้ำมัน ให้ผมแวะไหม", "thaiPhonetic": "แดร์ อิซ อะ แก๊ส สเต-ชั่น ชูด ไอ สตาพ", "acceptedAnswers": ["yes, we will run out of gas", "stop, or we'll run out of gas", "yes, before we run out of water"]},
@@ -5975,7 +5975,7 @@
       "searchQuery": "fuel gauge empty car dashboard",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["vehicles", "look-alike-drive"]
+      "tags": ["vehicles", "look-alike-drive", "look-alike-gas"]
     },
     {
       "id": "stranded",
@@ -5984,7 +5984,7 @@
       "thaiMeaning": "ติดค้างอยู่ ไปไหนไม่ได้",
       "thaiPhonetic": "สแตรน-ดิด",
       "ipa": "/ˈstrændɪd/",
-      "exampleSentence": {"en": "The boat left, and they were stranded on the island.", "th": "เรือออกไปแล้ว พวกเขาเลยติดอยู่บนเกาะ"},
+      "exampleSentence": {"en": "The old boat was stranded on the beach.", "th": "เรือเก่าลำนั้นติดค้างอยู่บนชายหาด"},
       "substitutes": [],
       "phrase": {"en": "We were stranded at the airport all night.", "th": "เราติดค้างอยู่ที่สนามบินทั้งคืน", "thaiPhonetic": "วี-เวอร์-สแตรน-ดิด-แอท-ดิ-แอร์-พอร์ท-ออล-ไนท์"},
       "rolePlay": {"characterId": "boss-linda", "en": "You look so tired! How was your trip home?", "th": "ดูเพลียมากเลย เดินทางกลับเป็นยังไงบ้างคะ", "thaiPhonetic": "ยู ลุค โซ ไท-เอิร์ด ฮาว วัซ ยัวร์ ทริป โฮม", "acceptedAnswers": ["i was stranded at the airport", "we were stranded all night", "bad, i was stranded"]},
@@ -5993,7 +5993,7 @@
       "searchQuery": "people sleeping at airport floor",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["outings", "look-alike-airport-seats"]
+      "tags": ["outings", "look-alike-airport-seats", "look-alike-beach", "look-alike-boat"]
     },
     {
       "id": "overbooked",
@@ -6002,7 +6002,7 @@
       "thaiMeaning": "รับจองเกินที่ว่าง",
       "thaiPhonetic": "โอ-เว่อร์-บุคท์",
       "ipa": "/ˌoʊvərˈbʊkt/",
-      "exampleSentence": {"en": "The flight was overbooked, so two people had to wait.", "th": "เที่ยวบินรับจองเกิน สองคนเลยต้องรอ"},
+      "exampleSentence": {"en": "The flight was overbooked, so many people had to wait.", "th": "เที่ยวบินรับจองเกินที่ว่าง คนเลยต้องรอกันเยอะ"},
       "substitutes": [],
       "phrase": {"en": "The hotel is overbooked, so we have no room!", "th": "โรงแรมรับจองเกิน เราเลยไม่มีห้อง", "thaiPhonetic": "เดอะ-โฮ-เท็ล-อิซ-โอ-เว่อร์-บุคท์-โซ-วี-แฮฟ-โน-รูม"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why don't we have a room? We paid for it!", "th": "ทำไมไม่มีห้องล่ะ เราจ่ายเงินแล้วนะ", "thaiPhonetic": "วาย โดนท์ วี แฮฟ อะ รูม วี เพด ฟอร์ อิท", "acceptedAnswers": ["the hotel is overbooked", "they are overbooked", "she said it's overbooked"]},
@@ -6011,7 +6011,7 @@
       "searchQuery": "crowded hotel lobby frustrated guests",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["places", "look-alike-hotel-counter"]
+      "tags": ["places", "look-alike-hotel-counter", "look-alike-crowd", "look-alike-airport"]
     },
     {
       "id": "leave-behind",
@@ -6020,7 +6020,7 @@
       "thaiMeaning": "ลืมทิ้งไว้",
       "thaiPhonetic": "ลีฟ-บิ-ไฮนด์",
       "ipa": "/liːv bɪˈhaɪnd/",
-      "exampleSentence": {"en": "Many people leave behind their umbrellas on the train.", "th": "หลายคนลืมร่มทิ้งไว้บนรถไฟ"},
+      "exampleSentence": {"en": "Who would leave behind a cute teddy bear?", "th": "ใครกันนะลืมตุ๊กตาหมีน่ารักทิ้งไว้ได้"},
       "substitutes": [],
       "phrase": {"en": "Did you leave behind your jacket on the bus?", "th": "เธอลืมเสื้อแจ็กเก็ตไว้บนรถเมล์หรือเปล่า", "thaiPhonetic": "ดิด-ยู-ลีฟ-บิ-ไฮนด์-ยัวร์-แจ็ค-เก็ท-อาน-เดอะ-บัส"},
       "rolePlay": {"characterId": "brother-max", "en": "Oh no! I can't find my jacket!", "th": "แย่แล้ว หาเสื้อแจ็กเก็ตไม่เจอ", "thaiPhonetic": "โอ โน ไอ แคนท์ ไฟนด์ มาย แจ็ค-เก็ท", "acceptedAnswers": ["did you leave behind your jacket", "what else did you leave behind", "you always leave behind something"]},
@@ -6029,7 +6029,7 @@
       "searchQuery": "forgotten bag on bus seat",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["my-things", "look-alike-on-bus"]
+      "tags": ["my-things", "look-alike-on-bus", "look-alike-teddy", "look-alike-teddy-lost", "look-alike-toy"]
     },
     {
       "id": "plan-b",
@@ -6038,7 +6038,7 @@
       "thaiMeaning": "แผนสำรอง",
       "thaiPhonetic": "แพลน-บี",
       "ipa": "/ˌplæn ˈbiː/",
-      "exampleSentence": {"en": "If it rains, plan B is the museum.", "th": "ถ้าฝนตก แผนสำรองคือพิพิธภัณฑ์"},
+      "exampleSentence": {"en": "It's raining, so plan B is the museum.", "th": "ฝนตก งั้นแผนสำรองคือพิพิธภัณฑ์"},
       "substitutes": ["backup plan"],
       "phrase": {"en": "The beach is closed, so we need a plan B.", "th": "ชายหาดปิด เราต้องมีแผนสำรอง", "thaiPhonetic": "เดอะ-บีช-อิซ-โคลสด์-โซ-วี-นีด-อะ-แพลน-บี"},
       "rolePlay": {"characterId": "friend-leo", "en": "It's raining! We can't go to the beach!", "th": "ฝนตก ไปทะเลไม่ได้แล้ว", "thaiPhonetic": "อิทส์ เรน-นิ่ง วี แคนท์ โก ทู เดอะ บีช", "acceptedAnswers": ["we need a plan b", "do we have a plan b", "don't worry, i have a plan b"]},
@@ -6047,7 +6047,7 @@
       "searchQuery": "plan a plan b notebook",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["plans", "look-alike-list"]
+      "tags": ["plans", "look-alike-list", "look-alike-city-sight", "look-alike-umbrella", "look-alike-building"]
     },
     {
       "id": "tow-truck",
@@ -6056,7 +6056,7 @@
       "thaiMeaning": "รถลาก / รถยก",
       "thaiPhonetic": "โท-ทรัค",
       "ipa": "/ˈtoʊ trʌk/",
-      "exampleSentence": {"en": "A tow truck pulled the car out of the mud.", "th": "รถลากดึงรถขึ้นจากโคลน"},
+      "exampleSentence": {"en": "The old tow truck has a big hook on the back.", "th": "รถลากคันเก่ามีตะขออันใหญ่อยู่ด้านหลัง"},
       "substitutes": [],
       "phrase": {"en": "Our car won't start. Let's call a tow truck.", "th": "รถเราสตาร์ตไม่ติด เรียกรถลากกันเถอะ", "thaiPhonetic": "อาวร์-คาร์-โวนท์-สตาร์ท-เล็ทส์-คอล-อะ-โท-ทรัค"},
       "rolePlay": {"characterId": "sister-lily", "en": "The car won't move! Who can we call?", "th": "รถไม่ขยับเลย โทรหาใครดี", "thaiPhonetic": "เดอะ คาร์ โวนท์ มูฟ ฮู แคน วี คอล", "acceptedAnswers": ["call a tow truck", "we need a tow truck", "let's call a tow truck"]},
@@ -6074,7 +6074,7 @@
       "thaiMeaning": "ยางอะไหล่",
       "thaiPhonetic": "สแปร์-ไท-เอ้อร์",
       "ipa": "/ˌsper ˈtaɪər/",
-      "exampleSentence": {"en": "The spare tire is under the floor of the trunk.", "th": "ยางอะไหล่อยู่ใต้พื้นท้ายรถ"},
+      "exampleSentence": {"en": "The spare tire is on the back of the car.", "th": "ยางอะไหล่อยู่ด้านหลังรถ"},
       "substitutes": [],
       "phrase": {"en": "Don't worry. We have a spare tire in the back.", "th": "ไม่ต้องห่วง เรามียางอะไหล่อยู่ท้ายรถ", "thaiPhonetic": "โดนท์-เวอ-รี่-วี-แฮฟ-อะ-สแปร์-ไท-เอ้อร์-อิน-เดอะ-แบ็ค"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Oh no, you have a flat tire!", "th": "แย่แล้ว ยางรถเธอแบน", "thaiPhonetic": "โอ โน ยู แฮฟ อะ แฟลท ไท-เอ้อร์", "acceptedAnswers": ["it's okay, i have a spare tire", "i need my spare tire", "where is the spare tire"]},
@@ -6092,7 +6092,7 @@
       "thaiMeaning": "วางผิดที่จนหาไม่เจอ",
       "thaiPhonetic": "มิส-เพลส",
       "ipa": "/ˌmɪsˈpleɪs/",
-      "exampleSentence": {"en": "Grandpa will misplace his glasses again.", "th": "เดี๋ยวปู่ก็วางแว่นผิดที่อีก"},
+      "exampleSentence": {"en": "I often misplace my reading glasses.", "th": "ผมวางแว่นอ่านหนังสือผิดที่จนหาไม่เจออยู่บ่อยๆ"},
       "substitutes": [],
       "phrase": {"en": "I always misplace my keys before a trip.", "th": "ฉันวางกุญแจผิดที่ทุกทีก่อนไปเที่ยว", "thaiPhonetic": "ไอ-ออล-เวย์ส-มิส-เพลส-มาย-คีส์-บิ-ฟอร์-อะ-ทริป"},
       "rolePlay": {"characterId": "mom-emma", "en": "What are you looking for this time?", "th": "คราวนี้หาอะไรอยู่ลูก", "thaiPhonetic": "วัท อาร์ ยู ลุค-กิ้ง ฟอร์ ดิส ไทม์", "acceptedAnswers": ["my keys, i always misplace them", "i misplace my keys every day", "i always misplace my phone"]},
@@ -6101,7 +6101,7 @@
       "searchQuery": "person searching for lost keys at home",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["my-things", "look-alike-key"]
+      "tags": ["my-things", "look-alike-key", "look-alike-book", "look-alike-open-book", "look-alike-glasses"]
     },
     {
       "id": "figure-out",
@@ -6110,7 +6110,7 @@
       "thaiMeaning": "คิดหาทางออก / หาคำตอบ",
       "thaiPhonetic": "ฟิก-เกียร์-เอาท์",
       "ipa": "/ˈfɪɡjər aʊt/",
-      "exampleSentence": {"en": "The boys tried to figure out the map.", "th": "เด็กๆ พยายามดูแผนที่ให้เข้าใจ"},
+      "exampleSentence": {"en": "I can't figure out this puzzle.", "th": "ฉันคิดไม่ออกว่าจะแก้ปริศนานี้ยังไง"},
       "substitutes": [],
       "phrase": {"en": "Stay calm. We can figure out what to do.", "th": "ใจเย็นๆ เราคิดหาทางออกได้", "thaiPhonetic": "สเตย์-คาม-วี-แคน-ฟิก-เกียร์-เอาท์-วัท-ทู-ดู"},
       "rolePlay": {"characterId": "brother-max", "en": "We missed the last train! What now?", "th": "เราตกรถไฟขบวนสุดท้าย ทำไงดี", "thaiPhonetic": "วี มิสท์ เดอะ แลสท์ เทรน วัท นาว", "acceptedAnswers": ["let's figure out a new plan", "we can figure out another way", "we have to figure out how to get home"]},
@@ -6119,7 +6119,7 @@
       "searchQuery": "couple looking at map confused",
       "stage": 7,
       "lesson": "042-travel-troubles",
-      "tags": ["actions", "look-alike-map"]
+      "tags": ["actions", "look-alike-map", "look-alike-puzzle", "look-alike-cube"]
     },
     {
       "id": "look-for",
@@ -6128,16 +6128,16 @@
       "thaiMeaning": "มองหา",
       "thaiPhonetic": "ลุค-ฟอร์",
       "ipa": "/lʊk fɔːr/",
-      "exampleSentence": {"en": "Bees look for flowers in the morning.", "th": "ผึ้งออกหาดอกไม้ตอนเช้า"},
+      "exampleSentence": {"en": "He uses these to look for birds.", "th": "เขาใช้อันนี้มองหานก"},
       "substitutes": [],
       "phrase": {"en": "Can you help me look for my hotel?", "th": "ช่วยฉันหาโรงแรมหน่อยได้ไหม", "thaiPhonetic": "แคน-ยู-เฮลพ์-มี-ลุค-ฟอร์-มาย-โฮ-เท็ล"},
       "rolePlay": {"characterId": "staff-ken", "en": "You look lost. Is everything okay?", "th": "ดูเหมือนหลงทางนะครับ โอเคไหม", "thaiPhonetic": "ยู ลุค ลอสท์ อิซ เอฟ-วรี-ธิง โอ-เค", "acceptedAnswers": ["i have to look for my hotel", "can you help me look for my bag", "please help me look for the station"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "tourist asking directions with phone map",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["questions", "look-alike-map"]
+      "tags": ["questions", "look-alike-map", "look-alike-binoculars"]
     },
     {
       "id": "slow-down",
@@ -6146,7 +6146,7 @@
       "thaiMeaning": "ช้าลง",
       "thaiPhonetic": "สโลว์-ดาวน์",
       "ipa": "/sloʊ daʊn/",
-      "exampleSentence": {"en": "Cars must slow down near a school.", "th": "รถต้องชะลอความเร็วใกล้โรงเรียน"},
+      "exampleSentence": {"en": "Cars must slow down near a school.", "th": "รถต้องช้าลงเมื่ออยู่ใกล้โรงเรียน"},
       "substitutes": [],
       "phrase": {"en": "Could you slow down, please? I'm still learning.", "th": "ช่วยพูดช้าลงหน่อยได้ไหม ฉันยังหัดอยู่", "thaiPhonetic": "คูด-ยู-สโลว์-ดาวน์-พลีส-ไอม์-สติล-เลิร์น-นิ่ง"},
       "rolePlay": {"characterId": "barista-chloe", "en": "Hot or iced? Small or large? Milk or no milk?", "th": "ร้อนหรือเย็น แก้วเล็กหรือใหญ่ ใส่นมไหมคะ", "thaiPhonetic": "ฮาท ออร์ ไอซ์ท์ สมอล ออร์ ลาร์จ มิลค์ ออร์ โน มิลค์", "acceptedAnswers": ["slow down, please", "sorry, can you slow down", "could you slow down a little"]},
@@ -6155,7 +6155,7 @@
       "searchQuery": "slow down road sign",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["questions", "look-alike-road-sign"]
+      "tags": ["questions", "look-alike-road-sign", "look-alike-stop", "look-alike-crossing"]
     },
     {
       "id": "write-down",
@@ -6164,16 +6164,16 @@
       "thaiMeaning": "จดไว้",
       "thaiPhonetic": "ไรท์-ดาวน์",
       "ipa": "/raɪt daʊn/",
-      "exampleSentence": {"en": "The waiter will write down your order.", "th": "บริกรจะจดรายการที่คุณสั่ง"},
+      "exampleSentence": {"en": "I write down new words in my notebook.", "th": "ผมจดคำศัพท์ใหม่ไว้ในสมุด"},
       "substitutes": [],
       "phrase": {"en": "Could you write down the address for me?", "th": "ช่วยจดที่อยู่ให้ฉันหน่อยได้ไหม", "thaiPhonetic": "คูด-ยู-ไรท์-ดาวน์-ดิ-แอด-เดรส-ฟอร์-มี"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "The museum is on Bank Street, next to the park.", "th": "พิพิธภัณฑ์อยู่ถนนแบงก์ ข้างสวนสาธารณะค่ะ", "thaiPhonetic": "เดอะ มิว-เซียม อิซ อาน แบงค์ สตรีท เน็กซ์ ทู เดอะ พาร์ค", "acceptedAnswers": ["could you write down the address", "can you write down the name", "please write down the street name"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "writing address on notepad",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["questions", "look-alike-form-writing"]
+      "tags": ["questions", "look-alike-form-writing", "look-alike-glasses", "look-alike-writing"]
     },
     {
       "id": "phrasebook",
@@ -6182,16 +6182,16 @@
       "thaiMeaning": "หนังสือรวมประโยคสำหรับนักเดินทาง",
       "thaiPhonetic": "เฟรซ-บุค",
       "ipa": "/ˈfreɪzbʊk/",
-      "exampleSentence": {"en": "The phrasebook has useful words for travelers.", "th": "หนังสือรวมประโยคมีคำที่เป็นประโยชน์กับนักเดินทาง"},
+      "exampleSentence": {"en": "She found the word for \"station\" in her phrasebook.", "th": "เธอเจอคำว่า \"สถานี\" ในหนังสือรวมประโยคสำหรับนักเดินทาง"},
       "substitutes": [],
       "phrase": {"en": "I learned how to say hello from this phrasebook.", "th": "ฉันหัดพูดสวัสดีจากหนังสือรวมประโยคเล่มนี้", "thaiPhonetic": "ไอ-เลิร์นด์-ฮาว-ทู-เซย์-เฮล-โล่ว-ฟรัม-ดิส-เฟรซ-บุค"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "You speak my language! How did you learn it?", "th": "คุณพูดภาษาผมได้ เรียนมาจากไหนครับ", "thaiPhonetic": "ยู สปีค มาย แลง-กวิจ ฮาว ดิด ยู เลิร์น อิท", "acceptedAnswers": ["from a phrasebook", "i have a phrasebook", "i read this phrasebook"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "traveler reading small book",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["my-things", "look-alike-book"]
+      "tags": ["my-things", "look-alike-book", "look-alike-guidebook"]
     },
     {
       "id": "interpreter",
@@ -6200,7 +6200,7 @@
       "thaiMeaning": "ล่าม",
       "thaiPhonetic": "อิน-เทอร์-พริ-เท่อร์",
       "ipa": "/ɪnˈtɜːrprɪtər/",
-      "exampleSentence": {"en": "The interpreter helped the two leaders talk.", "th": "ล่ามช่วยให้ผู้นำสองคนคุยกันได้"},
+      "exampleSentence": {"en": "The interpreter helped both sides understand each other.", "th": "ล่ามช่วยให้ทั้งสองฝ่ายเข้าใจกัน"},
       "substitutes": [],
       "phrase": {"en": "I need an interpreter to talk to the doctor.", "th": "ฉันต้องมีล่ามเพื่อคุยกับหมอ", "thaiPhonetic": "ไอ-นีด-แอน-อิน-เทอร์-พริ-เท่อร์-ทู-ทอล์ค-ทู-เดอะ-ดาก-เท่อร์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "The doctor only speaks English. Is that okay?", "th": "คุณหมอพูดแต่ภาษาอังกฤษ โอเคไหมคะ", "thaiPhonetic": "เดอะ ดาก-เท่อร์ โอน-ลี่ สปีคส์ อิง-กลิช อิซ แดท โอ-เค", "acceptedAnswers": ["i need an interpreter", "can i have an interpreter", "is there a thai interpreter"]},
@@ -6209,7 +6209,7 @@
       "searchQuery": "interpreter with headset conference",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["jobs", "look-alike-translate"]
+      "tags": ["jobs", "look-alike-translate", "look-alike-shake-hands", "look-alike-table-meeting"]
     },
     {
       "id": "gesture",
@@ -6218,7 +6218,7 @@
       "thaiMeaning": "ท่าทาง / ภาษามือ",
       "thaiPhonetic": "เจส-เช่อร์",
       "ipa": "/ˈdʒestʃər/",
-      "exampleSentence": {"en": "A thumbs-up is a friendly gesture in many countries.", "th": "ยกนิ้วโป้งเป็นท่าทางที่เป็นมิตรในหลายประเทศ"},
+      "exampleSentence": {"en": "This gesture means \"okay\" in many countries.", "th": "ท่าทางนี้แปลว่า \"โอเค\" ในหลายประเทศ"},
       "substitutes": [],
       "phrase": {"en": "Is this hand gesture rude in your country?", "th": "ท่ามือแบบนี้ไม่สุภาพในประเทศคุณไหม", "thaiPhonetic": "อิซ-ดิส-แฮนด์-เจส-เช่อร์-รูด-อิน-ยัวร์-คัน-ทรี่"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "Be careful with your hands in my country!", "th": "ในประเทศผมต้องระวังการใช้มือนะครับ", "thaiPhonetic": "บี แคร์-ฟุล วิธ ยัวร์ แฮนด์ส อิน มาย คัน-ทรี่", "acceptedAnswers": ["is this gesture rude", "what does this gesture mean", "which gesture is rude"]},
@@ -6227,7 +6227,7 @@
       "searchQuery": "hand gesture communication",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["questions", "look-alike-thumbs"]
+      "tags": ["questions", "look-alike-thumbs", "look-alike-hand", "look-alike-hand-sign"]
     },
     {
       "id": "language-barrier",
@@ -6236,16 +6236,16 @@
       "thaiMeaning": "กำแพงภาษา",
       "thaiPhonetic": "แลง-กวิจ-แบ-รี่-เอ้อร์",
       "ipa": "/ˈlæŋɡwɪdʒ ˌbæriər/",
-      "exampleSentence": {"en": "The language barrier made shopping difficult.", "th": "กำแพงภาษาทำให้ซื้อของลำบาก"},
+      "exampleSentence": {"en": "The language barrier made his first day at school hard.", "th": "กำแพงภาษาทำให้วันแรกที่โรงเรียนของเขายากลำบาก"},
       "substitutes": [],
       "phrase": {"en": "We became friends even with the language barrier.", "th": "เราเป็นเพื่อนกันได้ทั้งที่มีกำแพงภาษา", "thaiPhonetic": "วี-บี-เคม-เฟรนด์ส-อี-เวิ่น-วิธ-เดอะ-แลง-กวิจ-แบ-รี่-เอ้อร์"},
       "rolePlay": {"characterId": "boss-linda", "en": "What was the hardest part of your trip?", "th": "อะไรยากที่สุดในทริปของคุณคะ", "thaiPhonetic": "วัท วัซ เดอะ ฮาร์ด-เดสท์ พาร์ท อัฟ ยัวร์ ทริป", "acceptedAnswers": ["the language barrier", "it was the language barrier", "the language barrier was hard"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "two people different languages speech bubbles",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["friends", "look-alike-talking"]
+      "tags": ["friends", "look-alike-talking", "look-alike-question-mark", "look-alike-cover-face"]
     },
     {
       "id": "get-by",
@@ -6254,7 +6254,7 @@
       "thaiMeaning": "พอเอาตัวรอดได้",
       "thaiPhonetic": "เก็ท-บาย",
       "ipa": "/ɡet baɪ/",
-      "exampleSentence": {"en": "They get by with very little money.", "th": "พวกเขาพออยู่ได้ด้วยเงินน้อยนิด"},
+      "exampleSentence": {"en": "They get by with very little money.", "th": "พวกเขาพอเอาตัวรอดได้ด้วยเงินน้อยนิด"},
       "substitutes": [],
       "phrase": {"en": "My English isn't perfect, but I can get by.", "th": "ภาษาอังกฤษฉันไม่เพอร์เฟกต์ แต่พอเอาตัวรอดได้", "thaiPhonetic": "มาย-อิง-กลิช-อิซ-เซินท์-เพอร์-เฟ็คท์-บัท-ไอ-แคน-เก็ท-บาย"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Do you speak English well?", "th": "เธอพูดอังกฤษเก่งไหม", "thaiPhonetic": "ดู ยู สปีค อิง-กลิช เวล", "acceptedAnswers": ["i can get by", "not really, but i can get by", "i know enough to get by"]},
@@ -6263,7 +6263,7 @@
       "searchQuery": "tourist ordering food at street stall smiling",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["questions", "look-alike-street-food"]
+      "tags": ["questions", "look-alike-street-food", "look-alike-money"]
     },
     {
       "id": "lend-a-hand",
@@ -6272,7 +6272,7 @@
       "thaiMeaning": "ยื่นมือช่วย",
       "thaiPhonetic": "เล็นด์-อะ-แฮนด์",
       "ipa": "/lend ə hænd/",
-      "exampleSentence": {"en": "Neighbors often lend a hand after a storm.", "th": "เพื่อนบ้านมักมาช่วยกันหลังพายุ"},
+      "exampleSentence": {"en": "Good friends lend a hand when the way is hard.", "th": "เพื่อนที่ดียื่นมือช่วยเมื่อหนทางลำบาก"},
       "substitutes": ["help out"],
       "phrase": {"en": "Could you lend a hand with this heavy suitcase?", "th": "ช่วยยกกระเป๋าหนักใบนี้หน่อยได้ไหม", "thaiPhonetic": "คูด-ยู-เล็นด์-อะ-แฮนด์-วิธ-ดิส-เฮฟ-วี่-ซูท-เคส"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "That suitcase looks very heavy!", "th": "กระเป๋าใบนั้นดูหนักมากเลย", "thaiPhonetic": "แดท ซูท-เคส ลุคส์ เว-รี่ เฮฟ-วี่", "acceptedAnswers": ["could you lend a hand", "can you lend a hand, please", "yes, please lend a hand"]},
@@ -6281,7 +6281,7 @@
       "searchQuery": "man helping woman with suitcase stairs",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["friends", "look-alike-give-help"]
+      "tags": ["friends", "look-alike-give-help", "look-alike-rock", "look-alike-climb"]
     },
     {
       "id": "the-wrong-way",
@@ -6290,7 +6290,7 @@
       "thaiMeaning": "ผิดทาง",
       "thaiPhonetic": "เดอะ-รอง-เวย์",
       "ipa": "/ðə ˈrɔːŋ weɪ/",
-      "exampleSentence": {"en": "The taxi went the wrong way in the old town.", "th": "แท็กซี่ไปผิดทางในเมืองเก่า"},
+      "exampleSentence": {"en": "This sign means you are going the wrong way.", "th": "ป้ายนี้แปลว่าคุณกำลังไปผิดทาง"},
       "substitutes": [],
       "phrase": {"en": "I think we went the wrong way. Let's go back.", "th": "ฉันว่าเรามาผิดทาง กลับกันเถอะ", "thaiPhonetic": "ไอ-ธิงค์-วี-เว็นท์-เดอะ-รอง-เวย์-เล็ทส์-โก-แบ็ค"},
       "rolePlay": {"characterId": "friend-leo", "en": "I can't see the temple anywhere!", "th": "มองไม่เห็นวัดเลยสักที่", "thaiPhonetic": "ไอ แคนท์ ซี เดอะ เท็ม-เพิ่ล เอน-นี่-แวร์", "acceptedAnswers": ["did we go the wrong way", "maybe we went the wrong way", "i think this is the wrong way"]},
@@ -6299,7 +6299,7 @@
       "searchQuery": "lost tourists looking at street sign",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["outings", "look-alike-road-sign"]
+      "tags": ["outings", "look-alike-road-sign", "look-alike-stop"]
     },
     {
       "id": "cruise",
@@ -6308,7 +6308,7 @@
       "thaiMeaning": "การล่องเรือสำราญ",
       "thaiPhonetic": "ครูซ",
       "ipa": "/kruːz/",
-      "exampleSentence": {"en": "The cruise stopped at five islands.", "th": "เรือสำราญแวะห้าเกาะ"},
+      "exampleSentence": {"en": "On our cruise, we sailed past green mountains.", "th": "ตอนไปล่องเรือสำราญ เราแล่นผ่านภูเขาสีเขียว"},
       "substitutes": [],
       "phrase": {"en": "My grandparents went on a cruise last summer.", "th": "ปู่ย่าของฉันไปล่องเรือสำราญเมื่อหน้าร้อนที่แล้ว", "thaiPhonetic": "มาย-แกรนด์-แพ-เรินท์ส-เว็นท์-อาน-อะ-ครูซ-แลสท์-ซัม-เม่อร์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "What did your grandparents do last summer?", "th": "หน้าร้อนที่แล้วปู่ย่าเธอทำอะไร", "thaiPhonetic": "วัท ดิด ยัวร์ แกรนด์-แพ-เรินท์ส ดู แลสท์ ซัม-เม่อร์", "acceptedAnswers": ["they went on a cruise", "they took a cruise", "a long cruise on the sea"]},
@@ -6317,7 +6317,7 @@
       "searchQuery": "cruise ship on blue sea",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["outings", "look-alike-boat"]
+      "tags": ["outings", "look-alike-boat", "look-alike-cliff-sea"]
     },
     {
       "id": "expedition",
@@ -6326,7 +6326,7 @@
       "thaiMeaning": "การเดินทางสำรวจ",
       "thaiPhonetic": "เอ็ก-สเปอะ-ดิ-ชั่น",
       "ipa": "/ˌekspəˈdɪʃən/",
-      "exampleSentence": {"en": "The expedition to the South Pole took three months.", "th": "การเดินทางสำรวจขั้วโลกใต้ใช้เวลาสามเดือน"},
+      "exampleSentence": {"en": "The expedition crossed the icy water in a small boat.", "th": "คณะเดินทางสำรวจข้ามน้ำเย็นจัดด้วยเรือลำเล็ก"},
       "substitutes": [],
       "phrase": {"en": "I want to join an expedition to the North Pole.", "th": "ฉันอยากร่วมคณะสำรวจไปขั้วโลกเหนือ", "thaiPhonetic": "ไอ-วานท์-ทู-จอยน์-แอน-เอ็ก-สเปอะ-ดิ-ชั่น-ทู-เดอะ-นอร์ธ-โพล"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Where would you like to explore?", "th": "หนูอยากไปสำรวจที่ไหนจ๊ะ", "thaiPhonetic": "แวร์ วูด ยู ไลค์ ทู เอ็กซ์-พลอร์", "acceptedAnswers": ["i want to join an expedition to the jungle", "an expedition to the north pole", "a long expedition to the sea"]},
@@ -6335,7 +6335,7 @@
       "searchQuery": "arctic expedition team snow",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["outings", "look-alike-snow"]
+      "tags": ["outings", "look-alike-snow", "look-alike-boat", "look-alike-raft", "look-alike-ice-sea"]
     },
     {
       "id": "breathtaking",
@@ -6344,7 +6344,7 @@
       "thaiMeaning": "สวยจนลืมหายใจ",
       "thaiPhonetic": "เบรธ-เท-คิ่ง",
       "ipa": "/ˈbreθteɪkɪŋ/",
-      "exampleSentence": {"en": "The sunset over the sea was breathtaking.", "th": "พระอาทิตย์ตกทะเลสวยจนลืมหายใจ"},
+      "exampleSentence": {"en": "The view from the top of the cliff is breathtaking.", "th": "วิวจากยอดหน้าผาสวยจนลืมหายใจ"},
       "substitutes": [],
       "phrase": {"en": "Come and look! The view is breathtaking!", "th": "มาดูสิ วิวสวยจนลืมหายใจเลย", "thaiPhonetic": "คัม-แอนด์-ลุค-เดอะ-วิว-อิซ-เบรธ-เท-คิ่ง"},
       "rolePlay": {"characterId": "brother-max", "en": "What can you see from the top?", "th": "จากข้างบนเห็นอะไรบ้าง", "thaiPhonetic": "วัท แคน ยู ซี ฟรัม เดอะ ทาพ", "acceptedAnswers": ["the view is breathtaking", "it's breathtaking", "wow, it is breathtaking up here"]},
@@ -6353,7 +6353,7 @@
       "searchQuery": "breathtaking mountain view person",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["describing", "look-alike-mountain-climb"]
+      "tags": ["describing", "look-alike-mountain-climb", "look-alike-mountain-view", "look-alike-cliff-sea", "look-alike-rock"]
     },
     {
       "id": "tropical",
@@ -6362,7 +6362,7 @@
       "thaiMeaning": "เขตร้อน",
       "thaiPhonetic": "ทรา-พิ-เคิ่ล",
       "ipa": "/ˈtrɑːpɪkəl/",
-      "exampleSentence": {"en": "Mangoes grow in tropical countries.", "th": "มะม่วงโตในประเทศเขตร้อน"},
+      "exampleSentence": {"en": "Palm trees grow on tropical beaches.", "th": "ต้นปาล์มขึ้นตามชายหาดเขตร้อน"},
       "substitutes": [],
       "phrase": {"en": "I want a tropical fruit juice with ice, please.", "th": "ขอน้ำผลไม้เมืองร้อนใส่น้ำแข็งหน่อย", "thaiPhonetic": "ไอ-วานท์-อะ-ทรา-พิ-เคิ่ล-ฟรูท-จูส-วิธ-ไอซ์-พลีส"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "What kind of juice would you like?", "th": "รับน้ำผลไม้แบบไหนดีครับ", "thaiPhonetic": "วัท ไคนด์ อัฟ จูส วูด ยู ไลค์", "acceptedAnswers": ["tropical juice, please", "the tropical one, please", "i want something tropical"]},
@@ -6371,7 +6371,7 @@
       "searchQuery": "tropical fruit drink on beach",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["describing", "look-alike-beach"]
+      "tags": ["describing", "look-alike-beach", "look-alike-palm"]
     },
     {
       "id": "paradise",
@@ -6380,7 +6380,7 @@
       "thaiMeaning": "สวรรค์ (ที่ที่สวยมาก)",
       "thaiPhonetic": "แพ-เรอะ-ไดส์",
       "ipa": "/ˈperədaɪs/",
-      "exampleSentence": {"en": "The island is a paradise for divers.", "th": "เกาะนี้เป็นสวรรค์ของนักดำน้ำ"},
+      "exampleSentence": {"en": "This island is a paradise with warm blue water.", "th": "เกาะนี้คือสวรรค์ที่มีน้ำสีฟ้าอุ่นๆ"},
       "substitutes": [],
       "phrase": {"en": "White sand and blue water! This is paradise!", "th": "ทรายขาว น้ำสีฟ้า ที่นี่มันสวรรค์ชัดๆ", "thaiPhonetic": "ไวท์-แซนด์-แอนด์-บลู-วอ-เด้อร์-ดิส-อิซ-แพ-เรอะ-ไดส์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Look at this beach! Do you like it?", "th": "ดูหาดนี้สิ ชอบไหม", "thaiPhonetic": "ลุค แอท ดิส บีช ดู ยู ไลค์ อิท", "acceptedAnswers": ["it's paradise", "this is paradise", "wow, it feels like paradise"]},
@@ -6389,7 +6389,7 @@
       "searchQuery": "paradise beach white sand palm",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["places", "look-alike-beach"]
+      "tags": ["places", "look-alike-beach", "look-alike-palm", "look-alike-island"]
     },
     {
       "id": "exotic",
@@ -6398,7 +6398,7 @@
       "thaiMeaning": "แปลกใหม่ (จากต่างแดน)",
       "thaiPhonetic": "อิก-ซา-ทิค",
       "ipa": "/ɪɡˈzɑːtɪk/",
-      "exampleSentence": {"en": "The market sells exotic fruit from far away.", "th": "ตลาดขายผลไม้แปลกๆ จากแดนไกล"},
+      "exampleSentence": {"en": "To people in cold countries, this is an exotic fruit.", "th": "สำหรับคนในประเทศหนาว นี่คือผลไม้แปลกใหม่"},
       "substitutes": [],
       "phrase": {"en": "It's an exotic fruit from another country.", "th": "มันเป็นผลไม้แปลกๆ จากต่างประเทศ", "thaiPhonetic": "อิทส์-แอน-อิก-ซา-ทิค-ฟรูท-ฟรัม-อะ-นะ-เธ่อร์-คัน-ทรี่"},
       "rolePlay": {"characterId": "classmate-noah", "en": "What is that strange red fruit with spikes?", "th": "ผลไม้สีแดงมีหนามแปลกๆ นั่นคืออะไร", "thaiPhonetic": "วัท อิซ แดท สเตรนจ์ เร็ด ฟรูท วิธ สไปคส์", "acceptedAnswers": ["an exotic fruit", "something exotic from asia", "it looks exotic"]},
@@ -6407,7 +6407,7 @@
       "searchQuery": "exotic fruits dragon fruit market",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["describing", "look-alike-fruit"]
+      "tags": ["describing", "look-alike-fruit", "look-alike-dragon-fruit"]
     },
     {
       "id": "landscape",
@@ -6416,7 +6416,7 @@
       "thaiMeaning": "ภูมิทัศน์ / ภาพวิว",
       "thaiPhonetic": "แลนด์-สเคพ",
       "ipa": "/ˈlændskeɪp/",
-      "exampleSentence": {"en": "Snow covered the whole landscape.", "th": "หิมะปกคลุมทั่วทั้งภูมิทัศน์"},
+      "exampleSentence": {"en": "Green hills cover the whole landscape.", "th": "เนินเขาสีเขียวปกคลุมไปทั่วทั้งภูมิทัศน์"},
       "substitutes": [],
       "phrase": {"en": "I stopped the car to draw the landscape.", "th": "ฉันจอดรถเพื่อวาดภาพวิว", "thaiPhonetic": "ไอ-สตาพท์-เดอะ-คาร์-ทู-ดรอ-เดอะ-แลนด์-สเคพ"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why did you stop the car here?", "th": "จอดรถตรงนี้ทำไมล่ะลูก", "thaiPhonetic": "วาย ดิด ยู สตาพ เดอะ คาร์ เฮียร์", "acceptedAnswers": ["to draw the landscape", "i love this landscape", "look at the landscape"]},
@@ -6425,7 +6425,7 @@
       "searchQuery": "artist painting landscape outdoors",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["nature", "look-alike-art"]
+      "tags": ["nature", "look-alike-art", "look-alike-mountain-view", "look-alike-hill"]
     },
     {
       "id": "hospitality",
@@ -6434,16 +6434,16 @@
       "thaiMeaning": "การต้อนรับอย่างอบอุ่น",
       "thaiPhonetic": "ฮาส-พิ-แท-ลิ-ตี้",
       "ipa": "/ˌhɑːspɪˈtæləti/",
-      "exampleSentence": {"en": "Thailand is famous for its hospitality.", "th": "ประเทศไทยมีชื่อเรื่องการต้อนรับที่อบอุ่น"},
+      "exampleSentence": {"en": "Thailand is famous for its hospitality.", "th": "ประเทศไทยขึ้นชื่อเรื่องการต้อนรับอย่างอบอุ่น"},
       "substitutes": [],
       "phrase": {"en": "Thank you for your hospitality. We loved it here!", "th": "ขอบคุณสำหรับการต้อนรับ เราชอบที่นี่มาก", "thaiPhonetic": "แธงค์-ยู-ฟอร์-ยัวร์-ฮาส-พิ-แท-ลิ-ตี้-วี-เลิฟด์-อิท-เฮียร์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Goodbye, dear! Come and stay with us again!", "th": "ลาก่อนจ้ะ มาพักกับเราอีกนะ", "thaiPhonetic": "กู๊ด-บาย เดียร์ คัม แอนด์ สเตย์ วิธ อัส อะ-เกน", "acceptedAnswers": ["thank you for your hospitality", "thanks for your hospitality", "your hospitality was wonderful"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "thai host welcoming guests with smile",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["manners", "look-alike-host-family"]
+      "tags": ["manners", "look-alike-host-family", "look-alike-hands-together", "look-alike-folk-costume"]
     },
     {
       "id": "wanderlust",
@@ -6452,7 +6452,7 @@
       "thaiMeaning": "ความอยากออกเดินทาง",
       "thaiPhonetic": "วาน-เด้อร์-ลัสท์",
       "ipa": "/ˈwɑːndərlʌst/",
-      "exampleSentence": {"en": "Her wanderlust took her to fifty countries.", "th": "ความรักการเดินทางพาเธอไปห้าสิบประเทศ"},
+      "exampleSentence": {"en": "Her wanderlust started on her first flight.", "th": "ความอยากออกเดินทางของเธอเริ่มขึ้นในเที่ยวบินแรก"},
       "substitutes": [],
       "phrase": {"en": "I have wanderlust. I can't stay in one place!", "th": "ฉันรักการเดินทาง อยู่ที่เดียวไม่ได้เลย", "thaiPhonetic": "ไอ-แฮฟ-วาน-เด้อร์-ลัสท์-ไอ-แคนท์-สเตย์-อิน-วัน-เพลส"},
       "rolePlay": {"characterId": "clerk-walter", "en": "You are leaving again? You just came home!", "th": "จะไปอีกแล้วเหรอ เพิ่งกลับมาเอง", "thaiPhonetic": "ยู อาร์ ลีฟ-วิ่ง อะ-เกน ยู จัสท์ เคม โฮม", "acceptedAnswers": ["i have wanderlust", "it's my wanderlust", "my wanderlust is too strong"]},
@@ -6461,7 +6461,7 @@
       "searchQuery": "woman with backpack looking at horizon",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["feelings", "look-alike-tourist"]
+      "tags": ["feelings", "look-alike-tourist", "look-alike-window-seat", "look-alike-cabin"]
     },
     {
       "id": "coastline",
@@ -6470,7 +6470,7 @@
       "thaiMeaning": "แนวชายฝั่ง",
       "thaiPhonetic": "โคสท์-ไลน์",
       "ipa": "/ˈkoʊstlaɪn/",
-      "exampleSentence": {"en": "The coastline is two hundred kilometers long.", "th": "แนวชายฝั่งยาวสองร้อยกิโลเมตร"},
+      "exampleSentence": {"en": "You can see the whole coastline from up here.", "th": "จากบนนี้มองเห็นแนวชายฝั่งได้ทั้งหมด"},
       "substitutes": [],
       "phrase": {"en": "We drove along the coastline with the windows open.", "th": "เราขับรถเลียบชายฝั่งโดยเปิดหน้าต่าง", "thaiPhonetic": "วี-โดรฟ-อะ-ลอง-เดอะ-โคสท์-ไลน์-วิธ-เดอะ-วิน-โดว์ส-โอ-เพิ่น"},
       "rolePlay": {"characterId": "barista-chloe", "en": "What did you do on your road trip?", "th": "ไปโรดทริปทำอะไรมาบ้างคะ", "thaiPhonetic": "วัท ดิด ยู ดู อาน ยัวร์ โรด ทริป", "acceptedAnswers": ["we drove along the coastline", "we saw the whole coastline", "we followed the coastline"]},
@@ -6479,7 +6479,7 @@
       "searchQuery": "coastline aerial road sea cliffs",
       "stage": 7,
       "lesson": "044-amazing-places",
-      "tags": ["sea", "look-alike-ocean-wave"]
+      "tags": ["sea", "look-alike-ocean-wave", "look-alike-beach", "look-alike-cliff-sea", "look-alike-boat"]
     },
     {
       "id": "match",
@@ -6488,7 +6488,7 @@
       "thaiMeaning": "การแข่งขัน (นัดหนึ่ง)",
       "thaiPhonetic": "แมทช์",
       "ipa": "/mætʃ/",
-      "exampleSentence": {"en": "The tennis match lasted four hours.", "th": "การแข่งเทนนิสยาวสี่ชั่วโมง"},
+      "exampleSentence": {"en": "Thousands of people watched the tennis match.", "th": "คนหลายพันคนดูการแข่งขันเทนนิสนัดนี้"},
       "substitutes": [],
       "phrase": {"en": "I have a badminton match this afternoon.", "th": "บ่ายนี้ฉันมีแข่งแบดมินตัน", "thaiPhonetic": "ไอ-แฮฟ-อะ-แบด-มิน-เทิ่น-แมทช์-ดิส-แอฟ-เท่อร์-นูน"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why are you wearing your sports shoes?", "th": "ทำไมใส่รองเท้ากีฬาล่ะลูก", "thaiPhonetic": "วาย อาร์ ยู แวร์-ริ่ง ยัวร์ สปอร์ทส์ ชูส์", "acceptedAnswers": ["i have a match", "my match starts at two", "i have a big match today"]},
@@ -6497,7 +6497,7 @@
       "searchQuery": "tennis match court players",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-tennis"]
+      "tags": ["sports", "look-alike-tennis", "look-alike-stadium"]
     },
     {
       "id": "league",
@@ -6506,7 +6506,7 @@
       "thaiMeaning": "ลีก",
       "thaiPhonetic": "ลีก",
       "ipa": "/liːɡ/",
-      "exampleSentence": {"en": "Twenty teams play in the league.", "th": "มียี่สิบทีมเล่นในลีก"},
+      "exampleSentence": {"en": "He plays for the best team in the league.", "th": "เขาเล่นให้ทีมที่ดีที่สุดในลีก"},
       "substitutes": [],
       "phrase": {"en": "Our team is at the top of the league!", "th": "ทีมของเราอยู่อันดับหนึ่งของลีก", "thaiPhonetic": "อาวร์-ทีม-อิซ-แอท-เดอะ-ทาพ-อัฟ-เดอะ-ลีก"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "How is your soccer team doing this year?", "th": "ปีนี้ทีมฟุตบอลคุณเป็นยังไงบ้าง", "thaiPhonetic": "ฮาว อิซ ยัวร์ ซาค-เก้อร์ ทีม ดู-อิ้ง ดิส เยียร์", "acceptedAnswers": ["they are first in the league", "we are at the top of the league", "last in the league"]},
@@ -6515,7 +6515,7 @@
       "searchQuery": "soccer league table scoreboard",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-scoreboard"]
+      "tags": ["sports", "look-alike-scoreboard", "look-alike-american-football", "look-alike-helmet"]
     },
     {
       "id": "rival",
@@ -6524,16 +6524,16 @@
       "thaiMeaning": "คู่แข่ง",
       "thaiPhonetic": "ไร-เวิ่ล",
       "ipa": "/ˈraɪvəl/",
-      "exampleSentence": {"en": "Our team wants to win against its old rival.", "th": "ทีมของเราอยากชนะคู่แข่งเก่า"},
+      "exampleSentence": {"en": "He is fighting his biggest rival tonight.", "th": "คืนนี้เขากำลังชกกับคู่แข่งคนสำคัญที่สุด"},
       "substitutes": [],
       "phrase": {"en": "He is my rival on the field but my friend at school.", "th": "ในสนามเขาเป็นคู่แข่ง แต่ที่โรงเรียนเป็นเพื่อนฉัน", "thaiPhonetic": "ฮี-อิซ-มาย-ไร-เวิ่ล-อาน-เดอะ-ฟีลด์-บัท-มาย-เฟรนด์-แอท-สคูล"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why do you always want to beat Noah?", "th": "ทำไมเธออยากชนะโนอาห์ตลอดเลย", "thaiPhonetic": "วาย ดู ยู ออล-เวย์ส วานท์ ทู บีท โน-อาห์", "acceptedAnswers": ["he is my rival", "he's my biggest rival", "because he is my rival"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "two athletes facing each other",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-opponent"]
+      "tags": ["sports", "look-alike-opponent", "look-alike-boxers"]
     },
     {
       "id": "final",
@@ -6551,7 +6551,7 @@
       "searchQuery": "stadium final game night",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports"]
+      "tags": ["sports", "look-alike-american-football", "look-alike-helmet", "look-alike-trophy"]
     },
     {
       "id": "root-for",
@@ -6560,7 +6560,7 @@
       "thaiMeaning": "เชียร์",
       "thaiPhonetic": "รูท-ฟอร์",
       "ipa": "/ruːt fɔːr/",
-      "exampleSentence": {"en": "Many people root for the smaller team.", "th": "หลายคนเชียร์ทีมที่เล็กกว่า"},
+      "exampleSentence": {"en": "We always root for the home team.", "th": "เราเชียร์ทีมเจ้าบ้านเสมอ"},
       "substitutes": ["cheer for"],
       "phrase": {"en": "Which team do you root for?", "th": "เธอเชียร์ทีมไหน", "thaiPhonetic": "วิช-ทีม-ดู-ยู-รูท-ฟอร์"},
       "rolePlay": {"characterId": "clerk-jake", "en": "I never miss a soccer game on TV!", "th": "ผมไม่เคยพลาดบอลในทีวีเลยครับ", "thaiPhonetic": "ไอ เน-เว่อร์ มิส อะ ซาค-เก้อร์ เกม อาน ที-วี", "acceptedAnswers": ["who do you root for", "which team do you root for", "do you root for the red team"]},
@@ -6569,7 +6569,7 @@
       "searchQuery": "fans cheering with scarves stadium",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-cheer"]
+      "tags": ["sports", "look-alike-cheer", "look-alike-shouting-face"]
     },
     {
       "id": "underdog",
@@ -6578,7 +6578,7 @@
       "thaiMeaning": "ทีม/คนที่เป็นรอง",
       "thaiPhonetic": "อัน-เด้อร์-ด็อก",
       "ipa": "/ˈʌndərdɔːɡ/",
-      "exampleSentence": {"en": "Nobody thought the underdog would win.", "th": "ไม่มีใครคิดว่าทีมรองจะชนะ"},
+      "exampleSentence": {"en": "The little dog is the underdog, but he may win.", "th": "หมาตัวเล็กเป็นรอง แต่มันอาจจะชนะก็ได้"},
       "substitutes": [],
       "phrase": {"en": "I always cheer when the underdog wins.", "th": "ฉันดีใจทุกครั้งที่ทีมรองชนะ", "thaiPhonetic": "ไอ-ออล-เวย์ส-เชียร์-เว็น-ดิ-อัน-เด้อร์-ด็อก-วินส์"},
       "rolePlay": {"characterId": "friend-leo", "en": "That team is so small! Why do you like them?", "th": "ทีมนั้นเล็กนิดเดียว ชอบทำไม", "thaiPhonetic": "แดท ทีม อิซ โซ สมอล วาย ดู ยู ไลค์ เด็ม", "acceptedAnswers": ["i like the underdog", "because they are the underdog", "everyone loves an underdog"]},
@@ -6587,7 +6587,7 @@
       "searchQuery": "small boxer versus big boxer",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-strong"]
+      "tags": ["sports", "look-alike-strong", "look-alike-dog", "look-alike-run"]
     },
     {
       "id": "comeback",
@@ -6596,16 +6596,16 @@
       "thaiMeaning": "การพลิกกลับมาชนะ / คัมแบ็ก",
       "thaiPhonetic": "คัม-แบ็ค",
       "ipa": "/ˈkʌmbæk/",
-      "exampleSentence": {"en": "The singer made a comeback after ten years.", "th": "นักร้องคัมแบ็กหลังหายไปสิบปี"},
+      "exampleSentence": {"en": "He was last at first, but he made a great comeback.", "th": "ตอนแรกเขาอยู่ท้ายสุด แต่เขาก็พลิกกลับมาได้อย่างยอดเยี่ยม"},
       "substitutes": [],
       "phrase": {"en": "We were losing, but we made a great comeback!", "th": "เรากำลังแพ้อยู่ แต่พลิกกลับมาได้สุดยอดเลย", "thaiPhonetic": "วี-เวอร์-ลู-ซิ่ง-บัท-วี-เมด-อะ-เกรท-คัม-แบ็ค"},
       "rolePlay": {"characterId": "mom-emma", "en": "You were losing by three goals! What happened?", "th": "ตามอยู่สามประตูเลยนี่ เกิดอะไรขึ้นลูก", "thaiPhonetic": "ยู เวอร์ ลู-ซิ่ง บาย ธรี โกลส์ วัท แฮพ-เพ่นด์", "acceptedAnswers": ["we made a comeback", "it was a great comeback", "what a comeback, mom"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "team celebrating victory on field",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-win"]
+      "tags": ["sports", "look-alike-win", "look-alike-cheer", "look-alike-run", "look-alike-muscles", "look-alike-medal", "look-alike-line"]
     },
     {
       "id": "undefeated",
@@ -6623,7 +6623,7 @@
       "searchQuery": "boxing champion arms raised",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-fist-up"]
+      "tags": ["sports", "look-alike-fist-up", "look-alike-boxers"]
     },
     {
       "id": "neck-and-neck",
@@ -6632,7 +6632,7 @@
       "thaiMeaning": "สูสีกันมาก",
       "thaiPhonetic": "เน็ค-แอนด์-เน็ค",
       "ipa": "/ˌnek ən ˈnek/",
-      "exampleSentence": {"en": "The two horses ran neck and neck.", "th": "ม้าสองตัววิ่งสูสีกัน"},
+      "exampleSentence": {"en": "The two dogs are running neck and neck.", "th": "หมาสองตัววิ่งสูสีกันมาก"},
       "substitutes": [],
       "phrase": {"en": "They are neck and neck! I can't watch!", "th": "สูสีกันมาก ฉันไม่กล้าดูเลย", "thaiPhonetic": "เดย์-อาร์-เน็ค-แอนด์-เน็ค-ไอ-แคนท์-วาช"},
       "rolePlay": {"characterId": "brother-max", "en": "Who is winning the race?", "th": "ใครกำลังนำอยู่", "thaiPhonetic": "ฮู อิซ วิน-นิ่ง เดอะ เรซ", "acceptedAnswers": ["they are neck and neck", "nobody, it's neck and neck", "neck and neck right now"]},
@@ -6641,7 +6641,7 @@
       "searchQuery": "runners close race finish",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "look-alike-dog"]
     },
     {
       "id": "spectator",
@@ -6650,7 +6650,7 @@
       "thaiMeaning": "ผู้ชม (กีฬา/งาน)",
       "thaiPhonetic": "สเป็ค-เท-เท่อร์",
       "ipa": "/ˈspekteɪtər/",
-      "exampleSentence": {"en": "One spectator caught the ball.", "th": "ผู้ชมคนหนึ่งรับลูกบอลได้"},
+      "exampleSentence": {"en": "There was only one spectator in all those seats.", "th": "มีผู้ชมแค่คนเดียวในที่นั่งทั้งหมดนั้น"},
       "substitutes": [],
       "phrase": {"en": "I'm not playing today. I'm just a spectator.", "th": "วันนี้ฉันไม่ได้เล่น เป็นแค่ผู้ชม", "thaiPhonetic": "ไอม์-นาท-เพลย์-อิ้ง-ทู-เดย์-ไอม์-จัสท์-อะ-สเป็ค-เท-เท่อร์"},
       "rolePlay": {"characterId": "staff-ken", "en": "Are you a player? Players go this way!", "th": "คุณเป็นนักกีฬาหรือเปล่าครับ นักกีฬาไปทางนี้", "thaiPhonetic": "อาร์ ยู อะ เพลย์-เย่อร์ เพลย์-เย่อร์ส โก ดิส เวย์", "acceptedAnswers": ["no, i'm a spectator", "i'm just a spectator", "no, i am only a spectator"]},
@@ -6659,7 +6659,7 @@
       "searchQuery": "spectators in stadium seats",
       "stage": 7,
       "lesson": "046-game-day",
-      "tags": ["people", "look-alike-crowd"]
+      "tags": ["people", "look-alike-crowd", "look-alike-stadium", "look-alike-seats"]
     },
     {
       "id": "athlete",
@@ -6668,7 +6668,7 @@
       "thaiMeaning": "นักกีฬา",
       "thaiPhonetic": "แอธ-ลีท",
       "ipa": "/ˈæθliːt/",
-      "exampleSentence": {"en": "The athlete runs ten kilometers every morning.", "th": "นักกีฬาวิ่งสิบกิโลเมตรทุกเช้า"},
+      "exampleSentence": {"en": "The athlete jumps over ten hurdles in every race.", "th": "นักกีฬาคนนี้กระโดดข้ามรั้วสิบอันในการแข่งทุกครั้ง"},
       "substitutes": [],
       "phrase": {"en": "I want to be a professional athlete.", "th": "ฉันอยากเป็นนักกีฬาอาชีพ", "thaiPhonetic": "ไอ-วานท์-ทู-บี-อะ-โพร-เฟ-เชอะ-เนิ่ล-แอธ-ลีท"},
       "rolePlay": {"characterId": "teacher-anna", "en": "You run so fast! What is your dream?", "th": "หนูวิ่งเร็วจัง ความฝันคืออะไรจ๊ะ", "thaiPhonetic": "ยู รัน โซ แฟสท์ วัท อิซ ยัวร์ ดรีม", "acceptedAnswers": ["i want to be an athlete", "to be an athlete", "to be a famous athlete"]},
@@ -6677,7 +6677,7 @@
       "searchQuery": "athlete on running track",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["people", "look-alike-run"]
+      "tags": ["people", "look-alike-run", "look-alike-hurdle", "look-alike-jump", "look-alike-track-star"]
     },
     {
       "id": "workout",
@@ -6695,7 +6695,7 @@
       "searchQuery": "woman doing home workout",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["sports", "look-alike-workout"]
+      "tags": ["sports", "look-alike-workout", "look-alike-weights"]
     },
     {
       "id": "stamina",
@@ -6704,16 +6704,16 @@
       "thaiMeaning": "ความอึด / แรงที่ทนได้นาน",
       "thaiPhonetic": "สแต-มิ-น่า",
       "ipa": "/ˈstæmənə/",
-      "exampleSentence": {"en": "Swimming builds stamina.", "th": "การว่ายน้ำช่วยเพิ่มความอึด"},
+      "exampleSentence": {"en": "Swimming every day builds your stamina.", "th": "การว่ายน้ำทุกวันช่วยสร้างความอึด"},
       "substitutes": [],
       "phrase": {"en": "I need more stamina to run a long race.", "th": "ฉันต้องอึดกว่านี้ถึงจะวิ่งระยะไกลได้", "thaiPhonetic": "ไอ-นีด-มอร์-สแต-มิ-น่า-ทู-รัน-อะ-ลอง-เรซ"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "You stopped after one kilometer! Why?", "th": "วิ่งกิโลเดียวก็หยุดแล้ว ทำไมล่ะ", "thaiPhonetic": "ยู สตาพท์ แอฟ-เท่อร์ วัน คิ-ลา-มิ-เท่อร์ วาย", "acceptedAnswers": ["i have no stamina", "i need more stamina", "my stamina is bad"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "long distance runner sweating",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "look-alike-swim"]
     },
     {
       "id": "muscle",
@@ -6722,7 +6722,7 @@
       "thaiMeaning": "กล้ามเนื้อ",
       "thaiPhonetic": "มัส-เซิ่ล",
       "ipa": "/ˈmʌsəl/",
-      "exampleSentence": {"en": "The heart is a strong muscle.", "th": "หัวใจเป็นกล้ามเนื้อที่แข็งแรง"},
+      "exampleSentence": {"en": "Look at the muscle in my arm!", "th": "ดูกล้ามเนื้อที่แขนฉันสิ"},
       "substitutes": [],
       "phrase": {"en": "I think I hurt a muscle in my leg.", "th": "ฉันว่ากล้ามเนื้อขาฉันเจ็บ", "thaiPhonetic": "ไอ-ธิงค์-ไอ-เฮิร์ท-อะ-มัส-เซิ่ล-อิน-มาย-เลก"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Why can't you walk well today?", "th": "ทำไมวันนี้เดินไม่ค่อยถนัดคะ", "thaiPhonetic": "วาย แคนท์ ยู วอล์ค เวล ทู-เดย์", "acceptedAnswers": ["i hurt a muscle", "my leg muscle hurts", "i pulled a muscle"]},
@@ -6731,7 +6731,7 @@
       "searchQuery": "athlete holding leg muscle pain",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["body", "look-alike-leg"]
+      "tags": ["body", "look-alike-leg", "look-alike-muscles", "look-alike-workout"]
     },
     {
       "id": "flexible",
@@ -6740,16 +6740,16 @@
       "thaiMeaning": "ตัวอ่อน / ยืดหยุ่น",
       "thaiPhonetic": "เฟล็ก-เซอะ-เบิ้ล",
       "ipa": "/ˈfleksəbəl/",
-      "exampleSentence": {"en": "A cat has a very flexible body.", "th": "แมวมีตัวที่ยืดหยุ่นมาก"},
+      "exampleSentence": {"en": "Dancers need to have very flexible bodies.", "th": "นักเต้นต้องมีร่างกายที่ตัวอ่อนมาก"},
       "substitutes": [],
       "phrase": {"en": "I do yoga every day, so I'm very flexible.", "th": "ฉันเล่นโยคะทุกวัน เลยตัวอ่อนมาก", "thaiPhonetic": "ไอ-ดู-โย-ก้า-เอฟ-วรี-เดย์-โซ-ไอม์-เว-รี่-เฟล็ก-เซอะ-เบิ้ล"},
       "rolePlay": {"characterId": "sister-lily", "en": "Wow! How can you touch your toes like that?", "th": "โห แตะปลายเท้าได้ยังไงน่ะ", "thaiPhonetic": "ว้าว ฮาว แคน ยู ทัช ยัวร์ โทส์ ไลค์ แดท", "acceptedAnswers": ["i'm very flexible", "yoga makes me flexible", "i am flexible because of yoga"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "person doing splits stretch",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["describing", "look-alike-mat"]
+      "tags": ["describing", "look-alike-mat", "look-alike-workout", "look-alike-gymnast"]
     },
     {
       "id": "personal-best",
@@ -6758,16 +6758,16 @@
       "thaiMeaning": "สถิติที่ดีที่สุดของตัวเอง",
       "thaiPhonetic": "เพอร์-เซอะ-เนิ่ล-เบสท์",
       "ipa": "/ˌpɜːrsənəl ˈbest/",
-      "exampleSentence": {"en": "The swimmer got a personal best today.", "th": "วันนี้นักว่ายน้ำทำสถิติที่ดีที่สุดของตัวเอง"},
+      "exampleSentence": {"en": "I got a medal and a new personal best today.", "th": "วันนี้ผมได้ทั้งเหรียญและสถิติที่ดีที่สุดของตัวเอง"},
       "substitutes": [],
       "phrase": {"en": "I didn't win, but it was my personal best!", "th": "ฉันไม่ชนะ แต่เป็นสถิติที่ดีที่สุดของฉัน", "thaiPhonetic": "ไอ-ดิด-เดินท์-วิน-บัท-อิท-วัซ-มาย-เพอร์-เซอะ-เนิ่ล-เบสท์"},
       "rolePlay": {"characterId": "dad-tom", "en": "You came fourth. Why are you smiling?", "th": "ได้ที่สี่ แล้วยิ้มทำไมลูก", "thaiPhonetic": "ยู เคม ฟอร์ธ วาย อาร์ ยู สไม-ลิ่ง", "acceptedAnswers": ["it's my personal best", "it was a personal best", "i got a personal best"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "runner checking stopwatch happy",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["sports", "look-alike-wristwatch"]
+      "tags": ["sports", "look-alike-wristwatch", "look-alike-medal"]
     },
     {
       "id": "out-of-breath",
@@ -6776,12 +6776,12 @@
       "thaiMeaning": "หอบ / หายใจไม่ทัน",
       "thaiPhonetic": "เอาท์-อัฟ-เบรธ",
       "ipa": "/aʊt əv breθ/",
-      "exampleSentence": {"en": "The old man was out of breath after the stairs.", "th": "ชายชราหอบหลังขึ้นบันได"},
+      "exampleSentence": {"en": "She was out of breath after the long run.", "th": "เธอหอบหลังจากวิ่งระยะไกล"},
       "substitutes": [],
       "phrase": {"en": "Wait for me! I'm out of breath!", "th": "รอด้วย ฉันหอบแล้ว", "thaiPhonetic": "เวท-ฟอร์-มี-ไอม์-เอาท์-อัฟ-เบรธ"},
       "rolePlay": {"characterId": "brother-max", "en": "Come on! Why did you stop running?", "th": "เร็วเข้า หยุดวิ่งทำไม", "thaiPhonetic": "คัม อาน วาย ดิด ยู สตาพ รัน-นิ่ง", "acceptedAnswers": ["i'm out of breath", "sorry, i'm out of breath", "i am so out of breath"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "tired runner hands on knees",
       "stage": 7,
       "lesson": "047-training-hard",
@@ -6794,16 +6794,16 @@
       "thaiMeaning": "รักษาหุ่น / ฟิตอยู่เสมอ",
       "thaiPhonetic": "สเตย์-อิน-เชพ",
       "ipa": "/steɪ ɪn ʃeɪp/",
-      "exampleSentence": {"en": "My grandpa swims to stay in shape.", "th": "ปู่ของฉันว่ายน้ำเพื่อให้ฟิตอยู่เสมอ"},
+      "exampleSentence": {"en": "Grandpa lifts weights to stay in shape.", "th": "คุณปู่ยกน้ำหนักเพื่อรักษาหุ่น"},
       "substitutes": [],
       "phrase": {"en": "I ride my bike to work to stay in shape.", "th": "ฉันปั่นจักรยานไปทำงานเพื่อให้ฟิต", "thaiPhonetic": "ไอ-ไรด์-มาย-ไบค์-ทู-เวิร์ค-ทู-สเตย์-อิน-เชพ"},
       "rolePlay": {"characterId": "boss-linda", "en": "You ride your bike here every day! Why?", "th": "ปั่นจักรยานมาทุกวันเลย ทำไมล่ะคะ", "thaiPhonetic": "ยู ไรด์ ยัวร์ ไบค์ เฮียร์ เอฟ-วรี เดย์ วาย", "acceptedAnswers": ["to stay in shape", "i want to stay in shape", "it helps me stay in shape"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "woman cycling to work",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["health", "look-alike-bike"]
+      "tags": ["health", "look-alike-bike", "look-alike-weights", "look-alike-workout", "look-alike-grandpa"]
     },
     {
       "id": "push-myself",
@@ -6812,7 +6812,7 @@
       "thaiMeaning": "ผลักดันตัวเอง",
       "thaiPhonetic": "พุช-มาย-เซลฟ์",
       "ipa": "/pʊʃ maɪˈself/",
-      "exampleSentence": {"en": "When I run alone, I don't push myself.", "th": "เวลาวิ่งคนเดียว ฉันไม่ค่อยผลักดันตัวเอง"},
+      "exampleSentence": {"en": "I push myself to lift more every week.", "th": "ผมผลักดันตัวเองให้ยกได้หนักขึ้นทุกสัปดาห์"},
       "substitutes": [],
       "phrase": {"en": "I push myself a little more every day.", "th": "ฉันผลักดันตัวเองเพิ่มขึ้นทีละนิดทุกวัน", "thaiPhonetic": "ไอ-พุช-มาย-เซลฟ์-อะ-ลิ-เดิ้ล-มอร์-เอฟ-วรี-เดย์"},
       "rolePlay": {"characterId": "friend-leo", "en": "How did you get so good at swimming?", "th": "ทำไมว่ายน้ำเก่งขนาดนี้", "thaiPhonetic": "ฮาว ดิด ยู เก็ท โซ กู๊ด แอท สวิม-มิ่ง", "acceptedAnswers": ["i push myself every day", "i always push myself", "i had to push myself"]},
@@ -6821,7 +6821,7 @@
       "searchQuery": "man training hard gym effort",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["feelings", "look-alike-strong", "fill-clash-self"]
+      "tags": ["feelings", "look-alike-strong", "fill-clash-self", "look-alike-shouting-face", "look-alike-weights", "look-alike-workout"]
     },
     {
       "id": "cool-down",
@@ -6830,7 +6830,7 @@
       "thaiMeaning": "ผ่อนร่างกายหลังออกกำลัง / เย็นลง",
       "thaiPhonetic": "คูล-ดาวน์",
       "ipa": "/kuːl daʊn/",
-      "exampleSentence": {"en": "Let the soup cool down before you eat it.", "th": "ปล่อยให้ซุปเย็นลงก่อนกิน"},
+      "exampleSentence": {"en": "I always cool down after a hard run.", "th": "ฉันผ่อนร่างกายเสมอหลังวิ่งหนักๆ"},
       "substitutes": [],
       "phrase": {"en": "Let's walk slowly to cool down after the run.", "th": "หลังวิ่งแล้วมาเดินช้าๆ ให้ร่างกายผ่อนลงกัน", "thaiPhonetic": "เล็ทส์-วอล์ค-สโลว์-ลี่-ทู-คูล-ดาวน์-แอฟ-เท่อร์-เดอะ-รัน"},
       "rolePlay": {"characterId": "classmate-noah", "en": "We finished the run! Can I sit down now?", "th": "วิ่งเสร็จแล้ว นั่งได้หรือยัง", "thaiPhonetic": "วี ฟิน-นิชท์ เดอะ รัน แคน ไอ ซิท ดาวน์ นาว", "acceptedAnswers": ["no, let's cool down first", "we have to cool down", "walk a little to cool down"]},
@@ -6839,7 +6839,7 @@
       "searchQuery": "runners stretching after run park",
       "stage": 7,
       "lesson": "047-training-hard",
-      "tags": ["sports", "look-alike-workout"]
+      "tags": ["sports", "look-alike-workout", "look-alike-mat", "look-alike-gymnast"]
     },
     {
       "id": "cheat",
@@ -6848,7 +6848,7 @@
       "thaiMeaning": "โกง",
       "thaiPhonetic": "ชีท",
       "ipa": "/tʃiːt/",
-      "exampleSentence": {"en": "It is wrong to cheat on a test.", "th": "โกงข้อสอบเป็นสิ่งที่ผิด"},
+      "exampleSentence": {"en": "Don't use your phone to cheat on a test.", "th": "อย่าใช้มือถือโกงข้อสอบ"},
       "substitutes": [],
       "phrase": {"en": "Hey, don't cheat! I saw your cards.", "th": "เฮ้ อย่าโกงนะ ฉันเห็นไพ่เธอ", "thaiPhonetic": "เฮ-โดนท์-ชีท-ไอ-ซอ-ยัวร์-คาร์ดส์"},
       "rolePlay": {"characterId": "brother-max", "en": "I won again! That's ten games in a row!", "th": "ฉันชนะอีกแล้ว สิบเกมติดเลย", "thaiPhonetic": "ไอ วัน อะ-เกน แดทส์ เท็น เกมส์ อิน อะ โร", "acceptedAnswers": ["did you cheat", "you always cheat", "hey, don't cheat"]},
@@ -6857,7 +6857,7 @@
       "searchQuery": "kid hiding card playing game",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["friends", "look-alike-boardgame"]
+      "tags": ["friends", "look-alike-boardgame", "look-alike-smartphone", "look-alike-chalk", "look-alike-classroom-group"]
     },
     {
       "id": "foul",
@@ -6866,7 +6866,7 @@
       "thaiMeaning": "การทำฟาวล์",
       "thaiPhonetic": "ฟาวล์",
       "ipa": "/faʊl/",
-      "exampleSentence": {"en": "The referee called a foul.", "th": "กรรมการเป่าฟาวล์"},
+      "exampleSentence": {"en": "It was a foul, so the game stopped.", "th": "นั่นเป็นการทำฟาวล์ เกมเลยหยุด"},
       "substitutes": [],
       "phrase": {"en": "He pushed me! That was a foul!", "th": "เขาผลักฉัน แบบนั้นฟาวล์นะ", "thaiPhonetic": "ฮี-พุชท์-มี-แดท-วัซ-อะ-ฟาวล์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Why did the referee stop the game?", "th": "ทำไมกรรมการหยุดเกม", "thaiPhonetic": "วาย ดิด เดอะ เร-เฟอะ-รี สตาพ เดอะ เกม", "acceptedAnswers": ["it was a foul", "there was a foul", "because of the foul"]},
@@ -6875,7 +6875,7 @@
       "searchQuery": "soccer player fouled on ground",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["sports", "look-alike-whistle"]
+      "tags": ["sports", "look-alike-whistle", "look-alike-hurt", "look-alike-soccer", "look-alike-injured-player"]
     },
     {
       "id": "red-card",
@@ -6884,7 +6884,7 @@
       "thaiMeaning": "ใบแดง",
       "thaiPhonetic": "เร็ด-คาร์ด",
       "ipa": "/ˌred ˈkɑːrd/",
-      "exampleSentence": {"en": "The player got a red card and left the field.", "th": "ผู้เล่นโดนใบแดงแล้วเดินออกจากสนาม"},
+      "exampleSentence": {"en": "The referee is showing the player a red card.", "th": "กรรมการกำลังชูใบแดงให้ผู้เล่น"},
       "substitutes": [],
       "phrase": {"en": "Our captain got a red card, so we lost.", "th": "กัปตันเราโดนใบแดง เราเลยแพ้", "thaiPhonetic": "อาวร์-แคพ-เทิ่น-กาท-อะ-เร็ด-คาร์ด-โซ-วี-ลอสท์"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why does your team have only ten players?", "th": "ทำไมทีมลูกเหลือแค่สิบคน", "thaiPhonetic": "วาย ดัส ยัวร์ ทีม แฮฟ โอน-ลี่ เท็น เพลย์-เย่อร์ส", "acceptedAnswers": ["our captain got a red card", "someone got a red card", "it was a red card, dad"]},
@@ -6893,7 +6893,7 @@
       "searchQuery": "referee showing red card",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["sports", "look-alike-whistle"]
+      "tags": ["sports", "look-alike-whistle", "look-alike-soccer"]
     },
     {
       "id": "disqualified",
@@ -6902,16 +6902,16 @@
       "thaiMeaning": "ถูกตัดสิทธิ์",
       "thaiPhonetic": "ดิส-ควา-ลิ-ฟายด์",
       "ipa": "/dɪsˈkwɑːlɪfaɪd/",
-      "exampleSentence": {"en": "The runner was disqualified for starting early.", "th": "นักวิ่งถูกตัดสิทธิ์เพราะออกตัวก่อน"},
+      "exampleSentence": {"en": "Start too early, and you will be disqualified.", "th": "ถ้าออกตัวเร็วเกินไป คุณจะถูกตัดสิทธิ์"},
       "substitutes": [],
       "phrase": {"en": "If you break the rules, you will be disqualified.", "th": "ถ้าเธอทำผิดกติกา เธอจะถูกตัดสิทธิ์", "thaiPhonetic": "อิฟ-ยู-เบรค-เดอะ-รูลส์-ยู-วิล-บี-ดิส-ควา-ลิ-ฟายด์"},
       "rolePlay": {"characterId": "friend-leo", "en": "He came first! Why didn't he get a medal?", "th": "เขาเข้าที่หนึ่ง ทำไมไม่ได้เหรียญ", "thaiPhonetic": "ฮี เคม เฟิร์สท์ วาย ดิด-เดินท์ ฮี เก็ท อะ เม-เดิ้ล", "acceptedAnswers": ["he was disqualified", "he got disqualified", "they said he was disqualified"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "runner false start track race",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["sports", "look-alike-run"]
+      "tags": ["sports", "look-alike-run", "look-alike-race-start"]
     },
     {
       "id": "sore-loser",
@@ -6920,7 +6920,7 @@
       "thaiMeaning": "คนแพ้แล้วพาล",
       "thaiPhonetic": "ซอร์-ลู-เซ่อร์",
       "ipa": "/ˌsɔːr ˈluːzər/",
-      "exampleSentence": {"en": "Nobody likes to play with a sore loser.", "th": "ไม่มีใครชอบเล่นกับคนแพ้แล้วพาล"},
+      "exampleSentence": {"en": "My little brother is a sore loser.", "th": "น้องชายผมเป็นคนแพ้แล้วพาล"},
       "substitutes": [],
       "phrase": {"en": "Don't be a sore loser. It's only a game!", "th": "อย่าแพ้แล้วพาลสิ มันแค่เกม", "thaiPhonetic": "โดนท์-บี-อะ-ซอร์-ลู-เซ่อร์-อิทส์-โอน-ลี่-อะ-เกม"},
       "rolePlay": {"characterId": "brother-max", "en": "I lost! I hate this silly game!", "th": "ฉันแพ้ เกลียดเกมบ้านี่", "thaiPhonetic": "ไอ ลอสท์ ไอ เฮท ดิส ซิล-ลี่ เกม", "acceptedAnswers": ["don't be a sore loser", "you are a sore loser", "nobody likes a sore loser"]},
@@ -6938,16 +6938,16 @@
       "thaiMeaning": "คนเล่นแบบมีน้ำใจ แพ้ได้ไม่โกรธ",
       "thaiPhonetic": "กู๊ด-สปอร์ท",
       "ipa": "/ˌɡʊd ˈspɔːrt/",
-      "exampleSentence": {"en": "She lost the game, but she was a good sport.", "th": "เธอแพ้ แต่ก็มีน้ำใจนักกีฬา"},
+      "exampleSentence": {"en": "He lost the game, but he was a good sport.", "th": "เขาแพ้ แต่เขาก็มีน้ำใจ ไม่โกรธ"},
       "substitutes": [],
       "phrase": {"en": "Thanks for the game. You are a good sport!", "th": "ขอบใจที่เล่นด้วยกัน เธอมีน้ำใจนักกีฬามาก", "thaiPhonetic": "แธงค์ส-ฟอร์-เดอะ-เกม-ยู-อาร์-อะ-กู๊ด-สปอร์ท"},
       "rolePlay": {"characterId": "classmate-noah", "en": "You won! Good job! Let's play again soon!", "th": "เธอชนะ เก่งมาก ไว้เล่นกันอีกนะ", "thaiPhonetic": "ยู วัน กู๊ด จาบ เล็ทส์ เพลย์ อะ-เกน ซูน", "acceptedAnswers": ["thanks, you are a good sport", "you're a good sport", "what a good sport you are"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "players shaking hands after game",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["friends", "look-alike-shake-hands"]
+      "tags": ["friends", "look-alike-shake-hands", "look-alike-soccer", "look-alike-arm-wrestle"]
     },
     {
       "id": "sportsmanship",
@@ -6956,7 +6956,7 @@
       "thaiMeaning": "น้ำใจนักกีฬา",
       "thaiPhonetic": "สปอร์ทส-เมิ่น-ชิพ",
       "ipa": "/ˈspɔːrtsmənʃɪp/",
-      "exampleSentence": {"en": "The team won a prize for sportsmanship.", "th": "ทีมได้รางวัลน้ำใจนักกีฬา"},
+      "exampleSentence": {"en": "The parents gave the players high fives for their good sportsmanship.", "th": "ผู้ปกครองแตะมือกับนักกีฬาเพื่อชื่นชมน้ำใจนักกีฬาของพวกเขา"},
       "substitutes": [],
       "phrase": {"en": "Our coach says sportsmanship is more important than winning.", "th": "โค้ชบอกว่าน้ำใจนักกีฬาสำคัญกว่าชัยชนะ", "thaiPhonetic": "อาวร์-โค้ช-เซส-สปอร์ทส-เมิ่น-ชิพ-อิซ-มอร์-อิม-พอร์-เทินท์-แดน-วิน-นิ่ง"},
       "rolePlay": {"characterId": "teacher-anna", "en": "He helped the other runner stand up! What is that?", "th": "เขาช่วยนักวิ่งอีกคนลุกขึ้น แบบนี้เรียกว่าอะไรจ๊ะ", "thaiPhonetic": "ฮี เฮลพ์ท์ ดิ อัด-เธ่อร์ รัน-เน่อร์ สแตนด์ อัพ วัท อิซ แดท", "acceptedAnswers": ["that's sportsmanship", "good sportsmanship", "it shows sportsmanship"]},
@@ -6965,7 +6965,7 @@
       "searchQuery": "athlete helping opponent stand up",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["friends", "look-alike-give-help"]
+      "tags": ["friends", "look-alike-give-help", "look-alike-cheer", "look-alike-holding-hands", "look-alike-palm"]
     },
     {
       "id": "free-kick",
@@ -6974,16 +6974,16 @@
       "thaiMeaning": "ลูกฟรีคิก",
       "thaiPhonetic": "ฟรี-คิค",
       "ipa": "/ˌfriː ˈkɪk/",
-      "exampleSentence": {"en": "She scored from a free kick.", "th": "เธอทำประตูจากลูกฟรีคิก"},
+      "exampleSentence": {"en": "Number twenty is getting ready to take the free kick.", "th": "หมายเลขยี่สิบกำลังเตรียมเตะลูกฟรีคิก"},
       "substitutes": [],
       "phrase": {"en": "It's our free kick. Who wants to take it?", "th": "เราได้ฟรีคิก ใครอยากเตะ", "thaiPhonetic": "อิทส์-อาวร์-ฟรี-คิค-ฮู-วานท์ส-ทู-เทค-อิท"},
       "rolePlay": {"characterId": "friend-leo", "en": "The referee gave us the ball! What is it for?", "th": "กรรมการให้บอลเรา ให้ทำอะไรน่ะ", "thaiPhonetic": "เดอะ เร-เฟอะ-รี เกฟ อัส เดอะ บอล วัท อิซ อิท ฟอร์", "acceptedAnswers": ["it's a free kick", "we have a free kick", "take the free kick"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "soccer free kick wall players",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["sports", "look-alike-goal"]
+      "tags": ["sports", "look-alike-goal", "look-alike-soccer"]
     },
     {
       "id": "shake-it-off",
@@ -6992,7 +6992,7 @@
       "thaiMeaning": "ช่างมัน ลุกขึ้นไปต่อ",
       "thaiPhonetic": "เชค-อิท-ออฟ",
       "ipa": "/ʃeɪk ɪt ɔːf/",
-      "exampleSentence": {"en": "The coach told the boy to shake it off and play.", "th": "โค้ชบอกให้เด็กชายช่างมันแล้วเล่นต่อ"},
+      "exampleSentence": {"en": "Shake it off, buddy. You can still win this game.", "th": "ช่างมันนะเพื่อน เธอยังชนะเกมนี้ได้"},
       "substitutes": [],
       "phrase": {"en": "Everybody makes mistakes. Just shake it off!", "th": "ใครๆ ก็พลาดได้ ช่างมันแล้วไปต่อเถอะ", "thaiPhonetic": "เอฟ-วรี-บา-ดี้-เมคส์-มิส-เทคส์-จัสท์-เชค-อิท-ออฟ"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I missed the goal! It's all my fault!", "th": "ฉันยิงไม่เข้า ความผิดฉันเอง", "thaiPhonetic": "ไอ มิสท์ เดอะ โกล อิทส์ ออล มาย ฟอลท์", "acceptedAnswers": ["shake it off", "just shake it off", "it's okay, shake it off"]},
@@ -7001,7 +7001,7 @@
       "searchQuery": "coach encouraging young player",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["feelings", "look-alike-coach-talk"]
+      "tags": ["feelings", "look-alike-coach-talk", "look-alike-baseball"]
     },
     {
       "id": "do-my-best",
@@ -7010,7 +7010,7 @@
       "thaiMeaning": "ทำให้ดีที่สุด",
       "thaiPhonetic": "ดู-มาย-เบสท์",
       "ipa": "/duː maɪ best/",
-      "exampleSentence": {"en": "I may not win, but I will do my best.", "th": "ฉันอาจไม่ชนะ แต่จะทำให้ดีที่สุด"},
+      "exampleSentence": {"en": "This wall is high, but I will do my best.", "th": "ผนังนี้สูง แต่ฉันจะทำให้ดีที่สุด"},
       "substitutes": [],
       "phrase": {"en": "I'm nervous, but I'll do my best tomorrow.", "th": "ฉันตื่นเต้น แต่พรุ่งนี้จะทำให้ดีที่สุด", "thaiPhonetic": "ไอม์-เนอร์-วัส-บัท-ไอล์-ดู-มาย-เบสท์-ทู-มา-โร่ว"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Your big race is tomorrow! Are you ready?", "th": "พรุ่งนี้แข่งใหญ่แล้ว พร้อมไหมหลาน", "thaiPhonetic": "ยัวร์ บิ๊ก เรซ อิซ ทู-มา-โร่ว อาร์ ยู เร็ด-ดี้", "acceptedAnswers": ["yes, i will do my best", "i'll do my best", "i always do my best, grandma"]},
@@ -7019,7 +7019,7 @@
       "searchQuery": "determined young athlete ready",
       "stage": 7,
       "lesson": "048-playing-fair",
-      "tags": ["feelings", "look-alike-coach-talk"]
+      "tags": ["feelings", "look-alike-coach-talk", "look-alike-climb"]
     },
     {
       "id": "olympics",
@@ -7028,7 +7028,7 @@
       "thaiMeaning": "กีฬาโอลิมปิก",
       "thaiPhonetic": "โอ-ลิม-พิคส์",
       "ipa": "/əˈlɪmpɪks/",
-      "exampleSentence": {"en": "The Olympics happen every four years.", "th": "โอลิมปิกจัดทุกสี่ปี"},
+      "exampleSentence": {"en": "The five rings are the sign of the Olympics.", "th": "ห่วงห้าห่วงคือสัญลักษณ์ของกีฬาโอลิมปิก"},
       "substitutes": [],
       "phrase": {"en": "My dream is to swim in the Olympics.", "th": "ความฝันของฉันคือได้ว่ายน้ำในโอลิมปิก", "thaiPhonetic": "มาย-ดรีม-อิซ-ทู-สวิม-อิน-ดิ-โอ-ลิม-พิคส์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Why do you train so hard every day?", "th": "ทำไมซ้อมหนักทุกวันเลย", "thaiPhonetic": "วาย ดู ยู เทรน โซ ฮาร์ด เอฟ-วรี เดย์", "acceptedAnswers": ["i want to go to the olympics", "for the olympics", "to swim in the olympics"]},
@@ -7037,7 +7037,7 @@
       "searchQuery": "olympic rings stadium",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-world-games"]
+      "tags": ["sports", "look-alike-world-games", "look-alike-rings-sign"]
     },
     {
       "id": "paralympics",
@@ -7046,16 +7046,16 @@
       "thaiMeaning": "กีฬาพาราลิมปิก",
       "thaiPhonetic": "แพ-เรอะ-ลิม-พิคส์",
       "ipa": "/ˌperəˈlɪmpɪks/",
-      "exampleSentence": {"en": "She won a gold medal at the Paralympics.", "th": "เธอได้เหรียญทองในพาราลิมปิก"},
+      "exampleSentence": {"en": "He trains every day for the Paralympics.", "th": "เขาฝึกซ้อมทุกวันเพื่อไปแข่งพาราลิมปิก"},
       "substitutes": [],
       "phrase": {"en": "We watched wheelchair tennis at the Paralympics.", "th": "เราดูเทนนิสวีลแชร์ในพาราลิมปิก", "thaiPhonetic": "วี-วาชท์-วีล-แชร์-เท็น-นิส-แอท-เดอะ-แพ-เรอะ-ลิม-พิคส์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Where did you see wheelchair basketball?", "th": "ไปดูบาสวีลแชร์มาจากไหน", "thaiPhonetic": "แวร์ ดิด ยู ซี วีล-แชร์ แบส-คิท-บอล", "acceptedAnswers": ["at the paralympics", "i watched the paralympics", "it was at the paralympics"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "wheelchair racing athlete",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-world-games"]
+      "tags": ["sports", "look-alike-world-games", "look-alike-wheelchair"]
     },
     {
       "id": "world-cup",
@@ -7064,7 +7064,7 @@
       "thaiMeaning": "ฟุตบอลโลก",
       "thaiPhonetic": "เวิร์ลด์-คัพ",
       "ipa": "/ˌwɜːrld ˈkʌp/",
-      "exampleSentence": {"en": "Fans from every country came to the World Cup.", "th": "แฟนบอลจากทุกประเทศมาดูฟุตบอลโลก"},
+      "exampleSentence": {"en": "Teams from many countries play in the World Cup.", "th": "ทีมจากหลายประเทศแข่งกันในฟุตบอลโลก"},
       "substitutes": [],
       "phrase": {"en": "I stayed up late to watch the World Cup.", "th": "ฉันอยู่ดึกเพื่อดูฟุตบอลโลก", "thaiPhonetic": "ไอ-สเตย์ด์-อัพ-เลท-ทู-วาช-เดอะ-เวิร์ลด์-คัพ"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Why are you so sleepy in class?", "th": "ทำไมง่วงในห้องเรียนล่ะจ๊ะ", "thaiPhonetic": "วาย อาร์ ยู โซ สลี-ปี้ อิน แคลส", "acceptedAnswers": ["i watched the world cup", "because of the world cup", "the world cup was on tv"]},
@@ -7073,7 +7073,7 @@
       "searchQuery": "soccer fans with flags world cup",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-trophy"]
+      "tags": ["sports", "look-alike-trophy", "look-alike-ball", "look-alike-flag"]
     },
     {
       "id": "triathlon",
@@ -7082,7 +7082,7 @@
       "thaiMeaning": "ไตรกีฬา",
       "thaiPhonetic": "ไทร-แอธ-ลาน",
       "ipa": "/traɪˈæθlɑːn/",
-      "exampleSentence": {"en": "In a triathlon, you swim, bike, and run.", "th": "ในไตรกีฬาคุณต้องว่ายน้ำ ปั่นจักรยาน และวิ่ง"},
+      "exampleSentence": {"en": "The triathlon starts with a swim in the sea.", "th": "ไตรกีฬาเริ่มด้วยการว่ายน้ำในทะเล"},
       "substitutes": [],
       "phrase": {"en": "My aunt finished her first triathlon at fifty!", "th": "ป้าของฉันจบไตรกีฬาครั้งแรกตอนอายุห้าสิบ", "thaiPhonetic": "มาย-แอนท์-ฟิน-นิชท์-เฮอร์-เฟิร์สท์-ไทร-แอธ-ลาน-แอท-ฟิฟ-ตี้"},
       "rolePlay": {"characterId": "clerk-jake", "en": "You swim, bike, and run on the same day?", "th": "ว่ายน้ำ ปั่นจักรยาน แล้ววิ่งในวันเดียวเหรอครับ", "thaiPhonetic": "ยู สวิม ไบค์ แอนด์ รัน อาน เดอะ เซม เดย์", "acceptedAnswers": ["yes, it's a triathlon", "i'm training for a triathlon", "that's a triathlon"]},
@@ -7091,7 +7091,7 @@
       "searchQuery": "triathlon swimmers bike run",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-bike"]
+      "tags": ["sports", "look-alike-bike", "look-alike-swim"]
     },
     {
       "id": "marathon",
@@ -7109,7 +7109,7 @@
       "searchQuery": "marathon runners crowd city",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-run", "look-alike-race-start"]
+      "tags": ["sports", "look-alike-run", "look-alike-race-start", "look-alike-race-start2"]
     },
     {
       "id": "gymnastics",
@@ -7118,7 +7118,7 @@
       "thaiMeaning": "ยิมนาสติก",
       "thaiPhonetic": "จิม-แนส-ติคส์",
       "ipa": "/dʒɪmˈnæstɪks/",
-      "exampleSentence": {"en": "Gymnastics makes your body strong.", "th": "ยิมนาสติกทำให้ร่างกายแข็งแรง"},
+      "exampleSentence": {"en": "She has done gymnastics since she was five.", "th": "เธอเล่นยิมนาสติกมาตั้งแต่ห้าขวบ"},
       "substitutes": [],
       "phrase": {"en": "I learned this flip in my gymnastics class.", "th": "ฉันเรียนท่าตีลังกานี้จากคลาสยิมนาสติก", "thaiPhonetic": "ไอ-เลิร์นด์-ดิส-ฟลิพ-อิน-มาย-จิม-แนส-ติคส์-แคลส"},
       "rolePlay": {"characterId": "brother-max", "en": "Wow! Where did you learn to flip like that?", "th": "โห ไปหัดตีลังกาแบบนั้นมาจากไหน", "thaiPhonetic": "ว้าว แวร์ ดิด ยู เลิร์น ทู ฟลิพ ไลค์ แดท", "acceptedAnswers": ["in gymnastics class", "i do gymnastics", "from gymnastics"]},
@@ -7127,7 +7127,7 @@
       "searchQuery": "gymnast on balance beam",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-jump"]
+      "tags": ["sports", "look-alike-jump", "look-alike-gymnast"]
     },
     {
       "id": "fencing",
@@ -7145,7 +7145,7 @@
       "searchQuery": "fencing athletes duel",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-wrestle"]
+      "tags": ["sports", "look-alike-wrestle", "look-alike-mask-sport"]
     },
     {
       "id": "world-record",
@@ -7154,7 +7154,7 @@
       "thaiMeaning": "สถิติโลก",
       "thaiPhonetic": "เวิร์ลด์-เร็ค-เคิร์ด",
       "ipa": "/ˌwɜːrld ˈrekərd/",
-      "exampleSentence": {"en": "He holds the world record for the longest beard.", "th": "เขาครองสถิติโลกเคราที่ยาวที่สุด"},
+      "exampleSentence": {"en": "She dreams of setting a new world record.", "th": "เธอฝันอยากสร้างสถิติโลกใหม่"},
       "substitutes": [],
       "phrase": {"en": "Did you see that? It's a new world record!", "th": "เห็นไหม สถิติโลกใหม่เลยนะ", "thaiPhonetic": "ดิด-ยู-ซี-แดท-อิทส์-อะ-นู-เวิร์ลด์-เร็ค-เคิร์ด"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why is everyone in the stadium screaming?", "th": "ทำไมทั้งสนามกรี๊ดกันใหญ่", "thaiPhonetic": "วาย อิซ เอฟ-วรี-วัน อิน เดอะ สเต-ดี้-เอิ่ม สครีม-มิ่ง", "acceptedAnswers": ["it's a world record", "she broke the world record", "he has a new world record"]},
@@ -7163,7 +7163,7 @@
       "searchQuery": "sprinter celebrating record scoreboard",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-scoreboard"]
+      "tags": ["sports", "look-alike-scoreboard", "look-alike-camera", "look-alike-camera-person", "look-alike-track-star"]
     },
     {
       "id": "represent",
@@ -7172,12 +7172,12 @@
       "thaiMeaning": "เป็นตัวแทนของ",
       "thaiPhonetic": "เร-พริ-เซนท์",
       "ipa": "/ˌreprɪˈzent/",
-      "exampleSentence": {"en": "Two students will represent our school.", "th": "นักเรียนสองคนจะเป็นตัวแทนโรงเรียนเรา"},
+      "exampleSentence": {"en": "I am proud to represent my country.", "th": "ฉันภูมิใจที่ได้เป็นตัวแทนของประเทศ"},
       "substitutes": [],
       "phrase": {"en": "I'm so proud to represent my country.", "th": "ฉันภูมิใจมากที่ได้เป็นตัวแทนประเทศ", "thaiPhonetic": "ไอม์-โซ-พราวด์-ทู-เร-พริ-เซนท์-มาย-คัน-ทรี่"},
       "rolePlay": {"characterId": "dad-tom", "en": "You are wearing the Thai team shirt! How do you feel?", "th": "ใส่เสื้อทีมชาติไทยแล้ว รู้สึกยังไงลูก", "thaiPhonetic": "ยู อาร์ แวร์-ริ่ง เดอะ ไท ทีม เชิ้ร์ท ฮาว ดู ยู ฟีล", "acceptedAnswers": ["i'm proud to represent thailand", "happy to represent my country", "it's great to represent our team"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "athlete with national flag on shoulders",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
@@ -7190,16 +7190,16 @@
       "thaiMeaning": "อีสปอร์ต (แข่งเกม)",
       "thaiPhonetic": "อี-สปอร์ทส์",
       "ipa": "/ˈiː spɔːrts/",
-      "exampleSentence": {"en": "Millions of fans watch e-sports online.", "th": "แฟนๆ หลายล้านคนดูอีสปอร์ตออนไลน์"},
+      "exampleSentence": {"en": "These two players met at an e-sports event.", "th": "ผู้เล่นสองคนนี้เจอกันที่งานแข่งอีสปอร์ต"},
       "substitutes": [],
       "phrase": {"en": "My brother plays e-sports and wins real money.", "th": "พี่ชายฉันเล่นอีสปอร์ตและได้เงินจริงๆ", "thaiPhonetic": "มาย-บรา-เธ่อร์-เพลย์ส-อี-สปอร์ทส์-แอนด์-วินส์-เรียล-มัน-นี่"},
       "rolePlay": {"characterId": "grandma-rose", "en": "How does your brother make money from games?", "th": "พี่ชายหลานหาเงินจากเกมได้ยังไง", "thaiPhonetic": "ฮาว ดัส ยัวร์ บรา-เธ่อร์ เมค มัน-นี่ ฟรัม เกมส์", "acceptedAnswers": ["he plays e-sports", "it's called e-sports", "he is in an e-sports team"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "esports players gaming tournament",
       "stage": 7,
       "lesson": "049-the-worlds-biggest-games",
-      "tags": ["sports", "look-alike-racing"]
+      "tags": ["sports", "look-alike-racing", "look-alike-headset", "look-alike-arm-wrestle", "look-alike-computer"]
     },
     {
       "id": "scene",
@@ -9755,7 +9755,7 @@
       "searchQuery": "filling car fuel gas station",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["vehicles", "look-alike-car", "fill-clash-burn-fuel"]
+      "tags": ["vehicles", "look-alike-car", "fill-clash-burn-fuel", "look-alike-gas"]
     },
     {
       "id": "coal",
