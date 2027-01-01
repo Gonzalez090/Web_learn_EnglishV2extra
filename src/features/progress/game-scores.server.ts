@@ -2,7 +2,7 @@ import "server-only";
 
 import { STAGE_SLUGS } from "@/features/curriculum/curriculum.constants";
 import { loadLesson } from "@/features/curriculum/lessons.server";
-import { LISTENING_GAME_ID, OPINION_GAME_ID, planGameWords, playableGameWords, READ_SITUATION_GAME_ID, STORY_QUIZ_GAME_ID, summarizeAnswers, textQuizItemIds } from "@/features/games/shared/game-scoring";
+import { LISTENING_GAME_ID, OPINION_GAME_ID, planGameWords, playableGameWords, READ_SITUATION_GAME_ID, STORY_QUIZ_GAME_ID, summarizeAnswers, textQuizItemIds, WRITING_GAME_ID } from "@/features/games/shared/game-scoring";
 import { answerItemTypeForGame, recordAnswers, utcDateKey } from "@/features/daily-review/answer-log.server";
 import { applyQuestEvent } from "@/features/daily-quests/quests.server";
 import { loadVocabCards } from "@/features/vocab/vocab-cards.server";
@@ -22,7 +22,7 @@ import type { RecordGameResultInput } from "./progress.schema";
  * XP: ตามคะแนนดีที่สุดต่อบทต่อเกม (ผู้ใช้สั่ง 2026-12-10 — เดิมได้ครั้งแรกครั้งเดียว): ได้เฉพาะส่วนต่างเมื่อทำ XP ได้มากกว่าที่เคยได้
  *   (รวม XP เกมนี้ของบทนี้ที่เคยได้ จาก sourceRef) · เล่นซ้ำได้เท่าเดิม/น้อยกว่า = 0 · advisory lock ต่อ ผู้ใช้+บท+เกม กันส่งพร้อมกันแล้วได้ส่วนต่างซ้ำ
  * ข้อที่ผิดเข้าทบทวนประจำวัน (AnswerLog/ReviewItem) — เฟส 10.1
- * Story Quiz (13.5.0b): บทต้องมี story · itemId = คำของคำถาม 3 ข้อครบพอดี (textQuizItemIds) · XP/คะแนนกติกาเดียวกัน (sourceRef "<บท>:story-quiz") · Read the Situation (13.6.0) เหมือนกันแต่ใช้ reading · Listening Comprehension (13.7.0) ใช้ listening · Opinion Speaking (13.7.0b) ใช้ opinion (ผลต่อข้อเชื่อ client เหมือนเกมพูดอื่น)
+ * Story Quiz (13.5.0b): บทต้องมี story · itemId = คำของคำถาม 3 ข้อครบพอดี (textQuizItemIds) · XP/คะแนนกติกาเดียวกัน (sourceRef "<บท>:story-quiz") · Read the Situation (13.6.0) เหมือนกันแต่ใช้ reading · Listening Comprehension (13.7.0) ใช้ listening · Opinion Speaking (13.7.0b) ใช้ opinion (ผลต่อข้อเชื่อ client เหมือนเกมพูดอื่น) · Short Writing (13.7.0c): writing.words
  */
 export async function recordGameResult(userId: string, input: RecordGameResultInput): Promise<{ xpAwarded: number } | null> {
   const stageSlug = STAGE_SLUGS[input.stage - 1];
@@ -95,6 +95,7 @@ function expectedItemIds(
   if (gameId === READ_SITUATION_GAME_ID) return lesson.reading ? textQuizItemIds(lesson.reading) : [];
   if (gameId === LISTENING_GAME_ID) return lesson.listening ? textQuizItemIds(lesson.listening) : [];
   if (gameId === OPINION_GAME_ID) return lesson.opinion ? textQuizItemIds(lesson.opinion) : [];
+  if (gameId === WRITING_GAME_ID) return lesson.writing?.words ?? [];
   const range = planGameWords(lesson.games, lesson.vocab, { number: lesson.number, isReview: lesson.kind === "review" }).find(
     (game) => game.gameId === gameId,
   )?.words;

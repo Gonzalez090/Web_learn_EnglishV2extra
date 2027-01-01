@@ -20,6 +20,7 @@ import {
   MIN_GAMES_PER_LESSON,
   REVIEW_LESSON_INTERVAL,
   STAGE_SLUGS,
+  WRITING_MIN_STAGE,
 } from "./curriculum.constants";
 
 /** ประโยคของเรื่องสั้น (Story Quiz · 13.5.0) — คำอ่านไทยตามเสียงอเมริกัน (spec "ข้อมูลคำศัพท์") */
@@ -109,6 +110,20 @@ export const lessonOpinionSchema = z.strictObject({
 
 export type LessonOpinion = z.infer<typeof lessonOpinionSchema>;
 
+/**
+ * หัวข้อเขียนสั้นของบท Stage 7–8 (13.7.0c): เขียนอย่างน้อย 2 ประโยคโดยใช้คำที่กำหนด → เกม Short Writing
+ * ตรวจจากคำ + จำนวนประโยค + ตัวใหญ่/จบประโยค ไม่ใช้ AI (games/short-writing/check-writing.ts) · ไม่มีไฟล์เสียง
+ */
+export const lessonWritingSchema = z.strictObject({
+  prompt: localizedTextSchema,
+  /** คำของบทที่ต้องใช้ = itemId ของผลเกม */
+  words: z.array(contentIdSchema).min(2).max(3),
+  /** คำตอบตัวอย่าง ทีละประโยค (เปิดดูได้หลังส่ง) — ต้องผ่านเกณฑ์ตรวจเอง */
+  sample: z.array(storySentenceSchema.omit({ audio: true })).min(2).max(4),
+});
+
+export type LessonWriting = z.infer<typeof lessonWritingSchema>;
+
 /** เสียงอ่านต้องเป็นไฟล์ของ stage/บทนี้และเลขประโยคนี้ (กันสลับประโยค/สลับบท) — story / listening = audio/stories · opinion = audio/opinions */
 function sentenceAudioProblems(sentences: readonly { audio?: string }[], lesson: { stage: number; slug: string }, folder: "stories" | "opinions" = "stories"): string[] {
   const base = `audio/${folder}/${STAGE_SLUGS[lesson.stage - 1]}/${lesson.slug}`;
@@ -164,6 +179,8 @@ export const lessonSchema = z
     listening: lessonListeningSchema.optional(),
     /** คำถามความเห็น (เฉพาะบทสอน Stage 7+ ที่มีทักษะพูด · มีพร้อม listening ได้ · เกม Opinion Speaking เล่นท้ายสุด) */
     opinion: lessonOpinionSchema.optional(),
+    /** หัวข้อเขียนสั้น (เฉพาะบทสอน Stage 7+ ที่มีทักษะเขียน · มีพร้อม listening/opinion ได้ · เกม Short Writing เล่นท้ายสุด) */
+    writing: lessonWritingSchema.optional(),
   })
   .superRefine((lesson, ctx) => {
     const issue = (path: string, message: string) => ctx.addIssue({ code: "custom", path: [path], message });
@@ -230,6 +247,16 @@ export const lessonSchema = z
       if (repeated.length > 0) issue("opinion", `คำของคำถามห้ามซ้ำ: ${repeated.join(", ")}`);
       for (const { word } of questions) if (!lesson.vocab.includes(word)) issue("opinion", `"${word}" ไม่อยู่ใน vocab ของบท`);
       for (const problem of sentenceAudioProblems(questions.map((question) => question.sample), lesson, "opinions")) issue("opinion", problem);
+    }
+
+    if (lesson.writing) {
+      const { words } = lesson.writing;
+      if (lesson.kind !== "lesson") issue("writing", "writing ใช้ได้เฉพาะบทสอน (kind = lesson)");
+      if (lesson.stage < WRITING_MIN_STAGE) issue("writing", `writing ใช้ได้ตั้งแต่ Stage ${WRITING_MIN_STAGE}`);
+      if (!lesson.skills.includes("WRITE")) issue("writing", "writing ใช้ได้เฉพาะบทที่มีทักษะ WRITE");
+      const repeated = findDuplicates(words);
+      if (repeated.length > 0) issue("writing", `คำที่ต้องใช้ห้ามซ้ำ: ${repeated.join(", ")}`);
+      for (const word of words) if (!lesson.vocab.includes(word)) issue("writing", `"${word}" ไม่อยู่ใน vocab ของบท`);
     }
 
     for (const [path, values] of [

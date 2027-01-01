@@ -479,7 +479,7 @@
     "opinionChecklist": "คำตอบต้องมี",
     "opinionHasOpinion": "คำบอกความเห็น เช่น I think",
     "opinionHasWord": "คำว่า",
-    "opinionEnoughWords": "อย่างน้อย {count} คำ",
+    "opinionEnoughWords": "อย่างน้อย {count} คำ (ไม่นับคำซ้ำ)",
     "opinionDone": "มีแล้ว",
     "opinionMissing": "ยังไม่มี",
     "opinionYouSaid": "คำตอบของคุณ:",
@@ -489,6 +489,11 @@
     "opinionSample": "คำตอบตัวอย่าง",
     "opinionSkip": "ข้ามข้อนี้",
     "opinionContinue": "ไปต่อ",
+    "writingTopic": "หัวข้อ",
+    "writingLabel": "เขียนเป็นภาษาอังกฤษ",
+    "writingSentences": "อย่างน้อย {count} ประโยค (ประโยคละ 3 คำขึ้นไป)",
+    "writingForm": "ขึ้นต้นประโยคด้วยตัวใหญ่ และจบด้วย . ! หรือ ?",
+    "writingPassed": "เยี่ยม เขียนได้ครบแล้ว",
     "readingHint": "ตัวช่วย: คำตอบอยู่ตรงนี้ (แถบสีเหลือง) อ่านแล้วเลือกใหม่",
     "readingEvidence": "บรรทัดที่มีคำตอบ",
     "readingKinds": {
@@ -567,6 +572,7 @@
       "read-the-situation": "อ่านสถานการณ์",
       "listening-comprehension": "ฟังเรื่องแล้วตอบ",
       "opinion-speaking": "พูดแสดงความเห็น",
+      "short-writing": "เขียนสั้นๆ",
       "answer-the-question": "ตอบคำถาม"
     },
     "phonicsOption": "ตัวอักษร {letters}",
@@ -594,6 +600,7 @@
       "read-the-situation": "อ่านป้าย เมนู หรือข้อความ แล้วแตะคำตอบที่ถูก",
       "listening-comprehension": "ฟังเรื่องให้จบ แล้วแตะคำตอบที่ถูก",
       "opinion-speaking": "อ่านคำถาม แล้วบอกความเห็นของคุณเป็นภาษาอังกฤษ ตอบแบบไหนก็ได้",
+      "short-writing": "เขียนเล่าเรื่องตามหัวข้อเป็นภาษาอังกฤษ โดยใช้คำที่กำหนด",
       "answer-the-question": "ฟังหรืออ่านที่ตัวละครพูด แล้วพูดหรือพิมพ์ตอบ",
       "speakChoice": "ฟังเสียง แล้วเลือกรูปที่ถูก"
     },

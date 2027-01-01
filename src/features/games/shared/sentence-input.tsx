@@ -3,7 +3,7 @@
 import { cn } from "@/lib/utils";
 
 /**
- * ช่องพิมพ์ประโยคอังกฤษ 1 ประโยค (Dictation 7.4.3 · Answer the Question 13.6.0) — ผู้เรียกใส่ label (htmlFor = id) และตัวช่วย (hintId) เอง
+ * ช่องพิมพ์ประโยคอังกฤษ 1 ประโยค (Dictation 7.4.3 · Answer the Question 13.6.0) หรือหลายประโยค (multiline — Short Writing 13.7.0c) — ผู้เรียกใส่ label (htmlFor = id) และตัวช่วย (hintId) เอง
  * Enter = ส่งตรวจ (ไม่ขึ้นบรรทัดใหม่) · ปิดตัวช่วยสะกดของเบราว์เซอร์ · กรอบบอกสถานะ (ผิด/ถูก/เฉลย)
  */
 export type SentenceInputStatus = "typing" | "wrong" | "correct" | "revealed";
@@ -14,6 +14,7 @@ export function SentenceInput({
   hintId,
   value,
   status,
+  multiline = false,
   onChange,
   onSubmit,
 }: {
@@ -22,6 +23,8 @@ export function SentenceInput({
   hintId: string;
   value: string;
   status: SentenceInputStatus;
+  /** true = Enter ขึ้นบรรทัดใหม่ (ส่งด้วยปุ่ม) · พิมพ์ได้ 600 ตัวอักษร · มือถือขึ้นต้นประโยคเป็นตัวใหญ่ตามปกติ */
+  multiline?: boolean;
   onChange: (value: string) => void;
   onSubmit: () => void;
 }) {
@@ -34,20 +37,20 @@ export function SentenceInput({
       rows={3}
       value={value}
       readOnly={status === "correct" || status === "revealed"}
-      onChange={(event) => onChange(event.target.value.replace(/\n/g, " "))}
+      onChange={(event) => onChange(multiline ? event.target.value : event.target.value.replace(/\n/g, " "))}
       onKeyDown={(event) => {
         // Enter = ตรวจ (ประโยคบรรทัดเดียว — ไม่ขึ้นบรรทัดใหม่) · ไม่ตัดตอนพิมพ์ภาษาที่ใช้ IME ค้างอยู่
-        if (event.key === "Enter" && !event.nativeEvent.isComposing) {
+        if (!multiline && event.key === "Enter" && !event.nativeEvent.isComposing) {
           event.preventDefault();
           onSubmit();
         }
       }}
       autoComplete="off"
       autoCorrect="off"
-      autoCapitalize="none"
+      autoCapitalize={multiline ? "sentences" : "none"}
       spellCheck={false}
-      enterKeyHint="done"
-      maxLength={200}
+      enterKeyHint={multiline ? "enter" : "done"}
+      maxLength={multiline ? 600 : 200}
       aria-invalid={wrong || undefined}
       aria-describedby={wrong ? hintId : undefined}
       className={cn(

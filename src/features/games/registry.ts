@@ -77,6 +77,8 @@ export const GAMES = [
   { id: "listening-comprehension", skills: ["LISTEN"], minStage: 7, needsImages: false, timed: false, allowsPassiveWords: true },
   // Opinion Speaking (13.7.0b): ตอบคำถามความเห็นของบท (lesson.opinion) อย่างอิสระ 2–3 ข้อ — ตรวจจากรูปประโยค + คำของบท (ไม่อยู่ใน PLAYABLE_GAME_IDS) · ไมค์ใช้ไม่ได้ = พิมพ์
   { id: "opinion-speaking", skills: ["SPEAK"], minStage: 7, needsImages: false, timed: false, allowsPassiveWords: false },
+  // Short Writing (13.7.0c): เขียนอย่างน้อย 2 ประโยคตามหัวข้อของบท (lesson.writing) ใช้คำที่กำหนด — ไม่อยู่ใน PLAYABLE_GAME_IDS
+  { id: "short-writing", skills: ["WRITE"], minStage: 7, needsImages: false, timed: false, allowsPassiveWords: false },
 ] as const satisfies readonly GameDefinition[];
 
 export type GameId = (typeof GAMES)[number]["id"];

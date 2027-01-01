@@ -80,6 +80,9 @@ export const LISTENING_GAME_ID = "listening-comprehension";
 /** Opinion Speaking (13.7.0b) — ข้อมาจาก lesson.opinion (ตอบอิสระ พูดหรือพิมพ์) */
 export const OPINION_GAME_ID = "opinion-speaking";
 
+/** Short Writing (13.7.0c) — ข้อ = คำที่ต้องใช้ใน lesson.writing.words */
+export const WRITING_GAME_ID = "short-writing";
+
 /** itemId ที่ Story Quiz / Read the Situation / Listening Comprehension / Opinion Speaking ต้องตอบครบพอดี = คำของคำถามตามลำดับ (schema บังคับไม่ซ้ำ + อยู่ใน vocab ของบท) — server ใช้ตรวจ (13.5.0b) */
 export function textQuizItemIds(text: { questions: readonly { word: string }[] }): string[] {
   return text.questions.map((question) => question.word);

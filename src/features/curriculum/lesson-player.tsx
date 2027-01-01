@@ -43,7 +43,7 @@ import { cn } from "@/lib/utils";
 
 import type { Skill } from "./content.schema";
 import { LessonFinish } from "./lesson-finish";
-import type { LessonListening, LessonOpinion, LessonReading, LessonStory } from "./lesson.schema";
+import type { LessonListening, LessonOpinion, LessonReading, LessonStory, LessonWriting } from "./lesson.schema";
 import {
   buildLessonSteps,
   lessonSectionsOf,
@@ -97,6 +97,8 @@ export type LessonPlayerProps = {
   listening?: LessonListening;
   /** คำถามความเห็นของบท (lesson.opinion · Stage 7+) → Opinion Speaking เล่นท้ายสุด (13.7.0b) · ไม่ใส่ = ไม่มี */
   opinion?: LessonOpinion;
+  /** หัวข้อเขียนสั้นของบท (lesson.writing · Stage 7+) → Short Writing เล่นท้ายสุด (13.7.0c) · ไม่ใส่ = ไม่มี */
+  writing?: LessonWriting;
   /** บทสนทนาของบท (content/dialogues — 8.3) · ไม่ใส่/ว่าง = ไม่มี (ข้ามไปเกม) */
   dialogue?: DialogueTurnView[];
   /** ล็อก stage/บท (13.3.2b) — ไม่ใส่ = ไม่ตรวจ (หน้า /dev/ui-preview) · บทที่ล็อก: ไม่มีปุ่มเริ่มเรียน */
@@ -146,7 +148,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   /** ผลเทิร์นผู้เรียนในบทสนทนารอบนี้ — ref (บทไม่มีเกมบันทึกทันทีหลังบทสนทนา ก่อน state อัปเดต) · ส่งไปทบทวนตอนบันทึกผลบท (10.1.2) */
   const dialogueResults = useRef<DialogueLearnerResult[]>([]);
   const hasDialogue = (props.dialogue?.length ?? 0) > 0;
-  const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview }, { story: props.story, reading: props.reading, listening: props.listening, opinion: props.opinion });
+  const gamePlan = planLessonGames(props.games ?? [], cards, { number: props.lessonNumber ?? 1, isReview: props.isReview }, { story: props.story, reading: props.reading, listening: props.listening, opinion: props.opinion, writing: props.writing });
   const gamePool = props.gamePool ?? cards;
 
   // บทนี้จบแล้วหรือยัง (บัญชี + ในเครื่อง) → หน้าแนะนำบทแสดงปุ่ม "เล่นเกมของบทนี้"

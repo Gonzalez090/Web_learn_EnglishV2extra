@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import type { LessonListening, LessonOpinion, LessonReading, LessonStory } from "@/features/curriculum/lesson.schema";
+import type { LessonListening, LessonOpinion, LessonReading, LessonStory, LessonWriting } from "@/features/curriculum/lesson.schema";
 import type { LessonGameResult } from "@/features/progress/save-game-results";
 import type { VocabCardData, VocabTextMode } from "@/features/vocab/vocab-card-data";
 
@@ -22,7 +22,8 @@ import { SayIt } from "./say-it/say-it";
 import { SayTheSentence } from "./say-the-sentence/say-the-sentence";
 import { SentenceOrder } from "./sentence-order/sentence-order";
 import type { PlayableGameId } from "./registry";
-import { type GameAnswer, LISTENING_GAME_ID, OPINION_GAME_ID, planGameWords, playableGameWords, READ_SITUATION_GAME_ID, STORY_QUIZ_GAME_ID } from "./shared/game-scoring";
+import { type GameAnswer, LISTENING_GAME_ID, OPINION_GAME_ID, planGameWords, playableGameWords, READ_SITUATION_GAME_ID, STORY_QUIZ_GAME_ID, WRITING_GAME_ID } from "./shared/game-scoring";
+import { ShortWriting } from "./short-writing/short-writing";
 import { SoundMemory } from "./sound-memory/sound-memory";
 import { StoryQuiz } from "./story-quiz/story-quiz";
 import { TapThePicture } from "./tap-the-picture/tap-the-picture";
@@ -36,7 +37,7 @@ import { WordBuilder } from "./word-builder/word-builder";
  * ตัวหลอกของเกมรูป = คำของบทนี้และบทก่อนหน้าใน stage (pool) · ครบทุกเกม → onFinish(ผลแยกต่อเกม — บันทึกทีละเกม 7.2.4.2)
  * mount ฝั่ง browser หลังผู้ใช้กดเล่นเท่านั้น (เกมสุ่มข้อตอน mount) · เล่นใหม่ = ผู้เรียกเปลี่ยน key
  * บทที่มี story (Stage 5+ · 13.5.0b): Story Quiz เป็นเกมสุดท้ายต่อจากเกมคำ (นับใน "เกมที่ n/ทั้งหมด") · ผลบันทึกเป็นเกม story-quiz แยก
- * บทที่มี reading (Stage 6+ · 13.6.0): Read the Situation เล่นท้ายสุดแบบเดียวกัน · listening (Stage 7+ · 13.7.0): Listening Comprehension · opinion (13.7.0b): Opinion Speaking ต่อท้าย
+ * บทที่มี reading (Stage 6+ · 13.6.0): Read the Situation เล่นท้ายสุดแบบเดียวกัน · listening (Stage 7+ · 13.7.0): Listening Comprehension · opinion (13.7.0b): Opinion Speaking ต่อท้าย · writing (13.7.0c): Short Writing ท้ายสุด
  */
 
 type GameProps = {
@@ -87,6 +88,7 @@ export type LessonGamePlan = (
   | { gameId: typeof READ_SITUATION_GAME_ID; reading: LessonReading }
   | { gameId: typeof LISTENING_GAME_ID; listening: LessonListening }
   | { gameId: typeof OPINION_GAME_ID; opinion: LessonOpinion }
+  | { gameId: typeof WRITING_GAME_ID; writing: LessonWriting }
 )[];
 
 /**
@@ -96,7 +98,7 @@ export function planLessonGames(
   games: readonly string[],
   words: readonly VocabCardData[],
   lesson: { number: number; isReview: boolean },
-  texts: { story?: LessonStory; reading?: LessonReading; listening?: LessonListening; opinion?: LessonOpinion } = {},
+  texts: { story?: LessonStory; reading?: LessonReading; listening?: LessonListening; opinion?: LessonOpinion; writing?: LessonWriting } = {},
 ): LessonGamePlan {
   // เกมรูปที่คำในช่วงของมันไม่มีภาพเลย → ตัดออก (เกมกรองเฉพาะคำที่มีภาพ → ไม่มีข้อ → ค้างหน้าว่างไม่บันทึกผล · แชททดสอบ 13.2.2a)
   // แผนว่าง = บทจบได้โดยไม่ต้องเล่นเกม · ไม่เปลี่ยนการแบ่งคำ (server ใช้ planGameWords ชุดเดียวกันตรวจคำตอบ)
@@ -111,6 +113,7 @@ export function planLessonGames(
   if (texts.reading) plan.push({ gameId: READ_SITUATION_GAME_ID, reading: texts.reading });
   if (texts.listening) plan.push({ gameId: LISTENING_GAME_ID, listening: texts.listening });
   if (texts.opinion) plan.push({ gameId: OPINION_GAME_ID, opinion: texts.opinion });
+  if (texts.writing) plan.push({ gameId: WRITING_GAME_ID, writing: texts.writing });
   return plan;
 }
 
@@ -153,6 +156,8 @@ export function LessonGames({
         <ListeningComprehension listening={item.listening} game={game} exitHref={exitHref} onFinish={finishGame} />
       ) : item.gameId === OPINION_GAME_ID ? (
         <OpinionSpeaking opinion={item.opinion} game={game} exitHref={exitHref} onFinish={finishGame} />
+      ) : item.gameId === WRITING_GAME_ID ? (
+        <ShortWriting writing={item.writing} game={game} exitHref={exitHref} onFinish={finishGame} />
       ) : (
         GAME_COMPONENTS[item.gameId]({ words: item.words, pool, textMode, game, exitHref, onFinish: finishGame })
       )}
