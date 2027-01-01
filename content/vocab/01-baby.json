@@ -158,7 +158,7 @@
       "audioSentenceSlow": "audio/sentences/slow/family.mp3",
       "stage": 1,
       "lesson": "001-meet-the-family",
-      "tags": ["family", "look-alike-reservation", "look-alike-kid-parents", "look-alike-host-family"]
+      "tags": ["family", "look-alike-reservation", "look-alike-kid-parents", "look-alike-host-family", "look-alike-family-group"]
     },
     {
       "id": "hello",
@@ -908,7 +908,7 @@
       "audioSentenceSlow": "audio/sentences/slow/wash.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-sink"]
+      "tags": ["bath", "look-alike-sink", "look-alike-wash"]
     },
     {
       "id": "wet",
@@ -967,7 +967,7 @@
       "audioSentenceSlow": "audio/sentences/slow/toothbrush.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath", "look-alike-teeth", "look-alike-bath-stick", "look-alike-toiletries"]
+      "tags": ["bath", "look-alike-teeth", "look-alike-bath-stick", "look-alike-toiletries", "look-alike-green-kit"]
     },
     {
       "id": "splash",
@@ -987,7 +987,7 @@
       "audioSentenceSlow": "audio/sentences/slow/splash.mp3",
       "stage": 1,
       "lesson": "006-bath-time",
-      "tags": ["bath"]
+      "tags": ["bath", "look-alike-splash"]
     },
     {
       "id": "milk",
@@ -1066,7 +1066,7 @@
       "audioSentenceSlow": "audio/sentences/slow/spoon.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food", "look-alike-cutlery"]
+      "tags": ["food", "look-alike-cutlery", "look-alike-green-kit"]
     },
     {
       "id": "bowl",
@@ -1163,7 +1163,7 @@
       "audioSentenceSlow": "audio/sentences/slow/banana.mp3",
       "stage": 1,
       "lesson": "007-meal-time",
-      "tags": ["food", "look-alike-banana"]
+      "tags": ["food", "look-alike-banana", "look-alike-peel"]
     },
     {
       "id": "yummy",
@@ -2596,7 +2596,7 @@
       "audioSentenceSlow": "audio/sentences/slow/big.mp3",
       "stage": 1,
       "lesson": "017-big-and-small",
-      "tags": ["describing"]
+      "tags": ["describing", "look-alike-elephant"]
     },
     {
       "id": "small",

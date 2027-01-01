@@ -503,7 +503,7 @@
       "searchQuery": "person tripping over toy on floor",
       "stage": 7,
       "lesson": "003-telling-a-story",
-      "tags": ["actions", "look-alike-tumble", "look-alike-road-sign"]
+      "tags": ["actions", "look-alike-tumble", "look-alike-road-sign", "look-alike-fall-down"]
     },
     {
       "id": "run-into",
@@ -5327,7 +5327,7 @@
       "searchQuery": "prison cell bars",
       "stage": 7,
       "lesson": "037-solving-a-crime",
-      "tags": ["places", "look-alike-handcuff", "look-alike-fist"]
+      "tags": ["places", "look-alike-handcuff", "look-alike-fist", "look-alike-cage-bars"]
     },
     {
       "id": "victim",
@@ -5525,7 +5525,7 @@
       "searchQuery": "peaceful protest people with signs",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["places", "look-alike-crowd", "look-alike-parade"]
+      "tags": ["places", "look-alike-crowd", "look-alike-parade", "look-alike-protest-sign"]
     },
     {
       "id": "population",
@@ -8648,7 +8648,7 @@
       "thaiMeaning": "สัตว์ผู้ล่า",
       "thaiPhonetic": "เพร-เดอะ-เท่อร์",
       "ipa": "/ˈpredətər/",
-      "exampleSentence": {"en": "The great white shark is a dangerous predator.", "th": "ฉลามขาวเป็นสัตว์ผู้ล่าที่อันตราย"},
+      "exampleSentence": {"en": "The crocodile is a dangerous predator with strong jaws.", "th": "จระเข้เป็นสัตว์ผู้ล่าที่อันตราย ขากรรไกรแข็งแรง"},
       "substitutes": [],
       "phrase": {"en": "A tiger is a predator, so we must stay in the car.", "th": "เสือเป็นสัตว์ผู้ล่า เราต้องอยู่ในรถ", "thaiPhonetic": "อะ-ไท-เก้อร์-อิซ-อะ-เพร-เดอะ-เท่อร์-โซ-วี-มัสท์-สเตย์-อิน-เดอะ-คาร์"},
       "rolePlay": {"characterId": "brother-max", "en": "Can I get out and pet the tiger?", "th": "ฉันลงไปลูบเสือได้ไหม", "thaiPhonetic": "แคน ไอ เก็ท เอาท์ แอนด์ เพ็ท เดอะ ไท-เก้อร์", "acceptedAnswers": ["no way, it's a predator", "no, a tiger is a predator", "don't do that, it's a predator"]},
@@ -8657,7 +8657,7 @@
       "searchQuery": "tiger hunting in grass",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-tiger"]
+      "tags": ["animals", "look-alike-tiger", "look-alike-reptile", "look-alike-open-jaws"]
     },
     {
       "id": "prey",
@@ -8666,7 +8666,7 @@
       "thaiMeaning": "เหยื่อ",
       "thaiPhonetic": "เพรย์",
       "ipa": "/preɪ/",
-      "exampleSentence": {"en": "The owl dropped down on its prey.", "th": "นกฮูกโฉบลงมาที่เหยื่อ"},
+      "exampleSentence": {"en": "The eagle caught its prey in the river.", "th": "นกอินทรีจับเหยื่อได้ในแม่น้ำ"},
       "substitutes": [],
       "phrase": {"en": "The lion is hiding and waiting for its prey.", "th": "สิงโตกำลังซ่อนตัวรอเหยื่อ", "thaiPhonetic": "เดอะ-ไล-เอิ่น-อิซ-ไฮ-ดิ้ง-แอนด์-เว-ทิ่ง-ฟอร์-อิทส์-เพรย์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why is the lion lying so still in the grass?", "th": "ทำไมสิงโตนอนนิ่งๆ อยู่ในหญ้าล่ะ", "thaiPhonetic": "วาย อิซ เดอะ ไล-เอิ่น ไล-อิ้ง โซ สติล อิน เดอะ แกรส", "acceptedAnswers": ["it's waiting for its prey", "it is watching its prey", "it wants to catch its prey"]},
@@ -8675,7 +8675,7 @@
       "searchQuery": "lion stalking prey grass",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-lion"]
+      "tags": ["animals", "look-alike-lion", "look-alike-bird", "look-alike-bird-feet", "look-alike-fish"]
     },
     {
       "id": "herd",
@@ -8684,7 +8684,7 @@
       "thaiMeaning": "ฝูง (สัตว์ใหญ่กินพืช)",
       "thaiPhonetic": "เฮิร์ด",
       "ipa": "/hɜːrd/",
-      "exampleSentence": {"en": "A herd of elephants walked to the river.", "th": "ช้างฝูงหนึ่งเดินไปที่แม่น้ำ"},
+      "exampleSentence": {"en": "A herd of elephants stood close together.", "th": "ช้างฝูงหนึ่งยืนเบียดกัน"},
       "substitutes": [],
       "phrase": {"en": "Look, I can see a herd of zebras over there!", "th": "ดูสิ ฉันเห็นฝูงม้าลายอยู่ตรงโน้น", "thaiPhonetic": "ลุค-ไอ-แคน-ซี-อะ-เฮิร์ด-อัฟ-ซี-บร้าส์-โอ-เว่อร์-แดร์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Do you see any animals out there?", "th": "เห็นสัตว์อะไรบ้างไหมหลาน", "thaiPhonetic": "ดู ยู ซี เอ-นี่ แอ-นิ-เมิ่ลส์ เอาท์ แดร์", "acceptedAnswers": ["yes, a herd of zebras", "i see a big herd", "there is a herd by the river"]},
@@ -8693,7 +8693,7 @@
       "searchQuery": "herd of zebras savanna",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-zebra"]
+      "tags": ["animals", "look-alike-zebra", "look-alike-elephant"]
     },
     {
       "id": "claw",
@@ -8702,7 +8702,7 @@
       "thaiMeaning": "กรงเล็บ",
       "thaiPhonetic": "คลอ",
       "ipa": "/klɔː/",
-      "exampleSentence": {"en": "The bear used its claw to open the box.", "th": "หมีใช้กรงเล็บเปิดกล่อง"},
+      "exampleSentence": {"en": "Each claw on an eagle's foot is long and sharp.", "th": "กรงเล็บแต่ละเล็บของนกอินทรียาวและคม"},
       "substitutes": [],
       "phrase": {"en": "My cat has a broken claw, so we went to the vet.", "th": "แมวฉันเล็บหัก เราเลยไปหาหมอ", "thaiPhonetic": "มาย-แคท-แฮส-อะ-โบร-เคิ่น-คลอ-โซ-วี-เว็นท์-ทู-เดอะ-เว็ท"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why did you take your cat to the vet?", "th": "ทำไมพาแมวไปหาหมอล่ะ", "thaiPhonetic": "วาย ดิด ยู เทค ยัวร์ แคท ทู เดอะ เว็ท", "acceptedAnswers": ["she broke a claw", "he has a broken claw", "there was something in its claw"]},
@@ -8711,7 +8711,7 @@
       "searchQuery": "cat claw paw close up",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-cat"]
+      "tags": ["animals", "look-alike-cat", "look-alike-bird", "look-alike-bird-feet"]
     },
     {
       "id": "roar",
@@ -8729,7 +8729,7 @@
       "searchQuery": "lion roaring open mouth",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-lion"]
+      "tags": ["animals", "look-alike-lion", "look-alike-open-jaws"]
     },
     {
       "id": "camouflage",
@@ -8738,7 +8738,7 @@
       "thaiMeaning": "การพรางตัว",
       "thaiPhonetic": "แค-เมอะ-ฟลาช",
       "ipa": "/ˈkæməflɑːʒ/",
-      "exampleSentence": {"en": "The soldier's green camouflage hid him in the trees.", "th": "ชุดพรางสีเขียวช่วยซ่อนทหารไว้ในหมู่ไม้"},
+      "exampleSentence": {"en": "With its camouflage, the insect looks just like a dry stick.", "th": "แมลงตัวนี้พรางตัวจนดูเหมือนกิ่งไม้แห้งเลย"},
       "substitutes": [],
       "phrase": {"en": "I couldn't see the frog because of its camouflage.", "th": "ฉันมองไม่เห็นกบเพราะมันพรางตัว", "thaiPhonetic": "ไอ-คุด-เดิ้นท์-ซี-เดอะ-ฟราก-บี-คอส-อัฟ-อิทส์-แค-เมอะ-ฟลาช"},
       "rolePlay": {"characterId": "teacher-anna", "en": "There is a frog on that leaf. Did you see it?", "th": "มีกบอยู่บนใบไม้นั้น หนูเห็นไหมจ๊ะ", "thaiPhonetic": "แดร์ อิซ อะ ฟราก อาน แดท ลีฟ ดิด ยู ซี อิท", "acceptedAnswers": ["no, it has great camouflage", "its camouflage is amazing", "no, because of its camouflage"]},
@@ -8747,7 +8747,7 @@
       "searchQuery": "camouflaged frog on leaf",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-hide"]
+      "tags": ["animals", "look-alike-hide", "look-alike-bug", "look-alike-insect", "look-alike-camo", "look-alike-stick-wood"]
     },
     {
       "id": "venomous",
@@ -8756,7 +8756,7 @@
       "thaiMeaning": "มีพิษ (กัด/ต่อยแล้วปล่อยพิษ)",
       "thaiPhonetic": "เว-เนอะ-เมิส",
       "ipa": "/ˈvenəməs/",
-      "exampleSentence": {"en": "The bite of a venomous spider can kill a person.", "th": "แมงมุมมีพิษกัดคนตายได้"},
+      "exampleSentence": {"en": "Stay back! That snake is venomous.", "th": "ถอยไป งูตัวนั้นมีพิษ"},
       "substitutes": [],
       "phrase": {"en": "Stay back! That snake might be venomous.", "th": "ถอยไป งูตัวนั้นอาจมีพิษ", "thaiPhonetic": "สเตย์-แบ็ค-แดท-สเนค-ไมท์-บี-เว-เนอะ-เมิส"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Look at this snake! Can I touch it?", "th": "ดูงูนี่สิ ฉันจับได้ไหม", "thaiPhonetic": "ลุค แอท ดิส สเนค แคน ไอ ทัช อิท", "acceptedAnswers": ["no, it's venomous", "don't, it could be venomous", "be careful, it is venomous"]},
@@ -8765,7 +8765,7 @@
       "searchQuery": "cobra venomous snake",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["describing", "look-alike-reptile"]
+      "tags": ["describing", "look-alike-reptile", "look-alike-open-jaws"]
     },
     {
       "id": "nocturnal",
@@ -8783,7 +8783,7 @@
       "searchQuery": "hamster running on wheel night",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["describing", "look-alike-night"]
+      "tags": ["describing", "look-alike-night", "look-alike-bat-animal", "look-alike-moon"]
     },
     {
       "id": "mammal",
@@ -8792,7 +8792,7 @@
       "thaiMeaning": "สัตว์เลี้ยงลูกด้วยนม",
       "thaiPhonetic": "แม-เมิ่ล",
       "ipa": "/ˈmæməl/",
-      "exampleSentence": {"en": "The blue whale is the biggest mammal on Earth.", "th": "วาฬสีน้ำเงินเป็นสัตว์เลี้ยงลูกด้วยนมที่ใหญ่ที่สุดในโลก"},
+      "exampleSentence": {"en": "A dolphin is a mammal, not a fish.", "th": "โลมาเป็นสัตว์เลี้ยงลูกด้วยนม ไม่ใช่ปลา"},
       "substitutes": [],
       "phrase": {"en": "Did you know that a dolphin is a mammal?", "th": "เธอรู้ไหมว่าโลมาเป็นสัตว์เลี้ยงลูกด้วยนม", "thaiPhonetic": "ดิด-ยู-โน-แดท-อะ-ดาล-ฟิน-อิซ-อะ-แม-เมิ่ล"},
       "rolePlay": {"characterId": "friend-leo", "en": "A dolphin is a kind of big fish, right?", "th": "โลมาเป็นปลาใหญ่ชนิดหนึ่งใช่ไหม", "thaiPhonetic": "อะ ดาล-ฟิน อิซ อะ ไคนด์ อัฟ บิ๊ก ฟิช ไรท์", "acceptedAnswers": ["no, it's a mammal", "a dolphin is a mammal", "no, dolphins are mammals"]},
@@ -8801,7 +8801,7 @@
       "searchQuery": "dolphin with calf",
       "stage": 7,
       "lesson": "061-amazing-wild-animals",
-      "tags": ["animals", "look-alike-whale"]
+      "tags": ["animals", "look-alike-whale", "look-alike-fish", "look-alike-shark"]
     },
     {
       "id": "reptile",
@@ -8828,7 +8828,7 @@
       "thaiMeaning": "ถิ่นที่อยู่ของสัตว์",
       "thaiPhonetic": "แฮ-บิ-แทท",
       "ipa": "/ˈhæbɪtæt/",
-      "exampleSentence": {"en": "The forest is the natural habitat of many birds.", "th": "ป่าเป็นถิ่นที่อยู่ตามธรรมชาติของนกหลายชนิด"},
+      "exampleSentence": {"en": "Bamboo forests are the giant panda's natural habitat.", "th": "ป่าไผ่เป็นถิ่นที่อยู่ตามธรรมชาติของแพนด้ายักษ์"},
       "substitutes": [],
       "phrase": {"en": "We should not build a road through the bears' habitat.", "th": "เราไม่ควรสร้างถนนผ่านถิ่นที่อยู่ของหมี", "thaiPhonetic": "วี-ชูด-นาท-บิลด์-อะ-โรด-ธรู-เดอะ-แบร์ส-แฮ-บิ-แทท"},
       "rolePlay": {"characterId": "boss-linda", "en": "Should they build the new road in this forest?", "th": "ควรสร้างถนนใหม่ในป่านี้ไหมคะ", "thaiPhonetic": "ชูด เดย์ บิลด์ เดอะ นู โรด อิน ดิส ฟอ-เร็สท์", "acceptedAnswers": ["no, it's the bears' habitat", "no, this is an important habitat", "animals will lose their habitat"]},
@@ -8837,7 +8837,7 @@
       "searchQuery": "bear in natural forest habitat",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-bear"]
+      "tags": ["nature", "look-alike-bear", "look-alike-panda-bamboo"]
     },
     {
       "id": "ecosystem",
@@ -8846,7 +8846,7 @@
       "thaiMeaning": "ระบบนิเวศ",
       "thaiPhonetic": "อี-โค-ซิส-เติ้ม",
       "ipa": "/ˈiːkoʊˌsɪstəm/",
-      "exampleSentence": {"en": "Plants, bugs, and fish are all part of the pond's ecosystem.", "th": "พืช แมลง และปลา ล้วนเป็นส่วนหนึ่งของระบบนิเวศในบ่อ"},
+      "exampleSentence": {"en": "Frogs, water plants, and bugs are all part of the pond's ecosystem.", "th": "กบ พืชน้ำ และแมลง ล้วนเป็นส่วนหนึ่งของระบบนิเวศในบึง"},
       "substitutes": [],
       "phrase": {"en": "Bees are small, but our ecosystem needs them.", "th": "ผึ้งตัวเล็ก แต่ระบบนิเวศของเราต้องมีพวกมัน", "thaiPhonetic": "บีส์-อาร์-สมอล-บัท-อาวร์-อี-โค-ซิส-เติ้ม-นีดส์-เด็ม"},
       "rolePlay": {"characterId": "brother-max", "en": "I hate bees! Why do we need them?", "th": "ฉันเกลียดผึ้ง ทำไมเราต้องมีมันด้วย", "thaiPhonetic": "ไอ เฮท บีส์ วาย ดู วี นีด เด็ม", "acceptedAnswers": ["they help the ecosystem", "the ecosystem needs bees", "without bees, the ecosystem would break"]},
@@ -8855,7 +8855,7 @@
       "searchQuery": "pond ecosystem plants fish",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-pond", "fill-clash-eco"]
+      "tags": ["nature", "look-alike-pond", "fill-clash-eco", "look-alike-frog", "look-alike-flower", "look-alike-lotus-pond"]
     },
     {
       "id": "food-chain",
@@ -8864,7 +8864,7 @@
       "thaiMeaning": "ห่วงโซ่อาหาร",
       "thaiPhonetic": "ฟูด-เชน",
       "ipa": "/ˈfuːd tʃeɪn/",
-      "exampleSentence": {"en": "Grass is at the bottom of the food chain.", "th": "หญ้าอยู่ล่างสุดของห่วงโซ่อาหาร"},
+      "exampleSentence": {"en": "In the food chain, big fish eat smaller fish.", "th": "ในห่วงโซ่อาหาร ปลาใหญ่กินปลาที่เล็กกว่า"},
       "substitutes": [],
       "phrase": {"en": "I drew a food chain with grass, a rabbit, and a fox.", "th": "ฉันวาดห่วงโซ่อาหารที่มีหญ้า กระต่าย และหมาจิ้งจอก", "thaiPhonetic": "ไอ-ดรู-อะ-ฟูด-เชน-วิธ-แกรส-อะ-แร-บิท-แอนด์-อะ-ฟากซ์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What did you draw for science class?", "th": "หนูวาดอะไรในวิชาวิทยาศาสตร์จ๊ะ", "thaiPhonetic": "วัท ดิด ยู ดรอ ฟอร์ ไซ-เอินส์ แคลส", "acceptedAnswers": ["i drew a food chain", "it's a food chain", "a food chain with a fox"]},
@@ -8873,7 +8873,7 @@
       "searchQuery": "food chain diagram animals",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-chart", "fill-clash-eco"]
+      "tags": ["nature", "look-alike-chart", "fill-clash-eco", "look-alike-open-jaws", "look-alike-fish", "look-alike-shark"]
     },
     {
       "id": "species",
@@ -8882,7 +8882,7 @@
       "thaiMeaning": "ชนิดพันธุ์ / สายพันธุ์",
       "thaiPhonetic": "สปี-ชี่ส์",
       "ipa": "/ˈspiːʃiːz/",
-      "exampleSentence": {"en": "Scientists found a new species of frog last year.", "th": "นักวิทยาศาสตร์พบกบชนิดใหม่เมื่อปีที่แล้ว"},
+      "exampleSentence": {"en": "There are thousands of species of butterflies.", "th": "ผีเสื้อมีหลายพันชนิด"},
       "substitutes": [],
       "phrase": {"en": "This park has over two hundred species of birds.", "th": "อุทยานนี้มีนกกว่าสองร้อยชนิด", "thaiPhonetic": "ดิส-พาร์ค-แฮส-โอ-เว่อร์-ทู-ฮัน-เดร็ด-สปี-ชี่ส์-อัฟ-เบิร์ดส์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Why do so many people watch birds here?", "th": "ทำไมคนมาดูนกที่นี่เยอะจัง", "thaiPhonetic": "วาย ดู โซ เม-นี่ พี-เพิ่ล วาช เบิร์ดส์ เฮียร์", "acceptedAnswers": ["there are many species here", "you can see rare species", "this park has so many species"]},
@@ -8891,7 +8891,7 @@
       "searchQuery": "colorful birds different species",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["animals", "look-alike-bird"]
+      "tags": ["animals", "look-alike-bird", "look-alike-butterfly", "look-alike-bug", "look-alike-insect"]
     },
     {
       "id": "coral-reef",
@@ -8909,7 +8909,7 @@
       "searchQuery": "coral reef with fish underwater",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["sea", "look-alike-fish"]
+      "tags": ["sea", "look-alike-fish", "look-alike-reef-scene"]
     },
     {
       "id": "grassland",
@@ -8918,7 +8918,7 @@
       "thaiMeaning": "ทุ่งหญ้ากว้าง",
       "thaiPhonetic": "แกรส-แลนด์",
       "ipa": "/ˈɡræslænd/",
-      "exampleSentence": {"en": "Zebras and lions live on the African grassland.", "th": "ม้าลายกับสิงโตอาศัยอยู่ในทุ่งหญ้าแอฟริกา"},
+      "exampleSentence": {"en": "Zebras live on the African grassland.", "th": "ม้าลายอาศัยอยู่ในทุ่งหญ้าแอฟริกา"},
       "substitutes": [],
       "phrase": {"en": "We drove across the grassland and saw some giraffes.", "th": "เราขับรถผ่านทุ่งหญ้าและเห็นยีราฟ", "thaiPhonetic": "วี-โดรฟ-อะ-ครอส-เดอะ-แกรส-แลนด์-แอนด์-ซอ-ซัม-เจอะ-แรฟส์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Where did you see the giraffes?", "th": "หลานเห็นยีราฟที่ไหนล่ะ", "thaiPhonetic": "แวร์ ดิด ยู ซี เดอะ เจอะ-แรฟส์", "acceptedAnswers": ["on the grassland", "in the middle of the grassland", "we saw them on the grassland"]},
@@ -8927,7 +8927,7 @@
       "searchQuery": "african grassland savanna",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-field"]
+      "tags": ["nature", "look-alike-field", "look-alike-cow"]
     },
     {
       "id": "wetland",
@@ -8936,7 +8936,7 @@
       "thaiMeaning": "พื้นที่ชุ่มน้ำ",
       "thaiPhonetic": "เว็ท-แลนด์",
       "ipa": "/ˈwetlænd/",
-      "exampleSentence": {"en": "Ducks and frogs love this quiet wetland.", "th": "เป็ดกับกบชอบพื้นที่ชุ่มน้ำอันเงียบสงบนี้"},
+      "exampleSentence": {"en": "Many water birds live in this quiet wetland.", "th": "นกน้ำหลายตัวอาศัยอยู่ในพื้นที่ชุ่มน้ำอันเงียบสงบนี้"},
       "substitutes": [],
       "phrase": {"en": "Wear your boots because we're going to a wetland.", "th": "ใส่รองเท้าบูตนะ เพราะเราจะไปพื้นที่ชุ่มน้ำ", "thaiPhonetic": "แวร์-ยัวร์-บูทส์-บี-คอส-เวียร์-โก-อิ้ง-ทู-อะ-เว็ท-แลนด์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Do I need special shoes for the field trip?", "th": "ไปทัศนศึกษาต้องใส่รองเท้าแบบพิเศษไหม", "thaiPhonetic": "ดู ไอ นีด สเปช-เชิ่ล ชูส์ ฟอร์ เดอะ ฟีลด์ ทริป", "acceptedAnswers": ["yes, we're going to a wetland", "yes, the wetland is muddy", "wear boots in the wetland"]},
@@ -8945,7 +8945,7 @@
       "searchQuery": "wetland marsh with birds",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["nature", "look-alike-pond"]
+      "tags": ["nature", "look-alike-pond", "look-alike-duck", "look-alike-sunset", "look-alike-marsh-reeds", "look-alike-foggy-scene"]
     },
     {
       "id": "burrow",
@@ -8954,7 +8954,7 @@
       "thaiMeaning": "โพรงใต้ดิน",
       "thaiPhonetic": "เบอร์-โร",
       "ipa": "/ˈbɜːroʊ/",
-      "exampleSentence": {"en": "The rabbit ran back into its burrow.", "th": "กระต่ายวิ่งกลับเข้าโพรง"},
+      "exampleSentence": {"en": "The prairie dog is eating at the door of its burrow.", "th": "แพรรีด็อกกำลังกินอยู่ตรงปากโพรงของมัน"},
       "substitutes": [],
       "phrase": {"en": "Look! I think a rabbit lives in this burrow.", "th": "ดูสิ ฉันว่ามีกระต่ายอยู่ในโพรงนี้", "thaiPhonetic": "ลุค-ไอ-ธิงค์-อะ-แร-บิท-ลิฟว์ส-อิน-ดิส-เบอร์-โร"},
       "rolePlay": {"characterId": "sister-lily", "en": "What is that hole in the ground?", "th": "รูตรงพื้นนั่นคืออะไร", "thaiPhonetic": "วัท อิซ แดท โฮล อิน เดอะ กราวด์", "acceptedAnswers": ["it's a rabbit's burrow", "i think it's a burrow", "it is a burrow for an animal"]},
@@ -8963,7 +8963,7 @@
       "searchQuery": "rabbit burrow hole in ground",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["animals", "look-alike-rabbit"]
+      "tags": ["animals", "look-alike-rabbit", "look-alike-small-rodent", "look-alike-ground-hole"]
     },
     {
       "id": "hibernate",
@@ -8972,7 +8972,7 @@
       "thaiMeaning": "จำศีล",
       "thaiPhonetic": "ไฮ-เบอร์-เนท",
       "ipa": "/ˈhaɪbərneɪt/",
-      "exampleSentence": {"en": "Some bears hibernate from November to March.", "th": "หมีบางชนิดจำศีลตั้งแต่พฤศจิกายนถึงมีนาคม"},
+      "exampleSentence": {"en": "Some small animals hibernate all winter.", "th": "สัตว์เล็กบางชนิดจำศีลตลอดหน้าหนาว"},
       "substitutes": [],
       "phrase": {"en": "I wish I could hibernate all winter like a bear.", "th": "ฉันอยากจำศีลทั้งหน้าหนาวได้เหมือนหมีจัง", "thaiPhonetic": "ไอ-วิช-ไอ-คูด-ไฮ-เบอร์-เนท-ออล-วิน-เท่อร์-ไลค์-อะ-แบร์"},
       "rolePlay": {"characterId": "dad-tom", "en": "Get up! Why are you still in bed at noon?", "th": "ตื่นได้แล้ว เที่ยงแล้วทำไมยังนอนอยู่", "thaiPhonetic": "เก็ท อัพ วาย อาร์ ยู สติล อิน เบ็ด แอท นูน", "acceptedAnswers": ["i want to hibernate", "i'm a bear, i hibernate", "let me hibernate, please"]},
@@ -8981,7 +8981,7 @@
       "searchQuery": "bear sleeping in den winter",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["animals", "look-alike-asleep-bed"]
+      "tags": ["animals", "look-alike-asleep-bed", "look-alike-small-rodent"]
     },
     {
       "id": "migrate",
@@ -8990,7 +8990,7 @@
       "thaiMeaning": "อพยพย้ายถิ่น",
       "thaiPhonetic": "ไม-เกรท",
       "ipa": "/ˈmaɪɡreɪt/",
-      "exampleSentence": {"en": "Whales migrate to warm water to have their babies.", "th": "วาฬอพยพไปน้ำอุ่นเพื่อคลอดลูก"},
+      "exampleSentence": {"en": "These geese migrate south every fall.", "th": "ห่านพวกนี้อพยพลงใต้ทุกฤดูใบไม้ร่วง"},
       "substitutes": [],
       "phrase": {"en": "These birds migrate here every winter.", "th": "นกพวกนี้อพยพมาที่นี่ทุกหน้าหนาว", "thaiPhonetic": "ดีส-เบิร์ดส์-ไม-เกรท-เฮียร์-เอฟ-วรี-วิน-เท่อร์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Where did all these birds come from?", "th": "นกพวกนี้มาจากไหนกันเยอะแยะล่ะหลาน", "thaiPhonetic": "แวร์ ดิด ออล ดีส เบิร์ดส์ คัม ฟรัม", "acceptedAnswers": ["they migrate from the north", "they migrate every year", "birds migrate when it gets cold"]},
@@ -8999,7 +8999,7 @@
       "searchQuery": "birds migrating v formation sky",
       "stage": 7,
       "lesson": "062-where-animals-live",
-      "tags": ["animals", "look-alike-bird"]
+      "tags": ["animals", "look-alike-bird", "look-alike-goose", "look-alike-duck", "look-alike-silhouette", "look-alike-migrate-flock"]
     },
     {
       "id": "wildlife",
@@ -9008,7 +9008,7 @@
       "thaiMeaning": "สัตว์ป่า",
       "thaiPhonetic": "ไวลด์-ไลฟ์",
       "ipa": "/ˈwaɪldlaɪf/",
-      "exampleSentence": {"en": "Khao Yai is a good place to see wildlife.", "th": "เขาใหญ่เป็นที่ที่ดีในการดูสัตว์ป่า"},
+      "exampleSentence": {"en": "We saw a lot of wildlife in the forest, even a big deer.", "th": "เราเห็นสัตว์ป่าเยอะเลยในป่า เจอกวางตัวใหญ่ด้วย"},
       "substitutes": [],
       "phrase": {"en": "Please don't feed the wildlife in this park.", "th": "กรุณาอย่าให้อาหารสัตว์ป่าในอุทยานนี้", "thaiPhonetic": "พลีส-โดนท์-ฟีด-เดอะ-ไวลด์-ไลฟ์-อิน-ดิส-พาร์ค"},
       "rolePlay": {"characterId": "friend-leo", "en": "That deer is so cute! Can I give it my sandwich?", "th": "กวางตัวนั้นน่ารักจัง ฉันให้แซนด์วิชมันได้ไหม", "thaiPhonetic": "แดท เดียร์ อิซ โซ คิวท์ แคน ไอ กิฟ อิท มาย แซน-วิช", "acceptedAnswers": ["no, don't feed the wildlife", "we can't feed wildlife here", "human food is bad for wildlife"]},
@@ -9017,7 +9017,7 @@
       "searchQuery": "deer in national park",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["animals", "look-alike-deer"]
+      "tags": ["animals", "look-alike-deer", "look-alike-wood", "look-alike-forest-walk", "look-alike-antlers"]
     },
     {
       "id": "endangered",
@@ -9026,7 +9026,7 @@
       "thaiMeaning": "ใกล้สูญพันธุ์",
       "thaiPhonetic": "อิน-เดน-เจิ้ร์ด",
       "ipa": "/ɪnˈdeɪndʒərd/",
-      "exampleSentence": {"en": "There are very few endangered tigers left.", "th": "เสือที่ใกล้สูญพันธุ์เหลืออยู่น้อยมาก"},
+      "exampleSentence": {"en": "Orangutans are endangered because people cut down their forests.", "th": "อุรังอุตังใกล้สูญพันธุ์เพราะคนตัดป่าที่มันอยู่"},
       "substitutes": [],
       "phrase": {"en": "Sea turtles are endangered, so we must help them.", "th": "เต่าทะเลใกล้สูญพันธุ์ เราจึงต้องช่วยพวกมัน", "thaiPhonetic": "ซี-เทอร์-เทิ่ลส์-อาร์-อิน-เดน-เจิ้ร์ด-โซ-วี-มัสท์-เฮลพ์-เด็ม"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Why should we help sea turtles?", "th": "ทำไมเราควรช่วยเต่าทะเลจ๊ะ", "thaiPhonetic": "วาย ชูด วี เฮลพ์ ซี เทอร์-เทิ่ลส์", "acceptedAnswers": ["they are endangered", "because they're endangered", "sea turtles are endangered"]},
@@ -9035,7 +9035,7 @@
       "searchQuery": "sea turtle on beach",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["describing", "look-alike-turtle"]
+      "tags": ["describing", "look-alike-turtle", "look-alike-monkey", "look-alike-ape"]
     },
     {
       "id": "extinct",
@@ -9044,7 +9044,7 @@
       "thaiMeaning": "สูญพันธุ์",
       "thaiPhonetic": "อิคส์-ติงคท์",
       "ipa": "/ɪkˈstɪŋkt/",
-      "exampleSentence": {"en": "Dinosaurs became extinct long ago.", "th": "ไดโนเสาร์สูญพันธุ์ไปนานแล้ว"},
+      "exampleSentence": {"en": "Mammoths became extinct thousands of years ago.", "th": "ช้างแมมมอธสูญพันธุ์ไปหลายพันปีแล้ว"},
       "substitutes": [],
       "phrase": {"en": "If we do nothing, these animals will be extinct.", "th": "ถ้าเราไม่ทำอะไร สัตว์พวกนี้จะสูญพันธุ์", "thaiPhonetic": "อิฟ-วี-ดู-นัธ-ธิง-ดีส-แอ-นิ-เมิ่ลส์-วิล-บี-อิคส์-ติงคท์"},
       "rolePlay": {"characterId": "brother-max", "en": "What happens if nobody helps these animals?", "th": "ถ้าไม่มีใครช่วยสัตว์พวกนี้ จะเกิดอะไรขึ้น", "thaiPhonetic": "วัท แฮพ-เพ่นส์ อิฟ โน-บา-ดี้ เฮลพ์ส ดีส แอ-นิ-เมิ่ลส์", "acceptedAnswers": ["they will be extinct", "they could become extinct", "they might go extinct soon"]},
@@ -9053,7 +9053,7 @@
       "searchQuery": "dodo bird extinct museum",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["describing", "look-alike-dinosaur"]
+      "tags": ["describing", "look-alike-dinosaur", "look-alike-elephant"]
     },
     {
       "id": "protect",
@@ -9062,7 +9062,7 @@
       "thaiMeaning": "ปกป้อง / คุ้มครอง",
       "thaiPhonetic": "โพร-เท็คท์",
       "ipa": "/prəˈtekt/",
-      "exampleSentence": {"en": "A helmet will protect your head.", "th": "หมวกกันน็อกจะปกป้องศีรษะ"},
+      "exampleSentence": {"en": "Vaccines protect families from viruses.", "th": "วัคซีนช่วยปกป้องครอบครัวจากไวรัส"},
       "substitutes": [],
       "phrase": {"en": "We must protect the forest for the animals.", "th": "เราต้องปกป้องป่าเพื่อสัตว์ต่างๆ", "thaiPhonetic": "วี-มัสท์-โพร-เท็คท์-เดอะ-ฟอ-เร็สท์-ฟอร์-ดิ-แอ-นิ-เมิ่ลส์"},
       "rolePlay": {"characterId": "boss-linda", "en": "Why are you planting so many trees?", "th": "ทำไมปลูกต้นไม้เยอะจังคะ", "thaiPhonetic": "วาย อาร์ ยู แพลน-ทิ่ง โซ เม-นี่ ทรีส์", "acceptedAnswers": ["to protect the forest", "we want to protect nature", "trees protect the animals"]},
@@ -9071,7 +9071,7 @@
       "searchQuery": "hands protecting small plant",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["actions", "look-alike-sprout"]
+      "tags": ["actions", "look-alike-sprout", "look-alike-umbrella", "look-alike-rain", "look-alike-germs", "look-alike-microbe", "look-alike-family-group"]
     },
     {
       "id": "national-park",
@@ -9080,7 +9080,7 @@
       "thaiMeaning": "อุทยานแห่งชาติ",
       "thaiPhonetic": "แนช-เชอะ-เนิ่ล-พาร์ค",
       "ipa": "/ˌnæʃənəl ˈpɑːrk/",
-      "exampleSentence": {"en": "No one can hunt in a national park.", "th": "ห้ามใครล่าสัตว์ในอุทยานแห่งชาติ"},
+      "exampleSentence": {"en": "Yosemite is a famous national park in the United States.", "th": "โยเซมิตีเป็นอุทยานแห่งชาติชื่อดังในสหรัฐอเมริกา"},
       "substitutes": [],
       "phrase": {"en": "We went camping in a national park last weekend.", "th": "สุดสัปดาห์ที่แล้วเราไปตั้งแคมป์ในอุทยานแห่งชาติ", "thaiPhonetic": "วี-เว็นท์-แคม-ปิ้ง-อิน-อะ-แนช-เชอะ-เนิ่ล-พาร์ค-แลสท์-วีค-เอ็นด์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Where did you take these photos of wild elephants?", "th": "รูปช้างป่าพวกนี้ถ่ายที่ไหน", "thaiPhonetic": "แวร์ ดิด ยู เทค ดีส โฟ-โต้ส์ อัฟ ไวลด์ เอ-ละ-เฟิ่นท์ส", "acceptedAnswers": ["in a national park", "at khao yai national park", "we visited a national park"]},
@@ -9089,7 +9089,7 @@
       "searchQuery": "national park mountains entrance",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["places", "look-alike-forest-walk"]
+      "tags": ["places", "look-alike-forest-walk", "look-alike-mountain-view", "look-alike-hiker-view"]
     },
     {
       "id": "release",
@@ -9098,7 +9098,7 @@
       "thaiMeaning": "ปล่อย (เป็นอิสระ)",
       "thaiPhonetic": "ริ-ลีส",
       "ipa": "/rɪˈliːs/",
-      "exampleSentence": {"en": "They will release the bird when its wing is better.", "th": "พวกเขาจะปล่อยนกเมื่อปีกหายดี"},
+      "exampleSentence": {"en": "They release white birds at the end of the wedding.", "th": "พวกเขาปล่อยนกสีขาวตอนจบงานแต่ง"},
       "substitutes": ["let go"],
       "phrase": {"en": "Today we will release the baby turtles into the sea.", "th": "วันนี้เราจะปล่อยลูกเต่าลงทะเล", "thaiPhonetic": "ทู-เดย์-วี-วิล-ริ-ลีส-เดอะ-เบ-บี้-เทอร์-เทิ่ลส์-อิน-ทู-เดอะ-ซี"},
       "rolePlay": {"characterId": "sister-lily", "en": "What will happen to the baby turtles today?", "th": "วันนี้จะเกิดอะไรขึ้นกับลูกเต่าเหรอ", "thaiPhonetic": "วัท วิล แฮพ-เพ่น ทู เดอะ เบ-บี้ เทอร์-เทิ่ลส์ ทู-เดย์", "acceptedAnswers": ["we will release them", "they will release the turtles", "we're going to release them into the sea"]},
@@ -9107,7 +9107,7 @@
       "searchQuery": "releasing baby turtles beach",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["actions", "look-alike-turtle"]
+      "tags": ["actions", "look-alike-turtle", "look-alike-bird", "look-alike-sunset", "look-alike-sunset-silhouette", "look-alike-migrate-flock"]
     },
     {
       "id": "raise-awareness",
@@ -9116,7 +9116,7 @@
       "thaiMeaning": "สร้างความตระหนักรู้",
       "thaiPhonetic": "เรซ-อะ-แวร์-เนิส",
       "ipa": "/ˌreɪz əˈwernəs/",
-      "exampleSentence": {"en": "The singer made a video to raise awareness about sharks.", "th": "นักร้องทำวิดีโอเพื่อให้คนตระหนักเรื่องฉลาม"},
+      "exampleSentence": {"en": "The students held up signs to raise awareness about climate change.", "th": "นักเรียนชูป้ายเพื่อสร้างความตระหนักเรื่องโลกร้อน"},
       "substitutes": [],
       "phrase": {"en": "We made posters to raise awareness about elephants.", "th": "เราทำโปสเตอร์ให้คนตระหนักเรื่องช้าง", "thaiPhonetic": "วี-เมด-โพส-เต้อร์ส-ทู-เรซ-อะ-แวร์-เนิส-อะ-เบาท์-เอ-ละ-เฟิ่นท์ส"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why did your class make all these posters?", "th": "ทำไมห้องลูกทำโปสเตอร์เยอะขนาดนี้", "thaiPhonetic": "วาย ดิด ยัวร์ แคลส เมค ออล ดีส โพส-เต้อร์ส", "acceptedAnswers": ["to raise awareness", "we want to raise awareness", "they raise awareness about elephants"]},
@@ -9125,7 +9125,7 @@
       "searchQuery": "students holding environment posters",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["actions", "look-alike-sign", "fill-clash-brave-act"]
+      "tags": ["actions", "look-alike-sign", "fill-clash-brave-act", "look-alike-protest-sign"]
     },
     {
       "id": "make-a-difference",
@@ -9134,7 +9134,7 @@
       "thaiMeaning": "สร้างความเปลี่ยนแปลงที่ดี",
       "thaiPhonetic": "เมค-อะ-ดิฟ-เฟอ-เริ่นส์",
       "ipa": "/ˌmeɪk ə ˈdɪfrəns/",
-      "exampleSentence": {"en": "One kind teacher can make a difference in a child's life.", "th": "ครูใจดีคนเดียวเปลี่ยนชีวิตเด็กได้"},
+      "exampleSentence": {"en": "Planting one tree can make a difference.", "th": "ปลูกต้นไม้แค่ต้นเดียวก็สร้างความเปลี่ยนแปลงได้"},
       "substitutes": [],
       "phrase": {"en": "Even small actions can make a difference.", "th": "แม้การกระทำเล็กๆ ก็สร้างความเปลี่ยนแปลงได้", "thaiPhonetic": "อี-เวิ่น-สมอล-แอค-ชั่นส์-แคน-เมค-อะ-ดิฟ-เฟอ-เริ่นส์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "I'm just one kid! How can I help the planet?", "th": "ฉันเป็นแค่เด็กคนเดียว จะช่วยโลกได้ยังไง", "thaiPhonetic": "ไอม์ จัสท์ วัน คิด ฮาว แคน ไอ เฮลพ์ เดอะ แพลน-เน็ท", "acceptedAnswers": ["you can make a difference", "one person can make a difference", "we can make a difference together"]},
@@ -9143,7 +9143,7 @@
       "searchQuery": "volunteers picking up trash together",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["actions", "look-alike-give-help", "fill-clash-brave-act"]
+      "tags": ["actions", "look-alike-give-help", "fill-clash-brave-act", "look-alike-plant-together"]
     },
     {
       "id": "in-the-wild",
@@ -9152,7 +9152,7 @@
       "thaiMeaning": "ในธรรมชาติ / ในป่า",
       "thaiPhonetic": "อิน-เดอะ-ไวลด์",
       "ipa": "/ɪn ðə ˈwaɪld/",
-      "exampleSentence": {"en": "Only a few white lions live in the wild.", "th": "สิงโตขาวที่อยู่ในธรรมชาติมีไม่กี่ตัว"},
+      "exampleSentence": {"en": "Giraffes can live for about twenty-five years in the wild.", "th": "ยีราฟอยู่ในธรรมชาติได้นานราวยี่สิบห้าปี"},
       "substitutes": [],
       "phrase": {"en": "I'd rather see animals in the wild than in a zoo.", "th": "ฉันอยากเห็นสัตว์ในธรรมชาติมากกว่าในสวนสัตว์", "thaiPhonetic": "อายด์-แร-เธ่อร์-ซี-แอ-นิ-เมิ่ลส์-อิน-เดอะ-ไวลด์-แดน-อิน-อะ-ซู"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Do you want to go to the zoo with us?", "th": "ไปสวนสัตว์กับเราไหม", "thaiPhonetic": "ดู ยู วานท์ ทู โก ทู เดอะ ซู วิธ อัส", "acceptedAnswers": ["i like to see them in the wild", "no, animals should live in the wild", "i want to see elephants in the wild"]},
@@ -9161,7 +9161,7 @@
       "searchQuery": "elephants in the wild",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["nature", "look-alike-elephant"]
+      "tags": ["nature", "look-alike-elephant", "look-alike-giraffe", "look-alike-tree"]
     },
     {
       "id": "adopt",
@@ -9170,16 +9170,16 @@
       "thaiMeaning": "รับเลี้ยง / รับอุปการะ",
       "thaiPhonetic": "อะ-ดาพท์",
       "ipa": "/əˈdɑːpt/",
-      "exampleSentence": {"en": "They want to adopt a puppy from the shelter.", "th": "พวกเขาอยากรับเลี้ยงลูกหมาจากสถานสงเคราะห์"},
+      "exampleSentence": {"en": "I want to adopt this puppy and take him home.", "th": "ฉันอยากรับเลี้ยงลูกหมาตัวนี้แล้วพากลับบ้าน"},
       "substitutes": [],
       "phrase": {"en": "Let's adopt a cat instead of buying one.", "th": "เรารับแมวมาเลี้ยงแทนการซื้อกันเถอะ", "thaiPhonetic": "เล็ทส์-อะ-ดาพท์-อะ-แคท-อิน-สเต็ด-อัฟ-บาย-อิ้ง-วัน"},
       "rolePlay": {"characterId": "dad-tom", "en": "Should we buy a kitten at the pet shop?", "th": "เราไปซื้อลูกแมวที่ร้านดีไหมลูก", "thaiPhonetic": "ชูด วี บาย อะ คิท-เทิ่น แอท เดอะ เพ็ท ชาพ", "acceptedAnswers": ["no, let's adopt one", "we should adopt a cat", "i want to adopt a cat from the shelter"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "adopting cat from animal shelter",
       "stage": 7,
       "lesson": "063-protecting-wildlife",
-      "tags": ["pets", "look-alike-cat"]
+      "tags": ["pets", "look-alike-cat", "look-alike-dog", "look-alike-affection", "look-alike-puppy-hug"]
     },
     {
       "id": "poacher",
@@ -9188,16 +9188,16 @@
       "thaiMeaning": "พรานลักลอบล่าสัตว์",
       "thaiPhonetic": "โพ-เช่อร์",
       "ipa": "/ˈpoʊtʃər/",
-      "exampleSentence": {"en": "The police caught a poacher with a gun in the forest.", "th": "ตำรวจจับพรานเถื่อนที่มีปืนในป่า"},
+      "exampleSentence": {"en": "The poacher was shooting animals he wasn't allowed to hunt.", "th": "พรานเถื่อนกำลังยิงสัตว์ที่ห้ามล่า"},
       "substitutes": [],
       "phrase": {"en": "He might be a poacher, so let's call the park office.", "th": "เขาอาจเป็นพรานเถื่อน โทรหาที่ทำการอุทยานกันเถอะ", "thaiPhonetic": "ฮี-ไมท์-บี-อะ-โพ-เช่อร์-โซ-เล็ทส์-คอล-เดอะ-พาร์ค-ออฟ-ฟิส"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "There is a man with a gun in the forest!", "th": "มีผู้ชายถือปืนอยู่ในป่า", "thaiPhonetic": "แดร์ อิซ อะ แมน วิธ อะ กัน อิน เดอะ ฟอ-เร็สท์", "acceptedAnswers": ["he might be a poacher", "call the police, he's a poacher", "i think he is a poacher"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "ranger catching poacher forest",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["people", "look-alike-jungle-explorer"]
+      "tags": ["people", "look-alike-jungle-explorer", "look-alike-silhouette", "look-alike-sunset", "look-alike-sunset-silhouette", "look-alike-aiming"]
     },
     {
       "id": "ivory",
@@ -9206,7 +9206,7 @@
       "thaiMeaning": "งาช้าง (วัสดุ)",
       "thaiPhonetic": "ไอ-เวอะ-รี่",
       "ipa": "/ˈaɪvəri/",
-      "exampleSentence": {"en": "It is against the law to sell ivory.", "th": "การขายงาช้างผิดกฎหมาย"},
+      "exampleSentence": {"en": "Some people kill elephants for their ivory.", "th": "บางคนฆ่าช้างเพื่อเอางา"},
       "substitutes": [],
       "phrase": {"en": "I would never buy anything made of ivory.", "th": "ฉันจะไม่มีวันซื้อของที่ทำจากงาช้าง", "thaiPhonetic": "ไอ-วูด-เน-เว่อร์-บาย-เอ-นี่-ธิง-เมด-อัฟ-ไอ-เวอะ-รี่"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Would you like this old white necklace?", "th": "สนใจสร้อยสีขาวเก่าเส้นนี้ไหม", "thaiPhonetic": "วูด ยู ไลค์ ดิส โอลด์ ไวท์ เน็ค-เลซ", "acceptedAnswers": ["no, it's made of ivory", "is it made of ivory", "i don't buy ivory"]},
@@ -9233,7 +9233,7 @@
       "searchQuery": "deforestation cut trees aerial",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["nature", "look-alike-wood"]
+      "tags": ["nature", "look-alike-wood", "look-alike-tree", "look-alike-forest-floor"]
     },
     {
       "id": "destroy",
@@ -9242,7 +9242,7 @@
       "thaiMeaning": "ทำลาย",
       "thaiPhonetic": "ดิส-ทรอย",
       "ipa": "/dɪˈstrɔɪ/",
-      "exampleSentence": {"en": "A big fire can destroy a forest in one day.", "th": "ไฟใหญ่ทำลายป่าได้ในวันเดียว"},
+      "exampleSentence": {"en": "They used a big machine to destroy the old building.", "th": "พวกเขาใช้เครื่องจักรใหญ่ทำลายตึกเก่า"},
       "substitutes": [],
       "phrase": {"en": "If we destroy the forest, the monkeys will have no home.", "th": "ถ้าเราทำลายป่า ลิงจะไม่มีบ้านอยู่", "thaiPhonetic": "อิฟ-วี-ดิส-ทรอย-เดอะ-ฟอ-เร็สท์-เดอะ-มัง-กี้ส์-วิล-แฮฟ-โน-โฮม"},
       "rolePlay": {"characterId": "boss-linda", "en": "Is it bad to cut down all these trees?", "th": "ตัดต้นไม้พวกนี้หมดเลย ไม่ดีเหรอคะ", "thaiPhonetic": "อิซ อิท แบด ทู คัท ดาวน์ ออล ดีส ทรีส์", "acceptedAnswers": ["yes, it will destroy the forest", "yes, we can't destroy their home", "please don't destroy the forest"]},
@@ -9251,7 +9251,7 @@
       "searchQuery": "burned forest destroyed",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["actions", "look-alike-fire", "fill-clash-ruin"]
+      "tags": ["actions", "look-alike-fire", "fill-clash-ruin", "look-alike-ruin", "look-alike-building-machine"]
     },
     {
       "id": "hunter",
@@ -9260,16 +9260,16 @@
       "thaiMeaning": "นายพราน / นักล่า",
       "thaiPhonetic": "ฮัน-เท่อร์",
       "ipa": "/ˈhʌntər/",
-      "exampleSentence": {"en": "The hunter followed the deer through the snow.", "th": "นายพรานตามกวางไปในหิมะ"},
+      "exampleSentence": {"en": "The hunter is aiming his gun in the woods.", "th": "นายพรานกำลังเล็งปืนอยู่ในป่า"},
       "substitutes": [],
       "phrase": {"en": "The deer ran away when it heard the hunter.", "th": "กวางวิ่งหนีเมื่อได้ยินเสียงนายพราน", "thaiPhonetic": "เดอะ-เดียร์-แรน-อะ-เวย์-เว็น-อิท-เฮิร์ด-เดอะ-ฮัน-เท่อร์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Why did the deer run away so fast?", "th": "ทำไมกวางวิ่งหนีเร็วจังล่ะหลาน", "thaiPhonetic": "วาย ดิด เดอะ เดียร์ รัน อะ-เวย์ โซ แฟสท์", "acceptedAnswers": ["it saw a hunter", "there was a hunter", "it is afraid of the hunter"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "hunter walking in forest",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["people", "look-alike-jungle-explorer"]
+      "tags": ["people", "look-alike-jungle-explorer", "look-alike-camo", "look-alike-forest-walk", "look-alike-aiming"]
     },
     {
       "id": "trap",
@@ -9278,7 +9278,7 @@
       "thaiMeaning": "กับดัก",
       "thaiPhonetic": "แทรพ",
       "ipa": "/træp/",
-      "exampleSentence": {"en": "The fox got its leg caught in a trap.", "th": "ขาหมาจิ้งจอกติดกับดัก"},
+      "exampleSentence": {"en": "We caught a mouse in the trap last night.", "th": "เมื่อคืนเราจับหนูได้ในกับดัก"},
       "substitutes": [],
       "phrase": {"en": "We found a trap in the forest and told the police.", "th": "เราเจอกับดักในป่าเลยแจ้งตำรวจ", "thaiPhonetic": "วี-ฟาวนด์-อะ-แทรพ-อิน-เดอะ-ฟอ-เร็สท์-แอนด์-โทลด์-เดอะ-พะ-ลีส"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why did you call the police from the forest?", "th": "ทำไมโทรหาตำรวจตอนอยู่ในป่าล่ะลูก", "thaiPhonetic": "วาย ดิด ยู คอล เดอะ พะ-ลีส ฟรัม เดอะ ฟอ-เร็สท์", "acceptedAnswers": ["we found a trap", "there was an animal trap", "a fox was in a trap"]},
@@ -9287,7 +9287,7 @@
       "searchQuery": "animal trap in forest",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["my-things", "look-alike-trap-net"]
+      "tags": ["my-things", "look-alike-trap-net", "look-alike-mouse", "look-alike-cage-bars"]
     },
     {
       "id": "oil-spill",
@@ -9296,16 +9296,16 @@
       "thaiMeaning": "น้ำมันรั่วลงทะเล",
       "thaiPhonetic": "ออยล์-สปิล",
       "ipa": "/ˈɔɪl spɪl/",
-      "exampleSentence": {"en": "The oil spill turned the beach black.", "th": "น้ำมันรั่วทำให้ชายหาดกลายเป็นสีดำ"},
+      "exampleSentence": {"en": "Workers are cleaning the beach after the oil spill.", "th": "คนงานกำลังทำความสะอาดชายหาดหลังน้ำมันรั่ว"},
       "substitutes": [],
       "phrase": {"en": "We washed the birds after the oil spill.", "th": "เราล้างตัวให้นกหลังเหตุน้ำมันรั่ว", "thaiPhonetic": "วี-วาชท์-เดอะ-เบิร์ดส์-แอฟ-เท่อร์-ดิ-ออยล์-สปิล"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Why were those birds all black and dirty?", "th": "ทำไมนกพวกนั้นตัวดำสกปรกหมดเลย", "thaiPhonetic": "วาย เวอร์ โดส เบิร์ดส์ ออล แบล็ก แอนด์ เดอร์-ดี้", "acceptedAnswers": ["there was an oil spill", "because of the oil spill", "the oil spill hurt them"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "oil spill beach cleanup",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["sea", "look-alike-beach"]
+      "tags": ["sea", "look-alike-beach", "look-alike-sand", "look-alike-bend-down"]
     },
     {
       "id": "overfishing",
@@ -9314,7 +9314,7 @@
       "thaiMeaning": "การจับปลามากเกินไป",
       "thaiPhonetic": "โอ-เว่อร์-ฟิช-ชิ่ง",
       "ipa": "/ˌoʊvərˈfɪʃɪŋ/",
-      "exampleSentence": {"en": "Overfishing means the sea can't make new fish fast enough.", "th": "การจับปลามากเกินไปทำให้ทะเลสร้างปลาใหม่ไม่ทัน"},
+      "exampleSentence": {"en": "Overfishing means we catch too many fish too fast.", "th": "การจับปลามากเกินไปคือเราจับปลาเยอะและเร็วเกินไป"},
       "substitutes": [],
       "phrase": {"en": "There are fewer fish in our sea because of overfishing.", "th": "ปลาในทะเลเราน้อยลงเพราะการจับมากเกินไป", "thaiPhonetic": "แดร์-อาร์-ฟิว-เว่อร์-ฟิช-อิน-อาวร์-ซี-บี-คอส-อัฟ-โอ-เว่อร์-ฟิช-ชิ่ง"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "Fish is so expensive this year! Do you know why?", "th": "ปีนี้ปลาแพงมาก รู้ไหมครับว่าทำไม", "thaiPhonetic": "ฟิช อิซ โซ เอ็กซ์-เพ็น-ซีฟ ดิส เยียร์ ดู ยู โน วาย", "acceptedAnswers": ["because of overfishing", "maybe it's overfishing", "overfishing is a big problem"]},
@@ -9323,7 +9323,7 @@
       "searchQuery": "commercial fishing net full fish",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["sea", "look-alike-trap-net"]
+      "tags": ["sea", "look-alike-trap-net", "look-alike-fish"]
     },
     {
       "id": "threat",
@@ -9332,7 +9332,7 @@
       "thaiMeaning": "ภัยคุกคาม",
       "thaiPhonetic": "เธรท",
       "ipa": "/θret/",
-      "exampleSentence": {"en": "Plastic is a serious threat to sea animals.", "th": "พลาสติกเป็นภัยร้ายแรงต่อสัตว์ทะเล"},
+      "exampleSentence": {"en": "Plastic bags are a serious threat to sea turtles.", "th": "ถุงพลาสติกเป็นภัยคุกคามร้ายแรงต่อเต่าทะเล"},
       "substitutes": [],
       "phrase": {"en": "I think plastic is the biggest threat to sea turtles.", "th": "ฉันคิดว่าพลาสติกเป็นภัยร้ายแรงที่สุดต่อเต่าทะเล", "thaiPhonetic": "ไอ-ธิงค์-แพลส-ทิค-อิซ-เดอะ-บิ๊ก-เกสท์-เธรท-ทู-ซี-เทอร์-เทิ่ลส์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "What is the biggest danger for sea turtles?", "th": "อะไรอันตรายที่สุดสำหรับเต่าทะเล", "thaiPhonetic": "วัท อิซ เดอะ บิ๊ก-เกสท์ เดน-เจ้อร์ ฟอร์ ซี เทอร์-เทิ่ลส์", "acceptedAnswers": ["plastic is a big threat", "the biggest threat is plastic", "fishing nets are a threat"]},
@@ -9350,7 +9350,7 @@
       "thaiMeaning": "ทำให้สิ้นซาก / กวาดล้าง",
       "thaiPhonetic": "ไวพ์-เอาท์",
       "ipa": "/waɪp ˈaʊt/",
-      "exampleSentence": {"en": "A new disease could wipe out all the frogs here.", "th": "โรคใหม่อาจทำให้กบที่นี่หมดไป"},
+      "exampleSentence": {"en": "A huge asteroid could wipe out life on Earth.", "th": "ดาวเคราะห์น้อยขนาดยักษ์อาจกวาดล้างชีวิตบนโลกได้"},
       "substitutes": [],
       "phrase": {"en": "If we don't stop them, hunters will wipe out the rhinos.", "th": "ถ้าเราไม่หยุด พรานจะล่าแรดจนหมด", "thaiPhonetic": "อิฟ-วี-โดนท์-สตาพ-เด็ม-ฮัน-เท่อร์ส-วิล-ไวพ์-เอาท์-เดอะ-ไร-โนส์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Do we really need to stop the hunters?", "th": "เราต้องหยุดพวกพรานจริงๆ เหรอ", "thaiPhonetic": "ดู วี เรีย-ลี่ นีด ทู สตาพ เดอะ ฮัน-เท่อร์ส", "acceptedAnswers": ["yes, they will wipe out the rhinos", "hunters could wipe out all of them", "hunting can wipe out a whole species"]},
@@ -9359,7 +9359,7 @@
       "searchQuery": "last rhino alone savanna",
       "stage": 7,
       "lesson": "064-animals-in-danger",
-      "tags": ["actions", "look-alike-deer", "fill-clash-ruin"]
+      "tags": ["actions", "look-alike-deer", "fill-clash-ruin", "look-alike-space", "look-alike-meteor-hit", "look-alike-globe"]
     },
     {
       "id": "climate-change",
@@ -9368,7 +9368,7 @@
       "thaiMeaning": "การเปลี่ยนแปลงสภาพภูมิอากาศ",
       "thaiPhonetic": "ไคล-เมิท-เชนจ์",
       "ipa": "/ˈklaɪmət tʃeɪndʒ/",
-      "exampleSentence": {"en": "Climate change is making some islands disappear.", "th": "การเปลี่ยนแปลงสภาพภูมิอากาศกำลังทำให้บางเกาะหายไป"},
+      "exampleSentence": {"en": "Climate change is making our planet hotter.", "th": "การเปลี่ยนแปลงสภาพภูมิอากาศทำให้โลกเราร้อนขึ้น"},
       "substitutes": [],
       "phrase": {"en": "I'm worried about climate change and our future.", "th": "ฉันกังวลเรื่องสภาพภูมิอากาศเปลี่ยนแปลงกับอนาคตของเรา", "thaiPhonetic": "ไอม์-เวอร์-รี่ด-อะ-เบาท์-ไคล-เมิท-เชนจ์-แอนด์-อาวร์-ฟิว-เช่อร์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What problem in the world worries you most?", "th": "ปัญหาอะไรในโลกที่หนูกังวลที่สุดจ๊ะ", "thaiPhonetic": "วัท พรา-เบลิ่ม อิน เดอะ เวิร์ลด์ เวอร์-รี่ส์ ยู โมสท์", "acceptedAnswers": ["climate change worries me", "i worry about climate change", "i think it's climate change"]},
@@ -9377,7 +9377,7 @@
       "searchQuery": "climate change dry cracked earth",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["nature", "look-alike-globe", "fill-clash-hot-planet"]
+      "tags": ["nature", "look-alike-globe", "fill-clash-hot-planet", "look-alike-space", "look-alike-thermometer", "look-alike-sun"]
     },
     {
       "id": "global-warming",
@@ -9395,7 +9395,7 @@
       "searchQuery": "polar bear on melting ice",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["nature", "look-alike-ice", "fill-clash-hot-planet"]
+      "tags": ["nature", "look-alike-ice", "fill-clash-hot-planet", "look-alike-polar", "look-alike-ice-sea", "look-alike-bear"]
     },
     {
       "id": "heat-wave",
@@ -9413,7 +9413,7 @@
       "searchQuery": "hot sun city heat wave",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["weather", "look-alike-tired-heat"]
+      "tags": ["weather", "look-alike-tired-heat", "look-alike-thermometer", "look-alike-sun", "look-alike-sunny", "look-alike-sky"]
     },
     {
       "id": "environment",
@@ -9422,7 +9422,7 @@
       "thaiMeaning": "สิ่งแวดล้อม",
       "thaiPhonetic": "อิน-ไว-เริ่น-เมิ่นท์",
       "ipa": "/ɪnˈvaɪrənmənt/",
-      "exampleSentence": {"en": "Plastic bags are bad for the environment.", "th": "ถุงพลาสติกไม่ดีต่อสิ่งแวดล้อม"},
+      "exampleSentence": {"en": "Recycling is good for the environment.", "th": "การรีไซเคิลดีต่อสิ่งแวดล้อม"},
       "substitutes": [],
       "phrase": {"en": "I ride my bike to help the environment.", "th": "ฉันปั่นจักรยานเพื่อช่วยสิ่งแวดล้อม", "thaiPhonetic": "ไอ-ไรด์-มาย-ไบค์-ทู-เฮลพ์-ดิ-อิน-ไว-เริ่น-เมิ่นท์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "You have a car! Why do you ride a bike?", "th": "เธอมีรถนี่ ทำไมปั่นจักรยานล่ะ", "thaiPhonetic": "ยู แฮฟ อะ คาร์ วาย ดู ยู ไรด์ อะ ไบค์", "acceptedAnswers": ["it's good for the environment", "i want to help the environment", "cars are bad for the environment"]},
@@ -9431,7 +9431,7 @@
       "searchQuery": "clean green nature environment",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["nature", "look-alike-bike"]
+      "tags": ["nature", "look-alike-bike", "look-alike-space", "look-alike-globe", "look-alike-trash"]
     },
     {
       "id": "urgent",
@@ -9440,7 +9440,7 @@
       "thaiMeaning": "เร่งด่วน",
       "thaiPhonetic": "เออร์-เจิ้นท์",
       "ipa": "/ˈɜːrdʒənt/",
-      "exampleSentence": {"en": "She left the meeting to take an urgent call.", "th": "เธอออกจากห้องประชุมไปรับสายด่วน"},
+      "exampleSentence": {"en": "The ambulance is on its way to an urgent call.", "th": "รถพยาบาลกำลังไปรับเหตุเร่งด่วน"},
       "substitutes": [],
       "phrase": {"en": "This problem is urgent, so we can't wait.", "th": "ปัญหานี้เร่งด่วน เรารอไม่ได้", "thaiPhonetic": "ดิส-พรา-เบลิ่ม-อิซ-เออร์-เจิ้นท์-โซ-วี-แคนท์-เวท"},
       "rolePlay": {"characterId": "boss-linda", "en": "Can we talk about this problem next month?", "th": "เรื่องนี้ไว้คุยเดือนหน้าได้ไหมคะ", "thaiPhonetic": "แคน วี ทอล์ค อะ-เบาท์ ดิส พรา-เบลิ่ม เน็กซ์ มันธ์", "acceptedAnswers": ["no, it's urgent", "this is urgent", "sorry, but it is really urgent"]},
@@ -9449,7 +9449,7 @@
       "searchQuery": "urgent clock alarm",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["describing", "look-alike-hurry"]
+      "tags": ["describing", "look-alike-hurry", "look-alike-ambulance-car", "look-alike-car"]
     },
     {
       "id": "smog",
@@ -9458,7 +9458,7 @@
       "thaiMeaning": "หมอกควันพิษ",
       "thaiPhonetic": "สมาก",
       "ipa": "/smɑːɡ/",
-      "exampleSentence": {"en": "The smog was so thick that we couldn't see the towers.", "th": "หมอกควันหนาจนเรามองไม่เห็นตึก"},
+      "exampleSentence": {"en": "The smog was so thick that we could hardly see the buildings.", "th": "หมอกควันหนามากจนเราแทบมองไม่เห็นตึก"},
       "substitutes": [],
       "phrase": {"en": "I wear a mask because the smog is bad today.", "th": "ฉันใส่หน้ากากเพราะวันนี้หมอกควันเยอะ", "thaiPhonetic": "ไอ-แวร์-อะ-แมสก์-บี-คอส-เดอะ-สมาก-อิซ-แบด-ทู-เดย์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Are you sick? Why are you wearing a mask?", "th": "ป่วยเหรอ ทำไมใส่หน้ากาก", "thaiPhonetic": "อาร์ ยู ซิค วาย อาร์ ยู แวร์-ริ่ง อะ แมสก์", "acceptedAnswers": ["no, it's the smog", "the smog is bad today", "i don't want to breathe the smog"]},
@@ -9467,7 +9467,7 @@
       "searchQuery": "city smog skyline",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["weather", "look-alike-city"]
+      "tags": ["weather", "look-alike-city", "look-alike-smoke-cloud", "look-alike-foggy-scene"]
     },
     {
       "id": "cause",
@@ -9476,7 +9476,7 @@
       "thaiMeaning": "สาเหตุ",
       "thaiPhonetic": "คอส",
       "ipa": "/kɔːz/",
-      "exampleSentence": {"en": "The police don't know the cause of the fire.", "th": "ตำรวจไม่รู้สาเหตุของไฟไหม้"},
+      "exampleSentence": {"en": "A banana peel was the cause of his fall.", "th": "เปลือกกล้วยเป็นสาเหตุที่เขาล้ม"},
       "substitutes": [],
       "phrase": {"en": "I think cars are the main cause of dirty air.", "th": "ฉันคิดว่ารถยนต์เป็นสาเหตุหลักของอากาศเสีย", "thaiPhonetic": "ไอ-ธิงค์-คาร์ส-อาร์-เดอะ-เมน-คอส-อัฟ-เดอร์-ดี้-แอร์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Why is the air in our city so dirty?", "th": "ทำไมอากาศในเมืองเราสกปรกจัง", "thaiPhonetic": "วาย อิซ ดิ แอร์ อิน อาวร์ ซิท-ตี้ โซ เดอร์-ดี้", "acceptedAnswers": ["cars are the main cause", "the cause is too many cars", "factories are one cause"]},
@@ -9485,7 +9485,7 @@
       "searchQuery": "car exhaust traffic smoke",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["science", "look-alike-traffic"]
+      "tags": ["science", "look-alike-traffic", "look-alike-banana", "look-alike-shoes", "look-alike-peel", "look-alike-fall-down"]
     },
     {
       "id": "effect",
@@ -9494,7 +9494,7 @@
       "thaiMeaning": "ผล / ผลกระทบ",
       "thaiPhonetic": "อิ-เฟ็คท์",
       "ipa": "/ɪˈfekt/",
-      "exampleSentence": {"en": "The medicine had no effect on him.", "th": "ยาไม่มีผลกับเขาเลย"},
+      "exampleSentence": {"en": "One small push had a big effect on all the others.", "th": "ผลักเบาๆ ครั้งเดียวก็ส่งผลใหญ่ถึงตัวอื่นทั้งหมด"},
       "substitutes": [],
       "phrase": {"en": "Hot weather has a bad effect on my sleep.", "th": "อากาศร้อนส่งผลเสียต่อการนอนของฉัน", "thaiPhonetic": "ฮาท-เว็ด-เธ่อร์-แฮส-อะ-แบด-อิ-เฟ็คท์-อาน-มาย-สลีพ"},
       "rolePlay": {"characterId": "doctor-lee", "en": "How does the hot weather change your life?", "th": "อากาศร้อนทำให้ชีวิตคุณเปลี่ยนไปยังไงคะ", "thaiPhonetic": "ฮาว ดัส เดอะ ฮาท เว็ด-เธ่อร์ เชนจ์ ยัวร์ ไลฟ์", "acceptedAnswers": ["it has a bad effect on me", "it has an effect on my sleep", "the worst effect is that i can't sleep"]},
@@ -9503,7 +9503,7 @@
       "searchQuery": "person can't sleep hot night fan",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["science", "look-alike-in-bed"]
+      "tags": ["science", "look-alike-in-bed", "look-alike-dots", "look-alike-domino-line"]
     },
     {
       "id": "lead-to",
@@ -9512,7 +9512,7 @@
       "thaiMeaning": "นำไปสู่ / ทำให้เกิด",
       "thaiPhonetic": "ลีด-ทู",
       "ipa": "/ˈliːd tuː/",
-      "exampleSentence": {"en": "Too much sugar can lead to bad teeth.", "th": "น้ำตาลมากไปทำให้ฟันผุได้"},
+      "exampleSentence": {"en": "Smoking can lead to serious lung problems.", "th": "การสูบบุหรี่นำไปสู่ปัญหาปอดร้ายแรงได้"},
       "substitutes": [],
       "phrase": {"en": "Too much rain can lead to a flood.", "th": "ฝนตกมากเกินไปทำให้น้ำท่วมได้", "thaiPhonetic": "ทู-มัช-เรน-แคน-ลีด-ทู-อะ-ฟลัด"},
       "rolePlay": {"characterId": "dad-tom", "en": "It has rained for a week! Is that dangerous?", "th": "ฝนตกมาทั้งสัปดาห์แล้ว อันตรายไหมลูก", "thaiPhonetic": "อิท แฮส เรนด์ ฟอร์ อะ วีค อิซ แดท เดน-เจอ-เริส", "acceptedAnswers": ["yes, it can lead to a flood", "it could lead to a big flood", "yes, this rain can lead to floods"]},
@@ -9521,7 +9521,7 @@
       "searchQuery": "heavy rain flooded street",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["actions", "look-alike-storm"]
+      "tags": ["actions", "look-alike-storm", "look-alike-torso", "look-alike-cigarette"]
     },
     {
       "id": "get-worse",
@@ -9539,7 +9539,7 @@
       "searchQuery": "storm clouds getting darker",
       "stage": 7,
       "lesson": "066-a-warming-world",
-      "tags": ["describing", "look-alike-storm"]
+      "tags": ["describing", "look-alike-storm", "look-alike-sky", "look-alike-storm-field"]
     },
     {
       "id": "carbon-dioxide",
@@ -9548,7 +9548,7 @@
       "thaiMeaning": "คาร์บอนไดออกไซด์",
       "thaiPhonetic": "คาร์-เบิ้น-ได-อาก-ไซด์",
       "ipa": "/ˌkɑːrbən daɪˈɑːksaɪd/",
-      "exampleSentence": {"en": "Trees take in carbon dioxide from the air.", "th": "ต้นไม้ดูดคาร์บอนไดออกไซด์จากอากาศ"},
+      "exampleSentence": {"en": "Cars and factories put carbon dioxide into the air.", "th": "รถยนต์กับโรงงานปล่อยคาร์บอนไดออกไซด์สู่อากาศ"},
       "substitutes": [],
       "phrase": {"en": "We breathe out carbon dioxide, and plants use it.", "th": "เราหายใจออกเป็นคาร์บอนไดออกไซด์ แล้วพืชนำไปใช้", "thaiPhonetic": "วี-บรีธ-เอาท์-คาร์-เบิ้น-ได-อาก-ไซด์-แอนด์-แพลนท์ส-ยูส-อิท"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What do we breathe out?", "th": "เราหายใจอะไรออกมาจ๊ะ", "thaiPhonetic": "วัท ดู วี บรีธ เอาท์", "acceptedAnswers": ["carbon dioxide", "we breathe out carbon dioxide", "i think it's carbon dioxide"]},
@@ -9557,7 +9557,7 @@
       "searchQuery": "carbon dioxide trees leaves",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-leaf"]
+      "tags": ["science", "look-alike-leaf", "look-alike-cigarette", "look-alike-smoke-cloud"]
     },
     {
       "id": "greenhouse-gas",
@@ -9566,7 +9566,7 @@
       "thaiMeaning": "ก๊าซเรือนกระจก",
       "thaiPhonetic": "กรีน-เฮาส์-แก๊ส",
       "ipa": "/ˈɡriːnhaʊs ɡæs/",
-      "exampleSentence": {"en": "A greenhouse gas keeps heat close to the Earth.", "th": "ก๊าซเรือนกระจกกักความร้อนไว้ใกล้โลก"},
+      "exampleSentence": {"en": "Cows make methane, which is a greenhouse gas.", "th": "วัวปล่อยมีเทน ซึ่งเป็นก๊าซเรือนกระจก"},
       "substitutes": [],
       "phrase": {"en": "Cows make a greenhouse gas when they burp.", "th": "วัวปล่อยก๊าซเรือนกระจกออกมาเวลาเรอ", "thaiPhonetic": "คาวส์-เมค-อะ-กรีน-เฮาส์-แก๊ส-เว็น-เดย์-เบิร์พ"},
       "rolePlay": {"characterId": "friend-leo", "en": "How can cows make the world hotter?", "th": "วัวทำให้โลกร้อนขึ้นได้ยังไง", "thaiPhonetic": "ฮาว แคน คาวส์ เมค เดอะ เวิร์ลด์ ฮา-เท่อร์", "acceptedAnswers": ["they make a greenhouse gas", "cows burp a greenhouse gas", "it's a greenhouse gas from their burps"]},
@@ -9575,7 +9575,7 @@
       "searchQuery": "cows on farm methane",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-cow"]
+      "tags": ["science", "look-alike-cow", "look-alike-chef-hat"]
     },
     {
       "id": "atmosphere",
@@ -9584,7 +9584,7 @@
       "thaiMeaning": "ชั้นบรรยากาศ",
       "thaiPhonetic": "แอท-เมิส-เฟียร์",
       "ipa": "/ˈætməsfɪr/",
-      "exampleSentence": {"en": "The atmosphere protects us from space rocks.", "th": "ชั้นบรรยากาศปกป้องเราจากหินอวกาศ"},
+      "exampleSentence": {"en": "From space, the atmosphere looks like a thin blue line.", "th": "มองจากอวกาศ ชั้นบรรยากาศดูเหมือนเส้นสีฟ้าบางๆ"},
       "substitutes": [],
       "phrase": {"en": "The moon has no atmosphere, so we can't breathe there.", "th": "ดวงจันทร์ไม่มีชั้นบรรยากาศ เราจึงหายใจที่นั่นไม่ได้", "thaiPhonetic": "เดอะ-มูน-แฮส-โน-แอท-เมิส-เฟียร์-โซ-วี-แคนท์-บรีธ-แดร์"},
       "rolePlay": {"characterId": "brother-max", "en": "Why can't people breathe on the moon?", "th": "ทำไมคนหายใจบนดวงจันทร์ไม่ได้", "thaiPhonetic": "วาย แคนท์ พี-เพิ่ล บรีธ อาน เดอะ มูน", "acceptedAnswers": ["it has no atmosphere", "there is no atmosphere", "the moon doesn't have an atmosphere"]},
@@ -9593,7 +9593,7 @@
       "searchQuery": "earth atmosphere from space",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-space"]
+      "tags": ["science", "look-alike-space", "look-alike-sunset", "look-alike-globe", "look-alike-sun"]
     },
     {
       "id": "carbon-footprint",
@@ -9611,7 +9611,7 @@
       "searchQuery": "green footprint nature concept",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-footprints"]
+      "tags": ["science", "look-alike-footprints", "look-alike-foot", "look-alike-gears"]
     },
     {
       "id": "emission",
@@ -9620,7 +9620,7 @@
       "thaiMeaning": "การปล่อยก๊าซ/ไอเสีย",
       "thaiPhonetic": "อิ-มิช-ชั่น",
       "ipa": "/ɪˈmɪʃən/",
-      "exampleSentence": {"en": "The new law limits emissions from factories.", "th": "กฎหมายใหม่จำกัดการปล่อยไอเสียจากโรงงาน"},
+      "exampleSentence": {"en": "This city limits emissions from factories.", "th": "เมืองนี้จำกัดการปล่อยไอเสียจากโรงงาน"},
       "substitutes": [],
       "phrase": {"en": "Our electric bus has zero emissions.", "th": "รถเมล์ไฟฟ้าของเราไม่ปล่อยไอเสียเลย", "thaiPhonetic": "อาวร์-อิ-เล็ค-ทริค-บัส-แฮส-ซี-โร่-อิ-มิช-ชั่นส์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Why is this bus so quiet and clean?", "th": "ทำไมรถเมล์คันนี้เงียบและสะอาดจัง", "thaiPhonetic": "วาย อิซ ดิส บัส โซ ไคว-เอ็ท แอนด์ คลีน", "acceptedAnswers": ["it has zero emissions", "it makes no emissions", "there are no emissions from it"]},
@@ -9629,7 +9629,7 @@
       "searchQuery": "factory smokestack emission",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-factory"]
+      "tags": ["science", "look-alike-factory", "look-alike-smoke-cloud"]
     },
     {
       "id": "sea-level",
@@ -9638,7 +9638,7 @@
       "thaiMeaning": "ระดับน้ำทะเล",
       "thaiPhonetic": "ซี-เล-เวิ่ล",
       "ipa": "/ˈsiː ˌlevəl/",
-      "exampleSentence": {"en": "The town is only one meter above sea level.", "th": "เมืองนี้สูงกว่าระดับน้ำทะเลแค่หนึ่งเมตร"},
+      "exampleSentence": {"en": "The beach house is only two meters above sea level.", "th": "บ้านริมหาดอยู่สูงกว่าระดับน้ำทะเลแค่สองเมตร"},
       "substitutes": [],
       "phrase": {"en": "If the sea level goes up, we will lose this beach.", "th": "ถ้าระดับน้ำทะเลสูงขึ้น เราจะเสียชายหาดนี้ไป", "thaiPhonetic": "อิฟ-เดอะ-ซี-เล-เวิ่ล-โกส์-อัพ-วี-วิล-ลูซ-ดิส-บีช"},
       "rolePlay": {"characterId": "sister-lily", "en": "Could this beach disappear one day?", "th": "วันหนึ่งหาดนี้จะหายไปได้ไหม", "thaiPhonetic": "คูด ดิส บีช ดิส-อะ-เพียร์ วัน เดย์", "acceptedAnswers": ["yes, the sea level is going up", "yes, if the sea level goes up", "the sea level gets higher every year"]},
@@ -9647,7 +9647,7 @@
       "searchQuery": "sea level rise coastal house",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["sea", "look-alike-ocean-wave"]
+      "tags": ["sea", "look-alike-ocean-wave", "look-alike-house-outside", "look-alike-beach", "look-alike-sand"]
     },
     {
       "id": "fossil-fuel",
@@ -9665,7 +9665,7 @@
       "searchQuery": "oil pump jack sunset",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["science", "look-alike-oil"]
+      "tags": ["science", "look-alike-oil", "look-alike-factory"]
     },
     {
       "id": "natural-disaster",
@@ -9674,7 +9674,7 @@
       "thaiMeaning": "ภัยธรรมชาติ",
       "thaiPhonetic": "แนช-เชอะ-เริ่ล-ดิ-แซส-เต้อร์",
       "ipa": "/ˌnætʃərəl dɪˈzæstər/",
-      "exampleSentence": {"en": "An earthquake is a natural disaster.", "th": "แผ่นดินไหวเป็นภัยธรรมชาติ"},
+      "exampleSentence": {"en": "A tornado is a natural disaster.", "th": "พายุทอร์นาโดเป็นภัยธรรมชาติ"},
       "substitutes": [],
       "phrase": {"en": "We keep food and water at home for a natural disaster.", "th": "เราเก็บอาหารกับน้ำไว้ที่บ้านเผื่อเกิดภัยธรรมชาติ", "thaiPhonetic": "วี-คีพ-ฟูด-แอนด์-วอ-เด้อร์-แอท-โฮม-ฟอร์-อะ-แนช-เชอะ-เริ่ล-ดิ-แซส-เต้อร์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Why do you have so much water in this room?", "th": "ทำไมห้องนี้มีน้ำเยอะจัง", "thaiPhonetic": "วาย ดู ยู แฮฟ โซ มัช วอ-เด้อร์ อิน ดิส รูม", "acceptedAnswers": ["in case of a natural disaster", "it's for a natural disaster", "we are ready for a natural disaster"]},
@@ -9683,7 +9683,7 @@
       "searchQuery": "natural disaster destroyed houses",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["safety", "look-alike-emergency"]
+      "tags": ["safety", "look-alike-emergency", "look-alike-ruin", "look-alike-storm", "look-alike-field", "look-alike-storm-field"]
     },
     {
       "id": "typhoon",
@@ -9692,7 +9692,7 @@
       "thaiMeaning": "ไต้ฝุ่น",
       "thaiPhonetic": "ไท-ฟูน",
       "ipa": "/taɪˈfuːn/",
-      "exampleSentence": {"en": "The typhoon hit Japan with strong winds.", "th": "ไต้ฝุ่นพัดเข้าญี่ปุ่นด้วยลมแรง"},
+      "exampleSentence": {"en": "You can see the eye of the typhoon from space.", "th": "มองเห็นตาของไต้ฝุ่นได้จากอวกาศ"},
       "substitutes": [],
       "phrase": {"en": "Our flight was canceled because of a typhoon.", "th": "เที่ยวบินของเราถูกยกเลิกเพราะไต้ฝุ่น", "thaiPhonetic": "อาวร์-ไฟลท์-วัซ-แคน-เซิ่ลด์-บี-คอส-อัฟ-อะ-ไท-ฟูน"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are you still at the airport?", "th": "ทำไมยังอยู่ที่สนามบินล่ะลูก", "thaiPhonetic": "วาย อาร์ ยู สติล แอท ดิ แอร์-พอร์ท", "acceptedAnswers": ["there is a typhoon", "because of the typhoon", "a typhoon is coming, mom"]},
@@ -9701,7 +9701,7 @@
       "searchQuery": "typhoon strong wind palm trees",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["weather", "look-alike-wind"]
+      "tags": ["weather", "look-alike-wind", "look-alike-space", "look-alike-storm"]
     },
     {
       "id": "flash-flood",
@@ -9719,7 +9719,7 @@
       "searchQuery": "flash flood river road",
       "stage": 7,
       "lesson": "067-the-science-of-climate",
-      "tags": ["weather", "look-alike-river"]
+      "tags": ["weather", "look-alike-river", "look-alike-flooded", "look-alike-water", "look-alike-car"]
     },
     {
       "id": "electricity",
@@ -9728,7 +9728,7 @@
       "thaiMeaning": "ไฟฟ้า",
       "thaiPhonetic": "อิ-เล็ค-ทริ-เซอะ-ที่",
       "ipa": "/ɪˌlekˈtrɪsəti/",
-      "exampleSentence": {"en": "Don't touch that broken wire. The electricity can kill you.", "th": "อย่าจับสายไฟที่ขาดนั้น ไฟฟ้าทำให้ตายได้"},
+      "exampleSentence": {"en": "You can see the electricity moving inside the glass ball.", "th": "มองเห็นไฟฟ้าวิ่งอยู่ในลูกแก้วได้เลย"},
       "substitutes": [],
       "phrase": {"en": "Turn off the fan so we don't waste electricity.", "th": "ปิดพัดลมด้วย เราจะได้ไม่เปลืองไฟ", "thaiPhonetic": "เทิร์น-ออฟ-เดอะ-แฟน-โซ-วี-โดนท์-เวสท์-อิ-เล็ค-ทริ-เซอะ-ที่"},
       "rolePlay": {"characterId": "brother-max", "en": "Why should I turn off the fan? I'm coming back!", "th": "ทำไมต้องปิดพัดลม เดี๋ยวฉันก็กลับมา", "thaiPhonetic": "วาย ชูด ไอ เทิร์น ออฟ เดอะ แฟน ไอม์ คัม-มิ่ง แบ็ค", "acceptedAnswers": ["it wastes electricity", "to save electricity", "electricity is expensive"]},
@@ -9737,7 +9737,7 @@
       "searchQuery": "electricity light bulb plug",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["science", "look-alike-plug", "fill-clash-energy-source"]
+      "tags": ["science", "look-alike-plug", "fill-clash-energy-source", "look-alike-storm", "look-alike-glass-ball"]
     },
     {
       "id": "fuel",
@@ -9746,7 +9746,7 @@
       "thaiMeaning": "เชื้อเพลิง / น้ำมันรถ",
       "thaiPhonetic": "ฟิว-เอิ่ล",
       "ipa": "/ˈfjuːəl/",
-      "exampleSentence": {"en": "The rocket used all its fuel in eight minutes.", "th": "จรวดใช้เชื้อเพลิงหมดในแปดนาที"},
+      "exampleSentence": {"en": "I have to put fuel in the car before the trip.", "th": "ฉันต้องเติมน้ำมันรถก่อนออกเดินทาง"},
       "substitutes": [],
       "phrase": {"en": "We need to stop because the car is low on fuel.", "th": "เราต้องแวะ เพราะน้ำมันรถใกล้หมด", "thaiPhonetic": "วี-นีด-ทู-สตาพ-บี-คอส-เดอะ-คาร์-อิซ-โลว์-อาน-ฟิว-เอิ่ล"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why are we stopping here?", "th": "ทำไมเราแวะตรงนี้", "thaiPhonetic": "วาย อาร์ วี สตาพ-ปิ้ง เฮียร์", "acceptedAnswers": ["we need fuel", "we are low on fuel", "the car has no fuel"]},
@@ -9764,7 +9764,7 @@
       "thaiMeaning": "ถ่านหิน",
       "thaiPhonetic": "โคล",
       "ipa": "/koʊl/",
-      "exampleSentence": {"en": "The old train burned coal to make steam.", "th": "รถไฟเก่าเผาถ่านหินเพื่อทำไอน้ำ"},
+      "exampleSentence": {"en": "A big pile of coal sat next to the train.", "th": "ถ่านหินกองใหญ่อยู่ข้างรถไฟ"},
       "substitutes": [],
       "phrase": {"en": "My great-grandpa dug coal under the ground.", "th": "ทวดของฉันขุดถ่านหินอยู่ใต้ดิน", "thaiPhonetic": "มาย-เกรท-แกรน-ป้า-ดัก-โคล-อัน-เด้อร์-เดอะ-กราวด์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "What job did your family do long ago?", "th": "เมื่อก่อนครอบครัวหนูทำงานอะไรกัน", "thaiPhonetic": "วัท จาบ ดิด ยัวร์ แฟม-มะ-ลี่ ดู ลอง อะ-โก", "acceptedAnswers": ["they dug coal", "my great-grandpa worked with coal", "they got coal from the ground"]},
@@ -9791,7 +9791,7 @@
       "searchQuery": "blue gas stove flame",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["science", "look-alike-fire", "fill-clash-burn-fuel", "fill-clash-energy-source"]
+      "tags": ["science", "look-alike-fire", "fill-clash-burn-fuel", "fill-clash-energy-source", "look-alike-kitchen", "look-alike-stove-fire"]
     },
     {
       "id": "nuclear-power",
@@ -9818,7 +9818,7 @@
       "thaiMeaning": "โรงไฟฟ้า",
       "thaiPhonetic": "พาว-เว่อร์-แพลนท์",
       "ipa": "/ˈpaʊər plænt/",
-      "exampleSentence": {"en": "The power plant makes light for a million homes.", "th": "โรงไฟฟ้าผลิตไฟให้บ้านหนึ่งล้านหลัง"},
+      "exampleSentence": {"en": "The power plant makes electricity for a million homes.", "th": "โรงไฟฟ้าแห่งนี้ผลิตไฟให้บ้านหนึ่งล้านหลัง"},
       "substitutes": [],
       "phrase": {"en": "My uncle works at the power plant near the lake.", "th": "ลุงของฉันทำงานที่โรงไฟฟ้าใกล้ทะเลสาบ", "thaiPhonetic": "มาย-อัง-เคิ่ล-เวิร์คส์-แอท-เดอะ-พาว-เว่อร์-แพลนท์-เนียร์-เดอะ-เลค"},
       "rolePlay": {"characterId": "friend-leo", "en": "Where does your uncle work?", "th": "ลุงของเธอทำงานที่ไหน", "thaiPhonetic": "แวร์ ดัส ยัวร์ อัง-เคิ่ล เวิร์ค", "acceptedAnswers": ["at the power plant", "he works at a power plant", "at a big power plant"]},
@@ -9827,7 +9827,7 @@
       "searchQuery": "power plant electricity station",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["places", "look-alike-factory"]
+      "tags": ["places", "look-alike-factory", "look-alike-smoke-cloud"]
     },
     {
       "id": "solar-power",
@@ -9836,7 +9836,7 @@
       "thaiMeaning": "พลังงานแสงอาทิตย์",
       "thaiPhonetic": "โซ-เล่อร์-พาว-เว่อร์",
       "ipa": "/ˌsoʊlər ˈpaʊər/",
-      "exampleSentence": {"en": "This little calculator runs on solar power.", "th": "เครื่องคิดเลขเล็กๆ นี้ใช้พลังงานแสงอาทิตย์"},
+      "exampleSentence": {"en": "Our house runs on solar power.", "th": "บ้านของเราใช้พลังงานแสงอาทิตย์"},
       "substitutes": [],
       "phrase": {"en": "Our school uses solar power, so the bill is low.", "th": "โรงเรียนเราใช้พลังงานแสงอาทิตย์ ค่าไฟเลยถูก", "thaiPhonetic": "อาวร์-สคูล-ยู-ซิซ-โซ-เล่อร์-พาว-เว่อร์-โซ-เดอะ-บิล-อิซ-โลว์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Your school has lights everywhere! Isn't it expensive?", "th": "โรงเรียนเธอเปิดไฟทั่วเลย ไม่แพงเหรอ", "thaiPhonetic": "ยัวร์ สคูล แฮส ไลท์ส เอฟ-วรี-แวร์ อิซ-เซินท์ อิท เอ็กซ์-เพ็น-ซีฟ", "acceptedAnswers": ["no, we use solar power", "solar power is free", "no, it runs on solar power"]},
@@ -9845,7 +9845,7 @@
       "searchQuery": "solar panels on school roof",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["science", "look-alike-sun", "fill-clash-energy-source"]
+      "tags": ["science", "look-alike-sun", "fill-clash-energy-source", "look-alike-solar-roof"]
     },
     {
       "id": "resource",
@@ -9854,7 +9854,7 @@
       "thaiMeaning": "ทรัพยากร",
       "thaiPhonetic": "รี-ซอร์ส",
       "ipa": "/ˈriːsɔːrs/",
-      "exampleSentence": {"en": "Clean water is the most important resource on Earth.", "th": "น้ำสะอาดเป็นทรัพยากรที่สำคัญที่สุดในโลก"},
+      "exampleSentence": {"en": "Clean water is the most important resource on Earth.", "th": "น้ำสะอาดเป็นทรัพยากรที่สำคัญที่สุดบนโลก"},
       "substitutes": [],
       "phrase": {"en": "Water is a resource that we can't live without.", "th": "น้ำเป็นทรัพยากรที่เราขาดไม่ได้", "thaiPhonetic": "วอ-เด้อร์-อิซ-อะ-รี-ซอร์ส-แดท-วี-แคนท์-ลิฟ-วิ-เดาท์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "It's only water! Why do you turn it off?", "th": "แค่น้ำเอง ทำไมต้องปิดด้วย", "thaiPhonetic": "อิทส์ โอน-ลี่ วอ-เด้อร์ วาย ดู ยู เทิร์น อิท ออฟ", "acceptedAnswers": ["water is a resource", "it's an important resource", "we shouldn't waste a resource"]},
@@ -9863,7 +9863,7 @@
       "searchQuery": "clean water drop hands",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["nature", "look-alike-water"]
+      "tags": ["nature", "look-alike-water", "look-alike-sink", "look-alike-wash", "look-alike-splash"]
     },
     {
       "id": "generator",
@@ -9872,7 +9872,7 @@
       "thaiMeaning": "เครื่องปั่นไฟ",
       "thaiPhonetic": "เจน-เนอ-เร-เท่อร์",
       "ipa": "/ˈdʒenəreɪtər/",
-      "exampleSentence": {"en": "The hospital has a generator for emergencies.", "th": "โรงพยาบาลมีเครื่องปั่นไฟไว้ใช้ยามฉุกเฉิน"},
+      "exampleSentence": {"en": "When the lights went out, we turned on the generator.", "th": "พอไฟดับ เราก็เปิดเครื่องปั่นไฟ"},
       "substitutes": [],
       "phrase": {"en": "The lights went out, so we started the generator.", "th": "ไฟดับ เราเลยเปิดเครื่องปั่นไฟ", "thaiPhonetic": "เดอะ-ไลท์ส-เว็นท์-เอาท์-โซ-วี-สตาร์-ทิด-เดอะ-เจน-เนอ-เร-เท่อร์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "The whole street is dark! How do you have light?", "th": "มืดทั้งถนนเลย คุณมีไฟได้ยังไงคะ", "thaiPhonetic": "เดอะ โฮล สตรีท อิซ ดาร์ค ฮาว ดู ยู แฮฟ ไลท์", "acceptedAnswers": ["we have a generator", "we turned on the generator", "our generator is running"]},
@@ -9881,7 +9881,7 @@
       "searchQuery": "portable power generator",
       "stage": 7,
       "lesson": "068-where-power-comes-from",
-      "tags": ["tools", "look-alike-plug"]
+      "tags": ["tools", "look-alike-plug", "look-alike-generator-box"]
     },
     {
       "id": "renewable",
@@ -9908,7 +9908,7 @@
       "thaiMeaning": "เป็นมิตรต่อสิ่งแวดล้อม",
       "thaiPhonetic": "อี-โค-เฟรนด์-ลี่",
       "ipa": "/ˌiːkoʊ ˈfrendli/",
-      "exampleSentence": {"en": "The hotel is eco-friendly and grows its own vegetables.", "th": "โรงแรมนี้เป็นมิตรต่อสิ่งแวดล้อมและปลูกผักเอง"},
+      "exampleSentence": {"en": "I use an eco-friendly toothbrush made of bamboo.", "th": "ฉันใช้แปรงสีฟันไม้ไผ่ที่เป็นมิตรต่อสิ่งแวดล้อม"},
       "substitutes": ["green"],
       "phrase": {"en": "I bought a bamboo toothbrush because it's eco-friendly.", "th": "ฉันซื้อแปรงสีฟันไม้ไผ่เพราะเป็นมิตรต่อสิ่งแวดล้อม", "thaiPhonetic": "ไอ-บอท-อะ-แบม-บู-ทูธ-บรัช-บี-คอส-อิทส์-อี-โค-เฟรนด์-ลี่"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why is your toothbrush made of wood?", "th": "ทำไมแปรงสีฟันเธอทำจากไม้", "thaiPhonetic": "วาย อิซ ยัวร์ ทูธ-บรัช เมด อัฟ วูด", "acceptedAnswers": ["it's eco-friendly", "because it is eco-friendly", "i like eco-friendly things"]},
@@ -9917,7 +9917,7 @@
       "searchQuery": "bamboo toothbrush eco friendly",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["describing", "look-alike-leaf", "fill-clash-green-item"]
+      "tags": ["describing", "look-alike-leaf", "fill-clash-green-item", "look-alike-teeth", "look-alike-bath-stick", "look-alike-green-kit"]
     },
     {
       "id": "reusable",
@@ -9926,7 +9926,7 @@
       "thaiMeaning": "ใช้ซ้ำได้",
       "thaiPhonetic": "รี-ยู-ซะ-เบิ้ล",
       "ipa": "/ˌriːˈjuːzəbəl/",
-      "exampleSentence": {"en": "You can wash this reusable cup and drink from it again.", "th": "แก้วใช้ซ้ำได้ใบนี้ล้างแล้วเอามาดื่มได้อีก"},
+      "exampleSentence": {"en": "I always carry a reusable bag and bottle.", "th": "ฉันพกถุงกับขวดแบบใช้ซ้ำได้เสมอ"},
       "substitutes": [],
       "phrase": {"en": "I always carry a reusable bottle in my bag.", "th": "ฉันพกขวดน้ำแบบใช้ซ้ำในกระเป๋าเสมอ", "thaiPhonetic": "ไอ-ออล-เวย์ส-แค-รี่-อะ-รี-ยู-ซะ-เบิ้ล-บา-เดิ้ล-อิน-มาย-แบ็ก"},
       "rolePlay": {"characterId": "barista-chloe", "en": "Do you need a plastic cup for your drink?", "th": "รับแก้วพลาสติกไหมคะ", "thaiPhonetic": "ดู ยู นีด อะ แพลส-ทิค คัพ ฟอร์ ยัวร์ ดริงค์", "acceptedAnswers": ["no, i have a reusable cup", "no, my cup is reusable", "i brought my reusable bottle"]},
@@ -9935,7 +9935,7 @@
       "searchQuery": "reusable water bottle",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["describing", "look-alike-bottle", "fill-clash-green-item"]
+      "tags": ["describing", "look-alike-bottle", "fill-clash-green-item", "look-alike-bag", "look-alike-green-kit"]
     },
     {
       "id": "single-use",
@@ -9944,7 +9944,7 @@
       "thaiMeaning": "ใช้ครั้งเดียวทิ้ง",
       "thaiPhonetic": "ซิง-เกิ้ล-ยูส",
       "ipa": "/ˌsɪŋɡəl ˈjuːs/",
-      "exampleSentence": {"en": "The cafe stopped giving out single-use straws.", "th": "ร้านกาแฟเลิกแจกหลอดแบบใช้ครั้งเดียวทิ้ง"},
+      "exampleSentence": {"en": "These drinks come in single-use plastic cups.", "th": "เครื่องดื่มพวกนี้ใส่มาในแก้วพลาสติกแบบใช้ครั้งเดียวทิ้ง"},
       "substitutes": [],
       "phrase": {"en": "No, thanks. I don't use single-use bags.", "th": "ไม่เป็นไร ฉันไม่ใช้ถุงแบบใช้ครั้งเดียวทิ้ง", "thaiPhonetic": "โน-แธงค์ส-ไอ-โดนท์-ยูส-ซิง-เกิ้ล-ยูส-แบ็กส์"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Would you like a plastic bag?", "th": "รับถุงพลาสติกไหมครับ", "thaiPhonetic": "วูด ยู ไลค์ อะ แพลส-ทิค แบ็ก", "acceptedAnswers": ["no, i don't like single-use bags", "no more single-use plastic", "i don't want single-use plastic"]},
@@ -9953,7 +9953,7 @@
       "searchQuery": "single use plastic bags",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["describing", "look-alike-bag", "fill-clash-green-item"]
+      "tags": ["describing", "look-alike-bag", "fill-clash-green-item", "look-alike-drink", "look-alike-juice", "look-alike-plastic-cups"]
     },
     {
       "id": "public-transportation",
@@ -9962,7 +9962,7 @@
       "thaiMeaning": "ขนส่งสาธารณะ",
       "thaiPhonetic": "พับ-ลิค-แทรนส-เพอร์-เต-ชั่น",
       "ipa": "/ˌpʌblɪk ˌtrænspərˈteɪʃən/",
-      "exampleSentence": {"en": "Buses and trains are public transportation.", "th": "รถเมล์กับรถไฟเป็นขนส่งสาธารณะ"},
+      "exampleSentence": {"en": "I take public transportation to work every day.", "th": "ฉันนั่งขนส่งสาธารณะไปทำงานทุกวัน"},
       "substitutes": [],
       "phrase": {"en": "We take public transportation instead of driving.", "th": "เราใช้ขนส่งสาธารณะแทนการขับรถ", "thaiPhonetic": "วี-เทค-พับ-ลิค-แทรนส-เพอร์-เต-ชั่น-อิน-สเต็ด-อัฟ-ไดร-วิ่ง"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Did you come here by car today?", "th": "วันนี้มารถยนต์หรือเปล่าคะ", "thaiPhonetic": "ดิด ยู คัม เฮียร์ บาย คาร์ ทู-เดย์", "acceptedAnswers": ["no, by public transportation", "i used public transportation", "no, public transportation is cheaper"]},
@@ -9971,7 +9971,7 @@
       "searchQuery": "people on city subway",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["vehicles", "look-alike-train"]
+      "tags": ["vehicles", "look-alike-train", "look-alike-on-bus", "look-alike-seats"]
     },
     {
       "id": "carpool",
@@ -9980,7 +9980,7 @@
       "thaiMeaning": "นั่งรถไปด้วยกัน (ทางเดียวกัน)",
       "thaiPhonetic": "คาร์-พูล",
       "ipa": "/ˈkɑːrpuːl/",
-      "exampleSentence": {"en": "Four teachers carpool to school every day.", "th": "ครูสี่คนนั่งรถไปโรงเรียนด้วยกันทุกวัน"},
+      "exampleSentence": {"en": "We carpool with our neighbor to save gas.", "th": "เรานั่งรถไปด้วยกันกับเพื่อนบ้านเพื่อประหยัดน้ำมัน"},
       "substitutes": [],
       "phrase": {"en": "Let's carpool because we live on the same street.", "th": "นั่งรถไปด้วยกันเถอะ เพราะเราอยู่ถนนเดียวกัน", "thaiPhonetic": "เล็ทส์-คาร์-พูล-บี-คอส-วี-ลิฟ-อาน-เดอะ-เซม-สตรีท"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "I drive to work alone every day!", "th": "ผมขับรถไปทำงานคนเดียวทุกวันเลย", "thaiPhonetic": "ไอ ไดรฟ์ ทู เวิร์ค อะ-โลน เอฟ-วรี เดย์", "acceptedAnswers": ["do you want to carpool", "we could carpool", "why don't we carpool"]},
@@ -9989,7 +9989,7 @@
       "searchQuery": "friends sharing car ride",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["actions", "look-alike-in-car"]
+      "tags": ["actions", "look-alike-in-car", "look-alike-family-group", "look-alike-car", "look-alike-drive"]
     },
     {
       "id": "unplug",
@@ -9998,7 +9998,7 @@
       "thaiMeaning": "ถอดปลั๊ก",
       "thaiPhonetic": "อัน-ปลั๊ก",
       "ipa": "/ˌʌnˈplʌɡ/",
-      "exampleSentence": {"en": "Mom told me to unplug the iron.", "th": "แม่บอกให้ฉันถอดปลั๊กเตารีด"},
+      "exampleSentence": {"en": "Please unplug the lamp before you go out.", "th": "ช่วยถอดปลั๊กโคมไฟก่อนออกไปข้างนอกด้วย"},
       "substitutes": [],
       "phrase": {"en": "Did you unplug the TV before we left?", "th": "ก่อนเราออกมา เธอถอดปลั๊กทีวีหรือยัง", "thaiPhonetic": "ดิด-ยู-อัน-ปลั๊ก-เดอะ-ที-วี-บิ-ฟอร์-วี-เล็ฟท์"},
       "rolePlay": {"characterId": "mom-emma", "en": "OK, everyone is in the car. Let's go!", "th": "โอเค ทุกคนขึ้นรถแล้ว ไปกันเลย", "thaiPhonetic": "โอ-เค เอฟ-วรี-วัน อิซ อิน เดอะ คาร์ เล็ทส์ โก", "acceptedAnswers": ["wait, i didn't unplug the tv", "did you unplug everything", "i forgot to unplug my computer"]},
@@ -10016,7 +10016,7 @@
       "thaiMeaning": "โยนทิ้ง",
       "thaiPhonetic": "โธรว์-อะ-เวย์",
       "ipa": "/θroʊ əˈweɪ/",
-      "exampleSentence": {"en": "Don't throw away that box. I can use it.", "th": "อย่าทิ้งกล่องนั้น ฉันยังใช้ได้"},
+      "exampleSentence": {"en": "Don't throw away paper. You can recycle it.", "th": "อย่าทิ้งกระดาษนะ เอาไปรีไซเคิลได้"},
       "substitutes": [],
       "phrase": {"en": "Don't throw away those jars. We can use them again.", "th": "อย่าทิ้งขวดโหลพวกนั้น เราใช้ซ้ำได้", "thaiPhonetic": "โดนท์-โธรว์-อะ-เวย์-โดส-จาร์ส-วี-แคน-ยูส-เด็ม-อะ-เกน"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Should I put these old jars in the trash?", "th": "ยายทิ้งขวดโหลเก่าพวกนี้เลยดีไหม", "thaiPhonetic": "ชูด ไอ พุท ดีส โอลด์ จาร์ส อิน เดอะ แทรช", "acceptedAnswers": ["no, don't throw away the jars", "we shouldn't throw away good jars", "please don't throw away glass"]},
@@ -10034,7 +10034,7 @@
       "thaiMeaning": "ขยะอาหาร / อาหารเหลือทิ้ง",
       "thaiPhonetic": "ฟูด-เวสท์",
       "ipa": "/ˈfuːd weɪst/",
-      "exampleSentence": {"en": "The restaurant turns its food waste into plant food.", "th": "ร้านอาหารเปลี่ยนเศษอาหารเป็นปุ๋ย"},
+      "exampleSentence": {"en": "We turn our food waste into plant food.", "th": "เราเอาขยะอาหารไปทำเป็นปุ๋ยต้นไม้"},
       "substitutes": [],
       "phrase": {"en": "Take only what you can eat to stop food waste.", "th": "ตักแค่พอกินเพื่อไม่ให้มีอาหารเหลือทิ้ง", "thaiPhonetic": "เทค-โอน-ลี่-วัท-ยู-แคน-อีท-ทู-สตาพ-ฟูด-เวสท์"},
       "rolePlay": {"characterId": "brother-max", "en": "It's all free! Can I take ten pieces of chicken?", "th": "ฟรีหมดเลย ฉันตักไก่สิบชิ้นได้ไหม", "thaiPhonetic": "อิทส์ ออล ฟรี แคน ไอ เทค เท็น พี-เซส อัฟ ชิก-เค่น", "acceptedAnswers": ["no, think about food waste", "that is a lot of food waste", "food waste is bad, take two"]},
@@ -10043,7 +10043,7 @@
       "searchQuery": "food waste leftover plate",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["food", "look-alike-trash"]
+      "tags": ["food", "look-alike-trash", "look-alike-peel", "look-alike-compost-pile", "look-alike-orange", "look-alike-lemon"]
     },
     {
       "id": "litter",
@@ -10052,7 +10052,7 @@
       "thaiMeaning": "ทิ้งขยะเรี่ยราด",
       "thaiPhonetic": "ลิท-เท่อร์",
       "ipa": "/ˈlɪtər/",
-      "exampleSentence": {"en": "People who litter must pay two thousand baht.", "th": "คนที่ทิ้งขยะเรี่ยราดต้องจ่ายสองพันบาท"},
+      "exampleSentence": {"en": "Please don't litter in the park.", "th": "กรุณาอย่าทิ้งขยะเรี่ยราดในสวน"},
       "substitutes": [],
       "phrase": {"en": "Please don't litter. There's a trash can over there.", "th": "อย่าทิ้งขยะเรี่ยราด มีถังขยะอยู่ตรงโน้น", "thaiPhonetic": "พลีส-โดนท์-ลิท-เท่อร์-แดร์ส-อะ-แทรช-แคน-โอ-เว่อร์-แดร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "I'll just leave my can on the grass!", "th": "ฉันวางกระป๋องไว้บนหญ้านี่แหละ", "thaiPhonetic": "ไอล์ จัสท์ ลีฟ มาย แคน อาน เดอะ แกรส", "acceptedAnswers": ["hey, don't litter", "you shouldn't litter", "it's not nice to litter"]},
@@ -10070,7 +10070,7 @@
       "thaiMeaning": "ทำหน้าที่ในส่วนของฉัน",
       "thaiPhonetic": "ดู-มาย-พาร์ท",
       "ipa": "/ˌduː maɪ ˈpɑːrt/",
-      "exampleSentence": {"en": "I do my part by turning off the lights.", "th": "ฉันช่วยในส่วนของฉันด้วยการปิดไฟ"},
+      "exampleSentence": {"en": "I do my part by taking out the recycling.", "th": "ฉันช่วยในส่วนของฉันด้วยการเอาขยะรีไซเคิลไปทิ้ง"},
       "substitutes": [],
       "phrase": {"en": "I can't save the world, but I can do my part.", "th": "ฉันกู้โลกไม่ได้ แต่ฉันทำในส่วนของฉันได้", "thaiPhonetic": "ไอ-แคนท์-เซฟ-เดอะ-เวิร์ลด์-บัท-ไอ-แคน-ดู-มาย-พาร์ท"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Can one person really save the planet?", "th": "คนคนเดียวกู้โลกได้จริงเหรอหลาน", "thaiPhonetic": "แคน วัน เพอร์-เซิ่น เรีย-ลี่ เซฟ เดอะ แพลน-เน็ท", "acceptedAnswers": ["no, but i do my part", "i want to do my part", "maybe not, but i'll do my part"]},
@@ -10079,7 +10079,7 @@
       "searchQuery": "volunteer planting tree",
       "stage": 7,
       "lesson": "069-living-green",
-      "tags": ["actions", "look-alike-give-help"]
+      "tags": ["actions", "look-alike-give-help", "look-alike-trash", "look-alike-pushing"]
     },
     {
       "id": "laboratory",
@@ -11249,7 +11249,7 @@
       "searchQuery": "asteroid heading to earth",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["science", "look-alike-rock", "fill-clash-space-rock"]
+      "tags": ["science", "look-alike-rock", "fill-clash-space-rock", "look-alike-meteor-hit"]
     },
     {
       "id": "meteorite",
@@ -11267,7 +11267,7 @@
       "searchQuery": "meteorite rock museum",
       "stage": 7,
       "lesson": "078-secrets-of-the-universe",
-      "tags": ["science", "look-alike-rock", "fill-clash-space-rock"]
+      "tags": ["science", "look-alike-rock", "fill-clash-space-rock", "look-alike-meteor-hit"]
     },
     {
       "id": "rover",
@@ -11915,7 +11915,7 @@
       "searchQuery": "soldier uniform",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["jobs", "look-alike-gate-guard", "fill-clash-fighter"]
+      "tags": ["jobs", "look-alike-gate-guard", "fill-clash-fighter", "look-alike-camo"]
     },
     {
       "id": "battle",

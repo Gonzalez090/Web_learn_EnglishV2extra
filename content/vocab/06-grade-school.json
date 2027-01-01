@@ -2349,7 +2349,7 @@
       "audioRolePlay": "audio/roleplay/commute.mp3",
       "stage": 6,
       "lesson": "012-getting-around",
-      "tags": ["vehicles", "look-alike-train"]
+      "tags": ["vehicles", "look-alike-train", "look-alike-on-bus"]
     },
     {
       "id": "express-train",
@@ -2874,7 +2874,7 @@
       "audioRolePlay": "audio/roleplay/construction-site.mp3",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-hard-hat"]
+      "tags": ["places", "look-alike-hard-hat", "look-alike-building-machine"]
     },
     {
       "id": "office-building",
@@ -11249,7 +11249,7 @@
       "audioRolePlay": "audio/roleplay/paramedic.mp3",
       "stage": 6,
       "lesson": "056-calling-for-help",
-      "tags": ["jobs", "look-alike-emergency", "look-alike-ambulance", "look-alike-accident"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-ambulance", "look-alike-accident", "look-alike-ambulance-car"]
     },
     {
       "id": "fire-alarm",

@@ -551,7 +551,7 @@
       "audioPhraseSlow": "audio/phrases/slow/globe.mp3",
       "stage": 4,
       "lesson": "003-science-corner",
-      "tags": ["science", "look-alike-globe"]
+      "tags": ["science", "look-alike-globe", "look-alike-glass-ball"]
     },
     {
       "id": "hen",
@@ -1055,7 +1055,7 @@
       "audioPhraseSlow": "audio/phrases/slow/otter.mp3",
       "stage": 4,
       "lesson": "006-sports-day",
-      "tags": ["animals", "look-alike-swim"]
+      "tags": ["animals", "look-alike-swim", "look-alike-small-rodent"]
     },
     {
       "id": "paddle",
@@ -3743,7 +3743,7 @@
       "audioPhraseSlow": "audio/phrases/slow/bend.mp3",
       "stage": 4,
       "lesson": "019-healthy-habits",
-      "tags": ["self-care", "look-alike-bend"]
+      "tags": ["self-care", "look-alike-bend", "look-alike-bend-down"]
     },
     {
       "id": "flex",
@@ -3959,7 +3959,7 @@
       "audioPhraseSlow": "audio/phrases/slow/log.mp3",
       "stage": 4,
       "lesson": "021-forest-friends",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-forest-floor"]
     },
     {
       "id": "rock",
@@ -4007,7 +4007,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chipmunk.mp3",
       "stage": 4,
       "lesson": "021-forest-friends",
-      "tags": ["animals", "look-alike-mouse"]
+      "tags": ["animals", "look-alike-mouse", "look-alike-small-rodent"]
     },
     {
       "id": "skunk",
@@ -4199,7 +4199,7 @@
       "audioPhraseSlow": "audio/phrases/slow/flock.mp3",
       "stage": 4,
       "lesson": "022-on-safari",
-      "tags": ["animals", "look-alike-bird", "look-alike-south"]
+      "tags": ["animals", "look-alike-bird", "look-alike-south", "look-alike-migrate-flock"]
     },
     {
       "id": "cub",
@@ -4751,7 +4751,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cuddle.mp3",
       "stage": 4,
       "lesson": "024-animal-park",
-      "tags": ["animals", "look-alike-dog", "look-alike-affection"]
+      "tags": ["animals", "look-alike-dog", "look-alike-affection", "look-alike-puppy-hug"]
     },
     {
       "id": "duckling",
@@ -5135,7 +5135,7 @@
       "audioPhraseSlow": "audio/phrases/slow/branch.mp3",
       "stage": 4,
       "lesson": "027-by-the-river",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-stick-wood"]
     },
     {
       "id": "perch",
@@ -5471,7 +5471,7 @@
       "audioPhraseSlow": "audio/phrases/slow/marsh.mp3",
       "stage": 4,
       "lesson": "028-boats-and-docks",
-      "tags": ["nature", "look-alike-river", "look-alike-pond", "look-alike-sunset"]
+      "tags": ["nature", "look-alike-river", "look-alike-pond", "look-alike-sunset", "look-alike-marsh-reeds"]
     },
     {
       "id": "crash",
@@ -6263,7 +6263,7 @@
       "audioPhraseSlow": "audio/phrases/slow/twig.mp3",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["nature", "look-alike-tree", "look-alike-stick"]
+      "tags": ["nature", "look-alike-tree", "look-alike-stick", "look-alike-stick-wood"]
     },
     {
       "id": "stick",
@@ -6287,7 +6287,7 @@
       "audioPhraseSlow": "audio/phrases/slow/stick.mp3",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["nature", "look-alike-dog", "look-alike-stick"]
+      "tags": ["nature", "look-alike-dog", "look-alike-stick", "look-alike-stick-wood"]
     },
     {
       "id": "stump",
@@ -6311,7 +6311,7 @@
       "audioPhraseSlow": "audio/phrases/slow/stump.mp3",
       "stage": 4,
       "lesson": "033-under-the-trees",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-forest-floor"]
     },
     {
       "id": "plank",
@@ -6647,7 +6647,7 @@
       "audioPhraseSlow": "audio/phrases/slow/slippery.mp3",
       "stage": 4,
       "lesson": "034-garden-weather",
-      "tags": ["weather", "look-alike-car", "look-alike-stop", "look-alike-road-sign"]
+      "tags": ["weather", "look-alike-car", "look-alike-stop", "look-alike-road-sign", "look-alike-fall-down"]
     },
     {
       "id": "brook",
@@ -7295,7 +7295,7 @@
       "audioPhraseSlow": "audio/phrases/slow/stove.mp3",
       "stage": 4,
       "lesson": "038-in-the-castle",
-      "tags": ["kitchen", "look-alike-oven", "look-alike-pot-pan"]
+      "tags": ["kitchen", "look-alike-oven", "look-alike-pot-pan", "look-alike-stove-fire"]
     },
     {
       "id": "rope",
@@ -7367,7 +7367,7 @@
       "audioPhraseSlow": "audio/phrases/slow/hole.mp3",
       "stage": 4,
       "lesson": "038-in-the-castle",
-      "tags": ["nature", "look-alike-manhole"]
+      "tags": ["nature", "look-alike-manhole", "look-alike-ground-hole"]
     },
     {
       "id": "mole",
@@ -7391,7 +7391,7 @@
       "audioPhraseSlow": "audio/phrases/slow/mole.mp3",
       "stage": 4,
       "lesson": "038-in-the-castle",
-      "tags": ["animals", "look-alike-mouse"]
+      "tags": ["animals", "look-alike-mouse", "look-alike-small-rodent"]
     },
     {
       "id": "doze",
@@ -8471,7 +8471,7 @@
       "audioPhraseSlow": "audio/phrases/slow/reef.mp3",
       "stage": 4,
       "lesson": "044-sea-and-shore",
-      "tags": ["sea", "look-alike-fish"]
+      "tags": ["sea", "look-alike-fish", "look-alike-reef-scene"]
     },
     {
       "id": "seaweed",
@@ -8831,7 +8831,7 @@
       "audioPhraseSlow": "audio/phrases/slow/gray.mp3",
       "stage": 4,
       "lesson": "046-city-streets",
-      "tags": ["colors", "look-alike-rain", "look-alike-sky"]
+      "tags": ["colors", "look-alike-rain", "look-alike-sky", "look-alike-foggy-scene"]
     },
     {
       "id": "railway",
@@ -12575,7 +12575,7 @@
       "audioPhraseSlow": "audio/phrases/slow/lotus.mp3",
       "stage": 4,
       "lesson": "066-festival-lights",
-      "tags": ["garden", "look-alike-flower"]
+      "tags": ["garden", "look-alike-flower", "look-alike-lotus-pond"]
     },
     {
       "id": "parade",
@@ -12815,7 +12815,7 @@
       "audioPhraseSlow": "audio/phrases/slow/chimney.mp3",
       "stage": 4,
       "lesson": "067-holiday-time",
-      "tags": ["house", "look-alike-house-outside", "look-alike-fire"]
+      "tags": ["house", "look-alike-house-outside", "look-alike-fire", "look-alike-smoke-cloud"]
     },
     {
       "id": "angel",
@@ -15335,7 +15335,7 @@
       "audioPhraseSlow": "audio/phrases/slow/volunteer.mp3",
       "stage": 4,
       "lesson": "079-ready-for-grade-one",
-      "tags": ["school", "look-alike-raise-hand", "look-alike-school", "look-alike-donation-hall"]
+      "tags": ["school", "look-alike-raise-hand", "look-alike-school", "look-alike-donation-hall", "look-alike-plant-together"]
     },
     {
       "id": "follow",

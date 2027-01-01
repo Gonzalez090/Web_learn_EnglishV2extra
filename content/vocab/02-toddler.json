@@ -239,7 +239,7 @@
       "audioSentenceSlow": "audio/sentences/slow/monkey.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals", "look-alike-monkey"]
+      "tags": ["animals", "look-alike-monkey", "look-alike-ape"]
     },
     {
       "id": "elephant",
@@ -339,7 +339,7 @@
       "audioSentenceSlow": "audio/sentences/slow/mouse.mp3",
       "stage": 2,
       "lesson": "002-more-animals",
-      "tags": ["animals", "look-alike-mouse"]
+      "tags": ["animals", "look-alike-mouse", "look-alike-small-rodent"]
     },
     {
       "id": "tiger",
@@ -1279,7 +1279,7 @@
       "audioSentenceSlow": "audio/sentences/slow/push.mp3",
       "stage": 2,
       "lesson": "008-action-words",
-      "tags": ["actions"]
+      "tags": ["actions", "look-alike-pushing"]
     },
     {
       "id": "pull",
@@ -2013,7 +2013,7 @@
       "audioPhraseSlow": "audio/phrases/slow/clean.mp3",
       "stage": 2,
       "lesson": "012-all-gone",
-      "tags": ["cleanup", "look-alike-clean-dirty"]
+      "tags": ["cleanup", "look-alike-clean-dirty", "look-alike-wash"]
     },
     {
       "id": "dirty",
@@ -2243,7 +2243,7 @@
       "audioPhraseSlow": "audio/phrases/slow/hairbrush.mp3",
       "stage": 2,
       "lesson": "013-my-things",
-      "tags": ["my-things", "look-alike-hair-tools"]
+      "tags": ["my-things", "look-alike-hair-tools", "look-alike-green-kit"]
     },
     {
       "id": "lunchbox",
@@ -3807,7 +3807,7 @@
       "audioPhraseSlow": "audio/phrases/slow/dinosaur.mp3",
       "stage": 2,
       "lesson": "022-i-want",
-      "tags": ["toys", "look-alike-dinosaur"]
+      "tags": ["toys", "look-alike-dinosaur", "look-alike-open-jaws"]
     },
     {
       "id": "scooter",
@@ -4980,7 +4980,7 @@
       "audioPhraseSlow": "audio/phrases/slow/fork.mp3",
       "stage": 2,
       "lesson": "028-in-the-kitchen",
-      "tags": ["kitchen", "look-alike-cutlery"]
+      "tags": ["kitchen", "look-alike-cutlery", "look-alike-green-kit"]
     },
     {
       "id": "knife",
@@ -5785,7 +5785,7 @@
       "audioPhraseSlow": "audio/phrases/slow/cloud.mp3",
       "stage": 2,
       "lesson": "033-weather",
-      "tags": ["weather", "look-alike-sky"]
+      "tags": ["weather", "look-alike-sky", "look-alike-smoke-cloud"]
     },
     {
       "id": "rainbow",

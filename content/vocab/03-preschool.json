@@ -1524,7 +1524,7 @@
       "audioRolePlay": "audio/roleplay/straw.mp3",
       "stage": 3,
       "lesson": "009-snack-time",
-      "tags": ["snacks", "look-alike-drink"]
+      "tags": ["snacks", "look-alike-drink", "look-alike-plastic-cups"]
     },
     {
       "id": "pass",
@@ -3099,7 +3099,7 @@
       "audioRolePlay": "audio/roleplay/rinse.mp3",
       "stage": 3,
       "lesson": "019-at-the-dentist",
-      "tags": ["dentist", "look-alike-teeth"]
+      "tags": ["dentist", "look-alike-teeth", "look-alike-wash"]
     },
     {
       "id": "cavity",
@@ -3549,7 +3549,7 @@
       "audioRolePlay": "audio/roleplay/peel.mp3",
       "stage": 3,
       "lesson": "022-cooking-together",
-      "tags": ["kitchen", "look-alike-banana"]
+      "tags": ["kitchen", "look-alike-banana", "look-alike-peel"]
     },
     {
       "id": "taste",
@@ -4174,7 +4174,7 @@
       "audioRolePlay": "audio/roleplay/roof.mp3",
       "stage": 3,
       "lesson": "026-rooms-of-the-house",
-      "tags": ["house", "look-alike-house-outside"]
+      "tags": ["house", "look-alike-house-outside", "look-alike-solar-roof"]
     },
     {
       "id": "floor",
@@ -4599,7 +4599,7 @@
       "audioRolePlay": "audio/roleplay/scrub.mp3",
       "stage": 3,
       "lesson": "028-bath-time",
-      "tags": ["bath", "look-alike-bath", "look-alike-hair-tools", "look-alike-hand"]
+      "tags": ["bath", "look-alike-bath", "look-alike-hair-tools", "look-alike-hand", "look-alike-wash"]
     },
     {
       "id": "tidy-up",
@@ -5099,7 +5099,7 @@
       "audioRolePlay": "audio/roleplay/crocodile.mp3",
       "stage": 3,
       "lesson": "032-zoo-animals",
-      "tags": ["animals", "look-alike-reptile"]
+      "tags": ["animals", "look-alike-reptile", "look-alike-open-jaws"]
     },
     {
       "id": "snake",
@@ -5149,7 +5149,7 @@
       "audioRolePlay": "audio/roleplay/gorilla.mp3",
       "stage": 3,
       "lesson": "032-zoo-animals",
-      "tags": ["animals", "look-alike-monkey"]
+      "tags": ["animals", "look-alike-monkey", "look-alike-ape"]
     },
     {
       "id": "panda",
@@ -5174,7 +5174,7 @@
       "audioRolePlay": "audio/roleplay/panda.mp3",
       "stage": 3,
       "lesson": "032-zoo-animals",
-      "tags": ["animals", "look-alike-bear"]
+      "tags": ["animals", "look-alike-bear", "look-alike-panda-bamboo"]
     },
     {
       "id": "peacock",
@@ -5224,7 +5224,7 @@
       "audioRolePlay": "audio/roleplay/pet.mp3",
       "stage": 3,
       "lesson": "033-pets",
-      "tags": ["pets", "look-alike-rabbit", "look-alike-pet-shop"]
+      "tags": ["pets", "look-alike-rabbit", "look-alike-pet-shop", "look-alike-puppy-hug"]
     },
     {
       "id": "puppy",
@@ -5249,7 +5249,7 @@
       "audioRolePlay": "audio/roleplay/puppy.mp3",
       "stage": 3,
       "lesson": "033-pets",
-      "tags": ["pets", "look-alike-dog", "look-alike-pet-shop"]
+      "tags": ["pets", "look-alike-dog", "look-alike-pet-shop", "look-alike-puppy-hug"]
     },
     {
       "id": "kitten",
@@ -5299,7 +5299,7 @@
       "audioRolePlay": "audio/roleplay/hamster.mp3",
       "stage": 3,
       "lesson": "033-pets",
-      "tags": ["pets", "look-alike-mouse"]
+      "tags": ["pets", "look-alike-mouse", "look-alike-small-rodent"]
     },
     {
       "id": "parrot",
@@ -5399,7 +5399,7 @@
       "audioRolePlay": "audio/roleplay/cage.mp3",
       "stage": 3,
       "lesson": "033-pets",
-      "tags": ["pets", "look-alike-bird", "look-alike-pet-shop"]
+      "tags": ["pets", "look-alike-bird", "look-alike-pet-shop", "look-alike-cage-bars"]
     },
     {
       "id": "ant",
@@ -5549,7 +5549,7 @@
       "audioRolePlay": "audio/roleplay/squirrel.mp3",
       "stage": 3,
       "lesson": "034-bugs-and-small-animals",
-      "tags": ["bugs", "look-alike-tree", "look-alike-mouse"]
+      "tags": ["bugs", "look-alike-tree", "look-alike-mouse", "look-alike-small-rodent"]
     },
     {
       "id": "lizard",
@@ -6374,7 +6374,7 @@
       "audioRolePlay": "audio/roleplay/bat.mp3",
       "stage": 3,
       "lesson": "039-the-sky-at-night",
-      "tags": ["sky"]
+      "tags": ["sky", "look-alike-bat-animal"]
     },
     {
       "id": "firefly",
@@ -6499,7 +6499,7 @@
       "audioRolePlay": "audio/roleplay/cloudy.mp3",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather", "look-alike-sky", "look-alike-grass"]
+      "tags": ["weather", "look-alike-sky", "look-alike-grass", "look-alike-storm-field"]
     },
     {
       "id": "windy",
@@ -6549,7 +6549,7 @@
       "audioRolePlay": "audio/roleplay/foggy.mp3",
       "stage": 3,
       "lesson": "041-sunny-and-rainy",
-      "tags": ["weather", "look-alike-tree"]
+      "tags": ["weather", "look-alike-tree", "look-alike-foggy-scene"]
     },
     {
       "id": "lightning",
@@ -7674,7 +7674,7 @@
       "audioRolePlay": "audio/roleplay/knock-down.mp3",
       "stage": 3,
       "lesson": "048-building-and-making",
-      "tags": ["toys", "look-alike-block"]
+      "tags": ["toys", "look-alike-block", "look-alike-domino-line"]
     },
     {
       "id": "fort",
@@ -8874,7 +8874,7 @@
       "audioRolePlay": "audio/roleplay/ambulance.mp3",
       "stage": 3,
       "lesson": "056-vehicles-in-town",
-      "tags": ["vehicles", "look-alike-emergency", "look-alike-ambulance", "look-alike-delivery-van"]
+      "tags": ["vehicles", "look-alike-emergency", "look-alike-ambulance", "look-alike-delivery-van", "look-alike-ambulance-car"]
     },
     {
       "id": "fire-truck",
@@ -9699,7 +9699,7 @@
       "audioRolePlay": "audio/roleplay/chef.mp3",
       "stage": 3,
       "lesson": "061-community-helpers",
-      "tags": ["jobs", "look-alike-kitchen", "look-alike-fish-sauce", "look-alike-cooking"]
+      "tags": ["jobs", "look-alike-kitchen", "look-alike-fish-sauce", "look-alike-cooking", "look-alike-chef-hat"]
     },
     {
       "id": "mechanic",
@@ -10049,7 +10049,7 @@
       "audioRolePlay": "audio/roleplay/smoke.mp3",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-fire", "look-alike-cigarette"]
+      "tags": ["jobs", "look-alike-fire", "look-alike-cigarette", "look-alike-smoke-cloud", "look-alike-factory"]
     },
     {
       "id": "hose",
@@ -10124,7 +10124,7 @@
       "audioRolePlay": "audio/roleplay/rescue.mp3",
       "stage": 3,
       "lesson": "063-at-the-fire-station",
-      "tags": ["jobs", "look-alike-emergency", "look-alike-hide"]
+      "tags": ["jobs", "look-alike-emergency", "look-alike-hide", "look-alike-puppy-hug"]
     },
     {
       "id": "fire-station",
@@ -13224,7 +13224,7 @@
       "audioRolePlay": "audio/roleplay/machine.mp3",
       "stage": 3,
       "lesson": "083-how-does-it-work",
-      "tags": ["questions"]
+      "tags": ["questions", "look-alike-gears"]
     },
     {
       "id": "switch",
@@ -13774,7 +13774,7 @@
       "audioRolePlay": "audio/roleplay/smoothie.mp3",
       "stage": 3,
       "lesson": "086-at-the-cafe",
-      "tags": ["cafe", "look-alike-juice"]
+      "tags": ["cafe", "look-alike-juice", "look-alike-plastic-cups"]
     },
     {
       "id": "hot-chocolate",

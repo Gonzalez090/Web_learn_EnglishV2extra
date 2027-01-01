@@ -1149,7 +1149,7 @@
       "audioRolePlay": "audio/roleplay/toolbox.mp3",
       "stage": 5,
       "lesson": "006-helping-at-home",
-      "tags": ["home", "look-alike-tools", "look-alike-hardware-store", "look-alike-assemble"]
+      "tags": ["home", "look-alike-tools", "look-alike-hardware-store", "look-alike-assemble", "look-alike-generator-box"]
     },
     {
       "id": "screwdriver",
@@ -1974,7 +1974,7 @@
       "audioRolePlay": "audio/roleplay/dominoes.mp3",
       "stage": 5,
       "lesson": "009-rainy-day-fun",
-      "tags": ["play", "look-alike-dots"]
+      "tags": ["play", "look-alike-dots", "look-alike-domino-line"]
     },
     {
       "id": "cookie-cutter",
@@ -3049,7 +3049,7 @@
       "audioRolePlay": "audio/roleplay/tornado.mp3",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-storm"]
+      "tags": ["weather", "look-alike-storm", "look-alike-field", "look-alike-storm-field"]
     },
     {
       "id": "hurricane",
@@ -3124,7 +3124,7 @@
       "audioRolePlay": "audio/roleplay/flood.mp3",
       "stage": 5,
       "lesson": "016-weather-report",
-      "tags": ["weather", "look-alike-water", "fill-clash-bad-rain"]
+      "tags": ["weather", "look-alike-water", "fill-clash-bad-rain", "look-alike-flooded"]
     },
     {
       "id": "humid",
@@ -3324,7 +3324,7 @@
       "audioRolePlay": "audio/roleplay/coral.mp3",
       "stage": 5,
       "lesson": "017-beach-plans",
-      "tags": ["sea", "look-alike-ocean-wave"]
+      "tags": ["sea", "look-alike-ocean-wave", "look-alike-reef-scene"]
     },
     {
       "id": "sea-urchin",
@@ -4124,7 +4124,7 @@
       "audioRolePlay": "audio/roleplay/meerkat.mp3",
       "stage": 5,
       "lesson": "021-animals-of-africa",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-small-rodent"]
     },
     {
       "id": "flamingo",
@@ -4174,7 +4174,7 @@
       "audioRolePlay": "audio/roleplay/antelope.mp3",
       "stage": 5,
       "lesson": "021-animals-of-africa",
-      "tags": ["animals", "look-alike-horse", "look-alike-deer"]
+      "tags": ["animals", "look-alike-horse", "look-alike-deer", "look-alike-antlers"]
     },
     {
       "id": "camel",
@@ -4249,7 +4249,7 @@
       "audioRolePlay": "audio/roleplay/chimpanzee.mp3",
       "stage": 5,
       "lesson": "021-animals-of-africa",
-      "tags": ["animals", "look-alike-monkey"]
+      "tags": ["animals", "look-alike-monkey", "look-alike-ape"]
     },
     {
       "id": "polar-bear",
@@ -4274,7 +4274,7 @@
       "audioRolePlay": "audio/roleplay/polar-bear.mp3",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["animals", "look-alike-bear"]
+      "tags": ["animals", "look-alike-bear", "look-alike-polar"]
     },
     {
       "id": "walrus",
@@ -4349,7 +4349,7 @@
       "audioRolePlay": "audio/roleplay/reindeer.mp3",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["animals", "look-alike-deer"]
+      "tags": ["animals", "look-alike-deer", "look-alike-antlers"]
     },
     {
       "id": "moose",
@@ -4374,7 +4374,7 @@
       "audioRolePlay": "audio/roleplay/moose.mp3",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["animals", "look-alike-deer"]
+      "tags": ["animals", "look-alike-deer", "look-alike-antlers"]
     },
     {
       "id": "husky",
@@ -4499,7 +4499,7 @@
       "audioRolePlay": "audio/roleplay/beaver.mp3",
       "stage": 5,
       "lesson": "022-cold-places",
-      "tags": ["animals"]
+      "tags": ["animals", "look-alike-small-rodent"]
     },
     {
       "id": "orangutan",
@@ -4524,7 +4524,7 @@
       "audioRolePlay": "audio/roleplay/orangutan.mp3",
       "stage": 5,
       "lesson": "023-asian-animals",
-      "tags": ["animals", "look-alike-monkey"]
+      "tags": ["animals", "look-alike-monkey", "look-alike-ape"]
     },
     {
       "id": "tapir",
@@ -7724,7 +7724,7 @@
       "audioRolePlay": "audio/roleplay/south.mp3",
       "stage": 5,
       "lesson": "038-giving-directions",
-      "tags": ["location-words", "fill-clash-direction", "look-alike-north", "look-alike-south"]
+      "tags": ["location-words", "fill-clash-direction", "look-alike-north", "look-alike-south", "look-alike-migrate-flock"]
     },
     {
       "id": "west",
@@ -9149,7 +9149,7 @@
       "audioRolePlay": "audio/roleplay/archery.mp3",
       "stage": 5,
       "lesson": "046-sports-gear",
-      "tags": ["sports", "look-alike-arrow", "look-alike-target"]
+      "tags": ["sports", "look-alike-arrow", "look-alike-target", "look-alike-aiming"]
     },
     {
       "id": "dartboard",
@@ -10199,7 +10199,7 @@
       "audioRolePlay": "audio/roleplay/snow-globe.mp3",
       "stage": 5,
       "lesson": "051-my-collections",
-      "tags": ["toys"]
+      "tags": ["toys", "look-alike-glass-ball"]
     },
     {
       "id": "music-box",
@@ -11024,7 +11024,7 @@
       "audioRolePlay": "audio/roleplay/parents.mp3",
       "stage": 5,
       "lesson": "056-my-big-family",
-      "tags": ["family", "look-alike-family"]
+      "tags": ["family", "look-alike-family", "look-alike-family-group"]
     },
     {
       "id": "husband",
@@ -11374,7 +11374,7 @@
       "audioRolePlay": "audio/roleplay/gardener.mp3",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["jobs", "fill-clash-gate-job", "look-alike-watering"]
+      "tags": ["jobs", "fill-clash-gate-job", "look-alike-watering", "look-alike-plant-together"]
     },
     {
       "id": "babysitter",
@@ -11824,7 +11824,7 @@
       "audioRolePlay": "audio/roleplay/ferret.mp3",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets"]
+      "tags": ["pets", "look-alike-small-rodent"]
     },
     {
       "id": "hedgehog",
@@ -11849,7 +11849,7 @@
       "audioRolePlay": "audio/roleplay/hedgehog.mp3",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets"]
+      "tags": ["pets", "look-alike-small-rodent"]
     },
     {
       "id": "fish-tank",
@@ -11949,7 +11949,7 @@
       "audioRolePlay": "audio/roleplay/birdcage.mp3",
       "stage": 5,
       "lesson": "059-family-pets",
-      "tags": ["pets", "look-alike-bird", "fill-clash-pet-home", "look-alike-pet-shop"]
+      "tags": ["pets", "look-alike-bird", "fill-clash-pet-home", "look-alike-pet-shop", "look-alike-cage-bars"]
     },
     {
       "id": "litter-box",
@@ -12524,7 +12524,7 @@
       "audioRolePlay": "audio/roleplay/pollution.mp3",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["nature", "look-alike-city", "look-alike-factory"]
+      "tags": ["nature", "look-alike-city", "look-alike-factory", "look-alike-smoke-cloud"]
     },
     {
       "id": "plastic-straw",
@@ -12549,7 +12549,7 @@
       "audioRolePlay": "audio/roleplay/plastic-straw.mp3",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["nature", "look-alike-drink"]
+      "tags": ["nature", "look-alike-drink", "look-alike-plastic-cups"]
     },
     {
       "id": "recycling-bin",
@@ -12599,7 +12599,7 @@
       "audioRolePlay": "audio/roleplay/compost.mp3",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["garden"]
+      "tags": ["garden", "look-alike-compost-pile"]
     },
     {
       "id": "plastic-bag",
@@ -12699,7 +12699,7 @@
       "audioRolePlay": "audio/roleplay/solar-panel.mp3",
       "stage": 5,
       "lesson": "063-saving-our-planet",
-      "tags": ["science", "look-alike-sunny"]
+      "tags": ["science", "look-alike-sunny", "look-alike-solar-roof"]
     },
     {
       "id": "wind-turbine",
@@ -12799,7 +12799,7 @@
       "audioRolePlay": "audio/roleplay/wildfire.mp3",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-fire", "look-alike-firefighter"]
+      "tags": ["nature", "look-alike-fire", "look-alike-firefighter", "look-alike-forest-floor"]
     },
     {
       "id": "sand-dune",
@@ -12899,7 +12899,7 @@
       "audioRolePlay": "audio/roleplay/swamp.mp3",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-river", "fill-clash-waterside", "fill-clash-wild-forest", "look-alike-around", "look-alike-jungle-explorer"]
+      "tags": ["nature", "look-alike-river", "fill-clash-waterside", "fill-clash-wild-forest", "look-alike-around", "look-alike-jungle-explorer", "look-alike-marsh-reeds"]
     },
     {
       "id": "cactus",
@@ -12949,7 +12949,7 @@
       "audioRolePlay": "audio/roleplay/bamboo.mp3",
       "stage": 5,
       "lesson": "064-amazing-earth",
-      "tags": ["nature", "look-alike-tree"]
+      "tags": ["nature", "look-alike-tree", "look-alike-panda-bamboo"]
     },
     {
       "id": "palm-tree",
@@ -13799,7 +13799,7 @@
       "audioRolePlay": "audio/roleplay/comet.mp3",
       "stage": 5,
       "lesson": "069-space-adventure",
-      "tags": ["sky", "look-alike-star"]
+      "tags": ["sky", "look-alike-star", "look-alike-meteor-hit"]
     },
     {
       "id": "meteor",
@@ -13824,7 +13824,7 @@
       "audioRolePlay": "audio/roleplay/meteor.mp3",
       "stage": 5,
       "lesson": "069-space-adventure",
-      "tags": ["sky", "look-alike-star"]
+      "tags": ["sky", "look-alike-star", "look-alike-meteor-hit"]
     },
     {
       "id": "crater",
@@ -14349,7 +14349,7 @@
       "audioRolePlay": "audio/roleplay/community-garden.mp3",
       "stage": 5,
       "lesson": "072-helping-others",
-      "tags": ["garden", "look-alike-sprout", "fill-clash-yard", "look-alike-donation-hall"]
+      "tags": ["garden", "look-alike-sprout", "fill-clash-yard", "look-alike-donation-hall", "look-alike-plant-together"]
     },
     {
       "id": "lemonade-stand",
