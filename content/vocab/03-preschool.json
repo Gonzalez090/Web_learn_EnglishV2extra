@@ -2074,7 +2074,7 @@
       "audioRolePlay": "audio/roleplay/polite.mp3",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends", "look-alike-on-bus"]
+      "tags": ["friends", "look-alike-on-bus", "look-alike-folk-costume"]
     },
     {
       "id": "invite",
@@ -2199,7 +2199,7 @@
       "audioRolePlay": "audio/roleplay/together.mp3",
       "stage": 3,
       "lesson": "013-being-kind",
-      "tags": ["friends", "look-alike-team", "look-alike-across"]
+      "tags": ["friends", "look-alike-team", "look-alike-across", "look-alike-hands-stack"]
     },
     {
       "id": "best-friend",
@@ -3699,7 +3699,7 @@
       "audioRolePlay": "audio/roleplay/spicy.mp3",
       "stage": 3,
       "lesson": "023-tastes",
-      "tags": ["tastes", "look-alike-pepper"]
+      "tags": ["tastes", "look-alike-pepper", "look-alike-thai-dish"]
     },
     {
       "id": "bitter",
@@ -8124,7 +8124,7 @@
       "audioRolePlay": "audio/roleplay/customer.mp3",
       "stage": 3,
       "lesson": "051-at-the-store",
-      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket", "look-alike-coupon", "look-alike-discount", "look-alike-reservation", "look-alike-shopper"]
+      "tags": ["shopping", "look-alike-store", "look-alike-cart-basket", "look-alike-coupon", "look-alike-discount", "look-alike-reservation", "look-alike-shopper", "look-alike-market-aisle"]
     },
     {
       "id": "sale",
@@ -8524,7 +8524,7 @@
       "audioRolePlay": "audio/roleplay/spend.mp3",
       "stage": 3,
       "lesson": "053-at-the-toy-shop",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-wallet"]
     },
     {
       "id": "borrow",
@@ -9499,7 +9499,7 @@
       "audioRolePlay": "audio/roleplay/bank.mp3",
       "stage": 3,
       "lesson": "059-places-in-town",
-      "tags": ["places", "look-alike-money", "look-alike-police-station"]
+      "tags": ["places", "look-alike-money", "look-alike-police-station", "look-alike-vault"]
     },
     {
       "id": "museum",
@@ -15799,7 +15799,7 @@
       "audioRolePlay": "audio/roleplay/unpack.mp3",
       "stage": 3,
       "lesson": "098-helping-out",
-      "tags": ["chores", "look-alike-bag", "look-alike-bread", "look-alike-apple", "look-alike-milk"]
+      "tags": ["chores", "look-alike-bag", "look-alike-bread", "look-alike-apple", "look-alike-milk", "look-alike-box-stack"]
     },
     {
       "id": "kindergarten",

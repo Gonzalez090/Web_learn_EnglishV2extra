@@ -849,7 +849,7 @@
       "audioRolePlay": "audio/roleplay/karate.mp3",
       "stage": 5,
       "lesson": "004-after-school-clubs",
-      "tags": ["sports", "look-alike-boxers", "look-alike-mask-sport"]
+      "tags": ["sports", "look-alike-boxers", "look-alike-mask-sport", "look-alike-kimono"]
     },
     {
       "id": "badminton",
@@ -8274,7 +8274,7 @@
       "audioRolePlay": "audio/roleplay/curry.mp3",
       "stage": 5,
       "lesson": "042-thai-dishes",
-      "tags": ["food", "look-alike-soup"]
+      "tags": ["food", "look-alike-soup", "look-alike-thai-dish"]
     },
     {
       "id": "omelet",
@@ -8349,7 +8349,7 @@
       "audioRolePlay": "audio/roleplay/satay.mp3",
       "stage": 5,
       "lesson": "042-thai-dishes",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-thai-dish"]
     },
     {
       "id": "papaya-salad",
@@ -8374,7 +8374,7 @@
       "audioRolePlay": "audio/roleplay/papaya-salad.mp3",
       "stage": 5,
       "lesson": "042-thai-dishes",
-      "tags": ["food"]
+      "tags": ["food", "look-alike-thai-dish"]
     },
     {
       "id": "sticky-rice",
@@ -11499,7 +11499,7 @@
       "audioRolePlay": "audio/roleplay/package.mp3",
       "stage": 5,
       "lesson": "057-my-neighbors",
-      "tags": ["house", "look-alike-box", "look-alike-donation-hall", "look-alike-parcel"]
+      "tags": ["house", "look-alike-box", "look-alike-donation-hall", "look-alike-parcel", "look-alike-box-stack"]
     },
     {
       "id": "earrings",
@@ -11599,7 +11599,7 @@
       "audioRolePlay": "audio/roleplay/handbag.mp3",
       "stage": 5,
       "lesson": "058-whose-is-this",
-      "tags": ["clothes", "look-alike-bag"]
+      "tags": ["clothes", "look-alike-bag", "look-alike-shop"]
     },
     {
       "id": "briefcase",

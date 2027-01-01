@@ -2711,7 +2711,7 @@
       "audioPhraseSlow": "audio/phrases/slow/pad-thai.mp3",
       "stage": 4,
       "lesson": "014-family-dinner",
-      "tags": ["food", "look-alike-noodles", "look-alike-fish-sauce"]
+      "tags": ["food", "look-alike-noodles", "look-alike-fish-sauce", "look-alike-thai-dish"]
     },
     {
       "id": "cashew",
@@ -6911,7 +6911,7 @@
       "audioPhraseSlow": "audio/phrases/slow/blade.mp3",
       "stage": 4,
       "lesson": "036-once-upon-a-time",
-      "tags": ["stories", "look-alike-knife"]
+      "tags": ["stories", "look-alike-knife", "look-alike-swords"]
     },
     {
       "id": "awake",
@@ -9911,7 +9911,7 @@
       "audioPhraseSlow": "audio/phrases/slow/armor.mp3",
       "stage": 4,
       "lesson": "052-dress-up-party",
-      "tags": ["stories", "look-alike-costume"]
+      "tags": ["stories", "look-alike-costume", "look-alike-swords"]
     },
     {
       "id": "charm",
@@ -11759,7 +11759,7 @@
       "audioPhraseSlow": "audio/phrases/slow/split.mp3",
       "stage": 4,
       "lesson": "061-kitchen-science",
-      "tags": ["science", "look-alike-cookie", "look-alike-tools"]
+      "tags": ["science", "look-alike-cookie", "look-alike-tools", "look-alike-axe"]
     },
     {
       "id": "tilt",

@@ -5716,7 +5716,7 @@
       "audioPhraseSlow": "audio/phrases/slow/wallet.mp3",
       "stage": 2,
       "lesson": "032-at-the-store",
-      "tags": ["shopping", "look-alike-money"]
+      "tags": ["shopping", "look-alike-money", "look-alike-wallet"]
     },
     {
       "id": "groceries",

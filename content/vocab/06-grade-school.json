@@ -2999,7 +2999,7 @@
       "audioRolePlay": "audio/roleplay/church.mp3",
       "stage": 6,
       "lesson": "014-around-town",
-      "tags": ["places", "look-alike-building"]
+      "tags": ["places", "look-alike-building", "look-alike-church-cross"]
     },
     {
       "id": "try-on",
@@ -3624,7 +3624,7 @@
       "audioRolePlay": "audio/roleplay/afford.mp3",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["shopping", "look-alike-pants"]
+      "tags": ["shopping", "look-alike-pants", "look-alike-wallet"]
     },
     {
       "id": "vendor",
@@ -3649,7 +3649,7 @@
       "audioRolePlay": "audio/roleplay/vendor.mp3",
       "stage": 6,
       "lesson": "018-finding-a-bargain",
-      "tags": ["jobs", "look-alike-market", "look-alike-fruit"]
+      "tags": ["jobs", "look-alike-market", "look-alike-fruit", "look-alike-vendor-stall"]
     },
     {
       "id": "window-shopping",
@@ -5449,7 +5449,7 @@
       "audioRolePlay": "audio/roleplay/on-time.mp3",
       "stage": 6,
       "lesson": "027-finding-the-gate",
-      "tags": ["time", "look-alike-clock", "look-alike-suit"]
+      "tags": ["time", "look-alike-clock", "look-alike-suit", "look-alike-wristwatch"]
     },
     {
       "id": "conveyor-belt",
@@ -9399,7 +9399,7 @@
       "audioRolePlay": "audio/roleplay/housewarming.mp3",
       "stage": 6,
       "lesson": "047-would-you-like-to-come",
-      "tags": ["party", "look-alike-party", "look-alike-door"]
+      "tags": ["party", "look-alike-party", "look-alike-door", "look-alike-box-stack"]
     },
     {
       "id": "rsvp",
@@ -9874,7 +9874,7 @@
       "audioRolePlay": "audio/roleplay/punctual.mp3",
       "stage": 6,
       "lesson": "049-sorry-im-late",
-      "tags": ["describing", "look-alike-clock", "look-alike-suit", "look-alike-man-suit"]
+      "tags": ["describing", "look-alike-clock", "look-alike-suit", "look-alike-man-suit", "look-alike-wristwatch"]
     },
     {
       "id": "lose-track-of-time",
@@ -15824,7 +15824,7 @@
       "audioRolePlay": "audio/roleplay/history.mp3",
       "stage": 6,
       "lesson": "079-goodbye-grade-school",
-      "tags": ["school", "look-alike-book", "look-alike-building", "look-alike-city-sight", "look-alike-desert-dig"]
+      "tags": ["school", "look-alike-book", "look-alike-building", "look-alike-city-sight", "look-alike-desert-dig", "look-alike-ruins"]
     },
     {
       "id": "geography",

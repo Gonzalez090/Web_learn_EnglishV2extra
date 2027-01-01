@@ -5111,7 +5111,7 @@
       "searchQuery": "local market small town",
       "stage": 7,
       "lesson": "036-in-the-news",
-      "tags": ["describing", "look-alike-market"]
+      "tags": ["describing", "look-alike-market", "look-alike-vendor-stall"]
     },
     {
       "id": "international",
@@ -5579,7 +5579,7 @@
       "searchQuery": "white dove peace",
       "stage": 7,
       "lesson": "038-how-a-country-works",
-      "tags": ["feelings", "look-alike-bird"]
+      "tags": ["feelings", "look-alike-bird", "look-alike-peace-sign"]
     },
     {
       "id": "hero",
@@ -5669,7 +5669,7 @@
       "searchQuery": "family reunion hug airport",
       "stage": 7,
       "lesson": "039-good-news-stories",
-      "tags": ["family", "look-alike-affection", "look-alike-dog", "look-alike-airplane"]
+      "tags": ["family", "look-alike-affection", "look-alike-dog", "look-alike-airplane", "look-alike-soldiers"]
     },
     {
       "id": "come-true",
@@ -6263,7 +6263,7 @@
       "searchQuery": "tourist ordering food at street stall smiling",
       "stage": 7,
       "lesson": "043-getting-by-abroad",
-      "tags": ["questions", "look-alike-street-food", "look-alike-money"]
+      "tags": ["questions", "look-alike-street-food", "look-alike-money", "look-alike-wallet"]
     },
     {
       "id": "lend-a-hand",
@@ -10709,7 +10709,7 @@
       "searchQuery": "archaeologist digging site",
       "stage": 7,
       "lesson": "074-great-discoveries",
-      "tags": ["jobs", "look-alike-sand", "look-alike-desert-dig"]
+      "tags": ["jobs", "look-alike-sand", "look-alike-desert-dig", "look-alike-ruins"]
     },
     {
       "id": "penicillin",
@@ -11528,7 +11528,7 @@
       "thaiMeaning": "โบราณ",
       "thaiPhonetic": "เอน-เชิ่นท์",
       "ipa": "/ˈeɪnʃənt/",
-      "exampleSentence": {"en": "The ancient city is more than three thousand years old.", "th": "เมืองโบราณแห่งนี้เก่าแก่กว่าสามพันปี"},
+      "exampleSentence": {"en": "This ancient temple is hundreds of years old.", "th": "วัดโบราณแห่งนี้มีอายุหลายร้อยปี"},
       "substitutes": [],
       "phrase": {"en": "We visited an ancient city in Ayutthaya.", "th": "เราไปเที่ยวเมืองโบราณที่อยุธยา", "thaiPhonetic": "วี-วิซ-ซิ-ทิด-แอน-เอน-เชิ่นท์-ซิท-ตี้-อิน-อะ-ยุด-ทะ-ยา"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "What did you see on your trip?", "th": "ไปเที่ยวเห็นอะไรมาบ้าง", "thaiPhonetic": "วัท ดิด ยู ซี อาน ยัวร์ ทริป", "acceptedAnswers": ["we saw an ancient city", "lots of ancient temples", "some ancient walls"]},
@@ -11537,7 +11537,7 @@
       "searchQuery": "ayutthaya ancient temple",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["describing", "look-alike-ruins"]
+      "tags": ["describing", "look-alike-ruins", "look-alike-statue", "look-alike-thai-roof"]
     },
     {
       "id": "pharaoh",
@@ -11564,7 +11564,7 @@
       "thaiMeaning": "จักรวรรดิ",
       "thaiPhonetic": "เอม-ไพ-เออร์",
       "ipa": "/ˈempaɪər/",
-      "exampleSentence": {"en": "The Roman Empire had land in Europe, Asia, and Africa.", "th": "จักรวรรดิโรมันมีดินแดนในยุโรป เอเชีย และแอฟริกา"},
+      "exampleSentence": {"en": "The Romans built this huge place when their empire was strong.", "th": "ชาวโรมันสร้างสถานที่ใหญ่โตแห่งนี้ตอนที่จักรวรรดิของพวกเขารุ่งเรือง"},
       "substitutes": [],
       "phrase": {"en": "We are learning about the Roman Empire this week.", "th": "สัปดาห์นี้เรากำลังเรียนเรื่องจักรวรรดิโรมัน", "thaiPhonetic": "วี-อาร์-เลิร์น-นิ่ง-อะ-เบาท์-เดอะ-โร-เมิ่น-เอม-ไพ-เออร์-ดิส-วีค"},
       "rolePlay": {"characterId": "dad-tom", "en": "What are you studying in history class?", "th": "วิชาประวัติศาสตร์ลูกเรียนเรื่องอะไรอยู่", "thaiPhonetic": "วัท อาร์ ยู สตัด-ดี้-อิ้ง อิน ฮิส-ทรี่ แคลส", "acceptedAnswers": ["the roman empire", "we're studying a big empire", "all about the roman empire"]},
@@ -11573,7 +11573,7 @@
       "searchQuery": "roman empire colosseum",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["places", "look-alike-ruins", "fill-clash-big-state"]
+      "tags": ["places", "look-alike-ruins", "fill-clash-big-state", "look-alike-city-sight"]
     },
     {
       "id": "warrior",
@@ -11582,7 +11582,7 @@
       "thaiMeaning": "นักรบ",
       "thaiPhonetic": "วอ-รี-เย่อร์",
       "ipa": "/ˈwɔːriər/",
-      "exampleSentence": {"en": "The brave warrior fought with a long spear.", "th": "นักรบผู้กล้าต่อสู้ด้วยหอกยาว"},
+      "exampleSentence": {"en": "The warrior had a long beard and a heavy sword.", "th": "นักรบคนนั้นมีเครายาวและดาบหนัก"},
       "substitutes": ["fighter"],
       "phrase": {"en": "I want to be brave like a warrior.", "th": "ฉันอยากกล้าหาญเหมือนนักรบ", "thaiPhonetic": "ไอ-วานท์-ทู-บี-เบรฟ-ไลค์-อะ-วอ-รี-เย่อร์"},
       "rolePlay": {"characterId": "grandma-rose", "en": "Why do you like this old statue so much?", "th": "ทำไมชอบรูปปั้นเก่านี้จังล่ะหลาน", "thaiPhonetic": "วาย ดู ยู ไลค์ ดิส โอลด์ สแตท-ชู โซ มัช", "acceptedAnswers": ["he looks like a brave warrior", "because he was a warrior", "i love warrior stories"]},
@@ -11591,7 +11591,7 @@
       "searchQuery": "ancient warrior statue spear",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["people", "look-alike-costume", "fill-clash-old-ruler"]
+      "tags": ["people", "look-alike-costume", "fill-clash-old-ruler", "look-alike-swords", "look-alike-beard"]
     },
     {
       "id": "pyramid",
@@ -11618,7 +11618,7 @@
       "thaiMeaning": "จักรพรรดิ",
       "thaiPhonetic": "เอม-เพอะ-เร่อร์",
       "ipa": "/ˈempərər/",
-      "exampleSentence": {"en": "The emperor lived in a palace with a thousand rooms.", "th": "จักรพรรดิอยู่ในวังที่มีพันห้อง"},
+      "exampleSentence": {"en": "The Chinese emperor rode a brown and white horse.", "th": "จักรพรรดิจีนทรงม้าสีน้ำตาลขาว"},
       "substitutes": [],
       "phrase": {"en": "I think the emperor built this wall to stop enemies.", "th": "ฉันคิดว่าจักรพรรดิสร้างกำแพงนี้เพื่อกันศัตรู", "thaiPhonetic": "ไอ-ธิงค์-ดิ-เอม-เพอะ-เร่อร์-บิลท์-ดิส-วอลล์-ทู-สตาพ-เอ-เนอะ-มี่ส์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Who built this very long wall?", "th": "ใครสร้างกำแพงยาวๆ นี้นะ", "thaiPhonetic": "ฮู บิลท์ ดิส เว-รี่ ลอง วอลล์", "acceptedAnswers": ["a chinese emperor did", "i think it was an emperor", "the first emperor of china"]},
@@ -11627,7 +11627,7 @@
       "searchQuery": "chinese emperor portrait",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["people", "look-alike-crown", "fill-clash-old-ruler"]
+      "tags": ["people", "look-alike-crown", "fill-clash-old-ruler", "look-alike-horse"]
     },
     {
       "id": "mummy",
@@ -11654,7 +11654,7 @@
       "thaiMeaning": "สุสาน / หลุมศพโบราณ",
       "thaiPhonetic": "ทูม",
       "ipa": "/tuːm/",
-      "exampleSentence": {"en": "The queen was buried in a tomb full of gold.", "th": "ราชินีถูกฝังในสุสานที่เต็มไปด้วยทอง"},
+      "exampleSentence": {"en": "Long ago, people cut this tomb into a wall of rock.", "th": "นานมาแล้ว ผู้คนเจาะผนังหินสร้างสุสานแห่งนี้"},
       "substitutes": [],
       "phrase": {"en": "Don't go in! It's the tomb of an old king.", "th": "อย่าเข้าไปนะ นั่นสุสานของกษัตริย์โบราณ", "thaiPhonetic": "โดนท์-โก-อิน-อิทส์-เดอะ-ทูม-อัฟ-แอน-โอลด์-คิง"},
       "rolePlay": {"characterId": "brother-max", "en": "Can we go into this dark room?", "th": "เราเข้าไปในห้องมืดนี้ได้ไหม", "thaiPhonetic": "แคน วี โก อิน-ทู ดิส ดาร์ค รูม", "acceptedAnswers": ["no, it's a tomb", "don't, this is a king's tomb", "i'm not going in a tomb"]},
@@ -11663,7 +11663,7 @@
       "searchQuery": "ancient tomb entrance",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["places", "look-alike-tunnel", "fill-clash-burial"]
+      "tags": ["places", "look-alike-tunnel", "fill-clash-burial", "look-alike-ruins"]
     },
     {
       "id": "century",
@@ -11672,7 +11672,7 @@
       "thaiMeaning": "ศตวรรษ / ร้อยปี",
       "thaiPhonetic": "เซน-เชอะ-รี่",
       "ipa": "/ˈsentʃəri/",
-      "exampleSentence": {"en": "One hundred years is called a century.", "th": "หนึ่งร้อยปีเรียกว่าหนึ่งศตวรรษ"},
+      "exampleSentence": {"en": "This empty wooden house is more than a century old.", "th": "บ้านไม้ร้างหลังนี้มีอายุมากกว่าหนึ่งศตวรรษ"},
       "substitutes": [],
       "phrase": {"en": "Our house is a century old, so the floor makes noise.", "th": "บ้านเราอายุร้อยปีแล้ว พื้นเลยมีเสียง", "thaiPhonetic": "อาวร์-เฮาส์-อิซ-อะ-เซน-เชอะ-รี่-โอลด์-โซ-เดอะ-ฟลอร์-เมคส์-นอยซ์"},
       "rolePlay": {"characterId": "friend-leo", "en": "What is that strange noise in your house?", "th": "เสียงแปลกๆ ในบ้านเธอคืออะไร", "thaiPhonetic": "วัท อิซ แดท สเตรนจ์ นอยซ์ อิน ยัวร์ เฮาส์", "acceptedAnswers": ["the house is a century old", "it's the floor, it's a century old", "old wood from another century"]},
@@ -11681,7 +11681,7 @@
       "searchQuery": "old wooden house",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["time", "look-alike-house-outside"]
+      "tags": ["time", "look-alike-house-outside", "look-alike-farm"]
     },
     {
       "id": "civilization",
@@ -11690,7 +11690,7 @@
       "thaiMeaning": "อารยธรรม",
       "thaiPhonetic": "ซิ-เวอะ-เลอะ-เซ-ชั่น",
       "ipa": "/ˌsɪvələˈzeɪʃən/",
-      "exampleSentence": {"en": "Egypt was a great civilization with writing, art, and laws.", "th": "อียิปต์เป็นอารยธรรมที่ยิ่งใหญ่ มีทั้งตัวเขียน ศิลปะ และกฎหมาย"},
+      "exampleSentence": {"en": "Ancient Egypt was a great civilization with its own picture writing.", "th": "อียิปต์โบราณเป็นอารยธรรมที่ยิ่งใหญ่ มีตัวอักษรภาพเป็นของตัวเอง"},
       "substitutes": [],
       "phrase": {"en": "My favorite old civilization is Egypt.", "th": "อารยธรรมโบราณที่ฉันชอบที่สุดคืออียิปต์", "thaiPhonetic": "มาย-เฟ-เว่อ-ริท-โอลด์-ซิ-เวอะ-เลอะ-เซ-ชั่น-อิซ-อี-จิพท์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "Which part of history do you like most?", "th": "หนูชอบประวัติศาสตร์ช่วงไหนที่สุด", "thaiPhonetic": "วิช พาร์ท อัฟ ฮิส-ทรี่ ดู ยู ไลค์ โมสท์", "acceptedAnswers": ["the civilization of egypt", "i love egyptian civilization", "any old civilization"]},
@@ -11699,7 +11699,7 @@
       "searchQuery": "egyptian civilization wall art",
       "stage": 7,
       "lesson": "081-the-ancient-world",
-      "tags": ["places", "look-alike-wall", "fill-clash-big-state"]
+      "tags": ["places", "look-alike-wall", "fill-clash-big-state", "look-alike-bird"]
     },
     {
       "id": "traditional",
@@ -11708,7 +11708,7 @@
       "thaiMeaning": "แบบดั้งเดิม / ตามประเพณี",
       "thaiPhonetic": "ทระ-ดิ-ชั่น-เนิ่ล",
       "ipa": "/trəˈdɪʃənəl/",
-      "exampleSentence": {"en": "The dancers wore traditional Thai clothes made of silk.", "th": "นักเต้นสวมชุดไทยดั้งเดิมที่ทำจากผ้าไหม"},
+      "exampleSentence": {"en": "She is wearing a traditional Thai dress with a gold crown.", "th": "เธอใส่ชุดไทยแบบดั้งเดิมกับมงกุฎสีทอง"},
       "substitutes": [],
       "phrase": {"en": "I wore a traditional Thai dress to the temple.", "th": "ฉันใส่ชุดไทยไปวัด", "thaiPhonetic": "ไอ-วอร์-อะ-ทระ-ดิ-ชั่น-เนิ่ล-ไท-เดรส-ทู-เดอะ-เท็ม-เพิ่ล"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "You look so beautiful! What are you wearing?", "th": "สวยจังเลย ใส่ชุดอะไรเหรอ", "thaiPhonetic": "ยู ลุค โซ บิว-ที-ฟูล วัท อาร์ ยู แวร์-ริ่ง", "acceptedAnswers": ["it's a traditional thai dress", "traditional thai clothes", "a very traditional dress"]},
@@ -11717,7 +11717,7 @@
       "searchQuery": "traditional thai dress",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["describing", "look-alike-folk-costume"]
+      "tags": ["describing", "look-alike-folk-costume", "look-alike-dance", "look-alike-crown", "look-alike-costume"]
     },
     {
       "id": "cuisine",
@@ -11726,7 +11726,7 @@
       "thaiMeaning": "อาหาร (ประจำชาติ/ท้องถิ่น)",
       "thaiPhonetic": "ควิ-ซีน",
       "ipa": "/kwɪˈziːn/",
-      "exampleSentence": {"en": "Thai cuisine is famous for being spicy and sweet.", "th": "อาหารไทยมีชื่อเสียงเรื่องความเผ็ดและหวาน"},
+      "exampleSentence": {"en": "Papaya salad is a famous dish in Thai cuisine.", "th": "ส้มตำเป็นเมนูขึ้นชื่อของอาหารไทย"},
       "substitutes": [],
       "phrase": {"en": "You should try Thai cuisine, but it's spicy!", "th": "คุณควรลองอาหารไทย แต่มันเผ็ดนะ", "thaiPhonetic": "ยู-ชูด-ทราย-ไท-ควิ-ซีน-บัท-อิทส์-สไป-ซี่"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "I'm visiting Thailand soon. Any tips for me?", "th": "ผมจะไปเมืองไทยเร็วๆ นี้ มีอะไรแนะนำไหมครับ", "thaiPhonetic": "ไอม์ วิซ-ซิ-ทิ่ง ไท-แลนด์ ซูน เอ-นี่ ทิพส์ ฟอร์ มี", "acceptedAnswers": ["try the local cuisine", "you will love thai cuisine", "thai cuisine is the best"]},
@@ -11735,7 +11735,7 @@
       "searchQuery": "thai cuisine dishes table",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["food", "look-alike-big-meal"]
+      "tags": ["food", "look-alike-big-meal", "look-alike-thai-dish", "look-alike-plate-of-food"]
     },
     {
       "id": "symbol",
@@ -11744,7 +11744,7 @@
       "thaiMeaning": "สัญลักษณ์",
       "thaiPhonetic": "ซิม-เบิ้ล",
       "ipa": "/ˈsɪmbəl/",
-      "exampleSentence": {"en": "The heart is a symbol of love.", "th": "หัวใจเป็นสัญลักษณ์ของความรัก"},
+      "exampleSentence": {"en": "The yellow flowers make a symbol of peace.", "th": "ดอกไม้สีเหลืองเรียงกันเป็นสัญลักษณ์แห่งสันติภาพ"},
       "substitutes": [],
       "phrase": {"en": "The elephant is a symbol of my country.", "th": "ช้างเป็นสัญลักษณ์ของประเทศฉัน", "thaiPhonetic": "ดิ-เอ-ละ-เฟิ่นท์-อิซ-อะ-ซิม-เบิ้ล-อัฟ-มาย-คัน-ทรี่"},
       "rolePlay": {"characterId": "boss-linda", "en": "Why are there elephants on your shirt?", "th": "ทำไมเสื้อคุณมีรูปช้างเต็มเลยคะ", "thaiPhonetic": "วาย อาร์ แดร์ เอ-ละ-เฟิ่นท์ส อาน ยัวร์ เชิ้ร์ท", "acceptedAnswers": ["it's a symbol of thailand", "they're a symbol of my country", "elephants are our symbol"]},
@@ -11753,7 +11753,7 @@
       "searchQuery": "elephant thailand symbol",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["art", "look-alike-elephant"]
+      "tags": ["art", "look-alike-elephant", "look-alike-flower", "look-alike-peace-sign"]
     },
     {
       "id": "ancestor",
@@ -11762,7 +11762,7 @@
       "thaiMeaning": "บรรพบุรุษ",
       "thaiPhonetic": "แอน-เซส-เท่อร์",
       "ipa": "/ˈænsestər/",
-      "exampleSentence": {"en": "My ancestors came to Thailand by ship 150 years ago.", "th": "บรรพบุรุษของฉันมาไทยทางเรือเมื่อ 150 ปีก่อน"},
+      "exampleSentence": {"en": "This old photo shows an ancestor of mine and his wife.", "th": "รูปเก่าใบนี้เป็นรูปบรรพบุรุษของฉันกับภรรยาของเขา"},
       "substitutes": [],
       "phrase": {"en": "We bring food to honor our ancestors every year.", "th": "เรานำอาหารไปไหว้บรรพบุรุษทุกปี", "thaiPhonetic": "วี-บริง-ฟูด-ทู-อา-เน่อร์-อาวร์-แอน-เซส-เท่อร์ส-เอฟ-วรี-เยียร์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Why is your family putting food on that table?", "th": "ทำไมบ้านเธอวางอาหารบนโต๊ะนั้น", "thaiPhonetic": "วาย อิซ ยัวร์ แฟม-มะ-ลี่ พุท-ทิ่ง ฟูด อาน แดท เท-เบิ้ล", "acceptedAnswers": ["it's for our ancestors", "to honor our ancestors", "we share it with our ancestors"]},
@@ -11771,7 +11771,7 @@
       "searchQuery": "family honoring ancestors incense",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["family", "look-alike-hands-together"]
+      "tags": ["family", "look-alike-hands-together", "look-alike-old-photos", "look-alike-photo-people", "look-alike-beard"]
     },
     {
       "id": "superstition",
@@ -11780,7 +11780,7 @@
       "thaiMeaning": "ความเชื่อโชคลาง",
       "thaiPhonetic": "ซู-เพอร์-สติ-ชั่น",
       "ipa": "/ˌsuːpərˈstɪʃən/",
-      "exampleSentence": {"en": "Not walking under a ladder is an old superstition.", "th": "การไม่เดินลอดบันไดเป็นความเชื่อโบราณ"},
+      "exampleSentence": {"en": "It's an old superstition that a horseshoe brings good luck.", "th": "มีความเชื่อโชคลางเก่าแก่ว่าเกือกม้านำโชคดีมาให้"},
       "substitutes": [],
       "phrase": {"en": "It's just a superstition, so don't worry about it.", "th": "มันแค่ความเชื่อโชคลาง ไม่ต้องกังวลหรอก", "thaiPhonetic": "อิทส์-จัสท์-อะ-ซู-เพอร์-สติ-ชั่น-โซ-โดนท์-เวอ-รี่-อะ-เบาท์-อิท"},
       "rolePlay": {"characterId": "friend-leo", "en": "Oh no, a black cat! Should we go back?", "th": "แย่แล้ว แมวดำ เรากลับกันดีไหม", "thaiPhonetic": "โอ โน อะ แบล็ก แคท ชูด วี โก แบ็ค", "acceptedAnswers": ["no, that's a superstition", "it's only a superstition", "i don't believe in superstition"]},
@@ -11789,7 +11789,7 @@
       "searchQuery": "black cat crossing path",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["stories", "look-alike-cat"]
+      "tags": ["stories", "look-alike-cat", "look-alike-leaf"]
     },
     {
       "id": "bad-luck",
@@ -11798,7 +11798,7 @@
       "thaiMeaning": "โชคร้าย",
       "thaiPhonetic": "แบด-ลัค",
       "ipa": "/ˌbæd ˈlʌk/",
-      "exampleSentence": {"en": "Some people think the number thirteen brings bad luck.", "th": "บางคนเชื่อว่าเลขสิบสามนำโชคร้ายมาให้"},
+      "exampleSentence": {"en": "Some people think a broken mirror brings bad luck.", "th": "บางคนคิดว่ากระจกแตกจะนำโชคร้ายมาให้"},
       "substitutes": [],
       "phrase": {"en": "Don't open it inside! It's bad luck.", "th": "อย่ากางในบ้านนะ มันโชคร้าย", "thaiPhonetic": "โดนท์-โอ-เพิ่น-อิท-อิน-ไซด์-อิทส์-แบด-ลัค"},
       "rolePlay": {"characterId": "sister-lily", "en": "Can I open my umbrella in the house?", "th": "ฉันกางร่มในบ้านได้ไหม", "thaiPhonetic": "แคน ไอ โอ-เพิ่น มาย อัม-เบรล-ล่า อิน เดอะ เฮาส์", "acceptedAnswers": ["no, it's bad luck", "stop, that's bad luck", "grandma says it's bad luck"]},
@@ -11807,7 +11807,7 @@
       "searchQuery": "open umbrella inside house",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["feelings", "look-alike-umbrella"]
+      "tags": ["feelings", "look-alike-umbrella", "look-alike-mirror", "look-alike-old-broken"]
     },
     {
       "id": "wedding",
@@ -11816,7 +11816,7 @@
       "thaiMeaning": "งานแต่งงาน",
       "thaiPhonetic": "เว็ด-ดิ้ง",
       "ipa": "/ˈwedɪŋ/",
-      "exampleSentence": {"en": "Two hundred guests came to the wedding to see the bride.", "th": "แขกสองร้อยคนมางานแต่งเพื่อดูเจ้าสาว"},
+      "exampleSentence": {"en": "At the wedding, friends stood in two lines for the bride and groom.", "th": "ในงานแต่งงาน เพื่อนๆ ยืนเป็นสองแถวให้เจ้าสาวกับเจ้าบ่าวเดินผ่าน"},
       "substitutes": [],
       "phrase": {"en": "My cousin's wedding is on Saturday, so I can't come.", "th": "งานแต่งลูกพี่ลูกน้องฉันวันเสาร์ ฉันเลยไปไม่ได้", "thaiPhonetic": "มาย-คัซ-เซิ่นส์-เว็ด-ดิ้ง-อิซ-อาน-แซท-เท่อร์-เดย์-โซ-ไอ-แคนท์-คัม"},
       "rolePlay": {"characterId": "brother-max", "en": "Can you play football with me on Saturday?", "th": "วันเสาร์มาเตะบอลกับฉันได้ไหม", "thaiPhonetic": "แคน ยู เพลย์ ฟุต-บอล วิธ มี อาน แซท-เท่อร์-เดย์", "acceptedAnswers": ["no, i have a wedding", "sorry, i'm going to a wedding", "it's my cousin's wedding that day"]},
@@ -11834,16 +11834,16 @@
       "thaiMeaning": "นิทานพื้นบ้าน",
       "thaiPhonetic": "โฟล์ค-เทล",
       "ipa": "/ˈfoʊkteɪl/",
-      "exampleSentence": {"en": "The folktale teaches children not to tell lies.", "th": "นิทานพื้นบ้านเรื่องนี้สอนเด็กๆ ไม่ให้โกหก"},
+      "exampleSentence": {"en": "In this folktale, a girl in a red cape meets a big wolf.", "th": "ในนิทานพื้นบ้านเรื่องนี้ เด็กผู้หญิงใส่ผ้าคลุมสีแดงเจอหมาป่าตัวใหญ่"},
       "substitutes": [],
       "phrase": {"en": "Grandpa, please tell us a folktale tonight.", "th": "ปู่ คืนนี้เล่านิทานพื้นบ้านให้ฟังหน่อย", "thaiPhonetic": "แกรน-ป้า-พลีส-เทล-อัส-อะ-โฟล์ค-เทล-ทู-ไนท์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "It's almost bedtime. What shall we do?", "th": "ใกล้เวลานอนแล้ว ทำอะไรกันดีหลาน", "thaiPhonetic": "อิทส์ ออล-โมสท์ เบ็ด-ไทม์ วัท แชล วี ดู", "acceptedAnswers": ["tell us a folktale", "i want to hear a folktale", "a folktale, please"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "grandfather telling story children",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["stories", "look-alike-story"]
+      "tags": ["stories", "look-alike-story", "look-alike-wolf-animal", "look-alike-red-cape"]
     },
     {
       "id": "pass-down",
@@ -11852,16 +11852,16 @@
       "thaiMeaning": "ส่งต่อ (จากรุ่นสู่รุ่น)",
       "thaiPhonetic": "แพส-ดาวน์",
       "ipa": "/ˌpæs ˈdaʊn/",
-      "exampleSentence": {"en": "Parents pass down family recipes to their children.", "th": "พ่อแม่ส่งต่อสูตรอาหารของครอบครัวให้ลูกๆ"},
+      "exampleSentence": {"en": "Grandparents pass down family stories to their grandchildren.", "th": "ปู่ย่าตายายส่งต่อเรื่องราวของครอบครัวให้หลานๆ"},
       "substitutes": [],
       "phrase": {"en": "We pass down this recipe in my family.", "th": "บ้านเราส่งต่อสูตรนี้กันมาในครอบครัว", "thaiPhonetic": "วี-แพส-ดาวน์-ดิส-เร-เซอะ-พี่-อิน-มาย-แฟม-มะ-ลี่"},
       "rolePlay": {"characterId": "barista-chloe", "en": "This curry is amazing! Where is it from?", "th": "แกงนี้อร่อยมาก สูตรจากไหนคะ", "thaiPhonetic": "ดิส เคอร์-รี่ อิซ อะ-เม-ซิ่ง แวร์ อิซ อิท ฟรัม", "acceptedAnswers": ["it's a recipe we pass down", "it's a secret we pass down", "it's old, we pass down our recipes"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "grandmother teaching cooking child",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["family", "look-alike-cooking"]
+      "tags": ["family", "look-alike-cooking", "look-alike-grandpa", "look-alike-map", "look-alike-grandma"]
     },
     {
       "id": "etiquette",
@@ -11870,16 +11870,16 @@
       "thaiMeaning": "มารยาท",
       "thaiPhonetic": "เอ-ทิ-เคิท",
       "ipa": "/ˈetɪkət/",
-      "exampleSentence": {"en": "Good table etiquette means you don't talk with your mouth full.", "th": "มารยาทบนโต๊ะอาหารที่ดีคือไม่พูดตอนเคี้ยว"},
+      "exampleSentence": {"en": "In Japan, there is special etiquette for drinking tea.", "th": "ที่ญี่ปุ่นมีมารยาทพิเศษในการดื่มชา"},
       "substitutes": ["good manners"],
       "phrase": {"en": "I learned Japanese etiquette before my trip.", "th": "ฉันเรียนรู้มารยาทญี่ปุ่นก่อนไปเที่ยว", "thaiPhonetic": "ไอ-เลิร์นด์-แจ-เพอะ-นีส-เอ-ทิ-เคิท-บิ-ฟอร์-มาย-ทริป"},
       "rolePlay": {"characterId": "staff-ken", "en": "How did you know to take off your shoes?", "th": "รู้ได้ยังไงครับว่าต้องถอดรองเท้า", "thaiPhonetic": "ฮาว ดิด ยู โน ทู เทค ออฟ ยัวร์ ชูส์", "acceptedAnswers": ["i read about etiquette", "it's good etiquette", "i learned japanese etiquette"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "japanese bowing greeting",
       "stage": 7,
       "lesson": "082-cultures-around-the-world",
-      "tags": ["manners", "look-alike-book"]
+      "tags": ["manners", "look-alike-book", "look-alike-tea", "look-alike-kimono"]
     },
     {
       "id": "war",
@@ -11888,7 +11888,7 @@
       "thaiMeaning": "สงคราม",
       "thaiPhonetic": "วอร์",
       "ipa": "/wɔːr/",
-      "exampleSentence": {"en": "The war between the two countries lasted for six years.", "th": "สงครามระหว่างสองประเทศกินเวลาหกปี"},
+      "exampleSentence": {"en": "The tank caught fire during the war.", "th": "รถถังคันนั้นไฟไหม้ระหว่างสงคราม"},
       "substitutes": [],
       "phrase": {"en": "I hope we never have another war.", "th": "ฉันหวังว่าเราจะไม่มีสงครามอีก", "thaiPhonetic": "ไอ-โฮพ-วี-เน-เว่อร์-แฮฟ-อะ-นะ-เธ่อร์-วอร์"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "This old photo makes me sad. Do you know why?", "th": "รูปเก่านี้ทำให้ปู่เศร้า รู้ไหมทำไม", "thaiPhonetic": "ดิส โอลด์ โฟ-โต้ เมคส์ มี แซด ดู ยู โน วาย", "acceptedAnswers": ["because of the war", "it's from the war", "you were in the war"]},
@@ -11897,7 +11897,7 @@
       "searchQuery": "war memorial flowers",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["safety", "look-alike-sad", "fill-clash-fight"]
+      "tags": ["safety", "look-alike-sad", "fill-clash-fight", "look-alike-soldiers", "look-alike-big-fire"]
     },
     {
       "id": "soldier",
@@ -11906,7 +11906,7 @@
       "thaiMeaning": "ทหาร",
       "thaiPhonetic": "โซล-เจ้อร์",
       "ipa": "/ˈsoʊldʒər/",
-      "exampleSentence": {"en": "The soldier put on his uniform and said goodbye to his family.", "th": "ทหารสวมเครื่องแบบแล้วบอกลาครอบครัว"},
+      "exampleSentence": {"en": "The soldier is wearing his uniform and a big hat.", "th": "ทหารคนนั้นใส่เครื่องแบบและหมวกใบใหญ่"},
       "substitutes": [],
       "phrase": {"en": "My uncle is a soldier, and I'm proud of him.", "th": "ลุงของฉันเป็นทหาร และฉันภูมิใจในตัวเขา", "thaiPhonetic": "มาย-อัง-เคิ่ล-อิซ-อะ-โซล-เจ้อร์-แอนด์-ไอม์-พราวด์-อัฟ-ฮิม"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Who is the man in the green uniform?", "th": "ผู้ชายในชุดเครื่องแบบสีเขียวคือใครจ๊ะ", "thaiPhonetic": "ฮู อิซ เดอะ แมน อิน เดอะ กรีน ยู-นิ-ฟอร์ม", "acceptedAnswers": ["he's my uncle, he's a soldier", "a soldier in my family", "my dad was a soldier"]},
@@ -11915,7 +11915,7 @@
       "searchQuery": "soldier uniform",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["jobs", "look-alike-gate-guard", "fill-clash-fighter", "look-alike-camo"]
+      "tags": ["jobs", "look-alike-gate-guard", "fill-clash-fighter", "look-alike-camo", "look-alike-soldiers", "look-alike-uniform", "look-alike-hat"]
     },
     {
       "id": "battle",
@@ -11924,16 +11924,16 @@
       "thaiMeaning": "การสู้รบ / ศึก",
       "thaiPhonetic": "แบ-เดิ้ล",
       "ipa": "/ˈbætəl/",
-      "exampleSentence": {"en": "Many men were hurt in the battle on the hill that morning.", "th": "ชายหลายคนบาดเจ็บในการสู้รบบนเนินเขาเช้าวันนั้น"},
+      "exampleSentence": {"en": "The men stood in a line and fired their guns in the battle.", "th": "พวกผู้ชายยืนเรียงแถวแล้วยิงปืนในการสู้รบ"},
       "substitutes": ["fight"],
       "phrase": {"en": "We won the snowball battle against our dad!", "th": "เราชนะศึกปาหิมะกับพ่อ", "thaiPhonetic": "วี-วัน-เดอะ-สโนว์-บอล-แบ-เดิ้ล-อะ-เกนส์ท-อาวร์-แดด"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why are you two covered in snow?", "th": "ทำไมลูกสองคนมีหิมะเต็มตัว", "thaiPhonetic": "วาย อาร์ ยู ทู คัฟ-เว่อร์ด อิน สโนว์", "acceptedAnswers": ["we had a snowball battle", "it was a big battle", "we won the battle"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "snowball fight kids",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["actions", "look-alike-snow", "fill-clash-fight"]
+      "tags": ["actions", "look-alike-snow", "fill-clash-fight", "look-alike-swords", "look-alike-soldiers"]
     },
     {
       "id": "weapon",
@@ -11942,7 +11942,7 @@
       "thaiMeaning": "อาวุธ",
       "thaiPhonetic": "เว-เพิ่น",
       "ipa": "/ˈwepən/",
-      "exampleSentence": {"en": "The police took the weapon away from the robber.", "th": "ตำรวจยึดอาวุธจากโจร"},
+      "exampleSentence": {"en": "Long ago, people used an axe as a weapon.", "th": "นานมาแล้ว ผู้คนใช้ขวานเป็นอาวุธ"},
       "substitutes": [],
       "phrase": {"en": "My only weapon in this game is a banana.", "th": "อาวุธเดียวของฉันในเกมนี้คือกล้วย", "thaiPhonetic": "มาย-โอน-ลี่-เว-เพิ่น-อิน-ดิส-เกม-อิซ-อะ-บะ-แนน-น่า"},
       "rolePlay": {"characterId": "friend-leo", "en": "How are you going to beat the monster?", "th": "เธอจะสู้สัตว์ประหลาดยังไง", "thaiPhonetic": "ฮาว อาร์ ยู โก-อิ้ง ทู บีท เดอะ มาน-สเติ่ร์", "acceptedAnswers": ["i need a better weapon", "this is my best weapon", "i have a secret weapon"]},
@@ -11951,7 +11951,7 @@
       "searchQuery": "video game weapon",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["tools", "look-alike-racing", "fill-clash-war-gear"]
+      "tags": ["tools", "look-alike-racing", "fill-clash-war-gear", "look-alike-swords", "look-alike-axe"]
     },
     {
       "id": "shield",
@@ -11960,7 +11960,7 @@
       "thaiMeaning": "โล่",
       "thaiPhonetic": "ชีลด์",
       "ipa": "/ʃiːld/",
-      "exampleSentence": {"en": "He held up his shield to stop the arrows.", "th": "เขายกโล่ขึ้นกันลูกธนู"},
+      "exampleSentence": {"en": "The warrior left his swords in front of his round shield.", "th": "นักรบวางดาบไว้หน้าโล่ทรงกลมของเขา"},
       "substitutes": [],
       "phrase": {"en": "Use your shield, or the arrows will hit you!", "th": "ใช้โล่สิ ไม่งั้นโดนลูกธนูแน่", "thaiPhonetic": "ยูส-ยัวร์-ชีลด์-ออร์-ดิ-แอ-โร่ส์-วิล-ฮิท-ยู"},
       "rolePlay": {"characterId": "brother-max", "en": "They are shooting at me! What should I do?", "th": "พวกเขายิงใส่ฉัน ทำไงดี", "thaiPhonetic": "เดย์ อาร์ ชู-ทิ่ง แอท มี วัท ชูด ไอ ดู", "acceptedAnswers": ["hold up your shield", "hide behind the shield", "get your shield"]},
@@ -11969,7 +11969,7 @@
       "searchQuery": "knight shield",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["tools", "look-alike-costume", "fill-clash-war-gear"]
+      "tags": ["tools", "look-alike-costume", "fill-clash-war-gear", "look-alike-swords"]
     },
     {
       "id": "gladiator",
@@ -11978,7 +11978,7 @@
       "thaiMeaning": "กลาดิเอเตอร์ / นักสู้โรมัน",
       "thaiPhonetic": "แกล-ดี-เอ-เท่อร์",
       "ipa": "/ˈɡlædieɪtər/",
-      "exampleSentence": {"en": "The gladiator fought a lion in front of a huge crowd.", "th": "กลาดิเอเตอร์สู้กับสิงโตต่อหน้าฝูงชนมหาศาล"},
+      "exampleSentence": {"en": "One gladiator fell on the sand in front of the crowd.", "th": "กลาดิเอเตอร์คนหนึ่งล้มลงบนพื้นทรายต่อหน้าผู้ชม"},
       "substitutes": [],
       "phrase": {"en": "A gladiator fought lions here. I'm glad I wasn't one!", "th": "กลาดิเอเตอร์เคยสู้กับสิงโตที่นี่ ดีนะที่ไม่ใช่ฉัน", "thaiPhonetic": "อะ-แกล-ดี-เอ-เท่อร์-ฟอท-ไล-เอิ่นส์-เฮียร์-ไอม์-แกลด-ไอ-วัซ-เซิ่นท์-วัน"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Do you know what happened in this old place?", "th": "ทราบไหมคะว่าที่เก่าแก่นี้เคยมีอะไร", "thaiPhonetic": "ดู ยู โน วัท แฮพ-เพ่นด์ อิน ดิส โอลด์ เพลส", "acceptedAnswers": ["a gladiator fought here", "gladiators fought lions", "people came to watch a gladiator"]},
@@ -11987,7 +11987,7 @@
       "searchQuery": "roman gladiator arena",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["people", "look-alike-ruins", "fill-clash-fighter"]
+      "tags": ["people", "look-alike-ruins", "fill-clash-fighter", "look-alike-swords", "look-alike-costume"]
     },
     {
       "id": "victory",
@@ -11996,16 +11996,16 @@
       "thaiMeaning": "ชัยชนะ",
       "thaiPhonetic": "วิค-เทอะ-รี่",
       "ipa": "/ˈvɪktəri/",
-      "exampleSentence": {"en": "The whole city danced in the street after the victory.", "th": "ทั้งเมืองเต้นรำบนถนนหลังได้ชัยชนะ"},
+      "exampleSentence": {"en": "The kids held up the cup after their victory.", "th": "เด็กๆ ชูถ้วยรางวัลหลังได้รับชัยชนะ"},
       "substitutes": ["win"],
       "phrase": {"en": "This victory is for our fans. Thank you!", "th": "ชัยชนะนี้เพื่อแฟนๆ ของเรา ขอบคุณ", "thaiPhonetic": "ดิส-วิค-เทอะ-รี่-อิซ-ฟอร์-อาวร์-แฟนส์-แธงค์-ยู"},
       "rolePlay": {"characterId": "boss-linda", "en": "You won the final! How do you feel?", "th": "คุณชนะรอบชิงแล้ว รู้สึกยังไงคะ", "thaiPhonetic": "ยู วัน เดอะ ไฟ-เนิ่ล ฮาว ดู ยู ฟีล", "acceptedAnswers": ["it's a great victory", "i love this victory", "this victory means so much"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "team celebrating victory",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["sports", "look-alike-win", "fill-clash-fight"]
+      "tags": ["sports", "look-alike-win", "fill-clash-fight", "look-alike-team", "look-alike-trophy"]
     },
     {
       "id": "samurai",
@@ -12014,7 +12014,7 @@
       "thaiMeaning": "ซามูไร",
       "thaiPhonetic": "แซ-เมอะ-ไร",
       "ipa": "/ˈsæmʊraɪ/",
-      "exampleSentence": {"en": "The samurai lived in Japan and carried two swords.", "th": "ซามูไรอยู่ในญี่ปุ่นและพกดาบสองเล่ม"},
+      "exampleSentence": {"en": "The samurai wore armor and held his sword with both hands.", "th": "ซามูไรสวมเกราะและถือดาบด้วยสองมือ"},
       "substitutes": [],
       "phrase": {"en": "I bought a samurai costume when I was in Japan.", "th": "ฉันซื้อชุดซามูไรตอนอยู่ญี่ปุ่น", "thaiPhonetic": "ไอ-บอท-อะ-แซ-เมอะ-ไร-คาส-ทูม-เว็น-ไอ-วัซ-อิน-เจอะ-แพน"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Cool outfit! Who are you today?", "th": "ชุดเท่มาก วันนี้เป็นใครครับ", "thaiPhonetic": "คูล เอาท์-ฟิท ฮู อาร์ ยู ทู-เดย์", "acceptedAnswers": ["i'm a samurai", "i'm a samurai from japan", "a brave samurai"]},
@@ -12023,7 +12023,7 @@
       "searchQuery": "samurai armor",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["people", "look-alike-costume", "fill-clash-fighter"]
+      "tags": ["people", "look-alike-costume", "fill-clash-fighter", "look-alike-swords", "look-alike-kimono"]
     },
     {
       "id": "invade",
@@ -12032,7 +12032,7 @@
       "thaiMeaning": "บุกรุก / รุกราน",
       "thaiPhonetic": "อิน-เวด",
       "ipa": "/ɪnˈveɪd/",
-      "exampleSentence": {"en": "The army tried to invade the island by sea at night.", "th": "กองทัพพยายามบุกเกาะทางทะเลตอนกลางคืน"},
+      "exampleSentence": {"en": "The army tried to invade the island from the sea.", "th": "กองทัพพยายามบุกเกาะจากทางทะเล"},
       "substitutes": [],
       "phrase": {"en": "Help! Ants are trying to invade our kitchen!", "th": "ช่วยด้วย มดกำลังบุกครัวเรา", "thaiPhonetic": "เฮลพ์-แอนท์ส-อาร์-ทราย-อิ้ง-ทู-อิน-เวด-อาวร์-คิ-เชิ่น"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why are you standing on the chair?", "th": "ทำไมลูกยืนบนเก้าอี้", "thaiPhonetic": "วาย อาร์ ยู สแตน-ดิ้ง อาน เดอะ แชร์", "acceptedAnswers": ["ants want to invade the kitchen", "the ants are trying to invade", "bugs invade our house every summer"]},
@@ -12041,7 +12041,7 @@
       "searchQuery": "ants in kitchen",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["actions", "look-alike-ant"]
+      "tags": ["actions", "look-alike-ant", "look-alike-soldiers"]
     },
     {
       "id": "independence",
@@ -12050,7 +12050,7 @@
       "thaiMeaning": "เอกราช / อิสรภาพ",
       "thaiPhonetic": "อิน-ดิ-เพน-เดิ้นส์",
       "ipa": "/ˌɪndɪˈpendəns/",
-      "exampleSentence": {"en": "America won its independence from Britain in 1783.", "th": "อเมริกาได้เอกราชจากอังกฤษในปี 1783"},
+      "exampleSentence": {"en": "Americans light sparklers and wave flags to celebrate their independence.", "th": "ชาวอเมริกันจุดไฟเย็นและโบกธงเพื่อฉลองเอกราช"},
       "substitutes": [],
       "phrase": {"en": "Americans celebrate their independence in July.", "th": "คนอเมริกันฉลองเอกราชกันในเดือนกรกฎาคม", "thaiPhonetic": "อะ-เม-ริ-เคินส์-เซ-เลอะ-เบรท-แดร์-อิน-ดิ-เพน-เดิ้นส์-อิน-จู-ไล"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Why are there fireworks in July?", "th": "ทำไมเดือนกรกฎาคมมีดอกไม้ไฟล่ะ", "thaiPhonetic": "วาย อาร์ แดร์ ไฟร์-เวิร์คส์ อิน จู-ไล", "acceptedAnswers": ["it's independence day", "to celebrate independence", "for america's independence"]},
@@ -12059,7 +12059,7 @@
       "searchQuery": "fourth of july fireworks",
       "stage": 7,
       "lesson": "083-times-of-war",
-      "tags": ["time", "look-alike-fireworks"]
+      "tags": ["time", "look-alike-fireworks", "look-alike-flag"]
     },
     {
       "id": "heritage",
@@ -12068,7 +12068,7 @@
       "thaiMeaning": "มรดก (ทางวัฒนธรรม)",
       "thaiPhonetic": "เฮ-เรอะ-ทิจ",
       "ipa": "/ˈherɪtɪdʒ/",
-      "exampleSentence": {"en": "Old songs and dances are part of our heritage.", "th": "เพลงและการรำเก่าๆ เป็นส่วนหนึ่งของมรดกของเรา"},
+      "exampleSentence": {"en": "This old Thai dance is part of our heritage.", "th": "การรำไทยโบราณนี้เป็นส่วนหนึ่งของมรดกของเรา"},
       "substitutes": [],
       "phrase": {"en": "I learn Thai dance because it's my heritage.", "th": "ฉันเรียนรำไทยเพราะเป็นมรดกของเรา", "thaiPhonetic": "ไอ-เลิร์น-ไท-แดนซ์-บี-คอส-อิทส์-มาย-เฮ-เรอะ-ทิจ"},
       "rolePlay": {"characterId": "barista-chloe", "en": "Why did you start learning Thai dance?", "th": "ทำไมเริ่มเรียนรำไทยคะ", "thaiPhonetic": "วาย ดิด ยู สตาร์ท เลิร์น-นิ่ง ไท แดนซ์", "acceptedAnswers": ["it's part of my heritage", "i'm proud of my heritage", "to keep our heritage"]},
@@ -12077,7 +12077,7 @@
       "searchQuery": "thai classical dance",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["art", "look-alike-folk-costume", "fill-clash-our-roots"]
+      "tags": ["art", "look-alike-folk-costume", "fill-clash-our-roots", "look-alike-dance"]
     },
     {
       "id": "religion",
@@ -12086,7 +12086,7 @@
       "thaiMeaning": "ศาสนา",
       "thaiPhonetic": "ริ-ลิ-เจิ้น",
       "ipa": "/rɪˈlɪdʒən/",
-      "exampleSentence": {"en": "Buddhism is the main religion in Thailand.", "th": "พุทธศาสนาเป็นศาสนาหลักในประเทศไทย"},
+      "exampleSentence": {"en": "The cross is a symbol of one religion, and the crescent moon is a symbol of another.", "th": "ไม้กางเขนเป็นสัญลักษณ์ของศาสนาหนึ่ง ส่วนพระจันทร์เสี้ยวเป็นของอีกศาสนาหนึ่ง"},
       "substitutes": [],
       "phrase": {"en": "She can't eat pork because of her religion.", "th": "เธอกินหมูไม่ได้เพราะศาสนาของเธอ", "thaiPhonetic": "ชี-แคนท์-อีท-พอร์ค-บี-คอส-อัฟ-เฮอร์-ริ-ลิ-เจิ้น"},
       "rolePlay": {"characterId": "teacher-anna", "en": "Why doesn't your friend eat pork?", "th": "ทำไมเพื่อนหนูไม่กินหมูจ๊ะ", "thaiPhonetic": "วาย ดัส-เซินท์ ยัวร์ เฟรนด์ อีท พอร์ค", "acceptedAnswers": ["because of her religion", "it's part of her religion", "her religion doesn't allow it"]},
@@ -12095,7 +12095,7 @@
       "searchQuery": "temple church mosque",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["feelings", "look-alike-hands-together", "fill-clash-our-roots"]
+      "tags": ["feelings", "look-alike-hands-together", "fill-clash-our-roots", "look-alike-church-cross", "look-alike-moon"]
     },
     {
       "id": "artifact",
@@ -12104,7 +12104,7 @@
       "thaiMeaning": "โบราณวัตถุ",
       "thaiPhonetic": "อาร์-เทอะ-แฟคท์",
       "ipa": "/ˈɑːrtɪfækt/",
-      "exampleSentence": {"en": "Each artifact in the museum has a small card with its age.", "th": "โบราณวัตถุแต่ละชิ้นในพิพิธภัณฑ์มีป้ายบอกอายุ"},
+      "exampleSentence": {"en": "This artifact is a Greek vase with people painted on it.", "th": "โบราณวัตถุชิ้นนี้เป็นแจกันกรีกที่มีภาพวาดคนอยู่"},
       "substitutes": [],
       "phrase": {"en": "Please don't touch that artifact. It's very old.", "th": "อย่าจับโบราณวัตถุชิ้นนั้นนะ มันเก่ามาก", "thaiPhonetic": "พลีส-โดนท์-ทัช-แดท-อาร์-เทอะ-แฟคท์-อิทส์-เว-รี่-โอลด์"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Can I pick up this old pot?", "th": "ฉันหยิบหม้อเก่านี้ได้ไหม", "thaiPhonetic": "แคน ไอ พิค อัพ ดิส โอลด์ พาท", "acceptedAnswers": ["no, it's an artifact", "stop, that's a real artifact", "don't touch the artifact"]},
@@ -12122,7 +12122,7 @@
       "thaiMeaning": "อาณาจักร",
       "thaiPhonetic": "คิง-เดิ้ม",
       "ipa": "/ˈkɪŋdəm/",
-      "exampleSentence": {"en": "The king ruled his small kingdom for fifty years.", "th": "กษัตริย์ปกครองอาณาจักรเล็กๆ ของเขาห้าสิบปี"},
+      "exampleSentence": {"en": "The king could see his whole kingdom from the castle on the hill.", "th": "กษัตริย์มองเห็นอาณาจักรทั้งหมดได้จากปราสาทบนเขา"},
       "substitutes": [],
       "phrase": {"en": "Sukhothai was a great kingdom a long time ago.", "th": "สุโขทัยเคยเป็นอาณาจักรที่ยิ่งใหญ่เมื่อนานมาแล้ว", "thaiPhonetic": "สุ-โข-ทัย-วัซ-อะ-เกรท-คิง-เดิ้ม-อะ-ลอง-ไทม์-อะ-โก"},
       "rolePlay": {"characterId": "staff-ken", "en": "What do you know about Sukhothai?", "th": "รู้อะไรเกี่ยวกับสุโขทัยบ้างครับ", "thaiPhonetic": "วัท ดู ยู โน อะ-เบาท์ สุ-โข-ทัย", "acceptedAnswers": ["it was an old kingdom", "it was a thai kingdom", "a kingdom with a famous king"]},
@@ -12140,7 +12140,7 @@
       "thaiMeaning": "ยุคหิน",
       "thaiPhonetic": "สโตน-เอจ",
       "ipa": "/ˈstoʊn eɪdʒ/",
-      "exampleSentence": {"en": "People in the Stone Age made tools from rocks.", "th": "คนยุคหินทำเครื่องมือจากก้อนหิน"},
+      "exampleSentence": {"en": "People in the Stone Age sat around a fire to keep warm.", "th": "คนในยุคหินนั่งล้อมกองไฟเพื่อให้อบอุ่น"},
       "substitutes": [],
       "phrase": {"en": "No Wi-Fi? I feel like I'm in the Stone Age!", "th": "ไม่มีไวไฟเหรอ เหมือนฉันอยู่ยุคหินเลย", "thaiPhonetic": "โน-ไว-ไฟ-ไอ-ฟีล-ไลค์-ไอม์-อิน-เดอะ-สโตน-เอจ"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Sorry, we don't have any internet today.", "th": "ขอโทษครับ วันนี้ไม่มีอินเทอร์เน็ต", "thaiPhonetic": "ซา-รี่ วี โดนท์ แฮฟ เอ-นี่ อิน-เท่อร์-เน็ท ทู-เดย์", "acceptedAnswers": ["are we in the stone age", "this feels like the stone age", "welcome to the stone age"]},
@@ -12149,7 +12149,7 @@
       "searchQuery": "stone age tools caveman",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["time", "look-alike-rock"]
+      "tags": ["time", "look-alike-rock", "look-alike-fire"]
     },
     {
       "id": "cave-painting",
@@ -12158,7 +12158,7 @@
       "thaiMeaning": "ภาพเขียนในถ้ำ",
       "thaiPhonetic": "เคฟว์-เพน-ติ้ง",
       "ipa": "/ˈkeɪv ˌpeɪntɪŋ/",
-      "exampleSentence": {"en": "The cave painting shows people hunting with spears.", "th": "ภาพเขียนในถ้ำแสดงภาพคนล่าสัตว์ด้วยหอก"},
+      "exampleSentence": {"en": "The cave painting shows deer and other wild animals.", "th": "ภาพเขียนในถ้ำเป็นรูปกวางและสัตว์ป่าอื่นๆ"},
       "substitutes": [],
       "phrase": {"en": "Look at this cave painting! I can see a deer.", "th": "ดูภาพเขียนในถ้ำนี้สิ ฉันเห็นกวางด้วย", "thaiPhonetic": "ลุค-แอท-ดิส-เคฟว์-เพน-ติ้ง-ไอ-แคน-ซี-อะ-เดียร์"},
       "rolePlay": {"characterId": "brother-max", "en": "What is that red picture on the rock?", "th": "รูปสีแดงบนหินนั่นคืออะไร", "thaiPhonetic": "วัท อิซ แดท เร็ด พิค-เช่อร์ อาน เดอะ ราค", "acceptedAnswers": ["it's a cave painting", "a very old cave painting", "i think it's a cave painting"]},
@@ -12167,7 +12167,7 @@
       "searchQuery": "prehistoric cave painting",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["art", "look-alike-wall", "fill-clash-old-art"]
+      "tags": ["art", "look-alike-wall", "fill-clash-old-art", "look-alike-deer"]
     },
     {
       "id": "diversity",
@@ -12176,7 +12176,7 @@
       "thaiMeaning": "ความหลากหลาย",
       "thaiPhonetic": "ดิ-เวอร์-เซอะ-ตี้",
       "ipa": "/dɪˈvɜːrsəti/",
-      "exampleSentence": {"en": "New York is famous for its diversity, with people from everywhere.", "th": "นิวยอร์กมีชื่อเรื่องความหลากหลาย มีผู้คนจากทุกที่"},
+      "exampleSentence": {"en": "These four hands show the beauty of diversity.", "th": "มือทั้งสี่นี้แสดงให้เห็นความงามของความหลากหลาย"},
       "substitutes": [],
       "phrase": {"en": "I love the diversity in our class.", "th": "ฉันชอบความหลากหลายในห้องเรียนของเรา", "thaiPhonetic": "ไอ-เลิฟ-เดอะ-ดิ-เวอร์-เซอะ-ตี้-อิน-อาวร์-แคลส"},
       "rolePlay": {"characterId": "mom-emma", "en": "Your classmates come from ten countries! Is it fun?", "th": "เพื่อนในห้องมาจากสิบประเทศเลย สนุกไหมลูก", "thaiPhonetic": "ยัวร์ แคลส-เมทส์ คัม ฟรัม เท็น คัน-ทรี่ส์ อิซ อิท ฟัน", "acceptedAnswers": ["yes, i love the diversity", "the diversity is great", "diversity makes class fun"]},
@@ -12185,7 +12185,7 @@
       "searchQuery": "diverse group of students",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["people", "look-alike-friends-sitting", "fill-clash-our-roots"]
+      "tags": ["people", "look-alike-friends-sitting", "fill-clash-our-roots", "look-alike-holding-hands", "look-alike-hands-stack"]
     },
     {
       "id": "tribe",
@@ -12194,12 +12194,12 @@
       "thaiMeaning": "ชนเผ่า",
       "thaiPhonetic": "ไทรบ์",
       "ipa": "/traɪb/",
-      "exampleSentence": {"en": "The tribe has lived in the rainforest for hundreds of years.", "th": "ชนเผ่านี้อาศัยอยู่ในป่าฝนมาหลายร้อยปี"},
+      "exampleSentence": {"en": "The girls in this tribe wear silver and bright red clothes.", "th": "เด็กผู้หญิงในชนเผ่านี้ใส่เครื่องเงินและเสื้อผ้าสีแดงสด"},
       "substitutes": [],
       "phrase": {"en": "We met a hill tribe and bought their handmade bags.", "th": "เราได้เจอชาวเขาและซื้อกระเป๋าทำมือของพวกเขา", "thaiPhonetic": "วี-เมท-อะ-ฮิลล์-ไทรบ์-แอนด์-บอท-แดร์-แฮนด์-เมด-แบ็กส์"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Where did you get that colorful bag?", "th": "ได้กระเป๋าสีสวยนั่นมาจากไหน", "thaiPhonetic": "แวร์ ดิด ยู เก็ท แดท คัล-เลอร์-ฟูล แบ็ก", "acceptedAnswers": ["from a hill tribe", "a hill tribe made it", "i bought it from a tribe"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "hill tribe thailand",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
@@ -12212,7 +12212,7 @@
       "thaiMeaning": "ภาษาแม่",
       "thaiPhonetic": "มา-เธ่อร์-ทัง",
       "ipa": "/ˌmʌðər ˈtʌŋ/",
-      "exampleSentence": {"en": "She lives in London, but her mother tongue is Spanish.", "th": "เธออยู่ลอนดอน แต่ภาษาแม่คือภาษาสเปน"},
+      "exampleSentence": {"en": "Babies learn their mother tongue by listening to their parents.", "th": "เด็กทารกเรียนรู้ภาษาแม่จากการฟังพ่อแม่พูด"},
       "substitutes": ["first language"],
       "phrase": {"en": "My mother tongue is Thai, but I love English too.", "th": "ภาษาแม่ของฉันคือภาษาไทย แต่ฉันก็ชอบภาษาอังกฤษด้วย", "thaiPhonetic": "มาย-มา-เธ่อร์-ทัง-อิซ-ไท-บัท-ไอ-เลิฟ-อิง-กลิช-ทู"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Your English is great! Are you from the US?", "th": "ภาษาอังกฤษดีมากค่ะ มาจากอเมริกาหรือเปล่า", "thaiPhonetic": "ยัวร์ อิง-กลิช อิซ เกรท อาร์ ยู ฟรัม เดอะ อัส", "acceptedAnswers": ["no, my mother tongue is thai", "thai is my mother tongue", "i'm not, thai is my mother tongue"]},
@@ -12221,7 +12221,7 @@
       "searchQuery": "thai language writing",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["school", "look-alike-translate"]
+      "tags": ["school", "look-alike-translate", "look-alike-baby", "look-alike-book", "look-alike-babysitter"]
     },
     {
       "id": "date-back-to",
@@ -12230,7 +12230,7 @@
       "thaiMeaning": "มีมาตั้งแต่ / ย้อนไปถึง",
       "thaiPhonetic": "เดท-แบ็ค-ทู",
       "ipa": "/ˌdeɪt ˈbæk tuː/",
-      "exampleSentence": {"en": "These walls date back to the year 1350.", "th": "กำแพงเหล่านี้มีมาตั้งแต่ปี 1350"},
+      "exampleSentence": {"en": "These coins date back to the time of the Romans.", "th": "เหรียญพวกนี้มีมาตั้งแต่สมัยโรมัน"},
       "substitutes": [],
       "phrase": {"en": "I think they date back to the time of old kings.", "th": "ฉันคิดว่ามันมีมาตั้งแต่สมัยกษัตริย์โบราณ", "thaiPhonetic": "ไอ-ธิงค์-เดย์-เดท-แบ็ค-ทู-เดอะ-ไทม์-อัฟ-โอลด์-คิงส์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "How old do you think these coins are?", "th": "หนูคิดว่าเหรียญพวกนี้เก่าแค่ไหน", "thaiPhonetic": "ฮาว โอลด์ ดู ยู ธิงค์ ดีส คอยนส์ อาร์", "acceptedAnswers": ["they date back to ancient times", "maybe they date back to rome", "they date back to the war"]},
@@ -12239,7 +12239,7 @@
       "searchQuery": "old antique coins",
       "stage": 7,
       "lesson": "084-treasures-of-the-past",
-      "tags": ["time", "look-alike-coins"]
+      "tags": ["time", "look-alike-coins", "look-alike-coin-pile"]
     },
     {
       "id": "save-up",
@@ -12248,7 +12248,7 @@
       "thaiMeaning": "เก็บเงิน (เพื่อซื้อของ)",
       "thaiPhonetic": "เซฟ-อัพ",
       "ipa": "/ˌseɪv ˈʌp/",
-      "exampleSentence": {"en": "It took him two years to save up for a motorbike.", "th": "เขาใช้เวลาเก็บเงินสองปีเพื่อซื้อมอเตอร์ไซค์"},
+      "exampleSentence": {"en": "I put a coin in my piggy bank every day to save up for a bike.", "th": "ฉันหยอดเหรียญใส่กระปุกทุกวันเพื่อเก็บเงินซื้อจักรยาน"},
       "substitutes": [],
       "phrase": {"en": "I want to save up for a new guitar.", "th": "ฉันอยากเก็บเงินซื้อกีตาร์ตัวใหม่", "thaiPhonetic": "ไอ-วานท์-ทู-เซฟ-อัพ-ฟอร์-อะ-นู-กี-ตาร์"},
       "rolePlay": {"characterId": "friend-leo", "en": "Why don't you buy snacks anymore?", "th": "ทำไมเธอไม่ซื้อขนมแล้วล่ะ", "thaiPhonetic": "วาย โดนท์ ยู บาย สแน็คส์ เอ-นี่-มอร์", "acceptedAnswers": ["i need to save up", "i'm trying to save up for a bike", "because i want to save up"]},
@@ -12257,7 +12257,7 @@
       "searchQuery": "piggy bank saving coins",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["shopping", "look-alike-jar", "fill-clash-keep-money"]
+      "tags": ["shopping", "look-alike-jar", "fill-clash-keep-money", "look-alike-pig", "look-alike-money"]
     },
     {
       "id": "income",
@@ -12266,16 +12266,16 @@
       "thaiMeaning": "รายได้",
       "thaiPhonetic": "อิน-คัม",
       "ipa": "/ˈɪnkʌm/",
-      "exampleSentence": {"en": "Her income from the cafe is twenty thousand baht a month.", "th": "รายได้ของเธอจากคาเฟ่คือเดือนละสองหมื่นบาท"},
+      "exampleSentence": {"en": "She counts her income at the end of every month.", "th": "เธอนับรายได้ของตัวเองทุกสิ้นเดือน"},
       "substitutes": [],
       "phrase": {"en": "My parents have a small income, so I help them.", "th": "พ่อแม่ฉันมีรายได้น้อย ฉันเลยช่วยพวกเขา", "thaiPhonetic": "มาย-แพ-เรินท์ส-แฮฟ-อะ-สมอล-อิน-คัม-โซ-ไอ-เฮลพ์-เด็ม"},
       "rolePlay": {"characterId": "boss-linda", "en": "Why do you want a job after school?", "th": "ทำไมถึงอยากทำงานหลังเลิกเรียนคะ", "thaiPhonetic": "วาย ดู ยู วานท์ อะ จาบ แอฟ-เท่อร์ สคูล", "acceptedAnswers": ["my family needs more income", "i want my own income", "to have a little income"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "counting money payday",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["numbers", "look-alike-hands-money"]
+      "tags": ["numbers", "look-alike-hands-money", "look-alike-money", "look-alike-banknotes"]
     },
     {
       "id": "expense",
@@ -12284,7 +12284,7 @@
       "thaiMeaning": "ค่าใช้จ่าย",
       "thaiPhonetic": "อิคส์-เพนส์",
       "ipa": "/ɪkˈspens/",
-      "exampleSentence": {"en": "Rent is our biggest expense every month.", "th": "ค่าเช่าเป็นค่าใช้จ่ายก้อนใหญ่ที่สุดของเราทุกเดือน"},
+      "exampleSentence": {"en": "I keep the receipt for every expense.", "th": "ฉันเก็บใบเสร็จของค่าใช้จ่ายทุกอย่าง"},
       "substitutes": [],
       "phrase": {"en": "I write down every expense in this little book.", "th": "ฉันจดค่าใช้จ่ายทุกอย่างในสมุดเล่มนี้", "thaiPhonetic": "ไอ-ไรท์-ดาวน์-เอฟ-วรี-อิคส์-เพนส์-อิน-ดิส-ลิ-เดิ้ล-บุค"},
       "rolePlay": {"characterId": "dad-tom", "en": "How do you know where your money goes?", "th": "ลูกรู้ได้ยังไงว่าเงินหมดไปกับอะไร", "thaiPhonetic": "ฮาว ดู ยู โน แวร์ ยัวร์ มัน-นี่ โกส์", "acceptedAnswers": ["i write down each expense", "i check every expense", "i keep a list of every expense"]},
@@ -12293,7 +12293,7 @@
       "searchQuery": "writing expenses notebook receipts",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["numbers", "look-alike-receipt", "fill-clash-money-out"]
+      "tags": ["numbers", "look-alike-receipt", "fill-clash-money-out", "look-alike-paper"]
     },
     {
       "id": "debt",
@@ -12302,7 +12302,7 @@
       "thaiMeaning": "หนี้",
       "thaiPhonetic": "เด็ท",
       "ipa": "/det/",
-      "exampleSentence": {"en": "He borrowed too much money, and now he is in debt.", "th": "เขายืมเงินมากเกินไป ตอนนี้เลยเป็นหนี้"},
+      "exampleSentence": {"en": "They are in debt and can't pay their bills.", "th": "พวกเขาเป็นหนี้และไม่มีเงินจ่ายบิล"},
       "substitutes": [],
       "phrase": {"en": "I don't want to be in debt, so I pay cash.", "th": "ฉันไม่อยากเป็นหนี้ เลยจ่ายเงินสด", "thaiPhonetic": "ไอ-โดนท์-วานท์-ทู-บี-อิน-เด็ท-โซ-ไอ-เพย์-แคช"},
       "rolePlay": {"characterId": "clerk-jake", "en": "Would you like to use a credit card?", "th": "ใช้บัตรเครดิตไหมครับ", "thaiPhonetic": "วูด ยู ไลค์ ทู ยูส อะ เคร-ดิท คาร์ด", "acceptedAnswers": ["no, i don't want any debt", "no thanks, i'm afraid of debt", "cash, please, i hate debt"]},
@@ -12311,7 +12311,7 @@
       "searchQuery": "worried man with bills",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["feelings", "look-alike-worried", "fill-clash-money-out"]
+      "tags": ["feelings", "look-alike-worried", "fill-clash-money-out", "look-alike-paper", "look-alike-stressed-face"]
     },
     {
       "id": "pay-back",
@@ -12320,7 +12320,7 @@
       "thaiMeaning": "คืนเงิน / ใช้คืน",
       "thaiPhonetic": "เพย์-แบ็ค",
       "ipa": "/ˌpeɪ ˈbæk/",
-      "exampleSentence": {"en": "You borrowed it from me, so you must pay back the money.", "th": "เธอยืมจากฉันไป ก็ต้องคืนเงินสิ"},
+      "exampleSentence": {"en": "I borrowed some money, and today I can pay back all of it.", "th": "ฉันยืมเงินมา และวันนี้ฉันคืนได้ทั้งหมดแล้ว"},
       "substitutes": [],
       "phrase": {"en": "I promise to pay back the money tomorrow.", "th": "ฉันสัญญาว่าจะคืนเงินพรุ่งนี้", "thaiPhonetic": "ไอ-พราม-มิส-ทู-เพย์-แบ็ค-เดอะ-มัน-นี่-ทู-มา-โร่ว"},
       "rolePlay": {"characterId": "brother-max", "en": "Hey, where is the money you borrowed?", "th": "นี่ เงินที่ยืมไปอยู่ไหนแล้ว", "thaiPhonetic": "เฮ แวร์ อิซ เดอะ มัน-นี่ ยู บา-โร่วด์", "acceptedAnswers": ["i'll pay back the money soon", "i can pay back half today", "sorry, i'll pay back everything"]},
@@ -12329,7 +12329,7 @@
       "searchQuery": "giving money to friend",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["actions", "look-alike-hands-money"]
+      "tags": ["actions", "look-alike-hands-money", "look-alike-coin-pile", "look-alike-money", "look-alike-banknotes"]
     },
     {
       "id": "broke",
@@ -12338,7 +12338,7 @@
       "thaiMeaning": "ถังแตก / ไม่มีเงินเลย",
       "thaiPhonetic": "โบรค",
       "ipa": "/broʊk/",
-      "exampleSentence": {"en": "I bought a new phone, and now I'm broke until Friday.", "th": "ฉันซื้อมือถือใหม่ ตอนนี้ถังแตกจนถึงวันศุกร์"},
+      "exampleSentence": {"en": "My wallet is empty, so I'm broke until Friday.", "th": "กระเป๋าสตางค์ผมว่างเปล่า ผมเลยถังแตกจนถึงวันศุกร์"},
       "substitutes": [],
       "phrase": {"en": "Sorry, I can't go out because I'm broke.", "th": "ขอโทษนะ ฉันออกไปไม่ได้เพราะถังแตก", "thaiPhonetic": "ซา-รี่-ไอ-แคนท์-โก-เอาท์-บี-คอส-ไอม์-โบรค"},
       "rolePlay": {"characterId": "sister-lily", "en": "Do you want to go to the movies tonight?", "th": "คืนนี้ไปดูหนังกันไหม", "thaiPhonetic": "ดู ยู วานท์ ทู โก ทู เดอะ มู-วี่ส์ ทู-ไนท์", "acceptedAnswers": ["i can't, i'm broke", "sorry, i'm totally broke", "no, i'm broke this week"]},
@@ -12347,7 +12347,7 @@
       "searchQuery": "empty wallet",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["feelings", "look-alike-pants"]
+      "tags": ["feelings", "look-alike-pants", "look-alike-wallet"]
     },
     {
       "id": "wealthy",
@@ -12356,16 +12356,16 @@
       "thaiMeaning": "ร่ำรวย",
       "thaiPhonetic": "เวล-ธี่",
       "ipa": "/ˈwelθi/",
-      "exampleSentence": {"en": "The wealthy family owns five houses and a private plane.", "th": "ครอบครัวร่ำรวยนั้นมีบ้านห้าหลังและเครื่องบินส่วนตัว"},
+      "exampleSentence": {"en": "The two wealthy men travel by private plane.", "th": "ผู้ชายร่ำรวยสองคนนี้เดินทางด้วยเครื่องบินส่วนตัว"},
       "substitutes": ["rich"],
       "phrase": {"en": "If I were wealthy, I would build a free school.", "th": "ถ้าฉันร่ำรวย ฉันจะสร้างโรงเรียนฟรี", "thaiPhonetic": "อิฟ-ไอ-เวอร์-เวล-ธี่-ไอ-วูด-บิลด์-อะ-ฟรี-สคูล"},
       "rolePlay": {"characterId": "grandma-rose", "en": "What would you do with a lot of money?", "th": "ถ้ามีเงินเยอะๆ หลานจะทำอะไร", "thaiPhonetic": "วัท วูด ยู ดู วิธ อะ ลาท อัฟ มัน-นี่", "acceptedAnswers": ["if i were wealthy, i'd help people", "a wealthy person should help others", "i'd be wealthy and buy you a house"]},
       "usage": "active",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "luxury mansion car",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["describing", "look-alike-house-outside"]
+      "tags": ["describing", "look-alike-house-outside", "look-alike-airplane", "look-alike-suit"]
     },
     {
       "id": "millionaire",
@@ -12374,7 +12374,7 @@
       "thaiMeaning": "เศรษฐีเงินล้าน",
       "thaiPhonetic": "มิล-เยอะ-แนร์",
       "ipa": "/ˌmɪljəˈner/",
-      "exampleSentence": {"en": "He became a millionaire when he sold his first app.", "th": "เขากลายเป็นเศรษฐีเงินล้านตอนขายแอปแรก"},
+      "exampleSentence": {"en": "He became a millionaire, and he couldn't stop laughing.", "th": "เขากลายเป็นเศรษฐีเงินล้าน และหยุดหัวเราะไม่ได้เลย"},
       "substitutes": [],
       "phrase": {"en": "I won't be a millionaire, but I'll be happy.", "th": "ฉันคงไม่ได้เป็นเศรษฐี แต่จะมีความสุข", "thaiPhonetic": "ไอ-โวนท์-บี-อะ-มิล-เยอะ-แนร์-บัท-ไอล์-บี-แฮป-ปี้"},
       "rolePlay": {"characterId": "classmate-noah", "en": "Will you be rich when you grow up?", "th": "โตขึ้นเธอจะรวยไหม", "thaiPhonetic": "วิล ยู บี ริช เว็น ยู โกรว์ อัพ", "acceptedAnswers": ["yes, i'll be a millionaire", "maybe i'll be a millionaire", "i don't need to be a millionaire"]},
@@ -12383,7 +12383,7 @@
       "searchQuery": "rich businessman money",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["people", "look-alike-suit"]
+      "tags": ["people", "look-alike-suit", "look-alike-money", "look-alike-banknotes"]
     },
     {
       "id": "set-aside",
@@ -12392,7 +12392,7 @@
       "thaiMeaning": "กันเงินไว้ / แบ่งเก็บ",
       "thaiPhonetic": "เซ็ท-อะ-ไซด์",
       "ipa": "/ˌset əˈsaɪd/",
-      "exampleSentence": {"en": "Every payday, they set aside some money for the baby's school.", "th": "ทุกวันเงินเดือนออก พวกเขากันเงินไว้ให้ลูกเรียน"},
+      "exampleSentence": {"en": "They set aside some coins in a jar every month.", "th": "พวกเขาแบ่งเหรียญเก็บไว้ในโหลทุกเดือน"},
       "substitutes": [],
       "phrase": {"en": "I set aside ten baht every day for my trip.", "th": "ฉันแบ่งเก็บวันละสิบบาทไว้ไปเที่ยว", "thaiPhonetic": "ไอ-เซ็ท-อะ-ไซด์-เท็น-บาท-เอฟ-วรี-เดย์-ฟอร์-มาย-ทริป"},
       "rolePlay": {"characterId": "mom-emma", "en": "How did you get enough money for the trip?", "th": "ลูกเก็บเงินพอไปเที่ยวได้ยังไง", "thaiPhonetic": "ฮาว ดิด ยู เก็ท อิ-นัฟ มัน-นี่ ฟอร์ เดอะ ทริป", "acceptedAnswers": ["i set aside money every day", "i set aside a little each week", "i set aside my birthday money"]},
@@ -12401,7 +12401,7 @@
       "searchQuery": "money jar labeled travel",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["shopping", "look-alike-jar", "fill-clash-keep-money"]
+      "tags": ["shopping", "look-alike-jar", "fill-clash-keep-money", "look-alike-coin-pile", "look-alike-money"]
     },
     {
       "id": "fortune",
@@ -12410,7 +12410,7 @@
       "thaiMeaning": "เงินก้อนโต / โชคลาภ",
       "thaiPhonetic": "ฟอร์-เชิ่น",
       "ipa": "/ˈfɔːrtʃən/",
-      "exampleSentence": {"en": "He made a fortune by selling coffee all over the world.", "th": "เขาได้เงินก้อนโตจากการขายกาแฟไปทั่วโลก"},
+      "exampleSentence": {"en": "There is a fortune in gold behind this thick door.", "th": "หลังประตูหนานี้มีทองมูลค่ามหาศาล"},
       "substitutes": [],
       "phrase": {"en": "They cost a fortune, so I don't want them to get wet.", "th": "มันแพงมาก ฉันเลยไม่อยากให้เปียก", "thaiPhonetic": "เดย์-คอสท์-อะ-ฟอร์-เชิ่น-โซ-ไอ-โดนท์-วานท์-เด็ม-ทู-เก็ท-เว็ท"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Why are you carrying your shoes in the rain?", "th": "ทำไมเธอถือรองเท้าเดินตากฝน", "thaiPhonetic": "วาย อาร์ ยู แค-รี่-อิ้ง ยัวร์ ชูส์ อิน เดอะ เรน", "acceptedAnswers": ["they cost a fortune", "i paid a fortune for them", "these shoes cost me a fortune"]},
@@ -12419,7 +12419,7 @@
       "searchQuery": "expensive shoes display",
       "stage": 7,
       "lesson": "086-smart-with-money",
-      "tags": ["shopping", "look-alike-shoes"]
+      "tags": ["shopping", "look-alike-shoes", "look-alike-gold", "look-alike-vault"]
     },
     {
       "id": "rip-off",
@@ -12428,7 +12428,7 @@
       "thaiMeaning": "ของแพงเกินจริง / โก่งราคา",
       "thaiPhonetic": "ริพ-ออฟ",
       "ipa": "/ˈrɪp ɔːf/",
-      "exampleSentence": {"en": "Ten dollars for a bottle of water? What a rip-off!", "th": "น้ำขวดละสิบดอลลาร์เหรอ โก่งราคาชัดๆ"},
+      "exampleSentence": {"en": "Fifty dollars for a phone case? What a rip-off!", "th": "เคสโทรศัพท์ราคาห้าสิบดอลลาร์เหรอ แพงเกินไปแล้ว!"},
       "substitutes": [],
       "phrase": {"en": "Don't buy it here. It's a rip-off!", "th": "อย่าซื้อที่นี่ มันแพงเกินจริง", "thaiPhonetic": "โดนท์-บาย-อิท-เฮียร์-อิทส์-อะ-ริพ-ออฟ"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Should I get this T-shirt for fifty dollars?", "th": "ซื้อเสื้อยืดตัวนี้ห้าสิบดอลลาร์ดีไหม", "thaiPhonetic": "ชูด ไอ เก็ท ดิส ที-เชิ้ร์ท ฟอร์ ฟิฟ-ตี้ ดา-เล่อร์ส", "acceptedAnswers": ["no, that's a rip-off", "no way, what a rip-off", "fifty dollars is a rip-off"]},
@@ -12437,7 +12437,7 @@
       "searchQuery": "shocked at price tag",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-price"]
+      "tags": ["shopping", "look-alike-price", "look-alike-shocked", "look-alike-smartphone"]
     },
     {
       "id": "good-deal",
@@ -12446,7 +12446,7 @@
       "thaiMeaning": "ราคาคุ้ม / ของดีราคาถูก",
       "thaiPhonetic": "กู๊ด-ดีล",
       "ipa": "/ˌɡʊd ˈdiːl/",
-      "exampleSentence": {"en": "Two pizzas for the price of one is a good deal.", "th": "พิซซ่าสองถาดในราคาถาดเดียวเป็นราคาที่คุ้ม"},
+      "exampleSentence": {"en": "Only one hundred baht? That's a good deal!", "th": "แค่หนึ่งร้อยบาทเองเหรอ คุ้มมาก!"},
       "substitutes": [],
       "phrase": {"en": "It was only five dollars. What a good deal!", "th": "แค่ห้าดอลลาร์เอง คุ้มสุดๆ", "thaiPhonetic": "อิท-วัซ-โอน-ลี่-ไฟว์-ดา-เล่อร์ส-วัท-อะ-กู๊ด-ดีล"},
       "rolePlay": {"characterId": "barista-chloe", "en": "I love your jacket! Was it expensive?", "th": "ชอบแจ็กเก็ตจังค่ะ แพงไหมคะ", "thaiPhonetic": "ไอ เลิฟ ยัวร์ แจ็ค-เก็ท วัซ อิท เอ็กซ์-เพ็น-ซีฟ", "acceptedAnswers": ["no, it was a good deal", "i got a good deal on it", "not at all, it was a really good deal"]},
@@ -12455,7 +12455,7 @@
       "searchQuery": "happy woman new jacket shop",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-hanger"]
+      "tags": ["shopping", "look-alike-hanger", "look-alike-sale", "look-alike-price", "look-alike-thumbs"]
     },
     {
       "id": "brand-new",
@@ -12473,7 +12473,7 @@
       "searchQuery": "brand new bicycle shiny",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["describing", "look-alike-bike"]
+      "tags": ["describing", "look-alike-bike", "look-alike-smartphone"]
     },
     {
       "id": "out-of-stock",
@@ -12482,7 +12482,7 @@
       "thaiMeaning": "สินค้าหมด",
       "thaiPhonetic": "เอาท์-อัฟ-สตาค",
       "ipa": "/ˌaʊt əv ˈstɑːk/",
-      "exampleSentence": {"en": "The game is out of stock, but more will come next week.", "th": "เกมหมดสต็อก แต่สัปดาห์หน้าจะมีมาเพิ่ม"},
+      "exampleSentence": {"en": "Toilet paper is out of stock, so try again tomorrow.", "th": "กระดาษชำระหมด ลองมาใหม่พรุ่งนี้นะ"},
       "substitutes": [],
       "phrase": {"en": "My size was out of stock, so I ordered online.", "th": "ไซซ์ฉันหมด เลยสั่งออนไลน์", "thaiPhonetic": "มาย-ไซซ์-วัซ-เอาท์-อัฟ-สตาค-โซ-ไอ-ออร์-เด้อร์ด-อาน-ไลน์"},
       "rolePlay": {"characterId": "sister-lily", "en": "Why didn't you buy the shoes at the store?", "th": "ทำไมไม่ซื้อรองเท้าที่ร้านเลยล่ะ", "thaiPhonetic": "วาย ดิด-เดินท์ ยู บาย เดอะ ชูส์ แอท เดอะ สตอร์", "acceptedAnswers": ["they were out of stock", "my size was out of stock", "everything was out of stock"]},
@@ -12491,7 +12491,7 @@
       "searchQuery": "empty store shelf",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-shelf"]
+      "tags": ["shopping", "look-alike-shelf", "look-alike-paper-roll"]
     },
     {
       "id": "on-sale",
@@ -12500,7 +12500,7 @@
       "thaiMeaning": "ลดราคา",
       "thaiPhonetic": "อาน-เซล",
       "ipa": "/ˌɑːn ˈseɪl/",
-      "exampleSentence": {"en": "These shirts are on sale, so you pay half the price.", "th": "เสื้อพวกนี้ลดราคา จ่ายแค่ครึ่งเดียว"},
+      "exampleSentence": {"en": "All the clothes on this rack are on sale today.", "th": "เสื้อผ้าทุกตัวบนราวนี้ลดราคาวันนี้"},
       "substitutes": [],
       "phrase": {"en": "I got three shirts because they were on sale.", "th": "ฉันซื้อเสื้อมาสามตัวเพราะมันลดราคา", "thaiPhonetic": "ไอ-กาท-ธรี-เชิ้ร์ทส์-บี-คอส-เดย์-เวอร์-อาน-เซล"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why did you buy three shirts?", "th": "ทำไมลูกซื้อเสื้อมาสามตัว", "thaiPhonetic": "วาย ดิด ยู บาย ธรี เชิ้ร์ทส์", "acceptedAnswers": ["they were on sale", "because they're on sale", "everything was on sale today"]},
@@ -12509,7 +12509,7 @@
       "searchQuery": "sale sign clothes store",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-sale"]
+      "tags": ["shopping", "look-alike-sale", "look-alike-percent-sign", "look-alike-hanger"]
     },
     {
       "id": "shop-around",
@@ -12518,16 +12518,16 @@
       "thaiMeaning": "เดินเทียบราคาหลายร้าน",
       "thaiPhonetic": "ชาพ-อะ-ราวนด์",
       "ipa": "/ˌʃɑːp əˈraʊnd/",
-      "exampleSentence": {"en": "Visit four or five stores and shop around before you choose.", "th": "ไปดูสักสี่ห้าร้านและเทียบราคาก่อนเลือก"},
+      "exampleSentence": {"en": "I want to shop around before I choose a handbag.", "th": "ฉันอยากเดินเทียบราคาก่อนเลือกกระเป๋าถือ"},
       "substitutes": [],
       "phrase": {"en": "I want to shop around before I buy a laptop.", "th": "ฉันอยากเทียบราคาหลายร้านก่อนซื้อแล็ปท็อป", "thaiPhonetic": "ไอ-วานท์-ทู-ชาพ-อะ-ราวนด์-บิ-ฟอร์-ไอ-บาย-อะ-แลพ-ทาพ"},
       "rolePlay": {"characterId": "staff-ken", "en": "Would you like to buy this laptop today?", "th": "วันนี้รับแล็ปท็อปเครื่องนี้เลยไหมครับ", "thaiPhonetic": "วูด ยู ไลค์ ทู บาย ดิส แลพ-ทาพ ทู-เดย์", "acceptedAnswers": ["not yet, i want to shop around", "i need to shop around first", "thanks, but i'll shop around"]},
       "usage": "active",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "woman comparing products store",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-shopper"]
+      "tags": ["shopping", "look-alike-shopper", "look-alike-bag", "look-alike-shop"]
     },
     {
       "id": "impulse-buy",
@@ -12536,7 +12536,7 @@
       "thaiMeaning": "ของที่ซื้อเพราะอยากได้ตอนนั้น",
       "thaiPhonetic": "อิม-พัลส์-บาย",
       "ipa": "/ˈɪmpʌls baɪ/",
-      "exampleSentence": {"en": "The pink hat was an impulse buy, and she never wore it.", "th": "หมวกสีชมพูซื้อเพราะอยากได้ตอนนั้น แล้วเธอก็ไม่เคยใส่"},
+      "exampleSentence": {"en": "I only needed shoes, so this bag was an impulse buy.", "th": "ฉันต้องการแค่รองเท้า กระเป๋าใบนี้เลยเป็นของที่ซื้อเพราะอยากได้ตอนนั้น"},
       "substitutes": [],
       "phrase": {"en": "It was an impulse buy, and now I regret it.", "th": "ฉันซื้อเพราะอยากได้ตอนนั้น ตอนนี้เสียดายเงิน", "thaiPhonetic": "อิท-วัซ-แอน-อิม-พัลส์-บาย-แอนด์-นาว-ไอ-ริ-เกร็ท-อิท"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why did you buy a lamp shaped like a duck?", "th": "ทำไมลูกซื้อโคมไฟรูปเป็ดมา", "thaiPhonetic": "วาย ดิด ยู บาย อะ แลมพ์ เชพท์ ไลค์ อะ ดั๊ค", "acceptedAnswers": ["it was an impulse buy", "sorry, it's an impulse buy", "i know, it was a silly impulse buy"]},
@@ -12545,7 +12545,7 @@
       "searchQuery": "woman holding shopping bags",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-shopper"]
+      "tags": ["shopping", "look-alike-shopper", "look-alike-bag"]
     },
     {
       "id": "quantity",
@@ -12554,7 +12554,7 @@
       "thaiMeaning": "จำนวน / ปริมาณ",
       "thaiPhonetic": "ควาน-เทอะ-ตี้",
       "ipa": "/ˈkwɑːntəti/",
-      "exampleSentence": {"en": "Type the quantity you want in the box, for example, 3.", "th": "พิมพ์จำนวนที่ต้องการในช่อง เช่น 3"},
+      "exampleSentence": {"en": "Check the quantity. There should be twelve eggs in the box.", "th": "เช็กจำนวนด้วยนะ ในกล่องต้องมีไข่สิบสองฟอง"},
       "substitutes": ["amount"],
       "phrase": {"en": "Please check the quantity because we only need two.", "th": "ช่วยเช็กจำนวนหน่อย เพราะเราต้องการแค่สอง", "thaiPhonetic": "พลีส-เช็ค-เดอะ-ควาน-เทอะ-ตี้-บี-คอส-วี-โอน-ลี่-นีด-ทู"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "I'm ordering the chairs now. Is everything right?", "th": "ฉันกำลังสั่งเก้าอี้นะ ถูกต้องหมดไหม", "thaiPhonetic": "ไอม์ ออร์-เด้อ-ริ่ง เดอะ แชร์ส นาว อิซ เอฟ-วรี-ธิง ไรท์", "acceptedAnswers": ["the quantity is wrong", "check the quantity first", "yes, the quantity is right"]},
@@ -12563,7 +12563,7 @@
       "searchQuery": "online shopping cart laptop",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["numbers", "look-alike-computer"]
+      "tags": ["numbers", "look-alike-computer", "look-alike-egg"]
     },
     {
       "id": "free-trial",
@@ -12572,7 +12572,7 @@
       "thaiMeaning": "ทดลองใช้ฟรี",
       "thaiPhonetic": "ฟรี-ทราย-เอิ่ล",
       "ipa": "/ˌfriː ˈtraɪəl/",
-      "exampleSentence": {"en": "The gym has a free trial, so you can come for one week and pay nothing.", "th": "ยิมมีให้ทดลองใช้ฟรี มาได้หนึ่งสัปดาห์ไม่ต้องจ่าย"},
+      "exampleSentence": {"en": "The gym has a free trial, so I pay nothing this week.", "th": "ฟิตเนสมีให้ทดลองใช้ฟรี สัปดาห์นี้ฉันเลยไม่ต้องจ่ายอะไร"},
       "substitutes": [],
       "phrase": {"en": "I'm on a free trial, so I don't pay anything yet.", "th": "ฉันใช้แบบทดลองฟรีอยู่ เลยยังไม่ต้องจ่าย", "thaiPhonetic": "ไอม์-อาน-อะ-ฟรี-ทราย-เอิ่ล-โซ-ไอ-โดนท์-เพย์-เอ-นี่-ธิง-เย็ท"},
       "rolePlay": {"characterId": "friend-leo", "en": "How much do you pay for that music app?", "th": "เธอจ่ายค่าแอปเพลงนั้นเท่าไร", "thaiPhonetic": "ฮาว มัช ดู ยู เพย์ ฟอร์ แดท มิว-สิค แอพ", "acceptedAnswers": ["nothing, it's a free trial", "i have a free trial", "the free trial is one month"]},
@@ -12581,7 +12581,7 @@
       "searchQuery": "music app on smartphone",
       "stage": 7,
       "lesson": "087-shop-smart",
-      "tags": ["shopping", "look-alike-smartphone"]
+      "tags": ["shopping", "look-alike-smartphone", "look-alike-fitness-room", "look-alike-workout", "look-alike-run"]
     },
     {
       "id": "reasonable",
@@ -12590,7 +12590,7 @@
       "thaiMeaning": "สมเหตุสมผล (ราคาไม่แพง)",
       "thaiPhonetic": "รี-เซิ่น-เนอะ-เบิ้ล",
       "ipa": "/ˈriːzənəbəl/",
-      "exampleSentence": {"en": "The hotel was clean, and the price was reasonable.", "th": "โรงแรมสะอาด และราคาก็สมเหตุสมผล"},
+      "exampleSentence": {"en": "The food here is good, and the prices are reasonable.", "th": "อาหารที่นี่อร่อย และราคาก็สมเหตุสมผล"},
       "substitutes": ["fair"],
       "phrase": {"en": "I eat here often because the prices are reasonable.", "th": "ฉันกินที่นี่บ่อยเพราะราคาสมเหตุสมผล", "thaiPhonetic": "ไอ-อีท-เฮียร์-ออฟ-เฟิ่น-บี-คอส-เดอะ-ไพร-ซิส-อาร์-รี-เซิ่น-เนอะ-เบิ้ล"},
       "rolePlay": {"characterId": "waiter-carlos", "en": "Welcome back! Why do you like our restaurant?", "th": "ยินดีต้อนรับครับ ทำไมชอบร้านเราครับ", "thaiPhonetic": "เวล-เคิ่ม แบ็ค วาย ดู ยู ไลค์ อาวร์ เรส-เตอะ-รานท์", "acceptedAnswers": ["the prices are reasonable", "good food at a reasonable price", "it's tasty and reasonable"]},
@@ -12613,11 +12613,11 @@
       "phrase": {"en": "We need a loan from the bank to buy a house.", "th": "เราต้องกู้เงินธนาคารเพื่อซื้อบ้าน", "thaiPhonetic": "วี-นีด-อะ-โลน-ฟรัม-เดอะ-แบงค์-ทู-บาย-อะ-เฮาส์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "Welcome to the bank. How can I help you?", "th": "ธนาคารยินดีต้อนรับค่ะ มีอะไรให้ช่วยไหมคะ", "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ แบงค์ ฮาว แคน ไอ เฮลพ์ ยู", "acceptedAnswers": ["i'd like a loan, please", "i need a loan for a house", "can i ask about a loan"]},
       "usage": "passive",
-      "voice": "female",
+      "voice": "male",
       "searchQuery": "bank loan handshake",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["plans", "look-alike-shake-hands"]
+      "tags": ["plans", "look-alike-shake-hands", "look-alike-pig", "look-alike-suit", "look-alike-house-outside"]
     },
     {
       "id": "invest",
@@ -12626,7 +12626,7 @@
       "thaiMeaning": "ลงทุน",
       "thaiPhonetic": "อิน-เวสท์",
       "ipa": "/ɪnˈvest/",
-      "exampleSentence": {"en": "She wants to invest her money in a small coffee farm.", "th": "เธออยากเอาเงินไปลงทุนในไร่กาแฟเล็กๆ"},
+      "exampleSentence": {"en": "If you invest your money well, it can grow like a plant.", "th": "ถ้าลงทุนดีๆ เงินก็งอกเงยได้เหมือนต้นไม้"},
       "substitutes": [],
       "phrase": {"en": "I'd like to invest in your idea because it's great.", "th": "ฉันอยากลงทุนในไอเดียของคุณเพราะมันเยี่ยมมาก", "thaiPhonetic": "อายด์-ไลค์-ทู-อิน-เวสท์-อิน-ยัวร์-ไอ-เดีย-บี-คอส-อิทส์-เกรท"},
       "rolePlay": {"characterId": "boss-linda", "en": "That's my plan for the shop. What do you think?", "th": "นั่นคือแผนร้านของฉันค่ะ คิดว่าไงคะ", "thaiPhonetic": "แดทส์ มาย แพลน ฟอร์ เดอะ ชาพ วัท ดู ยู ธิงค์", "acceptedAnswers": ["i want to invest in it", "i'll invest in your shop", "great, i would love to invest"]},
@@ -12635,7 +12635,7 @@
       "searchQuery": "business investment meeting",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["plans", "look-alike-table-meeting"]
+      "tags": ["plans", "look-alike-table-meeting", "look-alike-coin-pile", "look-alike-money", "look-alike-sprout"]
     },
     {
       "id": "interest-rate",
@@ -12644,7 +12644,7 @@
       "thaiMeaning": "อัตราดอกเบี้ย",
       "thaiPhonetic": "อิน-เทรสท์-เรท",
       "ipa": "/ˈɪntrəst reɪt/",
-      "exampleSentence": {"en": "With an interest rate of five percent, 100 baht becomes 105 in a year.", "th": "อัตราดอกเบี้ยห้าเปอร์เซ็นต์ 100 บาทจะเป็น 105 ในหนึ่งปี"},
+      "exampleSentence": {"en": "The interest rate on my car loan is five percent.", "th": "อัตราดอกเบี้ยเงินกู้ซื้อรถของฉันคือห้าเปอร์เซ็นต์"},
       "substitutes": [],
       "phrase": {"en": "I chose this bank because the interest rate is better.", "th": "ฉันเลือกธนาคารนี้เพราะอัตราดอกเบี้ยดีกว่า", "thaiPhonetic": "ไอ-โชซ-ดิส-แบงค์-บี-คอส-ดิ-อิน-เทรสท์-เรท-อิซ-เบ-เด้อร์"},
       "rolePlay": {"characterId": "dad-tom", "en": "Why did you pick that bank?", "th": "ทำไมลูกเลือกธนาคารนั้น", "thaiPhonetic": "วาย ดิด ยู พิค แดท แบงค์", "acceptedAnswers": ["it has a good interest rate", "the interest rate is higher", "i like their interest rate"]},
@@ -12653,7 +12653,7 @@
       "searchQuery": "percent sign coins bank",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["numbers", "look-alike-percent-sign"]
+      "tags": ["numbers", "look-alike-percent-sign", "look-alike-coin-pile", "look-alike-car"]
     },
     {
       "id": "financial",
@@ -12662,7 +12662,7 @@
       "thaiMeaning": "ด้านการเงิน",
       "thaiPhonetic": "ไฟ-แนน-เชิ่ล",
       "ipa": "/faɪˈnænʃəl/",
-      "exampleSentence": {"en": "The company had financial problems and could not pay its workers.", "th": "บริษัทมีปัญหาการเงินและจ่ายค่าจ้างพนักงานไม่ได้"},
+      "exampleSentence": {"en": "I checked the numbers in the financial report with a calculator.", "th": "ผมใช้เครื่องคิดเลขตรวจตัวเลขในรายงานด้านการเงิน"},
       "substitutes": [],
       "phrase": {"en": "I need some financial advice before I buy a car.", "th": "ฉันต้องการคำแนะนำด้านการเงินก่อนซื้อรถ", "thaiPhonetic": "ไอ-นีด-ซัม-ไฟ-แนน-เชิ่ล-แอด-ไวซ์-บิ-ฟอร์-ไอ-บาย-อะ-คาร์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Why are you meeting an accountant?", "th": "ทำไมเธอไปพบนักบัญชีล่ะ", "thaiPhonetic": "วาย อาร์ ยู มี-ทิ่ง แอน อะ-เคาน์-เทิ่นท์", "acceptedAnswers": ["i need financial advice", "to make a financial plan", "i have a financial question"]},
@@ -12671,7 +12671,7 @@
       "searchQuery": "financial advisor meeting",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["describing", "look-alike-calculator"]
+      "tags": ["describing", "look-alike-calculator", "look-alike-chart", "look-alike-writing"]
     },
     {
       "id": "emergency-fund",
@@ -12680,7 +12680,7 @@
       "thaiMeaning": "เงินสำรองฉุกเฉิน",
       "thaiPhonetic": "อิ-เมอร์-เจิ้น-ซี่-ฟันด์",
       "ipa": "/ɪˈmɜːrdʒənsi fʌnd/",
-      "exampleSentence": {"en": "Keep an emergency fund at home in case you lose your job.", "th": "เก็บเงินสำรองฉุกเฉินไว้เผื่อตกงาน"},
+      "exampleSentence": {"en": "We keep our emergency fund in this glass jar.", "th": "เราเก็บเงินสำรองฉุกเฉินไว้ในโหลแก้วใบนี้"},
       "substitutes": [],
       "phrase": {"en": "Don't worry! We have an emergency fund for this.", "th": "ไม่ต้องห่วง เรามีเงินสำรองฉุกเฉินไว้สำหรับเรื่องนี้", "thaiPhonetic": "โดนท์-เวอ-รี่-วี-แฮฟ-แอน-อิ-เมอร์-เจิ้น-ซี่-ฟันด์-ฟอร์-ดิส"},
       "rolePlay": {"characterId": "grandma-rose", "en": "The roof is broken! How will you pay for it?", "th": "หลังคาพังแล้ว จะเอาเงินที่ไหนซ่อมล่ะหลาน", "thaiPhonetic": "เดอะ รูฟ อิซ โบร-เคิ่น ฮาว วิล ยู เพย์ ฟอร์ อิท", "acceptedAnswers": ["we have an emergency fund", "from our emergency fund", "i'll use my emergency fund"]},
@@ -12689,7 +12689,7 @@
       "searchQuery": "jar of money savings emergency",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["safety", "look-alike-jar"]
+      "tags": ["safety", "look-alike-jar", "look-alike-coin-pile", "look-alike-money"]
     },
     {
       "id": "cost-an-arm-and-a-leg",
@@ -12698,7 +12698,7 @@
       "thaiMeaning": "แพงหูฉี่",
       "thaiPhonetic": "คอสท์-แอน-อาร์ม-แอนด์-อะ-เลก",
       "ipa": "/ˌkɔːst ən ˌɑːrm ənd ə ˈleɡ/",
-      "exampleSentence": {"en": "That diamond ring must cost an arm and a leg.", "th": "แหวนเพชรวงนั้นต้องแพงหูฉี่แน่"},
+      "exampleSentence": {"en": "A necklace with a big green stone must cost an arm and a leg.", "th": "สร้อยคอที่มีพลอยสีเขียวเม็ดใหญ่ต้องแพงหูฉี่แน่ๆ"},
       "substitutes": ["be very expensive"],
       "phrase": {"en": "I love it, but it will cost an arm and a leg!", "th": "ฉันชอบนะ แต่มันคงแพงหูฉี่เลย", "thaiPhonetic": "ไอ-เลิฟ-อิท-บัท-อิท-วิล-คอสท์-แอน-อาร์ม-แอนด์-อะ-เลก"},
       "rolePlay": {"characterId": "brother-max", "en": "Look at that sports car! Will you buy it?", "th": "ดูรถสปอร์ตคันนั้นสิ จะซื้อไหม", "thaiPhonetic": "ลุค แอท แดท สปอร์ทส์ คาร์ วิล ยู บาย อิท", "acceptedAnswers": ["no, those cars cost an arm and a leg", "they cost an arm and a leg", "i can't, they cost an arm and a leg"]},
@@ -12707,7 +12707,7 @@
       "searchQuery": "luxury sports car showroom",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["shopping", "look-alike-car"]
+      "tags": ["shopping", "look-alike-car", "look-alike-jewelry", "look-alike-gold-jewelry", "look-alike-gem"]
     },
     {
       "id": "save-for-a-rainy-day",
@@ -12725,7 +12725,7 @@
       "searchQuery": "putting coins in piggy bank",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["shopping", "look-alike-pig"]
+      "tags": ["shopping", "look-alike-pig", "look-alike-money", "look-alike-banknotes", "look-alike-umbrella"]
     },
     {
       "id": "pay-off",
@@ -12734,16 +12734,16 @@
       "thaiMeaning": "จ่ายหนี้จนหมด",
       "thaiPhonetic": "เพย์-ออฟ",
       "ipa": "/ˌpeɪ ˈɔːf/",
-      "exampleSentence": {"en": "It took my parents ten years to pay off the house.", "th": "พ่อแม่ฉันใช้เวลาสิบปีผ่อนบ้านจนหมด"},
+      "exampleSentence": {"en": "One day, we will pay off our new home.", "th": "สักวันหนึ่ง เราจะผ่อนบ้านใหม่ของเราจนหมด"},
       "substitutes": [],
       "phrase": {"en": "We can pay off the car this year. I'm so happy!", "th": "ปีนี้เราจะผ่อนรถหมดแล้ว ฉันดีใจมาก", "thaiPhonetic": "วี-แคน-เพย์-ออฟ-เดอะ-คาร์-ดิส-เยียร์-ไอม์-โซ-แฮป-ปี้"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "You're smiling a lot! Any good news?", "th": "ยิ้มใหญ่เลยนะ มีข่าวดีอะไร", "thaiPhonetic": "ยัวร์ สไม-ลิ่ง อะ ลาท เอ-นี่ กู๊ด นูซ", "acceptedAnswers": ["we can finally pay off the car", "i will pay off my car today", "i'm going to pay off my bike"]},
       "usage": "passive",
-      "voice": "male",
+      "voice": "female",
       "searchQuery": "happy couple car keys",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["plans", "look-alike-cheer"]
+      "tags": ["plans", "look-alike-cheer", "look-alike-affection", "look-alike-key", "look-alike-box-stack"]
     },
     {
       "id": "penny",
@@ -12752,7 +12752,7 @@
       "thaiMeaning": "เหรียญหนึ่งเซนต์ / เงินนิดเดียว",
       "thaiPhonetic": "เพน-นี่",
       "ipa": "/ˈpeni/",
-      "exampleSentence": {"en": "The little candy costs just one penny.", "th": "ลูกอมเม็ดเล็กราคาแค่หนึ่งเซนต์"},
+      "exampleSentence": {"en": "I found four old coins, and each one is a penny.", "th": "ฉันเจอเหรียญเก่าสี่เหรียญ แต่ละเหรียญคือหนึ่งเซนต์"},
       "substitutes": ["cent"],
       "phrase": {"en": "I don't have a penny left in my wallet.", "th": "ฉันไม่เหลือเงินในกระเป๋าสักแดงเดียว", "thaiPhonetic": "ไอ-โดนท์-แฮฟ-อะ-เพน-นี่-เล็ฟท์-อิน-มาย-วา-ลิท"},
       "rolePlay": {"characterId": "friend-leo", "en": "Can you lend me some money for lunch?", "th": "ขอยืมเงินค่าข้าวเที่ยงหน่อยได้ไหม", "thaiPhonetic": "แคน ยู เล็นด์ มี ซัม มัน-นี่ ฟอร์ ลันช์", "acceptedAnswers": ["sorry, i don't have a penny", "i spent my last penny", "not a penny, sorry"]},
@@ -12761,7 +12761,7 @@
       "searchQuery": "penny coin in hand",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["my-things", "look-alike-coins"]
+      "tags": ["my-things", "look-alike-coins", "look-alike-coin-pile"]
     },
     {
       "id": "luxury",
@@ -12770,7 +12770,7 @@
       "thaiMeaning": "ของหรูหรา / ความหรูหรา",
       "thaiPhonetic": "ลัค-เชอะ-รี่",
       "ipa": "/ˈlʌkʃəri/",
-      "exampleSentence": {"en": "A hot shower is a luxury when you live in the forest.", "th": "น้ำอุ่นเป็นความหรูหราเมื่ออยู่ในป่า"},
+      "exampleSentence": {"en": "Having your own big boat is a real luxury.", "th": "การมีเรือลำใหญ่เป็นของตัวเองคือความหรูหราจริงๆ"},
       "substitutes": [],
       "phrase": {"en": "For me, sleeping late on Sunday is a real luxury.", "th": "สำหรับฉัน การนอนตื่นสายวันอาทิตย์คือความหรูหราจริงๆ", "thaiPhonetic": "ฟอร์-มี-สลี-ปิ้ง-เลท-อาน-ซัน-เดย์-อิซ-อะ-เรียล-ลัค-เชอะ-รี่"},
       "rolePlay": {"characterId": "doctor-lee", "en": "Do you get enough sleep during the week?", "th": "วันธรรมดานอนพอไหมคะ", "thaiPhonetic": "ดู ยู เก็ท อิ-นัฟ สลีพ ดัว-ริ่ง เดอะ วีค", "acceptedAnswers": ["no, sleep is a luxury", "no, eight hours is a luxury", "sleeping late is a luxury for me"]},
@@ -12779,7 +12779,7 @@
       "searchQuery": "luxury hotel bed breakfast",
       "stage": 7,
       "lesson": "088-big-money-words",
-      "tags": ["describing", "look-alike-tray-bed"]
+      "tags": ["describing", "look-alike-tray-bed", "look-alike-boat"]
     },
     {
       "id": "genuine",
@@ -12788,7 +12788,7 @@
       "thaiMeaning": "ของแท้",
       "thaiPhonetic": "เจ็น-ยู-อิน",
       "ipa": "/ˈdʒenjuɪn/",
-      "exampleSentence": {"en": "The store tests each gold ring to be sure it is genuine.", "th": "ร้านตรวจแหวนทองทุกวงให้แน่ใจว่าเป็นของแท้"},
+      "exampleSentence": {"en": "My brown handbag is made of genuine leather.", "th": "กระเป๋าถือสีน้ำตาลของฉันทำจากหนังแท้"},
       "substitutes": ["real"],
       "phrase": {"en": "Is this bag made of genuine leather?", "th": "กระเป๋าใบนี้ทำจากหนังแท้ไหม", "thaiPhonetic": "อิซ-ดิส-แบ็ก-เมด-อัฟ-เจ็น-ยู-อิน-เล็ด-เธ่อร์"},
       "rolePlay": {"characterId": "clerk-walter", "en": "This is the best bag in my shop.", "th": "นี่เป็นกระเป๋าที่ดีที่สุดในร้านลุง", "thaiPhonetic": "ดิส อิซ เดอะ เบสท์ แบ็ก อิน มาย ชาพ", "acceptedAnswers": ["is it genuine", "is it genuine leather", "how do i know it's genuine"]},
@@ -12797,7 +12797,7 @@
       "searchQuery": "leather bag close up",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["describing", "look-alike-open-bag", "fill-clash-real-fake"]
+      "tags": ["describing", "look-alike-open-bag", "fill-clash-real-fake", "look-alike-bag"]
     },
     {
       "id": "knockoff",
@@ -12806,7 +12806,7 @@
       "thaiMeaning": "ของก๊อป / ของเลียนแบบ",
       "thaiPhonetic": "นาค-ออฟ",
       "ipa": "/ˈnɑːkɔːf/",
-      "exampleSentence": {"en": "The logo is spelled wrong, so this bag is a knockoff.", "th": "โลโก้สะกดผิด กระเป๋านี้เลยเป็นของก๊อป"},
+      "exampleSentence": {"en": "He bought three watches on the street, and each one is a knockoff.", "th": "เขาซื้อนาฬิกาสามเรือนริมถนน และทุกเรือนเป็นของก๊อป"},
       "substitutes": [],
       "phrase": {"en": "My watch is a knockoff, but it still tells the time.", "th": "นาฬิกาฉันเป็นของก๊อป แต่ก็ยังบอกเวลาได้", "thaiPhonetic": "มาย-วาช-อิซ-อะ-นาค-ออฟ-บัท-อิท-สติล-เทลส์-เดอะ-ไทม์"},
       "rolePlay": {"characterId": "coworker-ryan", "en": "Wow, is that a real gold watch?", "th": "โห นั่นนาฬิกาทองแท้เหรอ", "thaiPhonetic": "ว้าว อิซ แดท อะ เรียล โกลด์ วาช", "acceptedAnswers": ["no, it's a knockoff", "it's just a cheap knockoff", "i wish, it's a knockoff"]},
@@ -12824,7 +12824,7 @@
       "thaiMeaning": "ค่าใช้จ่ายแฝง",
       "thaiPhonetic": "ฮิด-เดิ้น-คอสท์",
       "ipa": "/ˌhɪdən ˈkɔːst/",
-      "exampleSentence": {"en": "The ticket was cheap, but there was a hidden cost for every bag.", "th": "ตั๋วถูก แต่มีค่าใช้จ่ายแฝงสำหรับกระเป๋าทุกใบ"},
+      "exampleSentence": {"en": "Look closely at the price to find any hidden cost.", "th": "ดูราคาให้ละเอียด เผื่อเจอค่าใช้จ่ายแฝง"},
       "substitutes": [],
       "phrase": {"en": "Wait! Is there a hidden cost in this price?", "th": "เดี๋ยวก่อน ราคานี้มีค่าใช้จ่ายแฝงไหม", "thaiPhonetic": "เวท-อิซ-แดร์-อะ-ฮิด-เดิ้น-คอสท์-อิน-ดิส-ไพรซ์"},
       "rolePlay": {"characterId": "receptionist-sophie", "en": "This room is only ten dollars a night!", "th": "ห้องนี้คืนละสิบดอลลาร์เท่านั้นค่ะ", "thaiPhonetic": "ดิส รูม อิซ โอน-ลี่ เท็น ดา-เล่อร์ส อะ ไนท์", "acceptedAnswers": ["is there a hidden cost", "what is the hidden cost", "does it have any hidden cost"]},
@@ -12833,7 +12833,7 @@
       "searchQuery": "reading contract magnifying glass",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["questions", "look-alike-magnifier"]
+      "tags": ["questions", "look-alike-magnifier", "look-alike-money", "look-alike-banknotes", "look-alike-calculator"]
     },
     {
       "id": "subscription",
@@ -12851,7 +12851,7 @@
       "searchQuery": "streaming service on tv",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["shopping", "look-alike-tv"]
+      "tags": ["shopping", "look-alike-tv", "look-alike-popcorn"]
     },
     {
       "id": "consumer",
@@ -12860,7 +12860,7 @@
       "thaiMeaning": "ผู้บริโภค",
       "thaiPhonetic": "เคิ่น-ซู-เม่อร์",
       "ipa": "/kənˈsuːmər/",
-      "exampleSentence": {"en": "Every consumer should read the label before buying food.", "th": "ผู้บริโภคทุกคนควรอ่านฉลากก่อนซื้ออาหาร"},
+      "exampleSentence": {"en": "A smart consumer reads the label before buying something.", "th": "ผู้บริโภคที่ฉลาดจะอ่านฉลากก่อนซื้อของ"},
       "substitutes": [],
       "phrase": {"en": "I read every label because I'm a smart consumer.", "th": "ฉันอ่านฉลากทุกอันเพราะเป็นผู้บริโภคที่ฉลาด", "thaiPhonetic": "ไอ-รีด-เอฟ-วรี-เล-เบิ้ล-บี-คอส-ไอม์-อะ-สมาร์ท-เคิ่น-ซู-เม่อร์"},
       "rolePlay": {"characterId": "mom-emma", "en": "Why does it take you so long to shop?", "th": "ทำไมลูกซื้อของนานจัง", "thaiPhonetic": "วาย ดัส อิท เทค ยู โซ ลอง ทู ชาพ", "acceptedAnswers": ["i'm a careful consumer", "a smart consumer reads labels", "because i'm a smart consumer"]},
@@ -12869,7 +12869,7 @@
       "searchQuery": "shopper reading food label",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["people", "look-alike-market-aisle"]
+      "tags": ["people", "look-alike-market-aisle", "look-alike-mask"]
     },
     {
       "id": "money-back-guarantee",
@@ -12878,7 +12878,7 @@
       "thaiMeaning": "รับประกันคืนเงิน",
       "thaiPhonetic": "มัน-นี่-แบ็ค-แก-เริน-ที",
       "ipa": "/ˌmʌni ˈbæk ˌɡerənˈtiː/",
-      "exampleSentence": {"en": "With a money-back guarantee, you can return it if you are not happy.", "th": "มีรับประกันคืนเงิน ถ้าไม่พอใจก็คืนได้"},
+      "exampleSentence": {"en": "This gold badge means there is a money-back guarantee.", "th": "ตราสีทองนี้หมายความว่ามีการรับประกันคืนเงิน"},
       "substitutes": [],
       "phrase": {"en": "I'll take it if it has a money-back guarantee.", "th": "ฉันจะซื้อถ้ามีรับประกันคืนเงิน", "thaiPhonetic": "ไอล์-เทค-อิท-อิฟ-อิท-แฮส-อะ-มัน-นี่-แบ็ค-แก-เริน-ที"},
       "rolePlay": {"characterId": "clerk-jake", "en": "This blender is great. Do you want one?", "th": "เครื่องปั่นนี้ดีมาก รับสักเครื่องไหมครับ", "thaiPhonetic": "ดิส เบลน-เด้อร์ อิซ เกรท ดู ยู วานท์ วัน", "acceptedAnswers": ["does it have a money-back guarantee", "yes, if there's a money-back guarantee", "only with a money-back guarantee"]},
@@ -12896,7 +12896,7 @@
       "thaiMeaning": "รุ่นจำนวนจำกัด",
       "thaiPhonetic": "ลิ-มิ-ทิด-อิ-ดิช-ชั่น",
       "ipa": "/ˌlɪmɪtɪd ɪˈdɪʃən/",
-      "exampleSentence": {"en": "They made only 100 pairs of this limited edition.", "th": "รุ่นจำนวนจำกัดนี้ทำแค่ 100 คู่"},
+      "exampleSentence": {"en": "They made only 100 of these toys, so it's a limited edition.", "th": "ของเล่นนี้ทำมาแค่ 100 ตัว มันเลยเป็นรุ่นจำนวนจำกัด"},
       "substitutes": [],
       "phrase": {"en": "These shoes are a limited edition, so I got up early.", "th": "รองเท้าคู่นี้เป็นรุ่นจำกัด ฉันเลยตื่นแต่เช้า", "thaiPhonetic": "ดีส-ชูส์-อาร์-อะ-ลิ-มิ-ทิด-อิ-ดิช-ชั่น-โซ-ไอ-กาท-อัพ-เออร์-ลี่"},
       "rolePlay": {"characterId": "jogger-olivia", "en": "Why did you get to the store so early?", "th": "ทำไมเธอไปที่ร้านแต่เช้าขนาดนั้น", "thaiPhonetic": "วาย ดิด ยู เก็ท ทู เดอะ สตอร์ โซ เออร์-ลี่", "acceptedAnswers": ["they're a limited edition", "i wanted the limited edition", "it's a limited edition, i had to"]},
@@ -12905,7 +12905,7 @@
       "searchQuery": "limited edition sneakers line",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["shopping", "look-alike-shoes"]
+      "tags": ["shopping", "look-alike-shoes", "look-alike-toy"]
     },
     {
       "id": "value",
@@ -12914,7 +12914,7 @@
       "thaiMeaning": "คุณค่า / มูลค่า",
       "thaiPhonetic": "แวล-ยู",
       "ipa": "/ˈvæljuː/",
-      "exampleSentence": {"en": "The value of the old painting went up to one million dollars.", "th": "มูลค่าของภาพวาดเก่าขึ้นไปถึงหนึ่งล้านดอลลาร์"},
+      "exampleSentence": {"en": "This old ring has great value because it was my grandfather's.", "th": "แหวนเก่าวงนี้มีคุณค่ามาก เพราะเคยเป็นของคุณปู่"},
       "substitutes": [],
       "phrase": {"en": "It's just an old ring, but it has great value to me.", "th": "มันแค่แหวนเก่า แต่มีคุณค่ากับฉันมาก", "thaiPhonetic": "อิทส์-จัสท์-แอน-โอลด์-ริง-บัท-อิท-แฮส-เกรท-แวล-ยู-ทู-มี"},
       "rolePlay": {"characterId": "pharmacist-dan", "en": "Why don't you sell that old ring?", "th": "ทำไมไม่ขายแหวนเก่าวงนั้นล่ะครับ", "thaiPhonetic": "วาย โดนท์ ยู เซล แดท โอลด์ ริง", "acceptedAnswers": ["it has great value to me", "its value is in my heart", "the value isn't about money"]},
@@ -12923,7 +12923,7 @@
       "searchQuery": "old ring in hand",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["feelings", "look-alike-ring"]
+      "tags": ["feelings", "look-alike-ring", "look-alike-jewelry"]
     },
     {
       "id": "worthless",
@@ -12932,7 +12932,7 @@
       "thaiMeaning": "ไม่มีค่าเลย",
       "thaiPhonetic": "เวิร์ธ-เลิส",
       "ipa": "/ˈwɜːrθləs/",
-      "exampleSentence": {"en": "The coins were plastic, so they were worthless.", "th": "เหรียญพวกนั้นเป็นพลาสติก เลยไม่มีค่าอะไร"},
+      "exampleSentence": {"en": "I have hundreds of old stamps, but they are worthless.", "th": "ฉันมีแสตมป์เก่าหลายร้อยดวง แต่มันไม่มีค่าเลย"},
       "substitutes": [],
       "phrase": {"en": "The man said my stamps are worthless. I'm so sad!", "th": "เขาบอกว่าแสตมป์ฉันไม่มีค่าเลย เศร้าจัง", "thaiPhonetic": "เดอะ-แมน-เซด-มาย-สแตมพ์ส-อาร์-เวิร์ธ-เลิส-ไอม์-โซ-แซด"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "Did you sell your stamps at the market?", "th": "เอาแสตมป์ไปขายที่ตลาดได้ไหมหลาน", "thaiPhonetic": "ดิด ยู เซล ยัวร์ สแตมพ์ส แอท เดอะ มาร์-เก็ท", "acceptedAnswers": ["no, they're worthless", "he told me they're worthless", "nobody wants them, they're worthless"]},
@@ -12941,7 +12941,7 @@
       "searchQuery": "old stamps collection",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["describing", "look-alike-stamps", "fill-clash-real-fake"]
+      "tags": ["describing", "look-alike-stamps", "fill-clash-real-fake", "look-alike-mail"]
     },
     {
       "id": "haggle",
@@ -12950,7 +12950,7 @@
       "thaiMeaning": "ต่อราคา",
       "thaiPhonetic": "แฮก-เกิ้ล",
       "ipa": "/ˈhæɡəl/",
-      "exampleSentence": {"en": "You can haggle with the seller to get a lower price.", "th": "เธอต่อราคากับคนขายให้ถูกลงได้"},
+      "exampleSentence": {"en": "The couple tried to haggle with the seller at the market.", "th": "คู่นั้นพยายามต่อราคากับคนขายที่ตลาด"},
       "substitutes": ["bargain"],
       "phrase": {"en": "I like to haggle at the market. It's fun!", "th": "ฉันชอบต่อราคาที่ตลาด สนุกดี", "thaiPhonetic": "ไอ-ไลค์-ทู-แฮก-เกิ้ล-แอท-เดอะ-มาร์-เก็ท-อิทส์-ฟัน"},
       "rolePlay": {"characterId": "brother-max", "en": "How did you get this hat so cheap?", "th": "เธอซื้อหมวกนี้ได้ถูกขนาดนี้ได้ไง", "thaiPhonetic": "ฮาว ดิด ยู เก็ท ดิส แฮท โซ ชีพ", "acceptedAnswers": ["i know how to haggle", "i love to haggle", "you have to haggle with them"]},
@@ -12959,7 +12959,7 @@
       "searchQuery": "haggling at street market",
       "stage": 7,
       "lesson": "089-dont-get-tricked",
-      "tags": ["shopping", "look-alike-market"]
+      "tags": ["shopping", "look-alike-market", "look-alike-vendor-stall"]
     },
     {
       "id": "fundraiser",
