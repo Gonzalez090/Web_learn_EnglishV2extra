@@ -8260,7 +8260,7 @@
       "ipa": "/ˌprezənˈteɪʃən/",
       "exampleSentence": {"en": "Her presentation about bees was fun.", "th": "การนำเสนอเรื่องผึ้งของเธอสนุกมาก"},
       "substitutes": [],
-      "phrase": {"en": "My presentation is about elephants in Thailand.", "th": "การนำเสนอของฉันเกี่ยวกับช้างในไทย", "thaiPhonetic": "มาย-เพร-เซิ่น-เท-ชั่น-อิซ-อะ-เบาท์-เอล-ลิ-เฟินท์ส-อิน-ไท-แลนด์"},
+      "phrase": {"en": "My presentation is about elephants in Thailand.", "th": "การนำเสนอของฉันเกี่ยวกับช้างในไทย", "thaiPhonetic": "มาย-เพร-เซิ่น-เท-ชั่น-อิซ-อะ-เบาท์-เอ-ละ-เฟิ่นท์ส-อิน-ไท-แลนด์"},
       "rolePlay": {"characterId": "teacher-anna", "en": "What will you talk about today?", "th": "วันนี้หนูจะพูดเรื่องอะไรจ๊ะ", "thaiPhonetic": "วัท วิล ยู ทอล์ค อะ-เบาท์ ทู-เดย์", "acceptedAnswers": ["my presentation is about elephants", "my presentation is about thailand", "i have a presentation about elephants"]},
       "usage": "active",
       "voice": "female",

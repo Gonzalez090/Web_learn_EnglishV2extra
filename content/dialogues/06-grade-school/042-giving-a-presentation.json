@@ -110,7 +110,7 @@
       "id": "turn-9",
       "text": "My presentation is about elephants in Thailand.",
       "thai": "การนำเสนอของฉันเกี่ยวกับช้างในไทย",
-      "thaiPhonetic": "มาย-เพร-เซิ่น-เท-ชั่น-อิซ-อะ-เบาท์-เอล-ลิ-เฟินท์ส-อิน-ไท-แลนด์",
+      "thaiPhonetic": "มาย-เพร-เซิ่น-เท-ชั่น-อิซ-อะ-เบาท์-เอ-ละ-เฟิ่นท์ส-อิน-ไท-แลนด์",
       "acceptedAnswers": [
         "my presentation is about elephants",
         "my presentation is about thailand",
@@ -129,7 +129,7 @@
       "id": "turn-10",
       "text": "Wonderful! We all love elephants.",
       "thai": "เยี่ยมเลย พวกเราชอบช้างกันทุกคนจ้ะ",
-      "thaiPhonetic": "วัน-เดอร์-ฟุล วี ออล เลิฟ เอล-ลิ-เฟินท์ส",
+      "thaiPhonetic": "วัน-เดอร์-ฟุล วี ออล เลิฟ เอ-ละ-เฟิ่นท์ส",
       "audio": "audio/dialogues/06-grade-school/042-giving-a-presentation/turn-10.mp3"
     }
   ]
