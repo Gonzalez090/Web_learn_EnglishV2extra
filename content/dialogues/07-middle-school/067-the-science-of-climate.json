@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "067-the-science-of-climate",
+  "characters": [
+    "brother-max",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "Help! Lily put five blankets on me! She says I'm the Earth! How do you think I feel?",
+      "thai": "ช่วยด้วย ลิลลี่เอาผ้าห่มห้าผืนมาคลุมผม บอกว่าผมเป็นโลก พี่ว่าผมรู้สึกยังไง",
+      "thaiPhonetic": "เฮลพ์ ลิล-ลี่ พุท ไฟว์ แบลง-คิทส์ อาน มี ชี เซส ไอม์ ดิ เอิร์ธ ฮาว ดู ยู ธิงค์ ไอ ฟีล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "You must be very hot!",
+      "thai": "คงร้อนมากแน่เลย",
+      "thaiPhonetic": "ยู-มัสท์-บี-เว-รี่-ฮาท",
+      "acceptedAnswers": [
+        "hot",
+        "very hot",
+        "so hot",
+        "too hot",
+        "you feel hot",
+        "you're very hot",
+        "you must be hot",
+        "i think you're hot",
+        "i think you feel hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Yes! Carbon dioxide is a greenhouse gas. It stays in the atmosphere like a blanket. What happens to ice when it gets warm?",
+      "thai": "ใช่เลย คาร์บอนไดออกไซด์เป็นก๊าซเรือนกระจก มันอยู่ในชั้นบรรยากาศเหมือนผ้าห่ม พออากาศอุ่นขึ้น น้ำแข็งจะเป็นยังไง",
+      "thaiPhonetic": "เยส คาร์-เบิ้น ได-อาก-ไซด์ อิซ อะ กรีน-เฮาส์ แก๊ส อิท สเตย์ส อิน ดิ แอท-เมิส-เฟียร์ ไลค์ อะ แบลง-คิท วัท แฮพ-เพ่นส์ ทู ไอซ์ เว็น อิท เก็ทส์ วอร์ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The ice melts.",
+      "thai": "น้ำแข็งละลาย",
+      "thaiPhonetic": "ดิ-ไอซ์-เมลท์ส",
+      "acceptedAnswers": [
+        "it melts",
+        "it will melt",
+        "the ice will melt",
+        "it starts to melt",
+        "it turns into water",
+        "it becomes water",
+        "the ice turns into water",
+        "it is melting"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Right, and then the sea level goes up! Okay, Max, you can come out now. What should we give him?",
+      "thai": "ถูกต้อง แล้วระดับน้ำทะเลก็สูงขึ้น โอเค แม็กซ์ ออกมาได้แล้ว เราเอาอะไรให้เขาดี",
+      "thaiPhonetic": "ไรท์ แอนด์ เด็น เดอะ ซี เล-เวิ่ล โกส์ อัพ โอ-เค แม็กซ์ ยู แคน คัม เอาท์ นาว วัท ชูด วี กิฟ ฮิม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's give him some ice cream.",
+      "thai": "เอาไอศกรีมให้เขากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-กิฟ-ฮิม-ซัม-ไอซ์-ครีม",
+      "acceptedAnswers": [
+        "ice cream",
+        "some ice cream",
+        "give him ice cream",
+        "let's give him ice cream",
+        "a cold drink",
+        "some cold water",
+        "let's give him a cold drink",
+        "orange juice",
+        "some orange juice"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Ah, that's better! Now I want a small carbon footprint! What can I do every day?",
+      "thai": "อ้า ค่อยยังชั่ว ทีนี้ผมอยากปล่อยคาร์บอนให้น้อยลง ทุกวันผมทำอะไรได้บ้าง",
+      "thaiPhonetic": "อา แดทส์ เบ-เด้อร์ นาว ไอ วานท์ อะ สมอล คาร์-เบิ้น ฟุต-พรินท์ วัท แคน ไอ ดู เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You can walk to school.",
+      "thai": "เดินไปโรงเรียนสิ",
+      "thaiPhonetic": "ยู-แคน-วอล์ค-ทู-สคูล",
+      "acceptedAnswers": [
+        "walk to school",
+        "walk more",
+        "ride your bike",
+        "you can ride your bike",
+        "ride your bike to school",
+        "turn off the lights",
+        "you can turn off the lights",
+        "take the bus",
+        "you can take the bus"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Every little bit helps! Nobody wants a bigger typhoon or a flash flood!",
+      "thai": "ช่วยกันคนละนิดก็มีผลนะ ไม่มีใครอยากเจอไต้ฝุ่นที่แรงขึ้นหรือน้ำท่วมฉับพลันหรอก",
+      "thaiPhonetic": "เอฟ-วรี ลิ-เดิ้ล บิท เฮลพ์ส โน-บา-ดี้ วานท์ส อะ บิ๊ก-เก้อร์ ไท-ฟูน ออร์ อะ แฟลช ฟลัด"
+    }
+  ]
+}

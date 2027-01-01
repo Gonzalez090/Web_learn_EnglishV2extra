@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "053-my-honest-review",
+  "characters": [
+    "classmate-noah",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "I want to go to the movies on Saturday! How do you choose a good movie?",
+      "thai": "วันเสาร์นี้ฉันอยากไปดูหนัง เธอเลือกหนังดีๆ ยังไงเหรอ",
+      "thaiPhonetic": "ไอ วานท์ ทู โก ทู เดอะ มู-วี่ส์ อาน แซท-เท่อร์-เดย์ ฮาว ดู ยู ชูส อะ กู๊ด มู-วี่"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I always read a review before I buy a ticket.",
+      "thai": "ฉันอ่านรีวิวก่อนซื้อตั๋วเสมอ",
+      "thaiPhonetic": "ไอ-ออล-เวย์ส-รีด-อะ-ริ-วิว-บิ-ฟอร์-ไอ-บาย-อะ-ทิค-เก็ท",
+      "acceptedAnswers": [
+        "i read a review",
+        "i read a review first",
+        "i always read a review",
+        "i look for a good review",
+        "i ask my friends",
+        "i ask my sister",
+        "i look online",
+        "i look online first",
+        "my friends tell me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "That's smart! You saw the giant spider movie last week, right? How was it?",
+      "thai": "ฉลาดดี อาทิตย์ที่แล้วเธอไปดูหนังแมงมุมยักษ์มาใช่ไหม เป็นยังไงบ้าง",
+      "thaiPhonetic": "แดทส์ สมาร์ท ยู ซอ เดอะ ไจ-เอิ่นท์ สไป-เด้อร์ มู-วี่ แลสท์ วีค ไรท์ ฮาว วัซ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It wasn't perfect, but it was very entertaining.",
+      "thai": "มันไม่ได้สมบูรณ์แบบ แต่ก็สนุกมาก",
+      "thaiPhonetic": "อิท-วัซ-เซิ่นท์-เพอร์-เฟ็คท์-บัท-อิท-วัซ-เว-รี่-เอ็น-เท่อร์-เท-นิ่ง",
+      "acceptedAnswers": [
+        "it was very entertaining",
+        "it was entertaining",
+        "it was so entertaining",
+        "very entertaining",
+        "it was fun",
+        "it was good",
+        "it was great",
+        "i liked it",
+        "it was really fun"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "I was there, too! You closed your eyes during the big fight! Why?",
+      "thai": "ฉันก็ไปด้วย ตอนฉากต่อสู้ใหญ่เธอหลับตาปี๋เลย ทำไมล่ะ",
+      "thaiPhonetic": "ไอ วัซ แดร์ ทู ยู โคลสด์ ยัวร์ อายส์ ดัว-ริ่ง เดอะ บิ๊ก ไฟท์ วาย"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "The fight looked so realistic that I closed my eyes.",
+      "thai": "ฉากต่อสู้สมจริงมากจนฉันต้องหลับตา",
+      "thaiPhonetic": "เดอะ-ไฟท์-ลุคท์-โซ-เรีย-ลิส-ทิค-แดท-ไอ-โคลสด์-มาย-อายส์",
+      "acceptedAnswers": [
+        "it looked so realistic",
+        "it was too realistic",
+        "it looked too realistic",
+        "the fight was so realistic",
+        "i was scared",
+        "i was so scared",
+        "it was too scary",
+        "it was scary",
+        "it looked so real"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "Now I really want to see it! But it's three hours long! Should I still go?",
+      "thai": "ตอนนี้ฉันอยากดูมากเลย แต่มันยาวตั้งสามชั่วโมง ฉันควรไปดูไหม",
+      "thaiPhonetic": "นาว ไอ เรีย-ลี่ วานท์ ทู ซี อิท บัท อิทส์ ธรี อาว-เวอร์ส ลอง ชูด ไอ สติล โก"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It's really long, but it's worth watching.",
+      "thai": "มันยาวมาก แต่ก็คุ้มที่จะดู",
+      "thaiPhonetic": "อิทส์-เรีย-ลี่-ลอง-บัท-อิทส์-เวิร์ธ-วา-ชิ่ง",
+      "acceptedAnswers": [
+        "yes it's worth it",
+        "it's worth it",
+        "yes it's worth watching",
+        "it's long but it's worth it",
+        "yes you should",
+        "yes you should go",
+        "you should go",
+        "of course",
+        "yes go and see it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Okay! I'll buy a ticket and a very big bag of popcorn!",
+      "thai": "โอเค ฉันจะซื้อตั๋วกับป๊อปคอร์นถุงใหญ่มากๆ เลย",
+      "thaiPhonetic": "โอ-เค ไอล์ บาย อะ ทิค-เก็ท แอนด์ อะ เว-รี่ บิ๊ก แบ็ก อัฟ พาพ-คอร์น"
+    }
+  ]
+}

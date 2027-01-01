@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "057-not-feeling-well",
+  "characters": [
+    "teacher-anna",
+    "doctor-lee"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "You're very quiet this morning. Are you okay?",
+      "thai": "เช้านี้หนูเงียบจังเลย เป็นอะไรหรือเปล่าจ๊ะ",
+      "thaiPhonetic": "ยัวร์ เว-รี่ ไคว-เอ็ท ดิส มอร์-นิ่ง อาร์ ยู โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I feel a bit under the weather today.",
+      "thai": "วันนี้ฉันรู้สึกไม่ค่อยสบาย",
+      "thaiPhonetic": "ไอ-ฟีล-อะ-บิท-อัน-เด้อร์-เดอะ-เว็ด-เธ่อร์-ทู-เดย์",
+      "acceptedAnswers": [
+        "i'm under the weather",
+        "i feel under the weather",
+        "no i'm a bit under the weather",
+        "i'm a little under the weather",
+        "not really",
+        "i feel sick",
+        "no i feel sick",
+        "i don't feel well",
+        "i don't feel good"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-3",
+      "text": "Hello! I'm Dr. Lee. Your teacher is worried about you. What's wrong?",
+      "thai": "สวัสดีจ้ะ หมอลีนะ คุณครูเป็นห่วงหนูมากเลย เป็นอะไรมาจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว ไอม์ ดาก-เท่อร์ ลี ยัวร์ ที-เช่อร์ อิซ เวอร์-รี่ด อะ-เบาท์ ยู วัทส์ รอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I have a stuffy nose, and I can't breathe well.",
+      "thai": "ฉันคัดจมูก หายใจไม่ค่อยออก",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-สตัฟ-ฟี่-โนส-แอนด์-ไอ-แคนท์-บรีธ-เวล",
+      "acceptedAnswers": [
+        "i have a stuffy nose",
+        "it's my stuffy nose",
+        "i have a really stuffy nose",
+        "a stuffy nose",
+        "i can't breathe well",
+        "i can't breathe through my nose",
+        "i have a cold",
+        "i think i have a cold",
+        "it's my nose"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "Warm soup can help! I have some shrimp soup here. Would you like some?",
+      "thai": "ซุปอุ่นๆ ช่วยได้นะ ครูมีซุปกุ้งอยู่นี่ กินหน่อยไหมจ๊ะ",
+      "thaiPhonetic": "วอร์ม ซูพ แคน เฮลพ์ ไอ แฮฟ ซัม ชริมพ์ ซูพ เฮียร์ วูด ยู ไลค์ ซัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I'm allergic to shrimp, so I can't eat this.",
+      "thai": "ฉันแพ้กุ้ง เลยกินอันนี้ไม่ได้",
+      "thaiPhonetic": "ไอม์-อะ-เลอร์-จิค-ทู-ชริมพ์-โซ-ไอ-แคนท์-อีท-ดิส",
+      "acceptedAnswers": [
+        "no i'm allergic to shrimp",
+        "sorry i'm allergic to shrimp",
+        "i'm allergic to it",
+        "i can't i'm allergic to shrimp",
+        "i can't eat shrimp",
+        "sorry i can't eat shrimp",
+        "no thank you",
+        "no thanks",
+        "sorry i can't eat it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "No problem! Warm water is good, too. How long did it take to get better last time?",
+      "thai": "ไม่เป็นไรจ้ะ น้ำอุ่นก็ดีเหมือนกัน คราวที่แล้วใช้เวลากี่วันกว่าจะหายจ๊ะ",
+      "thaiPhonetic": "โน พรา-เบลิ่ม วอร์ม วอ-เด้อร์ อิซ กู๊ด ทู ฮาว ลอง ดิด อิท เทค ทู เก็ท เบ-เด้อร์ แลสท์ ไทม์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "It took me a week to get over my cold.",
+      "thai": "ฉันใช้เวลาหนึ่งสัปดาห์กว่าจะหายหวัด",
+      "thaiPhonetic": "อิท-ทุค-มี-อะ-วีค-ทู-เก็ท-โอ-เว่อร์-มาย-โคลด์",
+      "acceptedAnswers": [
+        "it took a week to get over it",
+        "it took me a week to get over it",
+        "i needed a week to get over it",
+        "it took five days to get over it",
+        "a week",
+        "about a week",
+        "one week",
+        "five days",
+        "three days"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-9",
+      "text": "I see. Go home and get some rest, and you'll feel better soon!",
+      "thai": "เข้าใจแล้วจ้ะ กลับบ้านไปพักผ่อนนะ เดี๋ยวก็ดีขึ้น",
+      "thaiPhonetic": "ไอ ซี โก โฮม แอนด์ เก็ท ซัม เรสท์ แอนด์ ยูล ฟีล เบ-เด้อร์ ซูน"
+    }
+  ]
+}

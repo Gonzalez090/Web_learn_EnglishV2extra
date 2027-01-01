@@ -1,0 +1,120 @@
+{
+  "stage": 7,
+  "lesson": "062-where-animals-live",
+  "characters": [
+    "grandpa-joe",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "Look up! The geese migrate south every winter. Why do you think they leave?",
+      "thai": "มองขึ้นไปสิ ฝูงห่านอพยพไปทางใต้ทุกหน้าหนาว หลานว่าทำไมมันถึงไปล่ะ",
+      "thaiPhonetic": "ลุค อัพ เดอะ กีส ไม-เกรท เซาธ์ เอฟ-วรี วิน-เท่อร์ วาย ดู ยู ธิงค์ เดย์ ลีฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Because it's too cold here.",
+      "thai": "เพราะที่นี่หนาวเกินไป",
+      "thaiPhonetic": "บี-คอส-อิทส์-ทู-โคลด์-เฮียร์",
+      "acceptedAnswers": [
+        "it's too cold",
+        "because it's cold",
+        "it's too cold here",
+        "they don't like the cold",
+        "to find food",
+        "they want to be warm",
+        "they need food",
+        "they are looking for food"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "I want to fly south, too! Bears can't fly, so they hibernate. What does that mean?",
+      "thai": "หนูก็อยากบินไปทางใต้บ้าง หมีบินไม่ได้ เลยจำศีลแทน จำศีลแปลว่าอะไรเหรอ",
+      "thaiPhonetic": "ไอ วานท์ ทู ฟลาย เซาธ์ ทู แบร์ส แคนท์ ฟลาย โซ เดย์ ไฮ-เบอร์-เนท วัท ดัส แดท มีน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "They sleep all winter.",
+      "thai": "มันนอนหลับตลอดหน้าหนาว",
+      "thaiPhonetic": "เดย์-สลีพ-ออล-วิน-เท่อร์",
+      "acceptedAnswers": [
+        "they sleep",
+        "they sleep in winter",
+        "they sleep a lot",
+        "they sleep for a long time",
+        "sleep all winter",
+        "it means they sleep",
+        "they go to sleep",
+        "it means they sleep all winter"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "That's right! Now, look at this small hole. It's a burrow. Who do you think lives in it?",
+      "thai": "ถูกต้อง ทีนี้ดูรูเล็กๆ นี่สิ มันคือโพรง หลานว่าใครอยู่ในนั้น",
+      "thaiPhonetic": "แดทส์ ไรท์ นาว ลุค แอท ดิส สมอล โฮล อิทส์ อะ เบอร์-โร ฮู ดู ยู ธิงค์ ลิฟว์ส อิน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Maybe a rabbit lives there.",
+      "thai": "อาจมีกระต่ายอยู่ในนั้น",
+      "thaiPhonetic": "เมย์-บี-อะ-แร-บิท-ลิฟว์ส-แดร์",
+      "acceptedAnswers": [
+        "a rabbit",
+        "maybe a rabbit",
+        "i think it's a rabbit",
+        "a rabbit family",
+        "a mouse",
+        "maybe a mouse",
+        "a snake",
+        "maybe a snake",
+        "a fox"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Shh, don't wake it up! Every animal has its own habitat, like a grassland or a coral reef. Where would you like to live?",
+      "thai": "ชู่ว อย่าปลุกมันนะ สัตว์ทุกตัวมีถิ่นที่อยู่ของมัน เช่น ทุ่งหญ้าหรือแนวปะการัง พี่อยากอยู่ที่ไหน",
+      "thaiPhonetic": "ชู่ว โดนท์ เวค อิท อัพ เอฟ-วรี แอ-นิ-เมิ่ล แฮส อิทส์ โอน แฮ-บิ-แทท ไลค์ อะ แกรส-แลนด์ ออร์ อะ คอ-เริ่ล รีฟ แวร์ วูด ยู ไลค์ ทู ลิฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd like to live by the sea.",
+      "thai": "ฉันอยากอยู่ริมทะเล",
+      "thaiPhonetic": "อายด์-ไลค์-ทู-ลิฟ-บาย-เดอะ-ซี",
+      "acceptedAnswers": [
+        "by the sea",
+        "near the sea",
+        "i want to live by the sea",
+        "in the forest",
+        "i'd like to live in the forest",
+        "in the mountains",
+        "i'd like to live in the mountains",
+        "near the beach",
+        "on an island"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-9",
+      "text": "That sounds wonderful! Can I come and visit you there?",
+      "thai": "ฟังดูวิเศษเลย ปู่ไปเยี่ยมที่นั่นได้ไหม",
+      "thaiPhonetic": "แดท ซาวนด์ส วัน-เดอร์-ฟุล แคน ไอ คัม แอนด์ วิซ-ซิท ยู แดร์"
+    }
+  ]
+}

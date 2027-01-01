@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "055-review-movies-and-books",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to our film and book fair! You can borrow any book here. What kind of books do you love?",
+      "thai": "ยินดีต้อนรับสู่งานหนังและหนังสือจ้ะ ยืมเล่มไหนก็ได้เลยนะ หนูชอบหนังสือแบบไหนจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ ฟิล์ม แอนด์ บุค แฟร์ ยู แคน บา-โร่ว เอ-นี่ บุค เฮียร์ วัท ไคนด์ อัฟ บุคส์ ดู ยู เลิฟ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I love fantasy books with dragons and magic.",
+      "thai": "ฉันชอบหนังสือแฟนตาซีที่มีมังกรกับเวทมนตร์",
+      "thaiPhonetic": "ไอ-เลิฟ-แฟน-เทอะ-ซี่-บุคส์-วิธ-แดร็ก-เกิ่นส์-แอนด์-แมจ-จิค",
+      "acceptedAnswers": [
+        "i love fantasy books",
+        "fantasy books",
+        "i like fantasy",
+        "i love fantasy",
+        "books about dragons",
+        "books with dragons",
+        "books about magic",
+        "i like funny books",
+        "funny books"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I like those, too! I'm the director of this short film. You watched it twice! Who did you like the most?",
+      "thai": "ฉันก็ชอบแบบนั้น ฉันเป็นผู้กำกับหนังสั้นเรื่องนี้แหละ เธอดูไปสองรอบแล้ว ชอบใครที่สุด",
+      "thaiPhonetic": "ไอ ไลค์ โดส ทู ไอม์ เดอะ เดอะ-เร็ค-เท่อร์ อัฟ ดิส ชอร์ท ฟิล์ม ยู วาชท์ อิท ทไวซ์ ฮู ดิด ยู ไลค์ เดอะ โมสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I think the villain is cooler than the hero.",
+      "thai": "ฉันว่าตัวร้ายเท่กว่าพระเอก",
+      "thaiPhonetic": "ไอ-ธิงค์-เดอะ-วิล-เลิ่น-อิซ-คูล-เล่อร์-แดน-เดอะ-ฮี-โร่",
+      "acceptedAnswers": [
+        "the villain",
+        "i like the villain",
+        "the villain is so cool",
+        "i liked the villain the most",
+        "the bad guy",
+        "i like the bad guy",
+        "the bad guy is so cool",
+        "the hero",
+        "i like the hero"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Ha ha, that was me! I played every role! Next, I want to make a documentary about an animal. Which animal is best?",
+      "thai": "ฮ่าๆ นั่นฉันเอง ฉันเล่นทุกบทเลย ต่อไปฉันอยากทำสารคดีสัตว์ สัตว์อะไรดีที่สุด",
+      "thaiPhonetic": "ฮา ฮา แดท วัซ มี ไอ เพลย์ด์ เอฟ-วรี โรล เน็กซ์ ไอ วานท์ ทู เมค อะ ดา-คิว-เมน-ทะ-รี่ อะ-เบาท์ แอน แอ-นิ-เมิ่ล วิช แอ-นิ-เมิ่ล อิซ เบสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think elephants are the best.",
+      "thai": "ฉันว่าช้างดีที่สุด",
+      "thaiPhonetic": "ไอ-ธิงค์-เอ-ละ-เฟิ่นท์ส-อาร์-เดอะ-เบสท์",
+      "acceptedAnswers": [
+        "elephants",
+        "an elephant",
+        "i think elephants",
+        "cats",
+        "a cat",
+        "i think cats are the best",
+        "dogs",
+        "a dog",
+        "i think dogs are the best"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "I'd love to see that! Oh, Leo's scary film is on now. Why aren't you looking at the screen?",
+      "thai": "ครูอยากดูเลย อ้าว หนังน่ากลัวของลีโอฉายแล้ว ทำไมหนูไม่มองจอล่ะจ๊ะ",
+      "thaiPhonetic": "อายด์ เลิฟ ทู ซี แดท โอ ลี-โอส์ สแก-รี่ ฟิล์ม อิซ อาน นาว วาย อาร์นท์ ยู ลุค-กิ้ง แอท เดอะ สกรีน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "That doll is so creepy that I can't look at it.",
+      "thai": "ตุ๊กตาตัวนั้นหลอนมากจนฉันมองไม่ได้",
+      "thaiPhonetic": "แดท-ดาล-อิซ-โซ-ครี-ปี้-แดท-ไอ-แคนท์-ลุค-แอท-อิท",
+      "acceptedAnswers": [
+        "that doll is so creepy",
+        "it's too creepy",
+        "it's so creepy",
+        "the doll is creepy",
+        "i'm scared",
+        "i'm too scared",
+        "it's too scary",
+        "that doll is scary",
+        "i can't look at it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Don't worry! It's only my grandma's old doll!",
+      "thai": "ไม่ต้องกลัว นั่นแค่ตุ๊กตาเก่าของยายฉันเอง",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ อิทส์ โอน-ลี่ มาย แกรน-ม่าส์ โอลด์ ดาล"
+    }
+  ]
+}

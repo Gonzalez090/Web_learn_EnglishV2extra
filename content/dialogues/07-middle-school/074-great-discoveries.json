@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "074-great-discoveries",
+  "characters": [
+    "brother-max",
+    "mom-emma"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "A scientist left a dirty dish on his desk, and he found penicillin by accident! So I won't wash my dishes! Okay?",
+      "thai": "นักวิทยาศาสตร์คนหนึ่งทิ้งจานสกปรกไว้บนโต๊ะ แล้วเจอเพนิซิลลินโดยบังเอิญ งั้นผมไม่ล้างจานแล้วนะ โอเคไหม",
+      "thaiPhonetic": "อะ ไซ-เอ็น-ทิสท์ เล็ฟท์ อะ เดอร์-ดี้ ดิช อาน ฮิส เดสก์ แอนด์ ฮี ฟาวนด์ เพ-นิ-ซิล-ลิน บาย แอ็ค-ซิ-เดิ้นท์ โซ ไอ โวนท์ วาช มาย ดิช-ชิส โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "No, you should wash them.",
+      "thai": "ไม่ได้ ต้องล้างสิ",
+      "thaiPhonetic": "โน-ยู-ชูด-วาช-เด็ม",
+      "acceptedAnswers": [
+        "you should wash them",
+        "no wash them",
+        "please wash them",
+        "wash your dishes",
+        "no wash your dishes",
+        "no way",
+        "nice try",
+        "no you have to wash them",
+        "not okay"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "I agree! He won a Nobel Prize, but we need clean dishes! If you were an inventor, what would you make?",
+      "thai": "แม่เห็นด้วย เขาได้รางวัลโนเบลก็จริง แต่บ้านเราต้องใช้จานสะอาด ถ้าลูกเป็นนักประดิษฐ์ จะทำอะไรจ๊ะ",
+      "thaiPhonetic": "ไอ อะ-กรี ฮี วัน อะ โน-เบล ไพรซ์ บัท วี นีด คลีน ดิช-ชิส อิฟ ยู เวอร์ แอน อิน-เว็น-เท่อร์ วัท วูด ยู เมค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I would make a cleaning robot.",
+      "thai": "ฉันจะทำหุ่นยนต์ทำความสะอาด",
+      "thaiPhonetic": "ไอ-วูด-เมค-อะ-คลี-นิ่ง-โร-บาท",
+      "acceptedAnswers": [
+        "a robot",
+        "i would make a robot",
+        "i'd make a robot",
+        "a cleaning robot",
+        "a flying car",
+        "i would make a flying car",
+        "i'd make a flying car",
+        "a time machine",
+        "i would make a time machine"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-5",
+      "text": "Cool! I made a machine that cuts cake with a laser! This is only a prototype. What do you think of it?",
+      "thai": "เจ๋ง ผมทำเครื่องตัดเค้กด้วยเลเซอร์ นี่เป็นแค่ต้นแบบนะ พี่ว่าเป็นยังไงบ้าง",
+      "thaiPhonetic": "คูล ไอ เมด อะ มะ-ชีน แดท คัทส์ เค้ก วิธ อะ เล-เซ่อร์ ดิส อิซ โอน-ลี่ อะ โพร-เทอะ-ไทพ์ วัท ดู ยู ธิงค์ อัฟ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It looks a little dangerous.",
+      "thai": "ดูอันตรายนิดหน่อยนะ",
+      "thaiPhonetic": "อิท-ลุคส์-อะ-ลิ-เดิ้ล-เดน-เจอ-เริส",
+      "acceptedAnswers": [
+        "it looks dangerous",
+        "it looks cool",
+        "it looks great",
+        "it's so cool",
+        "it's amazing",
+        "it's a little dangerous",
+        "i like it",
+        "i think it's great",
+        "i think it's dangerous"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-7",
+      "text": "Please be careful with it, Max! And you? Do you want to be a scientist one day?",
+      "thai": "ระวังด้วยนะแม็กซ์ แล้วลูกล่ะ สักวันอยากเป็นนักวิทยาศาสตร์ไหมจ๊ะ",
+      "thaiPhonetic": "พลีส บี แคร์-ฟุล วิธ อิท แม็กซ์ แอนด์ ยู ดู ยู วานท์ ทู บี อะ ไซ-เอ็น-ทิสท์ วัน เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Yes, I love science!",
+      "thai": "อยากเป็น ฉันชอบวิทยาศาสตร์",
+      "thaiPhonetic": "เยส-ไอ-เลิฟ-ไซ-เอินส์",
+      "acceptedAnswers": [
+        "yes i do",
+        "yes i want to",
+        "maybe",
+        "maybe one day",
+        "i love science",
+        "no i want to be a teacher",
+        "no i want to be a doctor",
+        "i want to be a doctor",
+        "i want to be a teacher"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "You can be anything you want! Now, Max, the dishes, please!",
+      "thai": "ลูกเป็นอะไรก็ได้ที่อยากเป็นเลยจ้ะ เอาละแม็กซ์ ไปล้างจานได้แล้วจ้ะ",
+      "thaiPhonetic": "ยู แคน บี เอ-นี่-ธิง ยู วานท์ นาว แม็กซ์ เดอะ ดิช-ชิส พลีส"
+    }
+  ]
+}

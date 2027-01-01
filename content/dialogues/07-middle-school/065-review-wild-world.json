@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "065-review-wild-world",
+  "characters": [
+    "classmate-noah",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Welcome to our animal show! There is a frog in this picture. Did you see it?",
+      "thai": "ยินดีต้อนรับสู่งานโชว์สัตว์ของเรา ในรูปนี้มีกบอยู่ตัวหนึ่ง เธอเห็นไหม",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ แอ-นิ-เมิ่ล โชว์ แดร์ อิซ อะ ฟราก อิน ดิส พิค-เช่อร์ ดิด ยู ซี อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I couldn't see the frog because of its camouflage.",
+      "thai": "ฉันมองไม่เห็นกบเพราะมันพรางตัว",
+      "thaiPhonetic": "ไอ-คุด-เดิ้นท์-ซี-เดอะ-ฟราก-บี-คอส-อัฟ-อิทส์-แค-เมอะ-ฟลาช",
+      "acceptedAnswers": [
+        "no it has great camouflage",
+        "no its camouflage is too good",
+        "no because of its camouflage",
+        "its camouflage is amazing",
+        "no i didn't",
+        "no i didn't see it",
+        "no where is it",
+        "where is it",
+        "i can't find it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "It's right here, on the leaf! Next, this is a wetland. It's a habitat for many birds. What do they eat there?",
+      "thai": "อยู่ตรงนี้ไง บนใบไม้ ต่อไป นี่คือพื้นที่ชุ่มน้ำ เป็นถิ่นที่อยู่ของนกหลายชนิด พวกมันกินอะไรที่นั่น",
+      "thaiPhonetic": "อิทส์ ไรท์ เฮียร์ อาน เดอะ ลีฟ เน็กซ์ ดิส อิซ อะ เว็ท-แลนด์ อิทส์ อะ แฮ-บิ-แทท ฟอร์ เม-นี่ เบิร์ดส์ วัท ดู เดย์ อีท แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I think they eat fish.",
+      "thai": "ฉันว่ามันกินปลา",
+      "thaiPhonetic": "ไอ-ธิงค์-เดย์-อีท-ฟิช",
+      "acceptedAnswers": [
+        "fish",
+        "small fish",
+        "they eat fish",
+        "they eat small fish",
+        "insects",
+        "they eat insects",
+        "i think they eat insects",
+        "bugs",
+        "they eat bugs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "That's right! I drew a hunter and a big trap, and then I painted a red line on them. How does my picture look?",
+      "thai": "ถูกต้อง หนูวาดนายพรานกับกับดักอันใหญ่ แล้วระบายเส้นสีแดงทับไว้ รูปของหนูเป็นยังไงบ้าง",
+      "thaiPhonetic": "แดทส์ ไรท์ ไอ ดรู อะ ฮัน-เท่อร์ แอนด์ อะ บิ๊ก แทรพ แอนด์ เด็น ไอ เพน-ทิด อะ เร็ด ไลน์ อาน เด็ม ฮาว ดัส มาย พิค-เช่อร์ ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It looks great!",
+      "thai": "ดูดีมากเลย",
+      "thaiPhonetic": "อิท-ลุคส์-เกรท",
+      "acceptedAnswers": [
+        "it's great",
+        "it looks good",
+        "it looks very good",
+        "it's very good",
+        "it's beautiful",
+        "it looks beautiful",
+        "it looks really good",
+        "it's really good"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I think so, too! And your class made so many posters! What are they for?",
+      "thai": "ฉันก็ว่างั้น แล้วห้องเธอก็ทำโปสเตอร์เยอะมากเลย ทำไว้เพื่ออะไรเหรอ",
+      "thaiPhonetic": "ไอ ธิงค์ โซ ทู แอนด์ ยัวร์ แคลส เมด โซ เม-นี่ โพส-เต้อร์ส วัท อาร์ เดย์ ฟอร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We made posters to raise awareness about elephants.",
+      "thai": "เราทำโปสเตอร์ให้คนตระหนักเรื่องช้าง",
+      "thaiPhonetic": "วี-เมด-โพส-เต้อร์ส-ทู-เรซ-อะ-แวร์-เนิส-อะ-เบาท์-เอ-ละ-เฟิ่นท์ส",
+      "acceptedAnswers": [
+        "to raise awareness",
+        "to raise awareness about elephants",
+        "we want to raise awareness",
+        "they raise awareness about elephants",
+        "to help elephants",
+        "to help the elephants",
+        "we want to help elephants",
+        "to save the elephants",
+        "to help animals"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "I want to help, too! Let's put one on every door!",
+      "thai": "ฉันก็อยากช่วยด้วย มาติดไว้ทุกประตูเลยเถอะ",
+      "thaiPhonetic": "ไอ วานท์ ทู เฮลพ์ ทู เล็ทส์ พุท วัน อาน เอฟ-วรี ดอร์"
+    }
+  ]
+}

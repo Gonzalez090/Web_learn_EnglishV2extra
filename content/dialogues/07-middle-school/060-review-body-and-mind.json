@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "060-review-body-and-mind",
+  "characters": [
+    "doctor-lee",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-1",
+      "text": "Welcome to our healthy week! Here is my first question. What do you do to keep your body strong?",
+      "thai": "ยินดีต้อนรับสู่สัปดาห์สุขภาพดีจ้ะ คำถามแรกนะ หนูทำอะไรให้ร่างกายแข็งแรงบ้างจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู อาวร์ เฮล-ธี่ วีค เฮียร์ อิซ มาย เฟิร์สท์ เควส-ชั่น วัท ดู ยู ดู ทู คีพ ยัวร์ บา-ดี้ สตรอง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I eat a balanced diet to keep my body strong.",
+      "thai": "ฉันกินอาหารครบหมู่เพื่อให้ร่างกายแข็งแรง",
+      "thaiPhonetic": "ไอ-อีท-อะ-แบ-เลินซ์ท์-ได-เอิท-ทู-คีพ-มาย-บา-ดี้-สตรอง",
+      "acceptedAnswers": [
+        "i eat a balanced diet",
+        "i have a balanced diet",
+        "a balanced diet",
+        "i eat a balanced diet every day",
+        "i exercise",
+        "i exercise every day",
+        "i eat vegetables",
+        "i eat good food",
+        "i play sports"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "That's good for your brain, too! Hey, why are you walking so slowly today?",
+      "thai": "แบบนั้นดีต่อสมองด้วยนะ เอ๊ะ ทำไมวันนี้เธอเดินช้าจัง",
+      "thaiPhonetic": "แดทส์ กู๊ด ฟอร์ ยัวร์ เบรน ทู เฮ วาย อาร์ ยู วอล์ค-กิ้ง โซ สโลว์-ลี่ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "My legs are sore from yesterday's soccer game.",
+      "thai": "ขาฉันปวดเมื่อยจากแข่งบอลเมื่อวาน",
+      "thaiPhonetic": "มาย-เล็กส์-อาร์-ซอร์-ฟรัม-เยส-เท่อร์-เดย์ส-ซาค-เก้อร์-เกม",
+      "acceptedAnswers": [
+        "my legs are sore",
+        "my legs are so sore",
+        "i'm sore all over",
+        "my feet are sore",
+        "my legs hurt",
+        "my feet hurt",
+        "i played soccer yesterday",
+        "i'm tired",
+        "i'm so tired"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Then let's sit down. I have to speak in front of everyone soon, and I forgot all my words! What do I do?",
+      "thai": "งั้นนั่งก่อนเถอะ อีกเดี๋ยวฉันต้องพูดต่อหน้าทุกคน แต่ลืมบทหมดเลย ทำยังไงดี",
+      "thaiPhonetic": "เด็น เล็ทส์ ซิท ดาวน์ ไอ แฮฟ ทู สปีค อิน ฟรันท์ อัฟ เอฟ-วรี-วัน ซูน แอนด์ ไอ เฟอร์-กาท ออล มาย เวิร์ดส์ วัท ดู ไอ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Don't panic! We still have plenty of time.",
+      "thai": "อย่าสติแตก เรายังมีเวลาอีกเยอะ",
+      "thaiPhonetic": "โดนท์-แพ-นิค-วี-สติล-แฮฟ-เพล็น-ตี้-อัฟ-ไทม์",
+      "acceptedAnswers": [
+        "don't panic",
+        "please don't panic",
+        "don't panic we have time",
+        "there's no need to panic",
+        "we still have time",
+        "we have plenty of time",
+        "don't worry",
+        "you can do it",
+        "let's practice now"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "You're a good friend! Now, the last question. Your immune system works hard when you have a cold. How can you help it?",
+      "thai": "หนูเป็นเพื่อนที่ดีมากจ้ะ ทีนี้คำถามสุดท้าย ตอนเป็นหวัด ภูมิคุ้มกันของหนูทำงานหนัก หนูช่วยมันได้ยังไงจ๊ะ",
+      "thaiPhonetic": "ยัวร์ อะ กู๊ด เฟรนด์ นาว เดอะ แลสท์ เควส-ชั่น ยัวร์ อิม-มิวน์ ซิส-เติ้ม เวิร์คส์ ฮาร์ด เว็น ยู แฮฟ อะ โคลด์ ฮาว แคน ยู เฮลพ์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I can stay in bed and rest.",
+      "thai": "ฉันนอนพักอยู่บนเตียงได้",
+      "thaiPhonetic": "ไอ-แคน-สเตย์-อิน-เบ็ด-แอนด์-เรสท์",
+      "acceptedAnswers": [
+        "stay in bed",
+        "i can stay in bed",
+        "i can rest",
+        "i can sleep a lot",
+        "sleep a lot",
+        "get some rest",
+        "drink warm water",
+        "i can drink warm water",
+        "stay home and rest"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-9",
+      "text": "Perfect! Here is your prize, a big basket of fruit!",
+      "thai": "เยี่ยมมากจ้ะ นี่รางวัลของหนู ผลไม้ตะกร้าใหญ่",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ เฮียร์ อิซ ยัวร์ ไพรซ์ อะ บิ๊ก แบส-คิท อัฟ ฟรูท"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "066-a-warming-world",
+  "characters": [
+    "classmate-noah",
+    "grandma-rose"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-1",
+      "text": "Hi! I didn't see you at the park last week. Where were you?",
+      "thai": "หวัดดี อาทิตย์ที่แล้วฉันไม่เห็นเธอที่สวนเลย ไปไหนมาเหรอ",
+      "thaiPhonetic": "ไฮ ไอ ดิด-เดินท์ ซี ยู แอท เดอะ พาร์ค แลสท์ วีค แวร์ เวอร์ ยู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We stayed inside all week because of the heat wave.",
+      "thai": "เราอยู่แต่ในบ้านทั้งสัปดาห์เพราะคลื่นความร้อน",
+      "thaiPhonetic": "วี-สเตย์ด์-อิน-ไซด์-ออล-วีค-บี-คอส-อัฟ-เดอะ-ฮีท-เวฟ",
+      "acceptedAnswers": [
+        "at home because of the heat wave",
+        "i stayed home because of the heat wave",
+        "we stayed inside because of the heat wave",
+        "inside because of the heat wave",
+        "at home",
+        "i was at home",
+        "i stayed home",
+        "we stayed inside",
+        "at home it was too hot"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "It was so hot that my ice cream melted in one minute! But why are you wearing a mask today?",
+      "thai": "มันร้อนมากจนไอศกรีมของฉันละลายในนาทีเดียว แต่ทำไมวันนี้เธอใส่หน้ากากล่ะ",
+      "thaiPhonetic": "อิท วัซ โซ ฮาท แดท มาย ไอซ์ ครีม เมล-ทิด อิน วัน มิน-นิท บัท วาย อาร์ ยู แวร์-ริ่ง อะ แมสก์ ทู-เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I wear a mask because the smog is bad today.",
+      "thai": "ฉันใส่หน้ากากเพราะวันนี้หมอกควันเยอะ",
+      "thaiPhonetic": "ไอ-แวร์-อะ-แมสก์-บี-คอส-เดอะ-สมาก-อิซ-แบด-ทู-เดย์",
+      "acceptedAnswers": [
+        "because of the smog",
+        "the smog is bad today",
+        "it's the smog",
+        "because the smog is bad",
+        "the air is bad",
+        "the air is bad today",
+        "because the air is bad",
+        "the air is dirty",
+        "because the air is dirty"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "You're right! I can't even see the mountains! Where does it come from?",
+      "thai": "จริงด้วย มองไม่เห็นภูเขาเลย มันมาจากไหนเหรอ",
+      "thaiPhonetic": "ยัวร์ ไรท์ ไอ แคนท์ อี-เวิ่น ซี เดอะ เมาน์-เทิ่นส์ แวร์ ดัส อิท คัม ฟรัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I think cars are the main cause of dirty air.",
+      "thai": "ฉันคิดว่ารถยนต์เป็นสาเหตุหลักของอากาศเสีย",
+      "thaiPhonetic": "ไอ-ธิงค์-คาร์ส-อาร์-เดอะ-เมน-คอส-อัฟ-เดอร์-ดี้-แอร์",
+      "acceptedAnswers": [
+        "cars are the main cause",
+        "i think cars are the main cause",
+        "cars are one cause",
+        "the main cause is cars",
+        "from cars",
+        "cars",
+        "it comes from cars",
+        "i think it comes from cars",
+        "from cars and factories"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-7",
+      "text": "Hello, dears! I'm going home now. Do you want to ride in my car?",
+      "thai": "สวัสดีจ้ะหลานๆ ยายกำลังจะกลับบ้าน นั่งรถไปกับยายไหมจ๊ะ",
+      "thaiPhonetic": "เฮล-โล่ว เดียร์ส ไอม์ โก-อิ้ง โฮม นาว ดู ยู วานท์ ทู ไรด์ อิน มาย คาร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I ride my bike to help the environment.",
+      "thai": "ฉันปั่นจักรยานเพื่อช่วยสิ่งแวดล้อม",
+      "thaiPhonetic": "ไอ-ไรด์-มาย-ไบค์-ทู-เฮลพ์-ดิ-อิน-ไว-เริ่น-เมิ่นท์",
+      "acceptedAnswers": [
+        "no i want to help the environment",
+        "no my bike is better for the environment",
+        "my bike is good for the environment",
+        "i ride my bike for the environment",
+        "no i have my bike",
+        "i have my bike",
+        "no thank you i have my bike",
+        "no i'll ride my bike",
+        "no thank you i'll ride my bike"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-9",
+      "text": "Good for you! Tomorrow, I'll leave my car at home and walk!",
+      "thai": "ดีมากเลยจ้ะ พรุ่งนี้ยายจะจอดรถไว้บ้าน แล้วเดินบ้าง",
+      "thaiPhonetic": "กู๊ด ฟอร์ ยู ทู-มา-โร่ว ไอล์ ลีฟ มาย คาร์ แอท โฮม แอนด์ วอล์ค"
+    }
+  ]
+}

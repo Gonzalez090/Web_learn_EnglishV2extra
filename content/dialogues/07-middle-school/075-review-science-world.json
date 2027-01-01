@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "075-review-science-world",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the science fair! You look wonderful today! What are you wearing?",
+      "thai": "ยินดีต้อนรับสู่งานวิทยาศาสตร์จ้ะ วันนี้หนูดูดีมากเลย ใส่ชุดอะไรมาจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไซ-เอินส์ แฟร์ ยู ลุค วัน-เดอร์-ฟุล ทู-เดย์ วัท อาร์ ยู แวร์-ริ่ง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I look like a real scientist in this lab coat.",
+      "thai": "ใส่เสื้อกาวน์ตัวนี้แล้วฉันดูเหมือนนักวิทยาศาสตร์จริงๆ",
+      "thaiPhonetic": "ไอ-ลุค-ไลค์-อะ-เรียล-ไซ-เอ็น-ทิสท์-อิน-ดิส-แล็บ-โค้ท",
+      "acceptedAnswers": [
+        "a lab coat",
+        "it's my lab coat",
+        "it's a lab coat",
+        "i'm wearing a lab coat",
+        "a white coat",
+        "it's a white coat",
+        "i'm wearing a white coat",
+        "it's my new coat",
+        "i'm wearing my new coat"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Cool! Come and help me with our rocket! Gravity can't stop it! What color should we paint it?",
+      "thai": "เท่มาก มาช่วยฉันทำจรวดของเราหน่อย แรงโน้มถ่วงก็หยุดมันไม่ได้ ทาสีอะไรดี",
+      "thaiPhonetic": "คูล คัม แอนด์ เฮลพ์ มี วิธ อาวร์ รา-เคิท แกร-เวอะ-ที่ แคนท์ สตาพ อิท วัท คัล-เล่อร์ ชูด วี เพนท์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's paint it red.",
+      "thai": "ทาสีแดงกันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เพนท์-อิท-เร็ด",
+      "acceptedAnswers": [
+        "red",
+        "paint it red",
+        "how about red",
+        "blue",
+        "paint it blue",
+        "let's paint it blue",
+        "how about blue",
+        "yellow",
+        "let's paint it yellow"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-5",
+      "text": "Good choice! Okay, it's ready. Three, two, one, go! Wow! What do you think?",
+      "thai": "เลือกได้ดี โอเค พร้อมแล้ว สาม สอง หนึ่ง ไป ว้าว เธอว่าเป็นยังไงบ้าง",
+      "thaiPhonetic": "กู๊ด ชอยส์ โอ-เค อิทส์ เร็ด-ดี้ ธรี ทู วัน โก ว้าว วัท ดู ยู ธิงค์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Our rocket flew! The test was a success.",
+      "thai": "จรวดของเราบินได้ การทดสอบสำเร็จ",
+      "thaiPhonetic": "อาวร์-รา-เคิท-ฟลู-เดอะ-เทสท์-วัซ-อะ-เซิค-เซส",
+      "acceptedAnswers": [
+        "it was a success",
+        "the test was a success",
+        "our test was a success",
+        "it was a big success",
+        "it flew",
+        "our rocket flew",
+        "it was amazing",
+        "it was great",
+        "it went so high"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "I'm so proud of you two! Every inventor starts with a small idea. What do you want to make next?",
+      "thai": "ครูภูมิใจในตัวหนูสองคนมากเลย นักประดิษฐ์ทุกคนเริ่มจากไอเดียเล็กๆ ต่อไปหนูอยากทำอะไรจ๊ะ",
+      "thaiPhonetic": "ไอม์ โซ พราวด์ อัฟ ยู ทู เอฟ-วรี อิน-เว็น-เท่อร์ สตาร์ทส์ วิธ อะ สมอล ไอ-เดีย วัท ดู ยู วานท์ ทู เมค เน็กซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to make a small robot.",
+      "thai": "ฉันอยากทำหุ่นยนต์ตัวเล็ก",
+      "thaiPhonetic": "ไอ-วานท์-ทู-เมค-อะ-สมอล-โร-บาท",
+      "acceptedAnswers": [
+        "a robot",
+        "a small robot",
+        "i want to make a robot",
+        "a bigger rocket",
+        "i want to make a bigger rocket",
+        "a boat",
+        "i want to make a boat",
+        "a car",
+        "i want to make a car"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-9",
+      "text": "Can I help you? We're a great team!",
+      "thai": "ให้ฉันช่วยด้วยได้ไหม เราเป็นทีมที่เก่งมากเลย",
+      "thaiPhonetic": "แคน ไอ เฮลพ์ ยู เวียร์ อะ เกรท ทีม"
+    }
+  ]
+}

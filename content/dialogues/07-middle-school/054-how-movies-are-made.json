@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "054-how-movies-are-made",
+  "characters": [
+    "brother-max",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-1",
+      "text": "There is a film crew on our street, and I have a role in the movie! Guess what animal I am!",
+      "thai": "มีทีมงานถ่ายหนังมาที่ถนนบ้านเรา แล้วผมก็ได้เล่นบทหนึ่งด้วย ทายสิว่าผมเป็นสัตว์อะไร",
+      "thaiPhonetic": "แดร์ อิซ อะ ฟิล์ม ครู อาน อาวร์ สตรีท แอนด์ ไอ แฮฟ อะ โรล อิน เดอะ มู-วี่ เกส วัท แอ-นิ-เมิ่ล ไอ แอม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Are you a monkey?",
+      "thai": "เป็นลิงเหรอ",
+      "thaiPhonetic": "อาร์-ยู-อะ-มัง-กี้",
+      "acceptedAnswers": [
+        "a monkey",
+        "a dog",
+        "are you a dog",
+        "a cat",
+        "are you a cat",
+        "a lion",
+        "a bird",
+        "a frog",
+        "are you a frog"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "I'm a green frog! But the script is two pages long! Can you help me practice?",
+      "thai": "ผมเป็นกบสีเขียว แต่บทยาวตั้งสองหน้าแน่ะ ช่วยผมซ้อมหน่อยได้ไหม",
+      "thaiPhonetic": "ไอม์ อะ กรีน ฟราก บัท เดอะ สคริพท์ อิซ ทู เพ-จิส ลอง แคน ยู เฮลพ์ มี แพร็ค-ทิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Sure, let's practice together.",
+      "thai": "ได้สิ มาซ้อมด้วยกัน",
+      "thaiPhonetic": "ชัวร์-เล็ทส์-แพร็ค-ทิส-ทู-เก็ด-เธ่อร์",
+      "acceptedAnswers": [
+        "sure",
+        "yes i can",
+        "of course",
+        "let's practice",
+        "let's practice together",
+        "yes let's practice",
+        "okay let's do it",
+        "no problem",
+        "yes i can help you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Good job, you two! Look, the makeup artist is painting Max's face green. How does he look?",
+      "thai": "เก่งมากทั้งสองคน ดูสิ ช่างแต่งหน้ากำลังทาหน้าแม็กซ์เป็นสีเขียว เขาดูเป็นยังไงบ้าง",
+      "thaiPhonetic": "กู๊ด จาบ ยู ทู ลุค เดอะ เมค-อัพ อาร์-ทิสท์ อิซ เพน-ติ้ง แม็กซ์-ซิซ เฟส กรีน ฮาว ดัส ฮี ลุค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "He looks so funny!",
+      "thai": "เขาดูตลกมากเลย",
+      "thaiPhonetic": "ฮี-ลุคส์-โซ-ฟัน-นี่",
+      "acceptedAnswers": [
+        "he looks funny",
+        "he looks great",
+        "he looks cute",
+        "he looks so cute",
+        "he looks like a frog",
+        "he looks like a real frog",
+        "so funny",
+        "so cute",
+        "very funny"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-7",
+      "text": "Now the director wants a stunt! I have to jump in front of a green screen! What should I do if I'm scared?",
+      "thai": "ทีนี้ผู้กำกับอยากได้ฉากผาดโผน ผมต้องกระโดดหน้าฉากเขียว ถ้ากลัวผมควรทำยังไง",
+      "thaiPhonetic": "นาว เดอะ เดอะ-เร็ค-เท่อร์ วานท์ส อะ สตันท์ ไอ แฮฟ ทู จัมพ์ อิน ฟรันท์ อัฟ อะ กรีน สกรีน วัท ชูด ไอ ดู อิฟ ไอม์ สแกร์ด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Take a deep breath, then jump!",
+      "thai": "หายใจลึกๆ แล้วกระโดดเลย",
+      "thaiPhonetic": "เทค-อะ-ดีพ-เบรธ-เด็น-จัมพ์",
+      "acceptedAnswers": [
+        "take a deep breath",
+        "breathe slowly",
+        "close your eyes",
+        "close your eyes and jump",
+        "count to three",
+        "count to three and jump",
+        "just jump",
+        "think of something happy",
+        "don't look down"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "That's good advice! And I'm making a video of everything behind the scenes!",
+      "thai": "แนะนำได้ดีมาก ส่วนพ่อกำลังถ่ายวิดีโอเบื้องหลังไว้ทั้งหมดเลย",
+      "thaiPhonetic": "แดทส์ กู๊ด แอด-ไวซ์ แอนด์ ไอม์ เม-คิ่ง อะ วิ-ดี-โอ อัฟ เอฟ-วรี-ธิง บิ-ไฮนด์ เดอะ ซีนส์"
+    }
+  ]
+}

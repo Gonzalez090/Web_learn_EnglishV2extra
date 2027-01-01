@@ -1,0 +1,121 @@
+{
+  "stage": 7,
+  "lesson": "068-where-power-comes-from",
+  "characters": [
+    "mom-emma",
+    "grandpa-joe"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-1",
+      "text": "Oh no! The storm hit the power plant, and now we have no electricity! It's so dark! What do we need?",
+      "thai": "แย่แล้ว พายุเข้าโรงไฟฟ้า ตอนนี้เราไม่มีไฟใช้เลย มืดจัง เราต้องใช้อะไรดี",
+      "thaiPhonetic": "โอ โน เดอะ สตอร์ม ฮิท เดอะ พาว-เว่อร์ แพลนท์ แอนด์ นาว วี แฮฟ โน อิ-เล็ค-ทริ-เซอะ-ที่ อิทส์ โซ ดาร์ค วัท ดู วี นีด"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We need a flashlight.",
+      "thai": "เราต้องใช้ไฟฉาย",
+      "thaiPhonetic": "วี-นีด-อะ-แฟลช-ไลท์",
+      "acceptedAnswers": [
+        "a flashlight",
+        "flashlights",
+        "we need flashlights",
+        "candles",
+        "some candles",
+        "we need candles",
+        "we need some candles",
+        "a light",
+        "we need a light"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-3",
+      "text": "Here you are! Look outside! Grandpa's house still has lights! What should we do?",
+      "thai": "นี่จ้ะ ดูข้างนอกสิ บ้านปู่ยังมีไฟอยู่เลย เราทำยังไงดี",
+      "thaiPhonetic": "เฮียร์ ยู อาร์ ลุค เอาท์-ไซด์ แกรน-ป้าส์ เฮาส์ สติล แฮส ไลท์ส วัท ชูด วี ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's go to Grandpa's house.",
+      "thai": "ไปบ้านปู่กันเถอะ",
+      "thaiPhonetic": "เล็ทส์-โก-ทู-แกรน-ป้าส์-เฮาส์",
+      "acceptedAnswers": [
+        "let's go there",
+        "go to grandpa's house",
+        "let's visit grandpa",
+        "let's go and see grandpa",
+        "let's go to his house",
+        "we should go there",
+        "we can go there",
+        "let's go to grandpa",
+        "we should go to his house"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-5",
+      "text": "Come in, everyone! I don't need fuel or a noisy generator, because I use solar power! Do you know where it comes from?",
+      "thai": "เข้ามาเลยทุกคน ปู่ไม่ต้องใช้น้ำมันหรือเครื่องปั่นไฟเสียงดัง เพราะปู่ใช้พลังงานแสงอาทิตย์ รู้ไหมว่ามันมาจากไหน",
+      "thaiPhonetic": "คัม อิน เอฟ-วรี-วัน ไอ โดนท์ นีด ฟิว-เอิ่ล ออร์ อะ นอย-ซี่ เจน-เนอ-เร-เท่อร์ บี-คอส ไอ ยูส โซ-เล่อร์ พาว-เว่อร์ ดู ยู โน แวร์ อิท คัมส์ ฟรัม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "It comes from the sun.",
+      "thai": "มันมาจากดวงอาทิตย์",
+      "thaiPhonetic": "อิท-คัมส์-ฟรัม-เดอะ-ซัน",
+      "acceptedAnswers": [
+        "the sun",
+        "from the sun",
+        "yes from the sun",
+        "it's from the sun",
+        "yes it comes from the sun",
+        "sunlight",
+        "from sunlight",
+        "it comes from sunlight"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "That's right! It's renewable, so we can use it again and again! Now, what do you want to do tonight?",
+      "thai": "ถูกต้อง มันหมุนเวียนได้ เราเลยใช้ได้เรื่อยๆ เอาละ คืนนี้หลานอยากทำอะไร",
+      "thaiPhonetic": "แดทส์ ไรท์ อิทส์ ริ-นู-เออะ-เบิ้ล โซ วี แคน ยูส อิท อะ-เกน แอนด์ อะ-เกน นาว วัท ดู ยู วานท์ ทู ดู ทู-ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I want to play a board game.",
+      "thai": "ฉันอยากเล่นบอร์ดเกม",
+      "thaiPhonetic": "ไอ-วานท์-ทู-เพลย์-อะ-บอร์ด-เกม",
+      "acceptedAnswers": [
+        "play a game",
+        "let's play a game",
+        "play a board game",
+        "let's play a board game",
+        "i want to play cards",
+        "let's play cards",
+        "play cards",
+        "let's play chess",
+        "i want to play chess"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "mom-emma",
+      "id": "turn-9",
+      "text": "That sounds like fun! I think our house needs solar power, too!",
+      "thai": "ฟังดูสนุกดี แม่ว่าบ้านเราก็น่าจะใช้พลังงานแสงอาทิตย์บ้างนะ",
+      "thaiPhonetic": "แดท ซาวนด์ส ไลค์ ฟัน ไอ ธิงค์ อาวร์ เฮาส์ นีดส์ โซ-เล่อร์ พาว-เว่อร์ ทู"
+    }
+  ]
+}

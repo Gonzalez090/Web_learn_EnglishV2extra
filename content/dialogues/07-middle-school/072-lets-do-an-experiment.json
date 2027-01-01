@@ -1,0 +1,130 @@
+{
+  "stage": 7,
+  "lesson": "072-lets-do-an-experiment",
+  "characters": [
+    "grandpa-joe",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-1",
+      "text": "That's very loud rock music! Why are you playing it for your plants?",
+      "thai": "เพลงร็อกเสียงดังเชียว ทำไมหลานเปิดให้ต้นไม้ฟังล่ะ",
+      "thaiPhonetic": "แดทส์ เว-รี่ เลาด์ ราค มิว-สิค วาย อาร์ ยู เพลย์-อิ้ง อิท ฟอร์ ยัวร์ แพลนท์ส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "My hypothesis is that plants grow faster with music.",
+      "thai": "สมมติฐานของฉันคือพืชโตเร็วขึ้นเมื่อฟังเพลง",
+      "thaiPhonetic": "มาย-ไฮ-พา-เธอะ-ซิส-อิซ-แดท-แพลนท์ส-โกรว์-แฟส-เท่อร์-วิธ-มิว-สิค",
+      "acceptedAnswers": [
+        "i have a hypothesis",
+        "my hypothesis is that they like music",
+        "my hypothesis is that music helps them",
+        "my hypothesis is that they will grow faster",
+        "it helps them grow",
+        "they like music",
+        "plants like music",
+        "music helps them grow",
+        "it's for my science class"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-3",
+      "text": "How interesting! I like slow songs. Do plants like slow songs, too?",
+      "thai": "น่าสนใจจัง ปู่ชอบเพลงช้าๆ แล้วต้นไม้ชอบเพลงช้าด้วยไหม",
+      "thaiPhonetic": "ฮาว อิน-เทรส-ติ้ง ไอ ไลค์ สโลว์ ซองส์ ดู แพลนท์ส ไลค์ สโลว์ ซองส์ ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Let's try it and find out what happens.",
+      "thai": "ลองดูแล้วมาดูกันว่าจะเกิดอะไรขึ้น",
+      "thaiPhonetic": "เล็ทส์-ทราย-อิท-แอนด์-ไฟนด์-เอาท์-วัท-แฮพ-เพ่นส์",
+      "acceptedAnswers": [
+        "let's find out",
+        "i don't know let's find out",
+        "we can find out",
+        "let's try and find out",
+        "let's try it",
+        "i don't know let's try it",
+        "let's try both",
+        "we can try it",
+        "maybe let's try it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "It's been two weeks! The plants with rock music are so big! Are you sure it's the music?",
+      "thai": "ผ่านไปสองอาทิตย์แล้ว ต้นที่ฟังเพลงร็อกโตมากเลย พี่แน่ใจเหรอว่าเป็นเพราะเพลง",
+      "thaiPhonetic": "อิทส์ บิน ทู วีคส์ เดอะ แพลนท์ส วิธ ราค มิว-สิค อาร์ โซ บิ๊ก อาร์ ยู ชัวร์ อิทส์ เดอะ มิว-สิค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We did it twice and got the same result.",
+      "thai": "เราทำสองครั้งและได้ผลเหมือนเดิม",
+      "thaiPhonetic": "วี-ดิด-อิท-ทไวซ์-แอนด์-กาท-เดอะ-เซม-ริ-ซัลท์",
+      "acceptedAnswers": [
+        "yes we got the same result",
+        "we got the same result twice",
+        "yes we got the same result twice",
+        "yes look at the result",
+        "yes we did it twice",
+        "we did it twice",
+        "yes i'm sure",
+        "i'm sure",
+        "yes i think so"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-7",
+      "text": "Oh dear! I gave those plants extra food every day!",
+      "thai": "ตายละ ปู่ให้ปุ๋ยต้นพวกนั้นเพิ่มทุกวันเลย",
+      "thaiPhonetic": "โอ เดียร์ ไอ เกฟ โดส แพลนท์ส เอ็กซ์-ทร่า ฟูด เอฟ-วรี เดย์"
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-8",
+      "text": "Grandpa! Now we have to start again! And where is my cake? It was right here!",
+      "thai": "โธ่ ปู่ งั้นเราต้องเริ่มใหม่หมดเลย แล้วเค้กของหนูล่ะ เมื่อกี้ยังอยู่ตรงนี้เลย",
+      "thaiPhonetic": "แกรน-ป้า นาว วี แฮฟ ทู สตาร์ท อะ-เกน แอนด์ แวร์ อิซ มาย เค้ก อิท วัซ ไรท์ เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-9",
+      "text": "I have a theory about who ate the cake.",
+      "thai": "ฉันมีทฤษฎีว่าใครกินเค้ก",
+      "thaiPhonetic": "ไอ-แฮฟ-อะ-เธีย-รี่-อะ-เบาท์-ฮู-เอท-เดอะ-เค้ก",
+      "acceptedAnswers": [
+        "i have a theory",
+        "my theory is that grandpa ate it",
+        "i have a theory about that",
+        "my theory is that max ate it",
+        "maybe grandpa ate it",
+        "i think grandpa ate it",
+        "maybe max ate it",
+        "i think max ate it",
+        "someone ate it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandpa-joe",
+      "id": "turn-10",
+      "text": "Well, it was me! I'm sorry, dear. It was so good!",
+      "thai": "คือว่า ปู่เองแหละ ขอโทษนะหลาน มันอร่อยมากจริงๆ",
+      "thaiPhonetic": "เวล อิท วัซ มี ไอม์ ซา-รี่ เดียร์ อิท วัซ โซ กู๊ด"
+    }
+  ]
+}

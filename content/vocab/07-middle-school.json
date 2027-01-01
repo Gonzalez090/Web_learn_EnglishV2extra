@@ -10378,7 +10378,7 @@
       "ipa": "/səkˈses/",
       "exampleSentence": {"en": "The party was a big success, and everyone had fun.", "th": "งานปาร์ตี้สำเร็จมาก ทุกคนสนุก"},
       "substitutes": [],
-      "phrase": {"en": "Our rocket flew! The test was a success.", "th": "จรวดของเราบินได้! การทดสอบสำเร็จ", "thaiPhonetic": "อาวร์-รา-เคิท-ฟลู-เดอะ-เทสท์-วัซ-อะ-เซิค-เซส"},
+      "phrase": {"en": "Our rocket flew! The test was a success.", "th": "จรวดของเราบินได้ การทดสอบสำเร็จ", "thaiPhonetic": "อาวร์-รา-เคิท-ฟลู-เดอะ-เทสท์-วัซ-อะ-เซิค-เซส"},
       "rolePlay": {"characterId": "grandpa-joe", "en": "How did your rocket test go?", "th": "ทดสอบจรวดเป็นยังไงบ้างหลาน", "thaiPhonetic": "ฮาว ดิด ยัวร์ รา-เคิท เทสท์ โก", "acceptedAnswers": ["it was a success", "a big success, grandpa", "our test was a success"]},
       "usage": "active",
       "voice": "female",

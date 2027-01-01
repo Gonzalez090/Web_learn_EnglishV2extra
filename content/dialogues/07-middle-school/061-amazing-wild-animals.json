@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "061-amazing-wild-animals",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to the night zoo! Please stay on the bus, everyone. Oh! What was that noise?",
+      "thai": "ยินดีต้อนรับสู่สวนสัตว์กลางคืน ทุกคนอยู่บนรถบัสนะจ๊ะ โอ๊ะ เสียงอะไรน่ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เดอะ ไนท์ ซู พลีส สเตย์ อาน เดอะ บัส เอฟ-วรี-วัน โอ วัท วัซ แดท นอยซ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I heard the lion roar, and it was so loud!",
+      "thai": "ฉันได้ยินสิงโตคำราม เสียงดังมากเลย",
+      "thaiPhonetic": "ไอ-เฮิร์ด-เดอะ-ไล-เอิ่น-รอร์-แอนด์-อิท-วัซ-โซ-เลาด์",
+      "acceptedAnswers": [
+        "i heard a lion roar",
+        "it was a lion's roar",
+        "i think i heard a lion roar",
+        "that was a loud roar",
+        "a lion",
+        "it was a lion",
+        "i think it was a lion",
+        "maybe it was a lion",
+        "it's a lion"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "I see it now! It's in the tall grass! What is it doing there?",
+      "thai": "ฉันเห็นมันแล้ว อยู่ในหญ้าสูงๆ นั่นไง มันทำอะไรอยู่ตรงนั้น",
+      "thaiPhonetic": "ไอ ซี อิท นาว อิทส์ อิน เดอะ ทอล แกรส วัท อิซ อิท ดู-อิ้ง แดร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "The lion is hiding and waiting for its prey.",
+      "thai": "สิงโตกำลังซ่อนตัวรอเหยื่อ",
+      "thaiPhonetic": "เดอะ-ไล-เอิ่น-อิซ-ไฮ-ดิ้ง-แอนด์-เว-ทิ่ง-ฟอร์-อิทส์-เพรย์",
+      "acceptedAnswers": [
+        "it's waiting for its prey",
+        "it's watching its prey",
+        "it's looking for prey",
+        "it wants to catch its prey",
+        "it's hiding",
+        "it's looking for food",
+        "it's waiting for food",
+        "it wants to eat",
+        "it's hungry"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Then I'm happy to be on this bus! Can you see any animals on your side?",
+      "thai": "งั้นดีแล้วที่ฉันอยู่บนรถ ฝั่งเธอเห็นสัตว์อะไรบ้างไหม",
+      "thaiPhonetic": "เด็น ไอม์ แฮป-ปี้ ทู บี อาน ดิส บัส แคน ยู ซี เอ-นี่ แอ-นิ-เมิ่ลส์ อาน ยัวร์ ไซด์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Look, I can see a herd of zebras over there!",
+      "thai": "ดูสิ ฉันเห็นฝูงม้าลายอยู่ตรงโน้น",
+      "thaiPhonetic": "ลุค-ไอ-แคน-ซี-อะ-เฮิร์ด-อัฟ-ซี-บร้าส์-โอ-เว่อร์-แดร์",
+      "acceptedAnswers": [
+        "a herd of zebras",
+        "i can see a herd of zebras",
+        "yes a herd of zebras",
+        "i see a big herd",
+        "zebras",
+        "yes some zebras",
+        "i can see zebras",
+        "yes i can see some zebras",
+        "a lot of zebras"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "They're beautiful! And look at this little green snake by the window! Can I touch it?",
+      "thai": "สวยจังเลย แล้วดูงูเขียวตัวเล็กข้างหน้าต่างนี่สิ ฉันจับได้ไหม",
+      "thaiPhonetic": "เดย์ร์ บิว-ที-ฟูล แอนด์ ลุค แอท ดิส ลิ-เดิ้ล กรีน สเนค บาย เดอะ วิน-โดว์ แคน ไอ ทัช อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Stay back! That snake might be venomous.",
+      "thai": "ถอยไป งูตัวนั้นอาจมีพิษ",
+      "thaiPhonetic": "สเตย์-แบ็ค-แดท-สเนค-ไมท์-บี-เว-เนอะ-เมิส",
+      "acceptedAnswers": [
+        "no it might be venomous",
+        "no it's venomous",
+        "be careful it might be venomous",
+        "that snake is venomous",
+        "no don't touch it",
+        "don't touch it",
+        "stay back",
+        "no it's dangerous",
+        "be careful"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Good advice! Leo, close the window, please!",
+      "thai": "เตือนได้ดีมากจ้ะ ลีโอ ปิดหน้าต่างเลยจ้ะ",
+      "thaiPhonetic": "กู๊ด แอด-ไวซ์ ลี-โอ โคลส เดอะ วิน-โดว์ พลีส"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "071-in-the-science-lab",
+  "characters": [
+    "friend-leo",
+    "teacher-anna"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "Hi! Everyone has a friend to work with, but I'm alone!",
+      "thai": "หวัดดี ทุกคนมีเพื่อนทำงานคู่กันหมด แต่ฉันอยู่คนเดียว",
+      "thaiPhonetic": "ไฮ เอฟ-วรี-วัน แฮส อะ เฟรนด์ ทู เวิร์ค วิธ บัท ไอม์ อะ-โลน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Do you want to be my lab partner today?",
+      "thai": "วันนี้มาเป็นคู่ทำแล็บกับฉันไหม",
+      "thaiPhonetic": "ดู-ยู-วานท์-ทู-บี-มาย-แล็บ-พาร์ท-เน่อร์-ทู-เดย์",
+      "acceptedAnswers": [
+        "you can be my lab partner",
+        "be my lab partner",
+        "let's be lab partners",
+        "i can be your lab partner",
+        "let's work together",
+        "we can work together",
+        "you can work with me",
+        "work with me",
+        "do you want to work with me"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Yes! Thank you! I'm a little thirsty. Can I have my milk in here?",
+      "thai": "ตกลง ขอบคุณนะ ฉันหิวน้ำนิดหน่อย กินนมในนี้ได้ไหม",
+      "thaiPhonetic": "เยส แธงค์ ยู ไอม์ อะ ลิ-เดิ้ล เธิร์ส-ตี้ แคน ไอ แฮฟ มาย มิลค์ อิน เฮียร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "We can't eat or drink in the laboratory.",
+      "thai": "เรากินหรือดื่มในห้องแล็บไม่ได้",
+      "thaiPhonetic": "วี-แคนท์-อีท-ออร์-ดริงค์-อิน-เดอะ-แล-บระ-ทอ-รี่",
+      "acceptedAnswers": [
+        "not in the laboratory",
+        "no not in the laboratory",
+        "you can't drink in the laboratory",
+        "no this is a laboratory",
+        "no you can't",
+        "no not in here",
+        "you can't drink here",
+        "no you can't drink here",
+        "no drink it outside"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Okay, I'll have it later. Ooh, look at this blue water! I want to put my finger in it!",
+      "thai": "โอเค ไว้กินทีหลัง โอ้ ดูน้ำสีฟ้านี่สิ ฉันอยากเอานิ้วจุ่มจัง",
+      "thaiPhonetic": "โอ-เค ไอล์ แฮฟ อิท เล-เด้อร์ อู้ว ลุค แอท ดิส บลู วอ-เด้อร์ ไอ วานท์ ทู พุท มาย ฟิง-เกอร์ อิน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Don't touch that chemical without gloves.",
+      "thai": "อย่าจับสารเคมีนั้นถ้าไม่ใส่ถุงมือ",
+      "thaiPhonetic": "โดนท์-ทัช-แดท-เค-มิ-เคิ่ล-วิ-เดาท์-กลัฟส์",
+      "acceptedAnswers": [
+        "don't touch that chemical",
+        "no it's a chemical",
+        "be careful it's a chemical",
+        "don't touch the chemical",
+        "don't touch it",
+        "no don't touch it",
+        "put on your gloves",
+        "put on your gloves first",
+        "no it's dangerous"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Good thinking! Now, add one spoon of this white powder. Look at all the bubbles! Any questions?",
+      "thai": "คิดได้ดีมากจ้ะ ทีนี้ใส่ผงสีขาวนี่หนึ่งช้อนนะ ดูฟองพวกนี้สิ มีคำถามไหมจ๊ะ",
+      "thaiPhonetic": "กู๊ด ธิง-กิ้ง นาว แอด วัน สปูน อัฟ ดิส ไวท์ พาว-เด้อร์ ลุค แอท ออล เดอะ บับ-เบิ้ลส์ เอ-นี่ เควส-ชั่นส์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Will it explode if I add more?",
+      "thai": "ถ้าฉันใส่เพิ่ม มันจะระเบิดไหม",
+      "thaiPhonetic": "วิล-อิท-อิคส์-โพลด-อิฟ-ไอ-แอด-มอร์",
+      "acceptedAnswers": [
+        "will it explode",
+        "is it going to explode",
+        "can it explode",
+        "could it explode",
+        "is it safe",
+        "can i add more",
+        "can we add more",
+        "what happens if i add more",
+        "can i add one more spoon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Don't worry, it's safe. But one spoon is enough for today!",
+      "thai": "ไม่ต้องห่วงจ้ะ ปลอดภัย แต่วันนี้ช้อนเดียวก็พอแล้วนะ",
+      "thaiPhonetic": "โดนท์ เวอ-รี่ อิทส์ เซฟ บัท วัน สปูน อิซ อิ-นัฟ ฟอร์ ทู-เดย์"
+    }
+  ]
+}

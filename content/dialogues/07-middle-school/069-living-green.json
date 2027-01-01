@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "069-living-green",
+  "characters": [
+    "barista-chloe",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-1",
+      "text": "Hi! Here is your orange juice. Do you need a plastic cup for it?",
+      "thai": "สวัสดีค่ะ น้ำส้มได้แล้วนะคะ รับแก้วพลาสติกไหมคะ",
+      "thaiPhonetic": "ไฮ เฮียร์ อิซ ยัวร์ ออ-ริ้นจ์ จูส ดู ยู นีด อะ แพลส-ทิค คัพ ฟอร์ อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I always carry a reusable bottle in my bag.",
+      "thai": "ฉันพกขวดน้ำแบบใช้ซ้ำในกระเป๋าเสมอ",
+      "thaiPhonetic": "ไอ-ออล-เวย์ส-แค-รี่-อะ-รี-ยู-ซะ-เบิ้ล-บา-เดิ้ล-อิน-มาย-แบ็ก",
+      "acceptedAnswers": [
+        "no i have a reusable bottle",
+        "no thanks i have a reusable bottle",
+        "i have a reusable cup",
+        "i brought my reusable bottle",
+        "no i have a bottle",
+        "no i have my own bottle",
+        "i have my own bottle",
+        "no i have my own cup",
+        "no i brought my own bottle"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "barista-chloe",
+      "id": "turn-3",
+      "text": "Perfect! I'll fill it up. We also have these old jars. Should I put them in the trash?",
+      "thai": "เยี่ยมเลยค่ะ เดี๋ยวเติมให้นะคะ ร้านเรามีขวดโหลเก่าพวกนี้ด้วย ฉันทิ้งลงถังเลยดีไหมคะ",
+      "thaiPhonetic": "เพอร์-เฟ็คท์ ไอล์ ฟิล อิท อัพ วี ออล-โซ แฮฟ ดีส โอลด์ จาร์ส ชูด ไอ พุท เด็ม อิน เดอะ แทรช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Don't throw away those jars. We can use them again.",
+      "thai": "อย่าทิ้งขวดโหลพวกนั้น เราใช้ซ้ำได้",
+      "thaiPhonetic": "โดนท์-โธรว์-อะ-เวย์-โดส-จาร์ส-วี-แคน-ยูส-เด็ม-อะ-เกน",
+      "acceptedAnswers": [
+        "don't throw away those jars",
+        "no don't throw away the jars",
+        "please don't throw away the jars",
+        "don't throw away good jars",
+        "no we can use them",
+        "no we can use them again",
+        "we can use them again",
+        "no don't throw them away",
+        "can i have them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Cool, we can put flowers in them for our picnic! Look at all this food! I'm going to take ten sandwiches!",
+      "thai": "เจ๋ง เราเอามาใส่ดอกไม้ไปปิกนิกได้ ดูอาหารพวกนี้สิ ฉันจะเอาแซนด์วิชสิบอันเลย",
+      "thaiPhonetic": "คูล วี แคน พุท ฟลาว-เวอร์ส อิน เด็ม ฟอร์ อาวร์ พิค-นิค ลุค แอท ออล ดิส ฟูด ไอม์ โก-อิ้ง ทู เทค เท็น แซน-วิช-ชิส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Take only what you can eat to stop food waste.",
+      "thai": "ตักแค่พอกินเพื่อไม่ให้มีอาหารเหลือทิ้ง",
+      "thaiPhonetic": "เทค-โอน-ลี่-วัท-ยู-แคน-อีท-ทู-สตาพ-ฟูด-เวสท์",
+      "acceptedAnswers": [
+        "no that's food waste",
+        "think about food waste",
+        "no think about food waste",
+        "i don't like food waste",
+        "that's too many",
+        "no that's too many",
+        "just take two",
+        "no just take two",
+        "can you eat all of them"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Okay, okay, only two for me! Yum! Now I'm full. I'll just leave this paper on the grass.",
+      "thai": "โอเคๆ ฉันเอาแค่สองก็พอ อร่อย อิ่มแล้ว กระดาษนี่ฉันวางทิ้งไว้บนหญ้าเลยละกัน",
+      "thaiPhonetic": "โอ-เค โอ-เค โอน-ลี่ ทู ฟอร์ มี ยัม นาว ไอม์ ฟูล ไอล์ จัสท์ ลีฟ ดิส เพ-เพ่อร์ อาน เดอะ แกรส"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Please don't litter. There's a trash can over there.",
+      "thai": "อย่าทิ้งขยะเรี่ยราด มีถังขยะอยู่ตรงโน้น",
+      "thaiPhonetic": "พลีส-โดนท์-ลิท-เท่อร์-แดร์ส-อะ-แทรช-แคน-โอ-เว่อร์-แดร์",
+      "acceptedAnswers": [
+        "please don't litter",
+        "don't litter",
+        "no don't litter",
+        "you shouldn't litter",
+        "put it in the trash",
+        "no put it in the trash",
+        "put it in the trash can",
+        "there's a trash can over there",
+        "no don't do that"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "Oops, you're right! I'll take it to the trash can right now!",
+      "thai": "อุ๊ย จริงด้วย ฉันเอาไปทิ้งถังเดี๋ยวนี้เลย",
+      "thaiPhonetic": "อุ๊พส์ ยัวร์ ไรท์ ไอล์ เทค อิท ทู เดอะ แทรช แคน ไรท์ นาว"
+    }
+  ]
+}

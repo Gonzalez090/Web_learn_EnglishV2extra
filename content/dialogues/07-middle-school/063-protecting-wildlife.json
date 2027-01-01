@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "063-protecting-wildlife",
+  "characters": [
+    "teacher-anna",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Good morning, everyone! It's a big day at the beach! What are we going to do?",
+      "thai": "อรุณสวัสดิ์จ้ะทุกคน วันนี้เป็นวันสำคัญที่ชายหาด เราจะทำอะไรกันจ๊ะ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เอฟ-วรี-วัน อิทส์ อะ บิ๊ก เดย์ แอท เดอะ บีช วัท อาร์ วี โก-อิ้ง ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Today we will release the baby turtles into the sea.",
+      "thai": "วันนี้เราจะปล่อยลูกเต่าลงทะเล",
+      "thaiPhonetic": "ทู-เดย์-วี-วิล-ริ-ลีส-เดอะ-เบ-บี้-เทอร์-เทิ่ลส์-อิน-ทู-เดอะ-ซี",
+      "acceptedAnswers": [
+        "we will release the turtles",
+        "we're going to release the turtles",
+        "release the baby turtles",
+        "we will release them into the sea",
+        "help the baby turtles",
+        "help the turtles",
+        "we will help the turtles",
+        "we're going to help the turtles",
+        "take the turtles to the sea"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-3",
+      "text": "Yay! They're so small! Why do they need our help?",
+      "thai": "เย้ ตัวเล็กนิดเดียวเอง ทำไมพวกมันต้องให้เราช่วยล่ะ",
+      "thaiPhonetic": "เย เดย์ร์ โซ สมอล วาย ดู เดย์ นีด อาวร์ เฮลพ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "Sea turtles are endangered, so we must help them.",
+      "thai": "เต่าทะเลใกล้สูญพันธุ์ เราจึงต้องช่วยพวกมัน",
+      "thaiPhonetic": "ซี-เทอร์-เทิ่ลส์-อาร์-อิน-เดน-เจิ้ร์ด-โซ-วี-มัสท์-เฮลพ์-เด็ม",
+      "acceptedAnswers": [
+        "they are endangered",
+        "because they're endangered",
+        "sea turtles are endangered",
+        "these turtles are endangered",
+        "there aren't many left",
+        "there are not many left",
+        "they are in danger",
+        "because they are in danger",
+        "they are too small"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Look, my slow turtle is in the water now! But it's only one turtle. Does it really help?",
+      "thai": "ดูสิ เต่าช้าของหนูลงน้ำแล้ว แต่แค่ตัวเดียวเอง มันช่วยได้จริงเหรอ",
+      "thaiPhonetic": "ลุค มาย สโลว์ เทอร์-เทิ่ล อิซ อิน เดอะ วอ-เด้อร์ นาว บัท อิทส์ โอน-ลี่ วัน เทอร์-เทิ่ล ดัส อิท เรีย-ลี่ เฮลพ์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Even small actions can make a difference.",
+      "thai": "แม้การกระทำเล็กๆ ก็สร้างความเปลี่ยนแปลงได้",
+      "thaiPhonetic": "อี-เวิ่น-สมอล-แอค-ชั่นส์-แคน-เมค-อะ-ดิฟ-เฟอ-เริ่นส์",
+      "acceptedAnswers": [
+        "yes it can make a difference",
+        "one turtle can make a difference",
+        "we can make a difference",
+        "small actions can make a difference",
+        "yes it does",
+        "yes of course",
+        "yes it really helps",
+        "i think so",
+        "yes every turtle helps"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "I think so, too! Next month, we can visit the zoo or the forest. Which one do you want?",
+      "thai": "ครูก็คิดแบบนั้น เดือนหน้าเราไปสวนสัตว์หรือไปป่าก็ได้ หนูอยากไปที่ไหนจ๊ะ",
+      "thaiPhonetic": "ไอ ธิงค์ โซ ทู เน็กซ์ มันธ์ วี แคน วิซ-ซิท เดอะ ซู ออร์ เดอะ ฟอ-เร็สท์ วิช วัน ดู ยู วานท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I'd rather see animals in the wild than in a zoo.",
+      "thai": "ฉันอยากเห็นสัตว์ในธรรมชาติมากกว่าในสวนสัตว์",
+      "thaiPhonetic": "อายด์-แร-เธ่อร์-ซี-แอ-นิ-เมิ่ลส์-อิน-เดอะ-ไวลด์-แดน-อิน-อะ-ซู",
+      "acceptedAnswers": [
+        "i want to see animals in the wild",
+        "i like to see animals in the wild",
+        "i'd rather see them in the wild",
+        "the forest i like animals in the wild",
+        "the forest",
+        "the forest please",
+        "i want to visit the forest",
+        "let's go to the forest",
+        "i like the forest"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Me too! I hope we can see an elephant there!",
+      "thai": "หนูก็เหมือนกัน หวังว่าเราจะได้เห็นช้างที่นั่นนะ",
+      "thaiPhonetic": "มี ทู ไอ โฮพ วี แคน ซี แอน เอ-ละ-เฟิ่นท์ แดร์"
+    }
+  ]
+}

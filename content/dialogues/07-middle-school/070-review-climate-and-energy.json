@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "070-review-climate-and-energy",
+  "characters": [
+    "teacher-anna",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Welcome to save-energy day! How does your family go to the city?",
+      "thai": "ยินดีต้อนรับสู่วันประหยัดพลังงานจ้ะ ครอบครัวหนูเข้าเมืองกันยังไงจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู เซฟ-เอ็น-เนอร์-จี้ เดย์ ฮาว ดัส ยัวร์ แฟม-มะ-ลี่ โก ทู เดอะ ซิท-ตี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "We take public transportation instead of driving.",
+      "thai": "เราใช้ขนส่งสาธารณะแทนการขับรถ",
+      "thaiPhonetic": "วี-เทค-พับ-ลิค-แทรนส-เพอร์-เต-ชั่น-อิน-สเต็ด-อัฟ-ไดร-วิ่ง",
+      "acceptedAnswers": [
+        "by public transportation",
+        "we use public transportation",
+        "we take public transportation",
+        "we always take public transportation",
+        "by bus",
+        "we take the bus",
+        "by train",
+        "we take the train",
+        "we go by bus"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-3",
+      "text": "Great! That makes your carbon footprint smaller. What do you turn off before you leave home?",
+      "thai": "ดีมากจ้ะ แบบนั้นช่วยลดรอยเท้าคาร์บอนได้ ก่อนออกจากบ้านหนูปิดอะไรบ้างจ๊ะ",
+      "thaiPhonetic": "เกรท แดท เมคส์ ยัวร์ คาร์-เบิ้น ฟุต-พรินท์ สมอล-เล่อร์ วัท ดู ยู เทิร์น ออฟ บิ-ฟอร์ ยู ลีฟ โฮม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I turn off all the lights.",
+      "thai": "ฉันปิดไฟทุกดวง",
+      "thaiPhonetic": "ไอ-เทิร์น-ออฟ-ออล-เดอะ-ไลท์ส",
+      "acceptedAnswers": [
+        "the lights",
+        "all the lights",
+        "i turn off the lights",
+        "the tv",
+        "i turn off the tv",
+        "the fan",
+        "i turn off the fan",
+        "the lights and the tv",
+        "i turn off everything"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "And that saves electricity! Look, I made an oven that uses solar power! What should we cook in it?",
+      "thai": "แบบนั้นก็ประหยัดไฟฟ้าด้วย ดูสิ พ่อทำเตาอบที่ใช้พลังงานแสงอาทิตย์ เราทำอะไรกินดี",
+      "thaiPhonetic": "แอนด์ แดท เซฟส์ อิ-เล็ค-ทริ-เซอะ-ที่ ลุค ไอ เมด แอน อะ-เวิ่น แดท ยู-ซิซ โซ-เล่อร์ พาว-เว่อร์ วัท ชูด วี คุก อิน อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Let's make a pizza.",
+      "thai": "ทำพิซซ่ากันเถอะ",
+      "thaiPhonetic": "เล็ทส์-เมค-อะ-พีท-ซ่า",
+      "acceptedAnswers": [
+        "a pizza",
+        "pizza",
+        "let's make pizza",
+        "let's cook pizza",
+        "cookies",
+        "let's make cookies",
+        "let's bake cookies",
+        "some eggs",
+        "let's cook some eggs"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-7",
+      "text": "Yum! Save some for me! Now, the last question. What will happen if we don't save energy?",
+      "thai": "น่าอร่อยจัง เก็บไว้ให้ครูด้วยนะ ทีนี้คำถามสุดท้าย ถ้าเราไม่ประหยัดพลังงานจะเกิดอะไรขึ้นจ๊ะ",
+      "thaiPhonetic": "ยัม เซฟ ซัม ฟอร์ มี นาว เดอะ แลสท์ เควส-ชั่น วัท วิล แฮพ-เพ่น อิฟ วี โดนท์ เซฟ เอ็น-เนอร์-จี้"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "If we don't change, the problem will get worse.",
+      "thai": "ถ้าเราไม่เปลี่ยน ปัญหาจะแย่ลง",
+      "thaiPhonetic": "อิฟ-วี-โดนท์-เชนจ์-เดอะ-พรา-เบลิ่ม-วิล-เก็ท-เวิร์ส",
+      "acceptedAnswers": [
+        "the problem will get worse",
+        "it will get worse",
+        "things will get worse",
+        "the air will get worse",
+        "it will get hotter",
+        "it will be hotter",
+        "the world will get hotter",
+        "the earth will be too hot",
+        "the ice will melt"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "That's right, so let's start today! Who can turn off the classroom lights?",
+      "thai": "ถูกต้องจ้ะ งั้นเริ่มกันวันนี้เลย ใครช่วยปิดไฟห้องเรียนได้บ้าง",
+      "thaiPhonetic": "แดทส์ ไรท์ โซ เล็ทส์ สตาร์ท ทู-เดย์ ฮู แคน เทิร์น ออฟ เดอะ แคลส-รูม ไลท์ส"
+    }
+  ]
+}

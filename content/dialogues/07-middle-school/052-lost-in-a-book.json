@@ -1,0 +1,124 @@
+{
+  "stage": 7,
+  "lesson": "052-lost-in-a-book",
+  "characters": [
+    "grandma-rose",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-1",
+      "text": "Good morning, dear! You look so sleepy! Did you read all night again?",
+      "thai": "อรุณสวัสดิ์จ้ะหลาน ดูง่วงจังเลย อ่านหนังสือทั้งคืนอีกแล้วเหรอ",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง เดียร์ ยู ลุค โซ สลี-ปี้ ดิด ยู รีด ออล ไนท์ อะ-เกน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "This book is a page-turner, so I stayed up all night.",
+      "thai": "เล่มนี้สนุกจนวางไม่ลง ฉันเลยไม่ได้นอนทั้งคืน",
+      "thaiPhonetic": "ดิส-บุค-อิซ-อะ-เพจ-เทอร์-เน่อร์-โซ-ไอ-สเตย์ด์-อัพ-ออล-ไนท์",
+      "acceptedAnswers": [
+        "yes it's a page-turner",
+        "it's a real page-turner",
+        "sorry it's a page-turner",
+        "this book is a page-turner",
+        "yes i did",
+        "sorry grandma",
+        "yes i couldn't stop",
+        "i couldn't stop reading",
+        "yes it was so good"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "grandma-rose",
+      "id": "turn-3",
+      "text": "Oh my! I did the same thing when I was young! What is the book about?",
+      "thai": "ตายจริง ตอนสาวๆ ยายก็ทำแบบนั้นเหมือนกัน หนังสือเกี่ยวกับอะไรจ๊ะ",
+      "thaiPhonetic": "โอ มาย ไอ ดิด เดอะ เซม ธิง เว็น ไอ วัซ ยัง วัท อิซ เดอะ บุค อะ-เบาท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "It's a mystery about a missing painting.",
+      "thai": "เป็นเรื่องลึกลับเกี่ยวกับภาพวาดที่หายไป",
+      "thaiPhonetic": "อิทส์-อะ-มิส-เทอ-รี่-อะ-เบาท์-อะ-มิส-ซิ่ง-เพน-ติ้ง",
+      "acceptedAnswers": [
+        "it's a mystery",
+        "a mystery",
+        "a mystery about a thief",
+        "it's a mystery about a thief",
+        "a mystery about a missing painting",
+        "a missing painting",
+        "it's about a missing painting",
+        "it's about a thief",
+        "a thief",
+        "someone took a painting"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "That sounds exciting! But it's too hard for me. What did Mom do at bedtime when you were little?",
+      "thai": "ฟังดูน่าตื่นเต้นจัง แต่ยากไปสำหรับหนู ตอนพี่เด็กๆ ก่อนนอนแม่ทำอะไรให้พี่บ้าง",
+      "thaiPhonetic": "แดท ซาวนด์ส เอ็ก-ไซ-ทิ่ง บัท อิทส์ ทู ฮาร์ด ฟอร์ มี วัท ดิด มาม ดู แอท เบ็ด-ไทม์ เว็น ยู เวอร์ ลิ-เดิ้ล"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My mom told me a fairy tale every night.",
+      "thai": "แม่เล่าเทพนิยายให้ฉันฟังทุกคืน",
+      "thaiPhonetic": "มาย-มาม-โทลด์-มี-อะ-แฟร์-รี่-เทล-เอฟ-วรี-ไนท์",
+      "acceptedAnswers": [
+        "she told me a fairy tale",
+        "a fairy tale",
+        "she read me a fairy tale",
+        "mom told me a fairy tale",
+        "she told me a fairy tale every night",
+        "she told me a story",
+        "she told me stories",
+        "she read me a story",
+        "she read to me",
+        "she read me a book"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "I want to tell a story, too! A purple dog flies to the moon and opens a pizza shop!",
+      "thai": "หนูก็อยากเล่านิทานบ้าง หมาสีม่วงบินไปดวงจันทร์แล้วเปิดร้านพิซซ่า",
+      "thaiPhonetic": "ไอ วานท์ ทู เทล อะ สตอ-รี่ ทู อะ เพอร์-เพิ้ล ด็อก ฟลายส์ ทู เดอะ มูน แอนด์ โอ-เพิ่นส์ อะ พีท-ซ่า ชาพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "You have a great imagination, so write your own story.",
+      "thai": "เธอมีจินตนาการดีมาก เขียนเรื่องของตัวเองสิ",
+      "thaiPhonetic": "ยู-แฮฟ-อะ-เกรท-อิ-แม-จิ-เน-ชั่น-โซ-ไรท์-ยัวร์-โอน-สตอ-รี่",
+      "acceptedAnswers": [
+        "you have a great imagination",
+        "what a great imagination",
+        "your imagination is amazing",
+        "i love your imagination",
+        "that's so funny",
+        "i love it",
+        "what a great story",
+        "that's a great story",
+        "i love your story"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "Thank you! I'll write it down right now and draw the pictures, too!",
+      "thai": "ขอบคุณนะ หนูจะเขียนเก็บไว้เดี๋ยวนี้เลย แล้ววาดรูปด้วย",
+      "thaiPhonetic": "แธงค์ ยู ไอล์ ไรท์ อิท ดาวน์ ไรท์ นาว แอนด์ ดรอ เดอะ พิค-เช่อร์ส ทู"
+    }
+  ]
+}

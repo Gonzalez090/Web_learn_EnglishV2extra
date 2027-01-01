@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "058-a-healthy-mind",
+  "characters": [
+    "dad-tom",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-1",
+      "text": "You didn't eat your dinner, and you look worried. Is everything okay?",
+      "thai": "ลูกไม่กินข้าวเย็นเลย แถมดูกังวลด้วย มีอะไรหรือเปล่า",
+      "thaiPhonetic": "ยู ดิด-เดินท์ อีท ยัวร์ ดิน-เน่อร์ แอนด์ ยู ลุค เวอร์-รี่ด อิซ เอฟ-วรี-ธิง โอ-เค"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I'm stressed out because I have three tests tomorrow.",
+      "thai": "ฉันเครียดมากเพราะพรุ่งนี้มีสอบสามวิชา",
+      "thaiPhonetic": "ไอม์-สเตรสท์-เอาท์-บี-คอส-ไอ-แฮฟ-ธรี-เทสท์ส-ทู-มา-โร่ว",
+      "acceptedAnswers": [
+        "i'm stressed out",
+        "no i'm stressed out",
+        "i'm so stressed out",
+        "i'm stressed out about my tests",
+        "i have three tests tomorrow",
+        "no i have three tests tomorrow",
+        "i have a test tomorrow",
+        "i'm worried about my tests",
+        "not really i have a test"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "I understand. You need a short break. What are you going to do?",
+      "thai": "พ่อเข้าใจ ลูกต้องพักสักหน่อยนะ จะทำอะไรดีล่ะ",
+      "thaiPhonetic": "ไอ อัน-เด้อร์-สแตนด์ ยู นีด อะ ชอร์ท เบรค วัท อาร์ ยู โก-อิ้ง ทู ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I'm going for a walk to clear my head.",
+      "thai": "ฉันจะไปเดินเล่นให้หัวโล่งหน่อย",
+      "thaiPhonetic": "ไอม์-โก-อิ้ง-ฟอร์-อะ-วอล์ค-ทู-เคลียร์-มาย-เฮด",
+      "acceptedAnswers": [
+        "i need to clear my head",
+        "i'm going to clear my head",
+        "i'll take a walk to clear my head",
+        "a walk to clear my head",
+        "i'm going for a walk",
+        "go for a walk",
+        "i'll take a walk",
+        "i'm going outside",
+        "i'll go outside"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-5",
+      "text": "Wait! Help me first! Something terrible happened! Mom's favorite cup! Oh no, oh no!",
+      "thai": "เดี๋ยวก่อน ช่วยหนูก่อน เกิดเรื่องแย่มากเลย แก้วใบโปรดของแม่ โอ๊ย ทำไงดี",
+      "thaiPhonetic": "เวท เฮลพ์ มี เฟิร์สท์ ซัม-ธิง เท-เรอะ-เบิ้ล แฮพ-เพ่นด์ มามส์ เฟ-เว่อ-ริท คัพ โอ โน โอ โน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "Calm down and tell me what happened.",
+      "thai": "ใจเย็นๆ แล้วบอกฉันว่าเกิดอะไรขึ้น",
+      "thaiPhonetic": "คาม-ดาวน์-แอนด์-เทล-มี-วัท-แฮพ-เพ่นด์",
+      "acceptedAnswers": [
+        "calm down",
+        "please calm down",
+        "calm down what happened",
+        "calm down and tell me",
+        "what happened",
+        "tell me what happened",
+        "it's okay",
+        "don't worry",
+        "are you okay"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "It fell, and now it's broken! I said sorry to Mom, but I still feel bad. How do you relax after a bad day?",
+      "thai": "มันตกแตกไปแล้ว หนูขอโทษแม่แล้ว แต่ยังรู้สึกแย่อยู่เลย พี่ผ่อนคลายยังไงหลังเจอวันแย่ๆ",
+      "thaiPhonetic": "อิท เฟล แอนด์ นาว อิทส์ โบร-เคิ่น ไอ เซด ซา-รี่ ทู มาม บัท ไอ สติล ฟีล แบด ฮาว ดู ยู รี-แล็กซ์ แอฟ-เท่อร์ อะ แบด เดย์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I listen to soft music to unwind after school.",
+      "thai": "ฉันฟังเพลงเบาๆ เพื่อผ่อนคลายหลังเลิกเรียน",
+      "thaiPhonetic": "ไอ-ลิ-เซิ่น-ทู-ซอฟท์-มิว-สิค-ทู-อัน-ไวนด์-แอฟ-เท่อร์-สคูล",
+      "acceptedAnswers": [
+        "i listen to music to unwind",
+        "i unwind with music",
+        "i read a book to unwind",
+        "i play games to unwind",
+        "i listen to music",
+        "i listen to soft music",
+        "i read a book",
+        "i talk to my friends",
+        "i take a warm bath"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-9",
+      "text": "I'll try that tonight! Thank you. I feel better already!",
+      "thai": "คืนนี้หนูจะลองบ้าง ขอบคุณนะ รู้สึกดีขึ้นแล้ว",
+      "thaiPhonetic": "ไอล์ ทราย แดท ทู-ไนท์ แธงค์ ยู ไอ ฟีล เบ-เด้อร์ ออล-เร-ดี้"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "stage": 7,
+  "lesson": "059-inside-your-body",
+  "characters": [
+    "doctor-lee",
+    "brother-max"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-1",
+      "text": "Welcome to my class! Put two fingers on your wrist. That is your pulse. Can you feel it?",
+      "thai": "ยินดีต้อนรับสู่ห้องเรียนของหมอ วางสองนิ้วบนข้อมือนะ นั่นคือชีพจรของหนู รู้สึกไหมจ๊ะ",
+      "thaiPhonetic": "เวล-เคิ่ม ทู มาย แคลส พุท ทู ฟิง-เก้อร์ส อาน ยัวร์ ริสท์ แดท อิซ ยัวร์ พัลส์ แคน ยู ฟีล อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Yes, I can feel it!",
+      "thai": "ใช่ ฉันรู้สึกแล้ว",
+      "thaiPhonetic": "เยส-ไอ-แคน-ฟีล-อิท",
+      "acceptedAnswers": [
+        "yes i can",
+        "i can feel it",
+        "yes it's fast",
+        "it's very fast",
+        "yes it's very fast",
+        "not yet",
+        "no i can't",
+        "no i can't feel it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-3",
+      "text": "Mine is really fast because I ran here! Look at this picture. These are our lungs. What do they do?",
+      "thai": "ของผมเร็วมากเลย เพราะวิ่งมา ดูรูปนี้สิ นี่คือปอดของเรา มันทำหน้าที่อะไรเหรอ",
+      "thaiPhonetic": "ไมน์ อิซ เรีย-ลี่ แฟสท์ บี-คอส ไอ แรน เฮียร์ ลุค แอท ดิส พิค-เช่อร์ ดีส อาร์ อาวร์ ลังส์ วัท ดู เดย์ ดู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "They help us breathe.",
+      "thai": "มันช่วยให้เราหายใจ",
+      "thaiPhonetic": "เดย์-เฮลพ์-อัส-บรีธ",
+      "acceptedAnswers": [
+        "we use them to breathe",
+        "to breathe",
+        "they breathe",
+        "they take in air",
+        "they bring in air",
+        "we breathe with them",
+        "they help me breathe",
+        "for breathing"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-5",
+      "text": "That's right! Your brain is busy all day, so it needs sleep. How long do you sleep every night?",
+      "thai": "ถูกต้องจ้ะ สมองของหนูทำงานยุ่งทั้งวัน เลยต้องการการนอน หนูนอนคืนละกี่ชั่วโมงจ๊ะ",
+      "thaiPhonetic": "แดทส์ ไรท์ ยัวร์ เบรน อิซ บิ-ซี่ ออล เดย์ โซ อิท นีดส์ สลีพ ฮาว ลอง ดู ยู สลีพ เอฟ-วรี ไนท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I sleep about nine hours.",
+      "thai": "ฉันนอนประมาณเก้าชั่วโมง",
+      "thaiPhonetic": "ไอ-สลีพ-อะ-เบาท์-ไนน์-อาว-เวอร์ส",
+      "acceptedAnswers": [
+        "nine hours",
+        "about nine hours",
+        "eight hours",
+        "about eight hours",
+        "i sleep eight hours",
+        "i sleep about eight hours",
+        "seven hours",
+        "ten hours"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "doctor-lee",
+      "id": "turn-7",
+      "text": "I see! Sleep helps your immune system fight disease. But bacteria can be on our hands. What should we do before we eat?",
+      "thai": "อย่างนี้นี่เอง การนอนช่วยให้ภูมิคุ้มกันสู้กับโรคได้ แต่แบคทีเรียอาจอยู่บนมือเรา ก่อนกินข้าวเราควรทำอะไรจ๊ะ",
+      "thaiPhonetic": "ไอ ซี สลีพ เฮลพ์ส ยัวร์ อิม-มิวน์ ซิส-เติ้ม ไฟท์ ดิ-ซีส บัท แบค-เทีย-เรีย แคน บี อาน อาวร์ แฮนด์ส วัท ชูด วี ดู บิ-ฟอร์ วี อีท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We should wash our hands with soap.",
+      "thai": "เราควรล้างมือด้วยสบู่",
+      "thaiPhonetic": "วี-ชูด-วาช-อาวร์-แฮนด์ส-วิธ-โซพ",
+      "acceptedAnswers": [
+        "wash our hands",
+        "wash your hands",
+        "we should wash our hands",
+        "wash our hands with soap",
+        "wash them",
+        "wash them with soap",
+        "wash my hands",
+        "i should wash my hands"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "brother-max",
+      "id": "turn-9",
+      "text": "I'll go and wash mine right now! There was a frog in my pocket!",
+      "thai": "ผมไปล้างมือเดี๋ยวนี้เลย เมื่อกี้มีกบอยู่ในกระเป๋าเสื้อผม",
+      "thaiPhonetic": "ไอล์ โก แอนด์ วาช ไมน์ ไรท์ นาว แดร์ วัซ อะ ฟราก อิน มาย พา-เคิท"
+    }
+  ]
+}

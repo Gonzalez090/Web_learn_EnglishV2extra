@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "056-healthy-habits",
+  "characters": [
+    "sister-lily",
+    "dad-tom"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-1",
+      "text": "It's only ten o'clock! Do you want to play one more game with me?",
+      "thai": "เพิ่งสี่ทุ่มเอง เล่นเกมกับหนูอีกตาไหม",
+      "thaiPhonetic": "อิทส์ โอน-ลี่ เท็น อะ-คลาค ดู ยู วานท์ ทู เพลย์ วัน มอร์ เกม วิธ มี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I shouldn't stay up late on school nights.",
+      "thai": "คืนที่ต้องไปเรียนฉันไม่ควรนอนดึก",
+      "thaiPhonetic": "ไอ-ชุด-เดินท์-สเตย์-อัพ-เลท-อาน-สคูล-ไนท์ส",
+      "acceptedAnswers": [
+        "no i shouldn't stay up late",
+        "i can't stay up late",
+        "no i don't want to stay up late",
+        "we shouldn't stay up late",
+        "no it's too late",
+        "no it's late",
+        "no i have school tomorrow",
+        "we have school tomorrow",
+        "no i'm sleepy"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-3",
+      "text": "Good morning! You look great today! How did you sleep?",
+      "thai": "อรุณสวัสดิ์ วันนี้ลูกดูสดใสมากเลย เมื่อคืนหลับเป็นยังไงบ้าง",
+      "thaiPhonetic": "กู๊ด มอร์-นิ่ง ยู ลุค เกรท ทู-เดย์ ฮาว ดิด ยู สลีพ"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I slept nine hours, so I feel well-rested.",
+      "thai": "ฉันนอนเก้าชั่วโมง เลยรู้สึกพักผ่อนเต็มที่",
+      "thaiPhonetic": "ไอ-สเล็พท์-ไนน์-อาว-เวอร์ส-โซ-ไอ-ฟีล-เวล-เรส-ทิด",
+      "acceptedAnswers": [
+        "i feel well-rested",
+        "i'm well-rested",
+        "great i feel well-rested",
+        "i feel so well-rested",
+        "i slept well",
+        "i slept very well",
+        "very well",
+        "i slept nine hours",
+        "very well thank you"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-5",
+      "text": "Good! I sat at my desk all day yesterday, and my back hurts. Does your back hurt, too?",
+      "thai": "ดีแล้ว เมื่อวานพ่อนั่งโต๊ะทำงานทั้งวัน ปวดหลังเลย หลังลูกปวดด้วยไหม",
+      "thaiPhonetic": "กู๊ด ไอ แซท แอท มาย เดสก์ ออล เดย์ เยส-เท่อร์-เดย์ แอนด์ มาย แบ็ค เฮิร์ทส์ ดัส ยัวร์ แบ็ค เฮิร์ท ทู"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "My back hurts because my posture is bad.",
+      "thai": "ฉันปวดหลังเพราะนั่งท่าไม่ดี",
+      "thaiPhonetic": "มาย-แบ็ค-เฮิร์ทส์-บี-คอส-มาย-พาส-เช่อร์-อิซ-แบด",
+      "acceptedAnswers": [
+        "yes my posture is bad",
+        "yes i have bad posture",
+        "yes because of my posture",
+        "yes my posture is not good",
+        "yes it does",
+        "yes it hurts",
+        "yes a little",
+        "a little",
+        "yes my back hurts too"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Then let's all sit up straight! Wow, is that your fifth glass of water? Why do you drink so much?",
+      "thai": "งั้นเรามานั่งหลังตรงกันทุกคนเลย โห นั่นน้ำแก้วที่ห้าแล้วเหรอ ทำไมพี่ดื่มเยอะจัง",
+      "thaiPhonetic": "เด็น เล็ทส์ ออล ซิท อัพ สเตรท ว้าว อิซ แดท ยัวร์ ฟิฟธ์ แกลส อัฟ วอ-เด้อร์ วาย ดู ยู ดริงค์ โซ มัช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "I drink eight glasses of water to stay hydrated.",
+      "thai": "ฉันดื่มน้ำแปดแก้วเพื่อให้ร่างกายไม่ขาดน้ำ",
+      "thaiPhonetic": "ไอ-ดริงค์-เอท-แกลส-ซิส-อัฟ-วอ-เด้อร์-ทู-สเตย์-ไฮ-เดร-ทิด",
+      "acceptedAnswers": [
+        "to stay hydrated",
+        "i want to stay hydrated",
+        "it keeps me hydrated",
+        "i need to stay hydrated",
+        "i'm thirsty",
+        "i'm so thirsty",
+        "because i'm thirsty",
+        "water is good for me",
+        "it's good for my body"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "dad-tom",
+      "id": "turn-9",
+      "text": "Good idea! I'll have a big glass of water, too!",
+      "thai": "ความคิดดี พ่อขอดื่มแก้วใหญ่ๆ ด้วยคน",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ไอล์ แฮฟ อะ บิ๊ก แกลส อัฟ วอ-เด้อร์ ทู"
+    }
+  ]
+}

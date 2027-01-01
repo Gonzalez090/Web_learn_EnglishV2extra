@@ -1,0 +1,122 @@
+{
+  "stage": 7,
+  "lesson": "064-animals-in-danger",
+  "characters": [
+    "teacher-anna",
+    "classmate-noah"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "A poacher put a trap in Nina's forest, and a young elephant walked into it. How do you think it felt?",
+      "thai": "พรานเถื่อนวางกับดักในป่าของนีน่า แล้วลูกช้างก็เดินเข้าไปติด หนูว่ามันรู้สึกยังไงจ๊ะ",
+      "thaiPhonetic": "อะ โพ-เช่อร์ พุท อะ แทรพ อิน นี-น่าส์ ฟอ-เร็สท์ แอนด์ อะ ยัง เอ-ละ-เฟิ่นท์ วอล์คท์ อิน-ทู อิท ฮาว ดู ยู ธิงค์ อิท เฟลท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "I think it was very scared.",
+      "thai": "ฉันว่ามันกลัวมาก",
+      "thaiPhonetic": "ไอ-ธิงค์-อิท-วัซ-เว-รี่-สแกร์ด",
+      "acceptedAnswers": [
+        "scared",
+        "very scared",
+        "it was scared",
+        "it was very scared",
+        "it felt scared",
+        "i think it was scared",
+        "sad",
+        "very sad",
+        "it was sad"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-3",
+      "text": "Poor elephant! Some people want its ivory. What should Nina do first?",
+      "thai": "น่าสงสารจัง บางคนอยากได้งาของมัน นีน่าควรทำอะไรก่อนดี",
+      "thaiPhonetic": "พัวร์ เอ-ละ-เฟิ่นท์ ซัม พี-เพิ่ล วานท์ อิทส์ ไอ-เวอะ-รี่ วัท ชูด นี-น่า ดู เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "She should call an animal doctor.",
+      "thai": "เธอควรโทรหาหมอสัตว์",
+      "thaiPhonetic": "ชี-ชูด-คอล-แอน-แอ-นิ-เมิ่ล-ดาก-เท่อร์",
+      "acceptedAnswers": [
+        "call a doctor",
+        "call an animal doctor",
+        "call for help",
+        "she should call for help",
+        "call a vet",
+        "she should call a vet",
+        "call the police",
+        "she should call the police",
+        "help the elephant"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "She did, and now it's back with its family! But people also destroy the forest to make paper. How can we use less paper?",
+      "thai": "เธอทำแบบนั้นแหละ ตอนนี้มันกลับไปหาครอบครัวแล้ว แต่คนก็ทำลายป่าเพื่อทำกระดาษด้วย เราจะใช้กระดาษน้อยลงได้ยังไงจ๊ะ",
+      "thaiPhonetic": "ชี ดิด แอนด์ นาว อิทส์ แบ็ค วิธ อิทส์ แฟม-มะ-ลี่ บัท พี-เพิ่ล ออล-โซ ดิส-ทรอย เดอะ ฟอ-เร็สท์ ทู เมค เพ-เพ่อร์ ฮาว แคน วี ยูส เลส เพ-เพ่อร์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We can write on both sides.",
+      "thai": "เราเขียนทั้งสองหน้าได้",
+      "thaiPhonetic": "วี-แคน-ไรท์-อาน-โบธ-ไซด์ส",
+      "acceptedAnswers": [
+        "write on both sides",
+        "use both sides",
+        "we can use both sides",
+        "read online",
+        "we can read online",
+        "use a tablet",
+        "we can use a tablet",
+        "use old paper again",
+        "we can use it again"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "classmate-noah",
+      "id": "turn-7",
+      "text": "I'll do that, too! The sea has a big threat as well. After an oil spill, the birds are black and dirty! How can we help them?",
+      "thai": "ฉันจะทำบ้าง ทะเลก็มีภัยใหญ่เหมือนกัน หลังน้ำมันรั่ว นกตัวดำและเปื้อนไปหมด เราจะช่วยพวกมันยังไงดี",
+      "thaiPhonetic": "ไอล์ ดู แดท ทู เดอะ ซี แฮส อะ บิ๊ก เธรท แอซ เวล แอฟ-เท่อร์ แอน ออยล์ สปิล เดอะ เบิร์ดส์ อาร์ แบล็ก แอนด์ เดอร์-ดี้ ฮาว แคน วี เฮลพ์ เด็ม"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "We can wash the birds.",
+      "thai": "เราล้างตัวให้นกได้",
+      "thaiPhonetic": "วี-แคน-วาช-เดอะ-เบิร์ดส์",
+      "acceptedAnswers": [
+        "wash them",
+        "we can wash them",
+        "wash the birds",
+        "clean them",
+        "we can clean them",
+        "clean the birds",
+        "we can clean the birds",
+        "we can clean the beach",
+        "clean the beach"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "Yes! If we all help, these animals will have a safe home again.",
+      "thai": "ใช่จ้ะ ถ้าเราทุกคนช่วยกัน สัตว์พวกนี้จะมีบ้านที่ปลอดภัยอีกครั้ง",
+      "thaiPhonetic": "เยส อิฟ วี ออล เฮลพ์ ดีส แอ-นิ-เมิ่ลส์ วิล แฮฟ อะ เซฟ โฮม อะ-เกน"
+    }
+  ]
+}

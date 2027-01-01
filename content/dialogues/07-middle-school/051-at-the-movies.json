@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "051-at-the-movies",
+  "characters": [
+    "friend-leo",
+    "sister-lily"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-1",
+      "text": "It's movie night! But I don't want to be scared. What should we watch?",
+      "thai": "คืนนี้ดูหนังกัน แต่ฉันไม่อยากกลัวนะ ดูอะไรดี",
+      "thaiPhonetic": "อิทส์ มู-วี่ ไนท์ บัท ไอ โดนท์ วานท์ ทู บี สแกร์ด วัท ชูด วี วาช"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "Let's watch a comedy because I need a good laugh.",
+      "thai": "ดูหนังตลกกันเถอะ ฉันอยากหัวเราะให้สะใจ",
+      "thaiPhonetic": "เล็ทส์-วาช-อะ-คา-เมอะ-ดี้-บี-คอส-ไอ-นีด-อะ-กู๊ด-แลฟ",
+      "acceptedAnswers": [
+        "let's watch a comedy",
+        "a comedy",
+        "a comedy please",
+        "i want to watch a comedy",
+        "something funny",
+        "a funny movie",
+        "let's watch something funny",
+        "let's watch a funny movie",
+        "a cartoon"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Good idea! This one is about a dog who walks across the whole country! Did that really happen?",
+      "thai": "ความคิดดี เรื่องนี้เกี่ยวกับหมาที่เดินข้ามทั้งประเทศ มันเกิดขึ้นจริงเหรอ",
+      "thaiPhonetic": "กู๊ด ไอ-เดีย ดิส วัน อิซ อะ-เบาท์ อะ ด็อก ฮู วอล์คส์ อะ-ครอส เดอะ โฮล คัน-ทรี่ ดิด แดท เรีย-ลี่ แฮพ-เพ่น"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "This movie is based on a true story.",
+      "thai": "หนังเรื่องนี้สร้างจากเรื่องจริง",
+      "thaiPhonetic": "ดิส-มู-วี่-อิซ-เบสท์-อาน-อะ-ทรู-สตอ-รี่",
+      "acceptedAnswers": [
+        "yes it's based on a true story",
+        "it's based on a true story",
+        "it's based on a real dog",
+        "yes it's based on a real dog",
+        "yes it really happened",
+        "yes it's a true story",
+        "it's a true story",
+        "yes i think so",
+        "i think so"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-5",
+      "text": "Wow, what a dog! But they speak English so fast! How do you understand everything?",
+      "thai": "โอ้โห หมาอะไรเก่งขนาดนี้ แต่พวกเขาพูดอังกฤษเร็วมาก เธอฟังรู้เรื่องหมดได้ยังไง",
+      "thaiPhonetic": "ว้าว วัท อะ ด็อก บัท เดย์ สปีค อิง-กลิช โซ แฟสท์ ฮาว ดู ยู อัน-เด้อร์-สแตนด์ เอฟ-วรี-ธิง"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "I watch English movies with Thai subtitles.",
+      "thai": "ฉันดูหนังภาษาอังกฤษแบบมีซับไทย",
+      "thaiPhonetic": "ไอ-วาช-อิง-กลิช-มู-วี่ส์-วิธ-ไท-ซับ-ไท-เทิ่ลส์",
+      "acceptedAnswers": [
+        "subtitles",
+        "i read the subtitles",
+        "i use thai subtitles",
+        "the subtitles help me",
+        "with subtitles",
+        "i listen carefully",
+        "i read the words on the screen",
+        "i watch a lot of movies",
+        "i watch english movies a lot",
+        "i practice every day"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "sister-lily",
+      "id": "turn-7",
+      "text": "Oh no, I'm too late! The movie is over! Which part was the best?",
+      "thai": "แย่จัง หนูมาช้าไป หนังจบแล้ว ตอนไหนดีที่สุดเหรอ",
+      "thaiPhonetic": "โอ โน ไอม์ ทู เลท เดอะ มู-วี่ อิซ โอ-เว่อร์ วิช พาร์ท วัซ เดอะ เบสท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "My favorite scene is when the dog comes home.",
+      "thai": "ฉากโปรดของฉันคือตอนที่หมากลับบ้าน",
+      "thaiPhonetic": "มาย-เฟ-เว่อ-ริท-ซีน-อิซ-เว็น-เดอะ-ด็อก-คัมส์-โฮม",
+      "acceptedAnswers": [
+        "the last scene",
+        "i liked the last scene",
+        "the scene with the dog",
+        "my favorite scene is the last one",
+        "when the dog comes home",
+        "when the dog came home",
+        "the end",
+        "i liked the end",
+        "the last part"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-9",
+      "text": "I loved that, too! I laughed so much, and then I cried a little!",
+      "thai": "ฉันก็ชอบตอนนั้นเหมือนกัน ฉันหัวเราะเยอะมาก แล้วก็แอบร้องไห้นิดหน่อย",
+      "thaiPhonetic": "ไอ เลิฟด์ แดท ทู ไอ แลฟท์ โซ มัช แอนด์ เด็น ไอ ครายด์ อะ ลิ-เดิ้ล"
+    }
+  ]
+}

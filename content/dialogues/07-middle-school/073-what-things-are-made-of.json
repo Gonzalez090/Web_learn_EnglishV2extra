@@ -1,0 +1,123 @@
+{
+  "stage": 7,
+  "lesson": "073-what-things-are-made-of",
+  "characters": [
+    "teacher-anna",
+    "friend-leo"
+  ],
+  "turns": [
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-1",
+      "text": "Watch! I rub this balloon on Leo's head. Friction makes static electricity! What do you see?",
+      "thai": "ดูนะ ครูเอาลูกโป่งถูหัวลีโอ แรงเสียดทานทำให้เกิดไฟฟ้าสถิต หนูเห็นอะไรบ้างจ๊ะ",
+      "thaiPhonetic": "วาช ไอ รับ ดิส บะ-ลูน อาน ลี-โอส์ เฮด ฟริค-ชั่น เมคส์ สแต-ทิค อิ-เล็ค-ทริ-เซอะ-ที่ วัท ดู ยู ซี"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-2",
+      "text": "His hair is standing up!",
+      "thai": "ผมเขาตั้งหมดเลย",
+      "thaiPhonetic": "ฮิส-แฮร์-อิซ-สแตน-ดิ้ง-อัพ",
+      "acceptedAnswers": [
+        "his hair stands up",
+        "his hair is up",
+        "leo's hair is standing up",
+        "it's standing up",
+        "his hair is going up",
+        "his hair looks funny",
+        "his hair looks crazy",
+        "his hair is so funny",
+        "crazy hair"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-3",
+      "text": "Ha ha, I look like a lion! Next, the moon! Gravity is weak there. What would you do on the moon?",
+      "thai": "ฮ่าๆ ฉันเหมือนสิงโตเลย ต่อไปดวงจันทร์ ที่นั่นแรงโน้มถ่วงน้อย ถ้าอยู่บนดวงจันทร์เธอจะทำอะไร",
+      "thaiPhonetic": "ฮา ฮา ไอ ลุค ไลค์ อะ ไล-เอิ่น เน็กซ์ เดอะ มูน แกร-เวอะ-ที่ อิซ วีค แดร์ วัท วูด ยู ดู อาน เดอะ มูน"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-4",
+      "text": "I would jump very high.",
+      "thai": "ฉันจะกระโดดให้สูงมากๆ",
+      "thaiPhonetic": "ไอ-วูด-จัมพ์-เว-รี่-ไฮ",
+      "acceptedAnswers": [
+        "jump",
+        "jump high",
+        "jump very high",
+        "i would jump",
+        "i'd jump very high",
+        "i would play soccer",
+        "play soccer",
+        "i would take photos",
+        "take photos",
+        "i'd take a lot of photos"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-5",
+      "text": "That would be fun! But there is no air on the moon, so there is no oxygen. It's a gas. Why do we need it?",
+      "thai": "น่าสนุกนะ แต่บนดวงจันทร์ไม่มีอากาศ เลยไม่มีออกซิเจน มันเป็นแก๊สจ้ะ ทำไมเราต้องใช้มันจ๊ะ",
+      "thaiPhonetic": "แดท วูด บี ฟัน บัท แดร์ อิซ โน แอร์ อาน เดอะ มูน โซ แดร์ อิซ โน อาค-ซิ-เจิ้น อิทส์ อะ แก๊ส วาย ดู วี นีด อิท"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-6",
+      "text": "We need it to breathe.",
+      "thai": "เราต้องใช้มันหายใจ",
+      "thaiPhonetic": "วี-นีด-อิท-ทู-บรีธ",
+      "acceptedAnswers": [
+        "to breathe",
+        "for breathing",
+        "we breathe it",
+        "because we breathe it",
+        "to live",
+        "we need it to live",
+        "so we can breathe",
+        "we can't breathe without it"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "friend-leo",
+      "id": "turn-7",
+      "text": "Now it's my turn! This magnet loves metal. What should I try it on first?",
+      "thai": "ตาฉันบ้าง แม่เหล็กนี่ชอบโลหะมากเลย ลองกับอะไรก่อนดี",
+      "thaiPhonetic": "นาว อิทส์ มาย เทิร์น ดิส แม็ก-เน็ท เลิฟส์ เม-เทิ่ล วัท ชูด ไอ ทราย อิท อาน เฟิร์สท์"
+    },
+    {
+      "kind": "learner",
+      "id": "turn-8",
+      "text": "Try it on that spoon.",
+      "thai": "ลองกับช้อนอันนั้นสิ",
+      "thaiPhonetic": "ทราย-อิท-อาน-แดท-สปูน",
+      "acceptedAnswers": [
+        "that spoon",
+        "the spoon",
+        "a spoon",
+        "try the spoon",
+        "try it on the door",
+        "the door",
+        "the scissors",
+        "try the scissors",
+        "a paper clip",
+        "try it on a paper clip"
+      ]
+    },
+    {
+      "kind": "character",
+      "characterId": "teacher-anna",
+      "id": "turn-9",
+      "text": "It works! Great job, young scientists!",
+      "thai": "ติดด้วย เก่งมากจ้ะ นักวิทยาศาสตร์ตัวน้อย",
+      "thaiPhonetic": "อิท เวิร์คส์ เกรท จาบ ยัง ไซ-เอ็น-ทิสท์ส"
+    }
+  ]
+}
